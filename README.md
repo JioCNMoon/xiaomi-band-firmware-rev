@@ -8,6 +8,27 @@
 
 ---
 
+## 固件二进制文件下载
+
+本仓库只存放**文档、脚本与分析结果**（README / `ota.sh` / `analysis/`）。原始固件二进制文件较大（单个最大 163.8 MB，超过 Git 单文件 100 MB 限制），因此统一放在本仓库的 **GitHub Release** 中：
+
+> **Release：`firmware-bins-v1`**
+> https://github.com/wjxCN123/miband10pro-decompiled-firmware/releases/tag/firmware-bins-v1
+
+包含 5 个文件：
+
+| 文件 | 大小 | 说明 |
+|---|---|---|
+| `firmware.bin` | 86.5 MB | 原始 OTA 完整包 |
+| `vela_ap.bin` | 13.8 MB | 核心应用 + NuttX 内核 |
+| `vela_bl2.bin` | 440 KB | bootloader 第二阶段 |
+| `vela_ota.bin` | 654 KB | OTA 升级器 |
+| `vela_resource.bin` | 163.8 MB | 系统资源 romfs |
+
+下载后放到仓库根目录，即可与分析脚本、文档配套使用。
+
+---
+
 ## 0. 摘要
 
 10 Pro 固件结构相比 9 Pro 完全重构：
