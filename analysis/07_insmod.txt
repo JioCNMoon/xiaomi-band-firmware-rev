@@ -1,0 +1,40 @@
+===== 7. insmod 与模块加载相关 =====
+
+### insmod
+  0x00A6D988: insmod
+
+### rmmod
+  0x00A6DC70: rmmod
+
+### lsmod
+  0x00A6DA6C: lsmod
+
+### modhandle
+  0x00A6E808: modhandle
+
+### modlib_
+  0x00A69A75: modlib_depend.c
+  0x00A69AA5: modlib_load.c
+  0x00A69AD1: modlib_loadhdrs.c
+  0x00A69B01: modlib_registry.c
+  0x00A69B31: modlib_symtab.c
+  0x00A69B61: modlib_gethandle.c
+  0x00A69B91: modlib_insert.c
+  0x00A69BC1: modlib_remove.c
+
+### mod_register
+
+### load_module
+
+### unload_module
+
+### app_flash_register_module
+  0x00C0CE4C: app_flash_register_module
+
+### app_flash_unregister_module
+
+### /proc/modules
+  0x00A6E814: /proc/modules
+
+### /* AIOT bytecode
+

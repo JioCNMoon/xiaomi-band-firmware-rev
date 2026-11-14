@@ -1,0 +1,19 @@
+===== 6. Lua 模块入口（luaopen_*）=====
+
+0x00D01914: luaopen_activity
+0x00D019C8: luaopen_dataman
+0x00D01E84: luaopen_topic
+0x00D01F28: luaopen_miwear
+0x00D01F6C: luaopen_screen
+0x00D01F7C: luaopen_navigator
+0x00D01FC8: luaopen_vibrator
+
+===== lua_xxx / miwear_lua_xxx 函数 =====
+0x00D01E38: lua_topic_gc
+0x00D01F00: miwear_lua_run
+0x00D01F00: miwear_lua_run
+0x00D01F10: lua_module_miwear_close
+0x00D01E38: lua_topic_gc
+0x00D01FA0: lua_vibrator_start
+0x00D01914: luaopen_activity
+0x00D01928: page_exec_func

@@ -1,0 +1,28 @@
+===== 5. 毛玻璃攻击目标页（4 个）=====
+
+### app_list_create
+  字符串地址: 0x00C644C4
+
+### app_widget_list_create
+  字符串地址: 0x00C5F4E8
+
+### app_control_page_create
+  字符串地址: 0x00C5F94C
+
+### notifications_main_list
+  字符串地址: 0x00C61885
+
+### tileview_snap_main_on_create
+  字符串地址: 0x00C834E4
+
+### notify_page
+  字符串地址: 0x00C616F0
+
+### on_notification_create
+  字符串地址: 0x00C5BE40
+  字符串地址: 0x00C5C000
+  字符串地址: 0x00C6B4B4
+  字符串地址: 0x00C7522C
+  字符串地址: 0x00C76A3C
+  字符串地址: 0x00C808C4
+

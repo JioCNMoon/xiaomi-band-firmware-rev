@@ -1,0 +1,11 @@
+===== 1. 版本字符串 =====
+ro.build.version
+channel=%s&deviceInfo=%s&packageName=%s&version=0&%s
+[HYN][%s]need_upgrade=%d, firmware_version=0x%04X.
+ro.build.res_file_num
+ro.build.res_file_size
+ro.build.version=3.101.043
+ro.build.customer_version=CONBINE_LTALM078_T3.101.043_08041658
+ro.build.id=CONBINE_LTALM078_T3.101.043
+BT_REG_OP:BT 1503: metal id=%d,patch version=%08x
+

@@ -1,0 +1,17 @@
+===== 8. 资源结构（vela_resource.bin 概览）=====
+总大小: 171755520 bytes (163.8 MB)
+Magic: b'-rom1fs-'
+
+--- /resource/app/<appname>/ 路径片段（系统 app 资源）---
+  /resource/app/common/
+
+--- 系统预装表盘（watchface/ 下）---
+
+--- 字体 / AOD 资源路径 ---
+  font.bin
+  font.wf
+
+--- 脚本 / Lua 字节码 / AIOT bytecode ---
+  "AIOT bytecode" 字符串: 0
+  \x1bAIOT 字节 (AIOT bytecode magic): 0
+  \x1bLua 字节 (标准 Lua magic): 0
