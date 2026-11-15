@@ -1,0 +1,962 @@
+{
+ "binfs": {
+  "addr": 201332738,
+  "file": "../../nuttx/fs/mount/fs_umount2.c",
+  "cost": 0.05319148936170213,
+  "ratio": 11.75
+ },
+ "procfs": {
+  "addr": 201332838,
+  "file": "../../nuttx/fs/mount/fs_umount2.c",
+  "cost": 0.05319148936170213,
+  "ratio": 11.75
+ },
+ "unionfs": {
+  "addr": 201332920,
+  "file": "../../nuttx/fs/mount/fs_umount2.c",
+  "cost": 0.05319148936170213,
+  "ratio": 11.75
+ },
+ "yaffs": {
+  "addr": 201333012,
+  "file": "../../nuttx/fs/mount/fs_umount2.c",
+  "cost": 0.05319148936170213,
+  "ratio": 11.75
+ },
+ "romfs": {
+  "addr": 201333106,
+  "file": "../../nuttx/fs/mount/fs_umount2.c",
+  "cost": 0.05319148936170213,
+  "ratio": 11.75
+ },
+ "ntotal": {
+  "addr": 201333106,
+  "file": "../../nuttx/fs/procfs/fs_procfsmeminfo.c",
+  "cost": 0.044733044733044736,
+  "ratio": 5.5
+ },
+ "nthrottle": {
+  "addr": 201333276,
+  "file": "../../nuttx/fs/procfs/fs_procfsmeminfo.c",
+  "cost": 0.044733044733044736,
+  "ratio": 5.5
+ },
+ "nwait": {
+  "addr": 201333340,
+  "file": "../../nuttx/fs/procfs/fs_procfsmeminfo.c",
+  "cost": 0.044733044733044736,
+  "ratio": 5.5
+ },
+ "nfree": {
+  "addr": 201333384,
+  "file": "../../nuttx/fs/procfs/fs_procfsmeminfo.c",
+  "cost": 0.044733044733044736,
+  "ratio": 5.5
+ },
+ "heapcheck": {
+  "addr": 201625600,
+  "file": "../../nuttx/fs/procfs/fs_procfsversion.c",
+  "cost": 0.05714285714285712,
+  "ratio": 2.3333333333333335
+ },
+ "loadavg": {
+  "addr": 201625628,
+  "file": "../../nuttx/fs/procfs/fs_procfsversion.c",
+  "cost": 0.05714285714285712,
+  "ratio": 2.3333333333333335
+ },
+ "cmdline": {
+  "addr": 201625648,
+  "file": "../../nuttx/fs/procfs/fs_procfsversion.c",
+  "cost": 0.05714285714285712,
+  "ratio": 2.3333333333333335
+ },
+ "SCHED_FIFO": {
+  "addr": 201625668,
+  "file": "../../nuttx/fs/procfs/fs_procfsversion.c",
+  "cost": 0.05714285714285712,
+  "ratio": 2.3333333333333335
+ },
+ "SCHED_RR": {
+  "addr": 201625692,
+  "file": "../../nuttx/fs/procfs/fs_procfsversion.c",
+  "cost": 0.05714285714285712,
+  "ratio": 2.3333333333333335
+ },
+ "SCHED_SPORADIC": {
+  "addr": 201625720,
+  "file": "../../nuttx/fs/procfs/fs_procfsversion.c",
+  "cost": 0.05714285714285712,
+  "ratio": 2.3333333333333335
+ },
+ "dobpxXui": {
+  "addr": 201333514,
+  "file": "../../nuttx/libs/libc/stream/lib_stdinstream.c",
+  "cost": 0.020061728395061727,
+  "ratio": 36.0
+ },
+ "aAfFeEgG": {
+  "addr": 201333956,
+  "file": "../../nuttx/libs/libc/stream/lib_stdinstream.c",
+  "cost": 0.020061728395061727,
+  "ratio": 36.0
+ },
+ "nan": {
+  "addr": 201334372,
+  "file": "../../nuttx/libs/libc/stream/lib_stdinstream.c",
+  "cost": 0.020061728395061727,
+  "ratio": 36.0
+ },
+ "inf": {
+  "addr": 201334516,
+  "file": "../../nuttx/libs/libc/stream/lib_stdinstream.c",
+  "cost": 0.020061728395061727,
+  "ratio": 36.0
+ },
+ "arc": {
+  "addr": 202703928,
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "cost": 0.03263888888888889,
+  "ratio": 40.0
+ },
+ "btnmatrix": {
+  "addr": 202704080,
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "cost": 0.03263888888888889,
+  "ratio": 40.0
+ },
+ "Btn1": {
+  "addr": 202704532,
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "cost": 0.03263888888888889,
+  "ratio": 40.0
+ },
+ "Btn2": {
+  "addr": 202704844,
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "cost": 0.03263888888888889,
+  "ratio": 40.0
+ },
+ "Btn3": {
+  "addr": 202705164,
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "cost": 0.03263888888888889,
+  "ratio": 40.0
+ },
+ "Btn4": {
+  "addr": 202705484,
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "cost": 0.03263888888888889,
+  "ratio": 40.0
+ },
+ "Btn5": {
+  "addr": 202705824,
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "cost": 0.03263888888888889,
+  "ratio": 40.0
+ },
+ "async": {
+  "addr": 202533504,
+  "file": "../../apps/system/libuv/libuv/src/unix/nuttx.c",
+  "cost": 0.06944444444444445,
+  "ratio": 15.0
+ },
+ "fs_event": {
+  "addr": 202533612,
+  "file": "../../apps/system/libuv/libuv/src/unix/nuttx.c",
+  "cost": 0.06944444444444445,
+  "ratio": 15.0
+ },
+ "fs_poll": {
+  "addr": 202533792,
+  "file": "../../apps/system/libuv/libuv/src/unix/nuttx.c",
+  "cost": 0.06944444444444445,
+  "ratio": 15.0
+ },
+ "pipe": {
+  "addr": 202533888,
+  "file": "../../apps/system/libuv/libuv/src/unix/nuttx.c",
+  "cost": 0.06944444444444445,
+  "ratio": 15.0
+ },
+ "prepare": {
+  "addr": 202534016,
+  "file": "../../apps/system/libuv/libuv/src/unix/nuttx.c",
+  "cost": 0.06944444444444445,
+  "ratio": 15.0
+ },
+ "tty": {
+  "addr": 202534142,
+  "file": "../../apps/system/libuv/libuv/src/unix/nuttx.c",
+  "cost": 0.06944444444444445,
+  "ratio": 15.0
+ },
+ "signal": {
+  "addr": 202534202,
+  "file": "../../apps/system/libuv/libuv/src/unix/nuttx.c",
+  "cost": 0.06944444444444445,
+  "ratio": 15.0
+ },
+ "tun0": {
+  "addr": 201329840,
+  "file": "../../frameworks/system/utils/uv/src/uv_miwear.c",
+  "cost": 0.061111111111111116,
+  "ratio": 15.0
+ },
+ "tun": {
+  "addr": 201329960,
+  "file": "../../frameworks/system/utils/uv/src/uv_miwear.c",
+  "cost": 0.061111111111111116,
+  "ratio": 15.0
+ },
+ "eth0": {
+  "addr": 201330024,
+  "file": "../../frameworks/system/utils/uv/src/uv_miwear.c",
+  "cost": 0.061111111111111116,
+  "ratio": 15.0
+ },
+ "ethernet": {
+  "addr": 201330130,
+  "file": "../../frameworks/system/utils/uv/src/uv_miwear.c",
+  "cost": 0.061111111111111116,
+  "ratio": 15.0
+ },
+ "CMD_NONE": {
+  "addr": 210291824,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_ACTIVATE_FIND": {
+  "addr": 210291864,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_INACTIVATE_FIND": {
+  "addr": 210291920,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_OPEN_OFFLINE_FIND": {
+  "addr": 210291976,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_CLOSE_OFFLINE_FIND": {
+  "addr": 210292032,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_START_BLE_PRECISE": {
+  "addr": 210292088,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_START_SOUND_PLAY": {
+  "addr": 210292144,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_STOP_SOUND_PLAY": {
+  "addr": 210292200,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_STOP_BLE_PRECISE": {
+  "addr": 210292256,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_GET_DEVICE_INFO": {
+  "addr": 210292312,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_GET_REALTIME_INFO": {
+  "addr": 210292368,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_REPORT_SOUND_STOP": {
+  "addr": 210292432,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_GET_NONCE_FOR_SIGN": {
+  "addr": 210292496,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_VERIFY_SIGNATURE": {
+  "addr": 210292576,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_START_MIBEACON_ADV": {
+  "addr": 210296936,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_START_UWB_PRECISE": {
+  "addr": 210296992,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "CMD_STOP_UWB_PRECISE": {
+  "addr": 210297284,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "img": {
+  "addr": 210297648,
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "cost": 0.08958333333333336,
+  "ratio": 2.6666666666666665
+ },
+ "MIWEAR_COMPANION_DEVICE_UNKNOWN": {
+  "addr": 201468536,
+  "file": "../../vendor/xiaomi/miwear/bluetooth/app/app_btmsg_server.c",
+  "cost": 0.07074829931972788,
+  "ratio": 2.1875
+ },
+ "MIWEAR_COMPANION_DEVICE_ANDROID": {
+  "addr": 201468592,
+  "file": "../../vendor/xiaomi/miwear/bluetooth/app/app_btmsg_server.c",
+  "cost": 0.07074829931972788,
+  "ratio": 2.1875
+ },
+ "MIWEAR_COMPANION_DEVICE_IOS": {
+  "addr": 201468654,
+  "file": "../../vendor/xiaomi/miwear/bluetooth/app/app_btmsg_server.c",
+  "cost": 0.07074829931972788,
+  "ratio": 2.1875
+ },
+ "SETUPWIZARTD_STATUS_NO_BOND": {
+  "addr": 201468716,
+  "file": "../../vendor/xiaomi/miwear/bluetooth/app/app_btmsg_server.c",
+  "cost": 0.07074829931972788,
+  "ratio": 2.1875
+ },
+ "SETUPWIZARTD_STATUS_BONDED": {
+  "addr": 201468778,
+  "file": "../../vendor/xiaomi/miwear/bluetooth/app/app_btmsg_server.c",
+  "cost": 0.07074829931972788,
+  "ratio": 2.1875
+ },
+ "SETUPWIZARTD_STATUS_BOND_NEW": {
+  "addr": 201468834,
+  "file": "../../vendor/xiaomi/miwear/bluetooth/app/app_btmsg_server.c",
+  "cost": 0.07074829931972788,
+  "ratio": 2.1875
+ },
+ "FINISH": {
+  "addr": 201468904,
+  "file": "../../vendor/xiaomi/miwear/bluetooth/app/app_btmsg_server.c",
+  "cost": 0.07074829931972788,
+  "ratio": 2.1875
+ },
+ "setStatus": {
+  "addr": 207995092,
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "cost": 0.08807947019867546,
+  "ratio": 3.973684210526316
+ },
+ "img_opa": {
+  "addr": 207995696,
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "cost": 0.08807947019867546,
+  "ratio": 3.973684210526316
+ },
+ "img_angle": {
+  "addr": 207995724,
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "cost": 0.08807947019867546,
+  "ratio": 3.973684210526316
+ },
+ "img_zoom": {
+  "addr": 207995772,
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "cost": 0.08807947019867546,
+  "ratio": 3.973684210526316
+ },
+ "obj_x": {
+  "addr": 207995820,
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "cost": 0.08807947019867546,
+  "ratio": 3.973684210526316
+ },
+ "obj_y": {
+  "addr": 207995842,
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "cost": 0.08807947019867546,
+  "ratio": 3.973684210526316
+ },
+ "system_router_onCreate": {
+  "addr": 201349692,
+  "file": "/../apps/external/rapidjson/rapidjson/include/rapidjson/document.h",
+  "cost": 0.07692307692307693,
+  "ratio": 6.5
+ },
+ "system_router_onRequired": {
+  "addr": 201349848,
+  "file": "/../apps/external/rapidjson/rapidjson/include/rapidjson/document.h",
+  "cost": 0.07692307692307693,
+  "ratio": 6.5
+ },
+ "system_router_onDetached": {
+  "addr": 201349988,
+  "file": "/../apps/external/rapidjson/rapidjson/include/rapidjson/document.h",
+  "cost": 0.07692307692307693,
+  "ratio": 6.5
+ },
+ "system_router_onDestroy": {
+  "addr": 201350156,
+  "file": "/../apps/external/rapidjson/rapidjson/include/rapidjson/document.h",
+  "cost": 0.07692307692307693,
+  "ratio": 6.5
+ },
+ "system_router_onUnregister": {
+  "addr": 201350312,
+  "file": "/../apps/external/rapidjson/rapidjson/include/rapidjson/document.h",
+  "cost": 0.07692307692307693,
+  "ratio": 6.5
+ },
+ "const_object_test_onCreate": {
+  "addr": 201349692,
+  "file": "/frameworks/runtimes/feature/modules/request_impl.cpp",
+  "cost": 0.06810897435897434,
+  "ratio": 5.571428571428571
+ },
+ "const_object_test_onRequired": {
+  "addr": 201349848,
+  "file": "/frameworks/runtimes/feature/modules/request_impl.cpp",
+  "cost": 0.06810897435897434,
+  "ratio": 5.571428571428571
+ },
+ "const_object_test_onDetached": {
+  "addr": 201349988,
+  "file": "/frameworks/runtimes/feature/modules/request_impl.cpp",
+  "cost": 0.06810897435897434,
+  "ratio": 5.571428571428571
+ },
+ "const_object_test_onDestroy": {
+  "addr": 201350156,
+  "file": "/frameworks/runtimes/feature/modules/request_impl.cpp",
+  "cost": 0.06810897435897434,
+  "ratio": 5.571428571428571
+ },
+ "const_object_test_onUnregister": {
+  "addr": 201350312,
+  "file": "/frameworks/runtimes/feature/modules/request_impl.cpp",
+  "cost": 0.06810897435897434,
+  "ratio": 5.571428571428571
+ },
+ "__remove_dir": {
+  "addr": 201471994,
+  "file": "/frameworks/runtimes/feature/modules/file_impl.cpp",
+  "cost": 0.03679758212258073,
+  "ratio": 0.9714285714285714
+ },
+ "__get_info_c": {
+  "addr": 201472130,
+  "file": "/frameworks/runtimes/feature/modules/file_impl.cpp",
+  "cost": 0.03679758212258073,
+  "ratio": 0.9714285714285714
+ },
+ "__read_dir_c": {
+  "addr": 201472316,
+  "file": "/frameworks/runtimes/feature/modules/file_impl.cpp",
+  "cost": 0.03679758212258073,
+  "ratio": 0.9714285714285714
+ },
+ "__create_dir": {
+  "addr": 201472400,
+  "file": "/frameworks/runtimes/feature/modules/file_impl.cpp",
+  "cost": 0.03679758212258073,
+  "ratio": 0.9714285714285714
+ },
+ "__load_file_work_cb": {
+  "addr": 201472476,
+  "file": "/frameworks/runtimes/feature/modules/file_impl.cpp",
+  "cost": 0.03679758212258073,
+  "ratio": 0.9714285714285714
+ },
+ "setTimeout": {
+  "addr": 202687176,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "cost": 0.054029304029304004,
+  "ratio": 2.6
+ },
+ "clearTimeout": {
+  "addr": 202687208,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "cost": 0.054029304029304004,
+  "ratio": 2.6
+ },
+ "setInterval": {
+  "addr": 202687252,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "cost": 0.054029304029304004,
+  "ratio": 2.6
+ },
+ "clearInterval": {
+  "addr": 202687284,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "cost": 0.054029304029304004,
+  "ratio": 2.6
+ },
+ "setGlobalInterval": {
+  "addr": 202687324,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "cost": 0.054029304029304004,
+  "ratio": 2.6
+ },
+ "clearGlobalInterval": {
+  "addr": 202687376,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "cost": 0.054029304029304004,
+  "ratio": 2.6
+ },
+ "setGlobalTimeout": {
+  "addr": 202687416,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "cost": 0.054029304029304004,
+  "ratio": 2.6
+ },
+ "clearGlobalTimeout": {
+  "addr": 202687468,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "cost": 0.054029304029304004,
+  "ratio": 2.6
+ },
+ "executeAppJs": {
+  "addr": 204407366,
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "cost": 0.21436853002070394,
+  "ratio": 5.0
+ },
+ "initUserData": {
+  "addr": 204407426,
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "cost": 0.21436853002070394,
+  "ratio": 5.0
+ },
+ "createVdom": {
+  "addr": 204407798,
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "cost": 0.21436853002070394,
+  "ratio": 5.0
+ },
+ "__cv__": {
+  "addr": 204407862,
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "cost": 0.21436853002070394,
+  "ratio": 5.0
+ },
+ "createElement": {
+  "addr": 204407910,
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "cost": 0.21436853002070394,
+  "ratio": 5.0
+ },
+ "createForFragment": {
+  "addr": 204407994,
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "cost": 0.21436853002070394,
+  "ratio": 5.0
+ },
+ "createIfFragment": {
+  "addr": 204408094,
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "cost": 0.21436853002070394,
+  "ratio": 5.0
+ },
+ "createComponent": {
+  "addr": 204408144,
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "cost": 0.21436853002070394,
+  "ratio": 5.0
+ },
+ "createDynamicComponent": {
+  "addr": 204408232,
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "cost": 0.21436853002070394,
+  "ratio": 5.0
+ },
+ "createBlock": {
+  "addr": 204408322,
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "cost": 0.21436853002070394,
+  "ratio": 5.0
+ },
+ "initAppEnv": {
+  "addr": 204408382,
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "cost": 0.21436853002070394,
+  "ratio": 5.0
+ },
+ "pickerunit": {
+  "addr": 201342872,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/lvx_widgets/lvx_chart.c",
+  "cost": 0.012345679012345678,
+  "ratio": 1.5
+ },
+ "cacheimg": {
+  "addr": 201342890,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/lvx_widgets/lvx_chart.c",
+  "cost": 0.012345679012345678,
+  "ratio": 1.5
+ },
+ "lvx_canvas": {
+  "addr": 201342908,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/lvx_widgets/lvx_chart.c",
+  "cost": 0.012345679012345678,
+  "ratio": 1.5
+ },
+ "xcanvas": {
+  "addr": 201342960,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/lvx_widgets/lvx_chart.c",
+  "cost": 0.012345679012345678,
+  "ratio": 1.5
+ },
+ "JANUARY": {
+  "addr": 204510264,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "FEBRUARY": {
+  "addr": 204510308,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "MARCH": {
+  "addr": 204510352,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "APRIL": {
+  "addr": 204510396,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "MAY": {
+  "addr": 204510440,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "JUNE": {
+  "addr": 204510464,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "JULY": {
+  "addr": 204510498,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "AUGUST": {
+  "addr": 204510536,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "SEPTEMBER": {
+  "addr": 204510588,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "OCTOBER": {
+  "addr": 204510640,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "NOVEMBER": {
+  "addr": 204510692,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "DECEMBER": {
+  "addr": 204510744,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "january": {
+  "addr": 204510796,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "february": {
+  "addr": 204511020,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "march": {
+  "addr": 204511068,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "april": {
+  "addr": 204511116,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "june": {
+  "addr": 204511172,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "july": {
+  "addr": 204511440,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "august": {
+  "addr": 204511544,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "september": {
+  "addr": 204511988,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "october": {
+  "addr": 204515212,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "november": {
+  "addr": 204515264,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "december": {
+  "addr": 204515748,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "JAN": {
+  "addr": 204515892,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "FEB": {
+  "addr": 204528852,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "MAR": {
+  "addr": 204529012,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "APR": {
+  "addr": 204529468,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "JUN": {
+  "addr": 204529728,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "JUL": {
+  "addr": 204547604,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "AUG": {
+  "addr": 204547616,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "OCT": {
+  "addr": 204548120,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "NOV": {
+  "addr": 204548252,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "DEC": {
+  "addr": 204548348,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "SUNDAY": {
+  "addr": 204548360,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "MONDAY": {
+  "addr": 204548644,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "TUESDAY": {
+  "addr": 204548728,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "WEDNESDAY": {
+  "addr": 204548832,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "THURSDAY": {
+  "addr": 204548844,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "FRIDAY": {
+  "addr": 204548848,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "SATURDAY": {
+  "addr": 204548892,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "sunday": {
+  "addr": 204549020,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "monday": {
+  "addr": 204549024,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "tuesday": {
+  "addr": 204549028,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "wednesday": {
+  "addr": 204549040,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "thursday": {
+  "addr": 204549066,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "friday": {
+  "addr": 204549102,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "saturday": {
+  "addr": 204549126,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "SUN": {
+  "addr": 204549140,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "TUE": {
+  "addr": 204549240,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "WED": {
+  "addr": 204549244,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "THU": {
+  "addr": 204549404,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "FRI": {
+  "addr": 204549408,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "SAT": {
+  "addr": 204549516,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ },
+ "data_manger": {
+  "addr": 204549528,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "cost": 0.148989898989899,
+  "ratio": 5.5
+ }
+}

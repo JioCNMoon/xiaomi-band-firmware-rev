@@ -1,0 +1,28 @@
+{
+  "schema": "bes.qemu-backport.v1",
+  "qemu_version": "8.2.10",
+  "patch": "armv7m-fpb.patch",
+  "patch_sha256": "05c71d0551a7876d362b50e9930aaf6f51397b04faf8348645bc0659147a4c0f",
+  "files": [
+    {
+      "path": "hw/arm/armv7m.c",
+      "before_sha256": "a7067b6febf6bd19470b0678f28e24e3cab20210e817c6add1382e39aaebb192",
+      "after_sha256": "6e7d8f70e9fcd313eab830c59a1c58b1b637849844fae30a39ccf695ecb84c2b"
+    },
+    {
+      "path": "hw/intc/armv7m_nvic.c",
+      "before_sha256": "184bf224b075cbf350a7cc2b918ffdf713a5bb3097effd7a42e72ebb973f514c",
+      "after_sha256": "f6f7807498d837c6d57859d76e432296ddeb6eba0d12479681720c339748f3e2"
+    },
+    {
+      "path": "include/hw/intc/armv7m_nvic.h",
+      "before_sha256": "bcdf3b0e20641ca2c736a4c7c506f8fb8a9dcf60a4214ee5f8c7ff722b365d6d",
+      "after_sha256": "8d27bd96e96a90b229a85fd4ba4e54647da1b8790bdec0a09a95709c0e9ee377"
+    },
+    {
+      "path": "target/arm/debug_helper.c",
+      "before_sha256": "258f395760d39f6bcd73ebbf6ea0c837958ed53d9cd4b4560697db880f57ecb4",
+      "after_sha256": "a5c79be10ad57476be4d49d67547a34673057146c2eef63c8f768091e0d93a69"
+    }
+  ]
+}

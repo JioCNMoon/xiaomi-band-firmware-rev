@@ -1,0 +1,17 @@
+{
+ "header": {
+  "word_00": 4294967295,
+  "word_04": 327680,
+  "word_08": 0,
+  "boot_sp": 685670436
+ },
+ "string_count": 49983,
+ "ref_count": 0,
+ "symbols": {
+  "frosted": {},
+  "nsh": {},
+  "lua": {},
+  "bt": {},
+  "app": {}
+ }
+}

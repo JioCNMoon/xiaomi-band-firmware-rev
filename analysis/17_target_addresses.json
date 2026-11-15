@@ -1,0 +1,190 @@
+{
+ "frosted_target_pages": {
+  "app_list_create": {
+   "string": "app_list_create",
+   "hits": []
+  },
+  "app_widget_list_create": {
+   "string": "app_widget_list_create",
+   "hits": []
+  },
+  "app_control_page_create": {
+   "string": "app_control_page_create",
+   "hits": []
+  },
+  "notifications_main_list": {
+   "string": "notifications_main_list",
+   "hits": []
+  },
+  "notify_page": {
+   "string": "notify_page",
+   "hits": []
+  },
+  "tileview_snap_main_on_create": {
+   "string": "tileview_snap_main_on_create",
+   "hits": []
+  },
+  "on_notification_create": {
+   "string": "on_notification_create",
+   "hits": []
+  },
+  "home_page_create": {
+   "string": "home_page_create",
+   "hits": []
+  }
+ },
+ "nsh_module_loading": {
+  "insmod": {
+   "string": "insmod",
+   "hits": []
+  },
+  "rmmod": {
+   "string": "rmmod",
+   "hits": []
+  },
+  "lsmod": {
+   "string": "lsmod",
+   "hits": []
+  },
+  "modhandle": {
+   "string": "modhandle",
+   "hits": []
+  },
+  "nsh_main": {
+   "string": "nsh_main",
+   "hits": []
+  },
+  "app_flash_register_module": {
+   "string": "app_flash_register_module",
+   "hits": []
+  },
+  "app_flash_unregister_module": {
+   "string": "app_flash_unregister_module",
+   "hits": []
+  },
+  "modlib_load": {
+   "string": "modlib_load",
+   "hits": []
+  },
+  "modlib_insert": {
+   "string": "modlib_insert",
+   "hits": []
+  },
+  "modlib_symtab": {
+   "string": "modlib_symtab",
+   "hits": []
+  },
+  "modlib_remove": {
+   "string": "modlib_remove",
+   "hits": []
+  }
+ },
+ "lua_modules": {
+  "luaopen_miwear": {
+   "string": "luaopen_miwear",
+   "hits": []
+  },
+  "luaopen_activity": {
+   "string": "luaopen_activity",
+   "hits": []
+  },
+  "luaopen_dataman": {
+   "string": "luaopen_dataman",
+   "hits": []
+  },
+  "luaopen_navigator": {
+   "string": "luaopen_navigator",
+   "hits": []
+  },
+  "luaopen_screen": {
+   "string": "luaopen_screen",
+   "hits": []
+  },
+  "luaopen_topic": {
+   "string": "luaopen_topic",
+   "hits": []
+  },
+  "luaopen_vibrator": {
+   "string": "luaopen_vibrator",
+   "hits": []
+  },
+  "miwear_lua_run": {
+   "string": "miwear_lua_run",
+   "hits": []
+  },
+  "pmain": {
+   "string": "pmain",
+   "hits": []
+  }
+ },
+ "bluetooth": {
+  "bt_sal_gatt_server_add_elements": {
+   "string": "bt_sal_gatt_server_add_elements",
+   "hits": []
+  },
+  "bt_sal_gatt_server_send_notification": {
+   "string": "bt_sal_gatt_server_send_notification",
+   "hits": []
+  },
+  "bt_sal_gatt_server_send_indication": {
+   "string": "bt_sal_gatt_server_send_indication",
+   "hits": []
+  },
+  "bt_sal_gatt_client_write_element": {
+   "string": "bt_sal_gatt_client_write_element",
+   "hits": []
+  },
+  "bt_sal_gatt_client_register_notifications": {
+   "string": "bt_sal_gatt_client_register_notifications",
+   "hits": []
+  },
+  "bt_sal_gatt_client_discover_service_by_uuid": {
+   "string": "bt_sal_gatt_client_discover_service_by_uuid",
+   "hits": []
+  },
+  "bt_sal_le_add_white_list": {
+   "string": "bt_sal_le_add_white_list",
+   "hits": []
+  },
+  "bt_sal_hid_device_send_report": {
+   "string": "bt_sal_hid_device_send_report",
+   "hits": []
+  }
+ },
+ "app_registry": {
+  "protobuf_set_ordered_app_list": {
+   "string": "protobuf_set_ordered_app_list",
+   "hits": []
+  },
+  "protobuf_get_ordered_app_list": {
+   "string": "protobuf_get_ordered_app_list",
+   "hits": []
+  }
+ },
+ "misc_anchors": {
+  "ro.build.version": {
+   "string": "ro.build.version",
+   "hits": []
+  },
+  "AIOT bytecode": {
+   "string": "AIOT bytecode",
+   "hits": []
+  },
+  "luaopen_%s": {
+   "string": "luaopen_%s",
+   "hits": []
+  },
+  "/resource/app/launcher": {
+   "string": "/resource/app/launcher",
+   "hits": []
+  },
+  "activities_main_create": {
+   "string": "activities_main_create",
+   "hits": []
+  },
+  "app_activities_data_init": {
+   "string": "app_activities_data_init",
+   "hits": []
+  }
+ }
+}

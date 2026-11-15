@@ -1,0 +1,11 @@
+/* MIWEAR_LOCAL_BIND_MS_FSM_WAIT_DEVICE_CONFIRM @ 0xc02780c */
+
+void MIWEAR_LOCAL_BIND_MS_FSM_WAIT_DEVICE_CONFIRM(void)
+
+{
+  func_0x0c023f30();
+  func_0x0c023fe0(0x302b);
+  func_0x0c028d4a();
+  return;
+}
+

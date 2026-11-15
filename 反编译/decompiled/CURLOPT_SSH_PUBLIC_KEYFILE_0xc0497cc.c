@@ -1,0 +1,8 @@
+/* CURLOPT_SSH_PUBLIC_KEYFILE @ 0xc0497cc */
+
+void CURLOPT_SSH_PUBLIC_KEYFILE(void)
+
+{
+  return;
+}
+

@@ -1,0 +1,8 @@
+/* MIWEAR_PSK_BIND_FSM_WAIT_SERVER_VERIFY @ 0xc9588ec */
+
+void MIWEAR_PSK_BIND_FSM_WAIT_SERVER_VERIFY(void)
+
+{
+  return;
+}
+

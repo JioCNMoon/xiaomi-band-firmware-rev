@@ -1,0 +1,24 @@
+===== 全部被引用字符串 -> LDR 指令地址 (5 个) =====
+
+[0x0013FB0A] "@"AF F"
+      LDR @ 0x0C926D72
+[0x0014F107] "{pG"
+      LDR @ 0x0C145F9A
+      LDR @ 0x0C2FB036
+      LDR @ 0x0C36A0A4
+      LDR @ 0x0C36DA18
+      LDR @ 0x0C4DE9A4
+      LDR @ 0x0C56CE58
+      LDR @ 0x0C59A3F4
+      LDR @ 0x0C59A414
+      LDR @ 0x0C5A9A34
+      LDR @ 0x0C5C777E
+      LDR @ 0x0C5EA416
+      LDR @ 0x0C820D70
+[0x001FF243] ")8cyc"
+      LDR @ 0x0C16F034
+[0x00210001] "FX""
+      LDR @ 0x0C54A548
+[0x0040291D] "z<y"
+      LDR @ 0x0C342EC2
+      LDR @ 0x0C342ED2

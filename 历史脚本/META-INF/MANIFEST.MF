@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+
+Name: ota.sh
+SHA1-Digest: CGfBYZ1LBBZmYQWIDlPC76w4Q6w=
+
+Name: vela_ap.bin
+SHA1-Digest: oF5BVUm8eBwseG1ykS77Nki7tHk=
+
+Name: vela_bl2.bin
+SHA1-Digest: 5DFcQ1An0dRBGP110MpB/w1dUg8=
+
+Name: vela_ota.bin
+SHA1-Digest: Fq/2730IffZv6UZqN2Je0Xkuou0=
+
+Name: vela_resource.bin
+SHA1-Digest: dWHYB8jELsoI99gYEDub5SK2ciY=
+

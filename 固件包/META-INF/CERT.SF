@@ -1,0 +1,20 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: f3PhnefDiYLdTao+ZqD1Jt3d2xA=
+X-Android-APK-Signed: 2, 3
+
+Name: ota.sh
+SHA1-Digest: 9mo5xEVVdohyXuIvwzbBX9R/feE=
+
+Name: vela_ap.bin
+SHA1-Digest: YINFi5F25gqjVpI2VXpPPkZcPIU=
+
+Name: vela_bl2.bin
+SHA1-Digest: mu/y0nUuXslOMCU5qtcLNXdaFqE=
+
+Name: vela_ota.bin
+SHA1-Digest: TBJORqPjN+hA03XZUxq9GSEKyvk=
+
+Name: vela_resource.bin
+SHA1-Digest: E/2Zf/a0Enz4ksoP+Kr5nYmapsk=
+

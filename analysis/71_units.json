@@ -1,0 +1,121 @@
+[
+ {
+  "file": "../../nuttx/fs/mount/fs_umount2.c",
+  "n": 5,
+  "cost": 0.0532,
+  "ratio": 11.75,
+  "addr": "0xc001802"
+ },
+ {
+  "file": "../../nuttx/fs/procfs/fs_procfsmeminfo.c",
+  "n": 4,
+  "cost": 0.0447,
+  "ratio": 5.5,
+  "addr": "0xc001972"
+ },
+ {
+  "file": "../../nuttx/fs/procfs/fs_procfsversion.c",
+  "n": 6,
+  "cost": 0.0571,
+  "ratio": 2.333,
+  "addr": "0xc049000"
+ },
+ {
+  "file": "../../nuttx/libs/libc/stream/lib_stdinstream.c",
+  "n": 4,
+  "cost": 0.0201,
+  "ratio": 36.0,
+  "addr": "0xc001b0a"
+ },
+ {
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "n": 7,
+  "cost": 0.0326,
+  "ratio": 40.0,
+  "addr": "0xc150438"
+ },
+ {
+  "file": "../../apps/system/libuv/libuv/src/unix/nuttx.c",
+  "n": 7,
+  "cost": 0.0694,
+  "ratio": 15.0,
+  "addr": "0xc126a80"
+ },
+ {
+  "file": "../../frameworks/system/utils/uv/src/uv_miwear.c",
+  "n": 4,
+  "cost": 0.0611,
+  "ratio": 15.0,
+  "addr": "0xc000cb0"
+ },
+ {
+  "file": "../../vendor/xiaomi/miwear/apps/system/image_process.c",
+  "n": 18,
+  "cost": 0.0896,
+  "ratio": 2.667,
+  "addr": "0xc88cc70"
+ },
+ {
+  "file": "../../vendor/xiaomi/miwear/bluetooth/app/app_btmsg_server.c",
+  "n": 7,
+  "cost": 0.0707,
+  "ratio": 2.188,
+  "addr": "0xc022a78"
+ },
+ {
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "n": 6,
+  "cost": 0.0881,
+  "ratio": 3.974,
+  "addr": "0xc65c0d4"
+ },
+ {
+  "file": "/../apps/external/rapidjson/rapidjson/include/rapidjson/document.h",
+  "n": 5,
+  "cost": 0.0769,
+  "ratio": 6.5,
+  "addr": "0xc005a3c"
+ },
+ {
+  "file": "/frameworks/runtimes/feature/modules/request_impl.cpp",
+  "n": 5,
+  "cost": 0.0681,
+  "ratio": 5.571,
+  "addr": "0xc005a3c"
+ },
+ {
+  "file": "/frameworks/runtimes/feature/modules/file_impl.cpp",
+  "n": 5,
+  "cost": 0.0368,
+  "ratio": 0.971,
+  "addr": "0xc0237fa"
+ },
+ {
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "n": 8,
+  "cost": 0.054,
+  "ratio": 2.6,
+  "addr": "0xc14c2c8"
+ },
+ {
+  "file": "/frameworks/runtimes/quickapp/src/framework/eventsource.h",
+  "n": 11,
+  "cost": 0.2144,
+  "ratio": 5.0,
+  "addr": "0xc2f0246"
+ },
+ {
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/lvx_widgets/lvx_chart.c",
+  "n": 4,
+  "cost": 0.0123,
+  "ratio": 1.5,
+  "addr": "0xc003f98"
+ },
+ {
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "n": 54,
+  "cost": 0.149,
+  "ratio": 5.5,
+  "addr": "0xc309438"
+ }
+]

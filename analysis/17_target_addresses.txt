@@ -1,0 +1,163 @@
+==============================================================================
+小米手环 10 Pro (BES BEST1503) — 目标符号地址表
+固件 vela_ap.bin  (13,795,728 bytes)
+基址 AP_XIP_BASE = 0x0C000000
+boot_sp = 0x28DE8024
+字面量池槽位 258 | LDR 指令 210103 | 函数入口 23409
+==============================================================================
+
+【frosted_target_pages】
+------------------------------------------------------------------------------
+
+  ▸ app_list_create
+      字符串@0x00C644C4 ("app_list_create")
+
+  ▸ app_widget_list_create
+      字符串@0x00C5F4E8 ("app_widget_list_create")
+
+  ▸ app_control_page_create
+      字符串@0x00C5F94C ("app_control_page_create")
+
+  ▸ notifications_main_list
+      字符串@0x00C61880 ("draw_notifications_main_list") [tail-merged]
+
+  ▸ notify_page
+      字符串@0x00C616D8 ("is_scrolling_close_home_notify_page") [tail-merged]
+
+  ▸ tileview_snap_main_on_create
+      字符串@0x00C834E4 ("tileview_snap_main_on_create")
+
+  ▸ on_notification_create
+      字符串@0x00C5BE40 ("on_notification_create")
+      字符串@0x00C5C000 ("on_notification_create")
+      字符串@0x00C6B4B4 ("on_notification_create")
+      字符串@0x00C7522C ("on_notification_create")
+      字符串@0x00C76A3C ("on_notification_create")
+      字符串@0x00C808C4 ("on_notification_create")
+
+  ▸ home_page_create
+      (固件中无该字符串)
+
+【nsh_module_loading】
+------------------------------------------------------------------------------
+
+  ▸ insmod
+      字符串@0x00A6D988 ("insmod")
+
+  ▸ rmmod
+      字符串@0x00A6DC70 ("rmmod")
+
+  ▸ lsmod
+      字符串@0x00A6DA6C ("lsmod")
+
+  ▸ modhandle
+      字符串@0x00A6E808 ("modhandle")
+
+  ▸ nsh_main
+      字符串@0x00A6B7C8 ("nsh_main")
+
+  ▸ app_flash_register_module
+      字符串@0x00C0CE4C ("app_flash_register_module")
+
+  ▸ app_flash_unregister_module
+      (固件中无该字符串)
+
+  ▸ modlib_load
+      (固件中无该字符串)
+
+  ▸ modlib_insert
+      (固件中无该字符串)
+
+  ▸ modlib_symtab
+      (固件中无该字符串)
+
+  ▸ modlib_remove
+      (固件中无该字符串)
+
+【lua_modules】
+------------------------------------------------------------------------------
+
+  ▸ luaopen_miwear
+      字符串@0x00D01F28 ("luaopen_miwear")
+
+  ▸ luaopen_activity
+      字符串@0x00D01914 ("luaopen_activity")
+
+  ▸ luaopen_dataman
+      字符串@0x00D019C8 ("luaopen_dataman")
+
+  ▸ luaopen_navigator
+      字符串@0x00D01F7C ("luaopen_navigator")
+
+  ▸ luaopen_screen
+      字符串@0x00D01F6C ("luaopen_screen")
+
+  ▸ luaopen_topic
+      字符串@0x00D01E84 ("luaopen_topic")
+
+  ▸ luaopen_vibrator
+      字符串@0x00D01FC8 ("luaopen_vibrator")
+
+  ▸ miwear_lua_run
+      字符串@0x00D01F00 ("miwear_lua_run")
+
+  ▸ pmain
+      字符串@0x00AE65C8 ("pmain")
+      字符串@0x00D01EF8 ("pmain")
+
+【bluetooth】
+------------------------------------------------------------------------------
+
+  ▸ bt_sal_gatt_server_add_elements
+      字符串@0x00C3FA1C ("bt_sal_gatt_server_add_elements")
+
+  ▸ bt_sal_gatt_server_send_notification
+      字符串@0x00C3F968 ("bt_sal_gatt_server_send_notification")
+
+  ▸ bt_sal_gatt_server_send_indication
+      字符串@0x00C3F944 ("bt_sal_gatt_server_send_indication")
+
+  ▸ bt_sal_gatt_client_write_element
+      字符串@0x00C3F834 ("bt_sal_gatt_client_write_element")
+
+  ▸ bt_sal_gatt_client_register_notifications
+      字符串@0x00C3F808 ("bt_sal_gatt_client_register_notifications")
+
+  ▸ bt_sal_gatt_client_discover_service_by_uuid
+      字符串@0x00C3F878 ("bt_sal_gatt_client_discover_service_by_uuid")
+
+  ▸ bt_sal_le_add_white_list
+      字符串@0x00C3F154 ("bt_sal_le_add_white_list")
+
+  ▸ bt_sal_hid_device_send_report
+      字符串@0x00C3FA98 ("bt_sal_hid_device_send_report")
+
+【app_registry】
+------------------------------------------------------------------------------
+
+  ▸ protobuf_set_ordered_app_list
+      字符串@0x00C5FE80 ("protobuf_set_ordered_app_list")
+
+  ▸ protobuf_get_ordered_app_list
+      字符串@0x00C5FEA0 ("protobuf_get_ordered_app_list")
+
+【misc_anchors】
+------------------------------------------------------------------------------
+
+  ▸ ro.build.version
+      字符串@0x00A9D41C ("ro.build.version")
+
+  ▸ AIOT bytecode
+      (固件中无该字符串)
+
+  ▸ luaopen_%s
+      字符串@0x00B45EAC ("luaopen_%s")
+
+  ▸ /resource/app/launcher
+      (固件中无该字符串)
+
+  ▸ activities_main_create
+      字符串@0x00C5B8CC ("activities_main_create")
+
+  ▸ app_activities_data_init
+      字符串@0x00C5B694 ("app_activities_data_init")

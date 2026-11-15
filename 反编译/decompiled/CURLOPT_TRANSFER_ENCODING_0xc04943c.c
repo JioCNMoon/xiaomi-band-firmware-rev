@@ -1,0 +1,8 @@
+/* CURLOPT_TRANSFER_ENCODING @ 0xc04943c */
+
+void CURLOPT_TRANSFER_ENCODING(void)
+
+{
+  return;
+}
+

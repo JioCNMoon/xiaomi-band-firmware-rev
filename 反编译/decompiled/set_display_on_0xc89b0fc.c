@@ -1,0 +1,36 @@
+/* set_display_on @ 0xc89b0fc */
+
+undefined4 set_display_on(undefined4 *param_1)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  undefined4 unaff_r5;
+  int *unaff_r7;
+  undefined8 unaff_d8;
+  undefined8 unaff_d9;
+  undefined8 unaff_d10;
+  undefined8 unaff_d11;
+  
+  if (param_1 != (undefined4 *)0x0) {
+    *(undefined8 *)(param_1 + 4) = unaff_d10;
+    *(undefined8 *)(param_1 + 6) = unaff_d9;
+    *(undefined8 *)(param_1 + 8) = unaff_d11;
+    *(undefined8 *)(param_1 + 10) = unaff_d8;
+    uVar1 = uRam0c89b14c;
+    param_1[2] = unaff_r5;
+    *param_1 = uVar1;
+  }
+  unaff_r7[4] = (int)param_1;
+  func_0x0c88e3c8();
+  piVar2 = (int *)unaff_r7[4];
+  if (piVar2 != unaff_r7) {
+    if (piVar2 != (int *)0x0) {
+      (**(code **)(*piVar2 + 0x14))();
+    }
+    return 0;
+  }
+  (**(code **)(*unaff_r7 + 0x10))();
+  return 0;
+}
+

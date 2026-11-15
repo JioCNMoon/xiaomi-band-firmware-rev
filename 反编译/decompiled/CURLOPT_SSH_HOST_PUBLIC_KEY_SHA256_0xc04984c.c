@@ -1,0 +1,8 @@
+/* CURLOPT_SSH_HOST_PUBLIC_KEY_SHA256 @ 0xc04984c */
+
+void CURLOPT_SSH_HOST_PUBLIC_KEY_SHA256(void)
+
+{
+  return;
+}
+

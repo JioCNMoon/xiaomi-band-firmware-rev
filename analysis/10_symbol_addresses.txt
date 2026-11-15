@@ -1,0 +1,79 @@
+===== 10 Pro 真实函数/地址清单 =====
+固件: vela_ap.bin
+基址: 0x0C000000
+boot_sp: 0x28DE8024
+
+--- frosted ---
+
+### app_list_create: (无 PC 相对引用，可能是立即数/表引用)
+
+### app_widget_list_create: (无 PC 相对引用，可能是立即数/表引用)
+
+### app_control_page_create: (无 PC 相对引用，可能是立即数/表引用)
+
+### notifications_main_list: (无 PC 相对引用，可能是立即数/表引用)
+
+### notify_page: (无 PC 相对引用，可能是立即数/表引用)
+
+### tileview_snap_main_on_create: (无 PC 相对引用，可能是立即数/表引用)
+
+### on_notification_create: (无 PC 相对引用，可能是立即数/表引用)
+
+--- nsh ---
+
+### insmod: (无 PC 相对引用，可能是立即数/表引用)
+
+### rmmod: (无 PC 相对引用，可能是立即数/表引用)
+
+### lsmod: (无 PC 相对引用，可能是立即数/表引用)
+
+### modhandle: (无 PC 相对引用，可能是立即数/表引用)
+
+### nsh_main: (无 PC 相对引用，可能是立即数/表引用)
+
+### app_flash_register_module: (无 PC 相对引用，可能是立即数/表引用)
+
+--- lua ---
+
+### luaopen_miwear: (无 PC 相对引用，可能是立即数/表引用)
+
+### luaopen_activity: (无 PC 相对引用，可能是立即数/表引用)
+
+### luaopen_dataman: (无 PC 相对引用，可能是立即数/表引用)
+
+### luaopen_navigator: (无 PC 相对引用，可能是立即数/表引用)
+
+### luaopen_screen: (无 PC 相对引用，可能是立即数/表引用)
+
+### luaopen_topic: (无 PC 相对引用，可能是立即数/表引用)
+
+### luaopen_vibrator: (无 PC 相对引用，可能是立即数/表引用)
+
+### miwear_lua_run: (无 PC 相对引用，可能是立即数/表引用)
+
+### pmain: (无 PC 相对引用，可能是立即数/表引用)
+
+--- bt ---
+
+### bt_sal_gatt_server_add_elements: (无 PC 相对引用，可能是立即数/表引用)
+
+### bt_sal_gatt_server_send_notification: (无 PC 相对引用，可能是立即数/表引用)
+
+### bt_sal_gatt_server_send_indication: (无 PC 相对引用，可能是立即数/表引用)
+
+### bt_sal_gatt_client_write_element: (无 PC 相对引用，可能是立即数/表引用)
+
+### bt_sal_gatt_client_register_notifications: (无 PC 相对引用，可能是立即数/表引用)
+
+### bt_sal_gatt_client_discover_service_by_uuid: (无 PC 相对引用，可能是立即数/表引用)
+
+### bt_sal_hid_device_send_report: (无 PC 相对引用，可能是立即数/表引用)
+
+### bt_sal_le_add_white_list: (无 PC 相对引用，可能是立即数/表引用)
+
+--- app ---
+
+### protobuf_set_ordered_app_list: (无 PC 相对引用，可能是立即数/表引用)
+
+### protobuf_get_ordered_app_list: (无 PC 相对引用，可能是立即数/表引用)
+

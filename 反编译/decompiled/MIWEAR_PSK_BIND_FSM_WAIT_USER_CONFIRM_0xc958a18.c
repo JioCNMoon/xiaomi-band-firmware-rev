@@ -1,0 +1,8 @@
+/* MIWEAR_PSK_BIND_FSM_WAIT_USER_CONFIRM @ 0xc958a18 */
+
+void MIWEAR_PSK_BIND_FSM_WAIT_USER_CONFIRM(void)
+
+{
+  return;
+}
+

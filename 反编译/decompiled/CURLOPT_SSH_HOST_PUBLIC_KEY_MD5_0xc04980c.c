@@ -1,0 +1,8 @@
+/* CURLOPT_SSH_HOST_PUBLIC_KEY_MD5 @ 0xc04980c */
+
+void CURLOPT_SSH_HOST_PUBLIC_KEY_MD5(void)
+
+{
+  return;
+}
+

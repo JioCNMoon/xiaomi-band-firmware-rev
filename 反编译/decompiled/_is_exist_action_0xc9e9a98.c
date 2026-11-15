@@ -1,0 +1,26 @@
+/* _is_exist_action @ 0xc9e9a98 */
+
+undefined4 _is_exist_action(int param_1)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  if (param_1 == 1) {
+    func_0x0c609a1c();
+  }
+  else {
+    iVar1 = func_0x0c609504();
+    if (iVar1 == 0) {
+      uVar2 = func_0x0c6098e4();
+      func_0x0c67e460((int)uVar2,(int)((ulonglong)uVar2 >> 0x20));
+    }
+    else {
+      func_0x0c60997c();
+    }
+  }
+  func_0x0c609a9c();
+  func_0x0ca00294();
+  return 0;
+}
+

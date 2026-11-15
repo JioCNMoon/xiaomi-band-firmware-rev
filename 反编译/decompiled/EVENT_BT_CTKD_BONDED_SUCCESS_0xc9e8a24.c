@@ -1,0 +1,8 @@
+/* EVENT_BT_CTKD_BONDED_SUCCESS @ 0xc9e8a24 */
+
+void EVENT_BT_CTKD_BONDED_SUCCESS(void)
+
+{
+  return;
+}
+

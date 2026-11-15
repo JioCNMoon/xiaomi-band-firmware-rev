@@ -1,0 +1,8 @@
+/* CURLOPT_TLSAUTH_PASSWORD @ 0xc2ec528 */
+
+void CURLOPT_TLSAUTH_PASSWORD(void)
+
+{
+  return;
+}
+

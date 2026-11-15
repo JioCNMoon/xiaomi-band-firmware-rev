@@ -1,0 +1,11 @@
+/* BT_ADAPTOR @ 0xc014e78 */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void BT_ADAPTOR(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+

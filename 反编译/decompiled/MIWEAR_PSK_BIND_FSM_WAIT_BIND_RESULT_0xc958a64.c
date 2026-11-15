@@ -1,0 +1,8 @@
+/* MIWEAR_PSK_BIND_FSM_WAIT_BIND_RESULT @ 0xc958a64 */
+
+void MIWEAR_PSK_BIND_FSM_WAIT_BIND_RESULT(void)
+
+{
+  return;
+}
+

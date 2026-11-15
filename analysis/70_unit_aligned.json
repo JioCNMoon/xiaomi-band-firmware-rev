@@ -1,0 +1,242 @@
+{
+ "btnmatrix": {
+  "addr": 212058540,
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "name_off": 10983704
+ },
+ "Btn1": {
+  "addr": 212058548,
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "name_off": 10983716
+ },
+ "Btn2": {
+  "addr": 212060476,
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "name_off": 10983724
+ },
+ "Btn3": {
+  "addr": 212060484,
+  "file": "../../apps/graphics/lvgl/lvgl/src/widgets/calendar/lv_calendar_header_arrow.c",
+  "name_off": 10983732
+ },
+ "img_opa": {
+  "addr": 211581998,
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "name_off": 12351568
+ },
+ "img_angle": {
+  "addr": 211582052,
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "name_off": 12351576
+ },
+ "img_zoom": {
+  "addr": 211582100,
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "name_off": 12351588
+ },
+ "obj_x": {
+  "addr": 211582164,
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "name_off": 12351600
+ },
+ "obj_y": {
+  "addr": 211582228,
+  "file": "/frameworks/graphics/uikit/src/font_manager/font_cache.c",
+  "name_off": 12351608
+ },
+ "system_router_onCreate": {
+  "addr": 211611756,
+  "file": "/../apps/external/rapidjson/rapidjson/include/rapidjson/document.h",
+  "name_off": 12380752
+ },
+ "system_router_onRequired": {
+  "addr": 211611824,
+  "file": "/../apps/external/rapidjson/rapidjson/include/rapidjson/document.h",
+  "name_off": 12380776
+ },
+ "system_router_onDetached": {
+  "addr": 211611920,
+  "file": "/../apps/external/rapidjson/rapidjson/include/rapidjson/document.h",
+  "name_off": 12380804
+ },
+ "system_router_onDestroy": {
+  "addr": 211611992,
+  "file": "/../apps/external/rapidjson/rapidjson/include/rapidjson/document.h",
+  "name_off": 12380832
+ },
+ "system_router_onUnregister": {
+  "addr": 211612280,
+  "file": "/../apps/external/rapidjson/rapidjson/include/rapidjson/document.h",
+  "name_off": 12380856
+ },
+ "const_object_test_onCreate": {
+  "addr": 211631272,
+  "file": "/frameworks/runtimes/feature/modules/request_impl.cpp",
+  "name_off": 12400060
+ },
+ "const_object_test_onRequired": {
+  "addr": 211631344,
+  "file": "/frameworks/runtimes/feature/modules/request_impl.cpp",
+  "name_off": 12400088
+ },
+ "const_object_test_onDetached": {
+  "addr": 211631932,
+  "file": "/frameworks/runtimes/feature/modules/request_impl.cpp",
+  "name_off": 12400120
+ },
+ "const_object_test_onDestroy": {
+  "addr": 211632062,
+  "file": "/frameworks/runtimes/feature/modules/request_impl.cpp",
+  "name_off": 12400152
+ },
+ "setTimeout": {
+  "addr": 211662256,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "name_off": 12432012
+ },
+ "clearTimeout": {
+  "addr": 211662312,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "name_off": 12432024
+ },
+ "setInterval": {
+  "addr": 211662532,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "name_off": 12432040
+ },
+ "clearInterval": {
+  "addr": 211663144,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "name_off": 12432052
+ },
+ "setGlobalInterval": {
+  "addr": 211663562,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "name_off": 12432068
+ },
+ "clearGlobalInterval": {
+  "addr": 211663734,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "name_off": 12432088
+ },
+ "setGlobalTimeout": {
+  "addr": 211663878,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "name_off": 12432108
+ },
+ "clearGlobalTimeout": {
+  "addr": 211664016,
+  "file": "/frameworks/runtimes/quickapp/src/framework/app_loader.cpp",
+  "name_off": 12432128
+ },
+ "pickerunit": {
+  "addr": 211725756,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/lvx_widgets/lvx_chart.c",
+  "name_off": 12496216
+ },
+ "cacheimg": {
+  "addr": 211725892,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/lvx_widgets/lvx_chart.c",
+  "name_off": 12496228
+ },
+ "lvx_canvas": {
+  "addr": 211726028,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/lvx_widgets/lvx_chart.c",
+  "name_off": 12496240
+ },
+ "xcanvas": {
+  "addr": 211726204,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/lvx_widgets/lvx_chart.c",
+  "name_off": 12496276
+ },
+ "SUNDAY": {
+  "addr": 211754044,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524560
+ },
+ "MONDAY": {
+  "addr": 211754212,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524568
+ },
+ "TUESDAY": {
+  "addr": 211754808,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524576
+ },
+ "WEDNESDAY": {
+  "addr": 211755516,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524584
+ },
+ "THURSDAY": {
+  "addr": 211755628,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524596
+ },
+ "FRIDAY": {
+  "addr": 211755744,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524608
+ },
+ "SATURDAY": {
+  "addr": 211755824,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524616
+ },
+ "sunday": {
+  "addr": 211755940,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524628
+ },
+ "monday": {
+  "addr": 211755952,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524636
+ },
+ "tuesday": {
+  "addr": 211756560,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524644
+ },
+ "wednesday": {
+  "addr": 211756696,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524652
+ },
+ "thursday": {
+  "addr": 211756792,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524664
+ },
+ "friday": {
+  "addr": 211757872,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524676
+ },
+ "saturday": {
+  "addr": 211758064,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524684
+ },
+ "data_manger": {
+  "addr": 211758132,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/watchface_manager/data_manager/data_register/data_health.c",
+  "name_off": 12524720
+ },
+ "data_proxy_handle_recv_data": {
+  "addr": 211783996,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/data_proxy/data_proxy.c",
+  "name_off": 12554020
+ },
+ "ui_handler": {
+  "addr": 211784102,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/data_proxy/data_proxy.c",
+  "name_off": 12554048
+ },
+ "ui_data_msg": {
+  "addr": 211784146,
+  "file": "/vendor/xiaomi/miwear/apps/frameworks/data_proxy/data_proxy.c",
+  "name_off": 12554060
+ }
+}
