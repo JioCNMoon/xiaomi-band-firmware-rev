@@ -1,9 +1,0 @@
-/* MIWEAR_LOCAL_BIND_FSM_WAIT_BIND_RESULT @ 0xc971da0 */
-
-void MIWEAR_LOCAL_BIND_FSM_WAIT_BIND_RESULT(void)
-
-{
-  func_0x0c15d9c8();
-  return;
-}
-

@@ -1,8 +1,0 @@
-/* CURLOPT_HTTP09_ALLOWED @ 0xc049450 */
-
-void CURLOPT_HTTP09_ALLOWED(void)
-
-{
-  return;
-}
-

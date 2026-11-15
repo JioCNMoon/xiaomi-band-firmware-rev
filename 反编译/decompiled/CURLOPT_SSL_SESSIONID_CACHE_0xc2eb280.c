@@ -1,8 +1,0 @@
-/* CURLOPT_SSL_SESSIONID_CACHE @ 0xc2eb280 */
-
-void CURLOPT_SSL_SESSIONID_CACHE(void)
-
-{
-  return;
-}
-

@@ -1,8 +1,0 @@
-/* CURLOPT_ACCEPT_ENCODING @ 0xc049428 */
-
-void CURLOPT_ACCEPT_ENCODING(void)
-
-{
-  return;
-}
-

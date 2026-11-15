@@ -1,8 +1,0 @@
-/* CURLOPT_PROXY_SSLCERTTYPE @ 0xc31ac2c */
-
-void CURLOPT_PROXY_SSLCERTTYPE(void)
-
-{
-  return;
-}
-

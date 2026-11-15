@@ -1,8 +1,0 @@
-/* CURLAUTH_GSSNEGOTIATE @ 0xc2f0162 */
-
-void CURLAUTH_GSSNEGOTIATE(void)
-
-{
-  return;
-}
-

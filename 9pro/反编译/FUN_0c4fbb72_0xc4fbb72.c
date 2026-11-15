@@ -1,0 +1,1 @@
+Ly8gIEAgMHhjNGZiYjcyICAodGh1bWIpCgppbnQgRlVOXzBjNGZiYjcyKGludCBwYXJhbV8xKQoKewogIHJldHVybiAqKGludCAqKShwYXJhbV8xICsgNCkgPDwgNTsKfQoKCg==

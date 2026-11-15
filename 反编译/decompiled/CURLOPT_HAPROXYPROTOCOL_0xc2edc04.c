@@ -1,8 +1,0 @@
-/* CURLOPT_HAPROXYPROTOCOL @ 0xc2edc04 */
-
-void CURLOPT_HAPROXYPROTOCOL(void)
-
-{
-  return;
-}
-

@@ -1,8 +1,0 @@
-/* EVENT_GATTC_DISCONNECTED @ 0xc37af28 */
-
-void EVENT_GATTC_DISCONNECTED(void)
-
-{
-  return;
-}
-

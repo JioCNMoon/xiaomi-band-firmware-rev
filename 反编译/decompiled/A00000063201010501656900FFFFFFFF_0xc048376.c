@@ -1,9 +1,0 @@
-/* A00000063201010501656900FFFFFFFF @ 0xc048376 */
-
-void A00000063201010501656900FFFFFFFF(undefined4 param_1)
-
-{
-  func_0x0c0477e4(param_1,0x1a);
-  return;
-}
-

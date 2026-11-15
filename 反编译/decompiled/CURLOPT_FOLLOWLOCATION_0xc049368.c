@@ -1,8 +1,0 @@
-/* CURLOPT_FOLLOWLOCATION @ 0xc049368 */
-
-void CURLOPT_FOLLOWLOCATION(void)
-
-{
-  return;
-}
-

@@ -1,8 +1,0 @@
-/* MIWEAR_PSK_BIND_FSM_WAIT_APP_CONFIRM @ 0xc9589cc */
-
-void MIWEAR_PSK_BIND_FSM_WAIT_APP_CONFIRM(void)
-
-{
-  return;
-}
-
