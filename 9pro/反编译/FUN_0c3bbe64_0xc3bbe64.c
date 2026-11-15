@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjM2JiZTY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiYmU2NCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHRleHRfb3BhKHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3bbe64  (thumb)
+
+void FUN_0c3bbe64(undefined4 param_1,undefined4 param_2)
+
+{
+  text_opa(param_2);
+  return;
+}
+
+

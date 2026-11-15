@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjNDY4NmE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2ODZhNChpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKnBhcmFtXzE7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIHBhcmFtXzFbMV0gPSBpVmFyMTsKICAgIGZ1bmNfMHgwYzQ5MDhkMChpVmFyMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc4686a4  (thumb)
+
+void FUN_0c4686a4(int *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *param_1;
+  if (iVar1 != 0) {
+    param_1[1] = iVar1;
+    func_0x0c4908d0(iVar1);
+  }
+  return;
+}
+
+

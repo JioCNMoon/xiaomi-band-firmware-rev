@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMzgyYzE4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4MmMxOCh2b2lkKQoKewogIHJldHVybiAweDE1Owp9CgoK
+//  @ 0xc382c18  (thumb)
+
+undefined4 FUN_0c382c18(void)
+
+{
+  return 0x15;
+}
+
+

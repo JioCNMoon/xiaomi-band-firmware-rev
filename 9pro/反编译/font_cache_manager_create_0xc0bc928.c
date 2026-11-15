@@ -1,1 +1,15 @@
-Ly8gZm9udF9jYWNoZV9tYW5hZ2VyX2NyZWF0ZSBAIDB4YzBiYzkyOCAgKHRodW1iKQoKdW5kZWZpbmVkNCBmb250X2NhY2hlX21hbmFnZXJfY3JlYXRlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIEZVTl8wYzBiYzc5MCgpOwogIHVWYXIxID0gRlVOXzBjMGI0ZjNjKCk7CiAgZnVuY18weDBjNDM0OWYwKHBhcmFtXzEsMHgyMDBiOGQ4NCwweDEwKTsKICBkZWNvZGVyX2luZm8oKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// font_cache_manager_create @ 0xc0bc928  (thumb)
+
+undefined4 font_cache_manager_create(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  
+  FUN_0c0bc790();
+  uVar1 = FUN_0c0b4f3c();
+  func_0x0c4349f0(param_1,0x200b8d84,0x10);
+  decoder_info();
+  return uVar1;
+}
+
+

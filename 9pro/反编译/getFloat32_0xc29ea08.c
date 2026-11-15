@@ -1,1 +1,12 @@
-Ly8gZ2V0RmxvYXQzMiBAIDB4YzI5ZWEwOCAgKHRodW1iKQoKdm9pZCBnZXRGbG9hdDMyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmNkMGQ4LDB4MmM2OTIzYjMsMHgyYzZjZjA0YixwYXJhbV80KTsKICBmdW5jXzB4MGMzYmU2YmMocGFyYW1fMiwxKTsKICBnZXRVVENEYXkocGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// getFloat32 @ 0xc29ea08  (thumb)
+
+void getFloat32(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c06b0e8(6,0x2c6cd0d8,0x2c6923b3,0x2c6cf04b,param_4);
+  func_0x0c3be6bc(param_2,1);
+  getUTCDay(param_2);
+  return;
+}
+
+

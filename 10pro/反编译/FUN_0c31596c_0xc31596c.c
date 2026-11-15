@@ -1,1 +1,39 @@
-Ly8gRlVOXzBjMzE1OTZjIEAgMHhjMzE1OTZjICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzMxNTk2YyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDEgYXVTdGFja18yNCBbNF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgCiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I1Y2I5OCwweDJjZDAwZmY4LDB4YWEpOwogICAgaVZhcjEgPSAtMHgxNjsKICB9CiAgZWxzZSB7CiAgICBpVmFyMyA9IHBhcmFtXzEgKyAweDUwOwogICAgaVZhcjEgPSBnYXR0Y19jb25uZWN0X3JldHJ5KGlWYXIzKTsKICAgICooaW50ICopKHBhcmFtXzEgKyAweDE4NTQpID0gaVZhcjE7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjVjYmM0LDB4MmNkMDBmZjgsMHhiMSxpVmFyMyk7CiAgICAgIGlWYXIxID0gLTI7CiAgICB9CiAgICBlbHNlIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMzMTJiZmMoaVZhcjEsYXVTdGFja18yNCk7CiAgICAgIGlmIChpVmFyMSA8IDApIHsKICAgICAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjVjYmVjLDB4MmNkMDBmZjgsMHhiNixpVmFyMyk7CiAgICAgICAgZ2F0dGNfbXR1X2NoYW5nZWRfY2FsbGJhY2soKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE4NTQpKTsKICAgICAgICBwaVZhcjIgPSAoaW50ICopZnVuY18weDBjMTI0NWJjKCk7CiAgICAgICAgcmV0dXJuIC0qcGlWYXIyOwogICAgICB9CiAgICAgIGlWYXIxID0gZnVuY18weDBjMzE5NjA0KHBhcmFtXzEsdVN0YWNrXzIwKTsKICAgICAgZ2F0dGNfbXR1X2NoYW5nZWRfY2FsbGJhY2soKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE4NTQpKTsKICAgIH0KICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// FUN_0c31596c @ 0xc31596c  (FUN_0c3a2658)
+
+int FUN_0c31596c(int param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  undefined1 auStack_24 [4];
+  undefined4 uStack_20;
+  
+  if (param_1 == 0) {
+    func_0x0c130d20(3,0x2cb5cb98,0x2cd00ff8,0xaa);
+    iVar1 = -0x16;
+  }
+  else {
+    iVar3 = param_1 + 0x50;
+    iVar1 = gattc_connect_retry(iVar3);
+    *(int *)(param_1 + 0x1854) = iVar1;
+    if (iVar1 == 0) {
+      func_0x0c130d20(3,0x2cb5cbc4,0x2cd00ff8,0xb1,iVar3);
+      iVar1 = -2;
+    }
+    else {
+      iVar1 = func_0x0c312bfc(iVar1,auStack_24);
+      if (iVar1 < 0) {
+        func_0x0c130d20(3,0x2cb5cbec,0x2cd00ff8,0xb6,iVar3);
+        gattc_mtu_changed_callback(*(undefined4 *)(param_1 + 0x1854));
+        piVar2 = (int *)func_0x0c1245bc();
+        return -*piVar2;
+      }
+      iVar1 = func_0x0c319604(param_1,uStack_20);
+      gattc_mtu_changed_callback(*(undefined4 *)(param_1 + 0x1854));
+    }
+  }
+  return iVar1;
+}
+
+

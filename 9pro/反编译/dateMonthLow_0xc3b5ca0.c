@@ -1,1 +1,25 @@
-Ly8gZGF0ZU1vbnRoTG93IEAgMHhjM2I1Y2EwICAodGh1bWIpCgpjaGFyIGRhdGVNb250aExvdyhpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIAogIGlmIChwYXJhbV8xID09IDApIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM3NGIwZDksMHgyYzc0YjBkMCwweDJjNzRjM2EyKTsKICAgIGNWYXIxID0gJ1wwJzsKICB9CiAgZWxzZSB7CiAgICBjVmFyMSA9ICooY2hhciAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweGMpOwogICAgaWYgKGNWYXIxID09ICdcMCcpIHsKICAgICAgZnVuY18weDBjM2IzMWQwKCk7CiAgICAgIGNWYXIxID0gJ1x4MDEnOwogICAgfQogICAgZWxzZSB7CiAgICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhjKSA9IDE7CiAgICB9CiAgfQogIHJldHVybiBjVmFyMTsKfQoKCg==
+// dateMonthLow @ 0xc3b5ca0  (thumb)
+
+char dateMonthLow(int param_1)
+
+{
+  char cVar1;
+  
+  if (param_1 == 0) {
+    func_0x0c06b0e8(3,0x2c74b0d9,0x2c74b0d0,0x2c74c3a2);
+    cVar1 = '\0';
+  }
+  else {
+    cVar1 = *(char *)(*(int *)(param_1 + 8) + 0xc);
+    if (cVar1 == '\0') {
+      func_0x0c3b31d0();
+      cVar1 = '\x01';
+    }
+    else {
+      *(undefined1 *)(param_1 + 0xc) = 1;
+    }
+  }
+  return cVar1;
+}
+
+

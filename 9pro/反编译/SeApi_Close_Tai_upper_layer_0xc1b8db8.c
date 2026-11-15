@@ -1,1 +1,15 @@
-Ly8gU2VBcGlfQ2xvc2VfVGFpX3VwcGVyX2xheWVyIEAgMHhjMWI4ZGI4ICAodGh1bWIpCgppbnQgU2VBcGlfQ2xvc2VfVGFpX3VwcGVyX2xheWVyKGludCAqcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDFjKSkoKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaVZhcjEgPSAxOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// SeApi_Close_Tai_upper_layer @ 0xc1b8db8  (thumb)
+
+int SeApi_Close_Tai_upper_layer(int *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = (**(code **)(*param_1 + 0x1c))();
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

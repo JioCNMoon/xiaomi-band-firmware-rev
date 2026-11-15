@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMTA1ZDkwICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwNWQ5MCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZHJhd191cGRhdGFfZGF5KCk7CiAgc2hvd19jYWxlbmRhcnMocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc105d90  (thumb)
+
+void FUN_0c105d90(undefined4 param_1)
+
+{
+  draw_updata_day();
+  show_calendars(param_1);
+  return;
+}
+
+

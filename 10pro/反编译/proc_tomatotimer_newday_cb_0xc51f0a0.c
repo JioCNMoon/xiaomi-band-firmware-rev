@@ -1,1 +1,41 @@
-Ly8gcHJvY190b21hdG90aW1lcl9uZXdkYXlfY2IgQCAweGM1MWYwYTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHByb2NfdG9tYXRvdGltZXJfbmV3ZGF5X2NiKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzMwIFs4XTsKICB1aW50IHVTdGFja18yODsKICB1aW50IHVTdGFja18yNDsKICB1aW50IHVTdGFja18yMDsKICB1aW50IHVTdGFja18xYzsKICB1aW50IHVTdGFja18xODsKICB1bmRlZmluZWQxICpwdVN0YWNrXzE0OwogIAogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiYzYwNWMsMHgyY2JjNWZlOCwweDJjZDJkYWY0LENPTkNBVDQ0KHVSYW0yMDExOGNjNCx1UmFtMjAxMThjYzApLAogICAgICAgICAgICAgICAgICBiUmFtMjAxMTg5NzQpOwogIHVWYXIyID0gKHVpbnQpYlJhbTIwMTE4OTc0OwogIGlmICh1VmFyMiA9PSAwKSB7CiAgICB1U3RhY2tfMjggPSB1VmFyMjsKICAgIHVTdGFja18yNCA9IHVWYXIyOwogICAgdVN0YWNrXzIwID0gdVZhcjI7CiAgICB1U3RhY2tfMWMgPSB1VmFyMjsKICAgIHVTdGFja18xOCA9IHVWYXIyOwogICAgcHVTdGFja18xNCA9ICh1bmRlZmluZWQxICopdVZhcjI7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzYwMzgzMCgpOwogICAgdVN0YWNrXzI0ID0gKih1bmRlZmluZWQ0ICopKGlWYXIxICsgOCk7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzYwMzgzMCgpOwogICAgdVN0YWNrXzIwID0gKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgyMCk7CiAgICBwdVN0YWNrXzE0ID0gYXVTdGFja18zMDsKICAgICgqKihjb2RlICoqKShpUmFtMjAxMThjYjggKyAweDE4KSkKICAgICAgICAgICAgICAodVJhbTIwMTE4Y2JjLCooY29kZSAqKikoaVJhbTIwMTE4Y2I4ICsgMHgxOCksdVJhbTIwMTE4Y2MwLHVSYW0yMDExOGNjNCwmdVN0YWNrXzI4KTsKICB9CiAgZnVuY18weDBjMjIzOWRjKDB4MjAxMTg5NzgpOwogIGlmICgtMSA8IGlSYW0yMDBkODg1MCkgewogICAgZnVuY18weDBjMjI5NjUwKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// proc_tomatotimer_newday_cb @ 0xc51f0a0  (FUN_0c3a2658)
+
+void proc_tomatotimer_newday_cb(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined1 auStack_30 [8];
+  uint uStack_28;
+  uint uStack_24;
+  uint uStack_20;
+  uint uStack_1c;
+  uint uStack_18;
+  undefined1 *puStack_14;
+  
+  func_0x0c130d20(6,0x2cbc605c,0x2cbc5fe8,0x2cd2daf4,CONCAT44(uRam20118cc4,uRam20118cc0),
+                  bRam20118974);
+  uVar2 = (uint)bRam20118974;
+  if (uVar2 == 0) {
+    uStack_28 = uVar2;
+    uStack_24 = uVar2;
+    uStack_20 = uVar2;
+    uStack_1c = uVar2;
+    uStack_18 = uVar2;
+    puStack_14 = (undefined1 *)uVar2;
+    iVar1 = func_0x0c603830();
+    uStack_24 = *(undefined4 *)(iVar1 + 8);
+    iVar1 = func_0x0c603830();
+    uStack_20 = *(undefined4 *)(iVar1 + 0x20);
+    puStack_14 = auStack_30;
+    (**(code **)(iRam20118cb8 + 0x18))
+              (uRam20118cbc,*(code **)(iRam20118cb8 + 0x18),uRam20118cc0,uRam20118cc4,&uStack_28);
+  }
+  func_0x0c2239dc(0x20118978);
+  if (-1 < iRam200d8850) {
+    func_0x0c229650();
+  }
+  return;
+}
+
+

@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjNGZhZjNjICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0ZmFmNTI6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRmYWY1NikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGZhZjVhKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0ZmFmNWUpICovCgppbnQgKiBGVU5fMGM0ZmFmM2MoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgaW5fbHI7CiAgY2hhciBpbl9DWTsKICBpbnQgaVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzEwOwogIAogIGlmIChpbl9DWSAhPSAnXDAnKSB7CiAgICByZXR1cm4gKGludCAqKXBhcmFtXzE7CiAgfQogIHVTdGFja18xNCA9IHBhcmFtXzI7CiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgaW5fbHIgPSAweGM0ZmFmNTc7CiAgICByZWdpc3RlcjB4MDAwMDAwNTQgPSAoQkFEU1BBQ0VCQVNFICopJmlTdGFja18xODsKICAgIHVTdGFja18xNCA9IHBhcmFtXzM7CiAgfQogIGlTdGFja18xOCA9IHBhcmFtXzE7CiAgdVN0YWNrXzEwID0gcGFyYW1fMzsKICAqKGludCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIC00KSA9IGluX2xyOwogICooaW50ICopKChpbnQpcmVnaXN0ZXIweDAwMDAwMDU0ICsgLTgpID0gcGFyYW1fNDsKICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjNTAxNmUwKHBhcmFtXzMpOwogIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgcGlWYXIxID0gKGludCAqKSpwaVZhcjE7CiAgfQogIHJldHVybiBwaVZhcjE7Cn0KCgo=
+//  @ 0xc4faf3c  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4faf52: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4faf56) */
+/* WARNING: Removing unreachable block (ram,0x0c4faf5a) */
+/* WARNING: Removing unreachable block (ram,0x0c4faf5e) */
+
+int * FUN_0c4faf3c(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int *piVar1;
+  int in_lr;
+  char in_CY;
+  int iStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  
+  if (in_CY != '\0') {
+    return (int *)param_1;
+  }
+  uStack_14 = param_2;
+  if (param_1 != 0) {
+    in_lr = 0xc4faf57;
+    register0x00000054 = (BADSPACEBASE *)&iStack_18;
+    uStack_14 = param_3;
+  }
+  iStack_18 = param_1;
+  uStack_10 = param_3;
+  *(int *)((int)register0x00000054 + -4) = in_lr;
+  *(int *)((int)register0x00000054 + -8) = param_4;
+  piVar1 = (int *)func_0x0c5016e0(param_3);
+  if (piVar1 != (int *)0x0) {
+    piVar1 = (int *)*piVar1;
+  }
+  return piVar1;
+}
+
+

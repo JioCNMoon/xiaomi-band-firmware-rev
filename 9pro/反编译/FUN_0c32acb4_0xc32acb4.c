@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMzJhY2I0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyYWNiNChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQyICpwdVZhcjE7CiAgCiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgOSkgPT0gJ1x4MDInKSB7CiAgICByZXR1cm47CiAgfQogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgOSkgPSAyOwogIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDEwKSA9PSAnXHgwMScpIHsKICAgIGlmICgoKGludCkoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyA4KSA8PCAweDFkKSA8IDApIHx8ICgqKHNob3J0ICopKHBhcmFtXzEgKyAweGUpID09IC0xKSkgewogICAgICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweGMpICE9ICdcMCcpIHsKICAgICAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4YykgPSAwOwogICAgICAgIGZ1bmNfMHgwYzMxMDUyNCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTApKTsKICAgICAgICBnb3RvIExBQl8wYzMyYWNlODsKICAgICAgfQogICAgfQogICAgZWxzZSB7CiAgICAgIGZ1bmNfMHgwYzMxMDRmMCgpOwpMQUJfMGMzMmFjZTg6CiAgICAgIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDkpID09ICdcMCcpIGdvdG8gTEFCXzBjMzJhZDFjOwogICAgfQogICAgRlVOXzBjMzI5NDE0KHBhcmFtXzEpOwogIH0KICBlbHNlIHsKICAgIGlmICgqKHNob3J0ICopKHBhcmFtXzEgKyAweGMpICE9IDApIHsKICAgICAgcHVWYXIxID0gKHVuZGVmaW5lZDIgKilmdW5jXzB4MGMwNzExNzAoNCk7CiAgICAgIGZ1bmNfMHgwYzQzNDljMChwdVZhcjEsMCw0KTsKICAgICAgKnB1VmFyMSA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHhjKTsKICAgICAgZnVuY18weDBjMzFhMTgwKHB1VmFyMSk7CiAgICAgIGdvdG8gTEFCXzBjMzJhY2U4OwogICAgfQogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA5KSA9IDA7CkxBQl8wYzMyYWQxYzoKICAgIEZVTl8wYzMyYWMzYyhwYXJhbV8xKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc32acb4  (thumb)
+
+void FUN_0c32acb4(int param_1)
+
+{
+  undefined2 *puVar1;
+  
+  if (*(char *)(param_1 + 9) == '\x02') {
+    return;
+  }
+  *(undefined1 *)(param_1 + 9) = 2;
+  if (*(char *)(param_1 + 10) == '\x01') {
+    if (((int)((uint)*(byte *)(param_1 + 8) << 0x1d) < 0) || (*(short *)(param_1 + 0xe) == -1)) {
+      if (*(char *)(param_1 + 0xc) != '\0') {
+        *(undefined1 *)(param_1 + 0xc) = 0;
+        func_0x0c310524(*(undefined4 *)(param_1 + 0x10));
+        goto LAB_0c32ace8;
+      }
+    }
+    else {
+      func_0x0c3104f0();
+LAB_0c32ace8:
+      if (*(char *)(param_1 + 9) == '\0') goto LAB_0c32ad1c;
+    }
+    FUN_0c329414(param_1);
+  }
+  else {
+    if (*(short *)(param_1 + 0xc) != 0) {
+      puVar1 = (undefined2 *)func_0x0c071170(4);
+      func_0x0c4349c0(puVar1,0,4);
+      *puVar1 = *(undefined2 *)(param_1 + 0xc);
+      func_0x0c31a180(puVar1);
+      goto LAB_0c32ace8;
+    }
+    *(undefined1 *)(param_1 + 9) = 0;
+LAB_0c32ad1c:
+    FUN_0c32ac3c(param_1);
+  }
+  return;
+}
+
+

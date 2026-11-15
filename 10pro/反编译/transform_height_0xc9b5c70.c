@@ -1,1 +1,25 @@
-Ly8gdHJhbnNmb3JtX2hlaWdodCBAIDB4YzliNWM3MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHJhbnNmb3JtX2hlaWdodCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGNhMDAxYTAoKTsKICBpVmFyMiA9IGZ1bmNfMHgwY2EwMTNjOChwYXJhbV8xKTsKICBpZiAoKGlWYXIxICE9IDApICYmIChpVmFyMyA9ICooaW50ICopKGlWYXIxICsgMHg5OCksIGlWYXIzID09IGlWYXIyKSkgewogICAgaVZhcjIgPSBmdW5jXzB4MGNhMDEwNjgocGFyYW1fMSk7CiAgICBpZiAoaVZhcjIgPT0gMHgyNCkgewogICAgICBpVmFyMyA9IDA7CiAgICB9CiAgICBpZiAoaVZhcjIgPT0gMHgyNCkgewogICAgICAqKGludCAqKShpVmFyMSArIDB4OTgpID0gaVZhcjM7CiAgICB9CiAgICByZXR1cm47CiAgfQogIHJldHVybjsKfQoKCg==
+// transform_height @ 0xc9b5c70  (FUN_0c3a2658)
+
+void transform_height(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar1 = func_0x0ca001a0();
+  iVar2 = func_0x0ca013c8(param_1);
+  if ((iVar1 != 0) && (iVar3 = *(int *)(iVar1 + 0x98), iVar3 == iVar2)) {
+    iVar2 = func_0x0ca01068(param_1);
+    if (iVar2 == 0x24) {
+      iVar3 = 0;
+    }
+    if (iVar2 == 0x24) {
+      *(int *)(iVar1 + 0x98) = iVar3;
+    }
+    return;
+  }
+  return;
+}
+
+

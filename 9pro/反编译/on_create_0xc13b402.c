@@ -1,1 +1,10 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTNiNDAyICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjMGE5MTBjKHBhcmFtXzQscGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// on_create @ 0xc13b402  (thumb)
+
+void on_create(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c0a910c(param_4,param_1);
+  return;
+}
+
+

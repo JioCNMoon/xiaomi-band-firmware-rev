@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjM2U5NTJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNlOTUyYyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgc2V0X3ZpdGFsaXR5X21vbml0b3JfY2IocGFyYW1fMSwmVU5LXzBjMjRmZGE1KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3e952c  (thumb)
+
+void FUN_0c3e952c(undefined4 param_1)
+
+{
+  set_vitality_monitor_cb(param_1,&UNK_0c24fda5);
+  return;
+}
+
+

@@ -1,1 +1,33 @@
-Ly8gd2lkZ2V0X2VuYWJsZSBAIDB4YzM1ZDBjYyAgKEZVTl8wYzNhMjY1OCkKCmludCB3aWRnZXRfZW5hYmxlKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgYnl0ZSBiU3RhY2tfMWU7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMWQ7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzFjIFs4XTsKICAKICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweDVjKTsKICBiU3RhY2tfMWUgPSAwOwogIGlWYXIxID0gKCoqKGNvZGUgKiopKCooaW50ICopKGlWYXIyICsgNCkgKyA4KSkocGFyYW1fMSwweDZkLCZiU3RhY2tfMWUpOwogIGlmICgoLTEgPCBpVmFyMSkgJiYKICAgICAoaVZhcjEgPSAoKiooY29kZSAqKikoKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4NWMpICsgNCkgKyA4KSkocGFyYW1fMSwweDNkLCZiU3RhY2tfMWUpLAogICAgIC0xIDwgaVZhcjEpKSB7CiAgICBpVmFyMSA9ICooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDVjKSArIDQpOwogICAgaWYgKChpbnQpKCh1aW50KWJTdGFja18xZSA8PCAweDFmKSA8IDApIHsKICAgICAgaVZhcjEgPSAoKiooY29kZSAqKikoaVZhcjEgKyA4KSkocGFyYW1fMSwyLGF1U3RhY2tfMWMpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXIxID0gKCoqKGNvZGUgKiopKGlWYXIxICsgMHhjKSkocGFyYW1fMSwweDZlLDIsYXVTdGFja18xYyk7CiAgICB9CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICAoKiooY29kZSAqKikoKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4NWMpICsgNCkgKyA4KSkocGFyYW1fMSwweDE3LCZ1U3RhY2tfMWQpOwogICAgICAqKHVuZGVmaW5lZDIgKikoaVZhcjIgKyAweDYyKSA9IDB4ZmZmZjsKICAgIH0KICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// widget_enable @ 0xc35d0cc  (FUN_0c3a2658)
+
+int widget_enable(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  byte bStack_1e;
+  undefined1 uStack_1d;
+  undefined1 auStack_1c [8];
+  
+  iVar2 = *(int *)(param_1 + 0x5c);
+  bStack_1e = 0;
+  iVar1 = (**(code **)(*(int *)(iVar2 + 4) + 8))(param_1,0x6d,&bStack_1e);
+  if ((-1 < iVar1) &&
+     (iVar1 = (**(code **)(*(int *)(*(int *)(param_1 + 0x5c) + 4) + 8))(param_1,0x3d,&bStack_1e),
+     -1 < iVar1)) {
+    iVar1 = *(int *)(*(int *)(param_1 + 0x5c) + 4);
+    if ((int)((uint)bStack_1e << 0x1f) < 0) {
+      iVar1 = (**(code **)(iVar1 + 8))(param_1,2,auStack_1c);
+    }
+    else {
+      iVar1 = (**(code **)(iVar1 + 0xc))(param_1,0x6e,2,auStack_1c);
+    }
+    if (-1 < iVar1) {
+      (**(code **)(*(int *)(*(int *)(param_1 + 0x5c) + 4) + 8))(param_1,0x17,&uStack_1d);
+      *(undefined2 *)(iVar2 + 0x62) = 0xffff;
+    }
+  }
+  return iVar1;
+}
+
+

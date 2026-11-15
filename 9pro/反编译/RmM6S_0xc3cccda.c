@@ -1,1 +1,14 @@
-Ly8gUm1NNlMgQCAweGMzY2NjZGEgICh0aHVtYikKCnZvaWQgUm1NNlModW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGlmIChpUmFtMjAwYjVjOTQgIT0gcGFyYW1fMikgewogICAgaVJhbTIwMGI1Yzk0ID0gcGFyYW1fMjsKICAgIEZVTl8wYzNjODdlOCgweDJjNmVlZGM0KTsKICAgIEZVTl8wYzNjYzQyMCgxKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// RmM6S @ 0xc3cccda  (thumb)
+
+void RmM6S(undefined4 param_1,int param_2)
+
+{
+  if (iRam200b5c94 != param_2) {
+    iRam200b5c94 = param_2;
+    FUN_0c3c87e8(0x2c6eedc4);
+    FUN_0c3cc420(1);
+  }
+  return;
+}
+
+

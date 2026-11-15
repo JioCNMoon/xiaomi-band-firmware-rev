@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDg5ODM2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA4OTgzNihpbnQgKnBhcmFtXzEpCgp7CiAgcGFyYW1fMVsxXSA9ICooaW50ICopKCpwYXJhbV8xICsgMHg1Yyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc089836  (thumb)
+
+void FUN_0c089836(int *param_1)
+
+{
+  param_1[1] = *(int *)(*param_1 + 0x5c);
+  return;
+}
+
+

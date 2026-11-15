@@ -1,1 +1,15 @@
-Ly8gY2FsZW5kYXJfcGFnZV9kZXRhaWxfc3luY19yZWZyZXNoIEAgMHhjMTAyMDY0ICAodGh1bWIpCgp2b2lkIGNhbGVuZGFyX3BhZ2VfZGV0YWlsX3N5bmNfcmVmcmVzaCh2b2lkKQoKewogIHVpbnQgKnVuYWZmX3I1OwogIAogIEZVTl8wYzBmZGIzYygpOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCBlbXVsYXRlIGFkZHJlc3MgY2FsY3VsYXRpb24gYXQgMHgwYzEwMjA4OCAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICgqKihjb2RlICoqKSgoKnVuYWZmX3I1ICYgMHg3ZikgKiA0ICsgMHgyYzY0YjcxYykpKCk7CiAgcmV0dXJuOwp9CgoK
+// calendar_page_detail_sync_refresh @ 0xc102064  (thumb)
+
+void calendar_page_detail_sync_refresh(void)
+
+{
+  uint *unaff_r5;
+  
+  FUN_0c0fdb3c();
+                    /* WARNING: Could not emulate address calculation at 0x0c102088 */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)((*unaff_r5 & 0x7f) * 4 + 0x2c64b71c))();
+  return;
+}
+
+

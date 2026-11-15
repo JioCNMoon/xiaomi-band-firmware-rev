@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMzUyZDM0ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzNTJkMzQoZmxvYXQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBmbG9hdCBmVmFyMTsKICBmbG9hdCBmVmFyMjsKICBmbG9hdCBmVmFyMzsKICBmbG9hdCBmVmFyNDsKICBmbG9hdCBmVmFyNTsKICBmbG9hdCBmVmFyNjsKICBmbG9hdCBmVmFyNzsKICBmbG9hdCBmVmFyODsKICAKICBmVmFyMSA9IDAuMDsKICBmVmFyOCA9IDEuMDsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGZWYXI3ID0gZlZhcjE7CiAgICBmVmFyMyA9IChmVmFyNyArIGZWYXI4KSAqIDAuNTsKICAgIGZWYXI2ID0gMS4wIC0gZlZhcjM7CiAgICBmVmFyNSA9IGZWYXIzICogZlZhcjMgKiBmVmFyMzsKICAgIGZWYXI0ID0gKihmbG9hdCAqKShwYXJhbV8yICsgMHgxOCkgKiAzLjAgKiBmVmFyNiAqIGZWYXIzICogZlZhcjMgKwogICAgICAgICAgICBmVmFyMyAqICooZmxvYXQgKikocGFyYW1fMiArIDB4MTQpICogMy4wICogZlZhcjYgKiBmVmFyNiArIGZWYXI1OwogICAgZlZhcjEgPSAoZmxvYXQpZnVuY18weDBjNDhjMmQ0KHBhcmFtXzEgLSBmVmFyNCk7CiAgICBmVmFyMiA9ICooZmxvYXQgKikocGFyYW1fMiArIDB4MjQpOwogICAgaWYgKGZWYXIyICE9IGZWYXIxICYmIGZWYXIyIDwgZlZhcjEgPT0gKE5BTihmVmFyMikgfHwgTkFOKGZWYXIxKSkpIGJyZWFrOwogICAgZlZhcjEgPSBmVmFyMzsKICAgIGlmIChwYXJhbV8xID09IGZWYXI0IHx8IHBhcmFtXzEgPCBmVmFyNCAhPSAoTkFOKHBhcmFtXzEpIHx8IE5BTihmVmFyNCkpKSB7CiAgICAgIGZWYXIxID0gZlZhcjc7CiAgICAgIGZWYXI4ID0gZlZhcjM7CiAgICB9CiAgfQogIHJldHVybiBmVmFyNSArICooZmxvYXQgKikocGFyYW1fMiArIDB4MjApICogMy4wICogZlZhcjYgKiBmVmFyMyAqIGZWYXIzICsKICAgICAgICAgICAgICAgICBmVmFyMyAqICooZmxvYXQgKikocGFyYW1fMiArIDB4MWMpICogMy4wICogZlZhcjYgKiBmVmFyNjsKfQoKCg==
+//  @ 0xc352d34  (thumb)
+
+float FUN_0c352d34(float param_1,int param_2)
+
+{
+  float fVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  
+  fVar1 = 0.0;
+  fVar8 = 1.0;
+  while( true ) {
+    fVar7 = fVar1;
+    fVar3 = (fVar7 + fVar8) * 0.5;
+    fVar6 = 1.0 - fVar3;
+    fVar5 = fVar3 * fVar3 * fVar3;
+    fVar4 = *(float *)(param_2 + 0x18) * 3.0 * fVar6 * fVar3 * fVar3 +
+            fVar3 * *(float *)(param_2 + 0x14) * 3.0 * fVar6 * fVar6 + fVar5;
+    fVar1 = (float)func_0x0c48c2d4(param_1 - fVar4);
+    fVar2 = *(float *)(param_2 + 0x24);
+    if (fVar2 != fVar1 && fVar2 < fVar1 == (NAN(fVar2) || NAN(fVar1))) break;
+    fVar1 = fVar3;
+    if (param_1 == fVar4 || param_1 < fVar4 != (NAN(param_1) || NAN(fVar4))) {
+      fVar1 = fVar7;
+      fVar8 = fVar3;
+    }
+  }
+  return fVar5 + *(float *)(param_2 + 0x20) * 3.0 * fVar6 * fVar3 * fVar3 +
+                 fVar3 * *(float *)(param_2 + 0x1c) * 3.0 * fVar6 * fVar6;
+}
+
+

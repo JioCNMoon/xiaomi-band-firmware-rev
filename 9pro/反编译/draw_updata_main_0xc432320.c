@@ -1,1 +1,10 @@
-Ly8gZHJhd191cGRhdGFfbWFpbiBAIDB4YzQzMjMyMCAgKHRodW1iKQoKdm9pZCBkcmF3X3VwZGF0YV9tYWluKHZvaWQpCgp7CiAgZnVuY18weDBjMWJjOGI4KCk7CiAgcmV0dXJuOwp9CgoK
+// draw_updata_main @ 0xc432320  (thumb)
+
+void draw_updata_main(void)
+
+{
+  func_0x0c1bc8b8();
+  return;
+}
+
+

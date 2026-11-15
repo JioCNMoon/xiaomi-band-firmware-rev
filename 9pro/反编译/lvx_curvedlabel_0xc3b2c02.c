@@ -1,1 +1,11 @@
-Ly8gbHZ4X2N1cnZlZGxhYmVsIEAgMHhjM2IyYzAyICAodGh1bWIpCgp2b2lkIGx2eF9jdXJ2ZWRsYWJlbChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogICoodW5kZWZpbmVkNCAqKShwYXJhbV8zICsgMHgxMCkgPSBwYXJhbV80OwogICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgMHhjKSArIDB4MTQpID0gcGFyYW1fNDsKICByZXR1cm47Cn0KCgo=
+// lvx_curvedlabel @ 0xc3b2c02  (thumb)
+
+void lvx_curvedlabel(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)(param_3 + 0x10) = param_4;
+  *(undefined4 *)(*(int *)(param_1 + 0xc) + 0x14) = param_4;
+  return;
+}
+
+

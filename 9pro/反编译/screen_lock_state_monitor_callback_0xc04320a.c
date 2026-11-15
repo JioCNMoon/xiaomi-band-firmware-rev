@@ -1,1 +1,11 @@
-Ly8gc2NyZWVuX2xvY2tfc3RhdGVfbW9uaXRvcl9jYWxsYmFjayBAIDB4YzA0MzIwYSAgKHRodW1iKQoKdm9pZCBzY3JlZW5fbG9ja19zdGF0ZV9tb25pdG9yX2NhbGxiYWNrKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkMSBwYXJhbV8zKQoKewogIHVSYW0yMDBiM2Y0OCA9IHBhcmFtXzM7CiAgZG90c19zYW1wbGUoMCwweDIwMGIzOWE4LCZVTktfMGMwYzNhOTEsMCwxMDAwLDApOwogIHJldHVybjsKfQoKCg==
+// screen_lock_state_monitor_callback @ 0xc04320a  (thumb)
+
+void screen_lock_state_monitor_callback(undefined4 param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  uRam200b3f48 = param_3;
+  dots_sample(0,0x200b39a8,&UNK_0c0c3a91,0,1000,0);
+  return;
+}
+
+

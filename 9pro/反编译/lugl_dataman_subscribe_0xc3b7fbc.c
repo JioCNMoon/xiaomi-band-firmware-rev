@@ -1,1 +1,15 @@
-Ly8gbHVnbF9kYXRhbWFuX3N1YnNjcmliZSBAIDB4YzNiN2ZiYyAgKHRodW1iKQoKdm9pZCBsdWdsX2RhdGFtYW5fc3Vic2NyaWJlKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyA2MDApIC0gKihpbnQgKikocGFyYW1fMSArIDB4MjU0KTsKICBpZiAoMCA8IGlWYXIxKSB7CiAgICBwYWdlX2V4ZWNfZnVuYyhwYXJhbV8xLChpVmFyMSA+PiAyKSAqIC0weDQ5MjQ5MjQ5ICsgLTEpOwogIH0KICByZXR1cm47Cn0KCgo=
+// lugl_dataman_subscribe @ 0xc3b7fbc  (thumb)
+
+void lugl_dataman_subscribe(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 600) - *(int *)(param_1 + 0x254);
+  if (0 < iVar1) {
+    page_exec_func(param_1,(iVar1 >> 2) * -0x49249249 + -1);
+  }
+  return;
+}
+
+

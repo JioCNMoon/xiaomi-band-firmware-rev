@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMjAwNDdjICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwMDQ3Yyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgZ2V0X2Nvbm5lY3Rfc3RhdGUoKTsKICB1VmFyMSA9IEZVTl8wYzFkZWJhMCgpOwogIGluZ29yZV9jYWxsX29yX21zZyh1VmFyMSwweDJjNjkxZjI2KTsKICBmdW5jXzB4MGMxYmFmZTIodVZhcjEsMiwwLDB4OTIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc20047c  (thumb)
+
+void FUN_0c20047c(void)
+
+{
+  undefined4 uVar1;
+  
+  get_connect_state();
+  uVar1 = FUN_0c1deba0();
+  ingore_call_or_msg(uVar1,0x2c691f26);
+  func_0x0c1bafe2(uVar1,2,0,0x92);
+  return;
+}
+
+

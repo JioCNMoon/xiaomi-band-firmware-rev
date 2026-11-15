@@ -1,1 +1,10 @@
-Ly8gaXNfbGF5b3V0X3Bvc2l0aW9uZWQgQCAweGM3ZDZkNjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGlzX2xheW91dF9wb3NpdGlvbmVkKHZvaWQpCgp7CiAgZnVuY18weDBjMjEwNTE4KCk7CiAgcmV0dXJuOwp9CgoK
+// is_layout_positioned @ 0xc7d6d64  (FUN_0c3a2658)
+
+void is_layout_positioned(void)
+
+{
+  func_0x0c210518();
+  return;
+}
+
+

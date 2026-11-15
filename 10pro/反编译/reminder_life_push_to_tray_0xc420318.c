@@ -1,1 +1,11 @@
-Ly8gcmVtaW5kZXJfbGlmZV9wdXNoX3RvX3RyYXkgQCAweGM0MjAzMTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlbWluZGVyX2xpZmVfcHVzaF90b190cmF5KHZvaWQpCgp7CiAgbHZ4X3JlbWluZGVyX25vdGlmeV9wcm9jZWR1cmFsX3Rhc2tzX3N0YXJ0X3NwZWNpZmllZF9sZXZlbCgpOwogIGZ1bmNfMHgwYzQyMWRhOCh1UmFtMjAxMGU4ODAsdVJhbTIwMTBlODhjLDB4MjAwZWI3MDgsMCk7CiAgcmV0dXJuOwp9CgoK
+// reminder_life_push_to_tray @ 0xc420318  (FUN_0c3a2658)
+
+void reminder_life_push_to_tray(void)
+
+{
+  lvx_reminder_notify_procedural_tasks_start_specified_level();
+  func_0x0c421da8(uRam2010e880,uRam2010e88c,0x200eb708,0);
+  return;
+}
+
+

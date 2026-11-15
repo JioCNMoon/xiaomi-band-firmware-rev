@@ -1,1 +1,49 @@
-Ly8gdmFsdWVSYW5nZSBAIDB4YzVjOTkwOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdmFsdWVSYW5nZShzaG9ydCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgc2hvcnQgc1ZhcjI7CiAgCiAgZnVuY18weDBjMTMwZDIwKDcsMHgyY2JmMmFhOCwqcGFyYW1fMSxwYXJhbV80LHBhcmFtXzQpOwogIGZ1bmNfMHgwYzEzMGQyMCg3LDB4MmNiZjJhYzgsKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMSArIDB4MTk5KSk7CiAgaVZhcjEgPSBmdW5jXzB4MGMzZmU1NjAoKTsKICBpZiAoKGlWYXIxID09IDEpICYmICgoKGNoYXIpcGFyYW1fMVsweGNjXSA9PSAnXDAnIHx8ICgqKGNoYXIgKikoKGludClwYXJhbV8xICsgMHgxOTkpID09ICdcMCcpKSkpCiAgewogICAgZnVuY18weDBjMTMwZDIwKDcsMHgyY2JmMmFlOCk7CiAgICByZXR1cm47CiAgfQogIHN3aXRjaCgqcGFyYW1fMSkgewogIGNhc2UgMHgxMTI6CiAgICBmdW5jXzB4MGM5YTkzZTQoMSwyLDApOwogICAgc1ZhcjIgPSAqcGFyYW1fMTsKICAgIGJyZWFrOwogIGNhc2UgMHgxMTM6CiAgY2FzZSAweDExNzoKICAgIGZ1bmNfMHgwYzQ1OTMxMCgyKTsKICAgIHNWYXIyID0gKnBhcmFtXzE7CiAgICBicmVhazsKICBjYXNlIDB4MTE0OgogICAgZnVuY18weDBjNDU5MzEwKDMpOwogICAgc1ZhcjIgPSAqcGFyYW1fMTsKICAgIGJyZWFrOwogIGNhc2UgMHgxMTU6CiAgICBmdW5jXzB4MGM0NTkzMTAoMSk7CiAgICBzVmFyMiA9ICpwYXJhbV8xOwogICAgYnJlYWs7CiAgY2FzZSAweDExNjoKICAgIGZ1bmNfMHgwYzQ1OTMxMCgwKTsKICAgIHNWYXIyID0gKnBhcmFtXzE7CiAgICBicmVhazsKICBkZWZhdWx0OgogICAgZ290byBMQUJfMGM1Yzk5NTQ7CiAgfQogIGlmIChzVmFyMiA9PSAweDExMykgewogICAgdmFsdWVTdGFydCgpOwogIH0KTEFCXzBjNWM5OTU0OgogIHJldHVybjsKfQoKCg==
+// valueRange @ 0xc5c9908  (FUN_0c3a2658)
+
+void valueRange(short *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  short sVar2;
+  
+  func_0x0c130d20(7,0x2cbf2aa8,*param_1,param_4,param_4);
+  func_0x0c130d20(7,0x2cbf2ac8,*(undefined1 *)((int)param_1 + 0x199));
+  iVar1 = func_0x0c3fe560();
+  if ((iVar1 == 1) && (((char)param_1[0xcc] == '\0' || (*(char *)((int)param_1 + 0x199) == '\0'))))
+  {
+    func_0x0c130d20(7,0x2cbf2ae8);
+    return;
+  }
+  switch(*param_1) {
+  case 0x112:
+    func_0x0c9a93e4(1,2,0);
+    sVar2 = *param_1;
+    break;
+  case 0x113:
+  case 0x117:
+    func_0x0c459310(2);
+    sVar2 = *param_1;
+    break;
+  case 0x114:
+    func_0x0c459310(3);
+    sVar2 = *param_1;
+    break;
+  case 0x115:
+    func_0x0c459310(1);
+    sVar2 = *param_1;
+    break;
+  case 0x116:
+    func_0x0c459310(0);
+    sVar2 = *param_1;
+    break;
+  default:
+    goto LAB_0c5c9954;
+  }
+  if (sVar2 == 0x113) {
+    valueStart();
+  }
+LAB_0c5c9954:
+  return;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzI0NDhlICAodGh1bWIpCgppbnQgRlVOXzBjMzI0NDhlKHVpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgdWludCAqcHVWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMiA9IGlSYW0yMDBkNTE1MDsKICB3aGlsZSAoaVZhcjIgIT0gMCkgewogICAgcHVWYXIxID0gKHVpbnQgKikoaVZhcjIgKyAweDEwOCk7CiAgICBpVmFyMiA9ICooaW50ICopKGlWYXIyICsgLTgpOwogICAgaWYgKChwYXJhbV8xICYgKnB1VmFyMSkgIT0gMCkgewogICAgICBwYXJhbV8zID0gcGFyYW1fMyArIDE7CiAgICB9CiAgfQogIHJldHVybiBwYXJhbV8zOwp9CgoK
+//  @ 0xc32448e  (thumb)
+
+int FUN_0c32448e(uint param_1,undefined4 param_2,int param_3)
+
+{
+  uint *puVar1;
+  int iVar2;
+  
+  iVar2 = iRam200d5150;
+  while (iVar2 != 0) {
+    puVar1 = (uint *)(iVar2 + 0x108);
+    iVar2 = *(int *)(iVar2 + -8);
+    if ((param_1 & *puVar1) != 0) {
+      param_3 = param_3 + 1;
+    }
+  }
+  return param_3;
+}
+
+

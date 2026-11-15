@@ -1,1 +1,12 @@
-Ly8gZml0bmVzc193cml0ZV9zZXR0aW5nc19hc3luY193b3JrIEAgMHhjNjA5NTVlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBmaXRuZXNzX3dyaXRlX3NldHRpbmdzX2FzeW5jX3dvcmsodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18xMCBbOF07CiAgCiAgZnVuY18weDBjNjFmZmM0KHBhcmFtXzEsYXVTdGFja18xMCk7CiAgcmV0dXJuOwp9CgoK
+// fitness_write_settings_async_work @ 0xc60955e  (FUN_0c3a2658)
+
+void fitness_write_settings_async_work(undefined4 param_1)
+
+{
+  undefined1 auStack_10 [8];
+  
+  func_0x0c61ffc4(param_1,auStack_10);
+  return;
+}
+
+

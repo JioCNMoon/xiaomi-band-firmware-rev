@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMDQ4MTdjICAodGh1bWIpCgppbnQgRlVOXzBjMDQ4MTdjKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgc2hvcnQgc1ZhcjM7CiAgaW50ICpwaVZhcjQ7CiAgCiAgaWYgKChwYXJhbV8xICE9IDApICYmIChwYXJhbV80ID0gKihpbnQgKikocGFyYW1fMSArIDB4MTApLCBwYXJhbV80ICE9IDApKSBnb3RvIExBQl8wYzA0ODE5MDsKICB1VmFyMiA9IDB4ODg7CiAgd2hpbGUoIHRydWUgKSB7CiAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgZnVuY18weDBjMDY0YjhhKDB4MmM1ZGExMWQsdVZhcjIsMCk7CkxBQl8wYzA0ODE5MDoKICAgICAgcGlWYXI0ID0gKihpbnQgKiopKHBhcmFtXzQgKyAweDFjKTsKICAgICAgaWYgKCpwaVZhcjQgIT0gMCkgYnJlYWs7CiAgICAgIHVWYXIyID0gMHg4YzsKICAgIH0KICAgIGlWYXIxID0gZnVuY18weDBjMDY5ZGZjKHBpVmFyNCArIDB4MTEpOwogICAgaWYgKGlWYXIxIDwgMCkgewogICAgICByZXR1cm4gaVZhcjE7CiAgICB9CiAgICBpZiAoKCgoc2hvcnQpcGlWYXI0WzB4MTVdID09IDApICYmICgqKGNvZGUgKiopKCpwaVZhcjQgKyA4KSAhPSAoY29kZSAqKTB4MCkpICYmCiAgICAgICAoaVZhcjEgPSAoKiooY29kZSAqKikoKnBpVmFyNCArIDgpKSgpLCBpVmFyMSA8IDApKSBicmVhazsKICAgIHNWYXIzID0gKHNob3J0KXBpVmFyNFsweDE1XSArIDE7CiAgICBwYXJhbV80ID0gKGludClzVmFyMzsKICAgICooc2hvcnQgKikocGlWYXI0ICsgMHgxNSkgPSBzVmFyMzsKICAgIGlmICgwIDwgcGFyYW1fNCkgYnJlYWs7CiAgICB1VmFyMiA9IDB4OWY7CiAgfQogIGZ1bmNfMHgwYzA2OWU4YyhwaVZhcjQgKyAweDExKTsKICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc04817c  (thumb)
+
+int FUN_0c04817c(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  short sVar3;
+  int *piVar4;
+  
+  if ((param_1 != 0) && (param_4 = *(int *)(param_1 + 0x10), param_4 != 0)) goto LAB_0c048190;
+  uVar2 = 0x88;
+  while( true ) {
+    while( true ) {
+      func_0x0c064b8a(0x2c5da11d,uVar2,0);
+LAB_0c048190:
+      piVar4 = *(int **)(param_4 + 0x1c);
+      if (*piVar4 != 0) break;
+      uVar2 = 0x8c;
+    }
+    iVar1 = func_0x0c069dfc(piVar4 + 0x11);
+    if (iVar1 < 0) {
+      return iVar1;
+    }
+    if ((((short)piVar4[0x15] == 0) && (*(code **)(*piVar4 + 8) != (code *)0x0)) &&
+       (iVar1 = (**(code **)(*piVar4 + 8))(), iVar1 < 0)) break;
+    sVar3 = (short)piVar4[0x15] + 1;
+    param_4 = (int)sVar3;
+    *(short *)(piVar4 + 0x15) = sVar3;
+    if (0 < param_4) break;
+    uVar2 = 0x9f;
+  }
+  func_0x0c069e8c(piVar4 + 0x11);
+  return iVar1;
+}
+
+

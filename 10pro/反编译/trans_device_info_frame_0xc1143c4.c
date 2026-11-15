@@ -1,1 +1,10 @@
-Ly8gdHJhbnNfZGV2aWNlX2luZm9fZnJhbWUgQCAweGMxMTQzYzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHRyYW5zX2RldmljZV9pbmZvX2ZyYW1lKHZvaWQpCgp7CiAgZnVuY18weDBjMTMxNjY0KDApOwogIHJldHVybjsKfQoKCg==
+// trans_device_info_frame @ 0xc1143c4  (FUN_0c3a2658)
+
+void trans_device_info_frame(void)
+
+{
+  func_0x0c131664(0);
+  return;
+}
+
+

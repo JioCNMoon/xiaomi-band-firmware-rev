@@ -1,1 +1,15 @@
-Ly8gYWxpcGF5X3RpbGV2aWV3IEAgMHhjMzMzMTI0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhbGlwYXlfdGlsZXZpZXcodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzEwIFs0XTsKICB1aW50IHVTdGFja19jOwogIAogIHVTdGFja19jID0gcGFyYW1fNCA8PCAweDE4IHwgKHBhcmFtXzQgPj4gOCAmIDB4ZmYpIDw8IDB4MTAgfCAocGFyYW1fNCA+PiAweDEwICYgMHhmZikgPDwgOCB8CiAgICAgICAgICAgICBwYXJhbV80ID4+IDB4MTg7CiAgZnVuY18weDBjMzI0NzA0KGF1U3RhY2tfMTAgKyBwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// alipay_tileview @ 0xc333124  (FUN_0c3a2658)
+
+void alipay_tileview(undefined4 param_1,int param_2,undefined4 param_3,uint param_4)
+
+{
+  undefined1 auStack_10 [4];
+  uint uStack_c;
+  
+  uStack_c = param_4 << 0x18 | (param_4 >> 8 & 0xff) << 0x10 | (param_4 >> 0x10 & 0xff) << 8 |
+             param_4 >> 0x18;
+  func_0x0c324704(auStack_10 + param_2);
+  return;
+}
+
+

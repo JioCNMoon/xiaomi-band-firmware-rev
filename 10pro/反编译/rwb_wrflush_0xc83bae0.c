@@ -1,1 +1,10 @@
-Ly8gcndiX3dyZmx1c2ggQCAweGM4M2JhZTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJ3Yl93cmZsdXNoKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDEwKTsKICByZXR1cm47Cn0KCgo=
+// rwb_wrflush @ 0xc83bae0  (FUN_0c3a2658)
+
+void rwb_wrflush(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x10);
+  return;
+}
+
+

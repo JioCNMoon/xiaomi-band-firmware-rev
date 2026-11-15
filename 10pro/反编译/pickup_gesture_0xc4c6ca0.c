@@ -1,1 +1,17 @@
-Ly8gcGlja3VwX2dlc3R1cmUgQCAweGM0YzZjYTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHBpY2t1cF9nZXN0dXJlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCBpU3RhY2tfYzsKICAKICBpU3RhY2tfYyA9IHBhcmFtXzQ7CiAgZnVuY18weDBjMTJhYjkwKHBhcmFtXzEsMHgyY2JiZDY2OCwmaVN0YWNrX2MpOwogIGlmICgtMSA8IGlTdGFja19jKSB7CiAgICB1UmFtMjAxMTQyZmMgPSBpU3RhY2tfYyAhPSAwOwogICAgcmV0dXJuIDE7CiAgfQogIHJldHVybiAwOwp9CgoK
+// pickup_gesture @ 0xc4c6ca0  (FUN_0c3a2658)
+
+undefined4 pickup_gesture(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iStack_c;
+  
+  iStack_c = param_4;
+  func_0x0c12ab90(param_1,0x2cbbd668,&iStack_c);
+  if (-1 < iStack_c) {
+    uRam201142fc = iStack_c != 0;
+    return 1;
+  }
+  return 0;
+}
+
+

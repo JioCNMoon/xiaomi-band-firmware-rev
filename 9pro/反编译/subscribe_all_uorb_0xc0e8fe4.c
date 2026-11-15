@@ -1,1 +1,16 @@
-Ly8gc3Vic2NyaWJlX2FsbF91b3JiIEAgMHhjMGU4ZmU0ICAodGh1bWIpCgppbnQgc3Vic2NyaWJlX2FsbF91b3JiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBzdGVwX3dpZGdldF9jcmVhdGUoJlVOS18wYzE2N2ExZCxwYXJhbV8xLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjMzQxM2E2KHBhcmFtXzIsaVZhcjEgKyA4KTsKICAgIGlWYXIxID0gMTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// subscribe_all_uorb @ 0xc0e8fe4  (thumb)
+
+int subscribe_all_uorb(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = step_widget_create(&UNK_0c167a1d,param_1,param_3,param_4,param_4);
+  if (iVar1 != 0) {
+    func_0x0c3413a6(param_2,iVar1 + 8);
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

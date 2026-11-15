@@ -1,1 +1,15 @@
-Ly8gdmVyaWZ5VHlwZSBAIDB4YzAwNDI2NCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgdmVyaWZ5VHlwZSh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ4IHVWYXIyOwogIAogIHVWYXIyID0gZnVuY18weDBjMDA0MjUwKCk7CiAgaVZhcjEgPSAqKGludCAqKSgoaW50KXVWYXIyICogNCArIDB4MjAwOWQ4ZjApOwogICoodWludCAqKShpVmFyMSArIDQpID0gKih1aW50ICopKGlWYXIxICsgNCkgJiAweGZmZmZmMDBmIHwgKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKSA8PCA0OwogIHJldHVybiAwOwp9CgoK
+// verifyType @ 0xc004264  (FUN_0c3a2658)
+
+undefined4 verifyType(void)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  uVar2 = func_0x0c004250();
+  iVar1 = *(int *)((int)uVar2 * 4 + 0x2009d8f0);
+  *(uint *)(iVar1 + 4) = *(uint *)(iVar1 + 4) & 0xfffff00f | (int)((ulonglong)uVar2 >> 0x20) << 4;
+  return 0;
+}
+
+

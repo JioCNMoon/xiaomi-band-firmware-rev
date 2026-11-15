@@ -1,1 +1,15 @@
-Ly8gRlVOXzBjMDc3ZGQ0IEAgMHhjMDc3ZGQ0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMwNzdkZDQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDggaW5fZDc7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzEwIFs0XTsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja19jID0gKHVuZGVmaW5lZDQpKCh1bG9uZ2xvbmcpaW5fZDcgPj4gMHgyMCk7CiAgZnVuY18weDBjMGM3ZGQwKHBhcmFtXzEsMHgyZixhdVN0YWNrXzEwKTsKICByZXR1cm4gdVN0YWNrX2M7Cn0KCgo=
+// FUN_0c077dd4 @ 0xc077dd4  (FUN_0c3a2658)
+
+undefined4 FUN_0c077dd4(undefined4 param_1)
+
+{
+  undefined8 in_d7;
+  undefined1 auStack_10 [4];
+  undefined4 uStack_c;
+  
+  uStack_c = (undefined4)((ulonglong)in_d7 >> 0x20);
+  func_0x0c0c7dd0(param_1,0x2f,auStack_10);
+  return uStack_c;
+}
+
+

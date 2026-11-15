@@ -1,1 +1,14 @@
-Ly8gZ2V0X2hlYXJ0cmF0ZV9tb25pdG9yX2NiIEAgMHhjNzhiZGNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnZXRfaGVhcnRyYXRlX21vbml0b3JfY2IoaW50IHBhcmFtXzEpCgp7CiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgZnVuY18weDBjNzkzMmE0KCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNjODZiNWMsMHgyY2M4NmJlYywweDJjYzg2YmU4KTsKICByZXR1cm47Cn0KCgo=
+// get_heartrate_monitor_cb @ 0xc78bdcc  (FUN_0c3a2658)
+
+void get_heartrate_monitor_cb(int param_1)
+
+{
+  if (param_1 != 0) {
+    func_0x0c7932a4();
+    return;
+  }
+  func_0x0c130d20(4,0x2cc86b5c,0x2cc86bec,0x2cc86be8);
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gYXBwZW5kSGVhZGVyIEAgMHhjMjRlZWI0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGFwcGVuZEhlYWRlcih2b2lkKQoKewogIHJldHVybiAwOwp9CgoK
+// appendHeader @ 0xc24eeb4  (thumb)
+
+undefined4 appendHeader(void)
+
+{
+  return 0;
+}
+
+

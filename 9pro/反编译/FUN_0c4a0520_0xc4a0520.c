@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjNGEwNTIwICAodGh1bWIpCgppbnQgRlVOXzBjNGEwNTIwKGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMixmbG9hdCAqcGFyYW1fMykKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgdVN0YWNrXzE0OwogIGZsb2F0ICpwZlN0YWNrXzEwOwogIAogIHVTdGFja18xNCA9IDA7CiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgaWYgKHBhcmFtXzIgPT0gMSkgewogICAgICBwZlN0YWNrXzEwID0gcGFyYW1fMzsKICAgICAgaWYgKCh1UmFtMjAwZTUyNzAgPj4gMSA8ICoodWludCAqKSgoaVJhbTIwMGU1MjdjICsgMHgxYmUpICogNCArIDB4MjAwZTRiN2MpKSAmJgogICAgICAgICAoaVZhcjMgPSBoYWxfdWFydF9nZXRfc3RhdHVzKCksIGlWYXIzICE9IDApKSB7CiAgICAgICAgcmV0dXJuIGlWYXIzOwogICAgICB9CiAgICAgIGZ1bmNfMHgwYzQ5ZWU5Yyg0LCZ1U3RhY2tfMTQpOwogICAgICAqcGFyYW1fMyA9IChmbG9hdCkodWludCkoKH51U3RhY2tfMTQgJiAweGIwNSkgPT0gMCk7CiAgICAgIHJldHVybiAwOwogICAgfQogIH0KICBlbHNlIGlmIChwYXJhbV8xID09IDEpIHsKICAgIGlmICgocGFyYW1fMiAmIDMpICE9IDApIHsKICAgICAgcmV0dXJuIDE7CiAgICB9CiAgICBpVmFyMiA9IDB4MjAwZTUyYzQ7CiAgICBmb3IgKGlWYXIzID0gMDsgaVZhcjMgPCAoaW50KXBhcmFtXzI7IGlWYXIzID0gaVZhcjMgKyAxKSB7CiAgICAgIHBpVmFyMSA9IChpbnQgKikoaVZhcjIgKyA0KTsKICAgICAgaVZhcjIgPSBpVmFyMiArIDQ7CiAgICAgICpwYXJhbV8zID0gKGZsb2F0KShsb25nbG9uZykqcGlWYXIxOwogICAgICBwYXJhbV8zID0gcGFyYW1fMyArIDE7CiAgICB9CiAgICByZXR1cm4gMDsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc4a0520  (thumb)
+
+int FUN_0c4a0520(int param_1,uint param_2,float *param_3)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  uint uStack_14;
+  float *pfStack_10;
+  
+  uStack_14 = 0;
+  if (param_1 == 0) {
+    if (param_2 == 1) {
+      pfStack_10 = param_3;
+      if ((uRam200e5270 >> 1 < *(uint *)((iRam200e527c + 0x1be) * 4 + 0x200e4b7c)) &&
+         (iVar3 = hal_uart_get_status(), iVar3 != 0)) {
+        return iVar3;
+      }
+      func_0x0c49ee9c(4,&uStack_14);
+      *param_3 = (float)(uint)((~uStack_14 & 0xb05) == 0);
+      return 0;
+    }
+  }
+  else if (param_1 == 1) {
+    if ((param_2 & 3) != 0) {
+      return 1;
+    }
+    iVar2 = 0x200e52c4;
+    for (iVar3 = 0; iVar3 < (int)param_2; iVar3 = iVar3 + 1) {
+      piVar1 = (int *)(iVar2 + 4);
+      iVar2 = iVar2 + 4;
+      *param_3 = (float)(longlong)*piVar1;
+      param_3 = param_3 + 1;
+    }
+    return 0;
+  }
+  return 1;
+}
+
+

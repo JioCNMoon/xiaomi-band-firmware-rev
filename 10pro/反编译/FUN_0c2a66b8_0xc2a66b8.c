@@ -1,1 +1,42 @@
-Ly8gRlVOXzBjMmE2NmI4IEAgMHhjMmE2NmI4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMyYTY2YjgoaW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IHBhcmFtXzFbNV07CiAgaWYgKGlWYXIxIC0gMHhjZFUgPCAyKSB7CiAgICBpZiAocGFyYW1fMVsweDEwXSA9PSAwKSB7CiAgICAgIGlmICgodWludClwYXJhbV8xWzB4MjNdIDwgKHVpbnQpcGFyYW1fMVsweDFkXSkgewogICAgICAgICoodW5kZWZpbmVkNCAqKSgqcGFyYW1fMSArIDB4MTQpID0gMHg0MzsKICAgICAgICAoKiooY29kZSAqKikqcGFyYW1fMSkoKTsKICAgICAgfQogICAgICAoKiooY29kZSAqKikocGFyYW1fMVsweDY5XSArIDQpKShwYXJhbV8xKTsKICAgICAgcGFyYW1fMVs1XSA9IDB4ZDI7CiAgICAgIGdvdG8gTEFCXzBjMmE2NmRhOwogICAgfQogIH0KICBlbHNlIHsKICAgIGlmIChpVmFyMSA9PSAweGNmKSB7CiAgICAgIHBhcmFtXzFbNV0gPSAweGQyOwogICAgICBnb3RvIExBQl8wYzJhNjZkYTsKICAgIH0KICAgIGlmIChpVmFyMSA9PSAweGQyKSBnb3RvIExBQl8wYzJhNjZkYTsKICB9CiAgKih1bmRlZmluZWQ0ICopKCpwYXJhbV8xICsgMHgxNCkgPSAweDE0OwogICooaW50ICopKCpwYXJhbV8xICsgMHgxOCkgPSBwYXJhbV8xWzVdOwogICgqKihjb2RlICoqKSpwYXJhbV8xKShwYXJhbV8xKTsKTEFCXzBjMmE2NmRhOgogIGRvIHsKICAgIGlmICgoKHVuZGVmaW5lZDQgKilwYXJhbV8xWzB4NmRdKVs1XSAhPSAwKSB7CiAgICAgICgqKihjb2RlICoqKShwYXJhbV8xWzZdICsgMHgxOCkpKHBhcmFtXzEpOwogICAgICBmdW5jXzB4MGMyYTYzYzQocGFyYW1fMSk7CiAgICAgIHJldHVybiAxOwogICAgfQogICAgaVZhcjEgPSAoKiooY29kZSAqKilwYXJhbV8xWzB4NmRdKShwYXJhbV8xKTsKICB9IHdoaWxlIChpVmFyMSAhPSAwKTsKICByZXR1cm4gMDsKfQoKCg==
+// FUN_0c2a66b8 @ 0xc2a66b8  (FUN_0c3a2658)
+
+undefined4 FUN_0c2a66b8(int *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = param_1[5];
+  if (iVar1 - 0xcdU < 2) {
+    if (param_1[0x10] == 0) {
+      if ((uint)param_1[0x23] < (uint)param_1[0x1d]) {
+        *(undefined4 *)(*param_1 + 0x14) = 0x43;
+        (**(code **)*param_1)();
+      }
+      (**(code **)(param_1[0x69] + 4))(param_1);
+      param_1[5] = 0xd2;
+      goto LAB_0c2a66da;
+    }
+  }
+  else {
+    if (iVar1 == 0xcf) {
+      param_1[5] = 0xd2;
+      goto LAB_0c2a66da;
+    }
+    if (iVar1 == 0xd2) goto LAB_0c2a66da;
+  }
+  *(undefined4 *)(*param_1 + 0x14) = 0x14;
+  *(int *)(*param_1 + 0x18) = param_1[5];
+  (**(code **)*param_1)(param_1);
+LAB_0c2a66da:
+  do {
+    if (((undefined4 *)param_1[0x6d])[5] != 0) {
+      (**(code **)(param_1[6] + 0x18))(param_1);
+      func_0x0c2a63c4(param_1);
+      return 1;
+    }
+    iVar1 = (**(code **)param_1[0x6d])(param_1);
+  } while (iVar1 != 0);
+  return 0;
+}
+
+

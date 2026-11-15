@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMTdkOTJlICAodGh1bWIpCgp1aW50IEZVTl8wYzE3ZDkyZSh1bmRlZmluZWQ0ICpwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgdWxvbmdsb25nIHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgYnl0ZSAqcGJWYXI2OwogIGJ5dGUgKnBiVmFyNzsKICAKICB1VmFyNCA9IHBhcmFtXzQ7CiAgcGJWYXI2ID0gKGJ5dGUgKikqcGFyYW1fMTsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGRvIHsKICAgICAgcGJWYXI3ID0gcGJWYXI2ICsgMTsKICAgICAgdVZhcjUgPSAodWludCkqcGJWYXI2OwogICAgICBpZiAoOSA8IHVWYXI1IC0gMHgzMCkgewogICAgICAgICpwYXJhbV8xID0gcGJWYXI2OwogICAgICAgIHJldHVybiBwYXJhbV80OwogICAgICB9CiAgICAgIHVWYXIxID0gKHVsb25nbG9uZylwYXJhbV80OwogICAgICB1VmFyMiA9ICh1aW50KSh1VmFyMSAqIDEwKTsKICAgICAgdVZhcjMgPSB1VmFyMiAtIDB4MzA7CiAgICAgIHBhcmFtXzQgPSB1VmFyNSArIHVWYXIzOwogICAgICB1VmFyNCA9IHVWYXI0ICogMTAgKyAoaW50KSh1VmFyMSAqIDEwID4+IDB4MjApICsgLTEgKyAodWludCkoMHgyZiA8IHVWYXIyKSArCiAgICAgICAgICAgICAgKHVpbnQpQ0FSUlk0KHVWYXI1LHVWYXIzKTsKICAgICAgcGJWYXI2ID0gcGJWYXI3OwogICAgfSB3aGlsZSAodVZhcjQgPT0gMCAmJiAoMHg3ZmZmZmZmZSA8IHBhcmFtXzQpIDw9IHVWYXI0KTsKICAgIGlmIChwYXJhbV8yID09IDApIGJyZWFrOwogICAgcGFyYW1fNCA9IDB4N2ZmZmZmZmY7CiAgICB1VmFyNCA9IDA7CiAgfQogIHJldHVybiAweGZmZmZmZmZmOwp9CgoK
+//  @ 0xc17d92e  (thumb)
+
+uint FUN_0c17d92e(undefined4 *param_1,int param_2,undefined4 param_3,uint param_4)
+
+{
+  ulonglong uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  byte *pbVar6;
+  byte *pbVar7;
+  
+  uVar4 = param_4;
+  pbVar6 = (byte *)*param_1;
+  while( true ) {
+    do {
+      pbVar7 = pbVar6 + 1;
+      uVar5 = (uint)*pbVar6;
+      if (9 < uVar5 - 0x30) {
+        *param_1 = pbVar6;
+        return param_4;
+      }
+      uVar1 = (ulonglong)param_4;
+      uVar2 = (uint)(uVar1 * 10);
+      uVar3 = uVar2 - 0x30;
+      param_4 = uVar5 + uVar3;
+      uVar4 = uVar4 * 10 + (int)(uVar1 * 10 >> 0x20) + -1 + (uint)(0x2f < uVar2) +
+              (uint)CARRY4(uVar5,uVar3);
+      pbVar6 = pbVar7;
+    } while (uVar4 == 0 && (0x7ffffffe < param_4) <= uVar4);
+    if (param_2 == 0) break;
+    param_4 = 0x7fffffff;
+    uVar4 = 0;
+  }
+  return 0xffffffff;
+}
+
+

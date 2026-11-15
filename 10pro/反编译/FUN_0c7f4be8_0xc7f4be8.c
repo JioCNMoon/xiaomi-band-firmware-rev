@@ -1,1 +1,20 @@
-Ly8gRlVOXzBjN2Y0YmU4IEAgMHhjN2Y0YmU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3ZjRiZTgodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICAKICBmdW5jXzB4MGM4NTQ3NWMoMSwweDJjYzk5MjUwLDB4MmNjOTkyNDQsMHgzY2MpOwogIGlWYXIxID0gc2V0X2ZsZXhfZ3JvdyhwYXJhbV8xLHVSYW0yMDEzY2ViNCxwYXJhbV8zLHBhcmFtXzQsdVJhbTIwMTNjZWI0KTsKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKGlWYXIxICsgMHg0OCkgPDwgMHgxZikgPCAwKSB7CiAgICBpVmFyMSA9ICooaW50ICopKGlWYXIxICsgMHg1MCk7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSBpVmFyMSArIDB4NDk7CiAgfQogIGlzX3Njcm9sbGluZyhwYXJhbV8xLGlWYXIxKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c7f4be8 @ 0xc7f4be8  (FUN_0c3a2658)
+
+void FUN_0c7f4be8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  func_0x0c85475c(1,0x2cc99250,0x2cc99244,0x3cc);
+  iVar1 = set_flex_grow(param_1,uRam2013ceb4,param_3,param_4,uRam2013ceb4);
+  if ((int)((uint)*(byte *)(iVar1 + 0x48) << 0x1f) < 0) {
+    iVar1 = *(int *)(iVar1 + 0x50);
+  }
+  else {
+    iVar1 = iVar1 + 0x49;
+  }
+  is_scrolling(param_1,iVar1);
+  return;
+}
+
+

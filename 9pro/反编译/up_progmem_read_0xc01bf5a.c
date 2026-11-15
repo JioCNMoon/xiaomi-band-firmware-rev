@@ -1,1 +1,34 @@
-Ly8gdXBfcHJvZ21lbV9yZWFkIEAgMHhjMDFiZjVhICAodGh1bWIpCgppbnQgdXBfcHJvZ21lbV9yZWFkKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBzaG9ydCBzVmFyMjsKICBpbnQgaW5fcjEyOwogIHVpbnQgdVZhcjM7CiAgCiAgdVZhcjMgPSAodWludCkoc2hvcnQpKChzaG9ydClpbl9yMTIgKyAtNyk7CiAgaWYgKChpbnQpdVZhcjMgPCAxKSB7CiAgICBzVmFyMiA9IChzaG9ydCkocGFyYW1fMSA8PCAodVZhcjMgKiAtMiAmIDB4ZmYpKTsKICB9CiAgZWxzZSB7CiAgICBzVmFyMiA9IChzaG9ydCkocGFyYW1fMSA+PiAoKHVWYXIzICYgMHg3ZikgPDwgMSkpOwogIH0KICBzVmFyMiA9IHNWYXIyICsgLTB4ODAwMDsKICBpVmFyMSA9IChpbnQpKHNob3J0KSgoc2hvcnQpKChpbnQpc1ZhcjIgKgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKGludCkoc2hvcnQpKChzaG9ydCkoKGludClzVmFyMiAqCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoaW50KShzaG9ydCkoKHNob3J0KSgoaW50KXNWYXIyICoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIChpbnQpKHNob3J0KSgoc2hvcnQpKHNWYXIyIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICogLTB4Mjk4ID4+IDB4ZikgKyAweDZhMykgPj4gMHhmKSArIC0weGJjMykgPj4gMHhmCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKSArIDB4MmQyOSkgPj4gMHhmKSArIDB4NWE4Nyk7CiAgaWYgKChpbnQpKDcgLSB1VmFyMykgPCAxKSB7CiAgICBpVmFyMSA9IGlWYXIxIDw8IChpbl9yMTIgLSAweGVVICYgMHhmZik7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSBpVmFyMSA+PiAoNyAtIHVWYXIzICYgMHhmZik7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// up_progmem_read @ 0xc01bf5a  (thumb)
+
+int up_progmem_read(int param_1)
+
+{
+  int iVar1;
+  short sVar2;
+  int in_r12;
+  uint uVar3;
+  
+  uVar3 = (uint)(short)((short)in_r12 + -7);
+  if ((int)uVar3 < 1) {
+    sVar2 = (short)(param_1 << (uVar3 * -2 & 0xff));
+  }
+  else {
+    sVar2 = (short)(param_1 >> ((uVar3 & 0x7f) << 1));
+  }
+  sVar2 = sVar2 + -0x8000;
+  iVar1 = (int)(short)((short)((int)sVar2 *
+                               (int)(short)((short)((int)sVar2 *
+                                                    (int)(short)((short)((int)sVar2 *
+                                                                         (int)(short)((short)(sVar2 
+                                                  * -0x298 >> 0xf) + 0x6a3) >> 0xf) + -0xbc3) >> 0xf
+                                                  ) + 0x2d29) >> 0xf) + 0x5a87);
+  if ((int)(7 - uVar3) < 1) {
+    iVar1 = iVar1 << (in_r12 - 0xeU & 0xff);
+  }
+  else {
+    iVar1 = iVar1 >> (7 - uVar3 & 0xff);
+  }
+  return iVar1;
+}
+
+

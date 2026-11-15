@@ -1,1 +1,10 @@
-Ly8gcXVhZHJhdGljT3V0IEAgMHhjOWI0NWVhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBxdWFkcmF0aWNPdXQodm9pZCkKCnsKICBmdW5jXzB4MGMxMzhmZjgoKTsKICByZXR1cm47Cn0KCgo=
+// quadraticOut @ 0xc9b45ea  (FUN_0c3a2658)
+
+void quadraticOut(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

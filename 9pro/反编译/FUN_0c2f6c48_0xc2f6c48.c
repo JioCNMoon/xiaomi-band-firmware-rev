@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMmY2YzQ4ICAodGh1bWIpCgpib29sIEZVTl8wYzJmNmM0OCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja182OCBbOF07CiAgdWludCB1U3RhY2tfNjA7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMyZmZjMWMocGFyYW1fMSxhdVN0YWNrXzY4LDEpOwogIHJldHVybiAtMSA8IGlWYXIxICYmICh1U3RhY2tfNjAgJiAweGYwMDApID09IDB4MjAwMDsKfQoKCg==
+//  @ 0xc2f6c48  (thumb)
+
+bool FUN_0c2f6c48(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_68 [8];
+  uint uStack_60;
+  
+  iVar1 = func_0x0c2ffc1c(param_1,auStack_68,1);
+  return -1 < iVar1 && (uStack_60 & 0xf000) == 0x2000;
+}
+
+

@@ -1,1 +1,23 @@
-Ly8gRlVOXzBjMmYwNjNlIEAgMHhjMmYwNjNlICAoRlVOXzBjM2EyNjU4KQoKY2hhciBGVU5fMGMyZjA2M2UodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQyIHBhcmFtXzIpCgp7CiAgY2hhciBjVmFyMTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMmQ0IFsxMl07CiAgY2hhciBjU3RhY2tfMmM4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI5ODsKICB1bmRlZmluZWQ0IHVTdGFja18yOTQ7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMjkwOwogIAogIHVTdGFja18yOTggPSBwYXJhbV8xWzJdOwogIHVTdGFja18yOTQgPSAwOwogIHVTdGFja18yOTAgPSBwYXJhbV8yOwogIGNWYXIxID0gZnVuY18weDBjMmVjNDdjKCpwYXJhbV8xLGF1U3RhY2tfMmQ0LDB4N2YpOwogIGlmIChjVmFyMSA9PSAnXDAnKSB7CiAgICBjVmFyMSA9IGNTdGFja18yYzg7CiAgfQogIHJldHVybiBjVmFyMTsKfQoKCg==
+// FUN_0c2f063e @ 0xc2f063e  (FUN_0c3a2658)
+
+char FUN_0c2f063e(undefined4 *param_1,undefined2 param_2)
+
+{
+  char cVar1;
+  undefined1 auStack_2d4 [12];
+  char cStack_2c8;
+  undefined4 uStack_298;
+  undefined4 uStack_294;
+  undefined2 uStack_290;
+  
+  uStack_298 = param_1[2];
+  uStack_294 = 0;
+  uStack_290 = param_2;
+  cVar1 = func_0x0c2ec47c(*param_1,auStack_2d4,0x7f);
+  if (cVar1 == '\0') {
+    cVar1 = cStack_2c8;
+  }
+  return cVar1;
+}
+
+

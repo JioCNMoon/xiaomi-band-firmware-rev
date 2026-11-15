@@ -1,1 +1,26 @@
-Ly8gIEAgMHhjMzE0MjMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxNDIzMChpbnQgcGFyYW1fMSkKCnsKICBzd2l0Y2goKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDEyMSkpIHsKICBjYXNlIDA6CiAgY2FzZSAxOgogICAgZnVuY18weDBjNDI4NmI4KDEsMCk7CiAgICBmdW5jXzB4MGM0Mjg2YjgoNCwwKTsKICAgIGJyZWFrOwogIGNhc2UgMjoKICAgIEZVTl8wYzMxNDE5OChwYXJhbV8xLDApOwogICAgYnJlYWs7CiAgY2FzZSAzOgogICAgRlVOXzBjMzEzMmUwKHBhcmFtXzEsMCk7CiAgICBicmVhazsKICBjYXNlIDQ6CiAgICBGVU5fMGMzMTQxOTgocGFyYW1fMSwwKTsKICAgIEZVTl8wYzMxMzJlMChwYXJhbV8xLDApOwogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDEyMSkgPSAweDYwOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc314230  (thumb)
+
+void FUN_0c314230(int param_1)
+
+{
+  switch(*(undefined1 *)(param_1 + 0x121)) {
+  case 0:
+  case 1:
+    func_0x0c4286b8(1,0);
+    func_0x0c4286b8(4,0);
+    break;
+  case 2:
+    FUN_0c314198(param_1,0);
+    break;
+  case 3:
+    FUN_0c3132e0(param_1,0);
+    break;
+  case 4:
+    FUN_0c314198(param_1,0);
+    FUN_0c3132e0(param_1,0);
+    *(undefined1 *)(param_1 + 0x121) = 0x60;
+  }
+  return;
+}
+
+

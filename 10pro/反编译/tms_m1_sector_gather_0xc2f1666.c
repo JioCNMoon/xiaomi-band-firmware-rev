@@ -1,1 +1,12 @@
-Ly8gdG1zX20xX3NlY3Rvcl9nYXRoZXIgQCAweGMyZjE2NjYgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHRtc19tMV9zZWN0b3JfZ2F0aGVyKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMmNjIFs3MDhdOwogIAogIGZ1bmNfMHgwYzJlYzQ3YyhwYXJhbV8xLGF1U3RhY2tfMmNjLDB4ZDgpOwogIHJldHVybjsKfQoKCg==
+// tms_m1_sector_gather @ 0xc2f1666  (FUN_0c3a2658)
+
+void tms_m1_sector_gather(undefined4 param_1)
+
+{
+  undefined1 auStack_2cc [708];
+  
+  func_0x0c2ec47c(param_1,auStack_2cc,0xd8);
+  return;
+}
+
+

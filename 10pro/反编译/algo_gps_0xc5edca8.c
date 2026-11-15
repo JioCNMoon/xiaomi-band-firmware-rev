@@ -1,1 +1,14 @@
-Ly8gYWxnb19ncHMgQCAweGM1ZWRjYTggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGFsZ29fZ3BzKHZvaWQpCgp7CiAgZnVuY18weDBjNWVkMjljKDB4MmNiZmFlZDgpOwogIGZ1bmNfMHgwYzE4MDM5OCgweDJjYmZhZWEwKTsKICBmdW5jXzB4MGMxODAzOTgoMHgyY2JmYWViNCk7CiAgZnVuY18weDBjMTM1YzE0KDEpOwogIGZ1bmNfMHgwYzE4MDM5OCgweDJjYjdlYTU4KTsKICByZXR1cm4gMTsKfQoKCg==
+// algo_gps @ 0xc5edca8  (FUN_0c3a2658)
+
+undefined4 algo_gps(void)
+
+{
+  func_0x0c5ed29c(0x2cbfaed8);
+  func_0x0c180398(0x2cbfaea0);
+  func_0x0c180398(0x2cbfaeb4);
+  func_0x0c135c14(1);
+  func_0x0c180398(0x2cb7ea58);
+  return 1;
+}
+
+

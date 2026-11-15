@@ -1,1 +1,14 @@
-Ly8gZ2V0X3ZlY3QgQCAweGM3ZWI0YzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldF92ZWN0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzg1NDc1YygxLDB4MmNjOTg1YjQsMHgyY2MwZjA3MCwweDJiLHBhcmFtXzQpOwogIGZ1bmNfMHgwYzgxYjJmYygqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTNjKSxwYXJhbV8xKTsKICBmdW5jXzB4MGM3ZTE4ZDQocGFyYW1fMSk7CiAgZnVuY18weDBjN2UyZDMwKHBhcmFtXzEpOwogIGZ1bmNfMHgwYzg1YTdmMCgpOwogIHJldHVybjsKfQoKCg==
+// get_vect @ 0xc7eb4c8  (FUN_0c3a2658)
+
+void get_vect(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c85475c(1,0x2cc985b4,0x2cc0f070,0x2b,param_4);
+  func_0x0c81b2fc(*(undefined4 *)(param_1 + 0x13c),param_1);
+  func_0x0c7e18d4(param_1);
+  func_0x0c7e2d30(param_1);
+  func_0x0c85a7f0();
+  return;
+}
+
+

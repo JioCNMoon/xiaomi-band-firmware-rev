@@ -1,1 +1,13 @@
-Ly8gRlVOXzBjMDI5MjIwIEAgMHhjMDI5MjIwICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI5MjMyKSAqLwoKdm9pZCBGVU5fMGMwMjkyMjAodm9pZCkKCnsKICBmdW5jXzB4MGMwMjhjZTgoKTsKICBkbyB7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+// FUN_0c029220 @ 0xc029220  (FUN_0c3a2658)
+
+/* WARNING: Removing unreachable block (ram,0x0c029232) */
+
+void FUN_0c029220(void)
+
+{
+  func_0x0c028ce8();
+  do {
+  } while( true );
+}
+
+

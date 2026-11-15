@@ -1,1 +1,16 @@
-Ly8gcGFyc2luZ19wcm90b2J1ZiBAIDB4YzExZTRlMCAgKHRodW1iKQoKdm9pZCBwYXJzaW5nX3Byb3RvYnVmKHNob3J0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gYXBwX2hvbWVfc2xpZW50X2JhY2socGFyYW1fMSArIDB4ZCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgICoodW5kZWZpbmVkMiAqKShpVmFyMSArIDQpID0gNTsKICAgICoodW5kZWZpbmVkMiAqKShpVmFyMSArIDIpID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// parsing_protobuf @ 0xc11e4e0  (thumb)
+
+void parsing_protobuf(short param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = app_home_slient_back(param_1 + 0xd);
+  if (iVar1 != 0) {
+    *(undefined2 *)(iVar1 + 4) = 5;
+    *(undefined2 *)(iVar1 + 2) = 0;
+  }
+  return;
+}
+
+

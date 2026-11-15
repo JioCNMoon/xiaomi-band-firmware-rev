@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjNGM2MWY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRjNjFmOCh1aW50ICpwYXJhbV8xLHNob3J0ICpwYXJhbV8yKQoKewogIGZsb2F0IGZWYXIxOwogIHVuZGVmaW5lZDggdVZhcjI7CiAgdWludCB1U3RhY2tfMTQ7CiAgCiAgaWYgKHBhcmFtXzIgIT0gKHNob3J0ICopMHgwKSB7CiAgICBGVU5fMGM0YzUxYjAoJnVTdGFja18xNCk7CiAgICBpZiAoKCpwYXJhbV8yID09IC0weDE5MDEpICYmICgoY2hhcilwYXJhbV8yWzFdID09ICdceDFiJykpIHsKICAgICAgaWYgKCh1c2hvcnQpcGFyYW1fMlsyXSA8IDB4NmYpIHsKICAgICAgICBmVmFyMSA9IDAuNDsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICB1VmFyMiA9IGZ1bmNfMHgwYzQ4NjAyOCgoZmxvYXQpKGxvbmdsb25nKShpbnQpKCh1c2hvcnQpcGFyYW1fMlsyXSAtIDB4NmUpIC8gMTQ1LjApOwogICAgICAgIHVWYXIyID0gZnVuY18weDBjNDg2MGQ4KChpbnQpdVZhcjIsKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKSwweDMzMzMzMzMyLDB4M2ZkMzMzMzMpOwogICAgICAgIGZ1bmNfMHgwYzQ4NWQ2YygoaW50KXVWYXIyLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCksMHg5OTk5OTk5YSwweDNmZDk5OTk5KTsKICAgICAgICBmVmFyMSA9IChmbG9hdClmdW5jXzB4MGM0ODY2YzgoKTsKICAgICAgfQogICAgICB1U3RhY2tfMTQgPSAodWludCkoMC4wIDwgKGZsb2F0KXVTdGFja18xNCAqIGZWYXIxKSAqIChpbnQpKChmbG9hdCl1U3RhY2tfMTQgKiBmVmFyMSk7CiAgICB9CiAgICBpZiAoKnBhcmFtXzEgPD0gdVN0YWNrXzE0KSB7CiAgICAgIGlSYW0yMDA2ZTNmNCA9IDA7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaVJhbTIwMDZlM2Y0ID0gKnBhcmFtXzEgLSB1U3RhY2tfMTQ7CiAgfQogIHJldHVybiAwOwp9CgoK
+//  @ 0xc4c61f8  (thumb)
+
+undefined4 FUN_0c4c61f8(uint *param_1,short *param_2)
+
+{
+  float fVar1;
+  undefined8 uVar2;
+  uint uStack_14;
+  
+  if (param_2 != (short *)0x0) {
+    FUN_0c4c51b0(&uStack_14);
+    if ((*param_2 == -0x1901) && ((char)param_2[1] == '\x1b')) {
+      if ((ushort)param_2[2] < 0x6f) {
+        fVar1 = 0.4;
+      }
+      else {
+        uVar2 = func_0x0c486028((float)(longlong)(int)((ushort)param_2[2] - 0x6e) / 145.0);
+        uVar2 = func_0x0c4860d8((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0x33333332,0x3fd33333);
+        func_0x0c485d6c((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0x9999999a,0x3fd99999);
+        fVar1 = (float)func_0x0c4866c8();
+      }
+      uStack_14 = (uint)(0.0 < (float)uStack_14 * fVar1) * (int)((float)uStack_14 * fVar1);
+    }
+    if (*param_1 <= uStack_14) {
+      iRam2006e3f4 = 0;
+      return 0;
+    }
+    iRam2006e3f4 = *param_1 - uStack_14;
+  }
+  return 0;
+}
+
+

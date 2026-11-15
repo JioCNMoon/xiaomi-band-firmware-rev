@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMzBmMDJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMwZjAyYyh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCAqZXh0cmFvdXRfcjE7CiAgaW50ICpleHRyYW91dF9yMV8wMDsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICAKICBpVmFyMSA9IEZVTl8wYzMwZTZiMCgpOwogIGlmIChpVmFyMSA9PSAxKSB7CiAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICAgIGlmICh1bmFmZl9yNiA9PSAwKSB7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgZWxzZSB7CiAgICB1bmFmZl9yNiA9IHVuYWZmX3I1OwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgKih1aW50ICopKHVuYWZmX3I1ICsgNCkgPSAodWludCkqKHVzaG9ydCAqKSh1bmFmZl9yNCArIDgpIDw8IDB4MTA7CiAgICAgIGlmICgqKGNoYXIgKikodW5hZmZfcjQgKyAweDI5KSA8ICdcMCcpIHsKICAgICAgICBGVU5fMGMzMGVmMDgodVJhbTIwMGQ0ZTg4LCZVTktfMGMzOWNiYjEsJlVOS18wYzM4ZTM1MSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIHVWYXIyID0gRlVOXzBjMzBlNzNlKDQpOwogICAgICBGVU5fMGMzMGU3ODgodW5hZmZfcjQgKyAweDE0LHVWYXIyKTsKICAgICAgKmV4dHJhb3V0X3IxXzAwID0gdW5hZmZfcjU7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgdVZhcjIgPSBGVU5fMGMzMGU3M2UoNCk7CiAgRlVOXzBjMzBlNzg4KHVuYWZmX3I0ICsgMHgxNCx1VmFyMik7CiAgKmV4dHJhb3V0X3IxID0gdW5hZmZfcjY7CiAgKihieXRlICopKHVuYWZmX3I0ICsgMHgyYSkgPSAqKGJ5dGUgKikodW5hZmZfcjQgKyAweDJhKSB8IDQ7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc30f02c  (thumb)
+
+void FUN_0c30f02c(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int *extraout_r1;
+  int *extraout_r1_00;
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  
+  iVar1 = FUN_0c30e6b0();
+  if (iVar1 == 1) {
+    func_0x0c070790();
+    if (unaff_r6 == 0) {
+      return;
+    }
+  }
+  else {
+    unaff_r6 = unaff_r5;
+    if (iVar1 == 0) {
+      *(uint *)(unaff_r5 + 4) = (uint)*(ushort *)(unaff_r4 + 8) << 0x10;
+      if (*(char *)(unaff_r4 + 0x29) < '\0') {
+        FUN_0c30ef08(uRam200d4e88,&UNK_0c39cbb1,&UNK_0c38e351);
+        return;
+      }
+      uVar2 = FUN_0c30e73e(4);
+      FUN_0c30e788(unaff_r4 + 0x14,uVar2);
+      *extraout_r1_00 = unaff_r5;
+      return;
+    }
+  }
+  uVar2 = FUN_0c30e73e(4);
+  FUN_0c30e788(unaff_r4 + 0x14,uVar2);
+  *extraout_r1 = unaff_r6;
+  *(byte *)(unaff_r4 + 0x2a) = *(byte *)(unaff_r4 + 0x2a) | 4;
+  return;
+}
+
+

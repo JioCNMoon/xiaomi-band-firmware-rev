@@ -1,1 +1,18 @@
-Ly8gd2lkZ2V0X3YyX3VwZGF0ZV9jaGFydCBAIDB4YzVmOWUxMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgd2lkZ2V0X3YyX3VwZGF0ZV9jaGFydCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzQwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzNjOwogIHVuZGVmaW5lZDEgYXVTdGFja18zNCBbNDRdOwogIAogIHVTdGFja180MCA9IHBhcmFtXzE7CiAgdVN0YWNrXzNjID0gcGFyYW1fMjsKICBmdW5jXzB4MGM0Yzg5ODAoYXVTdGFja18zNCwwLDB4MmMpOwogICgqcGNSYW0yMDBkZTc4NCkoJnVTdGFja180MCxhdVN0YWNrXzM0KTsKICBmdW5jXzB4MGMxMzRiM2MoYXVTdGFja18zNCk7CiAgcmV0dXJuOwp9CgoK
+// widget_v2_update_chart @ 0xc5f9e10  (FUN_0c3a2658)
+
+void widget_v2_update_chart(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined1 auStack_34 [44];
+  
+  uStack_40 = param_1;
+  uStack_3c = param_2;
+  func_0x0c4c8980(auStack_34,0,0x2c);
+  (*pcRam200de784)(&uStack_40,auStack_34);
+  func_0x0c134b3c(auStack_34);
+  return;
+}
+
+

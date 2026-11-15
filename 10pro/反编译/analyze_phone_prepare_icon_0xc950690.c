@@ -1,1 +1,15 @@
-Ly8gYW5hbHl6ZV9waG9uZV9wcmVwYXJlX2ljb24gQCAweGM5NTA2OTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFuYWx5emVfcGhvbmVfcHJlcGFyZV9pY29uKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM5NmZiZWMocGFyYW1fMik7CiAgaWYgKC0xIDwgaVZhcjEpIHsKICAgICooaW50ICopKHBhcmFtXzEgKyAweDJjOCkgPSBpVmFyMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// analyze_phone_prepare_icon @ 0xc950690  (FUN_0c3a2658)
+
+void analyze_phone_prepare_icon(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c96fbec(param_2);
+  if (-1 < iVar1) {
+    *(int *)(param_1 + 0x2c8) = iVar1;
+  }
+  return;
+}
+
+

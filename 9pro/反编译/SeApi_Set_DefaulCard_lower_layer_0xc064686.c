@@ -1,1 +1,16 @@
-Ly8gU2VBcGlfU2V0X0RlZmF1bENhcmRfbG93ZXJfbGF5ZXIgQCAweGMwNjQ2ODYgICh0aHVtYikKCnVpbnQgU2VBcGlfU2V0X0RlZmF1bENhcmRfbG93ZXJfbGF5ZXIoYnl0ZSAqcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIGJ5dGUgKnBiVmFyMTsKICAKICBwYlZhcjEgPSBwYXJhbV8xICsgcGFyYW1fMjsKICBmb3IgKDsgcGFyYW1fMSAhPSBwYlZhcjE7IHBhcmFtXzEgPSBwYXJhbV8xICsgMSkgewogICAgcGFyYW1fNCA9IChwYXJhbV80ICYgMHhmZikgPDwgOCBeCiAgICAgICAgICAgICAgKHVpbnQpKih1c2hvcnQgKikoKCh1aW50KSpwYXJhbV8xIF4gcGFyYW1fNCA+PiA4KSAqIDIgKyAweDJjNWU0OTdhKTsKICB9CiAgcmV0dXJuIHBhcmFtXzQ7Cn0KCgo=
+// SeApi_Set_DefaulCard_lower_layer @ 0xc064686  (thumb)
+
+uint SeApi_Set_DefaulCard_lower_layer(byte *param_1,int param_2,undefined4 param_3,uint param_4)
+
+{
+  byte *pbVar1;
+  
+  pbVar1 = param_1 + param_2;
+  for (; param_1 != pbVar1; param_1 = param_1 + 1) {
+    param_4 = (param_4 & 0xff) << 8 ^
+              (uint)*(ushort *)(((uint)*param_1 ^ param_4 >> 8) * 2 + 0x2c5e497a);
+  }
+  return param_4;
+}
+
+

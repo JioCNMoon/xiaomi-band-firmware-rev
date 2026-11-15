@@ -1,1 +1,10 @@
-Ly8gc2lsZW50X290YV9maWxlX2lzX2V4aXN0IEAgMHhjOWVlNjZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzaWxlbnRfb3RhX2ZpbGVfaXNfZXhpc3QodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHNpbGVudF9vdGFfY29uZGl0aW9uX2NoZWNrKHBhcmFtXzEsMHgxYzA3Nzk5MSk7CiAgcmV0dXJuOwp9CgoK
+// silent_ota_file_is_exist @ 0xc9ee66c  (FUN_0c3a2658)
+
+void silent_ota_file_is_exist(undefined4 param_1)
+
+{
+  silent_ota_condition_check(param_1,0x1c077991);
+  return;
+}
+
+

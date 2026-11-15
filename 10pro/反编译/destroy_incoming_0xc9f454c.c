@@ -1,1 +1,10 @@
-Ly8gZGVzdHJveV9pbmNvbWluZyBAIDB4YzlmNDU0YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGVzdHJveV9pbmNvbWluZyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgc2lsZW50X290YV9jb25kaXRpb25fY2hlY2socGFyYW1fMSwweGNhNWYyNGQpOwogIHJldHVybjsKfQoKCg==
+// destroy_incoming @ 0xc9f454c  (FUN_0c3a2658)
+
+void destroy_incoming(undefined4 param_1)
+
+{
+  silent_ota_condition_check(param_1,0xca5f24d);
+  return;
+}
+
+

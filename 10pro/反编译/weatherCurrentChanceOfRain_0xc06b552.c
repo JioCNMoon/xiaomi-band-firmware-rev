@@ -1,1 +1,26 @@
-Ly8gd2VhdGhlckN1cnJlbnRDaGFuY2VPZlJhaW4gQCAweGMwNmI1NTIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdlYXRoZXJDdXJyZW50Q2hhbmNlT2ZSYWluKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICBzaG9ydCAqcHNWYXIyOwogIGNoYXIgaW5fTkc7CiAgYm9vbCBpbl9aUjsKICBjaGFyIGluX09WOwogIAogIGlmICghaW5fWlIgJiYgaW5fTkcgPT0gaW5fT1YpIHsKICAgIGlWYXIxID0gcGFyYW1fMyArIC0weDEwMDAwOwogICAgcHNWYXIyID0gKHNob3J0ICopKHBhcmFtXzEgKyAtMik7CiAgICBkbyB7CiAgICAgIHBzVmFyMiA9IHBzVmFyMiArIDE7CiAgICAgICpwc1ZhcjIgPSAoc2hvcnQpKChwYXJhbV8zICogKnBzVmFyMiA+PiAweGYpICsgMSA+PiAxKTsKICAgICAgcGFyYW1fMyA9IHBhcmFtXzMgKyAoKHBhcmFtXzMgKiBpVmFyMSA+PiAweGYpICsgMSA+PiAxKTsKICAgIH0gd2hpbGUgKChzaG9ydCAqKShwYXJhbV8xICsgLTQgKyBwYXJhbV8yICogMikgIT0gcHNWYXIyKTsKICB9CiAgKihzaG9ydCAqKShwYXJhbV8xICsgKHBhcmFtXzIgKyAweDdmZmZmZmZmKSAqIDIpID0KICAgICAgIChzaG9ydCkoKHBhcmFtXzMgKiAqKHNob3J0ICopKHBhcmFtXzEgKyAocGFyYW1fMiArIDB4N2ZmZmZmZmYpICogMikgPj4gMHhmKSArIDEgPj4gMSk7CiAgcmV0dXJuOwp9CgoK
+// weatherCurrentChanceOfRain @ 0xc06b552  (FUN_0c3a2658)
+
+void weatherCurrentChanceOfRain(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  short *psVar2;
+  char in_NG;
+  bool in_ZR;
+  char in_OV;
+  
+  if (!in_ZR && in_NG == in_OV) {
+    iVar1 = param_3 + -0x10000;
+    psVar2 = (short *)(param_1 + -2);
+    do {
+      psVar2 = psVar2 + 1;
+      *psVar2 = (short)((param_3 * *psVar2 >> 0xf) + 1 >> 1);
+      param_3 = param_3 + ((param_3 * iVar1 >> 0xf) + 1 >> 1);
+    } while ((short *)(param_1 + -4 + param_2 * 2) != psVar2);
+  }
+  *(short *)(param_1 + (param_2 + 0x7fffffff) * 2) =
+       (short)((param_3 * *(short *)(param_1 + (param_2 + 0x7fffffff) * 2) >> 0xf) + 1 >> 1);
+  return;
+}
+
+

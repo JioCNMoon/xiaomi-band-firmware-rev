@@ -1,1 +1,10 @@
-Ly8gaGFuZGxlX2ZhaWxfcmVzdWx0IEAgMHhjN2QzMmJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBoYW5kbGVfZmFpbF9yZXN1bHQodm9pZCkKCnsKICBzdGF0ZV9jaGFuZ2VkX2NiKDgsMHgyY2RhNDM1MCk7CiAgcmV0dXJuOwp9CgoK
+// handle_fail_result @ 0xc7d32bc  (FUN_0c3a2658)
+
+void handle_fail_result(void)
+
+{
+  state_changed_cb(8,0x2cda4350);
+  return;
+}
+
+

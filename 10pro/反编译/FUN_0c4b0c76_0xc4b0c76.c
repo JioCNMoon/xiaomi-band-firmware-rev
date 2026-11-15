@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjNGIwYzc2IEAgMHhjNGIwYzc2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM0YjBjNzYodm9pZCkKCnsKICBmdW5jXzB4MGM0YjA5YmModVJhbTIwMTEzNGYwKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c4b0c76 @ 0xc4b0c76  (FUN_0c3a2658)
+
+void FUN_0c4b0c76(void)
+
+{
+  func_0x0c4b09bc(uRam201134f0);
+  return;
+}
+
+

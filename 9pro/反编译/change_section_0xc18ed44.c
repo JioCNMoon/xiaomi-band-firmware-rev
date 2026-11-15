@@ -1,1 +1,9 @@
-Ly8gY2hhbmdlX3NlY3Rpb24gQCAweGMxOGVkNDQgICh0aHVtYikKCnVuZGVmaW5lZDQgY2hhbmdlX3NlY3Rpb24odm9pZCkKCnsKICByZXR1cm4gMTsKfQoKCg==
+// change_section @ 0xc18ed44  (thumb)
+
+undefined4 change_section(void)
+
+{
+  return 1;
+}
+
+

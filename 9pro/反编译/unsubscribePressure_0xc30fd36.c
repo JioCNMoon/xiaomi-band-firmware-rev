@@ -1,1 +1,18 @@
-Ly8gdW5zdWJzY3JpYmVQcmVzc3VyZSBAIDB4YzMwZmQzNiAgKHRodW1iKQoKdm9pZCB1bnN1YnNjcmliZVByZXNzdXJlKHVuZGVmaW5lZDQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDI3KSA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICsgMik7CiAgKih1bmRlZmluZWQyICopKChpbnQpcGFyYW1fMSArIDB4YTYpID0gKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyA2KTsKICBpZiAoKihzaG9ydCAqKSgoaW50KXBhcmFtXzEgKyAweDllKSA9PSAwKSB7CiAgICBwYXJhbV8xWzB4MjNdID0gcGFyYW1fMVsweDIzXSB8IDB4MTAwMDsKICB9CiAgaWYgKCooc2hvcnQgKikocGFyYW1fMSArIDB4MmEpID09IDApIHsKICAgIHBhcmFtXzFbMHgyM10gPSBwYXJhbV8xWzB4MjNdIHwgMHgxMDAwOwogIH0KICBGVU5fMGMzMGZjNmMocGFyYW1fMSwqcGFyYW1fMSwyKTsKICByZXR1cm47Cn0KCgo=
+// unsubscribePressure @ 0xc30fd36  (thumb)
+
+void unsubscribePressure(undefined4 *param_1,int param_2)
+
+{
+  *(undefined2 *)(param_1 + 0x27) = *(undefined2 *)(param_2 + 2);
+  *(undefined2 *)((int)param_1 + 0xa6) = *(undefined2 *)(param_2 + 6);
+  if (*(short *)((int)param_1 + 0x9e) == 0) {
+    param_1[0x23] = param_1[0x23] | 0x1000;
+  }
+  if (*(short *)(param_1 + 0x2a) == 0) {
+    param_1[0x23] = param_1[0x23] | 0x1000;
+  }
+  FUN_0c30fc6c(param_1,*param_1,2);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZnVzaW9uX2NlbnRlcl9yZXF1ZXN0X2RldGFpbCBAIDB4YzY3ZjdkYSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZnVzaW9uX2NlbnRlcl9yZXF1ZXN0X2RldGFpbCh2b2lkKQoKewogIGZ1bmNfMHgwYzY3ZWY0OCgpOwogIHJldHVybjsKfQoKCg==
+// fusion_center_request_detail @ 0xc67f7da  (FUN_0c3a2658)
+
+void fusion_center_request_detail(void)
+
+{
+  func_0x0c67ef48();
+  return;
+}
+
+

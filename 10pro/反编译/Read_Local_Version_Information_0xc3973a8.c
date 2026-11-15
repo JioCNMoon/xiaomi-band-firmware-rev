@@ -1,1 +1,20 @@
-Ly8gUmVhZF9Mb2NhbF9WZXJzaW9uX0luZm9ybWF0aW9uIEAgMHhjMzk3M2E4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBSZWFkX0xvY2FsX1ZlcnNpb25fSW5mb3JtYXRpb24oaW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBpVmFyMSA9ICpwYXJhbV8xOwogIHVTdGFja18xOCA9IDA7CiAgdVN0YWNrXzE0ID0gMDsKICBmdW5jXzB4MGMxMjQ1ZDQoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxYjQpLCZ1U3RhY2tfMTgpOwogIGlmICgqKGludCAqKShpVmFyMSArIDB4NDgpICE9ICooaW50ICopKGlWYXIxICsgMHg0YykpIHsKICAgIGZ1bmNfMHgwYzM5NzI0YyhpVmFyMSxpVmFyMSArIDB4NDgsaVZhcjEgKyAweDU4KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// Read_Local_Version_Information @ 0xc3973a8  (FUN_0c3a2658)
+
+void Read_Local_Version_Information(int *param_1)
+
+{
+  int iVar1;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  iVar1 = *param_1;
+  uStack_18 = 0;
+  uStack_14 = 0;
+  func_0x0c1245d4(*(undefined4 *)(iVar1 + 0x1b4),&uStack_18);
+  if (*(int *)(iVar1 + 0x48) != *(int *)(iVar1 + 0x4c)) {
+    func_0x0c39724c(iVar1,iVar1 + 0x48,iVar1 + 0x58);
+  }
+  return;
+}
+
+

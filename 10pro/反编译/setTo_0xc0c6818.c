@@ -1,1 +1,17 @@
-Ly8gc2V0VG8gQCAweGMwYzY4MTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNldFRvKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwNzYyNzAocGFyYW1fMSwweDJjZDFhYjhjKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgZnVuY18weDBjMGE5ZmEwKDIsMHgyY2I4YjdmYywweGMwLDB4MmNkMWFiMjQsMHgyY2I4Yjg0NCk7CiAgfQogIGZ1bmNfMHgwYzBjN2Y2OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MzQpLHBhcmFtXzIsMCk7CiAgZnVuY18weDBjMGM3ZGQwKHBhcmFtXzEsMHgyZCwwKTsKICByZXR1cm47Cn0KCgo=
+// setTo @ 0xc0c6818  (FUN_0c3a2658)
+
+void setTo(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c076270(param_1,0x2cd1ab8c);
+  if (iVar1 == 0) {
+    func_0x0c0a9fa0(2,0x2cb8b7fc,0xc0,0x2cd1ab24,0x2cb8b844);
+  }
+  func_0x0c0c7f68(*(undefined4 *)(param_1 + 0x34),param_2,0);
+  func_0x0c0c7dd0(param_1,0x2d,0);
+  return;
+}
+
+

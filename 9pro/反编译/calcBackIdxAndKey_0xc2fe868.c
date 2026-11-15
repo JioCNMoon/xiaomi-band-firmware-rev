@@ -1,1 +1,19 @@
-Ly8gY2FsY0JhY2tJZHhBbmRLZXkgQCAweGMyZmU4NjggICh0aHVtYikKCmludCBjYWxjQmFja0lkeEFuZEtleShpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmICgqcGFyYW1fMSA9PSAwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaVZhcjEgPSBmdW5jXzB4MGM0MzRjNzgocGFyYW1fMiwqcGFyYW1fMSk7CiAgICBpZiAoaVZhcjEgPT0gMCkgYnJlYWs7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDI7CiAgfQogIHJldHVybiBwYXJhbV8xWzFdOwp9CgoK
+// calcBackIdxAndKey @ 0xc2fe868  (thumb)
+
+int calcBackIdxAndKey(int *param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  while( true ) {
+    if (*param_1 == 0) {
+      return 0;
+    }
+    iVar1 = func_0x0c434c78(param_2,*param_1);
+    if (iVar1 == 0) break;
+    param_1 = param_1 + 2;
+  }
+  return param_1[1];
+}
+
+

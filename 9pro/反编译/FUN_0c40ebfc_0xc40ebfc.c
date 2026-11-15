@@ -1,1 +1,31 @@
-Ly8gIEAgMHhjNDBlYmZjICAodGh1bWIpCgppbnQgRlVOXzBjNDBlYmZjKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LAogICAgICAgICAgICAgICAgdW5kZWZpbmVkMSBwYXJhbV81KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICB1VmFyMSA9IHBhcmFtXzM7CiAgICB1VmFyMiA9IHBhcmFtXzQ7CiAgICBmdW5jXzB4MGMxOGIzZTAoNCwweDJjNzY0M2IxLDB4MmM3NjQ0MWIsMHg0NSwweDJjNzY0M2IxLHBhcmFtXzUscGFyYW1fMyxwYXJhbV80KTsKICAgIGZ1bmNfMHgwYzE4YjNlMCg0LDB4MmM3NjQzYjEsMHgyYzc2NDQ0NiwweDQ1LDB4MmM3NjQzYjEsKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDFhKSk7CiAgICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDFhKSAhPSAnXDAnKSB7CiAgICAgICgqKihjb2RlICoqKShwYXJhbV8xICsgMHgyNCkpKDIpOwogICAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MWEpID0gMDsKICAgIH0KICAgIGZ1bmNfMHgwYzE4YjNlMCg0LDB4MmM3NjQzYjEsMHgyYzc2NDQ2MiwweDQ1LDB4MmM3NjQzYjEsKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDFhKSx1VmFyMSwKICAgICAgICAgICAgICAgICAgICB1VmFyMik7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTgpID0gMTsKICAgIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4MTQpID09ICdceDAxJykgewogICAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTQpID0gMDsKICAgICAgZnVuY18weDBjNDYxOWY4KHBhcmFtXzEsMixwYXJhbV8zLHBhcmFtXzQsMCwwKTsKICAgIH0KICAgIHBhcmFtXzEgPSA0OwogIH0KICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc40ebfc  (thumb)
+
+int FUN_0c40ebfc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                undefined1 param_5)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  if (param_1 != 0) {
+    uVar1 = param_3;
+    uVar2 = param_4;
+    func_0x0c18b3e0(4,0x2c7643b1,0x2c76441b,0x45,0x2c7643b1,param_5,param_3,param_4);
+    func_0x0c18b3e0(4,0x2c7643b1,0x2c764446,0x45,0x2c7643b1,*(undefined1 *)(param_1 + 0x1a));
+    if (*(char *)(param_1 + 0x1a) != '\0') {
+      (**(code **)(param_1 + 0x24))(2);
+      *(undefined1 *)(param_1 + 0x1a) = 0;
+    }
+    func_0x0c18b3e0(4,0x2c7643b1,0x2c764462,0x45,0x2c7643b1,*(undefined1 *)(param_1 + 0x1a),uVar1,
+                    uVar2);
+    *(undefined1 *)(param_1 + 0x18) = 1;
+    if (*(char *)(param_1 + 0x14) == '\x01') {
+      *(undefined1 *)(param_1 + 0x14) = 0;
+      func_0x0c4619f8(param_1,2,param_3,param_4,0,0);
+    }
+    param_1 = 4;
+  }
+  return param_1;
+}
+
+

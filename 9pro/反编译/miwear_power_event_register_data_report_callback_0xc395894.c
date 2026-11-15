@@ -1,1 +1,16 @@
-Ly8gbWl3ZWFyX3Bvd2VyX2V2ZW50X3JlZ2lzdGVyX2RhdGFfcmVwb3J0X2NhbGxiYWNrIEAgMHhjMzk1ODk0ICAodGh1bWIpCgp2b2lkIG1pd2Vhcl9wb3dlcl9ldmVudF9yZWdpc3Rlcl9kYXRhX3JlcG9ydF9jYWxsYmFjayhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgCiAgdVZhcjEgPSAqKHVpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTQpICsgOCk7CiAgaWYgKHVWYXIxICE9IDApIHsKICAgIHVWYXIxID0gKCh1aW50KSooYnl0ZSAqKSh1VmFyMSArIDB4MTgpIDw8IDB4MWEpID4+IDB4MWU7CiAgfQogICpwYXJhbV8yID0gKih1bmRlZmluZWQ0ICopKHVWYXIxICogNCArIDB4MmM3NDYxZjQpOwogIHJldHVybjsKfQoKCg==
+// miwear_power_event_register_data_report_callback @ 0xc395894  (thumb)
+
+void miwear_power_event_register_data_report_callback(int param_1,undefined4 *param_2)
+
+{
+  uint uVar1;
+  
+  uVar1 = *(uint *)(*(int *)(param_1 + 0x14) + 8);
+  if (uVar1 != 0) {
+    uVar1 = ((uint)*(byte *)(uVar1 + 0x18) << 0x1a) >> 0x1e;
+  }
+  *param_2 = *(undefined4 *)(uVar1 * 4 + 0x2c7461f4);
+  return;
+}
+
+

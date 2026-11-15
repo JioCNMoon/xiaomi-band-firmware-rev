@@ -1,1 +1,11 @@
-Ly8gc2Nyb2xsX3RpbWVyX2NiIEAgMHhjMTBkYjFjICAodGh1bWIpCgp2b2lkIHNjcm9sbF90aW1lcl9jYih1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDIgKnBhcmFtXzIpCgp7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAxKSA9ICpwYXJhbV8yOwogIGZ1bmNfMHgwYzQ4MDM4NCgqcGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// scroll_timer_cb @ 0xc10db1c  (thumb)
+
+void scroll_timer_cb(undefined4 *param_1,undefined2 *param_2)
+
+{
+  *(undefined2 *)(param_1 + 1) = *param_2;
+  func_0x0c480384(*param_1);
+  return;
+}
+
+

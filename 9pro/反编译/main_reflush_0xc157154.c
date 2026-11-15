@@ -1,1 +1,13 @@
-Ly8gbWFpbl9yZWZsdXNoIEAgMHhjMTU3MTU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IG1haW5fcmVmbHVzaCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBGVU5fMGMxNGRjZWMoKTsKICBGVU5fMGMxNGMwZDAoKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// main_reflush @ 0xc157154  (thumb)
+
+undefined4 main_reflush(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c14dcec();
+  FUN_0c14c0d0();
+  return uVar1;
+}
+
+

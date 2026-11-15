@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjdiNGY2ICAodGh1bWIpCgp1bmRlZmluZWQyIEZVTl8wYzI3YjRmNihpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQyIHVWYXIxOwogIAogIHVWYXIxID0gRlVOXzBjMjdiNGI4KCoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMSksOCk7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc27b4f6  (thumb)
+
+undefined2 FUN_0c27b4f6(int param_1)
+
+{
+  undefined2 uVar1;
+  
+  uVar1 = FUN_0c27b4b8(*(undefined1 *)(param_1 + 1),8);
+  return uVar1;
+}
+
+

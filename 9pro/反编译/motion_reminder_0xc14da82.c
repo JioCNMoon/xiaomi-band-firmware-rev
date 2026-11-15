@@ -1,1 +1,16 @@
-Ly8gbW90aW9uX3JlbWluZGVyIEAgMHhjMTRkYTgyICAodGh1bWIpCgppbnQgbW90aW9uX3JlbWluZGVyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IEZVTl8wYzE0ZGE2OChwYXJhbV8xLHBhcmFtXzMgKyAxLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjNDM0OWYwKGlWYXIxLHBhcmFtXzIscGFyYW1fMyk7CiAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyBwYXJhbV8zKSA9IDA7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// motion_reminder @ 0xc14da82  (thumb)
+
+int motion_reminder(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c14da68(param_1,param_3 + 1,param_3,param_4,param_4);
+  if (iVar1 != 0) {
+    func_0x0c4349f0(iVar1,param_2,param_3);
+    *(undefined1 *)(iVar1 + param_3) = 0;
+  }
+  return iVar1;
+}
+
+

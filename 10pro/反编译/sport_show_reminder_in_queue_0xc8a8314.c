@@ -1,1 +1,10 @@
-Ly8gc3BvcnRfc2hvd19yZW1pbmRlcl9pbl9xdWV1ZSBAIDB4YzhhODMxNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3BvcnRfc2hvd19yZW1pbmRlcl9pbl9xdWV1ZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCk7CiAgcmV0dXJuOwp9CgoK
+// sport_show_reminder_in_queue @ 0xc8a8314  (FUN_0c3a2658)
+
+void sport_show_reminder_in_queue(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

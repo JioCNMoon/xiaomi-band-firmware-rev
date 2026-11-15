@@ -1,1 +1,12 @@
-Ly8gbGVfYWR2X3N0YXJ0ZWRfY2FsbGJhY2sgQCAweGMyMjcwNGMgICh0aHVtYikKCnZvaWQgbGVfYWR2X3N0YXJ0ZWRfY2FsbGJhY2sodW5kZWZpbmVkNCBwYXJhbV8xLGludCAqcGFyYW1fMikKCnsKICBpZiAoKnBhcmFtXzIgIT0gMCkgewogICAgZnVuY18weDBjMjJlZTk4KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// le_adv_started_callback @ 0xc22704c  (thumb)
+
+void le_adv_started_callback(undefined4 param_1,int *param_2)
+
+{
+  if (*param_2 != 0) {
+    func_0x0c22ee98();
+  }
+  return;
+}
+
+

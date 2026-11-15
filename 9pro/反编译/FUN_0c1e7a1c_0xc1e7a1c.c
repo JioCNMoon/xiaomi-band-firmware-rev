@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMWU3YTFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzFlN2ExYyhpbnQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSAqcGFyYW1fMTsKICAoKiooY29kZSAqKikoaVZhcjIgKyA4KSkoKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzQ4NDRjNihpVmFyMiArIDB4ODQsMSk7CiAgZnVuY18weDBjMWMxYzk4KCk7CiAgZnVuY18weDBjMWQ3ZWNlKDB4MjAwYzA0NjAsdVZhcjEpOwogIGZ1bmNfMHgwYzFkODQ5OCh1VmFyMSk7CiAgc1JhbTIwMGMwNDZjID0gc1JhbTIwMGMwNDZjICsgLTE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1e7a1c  (thumb)
+
+void FUN_0c1e7a1c(int *param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  iVar2 = *param_1;
+  (**(code **)(iVar2 + 8))();
+  uVar1 = func_0x0c4844c6(iVar2 + 0x84,1);
+  func_0x0c1c1c98();
+  func_0x0c1d7ece(0x200c0460,uVar1);
+  func_0x0c1d8498(uVar1);
+  sRam200c046c = sRam200c046c + -1;
+  return;
+}
+
+

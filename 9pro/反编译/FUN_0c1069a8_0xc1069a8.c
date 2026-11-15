@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMTA2OWE4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwNjlhOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBleHRyYW91dF9yMTsKICBpbnQgaVZhcjQ7CiAgdW5kZWZpbmVkMSAqcHVWYXI1OwogIGJvb2wgYlZhcjY7CiAgdW5kZWZpbmVkOCB1VmFyNzsKICB1bmRlZmluZWQxICpwdVN0YWNrXzIzMDsKICB1bmRlZmluZWQ0IHVTdGFja18yMmM7CiAgaW50IGlTdGFja18yMjg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjI0OwogIHVuZGVmaW5lZDEgYXVTdGFja18yMjAgWzUxMl07CiAgCiAgaVZhcjEgPSBGVU5fMGMwZmZkMDQoKTsKICBwdVN0YWNrXzIzMCA9IGF1U3RhY2tfMjIwOwogIHVTdGFja18yMmMgPSAweDIwMDsKICBpU3RhY2tfMjI4ID0gMDsKICB1U3RhY2tfMjI0ID0gcGFyYW1fMTsKICB1VmFyNyA9IEZVTl8wYzEwMGE4MCgmcHVTdGFja18yMzAsaVZhcjEsMHhmZmZmZmZmZik7CiAgaVZhcjMgPSAoaW50KSgodWxvbmdsb25nKXVWYXI3ID4+IDB4MjApOwogIHB1VmFyNSA9ICh1bmRlZmluZWQxICopKChpbnQpdVZhcjcgKyAtMSk7CiAgZm9yIChpVmFyNCA9IDE7IGlWYXI0IDw9IGlWYXIxOyBpVmFyNCA9IGlWYXI0ICsgMSkgewogICAgdVZhcjcgPSBjYWxjdWxhdGVfd2hldGhlcl9oYXZlX2ZlcyhwYXJhbV8xLGlWYXI0KTsKICAgIHVWYXIyID0gKHVpbnQpKCh1bG9uZ2xvbmcpdVZhcjcgPj4gMHgyMCk7CiAgICBiVmFyNiA9IDB4ZmYgPCAodWludCl1VmFyNzsKICAgIGlWYXIzID0gdVZhcjIgLSAhYlZhcjY7CiAgICBpZiAodVZhcjIgIT0gMCB8fCB1VmFyMiA8IGJWYXI2KSB7CiAgICAgIG9uX2Rlc3Ryb3kocGFyYW1fMSxpVmFyNCwweDJjNjRiYjllKTsKICAgICAgaVZhcjMgPSBleHRyYW91dF9yMTsKICAgIH0KICAgIHB1VmFyNSA9IHB1VmFyNSArIDE7CiAgICAqcHVWYXI1ID0gKGNoYXIpdVZhcjc7CiAgfQogIGlTdGFja18yMjggPSBpU3RhY2tfMjI4ICsgaVZhcjE7CiAgRlVOXzBjMGZmZDZlKCZwdVN0YWNrXzIzMCxpVmFyMyk7CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc1069a8  (thumb)
+
+undefined4 FUN_0c1069a8(undefined4 param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  int extraout_r1;
+  int iVar4;
+  undefined1 *puVar5;
+  bool bVar6;
+  undefined8 uVar7;
+  undefined1 *puStack_230;
+  undefined4 uStack_22c;
+  int iStack_228;
+  undefined4 uStack_224;
+  undefined1 auStack_220 [512];
+  
+  iVar1 = FUN_0c0ffd04();
+  puStack_230 = auStack_220;
+  uStack_22c = 0x200;
+  iStack_228 = 0;
+  uStack_224 = param_1;
+  uVar7 = FUN_0c100a80(&puStack_230,iVar1,0xffffffff);
+  iVar3 = (int)((ulonglong)uVar7 >> 0x20);
+  puVar5 = (undefined1 *)((int)uVar7 + -1);
+  for (iVar4 = 1; iVar4 <= iVar1; iVar4 = iVar4 + 1) {
+    uVar7 = calculate_whether_have_fes(param_1,iVar4);
+    uVar2 = (uint)((ulonglong)uVar7 >> 0x20);
+    bVar6 = 0xff < (uint)uVar7;
+    iVar3 = uVar2 - !bVar6;
+    if (uVar2 != 0 || uVar2 < bVar6) {
+      on_destroy(param_1,iVar4,0x2c64bb9e);
+      iVar3 = extraout_r1;
+    }
+    puVar5 = puVar5 + 1;
+    *puVar5 = (char)uVar7;
+  }
+  iStack_228 = iStack_228 + iVar1;
+  FUN_0c0ffd6e(&puStack_230,iVar3);
+  return 1;
+}
+
+

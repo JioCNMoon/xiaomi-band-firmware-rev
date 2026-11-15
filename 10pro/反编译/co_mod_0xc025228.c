@@ -1,1 +1,24 @@
-Ly8gY29fbW9kIEAgMHhjMDI1MjI4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjb19tb2QodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxOwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgdVN0YWNrX2MgPSBwYXJhbV8yOwogIEZaMCgmdVN0YWNrX2MsMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fMSk7CiAgZnVuY18weDBjMDI1MjBjKCk7CiAgdVJhbTQwMTYwMDA0ID0gNTsKICB1UmFtNDAxNjAwMDggPSBwYXJhbV8xOwogIHVSYW00MDE2MDAwYyA9IGV4dHJhb3V0X3IxOwogIGRvIHsKICAgIGlWYXIxID0gZnVuY18weDBjMDI1MWMwKCk7CiAgfSB3aGlsZSAoaVZhcjEgIT0gOCk7CiAgZG8gewogIH0gd2hpbGUgKGlSYW00MDE2MDQwNCA8PCAweDFmIDwgMCk7CiAgcmV0dXJuOwp9CgoK
+// co_mod @ 0xc025228  (FUN_0c3a2658)
+
+void co_mod(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 extraout_r1;
+  undefined4 uStack_c;
+  
+  uStack_c = param_2;
+  FZ0(&uStack_c,1,param_3,param_4,param_1);
+  func_0x0c02520c();
+  uRam40160004 = 5;
+  uRam40160008 = param_1;
+  uRam4016000c = extraout_r1;
+  do {
+    iVar1 = func_0x0c0251c0();
+  } while (iVar1 != 8);
+  do {
+  } while (iRam40160404 << 0x1f < 0);
+  return;
+}
+
+

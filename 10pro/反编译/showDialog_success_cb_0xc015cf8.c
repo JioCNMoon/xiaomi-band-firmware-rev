@@ -1,1 +1,16 @@
-Ly8gc2hvd0RpYWxvZ19zdWNjZXNzX2NiIEAgMHhjMDE1Y2Y4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzaG93RGlhbG9nX3N1Y2Nlc3NfY2IodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMjggWzIwXTsKICAKICBmdW5jXzB4MGMwMDI1NTAoYXVTdGFja18yOCwwLDB4MTApOwogIGZ1bmNfMHgwYzAxNjA0OChwYXJhbV8xLDB4MjAwYTJlODAsYXVTdGFja18yOCwxLDgsNCk7CiAgZnVuY18weDBjMDE2MTVjKGF1U3RhY2tfMjgsMHgyMDBhMmU3MCxhdVN0YWNrXzI4LDEsNCwxLDQsMik7CiAgZmV0Y2hfY3JlYXRlKGF1U3RhY2tfMjgpOwogIGZ1bmNfMHgwYzAyOTU4YyhwYXJhbV8yLGF1U3RhY2tfMjgsMHgxMCk7CiAgcmV0dXJuOwp9CgoK
+// showDialog_success_cb @ 0xc015cf8  (FUN_0c3a2658)
+
+void showDialog_success_cb(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined1 auStack_28 [20];
+  
+  func_0x0c002550(auStack_28,0,0x10);
+  func_0x0c016048(param_1,0x200a2e80,auStack_28,1,8,4);
+  func_0x0c01615c(auStack_28,0x200a2e70,auStack_28,1,4,1,4,2);
+  fetch_create(auStack_28);
+  func_0x0c02958c(param_2,auStack_28,0x10);
+  return;
+}
+
+

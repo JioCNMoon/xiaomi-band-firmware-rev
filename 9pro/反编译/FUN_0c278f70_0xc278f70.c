@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjc4ZjcwICAodGh1bWIpCgppbnQgRlVOXzBjMjc4ZjcwKHZvaWQpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgCiAgc1ZhcjEgPSBmdW5jXzB4MGMyNzkwODQoKTsKICByZXR1cm4gKGludClzVmFyMTsKfQoKCg==
+//  @ 0xc278f70  (thumb)
+
+int FUN_0c278f70(void)
+
+{
+  short sVar1;
+  
+  sVar1 = func_0x0c279084();
+  return (int)sVar1;
+}
+
+

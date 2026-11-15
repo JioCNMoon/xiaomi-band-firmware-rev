@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMDdiMGRjICAodGh1bWIpCgp1bmRlZmluZWQ0ICogRlVOXzBjMDdiMGRjKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjNWU3NzY0OwogIGdldFVpbnQ4KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc07b0dc  (thumb)
+
+undefined4 * FUN_0c07b0dc(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c5e7764;
+  getUint8();
+  return param_1;
+}
+
+

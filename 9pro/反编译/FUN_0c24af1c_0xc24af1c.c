@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMjRhZjFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI0YWYxYyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50ICpwYXJhbV80KQoKewogIGludCB1bmFmZl9yNDsKICBjaGFyIGluX05HOwogIGNoYXIgaW5fT1Y7CiAgdWludCB1U3RhY2swMDAwMDAwMDsKICBpbnQgaVN0YWNrMDAwMDAwMDQ7CiAgCiAgd2hpbGUgKChpbl9ORyAhPSBpbl9PViAmJiAocGFyYW1fNCA9IHBhcmFtXzQgKyAxLCBwYXJhbV8yICE9ICooaW50ICopKCpwYXJhbV80ICsgMHg2MCkpKSkgewogICAgdW5hZmZfcjQgPSB1bmFmZl9yNCArIDE7CiAgICBpbl9PViA9IFNCT1JST1c0KHVuYWZmX3I0LHBhcmFtXzMpOwogICAgaW5fTkcgPSB1bmFmZl9yNCAtIHBhcmFtXzMgPCAwOwogIH0KICBpU3RhY2swMDAwMDAwNCA9IGlSYW0yMDBjYzkyMDsKICB1U3RhY2swMDAwMDAwMCA9IHVuYWZmX3I0OwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2YWM3ZjcsMHgyYzY1OThkMywweDJjNmFkOWYyKTsKICBpZiAoaVJhbTIwMGNjOTIwICE9IHVuYWZmX3I0KSB7CiAgICBpUmFtMjAwY2M5NDggPSB1bmFmZl9yNDsKICAgIGlmICh1bmFmZl9yNCA9PSAwKSB7CiAgICAgIHVTdGFjazAwMDAwMDAwID0gKHVpbnQpKDAgPCAqKGludCAqKShpUmFtMjAwY2FjODAgKyAweDE0KSk7CiAgICAgIGlSYW0yMDBjYzkyMCA9IHVuYWZmX3I0OwogICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmFjN2UyLDB4MmM1ZGI1MjEsMHgyYzZhZDlmMik7CiAgICAgIGlmICgoaVJhbTIwMGNhYzgwICE9IDApICYmICgwIDwgKihpbnQgKikoaVJhbTIwMGNhYzgwICsgMHgxNCkpKSB7CiAgICAgICAgZnVuY18weDBjM2NlOTcwKCk7CiAgICAgIH0KICAgICAgZnVuY18weDBjM2NjODk0KDB4MmM2YWM3YjQpOwogICAgICBmdW5jXzB4MGMzYjQ2NmMoMHgxNjAwMTAsMCwxKTsKICAgICAgZnVuY18weDBjM2I0NjZjKDB4MTYwMDBiLDAsMSk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgRlVOXzBjMjQ3Y2NjKCk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc24af1c  (thumb)
+
+void FUN_0c24af1c(undefined4 param_1,int param_2,int param_3,int *param_4)
+
+{
+  int unaff_r4;
+  char in_NG;
+  char in_OV;
+  uint uStack00000000;
+  int iStack00000004;
+  
+  while ((in_NG != in_OV && (param_4 = param_4 + 1, param_2 != *(int *)(*param_4 + 0x60)))) {
+    unaff_r4 = unaff_r4 + 1;
+    in_OV = SBORROW4(unaff_r4,param_3);
+    in_NG = unaff_r4 - param_3 < 0;
+  }
+  iStack00000004 = iRam200cc920;
+  uStack00000000 = unaff_r4;
+  func_0x0c06b0e8(6,0x2c6ac7f7,0x2c6598d3,0x2c6ad9f2);
+  if (iRam200cc920 != unaff_r4) {
+    iRam200cc948 = unaff_r4;
+    if (unaff_r4 == 0) {
+      uStack00000000 = (uint)(0 < *(int *)(iRam200cac80 + 0x14));
+      iRam200cc920 = unaff_r4;
+      func_0x0c06b0e8(6,0x2c6ac7e2,0x2c5db521,0x2c6ad9f2);
+      if ((iRam200cac80 != 0) && (0 < *(int *)(iRam200cac80 + 0x14))) {
+        func_0x0c3ce970();
+      }
+      func_0x0c3cc894(0x2c6ac7b4);
+      func_0x0c3b466c(0x160010,0,1);
+      func_0x0c3b466c(0x16000b,0,1);
+    }
+    else {
+      FUN_0c247ccc();
+    }
+  }
+  return;
+}
+
+

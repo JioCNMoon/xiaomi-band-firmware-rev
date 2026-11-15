@@ -1,1 +1,36 @@
-Ly8gRlVOXzBjN2Y1ZDI4IEAgMHhjN2Y1ZDI4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkOCBGVU5fMGM3ZjVkMjgodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0ICpwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgY29kZSAqcGNWYXIzOwogIGludCBpU3RhY2tfMjg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjQ7CiAgaW50ICpwaVN0YWNrXzE4OwogIAogIHVWYXIxID0gc2V0X2ZsZXhfZ3JvdyhwYXJhbV8xLHBhcmFtXzIsKnBhcmFtXzMscGFyYW1fM1sxXSx1UmFtMjAxM2NlYjQpOwogIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGM4NTFhNDAocGFyYW1fMSk7CiAgaVN0YWNrXzI4ID0gMHgyY2RhNmZjNDsKICB1U3RhY2tfMjQgPSB1VmFyMTsKICBwaVN0YWNrXzE4ID0gJmlTdGFja18yODsKICBpZiAoKihjb2RlICoqKSgqcGlWYXIyICsgMHg1NCkgPT0gKGNvZGUgKikmVU5LXzBjOGIzZjExKSB7CiAgICBwY1ZhcjMgPSAoY29kZSAqKSZVTktfMGM4YjQ3ZjU7CiAgfQogIGVsc2UgewogICAgKCoqKGNvZGUgKiopKCpwaVZhcjIgKyAweDU0KSkocGlWYXIyLCZpU3RhY2tfMjgpOwogICAgaWYgKHBpU3RhY2tfMTggIT0gJmlTdGFja18yOCkgewogICAgICBpZiAocGlTdGFja18xOCA9PSAoaW50ICopMHgwKSB7CiAgICAgICAgcmV0dXJuIDB4MTAwMDAwMDAxOwogICAgICB9CiAgICAgICgqKihjb2RlICoqKSgqcGlTdGFja18xOCArIDB4MTQpKSgpOwogICAgICByZXR1cm4gMHgxMDAwMDAwMDE7CiAgICB9CiAgICBwY1ZhcjMgPSAqKGNvZGUgKiopKGlTdGFja18yOCArIDB4MTApOwogIH0KICAoKnBjVmFyMykoJmlTdGFja18yOCk7CiAgcmV0dXJuIDB4MTAwMDAwMDAxOwp9CgoK
+// FUN_0c7f5d28 @ 0xc7f5d28  (FUN_0c3a2658)
+
+undefined8 FUN_0c7f5d28(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  code *pcVar3;
+  int iStack_28;
+  undefined4 uStack_24;
+  int *piStack_18;
+  
+  uVar1 = set_flex_grow(param_1,param_2,*param_3,param_3[1],uRam2013ceb4);
+  piVar2 = (int *)func_0x0c851a40(param_1);
+  iStack_28 = 0x2cda6fc4;
+  uStack_24 = uVar1;
+  piStack_18 = &iStack_28;
+  if (*(code **)(*piVar2 + 0x54) == (code *)&UNK_0c8b3f11) {
+    pcVar3 = (code *)&UNK_0c8b47f5;
+  }
+  else {
+    (**(code **)(*piVar2 + 0x54))(piVar2,&iStack_28);
+    if (piStack_18 != &iStack_28) {
+      if (piStack_18 == (int *)0x0) {
+        return 0x100000001;
+      }
+      (**(code **)(*piStack_18 + 0x14))();
+      return 0x100000001;
+    }
+    pcVar3 = *(code **)(iStack_28 + 0x10);
+  }
+  (*pcVar3)(&iStack_28);
+  return 0x100000001;
+}
+
+

@@ -1,1 +1,23 @@
-Ly8gc2hvd19sYXllciBAIDB4Yzg2MWNiYyAgKEZVTl8wYzNhMjY1OCkKCmludCAqIHNob3dfbGF5ZXIoaW50ICpwYXJhbV8xKQoKewogIGludCAqcGlWYXIxOwogIGludCBpVmFyMjsKICAKICBwaVZhcjEgPSAoaW50ICopcGFyYW1fMVsyXTsKICB3aGlsZSAocGlWYXIxICE9IChpbnQgKikweDApIHsKICAgIGlWYXIyID0gKnBpVmFyMTsKICAgIGZ1bmNfMHgwYzY4ODg2NChwaVZhcjEsMHgxMCk7CiAgICBwaVZhcjEgPSAoaW50ICopaVZhcjI7CiAgfQogIGlWYXIyID0gKnBhcmFtXzE7CiAgKnBhcmFtXzEgPSAwOwogIGlmIChpVmFyMiAhPSAwKSB7CiAgICBmdW5jXzB4MGM2ODg4NjQoaVZhcjIscGFyYW1fMVsxXSA8PCAyKTsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// show_layer @ 0xc861cbc  (FUN_0c3a2658)
+
+int * show_layer(int *param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  piVar1 = (int *)param_1[2];
+  while (piVar1 != (int *)0x0) {
+    iVar2 = *piVar1;
+    func_0x0c688864(piVar1,0x10);
+    piVar1 = (int *)iVar2;
+  }
+  iVar2 = *param_1;
+  *param_1 = 0;
+  if (iVar2 != 0) {
+    func_0x0c688864(iVar2,param_1[1] << 2);
+  }
+  return param_1;
+}
+
+

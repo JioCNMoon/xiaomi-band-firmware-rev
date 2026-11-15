@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjM2Q3ODVjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNkNzg1Yyh2b2lkKQoKewogIHNob3J0IHNWYXIxOwogIGludCBpbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgc1ZhcjEgPSBGVU5fMGMzZDQzMjQoKGludCkqKHNob3J0ICopKGluX3IzICsgMHhjKSk7CiAgKihpbnQgKikodW5hZmZfcjQgKyA0KSA9IChpbnQpc1ZhcjE7CiAgcmV0dXJuIDB4MjAwZDZiZGM7Cn0KCgo=
+//  @ 0xc3d785c  (thumb)
+
+undefined4 FUN_0c3d785c(void)
+
+{
+  short sVar1;
+  int in_r3;
+  int unaff_r4;
+  
+  sVar1 = FUN_0c3d4324((int)*(short *)(in_r3 + 0xc));
+  *(int *)(unaff_r4 + 4) = (int)sVar1;
+  return 0x200d6bdc;
+}
+
+

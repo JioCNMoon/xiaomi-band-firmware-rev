@@ -1,1 +1,11 @@
-Ly8gcmV0dXJuX2NpdHlrZXlfbGlzdCBAIDB4YzE4ZjQ3NiAgKHRodW1iKQoKdm9pZCByZXR1cm5fY2l0eWtleV9saXN0KGludCAqcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8xICsgMHgxMTYpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweDE2KTsKICBjaGVja193bV9yZW1pbmRlcigoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpKTsKICByZXR1cm47Cn0KCgo=
+// return_citykey_list @ 0xc18f476  (thumb)
+
+void return_citykey_list(int *param_1,int param_2)
+
+{
+  *(undefined1 *)((int)param_1 + 0x116) = *(undefined1 *)(param_2 + 0x16);
+  check_wm_reminder((int)param_1 + *(int *)(*param_1 + -0xc));
+  return;
+}
+
+

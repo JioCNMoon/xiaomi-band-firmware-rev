@@ -1,1 +1,12 @@
-Ly8gZnVzaW9uX3JpbmdfY29kZV9jYWxsYmFjayBAIDB4YzYwMTYxMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKZnVzaW9uX3JpbmdfY29kZV9jYWxsYmFjawogICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGMxMmE4YmMocGFyYW1fMSxwYXJhbV8yLDB4MmNjMDJkYjQsMHgyY2I3MWJiYyxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// fusion_ring_code_callback @ 0xc601610  (FUN_0c3a2658)
+
+undefined4
+fusion_ring_code_callback
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c12a8bc(param_1,param_2,0x2cc02db4,0x2cb71bbc,param_4);
+  return param_1;
+}
+
+

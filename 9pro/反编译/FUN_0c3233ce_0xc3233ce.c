@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMzIzM2NlICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyMzNjZSh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjU7CiAgCiAgZG8gewogICAgdW5hZmZfcjUgPSAqKGludCAqKSh1bmFmZl9yNSArIC00KTsKICAgIGlmICh1bmFmZl9yNSA9PSAwKSBnb3RvIExBQl8wYzMyMzM2ODsKICAgIGlWYXIxID0gZnVuY18weDBjMzE2OTBjKHVuYWZmX3I1ICsgNCk7CiAgfSB3aGlsZSAoaVZhcjEgPT0gMCk7CiAgZnVuY18weDBjNDM0OWYwKHVuYWZmX3I1ICsgNCk7CkxBQl8wYzMyMzM2ODoKICBGVU5fMGMzMjJjMjgoMHgyMDQpOwogIGZ1bmNfMHgwYzA3MDc5MCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3233ce  (thumb)
+
+void FUN_0c3233ce(void)
+
+{
+  int iVar1;
+  int unaff_r5;
+  
+  do {
+    unaff_r5 = *(int *)(unaff_r5 + -4);
+    if (unaff_r5 == 0) goto LAB_0c323368;
+    iVar1 = func_0x0c31690c(unaff_r5 + 4);
+  } while (iVar1 == 0);
+  func_0x0c4349f0(unaff_r5 + 4);
+LAB_0c323368:
+  FUN_0c322c28(0x204);
+  func_0x0c070790();
+  return;
+}
+
+

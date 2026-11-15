@@ -1,1 +1,22 @@
-Ly8gcGhvbmVfc3BvcnRfZGF0YV92MmEgQCAweGM1ZWUwOGMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHBob25lX3Nwb3J0X2RhdGFfdjJhKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzU0MmE2NCgpOwogICAgaWYgKGlWYXIxID09IDEpIHsKICAgICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmIwNmMscGFyYW1fMSk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmIwNzgpOwogICAgfQogICAgcmV0dXJuIDE7CiAgfQogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZiMDE0KTsKICByZXR1cm4gMDsKfQoKCg==
+// phone_sport_data_v2a @ 0xc5ee08c  (FUN_0c3a2658)
+
+undefined4 phone_sport_data_v2a(int param_1)
+
+{
+  int iVar1;
+  
+  if (param_1 != 0) {
+    iVar1 = func_0x0c542a64();
+    if (iVar1 == 1) {
+      func_0x0c5ed29c(0x2cbfb06c,param_1);
+    }
+    else {
+      func_0x0c5ed29c(0x2cbfb078);
+    }
+    return 1;
+  }
+  func_0x0c5ed29c(0x2cbfb014);
+  return 0;
+}
+
+

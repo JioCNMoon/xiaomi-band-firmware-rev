@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMjE0MTZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxNDE2Yyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzIgPT0gMHgxMikgewogICAgZ2V0X2xvY2FsX25hbWUoKTsKICB9CiAgZWxzZSBpZiAoKHBhcmFtXzIgPT0gMHgxNSkgJiYgKGNSYW0yMDBjYWFhMCA9PSAnXDAnKSkgewogICAgZnVuY18weDBjMWUwZDk4KCZVTktfMGMyOTA2ZjEpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc21416c  (thumb)
+
+void FUN_0c21416c(undefined4 param_1,int param_2)
+
+{
+  if (param_2 == 0x12) {
+    get_local_name();
+  }
+  else if ((param_2 == 0x15) && (cRam200caaa0 == '\0')) {
+    func_0x0c1e0d98(&UNK_0c2906f1);
+  }
+  return;
+}
+
+

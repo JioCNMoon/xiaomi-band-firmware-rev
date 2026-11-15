@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMjMzNzAwICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMjMzNzAwKHZvaWQpCgp7CiAgdW5kZWZpbmVkOCBpbl9kNTsKICB1bmRlZmluZWQ4IGluX2QyMzsKICAKICBWZWN0b3JBYnNvbHV0ZURpZmZlcmVuY2VBbmRBY2N1bXVsYXRlKGluX2QyMyxpbl9kNSw0LDEpOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc233700  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c233700(void)
+
+{
+  undefined8 in_d5;
+  undefined8 in_d23;
+  
+  VectorAbsoluteDifferenceAndAccumulate(in_d23,in_d5,4,1);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

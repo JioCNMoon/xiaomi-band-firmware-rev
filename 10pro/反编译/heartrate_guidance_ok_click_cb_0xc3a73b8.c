@@ -1,1 +1,12 @@
-Ly8gaGVhcnRyYXRlX2d1aWRhbmNlX29rX2NsaWNrX2NiIEAgMHhjM2E3M2I4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIGhlYXJ0cmF0ZV9ndWlkYW5jZV9va19jbGlja19jYih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2QxMzQ4MDsKICBmdW5jXzB4MGMyMjk2NTAocGFyYW1fMVs4XSk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// heartrate_guidance_ok_click_cb @ 0xc3a73b8  (FUN_0c3a2658)
+
+undefined4 * heartrate_guidance_ok_click_cb(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd13480;
+  func_0x0c229650(param_1[8]);
+  func_0x0c688864(param_1,0x24);
+  return param_1;
+}
+
+

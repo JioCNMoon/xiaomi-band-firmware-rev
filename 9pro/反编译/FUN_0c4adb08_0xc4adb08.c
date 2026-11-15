@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGFkYjA4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRhZGIwOCh1aW50IHBhcmFtXzEpCgp7CiAgdVJhbTQwMjAwMjI4ID0gMSA8PCAocGFyYW1fMSAmIDB4ZmYpIHwgdVJhbTQwMjAwMjI4ICYgMHhmZmZmZmZmOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc4adb08  (thumb)
+
+void FUN_0c4adb08(uint param_1)
+
+{
+  uRam40200228 = 1 << (param_1 & 0xff) | uRam40200228 & 0xfffffff;
+  return;
+}
+
+

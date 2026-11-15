@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMTE1MGM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzExNTBjNChpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIGJvb2wgYlZhcjI7CiAgCiAgaWYgKChjUmFtMjAwYmMxZWQgPT0gJ1wwJykgfHwKICAgICAoKCooY2hhciAqKShwYXJhbV8xICsgMHhjKSA9PSAnXHgwMScgJiYKICAgICAgKGNWYXIxID0gY1JhbTIwMGJjMWVkICsgLTEsIGJWYXIyID0gY1JhbTIwMGJjMWVkID09ICdceDAxJywgY1JhbTIwMGJjMWVkID0gY1ZhcjEsIGJWYXIyKSkpKSB7CiAgICByZWFkX25vcm1hbF93aWRnZXRfc29ydCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc1150c4  (thumb)
+
+void FUN_0c1150c4(int param_1)
+
+{
+  char cVar1;
+  bool bVar2;
+  
+  if ((cRam200bc1ed == '\0') ||
+     ((*(char *)(param_1 + 0xc) == '\x01' &&
+      (cVar1 = cRam200bc1ed + -1, bVar2 = cRam200bc1ed == '\x01', cRam200bc1ed = cVar1, bVar2)))) {
+    read_normal_widget_sort();
+  }
+  return;
+}
+
+

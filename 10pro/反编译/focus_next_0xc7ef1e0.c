@@ -1,1 +1,24 @@
-Ly8gZm9jdXNfbmV4dCBAIDB4YzdlZjFlMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBmb2N1c19uZXh0KHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgCiAgcGlWYXIxID0gKGludCAqKXBhcmFtXzFbMHg2Ml07CiAgKnBhcmFtXzEgPSAweDJjZGE2ZDNjOwogIHBhcmFtXzFbMl0gPSAweDJjZGE2ZGE0OwogIHBhcmFtXzFbMHg2Ml0gPSAwOwogIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgKCoqKGNvZGUgKiopKCpwaVZhcjEgKyA0KSkoKTsKICB9CiAgcGlWYXIxID0gKGludCAqKXBhcmFtXzFbMHg2MV07CiAgcGFyYW1fMVsweDYxXSA9IDA7CiAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICAoKiooY29kZSAqKikoKnBpVmFyMSArIDQpKSgpOwogIH0KICBmdW5jXzB4MGM3ZTIxODQocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// focus_next @ 0xc7ef1e0  (FUN_0c3a2658)
+
+undefined4 * focus_next(undefined4 *param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)param_1[0x62];
+  *param_1 = 0x2cda6d3c;
+  param_1[2] = 0x2cda6da4;
+  param_1[0x62] = 0;
+  if (piVar1 != (int *)0x0) {
+    (**(code **)(*piVar1 + 4))();
+  }
+  piVar1 = (int *)param_1[0x61];
+  param_1[0x61] = 0;
+  if (piVar1 != (int *)0x0) {
+    (**(code **)(*piVar1 + 4))();
+  }
+  func_0x0c7e2184(param_1);
+  return param_1;
+}
+
+

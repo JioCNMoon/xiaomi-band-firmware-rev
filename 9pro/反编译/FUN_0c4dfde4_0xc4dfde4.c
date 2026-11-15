@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGRmZGU0ICAodGh1bWIpCgppbnQgRlVOXzBjNGRmZGU0KGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGlmIChwYXJhbV8xIDwgcGFyYW1fMikgewogICAgcGFyYW1fMSA9IHBhcmFtXzI7CiAgfQogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc4dfde4  (thumb)
+
+int FUN_0c4dfde4(int param_1,int param_2)
+
+{
+  if (param_1 < param_2) {
+    param_1 = param_2;
+  }
+  return param_1;
+}
+
+

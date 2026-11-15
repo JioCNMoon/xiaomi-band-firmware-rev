@@ -1,1 +1,10 @@
-Ly8gb25fbW9kZV9jaGFuZ2VkIEAgMHhjMzk1YWRlICAodGh1bWIpCgp2b2lkIG9uX21vZGVfY2hhbmdlZCh2b2lkKQoKewogIGZ1bmNfMHgwYzM4YzdhNCgpOwogIHJldHVybjsKfQoKCg==
+// on_mode_changed @ 0xc395ade  (thumb)
+
+void on_mode_changed(void)
+
+{
+  func_0x0c38c7a4();
+  return;
+}
+
+

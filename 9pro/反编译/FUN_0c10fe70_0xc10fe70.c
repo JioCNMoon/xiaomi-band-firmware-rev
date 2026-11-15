@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMTBmZTcwICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwZmU3MCh1aW50IHBhcmFtXzEsYnl0ZSAqcGFyYW1fMikKCnsKICBieXRlIGJWYXIxOwogIAogIGlmIChwYXJhbV8xID09IDB4MTMpIHsKICAgIGlmIChwYXJhbV8yWzFdICE9IDB4YzApIHsKICAgICAgdVJhbTIwMGJiZDE4ID0gMHhmZjsKICAgIH0KICB9CiAgZWxzZSBpZiAocGFyYW1fMSA8IDB4MTQpIHsKICAgIGlmIChwYXJhbV8xID09IDMpIHsKICAgICAgZnVuY18weDBjMDZiMGU4KDQsMHgyYzY0ZDJlMSwweDJjNjRlZmQzLHBhcmFtXzJbNF0pOwogICAgICBiUmFtMjAwYmJjMzAgPSBwYXJhbV8yWzRdOwogICAgfQogICAgZWxzZSBpZiAoKChwYXJhbV8xID09IDB4ZSkgJiYgKGlSYW0yMDBiYmI4OCAhPSAwKSkgJiYKICAgICAgICAgICAgKCooY29kZSAqKikoaVJhbTIwMGJiYjg4ICsgMHgxMCkgIT0gKGNvZGUgKikweDApKSB7CiAgICAgIGJWYXIxID0gcGFyYW1fMlszXTsKICAgICAgKCoqKGNvZGUgKiopKGlSYW0yMDBiYmI4OCArIDB4MTApKSgqcGFyYW1fMixwYXJhbV8yWzJdLGJWYXIxLGJWYXIxLHBhcmFtXzIgKyA0LGJWYXIxKTsKICAgIH0KICB9CiAgZWxzZSBpZiAocGFyYW1fMSA9PSAweDE0KSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNCwweDJjNjRkMzE5LDB4MmM2NGVmZDMsKih1bmRlZmluZWQ0ICopKCh1aW50KSpwYXJhbV8yICogNCArIDB4MmM2NGUwNjQpKTsKICAgIGJSYW0yMDBiYmMzMCA9ICpwYXJhbV8yOwogIH0KICBpZiAoKHVSYW0yMDBiYmQxOCA9PSBwYXJhbV8xKSB8fCAoKGNSYW0yMDBiYmIyZiAhPSAnXDAnICYmIChwYXJhbV8xID09IDMpKSkpIHsKICAgIGJSYW0yMDBiYmMzMCA9ICpwYXJhbV8yOwogICAgdVJhbTIwMGJiZDE4ID0gMHhmZjsKICAgIGNhdGVnb3J5X29uX2NyZWF0ZSh1UmFtMjAwYmI3ZjApOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc10fe70  (thumb)
+
+void FUN_0c10fe70(uint param_1,byte *param_2)
+
+{
+  byte bVar1;
+  
+  if (param_1 == 0x13) {
+    if (param_2[1] != 0xc0) {
+      uRam200bbd18 = 0xff;
+    }
+  }
+  else if (param_1 < 0x14) {
+    if (param_1 == 3) {
+      func_0x0c06b0e8(4,0x2c64d2e1,0x2c64efd3,param_2[4]);
+      bRam200bbc30 = param_2[4];
+    }
+    else if (((param_1 == 0xe) && (iRam200bbb88 != 0)) &&
+            (*(code **)(iRam200bbb88 + 0x10) != (code *)0x0)) {
+      bVar1 = param_2[3];
+      (**(code **)(iRam200bbb88 + 0x10))(*param_2,param_2[2],bVar1,bVar1,param_2 + 4,bVar1);
+    }
+  }
+  else if (param_1 == 0x14) {
+    func_0x0c06b0e8(4,0x2c64d319,0x2c64efd3,*(undefined4 *)((uint)*param_2 * 4 + 0x2c64e064));
+    bRam200bbc30 = *param_2;
+  }
+  if ((uRam200bbd18 == param_1) || ((cRam200bbb2f != '\0' && (param_1 == 3)))) {
+    bRam200bbc30 = *param_2;
+    uRam200bbd18 = 0xff;
+    category_on_create(uRam200bb7f0);
+  }
+  return;
+}
+
+

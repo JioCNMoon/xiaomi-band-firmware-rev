@@ -1,1 +1,10 @@
-Ly8gY291cnNlX2xpc3RfaXRlbSBAIDB4YzU5ZjYyYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY291cnNlX2xpc3RfaXRlbSh2b2lkKQoKewogIGZ1bmNfMHgwYzlkYjVlOCgweDJjZDNkYTMwKTsKICByZXR1cm47Cn0KCgo=
+// course_list_item @ 0xc59f62c  (FUN_0c3a2658)
+
+void course_list_item(void)
+
+{
+  func_0x0c9db5e8(0x2cd3da30);
+  return;
+}
+
+

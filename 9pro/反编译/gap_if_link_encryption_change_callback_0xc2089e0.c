@@ -1,1 +1,16 @@
-Ly8gZ2FwX2lmX2xpbmtfZW5jcnlwdGlvbl9jaGFuZ2VfY2FsbGJhY2sgQCAweGMyMDg5ZTAgICh0aHVtYikKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBnYXBfaWZfbGlua19lbmNyeXB0aW9uX2NoYW5nZV9jYWxsYmFjayh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDEgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIAogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNSArIHBhcmFtXzMpID0gdW5hZmZfcjQ7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// gap_if_link_encryption_change_callback @ 0xc2089e0  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void gap_if_link_encryption_change_callback(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined1 unaff_r4;
+  int unaff_r5;
+  
+  *(undefined1 *)(unaff_r5 + param_3) = unaff_r4;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

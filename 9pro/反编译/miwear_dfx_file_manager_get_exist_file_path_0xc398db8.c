@@ -1,1 +1,11 @@
-Ly8gbWl3ZWFyX2RmeF9maWxlX21hbmFnZXJfZ2V0X2V4aXN0X2ZpbGVfcGF0aCBAIDB4YzM5OGRiOCAgKHRodW1iKQoKdW5kZWZpbmVkNCBtaXdlYXJfZGZ4X2ZpbGVfbWFuYWdlcl9nZXRfZXhpc3RfZmlsZV9wYXRoKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGMzOThjY2MoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSw2MDApOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// miwear_dfx_file_manager_get_exist_file_path @ 0xc398db8  (thumb)
+
+undefined4 miwear_dfx_file_manager_get_exist_file_path(undefined4 param_1)
+
+{
+  FUN_0c398ccc();
+  func_0x0c4908d4(param_1,600);
+  return param_1;
+}
+
+

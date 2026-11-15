@@ -1,1 +1,18 @@
-Ly8gaW1hZ2VfY29vcmRfeCBAIDB4YzFkMzcxOCAgKHRodW1iKQoKdm9pZCBpbWFnZV9jb29yZF94KHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjMDY2NzQwKHBhcmFtXzEsMHg3NCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgKnBhcmFtXzEgPSAweGYwMDE0MDsKICBwYXJhbV8xWzFdID0gMHhmZmZmZmZmZjsKICBwYXJhbV8xWzJdID0gMDsKICBwYXJhbV8xWzRdID0gcGFyYW1fMVs0XSAmIDB4ZmZmZTAwMzcgfCAweDQxMDg7CiAgcGFyYW1fMVsweDE3XSA9IDB4ZmYwMGZmMDA7CiAgcGFyYW1fMVsweDE5XSA9ICZVTktfMGMyNDQxZjE7CiAgcGFyYW1fMVsweDFhXSA9ICZVTktfMGMyNDQxZjE7CiAgcGFyYW1fMVsweDFiXSA9IDB4NTg7CiAgcmV0dXJuOwp9CgoK
+// image_coord_x @ 0xc1d3718  (thumb)
+
+void image_coord_x(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c066740(param_1,0x74,param_3,param_4,param_4);
+  *param_1 = 0xf00140;
+  param_1[1] = 0xffffffff;
+  param_1[2] = 0;
+  param_1[4] = param_1[4] & 0xfffe0037 | 0x4108;
+  param_1[0x17] = 0xff00ff00;
+  param_1[0x19] = &UNK_0c2441f1;
+  param_1[0x1a] = &UNK_0c2441f1;
+  param_1[0x1b] = 0x58;
+  return;
+}
+
+

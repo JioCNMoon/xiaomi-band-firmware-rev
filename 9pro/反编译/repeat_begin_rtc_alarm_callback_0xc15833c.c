@@ -1,1 +1,23 @@
-Ly8gcmVwZWF0X2JlZ2luX3J0Y19hbGFybV9jYWxsYmFjayBAIDB4YzE1ODMzYyAgKHRodW1iKQoKdW5kZWZpbmVkNCByZXBlYXRfYmVnaW5fcnRjX2FsYXJtX2NhbGxiYWNrKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGluX3IzOwogIGludCB1bmFmZl9yNDsKICBpbnQgKnVuYWZmX3I2OwogIAogIGlmICgoKChpbl9yMyA9PSAweDZmKSAmJiAoKihjaGFyICopKHVuYWZmX3I0ICsgNCkgPT0gJ3InKSkgJiYgKCooY2hhciAqKSh1bmFmZl9yNCArIDUpID09ICd0JykpICYmCiAgICAgKGlWYXIxID0gRlVOXzBjMTRhY2UwKCoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDYpKSwgaVZhcjEgPT0gMCkpIHsKICAgIHVWYXIyID0gMHhmZmZmZmZjZjsKICAgICp1bmFmZl9yNiA9IHVuYWZmX3I0ICsgNjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDB4ZmZmZmZmODM7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// repeat_begin_rtc_alarm_callback @ 0xc15833c  (thumb)
+
+undefined4 repeat_begin_rtc_alarm_callback(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int in_r3;
+  int unaff_r4;
+  int *unaff_r6;
+  
+  if ((((in_r3 == 0x6f) && (*(char *)(unaff_r4 + 4) == 'r')) && (*(char *)(unaff_r4 + 5) == 't')) &&
+     (iVar1 = FUN_0c14ace0(*(undefined1 *)(unaff_r4 + 6)), iVar1 == 0)) {
+    uVar2 = 0xffffffcf;
+    *unaff_r6 = unaff_r4 + 6;
+  }
+  else {
+    uVar2 = 0xffffff83;
+  }
+  return uVar2;
+}
+
+

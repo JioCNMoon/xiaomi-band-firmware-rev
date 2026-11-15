@@ -1,1 +1,10 @@
-Ly8gUGFya19TdGF0ZSBAIDB4Yzg4OTU0MCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgUGFya19TdGF0ZShpbnQgcGFyYW1fMSkKCnsKICAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgNCkgKyAweGM0KSkoKTsKICByZXR1cm4gMDsKfQoKCg==
+// Park_State @ 0xc889540  (FUN_0c3a2658)
+
+undefined4 Park_State(int param_1)
+
+{
+  (**(code **)(**(int **)(param_1 + 4) + 0xc4))();
+  return 0;
+}
+
+

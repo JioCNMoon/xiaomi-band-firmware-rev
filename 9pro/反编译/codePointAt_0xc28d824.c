@@ -1,1 +1,15 @@
-Ly8gY29kZVBvaW50QXQgQCAweGMyOGQ4MjQgICh0aHVtYikKCmludCBjb2RlUG9pbnRBdCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGlSYW0yMDBjZTgwYzsKICBpZiAoaVJhbTIwMGNlODBjID09IDApIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2OWE2NzksMHgyYzZlYTdmNSwweDJjNmM1YmZkLDB4MmM2YzRiNDQpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// codePointAt @ 0xc28d824  (thumb)
+
+int codePointAt(void)
+
+{
+  int iVar1;
+  
+  iVar1 = iRam200ce80c;
+  if (iRam200ce80c == 0) {
+    func_0x0c06b0e8(3,0x2c69a679,0x2c6ea7f5,0x2c6c5bfd,0x2c6c4b44);
+  }
+  return iVar1;
+}
+
+

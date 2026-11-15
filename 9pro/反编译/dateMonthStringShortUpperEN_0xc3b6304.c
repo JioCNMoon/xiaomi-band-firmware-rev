@@ -1,1 +1,19 @@
-Ly8gZGF0ZU1vbnRoU3RyaW5nU2hvcnRVcHBlckVOIEAgMHhjM2I2MzA0ICAodGh1bWIpCgp2b2lkIGRhdGVNb250aFN0cmluZ1Nob3J0VXBwZXJFTihjaGFyIHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDEgKnBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgY2hhciBpbl9ORzsKICBib29sIGluX1pSOwogIGNoYXIgaW5fT1Y7CiAgCiAgaWYgKChpbl9aUiB8fCBpbl9ORyAhPSBpbl9PVikgJiYgKCooaW50ICopKHBhcmFtXzQgKyA4KSA9PSAwICYmICooaW50ICopKHBhcmFtXzQgKyAweDE4KSA9PSAwKSkgewogICAgKnBhcmFtXzMgPSBwYXJhbV8xID09ICdceDAzJyB8fCBwYXJhbV8xID09ICdceDA2JzsKICB9CiAgZWxzZSB7CiAgICAqcGFyYW1fMyA9IDA7CiAgfQogIHJldHVybjsKfQoKCg==
+// dateMonthStringShortUpperEN @ 0xc3b6304  (thumb)
+
+void dateMonthStringShortUpperEN(char param_1,undefined4 param_2,undefined1 *param_3,int param_4)
+
+{
+  char in_NG;
+  bool in_ZR;
+  char in_OV;
+  
+  if ((in_ZR || in_NG != in_OV) && (*(int *)(param_4 + 8) == 0 && *(int *)(param_4 + 0x18) == 0)) {
+    *param_3 = param_1 == '\x03' || param_1 == '\x06';
+  }
+  else {
+    *param_3 = 0;
+  }
+  return;
+}
+
+

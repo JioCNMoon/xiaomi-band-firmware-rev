@@ -1,1 +1,18 @@
-Ly8gbGZzX2ZzX3BhcmVudCBAIDB4YzdjNDg2NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbGZzX2ZzX3BhcmVudCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpbl9zdGFja18wMDAwMDAwMDsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzdhMjBhMChwYXJhbV8xLCoodW5kZWZpbmVkNCAqKShpbl9zdGFja18wMDAwMDAwMCArIDgpLDB4MmNjOTFhZTgsMHhjYik7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzdjMzQ0MCgzLDB4MmNjOGQ1OTQsMHgyY2M5MWIxYywweDFmYSk7CiAgfQogIGdldF93ZWF0aGVyX2RhdGFfYnlfd2NuKHBhcmFtXzEsKih1bmRlZmluZWQ0ICopKGluX3N0YWNrXzAwMDAwMDAwICsgNCkpOwogIGdldF93ZWF0aGVyX2RhdGFfYnlfd2NuKHBhcmFtXzEsKih1bmRlZmluZWQ0ICopKGluX3N0YWNrXzAwMDAwMDAwICsgOCkpOwogIHJldHVybjsKfQoKCg==
+// lfs_fs_parent @ 0xc7c4864  (FUN_0c3a2658)
+
+void lfs_fs_parent(undefined4 param_1)
+
+{
+  int iVar1;
+  int in_stack_00000000;
+  
+  iVar1 = func_0x0c7a20a0(param_1,*(undefined4 *)(in_stack_00000000 + 8),0x2cc91ae8,0xcb);
+  if (iVar1 == 0) {
+    func_0x0c7c3440(3,0x2cc8d594,0x2cc91b1c,0x1fa);
+  }
+  get_weather_data_by_wcn(param_1,*(undefined4 *)(in_stack_00000000 + 4));
+  get_weather_data_by_wcn(param_1,*(undefined4 *)(in_stack_00000000 + 8));
+  return;
+}
+
+

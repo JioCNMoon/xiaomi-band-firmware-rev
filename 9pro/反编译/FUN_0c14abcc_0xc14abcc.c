@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMTRhYmNjICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzE0YWJjYyh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgcmV0dXJuIENPTkNBVDQ0KHBhcmFtXzQgPDwgMHgxOCB8IChwYXJhbV80ID4+IDggJiAweGZmKSA8PCAweDEwIHwgKHBhcmFtXzQgPj4gMHgxMCAmIDB4ZmYpIDw8IDggfAogICAgICAgICAgICAgICAgICBwYXJhbV80ID4+IDB4MTgsCiAgICAgICAgICAgICAgICAgIHBhcmFtXzIgPDwgMHgxOCB8IChwYXJhbV8yID4+IDggJiAweGZmKSA8PCAweDEwIHwgKHBhcmFtXzIgPj4gMHgxMCAmIDB4ZmYpIDw8IDggfAogICAgICAgICAgICAgICAgICBwYXJhbV8yID4+IDB4MTgpOwp9CgoK
+//  @ 0xc14abcc  (thumb)
+
+undefined8 FUN_0c14abcc(undefined4 param_1,uint param_2,undefined4 param_3,uint param_4)
+
+{
+  return CONCAT44(param_4 << 0x18 | (param_4 >> 8 & 0xff) << 0x10 | (param_4 >> 0x10 & 0xff) << 8 |
+                  param_4 >> 0x18,
+                  param_2 << 0x18 | (param_2 >> 8 & 0xff) << 0x10 | (param_2 >> 0x10 & 0xff) << 8 |
+                  param_2 >> 0x18);
+}
+
+

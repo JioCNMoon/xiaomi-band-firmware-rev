@@ -1,1 +1,9 @@
-Ly8gZ2F0dGNfc21fY29ubmVjdCBAIDB4YzA1NjU0NiAgKHRodW1iKQoKdW5kZWZpbmVkNCBnYXR0Y19zbV9jb25uZWN0KHZvaWQpCgp7CiAgcmV0dXJuIDB4ZmZmZmZmZGE7Cn0KCgo=
+// gattc_sm_connect @ 0xc056546  (thumb)
+
+undefined4 gattc_sm_connect(void)
+
+{
+  return 0xffffffda;
+}
+
+

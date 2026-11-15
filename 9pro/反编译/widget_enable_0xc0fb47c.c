@@ -1,1 +1,14 @@
-Ly8gd2lkZ2V0X2VuYWJsZSBAIDB4YzBmYjQ3YyAgKHRodW1iKQoKdm9pZCB3aWRnZXRfZW5hYmxlKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNTsKICAKICB1VmFyMSA9IGJsZV9ub3RpZnlfZGF0YV9oYW5kbGUoKTsKICAqdW5hZmZfcjUgPSB1VmFyMTsKICByZXR1cm47Cn0KCgo=
+// widget_enable @ 0xc0fb47c  (thumb)
+
+void widget_enable(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *unaff_r5;
+  
+  uVar1 = ble_notify_data_handle();
+  *unaff_r5 = uVar1;
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gRlVOXzBjMTFjZjE4IEAgMHhjMTFjZjE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxMWNmMTgoaW50IHBhcmFtXzEpCgp7CiAgbW9ja19kZXZpY2VfYmFzaWNfaW5mbygqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ZTM4KSk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGUzOCkgPSAwOwogIG1vY2tfZGV2aWNlX2Jhc2ljX2luZm8oKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGRhMCkpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhkYTApID0gMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ZTM0KSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c11cf18 @ 0xc11cf18  (FUN_0c3a2658)
+
+void FUN_0c11cf18(int param_1)
+
+{
+  mock_device_basic_info(*(undefined4 *)(param_1 + 0xe38));
+  *(undefined4 *)(param_1 + 0xe38) = 0;
+  mock_device_basic_info(*(undefined4 *)(param_1 + 0xda0));
+  *(undefined4 *)(param_1 + 0xda0) = 0;
+  *(undefined4 *)(param_1 + 0xe34) = 0;
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gY3JlYXRlRWxlbWVudCBAIDB4YzJhYjFkOCAgKHRodW1iKQoKdm9pZCBjcmVhdGVFbGVtZW50KHZvaWQpCgp7CiAgKCpwY1JhbTIwMGExZDU0KSgweDMwMDAxKTsKICByZXR1cm47Cn0KCgo=
+// createElement @ 0xc2ab1d8  (thumb)
+
+void createElement(void)
+
+{
+  (*pcRam200a1d54)(0x30001);
+  return;
+}
+
+

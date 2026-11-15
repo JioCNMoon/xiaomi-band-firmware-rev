@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMjYwNzI4ICAodGh1bWIpCgpib29sIEZVTl8wYzI2MDcyOCh2b2lkKQoKewogIHVzaG9ydCB1VmFyMTsKICBib29sIGJWYXIyOwogIGxvbmdsb25nIGxWYXIzOwogIAogIHVWYXIxID0gRlVOXzBjMjYwNmFjKDUpOwogIGxWYXIzID0gRlVOXzBjMjYwNmFjKDB4Yyk7CiAgaWYgKChsVmFyMyA9PSAweDMyYykgfHwgKHVWYXIxIC0gMiA8IDIpKSB7CiAgICBiVmFyMiA9IHRydWU7CiAgfQogIGVsc2UgewogICAgYlZhcjIgPSAodVZhcjEgJiAweGZmZmZmZmZkKSA9PSAweDgxOwogIH0KICByZXR1cm4gYlZhcjI7Cn0KCgo=
+//  @ 0xc260728  (thumb)
+
+bool FUN_0c260728(void)
+
+{
+  ushort uVar1;
+  bool bVar2;
+  longlong lVar3;
+  
+  uVar1 = FUN_0c2606ac(5);
+  lVar3 = FUN_0c2606ac(0xc);
+  if ((lVar3 == 0x32c) || (uVar1 - 2 < 2)) {
+    bVar2 = true;
+  }
+  else {
+    bVar2 = (uVar1 & 0xfffffffd) == 0x81;
+  }
+  return bVar2;
+}
+
+

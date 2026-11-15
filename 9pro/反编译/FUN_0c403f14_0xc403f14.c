@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjNDAzZjE0ICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0MDNmMTQoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGZsb2F0IGZWYXIyOwogIGZsb2F0IGZWYXIzOwogIGZsb2F0IGZWYXI0OwogIHVuZGVmaW5lZDQgdVZhcjU7CiAgdW5kZWZpbmVkOCB1VmFyNjsKICBmbG9hdCBmVmFyNzsKICAKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDQpID09ICooaW50ICopKHBhcmFtXzEgKyA4KSkgewogICAgZlZhcjIgPSAoZmxvYXQpZnVuY18weDBjM2Y0N2E4KCk7CiAgICBmVmFyMyA9IChmbG9hdClmdW5jXzB4MGMzZjQ5ODAocGFyYW1fMSwwLDYpOwogICAgaVZhcjEgPSAwOwogICAgZlZhcjcgPSAwLjA7CiAgICBkbyB7CiAgICAgIGZWYXI0ID0gKGZsb2F0KWZ1bmNfMHgwYzNmNDRiYyhwYXJhbV8xLGlWYXIxKTsKICAgICAgaWYgKChmVmFyNCA8IDUwLjAgPT0gTkFOKGZWYXI0KSkgJiYKICAgICAgICAgKGZWYXI0ID0gKGZsb2F0KWZ1bmNfMHgwYzNmNDRiYyhwYXJhbV8xLGlWYXIxKSwgZlZhcjQgPD0gMTAwLjApKSB7CiAgICAgICAgZlZhcjcgPSBmVmFyNyArIDEuMDsKICAgICAgfQogICAgICBpVmFyMSA9IGlWYXIxICsgMTsKICAgIH0gd2hpbGUgKGlWYXIxICE9IDB4Yik7CiAgICBmVmFyNCA9IChmbG9hdClmdW5jXzB4MGMzZjQ0YmMocGFyYW1fMSw2KTsKICAgIGlmIChmVmFyNCA9PSAwLjAgfHwgZlZhcjQgPCAwLjAgIT0gTkFOKGZWYXI0KSkgewogICAgICBmVmFyNCA9IDAuMDsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyNSA9IGZ1bmNfMHgwYzNmNDRiYyhwYXJhbV8xLDYpOwogICAgICB1VmFyNSA9IGZ1bmNfMHgwYzQ4NjAyOCh1VmFyNSk7CiAgICAgIHVWYXI2ID0gZnVuY18weDBjNDhmMWU4KHVWYXI1KTsKICAgICAgZlZhcjQgPSAoZmxvYXQpZnVuY18weDBjNDg2NmM4KChpbnQpdVZhcjYsKGludCkoKHVsb25nbG9uZyl1VmFyNiA+PiAweDIwKSk7CiAgICB9CiAgICBmVmFyMiA9IC1mVmFyMiAqIDAuMDY1ICsgNy42MDEgKyAtZlZhcjcgKiAxLjA4ICsgLWZWYXIzICogMC4wNTYgKyAtZlZhcjQgKiAwLjcwMzsKICB9CiAgZWxzZSB7CiAgICBmVmFyMiA9IDAuMDsKICB9CiAgcmV0dXJuIGZWYXIyOwp9CgoK
+//  @ 0xc403f14  (thumb)
+
+float FUN_0c403f14(int param_1)
+
+{
+  int iVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  undefined4 uVar5;
+  undefined8 uVar6;
+  float fVar7;
+  
+  if (*(int *)(param_1 + 4) == *(int *)(param_1 + 8)) {
+    fVar2 = (float)func_0x0c3f47a8();
+    fVar3 = (float)func_0x0c3f4980(param_1,0,6);
+    iVar1 = 0;
+    fVar7 = 0.0;
+    do {
+      fVar4 = (float)func_0x0c3f44bc(param_1,iVar1);
+      if ((fVar4 < 50.0 == NAN(fVar4)) &&
+         (fVar4 = (float)func_0x0c3f44bc(param_1,iVar1), fVar4 <= 100.0)) {
+        fVar7 = fVar7 + 1.0;
+      }
+      iVar1 = iVar1 + 1;
+    } while (iVar1 != 0xb);
+    fVar4 = (float)func_0x0c3f44bc(param_1,6);
+    if (fVar4 == 0.0 || fVar4 < 0.0 != NAN(fVar4)) {
+      fVar4 = 0.0;
+    }
+    else {
+      uVar5 = func_0x0c3f44bc(param_1,6);
+      uVar5 = func_0x0c486028(uVar5);
+      uVar6 = func_0x0c48f1e8(uVar5);
+      fVar4 = (float)func_0x0c4866c8((int)uVar6,(int)((ulonglong)uVar6 >> 0x20));
+    }
+    fVar2 = -fVar2 * 0.065 + 7.601 + -fVar7 * 1.08 + -fVar3 * 0.056 + -fVar4 * 0.703;
+  }
+  else {
+    fVar2 = 0.0;
+  }
+  return fVar2;
+}
+
+

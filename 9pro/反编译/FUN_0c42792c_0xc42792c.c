@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNDI3OTJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQyNzkyYyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgKCpwY1JhbTIwMGFkMTRjKSgqKHVuZGVmaW5lZDEgKikodW5hZmZfcjQgKyAweDFjKSwqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDcpLDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc42792c  (thumb)
+
+void FUN_0c42792c(int param_1)
+
+{
+  int unaff_r4;
+  
+  (*pcRam200ad14c)(*(undefined1 *)(unaff_r4 + 0x1c),*(undefined1 *)(param_1 + 7),0);
+  return;
+}
+
+

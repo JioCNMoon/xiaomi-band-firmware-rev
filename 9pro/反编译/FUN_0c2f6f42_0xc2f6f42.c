@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMmY2ZjQyICAodGh1bWIpCgp1aW50IEZVTl8wYzJmNmY0Mih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICBsb25nbG9uZyBsVmFyMjsKICAKICBpZiAocGFyYW1fMyAhPSAweGZmZmZmZmZmKSB7CiAgICBsVmFyMiA9IGZ1bmNfMHgwYzAzYTkwYSgpOwogICAgbFZhcjIgPSAobFZhcjIgLSBDT05DQVQ0NChwYXJhbV8yLHBhcmFtXzEpKSAqIDEwMDsKICAgIHVWYXIxID0gZnVuY18weDBjNDg2YTI0KChpbnQpbFZhcjIsKGludCkoKHVsb25nbG9uZylsVmFyMiA+PiAweDIwKSwxMDAwLDAscGFyYW1fNCk7CiAgICBpZiAodVZhcjEgPCBwYXJhbV8zKSB7CiAgICAgIHBhcmFtXzMgPSBwYXJhbV8zIC0gdVZhcjE7CiAgICB9CiAgICBlbHNlIHsKICAgICAgcGFyYW1fMyA9IDA7CiAgICB9CiAgfQogIHJldHVybiBwYXJhbV8zOwp9CgoK
+//  @ 0xc2f6f42  (thumb)
+
+uint FUN_0c2f6f42(undefined4 param_1,undefined4 param_2,uint param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  longlong lVar2;
+  
+  if (param_3 != 0xffffffff) {
+    lVar2 = func_0x0c03a90a();
+    lVar2 = (lVar2 - CONCAT44(param_2,param_1)) * 100;
+    uVar1 = func_0x0c486a24((int)lVar2,(int)((ulonglong)lVar2 >> 0x20),1000,0,param_4);
+    if (uVar1 < param_3) {
+      param_3 = param_3 - uVar1;
+    }
+    else {
+      param_3 = 0;
+    }
+  }
+  return param_3;
+}
+
+

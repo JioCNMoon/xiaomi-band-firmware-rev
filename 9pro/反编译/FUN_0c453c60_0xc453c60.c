@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjNDUzYzYwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQ1M2M2MCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgCiAgdVJhbTIwMGEwOGZjID0gMTsKICBjUmFtMjAwYmExZDQgPSAnXDAnOwogIHVSYW0yMDBiYTFkOCA9IDA7CiAgaWYgKGlSYW0yMDBiOTcwMCA9PSAwKSB7CiAgICBpUmFtMjAwYjk3MDAgPSBmdW5jXzB4MGMwNzExNzAoMHgxZTApOwogICAgZnVuY18weDBjMDk2NmU4KCk7CiAgfQogIGlmIChpUmFtMjAwYmExZTQgPT0gMCkgewogICAgaVJhbTIwMGJhMWU0ID0gZnVuY18weDBjMDcxMTcwKDB4NTgpOwogICAgZnVuY18weDBjMDk5OTNjKGlSYW0yMDBiOTcwMCxpUmFtMjAwYmExZTQpOwogIH0KICBmdW5jXzB4MGMwOTlhNzQoaVJhbTIwMGJhMWU0LDB4YzE0ZGUxNSwxMDAwLDAsNTAwLDApOwogIGlWYXIxID0gZnVuY18weDBjMDkzMTJjKGlSYW0yMDBiOTcwMCwweDIwMGJhMTY0LDB4MmM1ZWJiMzQsMCwweGMxNGRkY2QpOwogIGlmIChpVmFyMSA8IDApIHsKICAgIHVWYXIyID0gMHgyYzc3Y2VkYzsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMwOTUwNTQoaVJhbTIwMGI5NzAwLDApOwogICAgaWYgKGNSYW0yMDBiYTFkNCA9PSAnXHgwMycpIHsKICAgICAgdVZhcjMgPSBmdW5jXzB4MGM0ODYwMjgodVJhbTIwMGJhMWQ4KTsKICAgICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzc3Y2YxNywoaW50KXVWYXIzLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCkpOwogICAgICAqcGFyYW1fMSA9IHVSYW0yMDBiYTFkODsKICAgICAgZ290byBMQUJfMGM0NTNjZTQ7CiAgICB9CiAgICB1VmFyMiA9IDB4MmM3N2NmMDI7CiAgICB1UmFtMjAwYTA4ZmMgPSAwOwogIH0KICBmdW5jXzB4MGMwZDIyMjgodVZhcjIpOwpMQUJfMGM0NTNjZTQ6CiAgZnVuY18weDBjMDkzMDg4KDB4MjAwYmExNjQpOwogIHVSYW0yMDBiYTFlMCA9IDA7CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc453c60  (thumb)
+
+undefined4 FUN_0c453c60(undefined4 *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined8 uVar3;
+  
+  uRam200a08fc = 1;
+  cRam200ba1d4 = '\0';
+  uRam200ba1d8 = 0;
+  if (iRam200b9700 == 0) {
+    iRam200b9700 = func_0x0c071170(0x1e0);
+    func_0x0c0966e8();
+  }
+  if (iRam200ba1e4 == 0) {
+    iRam200ba1e4 = func_0x0c071170(0x58);
+    func_0x0c09993c(iRam200b9700,iRam200ba1e4);
+  }
+  func_0x0c099a74(iRam200ba1e4,0xc14de15,1000,0,500,0);
+  iVar1 = func_0x0c09312c(iRam200b9700,0x200ba164,0x2c5ebb34,0,0xc14ddcd);
+  if (iVar1 < 0) {
+    uVar2 = 0x2c77cedc;
+  }
+  else {
+    func_0x0c095054(iRam200b9700,0);
+    if (cRam200ba1d4 == '\x03') {
+      uVar3 = func_0x0c486028(uRam200ba1d8);
+      func_0x0c06b0e8(6,0x2c77cf17,(int)uVar3,(int)((ulonglong)uVar3 >> 0x20));
+      *param_1 = uRam200ba1d8;
+      goto LAB_0c453ce4;
+    }
+    uVar2 = 0x2c77cf02;
+    uRam200a08fc = 0;
+  }
+  func_0x0c0d2228(uVar2);
+LAB_0c453ce4:
+  func_0x0c093088(0x200ba164);
+  uRam200ba1e0 = 0;
+  return 1;
+}
+
+

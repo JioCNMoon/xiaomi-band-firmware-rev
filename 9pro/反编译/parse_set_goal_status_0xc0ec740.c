@@ -1,1 +1,9 @@
-Ly8gcGFyc2Vfc2V0X2dvYWxfc3RhdHVzIEAgMHhjMGVjNzQwICAodGh1bWIpCgp2b2lkIHBhcnNlX3NldF9nb2FsX3N0YXR1cyh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// parse_set_goal_status @ 0xc0ec740  (thumb)
+
+void parse_set_goal_status(void)
+
+{
+  return;
+}
+
+

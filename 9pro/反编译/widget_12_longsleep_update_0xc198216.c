@@ -1,1 +1,10 @@
-Ly8gd2lkZ2V0XzEyX2xvbmdzbGVlcF91cGRhdGUgQCAweGMxOTgyMTYgICh0aHVtYikKCnVuZGVmaW5lZDQgd2lkZ2V0XzEyX2xvbmdzbGVlcF91cGRhdGUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIEZVTl8wYzE3ZmRhYygpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// widget_12_longsleep_update @ 0xc198216  (thumb)
+
+undefined4 widget_12_longsleep_update(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

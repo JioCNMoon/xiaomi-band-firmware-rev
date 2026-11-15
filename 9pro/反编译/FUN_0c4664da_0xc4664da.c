@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjNDY2NGRhICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2NjRkYShpbnQgcGFyYW1fMSxpbnQgKnBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBmbG9hdCBmVmFyMzsKICBmbG9hdCBmVmFyNDsKICBmbG9hdCBmVmFyNTsKICAKICBpVmFyMSA9ICh1aW50KSgoZmxvYXQpcGFyYW1fMls0XSA8ICooZmxvYXQgKikocGFyYW1fMSArIDB4MTApKSA8PCAweDFmOwogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDQpOwogIGZWYXI0ID0gKihmbG9hdCAqKShwYXJhbV8xICsgMHhjKTsKICBmVmFyMyA9IChmbG9hdClwYXJhbV8yWzVdOwogIGlmIChpVmFyMSA8IDApIHsKICAgIHBhcmFtXzJbNF0gPSAoaW50KSooZmxvYXQgKikocGFyYW1fMSArIDB4MTApOwogIH0KICBmVmFyNSA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4MTQpOwogIGlmIChpVmFyMSA8IDApIHsKICAgIHBhcmFtXzMgPSAqKGludCAqKShwYXJhbV8xICsgMHgxOCk7CiAgfQogIHBhcmFtXzJbM10gPSAoaW50KWZWYXI0OwogIGlmIChpVmFyMSA8IDApIHsKICAgIHBhcmFtXzJbNl0gPSBwYXJhbV8zOwogIH0KICBpZiAoZlZhcjMgIT0gZlZhcjUgJiYgZlZhcjMgPCBmVmFyNSA9PSAoTkFOKGZWYXIzKSB8fCBOQU4oZlZhcjUpKSkgewogICAgcGFyYW1fMls1XSA9IChpbnQpZlZhcjU7CiAgfQogIGZWYXI0ID0gKGZsb2F0KXBhcmFtXzJbMl0gLSBmVmFyNDsKICBpZiAoZlZhcjQgPT0gMC4wIHx8IGZWYXI0IDwgMC4wICE9IE5BTihmVmFyNCkpIHsKICAgIGZWYXI0ID0gLWZWYXI0OwogIH0KICBmVmFyMyA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4MWMpOwogIHBhcmFtXzJbOV0gPSAoaW50KWZWYXI0OwogIHBhcmFtXzJbN10gPSAoaW50KSgoKGZsb2F0KXBhcmFtXzJbN10gKyBmVmFyMykgKiAwLjUpOwogIHBhcmFtXzJbMV0gPSBpVmFyMjsKICBwYXJhbV8yWzhdID0gKGludCkoKGZsb2F0KSh1aW50KShpVmFyMiAtIHBhcmFtXzJbNl0pIC8gKGZsb2F0KSh1aW50KShpVmFyMiAtICpwYXJhbV8yKSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4664da  (thumb)
+
+void FUN_0c4664da(int param_1,int *param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  
+  iVar1 = (uint)((float)param_2[4] < *(float *)(param_1 + 0x10)) << 0x1f;
+  iVar2 = *(int *)(param_1 + 4);
+  fVar4 = *(float *)(param_1 + 0xc);
+  fVar3 = (float)param_2[5];
+  if (iVar1 < 0) {
+    param_2[4] = (int)*(float *)(param_1 + 0x10);
+  }
+  fVar5 = *(float *)(param_1 + 0x14);
+  if (iVar1 < 0) {
+    param_3 = *(int *)(param_1 + 0x18);
+  }
+  param_2[3] = (int)fVar4;
+  if (iVar1 < 0) {
+    param_2[6] = param_3;
+  }
+  if (fVar3 != fVar5 && fVar3 < fVar5 == (NAN(fVar3) || NAN(fVar5))) {
+    param_2[5] = (int)fVar5;
+  }
+  fVar4 = (float)param_2[2] - fVar4;
+  if (fVar4 == 0.0 || fVar4 < 0.0 != NAN(fVar4)) {
+    fVar4 = -fVar4;
+  }
+  fVar3 = *(float *)(param_1 + 0x1c);
+  param_2[9] = (int)fVar4;
+  param_2[7] = (int)(((float)param_2[7] + fVar3) * 0.5);
+  param_2[1] = iVar2;
+  param_2[8] = (int)((float)(uint)(iVar2 - param_2[6]) / (float)(uint)(iVar2 - *param_2));
+  return;
+}
+
+

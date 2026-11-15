@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMWJiOTA0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiYjkwNChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1bmFmZl9yNDsKICAKICBpVmFyMSA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHgxYykgPDwgMHgxZjsKICBpZiAoaVZhcjEgPCAwKSB7CiAgICBpVmFyMSA9IDA7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSB3YXRjaF9zcG9ydF9ydW5fb3V0ZG9vcgogICAgICAgICAgICAgICAgICAgICAgKHBhcmFtXzEsJlVOS18wYzI1NzA4MywmVU5LXzBjMjU3MDhkLGlWYXIxLHBhcmFtXzQsdW5hZmZfcjQgPj4gMHgxMCk7CiAgfQogIGlmICgoKihjb2RlICoqKShwYXJhbV8xICsgMHgxNCkgIT0gKGNvZGUgKikweDApICYmIChpVmFyMSA9PSAwKSkgewogICAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyAweDE0KSkocGFyYW1fMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc1bb904  (thumb)
+
+void FUN_0c1bb904(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint unaff_r4;
+  
+  iVar1 = (uint)*(byte *)(param_1 + 0x1c) << 0x1f;
+  if (iVar1 < 0) {
+    iVar1 = 0;
+  }
+  else {
+    iVar1 = watch_sport_run_outdoor
+                      (param_1,&UNK_0c257083,&UNK_0c25708d,iVar1,param_4,unaff_r4 >> 0x10);
+  }
+  if ((*(code **)(param_1 + 0x14) != (code *)0x0) && (iVar1 == 0)) {
+    (**(code **)(param_1 + 0x14))(param_1);
+  }
+  return;
+}
+
+

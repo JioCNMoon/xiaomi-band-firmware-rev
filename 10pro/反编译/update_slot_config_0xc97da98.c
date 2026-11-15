@@ -1,1 +1,19 @@
-Ly8gdXBkYXRlX3Nsb3RfY29uZmlnIEAgMHhjOTdkYTk4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB1cGRhdGVfc2xvdF9jb25maWcodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIHVTdGFja18yMCA9IDQ7CiAgdVN0YWNrXzFjID0gMDsKICB1U3RhY2tfMTQgPSAwOwogIHVTdGFja18xOCA9IHBhcmFtXzE7CiAgdHJ5X3NldF9kZWZhdWx0X3dhdGNoZmFjZSgxLDQsNSwmdVN0YWNrXzIwKTsKICByZXR1cm47Cn0KCgo=
+// update_slot_config @ 0xc97da98  (FUN_0c3a2658)
+
+void update_slot_config(undefined4 param_1)
+
+{
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_20 = 4;
+  uStack_1c = 0;
+  uStack_14 = 0;
+  uStack_18 = param_1;
+  try_set_default_watchface(1,4,5,&uStack_20);
+  return;
+}
+
+

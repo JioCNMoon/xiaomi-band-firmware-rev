@@ -1,1 +1,10 @@
-Ly8gcmVtb3ZlX25vdGlmeV9jYiBAIDB4YzEyYmI3OCAgKHRodW1iKQoKdm9pZCByZW1vdmVfbm90aWZ5X2NiKHZvaWQpCgp7CiAgZnVuY18weDBjMGE4NWRjKCk7CiAgcmV0dXJuOwp9CgoK
+// remove_notify_cb @ 0xc12bb78  (thumb)
+
+void remove_notify_cb(void)
+
+{
+  func_0x0c0a85dc();
+  return;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMWYxZjA0ICAodGh1bWIpCgpib29sIEZVTl8wYzFmMWYwNChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHVpbnQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzFjMDc1ZSgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQpKTsKICBpZiAocGFyYW1fMiA8IHVWYXIxKSB7CiAgICB1VmFyMiA9IEFsZXhhUmVzdWx0VHlwZV9BTEVYQV9FUlJPUl9BVVRIKHBhcmFtXzEscGFyYW1fMik7CiAgICBGVU5fMGMxZjFlMDgodVZhcjIscGFyYW1fMyk7CiAgICBGVU5fMGMxZWY2NzIocGFyYW1fMSk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMWQ5N2VjKDMsMHgyYzY4OTk0ZSwweGM0LDB4MmM2OGQ0ZjIsMHgyYzY4OTk2OCk7CiAgfQogIHJldHVybiBwYXJhbV8yIDwgdVZhcjE7Cn0KCgo=
+//  @ 0xc1f1f04  (thumb)
+
+bool FUN_0c1f1f04(int param_1,uint param_2,undefined4 param_3)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  
+  uVar1 = func_0x0c1c075e(*(undefined4 *)(param_1 + 0x24));
+  if (param_2 < uVar1) {
+    uVar2 = AlexaResultType_ALEXA_ERROR_AUTH(param_1,param_2);
+    FUN_0c1f1e08(uVar2,param_3);
+    FUN_0c1ef672(param_1);
+  }
+  else {
+    func_0x0c1d97ec(3,0x2c68994e,0xc4,0x2c68d4f2,0x2c689968);
+  }
+  return param_2 < uVar1;
+}
+
+

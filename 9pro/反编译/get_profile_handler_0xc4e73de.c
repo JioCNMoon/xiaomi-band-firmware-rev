@@ -1,1 +1,9 @@
-Ly8gZ2V0X3Byb2ZpbGVfaGFuZGxlciBAIDB4YzRlNzNkZSAgKHRodW1iKQoKdWludCBnZXRfcHJvZmlsZV9oYW5kbGVyKGNoYXIgcGFyYW1fMSxzYnl0ZSBwYXJhbV8yLHNieXRlIHBhcmFtXzMpCgp7CiAgcmV0dXJuIChpbnQpKHVpbnQpKGJ5dGUpKHBhcmFtXzEgPDwgcGFyYW1fMikgPj4gcGFyYW1fMyAmIDB4ZmY7Cn0KCgo=
+// get_profile_handler @ 0xc4e73de  (thumb)
+
+uint get_profile_handler(char param_1,sbyte param_2,sbyte param_3)
+
+{
+  return (int)(uint)(byte)(param_1 << param_2) >> param_3 & 0xff;
+}
+
+

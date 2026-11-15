@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjNGI3N2Y0ICAodGh1bWIpCgppbnQgRlVOXzBjNGI3N2Y0KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICBpbnQgaVZhcjY7CiAgCiAgZm9yIChpVmFyNiA9ICooaW50ICopKHBhcmFtXzEgKyBwYXJhbV8zICogOCArIDB4MTApOyAqKHVpbnQgKikoaVZhcjYgKyA0KSA8IHBhcmFtXzIgPDwgMjsKICAgICAgaVZhcjYgPSAqKGludCAqKShpVmFyNiArIDB4YykpIHsKICB9CiAgdVZhcjEgPSBGVU5fMGM0Yjc3ZDIocGFyYW1fMSxpVmFyNixwYXJhbV8zLCoodWludCAqKShpVmFyNiArIDQpLHBhcmFtXzQpOwogIHVWYXI0ID0gKih1aW50ICopKGlWYXI2ICsgNCk7CiAgaVZhcjMgPSBpVmFyNiArICh1VmFyNCA+PiAyKTsKICB1VmFyNSA9ICh1VmFyNCA+PiAyKSAtIHBhcmFtXzI7CiAgaWYgKHVWYXI1IDwgMHgxMCkgewogICAgaVZhcjIgPSAwOwogICAgKih1aW50ICopKGlWYXIzICsgNCkgPSAqKHVpbnQgKikoaVZhcjMgKyA0KSB8IDE7CiAgfQogIGVsc2UgewogICAgaVZhcjIgPSAocGFyYW1fMiAmIDB4M2ZmZmZmZmYpICsgaVZhcjY7CiAgICAqKHVpbnQgKikoaVZhcjYgKyA0KSA9IHBhcmFtXzIgPDwgMjsKICAgICoodWludCAqKShpVmFyMiArIDQpID0gdVZhcjUgKiA0IHwgMTsKICAgICoodWludCAqKSgodVZhcjQgPj4gMikgKyBpVmFyNikgPSB1VmFyNTsKICB9CiAgKih1aW50ICopKGlWYXI2ICsgNCkgPSAqKHVpbnQgKikoaVZhcjYgKyA0KSB8IDM7CiAgaWYgKGlWYXIyICE9IDApIHsKICAgIEZVTl8wYzRiNzc4Yyh1VmFyMSxpVmFyMiwweDQwMCA8ICgqKHVpbnQgKikoaVZhcjIgKyA0KSA+PiAyKSAtIDgpOwogIH0KICByZXR1cm4gaVZhcjYgKyA4Owp9CgoK
+//  @ 0xc4b77f4  (thumb)
+
+int FUN_0c4b77f4(int param_1,uint param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint uVar5;
+  int iVar6;
+  
+  for (iVar6 = *(int *)(param_1 + param_3 * 8 + 0x10); *(uint *)(iVar6 + 4) < param_2 << 2;
+      iVar6 = *(int *)(iVar6 + 0xc)) {
+  }
+  uVar1 = FUN_0c4b77d2(param_1,iVar6,param_3,*(uint *)(iVar6 + 4),param_4);
+  uVar4 = *(uint *)(iVar6 + 4);
+  iVar3 = iVar6 + (uVar4 >> 2);
+  uVar5 = (uVar4 >> 2) - param_2;
+  if (uVar5 < 0x10) {
+    iVar2 = 0;
+    *(uint *)(iVar3 + 4) = *(uint *)(iVar3 + 4) | 1;
+  }
+  else {
+    iVar2 = (param_2 & 0x3fffffff) + iVar6;
+    *(uint *)(iVar6 + 4) = param_2 << 2;
+    *(uint *)(iVar2 + 4) = uVar5 * 4 | 1;
+    *(uint *)((uVar4 >> 2) + iVar6) = uVar5;
+  }
+  *(uint *)(iVar6 + 4) = *(uint *)(iVar6 + 4) | 3;
+  if (iVar2 != 0) {
+    FUN_0c4b778c(uVar1,iVar2,0x400 < (*(uint *)(iVar2 + 4) >> 2) - 8);
+  }
+  return iVar6 + 8;
+}
+
+

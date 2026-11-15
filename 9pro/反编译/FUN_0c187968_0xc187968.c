@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMTg3OTY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzE4Nzk2OCh2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fcjM7CiAgaW50IHVuYWZmX3I1OwogIGNvZGUgKnBjVmFyMTsKICBpbnQgdW5hZmZfcjc7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwMDsKICBpbnQgaVN0YWNrMDAwMDAwMDQ7CiAgCiAgcGNWYXIxID0gKihjb2RlICoqKSh1bmFmZl9yNSArIDB4MTQpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4YykgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDIwKTsKICBpU3RhY2swMDAwMDAwNCA9IHVuYWZmX3I3ICsgNDsKICB1U3RhY2swMDAwMDAwMCA9IGluX3IzOwogICgqcGNWYXIxKSgpOwogIHJldHVybiAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA0KTsKfQoKCg==
+//  @ 0xc187968  (thumb)
+
+undefined4 FUN_0c187968(void)
+
+{
+  undefined4 in_r3;
+  int unaff_r5;
+  code *pcVar1;
+  int unaff_r7;
+  undefined4 uStack00000000;
+  int iStack00000004;
+  
+  pcVar1 = *(code **)(unaff_r5 + 0x14);
+  *(undefined4 *)(unaff_r7 + 0xc) = *(undefined4 *)(unaff_r7 + 0x20);
+  iStack00000004 = unaff_r7 + 4;
+  uStack00000000 = in_r3;
+  (*pcVar1)();
+  return *(undefined4 *)(unaff_r7 + 4);
+}
+
+

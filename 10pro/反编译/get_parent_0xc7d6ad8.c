@@ -1,1 +1,10 @@
-Ly8gZ2V0X3BhcmVudCBAIDB4YzdkNmFkOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X3BhcmVudCh2b2lkKQoKewogIGZ1bmNfMHgwYzFlNDFmYygpOwogIHJldHVybjsKfQoKCg==
+// get_parent @ 0xc7d6ad8  (FUN_0c3a2658)
+
+void get_parent(void)
+
+{
+  func_0x0c1e41fc();
+  return;
+}
+
+

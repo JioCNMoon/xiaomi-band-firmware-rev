@@ -1,1 +1,17 @@
-Ly8gbHZfbnV0dHhfdXZfZGVpbml0X2NiIEAgMHhjMTRmYzVjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqCmx2X251dHR4X3V2X2RlaW5pdF9jYih1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogICpwYXJhbV8xID0gMHgyY2NjYTg4NDsKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAzKSA8PCAweDFmKSA8IDApIHsKICAgIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xWzVdLHBhcmFtXzFbM10gJiAweGZmZmZmZmZlLDB4MmNjY2E4ODQsCiAgICAgICAgICAgICAgICAgICAgKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAzKSA8PCAweDFmLHBhcmFtXzQpOwogIH0KICAqcGFyYW1fMSA9IDB4MmNjY2E3MmM7CiAgZnVuY18weDBjMTVjYTQ4KHBhcmFtXzEpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// lv_nuttx_uv_deinit_cb @ 0xc14fc5c  (FUN_0c3a2658)
+
+undefined4 *
+lv_nuttx_uv_deinit_cb(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *param_1 = 0x2ccca884;
+  if ((int)((uint)*(byte *)(param_1 + 3) << 0x1f) < 0) {
+    func_0x0c688864(param_1[5],param_1[3] & 0xfffffffe,0x2ccca884,
+                    (uint)*(byte *)(param_1 + 3) << 0x1f,param_4);
+  }
+  *param_1 = 0x2ccca72c;
+  func_0x0c15ca48(param_1);
+  return param_1;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjM2YwMGRjICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzZjAwZGModW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgZmxvYXQgZlZhcjE7CiAgZmxvYXQgZlZhcjI7CiAgCiAgZlZhcjEgPSAoZmxvYXQpRlVOXzBjM2VmYTYwKCk7CiAgZlZhcjIgPSAoZmxvYXQpRlVOXzBjM2VmYTg4KHBhcmFtXzEscGFyYW1fMixwYXJhbV8zKTsKICByZXR1cm4gZlZhcjIgKyBmVmFyMTsKfQoKCg==
+//  @ 0xc3f00dc  (thumb)
+
+float FUN_0c3f00dc(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  float fVar1;
+  float fVar2;
+  
+  fVar1 = (float)FUN_0c3efa60();
+  fVar2 = (float)FUN_0c3efa88(param_1,param_2,param_3);
+  return fVar2 + fVar1;
+}
+
+

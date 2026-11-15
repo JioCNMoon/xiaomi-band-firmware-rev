@@ -1,1 +1,29 @@
-Ly8gYnVpbGROb3JtYWxDU1MgQCAweGMwMjBiMDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJ1aWxkTm9ybWFsQ1NTKGZsb2F0ICpwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIGZsb2F0ICpwZlZhcjI7CiAgZmxvYXQgZlZhcjM7CiAgZmxvYXQgZlZhcjQ7CiAgCiAgaWYgKHBhcmFtXzIgIT0gMCkgewogICAgZlZhcjQgPSAwLjA7CiAgICB1VmFyMSA9IDA7CiAgICBwZlZhcjIgPSBwYXJhbV8xOwogICAgZG8gewogICAgICBmVmFyMyA9ICpwZlZhcjI7CiAgICAgIHBmVmFyMiA9IHBmVmFyMiArIDE7CiAgICAgIHVWYXIxID0gdVZhcjEgKyAxICYgMHhmZmZmOwogICAgICBmVmFyNCA9IGZWYXI0ICsgZlZhcjM7CiAgICB9IHdoaWxlIChwYXJhbV8yICE9IHVWYXIxKTsKICAgIHBmVmFyMiA9IHBhcmFtXzEgKyBwYXJhbV8yOwogICAgZm9yICg7IHBmVmFyMiAhPSBwYXJhbV8xOyBwYXJhbV8xID0gcGFyYW1fMSArIDEpIHsKICAgICAgKnBhcmFtXzEgPSAqcGFyYW1fMSAtIGZWYXI0IC8gKGZsb2F0KShsb25nbG9uZykoaW50KXBhcmFtXzI7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// buildNormalCSS @ 0xc020b08  (FUN_0c3a2658)
+
+void buildNormalCSS(float *param_1,uint param_2)
+
+{
+  uint uVar1;
+  float *pfVar2;
+  float fVar3;
+  float fVar4;
+  
+  if (param_2 != 0) {
+    fVar4 = 0.0;
+    uVar1 = 0;
+    pfVar2 = param_1;
+    do {
+      fVar3 = *pfVar2;
+      pfVar2 = pfVar2 + 1;
+      uVar1 = uVar1 + 1 & 0xffff;
+      fVar4 = fVar4 + fVar3;
+    } while (param_2 != uVar1);
+    pfVar2 = param_1 + param_2;
+    for (; pfVar2 != param_1; param_1 = param_1 + 1) {
+      *param_1 = *param_1 - fVar4 / (float)(longlong)(int)param_2;
+    }
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gaHJfc2hvd19yZXN1bHQgQCAweGMxOWYzYjQgICh0aHVtYikKCnVuZGVmaW5lZDQgaHJfc2hvd19yZXN1bHQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzE3ZmRhYygpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// hr_show_result @ 0xc19f3b4  (thumb)
+
+undefined4 hr_show_result(undefined4 param_1)
+
+{
+  func_0x0c17fdac();
+  return param_1;
+}
+
+

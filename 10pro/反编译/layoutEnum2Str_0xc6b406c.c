@@ -1,1 +1,12 @@
-Ly8gbGF5b3V0RW51bTJTdHIgQCAweGM2YjQwNmMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGxheW91dEVudW0yU3RyKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCBpbl9yMzsKICAKICBmdW5jXzB4MGMzNmYyMTgoMiwweDJjY2QxMmY0LDB4MmNjZDEyZGQsMHg2ZSxpbl9yMyk7CiAgcmV0dXJuIDB4NmU7Cn0KCgo=
+// layoutEnum2Str @ 0xc6b406c  (FUN_0c3a2658)
+
+undefined4 layoutEnum2Str(void)
+
+{
+  undefined4 in_r3;
+  
+  func_0x0c36f218(2,0x2ccd12f4,0x2ccd12dd,0x6e,in_r3);
+  return 0x6e;
+}
+
+

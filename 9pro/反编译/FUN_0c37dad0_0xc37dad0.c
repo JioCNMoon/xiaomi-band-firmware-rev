@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzdkYWQwICAodGh1bWIpCgp1bmRlZmluZWQ0ICogRlVOXzBjMzdkYWQwKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjNzQyNjBjOwogIGx2eF90aWxldmlld19nb3RvX3ByZXZfcGFnZSgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc37dad0  (thumb)
+
+undefined4 * FUN_0c37dad0(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c74260c;
+  lvx_tileview_goto_prev_page();
+  return param_1;
+}
+
+

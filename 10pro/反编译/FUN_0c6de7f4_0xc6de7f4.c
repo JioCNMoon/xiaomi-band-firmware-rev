@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjNmRlN2Y0IEAgMHhjNmRlN2Y0ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjNmRlN2ZhOiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM2ZGU3ZmUpICovCgp2b2lkIEZVTl8wYzZkZTdmNCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGlmICgqcGFyYW1fMiAhPSAwKSB7CiAgICBmdW5jXzB4MGM2ZGQxMmMoKTsKICAgICpwYXJhbV8yID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c6de7f4 @ 0xc6de7f4  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c6de7fa: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c6de7fe) */
+
+void FUN_0c6de7f4(undefined4 param_1,int *param_2)
+
+{
+  if (*param_2 != 0) {
+    func_0x0c6dd12c();
+    *param_2 = 0;
+  }
+  return;
+}
+
+

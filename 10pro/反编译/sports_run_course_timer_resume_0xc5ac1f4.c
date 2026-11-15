@@ -1,1 +1,13 @@
-Ly8gc3BvcnRzX3J1bl9jb3Vyc2VfdGltZXJfcmVzdW1lIEAgMHhjNWFjMWY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcG9ydHNfcnVuX2NvdXJzZV90aW1lcl9yZXN1bWUodm9pZCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmU3YTU4LDB4MmNiZTZmOWMsMHgyY2QzZTY4MCk7CiAgc3BvcnRzX2NvbnRyb2xfYWxnbygweDExMCk7CiAgaGFuZGxlX3N0YXJ0X3Nwb3J0X2J5X3R2KCk7CiAgZnVuY18weDBjNWE5ZmM4KDB4MTApOwogIHJldHVybjsKfQoKCg==
+// sports_run_course_timer_resume @ 0xc5ac1f4  (FUN_0c3a2658)
+
+void sports_run_course_timer_resume(void)
+
+{
+  func_0x0c130d20(6,0x2cbe7a58,0x2cbe6f9c,0x2cd3e680);
+  sports_control_algo(0x110);
+  handle_start_sport_by_tv();
+  func_0x0c5a9fc8(0x10);
+  return;
+}
+
+

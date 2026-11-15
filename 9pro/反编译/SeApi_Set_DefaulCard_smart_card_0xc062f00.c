@@ -1,1 +1,22 @@
-Ly8gU2VBcGlfU2V0X0RlZmF1bENhcmRfc21hcnRfY2FyZCBAIDB4YzA2MmYwMCAgKHRodW1iKQoKdm9pZCBTZUFwaV9TZXRfRGVmYXVsQ2FyZF9zbWFydF9jYXJkKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDggdVZhcjI7CiAgCiAgZnVuY18weDBjMDY5ZGZjKDB4MjAwOTdjYWMpOwogIGlWYXIxID0gcmZGaWVsZFN0YXR1c0NiKDQpOwogIGlmIChpVmFyMSA8IDApIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCgxLDB4MmM1ZTI5M2MpOwogIH0KICBmdW5jXzB4MGMwNjllOGMoMHgyMDA5N2NhYyk7CiAgdVZhcjIgPSBmdW5jXzB4MGM0ODYwMDQoaVZhcjEpOwogIHVWYXIyID0gZnVuY18weDBjNDg2MGQ4KChpbnQpdVZhcjIsKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKSwweDk5OTk5OTlhLDB4NDAxMzk5OTkpOwogIGZ1bmNfMHgwYzQ4NjBkOCgoaW50KXVWYXIyLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCksMCwweDQwOGY0MDAwKTsKICBmdW5jXzB4MGM0ODY2MzgoKTsKICByZXR1cm47Cn0KCgo=
+// SeApi_Set_DefaulCard_smart_card @ 0xc062f00  (thumb)
+
+void SeApi_Set_DefaulCard_smart_card(void)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  func_0x0c069dfc(0x20097cac);
+  iVar1 = rfFieldStatusCb(4);
+  if (iVar1 < 0) {
+    func_0x0c06b0e8(1,0x2c5e293c);
+  }
+  func_0x0c069e8c(0x20097cac);
+  uVar2 = func_0x0c486004(iVar1);
+  uVar2 = func_0x0c4860d8((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0x9999999a,0x40139999);
+  func_0x0c4860d8((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0,0x408f4000);
+  func_0x0c486638();
+  return;
+}
+
+

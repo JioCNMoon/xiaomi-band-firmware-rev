@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjE2YjU4ICAodGh1bWIpCgppbnQgRlVOXzBjMjE2YjU4KHVuZGVmaW5lZDQgcGFyYW1fMSxzaG9ydCAqcGFyYW1fMikKCnsKICByZXR1cm4gKGludCkqcGFyYW1fMjsKfQoKCg==
+//  @ 0xc216b58  (thumb)
+
+int FUN_0c216b58(undefined4 param_1,short *param_2)
+
+{
+  return (int)*param_2;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gRlVOXzBjMDJmYzE0IEAgMHhjMDJmYzE0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwMmZjMTQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I2OwogIHVuZGVmaW5lZDQgdW5hZmZfcjc7CiAgCiAgc29mdHdhcmVfYmtwdCgweDNkKTsKICAqKGludCAqKXBhcmFtXzMgPSBwYXJhbV8zOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8zICsgNCkgPSB1bmFmZl9yNDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMyArIDgpID0gdW5hZmZfcjU7CiAgKihpbnQgKikocGFyYW1fMyArIDB4YykgPSB1bmFmZl9yNiArIC0weGMwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8zICsgMHgxMCkgPSB1bmFmZl9yNzsKICByZXR1cm47Cn0KCgo=
+// FUN_0c02fc14 @ 0xc02fc14  (FUN_0c3a2658)
+
+void FUN_0c02fc14(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 unaff_r4;
+  undefined4 unaff_r5;
+  int unaff_r6;
+  undefined4 unaff_r7;
+  
+  software_bkpt(0x3d);
+  *(int *)param_3 = param_3;
+  *(undefined4 *)(param_3 + 4) = unaff_r4;
+  *(undefined4 *)(param_3 + 8) = unaff_r5;
+  *(int *)(param_3 + 0xc) = unaff_r6 + -0xc0;
+  *(undefined4 *)(param_3 + 0x10) = unaff_r7;
+  return;
+}
+
+

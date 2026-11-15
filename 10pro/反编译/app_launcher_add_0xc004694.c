@@ -1,1 +1,23 @@
-Ly8gYXBwX2xhdW5jaGVyX2FkZCBAIDB4YzAwNDY5NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYXBwX2xhdW5jaGVyX2FkZCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgCiAgdVZhcjMgPSBmdW5jXzB4MGMwMDQyNTAoKTsKICBpVmFyMSA9ICooaW50ICopKChpbnQpdVZhcjMgKiA0ICsgMHgyMDA5ZDhmMCk7CiAgdVZhcjIgPSAqKHVpbnQgKikoaVZhcjEgKyAweDQwKTsKICBpZiAoKGludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSA9PSAwKSB7CiAgICB1VmFyMiA9IHVWYXIyICYgMHhmZmZmZmZmMzsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IHVWYXIyIHwgMHhjOwogIH0KICAqKHVpbnQgKikoaVZhcjEgKyAweDQwKSA9IHVWYXIyOwogIHJldHVybjsKfQoKCg==
+// app_launcher_add @ 0xc004694  (FUN_0c3a2658)
+
+void app_launcher_add(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined8 uVar3;
+  
+  uVar3 = func_0x0c004250();
+  iVar1 = *(int *)((int)uVar3 * 4 + 0x2009d8f0);
+  uVar2 = *(uint *)(iVar1 + 0x40);
+  if ((int)((ulonglong)uVar3 >> 0x20) == 0) {
+    uVar2 = uVar2 & 0xfffffff3;
+  }
+  else {
+    uVar2 = uVar2 | 0xc;
+  }
+  *(uint *)(iVar1 + 0x40) = uVar2;
+  return;
+}
+
+

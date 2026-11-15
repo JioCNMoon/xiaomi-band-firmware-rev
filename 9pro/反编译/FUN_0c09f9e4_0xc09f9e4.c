@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDlmOWU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5ZjllNChpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM0ODQ2NTQoKTsKICBmdW5jXzB4MGM0ODQ2NTQocGFyYW1fMSArIDB4Yyk7CiAgZnVuY18weDBjNDg0NjU0KHBhcmFtXzEgKyAweDE4KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc09f9e4  (thumb)
+
+void FUN_0c09f9e4(int param_1)
+
+{
+  func_0x0c484654();
+  func_0x0c484654(param_1 + 0xc);
+  func_0x0c484654(param_1 + 0x18);
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gbHVhX3ZpYnJhdG9yX3N0YXJ0IEAgMHhjNTY5NTY4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdWFfdmlicmF0b3Jfc3RhcnQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ4IHVWYXIxOwogIGludCBpU3RhY2tfMjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMxMzE2NjQoMCk7CiAgaVN0YWNrXzI0ID0gcGFyYW1fMSArIDE7CiAgdVN0YWNrXzIwID0gcGFyYW1fMjsKICB1U3RhY2tfMWMgPSBwYXJhbV8zOwogIGZ1bmNfMHgwYzllNDQ3YygweDIzLCZpU3RhY2tfMjQsKGludCl1VmFyMSwoaW50KSgodWxvbmdsb25nKXVWYXIxID4+IDB4MjApLDAsJmlTdGFja18yNCwzKTsKICByZXR1cm47Cn0KCgo=
+// lua_vibrator_start @ 0xc569568  (FUN_0c3a2658)
+
+void lua_vibrator_start(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined8 uVar1;
+  int iStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  uVar1 = func_0x0c131664(0);
+  iStack_24 = param_1 + 1;
+  uStack_20 = param_2;
+  uStack_1c = param_3;
+  func_0x0c9e447c(0x23,&iStack_24,(int)uVar1,(int)((ulonglong)uVar1 >> 0x20),0,&iStack_24,3);
+  return;
+}
+
+

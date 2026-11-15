@@ -1,1 +1,10 @@
-Ly8gc2NyZWVuX3Nlc3Npb25fc2V0X2Z1bGxfcG93ZXIgQCAweGMxMzk5NzIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNjcmVlbl9zZXNzaW9uX3NldF9mdWxsX3Bvd2VyKHZvaWQpCgp7CiAgZnVuY18weDBjMTQwYTgwKCk7CiAgcmV0dXJuOwp9CgoK
+// screen_session_set_full_power @ 0xc139972  (FUN_0c3a2658)
+
+void screen_session_set_full_power(void)
+
+{
+  func_0x0c140a80();
+  return;
+}
+
+

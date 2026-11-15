@@ -1,1 +1,36 @@
-Ly8gaGFuZGxlX3JlbW92ZV93b3JsZF9jbG9ja19jYiBAIDB4YzAxMjgxMCAgKEZVTl8wYzNhMjY1OCkKCmludCBoYW5kbGVfcmVtb3ZlX3dvcmxkX2Nsb2NrX2NiKGludCBwYXJhbV8xLGNoYXIgKnBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgYm9vbCBiVmFyNDsKICAKICBpVmFyMyA9IHBhcmFtXzE7CiAgaWYgKCgqcGFyYW1fMiA9PSAnXHgwMScpICYmIChwYXJhbV8yWzB4Y10gPT0gJ1x4MDEnKSkgewogICAgaVZhcjMgPSBwYXJhbV8xICsgLTE7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDgpID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDE0KTsKICAgIGlWYXIxID0gcGFyYW1fMSAqIDB4YyArIC0weDE4OwogICAgaWYgKHBhcmFtXzEgPCAyKSB7CiAgICAgIGlWYXIxID0gMDsKICAgIH0KICAgIGZ1bmNfMHgwYzAwMjVmYyhwYXJhbV8yICsgMHhjLHBhcmFtXzIgKyAweDE4LGlWYXIxLCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgxNCkscGFyYW1fNCk7CiAgfQogIGlWYXIxID0gaVZhcjMgKiAweGM7CiAgaWYgKHBhcmFtXzJbaVZhcjEgKyAtMHgxOF0gPT0gJ1x4MDEnKSB7CiAgICB1VmFyMiA9ICh1aW50KShieXRlKXBhcmFtXzJbaVZhcjEgKyAtMHhjXTsKICAgIGJWYXI0ID0gdVZhcjIgPT0gMTsKICAgIGlmIChiVmFyNCkgewogICAgICB1VmFyMiA9ICoodWludCAqKShwYXJhbV8yICsgaVZhcjEgKyAtNCk7CiAgICAgIGlWYXIzID0gaVZhcjMgKyAtMTsKICAgIH0KICAgIGlmIChiVmFyNCkgewogICAgICAqKHVpbnQgKikocGFyYW1fMiArIGlWYXIxICsgLTB4MTApID0gdVZhcjI7CiAgICB9CiAgfQogIHJldHVybiBpVmFyMzsKfQoKCg==
+// handle_remove_world_clock_cb @ 0xc012810  (FUN_0c3a2658)
+
+int handle_remove_world_clock_cb(int param_1,char *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  bool bVar4;
+  
+  iVar3 = param_1;
+  if ((*param_2 == '\x01') && (param_2[0xc] == '\x01')) {
+    iVar3 = param_1 + -1;
+    *(undefined4 *)(param_2 + 8) = *(undefined4 *)(param_2 + 0x14);
+    iVar1 = param_1 * 0xc + -0x18;
+    if (param_1 < 2) {
+      iVar1 = 0;
+    }
+    func_0x0c0025fc(param_2 + 0xc,param_2 + 0x18,iVar1,*(undefined4 *)(param_2 + 0x14),param_4);
+  }
+  iVar1 = iVar3 * 0xc;
+  if (param_2[iVar1 + -0x18] == '\x01') {
+    uVar2 = (uint)(byte)param_2[iVar1 + -0xc];
+    bVar4 = uVar2 == 1;
+    if (bVar4) {
+      uVar2 = *(uint *)(param_2 + iVar1 + -4);
+      iVar3 = iVar3 + -1;
+    }
+    if (bVar4) {
+      *(uint *)(param_2 + iVar1 + -0x10) = uVar2;
+    }
+  }
+  return iVar3;
+}
+
+

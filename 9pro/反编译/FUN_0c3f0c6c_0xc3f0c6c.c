@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjM2YwYzZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNmMGM2YyhpbnQgKnBhcmFtXzEpCgp7CiAgaWYgKCpwYXJhbV8xICE9IDApIHsKICAgIGZ1bmNfMHgwYzE3ZmRhYygpOwogICAgKnBhcmFtXzEgPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3f0c6c  (thumb)
+
+void FUN_0c3f0c6c(int *param_1)
+
+{
+  if (*param_1 != 0) {
+    func_0x0c17fdac();
+    *param_1 = 0;
+  }
+  return;
+}
+
+

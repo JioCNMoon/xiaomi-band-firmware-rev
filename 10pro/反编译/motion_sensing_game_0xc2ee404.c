@@ -1,1 +1,10 @@
-Ly8gbW90aW9uX3NlbnNpbmdfZ2FtZSBAIDB4YzJlZTQwNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbW90aW9uX3NlbnNpbmdfZ2FtZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIEZVTl8wYzJlZTNhNChwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// motion_sensing_game @ 0xc2ee404  (FUN_0c3a2658)
+
+void motion_sensing_game(undefined4 param_1,undefined4 param_2)
+
+{
+  FUN_0c2ee3a4(param_2);
+  return;
+}
+
+

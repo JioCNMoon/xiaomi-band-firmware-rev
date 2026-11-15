@@ -1,1 +1,12 @@
-Ly8gc2Nyb2xsX3RvX3ZpZXdfcmVjdXJzaXZlIEAgMHhjN2Q2Y2Y0ICAoRlVOXzBjM2EyNjU4KQoKYm9vbCBzY3JvbGxfdG9fdmlld19yZWN1cnNpdmUodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxYzU3M2MoKTsKICByZXR1cm4gaVZhcjEgPT0gMDsKfQoKCg==
+// scroll_to_view_recursive @ 0xc7d6cf4  (FUN_0c3a2658)
+
+bool scroll_to_view_recursive(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c1c573c();
+  return iVar1 == 0;
+}
+
+

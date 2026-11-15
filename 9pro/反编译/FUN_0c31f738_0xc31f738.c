@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMzFmNzM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxZjczOCh2b2lkKQoKewogIHVzaG9ydCB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgCiAgdVZhcjEgPSAqKHVzaG9ydCAqKSgqcGlSYW0yMDBkNGVhYyArIDB4NDgpOwogIHVWYXIyID0gdVZhcjEgJiAweDEwMDsKICB1VmFyMyA9IHVWYXIyOwogIGlmICgodVZhcjEgJiAweDEwMCkgIT0gMCkgewogICAgaWYgKChpbnQpKCh1aW50KXVWYXIxIDw8IDB4MTYpIDwgMCkgewogICAgICByZXR1cm47CiAgICB9CiAgICB1VmFyMiA9IDI7CiAgICB1VmFyMyA9IDE7CiAgfQogIGZ1bmNfMHgwYzMxMGMzNCh1VmFyMyx1VmFyMyx1VmFyMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc31f738  (thumb)
+
+void FUN_0c31f738(void)
+
+{
+  ushort uVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar1 = *(ushort *)(*piRam200d4eac + 0x48);
+  uVar2 = uVar1 & 0x100;
+  uVar3 = uVar2;
+  if ((uVar1 & 0x100) != 0) {
+    if ((int)((uint)uVar1 << 0x16) < 0) {
+      return;
+    }
+    uVar2 = 2;
+    uVar3 = 1;
+  }
+  func_0x0c310c34(uVar3,uVar3,uVar2);
+  return;
+}
+
+

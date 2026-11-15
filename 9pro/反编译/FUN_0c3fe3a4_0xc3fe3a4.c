@@ -1,1 +1,55 @@
-Ly8gIEAgMHhjM2ZlM2E0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjM2ZlM2E0KGNoYXIgKnBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVpbnQgdVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIGludCBpVmFyNDsKICBpbnQgaVZhcjU7CiAgaW50IHVuYWZmX3I3OwogIAogIHdoaWxlKCB0cnVlICkgewogICAgKihpbnQgKikoKGludClyZWdpc3RlcjB4MDAwMDAwNTQgKyAweDI5NCkgPSB1bmFmZl9yNDsKICAgIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopKChpbnQpcmVnaXN0ZXIweDAwMDAwMDU0ICsgMHgxYWMpOwogICAgaWYgKFNCT1JST1c0KHVuYWZmX3I3LDB4ZTIpKSB7CiAgICAgICooaW50ICopKHBhcmFtXzEgKyAweDQ4KSA9IHBhcmFtXzQ7CiAgICAgIGlWYXI0ID0gKihpbnQgKikoKGludClyZWdpc3RlcjB4MDAwMDAwNTQgKyAweDE2Yyk7CiAgICAgIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKChpbnQpcmVnaXN0ZXIweDAwMDAwMDU0ICsgMHgxN2MpOwogICAgICBpVmFyNSA9ICooaW50ICopKChpbnQpcmVnaXN0ZXIweDAwMDAwMDU0ICsgMHgxODApOwogICAgICAqKGludCAqKSgqKGludCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIDB4MTc0KSArIDB4MTQpID0gaVZhcjU7CiAgICAgICooY2hhciAqKilyZWdpc3RlcjB4MDAwMDAwNTQgPSBwYXJhbV8xOwogICAgICAqKHNob3J0ICopKGlWYXI1ICsgLTB4MWE1KSA9IChzaG9ydCl1VmFyMjsKICAgICAgKihjaGFyICopKGlWYXI0ICsgMHhjKSA9IChjaGFyKXVWYXIyOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICAgICAgaGFsdF9iYWRkYXRhKCk7CiAgICB9CiAgICAqKGNoYXIgKiopcmVnaXN0ZXIweDAwMDAwMDU0ID0gcGFyYW1fMTsKICAgIGlWYXI0ID0gKihpbnQgKikoKGludClyZWdpc3RlcjB4MDAwMDAwNTQgKyAweDg4KTsKICAgIHVWYXIxID0gKHVpbnQpKihieXRlICopKGlWYXI0ICsgMHgxZSk7CiAgICAqKih1aW50ICoqKSgoaW50KXB1VmFyMyArIHVWYXIxKSA9IHVWYXIxOwogICAgaVZhcjQgPSBpVmFyNCArIHBhcmFtXzIgKyAtMHgxNjQ7CiAgICBpZiAoaVZhcjQgPCAwKSB7CiAgICAgIHVWYXIxID0gKih1aW50ICopKChpbnQpcmVnaXN0ZXIweDAwMDAwMDU0ICsgMHgxYjApOwogICAgICBwdVZhcjMgPSAqKHVuZGVmaW5lZDQgKiopKChpbnQpcmVnaXN0ZXIweDAwMDAwMDU0ICsgMHgxYjQpOwogICAgICBpVmFyNCA9ICooaW50ICopKChpbnQpcmVnaXN0ZXIweDAwMDAwMDU0ICsgMHgxYjgpICsgLTB4ZWY7CiAgICB9CiAgICByZWdpc3RlcjB4MDAwMDAwNTQgPSAoQkFEU1BBQ0VCQVNFICopKCh1aW50KXBhcmFtXzEgJiAweGU5MDAwMDAwKTsKICAgICooY2hhciAqKSgoaW50KXBhcmFtXzEgPj4gMHgyMCkgPSAoY2hhcikoKGludClwYXJhbV8xID4+IDB4MWYpOwogICAgcGFyYW1fNCA9IHVWYXIxICsgMHg5OTsKICAgIHBhcmFtXzIgPSAoaW50KSooY2hhciAqKSgqKGludCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIDB4MjY0KSAqIDIpOwogICAgdW5hZmZfcjQgPSBpVmFyNCArIC0weDU1NzsKICAgIHVuYWZmX3I3ID0gaVZhcjQgKyAtMHg2MWM7CiAgICBpZiAoaVZhcjQgLSAweDU1YlUgPCAweGMxIHx8IHVuYWZmX3I3ID09IDApIGJyZWFrOwogICAgKihzaG9ydCAqKSgoaW50KSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIDB4MWI4KSAqIDIpID0gKHNob3J0KXB1VmFyMzsKICAgIHBhcmFtXzEgPSAoY2hhciAqKSgoaW50KXBhcmFtXzEgPj4gMHgyMCk7CiAgfQogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc3fe3a4  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c3fe3a4(char *param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  uint uVar1;
+  int unaff_r4;
+  undefined4 uVar2;
+  undefined4 *puVar3;
+  int iVar4;
+  int iVar5;
+  int unaff_r7;
+  
+  while( true ) {
+    *(int *)((int)register0x00000054 + 0x294) = unaff_r4;
+    puVar3 = (undefined4 *)((int)register0x00000054 + 0x1ac);
+    if (SBORROW4(unaff_r7,0xe2)) {
+      *(int *)(param_1 + 0x48) = param_4;
+      iVar4 = *(int *)((int)register0x00000054 + 0x16c);
+      uVar2 = *(undefined4 *)((int)register0x00000054 + 0x17c);
+      iVar5 = *(int *)((int)register0x00000054 + 0x180);
+      *(int *)(*(int *)((int)register0x00000054 + 0x174) + 0x14) = iVar5;
+      *(char **)register0x00000054 = param_1;
+      *(short *)(iVar5 + -0x1a5) = (short)uVar2;
+      *(char *)(iVar4 + 0xc) = (char)uVar2;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+      halt_baddata();
+    }
+    *(char **)register0x00000054 = param_1;
+    iVar4 = *(int *)((int)register0x00000054 + 0x88);
+    uVar1 = (uint)*(byte *)(iVar4 + 0x1e);
+    **(uint **)((int)puVar3 + uVar1) = uVar1;
+    iVar4 = iVar4 + param_2 + -0x164;
+    if (iVar4 < 0) {
+      uVar1 = *(uint *)((int)register0x00000054 + 0x1b0);
+      puVar3 = *(undefined4 **)((int)register0x00000054 + 0x1b4);
+      iVar4 = *(int *)((int)register0x00000054 + 0x1b8) + -0xef;
+    }
+    register0x00000054 = (BADSPACEBASE *)((uint)param_1 & 0xe9000000);
+    *(char *)((int)param_1 >> 0x20) = (char)((int)param_1 >> 0x1f);
+    param_4 = uVar1 + 0x99;
+    param_2 = (int)*(char *)(*(int *)((int)register0x00000054 + 0x264) * 2);
+    unaff_r4 = iVar4 + -0x557;
+    unaff_r7 = iVar4 + -0x61c;
+    if (iVar4 - 0x55bU < 0xc1 || unaff_r7 == 0) break;
+    *(short *)((int)((int)register0x00000054 + 0x1b8) * 2) = (short)puVar3;
+    param_1 = (char *)((int)param_1 >> 0x20);
+  }
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

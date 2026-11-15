@@ -1,1 +1,10 @@
-Ly8gZ2V0X2J0bl90ZXh0IEAgMHhjN2Q2ZjI4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnZXRfYnRuX3RleHQodm9pZCkKCnsKICBmdW5jXzB4MGMyMTM2OGMoKTsKICByZXR1cm47Cn0KCgo=
+// get_btn_text @ 0xc7d6f28  (FUN_0c3a2658)
+
+void get_btn_text(void)
+
+{
+  func_0x0c21368c();
+  return;
+}
+
+

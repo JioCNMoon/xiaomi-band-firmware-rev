@@ -1,1 +1,10 @@
-Ly8gc2Vuc29yX3BtMXAwIEAgMHhjNDAxYWE0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzZW5zb3JfcG0xcDAodm9pZCkKCnsKICBmdW5jXzB4MGM5ODE1MWMoKTsKICByZXR1cm47Cn0KCgo=
+// sensor_pm1p0 @ 0xc401aa4  (FUN_0c3a2658)
+
+void sensor_pm1p0(void)
+
+{
+  func_0x0c98151c();
+  return;
+}
+
+

@@ -1,1 +1,52 @@
-Ly8gYnRkcnZfZnVuY3Rpb25fcGF0Y2hfaW5pdF9jb21tb24gQCAweGM2ODhkZDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJ0ZHJ2X2Z1bmN0aW9uX3BhdGNoX2luaXRfY29tbW9uKHZvaWQpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgCiAgcGlWYXIxID0gKGludCAqKWZ1bmNfMHgwYzY4OGU4MCgpOwogIGlWYXIyID0gKnBpVmFyMTsKICBpZiAoaVZhcjIgIT0gMCkgewogICAgaWYgKCgoKCgqKGNoYXIgKikoaVZhcjIgKyAweDIwKSAhPSAnRycpIHx8ICgqKGNoYXIgKikoaVZhcjIgKyAweDIxKSAhPSAnTicpKSB8fAogICAgICAgICAoKihjaGFyICopKGlWYXIyICsgMHgyMikgIT0gJ1UnKSkgfHwKICAgICAgICAoKCooY2hhciAqKShpVmFyMiArIDB4MjMpICE9ICdDJyB8fCAoKihjaGFyICopKGlWYXIyICsgMHgyNCkgIT0gJ0MnKSkpKSB8fAogICAgICAgKCgqKGNoYXIgKikoaVZhcjIgKyAweDI1KSAhPSAnKycgfHwKICAgICAgICAoKCooY2hhciAqKShpVmFyMiArIDB4MjYpICE9ICcrJyB8fCAoMSA8ICooYnl0ZSAqKShpVmFyMiArIDB4MjcpKSkpKSkpIHsKICAgICAgKnBpVmFyMSA9IDA7CkxBQl8wYzY3ZWZiYzoKICAgICAgaWYgKCooY29kZSAqKikoaVZhcjIgKyAweDI4KSAhPSAoY29kZSAqKTB4MCkgewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCByZWNvdmVyIGp1bXB0YWJsZSBhdCAweDBjNjdlZmM0LiBUb28gbWFueSBicmFuY2hlcyAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICAgICAgICgqKihjb2RlICoqKShpVmFyMiArIDB4MjgpKSgxLGlWYXIyICsgMHgyMCk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIHJldHVybjsKICAgIH0KICAgIGlWYXIzID0gKihpbnQgKikoaVZhcjIgKyAweDE0KTsKICAgIGlmIChpVmFyMyA8IDApIHsKICAgICAgaVZhcjQgPSBpVmFyMyArIDE7CiAgICAgIGlmIChpVmFyNCA9PSAwKSB7CiAgICAgICAgKnBpVmFyMSA9ICooaW50ICopKGlWYXIyICsgMHgxMCk7CiAgICAgIH0KICAgIH0KICAgIGVsc2UgewogICAgICBpVmFyNCA9IGlWYXIzICsgLTE7CiAgICAgIGlmIChpVmFyNCA9PSAwKSB7CiAgICAgICAgKnBpVmFyMSA9ICooaW50ICopKGlWYXIyICsgMHgxMCk7CiAgICAgICAgZ290byBMQUJfMGM2N2VmYmM7CiAgICAgIH0KICAgICAgaWYgKGlWYXIzID09IDApIHsKICAgICAgICBmdW5jXzB4MGM2ODk0NTgoKTsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgIH0KICAgICooaW50ICopKGlWYXIyICsgMHgxNCkgPSBpVmFyNDsKICB9CiAgcmV0dXJuOwp9CgoK
+// btdrv_function_patch_init_common @ 0xc688dd0  (FUN_0c3a2658)
+
+void btdrv_function_patch_init_common(void)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  piVar1 = (int *)func_0x0c688e80();
+  iVar2 = *piVar1;
+  if (iVar2 != 0) {
+    if (((((*(char *)(iVar2 + 0x20) != 'G') || (*(char *)(iVar2 + 0x21) != 'N')) ||
+         (*(char *)(iVar2 + 0x22) != 'U')) ||
+        ((*(char *)(iVar2 + 0x23) != 'C' || (*(char *)(iVar2 + 0x24) != 'C')))) ||
+       ((*(char *)(iVar2 + 0x25) != '+' ||
+        ((*(char *)(iVar2 + 0x26) != '+' || (1 < *(byte *)(iVar2 + 0x27))))))) {
+      *piVar1 = 0;
+LAB_0c67efbc:
+      if (*(code **)(iVar2 + 0x28) != (code *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x0c67efc4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        (**(code **)(iVar2 + 0x28))(1,iVar2 + 0x20);
+        return;
+      }
+      return;
+    }
+    iVar3 = *(int *)(iVar2 + 0x14);
+    if (iVar3 < 0) {
+      iVar4 = iVar3 + 1;
+      if (iVar4 == 0) {
+        *piVar1 = *(int *)(iVar2 + 0x10);
+      }
+    }
+    else {
+      iVar4 = iVar3 + -1;
+      if (iVar4 == 0) {
+        *piVar1 = *(int *)(iVar2 + 0x10);
+        goto LAB_0c67efbc;
+      }
+      if (iVar3 == 0) {
+        func_0x0c689458();
+        return;
+      }
+    }
+    *(int *)(iVar2 + 0x14) = iVar4;
+  }
+  return;
+}
+
+

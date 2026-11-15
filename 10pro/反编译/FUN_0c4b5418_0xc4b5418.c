@@ -1,1 +1,12 @@
-Ly8gRlVOXzBjNGI1NDE4IEAgMHhjNGI1NDE4ICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzRiNTQxOCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzNmZjJmYygpOwogIHJldHVybiBpVmFyMSArIDB4YTA7Cn0KCgo=
+// FUN_0c4b5418 @ 0xc4b5418  (FUN_0c3a2658)
+
+int FUN_0c4b5418(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c3ff2fc();
+  return iVar1 + 0xa0;
+}
+
+

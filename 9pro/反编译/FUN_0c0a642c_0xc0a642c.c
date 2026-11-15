@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMGE2NDJjICAodGh1bWIpCgp1aW50IEZVTl8wYzBhNjQyYyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgdVZhcjEgPSBsdl9vYmpfY2xhc3NfY3JlYXRlX29iaigpOwogIHVWYXIxID0gKHVWYXIxICYgMHhmZikgPDwgOCB8IHVWYXIxID4+IDggJiAweGZmOwogIGlmIChwYXJhbV8yID09IDEpIHsKICAgIGlWYXIyID0gMHgyMDI7CiAgICBpZiAodVZhcjEgIT0gMHhmZWZmKSB7CiAgICAgIGlWYXIyID0gMHgyMDE7CiAgICB9CiAgICB1VmFyMSA9IChpVmFyMiAtIHVWYXIxKSAtIDEgJiAweGZmZmY7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc0a642c  (thumb)
+
+uint FUN_0c0a642c(undefined4 param_1,int param_2)
+
+{
+  uint uVar1;
+  int iVar2;
+  
+  uVar1 = lv_obj_class_create_obj();
+  uVar1 = (uVar1 & 0xff) << 8 | uVar1 >> 8 & 0xff;
+  if (param_2 == 1) {
+    iVar2 = 0x202;
+    if (uVar1 != 0xfeff) {
+      iVar2 = 0x201;
+    }
+    uVar1 = (iVar2 - uVar1) - 1 & 0xffff;
+  }
+  return uVar1;
+}
+
+

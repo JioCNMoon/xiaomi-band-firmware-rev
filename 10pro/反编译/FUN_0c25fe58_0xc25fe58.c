@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjMjVmZTU4IEAgMHhjMjVmZTU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyNWZlNTgoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgKnBhcmFtXzMsdW5kZWZpbmVkNCAqcGFyYW1fNCx1bmRlZmluZWQ0ICpwYXJhbV81KQoKewogIGlmICgtMSA8IChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHgxNCkgPDwgMHgxZikpIHsKICAgICpwYXJhbV8zID0gKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweGMpICsgMHg3OCk7CiAgICAqcGFyYW1fNCA9ICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgMHhjKSArIDB4OWMpOwogICAgKnBhcmFtXzUgPSAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4YykgKyAweDgwKTsKICAgIHJldHVybjsKICB9CiAgKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDQpICsgMHgxOCkpKCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c25fe58 @ 0xc25fe58  (FUN_0c3a2658)
+
+void FUN_0c25fe58(int param_1,undefined4 param_2,undefined4 *param_3,undefined4 *param_4,undefined4 *param_5)
+
+{
+  if (-1 < (int)((uint)*(byte *)(param_1 + 0x14) << 0x1f)) {
+    *param_3 = *(undefined4 *)(*(int *)(param_1 + 0xc) + 0x78);
+    *param_4 = *(undefined4 *)(*(int *)(param_1 + 0xc) + 0x9c);
+    *param_5 = *(undefined4 *)(*(int *)(param_1 + 0xc) + 0x80);
+    return;
+  }
+  (**(code **)(**(int **)(param_1 + 4) + 0x18))();
+  return;
+}
+
+

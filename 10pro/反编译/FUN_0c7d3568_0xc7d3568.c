@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjN2QzNTY4IEAgMHhjN2QzNTY4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3ZDM1Njgodm9pZCkKCnsKICBzdGF0ZV9jaGFuZ2VkX2NiKDgsMHgyY2RhNGE0Yyk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c7d3568 @ 0xc7d3568  (FUN_0c3a2658)
+
+void FUN_0c7d3568(void)
+
+{
+  state_changed_cb(8,0x2cda4a4c);
+  return;
+}
+
+

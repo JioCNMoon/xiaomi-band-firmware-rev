@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMWJlYTE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiZWExNChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgYnl0ZSBiVmFyMTsKICBib29sIGJWYXIyOwogIAogIG9uX2NyZWF0ZSgpOwogIGJWYXIxID0gKihieXRlICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MTkpOwogIGJWYXIyID0gKGJWYXIxICYgMHhmKSAhPSBwYXJhbV8yOwogIGlmIChiVmFyMikgewogICAgYlZhcjEgPSBiVmFyMSAmIDB4ZjAgfCAoYnl0ZSlwYXJhbV8yICYgMHhmOwogIH0KICBpZiAoYlZhcjIpIHsKICAgICooYnl0ZSAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDE5KSA9IGJWYXIxOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc1bea14  (thumb)
+
+void FUN_0c1bea14(int param_1,uint param_2)
+
+{
+  byte bVar1;
+  bool bVar2;
+  
+  on_create();
+  bVar1 = *(byte *)(*(int *)(param_1 + 8) + 0x19);
+  bVar2 = (bVar1 & 0xf) != param_2;
+  if (bVar2) {
+    bVar1 = bVar1 & 0xf0 | (byte)param_2 & 0xf;
+  }
+  if (bVar2) {
+    *(byte *)(*(int *)(param_1 + 8) + 0x19) = bVar1;
+  }
+  return;
+}
+
+

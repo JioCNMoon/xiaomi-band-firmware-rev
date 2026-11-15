@@ -1,1 +1,16 @@
-Ly8gb25fZXZlbnQgQCAweGM3ZWI1MjQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogb25fZXZlbnQodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgCiAgcHVWYXIxID0gcGFyYW1fMSArIC0yOwogICpwYXJhbV8xID0gMHgyY2RhNmNkYzsKICBwYXJhbV8xWy0yXSA9IDB4MmNkYTZjNzQ7CiAgZnVuY18weDBjN2UyMTg0KHB1VmFyMSk7CiAgZnVuY18weDBjNjg4ODY0KHB1VmFyMSwweDE4OCk7CiAgcmV0dXJuIHB1VmFyMTsKfQoKCg==
+// on_event @ 0xc7eb524  (FUN_0c3a2658)
+
+undefined4 * on_event(undefined4 *param_1)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = param_1 + -2;
+  *param_1 = 0x2cda6cdc;
+  param_1[-2] = 0x2cda6c74;
+  func_0x0c7e2184(puVar1);
+  func_0x0c688864(puVar1,0x188);
+  return puVar1;
+}
+
+

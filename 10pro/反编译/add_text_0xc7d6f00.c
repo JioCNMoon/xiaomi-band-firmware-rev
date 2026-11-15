@@ -1,1 +1,10 @@
-Ly8gYWRkX3RleHQgQCAweGM3ZDZmMDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFkZF90ZXh0KHZvaWQpCgp7CiAgZnVuY18weDBjMWUwNDg4KCk7CiAgcmV0dXJuOwp9CgoK
+// add_text @ 0xc7d6f00  (FUN_0c3a2658)
+
+void add_text(void)
+
+{
+  func_0x0c1e0488();
+  return;
+}
+
+

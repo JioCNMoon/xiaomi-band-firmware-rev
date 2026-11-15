@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMTdmZTE2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzE3ZmUxNihpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgY29kZSAqcGNWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMiA9ICpwYXJhbV8xOwogIHBjVmFyMSA9ICooY29kZSAqKikoKiooaW50ICoqKShpVmFyMiArIDB4NjApICsgMHgzOCk7CiAgKCpwY1ZhcjEpKCooaW50ICoqKShpVmFyMiArIDB4NjApLGlWYXIyLHBhcmFtXzMscGNWYXIxLHBhcmFtXzQpOwogICgqKihjb2RlICoqKSgqKihpbnQgKiopKGlWYXIyICsgMHg2MCkgKyAweDVjKSkoKTsKICAoKiooY29kZSAqKikoKiooaW50ICoqKShpVmFyMiArIDB4NjApICsgMHg2MCkpKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc17fe16  (thumb)
+
+void FUN_0c17fe16(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  code *pcVar1;
+  int iVar2;
+  
+  iVar2 = *param_1;
+  pcVar1 = *(code **)(**(int **)(iVar2 + 0x60) + 0x38);
+  (*pcVar1)(*(int **)(iVar2 + 0x60),iVar2,param_3,pcVar1,param_4);
+  (**(code **)(**(int **)(iVar2 + 0x60) + 0x5c))();
+  (**(code **)(**(int **)(iVar2 + 0x60) + 0x60))();
+  return;
+}
+
+

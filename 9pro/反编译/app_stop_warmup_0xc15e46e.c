@@ -1,1 +1,10 @@
-Ly8gYXBwX3N0b3Bfd2FybXVwIEAgMHhjMTVlNDZlICAodGh1bWIpCgp2b2lkIGFwcF9zdG9wX3dhcm11cCh2b2lkKQoKewogIHNwb3J0c19wYWdlX21vbnRpb25fcmVjb3JkaW5nKCk7CiAgcmV0dXJuOwp9CgoK
+// app_stop_warmup @ 0xc15e46e  (thumb)
+
+void app_stop_warmup(void)
+
+{
+  sports_page_montion_recording();
+  return;
+}
+
+

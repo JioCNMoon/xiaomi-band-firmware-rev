@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGZiYjFlICAodGh1bWIpCgp1bmRlZmluZWQ0IHRodW5rX0ZVTl8wYzUwMDM0YyhpbnQgcGFyYW1fMSkKCnsKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDQpICE9IDApIHsKICAgIHJldHVybiAqKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgOCk7CiAgfQogIHJldHVybiAwOwp9CgoK
+//  @ 0xc4fbb1e  (thumb)
+
+undefined4 thunk_FUN_0c50034c(int param_1)
+
+{
+  if (*(int *)(param_1 + 4) != 0) {
+    return **(undefined4 **)(param_1 + 8);
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMzI3YzRlICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyN2M0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCAqcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgY2hhciAqcGNWYXI0OwogIAogIGlWYXIzID0gKnBhcmFtXzM7CiAgaVZhcjEgPSBGVU5fMGMzMjczZDgoaVZhcjMpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBwY1ZhcjQgPSAqKGNoYXIgKiopKGlWYXIxICsgOCk7CiAgICBpZiAoKnBjVmFyNCA9PSAnXHgwMicpIHsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGMwNzExNzAoOSk7CiAgICAgIGZ1bmNfMHgwYzQzNDlmMChpVmFyMixpVmFyMyw4KTsKICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgOCkgPSAwOwogICAgICBmdW5jXzB4MGMzMzU0MDgoaVZhcjIpOwogICAgfQogICAgZWxzZSBpZiAoKnBjVmFyNCA9PSAnXHgwMycpIHsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGMwNzExNzAoMHgxOSk7CiAgICAgIGZ1bmNfMHgwYzQzNDlmMChpVmFyMixpVmFyMyw4KTsKICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgOCkgPSAwOwogICAgICBmdW5jXzB4MGMzMzUzZTQoaVZhcjIpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGZ1bmNfMHgwYzMxMDRmMCgqKHVuZGVmaW5lZDIgKikoaVZhcjMgKyAweGMpKTsKICAgIH0KICAgIHBjVmFyNFs0XSA9ICdcMCc7CiAgICBwY1ZhcjRbNV0gPSAnXDAnOwogICAgcGNWYXI0WzZdID0gJ1wwJzsKICAgIHBjVmFyNFs3XSA9ICdcMCc7CiAgICBtYXBXaWRnZXRUcmVlKDQsaVZhcjMsaVZhcjEsMCxwYXJhbV80KTsKICB9CiAgZnVuY18weDBjMDcwNzkwKHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc327c4e  (thumb)
+
+void FUN_0c327c4e(undefined4 param_1,undefined4 param_2,int *param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  char *pcVar4;
+  
+  iVar3 = *param_3;
+  iVar1 = FUN_0c3273d8(iVar3);
+  if (iVar1 != 0) {
+    pcVar4 = *(char **)(iVar1 + 8);
+    if (*pcVar4 == '\x02') {
+      iVar2 = func_0x0c071170(9);
+      func_0x0c4349f0(iVar2,iVar3,8);
+      *(undefined1 *)(iVar2 + 8) = 0;
+      func_0x0c335408(iVar2);
+    }
+    else if (*pcVar4 == '\x03') {
+      iVar2 = func_0x0c071170(0x19);
+      func_0x0c4349f0(iVar2,iVar3,8);
+      *(undefined1 *)(iVar2 + 8) = 0;
+      func_0x0c3353e4(iVar2);
+    }
+    else {
+      func_0x0c3104f0(*(undefined2 *)(iVar3 + 0xc));
+    }
+    pcVar4[4] = '\0';
+    pcVar4[5] = '\0';
+    pcVar4[6] = '\0';
+    pcVar4[7] = '\0';
+    mapWidgetTree(4,iVar3,iVar1,0,param_4);
+  }
+  func_0x0c070790(param_3);
+  return;
+}
+
+

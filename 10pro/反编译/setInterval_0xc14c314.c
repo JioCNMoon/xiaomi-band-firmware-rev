@@ -1,1 +1,12 @@
-Ly8gc2V0SW50ZXJ2YWwgQCAweGMxNGMzMTQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogc2V0SW50ZXJ2YWwodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNjY2EzNmM7CiAgZnVuY18weDBjMTRiY2RjKCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHg1MCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// setInterval @ 0xc14c314  (FUN_0c3a2658)
+
+undefined4 * setInterval(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca36c;
+  func_0x0c14bcdc();
+  func_0x0c688864(param_1,0x50);
+  return param_1;
+}
+
+

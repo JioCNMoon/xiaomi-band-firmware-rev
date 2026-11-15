@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlX3VpIEAgMHhjMTk4MjRlICAodGh1bWIpCgp1bmRlZmluZWQ0IHVwZGF0ZV91aSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMTdmZGFjKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// update_ui @ 0xc19824e  (thumb)
+
+undefined4 update_ui(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZnpqRkQgQCAweGMwZmEwM2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGZ6akZEKHZvaWQpCgp7CiAgZnVuY18weDBjMTQ3MzUwKDB4MjAwYzg0OWMpOwogIHJldHVybjsKfQoKCg==
+// fzjFD @ 0xc0fa03c  (FUN_0c3a2658)
+
+void fzjFD(void)
+
+{
+  func_0x0c147350(0x200c849c);
+  return;
+}
+
+

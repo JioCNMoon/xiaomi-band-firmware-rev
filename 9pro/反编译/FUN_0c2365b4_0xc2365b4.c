@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjM2NWI0ICAodGh1bWIpCgpib29sIEZVTl8wYzIzNjViNCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjNDczZTg4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8zICsgMHg2OCkpOwogIHJldHVybiBpVmFyMSArIC0xID09IHBhcmFtXzI7Cn0KCgo=
+//  @ 0xc2365b4  (thumb)
+
+bool FUN_0c2365b4(undefined4 param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c473e88(*(undefined4 *)(param_3 + 0x68));
+  return iVar1 + -1 == param_2;
+}
+
+

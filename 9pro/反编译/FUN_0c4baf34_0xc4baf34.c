@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjNGJhZjM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiYWYzNChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCxpbnQgcGFyYW1fNSxpbnQgKnBhcmFtXzYpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgc2hvcnQgKnBzVmFyMjsKICBmbG9hdCAqcGZWYXIzOwogIHNob3J0ICpwc1ZhcjQ7CiAgaW50IGlWYXI1OwogIGludCBpVmFyNjsKICB1bmRlZmluZWQ0IHVTdGFja18yYzsKICBpbnQgaVN0YWNrXzI4OwogIAogIGlWYXI2ID0gcGFyYW1fMTsKICB1U3RhY2tfMmMgPSBwYXJhbV8yOwogIGlTdGFja18yOCA9IHBhcmFtXzM7CiAgcHNWYXIyID0gKHNob3J0ICopRlVOXzBjNGI3OGJjKHBhcmFtXzIgPDwgMSk7CiAgdVN0YWNrXzJjID0gQ09OQ0FUMjIoMHgyNSwoc2hvcnQpcGFyYW1fMik7CiAgaVZhcjUgPSAwOwogIEZVTl8wYzRiNzVlNCgmdVN0YWNrXzJjLHBhcmFtXzEscHNWYXIyLDB4MjUsaVZhcjYpOwogIHBzVmFyNCA9IHBzVmFyMjsKICBmb3IgKGlWYXI2ID0gMTsgaVZhcjYgPCBwYXJhbV8yOyBpVmFyNiA9IGlWYXI2ICsgMSkgewogICAgc1ZhcjEgPSBwc1ZhcjRbMV07CiAgICBpZiAoKChzVmFyMSA9PSAwKSB8fAogICAgICAgICgoKCpwc1ZhcjQgPT0gMSAmJiAoc1ZhcjEgPT0gMSkpICYmCiAgICAgICAgIChwZlZhcjMgPSAoZmxvYXQgKikocGFyYW1fMSArIGlWYXI2ICogNCksIHBmVmFyM1stMV0gPT0gKnBmVmFyMykpKSkgJiYKICAgICAgICgocGFyYW1fMyArIDEgPCBpVmFyNiAmJiAoaVZhcjUgPCBwYXJhbV80KSkpKSB7CiAgICAgICooc2hvcnQgKikocGFyYW1fNSArIGlWYXI1ICogMikgPSAoc2hvcnQpaVZhcjY7CiAgICAgIGlWYXI1ID0gKGludCkoc2hvcnQpKChzaG9ydClpVmFyNSArIDEpOwogICAgfQogICAgcHNWYXI0ID0gcHNWYXI0ICsgMTsKICB9CiAgKnBhcmFtXzYgPSBpVmFyNTsKICBmdW5jXzB4MGM0Yjc5NmMocHNWYXIyKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4baf34  (thumb)
+
+void FUN_0c4baf34(int param_1,int param_2,int param_3,int param_4,int param_5,int *param_6)
+
+{
+  short sVar1;
+  short *psVar2;
+  float *pfVar3;
+  short *psVar4;
+  int iVar5;
+  int iVar6;
+  undefined4 uStack_2c;
+  int iStack_28;
+  
+  iVar6 = param_1;
+  uStack_2c = param_2;
+  iStack_28 = param_3;
+  psVar2 = (short *)FUN_0c4b78bc(param_2 << 1);
+  uStack_2c = CONCAT22(0x25,(short)param_2);
+  iVar5 = 0;
+  FUN_0c4b75e4(&uStack_2c,param_1,psVar2,0x25,iVar6);
+  psVar4 = psVar2;
+  for (iVar6 = 1; iVar6 < param_2; iVar6 = iVar6 + 1) {
+    sVar1 = psVar4[1];
+    if (((sVar1 == 0) ||
+        (((*psVar4 == 1 && (sVar1 == 1)) &&
+         (pfVar3 = (float *)(param_1 + iVar6 * 4), pfVar3[-1] == *pfVar3)))) &&
+       ((param_3 + 1 < iVar6 && (iVar5 < param_4)))) {
+      *(short *)(param_5 + iVar5 * 2) = (short)iVar6;
+      iVar5 = (int)(short)((short)iVar5 + 1);
+    }
+    psVar4 = psVar4 + 1;
+  }
+  *param_6 = iVar5;
+  func_0x0c4b796c(psVar2);
+  return;
+}
+
+

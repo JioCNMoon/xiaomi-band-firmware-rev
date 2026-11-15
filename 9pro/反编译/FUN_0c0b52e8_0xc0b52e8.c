@@ -1,1 +1,51 @@
-Ly8gIEAgMHhjMGI1MmU4ICAodGh1bWIpCgp1aW50IEZVTl8wYzBiNTJlOChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1U3RhY2tfMjA7CiAgaW50IGlTdGFja18xYzsKICAKICBpZiAocGFyYW1fMSA8IDApIHsKICAgIGlWYXIyID0gLTE7CiAgICBwYXJhbV8xID0gLXBhcmFtXzE7CiAgfQogIGVsc2UgewogICAgaVZhcjIgPSAxOwogIH0KICBpZiAocGFyYW1fMiA8IDApIHsKICAgIGlWYXIyID0gLWlWYXIyOwogICAgcGFyYW1fMiA9IC1wYXJhbV8yOwogIH0KICBpZiAoKGludClwYXJhbV8zIDwgMCkgewogICAgcGFyYW1fMyA9IC1wYXJhbV8zOwogICAgaVZhcjIgPSAtaVZhcjI7CiAgfQogIGlmIChwYXJhbV8zID09IDApIHsKICAgIHBhcmFtXzMgPSAweDdmZmZmZmZmOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gcGFyYW1fMyA+PiAxOwogICAgaWYgKDB4MWZiNjYgLSAocGFyYW1fMyA+PiAweDExKSA8ICh1aW50KShwYXJhbV8xICsgcGFyYW1fMikpIHsKICAgICAgRlVOXzBjMGI1MjZjKHBhcmFtXzEscGFyYW1fMiwmdVN0YWNrXzIwKTsKICAgICAgaVN0YWNrXzFjID0gaVN0YWNrXzFjICsgKHVpbnQpQ0FSUlk0KHVWYXIxLHVTdGFja18yMCk7CiAgICAgIGlmIChpU3RhY2tfMWMgPT0gMCkgewogICAgICAgIHBhcmFtXzMgPSAodVZhcjEgKyB1U3RhY2tfMjApIC8gcGFyYW1fMzsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBwYXJhbV8zID0gRlVOXzBjMGI1MjllKGlTdGFja18xYyx1VmFyMSArIHVTdGFja18yMCxwYXJhbV8zKTsKICAgICAgfQogICAgfQogICAgZWxzZSB7CiAgICAgIHBhcmFtXzMgPSAocGFyYW1fMiAqIHBhcmFtXzEgKyB1VmFyMSkgLyBwYXJhbV8zOwogICAgfQogIH0KICBpZiAoaVZhcjIgPT0gLTEpIHsKICAgIHBhcmFtXzMgPSAtcGFyYW1fMzsKICB9CiAgcmV0dXJuIHBhcmFtXzM7Cn0KCgo=
+//  @ 0xc0b52e8  (thumb)
+
+uint FUN_0c0b52e8(int param_1,int param_2,uint param_3)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uStack_20;
+  int iStack_1c;
+  
+  if (param_1 < 0) {
+    iVar2 = -1;
+    param_1 = -param_1;
+  }
+  else {
+    iVar2 = 1;
+  }
+  if (param_2 < 0) {
+    iVar2 = -iVar2;
+    param_2 = -param_2;
+  }
+  if ((int)param_3 < 0) {
+    param_3 = -param_3;
+    iVar2 = -iVar2;
+  }
+  if (param_3 == 0) {
+    param_3 = 0x7fffffff;
+  }
+  else {
+    uVar1 = param_3 >> 1;
+    if (0x1fb66 - (param_3 >> 0x11) < (uint)(param_1 + param_2)) {
+      FUN_0c0b526c(param_1,param_2,&uStack_20);
+      iStack_1c = iStack_1c + (uint)CARRY4(uVar1,uStack_20);
+      if (iStack_1c == 0) {
+        param_3 = (uVar1 + uStack_20) / param_3;
+      }
+      else {
+        param_3 = FUN_0c0b529e(iStack_1c,uVar1 + uStack_20,param_3);
+      }
+    }
+    else {
+      param_3 = (param_2 * param_1 + uVar1) / param_3;
+    }
+  }
+  if (iVar2 == -1) {
+    param_3 = -param_3;
+  }
+  return param_3;
+}
+
+

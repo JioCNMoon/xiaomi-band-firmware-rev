@@ -1,1 +1,15 @@
-Ly8gYW5pbVBhdGhDdWJpY0JlemllciBAIDB4YzM1ZDJkNiAgKHRodW1iKQoKaW50IGFuaW1QYXRoQ3ViaWNCZXppZXIoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4Yyk7CiAgaWYgKCh1aW50KShpVmFyMSAtICooaW50ICopKHBhcmFtXzEgKyA4KSkgPCA4KSB7CiAgICBGVU5fMGMzNTUzOGMoKTsKICB9CiAgcmV0dXJuIGlWYXIxICsgLTg7Cn0KCgo=
+// animPathCubicBezier @ 0xc35d2d6  (thumb)
+
+int animPathCubicBezier(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0xc);
+  if ((uint)(iVar1 - *(int *)(param_1 + 8)) < 8) {
+    FUN_0c35538c();
+  }
+  return iVar1 + -8;
+}
+
+

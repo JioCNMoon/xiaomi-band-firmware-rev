@@ -1,1 +1,10 @@
-Ly8gc2VsZWN0ZWRCYWNrZ3JvdW5kQ29sb3IgQCAweGM5ZDVjMGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNlbGVjdGVkQmFja2dyb3VuZENvbG9yKHZvaWQpCgp7CiAgZnVuY18weDBjOWI4YTM0KCk7CiAgcmV0dXJuOwp9CgoK
+// selectedBackgroundColor @ 0xc9d5c0c  (FUN_0c3a2658)
+
+void selectedBackgroundColor(void)
+
+{
+  func_0x0c9b8a34();
+  return;
+}
+
+

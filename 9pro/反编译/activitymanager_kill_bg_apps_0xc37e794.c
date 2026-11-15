@@ -1,1 +1,13 @@
-Ly8gYWN0aXZpdHltYW5hZ2VyX2tpbGxfYmdfYXBwcyBAIDB4YzM3ZTc5NCAgKHRodW1iKQoKdm9pZCBhY3Rpdml0eW1hbmFnZXJfa2lsbF9iZ19hcHBzKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzFjMmYwYSgpOwogIGZ1bmNfMHgwYzFjMmYxYShwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgZnVuY18weDBjMWMyZWVhKHBhcmFtXzEscGFyYW1fMixwYXJhbV8zKTsKICBmdW5jXzB4MGMxYzJlZmEocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+// activitymanager_kill_bg_apps @ 0xc37e794  (thumb)
+
+void activitymanager_kill_bg_apps(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c1c2f0a();
+  func_0x0c1c2f1a(param_1,param_2,param_3);
+  func_0x0c1c2eea(param_1,param_2,param_3);
+  func_0x0c1c2efa(param_1,param_2,param_3);
+  return;
+}
+
+

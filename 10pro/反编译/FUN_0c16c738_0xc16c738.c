@@ -1,1 +1,14 @@
-Ly8gRlVOXzBjMTZjNzM4IEAgMHhjMTZjNzM4ICAoRlVOXzBjM2EyNjU4KQoKZmxvYXQgRlVOXzBjMTZjNzM4KHZvaWQpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIAogIHVWYXIyID0gKih1aW50ICopKCh1aW50KWJSYW0yMDBmZTQ3NiAqIDB4MTAgKyAweDJjY2RhNjY0KTsKICB1VmFyMSA9IGZ1bmNfMHgwYzRjOTI0MCgpOwogIHJldHVybiAoZmxvYXQpdVZhcjIgLyAoZmxvYXQpdVZhcjE7Cn0KCgo=
+// FUN_0c16c738 @ 0xc16c738  (FUN_0c3a2658)
+
+float FUN_0c16c738(void)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  uVar2 = *(uint *)((uint)bRam200fe476 * 0x10 + 0x2ccda664);
+  uVar1 = func_0x0c4c9240();
+  return (float)uVar2 / (float)uVar1;
+}
+
+

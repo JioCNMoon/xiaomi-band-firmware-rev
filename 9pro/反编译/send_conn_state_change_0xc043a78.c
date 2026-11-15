@@ -1,1 +1,10 @@
-Ly8gc2VuZF9jb25uX3N0YXRlX2NoYW5nZSBAIDB4YzA0M2E3OCAgKHRodW1iKQoKdm9pZCBzZW5kX2Nvbm5fc3RhdGVfY2hhbmdlKHZvaWQpCgp7CiAgZnVuY18weDBjNGEyZWJjKCZVTktfMGMwY2FmNjksMSwwKTsKICByZXR1cm47Cn0KCgo=
+// send_conn_state_change @ 0xc043a78  (thumb)
+
+void send_conn_state_change(void)
+
+{
+  func_0x0c4a2ebc(&UNK_0c0caf69,1,0);
+  return;
+}
+
+

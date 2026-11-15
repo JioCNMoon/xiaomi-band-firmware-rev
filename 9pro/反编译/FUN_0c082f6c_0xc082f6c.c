@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMDgyZjZjICAodGh1bWIpCgp1aW50IEZVTl8wYzA4MmY2Yyh1aW50IHBhcmFtXzEsYnl0ZSAqcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgdVZhcjEgPSAqcGFyYW1fMiAmIDB4N2Y7CiAgaWYgKCgoMSA8IHBhcmFtXzEpICYmICh1VmFyMSA9IHVWYXIxIHwgKHBhcmFtXzJbMV0gJiAweDdmKSA8PCA3LCBwYXJhbV8xICE9IDIpKSAmJgogICAgICh1VmFyMSA9IHVWYXIxIHwgKHBhcmFtXzJbMl0gJiAweDdmKSA8PCAweGUsIHBhcmFtXzEgIT0gMykpIHsKICAgIHVWYXIyID0gKHBhcmFtXzJbM10gJiAweDdmKSA8PCAweDE1OwogICAgdVZhcjEgPSB1VmFyMSB8IHVWYXIyOwogICAgaWYgKHBhcmFtXzEgIT0gNCkgewogICAgICB1VmFyMiA9ICh1aW50KXBhcmFtXzJbNF07CiAgICB9CiAgICBpZiAocGFyYW1fMSAhPSA0KSB7CiAgICAgIHVWYXIxID0gdVZhcjEgfCB1VmFyMiA8PCAweDFjOwogICAgfQogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc082f6c  (thumb)
+
+uint FUN_0c082f6c(uint param_1,byte *param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  uVar1 = *param_2 & 0x7f;
+  if (((1 < param_1) && (uVar1 = uVar1 | (param_2[1] & 0x7f) << 7, param_1 != 2)) &&
+     (uVar1 = uVar1 | (param_2[2] & 0x7f) << 0xe, param_1 != 3)) {
+    uVar2 = (param_2[3] & 0x7f) << 0x15;
+    uVar1 = uVar1 | uVar2;
+    if (param_1 != 4) {
+      uVar2 = (uint)param_2[4];
+    }
+    if (param_1 != 4) {
+      uVar1 = uVar1 | uVar2 << 0x1c;
+    }
+  }
+  return uVar1;
+}
+
+

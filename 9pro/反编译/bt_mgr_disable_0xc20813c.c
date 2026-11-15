@@ -1,1 +1,14 @@
-Ly8gYnRfbWdyX2Rpc2FibGUgQCAweGMyMDgxM2MgICh0aHVtYikKCnZvaWQgYnRfbWdyX2Rpc2FibGUodm9pZCkKCnsKICB1bmRlZmluZWQ0IGluX3IzOwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMDA7CiAgCiAgdVN0YWNrMDAwMDAwMDAgPSBpbl9yMzsKICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjNiMWRlLDB4MmM2OTU2MDgsMHgyYzY5NmMxYyk7CiAgcmV0dXJuOwp9CgoK
+// bt_mgr_disable @ 0xc20813c  (thumb)
+
+void bt_mgr_disable(void)
+
+{
+  undefined4 in_r3;
+  undefined4 uStack00000000;
+  
+  uStack00000000 = in_r3;
+  func_0x0c06b0e8(3,0x2c63b1de,0x2c695608,0x2c696c1c);
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gZ2V0X3dvcmxkY2xvY2tfZGF0YSBAIDB4YzE4YjUwMCAgKHRodW1iKQoKdm9pZCBnZXRfd29ybGRjbG9ja19kYXRhKHZvaWQpCgp7CiAgbG9uZ2xvbmcgbFZhcjE7CiAgbG9uZ2xvbmcgbFZhcjI7CiAgCiAgbFZhcjEgPSBwYXJzZV91b3JiKCk7CiAgbFZhcjIgPSBhZGRfbGlzdF9yZWZyZXNoKCk7CiAgbFJhbTIwMGJkZTY4ID0gbFZhcjEgLSBsVmFyMjsKICByZXR1cm47Cn0KCgo=
+// get_worldclock_data @ 0xc18b500  (thumb)
+
+void get_worldclock_data(void)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  
+  lVar1 = parse_uorb();
+  lVar2 = add_list_refresh();
+  lRam200bde68 = lVar1 - lVar2;
+  return;
+}
+
+

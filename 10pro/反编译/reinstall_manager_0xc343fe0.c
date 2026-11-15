@@ -1,1 +1,23 @@
-Ly8gcmVpbnN0YWxsX21hbmFnZXIgQCAweGMzNDNmZTAgIChGVU5fMGMzYTI2NTgpCgppbnQgcmVpbnN0YWxsX21hbmFnZXIodW5kZWZpbmVkNCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICAKICBpZiAocGFyYW1fMiA8IDB4YmQpIHsKICAgIGlWYXIxID0gZnVuY18weDBjMzQzZTQ0KDQsMyxwYXJhbV8yICYgMHhmZik7CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICByZXR1cm4gaVZhcjE7CiAgICB9CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjZiMzQwLGlWYXIxKTsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjZiM2NjLHBhcmFtXzIscGFyYW1fNCxwYXJhbV80KTsKICAgIGlWYXIxID0gLTB4MTY7CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNmI0MDgsaVZhcjEpOwogIHJldHVybiBpVmFyMTsKfQoKCg==
+// reinstall_manager @ 0xc343fe0  (FUN_0c3a2658)
+
+int reinstall_manager(undefined4 param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  if (param_2 < 0xbd) {
+    iVar1 = func_0x0c343e44(4,3,param_2 & 0xff);
+    if (-1 < iVar1) {
+      return iVar1;
+    }
+    func_0x0c130d20(3,0x2cb6b340,iVar1);
+  }
+  else {
+    func_0x0c130d20(3,0x2cb6b3cc,param_2,param_4,param_4);
+    iVar1 = -0x16;
+  }
+  func_0x0c130d20(3,0x2cb6b408,iVar1);
+  return iVar1;
+}
+
+

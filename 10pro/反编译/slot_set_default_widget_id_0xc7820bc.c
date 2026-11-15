@@ -1,1 +1,10 @@
-Ly8gc2xvdF9zZXRfZGVmYXVsdF93aWRnZXRfaWQgQCAweGM3ODIwYmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNsb3Rfc2V0X2RlZmF1bHRfd2lkZ2V0X2lkKHZvaWQpCgp7CiAgZnVuY18weDBjMTM4ZmY4KCk7CiAgcmV0dXJuOwp9CgoK
+// slot_set_default_widget_id @ 0xc7820bc  (FUN_0c3a2658)
+
+void slot_set_default_widget_id(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

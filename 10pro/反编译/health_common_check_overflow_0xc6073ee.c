@@ -1,1 +1,19 @@
-Ly8gaGVhbHRoX2NvbW1vbl9jaGVja19vdmVyZmxvdyBAIDB4YzYwNzNlZSAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgaGVhbHRoX2NvbW1vbl9jaGVja19vdmVyZmxvdyh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgCiAgKnBhcmFtXzEgPSBwYXJhbV8yOwogIHBhcmFtXzFbMV0gPSBwYXJhbV8zOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMykgPSAxOwogIHBhcmFtXzFbNF0gPSAwOwogIGZ1bmNfMHgwYzEyOTg1NCgweDIwMTI1NTQ0KTsKICB1U3RhY2tfMTQgPSAweDY3OwogIGZ1bmNfMHgwYzEyOThjOCgweDIwMTI1NTQ0LCZ1U3RhY2tfMTQpOwogIGZ1bmNfMHgwYzEyOWExMCgweDIwMTI1NTUwLDB4MjAxMjU1NDQsJlVOS18wYzZjNzE2MSxwYXJhbV8xKTsKICByZXR1cm4gMDsKfQoKCg==
+// health_common_check_overflow @ 0xc6073ee  (FUN_0c3a2658)
+
+undefined4 health_common_check_overflow(undefined4 *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uStack_14;
+  
+  *param_1 = param_2;
+  param_1[1] = param_3;
+  *(undefined2 *)(param_1 + 3) = 1;
+  param_1[4] = 0;
+  func_0x0c129854(0x20125544);
+  uStack_14 = 0x67;
+  func_0x0c1298c8(0x20125544,&uStack_14);
+  func_0x0c129a10(0x20125550,0x20125544,&UNK_0c6c7161,param_1);
+  return 0;
+}
+
+

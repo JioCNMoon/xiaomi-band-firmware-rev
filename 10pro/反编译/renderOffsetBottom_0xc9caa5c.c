@@ -1,1 +1,11 @@
-Ly8gcmVuZGVyT2Zmc2V0Qm90dG9tIEAgMHhjOWNhYTVjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZW5kZXJPZmZzZXRCb3R0b20odW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM5ZDU0ZjQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzQgKyAweGVjKSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4ZTQpLAogICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4ZTgpKTsKICByZXR1cm47Cn0KCgo=
+// renderOffsetBottom @ 0xc9caa5c  (FUN_0c3a2658)
+
+void renderOffsetBottom(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  func_0x0c9d54f4(*(undefined4 *)(param_4 + 0xec),*(undefined4 *)(param_2 + 0xe4),
+                  *(undefined4 *)(param_2 + 0xe8));
+  return;
+}
+
+

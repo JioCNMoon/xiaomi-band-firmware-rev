@@ -1,1 +1,10 @@
-Ly8gTEVfUmVhZF9NYXhpbXVtX0FkdmVydGlzaW5nX0RhdGFfTGVuZ3RoIEAgMHhjMzllYTVhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBMRV9SZWFkX01heGltdW1fQWR2ZXJ0aXNpbmdfRGF0YV9MZW5ndGgoaW50ICpwYXJhbV8xKQoKewogICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MzQpKSgpOwogIHJldHVybjsKfQoKCg==
+// LE_Read_Maximum_Advertising_Data_Length @ 0xc39ea5a  (FUN_0c3a2658)
+
+void LE_Read_Maximum_Advertising_Data_Length(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x34))();
+  return;
+}
+
+

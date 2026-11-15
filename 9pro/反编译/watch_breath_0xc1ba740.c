@@ -1,1 +1,10 @@
-Ly8gd2F0Y2hfYnJlYXRoIEAgMHhjMWJhNzQwICAodGh1bWIpCgp2b2lkIHdhdGNoX2JyZWF0aCh2b2lkKQoKewogIGZ1bmNfMHgwYzQzNDlmMCgpOwogIHJldHVybjsKfQoKCg==
+// watch_breath @ 0xc1ba740  (thumb)
+
+void watch_breath(void)
+
+{
+  func_0x0c4349f0();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbWl3ZWFyX3N5c3RlbV9yZWNvdmVyeSBAIDB4YzM3YzgwNCAgKHRodW1iKQoKdm9pZCBtaXdlYXJfc3lzdGVtX3JlY292ZXJ5KGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA3ODNiZShwYXJhbV8xICsgMHgyNDApOwogIHJldHVybjsKfQoKCg==
+// miwear_system_recovery @ 0xc37c804  (thumb)
+
+void miwear_system_recovery(int param_1)
+
+{
+  func_0x0c0783be(param_1 + 0x240);
+  return;
+}
+
+

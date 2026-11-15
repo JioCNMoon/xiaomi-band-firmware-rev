@@ -1,1 +1,13 @@
-Ly8gZ2V0VVRDU2Vjb25kcyBAIDB4YzI5YWFhOCAgKHRodW1iKQoKdm9pZCBnZXRVVENTZWNvbmRzKHZvaWQpCgp7CiAgZnVuY18weDBjM2UzOWE4KDB4MjEwMDBhKTsKICBpZiAocHVSYW0yMDBjZWZlYyAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgZnVuY18weDBjNDZkOGIwKCpwdVJhbTIwMGNlZmVjLHB1UmFtMjAwY2VmZWNbMV0scHVSYW0yMDBjZWZlY1syXSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// getUTCSeconds @ 0xc29aaa8  (thumb)
+
+void getUTCSeconds(void)
+
+{
+  func_0x0c3e39a8(0x21000a);
+  if (puRam200cefec != (undefined4 *)0x0) {
+    func_0x0c46d8b0(*puRam200cefec,puRam200cefec[1],puRam200cefec[2]);
+  }
+  return;
+}
+
+

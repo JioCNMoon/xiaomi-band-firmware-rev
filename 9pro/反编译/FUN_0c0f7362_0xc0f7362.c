@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMGY3MzYyICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmNzM2MihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICBpbnQgKnBpVmFyMzsKICBpbnQgKnBpVmFyNDsKICBib29sIGJWYXI1OwogIAogIHBpVmFyNCA9IChpbnQgKikqKGludCAqKShwYXJhbV8xICsgMHg3OCk7CiAgcGlWYXIzID0gKGludCAqKShwYXJhbV8xICsgMHg3OCk7CiAgd2hpbGUgKHBpVmFyMSA9IHBpVmFyNCwgcGlWYXI0ID0gKGludCAqKShwYXJhbV8xICsgMHg2MCksIHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICBwaVZhcjMgPSBwaVZhcjE7CiAgICBwaVZhcjQgPSAoaW50ICopKnBpVmFyMTsKICB9CiAgd2hpbGUgKHBpVmFyMSA9IHBpVmFyNCwgcGlWYXIyID0gKGludCAqKSpwaVZhcjEsICooaW50ICoqKShwYXJhbV8xICsgMHg5MCkgIT0gcGlWYXIyKSB7CiAgICBpZiAoKCgqKGJ5dGUgKikoKGludClwaVZhcjIgKyA1KSAmIDB4MTgpICE9IDApIHx8IChwaVZhcjQgPSBwaVZhcjIsIHBhcmFtXzIgIT0gMCkpIHsKICAgICAgcGlWYXI0ID0gKihpbnQgKiopKHBhcmFtXzEgKyAweDhjKTsKICAgICAgYlZhcjUgPSBwaVZhcjQgPT0gcGlWYXIyOwogICAgICBpZiAoYlZhcjUpIHsKICAgICAgICBwaVZhcjQgPSAoaW50ICopKnBpVmFyMjsKICAgICAgfQogICAgICBpZiAoYlZhcjUpIHsKICAgICAgICAqKGludCAqKikocGFyYW1fMSArIDB4OGMpID0gcGlWYXI0OwogICAgICB9CiAgICAgICpwaVZhcjEgPSAqcGlWYXIyOwogICAgICAqcGlWYXIyID0gKnBpVmFyMzsKICAgICAgKnBpVmFyMyA9IChpbnQpcGlWYXIyOwogICAgICBwaVZhcjQgPSBwaVZhcjE7CiAgICAgIHBpVmFyMyA9IHBpVmFyMjsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0f7362  (thumb)
+
+void FUN_0c0f7362(int param_1,int param_2)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int *piVar3;
+  int *piVar4;
+  bool bVar5;
+  
+  piVar4 = (int *)*(int *)(param_1 + 0x78);
+  piVar3 = (int *)(param_1 + 0x78);
+  while (piVar1 = piVar4, piVar4 = (int *)(param_1 + 0x60), piVar1 != (int *)0x0) {
+    piVar3 = piVar1;
+    piVar4 = (int *)*piVar1;
+  }
+  while (piVar1 = piVar4, piVar2 = (int *)*piVar1, *(int **)(param_1 + 0x90) != piVar2) {
+    if (((*(byte *)((int)piVar2 + 5) & 0x18) != 0) || (piVar4 = piVar2, param_2 != 0)) {
+      piVar4 = *(int **)(param_1 + 0x8c);
+      bVar5 = piVar4 == piVar2;
+      if (bVar5) {
+        piVar4 = (int *)*piVar2;
+      }
+      if (bVar5) {
+        *(int **)(param_1 + 0x8c) = piVar4;
+      }
+      *piVar1 = *piVar2;
+      *piVar2 = *piVar3;
+      *piVar3 = (int)piVar2;
+      piVar4 = piVar1;
+      piVar3 = piVar2;
+    }
+  }
+  return;
+}
+
+

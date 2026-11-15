@@ -1,1 +1,18 @@
-Ly8gYnJhaW5wb29sUDI1NnIxIEAgMHhjM2ZmZjBjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBicmFpbnBvb2xQMjU2cjEodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpZiAoY1JhbTIwMTBjYzY5ID09ICdcMCcpIHsKICAgIG9uUHJlc3NlZCgpOwogIH0KICBmdW5jXzB4MGM0YzdlZjgocGFyYW1fMSwweDIwMTBjY2EwLHBhcmFtXzIpOwogIGZ1bmNfMHgwYzRjODlmMChwYXJhbV8xLDB4MjAxMGNjYTAscGFyYW1fMik7CiAgZnVuY18weDBjNGM3ZWY4KHBhcmFtXzEsMHgyMDEwY2VlYyxwYXJhbV8yKTsKICBmdW5jXzB4MGM0Yzg5ZjAocGFyYW1fMSwweDIwMTBjZWVjLHBhcmFtXzIpOwogIGZ1bmNfMHgwYzRjN2VmOChwYXJhbV8xLDB4MjAxMGNjYjgscGFyYW1fMik7CiAgZnVuY18weDBjNGM4OWYwKHBhcmFtXzEsMHgyMDEwY2NiOCxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// brainpoolP256r1 @ 0xc3fff0c  (FUN_0c3a2658)
+
+void brainpoolP256r1(undefined4 param_1,undefined4 param_2)
+
+{
+  if (cRam2010cc69 == '\0') {
+    onPressed();
+  }
+  func_0x0c4c7ef8(param_1,0x2010cca0,param_2);
+  func_0x0c4c89f0(param_1,0x2010cca0,param_2);
+  func_0x0c4c7ef8(param_1,0x2010ceec,param_2);
+  func_0x0c4c89f0(param_1,0x2010ceec,param_2);
+  func_0x0c4c7ef8(param_1,0x2010ccb8,param_2);
+  func_0x0c4c89f0(param_1,0x2010ccb8,param_2);
+  return;
+}
+
+

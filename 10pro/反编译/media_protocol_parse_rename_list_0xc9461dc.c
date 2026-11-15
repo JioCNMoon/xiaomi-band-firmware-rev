@@ -1,1 +1,17 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfcGFyc2VfcmVuYW1lX2xpc3QgQCAweGM5NDYxZGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1lZGlhX3Byb3RvY29sX3BhcnNlX3JlbmFtZV9saXN0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM5NmZiZWMocGFyYW1fMik7CiAgaWYgKDAgPCBpVmFyMSkgewogICAgKihpbnQgKikocGFyYW1fMSArIDB4MjY0KSA9IGlWYXIxOwogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGM5MDg5YjQoMSwweDJjY2E3OWFjLDB4MmNjYTc5OTQpOwogIHJldHVybjsKfQoKCg==
+// media_protocol_parse_rename_list @ 0xc9461dc  (FUN_0c3a2658)
+
+void media_protocol_parse_rename_list(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c96fbec(param_2);
+  if (0 < iVar1) {
+    *(int *)(param_1 + 0x264) = iVar1;
+    return;
+  }
+  func_0x0c9089b4(1,0x2cca79ac,0x2cca7994);
+  return;
+}
+
+

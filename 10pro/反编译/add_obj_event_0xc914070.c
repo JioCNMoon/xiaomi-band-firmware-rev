@@ -1,1 +1,10 @@
-Ly8gYWRkX29ial9ldmVudCBAIDB4YzkxNDA3MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYWRkX29ial9ldmVudCh2b2lkKQoKewogIGZ1bmNfMHgwYzhjN2E5YygpOwogIHJldHVybjsKfQoKCg==
+// add_obj_event @ 0xc914070  (FUN_0c3a2658)
+
+void add_obj_event(void)
+
+{
+  func_0x0c8c7a9c();
+  return;
+}
+
+

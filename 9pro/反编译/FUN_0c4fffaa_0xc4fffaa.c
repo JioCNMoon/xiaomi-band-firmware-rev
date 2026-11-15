@@ -1,1 +1,77 @@
-Ly8gIEAgMHhjNGZmZmFhICAodGh1bWIpCgp1aW50IEZVTl8wYzRmZmZhYSh1aW50IHBhcmFtXzEsdWludCBwYXJhbV8yLHVpbnQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgdWludCB1VmFyNjsKICB1aW50IHVWYXI3OwogIGJvb2wgYlZhcjg7CiAgCiAgdVZhcjYgPSBwYXJhbV8zIC8gcGFyYW1fNDsKICB1VmFyMyA9IChwYXJhbV8zIC0gcGFyYW1fNCAqIHVWYXI2KSAqIDB4MTAwMDAgfCAweGZmZmY7CiAgdVZhcjEgPSB1VmFyNiAqIChwYXJhbV8xICYgMHhmZmZmKTsKICB1VmFyNCA9IHVWYXI2OwogIGlmICh1VmFyMyA8IHVWYXIxKSB7CiAgICBiVmFyOCA9IENBUlJZNChwYXJhbV8xLHVWYXIzKTsKICAgIHVWYXIzID0gcGFyYW1fMSArIHVWYXIzOwogICAgdVZhcjQgPSB1VmFyNiAtIDE7CiAgICBpZiAoKCFiVmFyOCkgJiYgKHVWYXIzIDw9IHVWYXIxICYmIHVWYXIxIC0gdVZhcjMgIT0gMCkpIHsKICAgICAgdVZhcjMgPSB1VmFyMyArIHBhcmFtXzE7CiAgICAgIHVWYXI0ID0gdVZhcjYgLSAyOwogICAgfQogIH0KICB1VmFyMyA9IHVWYXIzIC0gdVZhcjE7CiAgdVZhcjYgPSB1VmFyNCAqICh1VmFyMyA+PiAweDEwKSArIHVWYXIzOwogIHVWYXI3ID0gdVZhcjYgPj4gMHgxMDsKICB1VmFyMyA9ICh1VmFyMyAqIDB4MTAwMDAgKyAweGZmZmYpIC0gKHVWYXI3ICogcGFyYW1fMSArIHBhcmFtXzEpOwogIHVWYXIxID0gdVZhcjcgKyAxOwogIGlmICh1VmFyNiAqIDB4MTAwMDAgPD0gdVZhcjMpIHsKICAgIHVWYXIzID0gdVZhcjMgKyBwYXJhbV8xOwogICAgdVZhcjEgPSB1VmFyNzsKICB9CiAgdVZhcjEgPSB1VmFyMSArIHVWYXI0ICogMHgxMDAwMDsKICBpZiAocGFyYW1fMSA8PSB1VmFyMykgewogICAgdVZhcjEgPSB1VmFyMSArIDE7CiAgICB1VmFyMyA9IHVWYXIzIC0gcGFyYW1fMTsKICB9CiAgaWYgKHBhcmFtXzIgIT0gMCkgewogICAgdVZhcjQgPSBwYXJhbV8yICsgfnVWYXIzOwogICAgaWYgKENBUlJZNChwYXJhbV8yLH51VmFyMykpIHsKICAgICAgaWYgKHVWYXI0IDwgcGFyYW1fMSkgewogICAgICAgIHVWYXIxID0gdVZhcjEgLSAxOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHVWYXI0ID0gdVZhcjQgLSBwYXJhbV8xOwogICAgICAgIHVWYXIxID0gdVZhcjEgLSAyOwogICAgICB9CiAgICAgIHVWYXI0ID0gdVZhcjQgLSBwYXJhbV8xOwogICAgfQogICAgdVZhcjcgPSAodVZhcjEgJiAweGZmZmYpICogKHBhcmFtXzIgJiAweGZmZmYpOwogICAgdVZhcjYgPSAocGFyYW1fMiA+PiAweDEwKSAqICh1VmFyMSAmIDB4ZmZmZik7CiAgICBpVmFyMiA9ICh1VmFyMSA+PiAweDEwKSAqIChwYXJhbV8yID4+IDB4MTApOwogICAgdVZhcjMgPSAodVZhcjEgPj4gMHgxMCkgKiAocGFyYW1fMiAmIDB4ZmZmZikgKyB1VmFyNiArICh1VmFyNyA+PiAweDEwKTsKICAgIGlmICh1VmFyMyA8PSB1VmFyNiAmJiB1VmFyNiAtIHVWYXIzICE9IDApIHsKICAgICAgaVZhcjIgPSBpVmFyMiArIDB4MTAwMDA7CiAgICB9CiAgICB1VmFyNiA9IGlWYXIyICsgKHVWYXIzID4+IDB4MTApOwogICAgdVZhcjUgPSB1VmFyNCArIHVWYXI2OwogICAgaWYgKENBUlJZNCh1VmFyNCx1VmFyNikpIHsKICAgICAgdVZhcjQgPSAodWludCkocGFyYW1fMiA8ICh1VmFyNyAmIDB4ZmZmZikgKyB1VmFyMyAqIDB4MTAwMDApOwogICAgICBpZiAocGFyYW1fMSAhPSB1VmFyNSkgewogICAgICAgIHVWYXI0ID0gMDsKICAgICAgfQogICAgICBpZiAocGFyYW1fMSA8IHVWYXI1KSB7CiAgICAgICAgdVZhcjQgPSAxOwogICAgICB9CiAgICAgIHVWYXIxID0gKHVWYXIxIC0gMSkgLSB1VmFyNDsKICAgIH0KICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc4fffaa  (thumb)
+
+uint FUN_0c4fffaa(uint param_1,uint param_2,uint param_3,uint param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  bool bVar8;
+  
+  uVar6 = param_3 / param_4;
+  uVar3 = (param_3 - param_4 * uVar6) * 0x10000 | 0xffff;
+  uVar1 = uVar6 * (param_1 & 0xffff);
+  uVar4 = uVar6;
+  if (uVar3 < uVar1) {
+    bVar8 = CARRY4(param_1,uVar3);
+    uVar3 = param_1 + uVar3;
+    uVar4 = uVar6 - 1;
+    if ((!bVar8) && (uVar3 <= uVar1 && uVar1 - uVar3 != 0)) {
+      uVar3 = uVar3 + param_1;
+      uVar4 = uVar6 - 2;
+    }
+  }
+  uVar3 = uVar3 - uVar1;
+  uVar6 = uVar4 * (uVar3 >> 0x10) + uVar3;
+  uVar7 = uVar6 >> 0x10;
+  uVar3 = (uVar3 * 0x10000 + 0xffff) - (uVar7 * param_1 + param_1);
+  uVar1 = uVar7 + 1;
+  if (uVar6 * 0x10000 <= uVar3) {
+    uVar3 = uVar3 + param_1;
+    uVar1 = uVar7;
+  }
+  uVar1 = uVar1 + uVar4 * 0x10000;
+  if (param_1 <= uVar3) {
+    uVar1 = uVar1 + 1;
+    uVar3 = uVar3 - param_1;
+  }
+  if (param_2 != 0) {
+    uVar4 = param_2 + ~uVar3;
+    if (CARRY4(param_2,~uVar3)) {
+      if (uVar4 < param_1) {
+        uVar1 = uVar1 - 1;
+      }
+      else {
+        uVar4 = uVar4 - param_1;
+        uVar1 = uVar1 - 2;
+      }
+      uVar4 = uVar4 - param_1;
+    }
+    uVar7 = (uVar1 & 0xffff) * (param_2 & 0xffff);
+    uVar6 = (param_2 >> 0x10) * (uVar1 & 0xffff);
+    iVar2 = (uVar1 >> 0x10) * (param_2 >> 0x10);
+    uVar3 = (uVar1 >> 0x10) * (param_2 & 0xffff) + uVar6 + (uVar7 >> 0x10);
+    if (uVar3 <= uVar6 && uVar6 - uVar3 != 0) {
+      iVar2 = iVar2 + 0x10000;
+    }
+    uVar6 = iVar2 + (uVar3 >> 0x10);
+    uVar5 = uVar4 + uVar6;
+    if (CARRY4(uVar4,uVar6)) {
+      uVar4 = (uint)(param_2 < (uVar7 & 0xffff) + uVar3 * 0x10000);
+      if (param_1 != uVar5) {
+        uVar4 = 0;
+      }
+      if (param_1 < uVar5) {
+        uVar4 = 1;
+      }
+      uVar1 = (uVar1 - 1) - uVar4;
+    }
+  }
+  return uVar1;
+}
+
+

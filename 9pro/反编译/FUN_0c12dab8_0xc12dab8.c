@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMTJkYWI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzEyZGFiOCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICgqcGNSYW0yMDBhMTljYykoKnBhcmFtXzEpOwogICgqcGNSYW0yMDBhMTljYykocGFyYW1fMVsxXSk7CiAgKCpwY1JhbTIwMGExOWNjKShwYXJhbV8xWzJdKTsKICAoKnBjUmFtMjAwYTE5Y2MpKHBhcmFtXzFbM10pOwogICgqcGNSYW0yMDBhMTljYykocGFyYW1fMVs0XSk7CiAgKCpwY1JhbTIwMGExOWNjKShwYXJhbV8xWzVdKTsKICAoKnBjUmFtMjAwYTE5Y2MpKHBhcmFtXzFbNl0pOwogICgqcGNSYW0yMDBhMTljYykocGFyYW1fMVs3XSk7CiAgKCpwY1JhbTIwMGExOWNjKShwYXJhbV8xWzhdKTsKICAoKnBjUmFtMjAwYTE5Y2MpKHBhcmFtXzFbOV0pOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc12dab8  (thumb)
+
+void FUN_0c12dab8(undefined4 *param_1)
+
+{
+  (*pcRam200a19cc)(*param_1);
+  (*pcRam200a19cc)(param_1[1]);
+  (*pcRam200a19cc)(param_1[2]);
+  (*pcRam200a19cc)(param_1[3]);
+  (*pcRam200a19cc)(param_1[4]);
+  (*pcRam200a19cc)(param_1[5]);
+  (*pcRam200a19cc)(param_1[6]);
+  (*pcRam200a19cc)(param_1[7]);
+  (*pcRam200a19cc)(param_1[8]);
+  (*pcRam200a19cc)(param_1[9]);
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjNDE3MTI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQxNzEyOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIAogIHVTdGFjazAwMDAwMDAwID0gcGFyYW1fMzsKICAoKihjb2RlICopKnVuYWZmX3I0KSh1bmFmZl9yNFszXSx1bmFmZl9yNFs0XSxwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc417128  (thumb)
+
+void FUN_0c417128(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 *unaff_r4;
+  undefined4 uStack00000000;
+  
+  uStack00000000 = param_3;
+  (*(code *)*unaff_r4)(unaff_r4[3],unaff_r4[4],param_1);
+  return;
+}
+
+

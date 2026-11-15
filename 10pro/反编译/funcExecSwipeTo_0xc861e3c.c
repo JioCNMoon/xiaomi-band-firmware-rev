@@ -1,1 +1,10 @@
-Ly8gZnVuY0V4ZWNTd2lwZVRvIEAgMHhjODYxZTNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBmdW5jRXhlY1N3aXBlVG8odm9pZCkKCnsKICBmdW5jXzB4MGM5MDg5YjQoMiwweDJjY2E1YTQ4LDB4MmNjYTVhMzgpOwogIHJldHVybjsKfQoKCg==
+// funcExecSwipeTo @ 0xc861e3c  (FUN_0c3a2658)
+
+void funcExecSwipeTo(void)
+
+{
+  func_0x0c9089b4(2,0x2cca5a48,0x2cca5a38);
+  return;
+}
+
+

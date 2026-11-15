@@ -1,1 +1,11 @@
-Ly8gb3h5Z2VuX3NldHRpbmdfdG9waWNfcHVzaCBAIDB4YzE5YjJkMCAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIG94eWdlbl9zZXR0aW5nX3RvcGljX3B1c2godW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmM2NzVmNTA7CiAgbG9uZ19jb250X2NvbnRlbnRfY3JlYXRlKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// oxygen_setting_topic_push @ 0xc19b2d0  (thumb)
+
+undefined4 * oxygen_setting_topic_push(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c675f50;
+  long_cont_content_create();
+  return param_1;
+}
+
+

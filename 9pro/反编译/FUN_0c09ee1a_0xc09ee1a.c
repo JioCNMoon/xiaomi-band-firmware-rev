@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMDllZTFhICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA5ZWUxYSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18xMDsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja18xMCA9IHBhcmFtXzE7CiAgdVN0YWNrX2MgPSBwYXJhbV8yOwogIGlWYXIxID0gZnVuY18weDBjMGFlNzEwKCZ1U3RhY2tfMTApOwogIGlmICgyIDwgaVZhcjEgLSAyVSkgewogICAgdVN0YWNrX2MgPSAwOwogIH0KICByZXR1cm4gdVN0YWNrX2M7Cn0KCgo=
+//  @ 0xc09ee1a  (thumb)
+
+undefined4 FUN_0c09ee1a(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_10 = param_1;
+  uStack_c = param_2;
+  iVar1 = func_0x0c0ae710(&uStack_10);
+  if (2 < iVar1 - 2U) {
+    uStack_c = 0;
+  }
+  return uStack_c;
+}
+
+

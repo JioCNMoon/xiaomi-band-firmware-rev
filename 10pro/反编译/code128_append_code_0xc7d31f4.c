@@ -1,1 +1,10 @@
-Ly8gY29kZTEyOF9hcHBlbmRfY29kZSBAIDB4YzdkMzFmNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY29kZTEyOF9hcHBlbmRfY29kZSh2b2lkKQoKewogIGZ1bmNfMHgwYzdiZDkxMCgpOwogIHJldHVybjsKfQoKCg==
+// code128_append_code @ 0xc7d31f4  (FUN_0c3a2658)
+
+void code128_append_code(void)
+
+{
+  func_0x0c7bd910();
+  return;
+}
+
+

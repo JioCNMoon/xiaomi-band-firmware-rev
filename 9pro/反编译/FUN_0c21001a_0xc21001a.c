@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMjEwMDFhICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxMDAxYSh2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fcjM7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMTQ7CiAgdW5kZWZpbmVkMyB1U3RhY2tfMTM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICAKICBfdVN0YWNrXzE0ID0gQ09OQ0FUMzEoKGludDMpKCh1aW50KWluX3IzID4+IDgpLDEpOwogIHVTdGFja18xMCA9IGluX3IzOwogIHVTdGFja19jID0gaW5fcjM7CiAgZnVuY18weDBjM2RkYzY4KCZ1U3RhY2tfMTQpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc21001a  (thumb)
+
+void FUN_0c21001a(void)
+
+{
+  undefined4 in_r3;
+  undefined1 uStack_14;
+  undefined3 uStack_13;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  _uStack_14 = CONCAT31((int3)((uint)in_r3 >> 8),1);
+  uStack_10 = in_r3;
+  uStack_c = in_r3;
+  func_0x0c3ddc68(&uStack_14);
+  return;
+}
+
+

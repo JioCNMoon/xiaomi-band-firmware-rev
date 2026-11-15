@@ -1,1 +1,15 @@
-Ly8gc3BvcnRfcmVhbHRpbWVfdmlld19hZGRfcGFnZXMgQCAweGM4YTgyZDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNwb3J0X3JlYWx0aW1lX3ZpZXdfYWRkX3BhZ2VzKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNjg5NjY0KDgpOwogIGlmIChwdVZhcjEgIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICpwdVZhcjEgPSAweDJjZGIyZjM0OwogIH0KICByZXR1cm47Cn0KCgo=
+// sport_realtime_view_add_pages @ 0xc8a82d8  (FUN_0c3a2658)
+
+void sport_realtime_view_add_pages(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c689664(8);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = 0x2cdb2f34;
+  }
+  return;
+}
+
+

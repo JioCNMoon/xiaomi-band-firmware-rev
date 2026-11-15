@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMDg5OWE2ICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzA4OTlhNih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogICpwYXJhbV8yID0gcGFyYW1fNDsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc0899a6  (thumb)
+
+undefined4
+FUN_0c0899a6(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *param_2 = param_4;
+  return 0;
+}
+
+

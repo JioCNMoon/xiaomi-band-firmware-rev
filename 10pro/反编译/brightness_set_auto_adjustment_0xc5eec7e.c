@@ -1,1 +1,11 @@
-Ly8gYnJpZ2h0bmVzc19zZXRfYXV0b19hZGp1c3RtZW50IEAgMHhjNWVlYzdlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBicmlnaHRuZXNzX3NldF9hdXRvX2FkanVzdG1lbnQodm9pZCkKCnsKICBmdW5jXzB4MGMxMmJjZDgoKTsKICBmdW5jXzB4MGMzZmI4NmMoKTsKICByZXR1cm47Cn0KCgo=
+// brightness_set_auto_adjustment @ 0xc5eec7e  (FUN_0c3a2658)
+
+void brightness_set_auto_adjustment(void)
+
+{
+  func_0x0c12bcd8();
+  func_0x0c3fb86c();
+  return;
+}
+
+

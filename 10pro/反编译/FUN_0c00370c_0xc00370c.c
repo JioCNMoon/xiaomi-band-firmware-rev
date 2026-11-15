@@ -1,1 +1,18 @@
-Ly8gRlVOXzBjMDAzNzBjIEAgMHhjMDAzNzBjICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA1NDYwKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDU0NWMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwNTQ1ZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA1NDdjKSAqLwoKdW5kZWZpbmVkNCBGVU5fMGMwMDM3MGModW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzAwNDNiYyhwYXJhbV8xLDgpOwogIGZ1bmNfMHgwYzAwNDNlYyhwYXJhbV8xLDQpOwogIGZ1bmNfMHgwYzAwNDdiOChwYXJhbV8xLDB4ZmZmZmZmZmYpOwogIGZ1bmNfMHgwYzAyOTFmMCgyKTsKICByZXR1cm4gMDsKfQoKCg==
+// FUN_0c00370c @ 0xc00370c  (FUN_0c3a2658)
+
+/* WARNING: Removing unreachable block (ram,0x0c005460) */
+/* WARNING: Removing unreachable block (ram,0x0c00545c) */
+/* WARNING: Removing unreachable block (ram,0x0c00545e) */
+/* WARNING: Removing unreachable block (ram,0x0c00547c) */
+
+undefined4 FUN_0c00370c(undefined4 param_1)
+
+{
+  func_0x0c0043bc(param_1,8);
+  func_0x0c0043ec(param_1,4);
+  func_0x0c0047b8(param_1,0xffffffff);
+  func_0x0c0291f0(2);
+  return 0;
+}
+
+

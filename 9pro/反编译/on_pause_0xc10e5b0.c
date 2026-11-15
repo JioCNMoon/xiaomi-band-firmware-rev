@@ -1,1 +1,10 @@
-Ly8gb25fcGF1c2UgQCAweGMxMGU1YjAgICh0aHVtYikKCnZvaWQgb25fcGF1c2Uodm9pZCkKCnsKICBmdW5jXzB4MGM0NzY3MDgodVJhbTIwMGJiYzM4KTsKICByZXR1cm47Cn0KCgo=
+// on_pause @ 0xc10e5b0  (thumb)
+
+void on_pause(void)
+
+{
+  func_0x0c476708(uRam200bbc38);
+  return;
+}
+
+

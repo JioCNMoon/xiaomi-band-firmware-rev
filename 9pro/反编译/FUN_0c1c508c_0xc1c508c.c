@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMWM1MDhjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFjNTA4YyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I2OwogIGNoYXIgaW5fTkc7CiAgYm9vbCBpbl9aUjsKICBjaGFyIGluX09WOwogIAogIGlmICghaW5fWlIgJiYgaW5fTkcgPT0gaW5fT1YpIHsKICAgIHBhcmFtXzIgPSB1bmFmZl9yNSAtIHBhcmFtXzE7CiAgfQogIGlmICgtMSA8IHBhcmFtXzIpIHsKICAgIGZ1bmNfMHgwYzA2Njc0MChwYXJhbV8xICsgdW5hZmZfcjYpOwogIH0KICByZXR1cm4gMjsKfQoKCg==
+//  @ 0xc1c508c  (thumb)
+
+undefined4 FUN_0c1c508c(int param_1,int param_2)
+
+{
+  int unaff_r5;
+  int unaff_r6;
+  char in_NG;
+  bool in_ZR;
+  char in_OV;
+  
+  if (!in_ZR && in_NG == in_OV) {
+    param_2 = unaff_r5 - param_1;
+  }
+  if (-1 < param_2) {
+    func_0x0c066740(param_1 + unaff_r6);
+  }
+  return 2;
+}
+
+

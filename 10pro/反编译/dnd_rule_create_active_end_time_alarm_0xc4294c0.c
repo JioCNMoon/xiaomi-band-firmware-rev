@@ -1,1 +1,22 @@
-Ly8gZG5kX3J1bGVfY3JlYXRlX2FjdGl2ZV9lbmRfdGltZV9hbGFybSBAIDB4YzQyOTRjMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZG5kX3J1bGVfY3JlYXRlX2FjdGl2ZV9lbmRfdGltZV9hbGFybShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmIChwYXJhbV8xID09IDApIHsKICAgIHVWYXIxID0gMHgyY2JjY2M1NDsKICB9CiAgZWxzZSB7CiAgICBpZiAocGFyYW1fMiAhPSAwKSB7CiAgICAgIGZ1bmNfMHgwYzQyOGU1OCh1UmFtMjAxMGVkNDApOwogICAgICByZXR1cm47CiAgICB9CiAgICB1VmFyMSA9IDB4MmNjYjk4YTQ7CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiODg3NjAsMHgyY2I5NDA2YywweDJjZDFkZDE0LHVWYXIxKTsKICByZXR1cm47Cn0KCgo=
+// dnd_rule_create_active_end_time_alarm @ 0xc4294c0  (FUN_0c3a2658)
+
+void dnd_rule_create_active_end_time_alarm(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 == 0) {
+    uVar1 = 0x2cbccc54;
+  }
+  else {
+    if (param_2 != 0) {
+      func_0x0c428e58(uRam2010ed40);
+      return;
+    }
+    uVar1 = 0x2ccb98a4;
+  }
+  func_0x0c130d20(3,0x2cb88760,0x2cb9406c,0x2cd1dd14,uVar1);
+  return;
+}
+
+

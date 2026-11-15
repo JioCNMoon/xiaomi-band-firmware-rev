@@ -1,1 +1,22 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTUyMGQ2ICAodGh1bWIpCgp1bmRlZmluZWQ4IG9uX2NyZWF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgCiAgdVZhcjEgPSBGVU5fMGMxNGIxNDIocGFyYW1fMyxwYXJhbV80KTsKICB1VmFyMyA9IHVWYXIxOwogIGlmICgodVZhcjEgPT0gMCkgfHwgKHVWYXIzID0gKihieXRlICopKHVWYXIxICsgMHgxYSkgJiA0LCAoKihieXRlICopKHVWYXIxICsgMHgxYSkgJiA0KSA9PSAwKSkgewogICAgdVZhcjIgPSAzOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMDsKICAgIHVWYXIzID0gKih1aW50ICopKHVWYXIxICsgMHg0Yyk7CiAgfQogIHJldHVybiBDT05DQVQ0NCh1VmFyMix1VmFyMyk7Cn0KCgo=
+// on_create @ 0xc1520d6  (thumb)
+
+undefined8 on_create(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  
+  uVar1 = FUN_0c14b142(param_3,param_4);
+  uVar3 = uVar1;
+  if ((uVar1 == 0) || (uVar3 = *(byte *)(uVar1 + 0x1a) & 4, (*(byte *)(uVar1 + 0x1a) & 4) == 0)) {
+    uVar2 = 3;
+  }
+  else {
+    uVar2 = 0;
+    uVar3 = *(uint *)(uVar1 + 0x4c);
+  }
+  return CONCAT44(uVar2,uVar3);
+}
+
+

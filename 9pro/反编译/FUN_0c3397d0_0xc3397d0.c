@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMzM5N2QwICAodGh1bWIpCgp1aW50IEZVTl8wYzMzOTdkMCh1aW50ICpwYXJhbV8xLHVpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCB1VmFyNDsKICAKICB1VmFyNCA9ICpwYXJhbV8xOwogIHVWYXIxID0gZnVuY18weDBjMzM4Y2E0KHVWYXI0KTsKICB1VmFyMyA9IHBhcmFtXzFbMV07CiAgdVZhcjIgPSB1VmFyNCAmIDB4MjljZTVjIF4gdVZhcjMgJiAweDg3MDgwNCBeIHBhcmFtXzIgXiB1VmFyMSAmIHBhcmFtXzM7CiAgdVZhcjIgPSB1VmFyMiBeIHVWYXIyID4+IDB4MTA7CiAgdVZhcjIgPSB1VmFyMiBeIHVWYXIyID4+IDg7CiAgcGFyYW1fMVsxXSA9IHVWYXI0OwogICpwYXJhbV8xID0gMHg2OTk2ID4+ICgodVZhcjIgXiB1VmFyMiA+PiA0KSAmIDB4ZikgJiAxVSB8IHVWYXIzIDw8IDE7CiAgcmV0dXJuIHVWYXIxICYgMHhmZjsKfQoKCg==
+//  @ 0xc3397d0  (thumb)
+
+uint FUN_0c3397d0(uint *param_1,uint param_2,uint param_3)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  
+  uVar4 = *param_1;
+  uVar1 = func_0x0c338ca4(uVar4);
+  uVar3 = param_1[1];
+  uVar2 = uVar4 & 0x29ce5c ^ uVar3 & 0x870804 ^ param_2 ^ uVar1 & param_3;
+  uVar2 = uVar2 ^ uVar2 >> 0x10;
+  uVar2 = uVar2 ^ uVar2 >> 8;
+  param_1[1] = uVar4;
+  *param_1 = 0x6996 >> ((uVar2 ^ uVar2 >> 4) & 0xf) & 1U | uVar3 << 1;
+  return uVar1 & 0xff;
+}
+
+

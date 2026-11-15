@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjM2M2NzJhICAodGh1bWIpCgp1aW50IEZVTl8wYzNjNjcyYShpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKCgqKGJ5dGUgKikocGFyYW1fMSArIDB4MTIpIF4gOCkgPDwgMHgxYykgPj4gMHgxZjsKfQoKCg==
+//  @ 0xc3c672a  (thumb)
+
+uint FUN_0c3c672a(int param_1)
+
+{
+  return ((*(byte *)(param_1 + 0x12) ^ 8) << 0x1c) >> 0x1f;
+}
+
+

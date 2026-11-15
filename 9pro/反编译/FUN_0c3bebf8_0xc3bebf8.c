@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjM2JlYmY4ICAodGh1bWIpCgppbnQgRlVOXzBjM2JlYmY4KGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IChpbnQpKihzaG9ydCAqKShwYXJhbV8xICsgMHg1MCk7CiAgaWYgKCgoaVZhcjEgIT0gLTEpICYmIChpVmFyMSA9IChpbnQpKHNob3J0KSgqKHNob3J0ICopKHBhcmFtXzEgKyAweDUwKSArIC0xKSwgaVZhcjEgPT0gLTEpKSAmJgogICAgICgqKGNoYXIgKikocGFyYW1fMSArIDB4NWIpID09ICdceDAxJykpIHsKICAgIGlWYXIxID0gKGludCkoc2hvcnQpKCooc2hvcnQgKikocGFyYW1fMSArIDB4NTgpICsgLTEpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc3bebf8  (thumb)
+
+int FUN_0c3bebf8(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = (int)*(short *)(param_1 + 0x50);
+  if (((iVar1 != -1) && (iVar1 = (int)(short)(*(short *)(param_1 + 0x50) + -1), iVar1 == -1)) &&
+     (*(char *)(param_1 + 0x5b) == '\x01')) {
+    iVar1 = (int)(short)(*(short *)(param_1 + 0x58) + -1);
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,28 @@
-Ly8gbHZfbWVtX2J1Zl9yZWxlYXNlIEAgMHhjMGI5NDBjICAodGh1bWIpCgp2b2lkIGx2X21lbV9idWZfcmVsZWFzZShpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGludCAqcGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpZiAoKHBhcmFtXzEgIT0gKGludCAqKTB4MCkgJiYgKHBhcmFtXzIgIT0gKGludCAqKTB4MCkpIHsKICAgIGlWYXIyID0gKnBhcmFtXzI7CiAgICBwaVZhcjEgPSAoaW50ICopcGFyYW1fMlsxXTsKICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgICpwYXJhbV8xID0gKGludClwaVZhcjE7CiAgICB9CiAgICBlbHNlIHsKICAgICAgKihpbnQgKiopKGlWYXIyICsgNCkgPSBwaVZhcjE7CiAgICB9CiAgICBpZiAocGlWYXIxID09IChpbnQgKikweDApIHsKICAgICAgcGFyYW1fMVsxXSA9IGlWYXIyOwogICAgfQogICAgZWxzZSB7CiAgICAgICpwaVZhcjEgPSBpVmFyMjsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// lv_mem_buf_release @ 0xc0b940c  (thumb)
+
+void lv_mem_buf_release(int *param_1,int *param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  if ((param_1 != (int *)0x0) && (param_2 != (int *)0x0)) {
+    iVar2 = *param_2;
+    piVar1 = (int *)param_2[1];
+    if (iVar2 == 0) {
+      *param_1 = (int)piVar1;
+    }
+    else {
+      *(int **)(iVar2 + 4) = piVar1;
+    }
+    if (piVar1 == (int *)0x0) {
+      param_1[1] = iVar2;
+    }
+    else {
+      *piVar1 = iVar2;
+    }
+  }
+  return;
+}
+
+

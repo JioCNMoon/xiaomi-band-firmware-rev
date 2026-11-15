@@ -1,1 +1,13 @@
-Ly8gRlVOXzBjMTQ2NjA0IEAgMHhjMTQ2NjA0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxNDY2MDQoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICAKICB1VmFyMSA9IGNWSigpOwogICoodW5kZWZpbmVkOCAqKShwYXJhbV8xICsgMHhhMCkgPSB1VmFyMTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c146604 @ 0xc146604  (FUN_0c3a2658)
+
+void FUN_0c146604(int param_1)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = cVJ();
+  *(undefined8 *)(param_1 + 0xa0) = uVar1;
+  return;
+}
+
+

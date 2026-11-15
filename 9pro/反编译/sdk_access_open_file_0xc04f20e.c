@@ -1,1 +1,12 @@
-Ly8gc2RrX2FjY2Vzc19vcGVuX2ZpbGUgQCAweGMwNGYyMGUgICh0aHVtYikKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBzZGtfYWNjZXNzX29wZW5fZmlsZSh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// sdk_access_open_file @ 0xc04f20e  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void sdk_access_open_file(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

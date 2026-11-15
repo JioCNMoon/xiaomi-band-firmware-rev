@@ -1,1 +1,20 @@
-Ly8gc3RvcFRpbWVyIEAgMHhjMmZhMzU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IHN0b3BUaW1lcih2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIGJvb2wgaW5fWlI7CiAgYm9vbCBpbl9DWTsKICAKICBpZiAoIWluX0NZIHx8IGluX1pSKSB7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQ291bGQgbm90IHJlY292ZXIganVtcHRhYmxlIGF0IDB4MGMyZmEzNTguIFRvbyBtYW55IGJyYW5jaGVzICovCiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVHJlYXRpbmcgaW5kaXJlY3QganVtcCBhcyBjYWxsICovCiAgICB1VmFyMSA9ICgqKihjb2RlICoqKSh1bmFmZl9yNCAqIDQgKyAweGMyZmEzNWMpKSgpOwogICAgcmV0dXJuIHVWYXIxOwogIH0KICByZXR1cm4gMHhmZmZmZmZlNzsKfQoKCg==
+// stopTimer @ 0xc2fa354  (thumb)
+
+undefined4 stopTimer(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  bool in_ZR;
+  bool in_CY;
+  
+  if (!in_CY || in_ZR) {
+                    /* WARNING: Could not recover jumptable at 0x0c2fa358. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar1 = (**(code **)(unaff_r4 * 4 + 0xc2fa35c))();
+    return uVar1;
+  }
+  return 0xffffffe7;
+}
+
+

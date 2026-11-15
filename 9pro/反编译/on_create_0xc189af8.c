@@ -1,1 +1,10 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTg5YWY4ICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZSh2b2lkKQoKewogIGVkaXRfaW1hZ2VfbWFzc19kYXRhKCk7CiAgcmV0dXJuOwp9CgoK
+// on_create @ 0xc189af8  (thumb)
+
+void on_create(void)
+
+{
+  edit_image_mass_data();
+  return;
+}
+
+

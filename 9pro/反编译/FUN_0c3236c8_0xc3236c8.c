@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMzIzNmM4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMyMzZjOCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaW5fcjM7CiAgYnl0ZSAqdW5hZmZfcjQ7CiAgaW50ICp1bmFmZl9yNTsKICAKICBkbyB7CiAgICBpZiAoKihpbnQgKikodW5hZmZfcjQgKyAweGMpICE9IDApIHsKICAgICAgaW5fcjMgPSAqKGludCAqKSh1bmFmZl9yNCArIDB4Yyk7CiAgICB9CiAgfSB3aGlsZSAoKCp1bmFmZl9yNCAhPSAqKGJ5dGUgKikodW5hZmZfcjUgKyAxKSkgJiYKICAgICAgICAgICgoKCooYnl0ZSAqKSh1bmFmZl9yNSArIDEpIDwgMHhmMCB8fCAoLTEgPCAoaW50KSgodWludCl1bmFmZl9yNFsxXSA8PCAweDFmKSkpICYmCiAgICAgICAgICAgKHVuYWZmX3I0ID0gKihieXRlICoqKSh1bmFmZl9yNCArIC04KSwgdW5hZmZfcjQgIT0gKGJ5dGUgKikweDApKSkpOwogIGlmICgqdW5hZmZfcjUgPT0gMCkgewogICAgKnVuYWZmX3I1ID0gaW5fcjM7CiAgfQogIGlmICh1bmFmZl9yNCAhPSAoYnl0ZSAqKTB4MCkgewogICAgZnVuY18weDBjMzBlYmY4KCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MTApKTsKICAgIHVuYWZmX3I0WzB4MTBdID0gMDsKICAgIHVuYWZmX3I0WzB4MTFdID0gMDsKICAgIHVuYWZmX3I0WzB4MTJdID0gMDsKICAgIHVuYWZmX3I0WzB4MTNdID0gMDsKICB9CiAgaVZhcjEgPSBmdW5jXzB4MGMzMTBiZDQoMHhjKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgZnVuY18weDBjNDI2Y2VjKDAsMCk7CiAgfQogIGVsc2UgewogICAgaWYgKCh1bmFmZl9yNCA9PSAoYnl0ZSAqKTB4MCkgfHwgKCh1bmFmZl9yNFsxXSAmIDEpID09IDApKSB7CiAgICAgIHJlbmRlclBhZ2UoKTsKICAgICAgcmV0dXJuIDE7CiAgICB9CiAgICBGVU5fMGMzMjM2MzgoKTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc3236c8  (thumb)
+
+undefined4 FUN_0c3236c8(void)
+
+{
+  int iVar1;
+  int in_r3;
+  byte *unaff_r4;
+  int *unaff_r5;
+  
+  do {
+    if (*(int *)(unaff_r4 + 0xc) != 0) {
+      in_r3 = *(int *)(unaff_r4 + 0xc);
+    }
+  } while ((*unaff_r4 != *(byte *)(unaff_r5 + 1)) &&
+          (((*(byte *)(unaff_r5 + 1) < 0xf0 || (-1 < (int)((uint)unaff_r4[1] << 0x1f))) &&
+           (unaff_r4 = *(byte **)(unaff_r4 + -8), unaff_r4 != (byte *)0x0))));
+  if (*unaff_r5 == 0) {
+    *unaff_r5 = in_r3;
+  }
+  if (unaff_r4 != (byte *)0x0) {
+    func_0x0c30ebf8(*(undefined4 *)(unaff_r4 + 0x10));
+    unaff_r4[0x10] = 0;
+    unaff_r4[0x11] = 0;
+    unaff_r4[0x12] = 0;
+    unaff_r4[0x13] = 0;
+  }
+  iVar1 = func_0x0c310bd4(0xc);
+  if (iVar1 == 0) {
+    func_0x0c426cec(0,0);
+  }
+  else {
+    if ((unaff_r4 == (byte *)0x0) || ((unaff_r4[1] & 1) == 0)) {
+      renderPage();
+      return 1;
+    }
+    FUN_0c323638();
+  }
+  return 0;
+}
+
+

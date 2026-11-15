@@ -1,1 +1,11 @@
-Ly8gb3JnYW5pemVfZG9uZSBAIDB4YzU3ZGYxOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgb3JnYW5pemVfZG9uZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmRlODk4LDB4MmNiZGU3NDAsMHgyY2QzYjAyYyxwYXJhbV80KTsKICBmdW5jXzB4MGM0Yzg2MDAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSw0KTsKICByZXR1cm47Cn0KCgo=
+// organize_done @ 0xc57df18  (FUN_0c3a2658)
+
+void organize_done(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c130d20(6,0x2cbde898,0x2cbde740,0x2cd3b02c,param_4);
+  func_0x0c4c8600(*(undefined4 *)(param_1 + 4),4);
+  return;
+}
+
+

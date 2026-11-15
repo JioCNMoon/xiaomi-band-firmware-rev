@@ -1,1 +1,16 @@
-Ly8gdXBkYXRlX2l0ZW1fY29udGVudF9ieWRhdGEgQCAweGMxMzQwZWMgICh0aHVtYikKCnZvaWQgdXBkYXRlX2l0ZW1fY29udGVudF9ieWRhdGEodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjU7CiAgCiAgaW5zZXJ0X21lc3NhZ2UodW5hZmZfcjQgKyAweDI1MCk7CiAgKCooY29kZSAqKSp1bmFmZl9yNSkoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyYjgpKTsKICAoKihjb2RlICopKnVuYWZmX3I1KSgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDE4OCkpOwogICgqKGNvZGUgKikqdW5hZmZfcjUpKCk7CiAgcmV0dXJuOwp9CgoK
+// update_item_content_bydata @ 0xc1340ec  (thumb)
+
+void update_item_content_bydata(void)
+
+{
+  int unaff_r4;
+  undefined4 *unaff_r5;
+  
+  insert_message(unaff_r4 + 0x250);
+  (*(code *)*unaff_r5)(*(undefined4 *)(unaff_r4 + 0x2b8));
+  (*(code *)*unaff_r5)(*(undefined4 *)(unaff_r4 + 0x188));
+  (*(code *)*unaff_r5)();
+  return;
+}
+
+

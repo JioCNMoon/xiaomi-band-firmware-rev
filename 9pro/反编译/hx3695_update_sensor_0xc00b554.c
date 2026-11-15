@@ -1,1 +1,25 @@
-Ly8gaHgzNjk1X3VwZGF0ZV9zZW5zb3IgQCAweGMwMGI1NTQgICh0aHVtYikKCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwYjU2NikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDBiNWM2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMGI1ODIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwYjVjYSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDBiNTg4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMGI1YmUpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwYjVhMikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDBiNWE2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMGI1YWUpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwYjViMikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDBiNWI0KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMGI1YmEpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwYjViYykgKi8KCnZvaWQgaHgzNjk1X3VwZGF0ZV9zZW5zb3Iodm9pZCkKCnsKICBMRDJPU193cml0ZUZpbGUoKTsKICBkbyB7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+// hx3695_update_sensor @ 0xc00b554  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c00b566) */
+/* WARNING: Removing unreachable block (ram,0x0c00b5c6) */
+/* WARNING: Removing unreachable block (ram,0x0c00b582) */
+/* WARNING: Removing unreachable block (ram,0x0c00b5ca) */
+/* WARNING: Removing unreachable block (ram,0x0c00b588) */
+/* WARNING: Removing unreachable block (ram,0x0c00b5be) */
+/* WARNING: Removing unreachable block (ram,0x0c00b5a2) */
+/* WARNING: Removing unreachable block (ram,0x0c00b5a6) */
+/* WARNING: Removing unreachable block (ram,0x0c00b5ae) */
+/* WARNING: Removing unreachable block (ram,0x0c00b5b2) */
+/* WARNING: Removing unreachable block (ram,0x0c00b5b4) */
+/* WARNING: Removing unreachable block (ram,0x0c00b5ba) */
+/* WARNING: Removing unreachable block (ram,0x0c00b5bc) */
+
+void hx3695_update_sensor(void)
+
+{
+  LD2OS_writeFile();
+  do {
+  } while( true );
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gdGVzdF9zZXJ2ZXJfbm90aWZ5X3NlbnRfY2FsbGJhY2sgQCAweGMyMTEzNTggICh0aHVtYikKCnZvaWQgdGVzdF9zZXJ2ZXJfbm90aWZ5X3NlbnRfY2FsbGJhY2sodm9pZCkKCnsKICBmdW5jXzB4MGMxYmJhYmEoKTsKICBmdW5jXzB4MGMzYmRhOTYoKTsKICBmdW5jXzB4MGMxYmFmZTIoKTsKICBmdW5jXzB4MGMxZTQ0NTAoKTsKICBmdW5jXzB4MGM0NzNmOTgoKTsKICBmdW5jXzB4MGMxZjAwMDgoKTsKICByZXR1cm47Cn0KCgo=
+// test_server_notify_sent_callback @ 0xc211358  (thumb)
+
+void test_server_notify_sent_callback(void)
+
+{
+  func_0x0c1bbaba();
+  func_0x0c3bda96();
+  func_0x0c1bafe2();
+  func_0x0c1e4450();
+  func_0x0c473f98();
+  func_0x0c1f0008();
+  return;
+}
+
+

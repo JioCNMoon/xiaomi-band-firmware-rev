@@ -1,1 +1,20 @@
-Ly8gaGFsX3RyYWNlX291dHB1dCBAIDB4YzAyNjRiMiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgaGFsX3RyYWNlX291dHB1dChpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGluX05HOwogIAogIGlmICgoaW5fTkcgIT0gJ1wwJykgJiYgKHBjUmFtMjAwYjI2Y2MgIT0gKGNvZGUgKikweDApKSB7CiAgICAoKnBjUmFtMjAwYjI2Y2MpKDB4NTApOwogIH0KICBpZiAoKHBhcmFtXzEgPDwgMHgxMSA8IDApICYmIChwY1JhbTIwMGIyNmQwICE9IChjb2RlICopMHgwKSkgewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCByZWNvdmVyIGp1bXB0YWJsZSBhdCAweDBjMDI2NGQyLiBUb28gbWFueSBicmFuY2hlcyAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICAgKCpwY1JhbTIwMGIyNmQwKSgweDUxKTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+// hal_trace_output @ 0xc0264b2  (FUN_0c3a2658)
+
+void hal_trace_output(int param_1)
+
+{
+  char in_NG;
+  
+  if ((in_NG != '\0') && (pcRam200b26cc != (code *)0x0)) {
+    (*pcRam200b26cc)(0x50);
+  }
+  if ((param_1 << 0x11 < 0) && (pcRam200b26d0 != (code *)0x0)) {
+                    /* WARNING: Could not recover jumptable at 0x0c0264d2. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*pcRam200b26d0)(0x51);
+    return;
+  }
+  return;
+}
+
+

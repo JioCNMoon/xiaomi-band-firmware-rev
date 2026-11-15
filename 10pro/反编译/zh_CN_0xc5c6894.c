@@ -1,1 +1,10 @@
-Ly8gemhfQ04gQCAweGM1YzY4OTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHpoX0NOKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgZnVuY18weDBjNWNhYWQ4KCpwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// zh_CN @ 0xc5c6894  (FUN_0c3a2658)
+
+void zh_CN(undefined4 *param_1)
+
+{
+  func_0x0c5caad8(*param_1);
+  return;
+}
+
+

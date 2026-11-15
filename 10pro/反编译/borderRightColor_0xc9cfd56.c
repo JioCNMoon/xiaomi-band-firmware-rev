@@ -1,1 +1,10 @@
-Ly8gYm9yZGVyUmlnaHRDb2xvciBAIDB4YzljZmQ1NiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYm9yZGVyUmlnaHRDb2xvcih2b2lkKQoKewogIGZ1bmNfMHgwYzEzOGZmOCgpOwogIHJldHVybjsKfQoKCg==
+// borderRightColor @ 0xc9cfd56  (FUN_0c3a2658)
+
+void borderRightColor(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

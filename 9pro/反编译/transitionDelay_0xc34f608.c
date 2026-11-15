@@ -1,1 +1,13 @@
-Ly8gdHJhbnNpdGlvbkRlbGF5IEAgMHhjMzRmNjA4ICAodGh1bWIpCgp1bmRlZmluZWQ0IHRyYW5zaXRpb25EZWxheSh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgRlVOXzBjMzRmNTU4KCk7CiAgdVZhcjEgPSBmdW5jXzB4MGM0ODY2YzgoKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// transitionDelay @ 0xc34f608  (thumb)
+
+undefined4 transitionDelay(void)
+
+{
+  undefined4 uVar1;
+  
+  FUN_0c34f558();
+  uVar1 = func_0x0c4866c8();
+  return uVar1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gdW5zdWJzY3JpYmVDb21wYXNzIEAgMHhjMmZjYjgwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB1bnN1YnNjcmliZUNvbXBhc3Modm9pZCkKCnsKICBmdW5jXzB4MGMyZmYyM2MoKTsKICByZXR1cm47Cn0KCgo=
+// unsubscribeCompass @ 0xc2fcb80  (FUN_0c3a2658)
+
+void unsubscribeCompass(void)
+
+{
+  func_0x0c2ff23c();
+  return;
+}
+
+

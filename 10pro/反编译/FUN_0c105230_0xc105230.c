@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjMTA1MjMwIEAgMHhjMTA1MjMwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxMDUyMzAoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgKnBpVmFyMTsKICAKICBmb3IgKHBpVmFyMSA9ICooaW50ICoqKShwYXJhbV8xICsgMHgyOCk7IHBpVmFyMSAhPSAoaW50ICopMHgwOyBwaVZhcjEgPSAoaW50ICopKnBpVmFyMSkgewogICAgaWYgKHBpVmFyMSA9PSAoaW50ICopcGFyYW1fMikgZ290byBMQUJfMGMxMDUyNTQ7CiAgfQogIGZ1bmNfMHgwYzEyNDE4MCgweDJjYjI1YTAwLDB4MTc3NiwwLHBhcmFtXzQscGFyYW1fNCk7CkxBQl8wYzEwNTI1NDoKICBmdW5jXzB4MGMxMDFlOWMoKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c105230 @ 0xc105230  (FUN_0c3a2658)
+
+void FUN_0c105230(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  
+  for (piVar1 = *(int **)(param_1 + 0x28); piVar1 != (int *)0x0; piVar1 = (int *)*piVar1) {
+    if (piVar1 == (int *)param_2) goto LAB_0c105254;
+  }
+  func_0x0c124180(0x2cb25a00,0x1776,0,param_4,param_4);
+LAB_0c105254:
+  func_0x0c101e9c();
+  return;
+}
+
+

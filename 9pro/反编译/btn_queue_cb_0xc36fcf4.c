@@ -1,1 +1,17 @@
-Ly8gYnRuX3F1ZXVlX2NiIEAgMHhjMzZmY2Y0ICAodGh1bWIpCgp2b2lkIGJ0bl9xdWV1ZV9jYih2b2lkKQoKewogIGludCB1bmFmZl9yNTsKICAKICBpZiAodW5hZmZfcjUgPT0gMCkgewogICAgZnVuY18weDBjMzVlNWUwKDMsMHgyYzZhYWY4ZCwweDJjNjNhZjgxLDB4MmQpOwogICAgZnVuY18weDBjMDY0YjhhKDB4MmM3M2Y2YzksMHgyZCk7CiAgfQogIEZVTl8wYzM2ZWQ3MCgpOwogIG1pd2Vhcl9zdGFydF9hbGFybSgpOwogIHJldHVybjsKfQoKCg==
+// btn_queue_cb @ 0xc36fcf4  (thumb)
+
+void btn_queue_cb(void)
+
+{
+  int unaff_r5;
+  
+  if (unaff_r5 == 0) {
+    func_0x0c35e5e0(3,0x2c6aaf8d,0x2c63af81,0x2d);
+    func_0x0c064b8a(0x2c73f6c9,0x2d);
+  }
+  FUN_0c36ed70();
+  miwear_start_alarm();
+  return;
+}
+
+

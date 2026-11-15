@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMzU4NjZjICAodGh1bWIpCgppbnQgRlVOXzBjMzU4NjZjKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I2OwogIGludCB1bmFmZl9yODsKICB1bmRlZmluZWQ4IHVWYXI1OwogIHVpbnQgdVN0YWNrXzI4OwogIGludCBpU3RhY2tfMjQ7CiAgaW50IGlTdGFja18yMDsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzQ2MTY5YygmdVN0YWNrXzI4KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzA2NDEyMCgpOwogICAgdVN0YWNrXzI4ID0gdW5hZmZfcjQ7CiAgICBpU3RhY2tfMjAgPSB1bmFmZl9yNjsKICAgIGlTdGFja18yNCA9IHVuYWZmX3I4OwogICAgaWYgKCpwaVZhcjIgIT0gMCkgewogICAgICBpVmFyMSA9IEZVTl8wYzM1NGFlNChwYXJhbV8xLC0qcGlWYXIyKTsKICAgICAgcmV0dXJuIGlWYXIxOwogICAgfQogIH0KICB1VmFyMyA9ICh1aW50KSgodWxvbmdsb25nKXVTdGFja18yOCAqIDEwMDApOwogIHVWYXI0ID0gaVN0YWNrXzIwIC8gMTAwMDsKICBpVmFyMSA9IHVWYXIzICsgdVZhcjQ7CiAgaWYgKGlTdGFja18yNCAqIDEwMDAgKyAoaW50KSgodWxvbmdsb25nKXVTdGFja18yOCAqIDEwMDAgPj4gMHgyMCkgKwogICAgICAoKGludCl1VmFyNCA+PiAweDFmKSArICh1aW50KUNBUlJZNCh1VmFyMyx1VmFyNCkgIT0gaVZhcjEgPj4gMHgxZikgewogICAgdVZhcjUgPSBmdW5jXzB4MGM0ODYwN2MoKTsKICAgIGlWYXIxID0gKGludCl1VmFyNTsKICAgIHVWYXIzID0gKHVpbnQpKCh1bG9uZ2xvbmcpdVZhcjUgPj4gMHgyMCkgJiAweDdmZmZmZmZmOwogICAgaWYgKDB4N2ZlZmZmZmYgPCB1VmFyMyAmJiAodWludCkoaVZhcjEgPT0gMCkgPD0gMHg3ZmYwMDAwMCAtIHVWYXIzKSB7CiAgICAgIGlWYXIxID0gMDsKICAgIH0KICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc35866c  (thumb)
+
+int FUN_0c35866c(undefined4 param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  uint uVar3;
+  uint uVar4;
+  uint unaff_r4;
+  int unaff_r6;
+  int unaff_r8;
+  undefined8 uVar5;
+  uint uStack_28;
+  int iStack_24;
+  int iStack_20;
+  
+  iVar1 = func_0x0c46169c(&uStack_28);
+  if (iVar1 != 0) {
+    piVar2 = (int *)func_0x0c064120();
+    uStack_28 = unaff_r4;
+    iStack_20 = unaff_r6;
+    iStack_24 = unaff_r8;
+    if (*piVar2 != 0) {
+      iVar1 = FUN_0c354ae4(param_1,-*piVar2);
+      return iVar1;
+    }
+  }
+  uVar3 = (uint)((ulonglong)uStack_28 * 1000);
+  uVar4 = iStack_20 / 1000;
+  iVar1 = uVar3 + uVar4;
+  if (iStack_24 * 1000 + (int)((ulonglong)uStack_28 * 1000 >> 0x20) +
+      ((int)uVar4 >> 0x1f) + (uint)CARRY4(uVar3,uVar4) != iVar1 >> 0x1f) {
+    uVar5 = func_0x0c48607c();
+    iVar1 = (int)uVar5;
+    uVar3 = (uint)((ulonglong)uVar5 >> 0x20) & 0x7fffffff;
+    if (0x7fefffff < uVar3 && (uint)(iVar1 == 0) <= 0x7ff00000 - uVar3) {
+      iVar1 = 0;
+    }
+  }
+  return iVar1;
+}
+
+

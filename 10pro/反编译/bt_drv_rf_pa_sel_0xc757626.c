@@ -1,1 +1,10 @@
-Ly8gYnRfZHJ2X3JmX3BhX3NlbCBAIDB4Yzc1NzYyNiAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgYnRfZHJ2X3JmX3BhX3NlbCh2b2lkKQoKewogIGZ1bmNfMHgwYzczZWMwNCgpOwogIHJldHVybiAwOwp9CgoK
+// bt_drv_rf_pa_sel @ 0xc757626  (FUN_0c3a2658)
+
+undefined4 bt_drv_rf_pa_sel(void)
+
+{
+  func_0x0c73ec04();
+  return 0;
+}
+
+

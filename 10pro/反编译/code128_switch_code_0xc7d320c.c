@@ -1,1 +1,14 @@
-Ly8gY29kZTEyOF9zd2l0Y2hfY29kZSBAIDB4YzdkMzIwYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY29kZTEyOF9zd2l0Y2hfY29kZSh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCAqaW5fc3RhY2tfMDAwMDAwMDg7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGM3YjkyODQoKTsKICAqaW5fc3RhY2tfMDAwMDAwMDggPSB1VmFyMTsKICByZXR1cm47Cn0KCgo=
+// code128_switch_code @ 0xc7d320c  (FUN_0c3a2658)
+
+void code128_switch_code(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_stack_00000008;
+  
+  uVar1 = func_0x0c7b9284();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

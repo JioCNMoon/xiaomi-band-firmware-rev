@@ -1,1 +1,17 @@
-Ly8gbm90aWZpY2F0aW9uc19nZXRfaWNvbl9jb2xvciBAIDB4YzExZWI2NCAgKHRodW1iKQoKdm9pZCBub3RpZmljYXRpb25zX2dldF9pY29uX2NvbG9yKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICAKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjcgKyAweDJjKSA9IDc7CiAgKih1bmRlZmluZWQxICopKHVuYWZmX3I1ICsgMHgxNCkgPSAxOwogIHJlc2V0X3N3aXBlX2xpbmUodW5hZmZfcjcgKyAweDJjKTsKICAoKiooY29kZSAqKikodW5hZmZfcjUgKyAweDFjNCkpKDEwMCx1bmFmZl9yNyArIDB4MjApOwogIEZVTl8wYzEwZTYyMCgpOwogIHJldHVybjsKfQoKCg==
+// notifications_get_icon_color @ 0xc11eb64  (thumb)
+
+void notifications_get_icon_color(void)
+
+{
+  int unaff_r5;
+  int unaff_r7;
+  
+  *(undefined1 *)(unaff_r7 + 0x2c) = 7;
+  *(undefined1 *)(unaff_r5 + 0x14) = 1;
+  reset_swipe_line(unaff_r7 + 0x2c);
+  (**(code **)(unaff_r5 + 0x1c4))(100,unaff_r7 + 0x20);
+  FUN_0c10e620();
+  return;
+}
+
+

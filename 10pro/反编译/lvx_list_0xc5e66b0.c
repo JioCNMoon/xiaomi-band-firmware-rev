@@ -1,1 +1,20 @@
-Ly8gbHZ4X2xpc3QgQCAweGM1ZTY2YjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx2eF9saXN0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgY29kZSAqcGNWYXIyOwogIAogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiYWZmYWMsMHgyY2JmNzFiMCwweDJjZDQzMWVjLHBhcmFtXzQpOwogIGZ1bmNfMHgwYzlkOTg2MCgweDUzMDAwYSk7CiAgaVZhcjEgPSBmdW5jXzB4MGM0YzgzMTAocGFyYW1fMSk7CiAgcGNWYXIyID0gKihjb2RlICoqKShpVmFyMSAqIDB4MjQgKyAweDIwMGRlMmQwKTsKICBpZiAocGNWYXIyICE9IChjb2RlICopMHgwKSB7CiAgICAoKnBjVmFyMikoKTsKICB9CiAgZnVuY18weDBjNDA4YzcwKCoodW5kZWZpbmVkNCAqKShpVmFyMSAqIDB4MjQgKyAweDIwMGRlMmIwKSwwKTsKICByZXR1cm47Cn0KCgo=
+// lvx_list @ 0xc5e66b0  (FUN_0c3a2658)
+
+void lvx_list(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  code *pcVar2;
+  
+  func_0x0c130d20(6,0x2cbaffac,0x2cbf71b0,0x2cd431ec,param_4);
+  func_0x0c9d9860(0x53000a);
+  iVar1 = func_0x0c4c8310(param_1);
+  pcVar2 = *(code **)(iVar1 * 0x24 + 0x200de2d0);
+  if (pcVar2 != (code *)0x0) {
+    (*pcVar2)();
+  }
+  func_0x0c408c70(*(undefined4 *)(iVar1 * 0x24 + 0x200de2b0),0);
+  return;
+}
+
+

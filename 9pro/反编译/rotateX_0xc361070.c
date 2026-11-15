@@ -1,1 +1,41 @@
-Ly8gcm90YXRlWCBAIDB4YzM2MTA3MCAgKHRodW1iKQoKdW5kZWZpbmVkNCByb3RhdGVYKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCB1bmFmZl9yNzsKICB1bmRlZmluZWQ4IHVWYXIzOwogIAogIGlWYXIxID0gRlVOXzBjMzVkM2Q0KHVuYWZmX3I3ICsgOCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGlmICh1bmFmZl9yNCAhPSAwKSB7CiAgICAgIHVWYXIyID0gZnVuY18weDBjNDM0ODg4KDB4MmM3MGY2YzQpOwogICAgICBGVU5fMGMzNWQwOTQodW5hZmZfcjcgKyA4LDB4MmM3MGY2YzQsdVZhcjIpOwogICAgfQogICAgZnVuY18weDBjNDMzNjE4KHVuYWZmX3I3ICsgOCk7CiAgICB1VmFyMyA9IGZ1bmNfMHgwYzE2Zjk1MCgpOwogICAgdVZhcjIgPSAodW5kZWZpbmVkNCl1VmFyMzsKICAgICooaW50ICopKHVuYWZmX3I3ICsgNCkgPSAoaW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApOwogICAgRlVOXzBjMzVkMDI0KHVuYWZmX3I3ICsgOCk7CiAgICBpZiAoKihpbnQgKikodW5hZmZfcjcgKyA0KSAhPSA2KSB7CiAgICAgICooaW50ICopKHVuYWZmX3I3ICsgNCkgPSAqKGludCAqKSh1bmFmZl9yNyArIDQpOwogICAgICBmdW5jXzB4MGM0NzEzYTgoKTsKICAgICAgRlVOXzBjMzViYWY4KCk7CiAgICAgIGdvdG8gTEFCXzBjMzYxMDkwOwogICAgfQogICAgRlVOXzBjMzViYWY4KCk7CiAgfQogIGVsc2UgewogICAgRlVOXzBjMzVkMDI0KHVuYWZmX3I3ICsgOCk7CiAgICBmdW5jXzB4MGMxNGQ2ZmUoKTsKICB9CiAgdVZhcjIgPSAwOwpMQUJfMGMzNjEwOTA6CiAgRlVOXzBjMzVkMDI0KHVuYWZmX3I3ICsgOCk7CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// rotateX @ 0xc361070  (thumb)
+
+undefined4 rotateX(void)
+
+{
+  int iVar1;
+  int unaff_r4;
+  undefined4 uVar2;
+  int unaff_r7;
+  undefined8 uVar3;
+  
+  iVar1 = FUN_0c35d3d4(unaff_r7 + 8);
+  if (iVar1 == 0) {
+    if (unaff_r4 != 0) {
+      uVar2 = func_0x0c434888(0x2c70f6c4);
+      FUN_0c35d094(unaff_r7 + 8,0x2c70f6c4,uVar2);
+    }
+    func_0x0c433618(unaff_r7 + 8);
+    uVar3 = func_0x0c16f950();
+    uVar2 = (undefined4)uVar3;
+    *(int *)(unaff_r7 + 4) = (int)((ulonglong)uVar3 >> 0x20);
+    FUN_0c35d024(unaff_r7 + 8);
+    if (*(int *)(unaff_r7 + 4) != 6) {
+      *(int *)(unaff_r7 + 4) = *(int *)(unaff_r7 + 4);
+      func_0x0c4713a8();
+      FUN_0c35baf8();
+      goto LAB_0c361090;
+    }
+    FUN_0c35baf8();
+  }
+  else {
+    FUN_0c35d024(unaff_r7 + 8);
+    func_0x0c14d6fe();
+  }
+  uVar2 = 0;
+LAB_0c361090:
+  FUN_0c35d024(unaff_r7 + 8);
+  return uVar2;
+}
+
+

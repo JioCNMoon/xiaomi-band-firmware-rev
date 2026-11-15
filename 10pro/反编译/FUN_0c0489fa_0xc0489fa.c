@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMDQ4OWZhIEAgMHhjMDQ4OWZhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwNDg5ZmEodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA0Nzc5MChwYXJhbV8xLDB4ODkpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c0489fa @ 0xc0489fa  (FUN_0c3a2658)
+
+void FUN_0c0489fa(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x89);
+  return;
+}
+
+

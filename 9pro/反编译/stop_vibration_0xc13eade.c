@@ -1,1 +1,14 @@
-Ly8gc3RvcF92aWJyYXRpb24gQCAweGMxM2VhZGUgICh0aHVtYikKCnVuZGVmaW5lZDQgc3RvcF92aWJyYXRpb24odW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBmdW5jXzB4MGMwNmI1NmUoaVJhbTIwMGJkODI4ICsgMHgxOCk7CiAgdVZhcjEgPSBmdW5jXzB4MGMwYTY3ZGEocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMpOwogIGZ1bmNfMHgwYzAzY2MyOChpUmFtMjAwYmQ4MjggKyAweDE4KTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// stop_vibration @ 0xc13eade  (thumb)
+
+undefined4 stop_vibration(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  
+  func_0x0c06b56e(iRam200bd828 + 0x18);
+  uVar1 = func_0x0c0a67da(param_1,param_2,param_3);
+  func_0x0c03cc28(iRam200bd828 + 0x18);
+  return uVar1;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gYXBwX3N0YXJ0X3Nwb3J0IEAgMHhjNWE3YTA4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhcHBfc3RhcnRfc3BvcnQodm9pZCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmFhOTA0LDB4MmNiZTY5NzQsMHgyY2QzZTBkYyk7CiAgbWl3ZWFyX2JpbmRfaW5mb19oYW5kbGVyKCk7CiAgc3VjY2Vzc19idG5fY2IoNik7CiAgcmV0dXJuOwp9CgoK
+// app_start_sport @ 0xc5a7a08  (FUN_0c3a2658)
+
+void app_start_sport(void)
+
+{
+  func_0x0c130d20(6,0x2cbaa904,0x2cbe6974,0x2cd3e0dc);
+  miwear_bind_info_handler();
+  success_btn_cb(6);
+  return;
+}
+
+

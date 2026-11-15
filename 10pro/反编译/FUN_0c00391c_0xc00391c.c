@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjMDAzOTFjIEAgMHhjMDAzOTFjICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMDAzOTIyOiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDM5MjYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwMzkzOCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDAzOTJlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjkxZTgpICovCgp2b2lkIEZVTl8wYzAwMzkxYyh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IERvIG5vdGhpbmcgYmxvY2sgd2l0aCBGVU5fMGM0NGU2MTggbG9vcCAqLwogIGRvIHsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+// FUN_0c00391c @ 0xc00391c  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c003922: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c003926) */
+/* WARNING: Removing unreachable block (ram,0x0c003938) */
+/* WARNING: Removing unreachable block (ram,0x0c00392e) */
+/* WARNING: Removing unreachable block (ram,0x0c0291e8) */
+
+void FUN_0c00391c(void)
+
+{
+                    /* WARNING: Do nothing block with FUN_0c44e618 loop */
+  do {
+  } while( true );
+}
+
+

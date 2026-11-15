@@ -1,1 +1,38 @@
-Ly8gYmluZ2RpbmdfZmluaXNoIEAgMHhjNGU3MThlICAodGh1bWIpCgp1bmRlZmluZWQ0CmJpbmdkaW5nX2ZpbmlzaCh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50ICpwYXJhbV80LGludCBwYXJhbV81LAogICAgICAgICAgICAgICB1bmRlZmluZWQ0IHBhcmFtXzYsdW5kZWZpbmVkNCBwYXJhbV83LHVpbnQgcGFyYW1fOCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVTdGFja18xMTQ7CiAgdWludCB1U3RhY2tfMTEwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzEwYzsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTA4IFsyNTJdOwogIAogIGlmICgocGFyYW1fOCA8IDB4MTApIHx8IChwYXJhbV81ID09IDApKSB7CiAgICB1VmFyMiA9IDB4ZmZmZmZmZmY7CiAgfQogIGVsc2UgewogICAgKnBhcmFtXzQgPSBwYXJhbV8yOwogICAgdVN0YWNrXzExNCA9IHBhcmFtXzM7CiAgICB1U3RhY2tfMTEwID0gcGFyYW1fMjsKICAgIHVTdGFja18xMGMgPSBwYXJhbV8xOwogICAgZnVuY18weDBjNDM0OWMwKGF1U3RhY2tfMTA4LDAsMHhmNCk7CiAgICBGVU5fMGM0ZTYxYmMocGFyYW1fNyxwYXJhbV84IDw8IDMsYXVTdGFja18xMDgpOwogICAgRlVOXzBjNGU2ZWVlKHVTdGFja18xMGMsdVN0YWNrXzExNCxwYXJhbV81LCZ1U3RhY2tfMTE0LHVTdGFja18xMTAgPj4gNCwwLGF1U3RhY2tfMTA4KTsKICAgIGlWYXIxID0gRlVOXzBjNGU2ZmUwKHVTdGFja18xMTQsKnBhcmFtXzQpOwogICAgaWYgKChpVmFyMSA8IDEpIHx8ICgweDEwIDwgaVZhcjEpKSB7CiAgICAgIHVWYXIyID0gMHhmZmZmZmZmZjsKICAgIH0KICAgIGVsc2UgewogICAgICAqcGFyYW1fNCA9IHVTdGFja18xMTAgLSBpVmFyMTsKICAgICAgdVZhcjIgPSAwOwogICAgfQogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// bingding_finish @ 0xc4e718e  (thumb)
+
+undefined4
+bingding_finish(undefined4 param_1,uint param_2,undefined4 param_3,uint *param_4,int param_5,
+               undefined4 param_6,undefined4 param_7,uint param_8)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uStack_114;
+  uint uStack_110;
+  undefined4 uStack_10c;
+  undefined1 auStack_108 [252];
+  
+  if ((param_8 < 0x10) || (param_5 == 0)) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    *param_4 = param_2;
+    uStack_114 = param_3;
+    uStack_110 = param_2;
+    uStack_10c = param_1;
+    func_0x0c4349c0(auStack_108,0,0xf4);
+    FUN_0c4e61bc(param_7,param_8 << 3,auStack_108);
+    FUN_0c4e6eee(uStack_10c,uStack_114,param_5,&uStack_114,uStack_110 >> 4,0,auStack_108);
+    iVar1 = FUN_0c4e6fe0(uStack_114,*param_4);
+    if ((iVar1 < 1) || (0x10 < iVar1)) {
+      uVar2 = 0xffffffff;
+    }
+    else {
+      *param_4 = uStack_110 - iVar1;
+      uVar2 = 0;
+    }
+  }
+  return uVar2;
+}
+
+

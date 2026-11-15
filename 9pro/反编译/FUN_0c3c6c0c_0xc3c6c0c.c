@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjM2M2YzBjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjNmMwYyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKCgqKGJ5dGUgKikocGFyYW1fMiArIDB4NTUpICYgMykgLSAxIDwgMikgewogICAgZnVuY18weDBjMWQ4NDk4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHg0OCkpOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDQ4KSA9IDA7CiAgICAqKGJ5dGUgKikocGFyYW1fMiArIDB4NTUpID0gKihieXRlICopKHBhcmFtXzIgKyAweDU1KSB8IDM7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3c6c0c  (thumb)
+
+void FUN_0c3c6c0c(undefined4 param_1,int param_2)
+
+{
+  if ((*(byte *)(param_2 + 0x55) & 3) - 1 < 2) {
+    func_0x0c1d8498(*(undefined4 *)(param_2 + 0x48));
+    *(undefined4 *)(param_2 + 0x48) = 0;
+    *(byte *)(param_2 + 0x55) = *(byte *)(param_2 + 0x55) | 3;
+  }
+  return;
+}
+
+

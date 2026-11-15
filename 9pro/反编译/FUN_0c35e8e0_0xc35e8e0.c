@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMzVlOGUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1ZThlMCh2b2lkKQoKewogIGludCBpbl9yMzsKICAKICAoKiooY29kZSAqKikoaW5fcjMgKyA0KSkoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc35e8e0  (thumb)
+
+void FUN_0c35e8e0(void)
+
+{
+  int in_r3;
+  
+  (**(code **)(in_r3 + 4))();
+  return;
+}
+
+

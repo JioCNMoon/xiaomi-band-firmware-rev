@@ -1,1 +1,10 @@
-Ly8gZGJfdXBkYXRlX3JlY29yZCBAIDB4YzA0ODUyZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGJfdXBkYXRlX3JlY29yZCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDQ3NzkwKHBhcmFtXzEsMHgzYSk7CiAgcmV0dXJuOwp9CgoK
+// db_update_record @ 0xc04852e  (FUN_0c3a2658)
+
+void db_update_record(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x3a);
+  return;
+}
+
+

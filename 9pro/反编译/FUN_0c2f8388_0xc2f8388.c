@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMmY4Mzg4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJmODM4OChjaGFyICpwYXJhbV8xKQoKewogIGNoYXIgKnBjVmFyMTsKICBjaGFyICpwY1ZhcjI7CiAgCiAgZG8gewogICAgcGNWYXIxID0gcGFyYW1fMTsKICAgIGlmICgqcGNWYXIxID09ICdcMCcpIGJyZWFrOwogICAgcGFyYW1fMSA9IHBjVmFyMSArIDE7CiAgfSB3aGlsZSAoKnBjVmFyMSAhPSAnLycpOwogIGRvIHsKICAgIHBjVmFyMiA9IHBjVmFyMTsKICAgIHBjVmFyMSA9IHBjVmFyMiArIDE7CiAgfSB3aGlsZSAoKnBjVmFyMiA9PSAnLycpOwogIGlmICgoKnBjVmFyMiA9PSAnLicpICYmIChwY1ZhcjJbMV0gPT0gJy8nKSkgewogICAgRlVOXzBjMmY4Mzg4KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc2f8388  (thumb)
+
+void FUN_0c2f8388(char *param_1)
+
+{
+  char *pcVar1;
+  char *pcVar2;
+  
+  do {
+    pcVar1 = param_1;
+    if (*pcVar1 == '\0') break;
+    param_1 = pcVar1 + 1;
+  } while (*pcVar1 != '/');
+  do {
+    pcVar2 = pcVar1;
+    pcVar1 = pcVar2 + 1;
+  } while (*pcVar2 == '/');
+  if ((*pcVar2 == '.') && (pcVar2[1] == '/')) {
+    FUN_0c2f8388();
+  }
+  return;
+}
+
+

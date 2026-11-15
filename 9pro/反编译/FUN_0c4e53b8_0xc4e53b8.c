@@ -1,1 +1,65 @@
-Ly8gIEAgMHhjNGU1M2I4ICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzRlNTNiOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxieXRlIHBhcmFtXzQsCiAgICAgICAgICAgIHVuZGVmaW5lZDEgcGFyYW1fNSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGNvZGUgKlVOUkVDT1ZFUkVEX0pVTVBUQUJMRV8wMDsKICB1aW50IHVWYXIyOwogIGNvZGUgKnVuYWZmX3I5OwogIGNvZGUgKlVOUkVDT1ZFUkVEX0pVTVBUQUJMRTsKICBjb2RlICp1bmFmZl9yMTE7CiAgY29kZSAqaW5fcjEyOwogIAogIHVWYXIxID0gRlVOXzBjNGU0ZGMwKDB4MmM3YmU0ZjQsMHgyYzdiZTQ0YywweDJjN2JlNDQwLDB4MmM3YmU2NjAsMHg1OCk7CiAgdVZhcjIgPSAodWludClwYXJhbV80OwogIGlmICgodVZhcjIgIT0gMHhmZikgJiYgKHVWYXIyIDwgMHgxMDApKSB7CiAgICBpZiAodVZhcjIgPCAweGYpIHsKICAgICAgaWYgKHVWYXIyICE9IDApIHsKICAgICAgICBVTlJFQ09WRVJFRF9KVU1QVEFCTEVfMDAgPSAoY29kZSAqKSZVTktfMGM0ZTUzZjg7CiAgICAgICAgc3dpdGNoKHVWYXIyKSB7CiAgICAgICAgY2FzZSAxOgogICAgICAgIGNhc2UgMjoKICAgICAgICBjYXNlIDM6CiAgICAgICAgY2FzZSA1OgogICAgICAgIGNhc2UgNjoKICAgICAgICAgIHJldHVybiB1VmFyMTsKICAgICAgICBjYXNlIDQ6CiAgICAgICAgY2FzZSA3OgogICAgICAgIGNhc2UgODoKICAgICAgICBjYXNlIDk6CiAgICAgICAgICAoKnVuYWZmX3I5KSh1VmFyMSk7CiAgICAgICAgICAoKnVuYWZmX3I5KSgweGM1NjU3MTQpOwogICAgICAgICAgKCpVTlJFQ09WRVJFRF9KVU1QVEFCTEUpKCk7CiAgICAgICAgICB1VmFyMSA9ICgqdW5hZmZfcjExKSgpOwogICAgICAgICAgKCppbl9yMTIpKHVWYXIxLCZzdGFjazB4MDAwMDAxYzgpOwogICAgICAgICAgdVZhcjEgPSAoKmluX3IxMikoKTsKICAgICAgICAgIHVWYXIxID0gKCppbl9yMTIpKHVWYXIxKTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBDb3VsZCBub3QgcmVjb3ZlciBqdW1wdGFibGUgYXQgMHgwYzU2NTRlNC4gVG9vIG1hbnkgYnJhbmNoZXMgKi8KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBUcmVhdGluZyBpbmRpcmVjdCBqdW1wIGFzIGNhbGwgKi8KICAgICAgICAgIHVWYXIxID0gKCpVTlJFQ09WRVJFRF9KVU1QVEFCTEVfMDApKHVWYXIxKTsKICAgICAgICAgIHJldHVybiB1VmFyMTsKICAgICAgICBjYXNlIDEwOgogICAgICAgIGNhc2UgMHhiOgogICAgICAgICAgcmV0dXJuIHVWYXIxOwogICAgICAgIGNhc2UgMHhjOgogICAgICAgIGNhc2UgMHhkOgogICAgICAgIGNhc2UgMHhlOgogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCByZWNvdmVyIGp1bXB0YWJsZSBhdCAweDBjNTY1NDc4LiBUb28gbWFueSBicmFuY2hlcyAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICAgICAgICAgdVZhcjEgPSAoKlVOUkVDT1ZFUkVEX0pVTVBUQUJMRSkoKTsKICAgICAgICAgIHJldHVybiB1VmFyMTsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICAgIGVsc2UgaWYgKHVWYXIyID09IDB4ODApIHsKICAgICAgRlVOXzBjNGU0ZGMwKDB4MmM3YmU0ZjQsMHgyYzdiZTQ0YywweDJjN2JlNDQwLDB4MmM3YmU2NjAsMHg2MSk7CiAgICAgIHVWYXIxID0gRlVOXzBjNGU0NDQ4KHBhcmFtXzIscGFyYW1fMyxwYXJhbV80LHBhcmFtXzUpOwogICAgfQogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc4e53b8  (thumb)
+
+undefined4
+FUN_0c4e53b8(undefined4 param_1,undefined4 param_2,undefined4 param_3,byte param_4,
+            undefined1 param_5)
+
+{
+  undefined4 uVar1;
+  code *UNRECOVERED_JUMPTABLE_00;
+  uint uVar2;
+  code *unaff_r9;
+  code *UNRECOVERED_JUMPTABLE;
+  code *unaff_r11;
+  code *in_r12;
+  
+  uVar1 = FUN_0c4e4dc0(0x2c7be4f4,0x2c7be44c,0x2c7be440,0x2c7be660,0x58);
+  uVar2 = (uint)param_4;
+  if ((uVar2 != 0xff) && (uVar2 < 0x100)) {
+    if (uVar2 < 0xf) {
+      if (uVar2 != 0) {
+        UNRECOVERED_JUMPTABLE_00 = (code *)&UNK_0c4e53f8;
+        switch(uVar2) {
+        case 1:
+        case 2:
+        case 3:
+        case 5:
+        case 6:
+          return uVar1;
+        case 4:
+        case 7:
+        case 8:
+        case 9:
+          (*unaff_r9)(uVar1);
+          (*unaff_r9)(0xc565714);
+          (*UNRECOVERED_JUMPTABLE)();
+          uVar1 = (*unaff_r11)();
+          (*in_r12)(uVar1,&stack0x000001c8);
+          uVar1 = (*in_r12)();
+          uVar1 = (*in_r12)(uVar1);
+                    /* WARNING: Could not recover jumptable at 0x0c5654e4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+          uVar1 = (*UNRECOVERED_JUMPTABLE_00)(uVar1);
+          return uVar1;
+        case 10:
+        case 0xb:
+          return uVar1;
+        case 0xc:
+        case 0xd:
+        case 0xe:
+                    /* WARNING: Could not recover jumptable at 0x0c565478. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+          uVar1 = (*UNRECOVERED_JUMPTABLE)();
+          return uVar1;
+        }
+      }
+    }
+    else if (uVar2 == 0x80) {
+      FUN_0c4e4dc0(0x2c7be4f4,0x2c7be44c,0x2c7be440,0x2c7be660,0x61);
+      uVar1 = FUN_0c4e4448(param_2,param_3,param_4,param_5);
+    }
+  }
+  return uVar1;
+}
+
+

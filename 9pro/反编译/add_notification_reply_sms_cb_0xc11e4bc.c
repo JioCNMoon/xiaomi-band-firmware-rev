@@ -1,1 +1,16 @@
-Ly8gYWRkX25vdGlmaWNhdGlvbl9yZXBseV9zbXNfY2IgQCAweGMxMWU0YmMgICh0aHVtYikKCnZvaWQgYWRkX25vdGlmaWNhdGlvbl9yZXBseV9zbXNfY2IoaW50IHBhcmFtXzEpCgp7CiAgdXNob3J0IHVWYXIxOwogIAogIHVWYXIxID0gKihzaG9ydCAqKShwYXJhbV8xICsgNCkgLSAxOwogICoodXNob3J0ICopKHBhcmFtXzEgKyA0KSA9IHVWYXIxOwogICooY2hhciAqKSgodWludCl1VmFyMSArIHBhcmFtXzEgKyA4KSA9IChjaGFyKSoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMikgKyAnXHgwMSc7CiAgKihzaG9ydCAqKShwYXJhbV8xICsgMikgPSAqKHNob3J0ICopKHBhcmFtXzEgKyAyKSArIDE7CiAgRlVOXzBjMTE3ZTQ0KDAscGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// add_notification_reply_sms_cb @ 0xc11e4bc  (thumb)
+
+void add_notification_reply_sms_cb(int param_1)
+
+{
+  ushort uVar1;
+  
+  uVar1 = *(short *)(param_1 + 4) - 1;
+  *(ushort *)(param_1 + 4) = uVar1;
+  *(char *)((uint)uVar1 + param_1 + 8) = (char)*(undefined2 *)(param_1 + 2) + '\x01';
+  *(short *)(param_1 + 2) = *(short *)(param_1 + 2) + 1;
+  FUN_0c117e44(0,param_1);
+  return;
+}
+
+

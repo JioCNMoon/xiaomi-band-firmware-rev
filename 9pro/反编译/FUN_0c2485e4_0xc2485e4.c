@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMjQ4NWU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI0ODVlNCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzY4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzY0OwogIHVuZGVmaW5lZDEgYXVTdGFja182MCBbNF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfNWM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNTg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNTQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNGM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNDg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzQ7CiAgCiAgaWYgKGNSYW0yMDBjYzc4NCAhPSAnXDAnKSB7CiAgICBpZiAoaVJhbTIwMGNjNmEwICE9IDApIHsKICAgICAgZnVuY18weDBjM2U2ZjIwKCk7CiAgICAgIGlSYW0yMDBjYzZhMCA9IDA7CiAgICB9CiAgICBmdW5jXzB4MGM0MzQ5YzAoYXVTdGFja182MCwwLDB4NTApOwogICAgdVN0YWNrXzY4ID0gMHg4MDAwMDAwMDsKICAgIHVTdGFja182NCA9IDc7CiAgICB1U3RhY2tfNTggPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzZhYzM2ZCk7CiAgICB1U3RhY2tfNTQgPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzZhYzM4ZSk7CiAgICB1U3RhY2tfNWMgPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzZhOGJlZCk7CiAgICB1U3RhY2tfNGMgPSAweDJjNmExODgwOwogICAgdVN0YWNrXzQ4ID0gMHgyYzZhMjE0YjsKICAgIHVTdGFja18zNCA9IDB4ZmZmZjRkNjM7CiAgICBmdW5jXzB4MGM0NzFmMjgoJnVTdGFja182OCk7CiAgICBGVU5fMGMyNDZjYjAoKTsKICAgIEZVTl8wYzI0ODVjYygpOwogICAgRlVOXzBjMjQ4NWI0KCk7CiAgICB1UmFtMjAwY2M2YTggPSAwOwogICAgY1JhbTIwMGNjNzg0ID0gJ1wwJzsKICAgIGZ1bmNfMHgwYzQyZTkwNCgweDM3LDAsMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc2485e4  (thumb)
+
+void FUN_0c2485e4(void)
+
+{
+  undefined4 uStack_68;
+  undefined4 uStack_64;
+  undefined1 auStack_60 [4];
+  undefined4 uStack_5c;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_4c;
+  undefined4 uStack_48;
+  undefined4 uStack_34;
+  
+  if (cRam200cc784 != '\0') {
+    if (iRam200cc6a0 != 0) {
+      func_0x0c3e6f20();
+      iRam200cc6a0 = 0;
+    }
+    func_0x0c4349c0(auStack_60,0,0x50);
+    uStack_68 = 0x80000000;
+    uStack_64 = 7;
+    uStack_58 = func_0x0c0645e0(0x2c6ac36d);
+    uStack_54 = func_0x0c0645e0(0x2c6ac38e);
+    uStack_5c = func_0x0c0645e0(0x2c6a8bed);
+    uStack_4c = 0x2c6a1880;
+    uStack_48 = 0x2c6a214b;
+    uStack_34 = 0xffff4d63;
+    func_0x0c471f28(&uStack_68);
+    FUN_0c246cb0();
+    FUN_0c2485cc();
+    FUN_0c2485b4();
+    uRam200cc6a8 = 0;
+    cRam200cc784 = '\0';
+    func_0x0c42e904(0x37,0,1);
+  }
+  return;
+}
+
+

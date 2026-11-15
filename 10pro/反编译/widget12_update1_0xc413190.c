@@ -1,1 +1,15 @@
-Ly8gd2lkZ2V0MTJfdXBkYXRlMSBAIDB4YzQxMzE5MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgd2lkZ2V0MTJfdXBkYXRlMSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpZiAoKGlSYW0yMDEwZGQ0MCAhPSAwKSAmJiAoaVZhcjEgPSBmdW5jXzB4MGM0YzhmYjAoKnBhcmFtXzEpLCBpVmFyMSAhPSAwKSkgewogICAgZnVuY18weDBjOWE3Mjg4KCpwYXJhbV8xLDIpOwogICAgcmV0dXJuOwogIH0KICByZXR1cm47Cn0KCgo=
+// widget12_update1 @ 0xc413190  (FUN_0c3a2658)
+
+void widget12_update1(undefined4 *param_1)
+
+{
+  int iVar1;
+  
+  if ((iRam2010dd40 != 0) && (iVar1 = func_0x0c4c8fb0(*param_1), iVar1 != 0)) {
+    func_0x0c9a7288(*param_1,2);
+    return;
+  }
+  return;
+}
+
+

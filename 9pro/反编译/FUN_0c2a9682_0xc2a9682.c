@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMmE5NjgyICAodGh1bWIpCgp2b2lkIEZVTl8wYzJhOTY4Mih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIGludCBpU3RhY2swMDAwMDAwNDsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDA4OwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMGM7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAxODsKICB1bmRlZmluZWQ0IGluX3N0YWNrXzAwMDAwMDFjOwogIGludCBpbl9zdGFja18wMDAwMDAyMDsKICBpbnQgaW5fc3RhY2tfMDAwMDAwMzA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgaW50IGlTdGFja19jOwogIAogIHVTdGFjazAwMDAwMDAwID0gcGFyYW1fMTsKICBpU3RhY2swMDAwMDAwNCA9IHBhcmFtXzI7CiAgdVN0YWNrMDAwMDAwMDggPSBwYXJhbV8zOwogIHVTdGFjazAwMDAwMDBjID0gcGFyYW1fNDsKICBmdW5jXzB4MGMwM2IwOTQoMSwmc3RhY2sweDAwMDAwMDMwKTsKICBpZiAoKDIgPCBpbl9zdGFja18wMDAwMDAzMCAtIGluX3N0YWNrXzAwMDAwMDIwKSB8fCAoaVN0YWNrMDAwMDAwMDQgPT0gMCkpIHsKICAgIHVTdGFja18xNCA9IHVTdGFjazAwMDAwMDBjOwogICAgdVN0YWNrXzEwID0gdVN0YWNrMDAwMDAwMDg7CiAgICBpU3RhY2tfYyA9IGlTdGFjazAwMDAwMDA0OwogICAgZnVuY18weDBjM2UyM2M0KDB4MjMsdVN0YWNrMDAwMDAwMDgsaW5fc3RhY2tfMDAwMDAwMTgsaW5fc3RhY2tfMDAwMDAwMWMsCiAgICAgICAgICAgICAgICAgICAgaW5fc3RhY2tfMDAwMDAwMzAgLSBpbl9zdGFja18wMDAwMDAyMCwmdVN0YWNrXzE0LDMpOwogICAgdVJhbTIwMGNmMDgwID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2a9682  (thumb)
+
+void FUN_0c2a9682(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack00000000;
+  int iStack00000004;
+  undefined4 uStack00000008;
+  undefined4 uStack0000000c;
+  undefined4 in_stack_00000018;
+  undefined4 in_stack_0000001c;
+  int in_stack_00000020;
+  int in_stack_00000030;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  int iStack_c;
+  
+  uStack00000000 = param_1;
+  iStack00000004 = param_2;
+  uStack00000008 = param_3;
+  uStack0000000c = param_4;
+  func_0x0c03b094(1,&stack0x00000030);
+  if ((2 < in_stack_00000030 - in_stack_00000020) || (iStack00000004 == 0)) {
+    uStack_14 = uStack0000000c;
+    uStack_10 = uStack00000008;
+    iStack_c = iStack00000004;
+    func_0x0c3e23c4(0x23,uStack00000008,in_stack_00000018,in_stack_0000001c,
+                    in_stack_00000030 - in_stack_00000020,&uStack_14,3);
+    uRam200cf080 = 0;
+  }
+  return;
+}
+
+

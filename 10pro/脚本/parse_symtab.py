@@ -1,1 +1,166 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKTnV0dFggLyBCRVMg56ym5Y+36KGoIChzeW10YWIpIOino+aekOWZqCDigJTigJQg57uI5p6B5pa55qGICgrpgIblkJHmjqjlr7zlh7rnmoTnu5PmnoQ6CiAgTnV0dFgg57yW6K+R5Zmo55qEIC5zeW10YWIg5q615biD5bGAOgogICAgICBbdTMyIHN5bV92YWx1ZV1bdTMyIHN5bV9uYW1lXVt1MTYgc3ltX3R5cGVdW3U4IC4uLl0gIOaIliBFTEYzMiBzdHlsZQogIEJFUyDlj5jkvZMgKOW3sumqjOivgSk6CiAgICAgIOS4gOe7hCB1MzIgUkFNIOWcsOWdgCAo6YeN5a6a5L2N5ZCO55qEIHN5bV92YWx1ZSkg57Sn6YK75LiA5LiyIE5VTCDliIbpmpTnmoTnrKblj7flkI0KCuWunua1i+ivgeaNriAoMHhDNUI3QjAg6ZmE6L+RKToKICAgIDB4QzVCN0EwOiAiYXBwX2dldF90aXBzXDBcMFwwXDAiCiAgICAweEM1QjdCMDogNENGMDBDMjAgQThFRjBDMjAgQzhBRUQxMkMgLi4uICAgPC0g6L+e57utIFJBTSDlnLDlnYAgKOW3sumHjeWumuS9jeeahCBzeW1fdmFsdWUpCiAgICAweEM1QjdFMDogIm9uX2NyZWF0ZVwwXDBcMG9uX2Rlc3Ryb3lcMFwwaW5pdF9yZWZyZXNoX29ialwwXDBcMFwwaW5pdF9pbnRlcm5hdGlvbmFsX3RleHRcMFwwXDBvbl9jcmVhdGVcMFwwXDAiCgogIOWNszog56ym5Y+35ZCN6KGoIOS4jiDlnLDlnYDooagg5YiG56a75a2Y5pS+LCDlnLDlnYDooajph4znmoTlgLzmmK8gUkFNIOiZmuaLn+WcsOWdgC4KCuino+azlTog55SoIEJFUyBHT1Qg6YeN5a6a5L2N6KGo5oqKIFJBTSDlnLDlnYDov5jljp/lm54gZmxhc2gg5Zyw5Z2ALgoiIiIKaW1wb3J0IHN0cnVjdCwganNvbiwgb3MsIHN5cywgY29sbGVjdGlvbnMsIHJlCgpBUCA9IDB4MEMwMDAwMDAKRkxBU0hfSEkgPSAweDBEMzAwMDAwClJBTV9SQU5HRVMgPSBbKDB4MjAwMDAwMDAsIDB4MjEwMDAwMDApLCAoMHgyQzAwMDAwMCwgMHgyRTAwMDAwMCksCiAgICAgICAgICAgICAgKDB4M0MwMDAwMDAsIDB4NDAwMDAwMDApLCAoMHgyODAwMDAwMCwgMHgyQTAwMDAwMCldCgoKZGVmIGlzX3JhbSh2KToKICAgIHJldHVybiBhbnkobG8gPD0gdiA8IGhpIGZvciBsbywgaGkgaW4gUkFNX1JBTkdFUykKCgpkZWYgaXNfZmxhc2godik6CiAgICByZXR1cm4gQVAgPD0gdiA8IEZMQVNIX0hJCgoKZGVmIG1haW4oKToKICAgIHNyYyA9IHN5cy5hcmd2WzFdIGlmIGxlbihzeXMuYXJndikgPiAxIGVsc2UgJ3ZlbGFfYXAuYmluJwogICAgb3V0ZGlyID0gc3lzLmFyZ3ZbMl0gaWYgbGVuKHN5cy5hcmd2KSA+IDIgZWxzZSAnYW5hbHlzaXMnCiAgICBvcy5tYWtlZGlycyhvdXRkaXIsIGV4aXN0X29rPVRydWUpCiAgICBkYXRhID0gb3BlbihzcmMsICdyYicpLnJlYWQoKQogICAgTiA9IGxlbihkYXRhKQoKICAgICMgLS0tLS0tLS0tLSAxLiDmnoTlu7ogR09UIChyYW0gLT4gZmxhc2gpIC0tLS0tLS0tLS0KICAgIHByaW50KCdbKl0g5p6E5bu6IEJFUyBHT1Qg6YeN5a6a5L2N6KGoIC4uLicpCiAgICByYW0yZmxhc2ggPSB7fQogICAgZm9yIG9mZiBpbiByYW5nZSgweDEwLCBOIC0gOCwgNCk6CiAgICAgICAgYSwgYiA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPElJJywgZGF0YSwgb2ZmKQogICAgICAgIGlmIGlzX2ZsYXNoKGEpIGFuZCBpc19yYW0oYik6CiAgICAgICAgICAgIHJhbTJmbGFzaC5zZXRkZWZhdWx0KGIsIGEgJiB+MSkKICAgIHByaW50KGYnWypdIEdPVCDmnaHnm64ge2xlbihyYW0yZmxhc2gpfScpCgogICAgIyAtLS0tLS0tLS0tIDIuIOaJvuWHuuaJgOaciSAiUkFNIOWcsOWdgOaVsOe7hCIg5Yy65Z+fIC0tLS0tLS0tLS0KICAgIHByaW50KCdbKl0g5omr5o+PIFJBTSDlnLDlnYDmlbDnu4QgLi4uJykKICAgICMg6L+e57utID49OCDkuKogdTMyIOmDveaYryBSQU0g5Zyw5Z2ACiAgICByYW1fcnVucyA9IFtdCiAgICBpID0gMAogICAgd2hpbGUgaSA8IE4gLSA0OgogICAgICAgIHYgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgaSlbMF0KICAgICAgICBpZiBpc19yYW0odik6CiAgICAgICAgICAgIGosIGNudCA9IGksIDAKICAgICAgICAgICAgd2hpbGUgaiA8IE4gLSA0OgogICAgICAgICAgICAgICAgdnYgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgailbMF0KICAgICAgICAgICAgICAgIGlmIGlzX3JhbSh2dik6CiAgICAgICAgICAgICAgICAgICAgY250ICs9IDE7IGogKz0gNAogICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICBpZiBjbnQgPj0gODoKICAgICAgICAgICAgICAgIHJhbV9ydW5zLmFwcGVuZCgoaSwgY250KSkKICAgICAgICAgICAgaSA9IG1heChqLCBpICsgNCkKICAgICAgICBlbHNlOgogICAgICAgICAgICBpICs9IDQKICAgIHRvdCA9IHN1bShjIGZvciBfLCBjIGluIHJhbV9ydW5zKQogICAgcHJpbnQoZidbKl0gUkFNIOWcsOWdgOaVsOe7hCB7bGVuKHJhbV9ydW5zKX0g5q61LCDlhbEge3RvdH0g5Liq5YC8JykKCiAgICAjIC0tLS0tLS0tLS0gMy4g5a+55q+P5Liq5pWw57uELCDlsJ3or5Xov5jljp/kuLogZmxhc2gg5Zyw5Z2A5bm25Yy56YWN56ym5Y+35ZCNIC0tLS0tLS0tLS0KICAgICMg56ym5Y+35ZCN6KGoOiDmlLbpm4YgZmxhc2gg5YaF5omA5pyJ54us56uL5qCH6K+G56ym5LiyCiAgICBwcmludCgnWypdIOaKveWPluespuWPt+WQjSAuLi4nKQogICAgcmVfc3ltID0gcmUuY29tcGlsZShyYideW0EtWmEtel9dW0EtWmEtejAtOV9dezEsNjN9JCcpCiAgICBuYW1lcyA9IHt9CiAgICBpID0gMAogICAgd2hpbGUgaSA8IE46CiAgICAgICAgaWYgMHgyMCA8PSBkYXRhW2ldIDwgMHg3ZjoKICAgICAgICAgICAgaiA9IGkKICAgICAgICAgICAgd2hpbGUgaiA8IE4gYW5kIDB4MjAgPD0gZGF0YVtqXSA8IDB4N2Y6IGogKz0gMQogICAgICAgICAgICBpZiBqIDwgTiBhbmQgZGF0YVtqXSA9PSAwOgogICAgICAgICAgICAgICAgcyA9IGRhdGFbaTpqXQogICAgICAgICAgICAgICAgaWYgcmVfc3ltLm1hdGNoKHMpOgogICAgICAgICAgICAgICAgICAgIG5hbWVzW2ldID0gcy5kZWNvZGUoKQogICAgICAgICAgICAgICAgaSA9IGogKyAxCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBpID0gaiArIDEKICAgICAgICBlbHNlOgogICAgICAgICAgICBpICs9IDEKICAgIHByaW50KGYnWypdIOespuWPt+WQjSB7bGVuKG5hbWVzKX0g5LiqJykKCiAgICAjIOWQjeWtl+ihqDog5oqK6L+e57ut55qE5ZCN5a2X5Liy6KeG5Li65LiA5LiqICLlkI3lrZflnZciLCDorrDlvZXlhbYgZmxhc2gg5YGP56e76IyD5Zu0CiAgICAjIOWBmuazlTog5om+5Ye65omA5pyJ6L+e57ut55qEIFvlkI3lrZcuLuWQjeWtly4u5ZCN5a2XXSDljLrln58KICAgIG5hbWVfb2Zmc2V0cyA9IHNvcnRlZChuYW1lcykKICAgIGJsb2NrcyA9IFtdCiAgICBpID0gMAogICAgd2hpbGUgaSA8IGxlbihuYW1lX29mZnNldHMpOgogICAgICAgIGogPSBpCiAgICAgICAgd2hpbGUgaiArIDEgPCBsZW4obmFtZV9vZmZzZXRzKToKICAgICAgICAgICAgZ2FwID0gbmFtZV9vZmZzZXRzW2ogKyAxXSAtIG5hbWVfb2Zmc2V0c1tqXQogICAgICAgICAgICAjIOWQjeWtl+mVv+W6piArIE5VTCArIOWPr+mAiSBwYWRkaW5nCiAgICAgICAgICAgIGlmIDAgPCBnYXAgPD0gNzI6CiAgICAgICAgICAgICAgICBqICs9IDEKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgaWYgaiAtIGkgPj0gMjoKICAgICAgICAgICAgYmxvY2tzLmFwcGVuZCgobmFtZV9vZmZzZXRzW2ldLCBuYW1lX29mZnNldHNbal0pKQogICAgICAgIGkgPSBqICsgMQogICAgcHJpbnQoZidbKl0g5ZCN5a2X5Z2XIHtsZW4oYmxvY2tzKX0g5LiqJykKCiAgICAjIC0tLS0tLS0tLS0gNC4g5Yy56YWNOiBSQU0g5pWw57uE5LiO5ZCN5a2X5Z2XIOmAmui/hyBHT1Qg6L+Y5Y6fIC0tLS0tLS0tLS0KICAgIHByaW50KCdbKl0g55SoIEdPVCDov5jljp8gUkFNIOaVsOe7hCAtPiBmbGFzaCDlnLDlnYAsIOW5tuS4juWQjeWtl+Wdl+mFjeWvuSAuLi4nKQogICAgcmVzb2x2ZWQgPSB7fSAgICAgIyBmbGFzaF9hZGRyIC0+IG5hbWUKICAgIHBhaXJzID0gMAogICAgZm9yIG9mZiwgY250IGluIHJhbV9ydW5zOgogICAgICAgIHZhbHMgPSBsaXN0KHN0cnVjdC51bnBhY2tfZnJvbSgnPCVkSScgJSBjbnQsIGRhdGEsIG9mZikpCiAgICAgICAgZmFkZHJzID0gW10KICAgICAgICBvayA9IFRydWUKICAgICAgICBmb3IgdiBpbiB2YWxzOgogICAgICAgICAgICBmYSA9IHJhbTJmbGFzaC5nZXQodikKICAgICAgICAgICAgaWYgZmEgaXMgTm9uZToKICAgICAgICAgICAgICAgIG9rID0gRmFsc2UKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIGZhZGRycy5hcHBlbmQoZmEpCiAgICAgICAgaWYgbm90IG9rIG9yIGxlbihmYWRkcnMpIDwgODoKICAgICAgICAgICAgY29udGludWUKICAgICAgICAjIOaJvuWIsOmZhOi/keeahOWQjOaVsOmHj+WQjeWtl+WdlwogICAgICAgIHdhbnQgPSBjbnQKICAgICAgICBjYW5kID0gTm9uZQogICAgICAgIGZvciBibywgZW8gaW4gYmxvY2tzOgogICAgICAgICAgICBuID0gMAogICAgICAgICAgICBmb3IgbyBpbiBuYW1lX29mZnNldHM6CiAgICAgICAgICAgICAgICBpZiBibyA8PSBvIDw9IGVvOiBuICs9IDEKICAgICAgICAgICAgaWYgbiA9PSB3YW50OgogICAgICAgICAgICAgICAgY2FuZCA9IChibywgZW8pCiAgICAgICAgICAgICAgICBicmVhawogICAgICAgIGlmIGNhbmQgaXMgTm9uZToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBibCA9IFtuYW1lc1tvXSBmb3IgbyBpbiBuYW1lX29mZnNldHMgaWYgY2FuZFswXSA8PSBvIDw9IGNhbmRbMV1dCiAgICAgICAgaWYgbGVuKGJsKSAhPSB3YW50OgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGZvciBmYSwgbm0gaW4gemlwKGZhZGRycywgYmwpOgogICAgICAgICAgICBpZiBmYSBub3QgaW4gcmVzb2x2ZWQ6CiAgICAgICAgICAgICAgICByZXNvbHZlZFtmYV0gPSBubQogICAgICAgICAgICAgICAgcGFpcnMgKz0gMQogICAgcHJpbnQoZidbKl0g6Kej5p6Q5Ye656ym5Y+35Zyw5Z2A5a+5OiB7cGFpcnN9JykKICAgIGlmIHBhaXJzOgogICAgICAgIHNhbXBsZSA9IGxpc3QocmVzb2x2ZWQuaXRlbXMoKSlbOjIwXQogICAgICAgIGZvciBmYSwgbm0gaW4gc2FtcGxlOgogICAgICAgICAgICBwcmludChmJyAgICAweHtmYTowOFh9ICB7bm19JykKCiAgICB3aXRoIG9wZW4ob3MucGF0aC5qb2luKG91dGRpciwgJzI5X3N5bXRhYl9yZXNvbHZlZC50c3YnKSwgJ3cnKSBhcyBmOgogICAgICAgIGYud3JpdGUoJ2ZsYXNoX2FkZHJcdG5hbWVcbicpCiAgICAgICAgZm9yIGZhIGluIHNvcnRlZChyZXNvbHZlZCk6CiAgICAgICAgICAgIGYud3JpdGUoZicweHtmYTowOFh9XHR7cmVzb2x2ZWRbZmFdfVxuJykKICAgIHdpdGggb3Blbihvcy5wYXRoLmpvaW4ob3V0ZGlyLCAnMjlfc3ltdGFiX3Jlc29sdmVkLmpzb24nKSwgJ3cnKSBhcyBmOgogICAgICAgIGpzb24uZHVtcCh7c3RyKGspOiB2IGZvciBrLCB2IGluIHJlc29sdmVkLml0ZW1zKCl9LCBmLCBpbmRlbnQ9MSkKICAgIHByaW50KGYnWypdIC0+IHtvdXRkaXJ9LzI5X3N5bXRhYl9yZXNvbHZlZC50c3YnKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""
+NuttX / BES 符号表 (symtab) 解析器 —— 终极方案
+
+逆向推导出的结构:
+  NuttX 编译器的 .symtab 段布局:
+      [u32 sym_value][u32 sym_name][u16 sym_type][u8 ...]  或 ELF32 style
+  BES 变体 (已验证):
+      一组 u32 RAM 地址 (重定位后的 sym_value) 紧邻一串 NUL 分隔的符号名
+
+实测证据 (0xC5B7B0 附近):
+    0xC5B7A0: "app_get_tips\0\0\0\0"
+    0xC5B7B0: 4CF00C20 A8EF0C20 C8AED12C ...   <- 连续 RAM 地址 (已重定位的 sym_value)
+    0xC5B7E0: "on_create\0\0\0on_destroy\0\0init_refresh_obj\0\0\0\0init_international_text\0\0\0on_create\0\0\0"
+
+  即: 符号名表 与 地址表 分离存放, 地址表里的值是 RAM 虚拟地址.
+
+解法: 用 BES GOT 重定位表把 RAM 地址还原回 flash 地址.
+"""
+import struct, json, os, sys, collections, re
+
+AP = 0x0C000000
+FLASH_HI = 0x0D300000
+RAM_RANGES = [(0x20000000, 0x21000000), (0x2C000000, 0x2E000000),
+              (0x3C000000, 0x40000000), (0x28000000, 0x2A000000)]
+
+
+def is_ram(v):
+    return any(lo <= v < hi for lo, hi in RAM_RANGES)
+
+
+def is_flash(v):
+    return AP <= v < FLASH_HI
+
+
+def main():
+    src = sys.argv[1] if len(sys.argv) > 1 else 'vela_ap.bin'
+    outdir = sys.argv[2] if len(sys.argv) > 2 else 'analysis'
+    os.makedirs(outdir, exist_ok=True)
+    data = open(src, 'rb').read()
+    N = len(data)
+
+    # ---------- 1. 构建 GOT (ram -> flash) ----------
+    print('[*] 构建 BES GOT 重定位表 ...')
+    ram2flash = {}
+    for off in range(0x10, N - 8, 4):
+        a, b = struct.unpack_from('<II', data, off)
+        if is_flash(a) and is_ram(b):
+            ram2flash.setdefault(b, a & ~1)
+    print(f'[*] GOT 条目 {len(ram2flash)}')
+
+    # ---------- 2. 找出所有 "RAM 地址数组" 区域 ----------
+    print('[*] 扫描 RAM 地址数组 ...')
+    # 连续 >=8 个 u32 都是 RAM 地址
+    ram_runs = []
+    i = 0
+    while i < N - 4:
+        v = struct.unpack_from('<I', data, i)[0]
+        if is_ram(v):
+            j, cnt = i, 0
+            while j < N - 4:
+                vv = struct.unpack_from('<I', data, j)[0]
+                if is_ram(vv):
+                    cnt += 1; j += 4
+                else:
+                    break
+            if cnt >= 8:
+                ram_runs.append((i, cnt))
+            i = max(j, i + 4)
+        else:
+            i += 4
+    tot = sum(c for _, c in ram_runs)
+    print(f'[*] RAM 地址数组 {len(ram_runs)} 段, 共 {tot} 个值')
+
+    # ---------- 3. 对每个数组, 尝试还原为 flash 地址并匹配符号名 ----------
+    # 符号名表: 收集 flash 内所有独立标识符串
+    print('[*] 抽取符号名 ...')
+    re_sym = re.compile(rb'^[A-Za-z_][A-Za-z0-9_]{1,63}$')
+    names = {}
+    i = 0
+    while i < N:
+        if 0x20 <= data[i] < 0x7f:
+            j = i
+            while j < N and 0x20 <= data[j] < 0x7f: j += 1
+            if j < N and data[j] == 0:
+                s = data[i:j]
+                if re_sym.match(s):
+                    names[i] = s.decode()
+                i = j + 1
+                continue
+            i = j + 1
+        else:
+            i += 1
+    print(f'[*] 符号名 {len(names)} 个')
+
+    # 名字表: 把连续的名字串视为一个 "名字块", 记录其 flash 偏移范围
+    # 做法: 找出所有连续的 [名字..名字..名字] 区域
+    name_offsets = sorted(names)
+    blocks = []
+    i = 0
+    while i < len(name_offsets):
+        j = i
+        while j + 1 < len(name_offsets):
+            gap = name_offsets[j + 1] - name_offsets[j]
+            # 名字长度 + NUL + 可选 padding
+            if 0 < gap <= 72:
+                j += 1
+            else:
+                break
+        if j - i >= 2:
+            blocks.append((name_offsets[i], name_offsets[j]))
+        i = j + 1
+    print(f'[*] 名字块 {len(blocks)} 个')
+
+    # ---------- 4. 匹配: RAM 数组与名字块 通过 GOT 还原 ----------
+    print('[*] 用 GOT 还原 RAM 数组 -> flash 地址, 并与名字块配对 ...')
+    resolved = {}     # flash_addr -> name
+    pairs = 0
+    for off, cnt in ram_runs:
+        vals = list(struct.unpack_from('<%dI' % cnt, data, off))
+        faddrs = []
+        ok = True
+        for v in vals:
+            fa = ram2flash.get(v)
+            if fa is None:
+                ok = False
+                break
+            faddrs.append(fa)
+        if not ok or len(faddrs) < 8:
+            continue
+        # 找到附近的同数量名字块
+        want = cnt
+        cand = None
+        for bo, eo in blocks:
+            n = 0
+            for o in name_offsets:
+                if bo <= o <= eo: n += 1
+            if n == want:
+                cand = (bo, eo)
+                break
+        if cand is None:
+            continue
+        bl = [names[o] for o in name_offsets if cand[0] <= o <= cand[1]]
+        if len(bl) != want:
+            continue
+        for fa, nm in zip(faddrs, bl):
+            if fa not in resolved:
+                resolved[fa] = nm
+                pairs += 1
+    print(f'[*] 解析出符号地址对: {pairs}')
+    if pairs:
+        sample = list(resolved.items())[:20]
+        for fa, nm in sample:
+            print(f'    0x{fa:08X}  {nm}')
+
+    with open(os.path.join(outdir, '29_symtab_resolved.tsv'), 'w') as f:
+        f.write('flash_addr\tname\n')
+        for fa in sorted(resolved):
+            f.write(f'0x{fa:08X}\t{resolved[fa]}\n')
+    with open(os.path.join(outdir, '29_symtab_resolved.json'), 'w') as f:
+        json.dump({str(k): v for k, v in resolved.items()}, f, indent=1)
+    print(f'[*] -> {outdir}/29_symtab_resolved.tsv')
+
+
+if __name__ == '__main__':
+    main()

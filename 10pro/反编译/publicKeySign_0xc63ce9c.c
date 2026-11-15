@@ -1,1 +1,10 @@
-Ly8gcHVibGljS2V5U2lnbiBAIDB4YzYzY2U5YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcHVibGljS2V5U2lnbih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg3LDB4MmNjMGVhMzQsMHgyY2JmYzFjYyxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// publicKeySign @ 0xc63ce9c  (FUN_0c3a2658)
+
+void publicKeySign(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c130d20(7,0x2cc0ea34,0x2cbfc1cc,param_2);
+  return;
+}
+
+

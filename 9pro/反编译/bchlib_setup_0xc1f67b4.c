@@ -1,1 +1,17 @@
-Ly8gYmNobGliX3NldHVwIEAgMHhjMWY2N2I0ICAodGh1bWIpCgp2b2lkIGJjaGxpYl9zZXR1cCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzIgPT0gMHgxMikgewogICAgdVJhbTIwMGM5MTgwID0gKCoqKGNvZGUgKiopKGlSYW0yMDBhMWQ0MCArIDB4YykpKCk7CiAgICBwYXJzZV93YXRjaGZhY2VfbGlzdF9qc29uKCk7CiAgICBGVU5fMGMxZjEyMTAoKTsKICB9CiAgZWxzZSBpZiAoKHBhcmFtXzIgPT0gMHgxNSkgJiYgKGNSYW0yMDBjOGQ1YyA9PSAnXDAnKSkgewogICAgcmVkdWNlX2JyaWdodG5lc3MoJlVOS18wYzI3NjQ2ZCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// bchlib_setup @ 0xc1f67b4  (thumb)
+
+void bchlib_setup(undefined4 param_1,int param_2)
+
+{
+  if (param_2 == 0x12) {
+    uRam200c9180 = (**(code **)(iRam200a1d40 + 0xc))();
+    parse_watchface_list_json();
+    FUN_0c1f1210();
+  }
+  else if ((param_2 == 0x15) && (cRam200c8d5c == '\0')) {
+    reduce_brightness(&UNK_0c27646d);
+  }
+  return;
+}
+
+

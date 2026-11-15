@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjNDAzZmRlICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0MDNmZGUodm9pZCkKCnsKICB1bmRlZmluZWQ4IHVuYWZmX2Q4OwogIGZsb2F0IHVuYWZmX3MxODsKICAKICByZXR1cm4gLXVuYWZmX3MxOCAqIDAuMDY1ICsgNy42MDEgKyAtKGZsb2F0KSgodWxvbmdsb25nKXVuYWZmX2Q4ID4+IDB4MjApICogMS4wOCArCiAgICAgICAgIC0oZmxvYXQpdW5hZmZfZDggKiAwLjA1NiArIC0wLjA7Cn0KCgo=
+//  @ 0xc403fde  (thumb)
+
+float FUN_0c403fde(void)
+
+{
+  undefined8 unaff_d8;
+  float unaff_s18;
+  
+  return -unaff_s18 * 0.065 + 7.601 + -(float)((ulonglong)unaff_d8 >> 0x20) * 1.08 +
+         -(float)unaff_d8 * 0.056 + -0.0;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMWU4MmM0ICAodGh1bWIpCgp1aW50IEZVTl8wYzFlODJjNCh1aW50ICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGJ5dGUgYlZhcjE7CiAgdWludCB1VmFyMjsKICAKICB1VmFyMiA9ICpwYXJhbV8xOwogIGJWYXIxID0gKihieXRlICopKHBhcmFtXzIgKyAodVZhcjIgPj4gMykpOwogICpwYXJhbV8xID0gdVZhcjIgKyAxOwogIHJldHVybiAoaW50KSh1aW50KWJWYXIxID4+ICh+dVZhcjIgJiA3KSAmIDE7Cn0KCgo=
+//  @ 0xc1e82c4  (thumb)
+
+uint FUN_0c1e82c4(uint *param_1,int param_2)
+
+{
+  byte bVar1;
+  uint uVar2;
+  
+  uVar2 = *param_1;
+  bVar1 = *(byte *)(param_2 + (uVar2 >> 3));
+  *param_1 = uVar2 + 1;
+  return (int)(uint)bVar1 >> (~uVar2 & 7) & 1;
+}
+
+

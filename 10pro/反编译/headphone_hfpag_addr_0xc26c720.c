@@ -1,1 +1,19 @@
-Ly8gaGVhZHBob25lX2hmcGFnX2FkZHIgQCAweGMyNmM3MjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGhlYWRwaG9uZV9oZnBhZ19hZGRyKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgaWYgKHBhcmFtXzFbM10gIT0gMCkgewogICAgKCoqKGNvZGUgKiopKGlSYW0yMDBjOWM3NCArIDB4NDgpKSgpOwogICAgcGFyYW1fMVszXSA9IDA7CiAgICBwYXJhbV8xWzVdID0gMDsKICAgIGZ1bmNfMHgwYzI2YzQ2MChwYXJhbV8xICsgOCk7CiAgICAoKnBjUmFtMjAwYzlhZWMpKCpwYXJhbV8xKTsKICAgICpwYXJhbV8xID0gMDsKICAgICgqcGNSYW0yMDBjOWFlYykocGFyYW1fMVsxXSk7CiAgICBwYXJhbV8xWzFdID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// headphone_hfpag_addr @ 0xc26c720  (FUN_0c3a2658)
+
+void headphone_hfpag_addr(undefined4 *param_1)
+
+{
+  if (param_1[3] != 0) {
+    (**(code **)(iRam200c9c74 + 0x48))();
+    param_1[3] = 0;
+    param_1[5] = 0;
+    func_0x0c26c460(param_1 + 8);
+    (*pcRam200c9aec)(*param_1);
+    *param_1 = 0;
+    (*pcRam200c9aec)(param_1[1]);
+    param_1[1] = 0;
+  }
+  return;
+}
+
+

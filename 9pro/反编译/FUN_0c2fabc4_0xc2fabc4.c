@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmZhYmM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJmYWJjNChpbnQgcGFyYW1fMSkKCnsKICBpZiAoKGludCkoKHVpbnQpKih1c2hvcnQgKikocGFyYW1fMSArIDB4N2MpIDw8IDB4MTApIDwgMCkgewogICAgZnVuY18weDBjMDNjYWY4KHBhcmFtXzEgKyAweDdjKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2fabc4  (thumb)
+
+void FUN_0c2fabc4(int param_1)
+
+{
+  if ((int)((uint)*(ushort *)(param_1 + 0x7c) << 0x10) < 0) {
+    func_0x0c03caf8(param_1 + 0x7c);
+  }
+  return;
+}
+
+

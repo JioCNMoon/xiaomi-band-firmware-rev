@@ -1,1 +1,10 @@
-Ly8gYWRkX2V2ZW50X3RvX3BhZ2UgQCAweGM2NDhhNzAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFkZF9ldmVudF90b19wYWdlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzlmZGFhNCh1UmFtMjAxMjY1ODQsMSxwYXJhbV8xLHBhcmFtXzIscGFyYW1fMywwLDApOwogIHJldHVybjsKfQoKCg==
+// add_event_to_page @ 0xc648a70  (FUN_0c3a2658)
+
+void add_event_to_page(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c9fdaa4(uRam20126584,1,param_1,param_2,param_3,0,0);
+  return;
+}
+
+

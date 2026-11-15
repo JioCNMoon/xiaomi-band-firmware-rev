@@ -1,1 +1,10 @@
-Ly8gZW5jb2RlVVJJQ29tcG9uZW50IEAgMHhjN2Q0MmRjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBlbmNvZGVVUklDb21wb25lbnQodm9pZCkKCnsKICBzdGF0ZV9jaGFuZ2VkX2NiKDB4MTAsMHgyY2RhNjY1NCk7CiAgcmV0dXJuOwp9CgoK
+// encodeURIComponent @ 0xc7d42dc  (FUN_0c3a2658)
+
+void encodeURIComponent(void)
+
+{
+  state_changed_cb(0x10,0x2cda6654);
+  return;
+}
+
+

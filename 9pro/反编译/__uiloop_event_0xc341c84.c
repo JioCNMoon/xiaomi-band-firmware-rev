@@ -1,1 +1,24 @@
-Ly8gX191aWxvb3BfZXZlbnQgQCAweGMzNDFjODQgICh0aHVtYikKCnZvaWQgX191aWxvb3BfZXZlbnQoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGNvZGUgKnBjVmFyMjsKICAKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBpZiAoKCooaW50ICopKHBhcmFtXzEgKyA4KSA9PSAwKSB8fAogICAgICAgKHBjVmFyMiA9ICooY29kZSAqKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgyMCksIHBjVmFyMiA9PSAoY29kZSAqKTB4MCkpIHsKICAgICAgaVZhcjEgPSBGVU5fMGMzNDEzZDAoMyk7CiAgICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzZmZTBkZCwweDJjNzA1MzY0KTsKICAgICAgfQogICAgfQogICAgZWxzZSB7CiAgICAgICgqcGNWYXIyKSgpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// __uiloop_event @ 0xc341c84  (thumb)
+
+void __uiloop_event(int param_1)
+
+{
+  int iVar1;
+  code *pcVar2;
+  
+  if (param_1 != 0) {
+    if ((*(int *)(param_1 + 8) == 0) ||
+       (pcVar2 = *(code **)(*(int *)(param_1 + 8) + 0x20), pcVar2 == (code *)0x0)) {
+      iVar1 = FUN_0c3413d0(3);
+      if (iVar1 != 0) {
+        func_0x0c06b0e8(3,0x2c6fe0dd,0x2c705364);
+      }
+    }
+    else {
+      (*pcVar2)();
+    }
+  }
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gYWxnb19tYW5hZ2VyIEAgMHhjMDg2ZDVjICAodGh1bWIpCgp1bmRlZmluZWQ4IGFsZ29fbWFuYWdlcih2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVTdGFja18xODsKICBpbnQgaVN0YWNrXzE0OwogIGludCBpU3RhY2tfMTA7CiAgCiAgZnVuY18weDBjMDNiMDk0KDEsJnVTdGFja18xOCk7CiAgdVZhcjEgPSAodWludCkoKHVsb25nbG9uZyl1U3RhY2tfMTggKiAxMDAwMDAwKTsKICB1VmFyMiA9IGlTdGFja18xMCAvIDEwMDA7CiAgcmV0dXJuIENPTkNBVDQ0KGlTdGFja18xNCAqIDEwMDAwMDAgKyAoaW50KSgodWxvbmdsb25nKXVTdGFja18xOCAqIDEwMDAwMDAgPj4gMHgyMCkgKwogICAgICAgICAgICAgICAgICAoKGludCl1VmFyMiA+PiAweDFmKSArICh1aW50KUNBUlJZNCh1VmFyMSx1VmFyMiksdVZhcjEgKyB1VmFyMik7Cn0KCgo=
+// algo_manager @ 0xc086d5c  (thumb)
+
+undefined8 algo_manager(void)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uStack_18;
+  int iStack_14;
+  int iStack_10;
+  
+  func_0x0c03b094(1,&uStack_18);
+  uVar1 = (uint)((ulonglong)uStack_18 * 1000000);
+  uVar2 = iStack_10 / 1000;
+  return CONCAT44(iStack_14 * 1000000 + (int)((ulonglong)uStack_18 * 1000000 >> 0x20) +
+                  ((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar1,uVar2),uVar1 + uVar2);
+}
+
+

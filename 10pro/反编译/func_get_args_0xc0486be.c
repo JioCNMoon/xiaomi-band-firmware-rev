@@ -1,1 +1,14 @@
-Ly8gZnVuY19nZXRfYXJncyBAIDB4YzA0ODZiZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZnVuY19nZXRfYXJncyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1aW50IGluX3IxMjsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja19jID0gaW5fcjEyICYgMHhmZmZmZmY7CiAgZnVuY18weDBjMDQ3NzkwKHBhcmFtXzEsMHg0Yyx1U3RhY2tfYyxwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// func_get_args @ 0xc0486be  (FUN_0c3a2658)
+
+void func_get_args(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  uint in_r12;
+  undefined4 uStack_c;
+  
+  uStack_c = in_r12 & 0xffffff;
+  func_0x0c047790(param_1,0x4c,uStack_c,param_3);
+  return;
+}
+
+

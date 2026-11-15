@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMjBlZTA0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwZWUwNCh2b2lkKQoKewogIGludCB1bmFmZl9yNTsKICBib29sIGluX1pSOwogIGJvb2wgaW5fQ1k7CiAgCiAgaWYgKCFpbl9DWSB8fCBpbl9aUikgewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCByZWNvdmVyIGp1bXB0YWJsZSBhdCAweDBjMjBlZTA2LiBUb28gbWFueSBicmFuY2hlcyAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICAgKCooY29kZSAqKSgodWludCkqKGJ5dGUgKikodW5hZmZfcjUgKyAweGMyMGVlMGEpICogMiArIDB4YzIwZWUwYSkpKCk7CiAgICByZXR1cm47CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc20ee04  (thumb)
+
+void FUN_0c20ee04(void)
+
+{
+  int unaff_r5;
+  bool in_ZR;
+  bool in_CY;
+  
+  if (!in_CY || in_ZR) {
+                    /* WARNING: Could not recover jumptable at 0x0c20ee06. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*(code *)((uint)*(byte *)(unaff_r5 + 0xc20ee0a) * 2 + 0xc20ee0a))();
+    return;
+  }
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gZGF0YV9hZGRfbGluZV9iYXIgQCAweGMzOGQ0YjAgICh0aHVtYikKCnZvaWQgZGF0YV9hZGRfbGluZV9iYXIoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpbl9zMTU7CiAgCiAgaWYgKHBhcmFtXzMgPT0gMCkgewogICAgZnVuY18weDBjM2YwNDZjKCk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjM2YwNjM4KChmbG9hdCkobG9uZ2xvbmcpaW5fczE1LCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCksMyk7CiAgfQogIHJldHVybjsKfQoKCg==
+// data_add_line_bar @ 0xc38d4b0  (thumb)
+
+void data_add_line_bar(int param_1,undefined4 param_2,int param_3)
+
+{
+  int in_s15;
+  
+  if (param_3 == 0) {
+    func_0x0c3f046c();
+  }
+  else {
+    func_0x0c3f0638((float)(longlong)in_s15,*(undefined4 *)(param_1 + 8),3);
+  }
+  return;
+}
+
+

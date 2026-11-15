@@ -1,1 +1,46 @@
-Ly8gd2luZExldmVsIEAgMHhjODY1ODY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3aW5kTGV2ZWwoaW50IHBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCAqcGlWYXIzOwogIGludCAqcGlWYXI0OwogIAogIGlmICgqKGludCAqKShwYXJhbV8xICsgOCkgIT0gMCkgewogICAgZnVuY18weDBjNGM4YzA4KCk7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpID0gMDsKICB9CiAgd2hpbGUgKCooaW50ICopKHBhcmFtXzEgKyAweDE4KSAhPSAwKSB7CiAgICBwaVZhcjEgPSAqKGludCAqKikocGFyYW1fMSArIDB4MTQpOwogICAgcGlWYXIzID0gKGludCAqKXBpVmFyMVsxXTsKICAgIHBpVmFyNCA9IChpbnQgKilwaVZhcjFbMl07CiAgICAqKGludCAqKikoKnBpVmFyMSArIDQpID0gcGlWYXIzOwogICAgKnBpVmFyMyA9ICpwaVZhcjE7CiAgICAqKGludCAqKShwYXJhbV8xICsgMHgxOCkgPSAqKGludCAqKShwYXJhbV8xICsgMHgxOCkgKyAtMTsKICAgIGZ1bmNfMHgwYzY4ODg2NChwaVZhcjEsMHhjKTsKICAgIGlmIChwaVZhcjQgPT0gKGludCAqKTB4MCkgZ290byBMQUJfMGM4NjU4Y2U7CiAgICAoKiooY29kZSAqKikoKnBpVmFyNCArIDB4MjApKShwaVZhcjQsMSk7CiAgfQogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4MjQpOwogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKGlWYXIyID09IDApIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgcGlWYXIxID0gKihpbnQgKiopKHBhcmFtXzEgKyAweDIwKTsKICAgIHBpVmFyMyA9IChpbnQgKilwaVZhcjFbMV07CiAgICBwaVZhcjQgPSAoaW50ICopcGlWYXIxWzJdOwogICAgKihpbnQgKiopKCpwaVZhcjEgKyA0KSA9IHBpVmFyMzsKICAgICpwaVZhcjMgPSAqcGlWYXIxOwogICAgKihpbnQgKikocGFyYW1fMSArIDB4MjQpID0gKihpbnQgKikocGFyYW1fMSArIDB4MjQpICsgLTE7CiAgICBmdW5jXzB4MGM2ODg4NjQocGlWYXIxLDB4Yyk7CiAgICBpZiAocGlWYXI0ID09IChpbnQgKikweDApIGJyZWFrOwogICAgKCoqKGNvZGUgKiopKCpwaVZhcjQgKyAweDIwKSkocGlWYXI0LDEpOwpMQUJfMGM4NjU4Y2U6CiAgICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweDI0KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// windLevel @ 0xc865864  (FUN_0c3a2658)
+
+void windLevel(int param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  int *piVar3;
+  int *piVar4;
+  
+  if (*(int *)(param_1 + 8) != 0) {
+    func_0x0c4c8c08();
+    *(undefined4 *)(param_1 + 8) = 0;
+  }
+  while (*(int *)(param_1 + 0x18) != 0) {
+    piVar1 = *(int **)(param_1 + 0x14);
+    piVar3 = (int *)piVar1[1];
+    piVar4 = (int *)piVar1[2];
+    *(int **)(*piVar1 + 4) = piVar3;
+    *piVar3 = *piVar1;
+    *(int *)(param_1 + 0x18) = *(int *)(param_1 + 0x18) + -1;
+    func_0x0c688864(piVar1,0xc);
+    if (piVar4 == (int *)0x0) goto LAB_0c8658ce;
+    (**(code **)(*piVar4 + 0x20))(piVar4,1);
+  }
+  iVar2 = *(int *)(param_1 + 0x24);
+  while( true ) {
+    if (iVar2 == 0) {
+      return;
+    }
+    piVar1 = *(int **)(param_1 + 0x20);
+    piVar3 = (int *)piVar1[1];
+    piVar4 = (int *)piVar1[2];
+    *(int **)(*piVar1 + 4) = piVar3;
+    *piVar3 = *piVar1;
+    *(int *)(param_1 + 0x24) = *(int *)(param_1 + 0x24) + -1;
+    func_0x0c688864(piVar1,0xc);
+    if (piVar4 == (int *)0x0) break;
+    (**(code **)(*piVar4 + 0x20))(piVar4,1);
+LAB_0c8658ce:
+    iVar2 = *(int *)(param_1 + 0x24);
+  }
+  return;
+}
+
+

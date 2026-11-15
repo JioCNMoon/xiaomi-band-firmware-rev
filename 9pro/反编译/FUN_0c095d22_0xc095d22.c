@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMDk1ZDIyICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA5NWQyMih2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICB1bmRlZmluZWQxIGluX3IzOwogIHVuZGVmaW5lZDEgdVN0YWNrXzk7CiAgCiAgdVN0YWNrXzkgPSBpbl9yMzsKICBkbyB7CiAgICBpVmFyMSA9IEZVTl8wYzA5NWJkNCgpOwogICAgaVZhcjEgPSBmdW5jXzB4MGMyZmYwZmMoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgNjAwKSwmdVN0YWNrXzksMSk7CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMwNjQxMjAoKTsKICB9IHdoaWxlICgqcGlWYXIyID09IDQpOwogIHJldHVybiAweGZmZmZmZmZmOwp9CgoK
+//  @ 0xc095d22  (thumb)
+
+undefined4 FUN_0c095d22(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined1 in_r3;
+  undefined1 uStack_9;
+  
+  uStack_9 = in_r3;
+  do {
+    iVar1 = FUN_0c095bd4();
+    iVar1 = func_0x0c2ff0fc(*(undefined4 *)(iVar1 + 600),&uStack_9,1);
+    if (-1 < iVar1) {
+      return 0;
+    }
+    piVar2 = (int *)func_0x0c064120();
+  } while (*piVar2 == 4);
+  return 0xffffffff;
+}
+
+

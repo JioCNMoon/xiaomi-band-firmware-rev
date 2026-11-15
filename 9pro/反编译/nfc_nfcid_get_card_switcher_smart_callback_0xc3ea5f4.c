@@ -1,1 +1,13 @@
-Ly8gbmZjX25mY2lkX2dldF9jYXJkX3N3aXRjaGVyX3NtYXJ0X2NhbGxiYWNrIEAgMHhjM2VhNWY0ICAodGh1bWIpCgp1bmRlZmluZWQ0IG5mY19uZmNpZF9nZXRfY2FyZF9zd2l0Y2hlcl9zbWFydF9jYWxsYmFjayh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzBmZmYzOChwYXJhbV8xLDB4ZmZmZmZmZmYsMCk7CiAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzc1OWRkOSwweDJjNzVhNDYyLDB4MmM3NWI1YjYsdVZhcjEpOwogIHJldHVybiAwOwp9CgoK
+// nfc_nfcid_get_card_switcher_smart_callback @ 0xc3ea5f4  (thumb)
+
+undefined4 nfc_nfcid_get_card_switcher_smart_callback(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c0fff38(param_1,0xffffffff,0);
+  func_0x0c06b0e8(3,0x2c759dd9,0x2c75a462,0x2c75b5b6,uVar1);
+  return 0;
+}
+
+

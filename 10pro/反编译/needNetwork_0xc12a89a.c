@@ -1,1 +1,12 @@
-Ly8gbmVlZE5ldHdvcmsgQCAweGMxMmE4OWEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG5lZWROZXR3b3JrKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IGluX3N0YWNrXzAwMDAwMDAwOwogIAogIGZ1bmNfMHgwYzEyYTliNChwYXJhbV8xLGluX3N0YWNrXzAwMDAwMDAwKTsKICByZXR1cm47Cn0KCgo=
+// needNetwork @ 0xc12a89a  (FUN_0c3a2658)
+
+void needNetwork(undefined4 param_1)
+
+{
+  undefined4 in_stack_00000000;
+  
+  func_0x0c12a9b4(param_1,in_stack_00000000);
+  return;
+}
+
+

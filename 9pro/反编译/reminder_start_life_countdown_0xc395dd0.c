@@ -1,1 +1,11 @@
-Ly8gcmVtaW5kZXJfc3RhcnRfbGlmZV9jb3VudGRvd24gQCAweGMzOTVkZDAgICh0aHVtYikKCnVuZGVmaW5lZDQgcmVtaW5kZXJfc3RhcnRfbGlmZV9jb3VudGRvd24odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIEZVTl8wYzM5NWQxOCgpOwogIGZ1bmNfMHgwYzQ5MDhkNChwYXJhbV8xLDB4MjQwKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// reminder_start_life_countdown @ 0xc395dd0  (thumb)
+
+undefined4 reminder_start_life_countdown(undefined4 param_1)
+
+{
+  FUN_0c395d18();
+  func_0x0c4908d4(param_1,0x240);
+  return param_1;
+}
+
+

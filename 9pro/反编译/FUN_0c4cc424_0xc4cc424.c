@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjNGNjNDI0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRjYzQyNChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgdWludCB1VmFyNTsKICAKICBpZiAoKCoodXNob3J0ICopKHBhcmFtXzEgKyAweDEwKSAmIDB4ZikgIT0gMCkgewogICAgcmV0dXJuIDB4ZmZmZmZmZmY7CiAgfQogIGlmICgweDFmMSA8IHBhcmFtXzIpIHsKICAgIHBhcmFtXzIgPSAweDFmMjsKICB9CiAgdVZhcjUgPSBGVU5fMGM0Y2ExYzgoMHgyYzdiMWY2Yyk7CiAgaWYgKHVWYXI1IDwgNCkgewogICAgc1ZhcjEgPSAqKHNob3J0ICopKHBhcmFtXzEgKyAweGUpOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzBlYzMxOCgweDJjN2IxZjdjKTsKICAgIHNWYXIxID0gKihzaG9ydCAqKShwYXJhbV8xICsgMHhlKTsKICB9CiAgaVZhcjQgPSAqKGludCAqKShpUmFtMjAwYWVmNDQgKyA0KTsKICBpVmFyMyA9IGlSYW0yMDBhZWY0NDsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlWYXIyID0gaVZhcjQ7CiAgICBpZiAoaVZhcjMgPT0gMHgyMDBhZWY0MCkgewogICAgICByZXR1cm4gMHhmZmZmZmZmZjsKICAgIH0KICAgIGlmICgqKHNob3J0ICopKCooaW50ICopKGlWYXIzICsgMHhjKSArIDYpID09IHNWYXIxKSBicmVhazsKICAgIGlWYXI0ID0gKihpbnQgKikoaVZhcjIgKyA0KTsKICAgIGlWYXIzID0gaVZhcjI7CiAgfQogIGlmICgocGFyYW1fMiAtIDMgJiAweGZmZmYpIDwgMHgxNCkgewogICAgcmV0dXJuIDB4ZmZmZmZmZmY7CiAgfQogICooc2hvcnQgKikoKihpbnQgKikoaVZhcjMgKyAweGMpICsgMHg0OCkgPSAoc2hvcnQpKHBhcmFtXzIgLSAzKTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc4cc424  (thumb)
+
+undefined4 FUN_0c4cc424(int param_1,uint param_2)
+
+{
+  short sVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  
+  if ((*(ushort *)(param_1 + 0x10) & 0xf) != 0) {
+    return 0xffffffff;
+  }
+  if (0x1f1 < param_2) {
+    param_2 = 0x1f2;
+  }
+  uVar5 = FUN_0c4ca1c8(0x2c7b1f6c);
+  if (uVar5 < 4) {
+    sVar1 = *(short *)(param_1 + 0xe);
+  }
+  else {
+    func_0x0c0ec318(0x2c7b1f7c);
+    sVar1 = *(short *)(param_1 + 0xe);
+  }
+  iVar4 = *(int *)(iRam200aef44 + 4);
+  iVar3 = iRam200aef44;
+  while( true ) {
+    iVar2 = iVar4;
+    if (iVar3 == 0x200aef40) {
+      return 0xffffffff;
+    }
+    if (*(short *)(*(int *)(iVar3 + 0xc) + 6) == sVar1) break;
+    iVar4 = *(int *)(iVar2 + 4);
+    iVar3 = iVar2;
+  }
+  if ((param_2 - 3 & 0xffff) < 0x14) {
+    return 0xffffffff;
+  }
+  *(short *)(*(int *)(iVar3 + 0xc) + 0x48) = (short)(param_2 - 3);
+  return 0;
+}
+
+

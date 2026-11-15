@@ -1,1 +1,10 @@
-Ly8gZGJfY29tbWl0IEAgMHhjMDQ4NjAyICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkYl9jb21taXQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA0Nzc5MChwYXJhbV8xLDB4NDQpOwogIHJldHVybjsKfQoKCg==
+// db_commit @ 0xc048602  (FUN_0c3a2658)
+
+void db_commit(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x44);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbm90aWZpY2F0aW9uc19zZXRfc21hbGxfaWNvbiBAIDB4YzQzMjA2MCAgKHRodW1iKQoKdm9pZCBub3RpZmljYXRpb25zX3NldF9zbWFsbF9pY29uKHZvaWQpCgp7CiAgZnVuY18weDBjMWJjOGI4KCk7CiAgcmV0dXJuOwp9CgoK
+// notifications_set_small_icon @ 0xc432060  (thumb)
+
+void notifications_set_small_icon(void)
+
+{
+  func_0x0c1bc8b8();
+  return;
+}
+
+

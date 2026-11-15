@@ -1,1 +1,10 @@
-Ly8gd2F0Y2hfbWFudWFsIEAgMHhjNWFkZjc0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCB3YXRjaF9tYW51YWwodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JlODFkNCwweDJjYmU2ZjljLDB4MmNkM2U5MmMsKnBhcmFtXzIpOwogIHJldHVybiAxOwp9CgoK
+// watch_manual @ 0xc5adf74  (FUN_0c3a2658)
+
+undefined4 watch_manual(undefined4 param_1,undefined4 *param_2)
+
+{
+  func_0x0c130d20(6,0x2cbe81d4,0x2cbe6f9c,0x2cd3e92c,*param_2);
+  return 1;
+}
+
+

@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjMDA0ZjM4ICAodGh1bWIpCgp1aW50IEZVTl8wYzAwNGYzOChpbnQgcGFyYW1fMSkKCnsKICBib29sIGJWYXIxOwogIGJ5dGUgYlZhcjI7CiAgdWludCB1VmFyMzsKICAKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICB1VmFyMyA9IDB4ODA7CiAgfQogIGVsc2UgewogICAgdVZhcjMgPSAweGMwOwogIH0KICBiVmFyMiA9IGZ1bmNfMHgwYzAwYjE0YygpOwogIHVSYW00MDAwMDA3NCA9IHVSYW00MDAwMDA3NCAmIDB4ZmZmZmZmM2YgfCB1VmFyMzsKICBiVmFyMSA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgaWYgKGJWYXIxKSB7CiAgICBzZXRCYXNlUHJpb3JpdHkoKHVpbnQpYlZhcjIpOwogIH0KICByZXR1cm4gKHVpbnQpYlZhcjI7Cn0KCgo=
+//  @ 0xc004f38  (thumb)
+
+uint FUN_0c004f38(int param_1)
+
+{
+  bool bVar1;
+  byte bVar2;
+  uint uVar3;
+  
+  if (param_1 == 0) {
+    uVar3 = 0x80;
+  }
+  else {
+    uVar3 = 0xc0;
+  }
+  bVar2 = func_0x0c00b14c();
+  uRam40000074 = uRam40000074 & 0xffffff3f | uVar3;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)bVar2);
+  }
+  return (uint)bVar2;
+}
+
+

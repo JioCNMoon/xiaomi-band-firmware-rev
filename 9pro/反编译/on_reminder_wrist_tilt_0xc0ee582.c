@@ -1,1 +1,20 @@
-Ly8gb25fcmVtaW5kZXJfd3Jpc3RfdGlsdCBAIDB4YzBlZTU4MiAgKHRodW1iKQoKaW50IG9uX3JlbWluZGVyX3dyaXN0X3RpbHQodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzQgKyAweDE4KSA9IHBhcmFtXzM7CiAgaVZhcjEgPSBGVU5fMGMwZThmMTgoMHhiLHBhcmFtXzIgKyAtMHgxMCk7CiAgaWYgKCgoaVZhcjEgPT0gMCkgfHwgKGNSYW0yMDBiYTQ5ZCAhPSAnXHgwMScpKSB8fAogICAgIChpVmFyMSA9IGZ1bmNfMHgwYzM0NTFjYyhwYXJhbV8zLDB4MjAwYmE0YTQpLCBpVmFyMSA9PSAwKSkgewogICAgaVZhcjEgPSAxOwogIH0KICBlbHNlIHsKICAgIHNwb3J0X3NvcnRfaW5pdCgpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// on_reminder_wrist_tilt @ 0xc0ee582  (thumb)
+
+int on_reminder_wrist_tilt(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  
+  *(undefined4 *)(param_4 + 0x18) = param_3;
+  iVar1 = FUN_0c0e8f18(0xb,param_2 + -0x10);
+  if (((iVar1 == 0) || (cRam200ba49d != '\x01')) ||
+     (iVar1 = func_0x0c3451cc(param_3,0x200ba4a4), iVar1 == 0)) {
+    iVar1 = 1;
+  }
+  else {
+    sport_sort_init();
+  }
+  return iVar1;
+}
+
+

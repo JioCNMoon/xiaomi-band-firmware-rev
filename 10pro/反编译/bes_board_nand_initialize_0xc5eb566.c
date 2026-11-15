@@ -1,1 +1,12 @@
-Ly8gYmVzX2JvYXJkX25hbmRfaW5pdGlhbGl6ZSBAIDB4YzVlYjU2NiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYmVzX2JvYXJkX25hbmRfaW5pdGlhbGl6ZSh2b2lkKQoKewogIGNvZGUgKmluX3IzOwogIAogICgqaW5fcjMpKCk7CiAgcmV0dXJuOwp9CgoK
+// bes_board_nand_initialize @ 0xc5eb566  (FUN_0c3a2658)
+
+void bes_board_nand_initialize(void)
+
+{
+  code *in_r3;
+  
+  (*in_r3)();
+  return;
+}
+
+

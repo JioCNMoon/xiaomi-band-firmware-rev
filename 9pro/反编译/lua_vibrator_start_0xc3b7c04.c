@@ -1,1 +1,44 @@
-Ly8gbHVhX3ZpYnJhdG9yX3N0YXJ0IEAgMHhjM2I3YzA0ICAodGh1bWIpCgp2b2lkIGx1YV92aWJyYXRvcl9zdGFydChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIHVuZGVmaW5lZDEgYXVTdGFja18yMCBbOF07CiAgaW50IGlTdGFja18xODsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzAzYjA5NCgwLGF1U3RhY2tfMjApOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBwaVZhcjIgPSAoaW50ICopZnVuY18weDBjMDcxMmI0KGF1U3RhY2tfMjApOwogICAgaWYgKHBpVmFyMiAhPSAoaW50ICopMHgwKSB7CiAgICAgIGlWYXIxID0gKnBpVmFyMiAqIDEwMDA7CiAgICAgIGlmICgqKHVpbnQgKikocGFyYW1fMSArIDB4MzApIDwgMTAwMCkgewogICAgICAgIGlWYXIxID0gaVZhcjEgKyBpU3RhY2tfMTggLyAxMDAwMDAwOwogICAgICB9CiAgICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHgyYykgIT0gMCkgewogICAgICAgIGZ1bmNfMHgwYzNiZThhMigqKGludCAqKShwYXJhbV8xICsgMHgyYyksaVZhcjEpOwogICAgICB9CiAgICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHgyOCkgIT0gMCkgewogICAgICAgIGZ1bmNfMHgwYzNiZThhMigqKGludCAqKShwYXJhbV8xICsgMHgyOCkscGlWYXIyWzFdICogMHgzYyArICpwaVZhcjIpOwogICAgICB9CiAgICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHgyNCkgPT0gMCkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBmdW5jXzB4MGMzYmU4YTIoKihpbnQgKikocGFyYW1fMSArIDB4MjQpLHBpVmFyMlsyXSAqIDB4M2MgKyBwaVZhcjJbMV0pOwogICAgICByZXR1cm47CiAgICB9CiAgICB1VmFyMyA9IDB4MTBmOwogICAgdVZhcjQgPSAweDJjNzRiNzgwOwogIH0KICBlbHNlIHsKICAgIHVWYXIzID0gMHgxMDk7CiAgICB1VmFyNCA9IDB4MmM3NGI3NmI7CiAgfQogIGZ1bmNfMHgwYzFkOTdlYygzLDB4MmM3NGI3NGQsdVZhcjMsMHgyYzc0YzlkZix1VmFyNCk7CiAgcmV0dXJuOwp9CgoK
+// lua_vibrator_start @ 0xc3b7c04  (thumb)
+
+void lua_vibrator_start(int param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined1 auStack_20 [8];
+  int iStack_18;
+  
+  iVar1 = func_0x0c03b094(0,auStack_20);
+  if (iVar1 == 0) {
+    piVar2 = (int *)func_0x0c0712b4(auStack_20);
+    if (piVar2 != (int *)0x0) {
+      iVar1 = *piVar2 * 1000;
+      if (*(uint *)(param_1 + 0x30) < 1000) {
+        iVar1 = iVar1 + iStack_18 / 1000000;
+      }
+      if (*(int *)(param_1 + 0x2c) != 0) {
+        func_0x0c3be8a2(*(int *)(param_1 + 0x2c),iVar1);
+      }
+      if (*(int *)(param_1 + 0x28) != 0) {
+        func_0x0c3be8a2(*(int *)(param_1 + 0x28),piVar2[1] * 0x3c + *piVar2);
+      }
+      if (*(int *)(param_1 + 0x24) == 0) {
+        return;
+      }
+      func_0x0c3be8a2(*(int *)(param_1 + 0x24),piVar2[2] * 0x3c + piVar2[1]);
+      return;
+    }
+    uVar3 = 0x10f;
+    uVar4 = 0x2c74b780;
+  }
+  else {
+    uVar3 = 0x109;
+    uVar4 = 0x2c74b76b;
+  }
+  func_0x0c1d97ec(3,0x2c74b74d,uVar3,0x2c74c9df,uVar4);
+  return;
+}
+
+

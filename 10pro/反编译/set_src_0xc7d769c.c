@@ -1,1 +1,17 @@
-Ly8gc2V0X3NyYyBAIDB4YzdkNzY5YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgc2V0X3NyYyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICAKICB1VmFyMiA9IGZ1bmNfMHgwYzFjN2Q5OCgpOwogIHVWYXIxID0gKHVuZGVmaW5lZDQpdVZhcjI7CiAgaWYgKChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCkgPT0gNikgewogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// set_src @ 0xc7d769c  (FUN_0c3a2658)
+
+undefined4 set_src(void)
+
+{
+  undefined4 uVar1;
+  undefined8 uVar2;
+  
+  uVar2 = func_0x0c1c7d98();
+  uVar1 = (undefined4)uVar2;
+  if ((int)((ulonglong)uVar2 >> 0x20) == 6) {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

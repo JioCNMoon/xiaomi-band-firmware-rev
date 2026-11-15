@@ -1,1 +1,10 @@
-Ly8gc2V0X25ld19pbWFnZV9pbl9wb3J0cmFpdF9hbGJ1bV9mZ19jZmcgQCAweGM5N2E4NjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNldF9uZXdfaW1hZ2VfaW5fcG9ydHJhaXRfYWxidW1fZmdfY2ZnKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM3YTI4OTgocGFyYW1fMSwweDJjZGI3NDRjKTsKICByZXR1cm47Cn0KCgo=
+// set_new_image_in_portrait_album_fg_cfg @ 0xc97a864  (FUN_0c3a2658)
+
+void set_new_image_in_portrait_album_fg_cfg(undefined4 param_1)
+
+{
+  func_0x0c7a2898(param_1,0x2cdb744c);
+  return;
+}
+
+

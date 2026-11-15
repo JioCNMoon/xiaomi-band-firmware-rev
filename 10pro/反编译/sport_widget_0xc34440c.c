@@ -1,1 +1,12 @@
-Ly8gc3BvcnRfd2lkZ2V0IEAgMHhjMzQ0NDBjICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIHNwb3J0X3dpZGdldCh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// sport_widget @ 0xc34440c  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void sport_widget(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

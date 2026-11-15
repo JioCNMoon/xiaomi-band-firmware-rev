@@ -1,1 +1,9 @@
-Ly8gbHZ4X3RpbGV2aWV3X3JlbW92ZV9wYWdlIEAgMHhjM2VjYWE2ICAodGh1bWIpCgp2b2lkIGx2eF90aWxldmlld19yZW1vdmVfcGFnZSh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// lvx_tileview_remove_page @ 0xc3ecaa6  (thumb)
+
+void lvx_tileview_remove_page(void)
+
+{
+  return;
+}
+
+

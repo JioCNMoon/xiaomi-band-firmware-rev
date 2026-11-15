@@ -1,1 +1,26 @@
-Ly8gRlVOXzBjNmRjOTMwIEAgMHhjNmRjOTMwICAoRlVOXzBjM2EyNjU4KQoKZmxvYXQgRlVOXzBjNmRjOTMwKGZsb2F0ICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBleHRyYW91dF9yMTsKICBmbG9hdCAqcGZWYXIxOwogIGZsb2F0IGZWYXIyOwogIGZsb2F0IGZWYXIzOwogIAogIGZWYXIyID0gKGZsb2F0KWZ1bmNfMHgwYzZkYzkwMCgpOwogIGZWYXIzID0gMC4wOwogIHBmVmFyMSA9IHBhcmFtXzEgKyBleHRyYW91dF9yMTsKICBmb3IgKDsgcGFyYW1fMSAhPSBwZlZhcjE7IHBhcmFtXzEgPSBwYXJhbV8xICsgMSkgewogICAgZlZhcjMgPSBmVmFyMyArICgqcGFyYW1fMSAtIGZWYXIyKSAqICgqcGFyYW1fMSAtIGZWYXIyKTsKICB9CiAgaWYgKHBhcmFtXzIgPT0gMSkgewogICAgZlZhcjIgPSAxLjA7CiAgfQogIGVsc2UgewogICAgZlZhcjIgPSAoZmxvYXQpKHBhcmFtXzIgLSAxKTsKICB9CiAgcmV0dXJuIGZWYXIzIC8gZlZhcjI7Cn0KCgo=
+// FUN_0c6dc930 @ 0xc6dc930  (FUN_0c3a2658)
+
+float FUN_0c6dc930(float *param_1,int param_2)
+
+{
+  int extraout_r1;
+  float *pfVar1;
+  float fVar2;
+  float fVar3;
+  
+  fVar2 = (float)func_0x0c6dc900();
+  fVar3 = 0.0;
+  pfVar1 = param_1 + extraout_r1;
+  for (; param_1 != pfVar1; param_1 = param_1 + 1) {
+    fVar3 = fVar3 + (*param_1 - fVar2) * (*param_1 - fVar2);
+  }
+  if (param_2 == 1) {
+    fVar2 = 1.0;
+  }
+  else {
+    fVar2 = (float)(param_2 - 1);
+  }
+  return fVar3 / fVar2;
+}
+
+

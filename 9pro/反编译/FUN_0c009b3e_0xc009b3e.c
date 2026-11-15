@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMDA5YjNlICAodGh1bWIpCgp1aW50IEZVTl8wYzAwOWIzZSh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICB1bmRlZmluZWQ0IHVTdGFja184OwogIAogIHVTdGFja19jID0gcGFyYW1fMjsKICB1U3RhY2tfOCA9IHBhcmFtXzM7CiAgRlVOXzBjMDA2NDU0KDB4MzA1ZSwoaW50KSZ1U3RhY2tfYyArIDIscGFyYW1fMyxwYXJhbV80LHBhcmFtXzEpOwogIHJldHVybiAoKHVTdGFja19jID4+IDB4MTAgXiA0KSA8PCAweDFkKSA+PiAweDFmOwp9CgoK
+//  @ 0xc009b3e  (thumb)
+
+uint FUN_0c009b3e(undefined4 param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack_c;
+  undefined4 uStack_8;
+  
+  uStack_c = param_2;
+  uStack_8 = param_3;
+  FUN_0c006454(0x305e,(int)&uStack_c + 2,param_3,param_4,param_1);
+  return ((uStack_c >> 0x10 ^ 4) << 0x1d) >> 0x1f;
+}
+
+

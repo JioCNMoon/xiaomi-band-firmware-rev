@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMTUyNGUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzE1MjRlMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCAqcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgaWYgKDB4ZmZmZmZmZjQgPCBwYXJhbV80KSB7CiAgICAqcGFyYW1fMyA9ICpwYXJhbV8zICsgMTsKICB9CiAgb25fbGFuZ3VhZ2VfY2hhbmdlZCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc1524e0  (thumb)
+
+void FUN_0c1524e0(undefined4 param_1,undefined4 param_2,int *param_3,uint param_4)
+
+{
+  if (0xfffffff4 < param_4) {
+    *param_3 = *param_3 + 1;
+  }
+  on_language_changed();
+  return;
+}
+
+

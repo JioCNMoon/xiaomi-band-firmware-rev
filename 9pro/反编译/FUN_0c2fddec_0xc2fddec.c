@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMmZkZGVjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzJmZGRlYyh2b2lkKQoKewogIGludCAqcGlWYXIxOwogIHVuZGVmaW5lZDQgaW5fcjM7CiAgaW50IHVuYWZmX3I3OwogIAogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpID0gaW5fcjM7CiAgcGlWYXIxID0gKGludCAqKWZ1bmNfMHgwYzA2NDEyMCgpOwogICpwaVZhcjEgPSAtKihpbnQgKikodW5hZmZfcjcgKyA0KTsKICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+//  @ 0xc2fddec  (thumb)
+
+undefined4 FUN_0c2fddec(void)
+
+{
+  int *piVar1;
+  undefined4 in_r3;
+  int unaff_r7;
+  
+  *(undefined4 *)(unaff_r7 + 4) = in_r3;
+  piVar1 = (int *)func_0x0c064120();
+  *piVar1 = -*(int *)(unaff_r7 + 4);
+  return 0xffffffff;
+}
+
+

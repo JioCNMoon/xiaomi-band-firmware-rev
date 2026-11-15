@@ -1,1 +1,64 @@
-Ly8gbmZjX3JlYWRjYXJkX2ZhaWwgQCAweGMxYjg1ODQgICh0aHVtYikKCnVuZGVmaW5lZDQgbmZjX3JlYWRjYXJkX2ZhaWwoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCAqcGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdWludCB1VmFyMzsKICBpbnQgaVZhcjQ7CiAgaW50IGV4dHJhb3V0X3IxOwogIHVpbnQgdVZhcjU7CiAgYm9vbCBiVmFyNjsKICB1bmRlZmluZWQ4IHVWYXI3OwogIGludCAqYXBpU3RhY2tfMWMgWzJdOwogIAogIGlmIChwYXJhbV8zID09IDApIHsKICAgIHVWYXIyID0gMHhmZmZmZmZmZjsKICB9CiAgZWxzZSB7CiAgICBwaVZhcjEgPSAoaW50ICopRlVOXzBjMWIxNWM0KCk7CiAgICAqKHVuZGVmaW5lZDEgKikocGlWYXIxICsgNSkgPSAweGI7CiAgICBhcGlTdGFja18xY1swXSA9IHBpVmFyMTsKICAgICgqKihjb2RlICoqKSgqcGlWYXIxICsgMHgxOCkpKHBpVmFyMSxwYXJhbV8yLHBhcmFtXzMpOwogICAgaWYgKCgoKihpbnQgKikocGFyYW1fMSArIDB4MTQ0KSA9PSAwKSAmJiAoKihjaGFyICopKHBhcmFtXzEgKyAweGExKSA9PSAnXDAnKSkgfHwKICAgICAgICgqKGNoYXIgKikocGFyYW1fMSArIDB4MTUwKSA9PSAnXHgwMycpKSB7CiAgICAgIEZVTl8wYzFiNGM5OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpLHBpVmFyMSk7CiAgICAgIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4MTUwKSAhPSAnXHgwMycpIHsKICAgICAgICB1VmFyNyA9IGRyYXdfdG9kYXlfcmVwb3J0X3BvaW50KCk7CiAgICAgICAgKih1bmRlZmluZWQ4ICopKHBhcmFtXzEgKyAweDE2OCkgPSB1VmFyNzsKICAgICAgICBpVmFyNCA9ICooaW50ICopKHBhcmFtXzEgKyAweDE0OCk7CiAgICAgICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweGExKSA9IDE7CiAgICAgICAgaWYgKGlWYXI0ICE9IDApIHsKICAgICAgICAgIGZ1bmNfMHgwYzE4N2ExNihwYXJhbV8xKTsKICAgICAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNDgpID0gMDsKICAgICAgICAgIGlWYXI0ID0gZXh0cmFvdXRfcjE7CiAgICAgICAgfQogICAgICAgIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4YTApID09ICdceDA1JykgewogICAgICAgICAgdVZhcjIgPSAzMDAwMDAwOwogICAgICAgIH0KICAgICAgICBlbHNlIHsKICAgICAgICAgIHVWYXIyID0gMTgwMDAwOwogICAgICAgIH0KICAgICAgICB1VmFyMiA9IGZ1bmNfMHgwYzE4N2E1NChwYXJhbV8xLGlWYXI0LHVWYXIyLDAsMCwwLDEsMCk7CiAgICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0OCkgPSB1VmFyMjsKICAgICAgfQogICAgfQogICAgZWxzZSB7CiAgICAgIGNyZWF0ZV96b29uX3ZpZXcocGFyYW1fMSArIDB4MTNjLGFwaVN0YWNrXzFjKTsKICAgICAgaWYgKCgqKGNoYXIgKikocGFyYW1fMSArIDB4YTApID09ICdceDAzJykgJiYKICAgICAgICAgKHVWYXI3ID0gZHJhd190b2RheV9yZXBvcnRfcG9pbnQoKSwgdVZhcjMgPSAodWludCkoKHVsb25nbG9uZyl1VmFyNyA+PiAweDIwKSwKICAgICAgICAgKihjaGFyICopKHBhcmFtXzEgKyAweGExKSAhPSAnXDAnKSkgewogICAgICAgIHVWYXI1ID0gKihpbnQgKikocGFyYW1fMSArIDB4MTZjKSArICh1aW50KSgweGZmZmZmODJmIDwgKih1aW50ICopKHBhcmFtXzEgKyAweDE2OCkpOwogICAgICAgIGJWYXI2ID0gKHVpbnQpdVZhcjcgPD0gKih1aW50ICopKHBhcmFtXzEgKyAweDE2OCkgKyAyMDAwOwogICAgICAgIGlmICh1VmFyNSA8PSB1VmFyMyAmJiAodWludCliVmFyNiA8PSB1VmFyNSAtIHVWYXIzKSB7CiAgICAgICAgICBuZmNfdHJhZGVfcmVzcF9jYWxsYmFjayhwYXJhbV8xLCh1VmFyNSAtIHVWYXIzKSAtICh1aW50KSFiVmFyNik7CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICB1VmFyMiA9IDA7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// nfc_readcard_fail @ 0xc1b8584  (thumb)
+
+undefined4 nfc_readcard_fail(int param_1,undefined4 param_2,int param_3)
+
+{
+  int *piVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  int iVar4;
+  int extraout_r1;
+  uint uVar5;
+  bool bVar6;
+  undefined8 uVar7;
+  int *apiStack_1c [2];
+  
+  if (param_3 == 0) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    piVar1 = (int *)FUN_0c1b15c4();
+    *(undefined1 *)(piVar1 + 5) = 0xb;
+    apiStack_1c[0] = piVar1;
+    (**(code **)(*piVar1 + 0x18))(piVar1,param_2,param_3);
+    if (((*(int *)(param_1 + 0x144) == 0) && (*(char *)(param_1 + 0xa1) == '\0')) ||
+       (*(char *)(param_1 + 0x150) == '\x03')) {
+      FUN_0c1b4c98(*(undefined4 *)(param_1 + 4),piVar1);
+      if (*(char *)(param_1 + 0x150) != '\x03') {
+        uVar7 = draw_today_report_point();
+        *(undefined8 *)(param_1 + 0x168) = uVar7;
+        iVar4 = *(int *)(param_1 + 0x148);
+        *(undefined1 *)(param_1 + 0xa1) = 1;
+        if (iVar4 != 0) {
+          func_0x0c187a16(param_1);
+          *(undefined4 *)(param_1 + 0x148) = 0;
+          iVar4 = extraout_r1;
+        }
+        if (*(char *)(param_1 + 0xa0) == '\x05') {
+          uVar2 = 3000000;
+        }
+        else {
+          uVar2 = 180000;
+        }
+        uVar2 = func_0x0c187a54(param_1,iVar4,uVar2,0,0,0,1,0);
+        *(undefined4 *)(param_1 + 0x148) = uVar2;
+      }
+    }
+    else {
+      create_zoon_view(param_1 + 0x13c,apiStack_1c);
+      if ((*(char *)(param_1 + 0xa0) == '\x03') &&
+         (uVar7 = draw_today_report_point(), uVar3 = (uint)((ulonglong)uVar7 >> 0x20),
+         *(char *)(param_1 + 0xa1) != '\0')) {
+        uVar5 = *(int *)(param_1 + 0x16c) + (uint)(0xfffff82f < *(uint *)(param_1 + 0x168));
+        bVar6 = (uint)uVar7 <= *(uint *)(param_1 + 0x168) + 2000;
+        if (uVar5 <= uVar3 && (uint)bVar6 <= uVar5 - uVar3) {
+          nfc_trade_resp_callback(param_1,(uVar5 - uVar3) - (uint)!bVar6);
+        }
+      }
+    }
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

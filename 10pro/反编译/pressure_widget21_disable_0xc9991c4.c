@@ -1,1 +1,15 @@
-Ly8gcHJlc3N1cmVfd2lkZ2V0MjFfZGlzYWJsZSBAIDB4Yzk5OTFjNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcHJlc3N1cmVfd2lkZ2V0MjFfZGlzYWJsZSh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgZnVuY18weDBjYTAwZjc4KCk7CiAgZnVuY18weDBjYTAwOGIwKCk7CiAgdVZhcjEgPSBmdW5jXzB4MGNhMDBmNzgoKTsKICBmdW5jXzB4MGNhMDEyODgodVZhcjEsMHhjYTU5MWM1LDApOwogIHJldHVybjsKfQoKCg==
+// pressure_widget21_disable @ 0xc9991c4  (FUN_0c3a2658)
+
+void pressure_widget21_disable(void)
+
+{
+  undefined4 uVar1;
+  
+  func_0x0ca00f78();
+  func_0x0ca008b0();
+  uVar1 = func_0x0ca00f78();
+  func_0x0ca01288(uVar1,0xca591c5,0);
+  return;
+}
+
+

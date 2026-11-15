@@ -1,1 +1,22 @@
-Ly8gd2VjaGF0X3BheSBAIDB4YzMzM2E0MCAgKEZVTl8wYzNhMjY1OCkKCmJvb2wgd2VjaGF0X3BheSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1aW50IHVWYXIyOwogIAogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiNjJmNmMsMHgyY2I2Mjg2MCxwYXJhbV8xKTsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjYyZDk0LDB4MmNiNjI4NjAsMHhkNSk7CiAgKCpwY1JhbTIwMTA1ODRjKSgweGQ1KTsKICB1VmFyMSA9ICgqcGNSYW0yMDEwNTg0MCkoKTsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjYyZGI0LDB4MmNiNjI4NjAsMHhkNSx1VmFyMSk7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I2MmRkYywweDJjYjYyODYwLHBhcmFtXzEpOwogICgqcGNSYW0yMDEwNTg2NCkocGFyYW1fMSk7CiAgdVZhcjEgPSAoKnBjUmFtMjAxMDU4NjApKCk7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I2MmRmYywweDJjYjYyODYwLHBhcmFtXzEsdVZhcjEpOwogIHVWYXIyID0gKCpwY1JhbTIwMTA1ODU4KSgpOwogIHJldHVybiB1VmFyMiA8IDB4MTAwMDsKfQoKCg==
+// wechat_pay @ 0xc333a40  (FUN_0c3a2658)
+
+bool wechat_pay(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  
+  func_0x0c130d20(6,0x2cb62f6c,0x2cb62860,param_1);
+  func_0x0c130d20(6,0x2cb62d94,0x2cb62860,0xd5);
+  (*pcRam2010584c)(0xd5);
+  uVar1 = (*pcRam20105840)();
+  func_0x0c130d20(6,0x2cb62db4,0x2cb62860,0xd5,uVar1);
+  func_0x0c130d20(6,0x2cb62ddc,0x2cb62860,param_1);
+  (*pcRam20105864)(param_1);
+  uVar1 = (*pcRam20105860)();
+  func_0x0c130d20(6,0x2cb62dfc,0x2cb62860,param_1,uVar1);
+  uVar2 = (*pcRam20105858)();
+  return uVar2 < 0x1000;
+}
+
+

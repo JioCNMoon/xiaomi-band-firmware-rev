@@ -1,1 +1,10 @@
-Ly8gc2V0X2JhdHRlcnlfY2hhcmdlX3N0YXRlIEAgMHhjN2EyMzZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzZXRfYmF0dGVyeV9jaGFyZ2Vfc3RhdGUodm9pZCkKCnsKICBmdW5jXzB4MGM3YTYwZTQoKTsKICByZXR1cm47Cn0KCgo=
+// set_battery_charge_state @ 0xc7a236c  (FUN_0c3a2658)
+
+void set_battery_charge_state(void)
+
+{
+  func_0x0c7a60e4();
+  return;
+}
+
+

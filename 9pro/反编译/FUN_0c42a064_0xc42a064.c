@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjNDJhMDY0ICAodGh1bWIpCgp1aW50IEZVTl8wYzQyYTA2NChmbG9hdCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgdW5kZWZpbmVkNCAqcHVTdGFja18zODsKICB1bmRlZmluZWQ0IHVTdGFja18zMjsKICAKICBpZiAocGFyYW1fMiA9PSAweDE2KSB7CiAgICBwdVN0YWNrXzM4ID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGMyNjA5MDAoMCwweDE2LDB4ZCk7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzA2NDVmYSgqcHVTdGFja18zOCxwdVN0YWNrXzM4WzFdLCh1aW50KSgwLjAgPCBwYXJhbV8xKSAqIChpbnQpcGFyYW1fMSAmIDB4ZmYpOwogICAgdVZhcjMgPSBmdW5jXzB4MGM0ODYwMjgocGFyYW1fMSk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjNDM0OWMwKCZwdVN0YWNrXzM4LDAsMHgxNyk7CiAgICBmdW5jXzB4MGMyNjA4MmMocGFyYW1fMSxwYXJhbV8yLCZwdVN0YWNrXzM4KTsKICAgIGlmICgoMHgxYiA8IHBhcmFtXzIpIHx8ICh1VmFyMiA9IDB4ODEwMDAwMVUgPj4gKHBhcmFtXzIgJiAweGZmKSAmIDEsIHVWYXIyID09IDApKSB7CiAgICAgIGZ1bmNfMHgwYzA2ODM1MChwYXJhbV8zLDB4ODAsMHgyYzY5YzcxNyx1U3RhY2tfMzIpOwogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlmICgodWludClwYXJhbV8xIDwgMTAwMCkgewogICAgICBmdW5jXzB4MGMwNjgzNTAocGFyYW1fMywweDgwLDB4MmM3YWYwYWMscGFyYW1fMSk7CiAgICAgIHJldHVybiB1VmFyMjsKICAgIH0KICAgIHVWYXIxID0gZnVuY18weDBjMjU4OTIwKHBhcmFtXzEsMik7CiAgICB1VmFyMyA9IGZ1bmNfMHgwYzQ4NjAyOCh1VmFyMSk7CiAgICB1VmFyMSA9IDB4MmM2YjAwNzQ7CiAgfQogIGZ1bmNfMHgwYzA2ODM1MChwYXJhbV8zLDB4ODAsdVZhcjEsMix1VmFyMyk7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc42a064  (thumb)
+
+uint FUN_0c42a064(float param_1,uint param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  undefined8 uVar3;
+  undefined4 *puStack_38;
+  undefined4 uStack_32;
+  
+  if (param_2 == 0x16) {
+    puStack_38 = (undefined4 *)func_0x0c260900(0,0x16,0xd);
+    uVar1 = func_0x0c0645fa(*puStack_38,puStack_38[1],(uint)(0.0 < param_1) * (int)param_1 & 0xff);
+    uVar3 = func_0x0c486028(param_1);
+  }
+  else {
+    func_0x0c4349c0(&puStack_38,0,0x17);
+    func_0x0c26082c(param_1,param_2,&puStack_38);
+    if ((0x1b < param_2) || (uVar2 = 0x8100001U >> (param_2 & 0xff) & 1, uVar2 == 0)) {
+      func_0x0c068350(param_3,0x80,0x2c69c717,uStack_32);
+      return 0;
+    }
+    if ((uint)param_1 < 1000) {
+      func_0x0c068350(param_3,0x80,0x2c7af0ac,param_1);
+      return uVar2;
+    }
+    uVar1 = func_0x0c258920(param_1,2);
+    uVar3 = func_0x0c486028(uVar1);
+    uVar1 = 0x2c6b0074;
+  }
+  func_0x0c068350(param_3,0x80,uVar1,2,uVar3);
+  return 0;
+}
+
+

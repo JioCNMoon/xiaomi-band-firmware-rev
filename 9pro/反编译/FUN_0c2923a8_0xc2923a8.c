@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMjkyM2E4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI5MjNhOCh2b2lkKQoKewogIGludCAqcGlWYXIxOwogIGludCAqcGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgaW50IGlWYXI0OwogIAogIGZ1bmNfMHgwYzQzNDljMCgweDIwMGNlYWIwLDAsMHg0MCk7CiAgcGlWYXIxID0gcGlSYW0yMDBjZWFmMDsKICBpZiAocGlSYW0yMDBjZWFmMCAhPSAoaW50ICopMHgwKSB7CiAgICBpZiAoKnBpUmFtMjAwY2VhZjAgIT0gMCkgewogICAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICAgICAgKnBpVmFyMSA9IDA7CiAgICB9CiAgICBwaVZhcjIgPSBwaVZhcjE7CiAgICBmb3IgKGlWYXI0ID0gMDsgaVZhcjQgPCBwaVZhcjFbMV07IGlWYXI0ID0gaVZhcjQgKyAxKSB7CiAgICAgIGlmIChwaVZhcjJbNV0gIT0gMCkgewogICAgICAgIGZvciAodVZhcjMgPSAwOyB1VmFyMyA8ICh1aW50KXBpVmFyMls0XTsgdVZhcjMgPSB1VmFyMyArIDEpIHsKICAgICAgICAgIGlmICgqKGludCAqKShwaVZhcjJbNV0gKyB1VmFyMyAqIDQpICE9IDApIHsKICAgICAgICAgICAgZnVuY18weDBjMDcwNzkwKCk7CiAgICAgICAgICAgICoodW5kZWZpbmVkNCAqKShwaVZhcjJbNV0gKyB1VmFyMyAqIDQpID0gMDsKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0KICAgICAgaWYgKHBpVmFyMls1XSAhPSAwKSB7CiAgICAgICAgZnVuY18weDBjMDcwNzkwKCk7CiAgICAgICAgcGlWYXIyWzVdID0gMDsKICAgICAgfQogICAgICBwaVZhcjIgPSBwaVZhcjIgKyA0OwogICAgfQogIH0KICBpZiAocGlSYW0yMDBjZWFmMCAhPSAoaW50ICopMHgwKSB7CiAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICAgIHBpUmFtMjAwY2VhZjAgPSAoaW50ICopMHgwOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc2923a8  (thumb)
+
+void FUN_0c2923a8(void)
+
+{
+  int *piVar1;
+  int *piVar2;
+  uint uVar3;
+  int iVar4;
+  
+  func_0x0c4349c0(0x200ceab0,0,0x40);
+  piVar1 = piRam200ceaf0;
+  if (piRam200ceaf0 != (int *)0x0) {
+    if (*piRam200ceaf0 != 0) {
+      func_0x0c070790();
+      *piVar1 = 0;
+    }
+    piVar2 = piVar1;
+    for (iVar4 = 0; iVar4 < piVar1[1]; iVar4 = iVar4 + 1) {
+      if (piVar2[5] != 0) {
+        for (uVar3 = 0; uVar3 < (uint)piVar2[4]; uVar3 = uVar3 + 1) {
+          if (*(int *)(piVar2[5] + uVar3 * 4) != 0) {
+            func_0x0c070790();
+            *(undefined4 *)(piVar2[5] + uVar3 * 4) = 0;
+          }
+        }
+      }
+      if (piVar2[5] != 0) {
+        func_0x0c070790();
+        piVar2[5] = 0;
+      }
+      piVar2 = piVar2 + 4;
+    }
+  }
+  if (piRam200ceaf0 != (int *)0x0) {
+    func_0x0c070790();
+    piRam200ceaf0 = (int *)0x0;
+  }
+  return;
+}
+
+

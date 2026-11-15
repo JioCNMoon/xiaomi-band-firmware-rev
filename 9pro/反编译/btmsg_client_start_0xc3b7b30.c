@@ -1,1 +1,27 @@
-Ly8gYnRtc2dfY2xpZW50X3N0YXJ0IEAgMHhjM2I3YjMwICAodGh1bWIpCgp1aW50IGJ0bXNnX2NsaWVudF9zdGFydCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIGludCBpVmFyMzsKICAKICBpVmFyMSA9IHN5c3RlbVN0YXR1c1NjcmVlbkxvY2soKTsKICBpZiAoaVJhbTIwMGM5YWQ4IDwgNSkgewogICAgaVZhcjMgPSAwOwogIH0KICBlbHNlIGlmIChpUmFtMjAwYzlhZDggPCAxMCkgewogICAgaVZhcjMgPSAweDNjOwogIH0KICBlbHNlIGlmIChpUmFtMjAwYzlhZDggPT0gMTApIHsKICAgIGlWYXIzID0gMzAwOwogIH0KICBlbHNlIHsKICAgIGlWYXIzID0gNjAwOwogIH0KICB1VmFyMiA9IGlWYXIzIC0gKGlWYXIxIC0gaVJhbTIwMGM5YWRjKTsKICByZXR1cm4gdVZhcjIgJiB+KChpbnQpdVZhcjIgPj4gMHgxZik7Cn0KCgo=
+// btmsg_client_start @ 0xc3b7b30  (thumb)
+
+uint btmsg_client_start(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  
+  iVar1 = systemStatusScreenLock();
+  if (iRam200c9ad8 < 5) {
+    iVar3 = 0;
+  }
+  else if (iRam200c9ad8 < 10) {
+    iVar3 = 0x3c;
+  }
+  else if (iRam200c9ad8 == 10) {
+    iVar3 = 300;
+  }
+  else {
+    iVar3 = 600;
+  }
+  uVar2 = iVar3 - (iVar1 - iRam200c9adc);
+  return uVar2 & ~((int)uVar2 >> 0x1f);
+}
+
+

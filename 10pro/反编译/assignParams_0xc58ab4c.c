@@ -1,1 +1,32 @@
-Ly8gYXNzaWduUGFyYW1zIEAgMHhjNThhYjRjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhc3NpZ25QYXJhbXModm9pZCkKCnsKICB1bmRlZmluZWQyIHVWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18zYyBbNF07CiAgdW5kZWZpbmVkMiB1U3RhY2tfMzg7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMzY7CiAgaW50IGlTdGFja18zMDsKICAKICBpU3RhY2tfMzAgPSBmdW5jXzB4MGM0YzgzMTAoKTsKICBpZiAoaVN0YWNrXzMwID09IDApIHsKICAgIHVWYXIxID0gMzsKICB9CiAgZWxzZSBpZiAoaVN0YWNrXzMwID09IDIpIHsKICAgIHVWYXIxID0gMjsKICB9CiAgZWxzZSBpZiAoaVN0YWNrXzMwID09IDYpIHsKICAgIHVWYXIxID0gNTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDA7CiAgfQogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrXzNjLDAsMHgyYyk7CiAgdVN0YWNrXzM2ID0gMHhlOwogIHVTdGFja18zOCA9IHVWYXIxOwogICgqcGNSYW0yMDBlYjZlNCkoYXVTdGFja18zYyk7CiAgcmV0dXJuOwp9CgoK
+// assignParams @ 0xc58ab4c  (FUN_0c3a2658)
+
+void assignParams(void)
+
+{
+  undefined2 uVar1;
+  undefined1 auStack_3c [4];
+  undefined2 uStack_38;
+  undefined2 uStack_36;
+  int iStack_30;
+  
+  iStack_30 = func_0x0c4c8310();
+  if (iStack_30 == 0) {
+    uVar1 = 3;
+  }
+  else if (iStack_30 == 2) {
+    uVar1 = 2;
+  }
+  else if (iStack_30 == 6) {
+    uVar1 = 5;
+  }
+  else {
+    uVar1 = 0;
+  }
+  func_0x0c4c8980(auStack_3c,0,0x2c);
+  uStack_36 = 0xe;
+  uStack_38 = uVar1;
+  (*pcRam200eb6e4)(auStack_3c);
+  return;
+}
+
+

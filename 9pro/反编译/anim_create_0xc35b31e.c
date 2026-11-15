@@ -1,1 +1,12 @@
-Ly8gYW5pbV9jcmVhdGUgQCAweGMzNWIzMWUgICh0aHVtYikKCnZvaWQgYW5pbV9jcmVhdGUoaW50ICpwYXJhbV8xKQoKewogIGlmICgqcGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// anim_create @ 0xc35b31e  (thumb)
+
+void anim_create(int *param_1)
+
+{
+  if (*param_1 != 0) {
+    func_0x0c070790();
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZmluZF9ibG9ja2RyaXZlciBAIDB4YzFmYWQzMCAgKHRodW1iKQoKdm9pZCBmaW5kX2Jsb2NrZHJpdmVyKHZvaWQpCgp7CiAgRlVOXzBjMWZhYjBjKHVSYW0yMDBjOWQyYyk7CiAgcmV0dXJuOwp9CgoK
+// find_blockdriver @ 0xc1fad30  (thumb)
+
+void find_blockdriver(void)
+
+{
+  FUN_0c1fab0c(uRam200c9d2c);
+  return;
+}
+
+

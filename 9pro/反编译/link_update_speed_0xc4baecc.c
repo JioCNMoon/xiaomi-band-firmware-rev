@@ -1,1 +1,13 @@
-Ly8gbGlua191cGRhdGVfc3BlZWQgQCAweGM0YmFlY2MgICh0aHVtYikKCmZsb2F0IGxpbmtfdXBkYXRlX3NwZWVkKGZsb2F0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgcmV0dXJuICgoZmxvYXQpKGxvbmdsb25nKSooaW50ICopKHBhcmFtXzIgKyAweDE4KSArCiAgICAgICAgIChmbG9hdCkobG9uZ2xvbmcpKihpbnQgKikocGFyYW1fMiArIDB4YykgKiBwYXJhbV8xICogcGFyYW1fMSAqIHBhcmFtXzEgKwogICAgICAgICAoZmxvYXQpKGxvbmdsb25nKSooaW50ICopKHBhcmFtXzIgKyA4KSAqIHBhcmFtXzEgKiBwYXJhbV8xICogcGFyYW1fMSAqIHBhcmFtXzEgKwogICAgICAgICAoZmxvYXQpKGxvbmdsb25nKSooaW50ICopKHBhcmFtXzIgKyAweDEwKSAqIHBhcmFtXzEgKiBwYXJhbV8xICsKICAgICAgICAgKGZsb2F0KShsb25nbG9uZykqKGludCAqKShwYXJhbV8yICsgMHgxNCkgKiBwYXJhbV8xKSAvIDEwMDAwLjA7Cn0KCgo=
+// link_update_speed @ 0xc4baecc  (thumb)
+
+float link_update_speed(float param_1,int param_2)
+
+{
+  return ((float)(longlong)*(int *)(param_2 + 0x18) +
+         (float)(longlong)*(int *)(param_2 + 0xc) * param_1 * param_1 * param_1 +
+         (float)(longlong)*(int *)(param_2 + 8) * param_1 * param_1 * param_1 * param_1 +
+         (float)(longlong)*(int *)(param_2 + 0x10) * param_1 * param_1 +
+         (float)(longlong)*(int *)(param_2 + 0x14) * param_1) / 10000.0;
+}
+
+

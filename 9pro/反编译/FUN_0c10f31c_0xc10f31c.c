@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMTBmMzFjICAodGh1bWIpCgp1aW50IEZVTl8wYzEwZjMxYyh1aW50IHBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9ICh1aW50KXVSYW0yMDBiYzUwMjsKICBpZiAoKCgoYnl0ZSl1UmFtMjAwYmM1MDIgPT0gcGFyYW1fMSkgfHwKICAgICAgKHVWYXIxID0gKHVpbnQpdVJhbTIwMGJjNTA0LCBwYXJhbV8xID09IChieXRlKXVSYW0yMDBiYzUwNCkpIHx8CiAgICAgKHVWYXIxID0gKHVpbnQpdVJhbTIwMGJjNTA2LCAoYnl0ZSl1UmFtMjAwYmM1MDYgPT0gcGFyYW1fMSkpIHsKICAgIHVWYXIxID0gKHVWYXIxIDw8IDB4MTcpID4+IDB4MWY7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc10f31c  (thumb)
+
+uint FUN_0c10f31c(uint param_1)
+
+{
+  uint uVar1;
+  
+  uVar1 = (uint)uRam200bc502;
+  if ((((byte)uRam200bc502 == param_1) ||
+      (uVar1 = (uint)uRam200bc504, param_1 == (byte)uRam200bc504)) ||
+     (uVar1 = (uint)uRam200bc506, (byte)uRam200bc506 == param_1)) {
+    uVar1 = (uVar1 << 0x17) >> 0x1f;
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

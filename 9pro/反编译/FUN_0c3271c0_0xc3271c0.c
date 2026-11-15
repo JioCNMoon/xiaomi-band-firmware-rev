@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMzI3MWMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyNzFjMChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgZG8gewogICAgICBwYXJhbV8xID0gKihpbnQgKikocGFyYW1fMSArIC00KTsKTEFCXzBjMzI3MWQ0OgogICAgfSB3aGlsZSAoKHBhcmFtXzEgIT0gMCkgJiYgKCoodXNob3J0ICopKHBhcmFtXzEgKyA0KSAhPSBwYXJhbV8yKSk7CiAgICByZXR1cm47CiAgfQogIHBhcmFtXzEgPSAqKGludCAqKSgqcGlSYW0yMDBkNTEzYyArIDB4MjApOwogIGdvdG8gTEFCXzBjMzI3MWQ0Owp9CgoK
+//  @ 0xc3271c0  (thumb)
+
+void FUN_0c3271c0(int param_1,uint param_2)
+
+{
+  if (param_1 != 0) {
+    do {
+      param_1 = *(int *)(param_1 + -4);
+LAB_0c3271d4:
+    } while ((param_1 != 0) && (*(ushort *)(param_1 + 4) != param_2));
+    return;
+  }
+  param_1 = *(int *)(*piRam200d513c + 0x20);
+  goto LAB_0c3271d4;
+}
+
+

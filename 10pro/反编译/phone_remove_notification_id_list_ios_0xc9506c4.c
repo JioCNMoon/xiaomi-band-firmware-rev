@@ -1,1 +1,10 @@
-Ly8gcGhvbmVfcmVtb3ZlX25vdGlmaWNhdGlvbl9pZF9saXN0X2lvcyBAIDB4Yzk1MDZjNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcGhvbmVfcmVtb3ZlX25vdGlmaWNhdGlvbl9pZF9saXN0X2lvcyhpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxNWQ5NzQocGFyYW1fMSArIDB4MmEwKTsKICByZXR1cm47Cn0KCgo=
+// phone_remove_notification_id_list_ios @ 0xc9506c4  (FUN_0c3a2658)
+
+void phone_remove_notification_id_list_ios(int param_1)
+
+{
+  func_0x0c15d974(param_1 + 0x2a0);
+  return;
+}
+
+

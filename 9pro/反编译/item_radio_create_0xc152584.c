@@ -1,1 +1,10 @@
-Ly8gaXRlbV9yYWRpb19jcmVhdGUgQCAweGMxNTI1ODQgICh0aHVtYikKCnVuZGVmaW5lZDQgaXRlbV9yYWRpb19jcmVhdGUodm9pZCkKCnsKICBGVU5fMGMxNGMwZDAoKTsKICByZXR1cm4gMTsKfQoKCg==
+// item_radio_create @ 0xc152584  (thumb)
+
+undefined4 item_radio_create(void)
+
+{
+  FUN_0c14c0d0();
+  return 1;
+}
+
+

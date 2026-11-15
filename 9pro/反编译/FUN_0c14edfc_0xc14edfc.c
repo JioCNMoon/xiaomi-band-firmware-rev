@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTRlZGZjICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzE0ZWRmYyh1bmRlZmluZWQ0IHBhcmFtXzEsY29kZSAqcGFyYW1fMikKCnsKICBpbnQgdW5hZmZfcjc7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICAKICB1VmFyMSA9ICgqcGFyYW1fMikoKTsKICAqKGludCAqKSh1bmFmZl9yNyArIDQpID0gKGludCkoKHVsb25nbG9uZyl1VmFyMSA+PiAweDIwKTsKICBGVU5fMGMxNGMwZDAoKTsKICByZXR1cm4gQ09OQ0FUNDQoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgNCksKGludCl1VmFyMSk7Cn0KCgo=
+//  @ 0xc14edfc  (thumb)
+
+undefined8 FUN_0c14edfc(undefined4 param_1,code *param_2)
+
+{
+  int unaff_r7;
+  undefined8 uVar1;
+  
+  uVar1 = (*param_2)();
+  *(int *)(unaff_r7 + 4) = (int)((ulonglong)uVar1 >> 0x20);
+  FUN_0c14c0d0();
+  return CONCAT44(*(undefined4 *)(unaff_r7 + 4),(int)uVar1);
+}
+
+

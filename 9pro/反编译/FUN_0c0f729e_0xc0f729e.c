@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMGY3MjllICAodGh1bWIpCgpieXRlIEZVTl8wYzBmNzI5ZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgYnl0ZSBiVmFyMTsKICAKICBpZiAocGFyYW1fMiAhPSAwKSB7CiAgICBiVmFyMSA9ICooYnl0ZSAqKShwYXJhbV8yICsgNSkgJiAweDE4OwogICAgaWYgKCgqKGJ5dGUgKikocGFyYW1fMiArIDQpICYgMHhmKSAhPSA0KSB7CiAgICAgIHJldHVybiBiVmFyMTsKICAgIH0KICAgIGlmICgoKihieXRlICopKHBhcmFtXzIgKyA1KSAmIDB4MTgpID09IDApIHsKICAgICAgcmV0dXJuIGJWYXIxOwogICAgfQogICAgRlVOXzBjMGY3MjEwKCk7CiAgfQogIHJldHVybiAwOwp9CgoK
+//  @ 0xc0f729e  (thumb)
+
+byte FUN_0c0f729e(undefined4 param_1,int param_2)
+
+{
+  byte bVar1;
+  
+  if (param_2 != 0) {
+    bVar1 = *(byte *)(param_2 + 5) & 0x18;
+    if ((*(byte *)(param_2 + 4) & 0xf) != 4) {
+      return bVar1;
+    }
+    if ((*(byte *)(param_2 + 5) & 0x18) == 0) {
+      return bVar1;
+    }
+    FUN_0c0f7210();
+  }
+  return 0;
+}
+
+

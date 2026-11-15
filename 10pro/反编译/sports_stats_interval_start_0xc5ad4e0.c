@@ -1,1 +1,11 @@
-Ly8gc3BvcnRzX3N0YXRzX2ludGVydmFsX3N0YXJ0IEAgMHhjNWFkNGUwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcG9ydHNfc3RhdHNfaW50ZXJ2YWxfc3RhcnQodm9pZCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmU3ZjcwLDB4MmNiZTZmOWMsMHgyY2QzZTgzOCk7CiAgZnVuY18weDBjOWFlYWU4KDB4MmNiZTc5OTQpOwogIHJldHVybjsKfQoKCg==
+// sports_stats_interval_start @ 0xc5ad4e0  (FUN_0c3a2658)
+
+void sports_stats_interval_start(void)
+
+{
+  func_0x0c130d20(6,0x2cbe7f70,0x2cbe6f9c,0x2cd3e838);
+  func_0x0c9aeae8(0x2cbe7994);
+  return;
+}
+
+

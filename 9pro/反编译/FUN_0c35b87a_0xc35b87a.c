@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzViODdhICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1Yjg3YSh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZsZXhXcmFwKCpwYXJhbV8xLDUscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4NjYpOwogIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4NjEpOwogIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4NmMpOwogIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4NzMpOwogIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4NjUpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc35b87a  (thumb)
+
+void FUN_0c35b87a(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  flexWrap(*param_1,5,param_3,param_4,param_4);
+  anim_cancel(*param_1,0x66);
+  anim_cancel(*param_1,0x61);
+  anim_cancel(*param_1,0x6c);
+  anim_cancel(*param_1,0x73);
+  anim_cancel(*param_1,0x65);
+  return;
+}
+
+

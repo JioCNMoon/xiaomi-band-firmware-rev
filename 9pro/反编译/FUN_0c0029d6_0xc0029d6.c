@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMDAyOWQ2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwMjlkNih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICAKICBkbyB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzAwMjkzNChwYXJhbV8xKTsKICB9IHdoaWxlICgodWludCl1VmFyMSA8ICh1aW50KSgodWxvbmdsb25nKXVWYXIxID4+IDB4MjApKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0029d6  (thumb)
+
+void FUN_0c0029d6(undefined4 param_1)
+
+{
+  undefined8 uVar1;
+  
+  do {
+    uVar1 = func_0x0c002934(param_1);
+  } while ((uint)uVar1 < (uint)((ulonglong)uVar1 >> 0x20));
+  return;
+}
+
+

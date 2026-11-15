@@ -1,1 +1,29 @@
-Ly8gcmVtaW5kZXJfbGlmZV9jcmVhdGUgQCAweGM0MjBkYTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlbWluZGVyX2xpZmVfY3JlYXRlKHZvaWQpCgp7CiAgaWYgKGlSYW0yMDEwZTlhOCAhPSAwKSB7CiAgICBmdW5jXzB4MGM5OWZiNzQoKTsKICAgIGlSYW0yMDEwZTlhOCA9IDA7CiAgfQogIGlmIChpUmFtMjAxMGU5OWMgIT0gMCkgewogICAgZnVuY18weDBjNGM4ZGU4KCk7CiAgICBpUmFtMjAxMGU5OWMgPSAwOwogIH0KICBpZiAoaVJhbTIwMTBlOWE0ICE9IDApIHsKICAgIGZ1bmNfMHgwYzRjOGRlOCgpOwogICAgaVJhbTIwMTBlOWE0ID0gMDsKICB9CiAgaWYgKGlSYW0yMDEwZTk5OCAhPSAwKSB7CiAgICBmdW5jXzB4MGM0YzhkZTgoKTsKICAgIGlSYW0yMDEwZTk5OCA9IDA7CiAgfQogIGlmIChpUmFtMjAxMGU5YTAgIT0gMCkgewogICAgZnVuY18weDBjNGM4ZGU4KCk7CiAgICBpUmFtMjAxMGU5YTAgPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+// reminder_life_create @ 0xc420da8  (FUN_0c3a2658)
+
+void reminder_life_create(void)
+
+{
+  if (iRam2010e9a8 != 0) {
+    func_0x0c99fb74();
+    iRam2010e9a8 = 0;
+  }
+  if (iRam2010e99c != 0) {
+    func_0x0c4c8de8();
+    iRam2010e99c = 0;
+  }
+  if (iRam2010e9a4 != 0) {
+    func_0x0c4c8de8();
+    iRam2010e9a4 = 0;
+  }
+  if (iRam2010e998 != 0) {
+    func_0x0c4c8de8();
+    iRam2010e998 = 0;
+  }
+  if (iRam2010e9a0 != 0) {
+    func_0x0c4c8de8();
+    iRam2010e9a0 = 0;
+  }
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gc2xlZXBfc3RhdGUgQCAweGMyZWFiMjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNsZWVwX3N0YXRlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMmZkZDg4KDkpOwogICgqKihjb2RlICoqKShpVmFyMSArIDB4MTQpKShwYXJhbV8xLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// sleep_state @ 0xc2eab20  (FUN_0c3a2658)
+
+void sleep_state(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c2fdd88(9);
+  (**(code **)(iVar1 + 0x14))(param_1,param_2);
+  return;
+}
+
+

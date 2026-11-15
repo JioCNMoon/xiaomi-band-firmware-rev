@@ -1,1 +1,11 @@
-Ly8gc2xvdF9jb25kaXRpb25fY2IgQCAweGM4OGIyZDQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0CnNsb3RfY29uZGl0aW9uX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDE4LHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// slot_condition_cb @ 0xc88b2d4  (FUN_0c3a2658)
+
+undefined4
+slot_condition_cb(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x18,param_3,param_4,param_4);
+  return param_1;
+}
+
+

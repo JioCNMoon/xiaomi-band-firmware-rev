@@ -1,1 +1,21 @@
-Ly8gY3VzdG9tX3RyYW5zbGF0ZSBAIDB4YzNhMGM4OCAgKHRodW1iKQoKdW5kZWZpbmVkNCBjdXN0b21fdHJhbnNsYXRlKHZvaWQpCgp7CiAgaW50IGluX3IzOwogIGludCB1bmFmZl9yNDsKICBpbnQgKnVuYWZmX3I2OwogIGludCB1bmFmZl9yNzsKICAKICAqKGludCAqKSh1bmFmZl9yNyArIDB4YykgPSBpbl9yMyArIDQ7CiAgZnVuY18weDBjMTg3NTgyKHVuYWZmX3I0ICsgMHgyNGMsdW5hZmZfcjcgKyA0KTsKICBmdW5jXzB4MGMxODc1NWUodW5hZmZfcjcgKyA0KTsKICAoKiooY29kZSAqKikoKnVuYWZmX3I2ICsgMHhiYykpKCk7CiAgZnVuY18weDBjMWMyODQwKHVuYWZmX3I2WzVdLCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MjQwKSk7CiAgRlVOXzBjMzlmZjgwKCk7CiAgRlVOXzBjMzlmOTcwKCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// custom_translate @ 0xc3a0c88  (thumb)
+
+undefined4 custom_translate(void)
+
+{
+  int in_r3;
+  int unaff_r4;
+  int *unaff_r6;
+  int unaff_r7;
+  
+  *(int *)(unaff_r7 + 0xc) = in_r3 + 4;
+  func_0x0c187582(unaff_r4 + 0x24c,unaff_r7 + 4);
+  func_0x0c18755e(unaff_r7 + 4);
+  (**(code **)(*unaff_r6 + 0xbc))();
+  func_0x0c1c2840(unaff_r6[5],*(undefined4 *)(unaff_r4 + 0x240));
+  FUN_0c39ff80();
+  FUN_0c39f970();
+  return 0;
+}
+
+

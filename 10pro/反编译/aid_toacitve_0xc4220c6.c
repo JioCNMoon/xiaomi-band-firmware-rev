@@ -1,1 +1,10 @@
-Ly8gYWlkX3RvYWNpdHZlIEAgMHhjNDIyMGM2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhaWRfdG9hY2l0dmUodm9pZCkKCnsKICBmdW5jXzB4MGM5YjJiZmMoKTsKICByZXR1cm47Cn0KCgo=
+// aid_toacitve @ 0xc4220c6  (FUN_0c3a2658)
+
+void aid_toacitve(void)
+
+{
+  func_0x0c9b2bfc();
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gYWxhcm1fcmV2ZXJzZV9zdGF0ZSBAIDB4YzUxYjZiMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYWxhcm1fcmV2ZXJzZV9zdGF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSBhdVN0YWNrX2M4IFsxODhdOwogIAogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrX2M4LDAsMHhiOCk7CiAgZnVuY18weDBjOWQ5ODljKGF1U3RhY2tfYzgsMHgyMjAwMDEpOwogIGZ1bmNfMHgwYzlkOTg3YyhhdVN0YWNrX2M4LDIpOwogIGZ1bmNfMHgwYzlkOGQ0NChhdVN0YWNrX2M4LCZVTktfMGM1ZGIyODEpOwogIGZ1bmNfMHgwYzlkOGQ1NChhdVN0YWNrX2M4LCZVTktfMGM1ZGIyNjkpOwogIGZ1bmNfMHgwYzlkOGUzNChhdVN0YWNrX2M4LDEpOwogIGZ1bmNfMHgwYzlkOTg2YyhhdVN0YWNrX2M4LHBhcmFtXzEpOwogIGZ1bmNfMHgwYzlkOGU3YyhhdVN0YWNrX2M4KTsKICByZXR1cm47Cn0KCgo=
+// alarm_reverse_state @ 0xc51b6b0  (FUN_0c3a2658)
+
+void alarm_reverse_state(undefined4 param_1)
+
+{
+  undefined1 auStack_c8 [188];
+  
+  func_0x0c4c8980(auStack_c8,0,0xb8);
+  func_0x0c9d989c(auStack_c8,0x220001);
+  func_0x0c9d987c(auStack_c8,2);
+  func_0x0c9d8d44(auStack_c8,&UNK_0c5db281);
+  func_0x0c9d8d54(auStack_c8,&UNK_0c5db269);
+  func_0x0c9d8e34(auStack_c8,1);
+  func_0x0c9d986c(auStack_c8,param_1);
+  func_0x0c9d8e7c(auStack_c8);
+  return;
+}
+
+

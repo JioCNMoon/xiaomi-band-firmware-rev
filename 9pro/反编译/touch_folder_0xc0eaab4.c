@@ -1,1 +1,20 @@
-Ly8gdG91Y2hfZm9sZGVyIEAgMHhjMGVhYWI0ICAodGh1bWIpCgp2b2lkIHRvdWNoX2ZvbGRlcih1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVpbnQgdVZhcjE7CiAgCiAgdVZhcjEgPSAxIDw8IChwYXJhbV8yICYgMHhmZik7CiAgaWYgKHBhcmFtXzMgPT0gMCkgewogICAgdVJhbTIwMGJhZGFjID0gdVZhcjEgfCB1UmFtMjAwYmFkYWM7CiAgfQogIGVsc2UgewogICAgdVJhbTIwMGJhZGFjID0gdVJhbTIwMGJhZGFjICYgfnVWYXIxOwogIH0KICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjQyNTkzLDB4MmM3NDM5YzUsMHgyYzY0NWZhNixwYXJhbV8yLHBhcmFtXzMsdVJhbTIwMGJhZGFjKTsKICBmdW5jXzB4MGM0NTM0NDQocGFyYW1fMSwxKTsKICByZXR1cm47Cn0KCgo=
+// touch_folder @ 0xc0eaab4  (thumb)
+
+void touch_folder(undefined4 param_1,uint param_2,int param_3)
+
+{
+  uint uVar1;
+  
+  uVar1 = 1 << (param_2 & 0xff);
+  if (param_3 == 0) {
+    uRam200badac = uVar1 | uRam200badac;
+  }
+  else {
+    uRam200badac = uRam200badac & ~uVar1;
+  }
+  func_0x0c06b0e8(6,0x2c642593,0x2c7439c5,0x2c645fa6,param_2,param_3,uRam200badac);
+  func_0x0c453444(param_1,1);
+  return;
+}
+
+

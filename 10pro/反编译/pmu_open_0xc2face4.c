@@ -1,1 +1,10 @@
-Ly8gcG11X29wZW4gQCAweGMyZmFjZTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBtdV9vcGVuKHZvaWQpCgp7CiAgZGlzdHVyYl90aW1lX29uX2VuZCgpOwogIHJldHVybjsKfQoKCg==
+// pmu_open @ 0xc2face4  (FUN_0c3a2658)
+
+void pmu_open(void)
+
+{
+  disturb_time_on_end();
+  return;
+}
+
+

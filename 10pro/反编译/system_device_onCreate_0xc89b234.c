@@ -1,1 +1,24 @@
-Ly8gc3lzdGVtX2RldmljZV9vbkNyZWF0ZSBAIDB4Yzg5YjIzNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgc3lzdGVtX2RldmljZV9vbkNyZWF0ZShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVN0YWNrXzI4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI0OwogIGludCAqcGlTdGFja18xODsKICAKICBwaVN0YWNrXzE4ID0gJmlTdGFja18yODsKICBpU3RhY2tfMjggPSAweDJjZGIyNmQ0OwogIHVTdGFja18yNCA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMCk7CiAgZnVuY18weDBjODhlMzc0KCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4NGMsJmlTdGFja18yOCk7CiAgaWYgKHBpU3RhY2tfMTggIT0gJmlTdGFja18yOCkgewogICAgaWYgKHBpU3RhY2tfMTggIT0gKGludCAqKTB4MCkgewogICAgICAoKiooY29kZSAqKikoKnBpU3RhY2tfMTggKyAweDE0KSkoKTsKICAgIH0KICAgIHJldHVybiAwOwogIH0KICAoKiooY29kZSAqKikoaVN0YWNrXzI4ICsgMHgxMCkpKCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// system_device_onCreate @ 0xc89b234  (FUN_0c3a2658)
+
+undefined4 system_device_onCreate(int param_1)
+
+{
+  int iStack_28;
+  undefined4 uStack_24;
+  int *piStack_18;
+  
+  piStack_18 = &iStack_28;
+  iStack_28 = 0x2cdb26d4;
+  uStack_24 = *(undefined4 *)(param_1 + 0x10);
+  func_0x0c88e374(*(int *)(param_1 + 8) + 0x4c,&iStack_28);
+  if (piStack_18 != &iStack_28) {
+    if (piStack_18 != (int *)0x0) {
+      (**(code **)(*piStack_18 + 0x14))();
+    }
+    return 0;
+  }
+  (**(code **)(iStack_28 + 0x10))();
+  return 0;
+}
+
+

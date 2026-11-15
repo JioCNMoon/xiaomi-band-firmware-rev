@@ -1,1 +1,9 @@
-Ly8gb25fbGFuZ3VhZ2VfY2hhbmdlZCBAIDB4YzEzYjM3NiAgKHRodW1iKQoKaW50IG9uX2xhbmd1YWdlX2NoYW5nZWQoaW50IHBhcmFtXzEpCgp7CiAgcmV0dXJuICooaW50ICopKHBhcmFtXzEgKyA0KSArIDB4M2YwOwp9CgoK
+// on_language_changed @ 0xc13b376  (thumb)
+
+int on_language_changed(int param_1)
+
+{
+  return *(int *)(param_1 + 4) + 0x3f0;
+}
+
+

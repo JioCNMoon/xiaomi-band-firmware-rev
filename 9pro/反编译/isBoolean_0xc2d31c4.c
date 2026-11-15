@@ -1,1 +1,9 @@
-Ly8gaXNCb29sZWFuIEAgMHhjMmQzMWM0ICAodGh1bWIpCgp2b2lkIGlzQm9vbGVhbih2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// isBoolean @ 0xc2d31c4  (thumb)
+
+void isBoolean(void)
+
+{
+  return;
+}
+
+

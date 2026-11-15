@@ -1,1 +1,12 @@
-Ly8gZGJfY2FsZW5kYXJzX3dyaXRlIEAgMHhjMTAzMGU4ICAodGh1bWIpCgp2b2lkIGRiX2NhbGVuZGFyc193cml0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCByZWNvdmVyIGp1bXB0YWJsZSBhdCAweDBjMTAxNWFlLiBUb28gbWFueSBicmFuY2hlcyAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICgqKihjb2RlICoqKShwYXJhbV8zICsgcGFyYW1fNCAqIDQpKSgpOwogIHJldHVybjsKfQoKCg==
+// db_calendars_write @ 0xc1030e8  (thumb)
+
+void db_calendars_write(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0c1015ae. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(param_3 + param_4 * 4))();
+  return;
+}
+
+

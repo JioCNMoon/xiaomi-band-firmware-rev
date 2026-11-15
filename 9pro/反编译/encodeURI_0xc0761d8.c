@@ -1,1 +1,15 @@
-Ly8gZW5jb2RlVVJJIEAgMHhjMDc2MWQ4ICAodGh1bWIpCgp1aW50ICogZW5jb2RlVVJJKHVpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKHVpbnQpKGJ5dGUpKnBhcmFtXzEgPDwgMHgxZjsKICBpZiAoaVZhcjEgPCAwKSB7CiAgICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMVsyXSwqcGFyYW1fMSAmIDB4ZmZmZmZmZmUscGFyYW1fMyxpVmFyMSxwYXJhbV80KTsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// encodeURI @ 0xc0761d8  (thumb)
+
+uint * encodeURI(uint *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = (uint)(byte)*param_1 << 0x1f;
+  if (iVar1 < 0) {
+    func_0x0c4908d4(param_1[2],*param_1 & 0xfffffffe,param_3,iVar1,param_4);
+  }
+  return param_1;
+}
+
+

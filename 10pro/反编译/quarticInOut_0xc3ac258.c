@@ -1,1 +1,12 @@
-Ly8gcXVhcnRpY0luT3V0IEAgMHhjM2FjMjU4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIHF1YXJ0aWNJbk91dCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2QxMzVhODsKICBmdW5jXzB4MGMzYTM4Y2MoKTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDY0MCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// quarticInOut @ 0xc3ac258  (FUN_0c3a2658)
+
+undefined4 * quarticInOut(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd135a8;
+  func_0x0c3a38cc();
+  func_0x0c688864(param_1,0x640);
+  return param_1;
+}
+
+

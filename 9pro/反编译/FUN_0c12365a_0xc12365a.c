@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMTIzNjVhICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzEyMzY1YShpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKih1bmRlZmluZWQ4ICopKHBhcmFtXzEgKyAweDQwKTsKfQoKCg==
+//  @ 0xc12365a  (thumb)
+
+undefined8 FUN_0c12365a(int param_1)
+
+{
+  return *(undefined8 *)(param_1 + 0x40);
+}
+
+

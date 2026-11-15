@@ -1,1 +1,49 @@
-Ly8gIEAgMHhjMWYwNWEwICAodGh1bWIpCgp2b2lkIEZVTl8wYzFmMDVhMCh2b2lkKQoKewogIHNob3J0IHNWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkMiB1VmFyMzsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICAKICBmdW5jXzB4MGMxYmFmNTgoKTsKICBmdW5jXzB4MGMxYzJmNGEoKTsKICBmdW5jXzB4MGMxYzJmNGEoKTsKICBmdW5jXzB4MGMxYzJmMmEoKTsKICBmdW5jXzB4MGMxYzJmYWEoKTsKICBGVU5fMGMxZjAwNzQoKTsKICBmdW5jXzB4MGMxYzJmMmEoKTsKICBpZiAodW5hZmZfcjUgPT0gMikgewogICAgZnVuY18weDBjMWMyZjJhKCk7CiAgICBmdW5jXzB4MGMzYmU1ODgoKTsKICAgICoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNCArIDB4NzQpID0gMDsKICAgIHVWYXIzID0gMHgxNzsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMzYmU1ODgoKTsKICAgIGZ1bmNfMHgwYzFjMmYyYSgpOwogICAgKih1bmRlZmluZWQyICopKHVuYWZmX3I0ICsgMHg3NCkgPSAwOwogICAgdVZhcjMgPSAweDJmOwogIH0KICAqKHVuZGVmaW5lZDIgKikodW5hZmZfcjQgKyAweDc4KSA9IHVWYXIzOwogIGZ1bmNfMHgwYzNiZTUwMCgpOwogIGZ1bmNfMHgwYzFjMmZkYSgpOwogIGZ1bmNfMHgwYzFjMzA5YSgpOwogIGZ1bmNfMHgwYzNiZTUxYSgpOwogIGZ1bmNfMHgwYzNiZTYyOCgpOwogIHNWYXIxID0gQWxleGFSZXN1bHRUeXBlX0FMRVhBX0VSUk9SX1VOUkVDT0dOSVpBQkxFX1NQRUVDSCgpOwogICooaW50ICopKHVuYWZmX3I3ICsgNCkgPSAoaW50KXNWYXIxOwogIGZ1bmNfMHgwYzNiZTVmMigpOwogIGZ1bmNfMHgwYzNiZTVmMigpOwogIGlmICgoKCh1bmFmZl9yNSA9PSAyKSB8fCAodW5hZmZfcjUgPT0gMCkpIHx8ICh1bmFmZl9yNSA9PSAxKSkgfHwgKHVuYWZmX3I1ID09IDMpKSB7CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzNjMGY3NCgpOwogICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxMCkgPSB1VmFyMjsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1f05a0  (thumb)
+
+void FUN_0c1f05a0(void)
+
+{
+  short sVar1;
+  undefined4 uVar2;
+  undefined2 uVar3;
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r7;
+  
+  func_0x0c1baf58();
+  func_0x0c1c2f4a();
+  func_0x0c1c2f4a();
+  func_0x0c1c2f2a();
+  func_0x0c1c2faa();
+  FUN_0c1f0074();
+  func_0x0c1c2f2a();
+  if (unaff_r5 == 2) {
+    func_0x0c1c2f2a();
+    func_0x0c3be588();
+    *(undefined2 *)(unaff_r4 + 0x74) = 0;
+    uVar3 = 0x17;
+  }
+  else {
+    func_0x0c3be588();
+    func_0x0c1c2f2a();
+    *(undefined2 *)(unaff_r4 + 0x74) = 0;
+    uVar3 = 0x2f;
+  }
+  *(undefined2 *)(unaff_r4 + 0x78) = uVar3;
+  func_0x0c3be500();
+  func_0x0c1c2fda();
+  func_0x0c1c309a();
+  func_0x0c3be51a();
+  func_0x0c3be628();
+  sVar1 = AlexaResultType_ALEXA_ERROR_UNRECOGNIZABLE_SPEECH();
+  *(int *)(unaff_r7 + 4) = (int)sVar1;
+  func_0x0c3be5f2();
+  func_0x0c3be5f2();
+  if ((((unaff_r5 == 2) || (unaff_r5 == 0)) || (unaff_r5 == 1)) || (unaff_r5 == 3)) {
+    uVar2 = func_0x0c3c0f74();
+    *(undefined4 *)(unaff_r4 + 0x10) = uVar2;
+  }
+  return;
+}
+
+

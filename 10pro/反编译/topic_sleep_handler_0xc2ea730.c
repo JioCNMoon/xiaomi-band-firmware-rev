@@ -1,1 +1,10 @@
-Ly8gdG9waWNfc2xlZXBfaGFuZGxlciBAIDB4YzJlYTczMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdG9waWNfc2xlZXBfaGFuZGxlcih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzJmNTQ4MChwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// topic_sleep_handler @ 0xc2ea730  (FUN_0c3a2658)
+
+void topic_sleep_handler(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c2f5480(param_2);
+  return;
+}
+
+

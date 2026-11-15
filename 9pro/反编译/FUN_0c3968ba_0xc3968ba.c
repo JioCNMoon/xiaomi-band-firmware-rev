@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMzk2OGJhICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5NjhiYSh1bmRlZmluZWQ0IHBhcmFtXzEsc2hvcnQgcGFyYW1fMixzaG9ydCBwYXJhbV8zLHNob3J0IHBhcmFtXzQpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgc2hvcnQgdW5hZmZfcjU7CiAgaW50IGlTdGFjazAwMDAwMDAwOwogIAogIHNWYXIxID0gdW5hZmZfcjUgLSAocGFyYW1fNCAtIHBhcmFtXzMgKiBwYXJhbV8yKTsKICBpU3RhY2swMDAwMDAwMCA9IChpbnQpc1ZhcjE7CiAgaWYgKGlTdGFjazAwMDAwMDAwIDwgMCkgewogICAgaVN0YWNrMDAwMDAwMDAgPSAoaW50KShzaG9ydCkoc1ZhcjEgKyAweDE2OCk7CiAgfQogIGZ1bmNfMHgwYzFkODI4NihwYXJhbV8xLDAsMTAwKTsKICBmdW5jXzB4MGMxZGM3YWMoKTsKICBmdW5jXzB4MGMxZGM3MjgoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3968ba  (thumb)
+
+void FUN_0c3968ba(undefined4 param_1,short param_2,short param_3,short param_4)
+
+{
+  short sVar1;
+  short unaff_r5;
+  int iStack00000000;
+  
+  sVar1 = unaff_r5 - (param_4 - param_3 * param_2);
+  iStack00000000 = (int)sVar1;
+  if (iStack00000000 < 0) {
+    iStack00000000 = (int)(short)(sVar1 + 0x168);
+  }
+  func_0x0c1d8286(param_1,0,100);
+  func_0x0c1dc7ac();
+  func_0x0c1dc728();
+  return;
+}
+
+

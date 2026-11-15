@@ -1,1 +1,17 @@
-Ly8gUmVhZF9TeW5jaHJvbm91c19GbG93X0NvbnRyb2xfRW5hYmxlIEAgMHhjMzkxNDEwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNApSZWFkX1N5bmNocm9ub3VzX0Zsb3dfQ29udHJvbF9FbmFibGUKICAgICAgICAgIChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKihpbnQgKikoKnBhcmFtXzEgKyAtMHgyMCk7CiAgZnVuY18weDBjNGM4ZGIwKChpbnQpcGFyYW1fMSArIGlWYXIxICsgMHhiMCxwYXJhbV8yLDB4YzAsKnBhcmFtXzEscGFyYW1fNCk7CiAgKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCooaW50ICopKChpbnQpcGFyYW1fMSArIGlWYXIxKSArIC0weGMpICsgaVZhcjEgKyAweDY3YykgPQogICAgICAgNTsKICByZXR1cm4gMDsKfQoKCg==
+// Read_Synchronous_Flow_Control_Enable @ 0xc391410  (FUN_0c3a2658)
+
+undefined4
+Read_Synchronous_Flow_Control_Enable
+          (int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(*param_1 + -0x20);
+  func_0x0c4c8db0((int)param_1 + iVar1 + 0xb0,param_2,0xc0,*param_1,param_4);
+  *(undefined1 *)((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar1) + -0xc) + iVar1 + 0x67c) =
+       5;
+  return 0;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gaGVhcnRSYXRlIEAgMHhjMTc3ZjdlICAodGh1bWIpCgppbnQgaGVhcnRSYXRlKGNoYXIgKnBhcmFtXzEsY2hhciAqcGFyYW1fMikKCnsKICByZXR1cm4gKGludCkqcGFyYW1fMSAtIChpbnQpKnBhcmFtXzI7Cn0KCgo=
+// heartRate @ 0xc177f7e  (thumb)
+
+int heartRate(char *param_1,char *param_2)
+
+{
+  return (int)*param_1 - (int)*param_2;
+}
+
+

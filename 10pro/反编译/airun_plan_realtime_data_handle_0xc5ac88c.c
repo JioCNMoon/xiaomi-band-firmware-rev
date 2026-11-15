@@ -1,1 +1,11 @@
-Ly8gYWlydW5fcGxhbl9yZWFsdGltZV9kYXRhX2hhbmRsZSBAIDB4YzVhYzg4YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYWlydW5fcGxhbl9yZWFsdGltZV9kYXRhX2hhbmRsZSh2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiZTdjNDQsMHgyY2JlNmY5YywweDJjZDNlNzJjKTsKICBjaGVja190dl9jb250cm9sKCk7CiAgcmV0dXJuOwp9CgoK
+// airun_plan_realtime_data_handle @ 0xc5ac88c  (FUN_0c3a2658)
+
+void airun_plan_realtime_data_handle(void)
+
+{
+  func_0x0c130d20(6,0x2cbe7c44,0x2cbe6f9c,0x2cd3e72c);
+  check_tv_control();
+  return;
+}
+
+

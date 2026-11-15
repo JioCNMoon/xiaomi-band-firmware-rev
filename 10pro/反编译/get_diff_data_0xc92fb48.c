@@ -1,1 +1,13 @@
-Ly8gZ2V0X2RpZmZfZGF0YSBAIDB4YzkyZmI0OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X2RpZmZfZGF0YShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzk2ZmRkMChwYXJhbV8yKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MjVhKSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// get_diff_data @ 0xc92fb48  (FUN_0c3a2658)
+
+void get_diff_data(int param_1,undefined4 param_2)
+
+{
+  undefined1 uVar1;
+  
+  uVar1 = func_0x0c96fdd0(param_2);
+  *(undefined1 *)(param_1 + 0x25a) = uVar1;
+  return;
+}
+
+

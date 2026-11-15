@@ -1,1 +1,15 @@
-Ly8gaXNfd2l0aGluX3RpbWUgQCAweGMxOGVkOWUgICh0aHVtYikKCmNoYXIgaXNfd2l0aGluX3RpbWUodW5kZWZpbmVkNCBwYXJhbV8xLGNoYXIgKnBhcmFtXzIpCgp7CiAgY2hhciBjVmFyMTsKICAKICBjVmFyMSA9ICpwYXJhbV8yOwogIGlmIChjVmFyMSAhPSAnXHgwMScpIHsKICAgIGNWYXIxID0gY1ZhcjEgPT0gJ1xhJzsKICB9CiAgcmV0dXJuIGNWYXIxOwp9CgoK
+// is_within_time @ 0xc18ed9e  (thumb)
+
+char is_within_time(undefined4 param_1,char *param_2)
+
+{
+  char cVar1;
+  
+  cVar1 = *param_2;
+  if (cVar1 != '\x01') {
+    cVar1 = cVar1 == '\a';
+  }
+  return cVar1;
+}
+
+

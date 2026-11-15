@@ -1,1 +1,21 @@
-Ly8gcGJfZG9tX2NyZWF0ZV92ZG9tIEAgMHhjMDIzZTA0ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMDIzZTIyOiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjNlMjYpICovCgp2b2lkIHBiX2RvbV9jcmVhdGVfdmRvbSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICAKICB1U3RhY2tfMTQgPSB1UmFtMjAwYjA0ZmE7CiAgdVN0YWNrXzEwID0gdVJhbTIwMGIwNGZlOwogIHVTdGFja19jID0gdVJhbTIwMGIwNTAyOwogIEZVTl8wYzAyM2JhMCgmdVN0YWNrXzE0LDMsMHgyMDBiMDRkMiwmdVN0YWNrX2MscGFyYW1fMSk7CiAgKCooY29kZSAqKSZVTktfMGMyMmY0ODkpKDB4MjksMSk7CiAgcmV0dXJuOwp9CgoK
+// pb_dom_create_vdom @ 0xc023e04  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c023e22: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c023e26) */
+
+void pb_dom_create_vdom(undefined4 param_1)
+
+{
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_14 = uRam200b04fa;
+  uStack_10 = uRam200b04fe;
+  uStack_c = uRam200b0502;
+  FUN_0c023ba0(&uStack_14,3,0x200b04d2,&uStack_c,param_1);
+  (*(code *)&UNK_0c22f489)(0x29,1);
+  return;
+}
+
+

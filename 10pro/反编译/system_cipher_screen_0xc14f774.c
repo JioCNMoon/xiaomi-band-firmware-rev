@@ -1,1 +1,11 @@
-Ly8gc3lzdGVtX2NpcGhlcl9zY3JlZW4gQCAweGMxNGY3NzQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogc3lzdGVtX2NpcGhlcl9zY3JlZW4odW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNjY2E3MmM7CiAgZnVuY18weDBjMTVjYTQ4KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// system_cipher_screen @ 0xc14f774  (FUN_0c3a2658)
+
+undefined4 * system_cipher_screen(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca72c;
+  func_0x0c15ca48();
+  return param_1;
+}
+
+

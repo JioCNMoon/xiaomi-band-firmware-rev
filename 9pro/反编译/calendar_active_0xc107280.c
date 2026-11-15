@@ -1,1 +1,22 @@
-Ly8gY2FsZW5kYXJfYWN0aXZlIEAgMHhjMTA3MjgwICAodGh1bWIpCgp1bmRlZmluZWQ0CmNhbGVuZGFyX2FjdGl2ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ4IHVWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgCiAgdVZhcjIgPSBjYWxjdWxhdGVfd2hldGhlcl9oYXZlX2ZlcyhwYXJhbV8xLDEscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHVWYXIzID0gY2FsY3VsYXRlX3doZXRoZXJfaGF2ZV9mZXMocGFyYW1fMSwyKTsKICB1VmFyMiA9IGZ1bmNfMHgwYzQ4NjA3YygoaW50KXVWYXIyLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCkpOwogIHVWYXIzID0gZnVuY18weDBjNDg2MDdjKChpbnQpdVZhcjMsKGludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSk7CiAgdVZhcjIgPSBmdW5jXzB4MGM0ODVkNjgoKGludCl1VmFyMiwoaW50KSgodWxvbmdsb25nKXVWYXIyID4+IDB4MjApLChpbnQpdVZhcjMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgKGludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSk7CiAgdVZhcjEgPSAodW5kZWZpbmVkNCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKTsKICBjYWxlbmRhcl9kZXN0cm95KHBhcmFtXzEsdVZhcjEsKGludCl1VmFyMix1VmFyMSk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// calendar_active @ 0xc107280  (thumb)
+
+undefined4
+calendar_active(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  
+  uVar2 = calculate_whether_have_fes(param_1,1,param_3,param_4,param_4);
+  uVar3 = calculate_whether_have_fes(param_1,2);
+  uVar2 = func_0x0c48607c((int)uVar2,(int)((ulonglong)uVar2 >> 0x20));
+  uVar3 = func_0x0c48607c((int)uVar3,(int)((ulonglong)uVar3 >> 0x20));
+  uVar2 = func_0x0c485d68((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),(int)uVar3,
+                          (int)((ulonglong)uVar3 >> 0x20));
+  uVar1 = (undefined4)((ulonglong)uVar2 >> 0x20);
+  calendar_destroy(param_1,uVar1,(int)uVar2,uVar1);
+  return 1;
+}
+
+

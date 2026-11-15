@@ -1,1 +1,30 @@
-Ly8gIEAgMHhjM2RiODk0ICAodGh1bWIpCgppbnQgRlVOXzBjM2RiODk0KGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBzd2l0Y2gocGFyYW1fMSkgewogIGNhc2UgMToKICBjYXNlIDI6CiAgY2FzZSAzOgogIGNhc2UgNDoKICAgIGlWYXIxID0gKGludCkqKHNob3J0ICopKChwYXJhbV8xIC0gMVUgJiAweGZmKSAqIDIgKyAweDJjNjliODcyKTsKICAgIGJyZWFrOwogIGRlZmF1bHQ6CiAgICBpVmFyMSA9IDA7CiAgICBicmVhazsKICBjYXNlIDg6CiAgICBpVmFyMSA9IDB4MTE4OwogICAgYnJlYWs7CiAgY2FzZSA5OgogICAgaVZhcjEgPSAweGJjOwogICAgYnJlYWs7CiAgY2FzZSAxMDoKICAgIGlWYXIxID0gMHg3ODsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc3db894  (thumb)
+
+int FUN_0c3db894(int param_1)
+
+{
+  int iVar1;
+  
+  switch(param_1) {
+  case 1:
+  case 2:
+  case 3:
+  case 4:
+    iVar1 = (int)*(short *)((param_1 - 1U & 0xff) * 2 + 0x2c69b872);
+    break;
+  default:
+    iVar1 = 0;
+    break;
+  case 8:
+    iVar1 = 0x118;
+    break;
+  case 9:
+    iVar1 = 0xbc;
+    break;
+  case 10:
+    iVar1 = 0x78;
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjRjNGY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI0YzRmNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGZsb2F0IGZWYXIxOwogIAogIHVSYW0yMDBjYzhiMCA9IGZ1bmNfMHgwYzNiZTZhMChwYXJhbV8yKTsKICBmVmFyMSA9IChmbG9hdClGVU5fMGMyNGMxZTAoKTsKICBpUmFtMjAwY2M0ZjAgPSAoaW50KWZWYXIxOwogIGZ1bmNfMHgwYzA2YjQ3MCgwKTsKICBGVU5fMGMyNDZmZjQoKTsKICBmdW5jXzB4MGM0MmE3NzAoKTsKICBkZXN0cm95UGFnZSgpOwogIHVSYW0yMDBjYzdmNCA9IGZ1bmNfMHgwYzNkYmNhNigweDJjNjNjNTcwLCZVTktfMGMyY2M1NTEsMCk7CiAgdVJhbTIwMGNjOTQwID0gcGFyYW1fMjsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc24c4f4  (thumb)
+
+void FUN_0c24c4f4(undefined4 param_1,undefined4 param_2)
+
+{
+  float fVar1;
+  
+  uRam200cc8b0 = func_0x0c3be6a0(param_2);
+  fVar1 = (float)FUN_0c24c1e0();
+  iRam200cc4f0 = (int)fVar1;
+  func_0x0c06b470(0);
+  FUN_0c246ff4();
+  func_0x0c42a770();
+  destroyPage();
+  uRam200cc7f4 = func_0x0c3dbca6(0x2c63c570,&UNK_0c2cc551,0);
+  uRam200cc940 = param_2;
+  return;
+}
+
+

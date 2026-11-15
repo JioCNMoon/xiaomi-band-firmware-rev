@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMDZhMmQwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA2YTJkMChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgaW50ICpwaVZhcjU7CiAgCiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgaVZhcjEgPSBmdW5jXzB4MGMwNmY0YWMoKTsKICAgIGZ0cF9lbnRyeV9wYXRoKGlWYXIxICsgMHhiNCk7CiAgICBmdW5jXzB4MGM0NWI3MTgoaVZhcjEgKyAweGM0KTsKICAgIGZ1bmNfMHgwYzQ1YjcxOChpVmFyMSArIDB4MTM4KTsKICAgIGZ1bmNfMHgwYzQ1YjcxOChpVmFyMSArIDB4MWFjKTsKICAgIHVWYXI0ID0gMDsKICAgIGZvciAocGlWYXI1ID0gKihpbnQgKiopKGlWYXIxICsgMHgyMjApOyBwaVZhcjUgIT0gKGludCAqKTB4MDsgcGlWYXI1ID0gKGludCAqKSpwaVZhcjUpIHsKICAgICAgaWYgKChpbnQpKCh1aW50KSoodXNob3J0ICopKHBpVmFyNSArIDB4MWIpIDw8IDB4MWUpIDwgMCkgewogICAgICAgIHVWYXIzID0gZnVuY18weDBjNDViNzE4KHBpVmFyNSk7CiAgICAgICAgdVZhcjQgPSB1VmFyNCAmIH4oKGludCl1VmFyMyA+PiAweDIwKTsKICAgICAgICBpZiAoKGludCl1VmFyMyA8IDApIHsKICAgICAgICAgIHVWYXI0ID0gdVZhcjM7CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICBGVU5fMGMwNjllOGMoaVZhcjEgKyAweGI0KTsKICB9CiAgZWxzZSB7CiAgICB1VmFyNCA9IGZ1bmNfMHgwYzQ1YjcxOCgpOwogIH0KICBpZiAoKGludCl1VmFyNCA8IDApIHsKICAgIHBpVmFyNSA9IChpbnQgKiluZmNfYXBwX2JyaWRnZV9zZW1fdGltZWR3YWl0KCk7CiAgICAqcGlWYXI1ID0gLXVWYXI0OwogICAgdVZhcjIgPSAweGZmZmZmZmZmOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMDsKICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+//  @ 0xc06a2d0  (thumb)
+
+undefined4 FUN_0c06a2d0(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  uint uVar4;
+  int *piVar5;
+  
+  if (param_1 == 0) {
+    iVar1 = func_0x0c06f4ac();
+    ftp_entry_path(iVar1 + 0xb4);
+    func_0x0c45b718(iVar1 + 0xc4);
+    func_0x0c45b718(iVar1 + 0x138);
+    func_0x0c45b718(iVar1 + 0x1ac);
+    uVar4 = 0;
+    for (piVar5 = *(int **)(iVar1 + 0x220); piVar5 != (int *)0x0; piVar5 = (int *)*piVar5) {
+      if ((int)((uint)*(ushort *)(piVar5 + 0x1b) << 0x1e) < 0) {
+        uVar3 = func_0x0c45b718(piVar5);
+        uVar4 = uVar4 & ~((int)uVar3 >> 0x20);
+        if ((int)uVar3 < 0) {
+          uVar4 = uVar3;
+        }
+      }
+    }
+    FUN_0c069e8c(iVar1 + 0xb4);
+  }
+  else {
+    uVar4 = func_0x0c45b718();
+  }
+  if ((int)uVar4 < 0) {
+    piVar5 = (int *)nfc_app_bridge_sem_timedwait();
+    *piVar5 = -uVar4;
+    uVar2 = 0xffffffff;
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

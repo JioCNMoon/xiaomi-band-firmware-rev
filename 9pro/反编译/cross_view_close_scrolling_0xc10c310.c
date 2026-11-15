@@ -1,1 +1,9 @@
-Ly8gY3Jvc3Nfdmlld19jbG9zZV9zY3JvbGxpbmcgQCAweGMxMGMzMTAgICh0aHVtYikKCnZvaWQgY3Jvc3Nfdmlld19jbG9zZV9zY3JvbGxpbmcodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// cross_view_close_scrolling @ 0xc10c310  (thumb)
+
+void cross_view_close_scrolling(void)
+
+{
+  return;
+}
+
+

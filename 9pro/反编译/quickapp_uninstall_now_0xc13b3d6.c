@@ -1,1 +1,9 @@
-Ly8gcXVpY2thcHBfdW5pbnN0YWxsX25vdyBAIDB4YzEzYjNkNiAgKHRodW1iKQoKdW5kZWZpbmVkNCBxdWlja2FwcF91bmluc3RhbGxfbm93KHZvaWQpCgp7CiAgcmV0dXJuIDQ7Cn0KCgo=
+// quickapp_uninstall_now @ 0xc13b3d6  (thumb)
+
+undefined4 quickapp_uninstall_now(void)
+
+{
+  return 4;
+}
+
+

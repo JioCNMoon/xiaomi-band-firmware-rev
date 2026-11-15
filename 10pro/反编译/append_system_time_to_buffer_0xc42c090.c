@@ -1,1 +1,10 @@
-Ly8gYXBwZW5kX3N5c3RlbV90aW1lX3RvX2J1ZmZlciBAIDB4YzQyYzA5MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYXBwZW5kX3N5c3RlbV90aW1lX3RvX2J1ZmZlcih2b2lkKQoKewogIGZ1bmNfMHgwYzlkYjVlOCgweDIwMGNmNmE4KTsKICByZXR1cm47Cn0KCgo=
+// append_system_time_to_buffer @ 0xc42c090  (FUN_0c3a2658)
+
+void append_system_time_to_buffer(void)
+
+{
+  func_0x0c9db5e8(0x200cf6a8);
+  return;
+}
+
+

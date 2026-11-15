@@ -1,1 +1,12 @@
-Ly8gZ2F0dGNfZW5hYmxlX2NjY2QgQCAweGMyMTIzNzAgICh0aHVtYikKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBnYXR0Y19lbmFibGVfY2NjZCh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// gattc_enable_cccd @ 0xc212370  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void gattc_enable_cccd(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

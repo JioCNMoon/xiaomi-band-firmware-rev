@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMDk5ZWI0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA5OWViNChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCAqcGlWYXIyOwogIAogIGlmICgoKCgqKGludCAqKShwYXJhbV8xICsgMHgyMCkgPT0gMCkgfHwgKCooaW50ICopKHBhcmFtXzEgKyAweDI0KSA9PSAwKSkgfHwKICAgICAgKHBpVmFyMiA9ICooaW50ICoqKShwYXJhbV8xICsgMHgxYyksIHBpVmFyMiA9PSAoaW50ICopMHgwKSkgfHwgKHBhcmFtXzEgIT0gKnBpVmFyMikpIHsKICAgIHVWYXIxID0gMTsKICB9CiAgZWxzZSBpZiAoKHVzaG9ydCkoKHNob3J0KXBpVmFyMlsxXSArIDB4YzBjY1UpIDwgMHgyMCkgewogICAgdVZhcjEgPSAwOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc099eb4  (thumb)
+
+undefined4 FUN_0c099eb4(int param_1)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  
+  if ((((*(int *)(param_1 + 0x20) == 0) || (*(int *)(param_1 + 0x24) == 0)) ||
+      (piVar2 = *(int **)(param_1 + 0x1c), piVar2 == (int *)0x0)) || (param_1 != *piVar2)) {
+    uVar1 = 1;
+  }
+  else if ((ushort)((short)piVar2[1] + 0xc0ccU) < 0x20) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 1;
+  }
+  return uVar1;
+}
+
+

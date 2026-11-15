@@ -1,1 +1,13 @@
-Ly8gU2VBcGlfV2lyZWRFbmFibGUgQCAweGMwNWYzYjQgICh0aHVtYikKCnZvaWQgU2VBcGlfV2lyZWRFbmFibGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQxIHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfOTsKICAKICB1U3RhY2tfOSA9IHBhcmFtXzM7CiAgRlVOXzBjMDVmMzQ4KHBhcmFtXzEscGFyYW1fMiwmdVN0YWNrXzksMSk7CiAgcmV0dXJuOwp9CgoK
+// SeApi_WiredEnable @ 0xc05f3b4  (thumb)
+
+void SeApi_WiredEnable(undefined4 param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  undefined1 uStack_9;
+  
+  uStack_9 = param_3;
+  FUN_0c05f348(param_1,param_2,&uStack_9,1);
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8ganNfdm1kYXRhX3NldF9mdW5jdGlvbiBAIDB4YzdmZjRhYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKgpqc192bWRhdGFfc2V0X2Z1bmN0aW9uKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgKnBhcmFtXzEgPSAweDJjZGE3NzBjOwogIGlmICgodWludClwYXJhbV8xWzVdIDwgMHhmZmZmZmZmNSkgewogICAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyOCk7CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CiAgZnVuY18weDBjN2Q2M2Y4KHBhcmFtXzFbNl0scGFyYW1fMixwYXJhbV8xWzRdLHBhcmFtXzFbNV0scGFyYW1fNCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyOCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// js_vmdata_set_function @ 0xc7ff4ac  (FUN_0c3a2658)
+
+undefined4 *
+js_vmdata_set_function(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *param_1 = 0x2cda770c;
+  if ((uint)param_1[5] < 0xfffffff5) {
+    func_0x0c688864(param_1,0x28);
+    return param_1;
+  }
+  func_0x0c7d63f8(param_1[6],param_2,param_1[4],param_1[5],param_4);
+  func_0x0c688864(param_1,0x28);
+  return param_1;
+}
+
+

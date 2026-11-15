@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjNDNmY2RjICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0M2ZjZGMoZmxvYXQgKnBhcmFtXzEsZmxvYXQgKnBhcmFtXzIpCgp7CiAgZmxvYXQgKnBmVmFyMTsKICBmbG9hdCAqcGZWYXIyOwogIGZsb2F0IGZWYXIzOwogIGZsb2F0IGZWYXI0OwogIGZsb2F0IGZWYXI1OwogIAogIGZWYXI1ID0gMC4wOwogIHBmVmFyMSA9IHBhcmFtXzI7CiAgcGZWYXIyID0gcGFyYW1fMTsKICBkbyB7CiAgICBmVmFyMyA9ICpwZlZhcjI7CiAgICBwZlZhcjIgPSBwZlZhcjIgKyAxOwogICAgZlZhcjQgPSAqcGZWYXIxOwogICAgcGZWYXIxID0gcGZWYXIxICsgMTsKICAgIGZWYXI1ID0gZlZhcjUgKyBmVmFyMyAqIGZWYXI0OwogIH0gd2hpbGUgKHBmVmFyMiAhPSBwYXJhbV8xICsgMyk7CiAgZlZhcjMgPSAoZmxvYXQpZnVuY18weDBjNDg3ZWIwKCpwYXJhbV8xICogKnBhcmFtXzEgKyAwLjAgKyBwYXJhbV8xWzFdICogcGFyYW1fMVsxXSArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhcmFtXzFbMl0gKiBwYXJhbV8xWzJdKTsKICBmVmFyNCA9IChmbG9hdClmdW5jXzB4MGM0ODdlYjAoKnBhcmFtXzIgKiAqcGFyYW1fMiArIDAuMCArIHBhcmFtXzJbMV0gKiBwYXJhbV8yWzFdICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFyYW1fMlsyXSAqIHBhcmFtXzJbMl0pOwogIGZWYXIzID0gZlZhcjMgKiBmVmFyNDsKICBpZiAoKDAuMCA8PSBmVmFyMykgJiYgKGZWYXIzID09IDAuMCkpIHsKICAgIHJldHVybiAxLjA7CiAgfQogIHJldHVybiBmVmFyNSAvIGZWYXIzOwp9CgoK
+//  @ 0xc43fcdc  (thumb)
+
+float FUN_0c43fcdc(float *param_1,float *param_2)
+
+{
+  float *pfVar1;
+  float *pfVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  
+  fVar5 = 0.0;
+  pfVar1 = param_2;
+  pfVar2 = param_1;
+  do {
+    fVar3 = *pfVar2;
+    pfVar2 = pfVar2 + 1;
+    fVar4 = *pfVar1;
+    pfVar1 = pfVar1 + 1;
+    fVar5 = fVar5 + fVar3 * fVar4;
+  } while (pfVar2 != param_1 + 3);
+  fVar3 = (float)func_0x0c487eb0(*param_1 * *param_1 + 0.0 + param_1[1] * param_1[1] +
+                                 param_1[2] * param_1[2]);
+  fVar4 = (float)func_0x0c487eb0(*param_2 * *param_2 + 0.0 + param_2[1] * param_2[1] +
+                                 param_2[2] * param_2[2]);
+  fVar3 = fVar3 * fVar4;
+  if ((0.0 <= fVar3) && (fVar3 == 0.0)) {
+    return 1.0;
+  }
+  return fVar5 / fVar3;
+}
+
+

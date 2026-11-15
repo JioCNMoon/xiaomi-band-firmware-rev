@@ -1,1 +1,46 @@
-Ly8gbHZfY2xpY2tlZF9jYl9lbnRlcl9tYWluX3BhZ2UgQCAweGM4NTgyMTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0Cmx2X2NsaWNrZWRfY2JfZW50ZXJfbWFpbl9wYWdlKGludCAqcGFyYW1fMSxjaGFyICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgY2hhciBjVmFyMTsKICBjaGFyICpwY1ZhcjI7CiAgaW50IGlWYXIzOwogIGNoYXIgKnBjVmFyNDsKICBjaGFyICpwY1ZhcjU7CiAgCiAgcGNWYXI1ID0gKGNoYXIgKikqcGFyYW1fMTsKICBpZiAoKnBjVmFyNSA9PSAnXDAnKSB7CiAgICByZXR1cm4gMDsKICB9CiAgcGNWYXIyID0gKGNoYXIgKilmdW5jXzB4MGMxMzBiYjAocGNWYXI1LDB4M2QscGFyYW1fMywqcGNWYXI1LHBhcmFtXzQpOwogIGlmIChwY1ZhcjIgPT0gKGNoYXIgKikweDApIHsKICAgIGlWYXIzID0gZnVuY18weDBjNGM4NWIwKHBjVmFyNSk7CiAgICBwY1ZhcjIgPSBwY1ZhcjUgKyBpVmFyMzsKICB9CiAgKihjaGFyICoqKShwYXJhbV8yICsgOCkgPSBwY1ZhcjIgKyAoLTEgLSAoaW50KXBjVmFyNSk7CiAgcGNWYXI0ID0gKGNoYXIgKikqcGFyYW1fMTsKICBjVmFyMSA9ICpwY1ZhcjQ7CiAgaWYgKGNWYXIxID09ICctJykgewogICAgKihjaGFyICoqKShwYXJhbV8yICsgNCkgPSBwY1ZhcjQgKyAxOwogICAgaWYgKHBjVmFyNFsxXSA9PSAnXDAnKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgcGNWYXIyID0gcGNWYXIyICsgKCpwYXJhbV8xIC0gKGludClwY1ZhcjUpOwogIH0KICBlbHNlIHsKICAgIGlmIChjVmFyMSA9PSAnXDAnKSB7CiAgICAgIHJldHVybiAxOwogICAgfQogICAgKnBhcmFtXzIgPSBjVmFyMTsKICAgIHBjVmFyMiA9IChjaGFyICopKCpwYXJhbV8xICsgMSk7CiAgfQogICpwYXJhbV8xID0gKGludClwY1ZhcjI7CiAgaWYgKCpwY1ZhcjIgPT0gJz0nKSB7CiAgICAqcGFyYW1fMSA9IChpbnQpKHBjVmFyMiArIDEpOwogIH0KICByZXR1cm4gMTsKfQoKCg==
+// lv_clicked_cb_enter_main_page @ 0xc858210  (FUN_0c3a2658)
+
+undefined4
+lv_clicked_cb_enter_main_page(int *param_1,char *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  char cVar1;
+  char *pcVar2;
+  int iVar3;
+  char *pcVar4;
+  char *pcVar5;
+  
+  pcVar5 = (char *)*param_1;
+  if (*pcVar5 == '\0') {
+    return 0;
+  }
+  pcVar2 = (char *)func_0x0c130bb0(pcVar5,0x3d,param_3,*pcVar5,param_4);
+  if (pcVar2 == (char *)0x0) {
+    iVar3 = func_0x0c4c85b0(pcVar5);
+    pcVar2 = pcVar5 + iVar3;
+  }
+  *(char **)(param_2 + 8) = pcVar2 + (-1 - (int)pcVar5);
+  pcVar4 = (char *)*param_1;
+  cVar1 = *pcVar4;
+  if (cVar1 == '-') {
+    *(char **)(param_2 + 4) = pcVar4 + 1;
+    if (pcVar4[1] == '\0') {
+      return 0;
+    }
+    pcVar2 = pcVar2 + (*param_1 - (int)pcVar5);
+  }
+  else {
+    if (cVar1 == '\0') {
+      return 1;
+    }
+    *param_2 = cVar1;
+    pcVar2 = (char *)(*param_1 + 1);
+  }
+  *param_1 = (int)pcVar2;
+  if (*pcVar2 == '=') {
+    *param_1 = (int)(pcVar2 + 1);
+  }
+  return 1;
+}
+
+

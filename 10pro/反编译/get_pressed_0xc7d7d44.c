@@ -1,1 +1,10 @@
-Ly8gZ2V0X3ByZXNzZWQgQCAweGM3ZDdkNDQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldF9wcmVzc2VkKHZvaWQpCgp7CiAgZnVuY18weDBjMjE0N2U0KCk7CiAgcmV0dXJuOwp9CgoK
+// get_pressed @ 0xc7d7d44  (FUN_0c3a2658)
+
+void get_pressed(void)
+
+{
+  func_0x0c2147e4();
+  return;
+}
+
+

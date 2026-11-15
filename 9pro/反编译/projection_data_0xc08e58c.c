@@ -1,1 +1,20 @@
-Ly8gcHJvamVjdGlvbl9kYXRhIEAgMHhjMDhlNThjICAodGh1bWIpCgp1bmRlZmluZWQ0IHByb2plY3Rpb25fZGF0YSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCAqcGlWYXIzOwogIAogIGlWYXIxID0gZnVuY18weDBjMmZmZTAwKHBhcmFtXzIpOwogIGlmICgoaVZhcjEgPT0gLTEpICYmIChwaVZhcjMgPSAoaW50ICopZnVuY18weDBjMDY0MTIwKCksICpwaVZhcjMgIT0gMikpIHsKICAgIHVWYXIyID0gMHhmZmZmZmZmZTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDA7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// projection_data @ 0xc08e58c  (thumb)
+
+undefined4 projection_data(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int *piVar3;
+  
+  iVar1 = func_0x0c2ffe00(param_2);
+  if ((iVar1 == -1) && (piVar3 = (int *)func_0x0c064120(), *piVar3 != 2)) {
+    uVar2 = 0xfffffffe;
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

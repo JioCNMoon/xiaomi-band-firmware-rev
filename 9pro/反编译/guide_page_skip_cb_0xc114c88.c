@@ -1,1 +1,14 @@
-Ly8gZ3VpZGVfcGFnZV9za2lwX2NiIEAgMHhjMTE0Yzg4ICAodGh1bWIpCgp2b2lkIGd1aWRlX3BhZ2Vfc2tpcF9jYih2b2lkKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja19hNCBbMTU2XTsKICAKICBhdVN0YWNrX2E0WzBdID0gMDsKICB1UmFtMjAwYmJlNGMgPSB1UmFtMjAwYmJlNGMgJiAweGZmZmZmZmRmOwogICgqcGNSYW0yMDBiYmU1MCkoMCxhdVN0YWNrX2E0KTsKICByZXR1cm47Cn0KCgo=
+// guide_page_skip_cb @ 0xc114c88  (thumb)
+
+void guide_page_skip_cb(void)
+
+{
+  undefined1 auStack_a4 [156];
+  
+  auStack_a4[0] = 0;
+  uRam200bbe4c = uRam200bbe4c & 0xffffffdf;
+  (*pcRam200bbe50)(0,auStack_a4);
+  return;
+}
+
+

@@ -1,1 +1,26 @@
-Ly8gIEAgMHhjMmU2NzIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlNjcyMCh2b2lkKQoKewogIGludCBpVmFyMTsKICBib29sIGJWYXIyOwogIAogIGlWYXIxID0gaVJhbTIwMGJhNDQ0OwogIGJWYXIyID0gKihjaGFyICopKGlSYW0yMDBiYTQ0NCArIDUpICE9IGNSYW0yMDBiNWU0MDsKICBpZiAoYlZhcjIpIHsKICAgICooY2hhciAqKShpUmFtMjAwYmE0NDQgKyA1KSA9IGNSYW0yMDBiNWU0MDsKICB9CiAgaWYgKCooY2hhciAqKShpVmFyMSArIDYpID09IGNSYW0yMDBiNWM5OSkgewogICAgaWYgKCFiVmFyMikgewogICAgICByZXR1cm47CiAgICB9CiAgfQogIGVsc2UgewogICAgKihjaGFyICopKGlWYXIxICsgNikgPSBjUmFtMjAwYjVjOTk7CiAgfQogIGZ1bmNfMHgwYzNiNDY2Yyg3LDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2e6720  (thumb)
+
+void FUN_0c2e6720(void)
+
+{
+  int iVar1;
+  bool bVar2;
+  
+  iVar1 = iRam200ba444;
+  bVar2 = *(char *)(iRam200ba444 + 5) != cRam200b5e40;
+  if (bVar2) {
+    *(char *)(iRam200ba444 + 5) = cRam200b5e40;
+  }
+  if (*(char *)(iVar1 + 6) == cRam200b5c99) {
+    if (!bVar2) {
+      return;
+    }
+  }
+  else {
+    *(char *)(iVar1 + 6) = cRam200b5c99;
+  }
+  func_0x0c3b466c(7,0);
+  return;
+}
+
+

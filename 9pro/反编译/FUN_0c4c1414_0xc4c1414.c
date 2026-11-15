@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjNGMxNDE0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRjMTQxNChmbG9hdCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGlmIChwYXJhbV8xIDwgMC4wICE9IE5BTihwYXJhbV8xKSkgewogICAgcmV0dXJuIDA7CiAgfQogIHVWYXIyID0gZnVuY18weDBjNDhjYmFjKCk7CiAgaWYgKCghTkFOKHBhcmFtXzEpKSAmJiAoKGludCkoKHVpbnQpKHBhcmFtXzEgPCAwLjApIDw8IDB4MWYpIDwgMCkpIHsKICAgIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICAqcHVWYXIxID0gMHgyMTsKICAgIHJldHVybiAweGZmYzAwMDAwOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+//  @ 0xc4c1414  (thumb)
+
+undefined4 FUN_0c4c1414(float param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  
+  if (param_1 < 0.0 != NAN(param_1)) {
+    return 0;
+  }
+  uVar2 = func_0x0c48cbac();
+  if ((!NAN(param_1)) && ((int)((uint)(param_1 < 0.0) << 0x1f) < 0)) {
+    puVar1 = (undefined4 *)func_0x0c064120();
+    *puVar1 = 0x21;
+    return 0xffc00000;
+  }
+  return uVar2;
+}
+
+

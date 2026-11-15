@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjM2Y4M2Q2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNmODNkNih2b2lkKQoKewogIGludCBpbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgZmxvYXQgZlZhcjE7CiAgdWludCB1U3RhY2swMDAwMDAwNDsKICB1aW50IHVTdGFjazAwMDAwMDA4OwogIHVpbnQgdVN0YWNrMDAwMDAwMGM7CiAgdWludCB1U3RhY2swMDAwMDAxMDsKICAKICBpZiAoaW5fcjMgPT0gMTAwKSB7CiAgICB1U3RhY2swMDAwMDAwNCA9IDB4MjM7CiAgICB1U3RhY2swMDAwMDAwOCA9IDB4MzI7CiAgICB1U3RhY2swMDAwMDAwYyA9IDB4MTQ7CiAgICB1U3RhY2swMDAwMDAxMCA9IDEwMDsKICB9CiAgZWxzZSB7CiAgICBmVmFyMSA9IChmbG9hdCkobG9uZ2xvbmcpaW5fcjM7CiAgICB1U3RhY2swMDAwMDAwNCA9IChpbnQpKChmVmFyMSAqIDcuNzAwMDAwMykgLyAyNS4wKSAmIDB4ZmY7CiAgICB1U3RhY2swMDAwMDAwOCA9IChpbnQpKChmVmFyMSAqIDEzLjIwMDAwMSkgLyAyNS4wKSAmIDB4ZmY7CiAgICB1U3RhY2swMDAwMDAwYyA9IChpbnQpKChmVmFyMSAqIDQuOCkgLyAyNS4wKSAmIDB4ZmY7CiAgICB1U3RhY2swMDAwMDAxMCA9IChpbnQpKChmVmFyMSAqIDI1LjY1KSAvIDI1LjApICYgMHhmZjsKICB9CiAgKihjaGFyICopKHVuYWZmX3I0ICsgMHgxOCkgPSAoY2hhcil1U3RhY2swMDAwMDAwNDsKICAqKGNoYXIgKikodW5hZmZfcjQgKyAweDE5KSA9IChjaGFyKXVTdGFjazAwMDAwMDA4OwogICooY2hhciAqKSh1bmFmZl9yNCArIDB4MWIpID0gKGNoYXIpdVN0YWNrMDAwMDAwMTA7CiAgKihjaGFyICopKHVuYWZmX3I0ICsgMHgxYSkgPSAoY2hhcil1U3RhY2swMDAwMDAwYzsKICBmdW5jXzB4MGMxOGIzZTAoMiwweDJjNzVjODIwLDB4MmM3NWM5YjgsMHg0OSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3f83d6  (thumb)
+
+void FUN_0c3f83d6(void)
+
+{
+  int in_r3;
+  int unaff_r4;
+  float fVar1;
+  uint uStack00000004;
+  uint uStack00000008;
+  uint uStack0000000c;
+  uint uStack00000010;
+  
+  if (in_r3 == 100) {
+    uStack00000004 = 0x23;
+    uStack00000008 = 0x32;
+    uStack0000000c = 0x14;
+    uStack00000010 = 100;
+  }
+  else {
+    fVar1 = (float)(longlong)in_r3;
+    uStack00000004 = (int)((fVar1 * 7.7000003) / 25.0) & 0xff;
+    uStack00000008 = (int)((fVar1 * 13.200001) / 25.0) & 0xff;
+    uStack0000000c = (int)((fVar1 * 4.8) / 25.0) & 0xff;
+    uStack00000010 = (int)((fVar1 * 25.65) / 25.0) & 0xff;
+  }
+  *(char *)(unaff_r4 + 0x18) = (char)uStack00000004;
+  *(char *)(unaff_r4 + 0x19) = (char)uStack00000008;
+  *(char *)(unaff_r4 + 0x1b) = (char)uStack00000010;
+  *(char *)(unaff_r4 + 0x1a) = (char)uStack0000000c;
+  func_0x0c18b3e0(2,0x2c75c820,0x2c75c9b8,0x49);
+  return;
+}
+
+

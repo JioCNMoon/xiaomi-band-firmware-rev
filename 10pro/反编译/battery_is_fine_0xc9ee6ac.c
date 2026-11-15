@@ -1,1 +1,10 @@
-Ly8gYmF0dGVyeV9pc19maW5lIEAgMHhjOWVlNmFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiYXR0ZXJ5X2lzX2ZpbmUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHNpbGVudF9vdGFfY29uZGl0aW9uX2NoZWNrKHBhcmFtXzEsMHgxYzA2ZTI3ZCk7CiAgcmV0dXJuOwp9CgoK
+// battery_is_fine @ 0xc9ee6ac  (FUN_0c3a2658)
+
+void battery_is_fine(undefined4 param_1)
+
+{
+  silent_ota_condition_check(param_1,0x1c06e27d);
+  return;
+}
+
+

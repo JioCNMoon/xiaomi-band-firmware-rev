@@ -1,1 +1,47 @@
-Ly8gZXNkX2NoZWNrIEAgMHhjMDEzMWIwICAodGh1bWIpCgppbnQgZXNkX2NoZWNrKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgKnBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVTdGFja18xYzsKICAKICBpZiAoKCgoKHBhcmFtXzEgIT0gNDgwMDApICYmIChwYXJhbV8xICE9IDI0MDAwKSkgJiYgKHBhcmFtXzEgIT0gMTYwMDApKSAmJgogICAgICAoKHBhcmFtXzEgIT0gMTIwMDAgJiYgKHBhcmFtXzEgIT0gODAwMCkpKSkgfHwgKDEgPCBwYXJhbV8yIC0gMVUpKSB7CiAgICBpZiAocGFyYW1fNCA9PSAoaW50ICopMHgwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgKnBhcmFtXzQgPSAtMTsKICAgIHJldHVybiAwOwogIH0KICBpVmFyMSA9IGZ1bmNfMHgwYzAyNDliMCgmdVN0YWNrXzFjKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVN0YWNrXzFjID0gdVN0YWNrXzFjICsgMyAmIDB4ZmZmZmZmZmM7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzAyMGJlNChwYXJhbV8yKTsKICAgIGlWYXIxID0gaVZhcjEgKyB1U3RhY2tfMWMgKyAweDU4OwogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gMDsKICB9CiAgaVZhcjEgPSBmdW5jXzB4MGMwMzRiZmMoaVZhcjEpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBpZiAocGFyYW1fNCA9PSAoaW50ICopMHgwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgKnBhcmFtXzQgPSAtNzsKICB9CiAgZWxzZSB7CiAgICBpVmFyMiA9IGh5bml0cm9uX3RzX3Jlc3VtZShpVmFyMSxwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgICBpZiAocGFyYW1fNCAhPSAoaW50ICopMHgwKSB7CiAgICAgICpwYXJhbV80ID0gaVZhcjI7CiAgICB9CiAgICBpZiAoaVZhcjIgIT0gMCkgewogICAgICBmdW5jXzB4MGMwMzRiZjQoaVZhcjEpOwogICAgICByZXR1cm4gMDsKICAgIH0KICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// esd_check @ 0xc0131b0  (thumb)
+
+int esd_check(int param_1,int param_2,undefined4 param_3,int *param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uStack_1c;
+  
+  if (((((param_1 != 48000) && (param_1 != 24000)) && (param_1 != 16000)) &&
+      ((param_1 != 12000 && (param_1 != 8000)))) || (1 < param_2 - 1U)) {
+    if (param_4 == (int *)0x0) {
+      return 0;
+    }
+    *param_4 = -1;
+    return 0;
+  }
+  iVar1 = func_0x0c0249b0(&uStack_1c);
+  if (iVar1 == 0) {
+    uStack_1c = uStack_1c + 3 & 0xfffffffc;
+    iVar1 = func_0x0c020be4(param_2);
+    iVar1 = iVar1 + uStack_1c + 0x58;
+  }
+  else {
+    iVar1 = 0;
+  }
+  iVar1 = func_0x0c034bfc(iVar1);
+  if (iVar1 == 0) {
+    if (param_4 == (int *)0x0) {
+      return 0;
+    }
+    *param_4 = -7;
+  }
+  else {
+    iVar2 = hynitron_ts_resume(iVar1,param_1,param_2,param_3);
+    if (param_4 != (int *)0x0) {
+      *param_4 = iVar2;
+    }
+    if (iVar2 != 0) {
+      func_0x0c034bf4(iVar1);
+      return 0;
+    }
+  }
+  return iVar1;
+}
+
+

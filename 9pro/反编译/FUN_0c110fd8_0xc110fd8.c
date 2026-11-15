@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMTEwZmQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzExMGZkOChpbnQgKnBhcmFtXzEpCgp7CiAgaWYgKCpwYXJhbV8xICE9IDApIHsKICAgIEZVTl8wYzExMGRkYygpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc110fd8  (thumb)
+
+void FUN_0c110fd8(int *param_1)
+
+{
+  if (*param_1 != 0) {
+    FUN_0c110ddc();
+  }
+  return;
+}
+
+

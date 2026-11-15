@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMjVmOTAyICAodGh1bWIpCgp2b2lkIEZVTl8wYzI1ZjkwMih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIEZVTl8wYzI1Zjg2YSgqcGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc25f902  (thumb)
+
+void FUN_0c25f902(undefined4 *param_1)
+
+{
+  FUN_0c25f86a(*param_1);
+  return;
+}
+
+

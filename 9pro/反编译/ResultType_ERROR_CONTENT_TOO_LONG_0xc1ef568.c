@@ -1,1 +1,10 @@
-Ly8gUmVzdWx0VHlwZV9FUlJPUl9DT05URU5UX1RPT19MT05HIEAgMHhjMWVmNTY4ICAodGh1bWIpCgp2b2lkIFJlc3VsdFR5cGVfRVJST1JfQ09OVEVOVF9UT09fTE9ORyh1bmRlZmluZWQ0IHBhcmFtXzEsc2hvcnQgcGFyYW1fMikKCnsKICBwbF9QTChwYXJhbV8xLChpbnQpcGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// ResultType_ERROR_CONTENT_TOO_LONG @ 0xc1ef568  (thumb)
+
+void ResultType_ERROR_CONTENT_TOO_LONG(undefined4 param_1,short param_2)
+
+{
+  pl_PL(param_1,(int)param_2);
+  return;
+}
+
+

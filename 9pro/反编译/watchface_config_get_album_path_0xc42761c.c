@@ -1,1 +1,20 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19nZXRfYWxidW1fcGF0aCBAIDB4YzQyNzYxYyAgKHRodW1iKQoKdm9pZCB3YXRjaGZhY2VfY29uZmlnX2dldF9hbGJ1bV9wYXRoCiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDIgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQyICp1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjc7CiAgCiAgaWYgKHBhcmFtXzQgPT0gMHhjKSB7CiAgICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjQgKyA2KSA9ICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDIpOwogIH0KICBlbHNlIHsKICAgICp1bmFmZl9yNCA9IHBhcmFtXzM7CiAgfQogIGZ1bmNfMHgwYzA3NjFkOCh1bmFmZl9yNyArIDQpOwogIHJldHVybjsKfQoKCg==
+// watchface_config_get_album_path @ 0xc42761c  (thumb)
+
+void watchface_config_get_album_path
+               (undefined4 param_1,undefined4 param_2,undefined2 param_3,int param_4)
+
+{
+  undefined2 *unaff_r4;
+  int unaff_r7;
+  
+  if (param_4 == 0xc) {
+    *(undefined1 *)(unaff_r4 + 6) = *(undefined1 *)(unaff_r4 + 2);
+  }
+  else {
+    *unaff_r4 = param_3;
+  }
+  func_0x0c0761d8(unaff_r7 + 4);
+  return;
+}
+
+

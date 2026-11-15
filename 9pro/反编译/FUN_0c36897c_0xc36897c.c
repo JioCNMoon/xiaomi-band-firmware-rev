@@ -1,1 +1,52 @@
-Ly8gIEAgMHhjMzY4OTdjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM2ODk3Yyh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCBpbl9yMzsKICBjb2RlICpwY1ZhcjM7CiAgaW50ICp1bmFmZl9yNDsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNjsKICBpbnQgdW5hZmZfcjc7CiAgCmNvZGVfcjB4MGMzNjg5N2M6CiAgaVZhcjEgPSAoKiooY29kZSAqKikoaW5fcjMgKyAweDI4KSkoKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaVZhcjEgPSAoKiooY29kZSAqKikoKnVuYWZmX3I0ICsgMHgyOCkpKCk7CiAgICBpZiAoKihjaGFyICopKGlWYXIxICsgMHg1YykgPT0gJ1wwJykgewogICAgICBmdW5jXzB4MGMzNmUwYWMoKTsKICAgICAgKih1bmRlZmluZWQxICopKGlWYXIxICsgMHg1YykgPSAxOwogICAgfQogICAgZnVuY18weDBjMzZlMGFjKGlWYXIxKTsKICB9CiAgKCoqKGNvZGUgKiopKCp1bmFmZl9yNCArIDB4MzApKSgpOwpMQUJfMGMzNjg5NDg6CiAgaWYgKHVuYWZmX3I2ID09ICoodW5kZWZpbmVkNCAqKikodW5hZmZfcjcgKyAweDEwKSkgewogICAgZnVuY18weDBjMTg3NTE4KHVuYWZmX3I3ICsgMHhjKTsKICAgIHJldHVybjsKICB9CiAgdVZhcjIgPSAqdW5hZmZfcjY7CiAgdW5hZmZfcjYgPSB1bmFmZl9yNiArIDE7CiAgc3dpdGNoKHVWYXIyKSB7CiAgY2FzZSAwOgogICAgcGNWYXIzID0gKihjb2RlICoqKSgqdW5hZmZfcjQgKyAweDFjKTsKICAgIGJyZWFrOwogIGNhc2UgMToKICAgIGdvdG8gY29kZV9yMHgwYzM2ODk3YTsKICBjYXNlIDI6CiAgY2FzZSAzOgogICAgcGNWYXIzID0gKihjb2RlICoqKSgqdW5hZmZfcjQgKyAweDE0KTsKICAgIGJyZWFrOwogIGRlZmF1bHQ6CiAgICBnb3RvIExBQl8wYzM2ODk0ODsKICB9CiAgKCpwY1ZhcjMpKCk7CiAgZ290byBMQUJfMGMzNjg5NDg7CmNvZGVfcjB4MGMzNjg5N2E6CiAgaW5fcjMgPSAqdW5hZmZfcjQ7CiAgZ290byBjb2RlX3IweDBjMzY4OTdjOwp9CgoK
+//  @ 0xc36897c  (thumb)
+
+void FUN_0c36897c(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int in_r3;
+  code *pcVar3;
+  int *unaff_r4;
+  undefined4 *unaff_r6;
+  int unaff_r7;
+  
+code_r0x0c36897c:
+  iVar1 = (**(code **)(in_r3 + 0x28))();
+  if (iVar1 != 0) {
+    iVar1 = (**(code **)(*unaff_r4 + 0x28))();
+    if (*(char *)(iVar1 + 0x5c) == '\0') {
+      func_0x0c36e0ac();
+      *(undefined1 *)(iVar1 + 0x5c) = 1;
+    }
+    func_0x0c36e0ac(iVar1);
+  }
+  (**(code **)(*unaff_r4 + 0x30))();
+LAB_0c368948:
+  if (unaff_r6 == *(undefined4 **)(unaff_r7 + 0x10)) {
+    func_0x0c187518(unaff_r7 + 0xc);
+    return;
+  }
+  uVar2 = *unaff_r6;
+  unaff_r6 = unaff_r6 + 1;
+  switch(uVar2) {
+  case 0:
+    pcVar3 = *(code **)(*unaff_r4 + 0x1c);
+    break;
+  case 1:
+    goto code_r0x0c36897a;
+  case 2:
+  case 3:
+    pcVar3 = *(code **)(*unaff_r4 + 0x14);
+    break;
+  default:
+    goto LAB_0c368948;
+  }
+  (*pcVar3)();
+  goto LAB_0c368948;
+code_r0x0c36897a:
+  in_r3 = *unaff_r4;
+  goto code_r0x0c36897c;
+}
+
+

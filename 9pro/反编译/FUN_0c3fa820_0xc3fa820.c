@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjM2ZhODIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNmYTgyMChpbnQgKnBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18yNCBbMjRdOwogIAogIGlmICgodWludCkocGFyYW1fMVsyXSAtICpwYXJhbV8xID4+IDIpIDwgcGFyYW1fMikgewogICAgZnVuY18weDBjMTg3ZGY4KGF1U3RhY2tfMjQscGFyYW1fMixwYXJhbV8xWzFdIC0gKnBhcmFtXzEgPj4gMixwYXJhbV8xICsgMik7CiAgICBmdW5jXzB4MGMxODc1ODIocGFyYW1fMSxhdVN0YWNrXzI0KTsKICAgIGZ1bmNfMHgwYzQ2ODY4OChhdVN0YWNrXzI0KTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3fa820  (thumb)
+
+void FUN_0c3fa820(int *param_1,uint param_2)
+
+{
+  undefined1 auStack_24 [24];
+  
+  if ((uint)(param_1[2] - *param_1 >> 2) < param_2) {
+    func_0x0c187df8(auStack_24,param_2,param_1[1] - *param_1 >> 2,param_1 + 2);
+    func_0x0c187582(param_1,auStack_24);
+    func_0x0c468688(auStack_24);
+  }
+  return;
+}
+
+

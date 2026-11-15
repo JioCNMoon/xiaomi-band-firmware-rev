@@ -1,1 +1,17 @@
-Ly8gbmZjY2FyZF92ZXJpZnlfcmVtaW5kZXJfc3RhcnQgQCAweGMxYjhkY2MgICh0aHVtYikKCnVuZGVmaW5lZDEgbmZjY2FyZF92ZXJpZnlfcmVtaW5kZXJfc3RhcnQoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICAKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4OWMpIC0gMTBVIDwgMHgxNCkgewogICAgdVZhcjEgPSAqKHVuZGVmaW5lZDEgKikoKihpbnQgKikocGFyYW1fMSArIDB4OWMpICsgMHgyYzY3ZDAxYSk7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// nfccard_verify_reminder_start @ 0xc1b8dcc  (thumb)
+
+undefined1 nfccard_verify_reminder_start(int param_1)
+
+{
+  undefined1 uVar1;
+  
+  if (*(int *)(param_1 + 0x9c) - 10U < 0x14) {
+    uVar1 = *(undefined1 *)(*(int *)(param_1 + 0x9c) + 0x2c67d01a);
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

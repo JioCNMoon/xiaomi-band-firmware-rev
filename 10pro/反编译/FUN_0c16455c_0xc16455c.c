@@ -1,1 +1,46 @@
-Ly8gRlVOXzBjMTY0NTVjIEAgMHhjMTY0NTVjICAoRlVOXzBjM2EyNjU4KQoKdWludCBGVU5fMGMxNjQ1NWModm9pZCkKCnsKICBib29sIGJWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVuZGVmaW5lZDQgaW5fbHI7CiAgCiAgdVZhcjQgPSAwOwogIGJWYXIxID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICBpZiAoYlZhcjEpIHsKICAgIHVWYXI0ID0gaXNJUlFpbnRlcnJ1cHRzRW5hYmxlZCgpOwogIH0KICB1VmFyNCA9IHVWYXI0ICYgMTsKICBpZiAodVZhcjQgPT0gMCkgewogICAgdVJhbTIwMGIyNzYwID0gMHhjMTY0NTZjOwogICAgZGlzYWJsZUlSUWludGVycnVwdHMoKTsKICAgIHVSYW0yMDBiMjc2NCA9IGluX2xyOwogIH0KICB1VmFyMiA9IHVSYW0yMDBmOGUzYyAmIDE7CiAgaWYgKHVWYXIyICE9IDApIHsKICAgIGRvIHsKICAgICAgdVZhcjMgPSB1VmFyMjsKICAgICAgaWYgKHVWYXIzID09IDgpIHsKICAgICAgICBpZiAodVZhcjQgPT0gMCkgewogICAgICAgICAgdVJhbTIwMGIyNzYwID0gMHhmZmZmZmZmZjsKICAgICAgICAgIGVuYWJsZUlSUWludGVycnVwdHMoKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIDB4ZmY7CiAgICAgIH0KICAgICAgdVZhcjIgPSB1VmFyMyArIDE7CiAgICB9IHdoaWxlICgoMSA8PCAodVZhcjMgJiAweGZmKSAmIHVSYW0yMDBmOGUzYykgIT0gMCk7CiAgICB1VmFyMiA9IHVWYXIzICYgMHhmZjsKICB9CiAgaWYgKHVWYXI0ID09IDApIHsKICAgIHVSYW0yMDBiMjc2MCA9IDB4ZmZmZmZmZmY7CiAgICBlbmFibGVJUlFpbnRlcnJ1cHRzKCk7CiAgfQogIHVSYW0yMDBmOGUzYyA9IDEgPDwgdVZhcjIgfCB1UmFtMjAwZjhlM2M7CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// FUN_0c16455c @ 0xc16455c  (FUN_0c3a2658)
+
+uint FUN_0c16455c(void)
+
+{
+  bool bVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  undefined4 in_lr;
+  
+  uVar4 = 0;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    uVar4 = isIRQinterruptsEnabled();
+  }
+  uVar4 = uVar4 & 1;
+  if (uVar4 == 0) {
+    uRam200b2760 = 0xc16456c;
+    disableIRQinterrupts();
+    uRam200b2764 = in_lr;
+  }
+  uVar2 = uRam200f8e3c & 1;
+  if (uVar2 != 0) {
+    do {
+      uVar3 = uVar2;
+      if (uVar3 == 8) {
+        if (uVar4 == 0) {
+          uRam200b2760 = 0xffffffff;
+          enableIRQinterrupts();
+        }
+        return 0xff;
+      }
+      uVar2 = uVar3 + 1;
+    } while ((1 << (uVar3 & 0xff) & uRam200f8e3c) != 0);
+    uVar2 = uVar3 & 0xff;
+  }
+  if (uVar4 == 0) {
+    uRam200b2760 = 0xffffffff;
+    enableIRQinterrupts();
+  }
+  uRam200f8e3c = 1 << uVar2 | uRam200f8e3c;
+  return uVar2;
+}
+
+

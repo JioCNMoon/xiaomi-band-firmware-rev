@@ -1,1 +1,10 @@
-Ly8gd3JpdGVfYnVmZmVyX3RvX2ZpbGUgQCAweGMzOTVhNzAgICh0aHVtYikKCnZvaWQgd3JpdGVfYnVmZmVyX3RvX2ZpbGUodm9pZCkKCnsKICBmdW5jXzB4MGMzODVkY2MoKTsKICByZXR1cm47Cn0KCgo=
+// write_buffer_to_file @ 0xc395a70  (thumb)
+
+void write_buffer_to_file(void)
+
+{
+  func_0x0c385dcc();
+  return;
+}
+
+

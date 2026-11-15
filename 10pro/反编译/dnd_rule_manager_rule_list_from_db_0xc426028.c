@@ -1,1 +1,18 @@
-Ly8gZG5kX3J1bGVfbWFuYWdlcl9ydWxlX2xpc3RfZnJvbV9kYiBAIDB4YzQyNjAyOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZG5kX3J1bGVfbWFuYWdlcl9ydWxlX2xpc3RfZnJvbV9kYih2b2lkKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIHVTdGFja18xOCA9IHVSYW0yY2QxZGJlYzsKICB1U3RhY2tfMTQgPSB1UmFtMmNkMWRiZjA7CiAgKCpwY1JhbTIwMGViNjYwKSgweDIwMGNmNTY4LCZ1U3RhY2tfMTgsMik7CiAgdVN0YWNrXzFjID0gMHgyMDBjZjZhODsKICAoKnBjUmFtMjAwZWI2NzQpKDB4MjAwY2Y1NjgsJnVTdGFja18xYywxKTsKICByZXR1cm47Cn0KCgo=
+// dnd_rule_manager_rule_list_from_db @ 0xc426028  (FUN_0c3a2658)
+
+void dnd_rule_manager_rule_list_from_db(void)
+
+{
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_18 = uRam2cd1dbec;
+  uStack_14 = uRam2cd1dbf0;
+  (*pcRam200eb660)(0x200cf568,&uStack_18,2);
+  uStack_1c = 0x200cf6a8;
+  (*pcRam200eb674)(0x200cf568,&uStack_1c,1);
+  return;
+}
+
+

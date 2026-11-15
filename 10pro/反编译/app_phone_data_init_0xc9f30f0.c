@@ -1,1 +1,10 @@
-Ly8gYXBwX3Bob25lX2RhdGFfaW5pdCBAIDB4YzlmMzBmMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgYXBwX3Bob25lX2RhdGFfaW5pdCh2b2lkKQoKewogIGZ1bmNfMHgwYzlmMzE0YygpOwogIHJldHVybiAwOwp9CgoK
+// app_phone_data_init @ 0xc9f30f0  (FUN_0c3a2658)
+
+undefined4 app_phone_data_init(void)
+
+{
+  func_0x0c9f314c();
+  return 0;
+}
+
+

@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMDZiM2RjICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2YjNkYyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgaW50IGlWYXI1OwogIHVuZGVmaW5lZDQgYXVTdGFja19jNCBbMTZdOwogIHVuZGVmaW5lZDEgYXVTdGFja184NCBbOTZdOwogIAogIGlWYXI1ID0gMDsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmIChwYXJhbV8xIDwgMCkgewogICAgICBpVmFyMSA9IDA7CiAgICB9CiAgICBlbHNlIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMwM2FiNzQocGFyYW1fMSk7CiAgICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICB9CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzA2ZDliYyhpVmFyMSxhdVN0YWNrX2M0LDB4MTAsaVZhcjUpOwogICAgaWYgKGlWYXIxIDwgMSkgYnJlYWs7CiAgICBpVmFyMyA9IDA7CiAgICBpVmFyNCA9IDA7CiAgICBkbyB7CiAgICAgIGlWYXIyID0gRlVOXzBjMDY4MzUwKGF1U3RhY2tfODQgKyBpVmFyNCwweDU5IC0gaVZhcjQsMHgyYzVlNDZjMCwxMCxhdVN0YWNrX2M0W2lWYXIzXSk7CiAgICAgIGlWYXI0ID0gaVZhcjQgKyBpVmFyMjsKICAgICAgaWYgKChpVmFyMSArIC0xID09IGlWYXIzKSB8fCAoaVZhcjQgPT0gKGlWYXI0IC8gMHg1OCkgKiAweDU4KSkgewogICAgICAgIEZVTl8wYzA2YjBlOCgwLDB4MmM1ZTQ2YzYscGFyYW1fMSxhdVN0YWNrXzg0KTsKICAgICAgICBpVmFyNCA9IDA7CiAgICAgIH0KICAgICAgaVZhcjMgPSBpVmFyMyArIDE7CiAgICB9IHdoaWxlIChpVmFyMyAhPSBpVmFyMSk7CiAgICBpVmFyNSA9IGlWYXI1ICsgaVZhcjM7CiAgICBpZiAoaVZhcjMgIT0gMHgxMCkgewogICAgICByZXR1cm47CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc06b3dc  (thumb)
+
+void FUN_0c06b3dc(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  undefined4 auStack_c4 [16];
+  undefined1 auStack_84 [96];
+  
+  iVar5 = 0;
+  while( true ) {
+    if (param_1 < 0) {
+      iVar1 = 0;
+    }
+    else {
+      iVar1 = func_0x0c03ab74(param_1);
+      if (iVar1 == 0) {
+        return;
+      }
+    }
+    iVar1 = func_0x0c06d9bc(iVar1,auStack_c4,0x10,iVar5);
+    if (iVar1 < 1) break;
+    iVar3 = 0;
+    iVar4 = 0;
+    do {
+      iVar2 = FUN_0c068350(auStack_84 + iVar4,0x59 - iVar4,0x2c5e46c0,10,auStack_c4[iVar3]);
+      iVar4 = iVar4 + iVar2;
+      if ((iVar1 + -1 == iVar3) || (iVar4 == (iVar4 / 0x58) * 0x58)) {
+        FUN_0c06b0e8(0,0x2c5e46c6,param_1,auStack_84);
+        iVar4 = 0;
+      }
+      iVar3 = iVar3 + 1;
+    } while (iVar3 != iVar1);
+    iVar5 = iVar5 + iVar3;
+    if (iVar3 != 0x10) {
+      return;
+    }
+  }
+  return;
+}
+
+

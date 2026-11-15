@@ -1,1 +1,12 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMWJlYTM0ICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZShpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgb25fY3JlYXRlKCk7CiAgKihieXRlICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MTgpID0KICAgICAgICooYnl0ZSAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDE4KSAmIDB4ZjMgfCAoYnl0ZSkoKHBhcmFtXzIgJiAzKSA8PCAyKTsKICByZXR1cm47Cn0KCgo=
+// on_create @ 0xc1bea34  (thumb)
+
+void on_create(int param_1,uint param_2)
+
+{
+  on_create();
+  *(byte *)(*(int *)(param_1 + 8) + 0x18) =
+       *(byte *)(*(int *)(param_1 + 8) + 0x18) & 0xf3 | (byte)((param_2 & 3) << 2);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZmxleFNocmluayBAIDB4YzM0ZDZmNCAgKHRodW1iKQoKdm9pZCBmbGV4U2hyaW5rKHZvaWQpCgp7CiAgZnVuY18weDBjMzU1MGI0KCk7CiAgcmV0dXJuOwp9CgoK
+// flexShrink @ 0xc34d6f4  (thumb)
+
+void flexShrink(void)
+
+{
+  func_0x0c3550b4();
+  return;
+}
+
+

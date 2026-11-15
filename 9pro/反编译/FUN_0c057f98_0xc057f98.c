@@ -1,1 +1,23 @@
-Ly8gRlVOXzBjMDU3Zjk4IEAgMHhjMDU3Zjk4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA1N2Y5OCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgY2hhciBjVmFyMTsKICBieXRlIGFiU3RhY2tfMTkgWzVdOwogIAogIGFiU3RhY2tfMTlbMF0gPSA0OwogIEZVTl8wYzA1N2Q4MChwYXJhbV8xLDB4MTAwMDIsMSxhYlN0YWNrXzE5KTsKICBmdW5jXzB4MGMwNmU4MmMoMTApOwogIGNWYXIxID0gLTE7CiAgZG8gewogICAgaWYgKC0xIDwgKGludCkoKHVpbnQpYWJTdGFja18xOVswXSA8PCAweDFkKSkgewogICAgICByZXR1cm47CiAgICB9CiAgICBjVmFyMSA9IGNWYXIxICsgLTE7CiAgICBmdW5jXzB4MGMwNTZiZjIocGFyYW1fMSwweDEwMDAyLDEsYWJTdGFja18xOSk7CiAgfSB3aGlsZSAoY1ZhcjEgIT0gJ1wwJyk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c057f98 @ 0xc057f98  (thumb)
+
+void FUN_0c057f98(undefined4 param_1)
+
+{
+  char cVar1;
+  byte abStack_19 [5];
+  
+  abStack_19[0] = 4;
+  FUN_0c057d80(param_1,0x10002,1,abStack_19);
+  func_0x0c06e82c(10);
+  cVar1 = -1;
+  do {
+    if (-1 < (int)((uint)abStack_19[0] << 0x1d)) {
+      return;
+    }
+    cVar1 = cVar1 + -1;
+    func_0x0c056bf2(param_1,0x10002,1,abStack_19);
+  } while (cVar1 != '\0');
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gb25fY2xpZW50X25vZml0eV9yZXF1ZXN0X2NhbGxiYWNrIEAgMHhjMjEzM2FjICAodGh1bWIpCgp2b2lkIG9uX2NsaWVudF9ub2ZpdHlfcmVxdWVzdF9jYWxsYmFjayh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// on_client_nofity_request_callback @ 0xc2133ac  (thumb)
+
+void on_client_nofity_request_callback(void)
+
+{
+  return;
+}
+
+

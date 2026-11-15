@@ -1,1 +1,9 @@
-Ly8gZ2V0RGF5IEAgMHhjMjlhZDAwICAodGh1bWIpCgp2b2lkIGdldERheSh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// getDay @ 0xc29ad00  (thumb)
+
+void getDay(void)
+
+{
+  return;
+}
+
+

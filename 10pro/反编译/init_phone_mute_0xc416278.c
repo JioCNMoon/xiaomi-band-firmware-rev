@@ -1,1 +1,10 @@
-Ly8gaW5pdF9waG9uZV9tdXRlIEAgMHhjNDE2Mjc4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpbml0X3Bob25lX211dGUodm9pZCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYjhlZjc4LDB4MmNiOGU4ODQsMHgyY2QxYzRjNCk7CiAgcmV0dXJuOwp9CgoK
+// init_phone_mute @ 0xc416278  (FUN_0c3a2658)
+
+void init_phone_mute(void)
+
+{
+  func_0x0c130d20(4,0x2cb8ef78,0x2cb8e884,0x2cd1c4c4);
+  return;
+}
+
+

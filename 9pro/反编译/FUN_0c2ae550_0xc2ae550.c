@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMmFlNTUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzJhZTU1MChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzY4IFs2XTsKICB1bmRlZmluZWQyIHVTdGFja182MjsKICB1bmRlZmluZWQyIHVTdGFja182MDsKICB1bmRlZmluZWQyIHVTdGFja181YzsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweGMpOwogIGlmIChpVmFyMSA9PSAxKSB7CiAgICBmdW5jXzB4MGM0MzQ5YzAoYXVTdGFja182OCwwLDB4MmMpOwogICAgdVN0YWNrXzYyID0gNDsKICAgIGZ1bmNfMHgwYzNlMzNhNCgweDMwMDAwLGF1U3RhY2tfNjgpOwogIH0KICBlbHNlIHsKICAgIGlmIChpVmFyMSA9PSAzKSB7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2ODllMDUsMHgyYzZkMzNlNCwweDJjNmQ0ZGU1KTsKICAgICAgZnVuY18weDBjNDM0OWMwKGF1U3RhY2tfNjgsMCwweDYwKTsKICAgICAgYXVTdGFja182OFswXSA9IDI7CiAgICAgIHVTdGFja182MCA9IDB4MjA0OwogICAgICB1U3RhY2tfNWMgPSA3OwogICAgICBmdW5jXzB4MGMyZjQwZmMoYXVTdGFja182OCk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgaWYgKGlWYXIxICE9IDIpIGdvdG8gTEFCXzBjMmFlNTc0OwogICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmQzM2Y2LDB4MmM2ZDMzZTQsMHgyYzZkNGRlNSk7CiAgICB9CiAgICBmdW5jXzB4MGMzZTM5YTgoMHgzMDAwMCk7CiAgfQpMQUJfMGMyYWU1NzQ6CiAgaWYgKHB1UmFtMjAwY2YyYmMgIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgIGZ1bmNfMHgwYzQ2ZDhiMCgqcHVSYW0yMDBjZjJiYyxwdVJhbTIwMGNmMmJjWzFdLHB1UmFtMjAwY2YyYmNbMl0pOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc2ae550  (thumb)
+
+void FUN_0c2ae550(int param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_68 [6];
+  undefined2 uStack_62;
+  undefined2 uStack_60;
+  undefined2 uStack_5c;
+  
+  iVar1 = *(int *)(param_1 + 0xc);
+  if (iVar1 == 1) {
+    func_0x0c4349c0(auStack_68,0,0x2c);
+    uStack_62 = 4;
+    func_0x0c3e33a4(0x30000,auStack_68);
+  }
+  else {
+    if (iVar1 == 3) {
+      func_0x0c06b0e8(6,0x2c689e05,0x2c6d33e4,0x2c6d4de5);
+      func_0x0c4349c0(auStack_68,0,0x60);
+      auStack_68[0] = 2;
+      uStack_60 = 0x204;
+      uStack_5c = 7;
+      func_0x0c2f40fc(auStack_68);
+    }
+    else {
+      if (iVar1 != 2) goto LAB_0c2ae574;
+      func_0x0c06b0e8(6,0x2c6d33f6,0x2c6d33e4,0x2c6d4de5);
+    }
+    func_0x0c3e39a8(0x30000);
+  }
+LAB_0c2ae574:
+  if (puRam200cf2bc != (undefined4 *)0x0) {
+    func_0x0c46d8b0(*puRam200cf2bc,puRam200cf2bc[1],puRam200cf2bc[2]);
+  }
+  return;
+}
+
+

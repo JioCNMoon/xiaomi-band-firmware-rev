@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjNDY4YjI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2OGIyNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBjb2RlICpwY1ZhcjM7CiAgaW50ICpwaVZhcjQ7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMzY2E1YWMoMHhmZmZmZmZmZik7CiAgcGlWYXI0ID0gKGludCAqKWlWYXIxOwogIHdoaWxlICgocGlWYXI0ICE9IChpbnQgKikweDAgJiYKICAgICAgICAgKChwY1ZhcjMgPSAoY29kZSAqKXBpVmFyNFsweDFhXSwgcGNWYXIzID09IChjb2RlICopMHgwIHx8CiAgICAgICAgICAoaVZhcjIgPSAoKnBjVmFyMykoaVZhcjEscGFyYW1fMSxwYXJhbV8zLHBjVmFyMyxwYXJhbV80KSwgaVZhcjIgPT0gMCkpKSkpIHsKICAgIHBpVmFyNCA9IChpbnQgKikqcGlWYXI0OwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc468b24  (thumb)
+
+void FUN_0c468b24(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  code *pcVar3;
+  int *piVar4;
+  
+  iVar1 = func_0x0c3ca5ac(0xffffffff);
+  piVar4 = (int *)iVar1;
+  while ((piVar4 != (int *)0x0 &&
+         ((pcVar3 = (code *)piVar4[0x1a], pcVar3 == (code *)0x0 ||
+          (iVar2 = (*pcVar3)(iVar1,param_1,param_3,pcVar3,param_4), iVar2 == 0))))) {
+    piVar4 = (int *)*piVar4;
+  }
+  return;
+}
+
+

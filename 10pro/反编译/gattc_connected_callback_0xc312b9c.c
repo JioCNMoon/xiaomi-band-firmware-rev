@@ -1,1 +1,16 @@
-Ly8gZ2F0dGNfY29ubmVjdGVkX2NhbGxiYWNrIEAgMHhjMzEyYjljICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBnYXR0Y19jb25uZWN0ZWRfY2FsbGJhY2soaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBjb2RlICpwY1ZhcjI7CiAgCiAgaWYgKChwYXJhbV8xICE9IDApICYmIChwY1ZhcjIgPSAqKGNvZGUgKiopKCooaW50ICopKHBhcmFtXzEgKyA0KSArIDQpLCBwY1ZhcjIgIT0gKGNvZGUgKikweDApKSB7CiAgICB1VmFyMSA9ICgqcGNWYXIyKSgpOwogICAgcmV0dXJuIHVWYXIxOwogIH0KICByZXR1cm4gMHhmZmZmZmZlYTsKfQoKCg==
+// gattc_connected_callback @ 0xc312b9c  (FUN_0c3a2658)
+
+undefined4 gattc_connected_callback(int param_1)
+
+{
+  undefined4 uVar1;
+  code *pcVar2;
+  
+  if ((param_1 != 0) && (pcVar2 = *(code **)(*(int *)(param_1 + 4) + 4), pcVar2 != (code *)0x0)) {
+    uVar1 = (*pcVar2)();
+    return uVar1;
+  }
+  return 0xffffffea;
+}
+
+

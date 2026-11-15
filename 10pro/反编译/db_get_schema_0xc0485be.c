@@ -1,1 +1,14 @@
-Ly8gZGJfZ2V0X3NjaGVtYSBAIDB4YzA0ODViZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGJfZ2V0X3NjaGVtYSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1aW50IGluX3IxMjsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja19jID0gaW5fcjEyICYgMHhmZmZmZmY7CiAgZnVuY18weDBjMDQ3NzkwKHBhcmFtXzEsMHgzZCx1U3RhY2tfYyxwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// db_get_schema @ 0xc0485be  (FUN_0c3a2658)
+
+void db_get_schema(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  uint in_r12;
+  undefined4 uStack_c;
+  
+  uStack_c = in_r12 & 0xffffff;
+  func_0x0c047790(param_1,0x3d,uStack_c,param_3);
+  return;
+}
+
+

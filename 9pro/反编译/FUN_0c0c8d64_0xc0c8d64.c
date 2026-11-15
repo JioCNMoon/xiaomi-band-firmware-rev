@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMGM4ZDY0ICAodGh1bWIpCgppbnQgRlVOXzBjMGM4ZDY0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIGludCBpU3RhY2tfMTQ7CiAgCiAgKnBhcmFtXzIgPSBwYXJhbV80OwogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopbHZfY2hhcnRfZ2V0X3BvaW50X3Bvc19ieV9pZChwYXJhbV8xLDQsJmlTdGFja18xNCk7CiAgaWYgKGlTdGFja18xNCA9PSAwKSB7CiAgICAqcHVWYXIxID0gcGFyYW1fMTsKICAgICpwYXJhbV8yID0gcHVWYXIxOwogIH0KICByZXR1cm4gaVN0YWNrXzE0Owp9CgoK
+//  @ 0xc0c8d64  (thumb)
+
+int FUN_0c0c8d64(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 *puVar1;
+  int iStack_14;
+  
+  *param_2 = param_4;
+  puVar1 = (undefined4 *)lv_chart_get_point_pos_by_id(param_1,4,&iStack_14);
+  if (iStack_14 == 0) {
+    *puVar1 = param_1;
+    *param_2 = puVar1;
+  }
+  return iStack_14;
+}
+
+

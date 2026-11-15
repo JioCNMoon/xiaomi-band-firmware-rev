@@ -1,1 +1,10 @@
-Ly8gc2NyZWVuX29mZl9jYiBAIDB4YzE3MDcyNiAgKHRodW1iKQoKdm9pZCBzY3JlZW5fb2ZmX2NiKGludCBwYXJhbV8xKQoKewogIEZVTl8wYzE0YWEwNigqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTgpKTsKICByZXR1cm47Cn0KCgo=
+// screen_off_cb @ 0xc170726  (thumb)
+
+void screen_off_cb(int param_1)
+
+{
+  FUN_0c14aa06(*(undefined4 *)(param_1 + 0x18));
+  return;
+}
+
+

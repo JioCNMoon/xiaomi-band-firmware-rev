@@ -1,1 +1,10 @@
-Ly8gYTJkcF9zdGF0ZSBAIDB4YzJlYTljOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYTJkcF9zdGF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzJmNjI4MChwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// a2dp_state @ 0xc2ea9c8  (FUN_0c3a2658)
+
+void a2dp_state(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c2f6280(param_2);
+  return;
+}
+
+

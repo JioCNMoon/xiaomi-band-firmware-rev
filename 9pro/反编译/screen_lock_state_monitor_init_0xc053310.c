@@ -1,1 +1,15 @@
-Ly8gc2NyZWVuX2xvY2tfc3RhdGVfbW9uaXRvcl9pbml0IEAgMHhjMDUzMzEwICAodGh1bWIpCgp2b2lkIHNjcmVlbl9sb2NrX3N0YXRlX21vbml0b3JfaW5pdCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18xMWMgWzRdOwogIHVuZGVmaW5lZDEgYXVTdGFja18xMTggWzI2MF07CiAgCiAgZnVuY18weDBjNDM0OWYwKGF1U3RhY2tfMTE4LHBhcmFtXzEscGFyYW1fMik7CiAgYXVTdGFja18xMThbcGFyYW1fMl0gPSAwOwogIGZ1bmNfMHgwYzA2NWE5YyhhdVN0YWNrXzExOCxhdVN0YWNrXzExYyxwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// screen_lock_state_monitor_init @ 0xc053310  (thumb)
+
+void screen_lock_state_monitor_init(undefined4 param_1,int param_2,undefined4 param_3)
+
+{
+  undefined1 auStack_11c [4];
+  undefined1 auStack_118 [260];
+  
+  func_0x0c4349f0(auStack_118,param_1,param_2);
+  auStack_118[param_2] = 0;
+  func_0x0c065a9c(auStack_118,auStack_11c,param_3);
+  return;
+}
+
+

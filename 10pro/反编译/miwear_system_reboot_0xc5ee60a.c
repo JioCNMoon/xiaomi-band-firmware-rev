@@ -1,1 +1,10 @@
-Ly8gbWl3ZWFyX3N5c3RlbV9yZWJvb3QgQCAweGM1ZWU2MGEgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IG1pd2Vhcl9zeXN0ZW1fcmVib290KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzVmMmZjMCgweDIwMDAwMDAwLHBhcmFtXzMpOwogIHJldHVybiAxOwp9CgoK
+// miwear_system_reboot @ 0xc5ee60a  (FUN_0c3a2658)
+
+undefined4 miwear_system_reboot(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c5f2fc0(0x20000000,param_3);
+  return 1;
+}
+
+

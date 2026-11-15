@@ -1,1 +1,12 @@
-Ly8gdmlicmF0aW9uX3RpbWVyX2NiIEAgMHhjMTRmNjNjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIHZpYnJhdGlvbl90aW1lcl9jYih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2NjYTcyYzsKICBmdW5jXzB4MGMxNWNhNDgoKTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSw4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// vibration_timer_cb @ 0xc14f63c  (FUN_0c3a2658)
+
+undefined4 * vibration_timer_cb(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca72c;
+  func_0x0c15ca48();
+  func_0x0c688864(param_1,8);
+  return param_1;
+}
+
+

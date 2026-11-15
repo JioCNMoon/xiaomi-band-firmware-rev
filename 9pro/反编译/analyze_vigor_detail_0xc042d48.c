@@ -1,1 +1,9 @@
-Ly8gYW5hbHl6ZV92aWdvcl9kZXRhaWwgQCAweGMwNDJkNDggICh0aHVtYikKCnVuZGVmaW5lZDQgYW5hbHl6ZV92aWdvcl9kZXRhaWwodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgcmV0dXJuIHBhcmFtXzM7Cn0KCgo=
+// analyze_vigor_detail @ 0xc042d48  (thumb)
+
+undefined4 analyze_vigor_detail(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  return param_3;
+}
+
+

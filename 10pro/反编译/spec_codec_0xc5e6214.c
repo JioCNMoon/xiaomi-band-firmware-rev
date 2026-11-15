@@ -1,1 +1,10 @@
-Ly8gc3BlY19jb2RlYyBAIDB4YzVlNjIxNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3BlY19jb2RlYyh2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiYWZmYWMsMHgyY2JmNzFiMCwweDJjZDQzMTYwKTsKICByZXR1cm47Cn0KCgo=
+// spec_codec @ 0xc5e6214  (FUN_0c3a2658)
+
+void spec_codec(void)
+
+{
+  func_0x0c130d20(6,0x2cbaffac,0x2cbf71b0,0x2cd43160);
+  return;
+}
+
+

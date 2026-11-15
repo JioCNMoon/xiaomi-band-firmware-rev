@@ -1,1 +1,17 @@
-Ly8gaGVhbHRoTWlzY1RvZGF5Vml0YWxpdHlWYWx1ZSBAIDB4YzNiNzJlOCAgKHRodW1iKQoKdm9pZCBoZWFsdGhNaXNjVG9kYXlWaXRhbGl0eVZhbHVlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIAogIGlWYXIxID0gZnVuY18weDBjMDkwOTNhKCk7CiAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzA3MTEyYygoaVZhcjEgKyAxKSAqIDQpOwogIGlmIChwaVZhcjIgIT0gKGludCAqKTB4MCkgewogICAgKnBpVmFyMiA9IGlWYXIxOwogIH0KICByZXR1cm47Cn0KCgo=
+// healthMiscTodayVitalityValue @ 0xc3b72e8  (thumb)
+
+void healthMiscTodayVitalityValue(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = func_0x0c09093a();
+  piVar2 = (int *)func_0x0c07112c((iVar1 + 1) * 4);
+  if (piVar2 != (int *)0x0) {
+    *piVar2 = iVar1;
+  }
+  return;
+}
+
+

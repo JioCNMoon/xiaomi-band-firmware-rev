@@ -1,1 +1,14 @@
-Ly8gc2V0X3dvcmtfaG9saWRheV9mb3JtX2FwcF93b3JrZXIgQCAweGMxMDI2ZDQgICh0aHVtYikKCnZvaWQgc2V0X3dvcmtfaG9saWRheV9mb3JtX2FwcF93b3JrZXIodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICB1aW50IHVuYWZmX3I0OwogIAogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCByZWNvdmVyIGp1bXB0YWJsZSBhdCAweDBjMTAxNWFlLiBUb28gbWFueSBicmFuY2hlcyAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICgqKihjb2RlICoqKShwYXJhbV8zICsgKHVuYWZmX3I0ICYgMHg3ZikgKiA0KSkoKTsKICByZXR1cm47Cn0KCgo=
+// set_work_holiday_form_app_worker @ 0xc1026d4  (thumb)
+
+void set_work_holiday_form_app_worker(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  uint unaff_r4;
+  
+                    /* WARNING: Could not recover jumptable at 0x0c1015ae. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(param_3 + (unaff_r4 & 0x7f) * 4))();
+  return;
+}
+
+

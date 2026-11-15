@@ -1,1 +1,11 @@
-Ly8gaGFsX2lzcGlfb3BlbiBAIDB4YzgzYmI0YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKaGFsX2lzcGlfb3Blbih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// hal_ispi_open @ 0xc83bb4c  (FUN_0c3a2658)
+
+undefined4
+hal_ispi_open(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,8,param_3,param_4,param_4);
+  return param_1;
+}
+
+

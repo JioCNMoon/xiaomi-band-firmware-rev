@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMDQ5NjU4IEAgMHhjMDQ5NjU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwNDk2NTgoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDQ5YWU4KHBhcmFtXzEgKyAweGMpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c049658 @ 0xc049658  (FUN_0c3a2658)
+
+void FUN_0c049658(int param_1)
+
+{
+  func_0x0c049ae8(param_1 + 0xc);
+  return;
+}
+
+

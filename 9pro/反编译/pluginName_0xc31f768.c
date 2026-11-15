@@ -1,1 +1,13 @@
-Ly8gcGx1Z2luTmFtZSBAIDB4YzMxZjc2OCAgKHRodW1iKQoKdm9pZCBwbHVnaW5OYW1lKGludCBwYXJhbV8xKQoKewogIGlmIChwYXJhbV8xICE9IDApIHsKICAgICoodW5kZWZpbmVkNCAqKSgqcGlSYW0yMDBkNGVhYyArIDB4ODgpID0gMDsKICAgIGZ1bmNfMHgwYzMxMGMzNCgwLDAsMCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// pluginName @ 0xc31f768  (thumb)
+
+void pluginName(int param_1)
+
+{
+  if (param_1 != 0) {
+    *(undefined4 *)(*piRam200d4eac + 0x88) = 0;
+    func_0x0c310c34(0,0,0);
+  }
+  return;
+}
+
+

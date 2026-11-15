@@ -1,1 +1,54 @@
-Ly8gIEAgMHhjNGQ4NDZjICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0ZDg0YWM6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRkODRiMCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGQ4NGZlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0ZDg0Y2EpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRkODUwNikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGQ4NTJhKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0ZDg1MTQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRkODRlZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMGU5Mzk4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwZTkzYjYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzBlOTNjYSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMGU5M2NjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwZTkzY2UpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzBlOTNkMikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMGU5M2Q2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwZTkzZTQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzBlOTNhNCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMGU5M2IyKSAqLwoKdm9pZCBGVU5fMGM0ZDg0NmMoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdW5hZmZfcjc7CiAgdW5kZWZpbmVkMSAqcHVWYXIyOwogIHVuZGVmaW5lZDQgaW5fbHI7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzIwIFsxNl07CiAgCiAgcHVWYXIyID0gYXVTdGFja18yMDsKICBmdW5jXzB4MGMwZWMzNTQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGVjKSk7CiAgaWYgKCgoKCooY2hhciAqKShwYXJhbV8xICsgMykgPT0gJ1x4MDEnKSB8fCAoKihjaGFyICopKHBhcmFtXzEgKyA2KSA9PSAnXHgwMScpKSB8fAogICAgICAoKihjaGFyICopKHBhcmFtXzEgKyA5KSA9PSAnXHgwMScpKSB8fAogICAgICgoKihjaGFyICopKHBhcmFtXzEgKyAweGMpID09ICdceDAxJyB8fCAoKihjaGFyICopKHBhcmFtXzEgKyAweGYpID09ICdceDAxJykpKSkgewogICAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHhlYyk7CiAgICBpbl9sciA9IDB4YzRkODRiMTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweGVjKTsKICAgIHB1VmFyMiA9ICh1bmRlZmluZWQxICopcmVnaXN0ZXIweDAwMDAwMDU0OwogIH0KICAqKHVuZGVmaW5lZDQgKikocHVWYXIyICsgLTQpID0gaW5fbHI7CiAgKih1bmRlZmluZWQ0ICopKHB1VmFyMiArIC04KSA9IHVuYWZmX3I3OwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjQyZmJkLDB4MmM2NDAxMDksMHgyYzY0NTljZCk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMDNjYzI4KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc4d846c  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4d84ac: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4d84b0) */
+/* WARNING: Removing unreachable block (ram,0x0c4d84fe) */
+/* WARNING: Removing unreachable block (ram,0x0c4d84ca) */
+/* WARNING: Removing unreachable block (ram,0x0c4d8506) */
+/* WARNING: Removing unreachable block (ram,0x0c4d852a) */
+/* WARNING: Removing unreachable block (ram,0x0c4d8514) */
+/* WARNING: Removing unreachable block (ram,0x0c4d84ee) */
+/* WARNING: Removing unreachable block (ram,0x0c0e9398) */
+/* WARNING: Removing unreachable block (ram,0x0c0e93b6) */
+/* WARNING: Removing unreachable block (ram,0x0c0e93ca) */
+/* WARNING: Removing unreachable block (ram,0x0c0e93cc) */
+/* WARNING: Removing unreachable block (ram,0x0c0e93ce) */
+/* WARNING: Removing unreachable block (ram,0x0c0e93d2) */
+/* WARNING: Removing unreachable block (ram,0x0c0e93d6) */
+/* WARNING: Removing unreachable block (ram,0x0c0e93e4) */
+/* WARNING: Removing unreachable block (ram,0x0c0e93a4) */
+/* WARNING: Removing unreachable block (ram,0x0c0e93b2) */
+
+void FUN_0c4d846c(int param_1)
+
+{
+  int iVar1;
+  undefined4 unaff_r7;
+  undefined1 *puVar2;
+  undefined4 in_lr;
+  undefined1 auStack_20 [16];
+  
+  puVar2 = auStack_20;
+  func_0x0c0ec354(*(undefined4 *)(param_1 + 0xec));
+  if ((((*(char *)(param_1 + 3) == '\x01') || (*(char *)(param_1 + 6) == '\x01')) ||
+      (*(char *)(param_1 + 9) == '\x01')) ||
+     ((*(char *)(param_1 + 0xc) == '\x01' || (*(char *)(param_1 + 0xf) == '\x01')))) {
+    iVar1 = *(int *)(param_1 + 0xec);
+    in_lr = 0xc4d84b1;
+  }
+  else {
+    iVar1 = *(int *)(param_1 + 0xec);
+    puVar2 = (undefined1 *)register0x00000054;
+  }
+  *(undefined4 *)(puVar2 + -4) = in_lr;
+  *(undefined4 *)(puVar2 + -8) = unaff_r7;
+  if (iVar1 == 0) {
+    func_0x0c06b0e8(3,0x2c642fbd,0x2c640109,0x2c6459cd);
+  }
+  else {
+    func_0x0c03cc28();
+  }
+  return;
+}
+
+

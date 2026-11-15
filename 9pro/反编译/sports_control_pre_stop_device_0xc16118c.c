@@ -1,1 +1,11 @@
-Ly8gc3BvcnRzX2NvbnRyb2xfcHJlX3N0b3BfZGV2aWNlIEAgMHhjMTYxMThjICAodGh1bWIpCgp2b2lkIHNwb3J0c19jb250cm9sX3ByZV9zdG9wX2RldmljZQogICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHNwb3J0X3dhaXRpbmdfZ3BzX3JlcXVlc3Rfc3RhcnQocGFyYW1fMSxwYXJhbV80KTsKICByZXR1cm47Cn0KCgo=
+// sports_control_pre_stop_device @ 0xc16118c  (thumb)
+
+void sports_control_pre_stop_device
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  sport_waiting_gps_request_start(param_1,param_4);
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gc2hvcnRzbGVlcF9jcmVhdGVfdmlldyBAIDB4YzE5YjMyOCAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIHNob3J0c2xlZXBfY3JlYXRlX3ZpZXcodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmM2NzYxYjg7CiAgbG9uZ19jb250X2NvbnRlbnRfY3JlYXRlKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// shortsleep_create_view @ 0xc19b328  (thumb)
+
+undefined4 * shortsleep_create_view(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c6761b8;
+  long_cont_content_create();
+  return param_1;
+}
+
+

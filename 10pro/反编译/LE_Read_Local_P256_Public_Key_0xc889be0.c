@@ -1,1 +1,10 @@
-Ly8gTEVfUmVhZF9Mb2NhbF9QMjU2X1B1YmxpY19LZXkgQCAweGM4ODliZTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIExFX1JlYWRfTG9jYWxfUDI1Nl9QdWJsaWNfS2V5KGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTApLCoodWludCAqKShwYXJhbV8xICsgOCkgJiAweGZmZmZmZmZlKTsKICByZXR1cm47Cn0KCgo=
+// LE_Read_Local_P256_Public_Key @ 0xc889be0  (FUN_0c3a2658)
+
+void LE_Read_Local_P256_Public_Key(int param_1)
+
+{
+  func_0x0c688864(*(undefined4 *)(param_1 + 0x10),*(uint *)(param_1 + 8) & 0xfffffffe);
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gc3RvcEdlc3R1cmVQcm9wYWdhdGlvbiBAIDB4YzljYzgxNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3RvcEdlc3R1cmVQcm9wYWdhdGlvbih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogICoodWludCAqKShwYXJhbV8yICsgMHgyYykgPSAqKHVpbnQgKikocGFyYW1fMiArIDB4MmMpICYgMHhmZmZmZmZmZDsKICB1VmFyMSA9IGZ1bmNfMHgwY2EwMDJiOChwYXJhbV8yKTsKICBmdW5jXzB4MGNhMDAwYzAodVZhcjEsMHgxMDAwMDApOwogIGZ1bmNfMHgwY2EwMDJkMCh1VmFyMSwweGNhNDcxNDksMHgxNiwwLHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+// stopGesturePropagation @ 0xc9cc814  (FUN_0c3a2658)
+
+void stopGesturePropagation(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  *(uint *)(param_2 + 0x2c) = *(uint *)(param_2 + 0x2c) & 0xfffffffd;
+  uVar1 = func_0x0ca002b8(param_2);
+  func_0x0ca000c0(uVar1,0x100000);
+  func_0x0ca002d0(uVar1,0xca47149,0x16,0,param_4);
+  return;
+}
+
+

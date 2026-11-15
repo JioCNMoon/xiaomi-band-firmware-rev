@@ -1,1 +1,25 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzE2YTdjNiAgKHRodW1iKQoKdW5kZWZpbmVkNCBvbl9kZXN0cm95KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgCiAgcHVWYXIyID0gKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgOCk7CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweGMpIC0gKGludClwdVZhcjIgPCA4KSB7CiAgICAqcGFyYW1fMiA9IDA7CiAgICBwYXJhbV8yWzFdID0gMDsKICAgIHVWYXIxID0gbWVkaWFfbWFpbl9zcG9ydF9vbl9jcmVhdGUoKTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IHB1VmFyMlsxXTsKICAgICpwYXJhbV8yID0gKnB1VmFyMjsKICAgIHBhcmFtXzJbMV0gPSB1VmFyMTsKICAgIHVWYXIxID0gMDsKICAgICooaW50ICopKHBhcmFtXzEgKyA4KSA9ICooaW50ICopKHBhcmFtXzEgKyA4KSArIDg7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// on_destroy @ 0xc16a7c6  (thumb)
+
+undefined4 on_destroy(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 *puVar2;
+  
+  puVar2 = *(undefined4 **)(param_1 + 8);
+  if (*(int *)(param_1 + 0xc) - (int)puVar2 < 8) {
+    *param_2 = 0;
+    param_2[1] = 0;
+    uVar1 = media_main_sport_on_create();
+  }
+  else {
+    uVar1 = puVar2[1];
+    *param_2 = *puVar2;
+    param_2[1] = uVar1;
+    uVar1 = 0;
+    *(int *)(param_1 + 8) = *(int *)(param_1 + 8) + 8;
+  }
+  return uVar1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gTEVfVGVybWluYXRlX0JJRyBAIDB4Yzg4OWQ5YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgTEVfVGVybWluYXRlX0JJRyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxOCk7CiAgcmV0dXJuOwp9CgoK
+// LE_Terminate_BIG @ 0xc889d9c  (FUN_0c3a2658)
+
+void LE_Terminate_BIG(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x18);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZ2F0dGNfc21fcmVfZGlzY292ZXJ5X3NlcnZpY2UgQCAweGMzMTI2MjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdhdHRjX3NtX3JlX2Rpc2NvdmVyeV9zZXJ2aWNlKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzMxMjQxMChwYXJhbV8xICsgMHhkKTsKICByZXR1cm47Cn0KCgo=
+// gattc_sm_re_discovery_service @ 0xc312620  (FUN_0c3a2658)
+
+void gattc_sm_re_discovery_service(int param_1)
+
+{
+  func_0x0c312410(param_1 + 0xd);
+  return;
+}
+
+

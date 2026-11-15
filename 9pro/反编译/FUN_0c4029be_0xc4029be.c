@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjNDAyOWJlICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjNDAyOWJlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgCiAgKihjaGFyICopKHVuYWZmX3I1ICsgNikgPSAoY2hhcil1bmFmZl9yNTsKICAqcGFyYW1fMyA9IHBhcmFtXzI7CiAgcGFyYW1fM1sxXSA9IHBhcmFtXzM7CiAgcGFyYW1fM1syXSA9IHBhcmFtXzQ7CiAgcGFyYW1fM1szXSA9IHBhcmFtXzM7CiAgcGFyYW1fM1s0XSA9IHVuYWZmX3I0OwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc4029be  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c4029be(undefined4 param_1,undefined4 param_2,undefined4 *param_3,undefined4 param_4)
+
+{
+  undefined4 unaff_r4;
+  int unaff_r5;
+  
+  *(char *)(unaff_r5 + 6) = (char)unaff_r5;
+  *param_3 = param_2;
+  param_3[1] = param_3;
+  param_3[2] = param_4;
+  param_3[3] = param_3;
+  param_3[4] = unaff_r4;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

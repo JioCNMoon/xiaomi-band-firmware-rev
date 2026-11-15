@@ -1,1 +1,10 @@
-Ly8gcmFsdGltZV9yZWZyZXNoX2NiIEAgMHhjOGE4MTc0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByYWx0aW1lX3JlZnJlc2hfY2IodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDgpOwogIHJldHVybjsKfQoKCg==
+// raltime_refresh_cb @ 0xc8a8174  (FUN_0c3a2658)
+
+void raltime_refresh_cb(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

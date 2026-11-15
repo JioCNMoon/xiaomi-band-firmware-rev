@@ -1,1 +1,76 @@
-Ly8gZXZlbnRidXNfY2IgQCAweGMxMmMwZTggICh0aHVtYikKCmludCBldmVudGJ1c19jYihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBjb2RlICpwY1ZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgdW5kZWZpbmVkICpwdVZhcjU7CiAgYm9vbCBiVmFyNjsKICB1bmRlZmluZWQxIGF1U3RhY2tfODAgWzhdOwogIHVpbnQgdVN0YWNrXzc4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzY4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzY0OwogIAogIGlmIChwYXJhbV8xID09IDApIHsKICAgIGlWYXIyID0gMHgyYjsKICB9CiAgZWxzZSB7CiAgICBpc19jb250aW51b3VzX2ZvY3VzX21lc3NhZ2UoKTsKICAgIGlmIChwYXJhbV8yID09IDApIHsKICAgICAgaVZhcjIgPSAwOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXIyID0gZnVuY18weDBjMmZmYzM4KHBhcmFtXzIsYXVTdGFja184MCk7CiAgICAgIGlmICgoaVZhcjIgPT0gMCkgJiYgKGlWYXIyID0gZnVuY18weDBjMDZlN2E2KHBhcmFtXzIsNCksIGlWYXIyID09IDApKSB7CiAgICAgICAgaVZhcjIgPSAwOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlWYXIyID0gMHgxYTsKICAgICAgfQogICAgICBpVmFyMyA9ICgqcGNSYW0yMDBhMWEwNCkocGFyYW1fMik7CiAgICAgIGlmIChpVmFyMyA9PSAwKSB7CiAgICAgICAgaVZhcjIgPSAweDFiOwogICAgICB9CiAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0MCkgPSAweGZmZmZmZmZmOwogICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NDQpID0gMHhmZmZmZmZmZjsKICAgICAgKihpbnQgKikocGFyYW1fMSArIDB4MTQpID0gaVZhcjM7CiAgICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgICAgcHVWYXI1ID0gKHVuZGVmaW5lZCAqKSh1U3RhY2tfNzggJiAweGYwMDApOwogICAgICAgIGJWYXI2ID0gcHVWYXI1ID09ICh1bmRlZmluZWQgKikweDgwMDA7CiAgICAgICAgaWYgKGJWYXI2KSB7CiAgICAgICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NDApID0gdVN0YWNrXzY4OwogICAgICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDQ0KSA9IHVTdGFja182NDsKICAgICAgICAgIHB1VmFyNSA9ICZVTktfMGMxYTY3MDE7CiAgICAgICAgfQogICAgICAgIGlmIChiVmFyNikgewogICAgICAgICAgKih1bmRlZmluZWQgKiopKHBhcmFtXzEgKyAweDFjKSA9IHB1VmFyNTsKICAgICAgICB9CiAgICAgIH0KICAgICAgKih1bmRlZmluZWQgKiopKHBhcmFtXzEgKyAweDE4KSA9ICZVTktfMGMxYTY2YmQ7CiAgICAgICoodW5kZWZpbmVkICoqKShwYXJhbV8xICsgMHgyMCkgPSAmVU5LXzBjMWE2MjU1OwogICAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4YykgPSAyOwogICAgICBpVmFyMyA9ICgqcGNSYW0yMDBhMWEwNCkocGFyYW1fMik7CiAgICAgIHBjVmFyMSA9IHBjUmFtMjAwYTFhMDQ7CiAgICAgIGlmIChpVmFyMyAhPSAwKSB7CiAgICAgICAgZnVuY18weDBjMDY2NjljKCk7CiAgICAgICAgaVZhcjQgPSAoKnBjVmFyMSkoKTsKICAgICAgICAoKnBjUmFtMjAwYTE5Y2MpKGlWYXIzKTsKICAgICAgICBpZiAoaVZhcjQgIT0gMCkgewogICAgICAgICAgaVZhcjMgPSBhbGFybV9zbWFydF90b2dnbGVfY2IocGFyYW1fMSxpVmFyNCk7CiAgICAgICAgICBpZiAoaVZhcjMgIT0gMCkgewogICAgICAgICAgICBpVmFyMiA9IGlWYXIzOwogICAgICAgICAgfQogICAgICAgICAgKCpwY1JhbTIwMGExOWNjKShpVmFyNCk7CiAgICAgICAgICByZXR1cm4gaVZhcjI7CiAgICAgICAgfQogICAgICB9CiAgICAgIGlWYXIyID0gMHgxYjsKICAgIH0KICB9CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+// eventbus_cb @ 0xc12c0e8  (thumb)
+
+int eventbus_cb(int param_1,int param_2)
+
+{
+  code *pcVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined *puVar5;
+  bool bVar6;
+  undefined1 auStack_80 [8];
+  uint uStack_78;
+  undefined4 uStack_68;
+  undefined4 uStack_64;
+  
+  if (param_1 == 0) {
+    iVar2 = 0x2b;
+  }
+  else {
+    is_continuous_focus_message();
+    if (param_2 == 0) {
+      iVar2 = 0;
+    }
+    else {
+      iVar2 = func_0x0c2ffc38(param_2,auStack_80);
+      if ((iVar2 == 0) && (iVar2 = func_0x0c06e7a6(param_2,4), iVar2 == 0)) {
+        iVar2 = 0;
+      }
+      else {
+        iVar2 = 0x1a;
+      }
+      iVar3 = (*pcRam200a1a04)(param_2);
+      if (iVar3 == 0) {
+        iVar2 = 0x1b;
+      }
+      *(undefined4 *)(param_1 + 0x40) = 0xffffffff;
+      *(undefined4 *)(param_1 + 0x44) = 0xffffffff;
+      *(int *)(param_1 + 0x14) = iVar3;
+      if (iVar2 == 0) {
+        puVar5 = (undefined *)(uStack_78 & 0xf000);
+        bVar6 = puVar5 == (undefined *)0x8000;
+        if (bVar6) {
+          *(undefined4 *)(param_1 + 0x40) = uStack_68;
+          *(undefined4 *)(param_1 + 0x44) = uStack_64;
+          puVar5 = &UNK_0c1a6701;
+        }
+        if (bVar6) {
+          *(undefined **)(param_1 + 0x1c) = puVar5;
+        }
+      }
+      *(undefined **)(param_1 + 0x18) = &UNK_0c1a66bd;
+      *(undefined **)(param_1 + 0x20) = &UNK_0c1a6255;
+      *(undefined1 *)(param_1 + 0xc) = 2;
+      iVar3 = (*pcRam200a1a04)(param_2);
+      pcVar1 = pcRam200a1a04;
+      if (iVar3 != 0) {
+        func_0x0c06669c();
+        iVar4 = (*pcVar1)();
+        (*pcRam200a19cc)(iVar3);
+        if (iVar4 != 0) {
+          iVar3 = alarm_smart_toggle_cb(param_1,iVar4);
+          if (iVar3 != 0) {
+            iVar2 = iVar3;
+          }
+          (*pcRam200a19cc)(iVar4);
+          return iVar2;
+        }
+      }
+      iVar2 = 0x1b;
+    }
+  }
+  return iVar2;
+}
+
+

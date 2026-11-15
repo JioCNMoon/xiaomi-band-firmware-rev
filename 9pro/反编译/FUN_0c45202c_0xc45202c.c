@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjNDUyMDJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ1MjAyYyhpbnQgcGFyYW1fMSxieXRlICpwYXJhbV8yLHVuZGVmaW5lZDEgKnBhcmFtXzMpCgp7CiAgYnl0ZSAqdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICBjaGFyIGluX1pSOwogIAogIHdoaWxlIChpbl9aUiA9PSAnXDAnKSB7CiAgICAqcGFyYW1fMyA9ICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNiArICh1aW50KSp1bmFmZl9yNCk7CiAgICBpbl9aUiA9IHBhcmFtXzIgPT0gdW5hZmZfcjQgKyAxOwogICAgcGFyYW1fMyA9IHBhcmFtXzMgKyAxOwogICAgdW5hZmZfcjQgPSB1bmFmZl9yNCArIDE7CiAgfQogIGZ1bmNfMHgwYzEzNjY1YyhwYXJhbV8xICsgdW5hZmZfcjUsNywweDJjNzVjOTI4KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc45202c  (thumb)
+
+void FUN_0c45202c(int param_1,byte *param_2,undefined1 *param_3)
+
+{
+  byte *unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  char in_ZR;
+  
+  while (in_ZR == '\0') {
+    *param_3 = *(undefined1 *)(unaff_r6 + (uint)*unaff_r4);
+    in_ZR = param_2 == unaff_r4 + 1;
+    param_3 = param_3 + 1;
+    unaff_r4 = unaff_r4 + 1;
+  }
+  func_0x0c13665c(param_1 + unaff_r5,7,0x2c75c928);
+  return;
+}
+
+

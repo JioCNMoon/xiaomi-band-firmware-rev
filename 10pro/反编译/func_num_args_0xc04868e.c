@@ -1,1 +1,10 @@
-Ly8gZnVuY19udW1fYXJncyBAIDB4YzA0ODY4ZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZnVuY19udW1fYXJncyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDQ3NzkwKHBhcmFtXzEsMHg0YSk7CiAgcmV0dXJuOwp9CgoK
+// func_num_args @ 0xc04868e  (FUN_0c3a2658)
+
+void func_num_args(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x4a);
+  return;
+}
+
+

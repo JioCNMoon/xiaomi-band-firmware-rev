@@ -1,1 +1,38 @@
-Ly8gbHZ4X2NhbGVuZGFyX2dldF9wcmVzc2VkX2RhdGUgQCAweGM2ZmViZjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx2eF9jYWxlbmRhcl9nZXRfcHJlc3NlZF9kYXRlKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIGludCAqcGlWYXIyOwogIGludCAqcGlWYXIzOwogIGludCAqcGlWYXI0OwogIGludCAqcGlWYXI1OwogIAogIHB1VmFyMSA9IHB1UmFtMjAxMzhmNzQ7CiAgZm9yIChwaVZhcjUgPSAoaW50ICopKnB1UmFtMjAxMzhmNzQ7IHBpVmFyNSAhPSAoaW50ICopMHgwOyBwaVZhcjUgPSAoaW50ICopcGlWYXI1WzFdKSB7CiAgICBwaVZhcjQgPSAoaW50ICopcGlWYXI1WzFdOwogICAgcGlWYXIzID0gcGlWYXI1OwogICAgd2hpbGUgKChwaVZhcjIgPSBwaVZhcjQsIHBpVmFyMiAhPSAoaW50ICopMHgwICYmICgqcGlWYXIyID09ICpwaVZhcjMgKyBwaVZhcjNbMl0pKSkgewogICAgICBwaVZhcjMgPSBwaVZhcjI7CiAgICAgIHBpVmFyNCA9IChpbnQgKilwaVZhcjJbMV07CiAgICB9CiAgICBpZiAocGlWYXI1ICE9IHBpVmFyMykgewogICAgICBwaVZhcjVbMl0gPSAqcGlWYXIzICsgKHBpVmFyM1syXSAtICpwaVZhcjUpOwogICAgICBwaVZhcjMgPSAoaW50ICopcGlWYXIzWzFdOwogICAgICBwaVZhcjQgPSAoaW50ICopcGlWYXI1WzFdOwogICAgICB3aGlsZSAocGlWYXIzICE9IHBpVmFyNCkgewogICAgICAgIHBpVmFyMiA9IChpbnQgKilwaVZhcjRbMV07CiAgICAgICAgcGlWYXI0WzFdID0gcHVWYXIxWzJdOwogICAgICAgIHB1VmFyMVsyXSA9IHBpVmFyNDsKICAgICAgICAqcGlWYXI0ID0gMDsKICAgICAgICBwaVZhcjRbMl0gPSAwOwogICAgICAgIHBpVmFyNCA9IHBpVmFyMjsKICAgICAgfQogICAgICBwaVZhcjVbMV0gPSAoaW50KXBpVmFyMzsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// lvx_calendar_get_pressed_date @ 0xc6febf0  (FUN_0c3a2658)
+
+void lvx_calendar_get_pressed_date(void)
+
+{
+  undefined4 *puVar1;
+  int *piVar2;
+  int *piVar3;
+  int *piVar4;
+  int *piVar5;
+  
+  puVar1 = puRam20138f74;
+  for (piVar5 = (int *)*puRam20138f74; piVar5 != (int *)0x0; piVar5 = (int *)piVar5[1]) {
+    piVar4 = (int *)piVar5[1];
+    piVar3 = piVar5;
+    while ((piVar2 = piVar4, piVar2 != (int *)0x0 && (*piVar2 == *piVar3 + piVar3[2]))) {
+      piVar3 = piVar2;
+      piVar4 = (int *)piVar2[1];
+    }
+    if (piVar5 != piVar3) {
+      piVar5[2] = *piVar3 + (piVar3[2] - *piVar5);
+      piVar3 = (int *)piVar3[1];
+      piVar4 = (int *)piVar5[1];
+      while (piVar3 != piVar4) {
+        piVar2 = (int *)piVar4[1];
+        piVar4[1] = puVar1[2];
+        puVar1[2] = piVar4;
+        *piVar4 = 0;
+        piVar4[2] = 0;
+        piVar4 = piVar2;
+      }
+      piVar5[1] = (int)piVar3;
+    }
+  }
+  return;
+}
+
+

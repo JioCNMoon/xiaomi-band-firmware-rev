@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMGYxOTI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmMTkyOCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjU7CiAgaW50ICp1bmFmZl9yNjsKICAKICBpVmFyMSA9ICp1bmFmZl9yNjsKICAqdW5hZmZfcjYgPSB1bmFmZl9yNTsKICAqKGludCAqKShpVmFyMSArIDQpID0gdW5hZmZfcjU7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0f1928  (thumb)
+
+void FUN_0c0f1928(void)
+
+{
+  int iVar1;
+  int unaff_r5;
+  int *unaff_r6;
+  
+  iVar1 = *unaff_r6;
+  *unaff_r6 = unaff_r5;
+  *(int *)(iVar1 + 4) = unaff_r5;
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gZ2V0X25leHQgQCAweGMzYzNhZGMgICh0aHVtYikKCnZvaWQgZ2V0X25leHQodm9pZCkKCnsKICBmdW5jXzB4MGMxZDlkZDAoKTsKICBmdW5jXzB4MGMxZDlkZDAoKTsKICByZXR1cm47Cn0KCgo=
+// get_next @ 0xc3c3adc  (thumb)
+
+void get_next(void)
+
+{
+  func_0x0c1d9dd0();
+  func_0x0c1d9dd0();
+  return;
+}
+
+

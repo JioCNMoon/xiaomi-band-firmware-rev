@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMTE3ZTQ0ICAodGh1bWIpCgppbnQgRlVOXzBjMTE3ZTQ0KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxMWNlMjgoKTsKICBpZiAoKChpVmFyMSA9PSAwKSB8fCAocGFyYW1fMiA9PSAwKSkgfHwgKCoodXNob3J0ICopKHBhcmFtXzIgKyA0KSA8IDQpKSB7CiAgICBpVmFyMSA9IDM7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSBzb3J0X2FwcHMoaVZhcjEscGFyYW1fMik7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICByZXR1cm4gMDsKICAgIH0KICB9CiAgRlVOXzBjMTBlNjIwKHBhcmFtXzIpOwogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc117e44  (thumb)
+
+int FUN_0c117e44(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c11ce28();
+  if (((iVar1 == 0) || (param_2 == 0)) || (*(ushort *)(param_2 + 4) < 4)) {
+    iVar1 = 3;
+  }
+  else {
+    iVar1 = sort_apps(iVar1,param_2);
+    if (iVar1 == 0) {
+      return 0;
+    }
+  }
+  FUN_0c10e620(param_2);
+  return iVar1;
+}
+
+

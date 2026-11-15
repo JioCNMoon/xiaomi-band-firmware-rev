@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzk1YmJlICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5NWJiZShpbnQgcGFyYW1fMSxzaG9ydCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzFiOTE2YygqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4NDgpICsgMHgxNCksKGludClwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc395bbe  (thumb)
+
+void FUN_0c395bbe(int param_1,short param_2)
+
+{
+  func_0x0c1b916c(*(undefined4 *)(*(int *)(param_1 + 0x48) + 0x14),(int)param_2);
+  return;
+}
+
+

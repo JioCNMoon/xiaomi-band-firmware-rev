@@ -1,1 +1,10 @@
-Ly8gcmVuZGVyX2ltYWdlX2FycmF5X2NyZWF0ZSBAIDB4Yzc4MWZjYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgcmVuZGVyX2ltYWdlX2FycmF5X2NyZWF0ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzEyYTgxMCgweDJjYzg0NjJjLDB4MmNkYTBiOTApOwogIHJldHVybiAwOwp9CgoK
+// render_image_array_create @ 0xc781fcc  (FUN_0c3a2658)
+
+undefined4 render_image_array_create(void)
+
+{
+  func_0x0c12a810(0x2cc8462c,0x2cda0b90);
+  return 0;
+}
+
+

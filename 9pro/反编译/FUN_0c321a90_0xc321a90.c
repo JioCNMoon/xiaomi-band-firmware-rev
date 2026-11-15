@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMzIxYTkwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMyMWE5MCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGJ5dGUgYlN0YWNrXzk7CiAgCiAgYlN0YWNrXzkgPSAoYnl0ZSkoKChwYXJhbV8xWzJdIF4gNCkgPDwgMHgxZCkgPj4gMHgxZik7CiAgZnVuY18weDBjMzM1NDc4KCpwYXJhbV8xLDAsMCwmYlN0YWNrXzksMSwxKTsKICByZXR1cm4gMzsKfQoKCg==
+//  @ 0xc321a90  (thumb)
+
+undefined4 FUN_0c321a90(undefined4 *param_1)
+
+{
+  byte bStack_9;
+  
+  bStack_9 = (byte)(((param_1[2] ^ 4) << 0x1d) >> 0x1f);
+  func_0x0c335478(*param_1,0,0,&bStack_9,1,1);
+  return 3;
+}
+
+

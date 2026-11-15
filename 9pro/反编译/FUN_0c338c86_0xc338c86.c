@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMzM4Yzg2ICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzMzOGM4NihieXRlICpwYXJhbV8xLHVpbnQgcGFyYW1fMixieXRlICpwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBmb3IgKDsgcGFyYW1fMSAhPSBwYXJhbV8zOyBwYXJhbV8xID0gcGFyYW1fMSArIDEpIHsKICAgIHBhcmFtXzIgPSBwYXJhbV8yIDw8IDggfCBwYXJhbV80ID4+IDB4MTg7CiAgICBwYXJhbV80ID0gKHVpbnQpKnBhcmFtXzEgfCBwYXJhbV80IDw8IDg7CiAgfQogIHJldHVybiBDT05DQVQ0NChwYXJhbV8yLHBhcmFtXzQpOwp9CgoK
+//  @ 0xc338c86  (thumb)
+
+undefined8 FUN_0c338c86(byte *param_1,uint param_2,byte *param_3,uint param_4)
+
+{
+  for (; param_1 != param_3; param_1 = param_1 + 1) {
+    param_2 = param_2 << 8 | param_4 >> 0x18;
+    param_4 = (uint)*param_1 | param_4 << 8;
+  }
+  return CONCAT44(param_2,param_4);
+}
+
+

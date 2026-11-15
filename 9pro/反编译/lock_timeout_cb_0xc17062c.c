@@ -1,1 +1,27 @@
-Ly8gbG9ja190aW1lb3V0X2NiIEAgMHhjMTcwNjJjICAodGh1bWIpCgp1bmRlZmluZWQ4IGxvY2tfdGltZW91dF9jYih2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkOCBpbl9kMDsKICAKICB1VmFyMyA9ICh1bmRlZmluZWQ0KSgodWxvbmdsb25nKWluX2QwID4+IDB4MjApOwogIHVWYXIyID0gKHVuZGVmaW5lZDQpaW5fZDA7CiAgaVZhcjEgPSBmdW5jXzB4MGM0ODY2MGMoKTsKICBpZiAoKGlWYXIxID09IDApICYmIChpVmFyMSA9IGZ1bmNfMHgwYzQ4NjVhOCgpLCBpVmFyMSA9PSAwKSkgewogICAgaVZhcjEgPSBmdW5jXzB4MGM0ODY1YmMoKTsKICAgIHVWYXIyID0gMDsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIHVWYXIzID0gMHgzZmYwMDAwMDsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyMyA9IDB4YmZmMDAwMDA7CiAgICB9CiAgfQogIHJldHVybiBDT05DQVQ0NCh1VmFyMyx1VmFyMik7Cn0KCgo=
+// lock_timeout_cb @ 0xc17062c  (thumb)
+
+undefined8 lock_timeout_cb(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined8 in_d0;
+  
+  uVar3 = (undefined4)((ulonglong)in_d0 >> 0x20);
+  uVar2 = (undefined4)in_d0;
+  iVar1 = func_0x0c48660c();
+  if ((iVar1 == 0) && (iVar1 = func_0x0c4865a8(), iVar1 == 0)) {
+    iVar1 = func_0x0c4865bc();
+    uVar2 = 0;
+    if (iVar1 == 0) {
+      uVar3 = 0x3ff00000;
+    }
+    else {
+      uVar3 = 0xbff00000;
+    }
+  }
+  return CONCAT44(uVar3,uVar2);
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMDY0ZTc0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA2NGU3NCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICB1U3RhY2tfMTQgPSAwOwogIGlWYXIxID0gRlVOXzBjMDY0ZDg4KHBhcmFtXzIpOwogIGlmICgoLTEgPCBpVmFyMSkgJiYgKGlWYXIxID0gZnVuY18weDBjMzAyNTkwKHBhcmFtXzEsaVZhcjEsMCwmdVN0YWNrXzE0KSwgaVZhcjEgPCAwKSkgewogICAgcGlWYXIyID0gKGludCAqKW5mY19hcHBfYnJpZGdlX3NlbV90aW1lZHdhaXQoKTsKICAgICpwaVZhcjIgPSAtaVZhcjE7CiAgfQogIHJldHVybiB1U3RhY2tfMTQ7Cn0KCgo=
+//  @ 0xc064e74  (thumb)
+
+undefined4 FUN_0c064e74(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 uStack_14;
+  
+  uStack_14 = 0;
+  iVar1 = FUN_0c064d88(param_2);
+  if ((-1 < iVar1) && (iVar1 = func_0x0c302590(param_1,iVar1,0,&uStack_14), iVar1 < 0)) {
+    piVar2 = (int *)nfc_app_bridge_sem_timedwait();
+    *piVar2 = -iVar1;
+  }
+  return uStack_14;
+}
+
+

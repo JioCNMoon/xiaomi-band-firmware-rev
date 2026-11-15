@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjM2JmNDc0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiZjQ3NCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICAKICAqKHVuZGVmaW5lZDIgKikodW5hZmZfcjQgKyAweDUwKSA9IDA7CiAgbHZfY2hlY2tib3goKioodW5kZWZpbmVkNCAqKikodW5hZmZfcjQgKyAweDU0KSwxKTsKICBGVU5fMGMzYmVkNjIoKTsKICAqKGJ5dGUgKikodW5hZmZfcjQgKyAweDY5KSA9ICooYnl0ZSAqKSh1bmFmZl9yNCArIDB4NjkpIHwgMTsKICBGVU5fMGMzYmU3NDAoKTsKICBGVU5fMGMzYmYzOGMoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3bf474  (thumb)
+
+void FUN_0c3bf474(void)
+
+{
+  int unaff_r4;
+  
+  *(undefined2 *)(unaff_r4 + 0x50) = 0;
+  lv_checkbox(**(undefined4 **)(unaff_r4 + 0x54),1);
+  FUN_0c3bed62();
+  *(byte *)(unaff_r4 + 0x69) = *(byte *)(unaff_r4 + 0x69) | 1;
+  FUN_0c3be740();
+  FUN_0c3bf38c();
+  return;
+}
+
+

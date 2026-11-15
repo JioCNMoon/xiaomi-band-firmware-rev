@@ -1,1 +1,20 @@
-Ly8gc3RhdHNfY2hhcmdlX2V2ZW50IEAgMHhjNWVlNmMwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBzdGF0c19jaGFyZ2VfZXZlbnQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIGludCBhaVN0YWNrXzE0IFsyXTsKICAKICB1U3RhY2tfMTggPSAwOwogIGFpU3RhY2tfMTRbMF0gPSAwOwogIGZ1bmNfMHgwYzEyYWI5MChwYXJhbV8xLDB4MmNiZmIyNDAsJnVTdGFja18xOCxhaVN0YWNrXzE0KTsKICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYjI0OCx1U3RhY2tfMTgsYWlTdGFja18xNFswXSk7CiAgaWYgKGFpU3RhY2tfMTRbMF0gPT0gMCkgewogICAgcmV0dXJuIDE7CiAgfQogIGZ1bmNfMHgwYzVmOWE3OCgweDJjYmZiMjY0LHVTdGFja18xOCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// stats_charge_event @ 0xc5ee6c0  (FUN_0c3a2658)
+
+undefined4 stats_charge_event(undefined4 param_1)
+
+{
+  undefined4 uStack_18;
+  int aiStack_14 [2];
+  
+  uStack_18 = 0;
+  aiStack_14[0] = 0;
+  func_0x0c12ab90(param_1,0x2cbfb240,&uStack_18,aiStack_14);
+  func_0x0c5ed29c(0x2cbfb248,uStack_18,aiStack_14[0]);
+  if (aiStack_14[0] == 0) {
+    return 1;
+  }
+  func_0x0c5f9a78(0x2cbfb264,uStack_18);
+  return 1;
+}
+
+

@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMjA3NzdjICAodGh1bWIpCgppbnQgRlVOXzBjMjA3NzdjKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICBpZiAoKiooY2hhciAqKikocGFyYW1fMyArIDgpICE9ICdcMCcpIHsKICAgIHVWYXIxID0gRlVOXzBjMWRlYmEwKCk7CiAgICBpbmdvcmVfY2FsbF9vcl9tc2codVZhcjEsMHgyYzY5MWMzZSk7CiAgICBpZiAoKGNSYW0yMDBjOTAwOCA9PSAnXHQnKSB8fCAoY1JhbTIwMGM5MDA4ID09ICdceDExJykpIHsKICAgICAgdVZhcjIgPSAweGY7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjIgPSAweGQ7CiAgICB9CiAgICBmdW5jXzB4MGMxYmM4YjgodVZhcjEscGFyYW1fMix1VmFyMiwwLDB4MTApOwogICAgcGFyYW1fMiA9IEZVTl8wYzFkZWJiYyhwYXJhbV8xKTsKICAgIGZ1bmNfMHgwYzJlZWUxNChwYXJhbV8yLDB4MjAwYzkwYjgsMHhmZiwwKTsKICAgIGZ1bmNfMHgwYzFjMzAzYShwYXJhbV8yLDB4ZmY1ZTVlNWUsMCk7CiAgICBmdW5jXzB4MGMxYjkxM2EocGFyYW1fMiwweDEwOCk7CiAgICB2aWJyYXRlX2N1c3RvbV90aW1lcl9jYihwYXJhbV8yLCoodW5kZWZpbmVkNCAqKShwYXJhbV8zICsgOCkpOwogICAgZ2V0X2Nvbm5lY3Rfc3RhdGUocGFyYW1fMiwwKTsKICAgIGlmICgoY1JhbTIwMGM5MDA4ID09ICdcdCcpIHx8IChjUmFtMjAwYzkwMDggPT0gJ1x4MTEnKSkgewogICAgICB1VmFyMyA9IDB4ZmZmZmZmZjg7CiAgICAgIHVWYXIyID0gMHgxMDsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyMyA9IDg7CiAgICAgIHVWYXIyID0gMHgxMzsKICAgIH0KICAgIGZ1bmNfMHgwYzFiYzhiOChwYXJhbV8yLHVWYXIxLHVWYXIyLHVWYXIzLDB4ZmZmZmZmZmIpOwogICAgZnVuY18weDBjMWJjODgwKHBhcmFtXzIpOwogICAgaWYgKDB4N2QgPCAoc2hvcnQpKCgqKHNob3J0ICopKHBhcmFtXzIgKyAweDFhKSArIDEpIC0gKihzaG9ydCAqKShwYXJhbV8yICsgMHgxNikpKSB7CiAgICAgIGdldF9jb25uZWN0X3N0YXRlKHBhcmFtXzIsMSk7CiAgICAgIGZ1bmNfMHgwYzFiYWY1OChwYXJhbV8yLDB4MTA4LDB4N2UpOwogICAgfQogIH0KICByZXR1cm4gcGFyYW1fMjsKfQoKCg==
+//  @ 0xc20777c  (thumb)
+
+int FUN_0c20777c(undefined4 param_1,int param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  if (**(char **)(param_3 + 8) != '\0') {
+    uVar1 = FUN_0c1deba0();
+    ingore_call_or_msg(uVar1,0x2c691c3e);
+    if ((cRam200c9008 == '\t') || (cRam200c9008 == '\x11')) {
+      uVar2 = 0xf;
+    }
+    else {
+      uVar2 = 0xd;
+    }
+    func_0x0c1bc8b8(uVar1,param_2,uVar2,0,0x10);
+    param_2 = FUN_0c1debbc(param_1);
+    func_0x0c2eee14(param_2,0x200c90b8,0xff,0);
+    func_0x0c1c303a(param_2,0xff5e5e5e,0);
+    func_0x0c1b913a(param_2,0x108);
+    vibrate_custom_timer_cb(param_2,*(undefined4 *)(param_3 + 8));
+    get_connect_state(param_2,0);
+    if ((cRam200c9008 == '\t') || (cRam200c9008 == '\x11')) {
+      uVar3 = 0xfffffff8;
+      uVar2 = 0x10;
+    }
+    else {
+      uVar3 = 8;
+      uVar2 = 0x13;
+    }
+    func_0x0c1bc8b8(param_2,uVar1,uVar2,uVar3,0xfffffffb);
+    func_0x0c1bc880(param_2);
+    if (0x7d < (short)((*(short *)(param_2 + 0x1a) + 1) - *(short *)(param_2 + 0x16))) {
+      get_connect_state(param_2,1);
+      func_0x0c1baf58(param_2,0x108,0x7e);
+    }
+  }
+  return param_2;
+}
+
+

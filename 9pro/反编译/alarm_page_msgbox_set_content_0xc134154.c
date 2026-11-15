@@ -1,1 +1,22 @@
-Ly8gYWxhcm1fcGFnZV9tc2dib3hfc2V0X2NvbnRlbnQgQCAweGMxMzQxNTQgICh0aHVtYikKCnVuZGVmaW5lZDQgKiBhbGFybV9wYWdlX21zZ2JveF9zZXRfY29udGVudCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgKnB1VmFyMjsKICB1bmRlZmluZWQ0ICpwdVZhcjM7CiAgCiAgcHVWYXIzID0gKHVuZGVmaW5lZDQgKikweDJjNjU3MjFjOwogIGRvIHsKICAgIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopKnB1VmFyMzsKICAgIGlmIChwdVZhcjIgPT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICAgcmV0dXJuICh1bmRlZmluZWQ0ICopMHgwOwogICAgfQogICAgaVZhcjEgPSBmcmVlX2luY29taW5nX2RhdGEoKnB1VmFyMixwYXJhbV8xKTsKICAgIHB1VmFyMyA9IHB1VmFyMyArIDE7CiAgfSB3aGlsZSAoaVZhcjEgPT0gMCk7CiAgcmV0dXJuIHB1VmFyMjsKfQoKCg==
+// alarm_page_msgbox_set_content @ 0xc134154  (thumb)
+
+undefined4 * alarm_page_msgbox_set_content(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  
+  puVar3 = (undefined4 *)0x2c65721c;
+  do {
+    puVar2 = (undefined4 *)*puVar3;
+    if (puVar2 == (undefined4 *)0x0) {
+      return (undefined4 *)0x0;
+    }
+    iVar1 = free_incoming_data(*puVar2,param_1);
+    puVar3 = puVar3 + 1;
+  } while (iVar1 == 0);
+  return puVar2;
+}
+
+

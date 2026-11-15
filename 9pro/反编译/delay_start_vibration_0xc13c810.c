@@ -1,1 +1,12 @@
-Ly8gZGVsYXlfc3RhcnRfdmlicmF0aW9uIEAgMHhjMTNjODEwICAodGh1bWIpCgp2b2lkIGRlbGF5X3N0YXJ0X3ZpYnJhdGlvbihpbnQgcGFyYW1fMSkKCnsKICAoKnBjUmFtMjAwYTE5Y2MpKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMCkpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhjKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEwKSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// delay_start_vibration @ 0xc13c810  (thumb)
+
+void delay_start_vibration(int param_1)
+
+{
+  (*pcRam200a19cc)(*(undefined4 *)(param_1 + 0x10));
+  *(undefined4 *)(param_1 + 0xc) = 0;
+  *(undefined4 *)(param_1 + 0x10) = 0;
+  return;
+}
+
+

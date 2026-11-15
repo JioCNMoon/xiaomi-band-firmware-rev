@@ -1,1 +1,10 @@
-Ly8gZGVhbF9qc29uX3dyaXRlX3dhdGNoZmFjZV9jb25maWcgQCAweGM0MWU5OTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRlYWxfanNvbl93cml0ZV93YXRjaGZhY2VfY29uZmlnKHZvaWQpCgp7CiAgZnVuY18weDBjNDIyM2QwKCk7CiAgcmV0dXJuOwp9CgoK
+// deal_json_write_watchface_config @ 0xc41e994  (FUN_0c3a2658)
+
+void deal_json_write_watchface_config(void)
+
+{
+  func_0x0c4223d0();
+  return;
+}
+
+

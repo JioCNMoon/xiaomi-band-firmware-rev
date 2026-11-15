@@ -1,1 +1,27 @@
-Ly8gIEAgMHhjMDYzYmMyICAodGh1bWIpCgpieXRlICogRlVOXzBjMDYzYmMyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsYnl0ZSAqcGFyYW1fMykKCnsKICBieXRlICpwYlZhcjE7CiAgdWludCB1VmFyMjsKICAKICBkbyB7CiAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgcGJWYXIxID0gcGFyYW1fMzsKICAgICAgdVZhcjIgPSAodWludCkqcGFyYW1fMzsKICAgICAgaWYgKHVWYXIyID09IDApIHsKICAgICAgICByZXR1cm4gcGJWYXIxOwogICAgICB9CiAgICAgIGlmICh1VmFyMiA8IDB4MmUpIGJyZWFrOwogICAgICBwYXJhbV8zID0gcGFyYW1fMyArIDE7CiAgICAgIGlmICh1VmFyMiAtIDB4MzAgPCAxMCkgewogICAgICAgIHJldHVybiBwYlZhcjE7CiAgICAgIH0KICAgIH0KICAgIHBhcmFtXzMgPSBwYXJhbV8zICsgMTsKICB9IHdoaWxlICh1VmFyMiA8IDB4MmIpOwogIHJldHVybiBwYlZhcjE7Cn0KCgo=
+//  @ 0xc063bc2  (thumb)
+
+byte * FUN_0c063bc2(undefined4 param_1,undefined4 param_2,byte *param_3)
+
+{
+  byte *pbVar1;
+  uint uVar2;
+  
+  do {
+    while( true ) {
+      pbVar1 = param_3;
+      uVar2 = (uint)*param_3;
+      if (uVar2 == 0) {
+        return pbVar1;
+      }
+      if (uVar2 < 0x2e) break;
+      param_3 = param_3 + 1;
+      if (uVar2 - 0x30 < 10) {
+        return pbVar1;
+      }
+    }
+    param_3 = param_3 + 1;
+  } while (uVar2 < 0x2b);
+  return pbVar1;
+}
+
+

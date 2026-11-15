@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzgyZmZjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4MmZmYyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICp1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICAKICBpVmFyMSA9IHVuYWZmX3I0WzB4MTBdOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkgPSB1bmFmZl9yNTsKICB1bmFmZl9yNFsweDEwXSA9IGlWYXIxICsgMTsKICAqKGludCAqKikodW5hZmZfcjYgKyAweDM0KSA9IHVuYWZmX3I0OwogICgqKihjb2RlICoqKSgqdW5hZmZfcjQgKyAweDEzMCkpKCk7CiAgKCoqKGNvZGUgKiopKCp1bmFmZl9yNCArIDB4MTM4KSkoKTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc382ffc  (thumb)
+
+undefined4 FUN_0c382ffc(int param_1)
+
+{
+  int iVar1;
+  int *unaff_r4;
+  undefined4 unaff_r5;
+  int unaff_r6;
+  
+  iVar1 = unaff_r4[0x10];
+  *(undefined4 *)(param_1 + 4) = unaff_r5;
+  unaff_r4[0x10] = iVar1 + 1;
+  *(int **)(unaff_r6 + 0x34) = unaff_r4;
+  (**(code **)(*unaff_r4 + 0x130))();
+  (**(code **)(*unaff_r4 + 0x138))();
+  return 0;
+}
+
+

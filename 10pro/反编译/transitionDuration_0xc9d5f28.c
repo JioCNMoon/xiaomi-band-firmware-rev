@@ -1,1 +1,25 @@
-Ly8gdHJhbnNpdGlvbkR1cmF0aW9uIEAgMHhjOWQ1ZjI4ICAoRlVOXzBjM2EyNjU4KQoKaW50IHRyYW5zaXRpb25EdXJhdGlvbih1aW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM5Yjg5NzgoKTsKICBpVmFyMyA9ICooaW50ICopKGlWYXIxICsgNCk7CiAgaWYgKGlWYXIzICE9IGlWYXIxKSB7CiAgICBpVmFyMiA9IDA7CiAgICBkbyB7CiAgICAgIGlmICgoKihjaGFyICopKGlWYXIzICsgMHg5MSkgPT0gJ1wwJykgJiYgKCooYnl0ZSAqKShpVmFyMyArIDB4ODgpID09IHBhcmFtXzEpKSB7CiAgICAgICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgICAgIH0KICAgICAgaVZhcjMgPSAqKGludCAqKShpVmFyMyArIDQpOwogICAgfSB3aGlsZSAoaVZhcjEgIT0gaVZhcjMpOwogICAgcmV0dXJuIGlWYXIyOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+// transitionDuration @ 0xc9d5f28  (FUN_0c3a2658)
+
+int transitionDuration(uint param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar1 = func_0x0c9b8978();
+  iVar3 = *(int *)(iVar1 + 4);
+  if (iVar3 != iVar1) {
+    iVar2 = 0;
+    do {
+      if ((*(char *)(iVar3 + 0x91) == '\0') && (*(byte *)(iVar3 + 0x88) == param_1)) {
+        iVar2 = iVar2 + 1;
+      }
+      iVar3 = *(int *)(iVar3 + 4);
+    } while (iVar1 != iVar3);
+    return iVar2;
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,47 @@
-Ly8gRlVOXzBjMzU2NGNjIEAgMHhjMzU2NGNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMzNTY0Y2ModW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18xMSBbNV07CiAgCiAgc3dpdGNoKHBhcmFtXzEpIHsKICBjYXNlIDA6CiAgICB1UmFtMjAxMDhmZTEgPSAxOwogICAgdVJhbTIwMTA4ZmUwID0gMDsKICAgIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiNmY1NDApOwogICAgcmV0dXJuOwogIGNhc2UgMToKICAgIGF1U3RhY2tfMTFbMF0gPSAxOwogICAgcm9ja19jbGltYmluZyh1UmFtMjAxMDhmZGMsMixhdVN0YWNrXzExKTsKICAgIHVSYW0yMDEwOGZlMSA9IDA7CiAgICB1UmFtMjAxMDhmZTAgPSAwOwogICAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I2ZjVmMCk7CiAgICByZXR1cm47CiAgY2FzZSAyOgogICAgdVJhbTIwMTA4ZmUxID0gMDsKICAgIHVSYW0yMDEwOGZlMCA9IDA7CiAgICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjZmNjAwKTsKICAgIHJldHVybjsKICBjYXNlIDM6CiAgICBmdW5jXzB4MGMzNTcwNzAodVJhbTIwMTA4ZmRjKTsKICAgIHVSYW0yMDEwOGZlMSA9IDA7CiAgICB1UmFtMjAxMDhmZTAgPSAxOwogICAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I2ZjYxNCk7CiAgICByZXR1cm47CiAgY2FzZSA0OgogICAgZnVuY18weDBjMzU2ODQwKCk7CiAgICB1UmFtMjAxMDhmZTEgPSAxOwogICAgdVJhbTIwMTA4ZmUwID0gMDsKICAgIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiNmY2MzgpOwogICAgcmV0dXJuOwogIGNhc2UgNToKICAgIGZ1bmNfMHgwYzM1NzExNCh1UmFtMjAxMDhmZGMpOwogICAgdVJhbTIwMTA4ZmUxID0gMDsKICAgIHVSYW0yMDEwOGZlMCA9IDE7CiAgICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjZmNjI0KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c3564cc @ 0xc3564cc  (FUN_0c3a2658)
+
+void FUN_0c3564cc(undefined4 param_1)
+
+{
+  undefined1 auStack_11 [5];
+  
+  switch(param_1) {
+  case 0:
+    uRam20108fe1 = 1;
+    uRam20108fe0 = 0;
+    func_0x0c130d20(6,0x2cb6f540);
+    return;
+  case 1:
+    auStack_11[0] = 1;
+    rock_climbing(uRam20108fdc,2,auStack_11);
+    uRam20108fe1 = 0;
+    uRam20108fe0 = 0;
+    func_0x0c130d20(6,0x2cb6f5f0);
+    return;
+  case 2:
+    uRam20108fe1 = 0;
+    uRam20108fe0 = 0;
+    func_0x0c130d20(6,0x2cb6f600);
+    return;
+  case 3:
+    func_0x0c357070(uRam20108fdc);
+    uRam20108fe1 = 0;
+    uRam20108fe0 = 1;
+    func_0x0c130d20(6,0x2cb6f614);
+    return;
+  case 4:
+    func_0x0c356840();
+    uRam20108fe1 = 1;
+    uRam20108fe0 = 0;
+    func_0x0c130d20(6,0x2cb6f638);
+    return;
+  case 5:
+    func_0x0c357114(uRam20108fdc);
+    uRam20108fe1 = 0;
+    uRam20108fe0 = 1;
+    func_0x0c130d20(6,0x2cb6f624);
+  }
+  return;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gbWlmaW5kX21lc2dfaW5pdCBAIDB4YzY2NTgzMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWlmaW5kX21lc2dfaW5pdCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzRjODk4MCgweDIwMTI3ZTk4LDAsMHgxNGMpOwogICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDB4Y2UpID0gMjsKICAqKHVuZGVmaW5lZDIgKikoaVZhcjEgKyAweDE4KSA9IDB4MWZmOwogICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDB4MWEpID0gMTsKICAqKHVuZGVmaW5lZDIgKikoaVZhcjEgKyAweDU0KSA9IDB4MWZmOwogICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDB4NTYpID0gMTsKICAqKHVuZGVmaW5lZDIgKikoaVZhcjEgKyAweDkwKSA9IDB4MWZmOwogICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDB4OTIpID0gMTsKICAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyAweDE0OSkgPSAweGZmOwogIGZ1bmNfMHgwYzY2YjRjOCgyLDB4MmNkNTAxYTgpOwogIHJldHVybjsKfQoKCg==
+// mifind_mesg_init @ 0xc665830  (FUN_0c3a2658)
+
+void mifind_mesg_init(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8980(0x20127e98,0,0x14c);
+  *(undefined1 *)(iVar1 + 0xce) = 2;
+  *(undefined2 *)(iVar1 + 0x18) = 0x1ff;
+  *(undefined1 *)(iVar1 + 0x1a) = 1;
+  *(undefined2 *)(iVar1 + 0x54) = 0x1ff;
+  *(undefined1 *)(iVar1 + 0x56) = 1;
+  *(undefined2 *)(iVar1 + 0x90) = 0x1ff;
+  *(undefined1 *)(iVar1 + 0x92) = 1;
+  *(undefined1 *)(iVar1 + 0x149) = 0xff;
+  func_0x0c66b4c8(2,0x2cd501a8);
+  return;
+}
+
+

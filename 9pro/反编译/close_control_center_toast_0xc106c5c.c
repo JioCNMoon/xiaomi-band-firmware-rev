@@ -1,1 +1,10 @@
-Ly8gY2xvc2VfY29udHJvbF9jZW50ZXJfdG9hc3QgQCAweGMxMDZjNWMgICh0aHVtYikKCnZvaWQgY2xvc2VfY29udHJvbF9jZW50ZXJfdG9hc3QodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIEZVTl8wYzEwNmI0OChwYXJhbV8xLDIsMHgyYzY0YWU1Zik7CiAgcmV0dXJuOwp9CgoK
+// close_control_center_toast @ 0xc106c5c  (thumb)
+
+void close_control_center_toast(undefined4 param_1)
+
+{
+  FUN_0c106b48(param_1,2,0x2c64ae5f);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gd2hpbGUgQCAweGMzM2VhNDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdoaWxlKHZvaWQpCgp7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I2ODFlYywweDJjZDA3OWU0LDB4MzI1KTsKICByZXR1cm47Cn0KCgo=
+// while @ 0xc33ea48  (FUN_0c3a2658)
+
+void while(void)
+
+{
+  func_0x0c130d20(6,0x2cb681ec,0x2cd079e4,0x325);
+  return;
+}
+
+

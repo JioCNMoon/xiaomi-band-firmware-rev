@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMzI0MDk0ICAodGh1bWIpCgp1aW50IEZVTl8wYzMyNDA5NCh1aW50IHBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIAogIHVWYXIxID0gdVJhbTIwMGQ1MmU0OwogIHVWYXIyID0gcGFyYW1fMSAmIDE7CiAgaWYgKChwYXJhbV8xICYgMSkgIT0gMCkgewogICAgZm9yICg7ICh1VmFyMiA9IHVWYXIxLCB1VmFyMSAhPSAwICYmICgqKHVzaG9ydCAqKSh1VmFyMSArIDB4MTQpICE9IHBhcmFtXzEpKTsKICAgICAgICB1VmFyMSA9ICoodWludCAqKSh1VmFyMSAtIDgpKSB7CiAgICB9CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+//  @ 0xc324094  (thumb)
+
+uint FUN_0c324094(uint param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  uVar1 = uRam200d52e4;
+  uVar2 = param_1 & 1;
+  if ((param_1 & 1) != 0) {
+    for (; (uVar2 = uVar1, uVar1 != 0 && (*(ushort *)(uVar1 + 0x14) != param_1));
+        uVar1 = *(uint *)(uVar1 - 8)) {
+    }
+  }
+  return uVar2;
+}
+
+

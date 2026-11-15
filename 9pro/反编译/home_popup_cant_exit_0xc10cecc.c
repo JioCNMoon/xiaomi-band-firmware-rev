@@ -1,1 +1,10 @@
-Ly8gaG9tZV9wb3B1cF9jYW50X2V4aXQgQCAweGMxMGNlY2MgICh0aHVtYikKCnZvaWQgaG9tZV9wb3B1cF9jYW50X2V4aXQodm9pZCkKCnsKICBwdVJhbTIwMGJjMWU4ID0gJlVOS18wYzE5M2JhMTsKICByZXR1cm47Cn0KCgo=
+// home_popup_cant_exit @ 0xc10cecc  (thumb)
+
+void home_popup_cant_exit(void)
+
+{
+  puRam200bc1e8 = &UNK_0c193ba1;
+  return;
+}
+
+

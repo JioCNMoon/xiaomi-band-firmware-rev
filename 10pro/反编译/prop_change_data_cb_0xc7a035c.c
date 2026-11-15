@@ -1,1 +1,14 @@
-Ly8gcHJvcF9jaGFuZ2VfZGF0YV9jYiBAIDB4YzdhMDM1YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcHJvcF9jaGFuZ2VfZGF0YV9jYih2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpZiAoKCooaW50ICopKGlSYW0yMDEwMzE3NCArIDB4MWMpICE9IDApICYmIChpVmFyMSA9IGZ1bmNfMHgwYzc5ZjM0OCgpLCBpVmFyMSAhPSAwKSkgewogICAgKih1bmRlZmluZWQ0ICopKGlSYW0yMDEwMzE3NCArIDB4MWMpID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// prop_change_data_cb @ 0xc7a035c  (FUN_0c3a2658)
+
+void prop_change_data_cb(void)
+
+{
+  int iVar1;
+  
+  if ((*(int *)(iRam20103174 + 0x1c) != 0) && (iVar1 = func_0x0c79f348(), iVar1 != 0)) {
+    *(undefined4 *)(iRam20103174 + 0x1c) = 0;
+  }
+  return;
+}
+
+

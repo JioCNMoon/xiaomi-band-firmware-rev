@@ -1,1 +1,25 @@
-Ly8gYnRzX2NhbmNlbF9ib25kIEAgMHhjMjA5ZDZjICAodGh1bWIpCgppbnQgYnRzX2NhbmNlbF9ib25kKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBzaG9ydCBzVmFyMzsKICAKICBpVmFyMiA9IDA7CiAgc1ZhcjMgPSAwOwogIGRvIHsKICAgIGlWYXIxID0gYnRzX3JlbW92ZV9ib25kKChpbnQpKHNob3J0KWlWYXIyKTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIGlmIChzUmFtMjAwY2E3ODggPT0gc1ZhcjMpIHsKICAgICAgICByZXR1cm4gKGludCkoc2hvcnQpaVZhcjI7CiAgICAgIH0KICAgICAgc1ZhcjMgPSBzVmFyMyArIDE7CiAgICB9CiAgICBpVmFyMiA9IGlWYXIyICsgMTsKICB9IHdoaWxlIChpVmFyMiAhPSA3KTsKICByZXR1cm4gMDsKfQoKCg==
+// bts_cancel_bond @ 0xc209d6c  (thumb)
+
+int bts_cancel_bond(void)
+
+{
+  int iVar1;
+  int iVar2;
+  short sVar3;
+  
+  iVar2 = 0;
+  sVar3 = 0;
+  do {
+    iVar1 = bts_remove_bond((int)(short)iVar2);
+    if (iVar1 != 0) {
+      if (sRam200ca788 == sVar3) {
+        return (int)(short)iVar2;
+      }
+      sVar3 = sVar3 + 1;
+    }
+    iVar2 = iVar2 + 1;
+  } while (iVar2 != 7);
+  return 0;
+}
+
+

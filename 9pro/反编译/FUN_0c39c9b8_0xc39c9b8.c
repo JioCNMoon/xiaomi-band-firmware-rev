@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzljOWI4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM5YzliOChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVTdGFja18yODsKICBpbnQgaVN0YWNrXzI0OwogIHVuZGVmaW5lZDEgKnB1U3RhY2tfMTg7CiAgCiAgcHVTdGFja18xOCA9ICh1bmRlZmluZWQxICopJnVTdGFja18yODsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjUwKSA9IDA7CiAgdVN0YWNrXzI4ID0gMHgyYzc0NWNkYzsKICBpU3RhY2tfMjQgPSBwYXJhbV8xOwogIGZ1bmNfMHgwYzNhMDljOCgqKGludCAqKShwYXJhbV8xICsgNCkgKyA0LCZ1U3RhY2tfMjgpOwogIGZ1bmNfMHgwYzM3ZGU2OCgmdVN0YWNrXzI4KTsKICBGVU5fMGMzOTc1NTgocGFyYW1fMSk7CiAgcmV0dXJuICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNTApOwp9CgoK
+//  @ 0xc39c9b8  (thumb)
+
+undefined4 FUN_0c39c9b8(int param_1)
+
+{
+  undefined4 uStack_28;
+  int iStack_24;
+  undefined1 *puStack_18;
+  
+  puStack_18 = (undefined1 *)&uStack_28;
+  *(undefined4 *)(param_1 + 0x250) = 0;
+  uStack_28 = 0x2c745cdc;
+  iStack_24 = param_1;
+  func_0x0c3a09c8(*(int *)(param_1 + 4) + 4,&uStack_28);
+  func_0x0c37de68(&uStack_28);
+  FUN_0c397558(param_1);
+  return *(undefined4 *)(param_1 + 0x250);
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gcGFzc3dvcmRfbW9kZSBAIDB4YzNiNDA2YyAgKHRodW1iKQoKdW5kZWZpbmVkNCBwYXNzd29yZF9tb2RlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBzY3JvbGxfc25hcF94KCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHgyNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// password_mode @ 0xc3b406c  (thumb)
+
+undefined4 password_mode(undefined4 param_1)
+
+{
+  scroll_snap_x();
+  func_0x0c4908d4(param_1,0x24);
+  return param_1;
+}
+
+

@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjNGZmNjVlICAodGh1bWIpCgp2b2lkIEZVTl8wYzRmZjY1ZShieXRlICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgYnl0ZSBiVmFyMzsKICB1aW50IHVWYXI0OwogIGludCBpVmFyNTsKICBpbnQgaVZhcjY7CiAgYnl0ZSAqcGJWYXI3OwogIHVuZGVmaW5lZDggdVZhcjg7CiAgCiAgdVZhcjggPSBGVU5fMGM0ZmY2NDAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzMgKyAocGFyYW1fNCArIDB4M2ZmZmZmZmYpICogNCkpOwogIHVWYXIyID0gKHVpbnQpKCh1bG9uZ2xvbmcpdVZhcjggPj4gMHgyMCk7CiAgdVZhcjQgPSAwOwogIGlWYXI2ID0gMDsKICBwYlZhcjcgPSBwYXJhbV8xICsgKChpbnQpdVZhcjggKyB1VmFyMiArIHBhcmFtXzQgKiAweDIwICsgLTB4MjEpIC8gdVZhcjI7CiAgd2hpbGUgKHBiVmFyNyAhPSBwYXJhbV8xKSB7CiAgICBpVmFyNSA9IGlWYXI2ICogNDsKICAgIHVWYXIxID0gdVZhcjQgJiAweGZmOwogICAgdVZhcjQgPSB1VmFyNCArIHVWYXIyOwogICAgYlZhcjMgPSAoYnl0ZSkoKih1aW50ICopKHBhcmFtXzMgKyBpVmFyNiAqIDQpID4+IHVWYXIxKTsKICAgIGlmICgoMHgxZiA8IHVWYXI0KSAmJiAoaVZhcjYgPSBpVmFyNiArIDEsIGlWYXI2IDwgcGFyYW1fNCkpIHsKICAgICAgdVZhcjQgPSB1VmFyNCAtIDB4MjA7CiAgICAgIGJWYXIzID0gYlZhcjMgfCAoYnl0ZSkoKihpbnQgKikoaVZhcjUgKyBwYXJhbV8zICsgNCkgPDwgKHVWYXIyIC0gdVZhcjQgJiAweGZmKSk7CiAgICB9CiAgICBwYlZhcjcgPSBwYlZhcjcgKyAtMTsKICAgICpwYlZhcjcgPSBiVmFyMyAmIChjaGFyKSgxIDw8ICh1VmFyMiAmIDB4ZmYpKSAtIDFVOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4ff65e  (thumb)
+
+void FUN_0c4ff65e(byte *param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  byte bVar3;
+  uint uVar4;
+  int iVar5;
+  int iVar6;
+  byte *pbVar7;
+  undefined8 uVar8;
+  
+  uVar8 = FUN_0c4ff640(*(undefined4 *)(param_3 + (param_4 + 0x3fffffff) * 4));
+  uVar2 = (uint)((ulonglong)uVar8 >> 0x20);
+  uVar4 = 0;
+  iVar6 = 0;
+  pbVar7 = param_1 + ((int)uVar8 + uVar2 + param_4 * 0x20 + -0x21) / uVar2;
+  while (pbVar7 != param_1) {
+    iVar5 = iVar6 * 4;
+    uVar1 = uVar4 & 0xff;
+    uVar4 = uVar4 + uVar2;
+    bVar3 = (byte)(*(uint *)(param_3 + iVar6 * 4) >> uVar1);
+    if ((0x1f < uVar4) && (iVar6 = iVar6 + 1, iVar6 < param_4)) {
+      uVar4 = uVar4 - 0x20;
+      bVar3 = bVar3 | (byte)(*(int *)(iVar5 + param_3 + 4) << (uVar2 - uVar4 & 0xff));
+    }
+    pbVar7 = pbVar7 + -1;
+    *pbVar7 = bVar3 & (char)(1 << (uVar2 & 0xff)) - 1U;
+  }
+  return;
+}
+
+

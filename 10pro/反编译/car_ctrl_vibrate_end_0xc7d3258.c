@@ -1,1 +1,10 @@
-Ly8gY2FyX2N0cmxfdmlicmF0ZV9lbmQgQCAweGM3ZDMyNTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNhcl9jdHJsX3ZpYnJhdGVfZW5kKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGM3YTI4OTgocGFyYW1fMSwweDJjZGE0MGJjKTsKICByZXR1cm47Cn0KCgo=
+// car_ctrl_vibrate_end @ 0xc7d3258  (FUN_0c3a2658)
+
+void car_ctrl_vibrate_end(undefined4 param_1)
+
+{
+  FUN_0c7a2898(param_1,0x2cda40bc);
+  return;
+}
+
+

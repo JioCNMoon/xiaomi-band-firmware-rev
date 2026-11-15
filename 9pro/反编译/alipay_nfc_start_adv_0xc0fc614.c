@@ -1,1 +1,22 @@
-Ly8gYWxpcGF5X25mY19zdGFydF9hZHYgQCAweGMwZmM2MTQgICh0aHVtYikKCnZvaWQgYWxpcGF5X25mY19zdGFydF9hZHYoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4MTApOwogICAgaVZhcjEgPSBmdW5jXzB4MGM0NzY5NGUoaVZhcjIsMSk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoaVZhcjIgPT0gMHgxMTIpIGJyZWFrOwogICAgZ2V0X2JpbmRfc3RhdGVfY2IocGFyYW1fMSk7CiAgfQogIGdldF9iaW5kX3N0YXRlX2NiKHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// alipay_nfc_start_adv @ 0xc0fc614  (thumb)
+
+void alipay_nfc_start_adv(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  while( true ) {
+    iVar2 = *(int *)(param_1 + 0x10);
+    iVar1 = func_0x0c47694e(iVar2,1);
+    if (iVar1 != 0) {
+      return;
+    }
+    if (iVar2 == 0x112) break;
+    get_bind_state_cb(param_1);
+  }
+  get_bind_state_cb(param_1);
+  return;
+}
+
+

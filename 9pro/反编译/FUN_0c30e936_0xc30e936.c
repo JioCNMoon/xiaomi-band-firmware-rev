@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzBlOTM2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMwZTkzNihpbnQgKnBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gKnBhcmFtXzE7CiAgd2hpbGUgKGlWYXIyICE9IDApIHsKICAgIHBpVmFyMSA9IChpbnQgKikoaVZhcjIgKyAtOCk7CiAgICBpVmFyMiA9ICpwaVZhcjE7CiAgICBmdW5jXzB4MGMwNzA3OTAocGlWYXIxKTsKICB9CiAgKnBhcmFtXzEgPSAwOwogIHBhcmFtXzFbMV0gPSAwOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc30e936  (thumb)
+
+void FUN_0c30e936(int *param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  iVar2 = *param_1;
+  while (iVar2 != 0) {
+    piVar1 = (int *)(iVar2 + -8);
+    iVar2 = *piVar1;
+    func_0x0c070790(piVar1);
+  }
+  *param_1 = 0;
+  param_1[1] = 0;
+  return;
+}
+
+

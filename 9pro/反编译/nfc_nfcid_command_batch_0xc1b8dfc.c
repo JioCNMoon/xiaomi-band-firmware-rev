@@ -1,1 +1,9 @@
-Ly8gbmZjX25mY2lkX2NvbW1hbmRfYmF0Y2ggQCAweGMxYjhkZmMgICh0aHVtYikKCnVuZGVmaW5lZDQgbmZjX25mY2lkX2NvbW1hbmRfYmF0Y2godm9pZCkKCnsKICByZXR1cm4gMHgyYzY3YzdkMDsKfQoKCg==
+// nfc_nfcid_command_batch @ 0xc1b8dfc  (thumb)
+
+undefined4 nfc_nfcid_command_batch(void)
+
+{
+  return 0x2c67c7d0;
+}
+
+

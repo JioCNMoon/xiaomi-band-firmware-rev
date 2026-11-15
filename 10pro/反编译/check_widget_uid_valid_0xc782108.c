@@ -1,1 +1,10 @@
-Ly8gY2hlY2tfd2lkZ2V0X3VpZF92YWxpZCBAIDB4Yzc4MjEwOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY2hlY2tfd2lkZ2V0X3VpZF92YWxpZCh2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNjODQ2NjQsMHgyY2RhMGJmOCwweGIwKTsKICByZXR1cm47Cn0KCgo=
+// check_widget_uid_valid @ 0xc782108  (FUN_0c3a2658)
+
+void check_widget_uid_valid(void)
+
+{
+  func_0x0c130d20(6,0x2cc84664,0x2cda0bf8,0xb0);
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gdXBkYXRlX2Jsb29kX3ByZXNzdXJlX2J5X3VuaXQgQCAweGMzOGZiODAgICh0aHVtYikKCmludCB1cGRhdGVfYmxvb2RfcHJlc3N1cmVfYnlfdW5pdCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMDY2N2E0KHBhcmFtXzEsMHgyNSk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGlWYXIxID0gMTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// update_blood_pressure_by_unit @ 0xc38fb80  (thumb)
+
+int update_blood_pressure_by_unit(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c0667a4(param_1,0x25);
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,31 @@
-Ly8gIEAgMHhjMzkyMGE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5MjBhOChpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNDg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNDQ7CiAgdW5kZWZpbmVkNCAqcHVTdGFja180MDsKICB1bmRlZmluZWQ0IHVTdGFja18zYzsKICB1bmRlZmluZWQ0IHVTdGFja18zODsKICB1bmRlZmluZWQ0IHVTdGFja18zNDsKICAKICB1U3RhY2tfMzggPSBwYXJhbV8zOwogIHVTdGFja18zNCA9IHBhcmFtXzQ7CiAgaVZhcjEgPSBhcHBseV90b3VjaHBhZF9nZXN0dXJlKHBhcmFtXzEgKyAweDEzLCZ1U3RhY2tfMzgpOwogIGlmICgoaVZhcjEgIT0gMCkgJiYKICAgICAoKGlSYW0yMDBiZjM4OCA9PSAwIHx8ICgtMSA8IChpbnQpKCh1aW50KSooYnl0ZSAqKShpUmFtMjAwYmYzODggKyAweDQxKSA8PCAweDFmKSkpKSkgewogICAgKihieXRlICopKHBhcmFtXzIgKyAweDE4KSA9ICooYnl0ZSAqKShwYXJhbV8yICsgMHgxOCkgfCA0OwogICAgRlVOXzBjMzkxZmU4KHBhcmFtXzEsJnVTdGFja18zOCk7CiAgICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDE0YykpKHBhcmFtXzEsJnVTdGFja18zOCk7CiAgICB1U3RhY2tfM2MgPSAwOwogICAgdVN0YWNrXzQ4ID0gMTsKICAgIHVTdGFja180NCA9IDA7CiAgICBwdVN0YWNrXzQwID0gJnVTdGFja18zODsKICAgICgqKihjb2RlICoqKShpVmFyMSArIDB4MTgpKShwYXJhbV8xLCZ1U3RhY2tfNDgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3920a8  (thumb)
+
+void FUN_0c3920a8(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 *puStack_40;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  
+  uStack_38 = param_3;
+  uStack_34 = param_4;
+  iVar1 = apply_touchpad_gesture(param_1 + 0x13,&uStack_38);
+  if ((iVar1 != 0) &&
+     ((iRam200bf388 == 0 || (-1 < (int)((uint)*(byte *)(iRam200bf388 + 0x41) << 0x1f))))) {
+    *(byte *)(param_2 + 0x18) = *(byte *)(param_2 + 0x18) | 4;
+    FUN_0c391fe8(param_1,&uStack_38);
+    (**(code **)(*param_1 + 0x14c))(param_1,&uStack_38);
+    uStack_3c = 0;
+    uStack_48 = 1;
+    uStack_44 = 0;
+    puStack_40 = &uStack_38;
+    (**(code **)(iVar1 + 0x18))(param_1,&uStack_48);
+  }
+  return;
+}
+
+

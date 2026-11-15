@@ -1,1 +1,10 @@
-Ly8gYXBwX2ludGVyY29ubmVjdGlvbl9jb25uZWN0IEAgMHhjMDU2NzA0ICAodGh1bWIpCgp2b2lkIGFwcF9pbnRlcmNvbm5lY3Rpb25fY29ubmVjdCh2b2lkKQoKewogIHd6cGdVUGRrb3ZBZURDdGwoKTsKICByZXR1cm47Cn0KCgo=
+// app_interconnection_connect @ 0xc056704  (thumb)
+
+void app_interconnection_connect(void)
+
+{
+  wzpgUPdkovAeDCtl();
+  return;
+}
+
+

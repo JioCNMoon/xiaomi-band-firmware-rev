@@ -1,1 +1,10 @@
-Ly8gYmdfZ3JhZF9zdG9wIEAgMHhjN2RjYzc4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiZ19ncmFkX3N0b3Aodm9pZCkKCnsKICBmdW5jXzB4MGMxMzhmZjgoKTsKICByZXR1cm47Cn0KCgo=
+// bg_grad_stop @ 0xc7dcc78  (FUN_0c3a2658)
+
+void bg_grad_stop(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

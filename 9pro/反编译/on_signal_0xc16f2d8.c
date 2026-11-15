@@ -1,1 +1,48 @@
-Ly8gb25fc2lnbmFsIEAgMHhjMTZmMmQ4ICAodGh1bWIpCgp1bmRlZmluZWQ4IG9uX3NpZ25hbChpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1aW50IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I1OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I3OwogIGludCB1bmFmZl9yODsKICBpbnQgdW5hZmZfcjk7CiAgYm9vbCBiVmFyNDsKICB1aW50IHVTdGFjazAwMDAwMDAwOwogIGludCBpU3RhY2swMDAwMDAwNDsKICBpbnQgKnBpU3RhY2swMDAwMDAwODsKICB1aW50IHVTdGFjazAwMDAwMDBjOwogIAogIHdoaWxlKCB0cnVlICkgewogICAgdVN0YWNrMDAwMDAwMGMgPSB1bmFmZl9yNVsxXTsKICAgIGlmICgweGZmZmZmZmY0IDwgdVN0YWNrMDAwMDAwMGMpIHsKICAgICAgKnBhcmFtXzEgPSAqcGFyYW1fMSArIDE7CiAgICB9CiAgICB1U3RhY2swMDAwMDAwMCA9IHVuYWZmX3I0OwogICAgaVN0YWNrMDAwMDAwMDQgPSB1bmFmZl9yOTsKICAgIHBpU3RhY2swMDAwMDAwOCA9IHBhcmFtXzE7CiAgICBpVmFyMSA9IHZlcnNpb25fY2xpY2tfY2IoKTsKICAgIHVWYXIyID0gKnVuYWZmX3I3OwogICAgdVZhcjMgPSB1bmFmZl9yN1sxXTsKICAgIGJWYXI0ID0gMHhmZmZmZmZmZSA8IHVuYWZmX3I0OwogICAgdW5hZmZfcjQgPSB1bmFmZl9yNCArIDE7CiAgICB1bmFmZl9yOSA9IHVuYWZmX3I5ICsgKHVpbnQpYlZhcjQ7CiAgICBpZiAoaVZhcjEgPCAwKSBicmVhazsKICAgIGlmICh1bmFmZl9yOCA8PSAoaW50KXVuYWZmX3I0KSBnb3RvIExBQl8wYzE2ZjMxMjsKICAgIHVuYWZmX3I1ID0gdW5hZmZfcjUgKyAyOwogICAgcGFyYW1fMSA9IChpbnQgKikqdW5hZmZfcjU7CiAgICAqdW5hZmZfcjcgPSB1VmFyMjsKICAgIHVuYWZmX3I3WzFdID0gdVZhcjM7CiAgfQogIEZVTl8wYzE0YzBkMCgpOwogIHVWYXIyID0gMDsKICB1VmFyMyA9IDY7CkxBQl8wYzE2ZjMxMjoKICByZXR1cm4gQ09OQ0FUNDQodVZhcjMsdVZhcjIpOwp9CgoK
+// on_signal @ 0xc16f2d8  (thumb)
+
+undefined8 on_signal(int *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  uint unaff_r4;
+  undefined4 *unaff_r5;
+  undefined4 *unaff_r7;
+  int unaff_r8;
+  int unaff_r9;
+  bool bVar4;
+  uint uStack00000000;
+  int iStack00000004;
+  int *piStack00000008;
+  uint uStack0000000c;
+  
+  while( true ) {
+    uStack0000000c = unaff_r5[1];
+    if (0xfffffff4 < uStack0000000c) {
+      *param_1 = *param_1 + 1;
+    }
+    uStack00000000 = unaff_r4;
+    iStack00000004 = unaff_r9;
+    piStack00000008 = param_1;
+    iVar1 = version_click_cb();
+    uVar2 = *unaff_r7;
+    uVar3 = unaff_r7[1];
+    bVar4 = 0xfffffffe < unaff_r4;
+    unaff_r4 = unaff_r4 + 1;
+    unaff_r9 = unaff_r9 + (uint)bVar4;
+    if (iVar1 < 0) break;
+    if (unaff_r8 <= (int)unaff_r4) goto LAB_0c16f312;
+    unaff_r5 = unaff_r5 + 2;
+    param_1 = (int *)*unaff_r5;
+    *unaff_r7 = uVar2;
+    unaff_r7[1] = uVar3;
+  }
+  FUN_0c14c0d0();
+  uVar2 = 0;
+  uVar3 = 6;
+LAB_0c16f312:
+  return CONCAT44(uVar3,uVar2);
+}
+
+

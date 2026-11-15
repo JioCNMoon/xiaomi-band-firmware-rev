@@ -1,1 +1,15 @@
-Ly8gcG11X2V4dGVybmFsX2NyeXN0YWxfY2FsaWIgQCAweGMyZmFjODggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBtdV9leHRlcm5hbF9jcnlzdGFsX2NhbGliKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgdW5kZWZpbmVkMiB1U3RhY2tfYzsKICAKICB1U3RhY2tfMTAgPSAqcGFyYW1fMTsKICB1U3RhY2tfYyA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMSk7CiAgZnVuY18weDBjMmY0ZTZjKCZ1U3RhY2tfMTAsKGludClwYXJhbV8xICsgMHhlNywqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8xICsgMHhmNykpOwogIHJldHVybjsKfQoKCg==
+// pmu_external_crystal_calib @ 0xc2fac88  (FUN_0c3a2658)
+
+void pmu_external_crystal_calib(undefined4 *param_1)
+
+{
+  undefined4 uStack_10;
+  undefined2 uStack_c;
+  
+  uStack_10 = *param_1;
+  uStack_c = *(undefined2 *)(param_1 + 1);
+  func_0x0c2f4e6c(&uStack_10,(int)param_1 + 0xe7,*(undefined1 *)((int)param_1 + 0xf7));
+  return;
+}
+
+

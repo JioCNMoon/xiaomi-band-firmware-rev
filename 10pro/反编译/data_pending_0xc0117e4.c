@@ -1,1 +1,32 @@
-Ly8gZGF0YV9wZW5kaW5nIEAgMHhjMDExN2U0ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDExODVjKSAqLwoKdW5kZWZpbmVkNCAqCmRhdGFfcGVuZGluZyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopCiAgICAgICAgICAgKCpwY1JhbTIwMGUwZGE4KSgxLDB4MTdkOCxwYXJhbV8zLHBjUmFtMjAwZTBkYTgscGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMscGFyYW1fNCk7CiAgaWYgKHB1VmFyMSAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgdVZhcjIgPSBmdW5jXzB4MGMwMTU1YzAoKTsKICAgIHB1VmFyMVsweDVmNF0gPSB1VmFyMjsKICAgIGlWYXIzID0gKGludCljUmFtMmNkNTQ4OWM7CiAgICAqcHVWYXIxID0gMDsKICAgIHB1VmFyMVsweDFlMl0gPSAwOwogICAgZnVuY18weDBjMDI5NWM0KDQsMHgyMDBhMDlmYSwweDIwMGEwYTJkLGlWYXIzLDB4MjAwYTA5ZmEsMCxwdVZhcjEpOwogICAgZnVuY18weDBjMDI5M2NjKHB1VmFyMSArIDB4NWVhLDUwMCk7CiAgICBmdW5jXzB4MGMwMjkzY2MocHVWYXIxICsgMHg1ZWIsMHgzMik7CiAgICBmdW5jXzB4MGMwMjk1YzQoNCwweDIwMGEwOWZhLDB4MjAwYTBhNjQsaVZhcjMsMHgyMDBhMDlmYSwxLDEpOwogICAgcHVWYXIxWzB4MWFdID0gMDsKICAgIHB1VmFyMVsweDFiXSA9IDA7CiAgICBGVU5fMGMwMTE2YjAocHVWYXIxKTsKICB9CiAgcmV0dXJuIHB1VmFyMTsKfQoKCg==
+// data_pending @ 0xc0117e4  (FUN_0c3a2658)
+
+/* WARNING: Removing unreachable block (ram,0x0c01185c) */
+
+undefined4 *
+data_pending(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  int iVar3;
+  
+  puVar1 = (undefined4 *)
+           (*pcRam200e0da8)(1,0x17d8,param_3,pcRam200e0da8,param_1,param_2,param_3,param_4);
+  if (puVar1 != (undefined4 *)0x0) {
+    uVar2 = func_0x0c0155c0();
+    puVar1[0x5f4] = uVar2;
+    iVar3 = (int)cRam2cd5489c;
+    *puVar1 = 0;
+    puVar1[0x1e2] = 0;
+    func_0x0c0295c4(4,0x200a09fa,0x200a0a2d,iVar3,0x200a09fa,0,puVar1);
+    func_0x0c0293cc(puVar1 + 0x5ea,500);
+    func_0x0c0293cc(puVar1 + 0x5eb,0x32);
+    func_0x0c0295c4(4,0x200a09fa,0x200a0a64,iVar3,0x200a09fa,1,1);
+    puVar1[0x1a] = 0;
+    puVar1[0x1b] = 0;
+    FUN_0c0116b0(puVar1);
+  }
+  return puVar1;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gcGFyc2luZ19wcm90b2J1ZiBAIDB4YzExNTFkMCAgKHRodW1iKQoKdm9pZCBwYXJzaW5nX3Byb3RvYnVmKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// parsing_protobuf @ 0xc1151d0  (thumb)
+
+void parsing_protobuf(void)
+
+{
+  return;
+}
+
+

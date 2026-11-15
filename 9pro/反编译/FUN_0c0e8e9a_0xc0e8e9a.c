@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMGU4ZTlhICAodGh1bWIpCgpib29sIEZVTl8wYzBlOGU5YShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgYnl0ZSBiVmFyMTsKICAKICBiVmFyMSA9ICooYnl0ZSAqKShwYXJhbV8zICogcGFyYW1fMSArIHBhcmFtXzQgKyAweDI1ZCk7CiAgcmV0dXJuIGJWYXIxID4+IDQgPT0gMiAmJiAoYlZhcjEgJiAweGYpID09IDB4ZjsKfQoKCg==
+//  @ 0xc0e8e9a  (thumb)
+
+bool FUN_0c0e8e9a(int param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  byte bVar1;
+  
+  bVar1 = *(byte *)(param_3 * param_1 + param_4 + 0x25d);
+  return bVar1 >> 4 == 2 && (bVar1 & 0xf) == 0xf;
+}
+
+

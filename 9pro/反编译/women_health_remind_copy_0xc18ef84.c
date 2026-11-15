@@ -1,1 +1,30 @@
-Ly8gd29tZW5faGVhbHRoX3JlbWluZF9jb3B5IEAgMHhjMThlZjg0ICAodGh1bWIpCgp2b2lkIHdvbWVuX2hlYWx0aF9yZW1pbmRfY29weShpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDEgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgYnl0ZSBiVmFyMTsKICBieXRlICpwYlZhcjI7CiAgCiAgKih1bmRlZmluZWQxICopKCooaW50ICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDEwOCkgKyA0KSA9IHBhcmFtXzM7CiAgKih1bmRlZmluZWQxICopKCooaW50ICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDEwOCkgKyA2KSA9IDI7CiAgKih1bmRlZmluZWQxICopKCooaW50ICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDEwOCkgKyA3KSA9IDQ7CiAgKih1bmRlZmluZWQxICopKCooaW50ICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDEwOCkgKyA4KSA9IDI7CiAgKih1bmRlZmluZWQyICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDgwKSA9IDE7CiAgKih1bmRlZmluZWQyICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDkwKSA9IDM7CiAgcGJWYXIyID0gKihieXRlICoqKSgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHhiMCk7CiAgKnBiVmFyMiA9ICpwYlZhcjIgJiAweGYwOwogIHBiVmFyMiA9ICooYnl0ZSAqKikoKGludClwYXJhbV8xICsgKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIDB4YjApOwogICpwYlZhcjIgPSAqcGJWYXIyICYgMHhmOwogIHBiVmFyMiA9ICooYnl0ZSAqKikoKGludClwYXJhbV8xICsgKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIDB4YjQpOwogICpwYlZhcjIgPSAqcGJWYXIyICYgMHhmMDsKICBwYlZhcjIgPSAqKGJ5dGUgKiopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweGI0KTsKICBiVmFyMSA9ICpwYlZhcjIgJiAweGY7CiAgKnBiVmFyMiA9IGJWYXIxOwogIHBpbGxhcl9yZWZyZXNoKCooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzEsOCxiVmFyMSwqcGFyYW1fMSxwYXJhbV80KTsKICBwaWxsYXJfcmVmcmVzaCgqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xLDkpOwogIHBpbGxhcl9yZWZyZXNoKCooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzEsMHhkKTsKICByZXR1cm47Cn0KCgo=
+// women_health_remind_copy @ 0xc18ef84  (thumb)
+
+void women_health_remind_copy(int *param_1,undefined4 param_2,undefined1 param_3,undefined4 param_4)
+
+{
+  byte bVar1;
+  byte *pbVar2;
+  
+  *(undefined1 *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 4) = param_3;
+  *(undefined1 *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 6) = 2;
+  *(undefined1 *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 7) = 4;
+  *(undefined1 *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 8) = 2;
+  *(undefined2 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x80) = 1;
+  *(undefined2 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x90) = 3;
+  pbVar2 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0);
+  *pbVar2 = *pbVar2 & 0xf0;
+  pbVar2 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0);
+  *pbVar2 = *pbVar2 & 0xf;
+  pbVar2 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb4);
+  *pbVar2 = *pbVar2 & 0xf0;
+  pbVar2 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb4);
+  bVar1 = *pbVar2 & 0xf;
+  *pbVar2 = bVar1;
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,8,bVar1,*param_1,param_4);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,9);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0xd);
+  return;
+}
+
+

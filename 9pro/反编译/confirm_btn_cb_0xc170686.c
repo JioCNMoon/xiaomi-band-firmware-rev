@@ -1,1 +1,37 @@
-Ly8gY29uZmlybV9idG5fY2IgQCAweGMxNzA2ODYgICh0aHVtYikKCnVuZGVmaW5lZDggY29uZmlybV9idG5fY2IodWludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LHVpbnQgcGFyYW1fNSkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgCiAgaWYgKHBhcmFtXzUgPCBwYXJhbV8yKSB7CiAgICB1VmFyMSA9IHBhcmFtXzE7CiAgICB1VmFyMyA9IHBhcmFtXzM7CiAgICBpZiAocGFyYW1fMiA8IDB4NDMzKSB7CiAgICAgIHVWYXIxID0gLXBhcmFtXzIgKyAweDQzMzsKICAgICAgdVZhcjIgPSAxIDw8ICh1VmFyMSAmIDB4ZmYpOwogICAgICB1VmFyNCA9IDEgPDwgKC1wYXJhbV8yICsgMHg0MTMgJiAweGZmKSB8IDFVID4+ICgweDIwIC0gdVZhcjEgJiAweGZmKTsKICAgICAgdVZhcjMgPSBwYXJhbV8xICsgKChpbnQpcGFyYW1fMyA+PiAweDFmKTsKICAgICAgdVZhcjUgPSB1VmFyMiA+PiAxIHwgdVZhcjQgPDwgMHgxZjsKICAgICAgdVZhcjEgPSB1VmFyMyArIHVWYXI1ICYgLXVWYXIyOwogICAgICB1VmFyMyA9IChwYXJhbV8zIC0gKHBhcmFtXzEgPCAodWludCktKChpbnQpcGFyYW1fMyA+PiAweDFmKSkpICsKICAgICAgICAgICAgICAodVZhcjQgPj4gMSkgKyAodWludClDQVJSWTQodVZhcjMsdVZhcjUpICYgLXVWYXI0IC0gKHVpbnQpKHVWYXIyICE9IDApOwogICAgfQogIH0KICBlbHNlIHsKICAgIHVWYXIzID0gcGFyYW1fMyAmIDB4ODAwMDAwMDA7CiAgICB1VmFyMSA9IDA7CiAgICBpZiAoKHBhcmFtXzIgPT0gcGFyYW1fNSkgJiYgKHBhcmFtXzMgIT0gMHhiZmUwMDAwMCB8fCBwYXJhbV8xICE9IDApKSB7CiAgICAgIHVWYXIxID0gMDsKICAgICAgdVZhcjMgPSB1VmFyMyB8IDB4M2ZmMDAwMDA7CiAgICB9CiAgfQogIHJldHVybiBDT05DQVQ0NCh1VmFyMyx1VmFyMSk7Cn0KCgo=
+// confirm_btn_cb @ 0xc170686  (thumb)
+
+undefined8 confirm_btn_cb(uint param_1,uint param_2,uint param_3,undefined4 param_4,uint param_5)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  
+  if (param_5 < param_2) {
+    uVar1 = param_1;
+    uVar3 = param_3;
+    if (param_2 < 0x433) {
+      uVar1 = -param_2 + 0x433;
+      uVar2 = 1 << (uVar1 & 0xff);
+      uVar4 = 1 << (-param_2 + 0x413 & 0xff) | 1U >> (0x20 - uVar1 & 0xff);
+      uVar3 = param_1 + ((int)param_3 >> 0x1f);
+      uVar5 = uVar2 >> 1 | uVar4 << 0x1f;
+      uVar1 = uVar3 + uVar5 & -uVar2;
+      uVar3 = (param_3 - (param_1 < (uint)-((int)param_3 >> 0x1f))) +
+              (uVar4 >> 1) + (uint)CARRY4(uVar3,uVar5) & -uVar4 - (uint)(uVar2 != 0);
+    }
+  }
+  else {
+    uVar3 = param_3 & 0x80000000;
+    uVar1 = 0;
+    if ((param_2 == param_5) && (param_3 != 0xbfe00000 || param_1 != 0)) {
+      uVar1 = 0;
+      uVar3 = uVar3 | 0x3ff00000;
+    }
+  }
+  return CONCAT44(uVar3,uVar1);
+}
+
+

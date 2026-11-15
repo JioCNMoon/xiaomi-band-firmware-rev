@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjE3ZGY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxN2RmNChpbnQgKnBhcmFtXzEpCgp7CiAgaWYgKCpwYXJhbV8xICE9IDApIHsKICAgIGZ1bmNfMHgwYzFjMDZhMCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc217df4  (thumb)
+
+void FUN_0c217df4(int *param_1)
+
+{
+  if (*param_1 != 0) {
+    func_0x0c1c06a0();
+  }
+  return;
+}
+
+

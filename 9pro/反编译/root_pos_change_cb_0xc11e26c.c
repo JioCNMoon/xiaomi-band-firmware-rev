@@ -1,1 +1,9 @@
-Ly8gcm9vdF9wb3NfY2hhbmdlX2NiIEAgMHhjMTFlMjZjICAodGh1bWIpCgp2b2lkIHJvb3RfcG9zX2NoYW5nZV9jYih2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// root_pos_change_cb @ 0xc11e26c  (thumb)
+
+void root_pos_change_cb(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,27 @@
-Ly8gIEAgMHhjMWIwY2M0ICAodGh1bWIpCgppbnQgRlVOXzBjMWIwY2M0KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIGludCBpVmFyNDsKICB1aW50IHVWYXI1OwogIAogIGlWYXIxID0gZnVuY18weDBjMTg3OGE4KCk7CiAgaVZhcjIgPSBmdW5jXzB4MGMwNmI0NzAoMCk7CiAgdVZhcjMgPSBmdW5jXzB4MGMxODEzNDQoKTsKICBpVmFyNCA9IGZ1bmNfMHgwYzE4MTM1Yyh1VmFyMyw5KTsKICB1VmFyMyA9IGZ1bmNfMHgwYzE4MTM0NCgpOwogIHVWYXI1ID0gZnVuY18weDBjMTgxMzVjKHVWYXIzLDgpOwogIGlmICgodVZhcjUgPCAodWludCkoaVZhcjIgLSBpVmFyMSkpIHx8ICgoaVZhcjIgLSBpVmFyMSkgKyAweGUxMFUgPD0gdVZhcjUpKSB7CiAgICBpVmFyNCA9IDA7CiAgfQogIGVsc2UgaWYgKGlWYXI0ICE9IDApIHsKICAgIGlWYXI0ID0gMTsKICB9CiAgcmV0dXJuIGlWYXI0Owp9CgoK
+//  @ 0xc1b0cc4  (thumb)
+
+int FUN_0c1b0cc4(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  uint uVar5;
+  
+  iVar1 = func_0x0c1878a8();
+  iVar2 = func_0x0c06b470(0);
+  uVar3 = func_0x0c181344();
+  iVar4 = func_0x0c18135c(uVar3,9);
+  uVar3 = func_0x0c181344();
+  uVar5 = func_0x0c18135c(uVar3,8);
+  if ((uVar5 < (uint)(iVar2 - iVar1)) || ((iVar2 - iVar1) + 0xe10U <= uVar5)) {
+    iVar4 = 0;
+  }
+  else if (iVar4 != 0) {
+    iVar4 = 1;
+  }
+  return iVar4;
+}
+
+

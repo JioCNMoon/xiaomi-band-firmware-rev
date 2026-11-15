@@ -1,1 +1,10 @@
-Ly8gZ2F0dGNfY29ubl9zdGF0ZV9jYWxsYmFjayBAIDB4YzA1M2U1YSAgKHRodW1iKQoKdm9pZCBnYXR0Y19jb25uX3N0YXRlX2NhbGxiYWNrKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZ2F0dF9jbWRfcHJvY2VzcyhwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// gattc_conn_state_callback @ 0xc053e5a  (thumb)
+
+void gattc_conn_state_callback(undefined4 param_1,undefined4 param_2)
+
+{
+  gatt_cmd_process(param_2);
+  return;
+}
+
+

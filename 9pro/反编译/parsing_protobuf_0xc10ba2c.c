@@ -1,1 +1,14 @@
-Ly8gcGFyc2luZ19wcm90b2J1ZiBAIDB4YzEwYmEyYyAgKHRodW1iKQoKdm9pZCBwYXJzaW5nX3Byb3RvYnVmKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgZHJhd191cGRhdGFfZGF5KCk7CiAgaVZhcjEgPSBmdW5jXzB4MGMwNmEyZDAoKTsKICBGVU5fMGMxMDAwMzgocGFyYW1fMSxpVmFyMSA9PSAwLDApOwogIHJldHVybjsKfQoKCg==
+// parsing_protobuf @ 0xc10ba2c  (thumb)
+
+void parsing_protobuf(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  draw_updata_day();
+  iVar1 = func_0x0c06a2d0();
+  FUN_0c100038(param_1,iVar1 == 0,0);
+  return;
+}
+
+

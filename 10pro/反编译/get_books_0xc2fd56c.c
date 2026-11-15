@@ -1,1 +1,10 @@
-Ly8gZ2V0X2Jvb2tzIEAgMHhjMmZkNTZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnZXRfYm9va3Modm9pZCkKCnsKICBmdW5jXzB4MGM3NWMyMjgoKTsKICByZXR1cm47Cn0KCgo=
+// get_books @ 0xc2fd56c  (FUN_0c3a2658)
+
+void get_books(void)
+
+{
+  func_0x0c75c228();
+  return;
+}
+
+

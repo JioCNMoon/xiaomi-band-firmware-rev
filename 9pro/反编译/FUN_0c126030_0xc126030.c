@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMTI2MDMwICAodGh1bWIpCgp1aW50IEZVTl8wYzEyNjAzMChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBieXRlIGJWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVWYXIzOwogIAogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4Yyk7CiAgKih1aW50ICopKHBhcmFtXzIgKyAweDc0KSA9ICoodWludCAqKShwYXJhbV8yICsgMHg3NCkgJiAweGZmZmZmZmZkOwogIGJWYXIxID0gKihieXRlICopKGlWYXIyICsgMHgyMGEpOwogIHVWYXIzID0gYlZhcjEgJiAyOwogIGlmICgoYlZhcjEgJiAyKSAhPSAwKSB7CiAgICB1VmFyMyA9IGRldGFpbF9sYWJlbDEoKTsKICB9CiAgcmV0dXJuIHVWYXIzOwp9CgoK
+//  @ 0xc126030  (thumb)
+
+uint FUN_0c126030(int param_1,int param_2)
+
+{
+  byte bVar1;
+  int iVar2;
+  uint uVar3;
+  
+  iVar2 = *(int *)(param_1 + 0xc);
+  *(uint *)(param_2 + 0x74) = *(uint *)(param_2 + 0x74) & 0xfffffffd;
+  bVar1 = *(byte *)(iVar2 + 0x20a);
+  uVar3 = bVar1 & 2;
+  if ((bVar1 & 2) != 0) {
+    uVar3 = detail_label1();
+  }
+  return uVar3;
+}
+
+

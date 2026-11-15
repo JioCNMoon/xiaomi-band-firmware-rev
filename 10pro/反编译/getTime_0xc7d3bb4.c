@@ -1,1 +1,10 @@
-Ly8gZ2V0VGltZSBAIDB4YzdkM2JiNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0VGltZSh2b2lkKQoKewogIEZVTl91bnJlc29sdmVkKCk7CiAgcmV0dXJuOwp9CgoK
+// getTime @ 0xc7d3bb4  (FUN_0c3a2658)
+
+void getTime(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

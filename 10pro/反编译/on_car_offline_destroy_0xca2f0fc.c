@@ -1,1 +1,15 @@
-Ly8gb25fY2FyX29mZmxpbmVfZGVzdHJveSBAIDB4Y2EyZjBmYyAgKEZVTl8wYzNhMjY1OCkKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBvbl9jYXJfb2ZmbGluZV9kZXN0cm95KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IHVuYWZmX3I1OwogIAogICooc2hvcnQgKikocGFyYW1fMyArIDQpID0gKHNob3J0KSh1bmFmZl9yNSA8PCAyKTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIEZVTl8wYzEyNGZkOCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// on_car_offline_destroy @ 0xca2f0fc  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void on_car_offline_destroy(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int unaff_r5;
+  
+  *(short *)(param_3 + 4) = (short)(unaff_r5 << 2);
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

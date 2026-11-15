@@ -1,1 +1,23 @@
-Ly8gcmVuZGVyX3RhcmdldF92YWx1ZV92aWV3IEAgMHhjMTZjNzQ0ICAodGh1bWIpCgp1bmRlZmluZWQ4IHJlbmRlcl90YXJnZXRfdmFsdWVfdmlldyh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgKnVuYWZmX3I0OwogIHVpbnQgdW5hZmZfcjU7CiAgCiAgaVZhcjEgPSByZW5kZXJfZGlzdGFuY2VfcmVtaW5kZXJfdmlldygpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBpZiAoMHhmZmZmZmZmNCA8IHVuYWZmX3I1KSB7CiAgICAgICp1bmFmZl9yNCA9ICp1bmFmZl9yNCArIDE7CiAgICB9CiAgfQogIGVsc2UgewogICAgdW5hZmZfcjQgPSAoaW50ICopMHgwOwogICAgdW5hZmZfcjUgPSA2OwogIH0KICByZXR1cm4gQ09OQ0FUNDQodW5hZmZfcjUsdW5hZmZfcjQpOwp9CgoK
+// render_target_value_view @ 0xc16c744  (thumb)
+
+undefined8 render_target_value_view(void)
+
+{
+  int iVar1;
+  int *unaff_r4;
+  uint unaff_r5;
+  
+  iVar1 = render_distance_reminder_view();
+  if (iVar1 == 0) {
+    if (0xfffffff4 < unaff_r5) {
+      *unaff_r4 = *unaff_r4 + 1;
+    }
+  }
+  else {
+    unaff_r4 = (int *)0x0;
+    unaff_r5 = 6;
+  }
+  return CONCAT44(unaff_r5,unaff_r4);
+}
+
+

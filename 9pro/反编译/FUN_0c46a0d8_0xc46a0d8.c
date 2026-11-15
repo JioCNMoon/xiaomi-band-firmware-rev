@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNDZhMGQ4ICAodGh1bWIpCgp1c2hvcnQgKiBGVU5fMGM0NmEwZDgodXNob3J0ICpwYXJhbV8xLHVzaG9ydCAqcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBpZiAocGFyYW1fMSA9PSAodXNob3J0ICopMHgwKSB7CiAgICAgIHJldHVybiAodXNob3J0ICopMHgwOwogICAgfQogICAgaWYgKCpwYXJhbV8xID09IHBhcmFtXzMpIGJyZWFrOwogICAgcGFyYW1fMSA9ICoodXNob3J0ICoqKShwYXJhbV8xICsgLTIpOwogIH0KICBpZiAocGFyYW1fMiAhPSAodXNob3J0ICopMHgwKSB7CiAgICAqcGFyYW1fMiA9IHBhcmFtXzFbMV07CiAgfQogIHJldHVybiBwYXJhbV8xICsgMjsKfQoKCg==
+//  @ 0xc46a0d8  (thumb)
+
+ushort * FUN_0c46a0d8(ushort *param_1,ushort *param_2,uint param_3)
+
+{
+  while( true ) {
+    if (param_1 == (ushort *)0x0) {
+      return (ushort *)0x0;
+    }
+    if (*param_1 == param_3) break;
+    param_1 = *(ushort **)(param_1 + -2);
+  }
+  if (param_2 != (ushort *)0x0) {
+    *param_2 = param_1[1];
+  }
+  return param_1 + 2;
+}
+
+

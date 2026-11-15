@@ -1,1 +1,12 @@
-Ly8gdGV4dEluZGVudCBAIDB4YzM0ZjQ4MCAgKHRodW1iKQoKdW5kZWZpbmVkNCB0ZXh0SW5kZW50KHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgaWYgKCooc2hvcnQgKikoKGludClwYXJhbV8xICsgMHhlKSAhPSA0KSB7CiAgICBwYXJhbV8xID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGMwNjRiOGEoMHgyYzcwNzFiZiwweDViZiwwKTsKICB9CiAgcmV0dXJuICpwYXJhbV8xOwp9CgoK
+// textIndent @ 0xc34f480  (thumb)
+
+undefined4 textIndent(undefined4 *param_1)
+
+{
+  if (*(short *)((int)param_1 + 0xe) != 4) {
+    param_1 = (undefined4 *)func_0x0c064b8a(0x2c7071bf,0x5bf,0);
+  }
+  return *param_1;
+}
+
+

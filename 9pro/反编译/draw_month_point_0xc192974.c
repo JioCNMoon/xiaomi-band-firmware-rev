@@ -1,1 +1,22 @@
-Ly8gZHJhd19tb250aF9wb2ludCBAIDB4YzE5Mjk3NCAgKHRodW1iKQoKdm9pZCBkcmF3X21vbnRoX3BvaW50KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyxieXRlIHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgKihieXRlICopKHBhcmFtXzEgKyAweDViOCkgPSBwYXJhbV80ICYgMHg3ZiB8IChieXRlKShwYXJhbV8zIDw8IDcpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg1YjkpID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDYyMCk7CiAgaVZhcjEgPSBvbl9zaWduYWwocGFyYW1fMSArIDQscGFyYW1fMSArIDB4NWIwLDB4ZCk7CiAgaWYgKGlWYXIxICE9IDB4ZCkgewogICAgdVZhcjIgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NTQwKTsKICAgIGZ1bmNfMHgwYzA2NDEyMCgpOwogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzY3MzFiYiwweDJjNjcwZTM1LHVWYXIyKTsKICB9CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDYyMCkgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg1YjApID0gMDsKICByZXR1cm47Cn0KCgo=
+// draw_month_point @ 0xc192974  (thumb)
+
+void draw_month_point(int param_1,undefined4 param_2,int param_3,byte param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  *(byte *)(param_1 + 0x5b8) = param_4 & 0x7f | (byte)(param_3 << 7);
+  *(undefined4 *)(param_1 + 0x5b9) = *(undefined4 *)(param_1 + 0x620);
+  iVar1 = on_signal(param_1 + 4,param_1 + 0x5b0,0xd);
+  if (iVar1 != 0xd) {
+    uVar2 = *(undefined4 *)(param_1 + 0x540);
+    func_0x0c064120();
+    func_0x0c06b0e8(3,0x2c6731bb,0x2c670e35,uVar2);
+  }
+  *(undefined4 *)(param_1 + 0x620) = 0;
+  *(undefined4 *)(param_1 + 0x5b0) = 0;
+  return;
+}
+
+

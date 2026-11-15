@@ -1,1 +1,22 @@
-Ly8gZnNfZGlyX29wZW4gQCAweGMxZTRiNWMgICh0aHVtYikKCnZvaWQgZnNfZGlyX29wZW4odWludCBwYXJhbV8xKQoKewogIGludCB1bmFmZl9yNDsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKHBhcmFtXzEgPj4gMHgxMSA9PSAweDdmKSB7CiAgICBpVmFyMSA9ICooaW50ICopKHVuYWZmX3I0ICsgMHg0NCk7CiAgICBzYXZlX2FwcF9pY29uX2ZpbGVfYmluKCk7CiAgICBpZiAoaVZhcjEgIT0gKihpbnQgKikodW5hZmZfcjQgKyAweDQ0KSkgewogICAgICBmYWN0b3J5X3NldF9tb2RlX2NiKCk7CiAgICB9CiAgfQogIGVsc2UgewogICAgYWRkX29ial9ldmVudCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// fs_dir_open @ 0xc1e4b5c  (thumb)
+
+void fs_dir_open(uint param_1)
+
+{
+  int unaff_r4;
+  int iVar1;
+  
+  if (param_1 >> 0x11 == 0x7f) {
+    iVar1 = *(int *)(unaff_r4 + 0x44);
+    save_app_icon_file_bin();
+    if (iVar1 != *(int *)(unaff_r4 + 0x44)) {
+      factory_set_mode_cb();
+    }
+  }
+  else {
+    add_obj_event();
+  }
+  return;
+}
+
+

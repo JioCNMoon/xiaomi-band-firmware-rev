@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMDAyMDRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwMjA0Yyh2b2lkKQoKewogIHVSYW0yMDA4MmNjNCA9IGtleWJvYXJkX3JlZ2lzdGVyKCk7CiAgZnVuY18weDBjMDAxYWE0KHVSYW0yMDA4MmNjNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc00204c  (thumb)
+
+void FUN_0c00204c(void)
+
+{
+  uRam20082cc4 = keyboard_register();
+  func_0x0c001aa4(uRam20082cc4);
+  return;
+}
+
+

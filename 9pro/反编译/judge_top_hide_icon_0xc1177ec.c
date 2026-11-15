@@ -1,1 +1,14 @@
-Ly8ganVkZ2VfdG9wX2hpZGVfaWNvbiBAIDB4YzExNzdlYyAgKHRodW1iKQoKdm9pZCBqdWRnZV90b3BfaGlkZV9pY29uKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IEZVTl8wYzExMWYwOCgxLCh1aW50KShwYXJhbV8zICogMTAwMCkgLyAxMDAscGFyYW1fMixwYXJhbV8zICogMTAwMCxwYXJhbV80KTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTgpID0gdVZhcjE7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDE2KSA9IDE7CiAgcmV0dXJuOwp9CgoK
+// judge_top_hide_icon @ 0xc1177ec  (thumb)
+
+void judge_top_hide_icon(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c111f08(1,(uint)(param_3 * 1000) / 100,param_2,param_3 * 1000,param_4);
+  *(undefined4 *)(param_1 + 0x18) = uVar1;
+  *(undefined1 *)(param_1 + 0x16) = 1;
+  return;
+}
+
+

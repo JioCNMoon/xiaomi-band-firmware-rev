@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMGI0YmM0ICAodGh1bWIpCgp1aW50IEZVTl8wYzBiNGJjNChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9ICoodWludCAqKShwYXJhbV8xICsgMHgxMTgpICYgNDsKICBpZiAodVZhcjEgIT0gMCkgewogICAgaWYgKChwYXJhbV8yICYgfioodWludCAqKShwYXJhbV8xICsgMHgxMjQpKSA9PSAwKSB7CiAgICAgIHVWYXIxID0gMHhmZmZmZDgwMDsKICAgICAgaWYgKCgqKHVpbnQgKikocGFyYW1fMSArIDB4MTI0KSAmIH5wYXJhbV8yICYgMHg4MDAxKSA9PSAwKSB7CiAgICAgICAgdVZhcjEgPSAwOwogICAgICB9CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjEgPSAweGZmZmZkODAwOwogICAgfQogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc0b4bc4  (thumb)
+
+uint FUN_0c0b4bc4(int param_1,uint param_2)
+
+{
+  uint uVar1;
+  
+  uVar1 = *(uint *)(param_1 + 0x118) & 4;
+  if (uVar1 != 0) {
+    if ((param_2 & ~*(uint *)(param_1 + 0x124)) == 0) {
+      uVar1 = 0xffffd800;
+      if ((*(uint *)(param_1 + 0x124) & ~param_2 & 0x8001) == 0) {
+        uVar1 = 0;
+      }
+    }
+    else {
+      uVar1 = 0xffffd800;
+    }
+  }
+  return uVar1;
+}
+
+

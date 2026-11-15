@@ -1,1 +1,21 @@
-Ly8gc3BvdHJzX3RyYWluaW5nX21haW4gQCAweGMxNTk0ODAgICh0aHVtYikKCnVuZGVmaW5lZDQgc3BvdHJzX3RyYWluaW5nX21haW4odm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgdW5hZmZfcjU7CiAgCiAgaVZhcjEgPSBvbl9kZXN0cm95KCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHVWYXIyID0gMHhmZmZmZmZmZjsKICB9CiAgZWxzZSB7CiAgICAqKGJ5dGUgKikoaVZhcjEgKyA0KSA9ICh1bmFmZl9yNSA9PSAyKSAqICdceDA0JyB8IDJVIHwgKihieXRlICopKGlWYXIxICsgNCkgJiAweGY5OwogICAgdVZhcjIgPSAweDQwMDAwMDAwOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// spotrs_training_main @ 0xc159480  (thumb)
+
+undefined4 spotrs_training_main(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int unaff_r5;
+  
+  iVar1 = on_destroy();
+  if (iVar1 == 0) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    *(byte *)(iVar1 + 4) = (unaff_r5 == 2) * '\x04' | 2U | *(byte *)(iVar1 + 4) & 0xf9;
+    uVar2 = 0x40000000;
+  }
+  return uVar2;
+}
+
+

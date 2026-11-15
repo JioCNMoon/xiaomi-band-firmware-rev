@@ -1,1 +1,10 @@
-Ly8gcmVtaW5kZXJfaW5zZXJ0IEAgMHhjMzk2ZDYwICAodGh1bWIpCgp2b2lkIHJlbWluZGVyX2luc2VydCh2b2lkKQoKewogIEZVTl8wYzM5NmQyOCgpOwogIHJldHVybjsKfQoKCg==
+// reminder_insert @ 0xc396d60  (thumb)
+
+void reminder_insert(void)
+
+{
+  FUN_0c396d28();
+  return;
+}
+
+

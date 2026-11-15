@@ -1,1 +1,11 @@
-Ly8gQWxleGFSZXN1bHRUeXBlX0FMRVhBX0VSUk9SX05FVFdPUksgQCAweGMxZWZmZjggICh0aHVtYikKCnZvaWQgQWxleGFSZXN1bHRUeXBlX0FMRVhBX0VSUk9SX05FVFdPUksKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGMxYmFmZTIocGFyYW1fMSw5LHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+// AlexaResultType_ALEXA_ERROR_NETWORK @ 0xc1efff8  (thumb)
+
+void AlexaResultType_ALEXA_ERROR_NETWORK
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c1bafe2(param_1,9,param_4);
+  return;
+}
+
+

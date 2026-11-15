@@ -1,1 +1,26 @@
-Ly8gc3RvcF9kZWxheV90aW1lciBAIDB4YzFlM2Y2MCAgKHRodW1iKQoKdm9pZCBzdG9wX2RlbGF5X3RpbWVyKGludCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIAogIGlWYXIxID0gKnBhcmFtXzE7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHVWYXIzID0gMDsKICB9CiAgZWxzZSB7CiAgICB1VmFyMyA9ICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDQpOwogIH0KICB1VmFyMiA9ICgqKGJ5dGUgKikocGFyYW1fMSArIDIpICYgMHg3ZikgLSAweDJiOwogIGlmICh1VmFyMiA8IDIpIHsKICAgIHZpYnJhdGVfY3VzdG9tX3RpbWVyX2NiKGlWYXIxLDAscGFyYW1fMyx1VmFyMixwYXJhbV80KTsKICAgIHdkdF9jYih1VmFyMyk7CiAgICBGVU5fMGMxZGYxMDAodVZhcjMpOwogIH0KICByZXR1cm47Cn0KCgo=
+// stop_delay_timer @ 0xc1e3f60  (thumb)
+
+void stop_delay_timer(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  
+  iVar1 = *param_1;
+  if (iVar1 == 0) {
+    uVar3 = 0;
+  }
+  else {
+    uVar3 = *(undefined4 *)(iVar1 + 4);
+  }
+  uVar2 = (*(byte *)(param_1 + 2) & 0x7f) - 0x2b;
+  if (uVar2 < 2) {
+    vibrate_custom_timer_cb(iVar1,0,param_3,uVar2,param_4);
+    wdt_cb(uVar3);
+    FUN_0c1df100(uVar3);
+  }
+  return;
+}
+
+

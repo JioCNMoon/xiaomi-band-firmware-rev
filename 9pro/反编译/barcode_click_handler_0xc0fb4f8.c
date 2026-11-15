@@ -1,1 +1,40 @@
-Ly8gYmFyY29kZV9jbGlja19oYW5kbGVyIEAgMHhjMGZiNGY4ICAodGh1bWIpCgppbnQgYmFyY29kZV9jbGlja19oYW5kbGVyKHVuZGVmaW5lZDQgcGFyYW1fMSxieXRlICpwYXJhbV8yLHVpbnQgcGFyYW1fMyxieXRlICpwYXJhbV80KQoKewogIHVpbnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgKnVuYWZmX3I0OwogIGludCB1bmFmZl9yNjsKICBpbnQgKnVuYWZmX3I4OwogIAogIGRvIHsKICAgICooYnl0ZSAqKikocGFyYW1fMyArIDQpID0gcGFyYW1fMjsKICAgIHVWYXIxID0gKHVpbnQpKnBhcmFtXzQ7CiAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgKnVuYWZmX3I0ID0gdVZhcjE7CiAgICAgIGlmICgoKihieXRlICopKHVWYXIxICsgdW5hZmZfcjYgKyAxKSAmIDMpID09IDApIHsKICAgICAgICBpVmFyMiA9IGJsZV9ub3RpZnlfZGF0YV9oYW5kbGUoKTsKICAgICAgICAqdW5hZmZfcjggPSBpVmFyMjsKICAgICAgICBpZiAoKCooY2hhciAqKShpVmFyMiArIDQpID09ICdceDA0JykgJiYgKCooYnl0ZSAqKShpVmFyMiArIDYpICE9IDApKSB7CiAgICAgICAgICBpVmFyMiA9ICooYnl0ZSAqKShpVmFyMiArIDYpICsgMHgxMDA7CiAgICAgICAgfQogICAgICAgIGVsc2UgewogICAgICAgICAgaVZhcjIgPSAweDEyNDsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGlWYXIyOwogICAgICB9CiAgICAgIGFsaXBheV9sb2dfZXh0KCk7CiAgICAgIGlWYXIyID0gKihpbnQgKil1bmFmZl9yNFsweGVdOwogICAgICAqKGludCAqKXVuYWZmX3I0WzB4ZV0gPSBpVmFyMiArIC0xOwogICAgICBpZiAoaVZhcjIgIT0gMCkgYnJlYWs7CiAgICAgIHVWYXIxID0gZnVuY18weDBjMTBhYTY4KHVuYWZmX3I0WzB4ZV0pOwogICAgfQogICAgcGFyYW1fMyA9IHVuYWZmX3I0WzB4ZV07CiAgICBwYXJhbV80ID0gKihieXRlICoqKShwYXJhbV8zICsgNCk7CiAgICBwYXJhbV8yID0gcGFyYW1fNCArIDE7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+// barcode_click_handler @ 0xc0fb4f8  (thumb)
+
+int barcode_click_handler(undefined4 param_1,byte *param_2,uint param_3,byte *param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint *unaff_r4;
+  int unaff_r6;
+  int *unaff_r8;
+  
+  do {
+    *(byte **)(param_3 + 4) = param_2;
+    uVar1 = (uint)*param_4;
+    while( true ) {
+      *unaff_r4 = uVar1;
+      if ((*(byte *)(uVar1 + unaff_r6 + 1) & 3) == 0) {
+        iVar2 = ble_notify_data_handle();
+        *unaff_r8 = iVar2;
+        if ((*(char *)(iVar2 + 4) == '\x04') && (*(byte *)(iVar2 + 6) != 0)) {
+          iVar2 = *(byte *)(iVar2 + 6) + 0x100;
+        }
+        else {
+          iVar2 = 0x124;
+        }
+        return iVar2;
+      }
+      alipay_log_ext();
+      iVar2 = *(int *)unaff_r4[0xe];
+      *(int *)unaff_r4[0xe] = iVar2 + -1;
+      if (iVar2 != 0) break;
+      uVar1 = func_0x0c10aa68(unaff_r4[0xe]);
+    }
+    param_3 = unaff_r4[0xe];
+    param_4 = *(byte **)(param_3 + 4);
+    param_2 = param_4 + 1;
+  } while( true );
+}
+
+

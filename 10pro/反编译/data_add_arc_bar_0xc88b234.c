@@ -1,1 +1,11 @@
-Ly8gZGF0YV9hZGRfYXJjX2JhciBAIDB4Yzg4YjIzNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKZGF0YV9hZGRfYXJjX2Jhcih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHhjLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// data_add_arc_bar @ 0xc88b234  (FUN_0c3a2658)
+
+undefined4
+data_add_arc_bar(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0xc,param_3,param_4,param_4);
+  return param_1;
+}
+
+

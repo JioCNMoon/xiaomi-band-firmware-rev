@@ -1,1 +1,10 @@
-Ly8gYmF0dGVyeV9wcmVfYnJpZ2h0X3ZhbHVlIEAgMHhjMTQyYzE4ICAodGh1bWIpCgp2b2lkIGJhdHRlcnlfcHJlX2JyaWdodF92YWx1ZSh2b2lkKQoKewogIEZVTl8wYzE0MjgwMCgpOwogIHJldHVybjsKfQoKCg==
+// battery_pre_bright_value @ 0xc142c18  (thumb)
+
+void battery_pre_bright_value(void)
+
+{
+  FUN_0c142800();
+  return;
+}
+
+

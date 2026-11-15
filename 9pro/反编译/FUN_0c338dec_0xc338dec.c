@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMzM4ZGVjICAodGh1bWIpCgppbnQgRlVOXzBjMzM4ZGVjKHVpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBpUmFtMjAwYWQwZDg7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBpZiAoaVZhcjEgPT0gMHgyMDBhZDBkNCkgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlmICgqKGJ5dGUgKikoaVZhcjEgKyA4KSA9PSBwYXJhbV8xKSBicmVhazsKICAgIGlWYXIxID0gKihpbnQgKikoaVZhcjEgKyA0KTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc338dec  (thumb)
+
+int FUN_0c338dec(uint param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = iRam200ad0d8;
+  while( true ) {
+    if (iVar1 == 0x200ad0d4) {
+      return 0;
+    }
+    if (*(byte *)(iVar1 + 8) == param_1) break;
+    iVar1 = *(int *)(iVar1 + 4);
+  }
+  return iVar1;
+}
+
+

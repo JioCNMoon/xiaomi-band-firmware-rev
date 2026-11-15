@@ -1,1 +1,20 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19wZWVrX3dhdGNoZmFjZV9iYXNlX2luZm8gQCAweGM5N2Q1NGMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0CndhdGNoZmFjZV9jb25maWdfcGVla193YXRjaGZhY2VfYmFzZV9pbmZvCiAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKGlSYW0yMDEzZGJiYyA9PSAwKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjY2E5MWVjKTsKICAgIHVWYXIxID0gMHhmZmZmZmZmZjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9ICgqKihjb2RlICoqKShpUmFtMjAxM2RiYmMgKyAxMDApKShpUmFtMjAxM2RiYmMscGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMscGFyYW1fNCwwKTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// watchface_config_peek_watchface_base_info @ 0xc97d54c  (FUN_0c3a2658)
+
+undefined4
+watchface_config_peek_watchface_base_info
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  if (iRam2013dbbc == 0) {
+    func_0x0c130d20(3,0x2cca91ec);
+    uVar1 = 0xffffffff;
+  }
+  else {
+    uVar1 = (**(code **)(iRam2013dbbc + 100))(iRam2013dbbc,param_1,param_2,param_3,param_4,0);
+  }
+  return uVar1;
+}
+
+

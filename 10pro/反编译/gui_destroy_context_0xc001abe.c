@@ -1,1 +1,14 @@
-Ly8gZ3VpX2Rlc3Ryb3lfY29udGV4dCBAIDB4YzAwMWFiZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ3VpX2Rlc3Ryb3lfY29udGV4dCh2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fcjM7CiAgCiAgdVJhbTQwMDAwMDYwID0gaW5fcjM7CiAgZnVuY18weDBjMDAyMjEwKDB4MWUpOwogIHVSYW00MDAwMDA2MCA9IDB4MjAwMDsKICByZXR1cm47Cn0KCgo=
+// gui_destroy_context @ 0xc001abe  (FUN_0c3a2658)
+
+void gui_destroy_context(void)
+
+{
+  undefined4 in_r3;
+  
+  uRam40000060 = in_r3;
+  func_0x0c002210(0x1e);
+  uRam40000060 = 0x2000;
+  return;
+}
+
+

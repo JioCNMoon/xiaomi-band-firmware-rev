@@ -1,1 +1,22 @@
-Ly8gYnJpZ2h0bmVzc19zZXRfZnVsbF9wb3dlciBAIDB4YzVlZWM3MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYnJpZ2h0bmVzc19zZXRfZnVsbF9wb3dlcgogICAgICAgICAgICAgICAoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdW5hZmZfcjY7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNzsKICAKICAqcGFyYW1fMiA9IHBhcmFtXzM7CiAgcGFyYW1fMlsxXSA9IHBhcmFtXzQ7CiAgcGFyYW1fMlsyXSA9IHVuYWZmX3I2OwogIHBhcmFtXzJbM10gPSB1bmFmZl9yNzsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMxMmJjZDgocGFyYW1fMSxwYXJhbV8yICsgNCk7CiAgICBmdW5jXzB4MGMzZmI4NmMoKTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+// brightness_set_full_power @ 0xc5eec70  (FUN_0c3a2658)
+
+void brightness_set_full_power
+               (int param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 unaff_r6;
+  undefined4 unaff_r7;
+  
+  *param_2 = param_3;
+  param_2[1] = param_4;
+  param_2[2] = unaff_r6;
+  param_2[3] = unaff_r7;
+  if (param_1 != 0) {
+    func_0x0c12bcd8(param_1,param_2 + 4);
+    func_0x0c3fb86c();
+    return;
+  }
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gc2V0X2xhbmd1YWdlIEAgMHhjNjM3YzI0ICAoRlVOXzBjM2EyNjU4KQoKaW50IHNldF9sYW5ndWFnZShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzE0IFsxMl07CiAgCiAgYXVTdGFja18xNFswXSA9IDB4MTE7CiAgaVZhcjEgPSBmdW5jXzB4MGMxMTAxYTQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDM3MCksMHhlMDgsYXVTdGFja18xNCk7CiAgaWYgKC0xIDwgaVZhcjEpIHsKICAgIHJldHVybiBpVmFyMTsKICB9CiAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzEyNDViYygpOwogIHJldHVybiAtKnBpVmFyMjsKfQoKCg==
+// set_language @ 0xc637c24  (FUN_0c3a2658)
+
+int set_language(int param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined1 auStack_14 [12];
+  
+  auStack_14[0] = 0x11;
+  iVar1 = func_0x0c1101a4(*(undefined4 *)(param_1 + 0x370),0xe08,auStack_14);
+  if (-1 < iVar1) {
+    return iVar1;
+  }
+  piVar2 = (int *)func_0x0c1245bc();
+  return -*piVar2;
+}
+
+

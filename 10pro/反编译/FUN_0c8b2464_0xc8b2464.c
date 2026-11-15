@@ -1,1 +1,32 @@
-Ly8gRlVOXzBjOGIyNDY0IEAgMHhjOGIyNDY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM4YjI0NjQoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1aW50IHVTdGFja18yNDsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICAKICBpVmFyMSA9ICooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDJhNCkgKyAweDIwKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgdVN0YWNrXzI0ID0gZnVuY18weDBjNGM5NDQ4KGlWYXIxLDAsMHg0NCk7CiAgICBmdW5jXzB4MGM5NzEzMTAoKGZsb2F0KSh1U3RhY2tfMjQgJiAweGZmKSAvIDI1NS4wLCZ1U3RhY2tfMjQsMik7CiAgICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyA3MDApIDw8IDB4MWYpIDwgMCkgewogICAgICBmdW5jXzB4MGM2ODg4NjQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJjNCksKih1aW50ICopKHBhcmFtXzEgKyA3MDApICYgMHhmZmZmZmZmZSk7CiAgICB9CiAgICAqKHVpbnQgKikocGFyYW1fMSArIDcwMCkgPSB1U3RhY2tfMjQ7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MmMwKSA9IHVTdGFja18yMDsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyYzQpID0gdVN0YWNrXzFjOwogICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgNzAwKSA8PCAweDFmKSA8IDApIHsKICAgICAgcGFyYW1fMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDJjNCk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAweDJiZDsKICAgIH0KICAgICpwYXJhbV8yID0gcGFyYW1fMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c8b2464 @ 0xc8b2464  (FUN_0c3a2658)
+
+void FUN_0c8b2464(int param_1,int *param_2)
+
+{
+  int iVar1;
+  uint uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  iVar1 = *(int *)(*(int *)(param_1 + 0x2a4) + 0x20);
+  if (iVar1 != 0) {
+    uStack_24 = func_0x0c4c9448(iVar1,0,0x44);
+    func_0x0c971310((float)(uStack_24 & 0xff) / 255.0,&uStack_24,2);
+    if ((int)((uint)*(byte *)(param_1 + 700) << 0x1f) < 0) {
+      func_0x0c688864(*(undefined4 *)(param_1 + 0x2c4),*(uint *)(param_1 + 700) & 0xfffffffe);
+    }
+    *(uint *)(param_1 + 700) = uStack_24;
+    *(undefined4 *)(param_1 + 0x2c0) = uStack_20;
+    *(undefined4 *)(param_1 + 0x2c4) = uStack_1c;
+    if ((int)((uint)*(byte *)(param_1 + 700) << 0x1f) < 0) {
+      param_1 = *(int *)(param_1 + 0x2c4);
+    }
+    else {
+      param_1 = param_1 + 0x2bd;
+    }
+    *param_2 = param_1;
+  }
+  return;
+}
+
+

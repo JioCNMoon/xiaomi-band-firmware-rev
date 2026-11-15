@@ -1,1 +1,11 @@
-Ly8gbmZjX3N0YWNrX2JyaWRnZSBAIDB4YzM3M2I4YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbmZjX3N0YWNrX2JyaWRnZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMzczYWMwKCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMTAwMCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// nfc_stack_bridge @ 0xc373b8c  (FUN_0c3a2658)
+
+undefined4 nfc_stack_bridge(undefined4 param_1)
+
+{
+  FUN_0c373ac0();
+  func_0x0c688864(param_1,1000);
+  return param_1;
+}
+
+

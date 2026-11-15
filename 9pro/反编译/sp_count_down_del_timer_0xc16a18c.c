@@ -1,1 +1,10 @@
-Ly8gc3BfY291bnRfZG93bl9kZWxfdGltZXIgQCAweGMxNmExOGMgICh0aHVtYikKCnZvaWQgc3BfY291bnRfZG93bl9kZWxfdGltZXIodm9pZCkKCnsKICBnZXRfd2FybXVwX2NvdXJzZV90aW1lb3V0KCk7CiAgcmV0dXJuOwp9CgoK
+// sp_count_down_del_timer @ 0xc16a18c  (thumb)
+
+void sp_count_down_del_timer(void)
+
+{
+  get_warmup_course_timeout();
+  return;
+}
+
+

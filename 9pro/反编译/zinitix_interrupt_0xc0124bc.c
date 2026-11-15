@@ -1,1 +1,13 @@
-Ly8gemluaXRpeF9pbnRlcnJ1cHQgQCAweGMwMTI0YmMgICh0aHVtYikKCi8qIFdBUk5JTkc6IFBvc3NpYmxlIFBJQyBjb25zdHJ1Y3Rpb24gYXQgMHgwYzAxMjRjNDogQ2hhbmdpbmcgY2FsbCB0byBicmFuY2ggKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDEyNGM4KSAqLwoKdm9pZCB6aW5pdGl4X2ludGVycnVwdChpbnQgcGFyYW1fMSkKCnsKICAoKihjb2RlICopMHhjNTE5ODA5KSgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4YzApKTsKICByZXR1cm47Cn0KCgo=
+// zinitix_interrupt @ 0xc0124bc  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c0124c4: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c0124c8) */
+
+void zinitix_interrupt(int param_1)
+
+{
+  (*(code *)0xc519809)(*(undefined4 *)(param_1 + 0xc0));
+  return;
+}
+
+

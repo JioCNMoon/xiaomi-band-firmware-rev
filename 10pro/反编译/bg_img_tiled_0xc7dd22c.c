@@ -1,1 +1,10 @@
-Ly8gYmdfaW1nX3RpbGVkIEAgMHhjN2RkMjJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiZ19pbWdfdGlsZWQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDgpOwogIHJldHVybjsKfQoKCg==
+// bg_img_tiled @ 0xc7dd22c  (FUN_0c3a2658)
+
+void bg_img_tiled(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

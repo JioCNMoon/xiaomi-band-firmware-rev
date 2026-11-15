@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjM2JkMDU4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiZDA1OCh2b2lkKQoKewogIGludCBpVmFyMTsKICBzaG9ydCBzVmFyMjsKICBpbnQgaVZhcjM7CiAgCiAgc1ZhcjIgPSBmdW5jXzB4MGM0ODY2MzgoKTsKICBpVmFyMSA9IFVuc2lnbmVkU2F0dXJhdGUoKGludClzVmFyMiw4KTsKICBVbnNpZ25lZERvZXNTYXR1cmF0ZSgoaW50KXNWYXIyLDgpOwogIGlWYXIzID0gZnVuY18weDBjMWJhNzU4KCk7CiAgaWYgKGlWYXIxICE9IGlWYXIzKSB7CiAgICBmdW5jXzB4MGMxYzJmY2EoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3bd058  (thumb)
+
+void FUN_0c3bd058(void)
+
+{
+  int iVar1;
+  short sVar2;
+  int iVar3;
+  
+  sVar2 = func_0x0c486638();
+  iVar1 = UnsignedSaturate((int)sVar2,8);
+  UnsignedDoesSaturate((int)sVar2,8);
+  iVar3 = func_0x0c1ba758();
+  if (iVar1 != iVar3) {
+    func_0x0c1c2fca();
+  }
+  return;
+}
+
+

@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjNGQ1NDkwICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0ZDU0YjI6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRkNTRiNikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGQ1NGM0KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0ZDU0YzApICovCgp2b2lkIEZVTl8wYzRkNTQ5MChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNzsKICB1bmRlZmluZWQ0IGluX2xyOwogIHVuZGVmaW5lZDEgYXVTdGFja18yOCBbMjBdOwogIAogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4NzQpOwogIGZ1bmNfMHgwYzBlYzM1NCgqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweGYwKSk7CiAgaVZhcjEgPSAqKGludCAqKShpVmFyMSArIDB4ZjApOwogIGlmICgweGZmZiA8ICoodWludCAqKShwYXJhbV8xICsgMHgxYSkpIHsKICAgIHVuYWZmX3I3ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJjKTsKICAgIGluX2xyID0gMHhjNGQ1NGI3OwogICAgcmVnaXN0ZXIweDAwMDAwMDU0ID0gKEJBRFNQQUNFQkFTRSAqKWF1U3RhY2tfMjg7CiAgfQogICoodW5kZWZpbmVkNCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIC00KSA9IGluX2xyOwogICoodW5kZWZpbmVkNCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIC04KSA9IHVuYWZmX3I3OwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjQyZmJkLDB4MmM2NDAxMDksMHgyYzY0NTljZCk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMDNjYzI4KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc4d5490  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4d54b2: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4d54b6) */
+/* WARNING: Removing unreachable block (ram,0x0c4d54c4) */
+/* WARNING: Removing unreachable block (ram,0x0c4d54c0) */
+
+void FUN_0c4d5490(int param_1)
+
+{
+  int iVar1;
+  undefined4 unaff_r7;
+  undefined4 in_lr;
+  undefined1 auStack_28 [20];
+  
+  iVar1 = *(int *)(param_1 + 0x74);
+  func_0x0c0ec354(*(undefined4 *)(iVar1 + 0xf0));
+  iVar1 = *(int *)(iVar1 + 0xf0);
+  if (0xfff < *(uint *)(param_1 + 0x1a)) {
+    unaff_r7 = *(undefined4 *)(param_1 + 0x2c);
+    in_lr = 0xc4d54b7;
+    register0x00000054 = (BADSPACEBASE *)auStack_28;
+  }
+  *(undefined4 *)((int)register0x00000054 + -4) = in_lr;
+  *(undefined4 *)((int)register0x00000054 + -8) = unaff_r7;
+  if (iVar1 == 0) {
+    func_0x0c06b0e8(3,0x2c642fbd,0x2c640109,0x2c6459cd);
+  }
+  else {
+    func_0x0c03cc28();
+  }
+  return;
+}
+
+

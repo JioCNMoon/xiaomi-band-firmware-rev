@@ -1,1 +1,13 @@
-Ly8gbWl3ZWFyX3BiX2hhbmRsZXIgQCAweGMwNTZhZTYgICh0aHVtYikKCnZvaWQgbWl3ZWFyX3BiX2hhbmRsZXIodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkMSBwYXJhbV80KQoKewogIHVuZGVmaW5lZDEgYXVTdGFja19jIFs0XTsKICAKICBhdVN0YWNrX2NbMF0gPSBwYXJhbV80OwogIGJsdWVsZXRfcmVnaXN0ZXJfaGlkX2RldmljZShwYXJhbV8xLDB4N2UsYXVTdGFja19jKTsKICByZXR1cm47Cn0KCgo=
+// miwear_pb_handler @ 0xc056ae6  (thumb)
+
+void miwear_pb_handler(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  undefined1 auStack_c [4];
+  
+  auStack_c[0] = param_4;
+  bluelet_register_hid_device(param_1,0x7e,auStack_c);
+  return;
+}
+
+

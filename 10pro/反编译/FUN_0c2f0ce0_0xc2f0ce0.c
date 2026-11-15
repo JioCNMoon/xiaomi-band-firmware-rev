@@ -1,1 +1,36 @@
-Ly8gRlVOXzBjMmYwY2UwIEAgMHhjMmYwY2UwICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzJmMGNlMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgY2hhciBjVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQxIGF1U3RhY2tfMmRjIFsxMl07CiAgY2hhciBjU3RhY2tfMmQwOwogIAogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHg5OCkgIT0gMCkgewogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzJlOTZlYygqKGludCAqKShwYXJhbV8xICsgMHg5OCksMCxwYXJhbV8yKTsKICAgICAgcmV0dXJuIGlWYXIyOwogICAgfQogICAgdVZhcjMgPSBmdW5jXzB4MGMyZTk2ODgoNik7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4OTgpID0gdVZhcjM7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzJlOTZlYyh1VmFyMywwLHBhcmFtXzIpOwogICAgaWYgKGlWYXIyID09IDApIHsKICAgICAgZnVuY18weDBjMmU5N2Y0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg5OCkpOwogICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4OTgpID0gMDsKICAgIH0KICAgIGVsc2UgewogICAgICBjVmFyMSA9IGZ1bmNfMHgwYzJlYzQ3YyhwYXJhbV8xLGF1U3RhY2tfMmRjLDB4OTYpOwogICAgICBpZiAoY1N0YWNrXzJkMCA9PSAnXDAnICYmIGNWYXIxID09ICdcMCcpIHsKICAgICAgICByZXR1cm4gaVZhcjI7CiAgICAgIH0KICAgICAgZnVuY18weDBjMmU5N2Y0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg5OCkpOwogICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4OTgpID0gMDsKICAgIH0KICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// FUN_0c2f0ce0 @ 0xc2f0ce0  (FUN_0c3a2658)
+
+int FUN_0c2f0ce0(int param_1,undefined4 param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined1 auStack_2dc [12];
+  char cStack_2d0;
+  
+  if (param_1 != 0) {
+    if (*(int *)(param_1 + 0x98) != 0) {
+      iVar2 = func_0x0c2e96ec(*(int *)(param_1 + 0x98),0,param_2);
+      return iVar2;
+    }
+    uVar3 = func_0x0c2e9688(6);
+    *(undefined4 *)(param_1 + 0x98) = uVar3;
+    iVar2 = func_0x0c2e96ec(uVar3,0,param_2);
+    if (iVar2 == 0) {
+      func_0x0c2e97f4(*(undefined4 *)(param_1 + 0x98));
+      *(undefined4 *)(param_1 + 0x98) = 0;
+    }
+    else {
+      cVar1 = func_0x0c2ec47c(param_1,auStack_2dc,0x96);
+      if (cStack_2d0 == '\0' && cVar1 == '\0') {
+        return iVar2;
+      }
+      func_0x0c2e97f4(*(undefined4 *)(param_1 + 0x98));
+      *(undefined4 *)(param_1 + 0x98) = 0;
+    }
+  }
+  return 0;
+}
+
+

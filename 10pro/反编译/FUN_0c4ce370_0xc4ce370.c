@@ -1,1 +1,39 @@
-Ly8gRlVOXzBjNGNlMzcwIEAgMHhjNGNlMzcwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM0Y2UzNzAoaW50IHBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgCiAgaVZhcjQgPSBpUmFtMjAxMTQ5NjA7CiAgaVZhcjIgPSAwOwogIGlWYXIzID0gaVJhbTIwMTE0OTYwOwogIHdoaWxlIChwaVZhcjEgPSAoaW50ICopKGlWYXIzICsgOCksIGlWYXIzID0gaVZhcjMgKyAweDE0LCBwYXJhbV8xICE9ICpwaVZhcjEpIHsKICAgIGlWYXIyID0gaVZhcjIgKyAxOwogICAgaWYgKGlWYXIyID09IDB4YTIpIHsKICAgICAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2JiNTRlYywweDJjYjdhYTI0LDB4MmNkMjgyMTQscGFyYW1fMSk7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgZnVuY18weDBjNGNkMjI0KGlSYW0yMDExNDk2MCwweGEzKTsKICBmdW5jXzB4MGM0Y2Q0MzQoaVZhcjQsMCwweGEyKTsKICB1UmFtMjAxMTQ5NTggPSAwOwogIGlWYXI0ID0gaVJhbTIwMTE0OTYwOwogIHdoaWxlICgoKC0xIDwgKGludCkoKHVpbnQpKihieXRlICopKGlWYXI0ICsgMHgxMSkgPDwgMHgxZikgfHwgKCooaW50ICopKGlWYXI0ICsgOCkgPT0gMHgzMmIpKSB8fAogICAgICAgICAodVJhbTIwMTE0OTU4ID0gdVJhbTIwMTE0OTU4ICsgMSwgdVJhbTIwMTE0OTU4IDwgMHgxYSkpKSB7CiAgICBpVmFyNCA9IGlWYXI0ICsgMHgxNDsKICAgIGlmIChpUmFtMjAxMTQ5NjAgKyAweGNhOCA9PSBpVmFyNCkgewpMQUJfMGM0Y2UzY2E6CiAgICAgIHVSYW0yMDExNDk1YyA9IHVSYW0yMDExNDk1ODsKICAgICAgRlVOX3VucmVzb2x2ZWQoKTsKICAgICAgcmV0dXJuOwogICAgfQogIH0KICB1UmFtMjAxMTQ5NTggPSAweDE5OwogIGdvdG8gTEFCXzBjNGNlM2NhOwp9CgoK
+// FUN_0c4ce370 @ 0xc4ce370  (FUN_0c3a2658)
+
+void FUN_0c4ce370(int param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  iVar4 = iRam20114960;
+  iVar2 = 0;
+  iVar3 = iRam20114960;
+  while (piVar1 = (int *)(iVar3 + 8), iVar3 = iVar3 + 0x14, param_1 != *piVar1) {
+    iVar2 = iVar2 + 1;
+    if (iVar2 == 0xa2) {
+      func_0x0c130d20(3,0x2cbb54ec,0x2cb7aa24,0x2cd28214,param_1);
+      return;
+    }
+  }
+  func_0x0c4cd224(iRam20114960,0xa3);
+  func_0x0c4cd434(iVar4,0,0xa2);
+  uRam20114958 = 0;
+  iVar4 = iRam20114960;
+  while (((-1 < (int)((uint)*(byte *)(iVar4 + 0x11) << 0x1f) || (*(int *)(iVar4 + 8) == 0x32b)) ||
+         (uRam20114958 = uRam20114958 + 1, uRam20114958 < 0x1a))) {
+    iVar4 = iVar4 + 0x14;
+    if (iRam20114960 + 0xca8 == iVar4) {
+LAB_0c4ce3ca:
+      uRam2011495c = uRam20114958;
+      FUN_unresolved();
+      return;
+    }
+  }
+  uRam20114958 = 0x19;
+  goto LAB_0c4ce3ca;
+}
+
+

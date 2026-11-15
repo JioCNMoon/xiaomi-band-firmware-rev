@@ -1,1 +1,23 @@
-Ly8gZHJhd19yZW1pbmRlcl92aWV3IEAgMHhjMWMwNGMwICAodGh1bWIpCgp1aW50IGRyYXdfcmVtaW5kZXJfdmlldyh1aW50IHBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9IHBhcmFtXzEgLSAweDMwICYgMHhmZjsKICBpZiAoOSA8IHVWYXIxKSB7CiAgICBpZiAoMHg2MCA8IHBhcmFtXzEpIHsKICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgLSAweDIwICYgMHhmZjsKICAgIH0KICAgIGlmIChwYXJhbV8xIC0gMHg0MSA8IDYpIHsKICAgICAgdVZhcjEgPSBwYXJhbV8xIC0gMHgzNyAmIDB4ZmY7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjEgPSAwOwogICAgfQogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// draw_reminder_view @ 0xc1c04c0  (thumb)
+
+uint draw_reminder_view(uint param_1)
+
+{
+  uint uVar1;
+  
+  uVar1 = param_1 - 0x30 & 0xff;
+  if (9 < uVar1) {
+    if (0x60 < param_1) {
+      param_1 = param_1 - 0x20 & 0xff;
+    }
+    if (param_1 - 0x41 < 6) {
+      uVar1 = param_1 - 0x37 & 0xff;
+    }
+    else {
+      uVar1 = 0;
+    }
+  }
+  return uVar1;
+}
+
+

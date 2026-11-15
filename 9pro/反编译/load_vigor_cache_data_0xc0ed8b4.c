@@ -1,1 +1,20 @@
-Ly8gbG9hZF92aWdvcl9jYWNoZV9kYXRhIEAgMHhjMGVkOGI0ICAodGh1bWIpCgp2b2lkIGxvYWRfdmlnb3JfY2FjaGVfZGF0YSh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjg7CiAgCiAgaVZhcjEgPSBzdWJjcmliZV90b2RvX2xpc3RfcHJvdG9idWYoKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjNGNkOTY4KCk7CiAgICBmdW5jXzB4MGMwZjRiMzQoMSk7CiAgICBpZiAoKihpbnQgKikodW5hZmZfcjggKyAweDI4KSA8PCAweDE1IDwgMCkgewogICAgICB3aWRnZXRfdXBkYXRlKCk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// load_vigor_cache_data @ 0xc0ed8b4  (thumb)
+
+void load_vigor_cache_data(void)
+
+{
+  int iVar1;
+  int unaff_r8;
+  
+  iVar1 = subcribe_todo_list_protobuf();
+  if (iVar1 != 0) {
+    func_0x0c4cd968();
+    func_0x0c0f4b34(1);
+    if (*(int *)(unaff_r8 + 0x28) << 0x15 < 0) {
+      widget_update();
+    }
+  }
+  return;
+}
+
+

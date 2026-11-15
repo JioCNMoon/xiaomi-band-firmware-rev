@@ -1,1 +1,10 @@
-Ly8gY2xlYXJfZXNpbV90YWcgQCAweGMyMjQwNTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNsZWFyX2VzaW1fdGFnKHZvaWQpCgp7CiAgZnVuY18weDBjMjIwYjM0KCk7CiAgcmV0dXJuOwp9CgoK
+// clear_esim_tag @ 0xc224054  (FUN_0c3a2658)
+
+void clear_esim_tag(void)
+
+{
+  func_0x0c220b34();
+  return;
+}
+
+

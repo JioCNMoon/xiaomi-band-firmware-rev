@@ -1,1 +1,19 @@
-Ly8gYXF1YXRpY19zcG9ydCBAIDB4YzBjNzcxYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBhcXVhdGljX3Nwb3J0KGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgY29kZSAqcGNWYXIyOwogIAogIHBjVmFyMiA9ICooY29kZSAqKikoKihpbnQgKikocGFyYW1fMSArIDB4YykgKyAweDMwKTsKICBpZiAocGNWYXIyID09IChjb2RlICopMHgwKSB7CiAgICB1VmFyMSA9IDB4OTY7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAoKnBjVmFyMikoKTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// aquatic_sport @ 0xc0c771c  (thumb)
+
+undefined4 aquatic_sport(int param_1)
+
+{
+  undefined4 uVar1;
+  code *pcVar2;
+  
+  pcVar2 = *(code **)(*(int *)(param_1 + 0xc) + 0x30);
+  if (pcVar2 == (code *)0x0) {
+    uVar1 = 0x96;
+  }
+  else {
+    uVar1 = (*pcVar2)();
+  }
+  return uVar1;
+}
+
+

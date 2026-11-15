@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMThmYzk0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzE4ZmM5NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgcGlsbGFyX2RydWdfZXZlbnRfY2IoKTsKICBGVU5fMGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc18fc94  (thumb)
+
+undefined4 FUN_0c18fc94(undefined4 param_1)
+
+{
+  pillar_drug_event_cb();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

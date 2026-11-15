@@ -1,1 +1,12 @@
-Ly8gdGVzdF9jb25uZWN0aW9uX3N0YXRlX2NoYW5nZWRfY2FsbGJhY2sgQCAweGMyMjliMGMgICh0aHVtYikKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCB0ZXN0X2Nvbm5lY3Rpb25fc3RhdGVfY2hhbmdlZF9jYWxsYmFjayh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// test_connection_state_changed_callback @ 0xc229b0c  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void test_connection_state_changed_callback(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

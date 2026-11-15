@@ -1,1 +1,20 @@
-Ly8gc3lzdGVtX3NldHRpbmdzX2RhdGFfd3JpdGUgQCAweGMxNThlODQgICh0aHVtYikKCnVuZGVmaW5lZDQgc3lzdGVtX3NldHRpbmdzX2RhdGFfd3JpdGUoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBpZiAocGFyYW1fMSA9PSAtMHg3ZCkgewogICAgdVZhcjEgPSAxOwogIH0KICBlbHNlIGlmIChwYXJhbV8xICsgMHg1NVUgPCAweDMwKSB7CiAgICB1VmFyMSA9IDE7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// system_settings_data_write @ 0xc158e84  (thumb)
+
+undefined4 system_settings_data_write(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 == -0x7d) {
+    uVar1 = 1;
+  }
+  else if (param_1 + 0x55U < 0x30) {
+    uVar1 = 1;
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

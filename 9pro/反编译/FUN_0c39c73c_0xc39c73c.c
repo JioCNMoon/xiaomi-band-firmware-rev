@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMzljNzNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5YzczYyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVTdGFja18yODsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQxICpwdVN0YWNrXzE4OwogIAogIHB1U3RhY2tfMTggPSAodW5kZWZpbmVkMSAqKSZ1U3RhY2tfMjg7CiAgdVN0YWNrXzI0ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI0MCk7CiAgdVN0YWNrXzIwID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI0MCk7CiAgdVN0YWNrXzI4ID0gMHgyYzc0NWUyMDsKICBmdW5jXzB4MGMzYTA5YzgoKihpbnQgKikocGFyYW1fMSArIDQpICsgNCwmdVN0YWNrXzI4KTsKICBmdW5jXzB4MGMzN2RlNjgoJnVTdGFja18yOCk7CiAgZnVuY18weDBjMzg2MGYwKHBhcmFtXzEscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc39c73c  (thumb)
+
+void FUN_0c39c73c(int param_1,int param_2)
+
+{
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined1 *puStack_18;
+  
+  puStack_18 = (undefined1 *)&uStack_28;
+  uStack_24 = *(undefined4 *)(param_1 + 0x240);
+  uStack_20 = *(undefined4 *)(param_2 + 0x240);
+  uStack_28 = 0x2c745e20;
+  func_0x0c3a09c8(*(int *)(param_1 + 4) + 4,&uStack_28);
+  func_0x0c37de68(&uStack_28);
+  func_0x0c3860f0(param_1,param_2);
+  return;
+}
+
+

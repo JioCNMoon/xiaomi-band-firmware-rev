@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMTg4ZjE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzE4OGYxOChpbnQgcGFyYW1fMSx1aW50ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdWludCB1VmFyNDsKICAKICBpZiAoKihjaGFyICopKChpbnQpcGFyYW1fMiArIDB4MTIpID09ICdcMCcpIHsKICAgIHJldHVybjsKICB9CiAgaVZhcjEgPSBmdW5jXzB4MGM0NDEwMGEoKnBhcmFtXzIsMCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHVWYXI0ID0gKnBhcmFtXzI7CiAgICB1VmFyMyA9IDB4MmM2NzExZjQ7CiAgICB1VmFyMiA9IDB4MmM2NzEyZjI7CkxBQl8wYzE4OGYzNjoKICAgIGZ1bmNfMHgwYzA2YjBlOCgzLHVWYXIyLHVWYXIzLHVWYXI0KTsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjcxMzAyLDB4MmM2NzEyODUsKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMiArIDB4MTIpKTsKICAgIGlmICgqKGNoYXIgKikoKGludClwYXJhbV8yICsgMHgxMikgPT0gJ1wwJykgewogICAgICB1VmFyNCA9ICoodWludCAqKShwYXJhbV8xICsgMHg3YWMpOwogICAgICBpZiAoKCpwYXJhbV8yIC0gMHgzYyA8IHVWYXI0KSAmJiAodVZhcjQgPD0gKnBhcmFtXzIpKSB7CiAgICAgICAgRlVOXzBjMTg4ZDI0KHBhcmFtXzEsdVZhcjQsKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDdhOCksMSwKICAgICAgICAgICAgICAgICAgICAgKihjaGFyICopKHBhcmFtXzEgKyAweGQpID09ICdceDAyJywxKTsKICAgICAgICB1VmFyNCA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHg3YTgpOwogICAgICAgIHVWYXIzID0gMHgyYzY3MTI4NTsKICAgICAgICB1VmFyMiA9IDB4MmM2NzEzMjI7CiAgICAgICAgZ290byBMQUJfMGMxODhmMzY7CiAgICAgIH0KICAgIH0KICAgIEZVTl8wYzE4OGQyNChwYXJhbV8xLCpwYXJhbV8yLCooY2hhciAqKSgoaW50KXBhcmFtXzIgKyAweDEyKSwxLAogICAgICAgICAgICAgICAgICooY2hhciAqKShwYXJhbV8xICsgMHhkKSA9PSAnXHgwMicsMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc188f18  (thumb)
+
+void FUN_0c188f18(int param_1,uint *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  
+  if (*(char *)((int)param_2 + 0x12) == '\0') {
+    return;
+  }
+  iVar1 = func_0x0c44100a(*param_2,0);
+  if (iVar1 == 0) {
+    uVar4 = *param_2;
+    uVar3 = 0x2c6711f4;
+    uVar2 = 0x2c6712f2;
+LAB_0c188f36:
+    func_0x0c06b0e8(3,uVar2,uVar3,uVar4);
+  }
+  else {
+    func_0x0c06b0e8(3,0x2c671302,0x2c671285,*(undefined1 *)((int)param_2 + 0x12));
+    if (*(char *)((int)param_2 + 0x12) == '\0') {
+      uVar4 = *(uint *)(param_1 + 0x7ac);
+      if ((*param_2 - 0x3c < uVar4) && (uVar4 <= *param_2)) {
+        FUN_0c188d24(param_1,uVar4,*(undefined1 *)(param_1 + 0x7a8),1,
+                     *(char *)(param_1 + 0xd) == '\x02',1);
+        uVar4 = (uint)*(byte *)(param_1 + 0x7a8);
+        uVar3 = 0x2c671285;
+        uVar2 = 0x2c671322;
+        goto LAB_0c188f36;
+      }
+    }
+    FUN_0c188d24(param_1,*param_2,*(char *)((int)param_2 + 0x12),1,
+                 *(char *)(param_1 + 0xd) == '\x02',1);
+  }
+  return;
+}
+
+

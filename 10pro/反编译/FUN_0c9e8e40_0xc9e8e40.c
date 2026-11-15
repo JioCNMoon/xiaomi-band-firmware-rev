@@ -1,1 +1,39 @@
-Ly8gRlVOXzBjOWU4ZTQwIEAgMHhjOWU4ZTQwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM5ZThlNDAodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBjb2RlICpwY1ZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgaW50ICpwaVZhcjQ7CiAgdW5kZWZpbmVkNCB1VmFyNTsKICAKICB1VmFyNSA9IHBhcmFtXzFbM107CiAgdVZhcjIgPSBmdW5jXzB4MGM2MDkwYTQodVZhcjUpOwogIGZ1bmNfMHgwYzYwOWY1Yyh1VmFyNSwqcGFyYW1fMSk7CiAgZnVuY18weDBjNjBhMmE4KHVWYXI1LDB4ZmZmMGI5ZDgpOwogIGlWYXIzID0gZnVuY18weDBjNjA5M2E4KHVWYXI1LDB4ZmZmZmZmZmYpOwogIGlmIChpVmFyMyA8IDEpIHsKTEFCXzBjOWU4ZTg0OgogICAgZnVuY18weDBjNjA5MGJjKHVWYXI1LHVWYXIyKTsKICAgIHJldHVybjsKICB9CiAgcGlWYXI0ID0gKGludCAqKWZ1bmNfMHgwYzYwOWJkOCh1VmFyNSwweGZmZmZmZmZmKTsKICBpZiAocGlWYXI0ID09IChpbnQgKikweDApIHsKICAgIGZ1bmNfMHgwYzYwYjhkOCh1VmFyNSwweGZmZmZmZmZmLDB4MmNjYjk4MGMpOwogIH0KICBlbHNlIGlmICgqcGlWYXI0ICE9IDApIHsKICAgIGlmICgoY2hhcilwaVZhcjRbMV0gPT0gJ1wwJykgewogICAgICBmdW5jXzB4MGM5ZTc4ZDQodVZhcjUpOwogICAgICBmdW5jXzB4MGM2MDkwYmModVZhcjUsdVZhcjIpOwogICAgICByZXR1cm47CiAgICB9CiAgICBnb3RvIExBQl8wYzllOGU4NDsKICB9CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogRG9lcyBub3QgcmV0dXJuICovCiAgcGNWYXIxID0gKGNvZGUgKilzb2Z0d2FyZV91ZGYoMHhmZiwweGM5ZThlYWUpOwogICgqcGNWYXIxKSgpOwp9CgoK
+// FUN_0c9e8e40 @ 0xc9e8e40  (FUN_0c3a2658)
+
+void FUN_0c9e8e40(undefined4 *param_1)
+
+{
+  code *pcVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int *piVar4;
+  undefined4 uVar5;
+  
+  uVar5 = param_1[3];
+  uVar2 = func_0x0c6090a4(uVar5);
+  func_0x0c609f5c(uVar5,*param_1);
+  func_0x0c60a2a8(uVar5,0xfff0b9d8);
+  iVar3 = func_0x0c6093a8(uVar5,0xffffffff);
+  if (iVar3 < 1) {
+LAB_0c9e8e84:
+    func_0x0c6090bc(uVar5,uVar2);
+    return;
+  }
+  piVar4 = (int *)func_0x0c609bd8(uVar5,0xffffffff);
+  if (piVar4 == (int *)0x0) {
+    func_0x0c60b8d8(uVar5,0xffffffff,0x2ccb980c);
+  }
+  else if (*piVar4 != 0) {
+    if ((char)piVar4[1] == '\0') {
+      func_0x0c9e78d4(uVar5);
+      func_0x0c6090bc(uVar5,uVar2);
+      return;
+    }
+    goto LAB_0c9e8e84;
+  }
+                    /* WARNING: Does not return */
+  pcVar1 = (code *)software_udf(0xff,0xc9e8eae);
+  (*pcVar1)();
+}
+
+

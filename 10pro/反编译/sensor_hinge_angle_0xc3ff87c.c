@@ -1,1 +1,16 @@
-Ly8gc2Vuc29yX2hpbmdlX2FuZ2xlIEAgMHhjM2ZmODdjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBzZW5zb3JfaGluZ2VfYW5nbGUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIGlWYXIxID0gZnVuY18weDBjNGM4YmI4KHBhcmFtXzEsMHg1YSwmdVN0YWNrX2MpOwogIGlmIChpVmFyMSAhPSAxKSB7CiAgICB1U3RhY2tfYyA9IDA7CiAgfQogIHJldHVybiB1U3RhY2tfYzsKfQoKCg==
+// sensor_hinge_angle @ 0xc3ff87c  (FUN_0c3a2658)
+
+undefined4 sensor_hinge_angle(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uStack_c;
+  
+  iVar1 = func_0x0c4c8bb8(param_1,0x5a,&uStack_c);
+  if (iVar1 != 1) {
+    uStack_c = 0;
+  }
+  return uStack_c;
+}
+
+

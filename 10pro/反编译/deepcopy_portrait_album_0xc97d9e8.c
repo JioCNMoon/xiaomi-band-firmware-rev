@@ -1,1 +1,19 @@
-Ly8gZGVlcGNvcHlfcG9ydHJhaXRfYWxidW0gQCAweGM5N2Q5ZTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRlZXBjb3B5X3BvcnRyYWl0X2FsYnVtKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICB1U3RhY2tfMWMgPSAwOwogIHVTdGFja18yMCA9IDc7CiAgdVN0YWNrXzE0ID0gMDsKICB1U3RhY2tfMTggPSBwYXJhbV8xOwogIHRyeV9zZXRfZGVmYXVsdF93YXRjaGZhY2UoMCwxLDIsJnVTdGFja18yMCk7CiAgcmV0dXJuOwp9CgoK
+// deepcopy_portrait_album @ 0xc97d9e8  (FUN_0c3a2658)
+
+void deepcopy_portrait_album(undefined4 param_1)
+
+{
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_1c = 0;
+  uStack_20 = 7;
+  uStack_14 = 0;
+  uStack_18 = param_1;
+  try_set_default_watchface(0,1,2,&uStack_20);
+  return;
+}
+
+

@@ -1,1 +1,52 @@
-Ly8gV3JpdGVfTnVtX0Jyb2FkY2FzdF9SZXRyYW5zbWlzc2lvbnMgQCAweGMzOTBlODggIChGVU5fMGMzYTI2NTgpCgp2b2lkIFdyaXRlX051bV9Ccm9hZGNhc3RfUmV0cmFuc21pc3Npb25zCiAgICAgICAgICAgICAgIChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlmICgqKHNob3J0ICopKChpbnQpcGFyYW1fMSArIDB4NjYpID09IDApIHsKICAgIGlWYXIyID0gKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIChpbnQpcGFyYW1fMTsKICAgIGZ1bmNfMHgwYzVmZDI5NCgqKGludCAqKShpVmFyMiArIDB4YzApICsgMSwweDE1LDAsaVZhcjIscGFyYW1fNCk7CiAgICBpVmFyMiA9ICooaW50ICopKChpbnQpcGFyYW1fMSArIDB4NjIpOwogIH0KICBlbHNlIHsKICAgIGlWYXIyID0gKihpbnQgKikoKGludClwYXJhbV8xICsgMHg2Mik7CiAgfQogIGlmIChpVmFyMiA9PSAwKSB7CiAgICBpVmFyMiA9ICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzE7CiAgICBmdW5jXzB4MGM1ZmQyOTQoKihpbnQgKikoaVZhcjIgKyAweGMwKSArIDEsMHgxNCwwLGlWYXIyLHBhcmFtXzQpOwogICAgaVZhcjIgPSBwYXJhbV8xWzB4MWFdOwogIH0KICBlbHNlIHsKICAgIGlWYXIyID0gcGFyYW1fMVsweDFhXTsKICB9CiAgaWYgKGlWYXIyID09IDApIHsKICAgIGlWYXIyID0gKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIChpbnQpcGFyYW1fMTsKICAgIGZ1bmNfMHgwYzVmZDI5NCgqKGludCAqKShpVmFyMiArIDB4YzApICsgMSwweDE2LDAsaVZhcjIscGFyYW1fNCk7CiAgICBpVmFyMiA9IHBhcmFtXzFbMHgxYl07CiAgfQogIGVsc2UgewogICAgaVZhcjIgPSBwYXJhbV8xWzB4MWJdOwogIH0KICBpZiAoaVZhcjIgPT0gMCkgewogICAgaVZhcjIgPSAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xOwogICAgZnVuY18weDBjNWZkMjk0KCooaW50ICopKGlWYXIyICsgMHhjMCkgKyAxLDB4MTcsMCxpVmFyMixwYXJhbV80KTsKICAgIHNWYXIxID0gKHNob3J0KXBhcmFtXzFbMHgxY107CiAgfQogIGVsc2UgewogICAgc1ZhcjEgPSAoc2hvcnQpcGFyYW1fMVsweDFjXTsKICB9CiAgaWYgKHNWYXIxICE9IDApIHsKICAgIExFX0NyZWF0ZV9CSUdfVGVzdCgqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xKTsKICAgIHJldHVybjsKICB9CiAgaVZhcjIgPSAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xOwogIGZ1bmNfMHgwYzVmZDI5NCgqKGludCAqKShpVmFyMiArIDB4YzApICsgMSwweDE4LDAsaVZhcjIscGFyYW1fNCk7CiAgTEVfQ3JlYXRlX0JJR19UZXN0KCooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// Write_Num_Broadcast_Retransmissions @ 0xc390e88  (FUN_0c3a2658)
+
+void Write_Num_Broadcast_Retransmissions
+               (int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  short sVar1;
+  int iVar2;
+  
+  if (*(short *)((int)param_1 + 0x66) == 0) {
+    iVar2 = *(int *)(*param_1 + -0xc) + (int)param_1;
+    func_0x0c5fd294(*(int *)(iVar2 + 0xc0) + 1,0x15,0,iVar2,param_4);
+    iVar2 = *(int *)((int)param_1 + 0x62);
+  }
+  else {
+    iVar2 = *(int *)((int)param_1 + 0x62);
+  }
+  if (iVar2 == 0) {
+    iVar2 = *(int *)(*param_1 + -0xc) + (int)param_1;
+    func_0x0c5fd294(*(int *)(iVar2 + 0xc0) + 1,0x14,0,iVar2,param_4);
+    iVar2 = param_1[0x1a];
+  }
+  else {
+    iVar2 = param_1[0x1a];
+  }
+  if (iVar2 == 0) {
+    iVar2 = *(int *)(*param_1 + -0xc) + (int)param_1;
+    func_0x0c5fd294(*(int *)(iVar2 + 0xc0) + 1,0x16,0,iVar2,param_4);
+    iVar2 = param_1[0x1b];
+  }
+  else {
+    iVar2 = param_1[0x1b];
+  }
+  if (iVar2 == 0) {
+    iVar2 = *(int *)(*param_1 + -0xc) + (int)param_1;
+    func_0x0c5fd294(*(int *)(iVar2 + 0xc0) + 1,0x17,0,iVar2,param_4);
+    sVar1 = (short)param_1[0x1c];
+  }
+  else {
+    sVar1 = (short)param_1[0x1c];
+  }
+  if (sVar1 != 0) {
+    LE_Create_BIG_Test(*(int *)(*param_1 + -0xc) + (int)param_1);
+    return;
+  }
+  iVar2 = *(int *)(*param_1 + -0xc) + (int)param_1;
+  func_0x0c5fd294(*(int *)(iVar2 + 0xc0) + 1,0x18,0,iVar2,param_4);
+  LE_Create_BIG_Test(*(int *)(*param_1 + -0xc) + (int)param_1);
+  return;
+}
+
+

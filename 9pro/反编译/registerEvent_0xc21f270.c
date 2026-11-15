@@ -1,1 +1,10 @@
-Ly8gcmVnaXN0ZXJFdmVudCBAIDB4YzIxZjI3MCAgKHRodW1iKQoKdm9pZCByZWdpc3RlckV2ZW50KHVuZGVmaW5lZDQgcGFyYW1fMSxzaG9ydCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzQ0ZjIwMChwYXJhbV8xLChpbnQpcGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// registerEvent @ 0xc21f270  (thumb)
+
+void registerEvent(undefined4 param_1,short param_2)
+
+{
+  func_0x0c44f200(param_1,(int)param_2);
+  return;
+}
+
+

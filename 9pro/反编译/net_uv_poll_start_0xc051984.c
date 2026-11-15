@@ -1,1 +1,44 @@
-Ly8gbmV0X3V2X3BvbGxfc3RhcnQgQCAweGMwNTE5ODQgICh0aHVtYikKCnVuZGVmaW5lZDQgbmV0X3V2X3BvbGxfc3RhcnQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgKnBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1aW50IHVWYXIyOwogIGludCBpVmFyMzsKICBieXRlIGJWYXI0OwogIGJ5dGUgYWJTdGFja18xOSBbNV07CiAgCiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgZnVuY18weDBjMDY0YjhhKDB4MmM1ZGMxMjIsMHgzMzksMCk7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAqcGFyYW1fMzsKICAgIGlmICg1MDAwIDwgdVZhcjIpIHsKICAgICAgaWYgKHVWYXIyIDwgMHgyNzExKSB7CiAgICAgICAgaVZhcjMgPSAxOwogICAgICB9CiAgICAgIGVsc2UgaWYgKHVWYXIyIDwgMHg0ZTIxKSB7CiAgICAgICAgaVZhcjMgPSAyOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlWYXIzID0gMzsKICAgICAgfQogICAgICBnb3RvIExBQl8wYzA1MTlhYzsKICAgIH0KICB9CiAgaVZhcjMgPSAwOwpMQUJfMGMwNTE5YWM6CiAgYlZhcjQgPSAqKGJ5dGUgKikoaVZhcjMgKiA4ICsgMHgyYzVkZDBhMCk7CiAgdVZhcjEgPSAqKHVuZGVmaW5lZDQgKikoaVZhcjMgKiA4ICsgMHgyYzVkZDBhNCk7CiAgKihieXRlICopKHBhcmFtXzEgKyAweDUxKSA9IGJWYXI0OwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyOCkgPSB1VmFyMTsKICBhYlN0YWNrXzE5WzBdID0gMDsKICByZW1vdmVfYm9uZGVkX2Rldl9ieV9scnUocGFyYW1fMSwxMCxhYlN0YWNrXzE5LDEpOwogIGJWYXI0ID0gYlZhcjQgfCBhYlN0YWNrXzE5WzBdICYgMHhmMzsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNWRjMTQ1LGFiU3RhY2tfMTlbMF0sYlZhcjQpOwogIGZ1bmNfMHgwYzQ3ZDU5YygqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MmMpLDEwLGJWYXI0KTsKICByZXR1cm4gMDsKfQoKCg==
+// net_uv_poll_start @ 0xc051984  (thumb)
+
+undefined4 net_uv_poll_start(int param_1,undefined4 param_2,uint *param_3)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  int iVar3;
+  byte bVar4;
+  byte abStack_19 [5];
+  
+  if (param_1 == 0) {
+    func_0x0c064b8a(0x2c5dc122,0x339,0);
+  }
+  else {
+    uVar2 = *param_3;
+    if (5000 < uVar2) {
+      if (uVar2 < 0x2711) {
+        iVar3 = 1;
+      }
+      else if (uVar2 < 0x4e21) {
+        iVar3 = 2;
+      }
+      else {
+        iVar3 = 3;
+      }
+      goto LAB_0c0519ac;
+    }
+  }
+  iVar3 = 0;
+LAB_0c0519ac:
+  bVar4 = *(byte *)(iVar3 * 8 + 0x2c5dd0a0);
+  uVar1 = *(undefined4 *)(iVar3 * 8 + 0x2c5dd0a4);
+  *(byte *)(param_1 + 0x51) = bVar4;
+  *(undefined4 *)(param_1 + 0x28) = uVar1;
+  abStack_19[0] = 0;
+  remove_bonded_dev_by_lru(param_1,10,abStack_19,1);
+  bVar4 = bVar4 | abStack_19[0] & 0xf3;
+  func_0x0c06b0e8(6,0x2c5dc145,abStack_19[0],bVar4);
+  func_0x0c47d59c(*(undefined4 *)(param_1 + 0x2c),10,bVar4);
+  return 0;
+}
+
+

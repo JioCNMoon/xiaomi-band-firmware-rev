@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjI2ZjQ2ICAodGh1bWIpCgppbnQgRlVOXzBjMjI2ZjQ2KHZvaWQpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgCiAgc1ZhcjEgPSBmdW5jXzB4MGMzZGI2ZDQoKTsKICByZXR1cm4gKGludCkoc2hvcnQpKHNWYXIxICsgMik7Cn0KCgo=
+//  @ 0xc226f46  (thumb)
+
+int FUN_0c226f46(void)
+
+{
+  short sVar1;
+  
+  sVar1 = func_0x0c3db6d4();
+  return (int)(short)(sVar1 + 2);
+}
+
+

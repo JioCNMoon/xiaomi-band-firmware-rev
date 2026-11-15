@@ -1,1 +1,16 @@
-Ly8gc3lzdGVtX3NlbnNvcl9vbkRldGFjaGVkIEAgMHhjMThiMDE0ICAoRlVOXzBjM2EyNjU4KQoKaW50IHN5c3RlbV9zZW5zb3Jfb25EZXRhY2hlZAogICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gRlVOXzBjMTM4ZmNjKDEsMHg4NCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzE4OWNjMCgpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// system_sensor_onDetached @ 0xc18b014  (FUN_0c3a2658)
+
+int system_sensor_onDetached
+              (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c138fcc(1,0x84,param_3,param_4,param_4);
+  if (iVar1 != 0) {
+    func_0x0c189cc0();
+  }
+  return iVar1;
+}
+
+

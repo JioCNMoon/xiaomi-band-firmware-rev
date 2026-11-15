@@ -1,1 +1,15 @@
-Ly8gcGFyc2VUbXNSZkFjdE5mY1BhcmFtIEAgMHhjMmYxNmEwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBwYXJzZVRtc1JmQWN0TmZjUGFyYW0KICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMmNjIFs2MF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjkwOwogIAogIHVTdGFja18yOTAgPSBwYXJhbV80OwogIGZ1bmNfMHgwYzJlYzQ3YyhwYXJhbV8xLGF1U3RhY2tfMmNjLDB4ZGEpOwogIHJldHVybjsKfQoKCg==
+// parseTmsRfActNfcParam @ 0xc2f16a0  (FUN_0c3a2658)
+
+void parseTmsRfActNfcParam
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 auStack_2cc [60];
+  undefined4 uStack_290;
+  
+  uStack_290 = param_4;
+  func_0x0c2ec47c(param_1,auStack_2cc,0xda);
+  return;
+}
+
+

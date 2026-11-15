@@ -1,1 +1,17 @@
-Ly8gZHJhd192aWV3X3R5cGVfd2Zfc3F1YXJlIEAgMHhjMTBkNzI4ICAodGh1bWIpCgp1bmRlZmluZWQ0CmRyYXdfdmlld190eXBlX3dmX3NxdWFyZQogICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICAKICB1VmFyMSA9IGZldGNoX3NjZW5lX2xpc3QoKTsKICBpVmFyMiA9IEZVTl8wYzEwZDZlOChwYXJhbV8xLHVWYXIxKTsKICB1cGRhdGVfYmFyX2NvbG9yKHBhcmFtXzEsKih1bmRlZmluZWQ0ICopKGlWYXIyICogNCArIDB4MmM2NGZlNjgpLHBhcmFtXzMsMHgyYzY0ZmU2OCxwYXJhbV80KTsKICByZXR1cm4gMTsKfQoKCg==
+// draw_view_type_wf_square @ 0xc10d728  (thumb)
+
+undefined4
+draw_view_type_wf_square
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  uVar1 = fetch_scene_list();
+  iVar2 = FUN_0c10d6e8(param_1,uVar1);
+  update_bar_color(param_1,*(undefined4 *)(iVar2 * 4 + 0x2c64fe68),param_3,0x2c64fe68,param_4);
+  return 1;
+}
+
+

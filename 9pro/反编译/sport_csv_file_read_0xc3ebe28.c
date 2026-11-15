@@ -1,1 +1,15 @@
-Ly8gc3BvcnRfY3N2X2ZpbGVfcmVhZCBAIDB4YzNlYmUyOCAgKHRodW1iKQoKdm9pZCBzcG9ydF9jc3ZfZmlsZV9yZWFkKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gRlVOXzBjM2U5MmM4KHBhcmFtXzEscGFyYW1fMiwweDJjNzViNzQ0LDIpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBGVU5fMGMzZWJkZTQocGFyYW1fMSxwYXJhbV8yKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// sport_csv_file_read @ 0xc3ebe28  (thumb)
+
+void sport_csv_file_read(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c3e92c8(param_1,param_2,0x2c75b744,2);
+  if (iVar1 != 0) {
+    FUN_0c3ebde4(param_1,param_2);
+  }
+  return;
+}
+
+

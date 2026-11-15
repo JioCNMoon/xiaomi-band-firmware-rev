@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjM2EwNzA4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNhMDcwOChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIGJvb2wgYlZhcjQ7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzI0IFs0XTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMjAgWzEyXTsKICB1bmRlZmluZWQyIHVTdGFja18xNDsKICB1c2hvcnQgdVN0YWNrXzEyOwogIAogIGZ1bmNfMHgwYzQ2OGNkMChhdVN0YWNrXzI0KTsKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAweDIwKSA8PCAweDFmKSA8IDApIHsKICAgIGlWYXIxID0gcGFyYW1fMSArIDB4YzsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IHBhcmFtXzIgKyA0OwogIH0KICBmdW5jXzB4MGM0NzdkN2EoYXVTdGFja18yMCxpVmFyMSk7CiAgdVZhcjMgPSAodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4MjApOwogIGlmICgoaW50KSh1VmFyMyA8PCAweDFlKSA8IDApIHsKICAgIHVTdGFja18xNCA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgxOCk7CiAgfQogIGVsc2UgewogICAgdVN0YWNrXzE0ID0gKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyAweDEwKTsKICB9CiAgdVZhcjIgPSB1VmFyMyA8PCAweDFiOwogIGJWYXI0ID0gLTEgPCAoaW50KXVWYXIyOwogIGlmIChiVmFyNCkgewogICAgdVZhcjIgPSAodWludCkqKHVzaG9ydCAqKShwYXJhbV8yICsgMHgxMik7CiAgfQogIHVTdGFja18xMiA9ICoodXNob3J0ICopKHBhcmFtXzEgKyAweDFhKTsKICBpZiAoYlZhcjQpIHsKICAgIHVTdGFja18xMiA9IHVTdGFja18xMiB8ICh1c2hvcnQpdVZhcjIgJiAyOwogIH0KICBpZiAoLTEgPCAoaW50KSh1VmFyMyA8PCAweDFkKSkgewogICAgdVN0YWNrXzEyID0gKih1c2hvcnQgKikocGFyYW1fMiArIDB4MTIpICYgMSB8IHVTdGFja18xMjsKICB9CiAgRlVOXzBjMzlmNWZlKHBhcmFtXzEsYXVTdGFja18yNCk7CiAgZnVuY18weDBjMDc2MWQ4KGF1U3RhY2tfMjApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3a0708  (thumb)
+
+void FUN_0c3a0708(int param_1,int param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  bool bVar4;
+  undefined1 auStack_24 [4];
+  undefined1 auStack_20 [12];
+  undefined2 uStack_14;
+  ushort uStack_12;
+  
+  func_0x0c468cd0(auStack_24);
+  if ((int)((uint)*(byte *)(param_1 + 0x20) << 0x1f) < 0) {
+    iVar1 = param_1 + 0xc;
+  }
+  else {
+    iVar1 = param_2 + 4;
+  }
+  func_0x0c477d7a(auStack_20,iVar1);
+  uVar3 = (uint)*(byte *)(param_1 + 0x20);
+  if ((int)(uVar3 << 0x1e) < 0) {
+    uStack_14 = *(undefined2 *)(param_1 + 0x18);
+  }
+  else {
+    uStack_14 = *(undefined2 *)(param_2 + 0x10);
+  }
+  uVar2 = uVar3 << 0x1b;
+  bVar4 = -1 < (int)uVar2;
+  if (bVar4) {
+    uVar2 = (uint)*(ushort *)(param_2 + 0x12);
+  }
+  uStack_12 = *(ushort *)(param_1 + 0x1a);
+  if (bVar4) {
+    uStack_12 = uStack_12 | (ushort)uVar2 & 2;
+  }
+  if (-1 < (int)(uVar3 << 0x1d)) {
+    uStack_12 = *(ushort *)(param_2 + 0x12) & 1 | uStack_12;
+  }
+  FUN_0c39f5fe(param_1,auStack_24);
+  func_0x0c0761d8(auStack_20);
+  return;
+}
+
+

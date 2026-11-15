@@ -1,1 +1,13 @@
-Ly8gd2VhdGhlckN1cnJlbnRXaW5kU3BlZWQgQCAweGMwNmIwMjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdlYXRoZXJDdXJyZW50V2luZFNwZWVkKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMwNTM0ZTQocGFyYW1fMSwweDNjMDdlYmIwLDgpOwogICpwYXJhbV8yID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// weatherCurrentWindSpeed @ 0xc06b020  (FUN_0c3a2658)
+
+void weatherCurrentWindSpeed(undefined4 param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c0534e4(param_1,0x3c07ebb0,8);
+  *param_2 = uVar1;
+  return;
+}
+
+

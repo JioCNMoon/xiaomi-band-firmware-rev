@@ -1,1 +1,17 @@
-Ly8gcGFnZVkgQCAweGMyZWY0Y2UgIChGVU5fMGMzYTI2NTgpCgpjaGFyIHBhZ2VZKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18yY2MgWzEyXTsKICBjaGFyIGNTdGFja18yYzA7CiAgCiAgY1ZhcjEgPSBmdW5jXzB4MGMyZWM0N2MocGFyYW1fMSxhdVN0YWNrXzJjYywweDE4KTsKICBpZiAoY1ZhcjEgPT0gJ1wwJykgewogICAgY1ZhcjEgPSBjU3RhY2tfMmMwOwogIH0KICByZXR1cm4gY1ZhcjE7Cn0KCgo=
+// pageY @ 0xc2ef4ce  (FUN_0c3a2658)
+
+char pageY(undefined4 param_1)
+
+{
+  char cVar1;
+  undefined1 auStack_2cc [12];
+  char cStack_2c0;
+  
+  cVar1 = func_0x0c2ec47c(param_1,auStack_2cc,0x18);
+  if (cVar1 == '\0') {
+    cVar1 = cStack_2c0;
+  }
+  return cVar1;
+}
+
+

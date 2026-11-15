@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjNDZhNDkwICAodGh1bWIpCgppbnQgRlVOXzBjNDZhNDkwKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixieXRlIHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIAogIGZvciAoOyAocGFyYW1fMSAhPSAwICYmCiAgICAgICAgICgoaVZhcjEgPSBmdW5jXzB4MGMzMTY5MGMocGFyYW1fMSxwYXJhbV8yKSwgaVZhcjEgPT0gMCB8fAogICAgICAgICAgKChwYXJhbV8zICYgKihieXRlICopKHBhcmFtXzEgKyA4KSkgPT0gMCkpKSk7IHBhcmFtXzEgPSAqKGludCAqKShwYXJhbV8xICsgLTgpKSB7CiAgfQogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc46a490  (thumb)
+
+int FUN_0c46a490(int param_1,undefined4 param_2,byte param_3)
+
+{
+  int iVar1;
+  
+  for (; (param_1 != 0 &&
+         ((iVar1 = func_0x0c31690c(param_1,param_2), iVar1 == 0 ||
+          ((param_3 & *(byte *)(param_1 + 8)) == 0)))); param_1 = *(int *)(param_1 + -8)) {
+  }
+  return param_1;
+}
+
+

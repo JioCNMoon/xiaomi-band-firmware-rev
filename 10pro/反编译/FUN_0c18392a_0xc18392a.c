@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjMTgzOTJhIEAgMHhjMTgzOTJhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxODM5MmEoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGRvIHsKICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4Yyk7CiAgICBzc2gocGFyYW1fMSk7CiAgICBwYXJhbV8xID0gaVZhcjE7CiAgfSB3aGlsZSAoaVZhcjEgIT0gMCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c18392a @ 0xc18392a  (FUN_0c3a2658)
+
+void FUN_0c18392a(int param_1)
+
+{
+  int iVar1;
+  
+  do {
+    iVar1 = *(int *)(param_1 + 0xc);
+    ssh(param_1);
+    param_1 = iVar1;
+  } while (iVar1 != 0);
+  return;
+}
+
+

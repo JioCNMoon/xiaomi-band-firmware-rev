@@ -1,1 +1,10 @@
-Ly8gZXZlbnRfaW5mbyBAIDB4YzJlYTk3YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZXZlbnRfaW5mbyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBmdW5jXzB4MGMyZjVmNzgocGFyYW1fMixwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// event_info @ 0xc2ea97c  (FUN_0c3a2658)
+
+void event_info(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c2f5f78(param_2,param_3);
+  return;
+}
+
+

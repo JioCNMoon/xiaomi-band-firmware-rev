@@ -1,1 +1,21 @@
-Ly8gdmlld19jaGFydF9taW5fbWF4X3ZhbHVlX3JlbmRlciBAIDB4YzE3MTBmNCAgKHRodW1iKQoKdm9pZCB2aWV3X2NoYXJ0X21pbl9tYXhfdmFsdWVfcmVuZGVyKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgKmluX3N0YWNrXzAwMDAwMDA0OwogIAogIHBpVmFyMSA9IChpbnQgKikqaW5fc3RhY2tfMDAwMDAwMDQ7CiAgaWYgKGluX3N0YWNrXzAwMDAwMDA0WzFdID09IC04KSB7CiAgICBpZiAoKCooYnl0ZSAqKSgoaW50KXBpVmFyMSArIDB4YikgJiAweGMwKSA9PSAweDgwKSB7CiAgICAgICpwaVZhcjEgPSAqcGlWYXIxICsgMTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMxNGQyMjIocGFyYW1fMSwweDJjNjYxZDY2KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// view_chart_min_max_value_render @ 0xc1710f4  (thumb)
+
+void view_chart_min_max_value_render(undefined4 param_1)
+
+{
+  int *piVar1;
+  int *in_stack_00000004;
+  
+  piVar1 = (int *)*in_stack_00000004;
+  if (in_stack_00000004[1] == -8) {
+    if ((*(byte *)((int)piVar1 + 0xb) & 0xc0) == 0x80) {
+      *piVar1 = *piVar1 + 1;
+    }
+  }
+  else {
+    func_0x0c14d222(param_1,0x2c661d66);
+  }
+  return;
+}
+
+

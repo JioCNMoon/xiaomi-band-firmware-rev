@@ -1,1 +1,15 @@
-Ly8gc2hhcmVfZGV2aWNlX2NvbnRyb2xfc2VuZCBAIDB4YzUxYzg3YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2hhcmVfZGV2aWNlX2NvbnRyb2xfc2VuZCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjhkNzc4LDB4MmNiYWU5ODAsMHgyY2QyZDY1OCxwYXJhbV80KTsKICBpZiAocGFyYW1fMiAhPSAwKSB7CiAgICBmdW5jXzB4MGMzZmY2YzAocGFyYW1fMik7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiOGQ3OTQsMHgyY2JhZTk4MCwweDJjZDJkNjU4LHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+// share_device_control_send @ 0xc51c87c  (FUN_0c3a2658)
+
+void share_device_control_send(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c130d20(6,0x2cb8d778,0x2cbae980,0x2cd2d658,param_4);
+  if (param_2 != 0) {
+    func_0x0c3ff6c0(param_2);
+    return;
+  }
+  func_0x0c130d20(3,0x2cb8d794,0x2cbae980,0x2cd2d658,param_4);
+  return;
+}
+
+

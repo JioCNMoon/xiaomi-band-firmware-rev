@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMzliYzY4ICAodGh1bWIpCgp1aW50IEZVTl8wYzM5YmM2OChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja19jID0gcGFyYW1fMjsKICB1VmFyMSA9IGZ1bmNfMHgwYzM3ZTE3OChwYXJhbV8xICsgMHgyMTAsJnVTdGFja19jKTsKICBpZiAodVZhcjEgIT0gMCkgewogICAgdVZhcjEgPSAodWludCkoKihjaGFyICopKHVWYXIxICsgMHhjKSA9PSAnXDAnKTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc39bc68  (thumb)
+
+uint FUN_0c39bc68(int param_1,undefined4 param_2)
+
+{
+  uint uVar1;
+  undefined4 uStack_c;
+  
+  uStack_c = param_2;
+  uVar1 = func_0x0c37e178(param_1 + 0x210,&uStack_c);
+  if (uVar1 != 0) {
+    uVar1 = (uint)(*(char *)(uVar1 + 0xc) == '\0');
+  }
+  return uVar1;
+}
+
+

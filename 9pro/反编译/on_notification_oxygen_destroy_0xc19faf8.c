@@ -1,1 +1,9 @@
-Ly8gb25fbm90aWZpY2F0aW9uX294eWdlbl9kZXN0cm95IEAgMHhjMTlmYWY4ICAodGh1bWIpCgp2b2lkIG9uX25vdGlmaWNhdGlvbl9veHlnZW5fZGVzdHJveSh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// on_notification_oxygen_destroy @ 0xc19faf8  (thumb)
+
+void on_notification_oxygen_destroy(void)
+
+{
+  return;
+}
+
+

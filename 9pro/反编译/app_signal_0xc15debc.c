@@ -1,1 +1,22 @@
-Ly8gYXBwX3NpZ25hbCBAIDB4YzE1ZGViYyAgKHRodW1iKQoKdm9pZCBhcHBfc2lnbmFsKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBieXRlICp1bmFmZl9yMTA7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICAKICBGVU5fMGMxNGMwZDAoKTsKICB1VmFyMSA9IEZVTl8wYzE0YzBkMCgpOwogICoodWludCAqKSh1bmFmZl9yNCArIC0weDEwKSA9ICh1aW50KSh1bmFmZl9yNSAhPSAwKTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAtMHhjKSA9IDE7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQ291bGQgbm90IHJlY292ZXIganVtcHRhYmxlIGF0IDB4MGMxNTk3NDQuIFRvbyBtYW55IGJyYW5jaGVzICovCiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVHJlYXRpbmcgaW5kaXJlY3QganVtcCBhcyBjYWxsICovCiAgKCoqKGNvZGUgKiopKCh1aW50KSp1bmFmZl9yMTAgKiA0ICsgMHgyYzY2MjE2MCkpCiAgICAgICAgICAgICgoaW50KXVWYXIxLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCksdW5hZmZfcjEwICsgMSk7CiAgcmV0dXJuOwp9CgoK
+// app_signal @ 0xc15debc  (thumb)
+
+void app_signal(void)
+
+{
+  int unaff_r4;
+  int unaff_r5;
+  byte *unaff_r10;
+  undefined8 uVar1;
+  
+  FUN_0c14c0d0();
+  uVar1 = FUN_0c14c0d0();
+  *(uint *)(unaff_r4 + -0x10) = (uint)(unaff_r5 != 0);
+  *(undefined4 *)(unaff_r4 + -0xc) = 1;
+                    /* WARNING: Could not recover jumptable at 0x0c159744. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)((uint)*unaff_r10 * 4 + 0x2c662160))
+            ((int)uVar1,(int)((ulonglong)uVar1 >> 0x20),unaff_r10 + 1);
+  return;
+}
+
+

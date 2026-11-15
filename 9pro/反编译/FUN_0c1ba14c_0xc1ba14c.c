@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMWJhMTRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiYTE0Yyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGZvciAoaVZhcjEgPSBpUmFtMjAwYmYyZjQ7IGlWYXIxICE9IDA7IGlWYXIxID0gZnVuY18weDBjMWQ3OTdjKGlWYXIxKSkgewogICAgY29weV9SZW1pbmRlckluZm9fRGF0YShpVmFyMSxwYXJhbV8xKTsKICB9CiAgaVJhbTIwMGJmMzhjID0gaVZhcjE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1ba14c  (thumb)
+
+void FUN_0c1ba14c(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  for (iVar1 = iRam200bf2f4; iVar1 != 0; iVar1 = func_0x0c1d797c(iVar1)) {
+    copy_ReminderInfo_Data(iVar1,param_1);
+  }
+  iRam200bf38c = iVar1;
+  return;
+}
+
+

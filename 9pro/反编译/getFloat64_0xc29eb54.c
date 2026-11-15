@@ -1,1 +1,11 @@
-Ly8gZ2V0RmxvYXQ2NCBAIDB4YzI5ZWI1NCAgKHRodW1iKQoKdm9pZCBnZXRGbG9hdDY0KHZvaWQpCgp7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZjZDFjNSwweDJjNjkyM2IzLDB4MmM2Y2Y0NmEpOwogIEZVTl8wYzI5ZWFhMCgpOwogIHJldHVybjsKfQoKCg==
+// getFloat64 @ 0xc29eb54  (thumb)
+
+void getFloat64(void)
+
+{
+  func_0x0c06b0e8(6,0x2c6cd1c5,0x2c6923b3,0x2c6cf46a);
+  FUN_0c29eaa0();
+  return;
+}
+
+

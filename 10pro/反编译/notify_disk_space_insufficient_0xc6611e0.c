@@ -1,1 +1,24 @@
-Ly8gbm90aWZ5X2Rpc2tfc3BhY2VfaW5zdWZmaWNpZW50IEAgMHhjNjYxMWUwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBub3RpZnlfZGlza19zcGFjZV9pbnN1ZmZpY2llbnQodWludCBwYXJhbV8xLGNoYXIgKnBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzEgPCA0KSB7CiAgICBmdW5jXzB4MGM2NjBjZjAodVJhbTIwMTI3YjJjKTsKICAgIGZ1bmNfMHgwYzY2MGNmMCh1UmFtMjAxMjdiMjgpOwogICAgcmV0dXJuOwogIH0KICBpZiAoKnBhcmFtXzIgPT0gJ0AnKSB7CiAgICBpZiAocGFyYW1fMlsxXSA9PSAnXDAnKSB7CiAgICAgIGZ1bmNfMHgwYzY2MGNmMCh1UmFtMjAxMjdiMmMpOwogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAocGFyYW1fMlsxXSA9PSAnXHgwMScpIHsKICAgICAgZnVuY18weDBjNjYwY2YwKHVSYW0yMDEyN2IyOCk7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// notify_disk_space_insufficient @ 0xc6611e0  (FUN_0c3a2658)
+
+void notify_disk_space_insufficient(uint param_1,char *param_2)
+
+{
+  if (param_1 < 4) {
+    func_0x0c660cf0(uRam20127b2c);
+    func_0x0c660cf0(uRam20127b28);
+    return;
+  }
+  if (*param_2 == '@') {
+    if (param_2[1] == '\0') {
+      func_0x0c660cf0(uRam20127b2c);
+      return;
+    }
+    if (param_2[1] == '\x01') {
+      func_0x0c660cf0(uRam20127b28);
+      return;
+    }
+  }
+  return;
+}
+
+

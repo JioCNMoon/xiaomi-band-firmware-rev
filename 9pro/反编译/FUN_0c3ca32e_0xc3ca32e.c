@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjM2NhMzJlICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjYTMyZSh2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpbl9yMzsKICB1aW50IHVuYWZmX3I0OwogIGJ5dGUgKnVuYWZmX3I1OwogIGludCAqdW5hZmZfcjY7CiAgY2hhciBpbl9yMTI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIAogIGRvIHsKICAgIGJWYXIxID0gKGNoYXIpaW5fcjMgLSAxOwogICAgaVZhcjIgPSAqdW5hZmZfcjY7CiAgICAqdW5hZmZfcjUgPSBiVmFyMTsKICAgIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopMHgyMDBkNmI2ODsKICAgIGZvciAoOyBpbl9yMTIgPCAoY2hhciliVmFyMTsgaW5fcjEyID0gaW5fcjEyICsgJ1x4MDEnKSB7CiAgICAgICpwdVZhcjMgPSBwdVZhcjNbMV07CiAgICAgIHB1VmFyMyA9IHB1VmFyMyArIDE7CiAgICB9CiAgICB1bmFmZl9yNlsoc2hvcnQpKHVzaG9ydCliVmFyMV0gPSB1bmFmZl9yNDsKICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgIGlmIChiVmFyMSA9PSAwKSB7CkxBQl8wYzNjYTM1MDoKICAgICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNzRlZGZhLDB4MmM3NGVhMmMsMHgyYzc1MGI3YSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICB9CiAgICBlbHNlIHsKICAgICAgKihieXRlICopKGlWYXIyICsgMHgxOCkgPSAqKGJ5dGUgKikoaVZhcjIgKyAweDE4KSAmIDB4YmYgfCAoYnl0ZSkoKHVuYWZmX3I0ICYgMSkgPDwgNik7CiAgICAgIEZVTl8wYzNjYTE0MCgpOwogICAgfQogICAgaW5fcjMgPSAoaW50KShjaGFyKSp1bmFmZl9yNTsKICAgIGlmIChpbl9yMyA8IDEpIGdvdG8gTEFCXzBjM2NhMzUwOwogICAgaW5fcjEyID0gJ1wwJzsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc3ca32e  (thumb)
+
+void FUN_0c3ca32e(void)
+
+{
+  byte bVar1;
+  int iVar2;
+  int in_r3;
+  uint unaff_r4;
+  byte *unaff_r5;
+  int *unaff_r6;
+  char in_r12;
+  undefined4 *puVar3;
+  
+  do {
+    bVar1 = (char)in_r3 - 1;
+    iVar2 = *unaff_r6;
+    *unaff_r5 = bVar1;
+    puVar3 = (undefined4 *)0x200d6b68;
+    for (; in_r12 < (char)bVar1; in_r12 = in_r12 + '\x01') {
+      *puVar3 = puVar3[1];
+      puVar3 = puVar3 + 1;
+    }
+    unaff_r6[(short)(ushort)bVar1] = unaff_r4;
+    if (iVar2 == 0) {
+      if (bVar1 == 0) {
+LAB_0c3ca350:
+        func_0x0c06b0e8(6,0x2c74edfa,0x2c74ea2c,0x2c750b7a);
+        return;
+      }
+    }
+    else {
+      *(byte *)(iVar2 + 0x18) = *(byte *)(iVar2 + 0x18) & 0xbf | (byte)((unaff_r4 & 1) << 6);
+      FUN_0c3ca140();
+    }
+    in_r3 = (int)(char)*unaff_r5;
+    if (in_r3 < 1) goto LAB_0c3ca350;
+    in_r12 = '\0';
+  } while( true );
+}
+
+

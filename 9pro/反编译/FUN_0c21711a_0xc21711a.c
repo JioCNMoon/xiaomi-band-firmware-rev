@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMjE3MTFhICAodGh1bWIpCgp1aW50IEZVTl8wYzIxNzExYShpbnQgcGFyYW1fMSkKCnsKICBzaG9ydCBzVmFyMTsKICBzaG9ydCBzVmFyMjsKICBzaG9ydCBzVmFyMzsKICB1aW50IHVWYXI0OwogIAogIHNWYXIxID0gKihzaG9ydCAqKShwYXJhbV8xICsgMHg4MCk7CiAgc1ZhcjIgPSBmdW5jXzB4MGM0MzRlZjAoKTsKICBzVmFyMyA9IGZ1bmNfMHgwYzFiYmQwMihwYXJhbV8xKTsKICB1VmFyNCA9ICh1aW50KShzaG9ydCkoc1ZhcjEgKiAoc1ZhcjIgKyAweDUwKSArIHNWYXIzKTsKICByZXR1cm4gdVZhcjQgJiB+KChpbnQpdVZhcjQgPj4gMHgxZik7Cn0KCgo=
+//  @ 0xc21711a  (thumb)
+
+uint FUN_0c21711a(int param_1)
+
+{
+  short sVar1;
+  short sVar2;
+  short sVar3;
+  uint uVar4;
+  
+  sVar1 = *(short *)(param_1 + 0x80);
+  sVar2 = func_0x0c434ef0();
+  sVar3 = func_0x0c1bbd02(param_1);
+  uVar4 = (uint)(short)(sVar1 * (sVar2 + 0x50) + sVar3);
+  return uVar4 & ~((int)uVar4 >> 0x1f);
+}
+
+

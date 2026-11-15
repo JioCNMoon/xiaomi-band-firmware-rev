@@ -1,1 +1,19 @@
-Ly8gYWxpcGF5X3BheSBAIDB4YzMzMzQxOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgYWxpcGF5X3BheShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiNjJiZDAsMHgyY2I2Mjg2MCxwYXJhbV8xLHBhcmFtXzQpOwogIGlmIChwYXJhbV8xICE9IDIpIHsKICAgIHVWYXIxID0gZnVuY18weDBjMzM0M2E0KHBhcmFtXzEgPT0gMSk7CiAgICAoKnBjUmFtMjAxMDU4NzQpKCk7CiAgICByZXR1cm4gdVZhcjE7CiAgfQogIHVWYXIxID0gZnVuY18weDBjMzM0MzdjKDUpOwogICgqcGNSYW0yMDEwNTg3NCkoKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// alipay_pay @ 0xc333418  (FUN_0c3a2658)
+
+undefined4 alipay_pay(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  func_0x0c130d20(6,0x2cb62bd0,0x2cb62860,param_1,param_4);
+  if (param_1 != 2) {
+    uVar1 = func_0x0c3343a4(param_1 == 1);
+    (*pcRam20105874)();
+    return uVar1;
+  }
+  uVar1 = func_0x0c33437c(5);
+  (*pcRam20105874)();
+  return uVar1;
+}
+
+

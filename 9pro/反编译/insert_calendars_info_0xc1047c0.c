@@ -1,1 +1,15 @@
-Ly8gaW5zZXJ0X2NhbGVuZGFyc19pbmZvIEAgMHhjMTA0N2MwICAodGh1bWIpCgp2b2lkIGluc2VydF9jYWxlbmRhcnNfaW5mbyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGFpU3RhY2tfMTggWzJdOwogIGJ5dGUgYlN0YWNrXzEwOwogIAogIGJTdGFja18xMCA9ICooYnl0ZSAqKShwYXJhbV8yICsgNCkgfCAweDQwOwogIGFpU3RhY2tfMThbMF0gPSBwYXJhbV8yOwogIHN0b3BfYnRuX2V2ZW50X2NiKHBhcmFtXzEsYWlTdGFja18xOCxhaVN0YWNrXzE4KTsKICByZXR1cm47Cn0KCgo=
+// insert_calendars_info @ 0xc1047c0  (thumb)
+
+void insert_calendars_info(undefined4 param_1,int param_2)
+
+{
+  int aiStack_18 [2];
+  byte bStack_10;
+  
+  bStack_10 = *(byte *)(param_2 + 4) | 0x40;
+  aiStack_18[0] = param_2;
+  stop_btn_event_cb(param_1,aiStack_18,aiStack_18);
+  return;
+}
+
+

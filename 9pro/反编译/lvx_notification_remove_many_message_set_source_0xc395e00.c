@@ -1,1 +1,11 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9yZW1vdmVfbWFueV9tZXNzYWdlX3NldF9zb3VyY2UgQCAweGMzOTVlMDAgICh0aHVtYikKCnVuZGVmaW5lZDQgbHZ4X25vdGlmaWNhdGlvbl9yZW1vdmVfbWFueV9tZXNzYWdlX3NldF9zb3VyY2UodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHJlbWluZGVyX2xpZmVfdGltZXJfY2IoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDI0OCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// lvx_notification_remove_many_message_set_source @ 0xc395e00  (thumb)
+
+undefined4 lvx_notification_remove_many_message_set_source(undefined4 param_1)
+
+{
+  reminder_life_timer_cb();
+  func_0x0c4908d4(param_1,0x248);
+  return param_1;
+}
+
+

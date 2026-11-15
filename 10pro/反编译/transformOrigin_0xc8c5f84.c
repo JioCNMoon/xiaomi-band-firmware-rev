@@ -1,1 +1,10 @@
-Ly8gdHJhbnNmb3JtT3JpZ2luIEAgMHhjOGM1Zjg0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0cmFuc2Zvcm1PcmlnaW4oaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMTVkOTc0KHBhcmFtXzEgKyA4KTsKICByZXR1cm47Cn0KCgo=
+// transformOrigin @ 0xc8c5f84  (FUN_0c3a2658)
+
+void transformOrigin(int param_1)
+
+{
+  func_0x0c15d974(param_1 + 8);
+  return;
+}
+
+

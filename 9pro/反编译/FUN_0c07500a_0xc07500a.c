@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDc1MDBhICAodGh1bWIpCgp1aW50IEZVTl8wYzA3NTAwYShpbnQgcGFyYW1fMSkKCnsKICBpZiAoKih1aW50ICopKHBhcmFtXzEgKyAweDJjKSA8ICoodWludCAqKShwYXJhbV8xICsgMHgxOCkpIHsKICAgICoodWludCAqKShwYXJhbV8xICsgMHgyYykgPSAqKHVpbnQgKikocGFyYW1fMSArIDB4MTgpOwogIH0KICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4MzApIDw8IDB4MWMgPCAwKSB7CiAgICBpZiAoKih1aW50ICopKHBhcmFtXzEgKyAweDEwKSA8ICoodWludCAqKShwYXJhbV8xICsgMHgyYykpIHsKICAgICAgKih1aW50ICopKHBhcmFtXzEgKyAweDEwKSA9ICoodWludCAqKShwYXJhbV8xICsgMHgyYyk7CiAgICB9CiAgICBpZiAoKihieXRlICoqKShwYXJhbV8xICsgMHhjKSA8ICooYnl0ZSAqKikocGFyYW1fMSArIDB4MTApKSB7CiAgICAgIHJldHVybiAodWludCkqKihieXRlICoqKShwYXJhbV8xICsgMHhjKTsKICAgIH0KICB9CiAgcmV0dXJuIDB4ZmZmZmZmZmY7Cn0KCgo=
+//  @ 0xc07500a  (thumb)
+
+uint FUN_0c07500a(int param_1)
+
+{
+  if (*(uint *)(param_1 + 0x2c) < *(uint *)(param_1 + 0x18)) {
+    *(uint *)(param_1 + 0x2c) = *(uint *)(param_1 + 0x18);
+  }
+  if (*(int *)(param_1 + 0x30) << 0x1c < 0) {
+    if (*(uint *)(param_1 + 0x10) < *(uint *)(param_1 + 0x2c)) {
+      *(uint *)(param_1 + 0x10) = *(uint *)(param_1 + 0x2c);
+    }
+    if (*(byte **)(param_1 + 0xc) < *(byte **)(param_1 + 0x10)) {
+      return (uint)**(byte **)(param_1 + 0xc);
+    }
+  }
+  return 0xffffffff;
+}
+
+

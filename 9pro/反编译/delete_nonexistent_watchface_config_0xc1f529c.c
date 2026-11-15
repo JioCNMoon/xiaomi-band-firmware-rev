@@ -1,1 +1,12 @@
-Ly8gZGVsZXRlX25vbmV4aXN0ZW50X3dhdGNoZmFjZV9jb25maWcgQCAweGMxZjUyOWMgICh0aHVtYikKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBkZWxldGVfbm9uZXhpc3RlbnRfd2F0Y2hmYWNlX2NvbmZpZyh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// delete_nonexistent_watchface_config @ 0xc1f529c  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void delete_nonexistent_watchface_config(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

@@ -1,1 +1,48 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzE1MjdjYSAgKHRodW1iKQoKdW5kZWZpbmVkNCBvbl9kZXN0cm95KHVuZGVmaW5lZDQgcGFyYW1fMSx1aW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgdWxvbmdsb25nIHVWYXI2OwogIAogIHVWYXI2ID0gQ09OQ0FUNDQocGFyYW1fNCxwYXJhbV8zKTsKICBkbyB7CiAgICBpVmFyMiA9IChpbnQpKHVWYXI2ID4+IDB4MjApOwogICAgdVZhcjEgPSAodWludCl1VmFyNjsKICAgIGlmICgweDExIDwgaVZhcjIgKyAweGJVKSB7CiAgICAgIHVWYXI1ID0gaVZhcjIgKyAweDdmZjgwMDBjOwogICAgICB1VmFyNCA9IHVWYXI1ICogMiA+PiAweDE1OwogICAgICBpZiAodVZhcjQgPCAweDQxZSkgewogICAgICAgIHVWYXIxID0gZnVuY18weDBjNDg2NjM4KHVWYXIxLHVWYXI1KTsKICAgICAgfQogICAgICBlbHNlIGlmICh1VmFyNCA8IDB4NDUzKSB7CiAgICAgICAgdVZhcjEgPSB1VmFyMSA+PiAoMHgyMCAtICh1VmFyNCAtIDB4NDEzKSAmIDB4ZmYpIHwKICAgICAgICAgICAgICAgICh1VmFyNSAmIDB4ZmZmZmYgfCAweDEwMDAwMCkgPDwgKHVWYXI0IC0gMHg0MTMgJiAweGZmKSB8CiAgICAgICAgICAgICAgICB1VmFyMSA8PCAodVZhcjQgLSAweDQzMyAmIDB4ZmYpOwogICAgICAgIGlmICgoaW50KXVWYXI1IDwgMCkgewogICAgICAgICAgdVZhcjEgPSAtdVZhcjE7CiAgICAgICAgfQogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHVWYXIxID0gMDsKICAgICAgfQpMQUJfMGMxNTI3ZTI6CiAgICAgIHVWYXIzID0gMDsKICAgICAgZ290byBMQUJfMGMxNTI3ZTQ7CiAgICB9CiAgICBpZiAodVZhcjYgPCAweDQwMDAwMDAwMCkgZ290byBMQUJfMGMxNTI3ZTI7CiAgICB1VmFyNiA9IG9uX2NyZWF0ZShwYXJhbV8xKTsKICB9IHdoaWxlICgoaW50KSh1VmFyNiA+PiAweDIwKSAhPSA2KTsKICB1VmFyMSA9IDA7CiAgdVZhcjMgPSAweGZmZmZmZmZmOwpMQUJfMGMxNTI3ZTQ6CiAgKnBhcmFtXzIgPSB1VmFyMTsKICByZXR1cm4gdVZhcjM7Cn0KCgo=
+// on_destroy @ 0xc1527ca  (thumb)
+
+undefined4 on_destroy(undefined4 param_1,uint *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  uint uVar5;
+  ulonglong uVar6;
+  
+  uVar6 = CONCAT44(param_4,param_3);
+  do {
+    iVar2 = (int)(uVar6 >> 0x20);
+    uVar1 = (uint)uVar6;
+    if (0x11 < iVar2 + 0xbU) {
+      uVar5 = iVar2 + 0x7ff8000c;
+      uVar4 = uVar5 * 2 >> 0x15;
+      if (uVar4 < 0x41e) {
+        uVar1 = func_0x0c486638(uVar1,uVar5);
+      }
+      else if (uVar4 < 0x453) {
+        uVar1 = uVar1 >> (0x20 - (uVar4 - 0x413) & 0xff) |
+                (uVar5 & 0xfffff | 0x100000) << (uVar4 - 0x413 & 0xff) |
+                uVar1 << (uVar4 - 0x433 & 0xff);
+        if ((int)uVar5 < 0) {
+          uVar1 = -uVar1;
+        }
+      }
+      else {
+        uVar1 = 0;
+      }
+LAB_0c1527e2:
+      uVar3 = 0;
+      goto LAB_0c1527e4;
+    }
+    if (uVar6 < 0x400000000) goto LAB_0c1527e2;
+    uVar6 = on_create(param_1);
+  } while ((int)(uVar6 >> 0x20) != 6);
+  uVar1 = 0;
+  uVar3 = 0xffffffff;
+LAB_0c1527e4:
+  *param_2 = uVar1;
+  return uVar3;
+}
+
+

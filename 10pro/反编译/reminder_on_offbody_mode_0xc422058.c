@@ -1,1 +1,27 @@
-Ly8gcmVtaW5kZXJfb25fb2ZmYm9keV9tb2RlIEAgMHhjNDIyMDU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZW1pbmRlcl9vbl9vZmZib2R5X21vZGUodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzM0IFs0XTsKICB1bmRlZmluZWQ0IHVTdGFja18zMDsKICB1bmRlZmluZWQ0IHVTdGFja18yODsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzRjODIxMCgpOwogIGlmIChpVmFyMSAhPSA3KSB7CiAgICByZXR1cm47CiAgfQogIGlWYXIxID0gZnVuY18weDBjOTg0Njc4KCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrXzM0LDAsMHgyYyk7CiAgICB1U3RhY2tfMzAgPSAweDI1MDAwMTsKICAgIHVTdGFja18yOCA9IDB4MjAwZWI3MDg7CiAgICAoKnBjUmFtMjAwZWI2ZTApKGF1U3RhY2tfMzQpOwogIH0KICByZW1pbmRlcl9saWZlX3BhdXNlKCk7CiAgcmVtaW5kZXJfcGFzc3dvcmRfY2xvc2UoKTsKICByZXR1cm47Cn0KCgo=
+// reminder_on_offbody_mode @ 0xc422058  (FUN_0c3a2658)
+
+void reminder_on_offbody_mode(void)
+
+{
+  int iVar1;
+  undefined1 auStack_34 [4];
+  undefined4 uStack_30;
+  undefined4 uStack_28;
+  
+  iVar1 = func_0x0c4c8210();
+  if (iVar1 != 7) {
+    return;
+  }
+  iVar1 = func_0x0c984678();
+  if (iVar1 == 0) {
+    func_0x0c4c8980(auStack_34,0,0x2c);
+    uStack_30 = 0x250001;
+    uStack_28 = 0x200eb708;
+    (*pcRam200eb6e0)(auStack_34);
+  }
+  reminder_life_pause();
+  reminder_password_close();
+  return;
+}
+
+

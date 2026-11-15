@@ -1,1 +1,58 @@
-Ly8gIEAgMHhjMWVmNDY4ICAodGh1bWIpCgp1aW50IEZVTl8wYzFlZjQ2OChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgdWludCB1VmFyNTsKICB1aW50IHVWYXI2OwogIGJvb2wgaW5fWlI7CiAgYm9vbCBpbl9DWTsKICAKICBpZiAoaW5fQ1kgJiYgIWluX1pSKSB7CiAgICByZXR1cm4gMDsKICB9CiAgaVZhcjMgPSAoc2hvcnQpcGFyYW1fMSAqIDB4NmM7CiAgdVZhcjUgPSAwOwogIGlWYXI0ID0gMDsKICBkbyB7CiAgICBpVmFyMSA9IGlWYXI0ICogMjsKICAgIGlWYXIyID0gaVZhcjQgKiAyOwogICAgaVZhcjQgPSBpVmFyNCArIDI7CiAgICB1VmFyNiA9ICh1aW50KSoodXNob3J0ICopKGlWYXIzICsgMHgyMDBhMDI3ZSArIGlWYXIxKSArCiAgICAgICAgICAgICh1aW50KSoodXNob3J0ICopKGlWYXIzICsgMHgyMDBhMDI3YyArIGlWYXIyKTsKICAgIGlmICh1VmFyNSA8IHVWYXI2KSB7CiAgICAgIHVWYXI1ID0gdVZhcjY7CiAgICB9CiAgfSB3aGlsZSAoaVZhcjQgIT0gMHgzMCk7CiAgaWYgKHBhcmFtXzEgPT0gMSkgewogICAgaWYgKDB4NGUxZSA8IHVWYXI1KSB7CiAgICAgIHJldHVybiAxOTk5OTsKICAgIH0KICAgIHVWYXI2ID0gMTAwOwogIH0KICBlbHNlIGlmIChwYXJhbV8xID09IDMpIHsKICAgIGlmICgweDNiIDwgdVZhcjUpIHsKICAgICAgcmV0dXJuIDB4M2M7CiAgICB9CiAgICB1VmFyNiA9IDEwOwogIH0KICBlbHNlIHsKICAgIGlmIChwYXJhbV8xICE9IDApIHsKICAgICAgcmV0dXJuIDEwMDsKICAgIH0KICAgIGlmICgweDNlNiA8IHVWYXI1KSB7CiAgICAgIHJldHVybiA5OTk7CiAgICB9CiAgICB1VmFyNiA9IDB4MTQ7CiAgfQogIGlmICh1VmFyNSAhPSB1VmFyNiAqICh1VmFyNSAvIHVWYXI2KSkgewogICAgdVZhcjUgPSAodVZhcjUgLyB1VmFyNikgKiB1VmFyNiArIHVWYXI2OwogIH0KICByZXR1cm4gdVZhcjU7Cn0KCgo=
+//  @ 0xc1ef468  (thumb)
+
+uint FUN_0c1ef468(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  uint uVar6;
+  bool in_ZR;
+  bool in_CY;
+  
+  if (in_CY && !in_ZR) {
+    return 0;
+  }
+  iVar3 = (short)param_1 * 0x6c;
+  uVar5 = 0;
+  iVar4 = 0;
+  do {
+    iVar1 = iVar4 * 2;
+    iVar2 = iVar4 * 2;
+    iVar4 = iVar4 + 2;
+    uVar6 = (uint)*(ushort *)(iVar3 + 0x200a027e + iVar1) +
+            (uint)*(ushort *)(iVar3 + 0x200a027c + iVar2);
+    if (uVar5 < uVar6) {
+      uVar5 = uVar6;
+    }
+  } while (iVar4 != 0x30);
+  if (param_1 == 1) {
+    if (0x4e1e < uVar5) {
+      return 19999;
+    }
+    uVar6 = 100;
+  }
+  else if (param_1 == 3) {
+    if (0x3b < uVar5) {
+      return 0x3c;
+    }
+    uVar6 = 10;
+  }
+  else {
+    if (param_1 != 0) {
+      return 100;
+    }
+    if (0x3e6 < uVar5) {
+      return 999;
+    }
+    uVar6 = 0x14;
+  }
+  if (uVar5 != uVar6 * (uVar5 / uVar6)) {
+    uVar5 = (uVar5 / uVar6) * uVar6 + uVar6;
+  }
+  return uVar5;
+}
+
+

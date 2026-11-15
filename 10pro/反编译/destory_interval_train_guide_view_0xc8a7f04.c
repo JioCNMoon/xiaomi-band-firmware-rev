@@ -1,1 +1,10 @@
-Ly8gZGVzdG9yeV9pbnRlcnZhbF90cmFpbl9ndWlkZV92aWV3IEAgMHhjOGE3ZjA0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkZXN0b3J5X2ludGVydmFsX3RyYWluX2d1aWRlX3ZpZXcodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDgpOwogIHJldHVybjsKfQoKCg==
+// destory_interval_train_guide_view @ 0xc8a7f04  (FUN_0c3a2658)
+
+void destory_interval_train_guide_view(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

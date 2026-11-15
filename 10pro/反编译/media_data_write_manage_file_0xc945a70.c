@@ -1,1 +1,14 @@
-Ly8gbWVkaWFfZGF0YV93cml0ZV9tYW5hZ2VfZmlsZSBAIDB4Yzk0NWE3MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWVkaWFfZGF0YV93cml0ZV9tYW5hZ2VfZmlsZQogICAgICAgICAgICAgICAoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjOGNiOGQ0KHBhcmFtXzEsMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgZnVuY18weDBjYTAwYTU4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCksMTAwKTsKICBmdW5jXzB4MGNhMDExODgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSwweDUwKTsKICBmdW5jXzB4MGM4YzkxZTQocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// media_data_write_manage_file @ 0xc945a70  (FUN_0c3a2658)
+
+void media_data_write_manage_file
+               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c8cb8d4(param_1,1,param_3,param_4,param_4);
+  func_0x0ca00a58(*(undefined4 *)(param_1 + 0x14),100);
+  func_0x0ca01188(*(undefined4 *)(param_1 + 0x14),0x50);
+  func_0x0c8c91e4(param_1);
+  return;
+}
+
+

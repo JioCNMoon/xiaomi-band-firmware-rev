@@ -1,1 +1,40 @@
-Ly8gb2JqX3kgQCAweGM2ZmUzZDYgIChGVU5fMGMzYTI2NTgpCgp1aW50IG9ial95KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICBib29sIGJWYXI2OwogIAogIHVWYXIyID0gKih1aW50ICopKHBhcmFtXzEgKyA0KTsKICB1VmFyNCA9IHBhcmFtXzIgPj4gNTsKICBpZiAoKGludCl1VmFyNCA8IChpbnQpKCh1VmFyMiBeIChpbnQpdVZhcjIgPj4gMHgxZikgLSAoKGludCl1VmFyMiA+PiAweDFmKSkpIHsKICAgIHBhcmFtXzIgPSBwYXJhbV8yICYgMHgxZjsKICAgIHVWYXI1ID0gKih1aW50ICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIHVWYXI0ICogNCk7CiAgICB1VmFyMSA9IHVWYXI1ID4+IHBhcmFtXzIgJiAxOwogICAgaWYgKChpbnQpdVZhcjIgPCAwKSB7CiAgICAgIGlmIChwYXJhbV8yID09IDApIGdvdG8gTEFCXzBjNmZlNDFlOwogICAgICBpVmFyMyA9IHVWYXI1IDw8ICgweDIwIC0gcGFyYW1fMiAmIDB4ZmYpOwogICAgICB3aGlsZSAoaVZhcjMgPT0gMCkgewpMQUJfMGM2ZmU0MWU6CiAgICAgICAgYlZhcjYgPSB1VmFyNCA9PSAwOwogICAgICAgIHVWYXI0ID0gdVZhcjQgLSAxOwogICAgICAgIGlmIChiVmFyNikgewogICAgICAgICAgcmV0dXJuIHVWYXIxOwogICAgICAgIH0KICAgICAgICBpVmFyMyA9ICooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIHVWYXI0ICogNCk7CiAgICAgIH0KICAgICAgdVZhcjEgPSB1VmFyMSBeIDE7CiAgICB9CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSB1VmFyMiA+PiAweDFmOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// obj_y @ 0xc6fe3d6  (FUN_0c3a2658)
+
+uint obj_y(int param_1,uint param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  uint uVar5;
+  bool bVar6;
+  
+  uVar2 = *(uint *)(param_1 + 4);
+  uVar4 = param_2 >> 5;
+  if ((int)uVar4 < (int)((uVar2 ^ (int)uVar2 >> 0x1f) - ((int)uVar2 >> 0x1f))) {
+    param_2 = param_2 & 0x1f;
+    uVar5 = *(uint *)(*(int *)(param_1 + 8) + uVar4 * 4);
+    uVar1 = uVar5 >> param_2 & 1;
+    if ((int)uVar2 < 0) {
+      if (param_2 == 0) goto LAB_0c6fe41e;
+      iVar3 = uVar5 << (0x20 - param_2 & 0xff);
+      while (iVar3 == 0) {
+LAB_0c6fe41e:
+        bVar6 = uVar4 == 0;
+        uVar4 = uVar4 - 1;
+        if (bVar6) {
+          return uVar1;
+        }
+        iVar3 = *(int *)(*(int *)(param_1 + 8) + uVar4 * 4);
+      }
+      uVar1 = uVar1 ^ 1;
+    }
+  }
+  else {
+    uVar1 = uVar2 >> 0x1f;
+  }
+  return uVar1;
+}
+
+

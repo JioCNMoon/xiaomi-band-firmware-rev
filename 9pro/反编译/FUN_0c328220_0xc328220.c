@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMzI4MjIwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMyODIyMCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgCiAgZnVuY18weDBjNDZhNDUwKHVuYWZmX3I0ICsgMHgyMCk7CiAgKih1aW50ICopKHVuYWZmX3I0ICsgOCkgPSAqKHVpbnQgKikodW5hZmZfcjQgKyA4KSB8IDE7CiAgaWYgKHVuYWZmX3I1ID09IDApIHsKICAgIEZVTl8wYzMyNzAyMCgpOwogIH0KICBlbHNlIHsKICAgIG1hcFdpZGdldFRyZWUoNik7CiAgfQogIEZVTl8wYzMyN2NkMCgpOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc328220  (thumb)
+
+undefined4 FUN_0c328220(void)
+
+{
+  int unaff_r4;
+  int unaff_r5;
+  
+  func_0x0c46a450(unaff_r4 + 0x20);
+  *(uint *)(unaff_r4 + 8) = *(uint *)(unaff_r4 + 8) | 1;
+  if (unaff_r5 == 0) {
+    FUN_0c327020();
+  }
+  else {
+    mapWidgetTree(6);
+  }
+  FUN_0c327cd0();
+  return 0;
+}
+
+

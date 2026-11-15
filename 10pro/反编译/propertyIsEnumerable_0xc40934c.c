@@ -1,1 +1,10 @@
-Ly8gcHJvcGVydHlJc0VudW1lcmFibGUgQCAweGM0MDkzNGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHByb3BlcnR5SXNFbnVtZXJhYmxlKHZvaWQpCgp7CiAgZnVuY18weDBjNGM4ZGU4KCk7CiAgcmV0dXJuOwp9CgoK
+// propertyIsEnumerable @ 0xc40934c  (FUN_0c3a2658)
+
+void propertyIsEnumerable(void)
+
+{
+  func_0x0c4c8de8();
+  return;
+}
+
+

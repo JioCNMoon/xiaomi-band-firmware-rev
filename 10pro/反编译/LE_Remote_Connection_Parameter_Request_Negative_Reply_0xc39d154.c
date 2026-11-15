@@ -1,1 +1,12 @@
-Ly8gTEVfUmVtb3RlX0Nvbm5lY3Rpb25fUGFyYW1ldGVyX1JlcXVlc3RfTmVnYXRpdmVfUmVwbHkgQCAweGMzOWQxNTQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogTEVfUmVtb3RlX0Nvbm5lY3Rpb25fUGFyYW1ldGVyX1JlcXVlc3RfTmVnYXRpdmVfUmVwbHkodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMTJkZjg7CiAgaGVhcnRyYXRlX3JlbWluZGVyKCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHg4NmMpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// LE_Remote_Connection_Parameter_Request_Negative_Reply @ 0xc39d154  (FUN_0c3a2658)
+
+undefined4 * LE_Remote_Connection_Parameter_Request_Negative_Reply(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd12df8;
+  heartrate_reminder();
+  func_0x0c688864(param_1,0x86c);
+  return param_1;
+}
+
+

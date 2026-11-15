@@ -1,1 +1,10 @@
-Ly8gc3RhcnRzV2l0aCBAIDB4YzQwNjcxNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3RhcnRzV2l0aCh2b2lkKQoKewogIEZVTl8wYzNmODAzMCgpOwogIHJldHVybjsKfQoKCg==
+// startsWith @ 0xc406714  (FUN_0c3a2658)
+
+void startsWith(void)
+
+{
+  FUN_0c3f8030();
+  return;
+}
+
+

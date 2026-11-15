@@ -1,1 +1,65 @@
-Ly8gIEAgMHhjMjgxNTM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI4MTUzNCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVJhbTIwMGNkZjU0ID0gZnVuY18weDBjNDRmNWNjKDB4MmM2N2Q4OWMpOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2YmY2NjksMHgyYzYyNDE2NywweDJjNmJmZWIxLHVSYW0yMDBjZGY1NCk7CiAgZnVuY18weDBjMDZlN2VjKDUpOwogIGRvIHsKICAgIGZSYW0yMDBjZGNmYyA9IChmbG9hdClGVU5fMGMyODEyMTQoKTsKICAgIHVSYW0yMDBjZGM4MCA9IDB4MjAwY2RjZmM7CiAgICBmdW5jXzB4MGMwOWJhNjAoMHgyMDBjZGM4MCk7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjQzMzA1LDB4MmM2YmY2OGYsMHgyYzZiZmViMSwoaW50KWZSYW0yMDBjZGNmYyk7CiAgICBpZiAoY1JhbTIwMGNkZWEyID09ICdcMCcpIHsKICAgICAgaWYgKCgyMC4wIDwgZlJhbTIwMGNkY2ZjKSB8fAogICAgICAgICAoZlJhbTIwMGNkY2ZjID09IC01LjAgfHwgZlJhbTIwMGNkY2ZjIDwgLTUuMCAhPSBOQU4oZlJhbTIwMGNkY2ZjKSkpIHsKICAgICAgICBpZiAoKGZSYW0yMDBjZGNmYyA9PSAyMC4wIHx8IGZSYW0yMDBjZGNmYyA8IDIwLjAgIT0gTkFOKGZSYW0yMDBjZGNmYykpIHx8CiAgICAgICAgICAgKDM1LjAgPCBmUmFtMjAwY2RjZmMpKSB7CiAgICAgICAgICBpZiAoKGZSYW0yMDBjZGNmYyA9PSAzNS4wIHx8IGZSYW0yMDBjZGNmYyA8IDM1LjAgIT0gTkFOKGZSYW0yMDBjZGNmYykpIHx8CiAgICAgICAgICAgICAoMzcuMCA8IGZSYW0yMDBjZGNmYykpIHsKICAgICAgICAgICAgaWYgKCgoZlJhbTIwMGNkY2ZjID09IDM3LjAgfHwgZlJhbTIwMGNkY2ZjIDwgMzcuMCAhPSBOQU4oZlJhbTIwMGNkY2ZjKSkgfHwKICAgICAgICAgICAgICAgICg1Ny4wIDwgZlJhbTIwMGNkY2ZjKSkgJiYKICAgICAgICAgICAgICAgKChmUmFtMjAwY2RjZmMgPT0gLTI1LjAgfHwgZlJhbTIwMGNkY2ZjIDwgLTI1LjAgIT0gTkFOKGZSYW0yMDBjZGNmYykgfHwKICAgICAgICAgICAgICAgICgtNS4wIDwgZlJhbTIwMGNkY2ZjKSkpKSBnb3RvIExBQl8wYzI4MTYyNjsKICAgICAgICAgICAgdVZhcjEgPSAweDE0OwogICAgICAgICAgfQogICAgICAgICAgZWxzZSB7CiAgICAgICAgICAgIHVWYXIxID0gMHgzYzsKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgZWxzZSB7CiAgICAgICAgICB1VmFyMSA9IDB4Nzg7CiAgICAgICAgfQogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHVWYXIxID0gMHhmMDsKICAgICAgfQogICAgfQogICAgZWxzZSBpZiAoKDIwLjAgPCBmUmFtMjAwY2RjZmMpIHx8CiAgICAgICAgICAgIChmUmFtMjAwY2RjZmMgPT0gLTE4LjAgfHwgZlJhbTIwMGNkY2ZjIDwgLTE4LjAgIT0gTkFOKGZSYW0yMDBjZGNmYykpKSB7CiAgICAgIGlmICgoZlJhbTIwMGNkY2ZjID09IDIwLjAgfHwgZlJhbTIwMGNkY2ZjIDwgMjAuMCAhPSBOQU4oZlJhbTIwMGNkY2ZjKSkgfHwKICAgICAgICAgKDM1LjAgPCBmUmFtMjAwY2RjZmMpKSB7CiAgICAgICAgaWYgKChmUmFtMjAwY2RjZmMgPT0gMzUuMCB8fCBmUmFtMjAwY2RjZmMgPCAzNS4wICE9IE5BTihmUmFtMjAwY2RjZmMpKSB8fAogICAgICAgICAgICgzNy4wIDwgZlJhbTIwMGNkY2ZjKSkgewpMQUJfMGMyODE2MjY6CiAgICAgICAgICB1VmFyMSA9IDU7CiAgICAgICAgfQogICAgICAgIGVsc2UgewogICAgICAgICAgdVZhcjEgPSAxMDsKICAgICAgICB9CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgdVZhcjEgPSAweGY7CiAgICAgIH0KICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyMSA9IDB4MWU7CiAgICB9CiAgICBmdW5jXzB4MGMwNmU3ZWModVZhcjEpOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc281534  (thumb)
+
+void FUN_0c281534(void)
+
+{
+  undefined4 uVar1;
+  
+  uRam200cdf54 = func_0x0c44f5cc(0x2c67d89c);
+  func_0x0c06b0e8(6,0x2c6bf669,0x2c624167,0x2c6bfeb1,uRam200cdf54);
+  func_0x0c06e7ec(5);
+  do {
+    fRam200cdcfc = (float)FUN_0c281214();
+    uRam200cdc80 = 0x200cdcfc;
+    func_0x0c09ba60(0x200cdc80);
+    func_0x0c06b0e8(6,0x2c643305,0x2c6bf68f,0x2c6bfeb1,(int)fRam200cdcfc);
+    if (cRam200cdea2 == '\0') {
+      if ((20.0 < fRam200cdcfc) ||
+         (fRam200cdcfc == -5.0 || fRam200cdcfc < -5.0 != NAN(fRam200cdcfc))) {
+        if ((fRam200cdcfc == 20.0 || fRam200cdcfc < 20.0 != NAN(fRam200cdcfc)) ||
+           (35.0 < fRam200cdcfc)) {
+          if ((fRam200cdcfc == 35.0 || fRam200cdcfc < 35.0 != NAN(fRam200cdcfc)) ||
+             (37.0 < fRam200cdcfc)) {
+            if (((fRam200cdcfc == 37.0 || fRam200cdcfc < 37.0 != NAN(fRam200cdcfc)) ||
+                (57.0 < fRam200cdcfc)) &&
+               ((fRam200cdcfc == -25.0 || fRam200cdcfc < -25.0 != NAN(fRam200cdcfc) ||
+                (-5.0 < fRam200cdcfc)))) goto LAB_0c281626;
+            uVar1 = 0x14;
+          }
+          else {
+            uVar1 = 0x3c;
+          }
+        }
+        else {
+          uVar1 = 0x78;
+        }
+      }
+      else {
+        uVar1 = 0xf0;
+      }
+    }
+    else if ((20.0 < fRam200cdcfc) ||
+            (fRam200cdcfc == -18.0 || fRam200cdcfc < -18.0 != NAN(fRam200cdcfc))) {
+      if ((fRam200cdcfc == 20.0 || fRam200cdcfc < 20.0 != NAN(fRam200cdcfc)) ||
+         (35.0 < fRam200cdcfc)) {
+        if ((fRam200cdcfc == 35.0 || fRam200cdcfc < 35.0 != NAN(fRam200cdcfc)) ||
+           (37.0 < fRam200cdcfc)) {
+LAB_0c281626:
+          uVar1 = 5;
+        }
+        else {
+          uVar1 = 10;
+        }
+      }
+      else {
+        uVar1 = 0xf;
+      }
+    }
+    else {
+      uVar1 = 0x1e;
+    }
+    func_0x0c06e7ec(uVar1);
+  } while( true );
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGIxMDIwICAodGh1bWIpCgp2b2lkIHRodW5rX0ZVTl8wYzQzNDY4MCh2b2lkKQoKewogICgqKGNvZGUgKikweDI3OWQ5NykoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4b1020  (thumb)
+
+void thunk_FUN_0c434680(void)
+
+{
+  (*(code *)0x279d97)();
+  return;
+}
+
+

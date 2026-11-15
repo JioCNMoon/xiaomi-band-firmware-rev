@@ -1,1 +1,10 @@
-Ly8gdHZfY21kX3NlbnRfdGltZW91dF9jYiBAIDB4YzVhYmUxYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHZfY21kX3NlbnRfdGltZW91dF9jYih2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiZTc4OWMsMHgyY2JlNmY5YywweDJjZDNlNTI0KTsKICByZXR1cm47Cn0KCgo=
+// tv_cmd_sent_timeout_cb @ 0xc5abe1c  (FUN_0c3a2658)
+
+void tv_cmd_sent_timeout_cb(void)
+
+{
+  func_0x0c130d20(6,0x2cbe789c,0x2cbe6f9c,0x2cd3e524);
+  return;
+}
+
+

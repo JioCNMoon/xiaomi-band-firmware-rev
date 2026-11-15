@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjM2RjZTM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkY2UzNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxYzA5OGMoMHgyYzY5YzIwMCk7CiAgaWYgKGlWYXIxID09IDEpIHsKICAgIGlmICgoKihieXRlICopKHBhcmFtXzIgKyAyKSAmIDB4N2YpID09IDB4MjMpIHsKICAgICAgZnVuY18weDBjNDcxZGU4KCpwYXJhbV8yKTsKICAgIH0KICAgIGVsc2UgaWYgKCgqKGJ5dGUgKikocGFyYW1fMiArIDIpICYgMHg3ZikgPT0gNCkgewogICAgICBpZiAocGFyYW1fMlsxXSA9PSAwKSB7CiAgICAgICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzc1NTM4OCwweDJjNmViMjJlLDB4MmM3NTg3NGEpOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGZvciAocGlWYXIyID0gcGlSYW0yMDBkMTY1YzsgcGlWYXIyICE9IChpbnQgKikweDA7CiAgICAgICAgICAgIHBpVmFyMiA9ICooaW50ICoqKSgoaW50KXBpVmFyMiArIGlSYW0yMDBkMTY1OCArIDQpKSB7CiAgICAgICAgICBpZiAoKnBpVmFyMiA9PSBwYXJhbV8yWzFdKSB7CiAgICAgICAgICAgIGlWYXIxID0gcGlWYXIyWzFdOwogICAgICAgICAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoKihjb2RlICoqKShpVmFyMSArIDB4MjQpID09IChjb2RlICopMHgwKSB7CiAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CiAgICAgICAgICAgICgqKihjb2RlICoqKShpVmFyMSArIDB4MjQpKShpVmFyMSxwYXJhbV8yLHBpVmFyMlsyXSk7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3dce34  (thumb)
+
+void FUN_0c3dce34(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = func_0x0c1c098c(0x2c69c200);
+  if (iVar1 == 1) {
+    if ((*(byte *)(param_2 + 2) & 0x7f) == 0x23) {
+      func_0x0c471de8(*param_2);
+    }
+    else if ((*(byte *)(param_2 + 2) & 0x7f) == 4) {
+      if (param_2[1] == 0) {
+        func_0x0c06b0e8(3,0x2c755388,0x2c6eb22e,0x2c75874a);
+      }
+      else {
+        for (piVar2 = piRam200d165c; piVar2 != (int *)0x0;
+            piVar2 = *(int **)((int)piVar2 + iRam200d1658 + 4)) {
+          if (*piVar2 == param_2[1]) {
+            iVar1 = piVar2[1];
+            if (iVar1 == 0) {
+              return;
+            }
+            if (*(code **)(iVar1 + 0x24) == (code *)0x0) {
+              return;
+            }
+            (**(code **)(iVar1 + 0x24))(iVar1,param_2,piVar2[2]);
+            return;
+          }
+        }
+      }
+    }
+  }
+  return;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gc3BlY192aWJyYXRpb25fcmVtaW5kZXJfZGVzdHJveSBAIDB4YzE0ZjVkYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3BlY192aWJyYXRpb25fcmVtaW5kZXJfZGVzdHJveSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICBjb2RlICpwY1ZhcjM7CiAgCiAgcGlWYXIyID0gKihpbnQgKiopKnBhcmFtXzE7CiAgcGNWYXIzID0gKGNvZGUgKilwaVZhcjJbMV07CiAgaVZhcjEgPSBwaVZhcjJbMl0gPj4gMTsKICBpZiAoKHBpVmFyMlsyXSAmIDFVKSAhPSAwKSB7CiAgICBwY1ZhcjMgPSAqKGNvZGUgKiopKHBjVmFyMyArICooaW50ICopKCpwaVZhcjIgKyBpVmFyMSkpOwogIH0KICAoKnBjVmFyMykoKnBpVmFyMiArIGlWYXIxKTsKICByZXR1cm47Cn0KCgo=
+// spec_vibration_reminder_destroy @ 0xc14f5dc  (FUN_0c3a2658)
+
+void spec_vibration_reminder_destroy(undefined4 *param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  code *pcVar3;
+  
+  piVar2 = *(int **)*param_1;
+  pcVar3 = (code *)piVar2[1];
+  iVar1 = piVar2[2] >> 1;
+  if ((piVar2[2] & 1U) != 0) {
+    pcVar3 = *(code **)(pcVar3 + *(int *)(*piVar2 + iVar1));
+  }
+  (*pcVar3)(*piVar2 + iVar1);
+  return;
+}
+
+

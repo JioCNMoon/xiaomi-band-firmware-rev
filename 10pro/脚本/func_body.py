@@ -1,1 +1,55 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLpgJLlvZLmjqfliLbmtYHorqHnrpflh73mlbDkvZPmjIfku6Tpm4YgKOS4jei3n+majyBCTCnjgIIiIiIKaW1wb3J0IHN0cnVjdCwgc3lzLCByZSwganNvbgpmcm9tIGNhcHN0b25lIGltcG9ydCAqCkJBU0U9MHgwQzAwMDAwMApGVz1zeXMuYXJndlsxXTsgU1lNUz1zeXMuYXJndlsyXTsgT1VUPXN5cy5hcmd2WzNdCmRhdGE9b3BlbihGVywncmInKS5yZWFkKCkKbWQ9Q3MoQ1NfQVJDSF9BUk0sQ1NfTU9ERV9USFVNQik7IG1kLmRldGFpbD1GYWxzZQpkZWYgZGVjb2RlKGFkZHIpOgogICAgb2ZmPWFkZHItQkFTRQogICAgaWYgb2ZmPDB4MTAgb3Igb2ZmKzQ+bGVuKGRhdGEpOiByZXR1cm4gTm9uZQogICAgbD1saXN0KG1kLmRpc2FzbShkYXRhW29mZjpvZmYrNF0sYWRkcikpCiAgICByZXR1cm4gbFswXSBpZiBsIGVsc2UgTm9uZQpkZWYgYnQoaW5zKToKICAgIG09cmUuc2VhcmNoKHInIz8oMHhbMC05YS1mQS1GXSspXHMqJCcsIGlucy5vcF9zdHIpCiAgICByZXR1cm4gaW50KG0uZ3JvdXAoMSksMTYpIGlmIG0gZWxzZSBOb25lCmRlZiBib2R5KHN0YXJ0LCBtYXhpbnM9NjAwMCk6CiAgICBzZWVuPXNldCgpOyBzdGFjaz1bc3RhcnRdCiAgICB3aGlsZSBzdGFjazoKICAgICAgICBhPXN0YWNrLnBvcCgpCiAgICAgICAgaWYgYSBpbiBzZWVuOiBjb250aW51ZQogICAgICAgIHNlZW4uYWRkKGEpCiAgICAgICAgaW5zPWRlY29kZShhKQogICAgICAgIGlmIGlucyBpcyBOb25lOiBjb250aW51ZQogICAgICAgIGlmIGxlbihzZWVuKT49bWF4aW5zOiBicmVhawogICAgICAgIG1uPWlucy5tbmVtb25pYwogICAgICAgIGlmIG1uPT0nYmwnIG9yIG1uPT0nYmx4JzogY29udGludWUKICAgICAgICBpZiBtbj09J2J4JzogY29udGludWUKICAgICAgICBpZiBtbj09J2InOgogICAgICAgICAgICB0PWJ0KGlucykKICAgICAgICAgICAgaWYgdDogc3RhY2suYXBwZW5kKHQpCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgaWYgbW4uc3RhcnRzd2l0aCgnYi4nKToKICAgICAgICAgICAgdD1idChpbnMpCiAgICAgICAgICAgIHN0YWNrLmFwcGVuZChhK2lucy5zaXplKQogICAgICAgICAgICBpZiB0OiBzdGFjay5hcHBlbmQodCkKICAgICAgICAgICAgY29udGludWUKICAgICAgICBzdGFjay5hcHBlbmQoYStpbnMuc2l6ZSkKICAgIHJldHVybiBzb3J0ZWQoc2VlbikKcm93cz1bXQpmb3IgbGluZSBpbiBvcGVuKFNZTVMpOgogICAgcD1saW5lLnJzdHJpcCgnXG4nKS5zcGxpdCgnXHQnKQogICAgaWYgbGVuKHApPDIgb3Igbm90IHBbMF0uc3RyaXAoKS5zdGFydHN3aXRoKCcweCcpOiBjb250aW51ZQogICAgdHJ5OiBhPWludChwWzBdLnN0cmlwKCksMTYpCiAgICBleGNlcHQ6IGNvbnRpbnVlCiAgICByb3dzLmFwcGVuZCgoYSxwWzFdLnN0cmlwKCkpKQpwcmludCgnWypdIOebruaghyAlZCclbGVuKHJvd3MpLGZsdXNoPVRydWUpCm91dD17fQpmb3IgaSwoYSxuKSBpbiBlbnVtZXJhdGUocm93cyk6CiAgICBiPWJvZHkoYSkKICAgIGlmIGI6IG91dFsnJTA4WCclYV09eyduYW1lJzpuLCdpbnNucyc6WyclMDhYJyV4IGZvciB4IGluIGJdfQogICAgaWYgaSUzMDAwPT0wOiBwcmludCgnICAlZC8lZCclKGksbGVuKHJvd3MpKSxmbHVzaD1UcnVlKQpqc29uLmR1bXAob3V0LG9wZW4oT1VULCd3JykpCnByaW50KCdbKl0g5a6M5oiQICVkIC0+ICVzJyUobGVuKG91dCksT1VUKSxmbHVzaD1UcnVlKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""递归控制流计算函数体指令集 (不跟随 BL)。"""
+import struct, sys, re, json
+from capstone import *
+BASE=0x0C000000
+FW=sys.argv[1]; SYMS=sys.argv[2]; OUT=sys.argv[3]
+data=open(FW,'rb').read()
+md=Cs(CS_ARCH_ARM,CS_MODE_THUMB); md.detail=False
+def decode(addr):
+    off=addr-BASE
+    if off<0x10 or off+4>len(data): return None
+    l=list(md.disasm(data[off:off+4],addr))
+    return l[0] if l else None
+def bt(ins):
+    m=re.search(r'#?(0x[0-9a-fA-F]+)\s*$', ins.op_str)
+    return int(m.group(1),16) if m else None
+def body(start, maxins=6000):
+    seen=set(); stack=[start]
+    while stack:
+        a=stack.pop()
+        if a in seen: continue
+        seen.add(a)
+        ins=decode(a)
+        if ins is None: continue
+        if len(seen)>=maxins: break
+        mn=ins.mnemonic
+        if mn=='bl' or mn=='blx': continue
+        if mn=='bx': continue
+        if mn=='b':
+            t=bt(ins)
+            if t: stack.append(t)
+            continue
+        if mn.startswith('b.'):
+            t=bt(ins)
+            stack.append(a+ins.size)
+            if t: stack.append(t)
+            continue
+        stack.append(a+ins.size)
+    return sorted(seen)
+rows=[]
+for line in open(SYMS):
+    p=line.rstrip('\n').split('\t')
+    if len(p)<2 or not p[0].strip().startswith('0x'): continue
+    try: a=int(p[0].strip(),16)
+    except: continue
+    rows.append((a,p[1].strip()))
+print('[*] 目标 %d'%len(rows),flush=True)
+out={}
+for i,(a,n) in enumerate(rows):
+    b=body(a)
+    if b: out['%08X'%a]={'name':n,'insns':['%08X'%x for x in b]}
+    if i%3000==0: print('  %d/%d'%(i,len(rows)),flush=True)
+json.dump(out,open(OUT,'w'))
+print('[*] 完成 %d -> %s'%(len(out),OUT),flush=True)

@@ -1,1 +1,23 @@
-Ly8gRlVOXzBjOWM0ZmM4IEAgMHhjOWM0ZmM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM5YzRmYzgoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICBmbG9hdCBmU3RhY2tfMTg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgCiAgaVZhcjIgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKTsKICBmU3RhY2tfMTggPSAoZmxvYXQpKiooYnl0ZSAqKikocGFyYW1fMSArIDgpOwogIHVTdGFja18xYyA9IDA7CiAgdVN0YWNrXzE0ID0gMHgxMDAwMDsKICBpVmFyMSA9IGZ1bmNfMHgwYzljMTU1NChpVmFyMiArIDB4MWMsJnVTdGFja18xYyk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzljNGY1NChpVmFyMiwmdVN0YWNrXzFjKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c9c4fc8 @ 0xc9c4fc8  (FUN_0c3a2658)
+
+void FUN_0c9c4fc8(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uStack_1c;
+  float fStack_18;
+  undefined4 uStack_14;
+  
+  iVar2 = *(int *)(param_1 + 0xc);
+  fStack_18 = (float)**(byte **)(param_1 + 8);
+  uStack_1c = 0;
+  uStack_14 = 0x10000;
+  iVar1 = func_0x0c9c1554(iVar2 + 0x1c,&uStack_1c);
+  if (iVar1 == 0) {
+    func_0x0c9c4f54(iVar2,&uStack_1c);
+  }
+  return;
+}
+
+

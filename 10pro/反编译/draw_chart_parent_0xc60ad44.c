@@ -1,1 +1,16 @@
-Ly8gZHJhd19jaGFydF9wYXJlbnQgQCAweGM2MGFkNDQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGRyYXdfY2hhcnRfcGFyZW50KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKCooY2hhciAqKSgqKGludCAqKShwYXJhbV8xICsgMHhjKSArIC04KSAhPSAnRicpIHsKICAgIHJldHVybiAxOwogIH0KICB1VmFyMSA9IGZ1bmNfMHgwYzYxNDMxMChwYXJhbV8xLCoodW5kZWZpbmVkNCAqKSgqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgMHhjKSArIC0weDEwKSArIDB4YyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgcGFyYW1fMixwYXJhbV8zLHBhcmFtXzQpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// draw_chart_parent @ 0xc60ad44  (FUN_0c3a2658)
+
+undefined4 draw_chart_parent(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  if (*(char *)(*(int *)(param_1 + 0xc) + -8) != 'F') {
+    return 1;
+  }
+  uVar1 = func_0x0c614310(param_1,*(undefined4 *)(*(int *)(*(int *)(param_1 + 0xc) + -0x10) + 0xc),
+                          param_2,param_3,param_4);
+  return uVar1;
+}
+
+

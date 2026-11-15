@@ -1,1 +1,20 @@
-Ly8gUmVjZWl2ZV9TeW5jaHJvbml6YXRpb25fVHJhaW4gQCAweGM4ODlhYzAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIFJlY2VpdmVfU3luY2hyb25pemF0aW9uX1RyYWluCiAgICAgICAgICAgICAgIChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgOCkgPDwgMHgxZikgPCAwKSB7CiAgICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDEwKTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IHBhcmFtXzEgKyA5OwogIH0KICAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgNCkgKyAweGFjKSkKICAgICAgICAgICAgKCooaW50ICoqKShwYXJhbV8xICsgNCksaVZhcjEsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSxwYXJhbV8xLHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+// Receive_Synchronization_Train @ 0xc889ac0  (FUN_0c3a2658)
+
+void Receive_Synchronization_Train
+               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  if ((int)((uint)*(byte *)(param_1 + 8) << 0x1f) < 0) {
+    iVar1 = *(int *)(param_1 + 0x10);
+  }
+  else {
+    iVar1 = param_1 + 9;
+  }
+  (**(code **)(**(int **)(param_1 + 4) + 0xac))
+            (*(int **)(param_1 + 4),iVar1,*(undefined4 *)(param_1 + 0x14),param_1,param_4);
+  return;
+}
+
+

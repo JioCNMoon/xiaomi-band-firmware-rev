@@ -1,1 +1,22 @@
-Ly8gc3BvcnRfc2tpaW5nIEAgMHhjNWVlNDcwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBzcG9ydF9za2lpbmcoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIGlWYXIxID0gZnVuY18weDBjNTQyOGMwKCk7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYjIzNCxwYXJhbV8xKTsKICAgIH0KICAgIGVsc2UgewogICAgICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYjA2YyxwYXJhbV8xKTsKICAgIH0KICAgIHJldHVybiAxOwogIH0KICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYjAxNCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// sport_skiing @ 0xc5ee470  (FUN_0c3a2658)
+
+undefined4 sport_skiing(int param_1)
+
+{
+  int iVar1;
+  
+  if (param_1 != 0) {
+    iVar1 = func_0x0c5428c0();
+    if (iVar1 == 0) {
+      func_0x0c5ed29c(0x2cbfb234,param_1);
+    }
+    else {
+      func_0x0c5ed29c(0x2cbfb06c,param_1);
+    }
+    return 1;
+  }
+  func_0x0c5ed29c(0x2cbfb014);
+  return 0;
+}
+
+

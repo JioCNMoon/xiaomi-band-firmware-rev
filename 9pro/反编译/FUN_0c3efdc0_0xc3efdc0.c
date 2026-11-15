@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjM2VmZGMwICAodGh1bWIpCgp1aW50IEZVTl8wYzNlZmRjMCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHJldHVybiAoaW50KSgzIDw8IChwYXJhbV8xWzFdICYgMHhmZikgJiAqKHVpbnQgKikqcGFyYW1fMSkgPj4gKHBhcmFtXzFbMV0gJiAweGZmKSAmIDB4ZmY7Cn0KCgo=
+//  @ 0xc3efdc0  (thumb)
+
+uint FUN_0c3efdc0(undefined4 *param_1)
+
+{
+  return (int)(3 << (param_1[1] & 0xff) & *(uint *)*param_1) >> (param_1[1] & 0xff) & 0xff;
+}
+
+

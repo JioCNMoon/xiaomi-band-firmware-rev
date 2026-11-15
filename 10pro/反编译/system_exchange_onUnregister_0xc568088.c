@@ -1,1 +1,10 @@
-Ly8gc3lzdGVtX2V4Y2hhbmdlX29uVW5yZWdpc3RlciBAIDB4YzU2ODA4OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3lzdGVtX2V4Y2hhbmdlX29uVW5yZWdpc3Rlcih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzU2ODI4OCgweDJjYmQ5NjE4LCZVTktfMGM2MjdmZTkscGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// system_exchange_onUnregister @ 0xc568088  (FUN_0c3a2658)
+
+void system_exchange_onUnregister(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c568288(0x2cbd9618,&UNK_0c627fe9,param_1,param_2);
+  return;
+}
+
+

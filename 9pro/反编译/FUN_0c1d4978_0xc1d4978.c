@@ -1,1 +1,30 @@
-Ly8gIEAgMHhjMWQ0OTc4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFkNDk3OChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICAKICB1VmFyMiA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgzZCkgJiAxOwogIGlmICgoKihieXRlICopKHBhcmFtXzEgKyAweDNkKSAmIDEpID09IDApIHsKICAgIGlWYXIxID0gZnVuY18weDBjMWQ3OGU4KCh1aW50KSoodXNob3J0ICopKHBhcmFtXzEgKyAweDMwKSA8PCAxKTsKICAgIHdhdGNoX2JyZWF0aChpVmFyMSwqKHVuZGVmaW5lZDQgKikoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAweDNjKSAqIDQgKyAweDJjNjgzMmE4KSwKICAgICAgICAgICAgICAgICAodWludCkqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgzMCkgPDwgMSk7CiAgICBmb3IgKDsgKHVWYXIyICYgMHhmZmZmKSA8ICh1aW50KSoodXNob3J0ICopKHBhcmFtXzEgKyAweDMwKTsgdVZhcjIgPSB1VmFyMiArIDEpIHsKICAgICAgKih1c2hvcnQgKikoaVZhcjEgKyAodVZhcjIgJiAweGZmZmYpICogMikgPSAqKHVzaG9ydCAqKShpVmFyMSArICh1VmFyMiAmIDB4ZmZmZikgKiAyKSAmIDB4ZmRmZgogICAgICA7CiAgICB9CiAgICB3YXRjaF9icmVhdGgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJjKSxpVmFyMSwodWludCkqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgzMCkgPDwgMSk7CiAgICBmdW5jXzB4MGMxZDk0YmMocGFyYW1fMSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQpKTsKICAgIGZ1bmNfMHgwYzFkODQ5OChpVmFyMSk7CiAgfQogIGVsc2UgewogICAgd2F0Y2hfYnJlYXRoKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyYyksCiAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQ0ICopKCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHgzYykgKiA0ICsgMHgyYzY4MzJhOCkpOwogICAgZnVuY18weDBjMWQ5NGJjKHBhcmFtXzEsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI0KSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc1d4978  (thumb)
+
+void FUN_0c1d4978(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  uVar2 = *(byte *)(param_1 + 0x3d) & 1;
+  if ((*(byte *)(param_1 + 0x3d) & 1) == 0) {
+    iVar1 = func_0x0c1d78e8((uint)*(ushort *)(param_1 + 0x30) << 1);
+    watch_breath(iVar1,*(undefined4 *)((uint)*(byte *)(param_1 + 0x3c) * 4 + 0x2c6832a8),
+                 (uint)*(ushort *)(param_1 + 0x30) << 1);
+    for (; (uVar2 & 0xffff) < (uint)*(ushort *)(param_1 + 0x30); uVar2 = uVar2 + 1) {
+      *(ushort *)(iVar1 + (uVar2 & 0xffff) * 2) = *(ushort *)(iVar1 + (uVar2 & 0xffff) * 2) & 0xfdff
+      ;
+    }
+    watch_breath(*(undefined4 *)(param_1 + 0x2c),iVar1,(uint)*(ushort *)(param_1 + 0x30) << 1);
+    func_0x0c1d94bc(param_1,*(undefined4 *)(param_1 + 0x24));
+    func_0x0c1d8498(iVar1);
+  }
+  else {
+    watch_breath(*(undefined4 *)(param_1 + 0x2c),
+                 *(undefined4 *)((uint)*(byte *)(param_1 + 0x3c) * 4 + 0x2c6832a8));
+    func_0x0c1d94bc(param_1,*(undefined4 *)(param_1 + 0x24));
+  }
+  return;
+}
+
+

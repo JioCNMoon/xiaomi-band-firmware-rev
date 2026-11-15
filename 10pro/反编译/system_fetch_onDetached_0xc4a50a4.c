@@ -1,1 +1,10 @@
-Ly8gc3lzdGVtX2ZldGNoX29uRGV0YWNoZWQgQCAweGM0YTUwYTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHN5c3RlbV9mZXRjaF9vbkRldGFjaGVkKHZvaWQpCgp7CiAgZnVuY18weDBjNDAzMmVjKCk7CiAgcmV0dXJuOwp9CgoK
+// system_fetch_onDetached @ 0xc4a50a4  (FUN_0c3a2658)
+
+void system_fetch_onDetached(void)
+
+{
+  func_0x0c4032ec();
+  return;
+}
+
+

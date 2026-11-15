@@ -1,1 +1,18 @@
-Ly8gZnJhbWVfcmF0ZSBAIDB4YzFkNzMxYSAgKHRodW1iKQoKaW50IGZyYW1lX3JhdGUodW5kZWZpbmVkNCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdWludCBhdVN0YWNrXzFjIFsyXTsKICAKICBpVmFyMSA9IDA7CiAgYXVTdGFja18xY1swXSA9IDA7CiAgd2hpbGUgKGF1U3RhY2tfMWNbMF0gPCBwYXJhbV8yKSB7CiAgICBGVU5fMGMxZDcxZGMocGFyYW1fMSxhdVN0YWNrXzFjKTsKICAgIGlWYXIxID0gaVZhcjEgKyAxOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// frame_rate @ 0xc1d731a  (thumb)
+
+int frame_rate(undefined4 param_1,uint param_2)
+
+{
+  int iVar1;
+  uint auStack_1c [2];
+  
+  iVar1 = 0;
+  auStack_1c[0] = 0;
+  while (auStack_1c[0] < param_2) {
+    FUN_0c1d71dc(param_1,auStack_1c);
+    iVar1 = iVar1 + 1;
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gZnJvbUNvZGVQb2ludCBAIDB4YzI4YjM5OCAgKHRodW1iKQoKdm9pZCBmcm9tQ29kZVBvaW50KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ4IHVTdGFja18xODsKICAKICB1U3RhY2tfMTggPSBmdW5jXzB4MGMwNmI0NzAoMCk7CiAgZnVuY18weDBjMDcxMmQ0KCZ1U3RhY2tfMTgscGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// fromCodePoint @ 0xc28b398  (thumb)
+
+void fromCodePoint(undefined4 param_1)
+
+{
+  undefined8 uStack_18;
+  
+  uStack_18 = func_0x0c06b470(0);
+  func_0x0c0712d4(&uStack_18,param_1);
+  return;
+}
+
+

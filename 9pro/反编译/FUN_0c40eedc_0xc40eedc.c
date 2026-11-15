@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjNDBlZWRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwZWVkYyh2b2lkKQoKewogIGludCB1bmFmZl9yODsKICAKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBDb3VsZCBub3QgcmVjb3ZlciBqdW1wdGFibGUgYXQgMHgwYzQwZWVkYy4gVG9vIG1hbnkgYnJhbmNoZXMgKi8KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBUcmVhdGluZyBpbmRpcmVjdCBqdW1wIGFzIGNhbGwgKi8KICAoKihjb2RlICopKHVuYWZmX3I4ICsgMHhjNDBlZWUwKSkoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc40eedc  (thumb)
+
+void FUN_0c40eedc(void)
+
+{
+  int unaff_r8;
+  
+                    /* WARNING: Could not recover jumptable at 0x0c40eedc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*(code *)(unaff_r8 + 0xc40eee0))();
+  return;
+}
+
+

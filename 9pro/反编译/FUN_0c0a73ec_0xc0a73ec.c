@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMGE3M2VjICAodGh1bWIpCgp1bmRlZmluZWQxIEZVTl8wYzBhNzNlYyh1aW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGZvciAoaVZhcjEgPSAweDJjNjJiMWYwOyAoKihieXRlICopKGlWYXIxICsgNCkgIT0gMCAmJiAoKihieXRlICopKGlWYXIxICsgNCkgIT0gcGFyYW1fMSkpOwogICAgICBpVmFyMSA9IGlWYXIxICsgOCkgewogIH0KICByZXR1cm4gKih1bmRlZmluZWQxICopKGlWYXIxICsgNSk7Cn0KCgo=
+//  @ 0xc0a73ec  (thumb)
+
+undefined1 FUN_0c0a73ec(uint param_1)
+
+{
+  int iVar1;
+  
+  for (iVar1 = 0x2c62b1f0; (*(byte *)(iVar1 + 4) != 0 && (*(byte *)(iVar1 + 4) != param_1));
+      iVar1 = iVar1 + 8) {
+  }
+  return *(undefined1 *)(iVar1 + 5);
+}
+
+

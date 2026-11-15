@@ -1,1 +1,12 @@
-Ly8gYnRtX2JsZV9zZXRfYWRkcmVzcyBAIDB4YzIwOWZlYyAgKHRodW1iKQoKdm9pZCBidG1fYmxlX3NldF9hZGRyZXNzKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpZiAocGFyYW1fMiA9PSAweDEyKSB7CiAgICBidHNfY3JlYXRlX2JvbmQoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// btm_ble_set_address @ 0xc209fec  (thumb)
+
+void btm_ble_set_address(undefined4 param_1,int param_2)
+
+{
+  if (param_2 == 0x12) {
+    bts_create_bond();
+  }
+  return;
+}
+
+

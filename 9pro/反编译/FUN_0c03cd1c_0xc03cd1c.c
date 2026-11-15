@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMDNjZDFjICAodGh1bWIpCgppbnQgRlVOXzBjMDNjZDFjKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlmIChwYXJhbV8xICE9IDApIGdvdG8gTEFCXzBjMDNjZDJlOwogIHVWYXIxID0gMHg0MDsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjNWQ5MGE3LHVWYXIxLDApOwpMQUJfMGMwM2NkMmU6CiAgICBGVU5fMGMwM2JhY2MoKTsKICAgIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4MTApOwogICAgaWYgKGlWYXIyIDwgMCkgZ290byBMQUJfMGMwM2NkNzA7CiAgICBpZiAoaVZhcjIgIT0gMCkgYnJlYWs7CiAgICB1VmFyMSA9IDB4NTA7CiAgfQogIGlWYXIyID0gRlVOXzBjMDNhYjc0KGlWYXIyKTsKICBpZiAoaVZhcjIgPT0gMCkgewogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEwKSA9IDB4ZmZmZmZmZmY7CiAgICBpVmFyMiA9IEZVTl8wYzAzY2NiYyhwYXJhbV8xICsgNCwxKTsKICAgIGlmIChpVmFyMiA8IDApIHsKICAgICAgaVZhcjIgPSAtaVZhcjI7CiAgICAgIGdvdG8gTEFCXzBjMDNjZDQ4OwogICAgfQogICAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDEwKSA9PSAtMSkgewpMQUJfMGMwM2NkNzA6CiAgICAgIGlWYXIyID0gRlVOXzBjMDNiZmUwKHBhcmFtXzEgKyA0KTsKICAgICAgaWYgKGlWYXIyIDwgMCkgewogICAgICAgIGlWYXIyID0gLWlWYXIyOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlWYXIyID0gMDsKICAgICAgfQogICAgICBnb3RvIExBQl8wYzAzY2Q0ODsKICAgIH0KICB9CiAgaVZhcjIgPSAweDEwOwpMQUJfMGMwM2NkNDg6CiAgRlVOXzBjMDNiOTAwKCk7CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+//  @ 0xc03cd1c  (thumb)
+
+int FUN_0c03cd1c(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (param_1 != 0) goto LAB_0c03cd2e;
+  uVar1 = 0x40;
+  while( true ) {
+    func_0x0c064b8a(0x2c5d90a7,uVar1,0);
+LAB_0c03cd2e:
+    FUN_0c03bacc();
+    iVar2 = *(int *)(param_1 + 0x10);
+    if (iVar2 < 0) goto LAB_0c03cd70;
+    if (iVar2 != 0) break;
+    uVar1 = 0x50;
+  }
+  iVar2 = FUN_0c03ab74(iVar2);
+  if (iVar2 == 0) {
+    *(undefined4 *)(param_1 + 0x10) = 0xffffffff;
+    iVar2 = FUN_0c03ccbc(param_1 + 4,1);
+    if (iVar2 < 0) {
+      iVar2 = -iVar2;
+      goto LAB_0c03cd48;
+    }
+    if (*(int *)(param_1 + 0x10) == -1) {
+LAB_0c03cd70:
+      iVar2 = FUN_0c03bfe0(param_1 + 4);
+      if (iVar2 < 0) {
+        iVar2 = -iVar2;
+      }
+      else {
+        iVar2 = 0;
+      }
+      goto LAB_0c03cd48;
+    }
+  }
+  iVar2 = 0x10;
+LAB_0c03cd48:
+  FUN_0c03b900();
+  return iVar2;
+}
+
+

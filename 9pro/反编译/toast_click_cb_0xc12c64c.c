@@ -1,1 +1,15 @@
-Ly8gdG9hc3RfY2xpY2tfY2IgQCAweGMxMmM2NGMgICh0aHVtYikKCnZvaWQgdG9hc3RfY2xpY2tfY2Iodm9pZCkKCnsKICB1bmRlZmluZWQyIGluX3IzOwogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQxIHVuYWZmX3I4OwogIAogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDB4ZSkgPSB1bmFmZl9yODsKICAqKHVuZGVmaW5lZDIgKikodW5hZmZfcjQgKyAweGMpID0gaW5fcjM7CiAgcmV0dXJuOwp9CgoK
+// toast_click_cb @ 0xc12c64c  (thumb)
+
+void toast_click_cb(void)
+
+{
+  undefined2 in_r3;
+  int unaff_r4;
+  undefined1 unaff_r8;
+  
+  *(undefined1 *)(unaff_r4 + 0xe) = unaff_r8;
+  *(undefined2 *)(unaff_r4 + 0xc) = in_r3;
+  return;
+}
+
+

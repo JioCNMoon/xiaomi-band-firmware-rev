@@ -1,1 +1,11 @@
-Ly8gb25fZGVsZXRlX2V2ZW50IEAgMHhjMGU3YzVjICAodGh1bWIpCgp2b2lkIG9uX2RlbGV0ZV9ldmVudCh2b2lkKQoKewogIGlSYW0yMDBiYWI3OCA9IGlSYW0yMDBiYWI3OCArIC0xOwogIEZVTl8wYzBlN2MzMCgxKTsKICByZXR1cm47Cn0KCgo=
+// on_delete_event @ 0xc0e7c5c  (thumb)
+
+void on_delete_event(void)
+
+{
+  iRam200bab78 = iRam200bab78 + -1;
+  FUN_0c0e7c30(1);
+  return;
+}
+
+

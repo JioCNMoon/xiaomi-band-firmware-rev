@@ -1,1 +1,21 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTZmMjU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX2NyZWF0ZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50ICpwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICAKICB1VmFyMiA9IEZVTl8wYzE0ZGNlYyhwYXJhbV8xLHBhcmFtXzIsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDk4KSwKICAgICAgICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4OWMpLDMpOwogIGlWYXIxID0gKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKTsKICBpZiAoaVZhcjEgIT0gNikgewogICAgaWYgKDB4ZmZmZmZmZjQgPCBwYXJhbV80KSB7CiAgICAgICpwYXJhbV8zID0gKnBhcmFtXzMgKyAxOwogICAgfQogICAgb25fc2lnbmFsKHBhcmFtXzEsaVZhcjEsKGludCl1VmFyMixpVmFyMSwweDM2KTsKICB9CiAgcmV0dXJuIChpbnQpdVZhcjI7Cn0KCgo=
+// on_create @ 0xc16f254  (thumb)
+
+undefined4 on_create(int param_1,undefined4 param_2,int *param_3,uint param_4)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  uVar2 = FUN_0c14dcec(param_1,param_2,*(undefined4 *)(param_1 + 0x98),
+                       *(undefined4 *)(param_1 + 0x9c),3);
+  iVar1 = (int)((ulonglong)uVar2 >> 0x20);
+  if (iVar1 != 6) {
+    if (0xfffffff4 < param_4) {
+      *param_3 = *param_3 + 1;
+    }
+    on_signal(param_1,iVar1,(int)uVar2,iVar1,0x36);
+  }
+  return (int)uVar2;
+}
+
+

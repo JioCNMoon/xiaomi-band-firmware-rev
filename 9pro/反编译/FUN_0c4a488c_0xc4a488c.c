@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGE0ODhjICAodGh1bWIpCgp2b2lkIEZVTl8wYzRhNDg4Yyh1aW50ICpwYXJhbV8xLHVpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgdVJhbWQwMzUwMjUwID0gdVJhbWQwMzUwMjUwICYgMHg3ZmZmZmZmZjsKICAqcGFyYW1fMSA9IHBhcmFtXzIgJiAweDNmZmYgfCAqcGFyYW1fMSAmIDB4ZmZmZmMwMDA7CiAgKnBhcmFtXzEgPSAocGFyYW1fMyAmIDB4M2ZmZikgPDwgMHgxMCB8ICpwYXJhbV8xICYgMHhjMDAwZmZmZjsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4a488c  (thumb)
+
+void FUN_0c4a488c(uint *param_1,uint param_2,uint param_3)
+
+{
+  uRamd0350250 = uRamd0350250 & 0x7fffffff;
+  *param_1 = param_2 & 0x3fff | *param_1 & 0xffffc000;
+  *param_1 = (param_3 & 0x3fff) << 0x10 | *param_1 & 0xc000ffff;
+  return;
+}
+
+

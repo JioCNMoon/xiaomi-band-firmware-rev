@@ -1,1 +1,11 @@
-Ly8gc2F2ZV90b19kYiBAIDB4YzFiNmE1NCAgKHRodW1iKQoKdm9pZCBzYXZlX3RvX2RiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV81KQoKewogIHBhZ2VfbGlzdF9yZWZyZXNoKHBhcmFtXzUscGFyYW1fMixwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyxwYXJhbV80LDApOwogIHJldHVybjsKfQoKCg==
+// save_to_db @ 0xc1b6a54  (thumb)
+
+void save_to_db(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+               undefined4 param_5)
+
+{
+  page_list_refresh(param_5,param_2,param_1,param_2,param_3,param_4,0);
+  return;
+}
+
+

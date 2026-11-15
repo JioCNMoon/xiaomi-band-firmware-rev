@@ -1,1 +1,11 @@
-Ly8gbG9jYWxlX3dyYXBfZ2V0IEAgMHhjODhiOTM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsb2NhbGVfd3JhcF9nZXQoaW50ICpwYXJhbV8xKQoKewogICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4OTQpKSgpOwogIGZ1bmNfMHgwYzhhOWNmOChwYXJhbV8xWzFdKTsKICByZXR1cm47Cn0KCgo=
+// locale_wrap_get @ 0xc88b938  (FUN_0c3a2658)
+
+void locale_wrap_get(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x94))();
+  func_0x0c8a9cf8(param_1[1]);
+  return;
+}
+
+

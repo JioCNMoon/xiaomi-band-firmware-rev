@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMDAyYmUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwMmJlMCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgCiAgdVZhcjMgPSBmdW5jXzB4MGMwMDI5ZmMoKTsKICBpVmFyMSA9ICooaW50ICopKChpbnQpdVZhcjMgKiA0ICsgMHgyMDA3ZmEyMCk7CiAgdVZhcjIgPSAqKHVpbnQgKikoaVZhcjEgKyAweDE0KTsKICBpZiAoKGludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSA9PSAwKSB7CiAgICB1VmFyMiA9IHVWYXIyICYgMHhmZmZmZmZkZjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IHVWYXIyIHwgMHgyMDsKICB9CiAgKih1aW50ICopKGlWYXIxICsgMHgxNCkgPSB1VmFyMjsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc002be0  (thumb)
+
+void FUN_0c002be0(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined8 uVar3;
+  
+  uVar3 = func_0x0c0029fc();
+  iVar1 = *(int *)((int)uVar3 * 4 + 0x2007fa20);
+  uVar2 = *(uint *)(iVar1 + 0x14);
+  if ((int)((ulonglong)uVar3 >> 0x20) == 0) {
+    uVar2 = uVar2 & 0xffffffdf;
+  }
+  else {
+    uVar2 = uVar2 | 0x20;
+  }
+  *(uint *)(iVar1 + 0x14) = uVar2;
+  return;
+}
+
+

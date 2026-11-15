@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMDcxMTg0ICAodGh1bWIpCgppbnQgRlVOXzBjMDcxMTg0KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgaW50IGlWYXI0OwogIAogIGlmIChwYXJhbV8xID09IDApIHsKICAgIGlmIChwYXJhbV8yID09IDApIHsKICAgICAgcGFyYW1fMiA9IDB4MTAxOwogICAgfQogIH0KICBlbHNlIGlmIChwYXJhbV8yID09IDApIHsKICAgIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopbmZjX2FwcF9icmlkZ2Vfc2VtX3RpbWVkd2FpdCgpOwogICAgdVZhcjMgPSAweDE2OwogICAgZ290byBMQUJfMGMwNzExOTY7CiAgfQogIGlWYXIyID0gZnVuY18weDBjMDNlMjQ0KDB4MmM1ZTgwMTgpOwogIGlWYXI0ID0gMHgyYzY1ZjA0MTsKICBpZiAoaVZhcjIgIT0gMCkgewogICAgaVZhcjQgPSBpVmFyMjsKICB9CiAgaVZhcjIgPSBmdW5jXzB4MGM0MzQ4ODgoaVZhcjQpOwogIGlmIChpVmFyMiArIDFVIDw9IHBhcmFtXzIpIHsKICAgIGlmICgocGFyYW1fMSA9PSAwKSAmJiAocGFyYW1fMSA9IEZVTl8wYzA3MTE3MChwYXJhbV8yKSwgcGFyYW1fMSA9PSAwKSkgewogICAgICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKW5mY19hcHBfYnJpZGdlX3NlbV90aW1lZHdhaXQoKTsKICAgICAgKnB1VmFyMSA9IDB4YzsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBGVU5fMGMwNjY5YzgocGFyYW1fMSxpVmFyNCxwYXJhbV8yKTsKICAgIHJldHVybiBwYXJhbV8xOwogIH0KICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKW5mY19hcHBfYnJpZGdlX3NlbV90aW1lZHdhaXQoKTsKICB1VmFyMyA9IDB4MjI7CkxBQl8wYzA3MTE5NjoKICAqcHVWYXIxID0gdVZhcjM7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc071184  (thumb)
+
+int FUN_0c071184(int param_1,uint param_2)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  
+  if (param_1 == 0) {
+    if (param_2 == 0) {
+      param_2 = 0x101;
+    }
+  }
+  else if (param_2 == 0) {
+    puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    uVar3 = 0x16;
+    goto LAB_0c071196;
+  }
+  iVar2 = func_0x0c03e244(0x2c5e8018);
+  iVar4 = 0x2c65f041;
+  if (iVar2 != 0) {
+    iVar4 = iVar2;
+  }
+  iVar2 = func_0x0c434888(iVar4);
+  if (iVar2 + 1U <= param_2) {
+    if ((param_1 == 0) && (param_1 = FUN_0c071170(param_2), param_1 == 0)) {
+      puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+      *puVar1 = 0xc;
+      return 0;
+    }
+    FUN_0c0669c8(param_1,iVar4,param_2);
+    return param_1;
+  }
+  puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+  uVar3 = 0x22;
+LAB_0c071196:
+  *puVar1 = uVar3;
+  return 0;
+}
+
+

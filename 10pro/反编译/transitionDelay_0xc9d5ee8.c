@@ -1,1 +1,21 @@
-Ly8gdHJhbnNpdGlvbkRlbGF5IEAgMHhjOWQ1ZWU4ICAoRlVOXzBjM2EyNjU4KQoKaW50IHRyYW5zaXRpb25EZWxheShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICAKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjY2IzNTdjLDB4MmNiODk5MWMsMHgyY2RiZjEzNCxwYXJhbV80KTsKICAgIHJldHVybiAwOwogIH0KICBpZiAoLTEgPCAqKGNoYXIgKikocGFyYW1fMSArIDB4NDUpKSB7CiAgICByZXR1cm4gcGFyYW1fMSArIDg7CiAgfQogIHVWYXIxID0gZnVuY18weDBjNDA2NmMwKCk7CiAgaVZhcjIgPSBmdW5jXzB4MGM5ZDU3NWMoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSx1VmFyMSk7CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+// transitionDelay @ 0xc9d5ee8  (FUN_0c3a2658)
+
+int transitionDelay(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (param_1 == 0) {
+    func_0x0c130d20(3,0x2ccb357c,0x2cb8991c,0x2cdbf134,param_4);
+    return 0;
+  }
+  if (-1 < *(char *)(param_1 + 0x45)) {
+    return param_1 + 8;
+  }
+  uVar1 = func_0x0c4066c0();
+  iVar2 = func_0x0c9d575c(*(undefined4 *)(param_1 + 8),uVar1);
+  return iVar2;
+}
+
+

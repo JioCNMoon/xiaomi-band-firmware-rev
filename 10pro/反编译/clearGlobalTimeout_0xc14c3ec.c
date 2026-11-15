@@ -1,1 +1,11 @@
-Ly8gY2xlYXJHbG9iYWxUaW1lb3V0IEAgMHhjMTRjM2VjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIGNsZWFyR2xvYmFsVGltZW91dCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2NjYTM3YzsKICBmdW5jXzB4MGMxNTBmYTAocGFyYW1fMSArIDEpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// clearGlobalTimeout @ 0xc14c3ec  (FUN_0c3a2658)
+
+undefined4 * clearGlobalTimeout(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca37c;
+  func_0x0c150fa0(param_1 + 1);
+  return param_1;
+}
+
+

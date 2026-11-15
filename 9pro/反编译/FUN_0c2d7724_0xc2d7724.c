@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMmQ3NzI0ICAodGh1bWIpCgppbnQgRlVOXzBjMmQ3NzI0KHVpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIGludCBpVmFyMjsKICBib29sIGJWYXIzOwogIAogIGlWYXIyID0gMDsKICB1VmFyMSA9IDA7CiAgd2hpbGUgKCgqKGNoYXIgKikoaVZhcjIgKiA0ICsgMHgyMDBkMDU2MykgPT0gJ1wwJyB8fAogICAgICAgICAoYlZhcjMgPSB1VmFyMSAhPSBwYXJhbV8xLCB1VmFyMSA9IHVWYXIxICsgMSAmIDB4ZmYsIGJWYXIzKSkpIHsKICAgIGlWYXIyID0gaVZhcjIgKyAxOwogICAgaWYgKGlWYXIyID09IDEwKSB7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCg0LDB4MmM2ZTI4ZGQsMHgyYzY4YjRhYywweDJjNmU0YTNmLHBhcmFtXzEpOwogICAgICByZXR1cm4gMDsKICAgIH0KICB9CiAgcmV0dXJuIGlWYXIyICogNCArIDB4MjAwZDA1NjI7Cn0KCgo=
+//  @ 0xc2d7724  (thumb)
+
+int FUN_0c2d7724(uint param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  bool bVar3;
+  
+  iVar2 = 0;
+  uVar1 = 0;
+  while ((*(char *)(iVar2 * 4 + 0x200d0563) == '\0' ||
+         (bVar3 = uVar1 != param_1, uVar1 = uVar1 + 1 & 0xff, bVar3))) {
+    iVar2 = iVar2 + 1;
+    if (iVar2 == 10) {
+      func_0x0c06b0e8(4,0x2c6e28dd,0x2c68b4ac,0x2c6e4a3f,param_1);
+      return 0;
+    }
+  }
+  return iVar2 * 4 + 0x200d0562;
+}
+
+

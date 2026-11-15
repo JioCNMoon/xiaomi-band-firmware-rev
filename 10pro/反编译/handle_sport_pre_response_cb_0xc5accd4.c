@@ -1,1 +1,16 @@
-Ly8gaGFuZGxlX3Nwb3J0X3ByZV9yZXNwb25zZV9jYiBAIDB4YzVhY2NkNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgaGFuZGxlX3Nwb3J0X3ByZV9yZXNwb25zZV9jYgogICAgICAgICAgICAgICAoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiZTdkODAsMHgyY2JlNmY5YywweDJjZDNlN2U4LHBhcmFtXzQpOwogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4Yyk7CiAgZnVuY18weDBjNGM3YmE4KCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4NDgpKTsKICBzcG9ydF9zdWJzY3JpYmVfZ3BzX3VvcmJfZGF0YShpVmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// handle_sport_pre_response_cb @ 0xc5accd4  (FUN_0c3a2658)
+
+void handle_sport_pre_response_cb
+               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  func_0x0c130d20(6,0x2cbe7d80,0x2cbe6f9c,0x2cd3e7e8,param_4);
+  iVar1 = *(int *)(param_1 + 0xc);
+  func_0x0c4c7ba8(*(undefined4 *)(iVar1 + 0x48));
+  sport_subscribe_gps_uorb_data(iVar1);
+  return;
+}
+
+

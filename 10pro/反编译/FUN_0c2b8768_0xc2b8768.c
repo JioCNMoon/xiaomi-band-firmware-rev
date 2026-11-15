@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMmI4NzY4IEAgMHhjMmI4NzY4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyYjg3NjgodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBzc2gocGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c2b8768 @ 0xc2b8768  (FUN_0c3a2658)
+
+void FUN_0c2b8768(undefined4 param_1,undefined4 param_2)
+
+{
+  ssh(param_2);
+  return;
+}
+
+

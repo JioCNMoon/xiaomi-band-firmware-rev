@@ -1,1 +1,16 @@
-Ly8gY2hlY2tfbGF1bmNoZXJfaGlkZGVuIEAgMHhjNWY1YTk0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBjaGVja19sYXVuY2hlcl9oaWRkZW4odm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDggdVZhcjI7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMzMWJjZmMoKTsKICB1VmFyMiA9IGZ1bmNfMHgwYzY3ZGRmYyh1VmFyMSk7CiAgdVZhcjEgPSAodW5kZWZpbmVkNCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKTsKICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmZjU3OCx1VmFyMSwoaW50KXVWYXIyLHVWYXIxKTsKICByZXR1cm4gMTsKfQoKCg==
+// check_launcher_hidden @ 0xc5f5a94  (FUN_0c3a2658)
+
+undefined4 check_launcher_hidden(void)
+
+{
+  undefined4 uVar1;
+  undefined8 uVar2;
+  
+  uVar1 = func_0x0c31bcfc();
+  uVar2 = func_0x0c67ddfc(uVar1);
+  uVar1 = (undefined4)((ulonglong)uVar2 >> 0x20);
+  func_0x0c5ed29c(0x2cbff578,uVar1,(int)uVar2,uVar1);
+  return 1;
+}
+
+

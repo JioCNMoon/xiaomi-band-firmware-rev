@@ -1,1 +1,40 @@
-Ly8gY29yZV9zb2Z0X3Jlc2V0IEAgMHhjNTY4ZTk0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjb3JlX3NvZnRfcmVzZXQodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVTdGFja181MDsKICB1bmRlZmluZWQ0IHVTdGFja180YzsKICB1bmRlZmluZWQ0IHVTdGFja180ODsKICB1bmRlZmluZWQ0IHVTdGFja180NDsKICB1bmRlZmluZWQ0IHVTdGFja180MDsKICB1bmRlZmluZWQ0IHVTdGFja18zYzsKICB1bmRlZmluZWQ0IHVTdGFja18zODsKICB1bmRlZmluZWQ0IHVTdGFja18zNDsKICB1bmRlZmluZWQ0IHVTdGFja18zMDsKICB1bmRlZmluZWQ0IHVTdGFja18yYzsKICB1bmRlZmluZWQ0IHVTdGFja18yODsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICAKICB1U3RhY2tfM2MgPSB1UmFtMmNkMzc5NzQ7CiAgdVN0YWNrXzM4ID0gdVJhbTJjZDM3OTc4OwogIHVTdGFja18zNCA9IHVSYW0yY2QzNzk3YzsKICB1U3RhY2tfMzAgPSB1UmFtMmNkMzc5ODA7CiAgdVN0YWNrXzJjID0gdVJhbTJjZDM3OTg0OwogIHVTdGFja18yOCA9IHVSYW0yY2QzNzk4ODsKICB1U3RhY2tfMjQgPSB1UmFtMmNkMzc5OGM7CiAgdVN0YWNrXzIwID0gdVJhbTJjZDM3OTkwOwogIHVTdGFja18xYyA9IHVSYW0yY2QzNzk5NDsKICAoKnBjUmFtMjAwZWI2NjApKDB4MjAwZGFhOTQsJnVTdGFja18zYyw5KTsKICB1U3RhY2tfNTAgPSB1UmFtMmNkMzc5OTg7CiAgdVN0YWNrXzRjID0gdVJhbTJjZDM3OTljOwogIHVTdGFja180OCA9IHVSYW0yY2QzNzlhMDsKICB1U3RhY2tfNDQgPSB1UmFtMmNkMzc5YTQ7CiAgdVN0YWNrXzQwID0gdVJhbTJjZDM3OWE4OwogICgqcGNSYW0yMDBlYjY3NCkoMHgyMDBkYWE5NCwmdVN0YWNrXzUwLDUpOwogIHJldHVybjsKfQoKCg==
+// core_soft_reset @ 0xc568e94  (FUN_0c3a2658)
+
+void core_soft_reset(void)
+
+{
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  uStack_3c = uRam2cd37974;
+  uStack_38 = uRam2cd37978;
+  uStack_34 = uRam2cd3797c;
+  uStack_30 = uRam2cd37980;
+  uStack_2c = uRam2cd37984;
+  uStack_28 = uRam2cd37988;
+  uStack_24 = uRam2cd3798c;
+  uStack_20 = uRam2cd37990;
+  uStack_1c = uRam2cd37994;
+  (*pcRam200eb660)(0x200daa94,&uStack_3c,9);
+  uStack_50 = uRam2cd37998;
+  uStack_4c = uRam2cd3799c;
+  uStack_48 = uRam2cd379a0;
+  uStack_44 = uRam2cd379a4;
+  uStack_40 = uRam2cd379a8;
+  (*pcRam200eb674)(0x200daa94,&uStack_50,5);
+  return;
+}
+
+

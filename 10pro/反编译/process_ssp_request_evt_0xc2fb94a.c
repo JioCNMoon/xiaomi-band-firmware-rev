@@ -1,1 +1,10 @@
-Ly8gcHJvY2Vzc19zc3BfcmVxdWVzdF9ldnQgQCAweGMyZmI5NGEgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHByb2Nlc3Nfc3NwX3JlcXVlc3RfZXZ0KHZvaWQpCgp7CiAgZnVuY18weDBjNzU4MDcwKCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// process_ssp_request_evt @ 0xc2fb94a  (FUN_0c3a2658)
+
+undefined4 process_ssp_request_evt(void)
+
+{
+  func_0x0c758070();
+  return 0;
+}
+
+

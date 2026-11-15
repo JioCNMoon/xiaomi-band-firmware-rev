@@ -1,1 +1,26 @@
-Ly8gb25fcmVzdW1lIEAgMHhjMTUzZjg4ICAodGh1bWIpCgp2b2lkIG9uX3Jlc3VtZSh2b2lkKQoKewogIHVpbnQgaW5fcjM7CiAgaW50IGlWYXIxOwogIGludCB1bmFmZl9yNDsKICB1aW50IHVuYWZmX3I1OwogIHVpbnQgdW5hZmZfcjY7CiAgdWludCB1bmFmZl9yODsKICAKICBpZiAoKHVuYWZmX3I4ICYgMHg3ZmZmZmZmZikgPCBpbl9yMyB8fAogICAgICBpbl9yMyAtICh1bmFmZl9yOCAmIDB4N2ZmZmZmZmYpIDwgKHVpbnQpKHVuYWZmX3I2IDw9IHVuYWZmX3I1KSkgewogICAgaVZhcjEgPSB1bmFmZl9yOCArIDB4ODAwN2ZmZjQ7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSAtMHhjOwogICAgdW5hZmZfcjYgPSB1bmFmZl9yNTsKICB9CiAgKih1aW50ICopKHVuYWZmX3I0ICsgLTB4MTApID0gdW5hZmZfcjY7CiAgKihpbnQgKikodW5hZmZfcjQgKyAtMHhjKSA9IGlWYXIxOwogIHJldHVybjsKfQoKCg==
+// on_resume @ 0xc153f88  (thumb)
+
+void on_resume(void)
+
+{
+  uint in_r3;
+  int iVar1;
+  int unaff_r4;
+  uint unaff_r5;
+  uint unaff_r6;
+  uint unaff_r8;
+  
+  if ((unaff_r8 & 0x7fffffff) < in_r3 ||
+      in_r3 - (unaff_r8 & 0x7fffffff) < (uint)(unaff_r6 <= unaff_r5)) {
+    iVar1 = unaff_r8 + 0x8007fff4;
+  }
+  else {
+    iVar1 = -0xc;
+    unaff_r6 = unaff_r5;
+  }
+  *(uint *)(unaff_r4 + -0x10) = unaff_r6;
+  *(int *)(unaff_r4 + -0xc) = iVar1;
+  return;
+}
+
+

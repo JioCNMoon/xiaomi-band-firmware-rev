@@ -1,1 +1,24 @@
-Ly8gbWl3ZWFyX3Nlc3Npb25fZGVjcnlwdCBAIDB4YzA3NDMzZSAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKbWl3ZWFyX3Nlc3Npb25fZGVjcnlwdCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGNoYXIgaW5fWlI7CiAgCiAgaWYgKGluX1pSID09ICdcMCcpIHsKICAgIGlmIChwYXJhbV80ICE9IDQpIHsKICAgICAgZnVuY18weDBjMGM4MDEwKDB4NDQsMHgyY2NjYzIyNCwweDJjY2Q0MjU4LDB4MjkwLHBhcmFtXzEscGFyYW1fNCxwYXJhbV8zKTsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICB1VmFyMSA9IDB4MjAwZjc3MjQ7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAweDIwMGY3NzMwOwogIH0KICBmdW5jXzB4MGMwYzc5NDAodVZhcjEpOwogIHJldHVybiAwOwp9CgoK
+// miwear_session_decrypt @ 0xc07433e  (FUN_0c3a2658)
+
+undefined4
+miwear_session_decrypt(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+    if (param_4 != 4) {
+      func_0x0c0c8010(0x44,0x2cccc224,0x2ccd4258,0x290,param_1,param_4,param_3);
+      return 0;
+    }
+    uVar1 = 0x200f7724;
+  }
+  else {
+    uVar1 = 0x200f7730;
+  }
+  func_0x0c0c7940(uVar1);
+  return 0;
+}
+
+

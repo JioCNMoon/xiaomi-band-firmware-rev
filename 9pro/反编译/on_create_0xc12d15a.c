@@ -1,1 +1,48 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTJkMTVhICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZShpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGNvZGUgKnBjVmFyMzsKICAKICBpZiAocGFyYW1fMiA9PSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgcmV0dXJuOwogIH0KICBpZiAocGFyYW1fMVszXSA9PSAwKSB7CiAgICByZXR1cm47CiAgfQogIGlWYXIxID0gcGFyYW1fMlsyXTsKICBpZiAocGFyYW1fMiA9PSAodW5kZWZpbmVkNCAqKSpwYXJhbV8xKSB7CiAgICAqcGFyYW1fMSA9IGlWYXIxOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgNCkgPSAwOwogICAgICBnb3RvIExBQl8wYzEyZDE3ZTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBpZiAocGFyYW1fMlsxXSAhPSAwKSB7CiAgICAgICooaW50ICopKHBhcmFtXzJbMV0gKyA4KSA9IGlWYXIxOwogICAgfQogICAgaVZhcjEgPSBwYXJhbV8yWzFdOwogICAgaWYgKHBhcmFtXzJbMl0gIT0gMCkgewogICAgICAqKGludCAqKShwYXJhbV8yWzJdICsgNCkgPSBpVmFyMTsKICAgICAgZ290byBMQUJfMGMxMmQxN2U7CiAgICB9CiAgfQogIHBhcmFtXzFbMV0gPSBpVmFyMTsKTEFCXzBjMTJkMTdlOgogIHVWYXIyID0gKnBhcmFtXzI7CiAgKnBhcmFtXzIgPSAwOwogIHBhcmFtXzJbMV0gPSAwOwogIHBhcmFtXzJbMl0gPSAwOwogIHBhcmFtXzFbM10gPSBwYXJhbV8xWzNdICsgLTE7CiAgcGNWYXIzID0gKGNvZGUgKilwYXJhbV8xWzJdOwogIGlmIChwY1ZhcjMgIT0gKGNvZGUgKikweDApIHsKICAgICgqcGNWYXIzKShwYXJhbV8zLHVWYXIyLDAscGNWYXIzLHBhcmFtXzQpOwogIH0KICByZXR1cm47Cn0KCgo=
+// on_create @ 0xc12d15a  (thumb)
+
+void on_create(int *param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  code *pcVar3;
+  
+  if (param_2 == (undefined4 *)0x0) {
+    return;
+  }
+  if (param_1[3] == 0) {
+    return;
+  }
+  iVar1 = param_2[2];
+  if (param_2 == (undefined4 *)*param_1) {
+    *param_1 = iVar1;
+    if (iVar1 != 0) {
+      *(undefined4 *)(iVar1 + 4) = 0;
+      goto LAB_0c12d17e;
+    }
+  }
+  else {
+    if (param_2[1] != 0) {
+      *(int *)(param_2[1] + 8) = iVar1;
+    }
+    iVar1 = param_2[1];
+    if (param_2[2] != 0) {
+      *(int *)(param_2[2] + 4) = iVar1;
+      goto LAB_0c12d17e;
+    }
+  }
+  param_1[1] = iVar1;
+LAB_0c12d17e:
+  uVar2 = *param_2;
+  *param_2 = 0;
+  param_2[1] = 0;
+  param_2[2] = 0;
+  param_1[3] = param_1[3] + -1;
+  pcVar3 = (code *)param_1[2];
+  if (pcVar3 != (code *)0x0) {
+    (*pcVar3)(param_3,uVar2,0,pcVar3,param_4);
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gdWtfVUEgQCAweGMwNDgyYTIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHVrX1VBKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDEzKTsKICByZXR1cm47Cn0KCgo=
+// uk_UA @ 0xc0482a2  (FUN_0c3a2658)
+
+void uk_UA(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x13);
+  return;
+}
+
+

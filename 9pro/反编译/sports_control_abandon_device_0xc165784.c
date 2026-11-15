@@ -1,1 +1,43 @@
-Ly8gc3BvcnRzX2NvbnRyb2xfYWJhbmRvbl9kZXZpY2UgQCAweGMxNjU3ODQgICh0aHVtYikKCnVuZGVmaW5lZDQgc3BvcnRzX2NvbnRyb2xfYWJhbmRvbl9kZXZpY2UodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICBpbnQgaVZhcjU7CiAgdW5kZWZpbmVkNCB1VmFyNjsKICAKICBpZiAoKihjaGFyICopKHBhcmFtXzIgKyAweDU0KSA9PSAnXDAnKSB7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIDB4NTQpID0gMTsKICAgIGZvciAoaVZhcjUgPSAwOyBpVmFyNSA8ICooaW50ICopKHBhcmFtXzIgKyAweDE0KTsgaVZhcjUgPSBpVmFyNSArIDEpIHsKICAgICAgaVZhcjQgPSAqKGludCAqKShwYXJhbV8yICsgMHgxMCk7CiAgICAgIHVWYXI2ID0gKih1bmRlZmluZWQ0ICopKGlWYXI0ICsgaVZhcjUgKiA4KTsKICAgICAgaVZhcjEgPSBGVU5fMGMxNTA0N2EocGFyYW1fMSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDQpKTsKICAgICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgICByZXR1cm4gMHhmZmZmZmZmZjsKICAgICAgfQogICAgICBpVmFyMiA9IEZVTl8wYzE1MDQ3YShwYXJhbV8xLHVWYXI2KTsKICAgICAgaWYgKGlWYXIyID09IDApIHsKICAgICAgICBGVU5fMGMxNGMxMmMocGFyYW1fMSxpVmFyMSk7CiAgICAgICAgcmV0dXJuIDB4ZmZmZmZmZmY7CiAgICAgIH0KICAgICAgaVZhcjMgPSBvbl9yZXN1bWUocGFyYW1fMSxpVmFyMSxpVmFyMik7CiAgICAgIEZVTl8wYzE0YzEyYyhwYXJhbV8xLGlWYXIxKTsKICAgICAgRlVOXzBjMTRjMTJjKHBhcmFtXzEsaVZhcjIpOwogICAgICBpZiAoaVZhcjMgPT0gMCkgewogICAgICAgIHJldHVybiAweGZmZmZmZmZmOwogICAgICB9CiAgICAgICooaW50ICopKGlWYXI0ICsgaVZhcjUgKiA4ICsgNCkgPSBpVmFyMzsKICAgICAgaVZhcjEgPSBzcG9ydHNfY29udHJvbF9hYmFuZG9uX2RldmljZShwYXJhbV8xLGlWYXIzKTsKICAgICAgaWYgKGlWYXIxIDwgMCkgewogICAgICAgIHJldHVybiAweGZmZmZmZmZmOwogICAgICB9CiAgICB9CiAgfQogIHJldHVybiAwOwp9CgoK
+// sports_control_abandon_device @ 0xc165784  (thumb)
+
+undefined4 sports_control_abandon_device(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  undefined4 uVar6;
+  
+  if (*(char *)(param_2 + 0x54) == '\0') {
+    *(undefined1 *)(param_2 + 0x54) = 1;
+    for (iVar5 = 0; iVar5 < *(int *)(param_2 + 0x14); iVar5 = iVar5 + 1) {
+      iVar4 = *(int *)(param_2 + 0x10);
+      uVar6 = *(undefined4 *)(iVar4 + iVar5 * 8);
+      iVar1 = FUN_0c15047a(param_1,*(undefined4 *)(param_2 + 4));
+      if (iVar1 == 0) {
+        return 0xffffffff;
+      }
+      iVar2 = FUN_0c15047a(param_1,uVar6);
+      if (iVar2 == 0) {
+        FUN_0c14c12c(param_1,iVar1);
+        return 0xffffffff;
+      }
+      iVar3 = on_resume(param_1,iVar1,iVar2);
+      FUN_0c14c12c(param_1,iVar1);
+      FUN_0c14c12c(param_1,iVar2);
+      if (iVar3 == 0) {
+        return 0xffffffff;
+      }
+      *(int *)(iVar4 + iVar5 * 8 + 4) = iVar3;
+      iVar1 = sports_control_abandon_device(param_1,iVar3);
+      if (iVar1 < 0) {
+        return 0xffffffff;
+      }
+    }
+  }
+  return 0;
+}
+
+

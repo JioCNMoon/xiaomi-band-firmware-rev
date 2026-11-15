@@ -1,1 +1,9 @@
-Ly8gZW5hYmxlUHVsbFVwIEAgMHhjMzRhN2JjICAodGh1bWIpCgpib29sIGVuYWJsZVB1bGxVcChpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKihjaGFyICopKHBhcmFtXzEgKyAweDEyKSA9PSAnXHgwNSc7Cn0KCgo=
+// enablePullUp @ 0xc34a7bc  (thumb)
+
+bool enablePullUp(int param_1)
+
+{
+  return *(char *)(param_1 + 0x12) == '\x05';
+}
+
+

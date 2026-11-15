@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjMTI0MmE4IEAgMHhjMTI0MmE4ICAoRlVOXzBjM2EyNjU4KQoKdWludCBGVU5fMGMxMjQyYTgodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVpbnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIAogIHVWYXIxID0gZnVuY18weDBjMTI0MjYwKCk7CiAgaWYgKHVWYXIxICE9IDApIHsKICAgIGlWYXIyID0gZnVuY18weDBjMTI0MjA0KHBhcmFtXzEpOwogICAgdVZhcjEgPSAodWludCkoaVZhcjIgPT0gMCk7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// FUN_0c1242a8 @ 0xc1242a8  (FUN_0c3a2658)
+
+uint FUN_0c1242a8(undefined4 param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  
+  uVar1 = func_0x0c124260();
+  if (uVar1 != 0) {
+    iVar2 = func_0x0c124204(param_1);
+    uVar1 = (uint)(iVar2 == 0);
+  }
+  return uVar1;
+}
+
+

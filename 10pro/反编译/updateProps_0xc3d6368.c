@@ -1,1 +1,49 @@
-Ly8gdXBkYXRlUHJvcHMgQCAweGMzZDYzNjggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogdXBkYXRlUHJvcHModW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICBpbnQgaVZhcjQ7CiAgdWludCB1VmFyNTsKICBib29sIGJWYXI2OwogIAogIHVWYXIxID0gcGFyYW1fMVszXTsKICAqcGFyYW1fMSA9IDB4MmNkMTNiNDg7CiAgaVZhcjQgPSBwYXJhbV8xWzJdOwogIHVWYXIyID0gcGFyYW1fMVs0XTsKICBpZiAodVZhcjEgPT0gMHhmZmZmZmZmZikgewogICAgd2hpbGUgKHVWYXIyICE9IDApIHsKICAgICAgdVZhcjIgPSB1VmFyMiArIDE7CiAgICAgIHBhcmFtXzFbNF0gPSB1VmFyMjsKICAgIH0KICB9CiAgZWxzZSB7CiAgICB1VmFyNSA9ICh1VmFyMSArIDEpIC0gaVZhcjQ7CiAgICBpZiAoaVZhcjQgPT0gMCkgewogICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICBpZiAodVZhcjIgPD0gdVZhcjEpIHsKICAgICAgICAgIHBhcmFtXzFbNF0gPSB1VmFyNTsKICAgICAgICAgIGZ1bmNfMHgwYzY4ODg2MChwYXJhbV8xWzFdKTsKICAgICAgICAgIHJldHVybiBwYXJhbV8xOwogICAgICAgIH0KICAgICAgICBiVmFyNiA9IHVWYXIxICsgMSA9PSB1VmFyMjsKICAgICAgICB1VmFyMiA9IHVWYXIyICsgMTsKICAgICAgICBpZiAoYlZhcjYpIGJyZWFrOwogICAgICAgIHBhcmFtXzFbNF0gPSB1VmFyMjsKICAgICAgfQogICAgfQogICAgZWxzZSB7CiAgICAgIHdoaWxlICgodVZhcjMgPSB1VmFyNSwgaVZhcjQgKyB1VmFyMiA8PSB1VmFyMSB8fCAodVZhcjMgPSB1VmFyMiwgdVZhcjEgLSB1VmFyMiAhPSAtMSkpKSB7CiAgICAgICAgdVZhcjIgPSB1VmFyMyArIDE7CiAgICAgICAgcGFyYW1fMVs0XSA9IHVWYXIyOwogICAgICB9CiAgICB9CiAgfQogIGZ1bmNfMHgwYzY4ODg2MChwYXJhbV8xWzFdKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// updateProps @ 0xc3d6368  (FUN_0c3a2658)
+
+undefined4 * updateProps(undefined4 *param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+  uint uVar5;
+  bool bVar6;
+  
+  uVar1 = param_1[3];
+  *param_1 = 0x2cd13b48;
+  iVar4 = param_1[2];
+  uVar2 = param_1[4];
+  if (uVar1 == 0xffffffff) {
+    while (uVar2 != 0) {
+      uVar2 = uVar2 + 1;
+      param_1[4] = uVar2;
+    }
+  }
+  else {
+    uVar5 = (uVar1 + 1) - iVar4;
+    if (iVar4 == 0) {
+      while( true ) {
+        if (uVar2 <= uVar1) {
+          param_1[4] = uVar5;
+          func_0x0c688860(param_1[1]);
+          return param_1;
+        }
+        bVar6 = uVar1 + 1 == uVar2;
+        uVar2 = uVar2 + 1;
+        if (bVar6) break;
+        param_1[4] = uVar2;
+      }
+    }
+    else {
+      while ((uVar3 = uVar5, iVar4 + uVar2 <= uVar1 || (uVar3 = uVar2, uVar1 - uVar2 != -1))) {
+        uVar2 = uVar3 + 1;
+        param_1[4] = uVar2;
+      }
+    }
+  }
+  func_0x0c688860(param_1[1]);
+  return param_1;
+}
+
+

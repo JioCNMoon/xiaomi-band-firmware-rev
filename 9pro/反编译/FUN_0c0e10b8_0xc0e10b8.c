@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMGUxMGI4ICAodGh1bWIpCgppbnQgRlVOXzBjMGUxMGI4KHZvaWQpCgp7CiAgaW50IGFpU3RhY2tfMTggWzJdOwogIGludCBpU3RhY2tfMTA7CiAgCiAgZnVuY18weDBjMDNiMDk0KDEsYWlTdGFja18xOCk7CiAgcmV0dXJuIGFpU3RhY2tfMThbMF0gKiAxMDAwICsgaVN0YWNrXzEwIC8gMTAwMDAwMDsKfQoKCg==
+//  @ 0xc0e10b8  (thumb)
+
+int FUN_0c0e10b8(void)
+
+{
+  int aiStack_18 [2];
+  int iStack_10;
+  
+  func_0x0c03b094(1,aiStack_18);
+  return aiStack_18[0] * 1000 + iStack_10 / 1000000;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gSG9sZF9Nb2RlIEAgMHhjODg5Mjk0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBIb2xkX01vZGUoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCAqcGlWYXIyOwogIGNvZGUgKnBjVmFyMzsKICAKICBwaVZhcjIgPSAqKGludCAqKikocGFyYW1fMSArIDB4MjVjKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjYwKSA9IHBhcmFtXzI7CiAgcGNWYXIzID0gKihjb2RlICoqKSgqcGlWYXIyICsgMHgzOCk7CiAgdVZhcjEgPSAoKiooY29kZSAqKikoKnBpVmFyMiArIDB4NDApKShwaVZhcjIpOwogICgqcGNWYXIzKShwaVZhcjIsdVZhcjEscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// Hold_Mode @ 0xc889294  (FUN_0c3a2658)
+
+void Hold_Mode(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  code *pcVar3;
+  
+  piVar2 = *(int **)(param_1 + 0x25c);
+  *(undefined4 *)(param_1 + 0x260) = param_2;
+  pcVar3 = *(code **)(*piVar2 + 0x38);
+  uVar1 = (**(code **)(*piVar2 + 0x40))(piVar2);
+  (*pcVar3)(piVar2,uVar1,param_3);
+  return;
+}
+
+

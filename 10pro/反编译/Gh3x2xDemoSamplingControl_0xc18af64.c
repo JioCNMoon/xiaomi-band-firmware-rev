@@ -1,1 +1,16 @@
-Ly8gR2gzeDJ4RGVtb1NhbXBsaW5nQ29udHJvbCBAIDB4YzE4YWY2NCAgKEZVTl8wYzNhMjY1OCkKCmludCBHaDN4MnhEZW1vU2FtcGxpbmdDb250cm9sCiAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBGVU5fMGMxMzhmY2MoMSwweDQ0LHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjMTk1ZjEwKCk7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// Gh3x2xDemoSamplingControl @ 0xc18af64  (FUN_0c3a2658)
+
+int Gh3x2xDemoSamplingControl
+              (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c138fcc(1,0x44,param_3,param_4,param_4);
+  if (iVar1 != 0) {
+    func_0x0c195f10();
+  }
+  return iVar1;
+}
+
+

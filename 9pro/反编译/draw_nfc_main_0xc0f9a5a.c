@@ -1,1 +1,31 @@
-Ly8gZHJhd19uZmNfbWFpbiBAIDB4YzBmOWE1YSAgKHRodW1iKQoKdm9pZCBkcmF3X25mY19tYWluKGludCBwYXJhbV8xKQoKewogIGJvb2wgYlZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICB1aW50IHVWYXI0OwogIGludCBpVmFyNTsKICAKICB1VmFyNCA9IDA7CiAgZG8gewogICAgYlZhcjEgPSBmYWxzZTsKICAgIGlWYXIzID0gKihpbnQgKikocGFyYW1fMSArIDB4NzApOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDcwKSA9IDA7CiAgICB3aGlsZSAoaVZhcjMgIT0gMCkgewogICAgICBpVmFyNSA9ICooaW50ICopKGlWYXIzICsgMHgxYyk7CiAgICAgIGlWYXIyID0gRlVOXzBjMGY3OWYwKHBhcmFtXzEsaVZhcjMsdVZhcjQpOwogICAgICBpVmFyMyA9IGlWYXI1OwogICAgICBpZiAoaVZhcjIgIT0gMCkgewogICAgICAgIHd4Y29kZXBheV9nZXRfbW9kZWxfYXV0aChwYXJhbV8xKTsKICAgICAgICBiVmFyMSA9IHRydWU7CiAgICAgIH0KICAgIH0KICAgIHVWYXI0ID0gdVZhcjQgXiAxOwogIH0gd2hpbGUgKGJWYXIxKTsKICByZXR1cm47Cn0KCgo=
+// draw_nfc_main @ 0xc0f9a5a  (thumb)
+
+void draw_nfc_main(int param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  int iVar5;
+  
+  uVar4 = 0;
+  do {
+    bVar1 = false;
+    iVar3 = *(int *)(param_1 + 0x70);
+    *(undefined4 *)(param_1 + 0x70) = 0;
+    while (iVar3 != 0) {
+      iVar5 = *(int *)(iVar3 + 0x1c);
+      iVar2 = FUN_0c0f79f0(param_1,iVar3,uVar4);
+      iVar3 = iVar5;
+      if (iVar2 != 0) {
+        wxcodepay_get_model_auth(param_1);
+        bVar1 = true;
+      }
+    }
+    uVar4 = uVar4 ^ 1;
+  } while (bVar1);
+  return;
+}
+
+

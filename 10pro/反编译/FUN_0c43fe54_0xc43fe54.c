@@ -1,1 +1,33 @@
-Ly8gRlVOXzBjNDNmZTU0IEAgMHhjNDNmZTU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM0M2ZlNTQodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICAKICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYjk1ZTUwLDB4MmNiNzQxNmMsMHgyY2QxZWEzMCk7CiAgaVZhcjIgPSBpUmFtMjAxMGZjYzg7CiAgaWYgKCooaW50ICopKGlSYW0yMDEwZmNjOCArIDB4MWMpID09IDApIHsKICAgIHVWYXIxID0gZnVuY18weDBjOWE3MjQ0KCoodW5kZWZpbmVkNCAqKShpUmFtMjAxMGZjYzggKyAweDI4KSk7CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjIgKyAweDFjKSA9IHVWYXIxOwogICAgZnVuY18weDBjNDQwYTA4KCk7CiAgICBmdW5jXzB4MGM0YzkxYjAoKih1bmRlZmluZWQ0ICopKGlWYXIyICsgMHgxYyksMHgxMCk7CiAgICBmdW5jXzB4MGM0Yzg5NjAoKih1bmRlZmluZWQ0ICopKGlWYXIyICsgMHgxYyksMSk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2I5NWQ2YywweDJjYjc0MTZjLDB4MmNkMWVhMjApOwogIH0KICBpZiAoKihpbnQgKikoaVJhbTIwMTBmY2M4ICsgMHgxYykgIT0gMCkgewogICAgZnVuY18weDBjNGM5MWIwKCooaW50ICopKGlSYW0yMDEwZmNjOCArIDB4MWMpLDEpOwogIH0KICBmdW5jXzB4MGM0Yzg5NjAoKih1bmRlZmluZWQ0ICopKGlSYW0yMDEwZmNjOCArIDB4MjQpLDEpOwogIGZ1bmNfMHgwYzRjOTFiMCgqKHVuZGVmaW5lZDQgKikoaVJhbTIwMTBmY2M4ICsgMHgyNCksMHgxMCk7CiAgaVZhcjIgPSAqKGludCAqKShpUmFtMjAxMGZjYzggKyAweDNjKTsKICBpZiAoaVZhcjIgIT0gMCkgewogICAgKih1c2hvcnQgKikoaVZhcjIgKyAweDE4KSA9ICoodXNob3J0ICopKGlWYXIyICsgMHgxOCkgJiAweGZlN2YgfCAweDgwOwogIH0KICByZXR1cm47Cn0KCgo=
+// FUN_0c43fe54 @ 0xc43fe54  (FUN_0c3a2658)
+
+void FUN_0c43fe54(void)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  func_0x0c130d20(4,0x2cb95e50,0x2cb7416c,0x2cd1ea30);
+  iVar2 = iRam2010fcc8;
+  if (*(int *)(iRam2010fcc8 + 0x1c) == 0) {
+    uVar1 = func_0x0c9a7244(*(undefined4 *)(iRam2010fcc8 + 0x28));
+    *(undefined4 *)(iVar2 + 0x1c) = uVar1;
+    func_0x0c440a08();
+    func_0x0c4c91b0(*(undefined4 *)(iVar2 + 0x1c),0x10);
+    func_0x0c4c8960(*(undefined4 *)(iVar2 + 0x1c),1);
+  }
+  else {
+    func_0x0c130d20(4,0x2cb95d6c,0x2cb7416c,0x2cd1ea20);
+  }
+  if (*(int *)(iRam2010fcc8 + 0x1c) != 0) {
+    func_0x0c4c91b0(*(int *)(iRam2010fcc8 + 0x1c),1);
+  }
+  func_0x0c4c8960(*(undefined4 *)(iRam2010fcc8 + 0x24),1);
+  func_0x0c4c91b0(*(undefined4 *)(iRam2010fcc8 + 0x24),0x10);
+  iVar2 = *(int *)(iRam2010fcc8 + 0x3c);
+  if (iVar2 != 0) {
+    *(ushort *)(iVar2 + 0x18) = *(ushort *)(iVar2 + 0x18) & 0xfe7f | 0x80;
+  }
+  return;
+}
+
+

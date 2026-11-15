@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMWMyYzE2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjMmMxNih2b2lkKQoKewogIGludCBpVmFyMTsKICBzaG9ydCBzVmFyMjsKICB1aW50IHVuYWZmX3I0OwogIHNob3J0IHNWYXIzOwogIHVpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIHNob3J0ICp1bmFmZl9yOTsKICBib29sIGJWYXI0OwogIAogIGlWYXIxID0gRlVOXzBjMWMwYWQ0KCk7CiAgaWYgKGlWYXIxID09IDEpIHsKICAgIGlmICgtMSA8ICooaW50ICopKHVuYWZmX3I3ICsgMHgxNCkgPDwgMHgxZikgewogICAgICB1bmFmZl9yNiA9IHVuYWZmX3I2ICYgfigoaW50KXVuYWZmX3I2ID4+IDB4MWYpOwogICAgfQogICAgaWYgKC0xIDwgKihpbnQgKikodW5hZmZfcjcgKyAweDE0KSA8PCAweDFlKSB7CiAgICAgIHVuYWZmX3I2ID0gdW5hZmZfcjYgJiAoaW50KXVuYWZmX3I2ID4+IDB4MWY7CiAgICB9CiAgICBzVmFyMyA9IChzaG9ydCl1bmFmZl9yNjsKICAgIGlmICgtMSA8ICooaW50ICopKHVuYWZmX3I3ICsgMHgxNCkgPDwgMHgxZCkgewogICAgICB1bmFmZl9yNCA9IHVuYWZmX3I0ICYgfigoaW50KXVuYWZmX3I0ID4+IDB4MWYpOwogICAgfQogICAgaWYgKC0xIDwgKihpbnQgKikodW5hZmZfcjcgKyAweDE0KSA8PCAweDFjKSB7CiAgICAgIHVuYWZmX3I0ID0gdW5hZmZfcjQgJiAoaW50KXVuYWZmX3I0ID4+IDB4MWY7CiAgICB9CiAgICBzVmFyMiA9IChzaG9ydCl1bmFmZl9yNDsKICAgIGJWYXI0ID0gKihpbnQgKikodW5hZmZfcjcgKyA4KSA9PSAwOwogICAgaWYgKGJWYXI0KSB7CiAgICAgIHNWYXIzID0gMDsKICAgIH0KICAgIGlmIChiVmFyNCkgewogICAgICBzVmFyMiA9IDA7CiAgICB9CiAgICAqdW5hZmZfcjkgPSAqdW5hZmZfcjkgKyBzVmFyMzsKICAgIHVuYWZmX3I5WzFdID0gdW5hZmZfcjlbMV0gKyBzVmFyMjsKICAgIEZVTl8wYzFjMjRiYygpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc1c2c16  (thumb)
+
+void FUN_0c1c2c16(void)
+
+{
+  int iVar1;
+  short sVar2;
+  uint unaff_r4;
+  short sVar3;
+  uint unaff_r6;
+  int unaff_r7;
+  short *unaff_r9;
+  bool bVar4;
+  
+  iVar1 = FUN_0c1c0ad4();
+  if (iVar1 == 1) {
+    if (-1 < *(int *)(unaff_r7 + 0x14) << 0x1f) {
+      unaff_r6 = unaff_r6 & ~((int)unaff_r6 >> 0x1f);
+    }
+    if (-1 < *(int *)(unaff_r7 + 0x14) << 0x1e) {
+      unaff_r6 = unaff_r6 & (int)unaff_r6 >> 0x1f;
+    }
+    sVar3 = (short)unaff_r6;
+    if (-1 < *(int *)(unaff_r7 + 0x14) << 0x1d) {
+      unaff_r4 = unaff_r4 & ~((int)unaff_r4 >> 0x1f);
+    }
+    if (-1 < *(int *)(unaff_r7 + 0x14) << 0x1c) {
+      unaff_r4 = unaff_r4 & (int)unaff_r4 >> 0x1f;
+    }
+    sVar2 = (short)unaff_r4;
+    bVar4 = *(int *)(unaff_r7 + 8) == 0;
+    if (bVar4) {
+      sVar3 = 0;
+    }
+    if (bVar4) {
+      sVar2 = 0;
+    }
+    *unaff_r9 = *unaff_r9 + sVar3;
+    unaff_r9[1] = unaff_r9[1] + sVar2;
+    FUN_0c1c24bc();
+  }
+  return;
+}
+
+

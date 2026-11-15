@@ -1,1 +1,10 @@
-Ly8gZ2F0dGNfY29ubmVjdF9zdWNjZXNzIEAgMHhjMzEyOGZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnYXR0Y19jb25uZWN0X3N1Y2Nlc3Modm9pZCkKCnsKICBmdW5jXzB4MGMzMTM5N2MoMCk7CiAgcmV0dXJuOwp9CgoK
+// gattc_connect_success @ 0xc3128fc  (FUN_0c3a2658)
+
+void gattc_connect_success(void)
+
+{
+  func_0x0c31397c(0);
+  return;
+}
+
+

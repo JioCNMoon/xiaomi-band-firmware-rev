@@ -1,1 +1,37 @@
-Ly8gc2NyZWVuX3VzZXJfYWN0aXZpdHkgQCAweGMxMzkyZjggIChGVU5fMGMzYTI2NTgpCgp1aW50IHNjcmVlbl91c2VyX2FjdGl2aXR5KHVuZGVmaW5lZDQgcGFyYW1fMSx1aW50IHBhcmFtXzIsaW50ICpwYXJhbV8zKQoKewogIGludCAqcGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgZnVuY18weDBjMTQxYjQwKCk7CiAgaWYgKHBhcmFtXzMgIT0gKGludCAqKTB4MCkgewogICAgaWYgKHBhcmFtXzIgPT0gMCkgewpMQUJfMGMxMzkzNDg6CiAgICAgIGZ1bmNfMHgwYzE0MWI1MCgpOwogICAgICByZXR1cm4gMDsKICAgIH0KTEFCXzBjMTM5MzBlOgogICAgZG8gewogICAgICBwaVZhcjEgPSAoaW50ICopKnBhcmFtXzM7CiAgICAgIGlmICgoY29kZSAqKXBhcmFtXzNbM10gIT0gKGNvZGUgKikweDApIHsKICAgICAgICB1VmFyMiA9ICh1aW50KSoodXNob3J0ICopKHBhcmFtXzMgKyA1KTsKICAgICAgICBpZiAoKCh1VmFyMiAmIHBhcmFtXzIgJiAweGZmZmYxZmZmKSAhPSAwKSB8fAogICAgICAgICAgICgoKCh1VmFyMiBeIHBhcmFtXzIpICYgMHhmZmZmKSA8IDB4MjAwMCAmJiAoMHgxZmZmIDwgdVZhcjIpKSkpIHsKICAgICAgICAgIHBhcmFtXzIgPSAoKihjb2RlICopcGFyYW1fM1szXSkocGFyYW1fMSxwYXJhbV8zWzRdKTsKICAgICAgICAgIGlmIChwaVZhcjEgPT0gKGludCAqKTB4MCkgYnJlYWs7CiAgICAgICAgICBwYXJhbV8zID0gcGlWYXIxOwogICAgICAgICAgaWYgKHBhcmFtXzIgPT0gMCkgZ290byBMQUJfMGMxMzkzNDg7CiAgICAgICAgICBnb3RvIExBQl8wYzEzOTMwZTsKICAgICAgICB9CiAgICAgIH0KICAgICAgcGFyYW1fMyA9IHBpVmFyMTsKICAgIH0gd2hpbGUgKHBpVmFyMSAhPSAoaW50ICopMHgwKTsKICB9CiAgZnVuY18weDBjMTQxYjUwKCk7CiAgcmV0dXJuIHBhcmFtXzI7Cn0KCgo=
+// screen_user_activity @ 0xc1392f8  (FUN_0c3a2658)
+
+uint screen_user_activity(undefined4 param_1,uint param_2,int *param_3)
+
+{
+  int *piVar1;
+  uint uVar2;
+  
+  func_0x0c141b40();
+  if (param_3 != (int *)0x0) {
+    if (param_2 == 0) {
+LAB_0c139348:
+      func_0x0c141b50();
+      return 0;
+    }
+LAB_0c13930e:
+    do {
+      piVar1 = (int *)*param_3;
+      if ((code *)param_3[3] != (code *)0x0) {
+        uVar2 = (uint)*(ushort *)(param_3 + 5);
+        if (((uVar2 & param_2 & 0xffff1fff) != 0) ||
+           ((((uVar2 ^ param_2) & 0xffff) < 0x2000 && (0x1fff < uVar2)))) {
+          param_2 = (*(code *)param_3[3])(param_1,param_3[4]);
+          if (piVar1 == (int *)0x0) break;
+          param_3 = piVar1;
+          if (param_2 == 0) goto LAB_0c139348;
+          goto LAB_0c13930e;
+        }
+      }
+      param_3 = piVar1;
+    } while (piVar1 != (int *)0x0);
+  }
+  func_0x0c141b50();
+  return param_2;
+}
+
+

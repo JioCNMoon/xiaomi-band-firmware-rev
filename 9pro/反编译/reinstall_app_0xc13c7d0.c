@@ -1,1 +1,19 @@
-Ly8gcmVpbnN0YWxsX2FwcCBAIDB4YzEzYzdkMCAgKHRodW1iKQoKY2hhciByZWluc3RhbGxfYXBwKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgY2hhciBjU3RhY2tfMWM7CiAgCiAgY1N0YWNrXzFjID0gJ1wwJzsKICB1U3RhY2tfMjAgPSBwYXJhbV8xOwogIGFsYXJtX2FkZF9uZXdfYWxhcm0oJnVTdGFja18yMCwmVU5LXzBjMWIzMGU1LHBhcmFtXzIpOwogIGlmIChjU3RhY2tfMWMgIT0gJ1wwJykgewogICAgRlVOXzBjMTNiZjNjKHVTdGFja18yMCk7CiAgICBjU3RhY2tfMWMgPSAnXHgxYic7CiAgfQogIHJldHVybiBjU3RhY2tfMWM7Cn0KCgo=
+// reinstall_app @ 0xc13c7d0  (thumb)
+
+char reinstall_app(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uStack_20;
+  char cStack_1c;
+  
+  cStack_1c = '\0';
+  uStack_20 = param_1;
+  alarm_add_new_alarm(&uStack_20,&UNK_0c1b30e5,param_2);
+  if (cStack_1c != '\0') {
+    FUN_0c13bf3c(uStack_20);
+    cStack_1c = '\x1b';
+  }
+  return cStack_1c;
+}
+
+

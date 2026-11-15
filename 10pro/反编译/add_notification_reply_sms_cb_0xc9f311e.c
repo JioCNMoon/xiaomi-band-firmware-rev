@@ -1,1 +1,10 @@
-Ly8gYWRkX25vdGlmaWNhdGlvbl9yZXBseV9zbXNfY2IgQCAweGM5ZjMxMWUgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFkZF9ub3RpZmljYXRpb25fcmVwbHlfc21zX2NiKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgb3RhX3RpbWVyX2NiKCpwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// add_notification_reply_sms_cb @ 0xc9f311e  (FUN_0c3a2658)
+
+void add_notification_reply_sms_cb(undefined4 *param_1)
+
+{
+  ota_timer_cb(*param_1);
+  return;
+}
+
+

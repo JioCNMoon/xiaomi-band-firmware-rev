@@ -1,1 +1,10 @@
-Ly8gaW52b2tlQ2FsbGJhY2sgQCAweGM4YzY3ZDQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGludm9rZUNhbGxiYWNrKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzhmOGMwYyhwYXJhbV8xICsgMHgyMjgscGFyYW1fMiArIDB4MjI4KTsKICByZXR1cm47Cn0KCgo=
+// invokeCallback @ 0xc8c67d4  (FUN_0c3a2658)
+
+void invokeCallback(int param_1,int param_2)
+
+{
+  func_0x0c8f8c0c(param_1 + 0x228,param_2 + 0x228);
+  return;
+}
+
+

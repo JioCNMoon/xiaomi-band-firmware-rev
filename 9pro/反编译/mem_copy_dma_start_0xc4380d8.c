@@ -1,1 +1,42 @@
-Ly8gbWVtX2NvcHlfZG1hX3N0YXJ0IEAgMHhjNDM4MGQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IG1lbV9jb3B5X2RtYV9zdGFydCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSAqdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIHVuZGVmaW5lZDIgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMDA7CiAgCiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxNikgPSBwYXJhbV8xOwogIGlmICgqKGludCAqKSgqKGludCAqKSh1bmFmZl9yNSArIDB4MzgpICsgMHgxNikgPT0gMCkgewogICAgdVN0YWNrMDAwMDAwMDAgPSAweDJjNzVjNTNjOwogICAgZnVuY18weDBjMThiM2UwKDIsMHgyYzc1YzUzYywweDJjNzZlZjEwLDB4NDkpOwogICAgZnVuY18weDBjMTdmZGFjKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDB4MzgpKTsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDB4MzgpID0gMDsKICAgIHJldHVybiAwOwogIH0KICAqKHVuZGVmaW5lZDIgKikodW5hZmZfcjQgKyAweDE0KSA9IHVuYWZmX3I2OwogICp1bmFmZl9yNCA9IDA7CiAgdW5hZmZfcjRbMV0gPSAwOwogIHVuYWZmX3I0WzJdID0gMDsKICB1bmFmZl9yNFszXSA9IDA7CiAgdW5hZmZfcjRbNF0gPSAwOwogIHVuYWZmX3I0WzVdID0gMDsKICB1bmFmZl9yNFs2XSA9IDA7CiAgdW5hZmZfcjRbN10gPSAwOwogIHVuYWZmX3I0WzB4MTJdID0gMDsKICB1bmFmZl9yNFsweDEzXSA9IDA7CiAgdW5hZmZfcjRbOF0gPSAwOwogIHVuYWZmX3I0WzldID0gMDsKICB1bmFmZl9yNFsxMF0gPSAwOwogIHVuYWZmX3I0WzB4Yl0gPSAwOwogIHVuYWZmX3I0WzB4Y10gPSAwOwogIHVuYWZmX3I0WzB4ZF0gPSAwOwogIHVuYWZmX3I0WzB4ZV0gPSAwOwogIHVuYWZmX3I0WzB4Zl0gPSAwOwogIHJldHVybiAwOwp9CgoK
+// mem_copy_dma_start @ 0xc4380d8  (thumb)
+
+undefined4 mem_copy_dma_start(undefined4 param_1)
+
+{
+  undefined1 *unaff_r4;
+  int unaff_r5;
+  undefined2 unaff_r6;
+  int unaff_r7;
+  undefined4 uStack00000000;
+  
+  *(undefined4 *)(unaff_r7 + 0x16) = param_1;
+  if (*(int *)(*(int *)(unaff_r5 + 0x38) + 0x16) == 0) {
+    uStack00000000 = 0x2c75c53c;
+    func_0x0c18b3e0(2,0x2c75c53c,0x2c76ef10,0x49);
+    func_0x0c17fdac(*(undefined4 *)(unaff_r5 + 0x38));
+    *(undefined4 *)(unaff_r5 + 0x38) = 0;
+    return 0;
+  }
+  *(undefined2 *)(unaff_r4 + 0x14) = unaff_r6;
+  *unaff_r4 = 0;
+  unaff_r4[1] = 0;
+  unaff_r4[2] = 0;
+  unaff_r4[3] = 0;
+  unaff_r4[4] = 0;
+  unaff_r4[5] = 0;
+  unaff_r4[6] = 0;
+  unaff_r4[7] = 0;
+  unaff_r4[0x12] = 0;
+  unaff_r4[0x13] = 0;
+  unaff_r4[8] = 0;
+  unaff_r4[9] = 0;
+  unaff_r4[10] = 0;
+  unaff_r4[0xb] = 0;
+  unaff_r4[0xc] = 0;
+  unaff_r4[0xd] = 0;
+  unaff_r4[0xe] = 0;
+  unaff_r4[0xf] = 0;
+  return 0;
+}
+
+

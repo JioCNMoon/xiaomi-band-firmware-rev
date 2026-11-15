@@ -1,1 +1,9 @@
-Ly8gdHJfVFIgQCAweGMxZGU5NzggICh0aHVtYikKCmJvb2wgdHJfVFIodW5kZWZpbmVkNCBwYXJhbV8xLHNob3J0IHBhcmFtXzIsc2hvcnQgcGFyYW1fMyxzaG9ydCBwYXJhbV80KQoKewogIHJldHVybiBwYXJhbV8zIDw9IChzaG9ydCkoKHBhcmFtXzQgKyAxKSAtIHBhcmFtXzIpOwp9CgoK
+// tr_TR @ 0xc1de978  (thumb)
+
+bool tr_TR(undefined4 param_1,short param_2,short param_3,short param_4)
+
+{
+  return param_3 <= (short)((param_4 + 1) - param_2);
+}
+
+

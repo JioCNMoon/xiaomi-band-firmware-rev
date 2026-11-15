@@ -1,1 +1,10 @@
-Ly8gb3V0ZG9vcl9yaWRpbmcgQCAweGMzNWNiNDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIG91dGRvb3JfcmlkaW5nKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzM1Y2E5MChwYXJhbV8xLHBhcmFtXzIsMSxwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// outdoor_riding @ 0xc35cb48  (FUN_0c3a2658)
+
+void outdoor_riding(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c35ca90(param_1,param_2,1,param_3);
+  return;
+}
+
+

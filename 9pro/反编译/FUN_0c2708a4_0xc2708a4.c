@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMjcwOGE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3MDhhNChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MWMpID0gcGFyYW1fNDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2708a4  (thumb)
+
+void FUN_0c2708a4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)(param_1 + 0x1c) = param_4;
+  return;
+}
+
+

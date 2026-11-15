@@ -1,1 +1,13 @@
-Ly8gbEJ1cGRhdGVfZmRhaWx5X3BhZ2VfZGF0YSBAIDB4YzdmYTA2OCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBsQnVwZGF0ZV9mZGFpbHlfcGFnZV9kYXRhKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjZGE3M2NjOwogIHBhcmFtXzFbMl0gPSAweDJjZGE3NDFjOwogIGdldF9vYmpfY291bnQoKTsKICBnZXRfZm9jdXNlZChwYXJhbV8xKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// lBupdate_fdaily_page_data @ 0xc7fa068  (FUN_0c3a2658)
+
+undefined4 * lBupdate_fdaily_page_data(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda73cc;
+  param_1[2] = 0x2cda741c;
+  get_obj_count();
+  get_focused(param_1);
+  return param_1;
+}
+
+

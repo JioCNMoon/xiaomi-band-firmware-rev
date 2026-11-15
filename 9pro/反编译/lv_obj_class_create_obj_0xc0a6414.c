@@ -1,1 +1,12 @@
-Ly8gbHZfb2JqX2NsYXNzX2NyZWF0ZV9vYmogQCAweGMwYTY0MTQgICh0aHVtYikKCnVuZGVmaW5lZDIgbHZfb2JqX2NsYXNzX2NyZWF0ZV9vYmoodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDIgdVN0YWNrX2E7CiAgCiAgZnVuY18weDBjNDM0OWYwKCZ1U3RhY2tfYSxwYXJhbV8xLDIpOwogIHJldHVybiB1U3RhY2tfYTsKfQoKCg==
+// lv_obj_class_create_obj @ 0xc0a6414  (thumb)
+
+undefined2 lv_obj_class_create_obj(undefined4 param_1)
+
+{
+  undefined2 uStack_a;
+  
+  func_0x0c4349f0(&uStack_a,param_1,2);
+  return uStack_a;
+}
+
+

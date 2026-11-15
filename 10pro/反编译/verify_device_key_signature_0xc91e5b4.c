@@ -1,1 +1,10 @@
-Ly8gdmVyaWZ5X2RldmljZV9rZXlfc2lnbmF0dXJlIEAgMHhjOTFlNWI0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB2ZXJpZnlfZGV2aWNlX2tleV9zaWduYXR1cmUodm9pZCkKCnsKICBmdW5jXzB4MGM4ZDBmNDAoKTsKICByZXR1cm47Cn0KCgo=
+// verify_device_key_signature @ 0xc91e5b4  (FUN_0c3a2658)
+
+void verify_device_key_signature(void)
+
+{
+  func_0x0c8d0f40();
+  return;
+}
+
+

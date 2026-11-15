@@ -1,1 +1,38 @@
-Ly8gc3lzdGVtX3ZpYnJhdG9yX29uQ3JlYXRlIEAgMHhjM2JjMGVjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqCnN5c3RlbV92aWJyYXRvcl9vbkNyZWF0ZQogICAgICAgICAgKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgcGFyYW1fMVsxXSA9IHBhcmFtXzI7CiAgKnBhcmFtXzEgPSAweDJjZDEzODY4OwogIGZ1bmNfMHgwYzRjODk4MChwYXJhbV8xICsgMiwwLDB4YTAsMHgyY2QxMzg2OCxwYXJhbV80KTsKICBwYXJhbV8xWzB4MmFdID0gMHhmZmZmZmZmZjsKICBwYXJhbV8xWzB4MmJdID0gMHhmZmZmZmZmZjsKICBwYXJhbV8xWzB4MmVdID0gNTsKICBwYXJhbV8xWzB4MmZdID0gMTsKICBwYXJhbV8xWzB4MzRdID0gMHhmZmZmZmZmZjsKICBwYXJhbV8xWzB4MzVdID0gMDsKICBwYXJhbV8xWzB4MzBdID0gMDsKICBwYXJhbV8xWzB4MmNdID0gMHhmZmZmZmZmZjsKICBwYXJhbV8xWzB4MzJdID0gMDsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MzMpID0gMDsKICBwYXJhbV8xWzB4MzZdID0gMDsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MzcpID0gMDsKICBmdW5jXzB4MGM0Yzg5ODAocGFyYW1fMSArIDB4MzgsMCwweDM4KTsKICBwYXJhbV8xWzB4NDhdID0gMDsKICBwYXJhbV8xWzB4NDldID0gMDsKICBwYXJhbV8xWzB4NGRdID0gMDsKICBwYXJhbV8xWzB4NGVdID0gMDsKICBwYXJhbV8xWzB4NDZdID0gMHgzODsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NDcpID0gMDsKICBwYXJhbV8xWzB4NGFdID0gMDsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NGIpID0gMDsKICBwYXJhbV8xWzB4NGNdID0gMDsKICBwdVJhbTIwMTBiMzA4ID0gcGFyYW1fMTsKICBwYXJhbV8xWzB4NGZdID0gMDsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// system_vibrator_onCreate @ 0xc3bc0ec  (FUN_0c3a2658)
+
+undefined4 *
+system_vibrator_onCreate
+          (undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  param_1[1] = param_2;
+  *param_1 = 0x2cd13868;
+  func_0x0c4c8980(param_1 + 2,0,0xa0,0x2cd13868,param_4);
+  param_1[0x2a] = 0xffffffff;
+  param_1[0x2b] = 0xffffffff;
+  param_1[0x2e] = 5;
+  param_1[0x2f] = 1;
+  param_1[0x34] = 0xffffffff;
+  param_1[0x35] = 0;
+  param_1[0x30] = 0;
+  param_1[0x2c] = 0xffffffff;
+  param_1[0x32] = 0;
+  *(undefined1 *)(param_1 + 0x33) = 0;
+  param_1[0x36] = 0;
+  *(undefined1 *)(param_1 + 0x37) = 0;
+  func_0x0c4c8980(param_1 + 0x38,0,0x38);
+  param_1[0x48] = 0;
+  param_1[0x49] = 0;
+  param_1[0x4d] = 0;
+  param_1[0x4e] = 0;
+  param_1[0x46] = 0x38;
+  *(undefined1 *)(param_1 + 0x47) = 0;
+  param_1[0x4a] = 0;
+  *(undefined1 *)(param_1 + 0x4b) = 0;
+  param_1[0x4c] = 0;
+  puRam2010b308 = param_1;
+  param_1[0x4f] = 0;
+  return param_1;
+}
+
+

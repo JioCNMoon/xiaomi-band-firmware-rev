@@ -1,1 +1,15 @@
-Ly8gY29weV9zdHJpbmcgQCAweGM0MjdiNTIgICh0aHVtYikKCnZvaWQgY29weV9zdHJpbmcodm9pZCkKCnsKICBpbnQgaW5fcjM7CiAgaW50IHVuYWZmX3I0OwogIAogIGlmICgoaW5fcjMgIT0gMCkgJiYgKCooY29kZSAqKikoaW5fcjMgKyAweDI4KSAhPSAoY29kZSAqKTB4MCkpIHsKICAgICgqKihjb2RlICoqKShpbl9yMyArIDB4MjgpKSh1bmFmZl9yNCArIDB4MWMpOwogIH0KICByZXR1cm47Cn0KCgo=
+// copy_string @ 0xc427b52  (thumb)
+
+void copy_string(void)
+
+{
+  int in_r3;
+  int unaff_r4;
+  
+  if ((in_r3 != 0) && (*(code **)(in_r3 + 0x28) != (code *)0x0)) {
+    (**(code **)(in_r3 + 0x28))(unaff_r4 + 0x1c);
+  }
+  return;
+}
+
+

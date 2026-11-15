@@ -1,1 +1,30 @@
-Ly8gIEAgMHhjMWIxMTRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiMTE0Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMDQ7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwODsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDBjOwogIHVuZGVmaW5lZDEgdVN0YWNrMDAwMDAwMTA7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAxMjsKICBpbnQgaW5fc3RhY2tfMDAwMDAwMTg7CiAgCiAgaVZhcjEgPSBpbl9zdGFja18wMDAwMDAxODsKICBpZiAoKCgoaW5fc3RhY2tfMDAwMDAwMTggIT0gMCkgJiYgKDAgPCAqKGludCAqKShpbl9zdGFja18wMDAwMDAxOCArIDQpKSkgJiYKICAgICAgKHVTdGFjazAwMDAwMDAwID0gcGFyYW1fMSwgdVN0YWNrMDAwMDAwMDQgPSBwYXJhbV8yLCB1U3RhY2swMDAwMDAwOCA9IHBhcmFtXzMsCiAgICAgIHVTdGFjazAwMDAwMDBjID0gcGFyYW1fNCwKICAgICAgaVZhcjIgPSBmdW5jXzB4MGMyZmYwZmMoKihpbnQgKikoaW5fc3RhY2tfMDAwMDAwMTggKyA0KSwmc3RhY2sweDAwMDAwMDAwLDB4MTIscGFyYW1fNCxwYXJhbV80KQogICAgICAsIC0xIDwgaVZhcjIpKSAmJgogICAgIChpVmFyMiA9IGZ1bmNfMHgwYzJmZjBmYygqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyA0KSx1U3RhY2swMDAwMDAxMiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKHVpbnQpQ09OQ0FUMTEodVN0YWNrMDAwMDAwMTAsdVN0YWNrMDAwMDAwMGMuXzNfMV8pIDw8IDEpLCAtMSA8IGlWYXIyKQogICAgICkgewogICAgZnVuY18weDBjMmZmZTIwKCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDQpKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1b114c  (thumb)
+
+void FUN_0c1b114c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uStack00000000;
+  undefined4 uStack00000004;
+  undefined4 uStack00000008;
+  undefined4 uStack0000000c;
+  undefined1 uStack00000010;
+  undefined4 uStack00000012;
+  int in_stack_00000018;
+  
+  iVar1 = in_stack_00000018;
+  if ((((in_stack_00000018 != 0) && (0 < *(int *)(in_stack_00000018 + 4))) &&
+      (uStack00000000 = param_1, uStack00000004 = param_2, uStack00000008 = param_3,
+      uStack0000000c = param_4,
+      iVar2 = func_0x0c2ff0fc(*(int *)(in_stack_00000018 + 4),&stack0x00000000,0x12,param_4,param_4)
+      , -1 < iVar2)) &&
+     (iVar2 = func_0x0c2ff0fc(*(undefined4 *)(iVar1 + 4),uStack00000012,
+                              (uint)CONCAT11(uStack00000010,uStack0000000c._3_1_) << 1), -1 < iVar2)
+     ) {
+    func_0x0c2ffe20(*(undefined4 *)(iVar1 + 4));
+  }
+  return;
+}
+
+

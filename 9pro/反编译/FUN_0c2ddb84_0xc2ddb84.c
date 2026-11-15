@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMmRkYjg0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJkZGI4NCh2b2lkKQoKewogIGZsb2F0IGZWYXIxOwogIAogIGZWYXIxID0gKGZsb2F0KWZ1bmNfMHgwYzA2MmRkMCgpOwogIGZ1bmNfMHgwYzA2MmZlYygoaW50KWZWYXIxKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2ddb84  (thumb)
+
+void FUN_0c2ddb84(void)
+
+{
+  float fVar1;
+  
+  fVar1 = (float)func_0x0c062dd0();
+  func_0x0c062fec((int)fVar1);
+  return;
+}
+
+

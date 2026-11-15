@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjM2JiYTQ0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNiYmE0NChpbnQgcGFyYW1fMSkKCnsKICBzaG9ydCBzVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIAogIHVTdGFja18yMCA9IDA7CiAgdVN0YWNrXzFjID0gMDsKICBzVmFyMSA9ICooc2hvcnQgKikocGFyYW1fMSArIDB4ODIpOwogIGlWYXIzID0gKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweDgwKTsKICBkbyB7CiAgICBpZiAoc1ZhcjEgPCBpVmFyMykgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlWYXIyID0gZnVuY18weDBjM2JkY2IyKHBhcmFtXzEsaVZhcjMpOwogICAgaWYgKGlWYXIyICE9IDApIHsKICAgICAgZnVuY18weDBjMWJhNTgwKCZ1U3RhY2tfMjAsaVZhcjIgKyAweDE0KTsKICAgICAgaWYgKCgoaW50KXVTdGFja18yMC5fMl8yXyAtIChpbnQpKihzaG9ydCAqKShwYXJhbV8xICsgMHgxNikgPD0gKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweGFhKQogICAgICAgICAgKSAmJiAoKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweGFhKSA8PQogICAgICAgICAgICAgICAgKGludCl1U3RhY2tfMWMuXzJfMl8gLSAoaW50KSooc2hvcnQgKikocGFyYW1fMSArIDB4MTYpKSkgewogICAgICAgIGlmICgqKHVuZGVmaW5lZDQgKiopKGlWYXIyICsgMHgxMCkgPT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICAgICAgIHJldHVybiAwOwogICAgICAgIH0KICAgICAgICByZXR1cm4gKioodW5kZWZpbmVkNCAqKikoaVZhcjIgKyAweDEwKTsKICAgICAgfQogICAgfQogICAgaVZhcjMgPSBpVmFyMyArIDE7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+//  @ 0xc3bba44  (thumb)
+
+undefined4 FUN_0c3bba44(int param_1)
+
+{
+  short sVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  uStack_20 = 0;
+  uStack_1c = 0;
+  sVar1 = *(short *)(param_1 + 0x82);
+  iVar3 = (int)*(short *)(param_1 + 0x80);
+  do {
+    if (sVar1 < iVar3) {
+      return 0;
+    }
+    iVar2 = func_0x0c3bdcb2(param_1,iVar3);
+    if (iVar2 != 0) {
+      func_0x0c1ba580(&uStack_20,iVar2 + 0x14);
+      if (((int)uStack_20._2_2_ - (int)*(short *)(param_1 + 0x16) <= (int)*(short *)(param_1 + 0xaa)
+          ) && ((int)*(short *)(param_1 + 0xaa) <=
+                (int)uStack_1c._2_2_ - (int)*(short *)(param_1 + 0x16))) {
+        if (*(undefined4 **)(iVar2 + 0x10) == (undefined4 *)0x0) {
+          return 0;
+        }
+        return **(undefined4 **)(iVar2 + 0x10);
+      }
+    }
+    iVar3 = iVar3 + 1;
+  } while( true );
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gbGNfcHJvdG9fYnRfaW5pdCBAIDB4YzhiZDNhNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbGNfcHJvdG9fYnRfaW5pdChpbnQgcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgZnVuY18weDBjOGJiZmMwKHBhcmFtXzEscGFyYW1fMSArIDB4ZDApOwogIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4ZDApIDw8IDB4MWYpIDwgMCkgewogICAgcGFyYW1fMSA9ICooaW50ICopKHBhcmFtXzEgKyAweGQ4KTsKICB9CiAgZWxzZSB7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDB4ZDE7CiAgfQogICpwYXJhbV8yID0gcGFyYW1fMTsKICByZXR1cm47Cn0KCgo=
+// lc_proto_bt_init @ 0xc8bd3a4  (FUN_0c3a2658)
+
+void lc_proto_bt_init(int param_1,int *param_2)
+
+{
+  func_0x0c8bbfc0(param_1,param_1 + 0xd0);
+  if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
+    param_1 = *(int *)(param_1 + 0xd8);
+  }
+  else {
+    param_1 = param_1 + 0xd1;
+  }
+  *param_2 = param_1;
+  return;
+}
+
+

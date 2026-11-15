@@ -1,1 +1,17 @@
-Ly8gd3hjb2RlcGF5X2dldF9tb2RlbF9hdXRoIEAgMHhjMGY5YTQwICAodGh1bWIpCgppbnQgd3hjb2RlcGF5X2dldF9tb2RlbF9hdXRoKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSAwOwogIHdoaWxlICgqKGludCAqKShwYXJhbV8xICsgMTAwKSAhPSAwKSB7CiAgICBpVmFyMSA9IEZVTl8wYzBmOTYyOChwYXJhbV8xKTsKICAgIGlWYXIyID0gaVZhcjIgKyBpVmFyMTsKICB9CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+// wxcodepay_get_model_auth @ 0xc0f9a40  (thumb)
+
+int wxcodepay_get_model_auth(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = 0;
+  while (*(int *)(param_1 + 100) != 0) {
+    iVar1 = FUN_0c0f9628(param_1);
+    iVar2 = iVar2 + iVar1;
+  }
+  return iVar2;
+}
+
+

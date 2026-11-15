@@ -1,1 +1,46 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzExYzBkYyAgKHRodW1iKQoKdm9pZCBvbl9kZXN0cm95KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGJ5dGUgYlZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgYm9vbCBpbl9aUjsKICBib29sIGluX0NZOwogIAogIGlmIChpbl9DWSAmJiAhaW5fWlIpIHsKICAgIGlWYXIxID0gZnVuY18weDBjNDRlMDVjKCoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDUpKTsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIHVWYXIzID0gODsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyMyA9ICh1aW50KSooYnl0ZSAqKShpVmFyMSArIDB4Yik7CiAgICB9CiAgICB1VmFyNCA9ICh1aW50KSgodW5hZmZfcjUgKyAtNikgKiA4KSAvIHVWYXIzOwogICAgKihjaGFyICopKHVuYWZmX3I0ICsgMHhiZikgPSAoY2hhcil1VmFyMzsKICAgIGJWYXIyID0gMDsKICAgIHVWYXIzID0gdVZhcjQgJiA3OwogICAgaWYgKHVWYXIzICE9IDApIHsKICAgICAgdVZhcjMgPSAxOwogICAgfQogICAgKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4YmMpID0gKChzaG9ydCl1bmFmZl9yNSArIDIpICogODsKICAgICooY2hhciAqKSh1bmFmZl9yNCArIDB4YmUpID0gKGNoYXIpdVZhcjQ7CiAgICB1VmFyMyA9ICgodVZhcjQgPDwgMHgxOCkgPj4gMHgxYikgKyB1VmFyMzsKICAgIGlWYXIxID0gMHgyMDBiY2VmMDsKICAgIGZvciAoOyBiVmFyMiA8IHVWYXIzOyBiVmFyMiA9IGJWYXIyICsgMSkgewogICAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyAweGQwKSA9IDA7CiAgICAgICooYnl0ZSAqKShpVmFyMSArIDB4ZDEpID0gYlZhcjI7CiAgICAgICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDB4ZDQpID0gMDsKICAgICAgaVZhcjEgPSBpVmFyMSArIDU7CiAgICB9CiAgICAqKGNoYXIgKikodW5hZmZfcjQgKyAweDY1KSA9IChjaGFyKXVWYXIzOwogICAgKih1bmRlZmluZWQxICopKHVuYWZmX3I0ICsgMHg1YykgPSAxOwogIH0KICByZXR1cm47Cn0KCgo=
+// on_destroy @ 0xc11c0dc  (thumb)
+
+void on_destroy(void)
+
+{
+  int iVar1;
+  byte bVar2;
+  uint uVar3;
+  uint uVar4;
+  int unaff_r4;
+  int unaff_r5;
+  bool in_ZR;
+  bool in_CY;
+  
+  if (in_CY && !in_ZR) {
+    iVar1 = func_0x0c44e05c(*(undefined1 *)(unaff_r4 + 5));
+    if (iVar1 == 0) {
+      uVar3 = 8;
+    }
+    else {
+      uVar3 = (uint)*(byte *)(iVar1 + 0xb);
+    }
+    uVar4 = (uint)((unaff_r5 + -6) * 8) / uVar3;
+    *(char *)(unaff_r4 + 0xbf) = (char)uVar3;
+    bVar2 = 0;
+    uVar3 = uVar4 & 7;
+    if (uVar3 != 0) {
+      uVar3 = 1;
+    }
+    *(short *)(unaff_r4 + 0xbc) = ((short)unaff_r5 + 2) * 8;
+    *(char *)(unaff_r4 + 0xbe) = (char)uVar4;
+    uVar3 = ((uVar4 << 0x18) >> 0x1b) + uVar3;
+    iVar1 = 0x200bcef0;
+    for (; bVar2 < uVar3; bVar2 = bVar2 + 1) {
+      *(undefined1 *)(iVar1 + 0xd0) = 0;
+      *(byte *)(iVar1 + 0xd1) = bVar2;
+      *(undefined1 *)(iVar1 + 0xd4) = 0;
+      iVar1 = iVar1 + 5;
+    }
+    *(char *)(unaff_r4 + 0x65) = (char)uVar3;
+    *(undefined1 *)(unaff_r4 + 0x5c) = 1;
+  }
+  return;
+}
+
+

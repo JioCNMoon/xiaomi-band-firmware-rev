@@ -1,1 +1,35 @@
-Ly8gZmluZFBob25lIEAgMHhjNWYyMWRjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBmaW5kUGhvbmUoY2hhciAqcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMmM7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMmE7CiAgCiAgZnVuY18weDBjNGM4OTgwKCZ1U3RhY2tfMzAsMCwweDIwKTsKICB1U3RhY2tfMzAgPSB1UmFtMmNiZmQ0Yzg7CiAgdVN0YWNrXzJjID0gKHVuZGVmaW5lZDIpdVJhbTJjYmZkNGNjOwogIHVTdGFja18yYSA9ICh1bmRlZmluZWQxKSgodWludCl1UmFtMmNiZmQ0Y2MgPj4gMHgxMCk7CiAgaVZhcjEgPSBmdW5jXzB4MGMzMWIyMDQoMHgyY2JmZDM0YywweDIwMTI0OWUwLDB4NDApOwogIGlmIChpVmFyMSA9PSAweDQwKSB7CiAgICBpZiAoKCpwYXJhbV8xID09ICdQJykgJiYgKHBhcmFtXzFbMV0gPT0gJ1wwJykpIHsKICAgICAgdVJhbTIwMTI0OWVlID0gMTsKICAgIH0KICAgIGVsc2UgewogICAgICBpZiAoKCpwYXJhbV8xICE9ICdGJykgfHwgKHBhcmFtXzFbMV0gIT0gJ1wwJykpIGdvdG8gTEFCXzBjNWYyMjM4OwogICAgICB1UmFtMjAxMjQ5ZWUgPSAyOwogICAgfQogICAgaVZhcjEgPSBmdW5jXzB4MGM1ZjdhYjgoMHgyY2JmZDM0YywweDIwMTI0OWUwLDB4NDApOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmQzNzQsJnVTdGFja18zMCk7CiAgICAgIHJldHVybiAxOwogICAgfQogIH0KTEFCXzBjNWYyMjM4OgogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZkMzY4LCZ1U3RhY2tfMzApOwogIHJldHVybiAxOwp9CgoK
+// findPhone @ 0xc5f21dc  (FUN_0c3a2658)
+
+undefined4 findPhone(char *param_1)
+
+{
+  int iVar1;
+  undefined4 uStack_30;
+  undefined2 uStack_2c;
+  undefined1 uStack_2a;
+  
+  func_0x0c4c8980(&uStack_30,0,0x20);
+  uStack_30 = uRam2cbfd4c8;
+  uStack_2c = (undefined2)uRam2cbfd4cc;
+  uStack_2a = (undefined1)((uint)uRam2cbfd4cc >> 0x10);
+  iVar1 = func_0x0c31b204(0x2cbfd34c,0x201249e0,0x40);
+  if (iVar1 == 0x40) {
+    if ((*param_1 == 'P') && (param_1[1] == '\0')) {
+      uRam201249ee = 1;
+    }
+    else {
+      if ((*param_1 != 'F') || (param_1[1] != '\0')) goto LAB_0c5f2238;
+      uRam201249ee = 2;
+    }
+    iVar1 = func_0x0c5f7ab8(0x2cbfd34c,0x201249e0,0x40);
+    if (iVar1 == 0) {
+      func_0x0c5ed29c(0x2cbfd374,&uStack_30);
+      return 1;
+    }
+  }
+LAB_0c5f2238:
+  func_0x0c5ed29c(0x2cbfd368,&uStack_30);
+  return 1;
+}
+
+

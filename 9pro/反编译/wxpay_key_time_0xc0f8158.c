@@ -1,1 +1,20 @@
-Ly8gd3hwYXlfa2V5X3RpbWUgQCAweGMwZjgxNTggICh0aHVtYikKCnZvaWQgd3hwYXlfa2V5X3RpbWUoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDggdVZhcjI7CiAgCiAgaWYgKCgqKGJ5dGUgKikocGFyYW1fMiArIDUpICYgNykgIT0gNikgewogICAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgxMCk7CiAgICB1VmFyMiA9IEZVTl8wYzBmNzE5YShwYXJhbV8yKTsKICAgIHBhcmFtXzIgPSAoaW50KSgodWxvbmdsb25nKXVWYXIyID4+IDB4MjApOwogICAgKih1bmRlZmluZWQ0ICopdVZhcjIgPSAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDY4KTsKICAgICooaW50ICopKGlWYXIxICsgMHg2OCkgPSBwYXJhbV8yOwogIH0KICAqKGJ5dGUgKikocGFyYW1fMiArIDUpID0gKihieXRlICopKHBhcmFtXzIgKyA1KSAmIDB4ZDggfCA1OwogIHJldHVybjsKfQoKCg==
+// wxpay_key_time @ 0xc0f8158  (thumb)
+
+void wxpay_key_time(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  if ((*(byte *)(param_2 + 5) & 7) != 6) {
+    iVar1 = *(int *)(param_1 + 0x10);
+    uVar2 = FUN_0c0f719a(param_2);
+    param_2 = (int)((ulonglong)uVar2 >> 0x20);
+    *(undefined4 *)uVar2 = *(undefined4 *)(iVar1 + 0x68);
+    *(int *)(iVar1 + 0x68) = param_2;
+  }
+  *(byte *)(param_2 + 5) = *(byte *)(param_2 + 5) & 0xd8 | 5;
+  return;
+}
+
+

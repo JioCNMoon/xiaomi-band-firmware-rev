@@ -1,1 +1,17 @@
-Ly8gdHJhbnNsYXRpb25XaXRoQ29udGVudCBAIDB4YzNlMTc1YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHJhbnNsYXRpb25XaXRoQ29udGVudChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4MjQpICE9IDApIHsKICAgIGZ1bmNfMHgwYzM2MTAyNCgpOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI0KSA9IDA7CiAgICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjdlMDEwLDB4MmNiN2ZiYTQpOwogIH0KICBmdW5jXzB4MGMzNjBlNGMocGFyYW1fMSwweDJjY2YyZTJjLDB4MTksMCxwYXJhbV80KTsKICBmdW5jXzB4MGMzNjBlNzQocGFyYW1fMSwweDJjY2RiOGMwLDAsMyk7CiAgZnVuY18weDBjMzYwZTc0KHBhcmFtXzEsMHgyY2QxMTM3YywwKTsKICByZXR1cm47Cn0KCgo=
+// translationWithContent @ 0xc3e175c  (FUN_0c3a2658)
+
+void translationWithContent(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (*(int *)(param_1 + 0x24) != 0) {
+    func_0x0c361024();
+    *(undefined4 *)(param_1 + 0x24) = 0;
+    func_0x0c130d20(6,0x2cb7e010,0x2cb7fba4);
+  }
+  func_0x0c360e4c(param_1,0x2ccf2e2c,0x19,0,param_4);
+  func_0x0c360e74(param_1,0x2ccdb8c0,0,3);
+  func_0x0c360e74(param_1,0x2cd1137c,0);
+  return;
+}
+
+

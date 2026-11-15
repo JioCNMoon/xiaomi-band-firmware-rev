@@ -1,1 +1,11 @@
-Ly8gcmVzb3VyY2VfY2FjaGVfZ2V0X29uZV9vZl9pbWdhcnJheSBAIDB4YzM5NTc0OCAgKHRodW1iKQoKdm9pZCByZXNvdXJjZV9jYWNoZV9nZXRfb25lX29mX2ltZ2FycmF5KGludCBwYXJhbV8xKQoKewogICgqKihjb2RlICoqKSgqKihpbnQgKiopKHBhcmFtXzEgKyA0KSArIDB4MjApKSgqKGludCAqKikocGFyYW1fMSArIDQpLCoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgOCkpCiAgOwogIHJldHVybjsKfQoKCg==
+// resource_cache_get_one_of_imgarray @ 0xc395748  (thumb)
+
+void resource_cache_get_one_of_imgarray(int param_1)
+
+{
+  (**(code **)(**(int **)(param_1 + 4) + 0x20))(*(int **)(param_1 + 4),*(undefined1 *)(param_1 + 8))
+  ;
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gcmVkcmF3X3FyY29kZSBAIDB4YzBmYjkyYSAgKHRodW1iKQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIHJlZHJhd19xcmNvZGUodm9pZCkKCnsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// redraw_qrcode @ 0xc0fb92a  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void redraw_qrcode(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

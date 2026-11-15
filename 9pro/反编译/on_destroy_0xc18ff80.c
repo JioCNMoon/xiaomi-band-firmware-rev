@@ -1,1 +1,49 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzE4ZmY4MCAgKHRodW1iKQoKdW5kZWZpbmVkNCBvbl9kZXN0cm95KGludCAqcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCAqcGlWYXI0OwogIHVuZGVmaW5lZDggdVZhcjU7CiAgCiAgcGFyYW1fMVsweDMwXSA9IHBhcmFtXzFbMHgzMF0gKyAxOwogIGlmICgqKGNoYXIgKikocGFyYW1fMiArIDB4ZCkgPT0gJ1wwJykgewogICAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8yICsgMHg0MCk7CiAgICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzIgKyAweDQ0KTsKICAgIGlWYXIzID0gKihpbnQgKikocGFyYW1fMiArIDB4NDgpOwogICAgcGFyYW1fMVsweDE0NV0gPSAqKGludCAqKShwYXJhbV8yICsgMHgzYyk7CiAgICBwYXJhbV8xWzB4MTQ2XSA9IGlWYXIxOwogICAgcGFyYW1fMVsweDE0N10gPSBpVmFyMjsKICAgIHBhcmFtXzFbMHgxNDhdID0gaVZhcjM7CiAgICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzIgKyAweDUwKTsKICAgIGlWYXIyID0gKihpbnQgKikocGFyYW1fMiArIDB4NTQpOwogICAgcGFyYW1fMVsweDE0OV0gPSAqKGludCAqKShwYXJhbV8yICsgMHg0Yyk7CiAgICBwYXJhbV8xWzB4MTRhXSA9IGlWYXIxOwogICAgcGFyYW1fMVsweDE0Yl0gPSBpVmFyMjsKICB9CiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8yICsgMHgyYyk7CiAgaVZhcjIgPSAqKGludCAqKShwYXJhbV8yICsgMHgzMCk7CiAgaVZhcjMgPSAqKGludCAqKShwYXJhbV8yICsgMHgzNCk7CiAgcGFyYW1fMVsweDE0Y10gPSAqKGludCAqKShwYXJhbV8yICsgMHgyOCk7CiAgcGFyYW1fMVsweDE0ZF0gPSBpVmFyMTsKICBwYXJhbV8xWzB4MTRlXSA9IGlWYXIyOwogIHBhcmFtXzFbMHgxNGZdID0gaVZhcjM7CiAgcGlWYXI0ID0gcGFyYW1fMSArIDE7CiAgb25fc2lnbmFsKHBpVmFyNCk7CiAgdVZhcjUgPSBGVU5fMGMxOGFhYTQocGlWYXI0LGV4dHJhb3V0X3IxLDAsMCwyKTsKICAqKHVuZGVmaW5lZDggKikocGFyYW1fMSArIDB4MTUyKSA9IHVWYXI1OwogIGlWYXIxID0gd2lkZ2V0X2RheTIyX2VuYWJsZSgpOwogIHBhcmFtXzFbMHgxNTVdID0gaVZhcjE7CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgzNCkpKHBhcmFtXzEscGFyYW1fMik7CiAgb25fc2lnbmFsKHBpVmFyNCk7CiAgcGFyYW1fMVsweDE1NF0gPSAweDQ3N2ZmZjAwOwogICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4NTQpKShwYXJhbV8xKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTU2KSA9IDM7CiAgcmV0dXJuIDE7Cn0KCgo=
+// on_destroy @ 0xc18ff80  (thumb)
+
+undefined4 on_destroy(int *param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 extraout_r1;
+  int iVar2;
+  int iVar3;
+  int *piVar4;
+  undefined8 uVar5;
+  
+  param_1[0x30] = param_1[0x30] + 1;
+  if (*(char *)(param_2 + 0xd) == '\0') {
+    iVar1 = *(int *)(param_2 + 0x40);
+    iVar2 = *(int *)(param_2 + 0x44);
+    iVar3 = *(int *)(param_2 + 0x48);
+    param_1[0x145] = *(int *)(param_2 + 0x3c);
+    param_1[0x146] = iVar1;
+    param_1[0x147] = iVar2;
+    param_1[0x148] = iVar3;
+    iVar1 = *(int *)(param_2 + 0x50);
+    iVar2 = *(int *)(param_2 + 0x54);
+    param_1[0x149] = *(int *)(param_2 + 0x4c);
+    param_1[0x14a] = iVar1;
+    param_1[0x14b] = iVar2;
+  }
+  iVar1 = *(int *)(param_2 + 0x2c);
+  iVar2 = *(int *)(param_2 + 0x30);
+  iVar3 = *(int *)(param_2 + 0x34);
+  param_1[0x14c] = *(int *)(param_2 + 0x28);
+  param_1[0x14d] = iVar1;
+  param_1[0x14e] = iVar2;
+  param_1[0x14f] = iVar3;
+  piVar4 = param_1 + 1;
+  on_signal(piVar4);
+  uVar5 = FUN_0c18aaa4(piVar4,extraout_r1,0,0,2);
+  *(undefined8 *)(param_1 + 0x152) = uVar5;
+  iVar1 = widget_day22_enable();
+  param_1[0x155] = iVar1;
+  (**(code **)(*param_1 + 0x34))(param_1,param_2);
+  on_signal(piVar4);
+  param_1[0x154] = 0x477fff00;
+  (**(code **)(*param_1 + 0x54))(param_1);
+  *(undefined1 *)(param_1 + 0x156) = 3;
+  return 1;
+}
+
+

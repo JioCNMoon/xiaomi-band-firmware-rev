@@ -1,1 +1,17 @@
-Ly8gd3Jpc3Rfc3RhdGVfY2IgQCAweGMxMmI4MWEgICh0aHVtYikKCnVuZGVmaW5lZDQgd3Jpc3Rfc3RhdGVfY2IoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmICgoKih1aW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDIzMCkgKyAweDRjKSAmIDEpID09IDApIHsKICAgIHVWYXIxID0gMDsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9ICgqKihjb2RlICoqKShpUmFtMjAwYTFhMDggKyAweDM4KSkocGFyYW1fMSxwYXJhbV8zKTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// wrist_state_cb @ 0xc12b81a  (thumb)
+
+undefined4 wrist_state_cb(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  
+  if ((*(uint *)(*(int *)(param_1 + 0x230) + 0x4c) & 1) == 0) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = (**(code **)(iRam200a1a08 + 0x38))(param_1,param_3);
+  }
+  return uVar1;
+}
+
+

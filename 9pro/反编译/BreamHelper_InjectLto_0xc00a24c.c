@@ -1,1 +1,18 @@
-Ly8gQnJlYW1IZWxwZXJfSW5qZWN0THRvIEAgMHhjMDBhMjRjICAodGh1bWIpCgp2b2lkIEJyZWFtSGVscGVyX0luamVjdEx0bwogICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIEZVTl8wYzAwNjQ1NCgweDMwMGQsJnN0YWNrMHhmZmZmZmZmNixwYXJhbV8zLHBhcmFtXzQscGFyYW1fMSxwYXJhbV8yKTsKICBGVU5fMGMwMDY1MDQoMHgzMDBkKTsKICBGVU5fMGMwMDY0NTQoMHgzMDkwLCZzdGFjazB4ZmZmZmZmZjYpOwogIEZVTl8wYzAwNjUwNCgweDMwOTApOwogIEZVTl8wYzAwNjQ1NCgweDMwOTMsJnN0YWNrMHhmZmZmZmZmNik7CiAgRlVOXzBjMDA2NTA0KDB4MzA5Myk7CiAgRlVOXzBjMDA2NDU0KDB4MzAzNCwmc3RhY2sweGZmZmZmZmY2KTsKICBGVU5fMGMwMDY1MDQoMHgzMDM0KTsKICByZXR1cm47Cn0KCgo=
+// BreamHelper_InjectLto @ 0xc00a24c  (thumb)
+
+void BreamHelper_InjectLto
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  FUN_0c006454(0x300d,&stack0xfffffff6,param_3,param_4,param_1,param_2);
+  FUN_0c006504(0x300d);
+  FUN_0c006454(0x3090,&stack0xfffffff6);
+  FUN_0c006504(0x3090);
+  FUN_0c006454(0x3093,&stack0xfffffff6);
+  FUN_0c006504(0x3093);
+  FUN_0c006454(0x3034,&stack0xfffffff6);
+  FUN_0c006504(0x3034);
+  return;
+}
+
+

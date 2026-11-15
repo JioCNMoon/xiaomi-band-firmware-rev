@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjNGI4YjBlICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiOGIwZShpbnQgKnBhcmFtXzEsdWludCAqcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIAogIHVWYXIxID0gMDsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmICgqcGFyYW1fMiA8PSB1VmFyMSkgYnJlYWs7CiAgICBGVU5fMGM0YjhhZmMoKnBhcmFtXzEgKyB1VmFyMSAqIDgpOwogICAgdVZhcjEgPSB1VmFyMSArIDE7CiAgfQogIGlmICgqcGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGM0Yjc5NmMoKTsKICAgICpwYXJhbV8xID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4b8b0e  (thumb)
+
+void FUN_0c4b8b0e(int *param_1,uint *param_2)
+
+{
+  uint uVar1;
+  
+  uVar1 = 0;
+  while( true ) {
+    if (*param_2 <= uVar1) break;
+    FUN_0c4b8afc(*param_1 + uVar1 * 8);
+    uVar1 = uVar1 + 1;
+  }
+  if (*param_1 != 0) {
+    func_0x0c4b796c();
+    *param_1 = 0;
+  }
+  return;
+}
+
+

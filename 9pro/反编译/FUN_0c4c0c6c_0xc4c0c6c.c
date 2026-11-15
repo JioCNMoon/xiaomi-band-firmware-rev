@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGMwYzZjICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0YzBjNmMoaW50IHBhcmFtXzEpCgp7CiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgcmV0dXJuIChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fMSAvIDFlKzA2OwogIH0KICByZXR1cm4gMC4wOwp9CgoK
+//  @ 0xc4c0c6c  (thumb)
+
+float FUN_0c4c0c6c(int param_1)
+
+{
+  if (param_1 != 0) {
+    return (float)(longlong)param_1 / 1e+06;
+  }
+  return 0.0;
+}
+
+

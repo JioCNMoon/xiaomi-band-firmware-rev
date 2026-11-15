@@ -1,1 +1,63 @@
-Ly8gZ2V0X3Nwb3J0X2hpc3RvcnlfdW5zeW5jX2NudCBAIDB4YzA0MmI4MCAgKHRodW1iKQoKdm9pZCBnZXRfc3BvcnRfaGlzdG9yeV91bnN5bmNfY250KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBjb2RlICpwY1ZhcjQ7CiAgYnl0ZSBiVmFyNTsKICB1aW50IHVWYXI3OwogIGJvb2wgYlZhcjg7CiAgdW5kZWZpbmVkNCB1VmFyNjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzA2NTdlYygqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDQpLDApOwogIGlWYXIyID0gZnVuY18weDBjMDY1N2VjKCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgOCksMCk7CiAgYlZhcjUgPSAwOwogIGJWYXI4ID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICBpZiAoYlZhcjgpIHsKICAgIHVWYXI2ID0gZ2V0QmFzZVByaW9yaXR5KCk7CiAgICBiVmFyNSA9IChieXRlKXVWYXI2OwogIH0KICB1VmFyNyA9ICh1aW50KWJWYXI1OwogIGJWYXI4ID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICBpZiAoYlZhcjgpIHsKICAgIHNldEJhc2VQcmlvcml0eSgweDgwKTsKICB9CiAgZG8gewogICAgZG8gewogICAgICB3aGlsZSAoaVZhcjMgPSBmdW5jXzB4MGMwNjQ4YjAoaVZhcjEpLCBpVmFyMyA9PSAwKSB7CiAgICAgICAgRlVOXzBjMDNjMTM0KGlWYXIxICsgOCk7CiAgICAgIH0KICAgICAgcGNWYXI0ID0gKihjb2RlICoqKShpVmFyMyArIDB4MTgpOwogICAgfSB3aGlsZSAocGNWYXI0ID09IChjb2RlICopMHgwKTsKICAgIHVWYXI2ID0gKih1bmRlZmluZWQ0ICopKGlWYXIzICsgMHgxYyk7CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjMgKyAweDE4KSA9IDA7CiAgICAqKGludCAqKShpVmFyMiArIDQpID0gaVZhcjM7CiAgICAqKGNvZGUgKiopKGlWYXIyICsgOCkgPSBwY1ZhcjQ7CiAgICBiVmFyOCA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgICBpZiAoYlZhcjgpIHsKICAgICAgc2V0QmFzZVByaW9yaXR5KHVWYXI3KTsKICAgIH0KICAgICgqcGNWYXI0KSh1VmFyNik7CiAgICBiVmFyNSA9IDA7CiAgICBiVmFyOCA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgICBpZiAoYlZhcjgpIHsKICAgICAgdVZhcjYgPSBnZXRCYXNlUHJpb3JpdHkoKTsKICAgICAgYlZhcjUgPSAoYnl0ZSl1VmFyNjsKICAgIH0KICAgIHVWYXI3ID0gKHVpbnQpYlZhcjU7CiAgICBiVmFyOCA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgICBpZiAoYlZhcjgpIHsKICAgICAgc2V0QmFzZVByaW9yaXR5KDB4ODApOwogICAgfQogICAgKih1bmRlZmluZWQ0ICopKGlWYXIyICsgNCkgPSAwOwogICAgaVZhcjMgPSAoaW50KSooc2hvcnQgKikoaVZhcjIgKyAweGMpOwogICAgd2hpbGUgKGJWYXI4ID0gaVZhcjMgPCAwLCBpVmFyMyA9IGlWYXIzICsgMSwgYlZhcjgpIHsKICAgICAgRlVOXzBjMDNjYWY4KGlWYXIyICsgMHhjKTsKICAgIH0KICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+// get_sport_history_unsync_cnt @ 0xc042b80  (thumb)
+
+void get_sport_history_unsync_cnt(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  code *pcVar4;
+  byte bVar5;
+  uint uVar7;
+  bool bVar8;
+  undefined4 uVar6;
+  
+  iVar1 = func_0x0c0657ec(*(undefined4 *)(param_2 + 4),0);
+  iVar2 = func_0x0c0657ec(*(undefined4 *)(param_2 + 8),0);
+  bVar5 = 0;
+  bVar8 = (bool)isCurrentModePrivileged();
+  if (bVar8) {
+    uVar6 = getBasePriority();
+    bVar5 = (byte)uVar6;
+  }
+  uVar7 = (uint)bVar5;
+  bVar8 = (bool)isCurrentModePrivileged();
+  if (bVar8) {
+    setBasePriority(0x80);
+  }
+  do {
+    do {
+      while (iVar3 = func_0x0c0648b0(iVar1), iVar3 == 0) {
+        FUN_0c03c134(iVar1 + 8);
+      }
+      pcVar4 = *(code **)(iVar3 + 0x18);
+    } while (pcVar4 == (code *)0x0);
+    uVar6 = *(undefined4 *)(iVar3 + 0x1c);
+    *(undefined4 *)(iVar3 + 0x18) = 0;
+    *(int *)(iVar2 + 4) = iVar3;
+    *(code **)(iVar2 + 8) = pcVar4;
+    bVar8 = (bool)isCurrentModePrivileged();
+    if (bVar8) {
+      setBasePriority(uVar7);
+    }
+    (*pcVar4)(uVar6);
+    bVar5 = 0;
+    bVar8 = (bool)isCurrentModePrivileged();
+    if (bVar8) {
+      uVar6 = getBasePriority();
+      bVar5 = (byte)uVar6;
+    }
+    uVar7 = (uint)bVar5;
+    bVar8 = (bool)isCurrentModePrivileged();
+    if (bVar8) {
+      setBasePriority(0x80);
+    }
+    *(undefined4 *)(iVar2 + 4) = 0;
+    iVar3 = (int)*(short *)(iVar2 + 0xc);
+    while (bVar8 = iVar3 < 0, iVar3 = iVar3 + 1, bVar8) {
+      FUN_0c03caf8(iVar2 + 0xc);
+    }
+  } while( true );
+}
+
+

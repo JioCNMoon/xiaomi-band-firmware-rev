@@ -1,1 +1,10 @@
-Ly8gZGV2aWNlc192aWV3X3Nwb3J0X2lkbGUgQCAweGMxMzViYmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRldmljZXNfdmlld19zcG9ydF9pZGxlKHZvaWQpCgp7CiAgZnVuY18weDBjMTM1YTA4KCk7CiAgcmV0dXJuOwp9CgoK
+// devices_view_sport_idle @ 0xc135bbc  (FUN_0c3a2658)
+
+void devices_view_sport_idle(void)
+
+{
+  func_0x0c135a08();
+  return;
+}
+
+

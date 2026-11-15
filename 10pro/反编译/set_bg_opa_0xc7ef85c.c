@@ -1,1 +1,19 @@
-Ly8gc2V0X2JnX29wYSBAIDB4YzdlZjg1YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBzZXRfYmdfb3BhKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNjg5NjY0KDB4Yyk7CiAgaWYgKHB1VmFyMSAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgKnB1VmFyMSA9IDB4MmNkYTZlYTQ7CiAgICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCk7CiAgICBwdVZhcjFbMV0gPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpOwogICAgcHVWYXIxWzJdID0gdVZhcjI7CiAgfQogIHJldHVybiBwdVZhcjE7Cn0KCgo=
+// set_bg_opa @ 0xc7ef85c  (FUN_0c3a2658)
+
+undefined4 * set_bg_opa(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  
+  puVar1 = (undefined4 *)func_0x0c689664(0xc);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = 0x2cda6ea4;
+    uVar2 = *(undefined4 *)(param_1 + 8);
+    puVar1[1] = *(undefined4 *)(param_1 + 4);
+    puVar1[2] = uVar2;
+  }
+  return puVar1;
+}
+
+

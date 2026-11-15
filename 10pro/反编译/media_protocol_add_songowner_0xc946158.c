@@ -1,1 +1,14 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfYWRkX3Nvbmdvd25lciBAIDB4Yzk0NjE1OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWVkaWFfcHJvdG9jb2xfYWRkX3Nvbmdvd25lcihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzk2ZmJlYyhwYXJhbV8yKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzhkMDM1MChwYXJhbV8xLHVWYXIxKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjZjKSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// media_protocol_add_songowner @ 0xc946158  (FUN_0c3a2658)
+
+void media_protocol_add_songowner(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c96fbec(param_2);
+  uVar1 = func_0x0c8d0350(param_1,uVar1);
+  *(undefined4 *)(param_1 + 0x26c) = uVar1;
+  return;
+}
+
+

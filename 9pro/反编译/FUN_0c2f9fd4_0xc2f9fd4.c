@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmY5ZmQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJmOWZkNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgaWYgKChwYXJhbV80ICYgMHhmKSA9PSA4KSB7CiAgICBfc3VzcGVuZFRpbWVycyhwYXJhbV8zKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2f9fd4  (thumb)
+
+void FUN_0c2f9fd4(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  if ((param_4 & 0xf) == 8) {
+    _suspendTimers(param_3);
+  }
+  return;
+}
+
+

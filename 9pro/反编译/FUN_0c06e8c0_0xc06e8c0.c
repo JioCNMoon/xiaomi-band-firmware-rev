@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMDZlOGMwICAodGh1bWIpCgppbnQgRlVOXzBjMDZlOGMwKGludCBwYXJhbV8xLGludCAqcGFyYW1fMix1aW50IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgYnl0ZSAqcGJWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICAKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKChpbnQpcGFyYW1fMiArIDUpICsgcGFyYW1fNCkgPCAwKSB7CiAgICByZXR1cm4gLTB4MWQ7CiAgfQogIHdoaWxlIChwYlZhcjEgPSAoYnl0ZSAqKShwYXJhbV8yICsgMSksIHVWYXIzID0gcGFyYW1fMywgLTEgPCAoaW50KShwYXJhbV80IC0gKHVpbnQpKnBiVmFyMSkpIHsKICAgIHBhcmFtXzIgPSAoaW50ICopKnBhcmFtXzI7CiAgICBwYXJhbV80ID0gcGFyYW1fNCAtICh1aW50KSpwYlZhcjE7CiAgICBpZiAocGFyYW1fMiA9PSAoaW50ICopMHgwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogIH0KICBkbyB7CiAgICBpZiAodVZhcjMgPT0gMCkgYnJlYWs7CiAgICB1VmFyMiA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8yICsgMSkgLSBwYXJhbV80OwogICAgaWYgKHVWYXIzIDw9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8yICsgMSkgLSBwYXJhbV80KSB7CiAgICAgIHVWYXIyID0gdVZhcjM7CiAgICB9CiAgICBmdW5jXzB4MGM0MzQ5ZjAocGFyYW1fMSwodWludCkqKGJ5dGUgKikoKGludClwYXJhbV8yICsgNSkgKyBwYXJhbV80ICsgMHhjICsgKGludClwYXJhbV8yLHVWYXIyKTsKICAgIHBhcmFtXzIgPSAoaW50ICopKnBhcmFtXzI7CiAgICBwYXJhbV80ID0gMDsKICAgIHVWYXIzID0gdVZhcjMgLSB1VmFyMjsKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgdVZhcjI7CiAgfSB3aGlsZSAocGFyYW1fMiAhPSAoaW50ICopMHgwKTsKICByZXR1cm4gcGFyYW1fMyAtIHVWYXIzOwp9CgoK
+//  @ 0xc06e8c0  (thumb)
+
+int FUN_0c06e8c0(int param_1,int *param_2,uint param_3,int param_4)
+
+{
+  byte *pbVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  if ((int)((uint)*(byte *)((int)param_2 + 5) + param_4) < 0) {
+    return -0x1d;
+  }
+  while (pbVar1 = (byte *)(param_2 + 1), uVar3 = param_3, -1 < (int)(param_4 - (uint)*pbVar1)) {
+    param_2 = (int *)*param_2;
+    param_4 = param_4 - (uint)*pbVar1;
+    if (param_2 == (int *)0x0) {
+      return 0;
+    }
+  }
+  do {
+    if (uVar3 == 0) break;
+    uVar2 = (uint)*(byte *)(param_2 + 1) - param_4;
+    if (uVar3 <= (uint)*(byte *)(param_2 + 1) - param_4) {
+      uVar2 = uVar3;
+    }
+    func_0x0c4349f0(param_1,(uint)*(byte *)((int)param_2 + 5) + param_4 + 0xc + (int)param_2,uVar2);
+    param_2 = (int *)*param_2;
+    param_4 = 0;
+    uVar3 = uVar3 - uVar2;
+    param_1 = param_1 + uVar2;
+  } while (param_2 != (int *)0x0);
+  return param_3 - uVar3;
+}
+
+

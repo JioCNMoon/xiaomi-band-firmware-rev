@@ -1,1 +1,13 @@
-Ly8gRlVOXzBjMGMzMzI0IEAgMHhjMGMzMzI0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwYzMzMjQodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDM0KSA9IDB4ZmZmZmZmZmY7CiAgcmVtaW5kZXJfb25fb3RhKHBhcmFtXzIsMHgxMCxwYXJhbV8zLDB4ZmZmZmZmZmYscGFyYW1fNCk7CiAgZnVuY18weDBjMDc2MDE4KHBhcmFtXzIsOCk7CiAgZnVuY18weDBjMDc2MDE4KHBhcmFtXzIsMHg0MDApOwogIHJldHVybjsKfQoKCg==
+// FUN_0c0c3324 @ 0xc0c3324  (FUN_0c3a2658)
+
+void FUN_0c0c3324(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)(param_2 + 0x34) = 0xffffffff;
+  reminder_on_ota(param_2,0x10,param_3,0xffffffff,param_4);
+  func_0x0c076018(param_2,8);
+  func_0x0c076018(param_2,0x400);
+  return;
+}
+
+

@@ -1,1 +1,50 @@
-Ly8gRlVOXzBjNWUzM2I0IEAgMHhjNWUzM2I0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM1ZTMzYjQoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzVlMTRiMCgpOwogIGlmIChpVmFyMSAhPSAxKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYmY4YTY0LDB4MmNiZjcxYjAsMHgyY2Q0MmViMCxwYXJhbV80KTsKICAgIHJldHVybjsKICB9CiAgaVZhcjEgPSAqcGFyYW1fMTsKICBpZiAoMCA8IGlWYXIxKSB7CiAgICBpVmFyMyA9IDA7CiAgICBkbyB7CiAgICAgIHdoaWxlKCB0cnVlICkgewogICAgICAgIGlWYXI0ID0gaVZhcjMgKiAweDEwOwogICAgICAgIGlWYXIyID0gcGFyYW1fMVsxXSArIGlWYXIzICogMHgxMDsKICAgICAgICBpZiAoKCgqKGludCAqKShpVmFyMiArIDB4YykgPT0gMjAwKSB8fCAoKihpbnQgKikocGFyYW1fMVsxXSArIGlWYXI0KSAhPSA3KSkgfHwKICAgICAgICAgICAoKihpbnQgKikoaVZhcjIgKyA0KSAhPSAxKSkgYnJlYWs7CiAgICAgICAgaWYgKCooaW50ICopKGlWYXIyICsgOCkgPT0gMSkgewogICAgICAgICAgYlJhbTIwMTI0M2E4ID0gYlJhbTIwMTI0M2E4IF4gMTsKICAgICAgICAgIGVwb2xsX3B3YWl0KCk7CiAgICAgICAgICBpVmFyMiA9IHBhcmFtXzFbMV0gKyBpVmFyNDsKICAgICAgICAgIGlmICgoKihpbnQgKikocGFyYW1fMVsxXSArIGlWYXI0KSA9PSA3KSAmJiAoKihpbnQgKikoaVZhcjIgKyA0KSA9PSAxKSkgZ290byBMQUJfMGM1ZTMzZjQ7CiAgICAgICAgfQogICAgICAgIGVsc2UgewpMQUJfMGM1ZTMzZjQ6CiAgICAgICAgICBpZiAoKihpbnQgKikoaVZhcjIgKyA4KSA9PSAxMCkgewogICAgICAgICAgICBiUmFtMjAxMjQzYTkgPSBiUmFtMjAxMjQzYTkgXiAxOwogICAgICAgICAgICBlcG9sbF9wd2FpdCgpOwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpVmFyMSA9ICpwYXJhbV8xOwogICAgICAgIGlWYXIzID0gaVZhcjMgKyAxOwogICAgICAgIGlmIChpVmFyMSA8PSBpVmFyMykgewogICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgfQogICAgICBpVmFyMyA9IGlWYXIzICsgMTsKICAgIH0gd2hpbGUgKGlWYXIzIDwgaVZhcjEpOwogIH0KICByZXR1cm47Cn0KCgo=
+// FUN_0c5e33b4 @ 0xc5e33b4  (FUN_0c3a2658)
+
+void FUN_0c5e33b4(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  iVar1 = func_0x0c5e14b0();
+  if (iVar1 != 1) {
+    func_0x0c130d20(4,0x2cbf8a64,0x2cbf71b0,0x2cd42eb0,param_4);
+    return;
+  }
+  iVar1 = *param_1;
+  if (0 < iVar1) {
+    iVar3 = 0;
+    do {
+      while( true ) {
+        iVar4 = iVar3 * 0x10;
+        iVar2 = param_1[1] + iVar3 * 0x10;
+        if (((*(int *)(iVar2 + 0xc) == 200) || (*(int *)(param_1[1] + iVar4) != 7)) ||
+           (*(int *)(iVar2 + 4) != 1)) break;
+        if (*(int *)(iVar2 + 8) == 1) {
+          bRam201243a8 = bRam201243a8 ^ 1;
+          epoll_pwait();
+          iVar2 = param_1[1] + iVar4;
+          if ((*(int *)(param_1[1] + iVar4) == 7) && (*(int *)(iVar2 + 4) == 1)) goto LAB_0c5e33f4;
+        }
+        else {
+LAB_0c5e33f4:
+          if (*(int *)(iVar2 + 8) == 10) {
+            bRam201243a9 = bRam201243a9 ^ 1;
+            epoll_pwait();
+          }
+        }
+        iVar1 = *param_1;
+        iVar3 = iVar3 + 1;
+        if (iVar1 <= iVar3) {
+          return;
+        }
+      }
+      iVar3 = iVar3 + 1;
+    } while (iVar3 < iVar1);
+  }
+  return;
+}
+
+

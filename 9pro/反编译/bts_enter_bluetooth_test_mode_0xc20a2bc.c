@@ -1,1 +1,28 @@
-Ly8gYnRzX2VudGVyX2JsdWV0b290aF90ZXN0X21vZGUgQCAweGMyMGEyYmMgICh0aHVtYikKCnZvaWQgYnRzX2VudGVyX2JsdWV0b290aF90ZXN0X21vZGUodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0ICpwdVZhcjM7CiAgCiAgaWYgKGNSYW0yMDBjOGQyOCA9PSAnXDAnKSB7CiAgICBmdW5jXzB4MGMwNjY3NDAoMHgyMDBjYTk0YywweDFjKTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMiA9IDA7CiAgICBwdVZhcjMgPSAodW5kZWZpbmVkNCAqKTB4MjAwY2E5NGM7CiAgICBkbyB7CiAgICAgIHVWYXIxID0gYnRzX3JlbW92ZV9ib25kKChpbnQpKHNob3J0KWlWYXIyKTsKICAgICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgICAgICpwdVZhcjMgPSB1VmFyMTsKICAgICAgcHVWYXIzID0gcHVWYXIzICsgMTsKICAgIH0gd2hpbGUgKGlWYXIyICE9IDcpOwogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY5NTg0YywweDJjNjk5MDJjLDB4MmM2OTY4MDMsdVJhbTIwMGNhOTRjLHVSYW0yMDBjYTk1MCx1UmFtMjAwY2E5NTQsCiAgICAgICAgICAgICAgICAgICAgdVJhbTIwMGNhOTU4LHVSYW0yMDBjYTk1Yyx1UmFtMjAwY2E5NjAsdVJhbTIwMGNhOTY0KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// bts_enter_bluetooth_test_mode @ 0xc20a2bc  (thumb)
+
+void bts_enter_bluetooth_test_mode(void)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  
+  if (cRam200c8d28 == '\0') {
+    func_0x0c066740(0x200ca94c,0x1c);
+  }
+  else {
+    iVar2 = 0;
+    puVar3 = (undefined4 *)0x200ca94c;
+    do {
+      uVar1 = bts_remove_bond((int)(short)iVar2);
+      iVar2 = iVar2 + 1;
+      *puVar3 = uVar1;
+      puVar3 = puVar3 + 1;
+    } while (iVar2 != 7);
+    func_0x0c06b0e8(6,0x2c69584c,0x2c69902c,0x2c696803,uRam200ca94c,uRam200ca950,uRam200ca954,
+                    uRam200ca958,uRam200ca95c,uRam200ca960,uRam200ca964);
+  }
+  return;
+}
+
+

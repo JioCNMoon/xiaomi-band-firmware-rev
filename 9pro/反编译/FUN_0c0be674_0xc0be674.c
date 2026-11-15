@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMGJlNjc0ICAodGh1bWIpCgp1aW50IEZVTl8wYzBiZTY3NCh1aW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBib29sIGluX1pSOwogIGJvb2wgaW5fQ1k7CiAgCiAgaWYgKCFpbl9DWSB8fCBpbl9aUikgewogICAgcGFyYW1fNCA9IHBhcmFtXzQgJiBwYXJhbV8zIDw8IChwYXJhbV8xICYgNyk7CiAgfQogIGVsc2UgewogICAgcGFyYW1fNCA9IDA7CiAgfQogIHJldHVybiBwYXJhbV80Owp9CgoK
+//  @ 0xc0be674  (thumb)
+
+uint FUN_0c0be674(uint param_1,undefined4 param_2,int param_3,uint param_4)
+
+{
+  bool in_ZR;
+  bool in_CY;
+  
+  if (!in_CY || in_ZR) {
+    param_4 = param_4 & param_3 << (param_1 & 7);
+  }
+  else {
+    param_4 = 0;
+  }
+  return param_4;
+}
+
+

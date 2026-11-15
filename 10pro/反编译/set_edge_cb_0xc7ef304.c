@@ -1,1 +1,24 @@
-Ly8gc2V0X2VkZ2VfY2IgQCAweGM3ZWYzMDQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogc2V0X2VkZ2VfY2IodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICAKICBwaVZhcjEgPSAoaW50ICopcGFyYW1fMVsweDYwXTsKICBwYXJhbV8xWy0yXSA9IDB4MmNkYTZkM2M7CiAgKnBhcmFtXzEgPSAweDJjZGE2ZGE0OwogIHBhcmFtXzFbMHg2MF0gPSAwOwogIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgKCoqKGNvZGUgKiopKCpwaVZhcjEgKyA0KSkoKTsKICB9CiAgcGlWYXIxID0gKGludCAqKXBhcmFtXzFbMHg1Zl07CiAgcGFyYW1fMVsweDVmXSA9IDA7CiAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICAoKiooY29kZSAqKikoKnBpVmFyMSArIDQpKSgpOwogIH0KICBmdW5jXzB4MGM3ZTIxODQocGFyYW1fMSArIC0yKTsKICByZXR1cm4gcGFyYW1fMSArIC0yOwp9CgoK
+// set_edge_cb @ 0xc7ef304  (FUN_0c3a2658)
+
+undefined4 * set_edge_cb(undefined4 *param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)param_1[0x60];
+  param_1[-2] = 0x2cda6d3c;
+  *param_1 = 0x2cda6da4;
+  param_1[0x60] = 0;
+  if (piVar1 != (int *)0x0) {
+    (**(code **)(*piVar1 + 4))();
+  }
+  piVar1 = (int *)param_1[0x5f];
+  param_1[0x5f] = 0;
+  if (piVar1 != (int *)0x0) {
+    (**(code **)(*piVar1 + 4))();
+  }
+  func_0x0c7e2184(param_1 + -2);
+  return param_1 + -2;
+}
+
+

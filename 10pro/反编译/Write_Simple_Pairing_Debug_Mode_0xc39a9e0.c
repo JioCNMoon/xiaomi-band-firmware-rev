@@ -1,1 +1,21 @@
-Ly8gV3JpdGVfU2ltcGxlX1BhaXJpbmdfRGVidWdfTW9kZSBAIDB4YzM5YTllMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBXcml0ZV9TaW1wbGVfUGFpcmluZ19EZWJ1Z19Nb2RlKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjZDEyZDg4OwogIHBhcmFtXzFbMHg1Zl0gPSAweDJjZDExNDY0OwogIGlmICgwIDwgKGludClwYXJhbV8xWzB4NjBdKSB7CiAgICBmdW5jXzB4MGMzNjZmMWMocGFyYW1fMSArIDB4NWYpOwogIH0KICBnX21uZmNfaGFzaG1hcF9pZChwYXJhbV8xICsgMHg1Zik7CiAgcGFyYW1fMVsweDU4XSA9IDB4MmNkMTE0NjQ7CiAgaWYgKDAgPCAoaW50KXBhcmFtXzFbMHg1OV0pIHsKICAgIGZ1bmNfMHgwYzM2NmYxYyhwYXJhbV8xICsgMHg1OCk7CiAgfQogIGdfbW5mY19oYXNobWFwX2lkKHBhcmFtXzEgKyAweDU4KTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDE5OCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// Write_Simple_Pairing_Debug_Mode @ 0xc39a9e0  (FUN_0c3a2658)
+
+undefined4 * Write_Simple_Pairing_Debug_Mode(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd12d88;
+  param_1[0x5f] = 0x2cd11464;
+  if (0 < (int)param_1[0x60]) {
+    func_0x0c366f1c(param_1 + 0x5f);
+  }
+  g_mnfc_hashmap_id(param_1 + 0x5f);
+  param_1[0x58] = 0x2cd11464;
+  if (0 < (int)param_1[0x59]) {
+    func_0x0c366f1c(param_1 + 0x58);
+  }
+  g_mnfc_hashmap_id(param_1 + 0x58);
+  func_0x0c688864(param_1,0x198);
+  return param_1;
+}
+
+

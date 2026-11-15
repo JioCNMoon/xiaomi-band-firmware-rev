@@ -1,1 +1,11 @@
-Ly8gdHBfZ3R3NjMxX2V4aXRfdXBncmVhZCBAIDB4YzNhNzJkMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKdHBfZ3R3NjMxX2V4aXRfdXBncmVhZCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHhjYyxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// tp_gtw631_exit_upgread @ 0xc3a72d0  (FUN_0c3a2658)
+
+undefined4
+tp_gtw631_exit_upgread(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0xcc,param_3,param_4,param_4);
+  return param_1;
+}
+
+

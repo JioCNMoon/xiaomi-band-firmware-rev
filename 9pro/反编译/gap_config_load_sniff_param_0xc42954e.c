@@ -1,1 +1,22 @@
-Ly8gZ2FwX2NvbmZpZ19sb2FkX3NuaWZmX3BhcmFtIEAgMHhjNDI5NTRlICAodGh1bWIpCgp2b2lkIGdhcF9jb25maWdfbG9hZF9zbmlmZl9wYXJhbShpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgKnVuYWZmX3I0OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I1OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I2OwogIAogIGlmIChwYXJhbV8xID09IDIpIHsKICAgIHVWYXIxID0gZnVuY18weDBjMDY0NWUwKDB4MmM3NmJiNGQpOwogICAgKnVuYWZmX3I2ID0gdVZhcjE7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzA2NDVlMCgweDJjNzZiYjY4KTsKICAgICp1bmFmZl9yNSA9IHVWYXIxOwogICAgdVZhcjEgPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzc2YmI4NSk7CiAgICAqdW5hZmZfcjQgPSB1VmFyMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// gap_config_load_sniff_param @ 0xc42954e  (thumb)
+
+void gap_config_load_sniff_param(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 *unaff_r4;
+  undefined4 *unaff_r5;
+  undefined4 *unaff_r6;
+  
+  if (param_1 == 2) {
+    uVar1 = func_0x0c0645e0(0x2c76bb4d);
+    *unaff_r6 = uVar1;
+    uVar1 = func_0x0c0645e0(0x2c76bb68);
+    *unaff_r5 = uVar1;
+    uVar1 = func_0x0c0645e0(0x2c76bb85);
+    *unaff_r4 = uVar1;
+  }
+  return;
+}
+
+

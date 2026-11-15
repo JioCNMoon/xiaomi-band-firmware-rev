@@ -1,1 +1,24 @@
-Ly8gc2V0WWVhciBAIDB4YzA3OWE3YyAgKHRodW1iKQoKdm9pZCBzZXRZZWFyKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LHVuZGVmaW5lZDQgcGFyYW1fNQogICAgICAgICAgICAsdW5kZWZpbmVkNCBwYXJhbV82KQoKewogIGJ5dGUgKnBiVmFyMTsKICB1aW50IHVWYXIyOwogIGJ5dGUgKnBiVmFyMzsKICAKICBwYlZhcjEgPSAoYnl0ZSAqKSgqKihjb2RlICoqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDE0KSkocGFyYW1fMSArIDgpOwogIGlmICgoKnBiVmFyMSAmIDEpID09IDApIHsKICAgIHBiVmFyMyA9IHBiVmFyMSArIDQ7CiAgICB1VmFyMiA9ICh1aW50KSgqcGJWYXIxID4+IDEpOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gKih1aW50ICopKHBiVmFyMSArIDQpOwogICAgcGJWYXIzID0gKihieXRlICoqKShwYlZhcjEgKyA4KTsKICB9CiAgc2V0VVRDTW9udGgocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMscGFyYW1fNCxwYXJhbV81LHBhcmFtXzYscGJWYXIzLHBiVmFyMyArIHVWYXIyICogNCk7CiAgcmV0dXJuOwp9CgoK
+// setYear @ 0xc079a7c  (thumb)
+
+void setYear(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
+            ,undefined4 param_6)
+
+{
+  byte *pbVar1;
+  uint uVar2;
+  byte *pbVar3;
+  
+  pbVar1 = (byte *)(**(code **)(*(int *)(param_1 + 8) + 0x14))(param_1 + 8);
+  if ((*pbVar1 & 1) == 0) {
+    pbVar3 = pbVar1 + 4;
+    uVar2 = (uint)(*pbVar1 >> 1);
+  }
+  else {
+    uVar2 = *(uint *)(pbVar1 + 4);
+    pbVar3 = *(byte **)(pbVar1 + 8);
+  }
+  setUTCMonth(param_1,param_2,param_3,param_4,param_5,param_6,pbVar3,pbVar3 + uVar2 * 4);
+  return;
+}
+
+

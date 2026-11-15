@@ -1,1 +1,15 @@
-Ly8gQWRwdF9TcHBfQ29ubmVjdEluZCBAIDB4YzE2MDdhMCAgKEZVTl8wYzNhMjY1OCkKCmludCBBZHB0X1NwcF9Db25uZWN0SW5kKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IHNjcmVlbl9pbml0KCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzEzMGQyMCgxLDB4MmNjY2I5NDksMHgyY2NkM2NiNCwweDc4LHBhcmFtXzEscGFyYW1fMixwYXJhbV8zKTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// Adpt_Spp_ConnectInd @ 0xc1607a0  (FUN_0c3a2658)
+
+int Adpt_Spp_ConnectInd(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = screen_init();
+  if (iVar1 == 0) {
+    func_0x0c130d20(1,0x2cccb949,0x2ccd3cb4,0x78,param_1,param_2,param_3);
+  }
+  return iVar1;
+}
+
+

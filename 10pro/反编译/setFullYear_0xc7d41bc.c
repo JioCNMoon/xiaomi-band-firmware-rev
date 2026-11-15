@@ -1,1 +1,10 @@
-Ly8gc2V0RnVsbFllYXIgQCAweGM3ZDQxYmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNldEZ1bGxZZWFyKHZvaWQpCgp7CiAgZnVuY18weDBjN2NkMDY4KCk7CiAgcmV0dXJuOwp9CgoK
+// setFullYear @ 0xc7d41bc  (FUN_0c3a2658)
+
+void setFullYear(void)
+
+{
+  func_0x0c7cd068();
+  return;
+}
+
+

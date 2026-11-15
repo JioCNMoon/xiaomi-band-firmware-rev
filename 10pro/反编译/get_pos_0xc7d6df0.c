@@ -1,1 +1,10 @@
-Ly8gZ2V0X3BvcyBAIDB4YzdkNmRmMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X3Bvcyh2b2lkKQoKewogIGZ1bmNfMHgwYzFiZGE2MCgpOwogIHJldHVybjsKfQoKCg==
+// get_pos @ 0xc7d6df0  (FUN_0c3a2658)
+
+void get_pos(void)
+
+{
+  func_0x0c1bda60();
+  return;
+}
+
+

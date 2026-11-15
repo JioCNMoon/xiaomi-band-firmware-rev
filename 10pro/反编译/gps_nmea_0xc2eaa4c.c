@@ -1,1 +1,10 @@
-Ly8gZ3BzX25tZWEgQCAweGMyZWFhNGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdwc19ubWVhKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGMyZjZjNWMocGFyYW1fMixwYXJhbV8zLHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+// gps_nmea @ 0xc2eaa4c  (FUN_0c3a2658)
+
+void gps_nmea(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c2f6c5c(param_2,param_3,param_4);
+  return;
+}
+
+

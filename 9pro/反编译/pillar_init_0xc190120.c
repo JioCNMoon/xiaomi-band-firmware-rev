@@ -1,1 +1,12 @@
-Ly8gcGlsbGFyX2luaXQgQCAweGMxOTAxMjAgICh0aHVtYikKCnVuZGVmaW5lZDQgcGlsbGFyX2luaXQoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB3b21lbmhlYWx0X2V2ZW50X3RyYWNrX3BhZ2Vfbm9kYXRhX25vZm9yY2FzdF9leGl0CiAgICAgICAgICAgICgqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xLHBhcmFtXzEgKyAweDFlKTsKICB3b21lbmhlYWx0aF9ldmVudF90cmFja19wYWdlX2VudGVyKCooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzEscGFyYW1fMik7CiAgcmV0dXJuIDA7Cn0KCgo=
+// pillar_init @ 0xc190120  (thumb)
+
+undefined4 pillar_init(int *param_1,undefined4 param_2)
+
+{
+  womenhealt_event_track_page_nodata_noforcast_exit
+            (*(int *)(*param_1 + -0xc) + (int)param_1,param_1 + 0x1e);
+  womenhealth_event_track_page_enter(*(int *)(*param_1 + -0xc) + (int)param_1,param_2);
+  return 0;
+}
+
+

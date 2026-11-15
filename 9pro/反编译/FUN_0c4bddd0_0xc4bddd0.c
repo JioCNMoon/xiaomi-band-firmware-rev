@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjNGJkZGQwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRiZGRkMChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlTdGFja19jOwogIAogIGlTdGFja19jID0gKnBhcmFtXzE7CiAgaWYgKGlTdGFja19jID09IDApIHsKICAgIGZ1bmNfMHgwYzRiZGQ5YyhwYXJhbV8yLHBhcmFtXzFbMV0sJmlTdGFja19jLDAscGFyYW1fMSk7CiAgfQogIGlmIChwYXJhbV8xWzRdID09IDMpIHsKICAgIHVWYXIxID0gNjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDA7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc4bddd0  (thumb)
+
+undefined4 FUN_0c4bddd0(int *param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  int iStack_c;
+  
+  iStack_c = *param_1;
+  if (iStack_c == 0) {
+    func_0x0c4bdd9c(param_2,param_1[1],&iStack_c,0,param_1);
+  }
+  if (param_1[4] == 3) {
+    uVar1 = 6;
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

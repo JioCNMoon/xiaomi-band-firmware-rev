@@ -1,1 +1,9 @@
-Ly8gZnJvbUNoYXJDb2RlIEAgMHhjMDc0ZmQ0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGZyb21DaGFyQ29kZSh2b2lkKQoKewogIHJldHVybiAweGZmZmZmZmZmOwp9CgoK
+// fromCharCode @ 0xc074fd4  (thumb)
+
+undefined4 fromCharCode(void)
+
+{
+  return 0xffffffff;
+}
+
+

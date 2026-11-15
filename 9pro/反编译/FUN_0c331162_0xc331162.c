@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMzMxMTYyICAodGh1bWIpCgp1aW50IEZVTl8wYzMzMTE2MihieXRlICpwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgYnl0ZSAqcGJWYXIxOwogIGJ5dGUgKnBiVmFyMjsKICAKICBwYlZhcjIgPSBwYXJhbV8xOwogIGRvIHsKICAgIHBiVmFyMSA9IHBiVmFyMiArIDE7CiAgICBwYXJhbV80ID0gKHVpbnQpKihieXRlICopKChwYXJhbV80IF4gKnBiVmFyMikgKyAweDJjNmY4MmI4KTsKICAgIHBiVmFyMiA9IHBiVmFyMTsKICB9IHdoaWxlIChwYlZhcjEgIT0gcGFyYW1fMSArIHBhcmFtXzIpOwogIHJldHVybiB+cGFyYW1fNCAmIDB4ZmY7Cn0KCgo=
+//  @ 0xc331162  (thumb)
+
+uint FUN_0c331162(byte *param_1,int param_2,undefined4 param_3,uint param_4)
+
+{
+  byte *pbVar1;
+  byte *pbVar2;
+  
+  pbVar2 = param_1;
+  do {
+    pbVar1 = pbVar2 + 1;
+    param_4 = (uint)*(byte *)((param_4 ^ *pbVar2) + 0x2c6f82b8);
+    pbVar2 = pbVar1;
+  } while (pbVar1 != param_1 + param_2);
+  return ~param_4 & 0xff;
+}
+
+

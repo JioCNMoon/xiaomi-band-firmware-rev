@@ -1,1 +1,15 @@
-Ly8gX19uZXdpbmRleCBAIDB4YzA1N2QzOCAgKHRodW1iKQoKZmxvYXQgX19uZXdpbmRleChpbnQgcGFyYW1fMSkKCnsKICB1c2hvcnQgYXVTdGFja18xNCBbNF07CiAgCiAgX19pbmRleChwYXJhbV8xLDB4MTAwMDksMixhdVN0YWNrXzE0KTsKICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDE5OCkgPT0gJ1x4MTAnKSB7CiAgICBhdVN0YWNrXzE0WzBdID0gKHVzaG9ydCkoKGF1U3RhY2tfMTRbMF0gJiAweGZmKSA8PCA4KSB8IGF1U3RhY2tfMTRbMF0gPj4gODsKICB9CiAgcmV0dXJuIChmbG9hdCkobG9uZ2xvbmcpKGludCkoc2hvcnQpYXVTdGFja18xNFswXSAqIDAuMDA3ODEyNSArIDI1LjA7Cn0KCgo=
+// __newindex @ 0xc057d38  (thumb)
+
+float __newindex(int param_1)
+
+{
+  ushort auStack_14 [4];
+  
+  __index(param_1,0x10009,2,auStack_14);
+  if (*(char *)(param_1 + 0x198) == '\x10') {
+    auStack_14[0] = (ushort)((auStack_14[0] & 0xff) << 8) | auStack_14[0] >> 8;
+  }
+  return (float)(longlong)(int)(short)auStack_14[0] * 0.0078125 + 25.0;
+}
+
+

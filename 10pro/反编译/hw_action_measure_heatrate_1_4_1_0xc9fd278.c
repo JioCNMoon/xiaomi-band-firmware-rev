@@ -1,1 +1,10 @@
-Ly8gaHdfYWN0aW9uX21lYXN1cmVfaGVhdHJhdGVfMV80XzEgQCAweGM5ZmQyNzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGh3X2FjdGlvbl9tZWFzdXJlX2hlYXRyYXRlXzFfNF8xKHZvaWQpCgp7CiAgZnVuY18weDBjOWZjNzg4KCk7CiAgcmV0dXJuOwp9CgoK
+// hw_action_measure_heatrate_1_4_1 @ 0xc9fd278  (FUN_0c3a2658)
+
+void hw_action_measure_heatrate_1_4_1(void)
+
+{
+  func_0x0c9fc788();
+  return;
+}
+
+

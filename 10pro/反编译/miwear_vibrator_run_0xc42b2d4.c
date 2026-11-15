@@ -1,1 +1,10 @@
-Ly8gbWl3ZWFyX3ZpYnJhdG9yX3J1biBAIDB4YzQyYjJkNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWl3ZWFyX3ZpYnJhdG9yX3J1bih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICBmdW5jXzB4MGM5ZGFiYmMoKnBhcmFtXzIscGFyYW1fMlsxXSxwYXJhbV8yWzJdKTsKICByZXR1cm47Cn0KCgo=
+// miwear_vibrator_run @ 0xc42b2d4  (FUN_0c3a2658)
+
+void miwear_vibrator_run(undefined4 param_1,undefined4 *param_2)
+
+{
+  func_0x0c9dabbc(*param_2,param_2[1],param_2[2]);
+  return;
+}
+
+

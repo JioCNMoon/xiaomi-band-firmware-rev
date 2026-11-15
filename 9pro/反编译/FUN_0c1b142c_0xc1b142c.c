@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMWIxNDJjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFiMTQyYyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgTmZjX05mY0lEX0NPTU1BTkRfQkFUQ0goKTsKICBmdW5jXzB4MGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc1b142c  (thumb)
+
+undefined4 FUN_0c1b142c(undefined4 param_1)
+
+{
+  Nfc_NfcID_COMMAND_BATCH();
+  func_0x0c17fdac(param_1);
+  return param_1;
+}
+
+

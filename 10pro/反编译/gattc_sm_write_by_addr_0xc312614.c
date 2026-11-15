@@ -1,1 +1,10 @@
-Ly8gZ2F0dGNfc21fd3JpdGVfYnlfYWRkciBAIDB4YzMxMjYxNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2F0dGNfc21fd3JpdGVfYnlfYWRkcihpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMzMTIwMGMocGFyYW1fMSArIDB4ZCk7CiAgcmV0dXJuOwp9CgoK
+// gattc_sm_write_by_addr @ 0xc312614  (FUN_0c3a2658)
+
+void gattc_sm_write_by_addr(int param_1)
+
+{
+  func_0x0c31200c(param_1 + 0xd);
+  return;
+}
+
+

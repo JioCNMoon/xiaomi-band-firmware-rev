@@ -1,1 +1,13 @@
-Ly8gaXJxX3VuZXhwZWN0ZWRfaXNyIEAgMHhjMDAwMDgwICAodGh1bWIpCgp2b2lkIGlycV91bmV4cGVjdGVkX2lzcih2b2lkKQoKewogIGNvZGUgKnBjVmFyMTsKICAKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBEb2VzIG5vdCByZXR1cm4gKi8KICBwY1ZhcjEgPSAoY29kZSAqKXNvZnR3YXJlX3VkZigweGFkLDB4YzAwMDgwMCk7CiAgKCpwY1ZhcjEpKCk7Cn0KCgo=
+// irq_unexpected_isr @ 0xc000080  (thumb)
+
+void irq_unexpected_isr(void)
+
+{
+  code *pcVar1;
+  
+                    /* WARNING: Does not return */
+  pcVar1 = (code *)software_udf(0xad,0xc000800);
+  (*pcVar1)();
+}
+
+

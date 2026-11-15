@@ -1,1 +1,43 @@
-Ly8gdG90YWxUaW1lIEAgMHhjMmUyNmZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0b3RhbFRpbWUoZmxvYXQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGNoYXIgaW5fT1Y7CiAgZmxvYXQgZlZhcjM7CiAgCiAgaWYgKChpbl9PViAhPSAnXDAnKSB8fAogICAgIChmVmFyMyA9IEFCUyhwYXJhbV8xKSwgZlZhcjMgIT0gMy40MDI4MjM1ZSszOCAmJiBmVmFyMyA8IDMuNDAyODIzNWUrMzggPT0gTkFOKGZWYXIzKSkpIHsKICAgIGlWYXIyID0gMHg3ZmMwMDAwMDsKICAgIGdvdG8gTEFCXzBjMmUyNzVhOwogIH0KICBpZiAocGFyYW1fMSA9PSAwLjApIHsKTEFCXzBjMmUyNzgyOgogICAgaVZhcjIgPSAweDdmOGYwZjBmOwogIH0KICBlbHNlIHsKICAgIGlmICgoaW50KSgodWludCkocGFyYW1fMSA8IDEuMDg0MjAyMmUtMTkpIDw8IDB4MWYpIDwgMCkgewogICAgICBpZiAocGFyYW1fMSAhPSAtMS4wODQyMDIyZS0xOSAmJiBwYXJhbV8xIDwgLTEuMDg0MjAyMmUtMTkgPT0gTkFOKHBhcmFtXzEpKSBnb3RvIExBQl8wYzJlMjc4MjsKICAgICAgaWYgKChpbnQpKCh1aW50KShwYXJhbV8xIDwgLTMuNjg5MzQ4NmUrMTkpIDw8IDB4MWYpIDwgMCkgZ290byBMQUJfMGMyZTI3M2M7CiAgICB9CiAgICBlbHNlIGlmIChwYXJhbV8xICE9IDMuNjg5MzQ4NmUrMTkgJiYgcGFyYW1fMSA8IDMuNjg5MzQ4NmUrMTkgPT0gTkFOKHBhcmFtXzEpKSB7CkxBQl8wYzJlMjczYzoKICAgICAgcGFyYW1fMSA9IChmbG9hdCkoKHVpbnQpKC0xIDwgKGludClwYXJhbV8xKSAqIDB4NWZmZmZmZmYgKwogICAgICAgICAgICAgICAgICAgICAgICh1aW50KSgtMSA+PSAoaW50KXBhcmFtXzEpICogLTB4MjAwMDAwMDEpOwogICAgfQogICAgaVZhcjIgPSAoaW50KXBhcmFtXzEgKyAtMHgyMDAwMDAwMDsKICB9CkxBQl8wYzJlMjc1YToKICBpVmFyMSA9IGZ1bmNfMHgwYzJkZjNhMChwYXJhbV8yICsgMHgxOCk7CiAgaWYgKGlWYXIyICE9ICooaW50ICopKGlWYXIxICsgMHhiMCkpIHsKICAgIGlWYXIxID0gZnVuY18weDBjMmRmM2EwKHBhcmFtXzIgKyAweDE4KTsKICAgICooaW50ICopKGlWYXIxICsgMHhiMCkgPSBpVmFyMjsKICAgIGZ1bmNfMHgwYzJkZTNlNChwYXJhbV8yKTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+// totalTime @ 0xc2e26fc  (FUN_0c3a2658)
+
+void totalTime(float param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  char in_OV;
+  float fVar3;
+  
+  if ((in_OV != '\0') ||
+     (fVar3 = ABS(param_1), fVar3 != 3.4028235e+38 && fVar3 < 3.4028235e+38 == NAN(fVar3))) {
+    iVar2 = 0x7fc00000;
+    goto LAB_0c2e275a;
+  }
+  if (param_1 == 0.0) {
+LAB_0c2e2782:
+    iVar2 = 0x7f8f0f0f;
+  }
+  else {
+    if ((int)((uint)(param_1 < 1.0842022e-19) << 0x1f) < 0) {
+      if (param_1 != -1.0842022e-19 && param_1 < -1.0842022e-19 == NAN(param_1)) goto LAB_0c2e2782;
+      if ((int)((uint)(param_1 < -3.6893486e+19) << 0x1f) < 0) goto LAB_0c2e273c;
+    }
+    else if (param_1 != 3.6893486e+19 && param_1 < 3.6893486e+19 == NAN(param_1)) {
+LAB_0c2e273c:
+      param_1 = (float)((uint)(-1 < (int)param_1) * 0x5fffffff +
+                       (uint)(-1 >= (int)param_1) * -0x20000001);
+    }
+    iVar2 = (int)param_1 + -0x20000000;
+  }
+LAB_0c2e275a:
+  iVar1 = func_0x0c2df3a0(param_2 + 0x18);
+  if (iVar2 != *(int *)(iVar1 + 0xb0)) {
+    iVar1 = func_0x0c2df3a0(param_2 + 0x18);
+    *(int *)(iVar1 + 0xb0) = iVar2;
+    func_0x0c2de3e4(param_2);
+    return;
+  }
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gbWl3ZWFyX3VzZXJfaWQgQCAweGM0YjJkMjAgICh0aHVtYikKCmZsb2F0IG1pd2Vhcl91c2VyX2lkKGZsb2F0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgcmV0dXJuIChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fMiAqIDAuMDAwMTY2NjY2NjYgKgogICAgICAgICAoKGZsb2F0KShsb25nbG9uZylwYXJhbV8yICogcGFyYW1fMSAqIDEwMC4wICogMTIuNjY2NjY3ICsgcGFyYW1fMSAqIDEwMC4wICogMTkwLjApICoKICAgICAgICAgMC4wMDAyNDQxNDA2MjsKfQoKCg==
+// miwear_user_id @ 0xc4b2d20  (thumb)
+
+float miwear_user_id(float param_1,int param_2)
+
+{
+  return (float)(longlong)param_2 * 0.00016666666 *
+         ((float)(longlong)param_2 * param_1 * 100.0 * 12.666667 + param_1 * 100.0 * 190.0) *
+         0.00024414062;
+}
+
+

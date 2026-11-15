@@ -1,1 +1,38 @@
-Ly8gRlVOXzBjN2IxZmQ2IEAgMHhjN2IxZmQ2ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIEZVTl8wYzdiMWZkNih2b2lkKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIHVuZGVmaW5lZDQgaW5fcjM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMmM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgCiAgdVN0YWNrXzJjID0gaW5fcjM7CiAgdVN0YWNrXzI4ID0gaW5fcjM7CiAgdVN0YWNrXzI0ID0gaW5fcjM7CiAgdVN0YWNrXzIwID0gaW5fcjM7CiAgdVN0YWNrXzFjID0gaW5fcjM7CiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGM3ZDJkMjQoKTsKICBpVmFyMiA9IGZ1bmNfMHgwYzIyNDlhNCgmdVN0YWNrXzJjKTsKICBpZiAoaVZhcjIgPCAxKSB7CiAgICBzY3JlZW5fc3RhdGVfY2hhbmdlZF9jYigzLDB4MmNjOGNjNTgsMHgyY2M4Y2M0OCwweDNlLDB4MmNjOGNiY2MsMHgyY2M4Y2M0OCk7CiAgfQogIGlWYXIyID0gZnVuY18weDBjNGM4NWIwKCZ1U3RhY2tfMmMpOwogIHVWYXIzID0gc3RhdGVfY2hhbmdlZF9jYihpVmFyMiArIDEsMHgzNik7CiAgZnVuY18weDBjNGM3ZjEwKHVWYXIzLCZ1U3RhY2tfMmMpOwogIGlWYXIyID0gZnVuY18weDBjNGM4NWIwKChpbnQpJnVTdGFja18yNCArIDIpOwogIHVWYXI0ID0gc3RhdGVfY2hhbmdlZF9jYihpVmFyMiArIDEsMHgzNik7CiAgZnVuY18weDBjNGM3ZjEwKHVWYXI0LChpbnQpJnVTdGFja18yNCArIDIpOwogICpwdVZhcjEgPSB1VmFyMzsKICBwdVZhcjFbMV0gPSB1VmFyNDsKICByZXR1cm4gcHVWYXIxOwp9CgoK
+// FUN_0c7b1fd6 @ 0xc7b1fd6  (FUN_0c3a2658)
+
+undefined4 * FUN_0c7b1fd6(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 in_r3;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  uStack_2c = in_r3;
+  uStack_28 = in_r3;
+  uStack_24 = in_r3;
+  uStack_20 = in_r3;
+  uStack_1c = in_r3;
+  puVar1 = (undefined4 *)func_0x0c7d2d24();
+  iVar2 = func_0x0c2249a4(&uStack_2c);
+  if (iVar2 < 1) {
+    screen_state_changed_cb(3,0x2cc8cc58,0x2cc8cc48,0x3e,0x2cc8cbcc,0x2cc8cc48);
+  }
+  iVar2 = func_0x0c4c85b0(&uStack_2c);
+  uVar3 = state_changed_cb(iVar2 + 1,0x36);
+  func_0x0c4c7f10(uVar3,&uStack_2c);
+  iVar2 = func_0x0c4c85b0((int)&uStack_24 + 2);
+  uVar4 = state_changed_cb(iVar2 + 1,0x36);
+  func_0x0c4c7f10(uVar4,(int)&uStack_24 + 2);
+  *puVar1 = uVar3;
+  puVar1[1] = uVar4;
+  return puVar1;
+}
+
+

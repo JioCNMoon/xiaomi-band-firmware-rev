@@ -1,1 +1,11 @@
-Ly8gcXVpbnRpY0luT3V0IEAgMHhjM2FjMmIwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIHF1aW50aWNJbk91dCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2QxMzY4MDsKICBmdW5jXzB4MGMzYTM4Y2MoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// quinticInOut @ 0xc3ac2b0  (FUN_0c3a2658)
+
+undefined4 * quinticInOut(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd13680;
+  func_0x0c3a38cc();
+  return param_1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gYW9kX29mZiBAIDB4YzhjNjkxYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYW9kX29mZihpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM4N2E5NGMocGFyYW1fMSArIDB4ZGMpOwogIHJldHVybjsKfQoKCg==
+// aod_off @ 0xc8c691c  (FUN_0c3a2658)
+
+void aod_off(int param_1)
+
+{
+  func_0x0c87a94c(param_1 + 0xdc);
+  return;
+}
+
+

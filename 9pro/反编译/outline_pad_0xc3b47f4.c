@@ -1,1 +1,21 @@
-Ly8gb3V0bGluZV9wYWQgQCAweGMzYjQ3ZjQgICh0aHVtYikKCnZvaWQgb3V0bGluZV9wYWQoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBpZiAocGFyYW1fMyA8PSBwYXJhbV8yKSB7CiAgICBwYXJhbV8yID0gMDsKICB9CiAgKih1aW50ICopKHBhcmFtXzEgKyAweDI4KSA9IHBhcmFtXzI7CiAgKih1aW50ICopKHBhcmFtXzEgKyAweDJjKSA9IHBhcmFtXzM7CiAgaWYgKCgqKHVpbnQgKikocGFyYW1fMSArIDB4NDApID09IDApIHx8ICgqKHVpbnQgKikocGFyYW1fMSArIDB4NDApIDwgcGFyYW1fMikpIHsKICAgICoodWludCAqKShwYXJhbV8xICsgMHg0MCkgPSBwYXJhbV8yOwogIH0KICBpZiAoKih1aW50ICopKHBhcmFtXzEgKyAweDMwKSA8IHBhcmFtXzIpIHsKICAgICoodWludCAqKShwYXJhbV8xICsgMHgzMCkgPSBwYXJhbV8yOwogIH0KICBmdW5jXzB4MGMxYmIzOGEoKTsKICByZXR1cm47Cn0KCgo=
+// outline_pad @ 0xc3b47f4  (thumb)
+
+void outline_pad(int param_1,uint param_2,uint param_3)
+
+{
+  if (param_3 <= param_2) {
+    param_2 = 0;
+  }
+  *(uint *)(param_1 + 0x28) = param_2;
+  *(uint *)(param_1 + 0x2c) = param_3;
+  if ((*(uint *)(param_1 + 0x40) == 0) || (*(uint *)(param_1 + 0x40) < param_2)) {
+    *(uint *)(param_1 + 0x40) = param_2;
+  }
+  if (*(uint *)(param_1 + 0x30) < param_2) {
+    *(uint *)(param_1 + 0x30) = param_2;
+  }
+  func_0x0c1bb38a();
+  return;
+}
+
+

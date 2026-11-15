@@ -1,1 +1,20 @@
-Ly8gYXBwX3dhdGNoZmFjZV9yZXNwb25zX3NldF93YXRjaGZhY2UgQCAweGMzZWM4ZjAgICh0aHVtYikKCnVuZGVmaW5lZDQgYXBwX3dhdGNoZmFjZV9yZXNwb25zX3NldF93YXRjaGZhY2Uodm9pZCkKCnsKICBpbnQgKnBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCBpVmFyMzsKICAKICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjNDE3ZTM4KCk7CiAgaVZhcjMgPSAqcGlWYXIxOwogICooYnl0ZSAqKShpVmFyMyArIDUpID0gKihieXRlICopKGlWYXIzICsgNSkgJiAweGZlOwogIHVWYXIyID0gZnVuY18weDBjMGUxMGI4KCk7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIzICsgMHg0OCkgPSB1VmFyMjsKICB1VmFyMiA9IGZ1bmNfMHgwYzBlMTBiOCgpOwogICoodW5kZWZpbmVkNCAqKShpVmFyMyArIDB4NDQpID0gdVZhcjI7CiAgcmV0dXJuIDE7Cn0KCgo=
+// app_watchface_respons_set_watchface @ 0xc3ec8f0  (thumb)
+
+undefined4 app_watchface_respons_set_watchface(void)
+
+{
+  int *piVar1;
+  undefined4 uVar2;
+  int iVar3;
+  
+  piVar1 = (int *)func_0x0c417e38();
+  iVar3 = *piVar1;
+  *(byte *)(iVar3 + 5) = *(byte *)(iVar3 + 5) & 0xfe;
+  uVar2 = func_0x0c0e10b8();
+  *(undefined4 *)(iVar3 + 0x48) = uVar2;
+  uVar2 = func_0x0c0e10b8();
+  *(undefined4 *)(iVar3 + 0x44) = uVar2;
+  return 1;
+}
+
+

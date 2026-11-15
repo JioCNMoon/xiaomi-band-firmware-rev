@@ -1,1 +1,27 @@
-Ly8gZ25zc19tZWFzdXJlbWVudCBAIDB4YzMwNzkyMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ25zc19tZWFzdXJlbWVudCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVN0YWNrXzJjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDIgdVN0YWNrXzFjOwogIAogIHVTdGFja18yOCA9IDA7CiAgdVN0YWNrXzI0ID0gMDsKICB1U3RhY2tfMmMgPSAwOwogIHVTdGFja18yMCA9IDA7CiAgdVN0YWNrXzFjID0gMDsKICBmdW5jXzB4MGMyZThmNjgocGFyYW1fMiwmdVN0YWNrXzJjKTsKICB1VmFyMSA9IDB4MmNiM2VkNjg7CiAgaWYgKHBhcmFtXzMgPT0gMCkgewogICAgdVZhcjEgPSAweDJjYjVhNmZjOwogIH0KICBmdW5jXzB4MGMxMmE4MTAoMHgyY2I1YTcwMCwweDJjZDAwNGUwLCZ1U3RhY2tfMmMsdVZhcjEscGFyYW1fNCk7CiAgcmV0dXJuOwp9CgoK
+// gnss_measurement @ 0xc307920  (FUN_0c3a2658)
+
+void gnss_measurement(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined2 uStack_1c;
+  
+  uStack_28 = 0;
+  uStack_24 = 0;
+  uStack_2c = 0;
+  uStack_20 = 0;
+  uStack_1c = 0;
+  func_0x0c2e8f68(param_2,&uStack_2c);
+  uVar1 = 0x2cb3ed68;
+  if (param_3 == 0) {
+    uVar1 = 0x2cb5a6fc;
+  }
+  func_0x0c12a810(0x2cb5a700,0x2cd004e0,&uStack_2c,uVar1,param_4);
+  return;
+}
+
+

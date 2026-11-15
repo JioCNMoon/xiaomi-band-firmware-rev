@@ -1,1 +1,37 @@
-Ly8gbW9kaWZ5X3Bob25lX211dGVfc3RhdHVzIEAgMHhjNWZhOTJjICAoRlVOXzBjM2EyNjU4KQoKaW50IG1vZGlmeV9waG9uZV9tdXRlX3N0YXR1cyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgaVN0YWNrXzcwOwogIGludCBpU3RhY2tfNmM7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzY4IFsxMl07CiAgaW50IGlTdGFja181YzsKICBpbnQgaVN0YWNrXzU4OwogIGludCBpU3RhY2tfNTQ7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzNjIFsxMl07CiAgaW50IGlTdGFja18zMDsKICBpbnQgaVN0YWNrXzJjOwogIGludCBpU3RhY2tfMjg7CiAgCiAgZnVuY18weDBjNGM4OTgwKGF1U3RhY2tfNjgsMCwweDJjKTsKICBmdW5jXzB4MGM0Yzg5ODAoYXVTdGFja18zYywwLDB4MmMpOwogIHVWYXIyID0gKihjaGFyICopKHBhcmFtXzEgKyAweDEzKSAqIDkwMDsKICBpU3RhY2tfNzAgPSB1VmFyMiArICoodWludCAqKShwYXJhbV8xICsgOCk7CiAgaVN0YWNrXzZjID0gKChpbnQpdVZhcjIgPj4gMHgxZikgKyAodWludClDQVJSWTQodVZhcjIsKih1aW50ICopKHBhcmFtXzEgKyA4KSk7CiAgZnVuY18weDBjMTM0YTcwKCZpU3RhY2tfNzAsYXVTdGFja182OCk7CiAgdVZhcjIgPSAqKGNoYXIgKikocGFyYW1fMSArIDB4MTMpICogOTAwOwogIGlTdGFja183MCA9IHVWYXIyICsgKih1aW50ICopKHBhcmFtXzEgKyAweGMpOwogIGlTdGFja182YyA9ICgoaW50KXVWYXIyID4+IDB4MWYpICsgKHVpbnQpQ0FSUlk0KHVWYXIyLCoodWludCAqKShwYXJhbV8xICsgMHhjKSk7CiAgZnVuY18weDBjMTM0YTcwKCZpU3RhY2tfNzAsYXVTdGFja18zYyk7CiAgaVZhcjEgPSAoKGlTdGFja18yOCArIDB4NzZjKSAqIDEwMDAwICsgaVN0YWNrXzJjICogMTAwICsgMTAwICsgaVN0YWNrXzMwKSAtCiAgICAgICAgICAoKGlTdGFja181NCArIDB4NzZjKSAqIDEwMDAwICsgaVN0YWNrXzU4ICogMTAwICsgMTAwICsgaVN0YWNrXzVjKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaVZhcjEgPSAxOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// modify_phone_mute_status @ 0xc5fa92c  (FUN_0c3a2658)
+
+int modify_phone_mute_status(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iStack_70;
+  int iStack_6c;
+  undefined1 auStack_68 [12];
+  int iStack_5c;
+  int iStack_58;
+  int iStack_54;
+  undefined1 auStack_3c [12];
+  int iStack_30;
+  int iStack_2c;
+  int iStack_28;
+  
+  func_0x0c4c8980(auStack_68,0,0x2c);
+  func_0x0c4c8980(auStack_3c,0,0x2c);
+  uVar2 = *(char *)(param_1 + 0x13) * 900;
+  iStack_70 = uVar2 + *(uint *)(param_1 + 8);
+  iStack_6c = ((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar2,*(uint *)(param_1 + 8));
+  func_0x0c134a70(&iStack_70,auStack_68);
+  uVar2 = *(char *)(param_1 + 0x13) * 900;
+  iStack_70 = uVar2 + *(uint *)(param_1 + 0xc);
+  iStack_6c = ((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar2,*(uint *)(param_1 + 0xc));
+  func_0x0c134a70(&iStack_70,auStack_3c);
+  iVar1 = ((iStack_28 + 0x76c) * 10000 + iStack_2c * 100 + 100 + iStack_30) -
+          ((iStack_54 + 0x76c) * 10000 + iStack_58 * 100 + 100 + iStack_5c);
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

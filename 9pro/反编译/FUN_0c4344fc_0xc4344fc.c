@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjNDM0NGZjICAodGh1bWIpCgpib29sIEZVTl8wYzQzNDRmYyh2b2lkKQoKewogIGJvb2wgYlZhcjE7CiAgdW5kZWZpbmVkOCB1U3RhY2tfNTA7CiAgaW50IGlTdGFja180NDsKICBpbnQgaVN0YWNrXzQwOwogIGludCBpU3RhY2tfM2M7CiAgCiAgdVN0YWNrXzUwID0gZnVuY18weDBjMDZiNDcwKDApOwogIGZ1bmNfMHgwYzQzNDljMCgmaVN0YWNrXzQ0LDAsMHgyYyk7CiAgZnVuY18weDBjMDcxMmQ0KCZ1U3RhY2tfNTAsJmlTdGFja180NCk7CiAgaVN0YWNrXzQ0ID0gaVN0YWNrXzNjICogMHhlMTAgKyBpU3RhY2tfNDAgKiAweDNjICsgaVN0YWNrXzQ0OwogIGlmICgoaVJhbTIwMGNjY2UwIDwgaVJhbTIwMGNjZDBjKSB8fAogICAgICgoaVJhbTIwMGNjY2UwID09IGlSYW0yMDBjY2QwYyAmJiAoaVJhbTIwMGNjY2RjIDwgaVJhbTIwMGNjZDA4KSkpKSB7CiAgICBpZiAoaVJhbTIwMGNjY2UwICogMHhlMTAgKyBpUmFtMjAwY2NjZGMgKiAweDNjIDwgaVN0YWNrXzQ0KSB7CiAgICAgIGJWYXIxID0gaVN0YWNrXzQ0IDwgaVJhbTIwMGNjZDBjICogMHhlMTAgKyBpUmFtMjAwY2NkMDggKiAweDNjOwogICAgfQogICAgZWxzZSB7CiAgICAgIGJWYXIxID0gZmFsc2U7CiAgICB9CiAgfQogIGVsc2UgaWYgKGlTdGFja180NCA8IGlSYW0yMDBjY2NlMCAqIDB4ZTEwICsgaVJhbTIwMGNjY2RjICogMHgzYykgewogICAgaWYgKGlSYW0yMDBjY2QwYyAqIDB4ZTEwICsgaVJhbTIwMGNjZDA4ICogMHgzYyA8IGlTdGFja180NCkgewogICAgICBiVmFyMSA9IGZhbHNlOwogICAgfQogICAgZWxzZSB7CiAgICAgIGJWYXIxID0gdHJ1ZTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBiVmFyMSA9IHRydWU7CiAgfQogIHJldHVybiBiVmFyMTsKfQoKCg==
+//  @ 0xc4344fc  (thumb)
+
+bool FUN_0c4344fc(void)
+
+{
+  bool bVar1;
+  undefined8 uStack_50;
+  int iStack_44;
+  int iStack_40;
+  int iStack_3c;
+  
+  uStack_50 = func_0x0c06b470(0);
+  func_0x0c4349c0(&iStack_44,0,0x2c);
+  func_0x0c0712d4(&uStack_50,&iStack_44);
+  iStack_44 = iStack_3c * 0xe10 + iStack_40 * 0x3c + iStack_44;
+  if ((iRam200ccce0 < iRam200ccd0c) ||
+     ((iRam200ccce0 == iRam200ccd0c && (iRam200cccdc < iRam200ccd08)))) {
+    if (iRam200ccce0 * 0xe10 + iRam200cccdc * 0x3c < iStack_44) {
+      bVar1 = iStack_44 < iRam200ccd0c * 0xe10 + iRam200ccd08 * 0x3c;
+    }
+    else {
+      bVar1 = false;
+    }
+  }
+  else if (iStack_44 < iRam200ccce0 * 0xe10 + iRam200cccdc * 0x3c) {
+    if (iRam200ccd0c * 0xe10 + iRam200ccd08 * 0x3c < iStack_44) {
+      bVar1 = false;
+    }
+    else {
+      bVar1 = true;
+    }
+  }
+  else {
+    bVar1 = true;
+  }
+  return bVar1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc2hhZG93X3dpZHRoIEAgMHhjN2RkOTEwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzaGFkb3dfd2lkdGgodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDgpOwogIHJldHVybjsKfQoKCg==
+// shadow_width @ 0xc7dd910  (FUN_0c3a2658)
+
+void shadow_width(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

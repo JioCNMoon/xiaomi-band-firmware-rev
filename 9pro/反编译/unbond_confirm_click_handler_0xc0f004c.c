@@ -1,1 +1,13 @@
-Ly8gdW5ib25kX2NvbmZpcm1fY2xpY2tfaGFuZGxlciBAIDB4YzBmMDA0YyAgKHRodW1iKQoKdm9pZCB1bmJvbmRfY29uZmlybV9jbGlja19oYW5kbGVyKHZvaWQpCgp7CiAgaWYgKGNSYW0yMDBiYjU0NCAhPSAnXDAnKSB7CiAgICBjUmFtMjAwYmI1NDQgPSAnXDAnOwogICAgRlVOXzBjMGVmZGQ4KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// unbond_confirm_click_handler @ 0xc0f004c  (thumb)
+
+void unbond_confirm_click_handler(void)
+
+{
+  if (cRam200bb544 != '\0') {
+    cRam200bb544 = '\0';
+    FUN_0c0efdd8();
+  }
+  return;
+}
+
+

@@ -1,1 +1,37 @@
-Ly8gc3RhdHNfY2hhcmdlX2V2ZW50IEAgMHhjMzdjMzkyICAodGh1bWIpCgp1bmRlZmluZWQ0IHN0YXRzX2NoYXJnZV9ldmVudChpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICBpVmFyMSA9ICgqKihjb2RlICoqKSgqcGFyYW1fMiArIDgpKShwYXJhbV8yKTsKICBpZiAoaVZhcjEgPT0gMHg0MykgewogICAgaWYgKHBhcmFtXzFbMHg5NV0gPT0gMCkgewogICAgICBwYXJhbV8xWzB4OTVdID0gKGludClwYXJhbV8yOwogICAgICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDEzMCkpKHBhcmFtXzEscGFyYW1fMik7CiAgICAgIHBpVmFyMiA9IChpbnQgKilwYXJhbV8xWzB4OTVdOwpMQUJfMGMzN2MzY2U6CiAgICAgICgqKihjb2RlICoqKSgqcGlWYXIyICsgMHhiYykpKHBpVmFyMixwYXJhbV8xKTsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzIgKyA4KSkocGFyYW1fMik7CiAgICBpZiAoaVZhcjEgIT0gMHg0MikgewogICAgICB1VmFyMyA9IGZ1bmNfMHgwYzM4MmZjNChwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgICAgIHJldHVybiB1VmFyMzsKICAgIH0KICAgIGlmIChwYXJhbV8xWzB4OTZdID09IDApIHsKICAgICAgcGFyYW1fMVsweDk2XSA9IChpbnQpcGFyYW1fMjsKICAgICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxMzApKShwYXJhbV8xLHBhcmFtXzIpOwogICAgICBwaVZhcjIgPSAoaW50ICopcGFyYW1fMVsweDk2XTsKICAgICAgZ290byBMQUJfMGMzN2MzY2U7CiAgICB9CiAgfQogIHJldHVybiAyOwp9CgoK
+// stats_charge_event @ 0xc37c392  (thumb)
+
+undefined4 stats_charge_event(int *param_1,int *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  
+  iVar1 = (**(code **)(*param_2 + 8))(param_2);
+  if (iVar1 == 0x43) {
+    if (param_1[0x95] == 0) {
+      param_1[0x95] = (int)param_2;
+      (**(code **)(*param_1 + 0x130))(param_1,param_2);
+      piVar2 = (int *)param_1[0x95];
+LAB_0c37c3ce:
+      (**(code **)(*piVar2 + 0xbc))(piVar2,param_1);
+      return 0;
+    }
+  }
+  else {
+    iVar1 = (**(code **)(*param_2 + 8))(param_2);
+    if (iVar1 != 0x42) {
+      uVar3 = func_0x0c382fc4(param_1,param_2,param_3);
+      return uVar3;
+    }
+    if (param_1[0x96] == 0) {
+      param_1[0x96] = (int)param_2;
+      (**(code **)(*param_1 + 0x130))(param_1,param_2);
+      piVar2 = (int *)param_1[0x96];
+      goto LAB_0c37c3ce;
+    }
+  }
+  return 2;
+}
+
+

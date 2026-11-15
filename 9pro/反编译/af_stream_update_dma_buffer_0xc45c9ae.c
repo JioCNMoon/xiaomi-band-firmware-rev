@@ -1,1 +1,13 @@
-Ly8gYWZfc3RyZWFtX3VwZGF0ZV9kbWFfYnVmZmVyIEAgMHhjNDVjOWFlICAodGh1bWIpCgp2b2lkIGFmX3N0cmVhbV91cGRhdGVfZG1hX2J1ZmZlcih2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fcjM7CiAgCiAgdVJhbTIwMGUxZGUxID0gKGNoYXIpaW5fcjM7CiAgdVJhbTIwMGUxZGQ0ID0gaW5fcjM7CiAgcmV0dXJuOwp9CgoK
+// af_stream_update_dma_buffer @ 0xc45c9ae  (thumb)
+
+void af_stream_update_dma_buffer(void)
+
+{
+  undefined4 in_r3;
+  
+  uRam200e1de1 = (char)in_r3;
+  uRam200e1dd4 = in_r3;
+  return;
+}
+
+

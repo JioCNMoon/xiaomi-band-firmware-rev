@@ -1,1 +1,58 @@
-Ly8gIEAgMHhjMzE2ZTlhICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxNmU5YSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgYm9vbCBiVmFyMzsKICBib29sIGJWYXI0OwogIAogIGlWYXIxID0gKihpbnQgKikoKnBpUmFtMjAwZDRlODggKyAweDEwKTsKICB1VmFyMiA9IHBhcmFtXzQgLSAweDgwICYgMHhmZmZmOwogIGRvIHsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICgqKHVzaG9ydCAqKShpVmFyMSArIDQpICE9IHBhcmFtXzQpIGdvdG8gTEFCXzBjMzE2ZWUwOwogICAgc3dpdGNoKHBhcmFtXzIpIHsKICAgIGNhc2UgMDoKICAgICAgYlZhcjMgPSAqKGNoYXIgKikoaVZhcjEgKyA2KSA9PSAnXHgwNCc7CiAgICAgIGdvdG8gTEFCXzBjMzE2ZWM0OwogICAgY2FzZSAxOgogICAgICBiVmFyMyA9ICooY2hhciAqKShpVmFyMSArIDYpID09ICdceDA1JzsKTEFCXzBjMzE2ZWM0OgogICAgICBpZiAoYlZhcjMpIHsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgYnJlYWs7CiAgICBjYXNlIDI6CiAgICAgIGlmICgqKGNoYXIgKikoaVZhcjEgKyA2KSA9PSAnXDAnKSB7CiAgICAgICAgYlZhcjQgPSAweGZmZiA8IHBhcmFtXzQ7CiAgICAgICAgYlZhcjMgPSBwYXJhbV80ID09IDB4MTAwMDsKICAgICAgICBnb3RvIGNvZGVfcjB4MGMzMTZlZDY7CiAgICAgIH0KICAgICAgaWYgKDB4MTAwMCA8IHBhcmFtXzQpIHsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgYnJlYWs7CiAgICBjYXNlIDM6CiAgICAgIGlmICgqKGNoYXIgKikoaVZhcjEgKyA2KSA9PSAnXHgwMScpIHsKICAgICAgICBiVmFyNCA9IDB4N2UgPCBwYXJhbV80OwogICAgICAgIGJWYXIzID0gcGFyYW1fNCA9PSAweDdmOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGJWYXI0ID0gMHg3ZSA8IHVWYXIyOwogICAgICAgIGJWYXIzID0gdVZhcjIgPT0gMHg3ZjsKICAgICAgfQpjb2RlX3IweDBjMzE2ZWQ2OgogICAgICBpZiAoIWJWYXI0IHx8IGJWYXIzKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICB9CkxBQl8wYzMxNmVlMDoKICAgIGlWYXIxID0gKihpbnQgKikoaVZhcjEgKyAtOCk7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+//  @ 0xc316e9a  (thumb)
+
+void FUN_0c316e9a(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  bool bVar3;
+  bool bVar4;
+  
+  iVar1 = *(int *)(*piRam200d4e88 + 0x10);
+  uVar2 = param_4 - 0x80 & 0xffff;
+  do {
+    if (iVar1 == 0) {
+      return;
+    }
+    if (*(ushort *)(iVar1 + 4) != param_4) goto LAB_0c316ee0;
+    switch(param_2) {
+    case 0:
+      bVar3 = *(char *)(iVar1 + 6) == '\x04';
+      goto LAB_0c316ec4;
+    case 1:
+      bVar3 = *(char *)(iVar1 + 6) == '\x05';
+LAB_0c316ec4:
+      if (bVar3) {
+        return;
+      }
+      break;
+    case 2:
+      if (*(char *)(iVar1 + 6) == '\0') {
+        bVar4 = 0xfff < param_4;
+        bVar3 = param_4 == 0x1000;
+        goto code_r0x0c316ed6;
+      }
+      if (0x1000 < param_4) {
+        return;
+      }
+      break;
+    case 3:
+      if (*(char *)(iVar1 + 6) == '\x01') {
+        bVar4 = 0x7e < param_4;
+        bVar3 = param_4 == 0x7f;
+      }
+      else {
+        bVar4 = 0x7e < uVar2;
+        bVar3 = uVar2 == 0x7f;
+      }
+code_r0x0c316ed6:
+      if (!bVar4 || bVar3) {
+        return;
+      }
+    }
+LAB_0c316ee0:
+    iVar1 = *(int *)(iVar1 + -8);
+  } while( true );
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gY29udHJvbGxlcl9pbml0X29uX3N0YXJ0IEAgMHhjMTYyOTA0ICAodGh1bWIpCgp2b2lkIGNvbnRyb2xsZXJfaW5pdF9vbl9zdGFydCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZ2V0X2ludGVydmFsX3RyYWluX2l0ZW1faWQocGFyYW1fMSwxKTsKICByZXR1cm47Cn0KCgo=
+// controller_init_on_start @ 0xc162904  (thumb)
+
+void controller_init_on_start(undefined4 param_1)
+
+{
+  get_interval_train_item_id(param_1,1);
+  return;
+}
+
+

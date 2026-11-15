@@ -1,1 +1,10 @@
-Ly8gdHJhbnNpdGlvblByb3BlcnR5IEAgMHhjOWQ1ZjgyICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0cmFuc2l0aW9uUHJvcGVydHkodm9pZCkKCnsKICBwbGFjZWhvbGRlckNvbG9yKCk7CiAgcmV0dXJuOwp9CgoK
+// transitionProperty @ 0xc9d5f82  (FUN_0c3a2658)
+
+void transitionProperty(void)
+
+{
+  placeholderColor();
+  return;
+}
+
+

@@ -1,1 +1,49 @@
-Ly8gIEAgMHhjMTc3ZTA4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzE3N2UwOChpbnQgcGFyYW1fMSxpbnQgKnBhcmFtXzIsdWludCAqcGFyYW1fMykKCnsKICB1bG9uZ2xvbmcgdVZhcjE7CiAgdWludCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgaW50IGlWYXI1OwogIHVpbnQgdVZhcjY7CiAgdWludCB1VmFyNzsKICB1aW50IHVWYXI4OwogIGludCBpVmFyOTsKICB1aW50IHVWYXIxMDsKICAKICBpVmFyNSA9ICpwYXJhbV8yOwogIHVWYXIxMCA9ICoodWludCAqKShwYXJhbV8xICsgNCkgJiAweDdmZmZmZmZmOwogIGlmIChpVmFyNSA8IChpbnQpdVZhcjEwKSB7CiAgICB1VmFyNiA9IDA7CiAgICB1VmFyNCA9IDA7CiAgICBpVmFyOSA9IGlWYXI1OwogICAgZG8gewogICAgICB1VmFyMiA9IGZ1bmNfMHgwYzE0YjA0YyhwYXJhbV8xLGlWYXI5KTsKICAgICAgaWYgKDkgPCB1VmFyMiAtIDB4MzApIHsKICAgICAgICBpZiAoaVZhcjUgPT0gaVZhcjkpIGdvdG8gTEFCXzBjMTc3ZTQ4OwogICAgICAgIGJyZWFrOwogICAgICB9CiAgICAgIHVWYXIxID0gKHVsb25nbG9uZyl1VmFyNjsKICAgICAgdVZhcjcgPSAodWludCkodVZhcjEgKiAxMCk7CiAgICAgIHVWYXI4ID0gdVZhcjcgKyB1VmFyMjsKICAgICAgaVZhcjkgPSBpVmFyOSArIDE7CiAgICAgIHVWYXI2ID0gdVZhcjggLSAweDMwOwogICAgICB1VmFyNCA9IHVWYXI0ICogMTAgKyAoaW50KSh1VmFyMSAqIDEwID4+IDB4MjApICsKICAgICAgICAgICAgICAoKGludCl1VmFyMiA+PiAweDFmKSArICh1aW50KUNBUlJZNCh1VmFyNyx1VmFyMikgKyAtMSArICh1aW50KSgweDJmIDwgdVZhcjgpOwogICAgfSB3aGlsZSAoaVZhcjkgPCAoaW50KXVWYXIxMCk7CiAgICB1VmFyMyA9IDA7CiAgICAqcGFyYW1fMyA9IHVWYXI2OwogICAgcGFyYW1fM1sxXSA9IHVWYXI0OwogICAgKnBhcmFtXzIgPSBpVmFyOTsKICB9CiAgZWxzZSB7CkxBQl8wYzE3N2U0ODoKICAgIHVWYXIzID0gMHhmZmZmZmZmZjsKICB9CiAgcmV0dXJuIHVWYXIzOwp9CgoK
+//  @ 0xc177e08  (thumb)
+
+undefined4 FUN_0c177e08(int param_1,int *param_2,uint *param_3)
+
+{
+  ulonglong uVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  int iVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  int iVar9;
+  uint uVar10;
+  
+  iVar5 = *param_2;
+  uVar10 = *(uint *)(param_1 + 4) & 0x7fffffff;
+  if (iVar5 < (int)uVar10) {
+    uVar6 = 0;
+    uVar4 = 0;
+    iVar9 = iVar5;
+    do {
+      uVar2 = func_0x0c14b04c(param_1,iVar9);
+      if (9 < uVar2 - 0x30) {
+        if (iVar5 == iVar9) goto LAB_0c177e48;
+        break;
+      }
+      uVar1 = (ulonglong)uVar6;
+      uVar7 = (uint)(uVar1 * 10);
+      uVar8 = uVar7 + uVar2;
+      iVar9 = iVar9 + 1;
+      uVar6 = uVar8 - 0x30;
+      uVar4 = uVar4 * 10 + (int)(uVar1 * 10 >> 0x20) +
+              ((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar7,uVar2) + -1 + (uint)(0x2f < uVar8);
+    } while (iVar9 < (int)uVar10);
+    uVar3 = 0;
+    *param_3 = uVar6;
+    param_3[1] = uVar4;
+    *param_2 = iVar9;
+  }
+  else {
+LAB_0c177e48:
+    uVar3 = 0xffffffff;
+  }
+  return uVar3;
+}
+
+

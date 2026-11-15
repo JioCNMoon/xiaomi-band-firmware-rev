@@ -1,1 +1,10 @@
-Ly8gb3V0bGluZV9jb2xvciBAIDB4YzdkZDg0MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgb3V0bGluZV9jb2xvcih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCk7CiAgcmV0dXJuOwp9CgoK
+// outline_color @ 0xc7dd840  (FUN_0c3a2658)
+
+void outline_color(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

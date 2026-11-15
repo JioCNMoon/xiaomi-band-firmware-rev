@@ -1,1 +1,10 @@
-Ly8gdG9Mb2NhbGVEYXRlU3RyaW5nIEAgMHhjN2QzYjU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0b0xvY2FsZURhdGVTdHJpbmcodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzdjOGJlNChwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// toLocaleDateString @ 0xc7d3b58  (FUN_0c3a2658)
+
+void toLocaleDateString(undefined4 param_1)
+
+{
+  func_0x0c7c8be4(param_1);
+  return;
+}
+
+

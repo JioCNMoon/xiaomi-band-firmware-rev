@@ -1,1 +1,13 @@
-Ly8gYnBfam9pbiBAIDB4YzM1NDhmOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDEgYnBfam9pbih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfOTsKICAKICB1U3RhY2tfOSA9IDA7CiAgZnVuY18weDBjMzU0ODM0KHVSYW0yMDEwOGZkYyxwYXJhbV8xLCZ1U3RhY2tfOSwxKTsKICByZXR1cm4gdVN0YWNrXzk7Cn0KCgo=
+// bp_join @ 0xc3548f8  (FUN_0c3a2658)
+
+undefined1 bp_join(undefined4 param_1)
+
+{
+  undefined1 uStack_9;
+  
+  uStack_9 = 0;
+  func_0x0c354834(uRam20108fdc,param_1,&uStack_9,1);
+  return uStack_9;
+}
+
+

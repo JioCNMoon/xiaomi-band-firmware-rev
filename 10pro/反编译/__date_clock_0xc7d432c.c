@@ -1,1 +1,10 @@
-Ly8gX19kYXRlX2Nsb2NrIEAgMHhjN2Q0MzJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBfX2RhdGVfY2xvY2sodm9pZCkKCnsKICBzdGF0ZV9jaGFuZ2VkX2NiKDB4MTgsMHgyY2RhNjVhYyk7CiAgcmV0dXJuOwp9CgoK
+// __date_clock @ 0xc7d432c  (FUN_0c3a2658)
+
+void __date_clock(void)
+
+{
+  state_changed_cb(0x18,0x2cda65ac);
+  return;
+}
+
+

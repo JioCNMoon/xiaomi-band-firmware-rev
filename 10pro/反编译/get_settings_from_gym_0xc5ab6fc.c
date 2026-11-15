@@ -1,1 +1,12 @@
-Ly8gZ2V0X3NldHRpbmdzX2Zyb21fZ3ltIEAgMHhjNWFiNmZjICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIGdldF9zZXR0aW5nc19mcm9tX2d5bSh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// get_settings_from_gym @ 0xc5ab6fc  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void get_settings_from_gym(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

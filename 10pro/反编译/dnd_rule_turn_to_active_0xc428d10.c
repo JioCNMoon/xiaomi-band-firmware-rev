@@ -1,1 +1,10 @@
-Ly8gZG5kX3J1bGVfdHVybl90b19hY3RpdmUgQCAweGM0MjhkMTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRuZF9ydWxlX3R1cm5fdG9fYWN0aXZlKHZvaWQpCgp7CiAgZnVuY18weDBjNDI4NTQ4KCk7CiAgcmV0dXJuOwp9CgoK
+// dnd_rule_turn_to_active @ 0xc428d10  (FUN_0c3a2658)
+
+void dnd_rule_turn_to_active(void)
+
+{
+  func_0x0c428548();
+  return;
+}
+
+

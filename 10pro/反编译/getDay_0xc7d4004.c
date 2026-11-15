@@ -1,1 +1,14 @@
-Ly8gZ2V0RGF5IEAgMHhjN2Q0MDA0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnZXREYXkodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgKmluX3N0YWNrXzAwMDAwMDA4OwogIAogIHVWYXIxID0gRlVOX3VucmVzb2x2ZWQoKTsKICAqaW5fc3RhY2tfMDAwMDAwMDggPSB1VmFyMTsKICByZXR1cm47Cn0KCgo=
+// getDay @ 0xc7d4004  (FUN_0c3a2658)
+
+void getDay(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_stack_00000008;
+  
+  uVar1 = FUN_unresolved();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gcmVtb3ZlX2FsbF9hbmltIEAgMHhjN2Q2ZTIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZW1vdmVfYWxsX2FuaW0odm9pZCkKCnsKICBmdW5jXzB4MGMxYjgwYjAoKTsKICByZXR1cm47Cn0KCgo=
+// remove_all_anim @ 0xc7d6e20  (FUN_0c3a2658)
+
+void remove_all_anim(void)
+
+{
+  func_0x0c1b80b0();
+  return;
+}
+
+

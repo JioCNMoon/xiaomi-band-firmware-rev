@@ -1,1 +1,35 @@
-Ly8gcVBEOXFvenhKbWlKVFN6ciBAIDB4YzA0NmFmMCAgKHRodW1iKQoKdWludCBxUEQ5cW96eEptaUpUU3pyKGludCBwYXJhbV8xLHVuZGVmaW5lZDEgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDQgdVN0YWNrXzNjOwogIHVzaG9ydCB1U3RhY2tfMzg7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMzY7CiAgdW5kZWZpbmVkMSAqcHVTdGFja18zNDsKICBpbnQgaVN0YWNrXzMwOwogIHVuZGVmaW5lZDEgdVN0YWNrXzJjOwogIHVuZGVmaW5lZDEgYXVTdGFja18yYiBbMTldOwogIAogIHVTdGFja18yYyA9IHBhcmFtXzI7CiAgZnVuY18weDBjNDM0OWYwKGF1U3RhY2tfMmIscGFyYW1fMyxwYXJhbV80KTsKICBpVmFyMyA9IDU7CiAgdVN0YWNrXzNjID0gKih1bmRlZmluZWQ0ICopKCooYnl0ZSAqKikocGFyYW1fMSArIDB4MmMpICsgNCk7CiAgaVN0YWNrXzMwID0gcGFyYW1fNCArIDE7CiAgdVN0YWNrXzM4ID0gKHVzaG9ydCkqKihieXRlICoqKShwYXJhbV8xICsgMHgyYyk7CiAgdVN0YWNrXzM2ID0gMDsKICBwdVN0YWNrXzM0ID0gJnVTdGFja18yYzsKICBkbyB7CiAgICBwdVZhcjEgPSAqKHVuZGVmaW5lZDQgKiopKCooaW50ICopKHBhcmFtXzEgKyAweDJjKSArIDgpOwogICAgdVZhcjIgPSAoKiooY29kZSAqKikqcHVWYXIxKShwdVZhcjEsJnVTdGFja18zYywxKTsKICAgIGlmICgtMSA8IChpbnQpdVZhcjIpIGJyZWFrOwogICAgZnVuY18weDBjMDZiMGU4KDEsMHgyYzVkYWNiOSx1VmFyMik7CiAgICBpVmFyMyA9IGlWYXIzICsgLTE7CiAgfSB3aGlsZSAoaVZhcjMgIT0gMCk7CiAgcmV0dXJuIHVWYXIyICYgKGludCl1VmFyMiA+PiAweDFmOwp9CgoK
+// qPD9qozxJmiJTSzr @ 0xc046af0  (thumb)
+
+uint qPD9qozxJmiJTSzr(int param_1,undefined1 param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 *puVar1;
+  uint uVar2;
+  int iVar3;
+  undefined4 uStack_3c;
+  ushort uStack_38;
+  undefined2 uStack_36;
+  undefined1 *puStack_34;
+  int iStack_30;
+  undefined1 uStack_2c;
+  undefined1 auStack_2b [19];
+  
+  uStack_2c = param_2;
+  func_0x0c4349f0(auStack_2b,param_3,param_4);
+  iVar3 = 5;
+  uStack_3c = *(undefined4 *)(*(byte **)(param_1 + 0x2c) + 4);
+  iStack_30 = param_4 + 1;
+  uStack_38 = (ushort)**(byte **)(param_1 + 0x2c);
+  uStack_36 = 0;
+  puStack_34 = &uStack_2c;
+  do {
+    puVar1 = *(undefined4 **)(*(int *)(param_1 + 0x2c) + 8);
+    uVar2 = (**(code **)*puVar1)(puVar1,&uStack_3c,1);
+    if (-1 < (int)uVar2) break;
+    func_0x0c06b0e8(1,0x2c5dacb9,uVar2);
+    iVar3 = iVar3 + -1;
+  } while (iVar3 != 0);
+  return uVar2 & (int)uVar2 >> 0x1f;
+}
+
+

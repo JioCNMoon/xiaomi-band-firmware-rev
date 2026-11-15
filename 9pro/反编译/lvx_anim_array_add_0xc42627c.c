@@ -1,1 +1,23 @@
-Ly8gbHZ4X2FuaW1fYXJyYXlfYWRkIEAgMHhjNDI2MjdjICAodGh1bWIpCgp2b2lkIGx2eF9hbmltX2FycmF5X2FkZChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICBjb2RlICpwY1ZhcjI7CiAgCiAgaVZhcjEgPSAqcGFyYW1fMTsKICBpZiAocGFyYW1fMyA9PSAxKSB7CiAgICBwY1ZhcjIgPSAqKGNvZGUgKiopKGlWYXIxICsgMHg0OCk7CiAgfQogIGVsc2UgaWYgKHBhcmFtXzMgPT0gMikgewogICAgcGNWYXIyID0gKihjb2RlICoqKShpVmFyMSArIDB4NGMpOwogIH0KICBlbHNlIHsKICAgIHBjVmFyMiA9ICooY29kZSAqKikoaVZhcjEgKyAweDQ0KTsKICB9CiAgKCpwY1ZhcjIpKCk7CiAgcmV0dXJuOwp9CgoK
+// lvx_anim_array_add @ 0xc42627c  (thumb)
+
+void lvx_anim_array_add(int *param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  code *pcVar2;
+  
+  iVar1 = *param_1;
+  if (param_3 == 1) {
+    pcVar2 = *(code **)(iVar1 + 0x48);
+  }
+  else if (param_3 == 2) {
+    pcVar2 = *(code **)(iVar1 + 0x4c);
+  }
+  else {
+    pcVar2 = *(code **)(iVar1 + 0x44);
+  }
+  (*pcVar2)();
+  return;
+}
+
+

@@ -1,1 +1,49 @@
-Ly8gd2ZfZGVsZXRlX3dhdGNoZmFjZSBAIDB4YzQyNzZhYyAgKHRodW1iKQoKdm9pZCB3Zl9kZWxldGVfd2F0Y2hmYWNlKHZvaWQpCgp7CiAgYnl0ZSBiVmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCAqdW5hZmZfcjQ7CiAgdWludCAqdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I2OwogIGJ5dGUgKnVuYWZmX3I3OwogIAogIGlmICgoKnVuYWZmX3I3ICYgMSkgPT0gMCkgewogICAgdVZhcjMgPSAodWludCkoKnVuYWZmX3I3ID4+IDEpOwogIH0KICBlbHNlIHsKICAgIHVWYXIzID0gKih1aW50ICopKHVuYWZmX3I3ICsgNCk7CiAgfQogIGlmICh1VmFyMyA8IDMpIHsKICAgICgqKihjb2RlICoqKSgqKihpbnQgKiopKHVuYWZmX3I2ICsgOCkgKyAweDEwKSkoKTsKICAgIGlmICgoaW50KSgodWludCkoYnl0ZSkqdW5hZmZfcjQgPDwgMHgxZikgPCAwKSB7CiAgICAgIGZ1bmNfMHgwYzQ5MDhkNCh1bmFmZl9yNFsyXSwqdW5hZmZfcjQgJiAweGZmZmZmZmZlKTsKICAgIH0KICAgIHVWYXIzID0gdW5hZmZfcjVbMV07CiAgICB1VmFyMiA9IHVuYWZmX3I1WzJdOwogICAgKnVuYWZmX3I0ID0gKnVuYWZmX3I1OwogICAgdW5hZmZfcjRbMV0gPSB1VmFyMzsKICAgIHVuYWZmX3I0WzJdID0gdVZhcjI7CiAgICBiVmFyMSA9IChieXRlKSp1bmFmZl9yNDsKICAgIGlmICgoYlZhcjEgJiAxKSA9PSAwKSB7CiAgICAgIHVWYXIzID0gKHVpbnQpKGJWYXIxID4+IDEpOwogICAgfQogICAgaWYgKCh1VmFyMyA9PSAxKSB8fCAodVZhcjMgPT0gMHhjKSkgewogICAgICBmdW5jXzB4MGM0NzdkN2EoKTsKICAgIH0KICAgIGVsc2UgaWYgKChiVmFyMSAmIDEpID09IDApIHsKICAgICAgKih1c2hvcnQgKil1bmFmZl9yNCA9IGJWYXIxICYgMTsKICAgIH0KICAgIGVsc2UgewogICAgICAqKHVuZGVmaW5lZDEgKil1bmFmZl9yNFsyXSA9IDA7CiAgICAgIHVuYWZmX3I0WzFdID0gMDsKICAgIH0KICB9CiAgZnVuY18weDBjMDc2MWQ4KCk7CiAgcmV0dXJuOwp9CgoK
+// wf_delete_watchface @ 0xc4276ac  (thumb)
+
+void wf_delete_watchface(void)
+
+{
+  byte bVar1;
+  uint uVar2;
+  uint uVar3;
+  uint *unaff_r4;
+  uint *unaff_r5;
+  int unaff_r6;
+  byte *unaff_r7;
+  
+  if ((*unaff_r7 & 1) == 0) {
+    uVar3 = (uint)(*unaff_r7 >> 1);
+  }
+  else {
+    uVar3 = *(uint *)(unaff_r7 + 4);
+  }
+  if (uVar3 < 3) {
+    (**(code **)(**(int **)(unaff_r6 + 8) + 0x10))();
+    if ((int)((uint)(byte)*unaff_r4 << 0x1f) < 0) {
+      func_0x0c4908d4(unaff_r4[2],*unaff_r4 & 0xfffffffe);
+    }
+    uVar3 = unaff_r5[1];
+    uVar2 = unaff_r5[2];
+    *unaff_r4 = *unaff_r5;
+    unaff_r4[1] = uVar3;
+    unaff_r4[2] = uVar2;
+    bVar1 = (byte)*unaff_r4;
+    if ((bVar1 & 1) == 0) {
+      uVar3 = (uint)(bVar1 >> 1);
+    }
+    if ((uVar3 == 1) || (uVar3 == 0xc)) {
+      func_0x0c477d7a();
+    }
+    else if ((bVar1 & 1) == 0) {
+      *(ushort *)unaff_r4 = bVar1 & 1;
+    }
+    else {
+      *(undefined1 *)unaff_r4[2] = 0;
+      unaff_r4[1] = 0;
+    }
+  }
+  func_0x0c0761d8();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc2NyZWVuX3N0YXRlX2NoYW5nZWRfY2IgQCAweGM3YjFlNzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNjcmVlbl9zdGF0ZV9jaGFuZ2VkX2NiKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGMxMzBjZjgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKiA0ICsgMHgyY2RhMmQ4OCkscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// screen_state_changed_cb @ 0xc7b1e78  (FUN_0c3a2658)
+
+void screen_state_changed_cb(int param_1,undefined4 param_2)
+
+{
+  func_0x0c130cf8(*(undefined4 *)(param_1 * 4 + 0x2cda2d88),param_2);
+  return;
+}
+
+

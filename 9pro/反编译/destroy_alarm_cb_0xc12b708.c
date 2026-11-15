@@ -1,1 +1,15 @@
-Ly8gZGVzdHJveV9hbGFybV9jYiBAIDB4YzEyYjcwOCAgKHRodW1iKQoKdm9pZCBkZXN0cm95X2FsYXJtX2NiKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGlmICgqKGludCAqKShwYXJhbV8yICsgMHhjKSAhPSAwKSB7CiAgICAoKiooY29kZSAqKikocGFyYW1fMSArIDB4YykpKCooaW50ICopKHBhcmFtXzIgKyAweGMpKTsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHhjKSA9IDA7CiAgfQogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgxMCkgPSAwOwogICgqcGNSYW0yMDBhMTljYykocGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// destroy_alarm_cb @ 0xc12b708  (thumb)
+
+void destroy_alarm_cb(int param_1,int param_2)
+
+{
+  if (*(int *)(param_2 + 0xc) != 0) {
+    (**(code **)(param_1 + 0xc))(*(int *)(param_2 + 0xc));
+    *(undefined4 *)(param_2 + 0xc) = 0;
+  }
+  *(undefined4 *)(param_2 + 0x10) = 0;
+  (*pcRam200a19cc)(param_2);
+  return;
+}
+
+

@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMGQ0MmVjICAodGh1bWIpCgppbnQgRlVOXzBjMGQ0MmVjKGNoYXIgKnBhcmFtXzEpCgp7CiAgY2hhciAqcGNWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0ICpwdVZhcjM7CiAgaW50ICpwaVZhcjQ7CiAgY2hhciAqYXBjU3RhY2tfMWMgWzJdOwogIAogIGlmIChwYXJhbV8xID09IChjaGFyICopMHgwKSB7CiAgICBGVU5fMGMwZDIyMjgoMHgyYzYzYmJlZSk7CiAgfQogIGVsc2UgewogICAgYXBjU3RhY2tfMWNbMF0gPSAoY2hhciAqKTB4MDsKICAgIGlWYXIyID0gZnVuY18weDBjMDY1YTljKHBhcmFtXzEsYXBjU3RhY2tfMWMsMTApOwogICAgcGNWYXIxID0gYXBjU3RhY2tfMWNbMF07CiAgICBpZiAoKCgoYXBjU3RhY2tfMWNbMF0gIT0gKGNoYXIgKikweDApICYmIChhcGNTdGFja18xY1swXSAhPSBwYXJhbV8xKSkgJiYKICAgICAgICAoKmFwY1N0YWNrXzFjWzBdID09ICdcMCcpKSAmJiAocGlWYXI0ID0gKGludCAqKWZ1bmNfMHgwYzA2NDEyMCgpLCAqcGlWYXI0ICE9IDB4MjIpKSB7CiAgICAgIGlmICgweDYyIDwgaVZhcjIgLSAweDY1VSkgewogICAgICAgIEZVTl8wYzBkMjIyOCgweDJjNjNiYzNjKTsKICAgICAgICByZXR1cm4gMDsKICAgICAgfQogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzBjZGQwNCgxKTsKICAgICAgaWYgKGlWYXIyICE9IDApIHsKICAgICAgICByZXR1cm4gaVZhcjI7CiAgICAgIH0KICAgICAgRlVOXzBjMGQyMjI4KDB4MmM2M2JjNzgpOwogICAgICByZXR1cm4gMDsKICAgIH0KICAgIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICBGVU5fMGMwZDIyMjgoMHgyYzYzYmMwZixwYXJhbV8xLHBjVmFyMSwqcHVWYXIzKTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc0d42ec  (thumb)
+
+int FUN_0c0d42ec(char *param_1)
+
+{
+  char *pcVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  char *apcStack_1c [2];
+  
+  if (param_1 == (char *)0x0) {
+    FUN_0c0d2228(0x2c63bbee);
+  }
+  else {
+    apcStack_1c[0] = (char *)0x0;
+    iVar2 = func_0x0c065a9c(param_1,apcStack_1c,10);
+    pcVar1 = apcStack_1c[0];
+    if ((((apcStack_1c[0] != (char *)0x0) && (apcStack_1c[0] != param_1)) &&
+        (*apcStack_1c[0] == '\0')) && (piVar4 = (int *)func_0x0c064120(), *piVar4 != 0x22)) {
+      if (0x62 < iVar2 - 0x65U) {
+        FUN_0c0d2228(0x2c63bc3c);
+        return 0;
+      }
+      iVar2 = func_0x0c0cdd04(1);
+      if (iVar2 != 0) {
+        return iVar2;
+      }
+      FUN_0c0d2228(0x2c63bc78);
+      return 0;
+    }
+    puVar3 = (undefined4 *)func_0x0c064120();
+    FUN_0c0d2228(0x2c63bc0f,param_1,pcVar1,*puVar3);
+  }
+  return 0;
+}
+
+

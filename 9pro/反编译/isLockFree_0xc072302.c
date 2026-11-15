@@ -1,1 +1,14 @@
-Ly8gaXNMb2NrRnJlZSBAIDB4YzA3MjMwMiAgKHRodW1iKQoKdm9pZCBpc0xvY2tGcmVlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMDZiZDU0KDEpOwogIGZ1bmNfMHgwYzAzY2FmOCgqKGludCAqKShpVmFyMSArIDB4YjApICsgMHgzMCk7CiAgZnVuY18weDBjMDQ2ZTU4KGlWYXIxKTsKICByZXR1cm47Cn0KCgo=
+// isLockFree @ 0xc072302  (thumb)
+
+void isLockFree(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c06bd54(1);
+  func_0x0c03caf8(*(int *)(iVar1 + 0xb0) + 0x30);
+  func_0x0c046e58(iVar1);
+  return;
+}
+
+

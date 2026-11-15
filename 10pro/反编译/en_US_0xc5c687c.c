@@ -1,1 +1,10 @@
-Ly8gZW5fVVMgQCAweGM1YzY4N2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGVuX1VTKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgZnVuY18weDBjNWM4MGE0KCpwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// en_US @ 0xc5c687c  (FUN_0c3a2658)
+
+void en_US(undefined4 *param_1)
+
+{
+  func_0x0c5c80a4(*param_1);
+  return;
+}
+
+

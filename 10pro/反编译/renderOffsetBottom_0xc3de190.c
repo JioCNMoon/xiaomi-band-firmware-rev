@@ -1,1 +1,15 @@
-Ly8gcmVuZGVyT2Zmc2V0Qm90dG9tIEAgMHhjM2RlMTkwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZW5kZXJPZmZzZXRCb3R0b20oaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I3YjhmMCwweDJjYjdmNWMwLHBhcmFtXzQscGFyYW1fNCk7CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDIwKSA8IDEpIHsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMjI5NjUwKCk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDIwKSA9IDB4ZmZmZmZmZmY7CiAgcmV0dXJuOwp9CgoK
+// renderOffsetBottom @ 0xc3de190  (FUN_0c3a2658)
+
+void renderOffsetBottom(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c130d20(6,0x2cb7b8f0,0x2cb7f5c0,param_4,param_4);
+  if (*(int *)(param_1 + 0x20) < 1) {
+    return;
+  }
+  func_0x0c229650();
+  *(undefined4 *)(param_1 + 0x20) = 0xffffffff;
+  return;
+}
+
+

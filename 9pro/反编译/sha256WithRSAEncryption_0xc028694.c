@@ -1,1 +1,10 @@
-Ly8gc2hhMjU2V2l0aFJTQUVuY3J5cHRpb24gQCAweGMwMjg2OTQgICh0aHVtYikKCnVuZGVmaW5lZDQgc2hhMjU2V2l0aFJTQUVuY3J5cHRpb24odW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4NDNjMDsKICByZXR1cm4gMDsKfQoKCg==
+// sha256WithRSAEncryption @ 0xc028694  (thumb)
+
+undefined4 sha256WithRSAEncryption(undefined4 *param_1)
+
+{
+  *param_1 = 0x43c0;
+  return 0;
+}
+
+

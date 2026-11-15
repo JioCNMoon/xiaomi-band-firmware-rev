@@ -1,1 +1,13 @@
-Ly8gcmVtb3ZlQW5pbSBAIDB4YzRlODM0OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcmVtb3ZlQW5pbShpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM0ZTU0MDAoKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NzApID0gMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpID0gMHg0ZmY1OTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NzgpID0gMHg0ZmY1OTsKICByZXR1cm47Cn0KCgo=
+// removeAnim @ 0xc4e8348  (FUN_0c3a2658)
+
+void removeAnim(int param_1)
+
+{
+  func_0x0c4e5400();
+  *(undefined1 *)(param_1 + 0x70) = 0;
+  *(undefined4 *)(param_1 + 0x14) = 0x4ff59;
+  *(undefined4 *)(param_1 + 0x78) = 0x4ff59;
+  return;
+}
+
+

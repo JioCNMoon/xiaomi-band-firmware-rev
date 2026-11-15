@@ -1,1 +1,15 @@
-Ly8gZHJhd191cGRhdGFfZGF5IEAgMHhjMTA1ZDY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IGRyYXdfdXBkYXRhX2RheSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMTA1NTFjKHBhcmFtXzEsMSwweDJjNjRiOWExKTsKICBpZiAocHVWYXIxWzFdID09IDApIHsKICAgIEZVTl8wYzEwMDk2OChwYXJhbV8xLDB4MmM2NGI5YTcpOwogIH0KICByZXR1cm4gKnB1VmFyMTsKfQoKCg==
+// draw_updata_day @ 0xc105d68  (thumb)
+
+undefined4 draw_updata_day(undefined4 param_1)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c10551c(param_1,1,0x2c64b9a1);
+  if (puVar1[1] == 0) {
+    FUN_0c100968(param_1,0x2c64b9a7);
+  }
+  return *puVar1;
+}
+
+

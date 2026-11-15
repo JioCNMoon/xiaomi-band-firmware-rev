@@ -1,1 +1,9 @@
-Ly8gZ2V0X2JsZV9zdGF0ZV9jbWQgQCAweGMyMjZkMDQgICh0aHVtYikKCnVuZGVmaW5lZDQgZ2V0X2JsZV9zdGF0ZV9jbWQodm9pZCkKCnsKICByZXR1cm4gMHgyYzY5ZWMwYzsKfQoKCg==
+// get_ble_state_cmd @ 0xc226d04  (thumb)
+
+undefined4 get_ble_state_cmd(void)
+
+{
+  return 0x2c69ec0c;
+}
+
+

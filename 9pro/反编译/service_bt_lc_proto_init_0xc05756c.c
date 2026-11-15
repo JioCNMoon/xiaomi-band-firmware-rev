@@ -1,1 +1,17 @@
-Ly8gc2VydmljZV9idF9sY19wcm90b19pbml0IEAgMHhjMDU3NTZjICAodGh1bWIpCgp1bmRlZmluZWQ0IHNlcnZpY2VfYnRfbGNfcHJvdG9faW5pdChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMykKCnsKICBpZiAoKChwYXJhbV8xID09IDApIHx8IChwYXJhbV8zID09ICh1bmRlZmluZWQ0ICopMHgwKSkgfHwgKDEgPCBwYXJhbV8yKSkgewogICAgcGFyYW1fMyA9ICh1bmRlZmluZWQ0ICopMHgwOwogICAgcGFyYW1fMSA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNWRkMTJjLDB4MTVjKTsKICB9CiAgKnBhcmFtXzMgPSAmVU5LXzBjMGQ3NTAxOwogIHBhcmFtXzNbMl0gPSAmVU5LXzBjMGQ3NTIxOwogIHBhcmFtXzNbNV0gPSBwYXJhbV8xICsgMHgyNjsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMyArIDYpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDI0KTsKICByZXR1cm4gMDsKfQoKCg==
+// service_bt_lc_proto_init @ 0xc05756c  (thumb)
+
+undefined4 service_bt_lc_proto_init(int param_1,uint param_2,undefined4 *param_3)
+
+{
+  if (((param_1 == 0) || (param_3 == (undefined4 *)0x0)) || (1 < param_2)) {
+    param_3 = (undefined4 *)0x0;
+    param_1 = func_0x0c064b8a(0x2c5dd12c,0x15c);
+  }
+  *param_3 = &UNK_0c0d7501;
+  param_3[2] = &UNK_0c0d7521;
+  param_3[5] = param_1 + 0x26;
+  *(undefined1 *)(param_3 + 6) = *(undefined1 *)(param_1 + 0x24);
+  return 0;
+}
+
+

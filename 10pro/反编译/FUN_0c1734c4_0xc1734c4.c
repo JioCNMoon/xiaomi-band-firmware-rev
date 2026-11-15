@@ -1,1 +1,18 @@
-Ly8gRlVOXzBjMTczNGM0IEAgMHhjMTczNGM0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxNzM0YzQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LAogICAgICAgICB1bmRlZmluZWQ0IHBhcmFtXzUsdW5kZWZpbmVkNCBwYXJhbV82KQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzEwOwogIHVuZGVmaW5lZDIgdVN0YWNrX2M7CiAgCiAgdVN0YWNrX2MgPSAwOwogIHVTdGFja18xNCA9IHBhcmFtXzI7CiAgdVN0YWNrXzEwID0gcGFyYW1fMzsKICBmdW5jXzB4MGMxNzI4YTQocGFyYW1fMSwmdVN0YWNrXzE0LDEscGFyYW1fNCxwYXJhbV81LHBhcmFtXzYsMCwweGZmZik7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c1734c4 @ 0xc1734c4  (FUN_0c3a2658)
+
+void FUN_0c1734c4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+         undefined4 param_5,undefined4 param_6)
+
+{
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined2 uStack_c;
+  
+  uStack_c = 0;
+  uStack_14 = param_2;
+  uStack_10 = param_3;
+  func_0x0c1728a4(param_1,&uStack_14,1,param_4,param_5,param_6,0,0xfff);
+  return;
+}
+
+

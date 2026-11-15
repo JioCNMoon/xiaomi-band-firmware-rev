@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMzFiNGJjIEAgMHhjMzFiNGJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMzMWI0YmModW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMyZGJmYmMoKnBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c31b4bc @ 0xc31b4bc  (FUN_0c3a2658)
+
+void FUN_0c31b4bc(undefined4 *param_1)
+
+{
+  func_0x0c2dbfbc(*param_1);
+  return;
+}
+
+

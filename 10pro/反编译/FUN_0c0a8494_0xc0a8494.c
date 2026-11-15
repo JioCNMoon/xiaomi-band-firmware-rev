@@ -1,1 +1,19 @@
-Ly8gRlVOXzBjMGE4NDk0IEAgMHhjMGE4NDk0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwYTg0OTQoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIGNvZGUgKnBjVmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIAogIHB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDB4Yyk7CiAgcGNWYXIyID0gKGNvZGUgKikqcHVWYXIxOwogIHVWYXIzID0gcHVWYXIxWzFdOwogIGZ1bmNfMHgwYzBhZDRlOCgpOwogIGZ1bmNfMHgwYzBhZGFlNChwdVZhcjEpOwogICgqcGNWYXIyKSh1VmFyMyk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c0a8494 @ 0xc0a8494  (FUN_0c3a2658)
+
+void FUN_0c0a8494(int param_1)
+
+{
+  undefined4 *puVar1;
+  code *pcVar2;
+  undefined4 uVar3;
+  
+  puVar1 = *(undefined4 **)(param_1 + 0xc);
+  pcVar2 = (code *)*puVar1;
+  uVar3 = puVar1[1];
+  func_0x0c0ad4e8();
+  func_0x0c0adae4(puVar1);
+  (*pcVar2)(uVar3);
+  return;
+}
+
+

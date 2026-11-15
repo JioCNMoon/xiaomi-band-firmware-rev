@@ -1,1 +1,10 @@
-Ly8gX2RlbGV0ZUludGVydmFsSGFuZGxlciBAIDB4YzJmOTQ1YyAgKHRodW1iKQoKdm9pZCBfZGVsZXRlSW50ZXJ2YWxIYW5kbGVyKHZvaWQpCgp7CiAgRlVOXzBjMmY3NTU0KCk7CiAgcmV0dXJuOwp9CgoK
+// _deleteIntervalHandler @ 0xc2f945c  (thumb)
+
+void _deleteIntervalHandler(void)
+
+{
+  FUN_0c2f7554();
+  return;
+}
+
+

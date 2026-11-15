@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjM2U4NTRjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNlODU0Yyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIHBpVmFyMSA9IChpbnQgKilGVU5fMGMzZTRkNDAocGFyYW1fMSwxKTsKICBpVmFyMiA9IEZVTl8wYzNlODJiNChwYXJhbV8xLDIpOwogIGlmIChpVmFyMiAhPSAwKSB7CiAgICBpVmFyMiA9IDE7CiAgfQogICooYnl0ZSAqKSgqcGlWYXIxICsgMHgxYykgPSAqKGJ5dGUgKikoKnBpVmFyMSArIDB4MWMpICYgMHhmZSB8IChieXRlKWlWYXIyICYgMTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc3e854c  (thumb)
+
+undefined4 FUN_0c3e854c(undefined4 param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  piVar1 = (int *)FUN_0c3e4d40(param_1,1);
+  iVar2 = FUN_0c3e82b4(param_1,2);
+  if (iVar2 != 0) {
+    iVar2 = 1;
+  }
+  *(byte *)(*piVar1 + 0x1c) = *(byte *)(*piVar1 + 0x1c) & 0xfe | (byte)iVar2 & 1;
+  return 0;
+}
+
+

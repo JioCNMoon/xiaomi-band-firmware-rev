@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMzRhNmYyICAodGh1bWIpCgp2b2lkIEZVTl8wYzM0YTZmMihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICB1VmFyMSA9IHBhcmFtXzJbMV07CiAgdVZhcjIgPSBwYXJhbV8yWzJdOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyOCkgPSAqcGFyYW1fMjsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MmMpID0gdVZhcjE7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDMwKSA9IHVWYXIyOwogICooYnl0ZSAqKShwYXJhbV8xICsgMHgxNikgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4MTYpIHwgNDsKICBGVU5fMGMzNGE2YTYocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc34a6f2  (thumb)
+
+void FUN_0c34a6f2(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  uVar1 = param_2[1];
+  uVar2 = param_2[2];
+  *(undefined4 *)(param_1 + 0x28) = *param_2;
+  *(undefined4 *)(param_1 + 0x2c) = uVar1;
+  *(undefined4 *)(param_1 + 0x30) = uVar2;
+  *(byte *)(param_1 + 0x16) = *(byte *)(param_1 + 0x16) | 4;
+  FUN_0c34a6a6(param_1);
+  return;
+}
+
+

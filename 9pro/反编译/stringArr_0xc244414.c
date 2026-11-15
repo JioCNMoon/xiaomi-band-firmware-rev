@@ -1,1 +1,37 @@
-Ly8gc3RyaW5nQXJyIEAgMHhjMjQ0NDE0ICAodGh1bWIpCgp2b2lkIHN0cmluZ0FycihjaGFyICpwYXJhbV8xKQoKewogIGNoYXIgY1ZhcjE7CiAgc2hvcnQgc1ZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICBjaGFyICpwY1ZhcjQ7CiAgCiAgaWYgKCpwYXJhbV8xID09ICdcMCcpIHsKICAgIHBjVmFyNCA9ICooY2hhciAqKikocGFyYW1fMSArIDB4MTgpOwogICAgY1ZhcjEgPSAqcGNWYXI0OwogICAgaWYgKGNWYXIxID09ICdceDE0JykgZ290byBMQUJfMGMyNDQ0NDQ7CiAgICB1VmFyMyA9IDB4MTAyOwogICAgd2hpbGUoIHRydWUgKSB7CiAgICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjNmE2MDMxLHVWYXIzKTsKTEFCXzBjMjQ0NDQ0OgogICAgICBpZiAocGNWYXI0WzFdID09ICdceDAzJykgYnJlYWs7CiAgICAgIHVWYXIzID0gMHgxMDM7CiAgICB9CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmFhNTBkLDB4MmM2YTYwMGUsMHgyYzZhYmJkOSwqKHVuZGVmaW5lZDQgKikocGNWYXI0ICsgMHgxMCkpOwogICAgaWYgKCgqKHNob3J0ICoqKShwY1ZhcjQgKyAweDE0KSA9PSAoc2hvcnQgKikweDApIHx8CiAgICAgICAoc1ZhcjIgPSAqKihzaG9ydCAqKikocGNWYXI0ICsgMHgxNCksIHNWYXIyID09IDB4MTQpKSB7CiAgICAgIGZ1bmNfMHgwYzQzNTE5MCgqKHVuZGVmaW5lZDQgKikocGNWYXI0ICsgMHgxMCkpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2YWE0Y2YsMHgyYzZhNjAwZSwweDJjNmFiYmQ5LHNWYXIyLGNWYXIxKTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjkyNjRlLDB4MmM2YTYwMGUsMHgyYzZhYmJkOSwqcGFyYW1fMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// stringArr @ 0xc244414  (thumb)
+
+void stringArr(char *param_1)
+
+{
+  char cVar1;
+  short sVar2;
+  undefined4 uVar3;
+  char *pcVar4;
+  
+  if (*param_1 == '\0') {
+    pcVar4 = *(char **)(param_1 + 0x18);
+    cVar1 = *pcVar4;
+    if (cVar1 == '\x14') goto LAB_0c244444;
+    uVar3 = 0x102;
+    while( true ) {
+      func_0x0c064b8a(0x2c6a6031,uVar3);
+LAB_0c244444:
+      if (pcVar4[1] == '\x03') break;
+      uVar3 = 0x103;
+    }
+    func_0x0c06b0e8(6,0x2c6aa50d,0x2c6a600e,0x2c6abbd9,*(undefined4 *)(pcVar4 + 0x10));
+    if ((*(short **)(pcVar4 + 0x14) == (short *)0x0) ||
+       (sVar2 = **(short **)(pcVar4 + 0x14), sVar2 == 0x14)) {
+      func_0x0c435190(*(undefined4 *)(pcVar4 + 0x10));
+    }
+    else {
+      func_0x0c06b0e8(3,0x2c6aa4cf,0x2c6a600e,0x2c6abbd9,sVar2,cVar1);
+    }
+  }
+  else {
+    func_0x0c06b0e8(3,0x2c69264e,0x2c6a600e,0x2c6abbd9,*param_1);
+  }
+  return;
+}
+
+

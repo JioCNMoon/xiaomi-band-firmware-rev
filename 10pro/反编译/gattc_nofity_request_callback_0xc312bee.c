@@ -1,1 +1,12 @@
-Ly8gZ2F0dGNfbm9maXR5X3JlcXVlc3RfY2FsbGJhY2sgQCAweGMzMTJiZWUgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdhdHRjX25vZml0eV9yZXF1ZXN0X2NhbGxiYWNrKHZvaWQpCgp7CiAgY29kZSAqaW5fcjM7CiAgCiAgKCppbl9yMykoKTsKICByZXR1cm47Cn0KCgo=
+// gattc_nofity_request_callback @ 0xc312bee  (FUN_0c3a2658)
+
+void gattc_nofity_request_callback(void)
+
+{
+  code *in_r3;
+  
+  (*in_r3)();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbWFydGlhbF9hcnRzIEAgMHhjMzRlMzdjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtYXJ0aWFsX2FydHModm9pZCkKCnsKICBmdW5jXzB4MGMzNTA0MDAoMHgyMDEwNzBmOCwwLDgpOwogIHJldHVybjsKfQoKCg==
+// martial_arts @ 0xc34e37c  (FUN_0c3a2658)
+
+void martial_arts(void)
+
+{
+  func_0x0c350400(0x201070f8,0,8);
+  return;
+}
+
+

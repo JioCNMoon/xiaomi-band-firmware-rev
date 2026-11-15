@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjNDYzOTdjICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjNDYzOTdjKHVuZGVmaW5lZDIgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzMgKyAweDEyKSA9IHBhcmFtXzE7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+//  @ 0xc46397c  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c46397c(undefined2 param_1,undefined4 param_2,int param_3)
+
+{
+  *(undefined2 *)(param_3 + 0x12) = param_1;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

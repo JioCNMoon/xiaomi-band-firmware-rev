@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMzE0MGY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxNDBmOCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICB3aGlsZSAoaVZhcjEgPSBGVU5fMGMzMGU4Y2UoKnBpUmFtMjAwZDRlODQgKyA4KSwgaVZhcjEgIT0gMCkgewogICAgRlVOXzBjMzE0MGQ4KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3140f8  (thumb)
+
+void FUN_0c3140f8(void)
+
+{
+  int iVar1;
+  
+  while (iVar1 = FUN_0c30e8ce(*piRam200d4e84 + 8), iVar1 != 0) {
+    FUN_0c3140d8();
+  }
+  return;
+}
+
+

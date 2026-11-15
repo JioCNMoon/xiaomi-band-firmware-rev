@@ -1,1 +1,12 @@
-Ly8gb3B0aW1pemF0aW9uX2xhYmVsIEAgMHhjMTM4NmVlICAodGh1bWIpCgp2b2lkIG9wdGltaXphdGlvbl9sYWJlbCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwMDsKICAKICBhbGFybV9hZGRfbmV3X2FsYXJtKHBhcmFtXzEsJlVOS18wYzBlYjgyOSxpbl9zdGFja18wMDAwMDAwMCk7CiAgcmV0dXJuOwp9CgoK
+// optimization_label @ 0xc1386ee  (thumb)
+
+void optimization_label(undefined4 param_1)
+
+{
+  undefined4 in_stack_00000000;
+  
+  alarm_add_new_alarm(param_1,&UNK_0c0eb829,in_stack_00000000);
+  return;
+}
+
+

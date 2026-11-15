@@ -1,1 +1,10 @@
-Ly8gaW5fSUQgQCAweGM1YzY5MGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGluX0lEKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgZnVuY18weDBjNWM5ODNjKCpwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// in_ID @ 0xc5c690c  (FUN_0c3a2658)
+
+void in_ID(undefined4 *param_1)
+
+{
+  func_0x0c5c983c(*param_1);
+  return;
+}
+
+

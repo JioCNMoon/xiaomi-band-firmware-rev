@@ -1,1 +1,33 @@
-Ly8gbWl4ZWRfYWVyb2JpYyBAIDB4YzBkOGQ2MCAgKHRodW1iKQoKdm9pZCBtaXhlZF9hZXJvYmljKGludCBwYXJhbV8xLGludCAqcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgKnBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICBpbnQgdW5hZmZfcjg7CiAgaW50IHVuYWZmX3I5OwogIGludCB1bmFmZl9yMTA7CiAgaW50IGluX3IxMjsKICBpbnQgaW5fbHI7CiAgCiAgd2hpbGUoIHRydWUgKSB7CiAgICBmb3IgKDsgcGFyYW1fMSAhPSBpbl9yMTI7IHBhcmFtXzEgPSBwYXJhbV8xICsgMSkgewogICAgICAqKGNoYXIgKikodW5hZmZfcjEwICsgcGFyYW1fMSkgPQogICAgICAgICAgIChjaGFyKSgodWludCkoKihpbnQgKikodW5hZmZfcjYgKyAoKihieXRlICopKHVuYWZmX3I4ICsgcGFyYW1fMSkgKyAweDEwMCkgKiA0KSArCiAgICAgICAgICAgICAgICAgICAgICAgICAqKGludCAqKSh1bmFmZl9yNiArICh1aW50KSooYnl0ZSAqKShpbl9sciArIHBhcmFtXzEpICogNCkgKwogICAgICAgICAgICAgICAgICAgICAgICAqKGludCAqKSh1bmFmZl9yNiArICgqKGJ5dGUgKikodW5hZmZfcjkgKyBwYXJhbV8xKSArIDB4MjAwKSAqIDQpKSA+PiAweDEwKTsKICAgIH0KICAgIHVuYWZmX3I1ID0gdW5hZmZfcjUgKyAtMTsKICAgIGlmICh1bmFmZl9yNSA8IDApIGJyZWFrOwogICAgaW5fbHIgPSAqKGludCAqKSgoaW50KXBhcmFtXzQgKyAqcGFyYW1fMiArIHBhcmFtXzMpOwogICAgdW5hZmZfcjEwID0gKnBhcmFtXzQ7CiAgICB1bmFmZl9yOCA9ICooaW50ICopKChpbnQpcGFyYW1fNCArIHBhcmFtXzJbMV0gKyBwYXJhbV8zKTsKICAgIHVuYWZmX3I5ID0gKihpbnQgKikoKGludClwYXJhbV80ICsgcGFyYW1fMlsyXSArIHBhcmFtXzMpOwogICAgcGFyYW1fMSA9IDA7CiAgICBwYXJhbV80ID0gcGFyYW1fNCArIDE7CiAgfQogIHJldHVybjsKfQoKCg==
+// mixed_aerobic @ 0xc0d8d60  (thumb)
+
+void mixed_aerobic(int param_1,int *param_2,int param_3,int *param_4)
+
+{
+  int unaff_r5;
+  int unaff_r6;
+  int unaff_r8;
+  int unaff_r9;
+  int unaff_r10;
+  int in_r12;
+  int in_lr;
+  
+  while( true ) {
+    for (; param_1 != in_r12; param_1 = param_1 + 1) {
+      *(char *)(unaff_r10 + param_1) =
+           (char)((uint)(*(int *)(unaff_r6 + (*(byte *)(unaff_r8 + param_1) + 0x100) * 4) +
+                         *(int *)(unaff_r6 + (uint)*(byte *)(in_lr + param_1) * 4) +
+                        *(int *)(unaff_r6 + (*(byte *)(unaff_r9 + param_1) + 0x200) * 4)) >> 0x10);
+    }
+    unaff_r5 = unaff_r5 + -1;
+    if (unaff_r5 < 0) break;
+    in_lr = *(int *)((int)param_4 + *param_2 + param_3);
+    unaff_r10 = *param_4;
+    unaff_r8 = *(int *)((int)param_4 + param_2[1] + param_3);
+    unaff_r9 = *(int *)((int)param_4 + param_2[2] + param_3);
+    param_1 = 0;
+    param_4 = param_4 + 1;
+  }
+  return;
+}
+
+

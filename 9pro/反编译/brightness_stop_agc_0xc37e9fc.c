@@ -1,1 +1,20 @@
-Ly8gYnJpZ2h0bmVzc19zdG9wX2FnYyBAIDB4YzM3ZTlmYyAgKHRodW1iKQoKdm9pZCBicmlnaHRuZXNzX3N0b3BfYWdjKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCB1bmFmZl9yNzsKICB1bmRlZmluZWQ0IGluX3IxMjsKICAKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAtMHhmYykgPSBwYXJhbV8xOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIC0weGY4KSA9IGluX3IxMjsKICBpZiAocGFyYW1fNCA9PSAwKSB7CiAgICBGVU5fMGMzN2Q3YmMocGFyYW1fMSw3KTsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGM0NzdlMTYocGFyYW1fNCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// brightness_stop_agc @ 0xc37e9fc  (thumb)
+
+void brightness_stop_agc(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int unaff_r7;
+  undefined4 in_r12;
+  
+  *(undefined4 *)(unaff_r7 + -0xfc) = param_1;
+  *(undefined4 *)(unaff_r7 + -0xf8) = in_r12;
+  if (param_4 == 0) {
+    FUN_0c37d7bc(param_1,7);
+  }
+  else {
+    func_0x0c477e16(param_4);
+  }
+  return;
+}
+
+

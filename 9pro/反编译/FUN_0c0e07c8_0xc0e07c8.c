@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMGUwN2M4ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMwZTA3YzgodWludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICBmbG9hdCBmVmFyMTsKICAKICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICBmVmFyMSA9IDAuMDsKICB9CiAgZWxzZSB7CiAgICBmVmFyMSA9ICgoZmxvYXQpcGFyYW1fMSAvIChmbG9hdClwYXJhbV8yKSAqIDMuNjsKICB9CiAgcmV0dXJuIGZWYXIxOwp9CgoK
+//  @ 0xc0e07c8  (thumb)
+
+float FUN_0c0e07c8(uint param_1,uint param_2)
+
+{
+  float fVar1;
+  
+  if (param_2 == 0) {
+    fVar1 = 0.0;
+  }
+  else {
+    fVar1 = ((float)param_1 / (float)param_2) * 3.6;
+  }
+  return fVar1;
+}
+
+

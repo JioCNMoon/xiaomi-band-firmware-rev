@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjM2RhNzAwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNkYTcwMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgKnBhcmFtXzMsdWludCAqcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIAogIHVWYXIxID0gKnBhcmFtXzM7CiAgaWYgKHVWYXIxICE9IDApIHsKICAgIHVWYXIxID0gdVZhcjEgfCAoYlJhbTIwMGQ2Y2U4ICYgMHhmKSA8PCAweDEzOwogIH0KICAqcGFyYW1fNCA9IHVWYXIxOwogICooY2hhciAqKShwYXJhbV80ICsgMSkgPSAoY2hhcilwYXJhbV8zWzFdOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzQgKyA1KSA9ICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzMgKyA1KTsKICAqKHVuZGVmaW5lZDIgKikoKGludClwYXJhbV80ICsgNikgPSAqKHVuZGVmaW5lZDIgKikoKGludClwYXJhbV8zICsgNik7CiAgcGFyYW1fNFsyXSA9IHBhcmFtXzNbMl07CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc3da700  (thumb)
+
+undefined4 FUN_0c3da700(undefined4 param_1,undefined4 param_2,uint *param_3,uint *param_4)
+
+{
+  uint uVar1;
+  
+  uVar1 = *param_3;
+  if (uVar1 != 0) {
+    uVar1 = uVar1 | (bRam200d6ce8 & 0xf) << 0x13;
+  }
+  *param_4 = uVar1;
+  *(char *)(param_4 + 1) = (char)param_3[1];
+  *(undefined1 *)((int)param_4 + 5) = *(undefined1 *)((int)param_3 + 5);
+  *(undefined2 *)((int)param_4 + 6) = *(undefined2 *)((int)param_3 + 6);
+  param_4[2] = param_3[2];
+  return 0;
+}
+
+

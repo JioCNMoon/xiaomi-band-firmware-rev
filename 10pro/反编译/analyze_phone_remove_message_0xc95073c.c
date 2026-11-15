@@ -1,1 +1,19 @@
-Ly8gYW5hbHl6ZV9waG9uZV9yZW1vdmVfbWVzc2FnZSBAIDB4Yzk1MDczYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYW5hbHl6ZV9waG9uZV9yZW1vdmVfbWVzc2FnZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjOTZmZGQwKHBhcmFtXzIpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGNhMDA0MzAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI2MCkpOwogICAgKihjaGFyICopKHBhcmFtXzEgKyAweDJjNSkgPSAoY2hhcilpVmFyMTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjYTAwYWEwKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNjApKTsKICAqKGNoYXIgKikocGFyYW1fMSArIDB4MmM1KSA9IChjaGFyKWlWYXIxOwogIHJldHVybjsKfQoKCg==
+// analyze_phone_remove_message @ 0xc95073c  (FUN_0c3a2658)
+
+void analyze_phone_remove_message(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c96fdd0(param_2);
+  if (iVar1 != 0) {
+    func_0x0ca00430(*(undefined4 *)(param_1 + 0x260));
+    *(char *)(param_1 + 0x2c5) = (char)iVar1;
+    return;
+  }
+  func_0x0ca00aa0(*(undefined4 *)(param_1 + 0x260));
+  *(char *)(param_1 + 0x2c5) = (char)iVar1;
+  return;
+}
+
+

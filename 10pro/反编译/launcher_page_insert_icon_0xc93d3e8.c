@@ -1,1 +1,11 @@
-Ly8gbGF1bmNoZXJfcGFnZV9pbnNlcnRfaWNvbiBAIDB4YzkzZDNlOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBsYXVuY2hlcl9wYWdlX2luc2VydF9pY29uKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjZGI1ZDE0OwogIEZVTl91bnJlc29sdmVkKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// launcher_page_insert_icon @ 0xc93d3e8  (FUN_0c3a2658)
+
+undefined4 * launcher_page_insert_icon(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cdb5d14;
+  FUN_unresolved();
+  return param_1;
+}
+
+

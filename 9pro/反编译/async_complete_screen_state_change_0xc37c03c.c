@@ -1,1 +1,9 @@
-Ly8gYXN5bmNfY29tcGxldGVfc2NyZWVuX3N0YXRlX2NoYW5nZSBAIDB4YzM3YzAzYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBhc3luY19jb21wbGV0ZV9zY3JlZW5fc3RhdGVfY2hhbmdlKHZvaWQpCgp7CiAgcmV0dXJuIDB4M2Q7Cn0KCgo=
+// async_complete_screen_state_change @ 0xc37c03c  (thumb)
+
+undefined4 async_complete_screen_state_change(void)
+
+{
+  return 0x3d;
+}
+
+

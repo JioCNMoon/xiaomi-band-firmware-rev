@@ -1,1 +1,28 @@
-Ly8gZ3B1X21lbW9yeV9zZXR1cCBAIDB4YzQ2NjQ1YyAgKHRodW1iKQoKdm9pZCBncHVfbWVtb3J5X3NldHVwKGludCBwYXJhbV8xLGZsb2F0ICpwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICBmbG9hdCBmVmFyMjsKICBmbG9hdCBmVmFyMzsKICAKICBpVmFyMSA9IHBhcmFtXzMgKiAweDI4ICsgcGFyYW1fMTsKICBmVmFyMyA9IHBhcmFtXzJbcGFyYW1fM107CiAgaWYgKChpbnQpKCh1aW50KShmVmFyMyA8ICooZmxvYXQgKikoaVZhcjEgKyAweDM0YykpIDw8IDB4MWYpIDwgMCkgewogICAgKihmbG9hdCAqKShpVmFyMSArIDB4MzRjKSA9IGZWYXIzOwogICAgZlZhcjIgPSAoZmxvYXQpZnVuY18weDBjNDAxZWQ4KHBhcmFtXzJbMV0gKiBwYXJhbV8yWzFdICsgKnBhcmFtXzIgKiAqcGFyYW1fMiArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFyYW1fMlsyXSAqIHBhcmFtXzJbMl0pOwogICAgKihmbG9hdCAqKShpVmFyMSArIDB4MzU0KSA9IGZWYXIzIC8gZlZhcjI7CiAgfQogIGlWYXIxID0gcGFyYW1fMyAqIDB4MjggKyBwYXJhbV8xOwogIGZWYXIyID0gcGFyYW1fMltwYXJhbV8zXTsKICBmVmFyMyA9ICooZmxvYXQgKikoaVZhcjEgKyAweDM0OCk7CiAgaWYgKGZWYXIyICE9IGZWYXIzICYmIGZWYXIyIDwgZlZhcjMgPT0gKE5BTihmVmFyMikgfHwgTkFOKGZWYXIzKSkpIHsKICAgICooZmxvYXQgKikoaVZhcjEgKyAweDM0OCkgPSBmVmFyMjsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MzUwKSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8zICogMHgxNCArIHBhcmFtXzEgKyAweDE4MCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// gpu_memory_setup @ 0xc46645c  (thumb)
+
+void gpu_memory_setup(int param_1,float *param_2,int param_3)
+
+{
+  int iVar1;
+  float fVar2;
+  float fVar3;
+  
+  iVar1 = param_3 * 0x28 + param_1;
+  fVar3 = param_2[param_3];
+  if ((int)((uint)(fVar3 < *(float *)(iVar1 + 0x34c)) << 0x1f) < 0) {
+    *(float *)(iVar1 + 0x34c) = fVar3;
+    fVar2 = (float)func_0x0c401ed8(param_2[1] * param_2[1] + *param_2 * *param_2 +
+                                   param_2[2] * param_2[2]);
+    *(float *)(iVar1 + 0x354) = fVar3 / fVar2;
+  }
+  iVar1 = param_3 * 0x28 + param_1;
+  fVar2 = param_2[param_3];
+  fVar3 = *(float *)(iVar1 + 0x348);
+  if (fVar2 != fVar3 && fVar2 < fVar3 == (NAN(fVar2) || NAN(fVar3))) {
+    *(float *)(iVar1 + 0x348) = fVar2;
+    *(undefined4 *)(iVar1 + 0x350) = *(undefined4 *)(param_3 * 0x14 + param_1 + 0x180);
+  }
+  return;
+}
+
+

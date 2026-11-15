@@ -1,1 +1,10 @@
-Ly8gX0NhcmQgQCAweGM3ZDMzNDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIF9DYXJkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGM3YTI4OTgocGFyYW1fMSwweDJjZGE0MzVjKTsKICByZXR1cm47Cn0KCgo=
+// _Card @ 0xc7d3348  (FUN_0c3a2658)
+
+void _Card(undefined4 param_1)
+
+{
+  FUN_0c7a2898(param_1,0x2cda435c);
+  return;
+}
+
+

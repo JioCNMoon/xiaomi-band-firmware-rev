@@ -1,1 +1,14 @@
-Ly8gX3ZtSWQgQCAweGMyZWIwOWMgICh0aHVtYikKCnVuZGVmaW5lZDQgX3ZtSWQodm9pZCkKCnsKICBpbnQgaW5fcjM7CiAgdW5kZWZpbmVkMSB1bmFmZl9yNDsKICAKICAqKHVuZGVmaW5lZDEgKikoaW5fcjMgKyAzKSA9IHVuYWZmX3I0OwogIGZ1bmNfMHgwYzNiNDY2Yyg3LDApOwogIHJldHVybiAxOwp9CgoK
+// _vmId @ 0xc2eb09c  (thumb)
+
+undefined4 _vmId(void)
+
+{
+  int in_r3;
+  undefined1 unaff_r4;
+  
+  *(undefined1 *)(in_r3 + 3) = unaff_r4;
+  func_0x0c3b466c(7,0);
+  return 1;
+}
+
+

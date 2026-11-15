@@ -1,1 +1,38 @@
-Ly8gcGFyc2Vfd2F0Y2hmYWNlX29yZGVyX2pzb24gQCAweGM0MWU4MzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBhcnNlX3dhdGNoZmFjZV9vcmRlcl9qc29uKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiOGYxN2MsMHgyY2I4ZTg4NCwweDJjZDFjZjAwKTsKICBpVmFyMSA9IGlSYW0yMDEwZTc3NDsKICBpZiAoaVJhbTIwMTBlNzc0ID09IDApIHsKICAgIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiOTBhMTAsMHgyY2I4ZTg4NCwweDJjZDFjZjAwKTsKICB9CiAgZWxzZSB7CiAgICBzd2l0Y2godVJhbTIwMTBlNzY4KSB7CiAgICBjYXNlIDE6CiAgICAgIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiOTFiOTAsMHgyY2I4ZTg4NCwweDJjZDFjZjAwKTsKICAgICAgdXBkYXRlX2x2X3Jvb3RfcG9zKGlWYXIxKTsKICAgICAgcmV0dXJuOwogICAgY2FzZSAyOgogICAgICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYjkxYmI0LDB4MmNiOGU4ODQsMHgyY2QxY2YwMCk7CiAgICAgIGZ1bmNfMHgwYzQxZGVkNCgpOwogICAgICByZXR1cm47CiAgICBjYXNlIDM6CiAgICAgIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiOTFiZGMsMHgyY2I4ZTg4NCwweDJjZDFjZjAwKTsKICAgICAgZ2VuZXJhdGVfYWxsX2RhdGFfc2xvdHMoKTsKICAgICAgcmV0dXJuOwogICAgY2FzZSA0OgogICAgICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYjkxYzA4LDB4MmNiOGU4ODQsMHgyY2QxY2YwMCk7CiAgICAgIGZ1bmNfMHgwYzQxZTFlMCgpOwogICAgICBicmVhazsKICAgIGRlZmF1bHQ6CiAgICAgIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiOGZmYTQsMHgyY2I4ZTg4NCwweDJjZDFjZjAwLHVSYW0yMDEwZTc2OCk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// parse_watchface_order_json @ 0xc41e838  (FUN_0c3a2658)
+
+void parse_watchface_order_json(void)
+
+{
+  int iVar1;
+  
+  func_0x0c130d20(4,0x2cb8f17c,0x2cb8e884,0x2cd1cf00);
+  iVar1 = iRam2010e774;
+  if (iRam2010e774 == 0) {
+    func_0x0c130d20(3,0x2cb90a10,0x2cb8e884,0x2cd1cf00);
+  }
+  else {
+    switch(uRam2010e768) {
+    case 1:
+      func_0x0c130d20(4,0x2cb91b90,0x2cb8e884,0x2cd1cf00);
+      update_lv_root_pos(iVar1);
+      return;
+    case 2:
+      func_0x0c130d20(4,0x2cb91bb4,0x2cb8e884,0x2cd1cf00);
+      func_0x0c41ded4();
+      return;
+    case 3:
+      func_0x0c130d20(4,0x2cb91bdc,0x2cb8e884,0x2cd1cf00);
+      generate_all_data_slots();
+      return;
+    case 4:
+      func_0x0c130d20(4,0x2cb91c08,0x2cb8e884,0x2cd1cf00);
+      func_0x0c41e1e0();
+      break;
+    default:
+      func_0x0c130d20(4,0x2cb8ffa4,0x2cb8e884,0x2cd1cf00,uRam2010e768);
+    }
+  }
+  return;
+}
+
+

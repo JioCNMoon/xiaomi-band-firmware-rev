@@ -1,1 +1,19 @@
-Ly8gbWl3ZWFyX2JlYWNvbl9rZXkgQCAweGM0YjI2YTAgICh0aHVtYikKCnZvaWQgbWl3ZWFyX2JlYWNvbl9rZXkodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIGludCBpU3RhY2tfYzsKICB1bmRlZmluZWQ0IHVTdGFja184OwogIAogIGlTdGFja19jID0gMDsKICB1U3RhY2tfOCA9IHBhcmFtXzM7CiAgZnVuY18weDBjMDY0YTE2KDB4MjAwZWIxYzgsJmlTdGFja19jLHBhcmFtXzMsMCxwYXJhbV8xKTsKICBpZiAoKGlTdGFja19jIDwgMSkgJiYgKGlWYXIxID0gZnVuY18weDBjMDNjYzk0KDB4MjAwZWIxYzgpLCBpVmFyMSA8IDApKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoMiwweDJjN2FkYTgzLGlWYXIxLGlTdGFja19jKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// miwear_beacon_key @ 0xc4b26a0  (thumb)
+
+void miwear_beacon_key(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int iStack_c;
+  undefined4 uStack_8;
+  
+  iStack_c = 0;
+  uStack_8 = param_3;
+  func_0x0c064a16(0x200eb1c8,&iStack_c,param_3,0,param_1);
+  if ((iStack_c < 1) && (iVar1 = func_0x0c03cc94(0x200eb1c8), iVar1 < 0)) {
+    func_0x0c06b0e8(2,0x2c7ada83,iVar1,iStack_c);
+  }
+  return;
+}
+
+

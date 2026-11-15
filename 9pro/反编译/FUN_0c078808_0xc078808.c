@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMDc4ODA4ICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzA3ODgwOChjaGFyICpwYXJhbV8xLGNoYXIgKnBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgY2hhciBjVmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgaW50ICpwaVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICBpbnQgaVZhcjU7CiAgdW5kZWZpbmVkOCB1VmFyNjsKICBjaGFyICphcGNTdGFja18yYyBbMl07CiAgCiAgaWYgKChwYXJhbV8xICE9IHBhcmFtXzIpICYmCiAgICAgKChjVmFyMSA9ICpwYXJhbV8xLCBjVmFyMSAhPSAnLScgfHwgKHBhcmFtXzEgPSBwYXJhbV8xICsgMSwgcGFyYW1fMiAhPSBwYXJhbV8xKSkpKSB7CiAgICBwdVZhcjIgPSAodW5kZWZpbmVkNCAqKW5mY19hcHBfYnJpZGdlX3NlbV90aW1lZHdhaXQoKTsKICAgIHVWYXI0ID0gKnB1VmFyMjsKICAgIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopbmZjX2FwcF9icmlkZ2Vfc2VtX3RpbWVkd2FpdCgpOwogICAgKnB1VmFyMiA9IDA7CiAgICB1VmFyNiA9IEZVTl8wYzA2NWJkMChwYXJhbV8xLGFwY1N0YWNrXzJjLHBhcmFtXzQpOwogICAgcGlWYXIzID0gKGludCAqKW5mY19hcHBfYnJpZGdlX3NlbV90aW1lZHdhaXQoKTsKICAgIGlWYXI1ID0gKnBpVmFyMzsKICAgIGlmIChpVmFyNSA9PSAwKSB7CiAgICAgIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopbmZjX2FwcF9icmlkZ2Vfc2VtX3RpbWVkd2FpdCgpOwogICAgICAqcHVWYXIyID0gdVZhcjQ7CiAgICB9CiAgICBpZiAoYXBjU3RhY2tfMmNbMF0gPT0gcGFyYW1fMikgewogICAgICBpZiAoaVZhcjUgPT0gMHgyMikgewogICAgICAgICpwYXJhbV8zID0gNDsKICAgICAgICByZXR1cm4gMHhmZmZmZmZmZmZmZmZmZmZmOwogICAgICB9CiAgICAgIGlmIChjVmFyMSAhPSAnLScpIHsKICAgICAgICByZXR1cm4gdVZhcjY7CiAgICAgIH0KICAgICAgcmV0dXJuIENPTkNBVDQ0KC0oaW50KSgodWxvbmdsb25nKXVWYXI2ID4+IDB4MjApIC0gKHVpbnQpKChpbnQpdVZhcjYgIT0gMCksLShpbnQpdVZhcjYpOwogICAgfQogIH0KICAqcGFyYW1fMyA9IDQ7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc078808  (thumb)
+
+undefined8 FUN_0c078808(char *param_1,char *param_2,undefined4 *param_3,undefined4 param_4)
+
+{
+  char cVar1;
+  undefined4 *puVar2;
+  int *piVar3;
+  undefined4 uVar4;
+  int iVar5;
+  undefined8 uVar6;
+  char *apcStack_2c [2];
+  
+  if ((param_1 != param_2) &&
+     ((cVar1 = *param_1, cVar1 != '-' || (param_1 = param_1 + 1, param_2 != param_1)))) {
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    uVar4 = *puVar2;
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    *puVar2 = 0;
+    uVar6 = FUN_0c065bd0(param_1,apcStack_2c,param_4);
+    piVar3 = (int *)nfc_app_bridge_sem_timedwait();
+    iVar5 = *piVar3;
+    if (iVar5 == 0) {
+      puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+      *puVar2 = uVar4;
+    }
+    if (apcStack_2c[0] == param_2) {
+      if (iVar5 == 0x22) {
+        *param_3 = 4;
+        return 0xffffffffffffffff;
+      }
+      if (cVar1 != '-') {
+        return uVar6;
+      }
+      return CONCAT44(-(int)((ulonglong)uVar6 >> 0x20) - (uint)((int)uVar6 != 0),-(int)uVar6);
+    }
+  }
+  *param_3 = 4;
+  return 0;
+}
+
+

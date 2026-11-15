@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjM2IzMDRlICAodGh1bWIpCgp1aW50IEZVTl8wYzNiMzA0ZShpbnQgcGFyYW1fMSkKCnsKICBieXRlIGJWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgdVZhcjIgPSBmdW5jXzB4MGMxYzQyN2MoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSwwLDB4NTUpOwogIGJWYXIxID0gZnVuY18weDBjMWM0MjdjKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCksMCwweDU2KTsKICByZXR1cm4gdVZhcjIgJiAweGZmZmZmZiB8ICh1aW50KWJWYXIxIDw8IDB4MTg7Cn0KCgo=
+//  @ 0xc3b304e  (thumb)
+
+uint FUN_0c3b304e(int param_1)
+
+{
+  byte bVar1;
+  uint uVar2;
+  
+  uVar2 = func_0x0c1c427c(*(undefined4 *)(param_1 + 8),0,0x55);
+  bVar1 = func_0x0c1c427c(*(undefined4 *)(param_1 + 8),0,0x56);
+  return uVar2 & 0xffffff | (uint)bVar1 << 0x18;
+}
+
+

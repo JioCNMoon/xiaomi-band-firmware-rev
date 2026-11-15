@@ -1,1 +1,10 @@
-Ly8gZXh0ZW5kZWRfbG1wX2ZlYXR1cmVzIEAgMHhjMTNkMDI0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBleHRlbmRlZF9sbXBfZmVhdHVyZXModm9pZCkKCnsKICBmdW5jXzB4MGMxM2NlNDAoKTsKICByZXR1cm47Cn0KCgo=
+// extended_lmp_features @ 0xc13d024  (FUN_0c3a2658)
+
+void extended_lmp_features(void)
+
+{
+  func_0x0c13ce40();
+  return;
+}
+
+

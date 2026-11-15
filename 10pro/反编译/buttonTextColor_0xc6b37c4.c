@@ -1,1 +1,26 @@
-Ly8gYnV0dG9uVGV4dENvbG9yIEAgMHhjNmIzN2M0ICAoRlVOXzBjM2EyNjU4KQoKaW50IGJ1dHRvblRleHRDb2xvcih2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzM2ZjA1NCgweDEzNCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGJ1dHRvbkNvbG9yKCk7CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDEwMCkgPSAwOwogICAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxMDQpID0gMDsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MTA4KSA9IDA7CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDEwYykgPSAwOwogICAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxMTApID0gMDsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MTE4KSA9IDA7CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDExYykgPSAwOwogICAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxMjApID0gMDsKICAgICoodW5kZWZpbmVkMiAqKShpVmFyMSArIDB4MTE0KSA9IDA7CiAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyAweDExNikgPSAwOwogICAgKih1bmRlZmluZWQyICopKGlWYXIxICsgMHhkYykgPSAweGI0MDA7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// buttonTextColor @ 0xc6b37c4  (FUN_0c3a2658)
+
+int buttonTextColor(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c36f054(0x134);
+  if (iVar1 != 0) {
+    buttonColor();
+    *(undefined4 *)(iVar1 + 0x100) = 0;
+    *(undefined4 *)(iVar1 + 0x104) = 0;
+    *(undefined4 *)(iVar1 + 0x108) = 0;
+    *(undefined4 *)(iVar1 + 0x10c) = 0;
+    *(undefined4 *)(iVar1 + 0x110) = 0;
+    *(undefined4 *)(iVar1 + 0x118) = 0;
+    *(undefined4 *)(iVar1 + 0x11c) = 0;
+    *(undefined4 *)(iVar1 + 0x120) = 0;
+    *(undefined2 *)(iVar1 + 0x114) = 0;
+    *(undefined1 *)(iVar1 + 0x116) = 0;
+    *(undefined2 *)(iVar1 + 0xdc) = 0xb400;
+  }
+  return iVar1;
+}
+
+

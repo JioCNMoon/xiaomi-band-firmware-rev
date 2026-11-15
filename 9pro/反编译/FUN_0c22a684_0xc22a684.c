@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMjJhNjg0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMjJhNjg0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgdWludCB1bmFmZl9yNTsKICAKICAqKHNob3J0ICopKHBhcmFtXzMgKyAweGMpID0gKHNob3J0KXVuYWZmX3I1OwogIGRvIHsKICB9IHdoaWxlICgodW5hZmZfcjUgPj4gMHhmICYgMSkgIT0gMCAmJiB1bmFmZl9yNSA+PiAweDEwICE9IDApOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc22a684  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c22a684(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  uint unaff_r5;
+  
+  *(short *)(param_3 + 0xc) = (short)unaff_r5;
+  do {
+  } while ((unaff_r5 >> 0xf & 1) != 0 && unaff_r5 >> 0x10 != 0);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

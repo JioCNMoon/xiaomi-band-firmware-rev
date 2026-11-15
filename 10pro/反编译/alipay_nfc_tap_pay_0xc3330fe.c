@@ -1,1 +1,22 @@
-Ly8gYWxpcGF5X25mY190YXBfcGF5IEAgMHhjMzMzMGZlICAoRlVOXzBjM2EyNjU4KQoKdWludCBhbGlwYXlfbmZjX3RhcF9wYXkodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDEgYXVTdGFja18xMCBbNF07CiAgdWludCB1U3RhY2tfYzsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzMyNDYyMChhdVN0YWNrXzEwICsgcGFyYW1fMik7CiAgaWYgKGlWYXIxID09IDQpIHsKICAgIHVWYXIyID0gdVN0YWNrX2MgPDwgMHgxOCB8ICh1U3RhY2tfYyA+PiA4ICYgMHhmZikgPDwgMHgxMCB8ICh1U3RhY2tfYyA+PiAweDEwICYgMHhmZikgPDwgOCB8CiAgICAgICAgICAgIHVTdGFja19jID4+IDB4MTg7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAweGZmZmZmZmZmOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// alipay_nfc_tap_pay @ 0xc3330fe  (FUN_0c3a2658)
+
+uint alipay_nfc_tap_pay(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined1 auStack_10 [4];
+  uint uStack_c;
+  
+  iVar1 = func_0x0c324620(auStack_10 + param_2);
+  if (iVar1 == 4) {
+    uVar2 = uStack_c << 0x18 | (uStack_c >> 8 & 0xff) << 0x10 | (uStack_c >> 0x10 & 0xff) << 8 |
+            uStack_c >> 0x18;
+  }
+  else {
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}
+
+

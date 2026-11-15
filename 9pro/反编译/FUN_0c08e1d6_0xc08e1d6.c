@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMDhlMWQ2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA4ZTFkNih2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fcjM7CiAgCiAgdVJhbTIwMDk4MWEwID0gaW5fcjM7CiAgZnVuY18weDBjMDZiNTZlKDB4MjAwOTgxODgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc08e1d6  (thumb)
+
+void FUN_0c08e1d6(void)
+
+{
+  undefined4 in_r3;
+  
+  uRam200981a0 = in_r3;
+  func_0x0c06b56e(0x20098188);
+  return;
+}
+
+

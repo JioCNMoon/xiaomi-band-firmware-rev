@@ -1,1 +1,18 @@
-Ly8gY3JlYXRlX2NvbXBhc3NfdmlldyBAIDB4YzEwOGYwZSAgKHRodW1iKQoKdm9pZCBjcmVhdGVfY29tcGFzc192aWV3KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCBpVmFyMzsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKUZVTl8wYzBmZmJiMCgpOwogIHVWYXIyID0gZnVuY18weDBjMGY4OTBjKCpwdVZhcjEsKihpbnQgKikocGFyYW1fMSArIDB4YykgKyAtMHgxMCk7CiAgaVZhcjMgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKSArIC0weDEwOwogICooaW50ICopKHBhcmFtXzEgKyAweGMpID0gaVZhcjM7CiAgZGV0YWlsc19yZWZyZXNoKHBhcmFtXzEsdVZhcjIscGFyYW1fMyxpVmFyMyxwYXJhbV80KTsKICByZXR1cm47Cn0KCgo=
+// create_compass_view @ 0xc108f0e  (thumb)
+
+void create_compass_view(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  int iVar3;
+  
+  puVar1 = (undefined4 *)FUN_0c0ffbb0();
+  uVar2 = func_0x0c0f890c(*puVar1,*(int *)(param_1 + 0xc) + -0x10);
+  iVar3 = *(int *)(param_1 + 0xc) + -0x10;
+  *(int *)(param_1 + 0xc) = iVar3;
+  details_refresh(param_1,uVar2,param_3,iVar3,param_4);
+  return;
+}
+
+

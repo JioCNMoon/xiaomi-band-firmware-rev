@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTE2OTQyICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzExNjk0Mih2b2lkKQoKewogIHVuZGVmaW5lZDEgaW5fcjM7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzE0IFs4XTsKICB1bmRlZmluZWQxIHVTdGFja19jOwogIAogIHVTdGFja19jID0gaW5fcjM7CiAgbWVkaWFfY29udHJvbF9wcm9jZXNzX2NlbnRlcl93aWRnZXQoYXVTdGFja18xNCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc116942  (thumb)
+
+undefined4 FUN_0c116942(void)
+
+{
+  undefined1 in_r3;
+  undefined1 auStack_14 [8];
+  undefined1 uStack_c;
+  
+  uStack_c = in_r3;
+  media_control_process_center_widget(auStack_14);
+  return 1;
+}
+
+

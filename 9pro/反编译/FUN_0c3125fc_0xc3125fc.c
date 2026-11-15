@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMzEyNWZjICAodGh1bWIpCgppbnQgRlVOXzBjMzEyNWZjKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgKmluX3IzOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQxIGluX3N0YWNrXzAwMDAwMjFhOwogIAogIGlWYXIyID0gKmluX3IzOwogIGlWYXIzID0gaVJhbTAwMDAwMDA5OwogIHdoaWxlICgoaVZhcjMgIT0gMCAmJgogICAgICAgICAoaVZhcjEgPSBmdW5jXzB4MGMwNjY3NGUoaVZhcjMgKyBpVmFyMiwmc3RhY2sweDAwMDAwMjE4LGluX3N0YWNrXzAwMDAwMjFhKSwgaVZhcjEgIT0gMCkpKSB7CiAgICBpVmFyMyA9ICooaW50ICopKGlWYXIzICsgLTgpOwogIH0KICByZXR1cm4gaVZhcjM7Cn0KCgo=
+//  @ 0xc3125fc  (thumb)
+
+int FUN_0c3125fc(void)
+
+{
+  int iVar1;
+  int iVar2;
+  int *in_r3;
+  int iVar3;
+  undefined1 in_stack_0000021a;
+  
+  iVar2 = *in_r3;
+  iVar3 = iRam00000009;
+  while ((iVar3 != 0 &&
+         (iVar1 = func_0x0c06674e(iVar3 + iVar2,&stack0x00000218,in_stack_0000021a), iVar1 != 0))) {
+    iVar3 = *(int *)(iVar3 + -8);
+  }
+  return iVar3;
+}
+
+

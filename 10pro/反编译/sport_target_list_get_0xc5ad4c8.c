@@ -1,1 +1,13 @@
-Ly8gc3BvcnRfdGFyZ2V0X2xpc3RfZ2V0IEAgMHhjNWFkNGM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcG9ydF90YXJnZXRfbGlzdF9nZXQodm9pZCkKCnsKICBpZiAoaVJhbTIwMTFmZjA4ICE9IDApIHsKICAgIGZ1bmNfMHgwYzRjOGMwOCgpOwogICAgaVJhbTIwMTFmZjA4ID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// sport_target_list_get @ 0xc5ad4c8  (FUN_0c3a2658)
+
+void sport_target_list_get(void)
+
+{
+  if (iRam2011ff08 != 0) {
+    func_0x0c4c8c08();
+    iRam2011ff08 = 0;
+  }
+  return;
+}
+
+

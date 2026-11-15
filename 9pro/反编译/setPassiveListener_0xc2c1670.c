@@ -1,1 +1,16 @@
-Ly8gc2V0UGFzc2l2ZUxpc3RlbmVyIEAgMHhjMmMxNjcwICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgc2V0UGFzc2l2ZUxpc3RlbmVyKHZvaWQpCgp7CiAgdW5kZWZpbmVkMiBpbl9yMzsKICBpbnQgdW5hZmZfcjU7CiAgCiAgKih1bmRlZmluZWQyICopKHVuYWZmX3I1ICsgMHgzOCkgPSBpbl9yMzsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// setPassiveListener @ 0xc2c1670  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void setPassiveListener(void)
+
+{
+  undefined2 in_r3;
+  int unaff_r5;
+  
+  *(undefined2 *)(unaff_r5 + 0x38) = in_r3;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

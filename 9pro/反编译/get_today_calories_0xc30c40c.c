@@ -1,1 +1,20 @@
-Ly8gZ2V0X3RvZGF5X2NhbG9yaWVzIEAgMHhjMzBjNDBjICAodGh1bWIpCgp2b2lkIGdldF90b2RheV9jYWxvcmllcyh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjQ7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMxNGFiYzIoKnBhcmFtXzEpOwogICp1bmFmZl9yNCA9IHVWYXIxOwogIHVWYXIxID0gZnVuY18weDBjMTRhYmMyKHVuYWZmX3I0WzFdKTsKICB1bmFmZl9yNFsxXSA9IHVWYXIxOwogIHVWYXIxID0gZnVuY18weDBjMTRhYmMyKHVuYWZmX3I0WzJdKTsKICB1bmFmZl9yNFsyXSA9IHVWYXIxOwogIHVWYXIxID0gZnVuY18weDBjMTRhYmMyKHVuYWZmX3I0WzNdKTsKICB1bmFmZl9yNFszXSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// get_today_calories @ 0xc30c40c  (thumb)
+
+void get_today_calories(undefined4 *param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 *unaff_r4;
+  
+  uVar1 = func_0x0c14abc2(*param_1);
+  *unaff_r4 = uVar1;
+  uVar1 = func_0x0c14abc2(unaff_r4[1]);
+  unaff_r4[1] = uVar1;
+  uVar1 = func_0x0c14abc2(unaff_r4[2]);
+  unaff_r4[2] = uVar1;
+  uVar1 = func_0x0c14abc2(unaff_r4[3]);
+  unaff_r4[3] = uVar1;
+  return;
+}
+
+

@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMzVmNGVhICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1ZjRlYShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMTsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxXzAwOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIGludCAqcGlWYXI0OwogIHVuZGVmaW5lZDQgdVZhcjU7CiAgdWludCB1VmFyNjsKICB1bmRlZmluZWQ4IHVWYXI3OwogIAogIGlmICgoKChwYXJhbV8xICE9IDApICYmIChwYXJhbV8yICE9IDApKSAmJiAoKihpbnQgKiopKHBhcmFtXzIgKyA4KSAhPSAoaW50ICopMHgwKSkgJiYKICAgICAocHVWYXIzID0gKHVuZGVmaW5lZDQgKikqKihpbnQgKiopKHBhcmFtXzIgKyA4KSwgcHVWYXIzICE9ICh1bmRlZmluZWQ0ICopMHgwKSkgewogICAgcGlWYXI0ID0gKGludCAqKXB1VmFyM1syXTsKICAgIHVWYXI2ID0gcHVWYXIzWzNdOwogICAgaWYgKHVWYXI2ICE9IDMgfHwgcGlWYXI0ICE9IChpbnQgKikweDApIHsKICAgICAgdVZhcjUgPSAqcHVWYXIzOwogICAgICBpZiAoMHhmZmZmZmZmNCA8IHVWYXI2KSB7CiAgICAgICAgKnBpVmFyNCA9ICpwaVZhcjQgKyAxOwogICAgICB9CiAgICAgIHVWYXI3ID0gZnVuY18weDBjMTVlNDZjKHVWYXI1LHBhcmFtXzIscGlWYXI0LHVWYXI2LDAsMywwLDApOwogICAgICBpVmFyMSA9IChpbnQpKCh1bG9uZ2xvbmcpdVZhcjcgPj4gMHgyMCk7CiAgICAgIEZVTl8wYzM1YmFmOCh1VmFyNSxpVmFyMSxwaVZhcjQsdVZhcjYpOwogICAgICB1VmFyMiA9IGV4dHJhb3V0X3IxOwogICAgICBpZiAoaVZhcjEgPT0gNikgewogICAgICAgIEZVTl8wYzM1ZjBkNCh1VmFyNSk7CiAgICAgICAgdVZhcjIgPSBleHRyYW91dF9yMV8wMDsKICAgICAgfQogICAgICBGVU5fMGMzNWJhZjgodVZhcjUsdVZhcjIsKGludCl1VmFyNyxpVmFyMSk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc35f4ea  (thumb)
+
+void FUN_0c35f4ea(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 extraout_r1;
+  undefined4 extraout_r1_00;
+  undefined4 uVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  undefined4 uVar5;
+  uint uVar6;
+  undefined8 uVar7;
+  
+  if ((((param_1 != 0) && (param_2 != 0)) && (*(int **)(param_2 + 8) != (int *)0x0)) &&
+     (puVar3 = (undefined4 *)**(int **)(param_2 + 8), puVar3 != (undefined4 *)0x0)) {
+    piVar4 = (int *)puVar3[2];
+    uVar6 = puVar3[3];
+    if (uVar6 != 3 || piVar4 != (int *)0x0) {
+      uVar5 = *puVar3;
+      if (0xfffffff4 < uVar6) {
+        *piVar4 = *piVar4 + 1;
+      }
+      uVar7 = func_0x0c15e46c(uVar5,param_2,piVar4,uVar6,0,3,0,0);
+      iVar1 = (int)((ulonglong)uVar7 >> 0x20);
+      FUN_0c35baf8(uVar5,iVar1,piVar4,uVar6);
+      uVar2 = extraout_r1;
+      if (iVar1 == 6) {
+        FUN_0c35f0d4(uVar5);
+        uVar2 = extraout_r1_00;
+      }
+      FUN_0c35baf8(uVar5,uVar2,(int)uVar7,iVar1);
+    }
+  }
+  return;
+}
+
+

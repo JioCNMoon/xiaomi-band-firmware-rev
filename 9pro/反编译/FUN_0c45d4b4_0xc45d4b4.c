@@ -1,1 +1,52 @@
-Ly8gIEAgMHhjNDVkNGI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ1ZDRiNCh1bmRlZmluZWQxICpwYXJhbV8xLHVuZGVmaW5lZDEgKnBhcmFtXzIsdWludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgdW5kZWZpbmVkMSAqcHVWYXI0OwogIHVuZGVmaW5lZDEgKnB1VmFyNTsKICAKICB1VmFyMiA9IHBhcmFtXzMgJiAzOwogIHB1VmFyNCA9IHBhcmFtXzE7CiAgd2hpbGUgKHVWYXIyICE9IDApIHsKICAgIGlmICh1VmFyMiA9PSAyKSB7CiAgICAgIHVWYXIyID0gKGludClwdVZhcjQgLSAoaW50KXBhcmFtXzEgJiAxOwogICAgICBpZiAoKGludClwdVZhcjQgLSAoaW50KXBhcmFtXzEgPCAwKSB7CiAgICAgICAgdVZhcjIgPSAtdVZhcjI7CiAgICAgIH0KICAgICAgcHVWYXI0W3VWYXIyXSA9IHBhcmFtXzJbMV07CiAgICAgIHB1VmFyMSA9IHBhcmFtXzIgKyAyOwogICAgICBwdVZhcjUgPSBwdVZhcjQgKyB1VmFyMiArIDI7CiAgICAgIHB1VmFyNFt1VmFyMiArIDFdID0gKnBhcmFtXzI7CiAgICB9CiAgICBlbHNlIGlmICh1VmFyMiA9PSAzKSB7CiAgICAgIHVWYXIzID0gKGludClwdVZhcjQgLSAoaW50KXBhcmFtXzE7CiAgICAgIHVWYXIyID0gdVZhcjMgJiAzOwogICAgICBpZiAoKGludCl1VmFyMyA8IDEpIHsKICAgICAgICB1VmFyMiA9IC0oLXVWYXIzICYgMyk7CiAgICAgIH0KICAgICAgdVZhcjIgPSAtdVZhcjIgJiAzOwogICAgICBwdVZhcjRbdVZhcjJdID0gcGFyYW1fMlszXTsKICAgICAgcHVWYXI1ID0gcHVWYXI0ICsgdVZhcjIgKyA0OwogICAgICBwdVZhcjRbdVZhcjIgKyAxXSA9IHBhcmFtXzJbMl07CiAgICAgIHB1VmFyNFt1VmFyMiArIDJdID0gcGFyYW1fMlsxXTsKICAgICAgcHVWYXIxID0gcGFyYW1fMiArIDQ7CiAgICAgIHB1VmFyNFt1VmFyMiArIDNdID0gKnBhcmFtXzI7CiAgICB9CiAgICBlbHNlIHsKICAgICAgcHVWYXIxID0gcGFyYW1fMiArIDE7CiAgICAgIHB1VmFyNSA9IHB1VmFyNCArIDE7CiAgICAgICpwdVZhcjQgPSAqcGFyYW1fMjsKICAgIH0KICAgIHBhcmFtXzMgPSBwYXJhbV8zID4+IDI7CiAgICBwYXJhbV8yID0gcHVWYXIxOwogICAgcHVWYXI0ID0gcHVWYXI1OwogICAgdVZhcjIgPSBwYXJhbV8zICYgMzsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc45d4b4  (thumb)
+
+void FUN_0c45d4b4(undefined1 *param_1,undefined1 *param_2,uint param_3)
+
+{
+  undefined1 *puVar1;
+  uint uVar2;
+  uint uVar3;
+  undefined1 *puVar4;
+  undefined1 *puVar5;
+  
+  uVar2 = param_3 & 3;
+  puVar4 = param_1;
+  while (uVar2 != 0) {
+    if (uVar2 == 2) {
+      uVar2 = (int)puVar4 - (int)param_1 & 1;
+      if ((int)puVar4 - (int)param_1 < 0) {
+        uVar2 = -uVar2;
+      }
+      puVar4[uVar2] = param_2[1];
+      puVar1 = param_2 + 2;
+      puVar5 = puVar4 + uVar2 + 2;
+      puVar4[uVar2 + 1] = *param_2;
+    }
+    else if (uVar2 == 3) {
+      uVar3 = (int)puVar4 - (int)param_1;
+      uVar2 = uVar3 & 3;
+      if ((int)uVar3 < 1) {
+        uVar2 = -(-uVar3 & 3);
+      }
+      uVar2 = -uVar2 & 3;
+      puVar4[uVar2] = param_2[3];
+      puVar5 = puVar4 + uVar2 + 4;
+      puVar4[uVar2 + 1] = param_2[2];
+      puVar4[uVar2 + 2] = param_2[1];
+      puVar1 = param_2 + 4;
+      puVar4[uVar2 + 3] = *param_2;
+    }
+    else {
+      puVar1 = param_2 + 1;
+      puVar5 = puVar4 + 1;
+      *puVar4 = *param_2;
+    }
+    param_3 = param_3 >> 2;
+    param_2 = puVar1;
+    puVar4 = puVar5;
+    uVar2 = param_3 & 3;
+  }
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gY3JlYXRlX2xvY2tfd2luZG93IEAgMHhjOGE3ZmUwICAoRlVOXzBjM2EyNjU4KQoKaW50IGNyZWF0ZV9sb2NrX3dpbmRvdyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICB1VmFyMiA9ICpwYXJhbV8yOwogIGlWYXIxID0gZnVuY18weDBjNjg5NjY0KDB4MjYwKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjOTVmNGQ4KGlWYXIxLHVWYXIyLDApOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// create_lock_window @ 0xc8a7fe0  (FUN_0c3a2658)
+
+int create_lock_window(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *param_2;
+  iVar1 = func_0x0c689664(0x260);
+  if (iVar1 != 0) {
+    func_0x0c95f4d8(iVar1,uVar2,0);
+  }
+  return iVar1;
+}
+
+

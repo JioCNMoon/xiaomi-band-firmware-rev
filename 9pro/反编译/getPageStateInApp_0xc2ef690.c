@@ -1,1 +1,11 @@
-Ly8gZ2V0UGFnZVN0YXRlSW5BcHAgQCAweGMyZWY2OTAgICh0aHVtYikKCnZvaWQgZ2V0UGFnZVN0YXRlSW5BcHAoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZlZDcxOSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDB4YykgKyAweDI0KSkoKihpbnQgKiopKHBhcmFtXzEgKyAweGMpLDB4ZSk7CiAgcmV0dXJuOwp9CgoK
+// getPageStateInApp @ 0xc2ef690  (thumb)
+
+void getPageStateInApp(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c06b0e8(6,0x2c6ed719,param_3,param_4,param_4);
+  (**(code **)(**(int **)(param_1 + 0xc) + 0x24))(*(int **)(param_1 + 0xc),0xe);
+  return;
+}
+
+

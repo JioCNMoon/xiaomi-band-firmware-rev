@@ -1,1 +1,15 @@
-Ly8gaGVhbHRoSGVhcnRSYXRlWm9uZSBAIDB4YzNiNjYzYyAgKHRodW1iKQoKdm9pZCBoZWFsdGhIZWFydFJhdGVab25lKGludCBwYXJhbV8xLHVuZGVmaW5lZDIgcGFyYW1fMikKCnsKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAweDY4KSA8PCAweDFmKSA8IDApIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM3NGIzNDQsMHgyYzZkODZmMiwweDJjNzRjODc2KTsKICB9CiAgZWxzZSB7CiAgICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4NGMpID0gcGFyYW1fMjsKICB9CiAgcmV0dXJuOwp9CgoK
+// healthHeartRateZone @ 0xc3b663c  (thumb)
+
+void healthHeartRateZone(int param_1,undefined2 param_2)
+
+{
+  if ((int)((uint)*(byte *)(param_1 + 0x68) << 0x1f) < 0) {
+    func_0x0c06b0e8(6,0x2c74b344,0x2c6d86f2,0x2c74c876);
+  }
+  else {
+    *(undefined2 *)(param_1 + 0x4c) = param_2;
+  }
+  return;
+}
+
+

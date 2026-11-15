@@ -1,1 +1,9 @@
-Ly8gc2NyZWVuX2xvY2tfc3RhdGVfbW9uaXRvcl9zdGFydCBAIDB4YzA1NjJhNiAgKHRodW1iKQoKdm9pZCBzY3JlZW5fbG9ja19zdGF0ZV9tb25pdG9yX3N0YXJ0KHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// screen_lock_state_monitor_start @ 0xc0562a6  (thumb)
+
+void screen_lock_state_monitor_start(void)
+
+{
+  return;
+}
+
+

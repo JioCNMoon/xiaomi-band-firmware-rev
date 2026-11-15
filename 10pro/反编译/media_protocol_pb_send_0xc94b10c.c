@@ -1,1 +1,12 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfcGJfc2VuZCBAIDB4Yzk0YjEwYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBtZWRpYV9wcm90b2NvbF9wYl9zZW5kKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjZGI2MWY0OwogIG5mY19uZmNpZF9jYXBhYmlsaXR5X3NldF9jYWxsYmFjaygpOwogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MjY4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// media_protocol_pb_send @ 0xc94b10c  (FUN_0c3a2658)
+
+undefined4 * media_protocol_pb_send(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cdb61f4;
+  nfc_nfcid_capability_set_callback();
+  func_0x0c688864(param_1,0x268);
+  return param_1;
+}
+
+

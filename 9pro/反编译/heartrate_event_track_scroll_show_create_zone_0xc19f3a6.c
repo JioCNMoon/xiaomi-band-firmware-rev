@@ -1,1 +1,10 @@
-Ly8gaGVhcnRyYXRlX2V2ZW50X3RyYWNrX3Njcm9sbF9zaG93X2NyZWF0ZV96b25lIEAgMHhjMTlmM2E2ICAodGh1bWIpCgp1bmRlZmluZWQ0IGhlYXJ0cmF0ZV9ldmVudF90cmFja19zY3JvbGxfc2hvd19jcmVhdGVfem9uZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMTdmZGFjKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// heartrate_event_track_scroll_show_create_zone @ 0xc19f3a6  (thumb)
+
+undefined4 heartrate_event_track_scroll_show_create_zone(undefined4 param_1)
+
+{
+  func_0x0c17fdac();
+  return param_1;
+}
+
+

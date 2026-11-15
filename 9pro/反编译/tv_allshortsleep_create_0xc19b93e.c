@@ -1,1 +1,24 @@
-Ly8gdHZfYWxsc2hvcnRzbGVlcF9jcmVhdGUgQCAweGMxOWI5M2UgICh0aHVtYikKCnZvaWQgdHZfYWxsc2hvcnRzbGVlcF9jcmVhdGUodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogICoodW5kZWZpbmVkNCAqKShpUmFtMDAwMDAwMTIgKyAweDJjKSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgOCk7CiAgKih1bmRlZmluZWQxICopKGlSYW0wMDAwMDAxMiArIDB4MzgpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweDEwKTsKICAqKHVuZGVmaW5lZDIgKikoaVJhbTAwMDAwMDEyICsgMHgzYSkgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDB4Yyk7CiAgKih1bmRlZmluZWQyICopKGlSYW0wMDAwMDAxMiArIDB4M2MpID0gKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyAweGUpOwogICoodW5kZWZpbmVkMiAqKShpUmFtMDAwMDAwMTIgKyAweDNlKSA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICsgMHgxYyk7CiAgKih1bmRlZmluZWQ0ICopKGlSYW0wMDAwMDAxMiArIDB4MzQpID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDE4KTsKICAqKHVuZGVmaW5lZDIgKikoaVJhbTAwMDAwMDEyICsgMHg0MCkgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDB4MWUpOwogICoodW5kZWZpbmVkMiAqKShpUmFtMDAwMDAwMTIgKyAweDQyKSA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICsgMHgyMCk7CiAgKih1bmRlZmluZWQxICopKGlSYW0wMDAwMDAxMiArIDB4NDQpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweDIyKTsKICAqKHVuZGVmaW5lZDQgKikoaVJhbTAwMDAwMDEyICsgMHgzMCkgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MTQpOwogICoodW5kZWZpbmVkMSAqKShpUmFtMDAwMDAwMTIgKyAweDQ1KSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMHgyNCk7CiAgKih1bmRlZmluZWQxICopKGlSYW0wMDAwMDAxMiArIDB4NDYpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweDI1KTsKICAqKHVuZGVmaW5lZDIgKikoaVJhbTAwMDAwMDEyICsgMHg0OCkgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDB4MjYpOwogICoodW5kZWZpbmVkMiAqKShpUmFtMDAwMDAwMTIgKyAweDRhKSA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICsgMHgyOCk7CiAgd2lkZ2V0MTJfdXBkYXRlKHVSYW0wMDAwMDAwZSk7CiAgcmV0dXJuOwp9CgoK
+// tv_allshortsleep_create @ 0xc19b93e  (thumb)
+
+void tv_allshortsleep_create(undefined4 param_1,int param_2)
+
+{
+  *(undefined4 *)(iRam00000012 + 0x2c) = *(undefined4 *)(param_2 + 8);
+  *(undefined1 *)(iRam00000012 + 0x38) = *(undefined1 *)(param_2 + 0x10);
+  *(undefined2 *)(iRam00000012 + 0x3a) = *(undefined2 *)(param_2 + 0xc);
+  *(undefined2 *)(iRam00000012 + 0x3c) = *(undefined2 *)(param_2 + 0xe);
+  *(undefined2 *)(iRam00000012 + 0x3e) = *(undefined2 *)(param_2 + 0x1c);
+  *(undefined4 *)(iRam00000012 + 0x34) = *(undefined4 *)(param_2 + 0x18);
+  *(undefined2 *)(iRam00000012 + 0x40) = *(undefined2 *)(param_2 + 0x1e);
+  *(undefined2 *)(iRam00000012 + 0x42) = *(undefined2 *)(param_2 + 0x20);
+  *(undefined1 *)(iRam00000012 + 0x44) = *(undefined1 *)(param_2 + 0x22);
+  *(undefined4 *)(iRam00000012 + 0x30) = *(undefined4 *)(param_2 + 0x14);
+  *(undefined1 *)(iRam00000012 + 0x45) = *(undefined1 *)(param_2 + 0x24);
+  *(undefined1 *)(iRam00000012 + 0x46) = *(undefined1 *)(param_2 + 0x25);
+  *(undefined2 *)(iRam00000012 + 0x48) = *(undefined2 *)(param_2 + 0x26);
+  *(undefined2 *)(iRam00000012 + 0x4a) = *(undefined2 *)(param_2 + 0x28);
+  widget12_update(uRam0000000e);
+  return;
+}
+
+

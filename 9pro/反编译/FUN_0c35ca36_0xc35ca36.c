@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMzVjYTM2ICAodGh1bWIpCgpib29sIEZVTl8wYzM1Y2EzNih2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzE1Mjg1ZSgpOwogIHJldHVybiBpVmFyMSA9PSAwOwp9CgoK
+//  @ 0xc35ca36  (thumb)
+
+bool FUN_0c35ca36(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c15285e();
+  return iVar1 == 0;
+}
+
+

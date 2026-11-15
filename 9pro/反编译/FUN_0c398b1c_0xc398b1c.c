@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzk4YjFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5OGIxYyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMDY1YjE2KHBhcmFtXzIpOwogIGlmIChpVmFyMSA8IC0weDE2OCkgewogICAgaVZhcjEgPSAtMHgxNjg7CiAgfQogIGlmICgweDE2NyA8IGlWYXIxKSB7CiAgICBpVmFyMSA9IDB4MTY4OwogIH0KICAqKHNob3J0ICopKHBhcmFtXzEgKyAweDI0MikgPSAoc2hvcnQpaVZhcjE7CiAgKihieXRlICopKHBhcmFtXzEgKyAweDI1YSkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4MjVhKSB8IDg7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc398b1c  (thumb)
+
+void FUN_0c398b1c(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c065b16(param_2);
+  if (iVar1 < -0x168) {
+    iVar1 = -0x168;
+  }
+  if (0x167 < iVar1) {
+    iVar1 = 0x168;
+  }
+  *(short *)(param_1 + 0x242) = (short)iVar1;
+  *(byte *)(param_1 + 0x25a) = *(byte *)(param_1 + 0x25a) | 8;
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjM2JlODI2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiZTgyNih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMWQ5YjhjKHBhcmFtXzIgKyAweDNjKTsKICBpZiAoKihpbnQgKikocGFyYW1fMiArIDB4MzApICE9IDApIHsKICAgIGx2X2tleWJvYXJkKHBhcmFtXzIpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3be826  (thumb)
+
+void FUN_0c3be826(undefined4 param_1,int param_2)
+
+{
+  func_0x0c1d9b8c(param_2 + 0x3c);
+  if (*(int *)(param_2 + 0x30) != 0) {
+    lv_keyboard(param_2);
+  }
+  return;
+}
+
+

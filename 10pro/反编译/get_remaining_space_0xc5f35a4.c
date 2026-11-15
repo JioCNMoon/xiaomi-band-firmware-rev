@@ -1,1 +1,10 @@
-Ly8gZ2V0X3JlbWFpbmluZ19zcGFjZSBAIDB4YzVmMzVhNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgZ2V0X3JlbWFpbmluZ19zcGFjZSh2b2lkKQoKewogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZkZDY0LHVSYW0yMDEwNTFhOCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// get_remaining_space @ 0xc5f35a4  (FUN_0c3a2658)
+
+undefined4 get_remaining_space(void)
+
+{
+  func_0x0c5ed29c(0x2cbfdd64,uRam201051a8);
+  return 1;
+}
+
+

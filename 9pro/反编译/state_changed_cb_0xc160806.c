@@ -1,1 +1,16 @@
-Ly8gc3RhdGVfY2hhbmdlZF9jYiBAIDB4YzE2MDgwNiAgKHRodW1iKQoKdm9pZCBzdGF0ZV9jaGFuZ2VkX2NiKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3MxNjsKICAKICBpVmFyMSA9ICooaW50ICopKCooaW50ICopKHVuYWZmX3I0ICsgMHg0MCkgKyAweDEyNCk7CiAgKihpbnQgKikoaVZhcjEgKyBpbl9yMyAqIHVuYWZmX3MxNikgPSAqKGludCAqKShpVmFyMSArIGluX3IzICogdW5hZmZfczE2KSArIC0xOwogIHJldHVybjsKfQoKCg==
+// state_changed_cb @ 0xc160806  (thumb)
+
+void state_changed_cb(void)
+
+{
+  int iVar1;
+  int in_r3;
+  int unaff_r4;
+  int unaff_s16;
+  
+  iVar1 = *(int *)(*(int *)(unaff_r4 + 0x40) + 0x124);
+  *(int *)(iVar1 + in_r3 * unaff_s16) = *(int *)(iVar1 + in_r3 * unaff_s16) + -1;
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlX2Jhcl9jb2xvciBAIDB4Yzc4MGQ4MiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdXBkYXRlX2Jhcl9jb2xvcih2b2lkKQoKewogIGZ1bmNfMHgwYzEyYTNlYygpOwogIHJldHVybjsKfQoKCg==
+// update_bar_color @ 0xc780d82  (FUN_0c3a2658)
+
+void update_bar_color(void)
+
+{
+  func_0x0c12a3ec();
+  return;
+}
+
+

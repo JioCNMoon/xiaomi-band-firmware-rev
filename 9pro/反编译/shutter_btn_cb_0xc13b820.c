@@ -1,1 +1,19 @@
-Ly8gc2h1dHRlcl9idG5fY2IgQCAweGMxM2I4MjAgICh0aHVtYikKCnVuZGVmaW5lZDQgc2h1dHRlcl9idG5fY2IodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzQ1MWZiMCgpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICB1VmFyMiA9ICgqKihjb2RlICoqKShpUmFtMjAwYTFhMDggKyAweDNjKSkocGFyYW1fMSxwYXJhbV8yKTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDA7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// shutter_btn_cb @ 0xc13b820  (thumb)
+
+undefined4 shutter_btn_cb(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c451fb0();
+  if (iVar1 == 0) {
+    uVar2 = (**(code **)(iRam200a1a08 + 0x3c))(param_1,param_2);
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

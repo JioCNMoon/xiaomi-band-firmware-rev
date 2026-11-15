@@ -1,1 +1,11 @@
-Ly8gcXVpY2thcHBfdXBsb2FkX2luc3RhbGxfcmVzdWx0IEAgMHhjMTNiNmIwICAodGh1bWIpCgp2b2lkIHF1aWNrYXBwX3VwbG9hZF9pbnN0YWxsX3Jlc3VsdCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMGFmYjYyKCk7CiAgKCpwY1JhbTIwMGExOWNjKShwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// quickapp_upload_install_result @ 0xc13b6b0  (thumb)
+
+void quickapp_upload_install_result(undefined4 param_1)
+
+{
+  func_0x0c0afb62();
+  (*pcRam200a19cc)(param_1);
+  return;
+}
+
+

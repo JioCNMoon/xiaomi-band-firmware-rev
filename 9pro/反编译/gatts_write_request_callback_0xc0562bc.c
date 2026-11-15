@@ -1,1 +1,9 @@
-Ly8gZ2F0dHNfd3JpdGVfcmVxdWVzdF9jYWxsYmFjayBAIDB4YzA1NjJiYyAgKHRodW1iKQoKdm9pZCBnYXR0c193cml0ZV9yZXF1ZXN0X2NhbGxiYWNrKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// gatts_write_request_callback @ 0xc0562bc  (thumb)
+
+void gatts_write_request_callback(void)
+
+{
+  return;
+}
+
+

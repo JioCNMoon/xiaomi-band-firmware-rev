@@ -1,1 +1,12 @@
-Ly8gYWxpcGF5X2dldF9haWRfY29kZSBAIDB4YzRlMTgyNCAgKHRodW1iKQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIGFsaXBheV9nZXRfYWlkX2NvZGUodm9pZCkKCnsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// alipay_get_aid_code @ 0xc4e1824  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void alipay_get_aid_code(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

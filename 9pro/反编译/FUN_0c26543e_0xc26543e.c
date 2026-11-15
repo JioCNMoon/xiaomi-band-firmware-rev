@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMjY1NDNlICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2NTQzZShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgY2hhciBpbl9aUjsKICAKICBpZiAoaW5fWlIgPT0gJ1wwJykgewogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyA1OwogICAgaVZhcjEgPSBmdW5jXzB4MGMyNWY4MTQocGFyYW1fMSwwLDMsNSk7CiAgICBpVmFyMiA9IHBhcmFtXzEgKyBpVmFyMSAqIDB4MTI7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIGlWYXIxICogMHgxMikgPSAweDE4OwogICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgMSkgPSAwOwogICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgMikgPSAwOwogICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgMykgPSAwOwogICAgdVZhcjMgPSBpVmFyMSArIDFVICYgMHhmZjsKICAgIGlWYXIyID0gcGFyYW1fMSArIHVWYXIzICogMHgxMjsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgdVZhcjMgKiAweDEyKSA9IDB4MjM7CiAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyAxKSA9IDA7CiAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyAyKSA9IDA7CiAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyAzKSA9IDA7CiAgICB1VmFyMyA9IGlWYXIxICsgMlUgJiAweGZmOwogICAgaVZhcjEgPSBwYXJhbV8xICsgdVZhcjMgKiAweDEyOwogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyB1VmFyMyAqIDB4MTIpID0gMHgyMTsKICAgICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDEpID0gMDsKICAgICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDIpID0gMDsKICAgICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDMpID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc26543e  (thumb)
+
+void FUN_0c26543e(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+    param_1 = param_1 + 5;
+    iVar1 = func_0x0c25f814(param_1,0,3,5);
+    iVar2 = param_1 + iVar1 * 0x12;
+    *(undefined1 *)(param_1 + iVar1 * 0x12) = 0x18;
+    *(undefined1 *)(iVar2 + 1) = 0;
+    *(undefined1 *)(iVar2 + 2) = 0;
+    *(undefined1 *)(iVar2 + 3) = 0;
+    uVar3 = iVar1 + 1U & 0xff;
+    iVar2 = param_1 + uVar3 * 0x12;
+    *(undefined1 *)(param_1 + uVar3 * 0x12) = 0x23;
+    *(undefined1 *)(iVar2 + 1) = 0;
+    *(undefined1 *)(iVar2 + 2) = 0;
+    *(undefined1 *)(iVar2 + 3) = 0;
+    uVar3 = iVar1 + 2U & 0xff;
+    iVar1 = param_1 + uVar3 * 0x12;
+    *(undefined1 *)(param_1 + uVar3 * 0x12) = 0x21;
+    *(undefined1 *)(iVar1 + 1) = 0;
+    *(undefined1 *)(iVar1 + 2) = 0;
+    *(undefined1 *)(iVar1 + 3) = 0;
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZ2V0VVRDTW9udGggQCAweGM3ZDNkY2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldFVUQ01vbnRoKHZvaWQpCgp7CiAgRlVOX3VucmVzb2x2ZWQoKTsKICByZXR1cm47Cn0KCgo=
+// getUTCMonth @ 0xc7d3dcc  (FUN_0c3a2658)
+
+void getUTCMonth(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

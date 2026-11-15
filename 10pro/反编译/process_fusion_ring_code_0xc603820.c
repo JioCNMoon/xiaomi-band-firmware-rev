@@ -1,1 +1,10 @@
-Ly8gcHJvY2Vzc19mdXNpb25fcmluZ19jb2RlIEAgMHhjNjAzODIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBwcm9jZXNzX2Z1c2lvbl9yaW5nX2NvZGUodm9pZCkKCnsKICBmdW5jXzB4MGM2MDNhOTAoMHgyY2MwMzlhYyk7CiAgcmV0dXJuOwp9CgoK
+// process_fusion_ring_code @ 0xc603820  (FUN_0c3a2658)
+
+void process_fusion_ring_code(void)
+
+{
+  func_0x0c603a90(0x2cc039ac);
+  return;
+}
+
+

@@ -1,1 +1,35 @@
-Ly8gdXBkYXRlX3NsZWVwX2RhdGEgQCAweGMzOGZkNzQgICh0aHVtYikKCnVuZGVmaW5lZDQgdXBkYXRlX3NsZWVwX2RhdGEodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgY29kZSAqaW5fcjM7CiAgaW50ICp1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIHVuZGVmaW5lZDQgdW5hZmZfcjg7CiAgCiAgKCppbl9yMykoKTsKICBpZiAoKChpbnQpKCh1aW50KSooYnl0ZSAqKSh1bmFmZl9yNiArIDgpIDw8IDB4MWIpIDwgMCkgJiYKICAgICAoaVZhcjEgPSByZW5kZXJlcl9zZXRfcmVjb2xvcigpLCBpVmFyMSA9PSAwKSkgewogICAgKCoqKGNvZGUgKiopKCp1bmFmZl9yNCArIDIwMCkpKCk7CiAgfQogIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikodW5hZmZfcjYgKyA4KSA8PCAweDFjKSA8IDApIHsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpID0gdW5hZmZfcjg7CiAgICBpVmFyMSA9IG1pd2Vhcl9tZWRpYV9zZXNzaW9uX3BsYXllcl9jb250cm9sKDB4MjAwZDVlMjgsdW5hZmZfcjcgKyA0KTsKICAgIGlmICgoaVZhcjEgIT0gMCkgJiYgKGlWYXIxID0gKCoqKGNvZGUgKiopKGlWYXIxICsgMHhjKSkodW5hZmZfcjQgKyAweDM5KSwgaVZhcjEgPT0gMCkpIHsKICAgICAgKCoqKGNvZGUgKiopKCp1bmFmZl9yNCArIDIwMCkpKCk7CiAgICAgIHJldHVybiAwOwogICAgfQogIH0KICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHVuYWZmX3I2ICsgOCkgPDwgMHgxZCkgPCAwKSB7CiAgICAoKiooY29kZSAqKikoKnVuYWZmX3I0ICsgMjAwKSkoKTsKICB9CiAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKSh1bmFmZl9yNiArIDgpIDw8IDB4MWEpIDwgMCkgewogICAgKCoqKGNvZGUgKiopKCp1bmFmZl9yNCArIDIwMCkpKCk7CiAgfQogIHJldHVybiA0Owp9CgoK
+// update_sleep_data @ 0xc38fd74  (thumb)
+
+undefined4 update_sleep_data(void)
+
+{
+  int iVar1;
+  code *in_r3;
+  int *unaff_r4;
+  int unaff_r6;
+  int unaff_r7;
+  undefined4 unaff_r8;
+  
+  (*in_r3)();
+  if (((int)((uint)*(byte *)(unaff_r6 + 8) << 0x1b) < 0) &&
+     (iVar1 = renderer_set_recolor(), iVar1 == 0)) {
+    (**(code **)(*unaff_r4 + 200))();
+  }
+  if ((int)((uint)*(byte *)(unaff_r6 + 8) << 0x1c) < 0) {
+    *(undefined4 *)(unaff_r7 + 4) = unaff_r8;
+    iVar1 = miwear_media_session_player_control(0x200d5e28,unaff_r7 + 4);
+    if ((iVar1 != 0) && (iVar1 = (**(code **)(iVar1 + 0xc))(unaff_r4 + 0x39), iVar1 == 0)) {
+      (**(code **)(*unaff_r4 + 200))();
+      return 0;
+    }
+  }
+  if ((int)((uint)*(byte *)(unaff_r6 + 8) << 0x1d) < 0) {
+    (**(code **)(*unaff_r4 + 200))();
+  }
+  if ((int)((uint)*(byte *)(unaff_r6 + 8) << 0x1a) < 0) {
+    (**(code **)(*unaff_r4 + 200))();
+  }
+  return 4;
+}
+
+

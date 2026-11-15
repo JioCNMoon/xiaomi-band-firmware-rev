@@ -1,1 +1,19 @@
-Ly8gYWxhcm1zX3RpbWVvdXRfY2IgQCAweGMxMzQxNzggICh0aHVtYikKCnVuZGVmaW5lZDEgYWxhcm1zX3RpbWVvdXRfY2IoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICB1aW50IHVWYXIyOwogIAogIHVWYXIyID0gcGFyYW1fMSAtIDVVICYgMHhmZjsKICBpZiAodVZhcjIgPCA0KSB7CiAgICB1VmFyMSA9ICoodW5kZWZpbmVkMSAqKSh1VmFyMiArIDB4MmM2NTcwMDgpOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMzsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// alarms_timeout_cb @ 0xc134178  (thumb)
+
+undefined1 alarms_timeout_cb(int param_1)
+
+{
+  undefined1 uVar1;
+  uint uVar2;
+  
+  uVar2 = param_1 - 5U & 0xff;
+  if (uVar2 < 4) {
+    uVar1 = *(undefined1 *)(uVar2 + 0x2c657008);
+  }
+  else {
+    uVar1 = 3;
+  }
+  return uVar1;
+}
+
+

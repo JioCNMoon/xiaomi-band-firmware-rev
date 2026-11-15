@@ -1,1 +1,12 @@
-Ly8gc2xvdF9zZXRfZGVmYXVsdF93aWRnZXRfaWQgQCAweGM4OGIyYzQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0CnNsb3Rfc2V0X2RlZmF1bHRfd2lkZ2V0X2lkCiAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MTAscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// slot_set_default_widget_id @ 0xc88b2c4  (FUN_0c3a2658)
+
+undefined4
+slot_set_default_widget_id
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x10,param_3,param_4,param_4);
+  return param_1;
+}
+
+

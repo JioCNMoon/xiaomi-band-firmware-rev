@@ -1,1 +1,19 @@
-Ly8gYWxpcGF5X21hbGxvYyBAIDB4YzBmYjY5YSAgKHRodW1iKQoKdW5kZWZpbmVkNCBhbGlwYXlfbWFsbG9jKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMsYnl0ZSAqcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdWludCAqdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNTsKICAKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMyArIDQpID0gcGFyYW1fMjsKICAqdW5hZmZfcjQgPSAodWludCkqcGFyYW1fNDsKICBpVmFyMSA9IEZVTl8wYzBmNzk5MCgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICB1bmFmZl9yNSA9IDB4MTFhOwogIH0KICByZXR1cm4gdW5hZmZfcjU7Cn0KCgo=
+// alipay_malloc @ 0xc0fb69a  (thumb)
+
+undefined4 alipay_malloc(undefined4 param_1,undefined4 param_2,int param_3,byte *param_4)
+
+{
+  int iVar1;
+  uint *unaff_r4;
+  undefined4 unaff_r5;
+  
+  *(undefined4 *)(param_3 + 4) = param_2;
+  *unaff_r4 = (uint)*param_4;
+  iVar1 = FUN_0c0f7990();
+  if (iVar1 != 0) {
+    unaff_r5 = 0x11a;
+  }
+  return unaff_r5;
+}
+
+

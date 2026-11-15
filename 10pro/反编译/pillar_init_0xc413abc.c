@@ -1,1 +1,11 @@
-Ly8gcGlsbGFyX2luaXQgQCAweGM0MTNhYmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBpbGxhcl9pbml0KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM0MTAyMWMoKTsKICBmdW5jXzB4MGM5ZGI1ZTgocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// pillar_init @ 0xc413abc  (FUN_0c3a2658)
+
+void pillar_init(undefined4 param_1)
+
+{
+  func_0x0c41021c();
+  func_0x0c9db5e8(param_1);
+  return;
+}
+
+

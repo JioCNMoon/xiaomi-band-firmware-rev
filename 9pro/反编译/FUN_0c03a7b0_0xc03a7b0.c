@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDNhN2IwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAzYTdiMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICByZXR1cm4gcGFyYW1fMzsKfQoKCg==
+//  @ 0xc03a7b0  (thumb)
+
+undefined4 FUN_0c03a7b0(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  return param_3;
+}
+
+

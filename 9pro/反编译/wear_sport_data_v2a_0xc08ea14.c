@@ -1,1 +1,9 @@
-Ly8gd2Vhcl9zcG9ydF9kYXRhX3YyYSBAIDB4YzA4ZWExNCAgKHRodW1iKQoKdWludCB3ZWFyX3Nwb3J0X2RhdGFfdjJhKHVpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gcGFyYW1fMSB8IDB4YTAwMDsKfQoKCg==
+// wear_sport_data_v2a @ 0xc08ea14  (thumb)
+
+uint wear_sport_data_v2a(uint param_1)
+
+{
+  return param_1 | 0xa000;
+}
+
+

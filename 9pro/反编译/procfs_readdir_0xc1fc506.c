@@ -1,1 +1,24 @@
-Ly8gcHJvY2ZzX3JlYWRkaXIgQCAweGMxZmM1MDYgICh0aHVtYikKCnZvaWQgcHJvY2ZzX3JlYWRkaXIoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDEgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMSA9IGlSYW0yMDBjOWQyYzsKICB1UmFtMjAwYzliODAgPSBwYXJhbV8zOwogIGlmICgoaVJhbTIwMGM5ZDJjICE9IDApICYmICgoKihieXRlICopKHBhcmFtXzEgKyA4KSAmIDB4N2YpID09IDcpKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNCwweDJjNjhmYTNiLDB4MmM2OGE4YjIsMHgyYzY5MGU4NSxwYXJhbV80KTsKICAgIGlWYXIyID0gZnVuY18weDBjNGUxY2NjKCk7CiAgICBpZiAoaVZhcjIgPT0gMCkgewogICAgICBmdW5jXzB4MGM0M2MxNzAoaVZhcjEpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGZ1bmNfMHgwYzFmYzIzOCgpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// procfs_readdir @ 0xc1fc506  (thumb)
+
+void procfs_readdir(int param_1,undefined4 param_2,undefined1 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = iRam200c9d2c;
+  uRam200c9b80 = param_3;
+  if ((iRam200c9d2c != 0) && ((*(byte *)(param_1 + 8) & 0x7f) == 7)) {
+    func_0x0c06b0e8(4,0x2c68fa3b,0x2c68a8b2,0x2c690e85,param_4);
+    iVar2 = func_0x0c4e1ccc();
+    if (iVar2 == 0) {
+      func_0x0c43c170(iVar1);
+    }
+    else {
+      func_0x0c1fc238();
+    }
+  }
+  return;
+}
+
+

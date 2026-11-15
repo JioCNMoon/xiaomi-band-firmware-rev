@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMGQwYzcwICAodGh1bWIpCgp2b2lkIEZVTl8wYzBkMGM3MCh2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgaW50IHVuYWZmX3I3OwogIGludCB1bmFmZl9yMTE7CiAgCiAgZnVuY18weDBjMDcwNzkwKCk7CiAgdVZhcjEgPSAqKGludCAqKSh1bmFmZl9yNyArIDB4MWMpICogMTAwMDsKICBmdW5jXzB4MGM0ODZhMjQodVZhcjEgKyA5OSx1bmFmZl9yMTEgKiAxMDAwICsgKHVpbnQpKDB4ZmZmZmZmOWMgPCB1VmFyMSksMTAwLDApOwogIGZ1bmNfMHgwYzA0MjZhYygxLDB4MjAwYmEyMzAsJlVOS18wYzE1MDczOSwwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0d0c70  (thumb)
+
+void FUN_0c0d0c70(void)
+
+{
+  uint uVar1;
+  int unaff_r7;
+  int unaff_r11;
+  
+  func_0x0c070790();
+  uVar1 = *(int *)(unaff_r7 + 0x1c) * 1000;
+  func_0x0c486a24(uVar1 + 99,unaff_r11 * 1000 + (uint)(0xffffff9c < uVar1),100,0);
+  func_0x0c0426ac(1,0x200ba230,&UNK_0c150739,0);
+  return;
+}
+
+

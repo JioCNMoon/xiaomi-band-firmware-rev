@@ -1,1 +1,48 @@
-Ly8gIEAgMHhjMDAyNzAwICAodGh1bWIpCgppbnQgRlVOXzBjMDAyNzAwKHVpbnQgKnBhcmFtXzEsdWludCAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIGJvb2wgYlZhcjQ7CiAgCiAgd2hpbGUoIHRydWUgKSB7CiAgICB1VmFyMSA9ICpwYXJhbV8xOwogICAgdVZhcjIgPSB1VmFyMSAmIDB4ZmZmZmZmOwogICAgdVZhcjMgPSB1VmFyMSArIDB4ZmVmZWZlZmYgJiB+dVZhcjE7CiAgICBpZiAodVZhcjIgIT0gcGFyYW1fNCA+PiA4KSB7CiAgICAgIHBhcmFtXzQgPSBwYXJhbV80ID4+IDg7CiAgICAgIGdvdG8gTEFCXzBjMDAyN2M0OwogICAgfQogICAgaWYgKCh1VmFyMyAmIDB4ODA4MDgwODApICE9IDApIGJyZWFrOwogICAgcGFyYW1fNCA9ICpwYXJhbV8yOwogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogICAgcGFyYW1fMiA9IHBhcmFtXzIgKyAxOwogICAgaWYgKCh1VmFyMiBeIHVWYXIxKSAhPSBwYXJhbV80ICogMHgxMDAwMDAwKSB7CiAgICAgIHVWYXIyID0gdVZhcjEgPj4gMHgxODsKICAgICAgcGFyYW1fNCA9IHBhcmFtXzQgJiAweGZmOwpMQUJfMGMwMDI3YzQ6CiAgICAgIHdoaWxlKCB0cnVlICkgewogICAgICAgIHVWYXIxID0gcGFyYW1fNCAmIDB4ZmY7CiAgICAgICAgYlZhcjQgPSB1VmFyMSA9PSAxOwogICAgICAgIGlmICh1VmFyMSAhPSAwKSB7CiAgICAgICAgICBiVmFyNCA9IHVWYXIxID09ICh1VmFyMiAmIDB4ZmYpOwogICAgICAgIH0KICAgICAgICBpZiAoIWJWYXI0KSBicmVhazsKICAgICAgICB1VmFyMiA9IHVWYXIyID4+IDg7CiAgICAgICAgcGFyYW1fNCA9IHBhcmFtXzQgPj4gODsKICAgICAgfQogICAgICByZXR1cm4gKHVWYXIyICYgMHhmZikgLSB1VmFyMTsKICAgIH0KICB9CiAgaWYgKCh1VmFyMyAmIDB4ODA4MDgwKSAhPSAwKSB7CiAgICByZXR1cm4gMDsKICB9CiAgcGFyYW1fNCA9ICh1aW50KShieXRlKSpwYXJhbV8yOwogIHVWYXIyID0gdVZhcjEgPj4gMHgxODsKICBnb3RvIExBQl8wYzAwMjdjNDsKfQoKCg==
+//  @ 0xc002700  (thumb)
+
+int FUN_0c002700(uint *param_1,uint *param_2,undefined4 param_3,uint param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  bool bVar4;
+  
+  while( true ) {
+    uVar1 = *param_1;
+    uVar2 = uVar1 & 0xffffff;
+    uVar3 = uVar1 + 0xfefefeff & ~uVar1;
+    if (uVar2 != param_4 >> 8) {
+      param_4 = param_4 >> 8;
+      goto LAB_0c0027c4;
+    }
+    if ((uVar3 & 0x80808080) != 0) break;
+    param_4 = *param_2;
+    param_1 = param_1 + 1;
+    param_2 = param_2 + 1;
+    if ((uVar2 ^ uVar1) != param_4 * 0x1000000) {
+      uVar2 = uVar1 >> 0x18;
+      param_4 = param_4 & 0xff;
+LAB_0c0027c4:
+      while( true ) {
+        uVar1 = param_4 & 0xff;
+        bVar4 = uVar1 == 1;
+        if (uVar1 != 0) {
+          bVar4 = uVar1 == (uVar2 & 0xff);
+        }
+        if (!bVar4) break;
+        uVar2 = uVar2 >> 8;
+        param_4 = param_4 >> 8;
+      }
+      return (uVar2 & 0xff) - uVar1;
+    }
+  }
+  if ((uVar3 & 0x808080) != 0) {
+    return 0;
+  }
+  param_4 = (uint)(byte)*param_2;
+  uVar2 = uVar1 >> 0x18;
+  goto LAB_0c0027c4;
+}
+
+

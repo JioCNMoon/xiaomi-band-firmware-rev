@@ -1,1 +1,31 @@
-Ly8gbmV0cHJvY2ZzX29wZW5kaXIgQCAweGMxZjkxZTQgICh0aHVtYikKCnZvaWQgbmV0cHJvY2ZzX29wZW5kaXIodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDEgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIHVzaG9ydCB1VmFyMTsKICB1c2hvcnQgdVZhcjI7CiAgY2hhciBjVmFyMzsKICBjaGFyIGNWYXI0OwogIHVpbnQgdW5hZmZfcjQ7CiAgdWludCB1VmFyNTsKICAKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjQgKyAweDFlKSA9IHBhcmFtXzI7CiAgdVZhcjUgPSB1bmFmZl9yNCA+PiAweDEwOwogICoodW5kZWZpbmVkMSAqKSh1VmFyNSArIDB4ODIpID0gcGFyYW1fMjsKICB1VmFyMSA9ICoodXNob3J0ICopKHVWYXI1ICogMiArIDgpOwogIHVWYXIyID0gKih1c2hvcnQgKikodVZhcjUgKiAyICsgMTApOwogIGNWYXIzID0gKGNoYXIpKHVWYXIxIC8gcGFyYW1fNCk7CiAgKihjaGFyICopKHVWYXI1ICsgMHg4NykgPSAoY2hhcil1VmFyMSAtIChjaGFyKXBhcmFtXzQgKiBjVmFyMzsKICBjVmFyNCA9IChjaGFyKSh1VmFyMiAvIHBhcmFtXzQpOwogICoodW5kZWZpbmVkMSAqKSh1VmFyNSArIDB4ODUpID0gMTsKICAqKHVuZGVmaW5lZDEgKikodVZhcjUgKyAweDhlKSA9IDE7CiAgKihjaGFyICopKHVWYXI1ICsgMHg5MCkgPSBjVmFyNDsKICAqKGNoYXIgKikodVZhcjUgKyAweDkxKSA9IChjaGFyKXVWYXIyIC0gKGNoYXIpcGFyYW1fNCAqIGNWYXI0OwogICooY2hhciAqKSh1VmFyNSArIDB4ODYpID0gY1ZhcjM7CiAgZnVuY18weDBjNDRmNTNlKHVWYXI1ICsgMHg2MCk7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY4ZTZkZiwweDJjNjg1OTMwLDB4MmM2OTBjN2UpOwogIHJldHVybjsKfQoKCg==
+// netprocfs_opendir @ 0xc1f91e4  (thumb)
+
+void netprocfs_opendir(undefined4 param_1,undefined1 param_2,undefined4 param_3,uint param_4)
+
+{
+  ushort uVar1;
+  ushort uVar2;
+  char cVar3;
+  char cVar4;
+  uint unaff_r4;
+  uint uVar5;
+  
+  *(undefined1 *)(unaff_r4 + 0x1e) = param_2;
+  uVar5 = unaff_r4 >> 0x10;
+  *(undefined1 *)(uVar5 + 0x82) = param_2;
+  uVar1 = *(ushort *)(uVar5 * 2 + 8);
+  uVar2 = *(ushort *)(uVar5 * 2 + 10);
+  cVar3 = (char)(uVar1 / param_4);
+  *(char *)(uVar5 + 0x87) = (char)uVar1 - (char)param_4 * cVar3;
+  cVar4 = (char)(uVar2 / param_4);
+  *(undefined1 *)(uVar5 + 0x85) = 1;
+  *(undefined1 *)(uVar5 + 0x8e) = 1;
+  *(char *)(uVar5 + 0x90) = cVar4;
+  *(char *)(uVar5 + 0x91) = (char)uVar2 - (char)param_4 * cVar4;
+  *(char *)(uVar5 + 0x86) = cVar3;
+  func_0x0c44f53e(uVar5 + 0x60);
+  func_0x0c06b0e8(6,0x2c68e6df,0x2c685930,0x2c690c7e);
+  return;
+}
+
+

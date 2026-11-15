@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMzg0MDkwICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4NDA5MCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgdW5hZmZfcjQ7CiAgY2hhciBpbl9DWTsKICAKICBmdW5jXzB4MGM0MWU4ODgocGFyYW1fMik7CiAgdVZhcjEgPSBmdW5jXzB4MGMzOGU1ZDAoKTsKICB1VmFyMiA9IChpbnQpdVZhcjEgPj4gMHgyMCAmIDB4N2ZmZjsKICBpZiAoaW5fQ1kgPT0gJ1wwJykgewogICAgdVZhcjIgPSB1VmFyMTsKICB9CiAgKih1aW50ICopKHVuYWZmX3I0ICsgMHg2OCkgPSB1VmFyMjsKICBmdW5jXzB4MGM0NjkwNzAodW5hZmZfcjQgKyAweDIyNCw5OSx1VmFyMiwwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc384090  (thumb)
+
+void FUN_0c384090(undefined4 param_1,undefined4 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int unaff_r4;
+  char in_CY;
+  
+  func_0x0c41e888(param_2);
+  uVar1 = func_0x0c38e5d0();
+  uVar2 = (int)uVar1 >> 0x20 & 0x7fff;
+  if (in_CY == '\0') {
+    uVar2 = uVar1;
+  }
+  *(uint *)(unaff_r4 + 0x68) = uVar2;
+  func_0x0c469070(unaff_r4 + 0x224,99,uVar2,0);
+  return;
+}
+
+

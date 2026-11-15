@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMmE2ZTljICAodGh1bWIpCgp2b2lkIEZVTl8wYzJhNmU5Yyh2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICBieXRlIGFiU3RhY2tfMjAgWzhdOwogIGJ5dGUgYWJTdGFja18xOCBbMTJdOwogIAogIGZ1bmNfMHgwYzJlYTM0MChhYlN0YWNrXzE4LDIpOwogIGZ1bmNfMHgwYzJlYTM0MChhYlN0YWNrXzIwLDEpOwogIHVWYXIyID0gKHVpbnQpYWJTdGFja18xOFswXTsKICBiUmFtMjAwYWFkNDkgPSBhYlN0YWNrXzE4WzBdOwogIHVWYXIxID0gKHVpbnQpYWJTdGFja18yMFswXTsKICBiUmFtMjAwYWFkNDggPSBhYlN0YWNrXzIwWzBdOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2ZDA1YmQsMHgyYzY5YWVjYywweDJjNmQyMjdlLHVWYXIyLHVWYXIxKTsKICBpZiAoYlJhbTIwMGFhZDQ4ID09IDEpIHsKICAgIHVSYW0yMDBjZjE1OCA9IDM7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmQwNjcwLDB4MmM2OWFlY2MsMHgyYzZkMjI3ZSx1VmFyMix1VmFyMSk7CiAgICBmdW5jXzB4MGMyYTY3YzAoKTsKICAgIGlmICh1UmFtMjAwYWE3ZTQgIT0gMCB8fCB1UmFtMjAwYWE3ZTQgPCAoNSA8IHVSYW0yMDBhYTdlMCkpIHsKICAgICAgZnVuY18weDBjM2I1YjI4KCk7CiAgICAgIHVSYW0yMDBhYTdlMCA9IDU7CiAgICAgIHVSYW0yMDBhYTdlNCA9IDA7CiAgICB9CiAgfQogIGlmIChpUmFtMjAwY2YxYTAgIT0gMCkgewogICAgZnVuY18weDBjMWMyY2YyKCk7CiAgfQogIHVSYW0yMDBjZjEzOCA9IDA7CiAgdVJhbTIwMGNmMTM0ID0gMDsKICB1UmFtMjAwY2YxMmMgPSAwOwogIHVSYW0yMDBjZjEzMCA9IDA7CiAgdVJhbTIwMGNmMTc0ID0gMDsKICBGVU5fMGMyYTZiNzgoaVJhbTIwMGNmMWEwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2a6e9c  (thumb)
+
+void FUN_0c2a6e9c(void)
+
+{
+  uint uVar1;
+  uint uVar2;
+  byte abStack_20 [8];
+  byte abStack_18 [12];
+  
+  func_0x0c2ea340(abStack_18,2);
+  func_0x0c2ea340(abStack_20,1);
+  uVar2 = (uint)abStack_18[0];
+  bRam200aad49 = abStack_18[0];
+  uVar1 = (uint)abStack_20[0];
+  bRam200aad48 = abStack_20[0];
+  func_0x0c06b0e8(6,0x2c6d05bd,0x2c69aecc,0x2c6d227e,uVar2,uVar1);
+  if (bRam200aad48 == 1) {
+    uRam200cf158 = 3;
+    func_0x0c06b0e8(6,0x2c6d0670,0x2c69aecc,0x2c6d227e,uVar2,uVar1);
+    func_0x0c2a67c0();
+    if (uRam200aa7e4 != 0 || uRam200aa7e4 < (5 < uRam200aa7e0)) {
+      func_0x0c3b5b28();
+      uRam200aa7e0 = 5;
+      uRam200aa7e4 = 0;
+    }
+  }
+  if (iRam200cf1a0 != 0) {
+    func_0x0c1c2cf2();
+  }
+  uRam200cf138 = 0;
+  uRam200cf134 = 0;
+  uRam200cf12c = 0;
+  uRam200cf130 = 0;
+  uRam200cf174 = 0;
+  FUN_0c2a6b78(iRam200cf1a0);
+  return;
+}
+
+

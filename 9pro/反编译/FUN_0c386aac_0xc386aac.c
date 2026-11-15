@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMzg2YWFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4NmFhYyh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICB1bmRlZmluZWQ0ICpwdVZhcjU7CiAgaW50IGFpU3RhY2tfMWMgWzJdOwogIAogIGlWYXIxID0gZnVuY18weDBjMzhmYjgwKHBhcmFtXzIpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBwdVZhcjUgPSAodW5kZWZpbmVkNCAqKSpwYXJhbV8xOwogICAgdVZhcjIgPSBmdW5jXzB4MGMwNjViMTYocGFyYW1fMik7CiAgICB1VmFyNCA9IDE7CiAgICAqcHVWYXI1ID0gdVZhcjI7CiAgICBwdVZhcjUgPSAodW5kZWZpbmVkNCAqKXBhcmFtXzFbMV07CiAgICBnb3RvIExBQl8wYzM4NmFjZTsKICB9CiAgaVZhcjMgPSBmdW5jXzB4MGM0MzQ4ODgocGFyYW1fMik7CiAgaWYgKGlWYXIzID09IDQpIHsKICAgIGFpU3RhY2tfMWNbMF0gPSBpVmFyMTsKICAgIGZ1bmNfMHgwYzQzNDlmMChhaVN0YWNrXzFjLHBhcmFtXzIsNCk7CiAgICBpZiAoYWlTdGFja18xY1swXSAhPSAweDZmNzQ3NTYxKSBnb3RvIExBQl8wYzM4NmFmYTsKICB9CiAgZWxzZSB7CkxBQl8wYzM4NmFmYToKICAgIHVWYXIyID0gKih1bmRlZmluZWQ0ICopcGFyYW1fMVsyXTsKICAgIHVWYXI0ID0gZnVuY18weDBjMDY1YjE2KHBhcmFtXzIpOwogICAgcHVWYXI1ID0gKHVuZGVmaW5lZDQgKikqcGFyYW1fMTsKICAgIHVWYXI0ID0gZnVuY18weDBjMzhlNWQwKHVWYXIyLHVWYXI0KTsKICAgICpwdVZhcjUgPSB1VmFyNDsKICB9CiAgdVZhcjQgPSAyOwogIHB1VmFyNSA9ICh1bmRlZmluZWQ0ICopcGFyYW1fMVsxXTsKTEFCXzBjMzg2YWNlOgogICpwdVZhcjUgPSB1VmFyNDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc386aac  (thumb)
+
+void FUN_0c386aac(undefined4 *param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 *puVar5;
+  int aiStack_1c [2];
+  
+  iVar1 = func_0x0c38fb80(param_2);
+  if (iVar1 != 0) {
+    puVar5 = (undefined4 *)*param_1;
+    uVar2 = func_0x0c065b16(param_2);
+    uVar4 = 1;
+    *puVar5 = uVar2;
+    puVar5 = (undefined4 *)param_1[1];
+    goto LAB_0c386ace;
+  }
+  iVar3 = func_0x0c434888(param_2);
+  if (iVar3 == 4) {
+    aiStack_1c[0] = iVar1;
+    func_0x0c4349f0(aiStack_1c,param_2,4);
+    if (aiStack_1c[0] != 0x6f747561) goto LAB_0c386afa;
+  }
+  else {
+LAB_0c386afa:
+    uVar2 = *(undefined4 *)param_1[2];
+    uVar4 = func_0x0c065b16(param_2);
+    puVar5 = (undefined4 *)*param_1;
+    uVar4 = func_0x0c38e5d0(uVar2,uVar4);
+    *puVar5 = uVar4;
+  }
+  uVar4 = 2;
+  puVar5 = (undefined4 *)param_1[1];
+LAB_0c386ace:
+  *puVar5 = uVar4;
+  return;
+}
+
+

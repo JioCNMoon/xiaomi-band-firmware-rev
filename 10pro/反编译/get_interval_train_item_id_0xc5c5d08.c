@@ -1,1 +1,12 @@
-Ly8gZ2V0X2ludGVydmFsX3RyYWluX2l0ZW1faWQgQCAweGM1YzVkMDggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0CmdldF9pbnRlcnZhbF90cmFpbl9pdGVtX2lkCiAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MTAscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// get_interval_train_item_id @ 0xc5c5d08  (FUN_0c3a2658)
+
+undefined4
+get_interval_train_item_id
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x10,param_3,param_4,param_4);
+  return param_1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZ2V0X2N1cl9ydW5fY291cnNlX3NlZ192aWV3IEAgMHhjOGE4MDNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnZXRfY3VyX3J1bl9jb3Vyc2Vfc2VnX3ZpZXcodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDgpOwogIHJldHVybjsKfQoKCg==
+// get_cur_run_course_seg_view @ 0xc8a803c  (FUN_0c3a2658)
+
+void get_cur_run_course_seg_view(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

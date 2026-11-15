@@ -1,1 +1,12 @@
-Ly8gYWxnb19vc2Foc19tZW0gQCAweGMwODNhNjggICh0aHVtYikKCnVuZGVmaW5lZDQgYWxnb19vc2Foc19tZW0odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgZnVuY18weDBjNDM0OWYwKCZ1U3RhY2tfYyxwYXJhbV8xKTsKICByZXR1cm4gdVN0YWNrX2M7Cn0KCgo=
+// algo_osahs_mem @ 0xc083a68  (thumb)
+
+undefined4 algo_osahs_mem(undefined4 param_1)
+
+{
+  undefined4 uStack_c;
+  
+  func_0x0c4349f0(&uStack_c,param_1);
+  return uStack_c;
+}
+
+

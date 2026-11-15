@@ -1,1 +1,9 @@
-Ly8gcmVuZGVyX2ltZyBAIDB4YzExNGY5YyAgKHRodW1iKQoKdm9pZCByZW5kZXJfaW1nKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// render_img @ 0xc114f9c  (thumb)
+
+void render_img(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gY2hlY2tJbWFnZVR5cGUgQCAweGM0ZjkyMDQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNoZWNrSW1hZ2VUeXBlKHZvaWQpCgp7CiAgZnVuY18weDBjNGY5MWVjKDApOwogIGZ1bmNfMHgwYzRmOGY4NCgpOwogIGZ1bmNfMHgwYzRmOTBkMCgpOwogIHJldHVybjsKfQoKCg==
+// checkImageType @ 0xc4f9204  (FUN_0c3a2658)
+
+void checkImageType(void)
+
+{
+  func_0x0c4f91ec(0);
+  func_0x0c4f8f84();
+  func_0x0c4f90d0();
+  return;
+}
+
+

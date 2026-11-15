@@ -1,1 +1,24 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfc2VuZF91aSBAIDB4YzExZWI1YSAgKHRodW1iKQoKdm9pZCBtZWRpYV9wcm90b2NvbF9zZW5kX3VpKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICAKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICB1VmFyMSA9IDc7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSA2OwogIH0KICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjcgKyAweDJjKSA9IHVWYXIxOwogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNSArIDB4MTQpID0gMTsKICByZXNldF9zd2lwZV9saW5lKHVuYWZmX3I3ICsgMHgyYyk7CiAgKCoqKGNvZGUgKiopKHVuYWZmX3I1ICsgMHgxYzQpKSgxMDAsdW5hZmZfcjcgKyAweDIwKTsKICBGVU5fMGMxMGU2MjAoKTsKICByZXR1cm47Cn0KCgo=
+// media_protocol_send_ui @ 0xc11eb5a  (thumb)
+
+void media_protocol_send_ui(int param_1)
+
+{
+  undefined1 uVar1;
+  int unaff_r5;
+  int unaff_r7;
+  
+  if (param_1 == 0) {
+    uVar1 = 7;
+  }
+  else {
+    uVar1 = 6;
+  }
+  *(undefined1 *)(unaff_r7 + 0x2c) = uVar1;
+  *(undefined1 *)(unaff_r5 + 0x14) = 1;
+  reset_swipe_line(unaff_r7 + 0x2c);
+  (**(code **)(unaff_r5 + 0x1c4))(100,unaff_r7 + 0x20);
+  FUN_0c10e620();
+  return;
+}
+
+

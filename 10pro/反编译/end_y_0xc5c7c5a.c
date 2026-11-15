@@ -1,1 +1,10 @@
-Ly8gZW5kX3kgQCAweGM1YzdjNWEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGVuZF95KHZvaWQpCgp7CiAgZnVuY18weDBjNWM3YTc0KCk7CiAgcmV0dXJuOwp9CgoK
+// end_y @ 0xc5c7c5a  (FUN_0c3a2658)
+
+void end_y(void)
+
+{
+  func_0x0c5c7a74();
+  return;
+}
+
+

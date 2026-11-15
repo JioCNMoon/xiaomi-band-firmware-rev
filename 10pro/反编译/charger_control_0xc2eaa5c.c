@@ -1,1 +1,11 @@
-Ly8gY2hhcmdlcl9jb250cm9sIEAgMHhjMmVhYTVjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjaGFyZ2VyX2NvbnRyb2wodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LAogICAgICAgICAgICAgICAgICAgIHVuZGVmaW5lZDQgcGFyYW1fNSkKCnsKICBmdW5jXzB4MGMyZjZiZDAocGFyYW1fMixwYXJhbV8zLHBhcmFtXzQscGFyYW1fNSk7CiAgcmV0dXJuOwp9CgoK
+// charger_control @ 0xc2eaa5c  (FUN_0c3a2658)
+
+void charger_control(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                    undefined4 param_5)
+
+{
+  func_0x0c2f6bd0(param_2,param_3,param_4,param_5);
+  return;
+}
+
+

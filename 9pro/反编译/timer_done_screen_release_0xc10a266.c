@@ -1,1 +1,65 @@
-Ly8gdGltZXJfZG9uZV9zY3JlZW5fcmVsZWFzZSBAIDB4YzEwYTI2NiAgKHRodW1iKQoKdW5kZWZpbmVkNCB0aW1lcl9kb25lX3NjcmVlbl9yZWxlYXNlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVuZGVmaW5lZDggdVZhcjQ7CiAgdW5kZWZpbmVkOCB1VmFyNTsKICAKICBpVmFyMSA9IG9uX2Rlc3Ryb3koKTsKICB1VmFyMyA9ICoodW5kZWZpbmVkNCAqKShpVmFyMSAqIDQgKyAweDJjNjRjYzM4KTsKICBzd2l0Y2godVZhcjMpIHsKICBjYXNlIDM6CiAgICB1VmFyMyA9IHN0b3B3YXRjaF9zY3JlZW5fcmVsZWFzZShwYXJhbV8xLDMpOwogICAgc3RvcHdhdGNoX3NjcmVlbl9yZWxlYXNlKHBhcmFtXzEsNCk7CiAgICB1VmFyNSA9IGZ1bmNfMHgwYzQ4NjAwNCgpOwogICAgdVZhcjUgPSBmdW5jXzB4MGM0ODYwZDgoKGludCl1VmFyNSwoaW50KSgodWxvbmdsb25nKXVWYXI1ID4+IDB4MjApLDAsMHgzZjUwMDAwMCk7CiAgICB1VmFyNCA9IGZ1bmNfMHgwYzQ4NjAwNCh1VmFyMyk7CiAgICB1VmFyNSA9IGZ1bmNfMHgwYzQ4NWQ2YygoaW50KXVWYXI1LChpbnQpKCh1bG9uZ2xvbmcpdVZhcjUgPj4gMHgyMCksKGludCl1VmFyNCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIChpbnQpKCh1bG9uZ2xvbmcpdVZhcjQgPj4gMHgyMCkpOwogICAgdVZhcjMgPSAodW5kZWZpbmVkNCkoKHVsb25nbG9uZyl1VmFyNSA+PiAweDIwKTsKICAgIGNhbGVuZGFyX2Rlc3Ryb3kocGFyYW1fMSx1VmFyMywoaW50KXVWYXI1LHVWYXIzKTsKICAgIHJldHVybiAxOwogIGRlZmF1bHQ6CiAgICB1VmFyNSA9IHN0b3B3YXRjaF9zY3JlZW5fcmVsZWFzZShwYXJhbV8xLHVWYXIzKTsKICAgIGJyZWFrOwogIGNhc2UgNToKICAgIHVWYXIzID0gbmV3X2RyYXdfZGV0YWlsX3RpbWUocGFyYW1fMSwyLDAsMCk7CiAgICB1VmFyMyA9IHN0b3B3YXRjaF9zY3JlZW5fcmVsZWFzZShwYXJhbV8xLDUsdVZhcjMpOwogICAgZ290byBjb2RlX3IweDBjMTBhMmU2OwogIGNhc2UgNjoKICBjYXNlIDc6CiAgICB1VmFyMiA9IG5ld19kcmF3X2RldGFpbF90aW1lKHBhcmFtXzEsMiwwLDApOwogICAgdVZhcjUgPSBzdG9wd2F0Y2hfc2NyZWVuX3JlbGVhc2UocGFyYW1fMSx1VmFyMyx1VmFyMik7CiAgICBicmVhazsKICBjYXNlIDk6CiAgICB1VmFyMyA9IHN0b3B3YXRjaF9zY3JlZW5fcmVsZWFzZShwYXJhbV8xLDkpOwpjb2RlX3IweDBjMTBhMmU2OgogICAgb25fc2lnbmFsKHBhcmFtXzEsdVZhcjMpOwogICAgcmV0dXJuIDE7CiAgY2FzZSAxMDoKICAgIHVWYXIzID0gbmV3X2RyYXdfZGV0YWlsX3RpbWUocGFyYW1fMSwyLDAsMCk7CiAgICB1VmFyMiA9IG5ld19kcmF3X2RldGFpbF90aW1lKHBhcmFtXzEsMywwLDApOwogICAgaVZhcjEgPSBzdG9wd2F0Y2hfc2NyZWVuX3JlbGVhc2UocGFyYW1fMSwxMCx1VmFyMyx1VmFyMik7CiAgICBnb3RvIGNvZGVfcjB4MGMxMGEzNDI7CiAgY2FzZSAweGI6CiAgICB1VmFyMyA9IG5ld19kcmF3X2RldGFpbF90aW1lKHBhcmFtXzEsMiwwLDApOwogICAgdVZhcjIgPSBuZXdfZHJhd19kZXRhaWxfdGltZShwYXJhbV8xLDMsMCwwKTsKICAgIG5ld19kcmF3X2RldGFpbF90aW1lKHBhcmFtXzEsNCwwLDApOwogICAgaVZhcjEgPSBzdG9wd2F0Y2hfc2NyZWVuX3JlbGVhc2UocGFyYW1fMSwweGIsdVZhcjMsdVZhcjIpOwpjb2RlX3IweDBjMTBhMzQyOgogICAgdVZhcjMgPSAweDJjNjRjMTQ2OwogICAgaWYgKGlWYXIxID09IDB4YikgewogICAgICB1VmFyMyA9IDB4MmM2NGMxM2E7CiAgICB9CiAgICB1cGRhdGVfYmFyX2NvbG9yKHBhcmFtXzEsdVZhcjMpOwogICAgcmV0dXJuIDE7CiAgfQogIEZVTl8wYzEwNzU0MChwYXJhbV8xLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjUgPj4gMHgyMCksKGludCl1VmFyNSwoaW50KXVWYXI1ID4+IDB4MWYpOwogIHJldHVybiAxOwp9CgoK
+// timer_done_screen_release @ 0xc10a266  (thumb)
+
+undefined4 timer_done_screen_release(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  
+  iVar1 = on_destroy();
+  uVar3 = *(undefined4 *)(iVar1 * 4 + 0x2c64cc38);
+  switch(uVar3) {
+  case 3:
+    uVar3 = stopwatch_screen_release(param_1,3);
+    stopwatch_screen_release(param_1,4);
+    uVar5 = func_0x0c486004();
+    uVar5 = func_0x0c4860d8((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0,0x3f500000);
+    uVar4 = func_0x0c486004(uVar3);
+    uVar5 = func_0x0c485d6c((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),(int)uVar4,
+                            (int)((ulonglong)uVar4 >> 0x20));
+    uVar3 = (undefined4)((ulonglong)uVar5 >> 0x20);
+    calendar_destroy(param_1,uVar3,(int)uVar5,uVar3);
+    return 1;
+  default:
+    uVar5 = stopwatch_screen_release(param_1,uVar3);
+    break;
+  case 5:
+    uVar3 = new_draw_detail_time(param_1,2,0,0);
+    uVar3 = stopwatch_screen_release(param_1,5,uVar3);
+    goto code_r0x0c10a2e6;
+  case 6:
+  case 7:
+    uVar2 = new_draw_detail_time(param_1,2,0,0);
+    uVar5 = stopwatch_screen_release(param_1,uVar3,uVar2);
+    break;
+  case 9:
+    uVar3 = stopwatch_screen_release(param_1,9);
+code_r0x0c10a2e6:
+    on_signal(param_1,uVar3);
+    return 1;
+  case 10:
+    uVar3 = new_draw_detail_time(param_1,2,0,0);
+    uVar2 = new_draw_detail_time(param_1,3,0,0);
+    iVar1 = stopwatch_screen_release(param_1,10,uVar3,uVar2);
+    goto code_r0x0c10a342;
+  case 0xb:
+    uVar3 = new_draw_detail_time(param_1,2,0,0);
+    uVar2 = new_draw_detail_time(param_1,3,0,0);
+    new_draw_detail_time(param_1,4,0,0);
+    iVar1 = stopwatch_screen_release(param_1,0xb,uVar3,uVar2);
+code_r0x0c10a342:
+    uVar3 = 0x2c64c146;
+    if (iVar1 == 0xb) {
+      uVar3 = 0x2c64c13a;
+    }
+    update_bar_color(param_1,uVar3);
+    return 1;
+  }
+  FUN_0c107540(param_1,(int)((ulonglong)uVar5 >> 0x20),(int)uVar5,(int)uVar5 >> 0x1f);
+  return 1;
+}
+
+

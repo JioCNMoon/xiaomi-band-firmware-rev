@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMGM2N2Q2ICAodGh1bWIpCgpjaGFyIEZVTl8wYzBjNjdkNihpbnQgcGFyYW1fMSx1aW50ICpwYXJhbV8yKQoKewogIGNoYXIgY1ZhcjE7CiAgdWludCB1VmFyMjsKICAKICB1VmFyMiA9ICpwYXJhbV8yOwogIGRvIHsKICAgIHVWYXIyID0gdVZhcjIgKyAxOwogICAgaWYgKDB4ZmYgPCB1VmFyMikgewogICAgICB1VmFyMiA9IDA7CiAgICAgIGNWYXIxID0gJ1wwJzsKICAgICAgYnJlYWs7CiAgICB9CiAgICBjVmFyMSA9ICooY2hhciAqKSgqKGludCAqKShwYXJhbV8xICsgMHgxMCkgKyA2ICsgdVZhcjIpOwogIH0gd2hpbGUgKGNWYXIxID09ICdcMCcpOwogICpwYXJhbV8yID0gdVZhcjI7CiAgcmV0dXJuIGNWYXIxOwp9CgoK
+//  @ 0xc0c67d6  (thumb)
+
+char FUN_0c0c67d6(int param_1,uint *param_2)
+
+{
+  char cVar1;
+  uint uVar2;
+  
+  uVar2 = *param_2;
+  do {
+    uVar2 = uVar2 + 1;
+    if (0xff < uVar2) {
+      uVar2 = 0;
+      cVar1 = '\0';
+      break;
+    }
+    cVar1 = *(char *)(*(int *)(param_1 + 0x10) + 6 + uVar2);
+  } while (cVar1 == '\0');
+  *param_2 = uVar2;
+  return cVar1;
+}
+
+

@@ -1,1 +1,40 @@
-Ly8gbHZ4X3RpbGV2aWV3X2dvdG9fbmV4dF9wYWdlIEAgMHhjMzc2Nzk4ICAodGh1bWIpCgpjaGFyICogbHZ4X3RpbGV2aWV3X2dvdG9fbmV4dF9wYWdlKGludCBwYXJhbV8xLGNoYXIgKnBhcmFtXzIsY2hhciAqcGFyYW1fMykKCnsKICBjaGFyICpwY1ZhcjE7CiAgY2hhciAqcGNWYXIyOwogIGNoYXIgKnBjVmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIHVuZGVmaW5lZDQgdVZhcjU7CiAgYm9vbCBiVmFyNjsKICAKICB1VmFyNSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNCk7CiAgcGNWYXIzID0gcGFyYW1fMjsKICBkbyB7CiAgICBwY1ZhcjEgPSAoY2hhciAqKWNoYXJ0X3NldF9zZXJpZXNfZmlsbF9jb2xvcnMocGFyYW1fMSxwY1ZhcjMscGFyYW1fMyk7CiAgICBiVmFyNiA9IHBjVmFyMyAhPSBwY1ZhcjE7CiAgICBwY1ZhcjMgPSBwY1ZhcjE7CiAgfSB3aGlsZSAoYlZhcjYpOwogIGlmIChwYXJhbV8yID09IHBjVmFyMSkgewogICAgbHZ4X3RpbGV2aWV3X3VwZGF0ZShwYXJhbV8xKTsKICB9CiAgd2hpbGUgKChwY1ZhcjEgIT0gcGFyYW1fMyAmJiAoKnBjVmFyMSA9PSAnfCcpKSkgewogICAgcGNWYXIyID0gcGNWYXIxICsgMTsKICAgIHVWYXI0ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI0KTsKICAgIHBjVmFyMyA9IHBjVmFyMjsKICAgIGRvIHsKICAgICAgcGNWYXIxID0gKGNoYXIgKiljaGFydF9zZXRfc2VyaWVzX2ZpbGxfY29sb3JzKHBhcmFtXzEscGNWYXIzLHBhcmFtXzMpOwogICAgICBiVmFyNiA9IHBjVmFyMyAhPSBwY1ZhcjE7CiAgICAgIHBjVmFyMyA9IHBjVmFyMTsKICAgIH0gd2hpbGUgKGJWYXI2KTsKICAgIGlmIChwY1ZhcjIgPT0gcGNWYXIxKSB7CiAgICAgIGx2eF90aWxldmlld191cGRhdGUocGFyYW1fMSk7CiAgICB9CiAgICBGVU5fMGMzNzU0ZTAocGFyYW1fMSx1VmFyNSx1VmFyNCk7CiAgfQogIHJldHVybiBwY1ZhcjE7Cn0KCgo=
+// lvx_tileview_goto_next_page @ 0xc376798  (thumb)
+
+char * lvx_tileview_goto_next_page(int param_1,char *param_2,char *param_3)
+
+{
+  char *pcVar1;
+  char *pcVar2;
+  char *pcVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  bool bVar6;
+  
+  uVar5 = *(undefined4 *)(param_1 + 0x24);
+  pcVar3 = param_2;
+  do {
+    pcVar1 = (char *)chart_set_series_fill_colors(param_1,pcVar3,param_3);
+    bVar6 = pcVar3 != pcVar1;
+    pcVar3 = pcVar1;
+  } while (bVar6);
+  if (param_2 == pcVar1) {
+    lvx_tileview_update(param_1);
+  }
+  while ((pcVar1 != param_3 && (*pcVar1 == '|'))) {
+    pcVar2 = pcVar1 + 1;
+    uVar4 = *(undefined4 *)(param_1 + 0x24);
+    pcVar3 = pcVar2;
+    do {
+      pcVar1 = (char *)chart_set_series_fill_colors(param_1,pcVar3,param_3);
+      bVar6 = pcVar3 != pcVar1;
+      pcVar3 = pcVar1;
+    } while (bVar6);
+    if (pcVar2 == pcVar1) {
+      lvx_tileview_update(param_1);
+    }
+    FUN_0c3754e0(param_1,uVar5,uVar4);
+  }
+  return pcVar1;
+}
+
+

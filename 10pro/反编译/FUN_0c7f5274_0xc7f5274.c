@@ -1,1 +1,39 @@
-Ly8gRlVOXzBjN2Y1Mjc0IEAgMHhjN2Y1Mjc0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkOCBGVU5fMGM3ZjUyNzQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgY29kZSAqcGNWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgaW50IGlTdGFja18yODsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICBpbnQgKnBpU3RhY2tfMTg7CiAgCiAgdVZhcjQgPSB1UmFtMjAxM2NlYjQ7CiAgdVZhcjEgPSBzZXRfZmxleF9ncm93KCk7CiAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzg1MWE0MChwYXJhbV8xKTsKICBwY1ZhcjMgPSAqKGNvZGUgKiopKCpwaVZhcjIgKyAweDU0KTsKICBpU3RhY2tfMjggPSAweDJjZGE3MDc4OwogIHVTdGFja18yNCA9IHVWYXIxOwogIHBpU3RhY2tfMTggPSAmaVN0YWNrXzI4OwogIGlmIChwY1ZhcjMgPT0gKGNvZGUgKikmVU5LXzBjOGIzZjExKSB7CiAgICBwY1ZhcjMgPSAoY29kZSAqKSZVTktfMGM4YjQyZTk7CiAgfQogIGVsc2UgewogICAgKCpwY1ZhcjMpKHBpVmFyMiwmaVN0YWNrXzI4LCZVTktfMGM4YjNmMTEscGNWYXIzLHVWYXI0KTsKICAgIGlmIChwaVN0YWNrXzE4ICE9ICZpU3RhY2tfMjgpIHsKICAgICAgaWYgKHBpU3RhY2tfMTggPT0gKGludCAqKTB4MCkgewogICAgICAgIHJldHVybiAweDEwMDAwMDAwMTsKICAgICAgfQogICAgICAoKiooY29kZSAqKikoKnBpU3RhY2tfMTggKyAweDE0KSkoKTsKICAgICAgcmV0dXJuIDB4MTAwMDAwMDAxOwogICAgfQogICAgcGNWYXIzID0gKihjb2RlICoqKShpU3RhY2tfMjggKyAweDEwKTsKICB9CiAgKCpwY1ZhcjMpKCZpU3RhY2tfMjgpOwogIHJldHVybiAweDEwMDAwMDAwMTsKfQoKCg==
+// FUN_0c7f5274 @ 0xc7f5274  (FUN_0c3a2658)
+
+undefined8 FUN_0c7f5274(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  code *pcVar3;
+  undefined4 uVar4;
+  int iStack_28;
+  undefined4 uStack_24;
+  int *piStack_18;
+  
+  uVar4 = uRam2013ceb4;
+  uVar1 = set_flex_grow();
+  piVar2 = (int *)func_0x0c851a40(param_1);
+  pcVar3 = *(code **)(*piVar2 + 0x54);
+  iStack_28 = 0x2cda7078;
+  uStack_24 = uVar1;
+  piStack_18 = &iStack_28;
+  if (pcVar3 == (code *)&UNK_0c8b3f11) {
+    pcVar3 = (code *)&UNK_0c8b42e9;
+  }
+  else {
+    (*pcVar3)(piVar2,&iStack_28,&UNK_0c8b3f11,pcVar3,uVar4);
+    if (piStack_18 != &iStack_28) {
+      if (piStack_18 == (int *)0x0) {
+        return 0x100000001;
+      }
+      (**(code **)(*piStack_18 + 0x14))();
+      return 0x100000001;
+    }
+    pcVar3 = *(code **)(iStack_28 + 0x10);
+  }
+  (*pcVar3)(&iStack_28);
+  return 0x100000001;
+}
+
+

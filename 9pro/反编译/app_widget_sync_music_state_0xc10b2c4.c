@@ -1,1 +1,24 @@
-Ly8gYXBwX3dpZGdldF9zeW5jX211c2ljX3N0YXRlIEAgMHhjMTBiMmM0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGFwcF93aWRnZXRfc3luY19tdXNpY19zdGF0ZSh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICBpVmFyMSA9IEZVTl8wYzBmZmZiOCgpOwogIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDY0MTIwKCk7CiAgKnB1VmFyMiA9IDA7CiAgZnVuY18weDBjMDg0ZGFjKGlWYXIxKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgb25fc2lnbmFsKCk7CiAgICB1VmFyMyA9IDE7CiAgfQogIGVsc2UgewogICAgdVZhcjMgPSBGVU5fMGMxMDAwOTgoKTsKICB9CiAgcmV0dXJuIHVWYXIzOwp9CgoK
+// app_widget_sync_music_state @ 0xc10b2c4  (thumb)
+
+undefined4 app_widget_sync_music_state(void)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 uVar3;
+  
+  iVar1 = FUN_0c0fffb8();
+  puVar2 = (undefined4 *)func_0x0c064120();
+  *puVar2 = 0;
+  func_0x0c084dac(iVar1);
+  if (iVar1 == 0) {
+    on_signal();
+    uVar3 = 1;
+  }
+  else {
+    uVar3 = FUN_0c100098();
+  }
+  return uVar3;
+}
+
+

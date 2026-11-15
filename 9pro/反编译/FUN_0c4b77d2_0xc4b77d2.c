@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNGI3N2QyICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiNzdkMih1aW50ICpwYXJhbV8xLGludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMiArIDgpOwogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMiArIDB4Yyk7CiAgKihpbnQgKikoaVZhcjEgKyAweGMpID0gaVZhcjI7CiAgKihpbnQgKikoaVZhcjIgKyA4KSA9IGlWYXIxOwogIGlmIChpVmFyMSA9PSAqKGludCAqKSgqKGludCAqKShwYXJhbV8yICsgOCkgKyAweGMpKSB7CiAgICAqcGFyYW1fMSA9ICpwYXJhbV8xICYgfigxIDw8IChwYXJhbV8zICYgMHhmZikpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4b77d2  (thumb)
+
+void FUN_0c4b77d2(uint *param_1,int param_2,uint param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = *(int *)(param_2 + 8);
+  iVar2 = *(int *)(param_2 + 0xc);
+  *(int *)(iVar1 + 0xc) = iVar2;
+  *(int *)(iVar2 + 8) = iVar1;
+  if (iVar1 == *(int *)(*(int *)(param_2 + 8) + 0xc)) {
+    *param_1 = *param_1 & ~(1 << (param_3 & 0xff));
+  }
+  return;
+}
+
+

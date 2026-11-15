@@ -1,1 +1,15 @@
-Ly8gYW5pbVBhdGhTdGVwU3RhcnQgQCAweGM5OWZhZTIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFuaW1QYXRoU3RlcFN0YXJ0KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgaWYgKHBhcmFtXzIgPCBwYXJhbV8zKSB7CiAgICBwYXJhbV8yID0gcGFyYW1fMzsKICB9CiAgKih1aW50ICopKHBhcmFtXzEgKyAweDQwKSA9IHBhcmFtXzI7CiAgKih1aW50ICopKHBhcmFtXzEgKyAweDU0KSA9IHBhcmFtXzI7CiAgZnVuY18weDBjYTAxMDI4KCk7CiAgcmV0dXJuOwp9CgoK
+// animPathStepStart @ 0xc99fae2  (FUN_0c3a2658)
+
+void animPathStepStart(int param_1,uint param_2,uint param_3)
+
+{
+  if (param_2 < param_3) {
+    param_2 = param_3;
+  }
+  *(uint *)(param_1 + 0x40) = param_2;
+  *(uint *)(param_1 + 0x54) = param_2;
+  func_0x0ca01028();
+  return;
+}
+
+

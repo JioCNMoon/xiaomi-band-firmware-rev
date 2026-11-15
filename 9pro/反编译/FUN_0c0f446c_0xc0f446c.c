@@ -1,1 +1,30 @@
-Ly8gIEAgMHhjMGY0NDZjICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KLyogV0FSTklORzogR2xvYmFscyBzdGFydGluZyB3aXRoICdfJyBvdmVybGFwIHNtYWxsZXIgc3ltYm9scyBhdCB0aGUgc2FtZSBhZGRyZXNzICovCgp2b2lkIEZVTl8wYzBmNDQ2Yyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdWludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDIgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIHVpbnQgdVZhcjE7CiAgaW50IGluX3N0YWNrXzAwMDAwMDMwOwogIAogICooc2hvcnQgKikocGFyYW1fMyArIDB4MWMpID0gKHNob3J0KXBhcmFtXzM7CiAgaWYgKHBhcmFtXzIgIT0gMCkgewogICAgdVZhcjEgPSBwYXJhbV8zID4+IDB4MTA7CiAgICBwYXJhbV8zID0gMHgxNjsKICAgICoodW5kZWZpbmVkMiAqKSh1VmFyMSArIDB4MWMpID0gdW5hZmZfcjQ7CiAgICB1UmFtMDAwMDAwMzQgPSAodW5kZWZpbmVkMilwYXJhbV8yOwogIH0KICAqKHNob3J0ICopKHVuYWZmX3I1ICsgMHgxZSkgPSAoc2hvcnQpdW5hZmZfcjU7CiAgKihzaG9ydCAqKShpbl9zdGFja18wMDAwMDAzMCArIDB4MWUpID0gKHNob3J0KXBhcmFtXzQ7CiAgKihzaG9ydCAqKShwYXJhbV80ICsgMHgyMCkgPSAoc2hvcnQpcGFyYW1fNDsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBSZWFkLW9ubHkgYWRkcmVzcyAocmFtLDB4MGMwZjQ4ZDApIGlzIHdyaXR0ZW4gKi8KICBfVU5LXzBjMGY0OGQwID0gKHNob3J0KXBhcmFtXzM7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+//  @ 0xc0f446c  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0c0f446c(undefined4 param_1,int param_2,uint param_3,int param_4)
+
+{
+  undefined2 unaff_r4;
+  int unaff_r5;
+  uint uVar1;
+  int in_stack_00000030;
+  
+  *(short *)(param_3 + 0x1c) = (short)param_3;
+  if (param_2 != 0) {
+    uVar1 = param_3 >> 0x10;
+    param_3 = 0x16;
+    *(undefined2 *)(uVar1 + 0x1c) = unaff_r4;
+    uRam00000034 = (undefined2)param_2;
+  }
+  *(short *)(unaff_r5 + 0x1e) = (short)unaff_r5;
+  *(short *)(in_stack_00000030 + 0x1e) = (short)param_4;
+  *(short *)(param_4 + 0x20) = (short)param_4;
+                    /* WARNING: Read-only address (ram,0x0c0f48d0) is written */
+  _UNK_0c0f48d0 = (short)param_3;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

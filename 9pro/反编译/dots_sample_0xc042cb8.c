@@ -1,1 +1,25 @@
-Ly8gZG90c19zYW1wbGUgQCAweGMwNDJjYjggICh0aHVtYikKCnVuZGVmaW5lZDQgZG90c19zYW1wbGUoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1aW50IHVWYXIyOwogIAogIHVWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4MWMpIC0gKihpbnQgKikocGFyYW1fMiArIDB4MmMpOwogIGlmICgoaW50KXVWYXIyIDwgMSkgewogICAgdVZhcjEgPSAwOwogIH0KICBlbHNlIGlmICgqKGludCAqKShwYXJhbV8yICsgMHgyOCkgPT0gLTEpIHsKICAgIHVWYXIxID0gMTsKICB9CiAgZWxzZSBpZiAodVZhcjIgPCAqKGludCAqKShwYXJhbV8yICsgMHgyOCkgLSAoKih1aW50ICopKHBhcmFtXzEgKyAweDEwKSA+PiAxKSkgewogICAgdVZhcjEgPSAwOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// dots_sample @ 0xc042cb8  (thumb)
+
+undefined4 dots_sample(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  
+  uVar2 = *(int *)(param_1 + 0x1c) - *(int *)(param_2 + 0x2c);
+  if ((int)uVar2 < 1) {
+    uVar1 = 0;
+  }
+  else if (*(int *)(param_2 + 0x28) == -1) {
+    uVar1 = 1;
+  }
+  else if (uVar2 < *(int *)(param_2 + 0x28) - (*(uint *)(param_1 + 0x10) >> 1)) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 1;
+  }
+  return uVar1;
+}
+
+

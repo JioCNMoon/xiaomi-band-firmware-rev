@@ -1,1 +1,12 @@
-Ly8gc2Nyb2xsVG8gQCAweGMzMjk1MWMgICh0aHVtYikKCnZvaWQgc2Nyb2xsVG8odW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgKnVuYWZmX3I0OwogIAogICp1bmFmZl9yNCA9IHBhcmFtXzQgKyBwYXJhbV8zOwogIHJldHVybjsKfQoKCg==
+// scrollTo @ 0xc32951c  (thumb)
+
+void scrollTo(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  int *unaff_r4;
+  
+  *unaff_r4 = param_4 + param_3;
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMTAwNjcwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwMDY3MCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlTdGFja18xYzsKICAKICB1VmFyMSA9IGxvZ29fdGV4dChwYXJhbV8xLHBhcmFtXzIsJmlTdGFja18xYyk7CiAgaWYgKGlTdGFja18xYyA9PSAwKSB7CiAgICBmdW5jXzB4MGM0NzY4OWMocGFyYW1fMSxwYXJhbV8yLDB4MmM2NjMyYWMpOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc100670  (thumb)
+
+undefined4 FUN_0c100670(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  int iStack_1c;
+  
+  uVar1 = logo_text(param_1,param_2,&iStack_1c);
+  if (iStack_1c == 0) {
+    func_0x0c47689c(param_1,param_2,0x2c6632ac);
+  }
+  return uVar1;
+}
+
+

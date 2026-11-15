@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMDAxZDJjICAodGh1bWIpCgppbnQgRlVOXzBjMDAxZDJjKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICAKICB1U3RhY2tfMTggPSBwYXJhbV8xOwogIHVTdGFja18xNCA9IHBhcmFtXzI7CiAgdVN0YWNrXzEwID0gcGFyYW1fMzsKICB1U3RhY2tfYyA9IHBhcmFtXzQ7CiAgZnVuY18weDBjMDAxZDFjKCk7CiAgdVN0YWNrXzE0ID0gdVJhbTIwMDgwNDU0OwogIHVTdGFja18xMCA9IHVSYW0yMDA4MDQ1ODsKICB1U3RhY2tfYyA9IHVSYW0yMDA4MDQ1YzsKICBmdW5jXzB4MGMwMDIyMjAoJnVTdGFja18xNCwweDIwMDgyY2IwKTsKICB1U3RhY2tfMTQgPSAxMDAwMDAwOwogIGZ1bmNfMHgwYzAwMjIyMCgmdVN0YWNrXzE0LDB4MjAwODJjOWMpOwogIGlWYXIxID0gZnVuY18weDBjMDAyMThjKCZ1U3RhY2tfMTQpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICB1UmFtMjAwODJjOTggPSAzOwogICAgZnVuY18weDBjMDAyMjEwKCk7CiAgICBmdW5jXzB4MGMwMDIzMTgoMCwweGEwMDApOwogICAgaVZhcjEgPSBmdW5jXzB4MGMwMDIzMjAoMHgzMDAwLChpbnQpJnVTdGFja18xOCArIDIpOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgaWYgKHVTdGFja18xOC5fMl8yXyA+PiA0ID09IDB4MTUzKSB7CiAgICAgICAgaVZhcjEgPSAwOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlWYXIxID0gLTE7CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc001d2c  (thumb)
+
+int FUN_0c001d2c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_18 = param_1;
+  uStack_14 = param_2;
+  uStack_10 = param_3;
+  uStack_c = param_4;
+  func_0x0c001d1c();
+  uStack_14 = uRam20080454;
+  uStack_10 = uRam20080458;
+  uStack_c = uRam2008045c;
+  func_0x0c002220(&uStack_14,0x20082cb0);
+  uStack_14 = 1000000;
+  func_0x0c002220(&uStack_14,0x20082c9c);
+  iVar1 = func_0x0c00218c(&uStack_14);
+  if (iVar1 == 0) {
+    uRam20082c98 = 3;
+    func_0x0c002210();
+    func_0x0c002318(0,0xa000);
+    iVar1 = func_0x0c002320(0x3000,(int)&uStack_18 + 2);
+    if (iVar1 == 0) {
+      if (uStack_18._2_2_ >> 4 == 0x153) {
+        iVar1 = 0;
+      }
+      else {
+        iVar1 = -1;
+      }
+    }
+  }
+  return iVar1;
+}
+
+

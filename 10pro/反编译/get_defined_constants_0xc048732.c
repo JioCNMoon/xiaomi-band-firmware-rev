@@ -1,1 +1,14 @@
-Ly8gZ2V0X2RlZmluZWRfY29uc3RhbnRzIEAgMHhjMDQ4NzMyICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnZXRfZGVmaW5lZF9jb25zdGFudHModW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdWludCBpbl9yMTI7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICAKICB1U3RhY2tfYyA9IGluX3IxMiAmIDB4ZmZmZmZmOwogIGZ1bmNfMHgwYzA0Nzc5MChwYXJhbV8xLDB4NTIsdVN0YWNrX2MscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// get_defined_constants @ 0xc048732  (FUN_0c3a2658)
+
+void get_defined_constants(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  uint in_r12;
+  undefined4 uStack_c;
+  
+  uStack_c = in_r12 & 0xffffff;
+  func_0x0c047790(param_1,0x52,uStack_c,param_3);
+  return;
+}
+
+

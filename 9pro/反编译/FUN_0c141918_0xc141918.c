@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMTQxOTE4ICAodGh1bWIpCgpjaGFyIEZVTl8wYzE0MTkxOCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1aW50IHBhcmFtXzMsaW50IHBhcmFtXzQsaW50IHBhcmFtXzUpCgp7CiAgdWludCB1VmFyMTsKICBjaGFyIGNWYXIyOwogIGJvb2wgYlZhcjM7CiAgbG9uZ2xvbmcgbFZhcjQ7CiAgCiAgaWYgKHBhcmFtXzQgPCAoaW50KSh1aW50KShwYXJhbV8zIDwgMHg3ZmZmZmZmZikpIHsKICAgIGxWYXI0ID0gZnVuY18weDBjMmZlMWY0KCpwYXJhbV8xKTsKICAgIGNWYXIyID0gKGxWYXI0ID09IC0xKSAqICdceDAyJzsKICB9CiAgZWxzZSBpZiAoKHBhcmFtXzUgPT0gMCkgJiYKICAgICAgICAgIChsVmFyNCA9IGZ1bmNfMHgwYzJmZTFmNCgqcGFyYW1fMSxwYXJhbV80IC0gKHVpbnQpKHBhcmFtXzMgPCAweDdmZmZmZmZmKSwwLDAsMCksCiAgICAgICAgICBsVmFyNCAhPSAtMSkpIHsKICAgIGRvIHsKICAgICAgdVZhcjEgPSBwYXJhbV8zOwogICAgICBpZiAoKGludCkodWludCkocGFyYW1fMyA8IDB4N2ZmZmZmZmYpIDw9IHBhcmFtXzQpIHsKICAgICAgICB1VmFyMSA9IDB4N2ZmZmZmZmU7CiAgICAgIH0KICAgICAgbFZhcjQgPSBmdW5jXzB4MGMyZmUxZjQoKnBhcmFtXzEpOwogICAgICBpZiAobFZhcjQgPT0gLTEpIGdvdG8gTEFCXzBjMTQxOTM2OwogICAgICBiVmFyMyA9IHBhcmFtXzMgPCB1VmFyMTsKICAgICAgcGFyYW1fMyA9IHBhcmFtXzMgLSB1VmFyMTsKICAgICAgcGFyYW1fNCA9IChwYXJhbV80IC0gKChpbnQpdVZhcjEgPj4gMHgxZikpIC0gKHVpbnQpYlZhcjM7CiAgICB9IHdoaWxlIChwYXJhbV8zICE9IDAgfHwgcGFyYW1fNCAhPSAwKTsKICAgIGNWYXIyID0gJ1wwJzsKICB9CiAgZWxzZSB7CkxBQl8wYzE0MTkzNjoKICAgIGNWYXIyID0gJ1x4MDEnOwogIH0KICByZXR1cm4gY1ZhcjI7Cn0KCgo=
+//  @ 0xc141918  (thumb)
+
+char FUN_0c141918(undefined4 *param_1,undefined4 param_2,uint param_3,int param_4,int param_5)
+
+{
+  uint uVar1;
+  char cVar2;
+  bool bVar3;
+  longlong lVar4;
+  
+  if (param_4 < (int)(uint)(param_3 < 0x7fffffff)) {
+    lVar4 = func_0x0c2fe1f4(*param_1);
+    cVar2 = (lVar4 == -1) * '\x02';
+  }
+  else if ((param_5 == 0) &&
+          (lVar4 = func_0x0c2fe1f4(*param_1,param_4 - (uint)(param_3 < 0x7fffffff),0,0,0),
+          lVar4 != -1)) {
+    do {
+      uVar1 = param_3;
+      if ((int)(uint)(param_3 < 0x7fffffff) <= param_4) {
+        uVar1 = 0x7ffffffe;
+      }
+      lVar4 = func_0x0c2fe1f4(*param_1);
+      if (lVar4 == -1) goto LAB_0c141936;
+      bVar3 = param_3 < uVar1;
+      param_3 = param_3 - uVar1;
+      param_4 = (param_4 - ((int)uVar1 >> 0x1f)) - (uint)bVar3;
+    } while (param_3 != 0 || param_4 != 0);
+    cVar2 = '\0';
+  }
+  else {
+LAB_0c141936:
+    cVar2 = '\x01';
+  }
+  return cVar2;
+}
+
+

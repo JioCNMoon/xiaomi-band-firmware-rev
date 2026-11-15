@@ -1,1 +1,11 @@
-Ly8gRlVOXzBjM2YwNjc4IEAgMHhjM2YwNjc4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMzZjA2NzgoaW50ICpwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzNmMDRiMCgpOwogICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDQpKShwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c3f0678 @ 0xc3f0678  (FUN_0c3a2658)
+
+void FUN_0c3f0678(int *param_1)
+
+{
+  func_0x0c3f04b0();
+  (**(code **)(*param_1 + 4))(param_1);
+  return;
+}
+
+

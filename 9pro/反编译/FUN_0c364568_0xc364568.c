@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMzY0NTY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM2NDU2OCh2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fcjM7CiAgaW50ICp1bmFmZl9yNDsKICBjb2RlICp1bmFmZl9yNjsKICBpbnQgdW5hZmZfcjc7CiAgCiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxMCkgPSBpbl9yMzsKICAoKnVuYWZmX3I2KSgpOwogIHNldEF0dHJJbmRleCgpOwogICgqKihjb2RlICoqKSgqdW5hZmZfcjQgKyAweDMwKSkoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc364568  (thumb)
+
+void FUN_0c364568(void)
+
+{
+  undefined4 in_r3;
+  int *unaff_r4;
+  code *unaff_r6;
+  int unaff_r7;
+  
+  *(undefined4 *)(unaff_r7 + 0x10) = in_r3;
+  (*unaff_r6)();
+  setAttrIndex();
+  (**(code **)(*unaff_r4 + 0x30))();
+  return;
+}
+
+

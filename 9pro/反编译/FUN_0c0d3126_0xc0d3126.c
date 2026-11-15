@@ -1,1 +1,48 @@
-Ly8gIEAgMHhjMGQzMTI2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBkMzEyNih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCBhdVN0YWNrXzE0IFsyXTsKICAKICBhdVN0YWNrXzE0WzBdID0gcGFyYW1fNDsKICBmdW5jXzB4MGMwNjc0YjQocGFyYW1fMSwweDJjN2FmMGFjLGF1U3RhY2tfMTQpOwogIHN3aXRjaChhdVN0YWNrXzE0WzBdKSB7CiAgY2FzZSAwOgogICAgdVZhcjIgPSAweDQ1MzsKICAgIGJyZWFrOwogIGNhc2UgMToKICAgIGdvdG8gY29kZV9yMHgwYzBkMzE1MjsKICBjYXNlIDI6CiAgICB1UmFtZmZmZmZmMDAgPSAxOwogICAgRlVOXzBjMGQyMjI4KDB4MmM2M2I1MGEsMSk7CiAgICByZXR1cm4gMTsKICBjYXNlIDM6CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzA3MTE3MCgweDIwKTsKICAgIGZ1bmNfMHgwYzQzNDljMCh1VmFyMiwweDVhLDB4ODApOwogICAgdVZhcjIgPSAweDQ2ZDsKICAgIGJyZWFrOwogIGNhc2UgNDoKICAgIEZVTl8wYzBkMjIyOCgweDJjNjNiNTEzKTsKICAgIGRvIHsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBEbyBub3RoaW5nIGJsb2NrIHdpdGggaW5maW5pdGUgbG9vcCAqLwogICAgfSB3aGlsZSggdHJ1ZSApOwogIGRlZmF1bHQ6CiAgICByZXR1cm4gMTsKICB9CiAgZnVuY18weDBjMDY0YjhhKDB4MmM2M2I0ZmQsdVZhcjIsMCk7CmNvZGVfcjB4MGMwZDMxNTI6CiAgaVZhcjEgPSBmdW5jXzB4MGMyZmUzMGMoMHgyYzVkOWVjMCwxKTsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgZnVuY18weDBjMmZlMWI0KGlWYXIxLDB4MjA0LDIwMDApOwogICAgZnVuY18weDBjMmZlMWI0KGlWYXIxLDB4MjAxLDApOwogICAgZG8gewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IERvIG5vdGhpbmcgYmxvY2sgd2l0aCBpbmZpbml0ZSBsb29wICovCiAgICB9IHdoaWxlKCB0cnVlICk7CiAgfQogIHJldHVybiAwOwp9CgoK
+//  @ 0xc0d3126  (thumb)
+
+undefined4 FUN_0c0d3126(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 auStack_14 [2];
+  
+  auStack_14[0] = param_4;
+  func_0x0c0674b4(param_1,0x2c7af0ac,auStack_14);
+  switch(auStack_14[0]) {
+  case 0:
+    uVar2 = 0x453;
+    break;
+  case 1:
+    goto code_r0x0c0d3152;
+  case 2:
+    uRamffffff00 = 1;
+    FUN_0c0d2228(0x2c63b50a,1);
+    return 1;
+  case 3:
+    uVar2 = func_0x0c071170(0x20);
+    func_0x0c4349c0(uVar2,0x5a,0x80);
+    uVar2 = 0x46d;
+    break;
+  case 4:
+    FUN_0c0d2228(0x2c63b513);
+    do {
+                    /* WARNING: Do nothing block with infinite loop */
+    } while( true );
+  default:
+    return 1;
+  }
+  func_0x0c064b8a(0x2c63b4fd,uVar2,0);
+code_r0x0c0d3152:
+  iVar1 = func_0x0c2fe30c(0x2c5d9ec0,1);
+  if (-1 < iVar1) {
+    func_0x0c2fe1b4(iVar1,0x204,2000);
+    func_0x0c2fe1b4(iVar1,0x201,0);
+    do {
+                    /* WARNING: Do nothing block with infinite loop */
+    } while( true );
+  }
+  return 0;
+}
+
+

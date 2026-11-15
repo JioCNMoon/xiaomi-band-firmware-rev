@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjNDBhYzE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwYWMxOChmbG9hdCBwYXJhbV8xLGZsb2F0ICpwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGZsb2F0ICpwZlZhcjE7CiAgZmxvYXQgKnBmVmFyMjsKICAKICBwZlZhcjEgPSBwYXJhbV8yOwogIGRvIHsKICAgIHBmVmFyMiA9IHBmVmFyMSArIDE7CiAgICBpZiAoKGludCkoKHVpbnQpKCpwZlZhcjEgPCAwLjApIDw8IDB4MWYpIDwgMCkgewogICAgICAqcGZWYXIxID0gKnBmVmFyMSAqIHBhcmFtXzE7CiAgICB9CiAgICBwZlZhcjEgPSBwZlZhcjI7CiAgfSB3aGlsZSAocGZWYXIyICE9IHBhcmFtXzIgKyBwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc40ac18  (thumb)
+
+void FUN_0c40ac18(float param_1,float *param_2,int param_3)
+
+{
+  float *pfVar1;
+  float *pfVar2;
+  
+  pfVar1 = param_2;
+  do {
+    pfVar2 = pfVar1 + 1;
+    if ((int)((uint)(*pfVar1 < 0.0) << 0x1f) < 0) {
+      *pfVar1 = *pfVar1 * param_1;
+    }
+    pfVar1 = pfVar2;
+  } while (pfVar2 != param_2 + param_3);
+  return;
+}
+
+

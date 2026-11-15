@@ -1,1 +1,14 @@
-Ly8gZGJfcm9sbGJhY2sgQCAweGMwNDg2MWEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRiX3JvbGxiYWNrKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHVpbnQgaW5fcjEyOwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgdVN0YWNrX2MgPSBpbl9yMTIgJiAweGZmZmZmZjsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDQ1LHVTdGFja19jLHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+// db_rollback @ 0xc04861a  (FUN_0c3a2658)
+
+void db_rollback(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  uint in_r12;
+  undefined4 uStack_c;
+  
+  uStack_c = in_r12 & 0xffffff;
+  func_0x0c047790(param_1,0x45,uStack_c,param_3);
+  return;
+}
+
+

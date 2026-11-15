@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMzA2Y2I4ICAodGh1bWIpCgppbnQgRlVOXzBjMzA2Y2I4KGludCAqcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmICgqcGFyYW1fMSA9PSAqcGFyYW1fMikgewogICAgaVZhcjEgPSBwYXJhbV8xWzFdIC0gcGFyYW1fMlsxXTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9ICpwYXJhbV8xIC0gKnBhcmFtXzI7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc306cb8  (thumb)
+
+int FUN_0c306cb8(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  
+  if (*param_1 == *param_2) {
+    iVar1 = param_1[1] - param_2[1];
+  }
+  else {
+    iVar1 = *param_1 - *param_2;
+  }
+  return iVar1;
+}
+
+

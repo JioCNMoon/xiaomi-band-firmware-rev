@@ -1,1 +1,44 @@
-Ly8gRlVOXzBjMGE4OGM4IEAgMHhjMGE4OGM4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkMSBGVU5fMGMwYTg4YzgodWludCBwYXJhbV8xKQoKewogIGNvZGUgKnBjVmFyMTsKICBieXRlICpwYlZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIGludCBhaVN0YWNrXzFjIFsyXTsKICAKICBwY1ZhcjEgPSBwY1JhbTJjY2U1Yzc4OwogIGlmICgoKHBhcmFtXzEgLSAweDU5MCA8IDB4MTcwKSB8fCAocGFyYW1fMSAtIDB4ZmIxZCA8IDB4MmUzKSkgfHwgKHBhcmFtXzEgLSAweGZlNzAgPCAweDkwKSkgewogICAgcmV0dXJuIDE7CiAgfQogIGlmIChwYlJhbTIwMTAzMzgwID09IChieXRlICopMHgwKSB7CiAgICB1VmFyMyA9IDB4MjA7CiAgICBwYlZhcjIgPSAoYnl0ZSAqKTB4MmNiMzk0NjQ7CiAgfQogIGVsc2UgewogICAgdVZhcjMgPSAodWludCkqcGJSYW0yMDEwMzM4MDsKICAgIHBiVmFyMiA9IHBiUmFtMjAxMDMzODA7CiAgICBpZiAodVZhcjMgPT0gMCkgZ290byBMQUJfMGMwYTg5MjI7CiAgfQogIHVWYXI0ID0gMDsKICBkbyB7CiAgICB1VmFyNCA9IHVWYXI0ICsgMSAmIDB4ZmZmZjsKICAgIGlmIChwYXJhbV8xID09IHVWYXIzKSB7CiAgICAgIHJldHVybiAweDIwOwogICAgfQogICAgdVZhcjMgPSAodWludClwYlZhcjJbdVZhcjRdOwogIH0gd2hpbGUgKHVWYXIzICE9IDApOwpMQUJfMGMwYTg5MjI6CiAgYWlTdGFja18xY1swXSA9IDA7CiAgZG8gewogICAgdVZhcjMgPSAoKnBjVmFyMSkoMHgyY2NlNTdmOCxhaVN0YWNrXzFjKTsKICAgIGlmIChwYXJhbV8xID09IHVWYXIzKSB7CiAgICAgIHJldHVybiAweDIxOwogICAgfQogIH0gd2hpbGUgKCooY2hhciAqKShhaVN0YWNrXzFjWzBdICsgMHgyY2NlNTdmOCkgIT0gJ1wwJyk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// FUN_0c0a88c8 @ 0xc0a88c8  (FUN_0c3a2658)
+
+undefined1 FUN_0c0a88c8(uint param_1)
+
+{
+  code *pcVar1;
+  byte *pbVar2;
+  uint uVar3;
+  uint uVar4;
+  int aiStack_1c [2];
+  
+  pcVar1 = pcRam2cce5c78;
+  if (((param_1 - 0x590 < 0x170) || (param_1 - 0xfb1d < 0x2e3)) || (param_1 - 0xfe70 < 0x90)) {
+    return 1;
+  }
+  if (pbRam20103380 == (byte *)0x0) {
+    uVar3 = 0x20;
+    pbVar2 = (byte *)0x2cb39464;
+  }
+  else {
+    uVar3 = (uint)*pbRam20103380;
+    pbVar2 = pbRam20103380;
+    if (uVar3 == 0) goto LAB_0c0a8922;
+  }
+  uVar4 = 0;
+  do {
+    uVar4 = uVar4 + 1 & 0xffff;
+    if (param_1 == uVar3) {
+      return 0x20;
+    }
+    uVar3 = (uint)pbVar2[uVar4];
+  } while (uVar3 != 0);
+LAB_0c0a8922:
+  aiStack_1c[0] = 0;
+  do {
+    uVar3 = (*pcVar1)(0x2cce57f8,aiStack_1c);
+    if (param_1 == uVar3) {
+      return 0x21;
+    }
+  } while (*(char *)(aiStack_1c[0] + 0x2cce57f8) != '\0');
+  return 0;
+}
+
+

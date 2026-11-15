@@ -1,1 +1,9 @@
-Ly8gcmVwb3J0X2ZpbGVfcGFyc2UgQCAweGMwNDJjYTIgICh0aHVtYikKCnZvaWQgcmVwb3J0X2ZpbGVfcGFyc2Uodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// report_file_parse @ 0xc042ca2  (thumb)
+
+void report_file_parse(void)
+
+{
+  return;
+}
+
+

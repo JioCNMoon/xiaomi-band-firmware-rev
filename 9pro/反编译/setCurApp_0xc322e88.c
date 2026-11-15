@@ -1,1 +1,9 @@
-Ly8gc2V0Q3VyQXBwIEAgMHhjMzIyZTg4ICAodGh1bWIpCgp2b2lkIHNldEN1ckFwcCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// setCurApp @ 0xc322e88  (thumb)
+
+void setCurApp(void)
+
+{
+  return;
+}
+
+

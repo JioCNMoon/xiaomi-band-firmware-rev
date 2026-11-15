@@ -1,1 +1,11 @@
-Ly8gaXNfZmlyc3QgQCAweGMzMzg3YzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGlzX2ZpcnN0KHZvaWQpCgp7CiAgZnVuY18weDBjMGRlMTZjKDB4MTQwNGUsMCk7CiAgZnVuY18weDBjMGRlMTZjKDB4MTQwMzQsMCk7CiAgcmV0dXJuOwp9CgoK
+// is_first @ 0xc3387c4  (FUN_0c3a2658)
+
+void is_first(void)
+
+{
+  func_0x0c0de16c(0x1404e,0);
+  func_0x0c0de16c(0x14034,0);
+  return;
+}
+
+

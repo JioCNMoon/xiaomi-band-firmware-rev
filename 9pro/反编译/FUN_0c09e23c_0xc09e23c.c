@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDllMjNjICAodGh1bWIpCgp1aW50IEZVTl8wYzA5ZTIzYyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICByZXR1cm4gfigodWludCkocGFyYW1fMiAtIHBhcmFtXzMgfCBwYXJhbV8zIC0gcGFyYW1fMSkgPj4gOCkgJiAweGZmOwp9CgoK
+//  @ 0xc09e23c  (thumb)
+
+uint FUN_0c09e23c(int param_1,int param_2,int param_3)
+
+{
+  return ~((uint)(param_2 - param_3 | param_3 - param_1) >> 8) & 0xff;
+}
+
+

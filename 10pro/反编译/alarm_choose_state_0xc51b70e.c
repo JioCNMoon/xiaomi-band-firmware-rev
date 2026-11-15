@@ -1,1 +1,21 @@
-Ly8gYWxhcm1fY2hvb3NlX3N0YXRlIEAgMHhjNTFiNzBlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhbGFybV9jaG9vc2Vfc3RhdGUodm9pZCkKCnsKICB1bmRlZmluZWQxIGluX3IzOwogIHVuZGVmaW5lZDEgdVN0YWNrXzM1OwogIHVuZGVmaW5lZDEgYXVTdGFja18zNCBbNF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgdW5kZWZpbmVkMSAqcHVTdGFja18yODsKICAKICB1U3RhY2tfMzUgPSBpbl9yMzsKICBmdW5jXzB4MGM0Yzg5ODAoYXVTdGFja18zNCwwLDB4MmMpOwogIHB1U3RhY2tfMjggPSAmdVN0YWNrXzM1OwogIHVTdGFja18zMCA9IDB4MTYwMDI1OwogICgqcGNSYW0yMDBlYjZlNCkoYXVTdGFja18zNCk7CiAgdVJhbTIwMTE4MjYwID0gMDsKICByZXR1cm47Cn0KCgo=
+// alarm_choose_state @ 0xc51b70e  (FUN_0c3a2658)
+
+void alarm_choose_state(void)
+
+{
+  undefined1 in_r3;
+  undefined1 uStack_35;
+  undefined1 auStack_34 [4];
+  undefined4 uStack_30;
+  undefined1 *puStack_28;
+  
+  uStack_35 = in_r3;
+  func_0x0c4c8980(auStack_34,0,0x2c);
+  puStack_28 = &uStack_35;
+  uStack_30 = 0x160025;
+  (*pcRam200eb6e4)(auStack_34);
+  uRam20118260 = 0;
+  return;
+}
+
+

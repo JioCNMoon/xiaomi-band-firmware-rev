@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMWU3ZGFhICAodGh1bWIpCgppbnQgRlVOXzBjMWU3ZGFhKHVpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgYm9vbCBpbl9aUjsKICBib29sIGluX0NZOwogIAogIHVWYXIxID0gKHVpbnQpKCFpbl9DWSB8fCBpbl9aUik7CiAgaWYgKCFpbl9DWSB8fCBpbl9aUikgewogICAgdVZhcjEgPSB1VmFyMSA8PCAocGFyYW1fMSAmIDB4ZmYpOwogIH0KICByZXR1cm4gKChpbnQpKHVuYWZmX3I0ICogdW5hZmZfcjUgKiBwYXJhbV8xKSA+PiAzKSArIDB4YzAgKyB1VmFyMSAqIDQ7Cn0KCgo=
+//  @ 0xc1e7daa  (thumb)
+
+int FUN_0c1e7daa(uint param_1)
+
+{
+  uint uVar1;
+  int unaff_r4;
+  int unaff_r5;
+  bool in_ZR;
+  bool in_CY;
+  
+  uVar1 = (uint)(!in_CY || in_ZR);
+  if (!in_CY || in_ZR) {
+    uVar1 = uVar1 << (param_1 & 0xff);
+  }
+  return ((int)(unaff_r4 * unaff_r5 * param_1) >> 3) + 0xc0 + uVar1 * 4;
+}
+
+

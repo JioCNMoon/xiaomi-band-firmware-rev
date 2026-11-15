@@ -1,1 +1,32 @@
-Ly8gRlVOXzBjMDQyMDQwIEAgMHhjMDQyMDQwICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzA0MjA0MCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCAqcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsdW5kZWZpbmVkNCBwYXJhbV81LAogICAgICB1bmRlZmluZWQ0ICpwYXJhbV82LHVuZGVmaW5lZDQgKnBhcmFtXzcpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpZiAocGFyYW1fMyA9PSAoaW50ICopMHgwKSB7CiAgICBpVmFyMSA9IDE7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSBmdW5jXzB4MGMwNDFhN2MocGFyYW1fMSxwYXJhbV8yLCpwYXJhbV82LHBhcmFtXzZbMV0sKnBhcmFtXzcscGFyYW1fN1sxXSk7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICBpZiAoKCpwYXJhbV8zID09IDB4MTgwMDE3MDIpICYmIChwYXJhbV8zWzRdICE9IDApKSB7CiAgICAgICAgKih1bmRlZmluZWQ0ICopcGFyYW1fM1sweGVdID0gKnBhcmFtXzc7CiAgICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzNbMHhlXSArIDQpID0gcGFyYW1fN1sxXTsKICAgICAgfQogICAgICAqcGFyYW1fNiA9ICoodW5kZWZpbmVkNCAqKXBhcmFtXzNbMHhmXTsKICAgICAgcGFyYW1fNlsxXSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8zWzB4Zl0gKyA0KTsKICAgICAgKnBhcmFtXzcgPSAqKHVuZGVmaW5lZDQgKilwYXJhbV8zWzB4ZV07CiAgICAgIHBhcmFtXzdbMV0gPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fM1sweGVdICsgNCk7CiAgICAgIGlWYXIyID0gcGFyYW1fM1sweGVdOwogICAgICAqKGludCAqKShwYXJhbV8zWzB4Zl0gKyAweDE4KSA9IGlWYXIyOwogICAgICAqKGludCAqKShpVmFyMiArIDB4MWMpID0gcGFyYW1fM1sweGZdOwogICAgfQogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// FUN_0c042040 @ 0xc042040  (FUN_0c3a2658)
+
+int FUN_0c042040(undefined4 param_1,undefined4 param_2,int *param_3,undefined4 param_4,undefined4 param_5,
+      undefined4 *param_6,undefined4 *param_7)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  if (param_3 == (int *)0x0) {
+    iVar1 = 1;
+  }
+  else {
+    iVar1 = func_0x0c041a7c(param_1,param_2,*param_6,param_6[1],*param_7,param_7[1]);
+    if (iVar1 == 0) {
+      if ((*param_3 == 0x18001702) && (param_3[4] != 0)) {
+        *(undefined4 *)param_3[0xe] = *param_7;
+        *(undefined4 *)(param_3[0xe] + 4) = param_7[1];
+      }
+      *param_6 = *(undefined4 *)param_3[0xf];
+      param_6[1] = *(undefined4 *)(param_3[0xf] + 4);
+      *param_7 = *(undefined4 *)param_3[0xe];
+      param_7[1] = *(undefined4 *)(param_3[0xe] + 4);
+      iVar2 = param_3[0xe];
+      *(int *)(param_3[0xf] + 0x18) = iVar2;
+      *(int *)(iVar2 + 0x1c) = param_3[0xf];
+    }
+  }
+  return iVar1;
+}
+
+

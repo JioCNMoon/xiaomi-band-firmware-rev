@@ -1,1 +1,13 @@
-Ly8gYmxlX3N0YXJ0X2JlYWNvbiBAIDB4YzA1NmFlNCAgKHRodW1iKQoKdm9pZCBibGVfc3RhcnRfYmVhY29uKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfYyBbNF07CiAgCiAgYXVTdGFja19jWzBdID0gMHhiMDsKICBibHVlbGV0X3JlZ2lzdGVyX2hpZF9kZXZpY2UocGFyYW1fMSwweDdlLGF1U3RhY2tfYyk7CiAgcmV0dXJuOwp9CgoK
+// ble_start_beacon @ 0xc056ae4  (thumb)
+
+void ble_start_beacon(undefined4 param_1)
+
+{
+  undefined1 auStack_c [4];
+  
+  auStack_c[0] = 0xb0;
+  bluelet_register_hid_device(param_1,0x7e,auStack_c);
+  return;
+}
+
+

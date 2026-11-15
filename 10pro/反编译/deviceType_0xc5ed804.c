@@ -1,1 +1,19 @@
-Ly8gZGV2aWNlVHlwZSBAIDB4YzVlZDgwNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgZGV2aWNlVHlwZSh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMjggWzMyXTsKICAKICBmdW5jXzB4MGM0Yzg5ODAoYXVTdGFja18yOCwwLDB4MjApOwogIGlWYXIxID0gZnVuY18weDBjMzFhZGIwKDB4MmNiYWY4NzAsYXVTdGFja18yOCwwKTsKICBpZiAoMCA8IGlWYXIxKSB7CiAgICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYWIzOCxhdVN0YWNrXzI4KTsKICAgIHJldHVybiAxOwogIH0KICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYWIyOCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// deviceType @ 0xc5ed804  (FUN_0c3a2658)
+
+undefined4 deviceType(void)
+
+{
+  int iVar1;
+  undefined1 auStack_28 [32];
+  
+  func_0x0c4c8980(auStack_28,0,0x20);
+  iVar1 = func_0x0c31adb0(0x2cbaf870,auStack_28,0);
+  if (0 < iVar1) {
+    func_0x0c5ed29c(0x2cbfab38,auStack_28);
+    return 1;
+  }
+  func_0x0c5ed29c(0x2cbfab28);
+  return 1;
+}
+
+

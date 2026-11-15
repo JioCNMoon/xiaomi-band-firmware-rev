@@ -1,1 +1,15 @@
-Ly8gZ2V0X3dlYXRoZXJfaWNvbl9ieV92YWx1ZSBAIDB4YzNlODk5MiAgKHRodW1iKQoKdW5kZWZpbmVkNCBnZXRfd2VhdGhlcl9pY29uX2J5X3ZhbHVlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgdVZhcjIgPSBGVU5fMGMzZTc3MjAocGFyYW1fMSwxKTsKICB1VmFyMSA9IEZVTl8wYzNlODJiNChwYXJhbV8xLDIpOwogIGZ1bmNfMHgwYzFjOTcxYyh1VmFyMix1VmFyMSk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// get_weather_icon_by_value @ 0xc3e8992  (thumb)
+
+undefined4 get_weather_icon_by_value(undefined4 param_1)
+
+{
+  undefined1 uVar1;
+  undefined4 uVar2;
+  
+  uVar2 = FUN_0c3e7720(param_1,1);
+  uVar1 = FUN_0c3e82b4(param_1,2);
+  func_0x0c1c971c(uVar2,uVar1);
+  return 0;
+}
+
+

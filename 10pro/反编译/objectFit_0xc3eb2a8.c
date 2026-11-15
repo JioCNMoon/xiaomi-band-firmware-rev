@@ -1,1 +1,14 @@
-Ly8gb2JqZWN0Rml0IEAgMHhjM2ViMmE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBvYmplY3RGaXQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzlmZGIxOCgqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDQpICsgMHg1OCksMiwmVU5LXzBjNGFiMmM1LHBhcmFtXzEsCiAgICAgICAgICAgICAgICAgICAgICAgICAgcGFyYW1fNCk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEwKSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// objectFit @ 0xc3eb2a8  (FUN_0c3a2658)
+
+void objectFit(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c9fdb18(*(undefined4 *)(*(int *)(param_1 + 4) + 0x58),2,&UNK_0c4ab2c5,param_1,
+                          param_4);
+  *(undefined4 *)(param_1 + 0x10) = uVar1;
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMjQ5OTJjICAodGh1bWIpCgppbnQgRlVOXzBjMjQ5OTJjKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgaW5fcjM7CiAgCiAgaVZhcjEgPSBGVU5fMGMyNDk4ZjgoKTsKICBmdW5jXzB4MGMxYmJhYmEoaVZhcjEsMik7CiAgZnVuY18weDBjMWY2N2Y4KGlWYXIxLDIpOwogIGZ1bmNfMHgwYzFjMTE1OCgqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDYwKSwmVU5LXzBjMmNkYWQxLDcsaW5fcjMpOwogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc24992c  (thumb)
+
+int FUN_0c24992c(void)
+
+{
+  int iVar1;
+  undefined4 in_r3;
+  
+  iVar1 = FUN_0c2498f8();
+  func_0x0c1bbaba(iVar1,2);
+  func_0x0c1f67f8(iVar1,2);
+  func_0x0c1c1158(*(undefined4 *)(iVar1 + 0x60),&UNK_0c2cdad1,7,in_r3);
+  return iVar1;
+}
+
+

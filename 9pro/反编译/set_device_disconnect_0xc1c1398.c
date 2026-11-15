@@ -1,1 +1,9 @@
-Ly8gc2V0X2RldmljZV9kaXNjb25uZWN0IEAgMHhjMWMxMzk4ICAodGh1bWIpCgp1aW50IHNldF9kZXZpY2VfZGlzY29ubmVjdCh1aW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgcmV0dXJuIHBhcmFtXzEgJiAweGZmMDAwMGZmIHwgKHBhcmFtXzQgJiAweGZmKSA8PCA4IHwgMHhmZjYwMDAwMDsKfQoKCg==
+// set_device_disconnect @ 0xc1c1398  (thumb)
+
+uint set_device_disconnect(uint param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  return param_1 & 0xff0000ff | (param_4 & 0xff) << 8 | 0xff600000;
+}
+
+

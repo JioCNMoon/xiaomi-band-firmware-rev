@@ -1,1 +1,24 @@
-Ly8gY2FsbGxvZ19saXN0X3JlZnJlc2ggQCAweGMxMmM5OWMgICh0aHVtYikKCnZvaWQgY2FsbGxvZ19saXN0X3JlZnJlc2godW5kZWZpbmVkMSAqcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBieXRlICpwYlZhcjE7CiAgdW5kZWZpbmVkMSAqcHVWYXIyOwogIHVuZGVmaW5lZDEgKnB1VmFyMzsKICAKICBwYlZhcjEgPSAoYnl0ZSAqKShwYXJhbV8yICsgLTEpOwogIHB1VmFyMiA9IHBhcmFtXzE7CiAgZG8gewogICAgcGJWYXIxID0gcGJWYXIxICsgMTsKICAgIHB1VmFyMyA9IHB1VmFyMiArIDE7CiAgICAqcHVWYXIyID0gKih1bmRlZmluZWQxICopKCpwYlZhcjEgKyAweDJjNjU1NTQ4KTsKICAgIGlmICgqcGJWYXIxID09IDApIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgcHVWYXIyID0gcHVWYXIzOwogIH0gd2hpbGUgKHBhcmFtXzEgKyAocGFyYW1fMyAtIChpbnQpcHVWYXIzKSAhPSAodW5kZWZpbmVkMSAqKTB4MCk7CiAgcmV0dXJuOwp9CgoK
+// calllog_list_refresh @ 0xc12c99c  (thumb)
+
+void calllog_list_refresh(undefined1 *param_1,int param_2,int param_3)
+
+{
+  byte *pbVar1;
+  undefined1 *puVar2;
+  undefined1 *puVar3;
+  
+  pbVar1 = (byte *)(param_2 + -1);
+  puVar2 = param_1;
+  do {
+    pbVar1 = pbVar1 + 1;
+    puVar3 = puVar2 + 1;
+    *puVar2 = *(undefined1 *)(*pbVar1 + 0x2c655548);
+    if (*pbVar1 == 0) {
+      return;
+    }
+    puVar2 = puVar3;
+  } while (param_1 + (param_3 - (int)puVar3) != (undefined1 *)0x0);
+  return;
+}
+
+

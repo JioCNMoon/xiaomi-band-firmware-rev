@@ -1,1 +1,10 @@
-Ly8gc2VuZF9maXRuZXNzX2RhdGFfdG9fbW9iaWxlIEAgMHhjNWFhNjRjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBzZW5kX2ZpdG5lc3NfZGF0YV90b19tb2JpbGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JlNzJiOCwweDJjYmU2ZjljLDB4MmNkM2UzYTAsKnBhcmFtXzIpOwogIHJldHVybiAxOwp9CgoK
+// send_fitness_data_to_mobile @ 0xc5aa64c  (FUN_0c3a2658)
+
+undefined4 send_fitness_data_to_mobile(undefined4 param_1,undefined4 *param_2)
+
+{
+  func_0x0c130d20(6,0x2cbe72b8,0x2cbe6f9c,0x2cd3e3a0,*param_2);
+  return 1;
+}
+
+

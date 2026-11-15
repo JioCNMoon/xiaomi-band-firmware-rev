@@ -1,1 +1,9 @@
-Ly8gbWVhc3VyZV9zdGFydCBAIDB4YzE5ODliYyAgKHRodW1iKQoKdm9pZCBtZWFzdXJlX3N0YXJ0KHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// measure_start @ 0xc1989bc  (thumb)
+
+void measure_start(void)
+
+{
+  return;
+}
+
+

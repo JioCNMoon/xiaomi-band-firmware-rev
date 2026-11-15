@@ -1,1 +1,31 @@
-Ly8gIEAgMHhjMmE1YjFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJhNWIxYyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBmdW5jXzB4MGMxYmFmNTgocGFyYW1fMiwweDEwZSwweDhjKTsKICBmdW5jXzB4MGMxYmM4YjgocGFyYW1fMixwYXJhbV8xLDEsMTAsMHgxMCk7CiAgZnVuY18weDBjMWMyZjRhKHBhcmFtXzIsMCk7CiAgZnVuY18weDBjM2JlNTFhKHBhcmFtXzIsNSk7CiAgZnVuY18weDBjM2JlNjI4KHBhcmFtXzIsMCw1KTsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDB4NzgpID0gMHgxNzsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDB4NzQpID0gMDsKICBmdW5jXzB4MGMzYmU1MDAocGFyYW1fMik7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyAweDZlKSA9IDB4MWU7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyAweDcyKSA9IDB4M2M7CiAgZnVuY18weDBjM2JlNTAwKHBhcmFtXzIpOwogIGZ1bmNfMHgwYzQ1OTU1OChwYXJhbV8yLDIsMywzLDEsMTAwKTsKICBmdW5jXzB4MGM0NTk1NTgocGFyYW1fMiwxLDIsMiwxLDB4NDApOwogIHVWYXIxID0gZnVuY18weDBjMmYzYjIwKDB4MjAwYzljYTQpOwogIGZ1bmNfMHgwYzFjMzA1YShwYXJhbV8yLHVWYXIxLDB4NjAwMDApOwogIGZ1bmNfMHgwYzFjMzAzYShwYXJhbV8yLDB4ZmY5OTk5OTksMHg2MDAwMCk7CiAgZnVuY18weDBjMWMyZWZhKHBhcmFtXzIsMCwweDYwMDAwKTsKICBmdW5jXzB4MGMxYzJmMWEocGFyYW1fMiwwLDB4NjAwMDApOwogIGZ1bmNfMHgwYzFjMmZkYShwYXJhbV8yLDUsMHg1MDAwMCk7CiAgZnVuY18weDBjNDI5ZmYwKHBhcmFtXzIsNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2a5b1c  (thumb)
+
+void FUN_0c2a5b1c(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  func_0x0c1baf58(param_2,0x10e,0x8c);
+  func_0x0c1bc8b8(param_2,param_1,1,10,0x10);
+  func_0x0c1c2f4a(param_2,0);
+  func_0x0c3be51a(param_2,5);
+  func_0x0c3be628(param_2,0,5);
+  *(undefined2 *)(param_2 + 0x78) = 0x17;
+  *(undefined2 *)(param_2 + 0x74) = 0;
+  func_0x0c3be500(param_2);
+  *(undefined2 *)(param_2 + 0x6e) = 0x1e;
+  *(undefined2 *)(param_2 + 0x72) = 0x3c;
+  func_0x0c3be500(param_2);
+  func_0x0c459558(param_2,2,3,3,1,100);
+  func_0x0c459558(param_2,1,2,2,1,0x40);
+  uVar1 = func_0x0c2f3b20(0x200c9ca4);
+  func_0x0c1c305a(param_2,uVar1,0x60000);
+  func_0x0c1c303a(param_2,0xff999999,0x60000);
+  func_0x0c1c2efa(param_2,0,0x60000);
+  func_0x0c1c2f1a(param_2,0,0x60000);
+  func_0x0c1c2fda(param_2,5,0x50000);
+  func_0x0c429ff0(param_2,4);
+  return;
+}
+
+

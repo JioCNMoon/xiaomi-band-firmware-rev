@@ -1,1 +1,15 @@
-Ly8gc2hhcmVfZGV2aWNlX2ljb25faGlnaGxpZ2h0IEAgMHhjMTE0ZGUwICAodGh1bWIpCgp1bmRlZmluZWQ0IHNoYXJlX2RldmljZV9pY29uX2hpZ2hsaWdodCh2b2lkKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja19iNCBbMTcyXTsKICAKICB1UmFtMjAwYmJlOTYgPSB1UmFtMjAwYmJlOTYgJiAweGZmZmU7CiAgYXVTdGFja19iNFswXSA9IDA7CiAgdVJhbTIwMGJiZTk4ID0gMDsKICBsYXVuY2hlcl9kYXRhX3JlbG9hZF9hcHBfbmFtZSgweDJmLGF1U3RhY2tfYjQpOwogIHJldHVybiAxOwp9CgoK
+// share_device_icon_highlight @ 0xc114de0  (thumb)
+
+undefined4 share_device_icon_highlight(void)
+
+{
+  undefined1 auStack_b4 [172];
+  
+  uRam200bbe96 = uRam200bbe96 & 0xfffe;
+  auStack_b4[0] = 0;
+  uRam200bbe98 = 0;
+  launcher_data_reload_app_name(0x2f,auStack_b4);
+  return 1;
+}
+
+

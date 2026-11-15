@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMjYxNzcwICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2MTc3MCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgaW50ICpwaVZhcjM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgCiAgcGlWYXIxID0gKihpbnQgKiopKHBhcmFtXzIgKyA0KTsKICBwaVZhcjMgPSBwaVZhcjE7CiAgaWYgKCgocGlWYXIxICE9IChpbnQgKikweDApICYmIChwaVZhcjIgPSAoaW50ICopcGlWYXIxWzFdLCBwaVZhcjIgIT0gKGludCAqKTB4MCkpICYmCiAgICAgKHBpVmFyMyA9IHBpVmFyMiwgKnBpVmFyMiAhPSAweDJjNjhkYTc4KSkgewogICAgcGlWYXIzID0gcGlWYXIxOwogIH0KICBpZiAoKChwaVZhcjEgIT0gKGludCAqKTB4MCkgJiYgKHBpVmFyMiA9IChpbnQgKilwaVZhcjFbMV0sIHBpVmFyMiAhPSAoaW50ICopMHgwKSkgJiYKICAgICAoKnBpVmFyMiA9PSAweDJjNjhkYTc4KSkgewogICAgcGlWYXIxID0gcGlWYXIyOwogIH0KICBpZiAocGlWYXIxWzRdICE9IDApIHsKICAgIHVTdGFja18xYyA9ICoodW5kZWZpbmVkNCAqKShwaVZhcjFbNF0gKyA0KTsKICAgIHVTdGFja18yMCA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHhjKTsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2YjUxYWYsMHgyYzZiZjMxYSwweDJjNmI2ODc0LHBhcmFtXzEpOwogICAgRlVOXzBjMjViNTAwKHBhcmFtXzEsJnVTdGFja18yMCk7CiAgICBpZiAocGFyYW1fMyAhPSAwKSB7CiAgICAgIGZ1bmNfMHgwYzNiNDk0NChwaVZhcjMsMHhmMDAwMixwYXJhbV8zLHVTdGFja18yMCk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc261770  (thumb)
+
+void FUN_0c261770(undefined4 param_1,int param_2,int param_3)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int *piVar3;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  piVar1 = *(int **)(param_2 + 4);
+  piVar3 = piVar1;
+  if (((piVar1 != (int *)0x0) && (piVar2 = (int *)piVar1[1], piVar2 != (int *)0x0)) &&
+     (piVar3 = piVar2, *piVar2 != 0x2c68da78)) {
+    piVar3 = piVar1;
+  }
+  if (((piVar1 != (int *)0x0) && (piVar2 = (int *)piVar1[1], piVar2 != (int *)0x0)) &&
+     (*piVar2 == 0x2c68da78)) {
+    piVar1 = piVar2;
+  }
+  if (piVar1[4] != 0) {
+    uStack_1c = *(undefined4 *)(piVar1[4] + 4);
+    uStack_20 = *(undefined4 *)(param_2 + 0xc);
+    func_0x0c06b0e8(6,0x2c6b51af,0x2c6bf31a,0x2c6b6874,param_1);
+    FUN_0c25b500(param_1,&uStack_20);
+    if (param_3 != 0) {
+      func_0x0c3b4944(piVar3,0xf0002,param_3,uStack_20);
+    }
+  }
+  return;
+}
+
+

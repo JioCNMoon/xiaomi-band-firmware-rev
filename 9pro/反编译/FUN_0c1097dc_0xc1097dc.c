@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTA5N2RjICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwOTdkYyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICAKICB1VmFyMSA9IEZVTl8wYzEwNzU0MChwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyArIHBhcmFtXzQsCiAgICAgICAgICAgICAgICAgICAgICAgKChpbnQpcGFyYW1fNCA+PiAweDFmKSArCiAgICAgICAgICAgICAgICAgICAgICAgKChpbnQpcGFyYW1fMyA+PiAweDFmKSArICh1aW50KUNBUlJZNChwYXJhbV8zLHBhcmFtXzQpKTsKICBjb250cm9sX2J0bl9jbGlja19oYW5kbGVyKChpbnQpdVZhcjEsMHhmZmZmZmZmZSwoaW50KSgodWxvbmdsb25nKXVWYXIxID4+IDB4MjApKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc1097dc  (thumb)
+
+void FUN_0c1097dc(undefined4 param_1,undefined4 param_2,uint param_3,uint param_4)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = FUN_0c107540(param_1,param_2,param_3 + param_4,
+                       ((int)param_4 >> 0x1f) +
+                       ((int)param_3 >> 0x1f) + (uint)CARRY4(param_3,param_4));
+  control_btn_click_handler((int)uVar1,0xfffffffe,(int)((ulonglong)uVar1 >> 0x20));
+  return;
+}
+
+

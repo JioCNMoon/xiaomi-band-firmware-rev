@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMzA4YmEwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMwOGJhMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQxICpwdVZhcjM7CiAgdW5kZWZpbmVkMSAqcHVWYXI0OwogIAogICpwYXJhbV8yID0gMDsKICBpVmFyMSA9IGZ1bmNfMHgwYzA2NzVlNihwYXJhbV8xLDB4MzAxLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBpZiAoaVZhcjEgPCAxKSB7CiAgICBwdVZhcjMgPSAodW5kZWZpbmVkMSAqKTB4MDsKICB9CiAgZWxzZSB7CiAgICBpVmFyMiA9IEZVTl8wYzMwNmY3OCgqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIGlWYXIxICsgLTEpKTsKICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgIHB1VmFyMyA9ICh1bmRlZmluZWQxICopMHgwOwogICAgfQogICAgZWxzZSB7CiAgICAgIHB1VmFyMyA9ICh1bmRlZmluZWQxICopZnVuY18weDBjMDcxMTcwKGlWYXIxICsgMSk7CiAgICAgIGlmIChwdVZhcjMgPT0gKHVuZGVmaW5lZDEgKikweDApIHsKICAgICAgICByZXR1cm4gMHhmZmZmZmZmZjsKICAgICAgfQogICAgICBmdW5jXzB4MGMwNjY5YjQocHVWYXIzLHBhcmFtXzEpOwogICAgICBwdVZhcjQgPSBwdVZhcjMgKyBpVmFyMTsKICAgICAgZG8gewogICAgICAgIHB1VmFyNCA9IHB1VmFyNCArIC0xOwogICAgICAgIGlWYXIxID0gRlVOXzBjMzA2Zjc4KCpwdVZhcjQpOwogICAgICAgIGlmIChpVmFyMSA9PSAwKSBicmVhazsKICAgICAgICAqcHVWYXI0ID0gMDsKICAgICAgfSB3aGlsZSAocHVWYXIzICE9IHB1VmFyNCk7CiAgICB9CiAgfQogICpwYXJhbV8yID0gcHVWYXIzOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc308ba0  (thumb)
+
+undefined4 FUN_0c308ba0(int param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 *puVar3;
+  undefined1 *puVar4;
+  
+  *param_2 = 0;
+  iVar1 = func_0x0c0675e6(param_1,0x301,param_3,param_4,param_4);
+  if (iVar1 < 1) {
+    puVar3 = (undefined1 *)0x0;
+  }
+  else {
+    iVar2 = FUN_0c306f78(*(undefined1 *)(param_1 + iVar1 + -1));
+    if (iVar2 == 0) {
+      puVar3 = (undefined1 *)0x0;
+    }
+    else {
+      puVar3 = (undefined1 *)func_0x0c071170(iVar1 + 1);
+      if (puVar3 == (undefined1 *)0x0) {
+        return 0xffffffff;
+      }
+      func_0x0c0669b4(puVar3,param_1);
+      puVar4 = puVar3 + iVar1;
+      do {
+        puVar4 = puVar4 + -1;
+        iVar1 = FUN_0c306f78(*puVar4);
+        if (iVar1 == 0) break;
+        *puVar4 = 0;
+      } while (puVar3 != puVar4);
+    }
+  }
+  *param_2 = puVar3;
+  return 0;
+}
+
+

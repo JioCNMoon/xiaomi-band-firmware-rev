@@ -1,1 +1,11 @@
-Ly8gcmVuZXdfZm9yZWNhc3RfaG91cmx5IEAgMHhjMThmNGMwICAodGh1bWIpCgp2b2lkIHJlbmV3X2ZvcmVjYXN0X2hvdXJseShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NjFmKSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMHgxNik7CiAgY2hlY2tfd21fcmVtaW5kZXIoKTsKICByZXR1cm47Cn0KCgo=
+// renew_forecast_hourly @ 0xc18f4c0  (thumb)
+
+void renew_forecast_hourly(int param_1,int param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x61f) = *(undefined1 *)(param_2 + 0x16);
+  check_wm_reminder();
+  return;
+}
+
+

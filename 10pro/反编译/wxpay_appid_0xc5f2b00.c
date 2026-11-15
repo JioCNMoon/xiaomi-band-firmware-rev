@@ -1,1 +1,18 @@
-Ly8gd3hwYXlfYXBwaWQgQCAweGM1ZjJiMDAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHd4cGF5X2FwcGlkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgZnVuY18weDBjNWVkMjljKDB4MmNiZmQ3NTApOwogIGlWYXIxID0gZnVuY18weDBjMTJiY2Q4KHBhcmFtXzEpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBpVmFyMSA9IDE7CiAgfQogIGZ1bmNfMHgwYzM0NTQ3MChpVmFyMSk7CiAgZnVuY18weDBjNWVkMjljKDB4MmNiZmRkNzgpOwogIHJldHVybiAxOwp9CgoK
+// wxpay_appid @ 0xc5f2b00  (FUN_0c3a2658)
+
+undefined4 wxpay_appid(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  func_0x0c5ed29c(0x2cbfd750);
+  iVar1 = func_0x0c12bcd8(param_1);
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  func_0x0c345470(iVar1);
+  func_0x0c5ed29c(0x2cbfdd78);
+  return 1;
+}
+
+

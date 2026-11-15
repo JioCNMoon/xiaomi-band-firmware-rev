@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMGRmMWEyICAodGh1bWIpCgp2b2lkIEZVTl8wYzBkZjFhMihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIGludCBpbl9yMTI7CiAgaW50IGluX2xyOwogIAogICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMSkgPSAqKHVuZGVmaW5lZDEgKikoaW5fbHIgKyB1bmFmZl9yNik7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAyKSA9ICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIHVuYWZmX3I1KTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIDMpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyBpbl9yMTIgKyB1bmFmZl9yNSk7CiAgKih1bmRlZmluZWQxICopKCooaW50ICopKHVuYWZmX3I3ICsgMHgyNCkgKyBwYXJhbV80ICogOCkgPSAweGZmOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0df1a2  (thumb)
+
+void FUN_0c0df1a2(int param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  int in_r12;
+  int in_lr;
+  
+  *(undefined1 *)(param_2 + 1) = *(undefined1 *)(in_lr + unaff_r6);
+  *(undefined1 *)(param_2 + 2) = *(undefined1 *)(unaff_r4 + unaff_r5);
+  *(undefined1 *)(param_2 + 3) = *(undefined1 *)(param_1 + in_r12 + unaff_r5);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0x24) + param_4 * 8) = 0xff;
+  return;
+}
+
+

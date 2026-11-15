@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMDdjMDIwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA3YzAyMChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGNvZGUgKnBjVmFyMjsKICAKICBwY1ZhcjIgPSAqKGNvZGUgKiopKHBhcmFtXzEgKyAweDE4KTsKICB1VmFyMSA9IHNldFVpbnQzMigpOwogICgqcGNWYXIyKShwYXJhbV8xLDB4MmM3MDYzMDQsdVZhcjEpOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc07c020  (thumb)
+
+undefined4 FUN_0c07c020(int param_1)
+
+{
+  undefined4 uVar1;
+  code *pcVar2;
+  
+  pcVar2 = *(code **)(param_1 + 0x18);
+  uVar1 = setUint32();
+  (*pcVar2)(param_1,0x2c706304,uVar1);
+  return 0;
+}
+
+

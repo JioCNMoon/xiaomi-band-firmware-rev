@@ -1,1 +1,15 @@
-Ly8gbHZfZ3B1X2RlY29kZXJfaW5pdCBAIDB4YzBjNDYxMCAgKHRodW1iKQoKdm9pZCBsdl9ncHVfZGVjb2Rlcl9pbml0KHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjU7CiAgCiAgdVZhcjEgPSAoKiooY29kZSAqKikodW5hZmZfcjQgKyAweDI0NCkpKCk7CiAgKnVuYWZmX3I1ID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// lv_gpu_decoder_init @ 0xc0c4610  (thumb)
+
+void lv_gpu_decoder_init(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  undefined4 *unaff_r5;
+  
+  uVar1 = (**(code **)(unaff_r4 + 0x244))();
+  *unaff_r5 = uVar1;
+  return;
+}
+
+

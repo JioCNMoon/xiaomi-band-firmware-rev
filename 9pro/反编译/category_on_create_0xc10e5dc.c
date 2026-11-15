@@ -1,1 +1,12 @@
-Ly8gY2F0ZWdvcnlfb25fY3JlYXRlIEAgMHhjMTBlNWRjICAodGh1bWIpCgp2b2lkIGNhdGVnb3J5X29uX2NyZWF0ZShpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGM0ODAzODQoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// category_on_create @ 0xc10e5dc  (thumb)
+
+void category_on_create(int param_1)
+
+{
+  if (param_1 != 0) {
+    func_0x0c480384();
+  }
+  return;
+}
+
+

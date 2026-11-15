@@ -1,1 +1,18 @@
-Ly8gY3Jvc3NfZml0IEAgMHhjMGQyNTg0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGNyb3NzX2ZpdCh2b2lkKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzIwIFs5XTsKICB1bmRlZmluZWQxIHVTdGFja18xNzsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzA2NWIxNigpOwogIGZ1bmNfMHgwYzBiYzkyOChhdVN0YWNrXzIwKTsKICBGVU5fMGMwZDIyMjgoMHgyYzYzYjBhYix1U3RhY2tfMTcsdVZhcjEpOwogIHVTdGFja18xNyA9IHVWYXIxOwogIGZ1bmNfMHgwYzBiYzhkYyhhdVN0YWNrXzIwKTsKICByZXR1cm4gMTsKfQoKCg==
+// cross_fit @ 0xc0d2584  (thumb)
+
+undefined4 cross_fit(void)
+
+{
+  undefined1 uVar1;
+  undefined1 auStack_20 [9];
+  undefined1 uStack_17;
+  
+  uVar1 = func_0x0c065b16();
+  func_0x0c0bc928(auStack_20);
+  FUN_0c0d2228(0x2c63b0ab,uStack_17,uVar1);
+  uStack_17 = uVar1;
+  func_0x0c0bc8dc(auStack_20);
+  return 1;
+}
+
+

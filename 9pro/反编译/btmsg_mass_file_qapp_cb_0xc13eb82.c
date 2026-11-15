@@ -1,1 +1,33 @@
-Ly8gYnRtc2dfbWFzc19maWxlX3FhcHBfY2IgQCAweGMxM2ViODIgICh0aHVtYikKCmludCBidG1zZ19tYXNzX2ZpbGVfcWFwcF9jYihpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpZiAoKCgoKCpwYXJhbV8xID09ICpwYXJhbV8yKSAmJiAocGFyYW1fMVsxXSA9PSBwYXJhbV8yWzFdKSkgJiYKICAgICAgICgoY2hhcilwYXJhbV8xWzB4ZV0gPT0gKGNoYXIpcGFyYW1fMlsweGVdKSkgJiYKICAgICAgKCgoKCgqKGJ5dGUgKikoKGludClwYXJhbV8xICsgMHgzOSkgXiAqKGJ5dGUgKikoKGludClwYXJhbV8yICsgMHgzOSkpICYgNykgPT0gMCAmJgogICAgICAgIChpVmFyMSA9IEZVTl8wYzEzZWI1OChwYXJhbV8xWzEwXSxwYXJhbV8yWzEwXSksIGlWYXIxICE9IDApKSAmJgogICAgICAgKChpVmFyMSA9IEZVTl8wYzEzZWI1OChwYXJhbV8xWzB4Yl0scGFyYW1fMlsweGJdKSwgaVZhcjEgIT0gMCAmJgogICAgICAgICgoaVZhcjEgPSBGVU5fMGMxM2ViNTgocGFyYW1fMVsweGNdLHBhcmFtXzJbMHhjXSksIGlWYXIxICE9IDAgJiYKICAgICAgICAgKGlWYXIxID0gbWVzc2FnZV9idG5fY2IocGFyYW1fMVsyXSxwYXJhbV8yWzJdKSwgaVZhcjEgIT0gMCkpKSkpKSkpICYmCiAgICAgKChpVmFyMSA9IG1lc3NhZ2VfYnRuX2NiKHBhcmFtXzFbM10scGFyYW1fMlszXSksIGlWYXIxICE9IDAgJiYKICAgICAgKCgoKChpVmFyMSA9IG1lc3NhZ2VfYnRuX2NiKHBhcmFtXzFbNF0scGFyYW1fMls0XSksIGlWYXIxICE9IDAgJiYKICAgICAgICAgIChpVmFyMSA9IG1lc3NhZ2VfYnRuX2NiKHBhcmFtXzFbNV0scGFyYW1fMls1XSksIGlWYXIxICE9IDApKSAmJgogICAgICAgICAoaVZhcjEgPSBzY3JlZW5fc3RhdGVfb25fY2IocGFyYW1fMVs2XSxwYXJhbV8yWzZdKSwgaVZhcjEgIT0gMCkpICYmCiAgICAgICAgKChpVmFyMSA9IHNjcmVlbl9zdGF0ZV9vbl9jYihwYXJhbV8xWzddLHBhcmFtXzJbN10pLCBpVmFyMSAhPSAwICYmCiAgICAgICAgIChpVmFyMSA9IHNjcmVlbl9zdGF0ZV9vbl9jYihwYXJhbV8xWzB4ZF0scGFyYW1fMlsweGRdKSwgaVZhcjEgIT0gMCkpKSkgJiYKICAgICAgIChpVmFyMSA9IHNjcmVlbl9zdGF0ZV9vbl9jYihwYXJhbV8xWzldLHBhcmFtXzJbOV0pLCBpVmFyMSAhPSAwKSkpKSkpIHsKICAgIGlWYXIxID0gc2NyZWVuX3N0YXRlX29uX2NiKHBhcmFtXzFbOF0scGFyYW1fMls4XSk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICBpVmFyMSA9IDE7CiAgICB9CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSAwOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// btmsg_mass_file_qapp_cb @ 0xc13eb82  (thumb)
+
+int btmsg_mass_file_qapp_cb(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  
+  if (((((*param_1 == *param_2) && (param_1[1] == param_2[1])) &&
+       ((char)param_1[0xe] == (char)param_2[0xe])) &&
+      (((((*(byte *)((int)param_1 + 0x39) ^ *(byte *)((int)param_2 + 0x39)) & 7) == 0 &&
+        (iVar1 = FUN_0c13eb58(param_1[10],param_2[10]), iVar1 != 0)) &&
+       ((iVar1 = FUN_0c13eb58(param_1[0xb],param_2[0xb]), iVar1 != 0 &&
+        ((iVar1 = FUN_0c13eb58(param_1[0xc],param_2[0xc]), iVar1 != 0 &&
+         (iVar1 = message_btn_cb(param_1[2],param_2[2]), iVar1 != 0)))))))) &&
+     ((iVar1 = message_btn_cb(param_1[3],param_2[3]), iVar1 != 0 &&
+      (((((iVar1 = message_btn_cb(param_1[4],param_2[4]), iVar1 != 0 &&
+          (iVar1 = message_btn_cb(param_1[5],param_2[5]), iVar1 != 0)) &&
+         (iVar1 = screen_state_on_cb(param_1[6],param_2[6]), iVar1 != 0)) &&
+        ((iVar1 = screen_state_on_cb(param_1[7],param_2[7]), iVar1 != 0 &&
+         (iVar1 = screen_state_on_cb(param_1[0xd],param_2[0xd]), iVar1 != 0)))) &&
+       (iVar1 = screen_state_on_cb(param_1[9],param_2[9]), iVar1 != 0)))))) {
+    iVar1 = screen_state_on_cb(param_1[8],param_2[8]);
+    if (iVar1 != 0) {
+      iVar1 = 1;
+    }
+  }
+  else {
+    iVar1 = 0;
+  }
+  return iVar1;
+}
+
+

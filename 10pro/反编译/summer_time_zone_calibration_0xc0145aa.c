@@ -1,1 +1,25 @@
-Ly8gc3VtbWVyX3RpbWVfem9uZV9jYWxpYnJhdGlvbiBAIDB4YzAxNDVhYSAgKEZVTl8wYzNhMjY1OCkKCmZsb2F0IHN1bW1lcl90aW1lX3pvbmVfY2FsaWJyYXRpb24oZmxvYXQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGZsb2F0IGZWYXIyOwogIGludCBpVmFyMzsKICBmbG9hdCAqcGZWYXI0OwogIHVuZGVmaW5lZDggdVZhcjU7CiAgZmxvYXQgaW5fczE1OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIHVTdGFja18xOCA9IDA7CiAgdVN0YWNrXzE0ID0gMDsKICB1VmFyMSA9IGZ1bmNfMHgwYzAyOTU2NChpbl9zMTUgKiBwYXJhbV8xKTsKICB1VmFyNSA9IGZ1bmNfMHgwYzAyOTU0Yyh1VmFyMSwmdVN0YWNrXzE4KTsKICBmVmFyMiA9IChmbG9hdClmdW5jXzB4MGMwMjkzMTQoKGludCl1VmFyNSwoaW50KSgodWxvbmdsb25nKXVWYXI1ID4+IDB4MjApKTsKICBpVmFyMyA9IGZ1bmNfMHgwYzAyOTM4Yyh1U3RhY2tfMTgsdVN0YWNrXzE0KTsKICBwZlZhcjQgPSAoZmxvYXQgKikocGFyYW1fMiArIGlWYXIzICogNCk7CiAgcmV0dXJuIGZWYXIyICogcGZWYXI0WzFdICsgKDEuMCAtIGZWYXIyKSAqICpwZlZhcjQ7Cn0KCgo=
+// summer_time_zone_calibration @ 0xc0145aa  (FUN_0c3a2658)
+
+float summer_time_zone_calibration(float param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  float fVar2;
+  int iVar3;
+  float *pfVar4;
+  undefined8 uVar5;
+  float in_s15;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_18 = 0;
+  uStack_14 = 0;
+  uVar1 = func_0x0c029564(in_s15 * param_1);
+  uVar5 = func_0x0c02954c(uVar1,&uStack_18);
+  fVar2 = (float)func_0x0c029314((int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
+  iVar3 = func_0x0c02938c(uStack_18,uStack_14);
+  pfVar4 = (float *)(param_2 + iVar3 * 4);
+  return fVar2 * pfVar4[1] + (1.0 - fVar2) * *pfVar4;
+}
+
+

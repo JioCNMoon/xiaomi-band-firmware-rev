@@ -1,1 +1,10 @@
-Ly8gYmNobGliX2ZsdXNoc2VjdG9yIEAgMHhjMzZmMWNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiY2hsaWJfZmx1c2hzZWN0b3Iodm9pZCkKCnsKICBmdW5jXzB4MGM2ODExYzgoKTsKICByZXR1cm47Cn0KCgo=
+// bchlib_flushsector @ 0xc36f1cc  (FUN_0c3a2658)
+
+void bchlib_flushsector(void)
+
+{
+  func_0x0c6811c8();
+  return;
+}
+
+

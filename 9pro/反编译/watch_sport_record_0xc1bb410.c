@@ -1,1 +1,14 @@
-Ly8gd2F0Y2hfc3BvcnRfcmVjb3JkIEAgMHhjMWJiNDEwICAodGh1bWIpCgp2b2lkIHdhdGNoX3Nwb3J0X3JlY29yZCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNTsKICAKICBmdW5jXzB4MGM0NWQyNjQoKnVuYWZmX3I1LDB4NjApOwogIEZVTl8wYzFiYjM4YSgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDEwKSk7CiAgcmV0dXJuOwp9CgoK
+// watch_sport_record @ 0xc1bb410  (thumb)
+
+void watch_sport_record(void)
+
+{
+  int unaff_r4;
+  undefined4 *unaff_r5;
+  
+  func_0x0c45d264(*unaff_r5,0x60);
+  FUN_0c1bb38a(*(undefined4 *)(unaff_r4 + 0x10));
+  return;
+}
+
+

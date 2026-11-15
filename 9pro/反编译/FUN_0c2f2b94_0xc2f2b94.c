@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMmYyYjk0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMmYyYjk0KHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqaW5fcjM7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVuYWZmX3I1OwogIHVuZGVmaW5lZDQgdW5hZmZfcjY7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNzsKICAKICAqaW5fcjMgPSB1bmFmZl9yNTsKICBpbl9yM1sxXSA9IHVuYWZmX3I2OwogIGluX3IzWzJdID0gaW5fcjMgKyAyOwogIGluX3IzWzNdID0gdW5hZmZfcjQ7CiAgaW5fcjNbNF0gPSB1bmFmZl9yNTsKICBpbl9yM1s1XSA9IHVuYWZmX3I3OwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc2f2b94  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c2f2b94(void)
+
+{
+  undefined4 *in_r3;
+  undefined4 unaff_r4;
+  undefined4 unaff_r5;
+  undefined4 unaff_r6;
+  undefined4 unaff_r7;
+  
+  *in_r3 = unaff_r5;
+  in_r3[1] = unaff_r6;
+  in_r3[2] = in_r3 + 2;
+  in_r3[3] = unaff_r4;
+  in_r3[4] = unaff_r5;
+  in_r3[5] = unaff_r7;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

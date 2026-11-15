@@ -1,1 +1,20 @@
-Ly8gd3hwYXlfZGlzY29ubmVjdCBAIDB4YzBmYjUwYSAgKHRodW1iKQoKaW50IHd4cGF5X2Rpc2Nvbm5lY3QodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCAqcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICp1bmFmZl9yODsKICAKICBpVmFyMSA9IGJsZV9ub3RpZnlfZGF0YV9oYW5kbGUocGFyYW1fMSwqcGFyYW1fNCxwYXJhbV80WzFdKTsKICAqdW5hZmZfcjggPSBpVmFyMTsKICBpZiAoKCooY2hhciAqKShpVmFyMSArIDQpID09ICdceDA0JykgJiYgKCooYnl0ZSAqKShpVmFyMSArIDYpICE9IDApKSB7CiAgICBpVmFyMSA9ICooYnl0ZSAqKShpVmFyMSArIDYpICsgMHgxMDA7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSAweDEyNDsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// wxpay_disconnect @ 0xc0fb50a  (thumb)
+
+int wxpay_disconnect(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
+
+{
+  int iVar1;
+  int *unaff_r8;
+  
+  iVar1 = ble_notify_data_handle(param_1,*param_4,param_4[1]);
+  *unaff_r8 = iVar1;
+  if ((*(char *)(iVar1 + 4) == '\x04') && (*(byte *)(iVar1 + 6) != 0)) {
+    iVar1 = *(byte *)(iVar1 + 6) + 0x100;
+  }
+  else {
+    iVar1 = 0x124;
+  }
+  return iVar1;
+}
+
+

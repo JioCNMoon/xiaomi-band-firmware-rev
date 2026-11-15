@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfbWFpbl9vbl9yZXN1bWUgQCAweGM5NDVlNzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1lZGlhX21haW5fb25fcmVzdW1lKHZvaWQpCgp7CiAgZnVuY18weDBjOGM3OTY0KCk7CiAgcmV0dXJuOwp9CgoK
+// media_main_on_resume @ 0xc945e78  (FUN_0c3a2658)
+
+void media_main_on_resume(void)
+
+{
+  func_0x0c8c7964();
+  return;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gTmZjX05mY0lEX1NFVF9CQUxBTkNFIEAgMHhjMTRkMGM4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIE5mY19OZmNJRF9TRVRfQkFMQU5DRSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2NjYTYyODsKICBwYXJhbV8xWzB4ZV0gPSAweDJjY2NhNjNjOwogIHBhcmFtXzFbMV0gPSAweDJjY2NhNGJjOwogIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDkpIDw8IDB4MWYpIDwgMCkgewogICAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzFbMHhiXSxwYXJhbV8xWzldICYgMHhmZmZmZmZmZSk7CiAgfQogIHBhcmFtXzFbMV0gPSAweDJjY2NhMzdjOwogIGZ1bmNfMHgwYzE1MGZhMChwYXJhbV8xICsgMik7CiAgKnBhcmFtXzEgPSAweDJjY2NhNWYwOwogIHBhcmFtXzFbMHhlXSA9IDB4MmNjY2EzNmM7CiAgZnVuY18weDBjMTRiY2RjKHBhcmFtXzEgKyAweGUpOwogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4ODgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// Nfc_NfcID_SET_BALANCE @ 0xc14d0c8  (FUN_0c3a2658)
+
+undefined4 * Nfc_NfcID_SET_BALANCE(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca628;
+  param_1[0xe] = 0x2ccca63c;
+  param_1[1] = 0x2ccca4bc;
+  if ((int)((uint)*(byte *)(param_1 + 9) << 0x1f) < 0) {
+    func_0x0c688864(param_1[0xb],param_1[9] & 0xfffffffe);
+  }
+  param_1[1] = 0x2ccca37c;
+  func_0x0c150fa0(param_1 + 2);
+  *param_1 = 0x2ccca5f0;
+  param_1[0xe] = 0x2ccca36c;
+  func_0x0c14bcdc(param_1 + 0xe);
+  func_0x0c688864(param_1,0x88);
+  return param_1;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMmMxMjMwICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMmMxMjMwKHZvaWQpCgp7CiAgdW5kZWZpbmVkOCB1bmFmZl9kMTE7CiAgdW5kZWZpbmVkOCBpbl9kMTc7CiAgCiAgVmVjdG9yUm91bmRTaGlmdFJpZ2h0QWNjdW11bGF0ZShpbl9kMTcsdW5hZmZfZDExLDEpOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc2c1230  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c2c1230(void)
+
+{
+  undefined8 unaff_d11;
+  undefined8 in_d17;
+  
+  VectorRoundShiftRightAccumulate(in_d17,unaff_d11,1);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

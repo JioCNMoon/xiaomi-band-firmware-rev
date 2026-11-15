@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMWI5ZmI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiOWZiOChpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICAqKGJ5dGUgKikocGFyYW1fMSArIDUpID0gKihieXRlICopKHBhcmFtXzEgKyA1KSB8IDg7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc1b9fb8  (thumb)
+
+void FUN_0c1b9fb8(int param_1)
+
+{
+  if (param_1 != 0) {
+    *(byte *)(param_1 + 5) = *(byte *)(param_1 + 5) | 8;
+  }
+  return;
+}
+
+

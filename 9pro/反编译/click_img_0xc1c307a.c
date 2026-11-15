@@ -1,1 +1,10 @@
-Ly8gY2xpY2tfaW1nIEAgMHhjMWMzMDdhICAodGh1bWIpCgp2b2lkIGNsaWNrX2ltZyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBydV9SVShwYXJhbV8xLDB4NTkscGFyYW1fMixwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// click_img @ 0xc1c307a  (thumb)
+
+void click_img(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  ru_RU(param_1,0x59,param_2,param_3);
+  return;
+}
+
+

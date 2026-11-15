@@ -1,1 +1,13 @@
-Ly8gYW5hbHl6ZV9ub3RpZnlfZGF0YSBAIDB4Yzk1MDgwOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYW5hbHl6ZV9ub3RpZnlfZGF0YShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGNhMDBhNDgocGFyYW1fMiwweDJjYmFiMGEwLHBhcmFtXzMscGFyYW1fMixwYXJhbV80KTsKICAqKGJvb2wgKikocGFyYW1fMSArIDB4MjkxKSA9IGlWYXIxID09IDA7CiAgcmV0dXJuOwp9CgoK
+// analyze_notify_data @ 0xc950808  (FUN_0c3a2658)
+
+void analyze_notify_data(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0ca00a48(param_2,0x2cbab0a0,param_3,param_2,param_4);
+  *(bool *)(param_1 + 0x291) = iVar1 == 0;
+  return;
+}
+
+

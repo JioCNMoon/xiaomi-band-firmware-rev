@@ -1,1 +1,19 @@
-Ly8gbGNfd3hwYXlfc2VjdXJlX3dyaXRlIEAgMHhjNjM5YzY4ICAoRlVOXzBjM2EyNjU4KQoKaW50IGxjX3d4cGF5X3NlY3VyZV93cml0ZSh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTUwIFszMjRdOwogIAogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrXzE1MCwwLDB4MTQwKTsKICBpVmFyMSA9IGZ1bmNfMHgwYzMxNjg5NChhdVN0YWNrXzE1MCk7CiAgaWYgKC0xIDwgaVZhcjEpIHsKICAgIGZ1bmNfMHgwYzMxNmFlOChhdVN0YWNrXzE1MCk7CiAgICByZXR1cm4gMDsKICB9CiAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2MwZDY1NCwweDJjZDQ4Zjk4LDB4MzNmLGlWYXIxKTsKICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// lc_wxpay_secure_write @ 0xc639c68  (FUN_0c3a2658)
+
+int lc_wxpay_secure_write(void)
+
+{
+  int iVar1;
+  undefined1 auStack_150 [324];
+  
+  func_0x0c4c8980(auStack_150,0,0x140);
+  iVar1 = func_0x0c316894(auStack_150);
+  if (-1 < iVar1) {
+    func_0x0c316ae8(auStack_150);
+    return 0;
+  }
+  func_0x0c130d20(3,0x2cc0d654,0x2cd48f98,0x33f,iVar1);
+  return iVar1;
+}
+
+

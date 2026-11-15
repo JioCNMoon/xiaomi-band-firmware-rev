@@ -1,1 +1,9 @@
-Ly8gYWRkX3ZpYnJhdG9yX2VmZmVjdCBAIDB4YzE3NDc4NCAgKHRodW1iKQoKdW5kZWZpbmVkOCBhZGRfdmlicmF0b3JfZWZmZWN0KHZvaWQpCgp7CiAgcmV0dXJuIDB4MTAwMDAwMDAxOwp9CgoK
+// add_vibrator_effect @ 0xc174784  (thumb)
+
+undefined8 add_vibrator_effect(void)
+
+{
+  return 0x100000001;
+}
+
+

@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMDQ1NjI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA0NTYyOCh2b2lkKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18xOCBbNF07CiAgYnl0ZSBhYlN0YWNrXzE0IFs4XTsKICAKICBhdVN0YWNrXzE4WzBdID0gMDsKICBtb25rZXlfY3JlYXRlKDB4NjYsYXVTdGFja18xOCwxKTsKICBhdVN0YWNrXzE4WzBdID0gMDsKICBmdW5jXzB4MGM0N2Q1ZTgoMHg2NiwwKTsKICBmdW5jXzB4MGM0N2Q1ZTgoMHgyMywwKTsKICBhYlN0YWNrXzE0WzBdID0gMDsKICBtb25rZXlfY3JlYXRlKDB4MjAsYWJTdGFja18xNCwxKTsKICBhYlN0YWNrXzE0WzBdID0gYWJTdGFja18xNFswXSAmIDB4ZmI7CiAgZnVuY18weDBjNDdkNWU4KDB4MjApOwogIGFiU3RhY2tfMTRbMF0gPSBhYlN0YWNrXzE0WzBdIHwgNDsKICBmdW5jXzB4MGM0N2Q1ZTgoMHgyMCk7CiAgdVJhbTIwMGIzZWY4ID0gMDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc045628  (thumb)
+
+void FUN_0c045628(void)
+
+{
+  undefined1 auStack_18 [4];
+  byte abStack_14 [8];
+  
+  auStack_18[0] = 0;
+  monkey_create(0x66,auStack_18,1);
+  auStack_18[0] = 0;
+  func_0x0c47d5e8(0x66,0);
+  func_0x0c47d5e8(0x23,0);
+  abStack_14[0] = 0;
+  monkey_create(0x20,abStack_14,1);
+  abStack_14[0] = abStack_14[0] & 0xfb;
+  func_0x0c47d5e8(0x20);
+  abStack_14[0] = abStack_14[0] | 4;
+  func_0x0c47d5e8(0x20);
+  uRam200b3ef8 = 0;
+  return;
+}
+
+

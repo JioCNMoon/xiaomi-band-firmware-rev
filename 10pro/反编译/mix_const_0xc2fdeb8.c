@@ -1,1 +1,10 @@
-Ly8gbWl4X2NvbnN0IEAgMHhjMmZkZWI4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtaXhfY29uc3Qodm9pZCkKCnsKICBmdW5jXzB4MGMxMzhmZjgoKTsKICByZXR1cm47Cn0KCgo=
+// mix_const @ 0xc2fdeb8  (FUN_0c3a2658)
+
+void mix_const(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

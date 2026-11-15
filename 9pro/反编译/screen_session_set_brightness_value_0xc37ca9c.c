@@ -1,1 +1,11 @@
-Ly8gc2NyZWVuX3Nlc3Npb25fc2V0X2JyaWdodG5lc3NfdmFsdWUgQCAweGMzN2NhOWMgICh0aHVtYikKCnVuZGVmaW5lZDQgc2NyZWVuX3Nlc3Npb25fc2V0X2JyaWdodG5lc3NfdmFsdWUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIEZVTl8wYzM3Y2E4NCgpOwogIGZ1bmNfMHgwYzQ5MDhkNChwYXJhbV8xLDB4MjYwKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// screen_session_set_brightness_value @ 0xc37ca9c  (thumb)
+
+undefined4 screen_session_set_brightness_value(undefined4 param_1)
+
+{
+  FUN_0c37ca84();
+  func_0x0c4908d4(param_1,0x260);
+  return param_1;
+}
+
+

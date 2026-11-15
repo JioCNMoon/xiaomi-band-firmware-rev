@@ -1,1 +1,12 @@
-Ly8gcGFyc2VyX3N0cmluZ190cmFuc2xhdGlvbiBAIDB4YzM5ODYwOCAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIHBhcnNlcl9zdHJpbmdfdHJhbnNsYXRpb24odW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmM3NDRlZDA7CiAgZnVuY18weDBjMTg3NTE4KHBhcmFtXzEgKyAweDkwKTsKICBmdW5jXzB4MGMzOGExZjQocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// parser_string_translation @ 0xc398608  (thumb)
+
+undefined4 * parser_string_translation(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c744ed0;
+  func_0x0c187518(param_1 + 0x90);
+  func_0x0c38a1f4(param_1);
+  return param_1;
+}
+
+

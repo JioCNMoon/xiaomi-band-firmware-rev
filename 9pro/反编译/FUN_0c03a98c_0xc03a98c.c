@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDNhOThjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAzYTk4Yyh1bmRlZmluZWQ4ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMwNDQ1NTgoJnVTdGFja18xOCk7CiAgaVZhcjIgPSAxMDAwMDsKICB1VmFyMyA9IGZ1bmNfMHgwYzQ4NmEyNCh1U3RhY2tfMTgsdVN0YWNrXzE0LDEwMDAwLDApOwogICpwYXJhbV8xID0gdVZhcjM7CiAgKihpbnQgKikocGFyYW1fMSArIDEpID0gaVZhcjIgKiAxMDAwMDA7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc03a98c  (thumb)
+
+undefined4 FUN_0c03a98c(undefined8 *param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined8 uVar3;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uVar1 = func_0x0c044558(&uStack_18);
+  iVar2 = 10000;
+  uVar3 = func_0x0c486a24(uStack_18,uStack_14,10000,0);
+  *param_1 = uVar3;
+  *(int *)(param_1 + 1) = iVar2 * 100000;
+  return uVar1;
+}
+
+

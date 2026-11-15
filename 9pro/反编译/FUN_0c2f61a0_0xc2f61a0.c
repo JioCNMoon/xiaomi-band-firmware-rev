@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMmY2MWEwICAodGh1bWIpCgpib29sIEZVTl8wYzJmNjFhMCh1aW50ICpwYXJhbV8xLHVpbnQgKnBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICBib29sIGJWYXIyOwogIAogIHVWYXIxID0gKnBhcmFtXzEgXiAqcGFyYW1fMjsKICBiVmFyMiA9ICh1VmFyMSAmIHBhcmFtXzFbMV0pID09IDA7CiAgaWYgKGJWYXIyKSB7CiAgICB1VmFyMSA9IHBhcmFtXzFbMl07CiAgfQogIGlmIChiVmFyMikgewogICAgcGFyYW1fMlsxXSA9IHVWYXIxOwogIH0KICByZXR1cm4gYlZhcjI7Cn0KCgo=
+//  @ 0xc2f61a0  (thumb)
+
+bool FUN_0c2f61a0(uint *param_1,uint *param_2)
+
+{
+  uint uVar1;
+  bool bVar2;
+  
+  uVar1 = *param_1 ^ *param_2;
+  bVar2 = (uVar1 & param_1[1]) == 0;
+  if (bVar2) {
+    uVar1 = param_1[2];
+  }
+  if (bVar2) {
+    param_2[1] = uVar1;
+  }
+  return bVar2;
+}
+
+

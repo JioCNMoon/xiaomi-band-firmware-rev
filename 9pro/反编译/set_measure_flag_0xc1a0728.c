@@ -1,1 +1,19 @@
-Ly8gc2V0X21lYXN1cmVfZmxhZyBAIDB4YzFhMDcyOCAgKHRodW1iKQoKdm9pZCBzZXRfbWVhc3VyZV9mbGFnKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMxODEzNDQoKTsKICBmdW5jXzB4MGMxODJiYjQodVZhcjEsMHgxNCxwYXJhbV8yKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzE4MTM0NCgpOwogIHVWYXIyID0gZnVuY18weDBjMDZiNDcwKDApOwogIGZ1bmNfMHgwYzE4MmJiNCh1VmFyMSwweDE1LHVWYXIyKTsKICAqKGNoYXIgKikocGFyYW1fMSArIDB4MjApID0gKGNoYXIpcGFyYW1fMjsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjc2N2Y5LDB4MmM2NzY3Y2QsMHgyYzY3NjY1ZCxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// set_measure_flag @ 0xc1a0728  (thumb)
+
+void set_measure_flag(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  uVar1 = func_0x0c181344();
+  func_0x0c182bb4(uVar1,0x14,param_2);
+  uVar1 = func_0x0c181344();
+  uVar2 = func_0x0c06b470(0);
+  func_0x0c182bb4(uVar1,0x15,uVar2);
+  *(char *)(param_1 + 0x20) = (char)param_2;
+  func_0x0c06b0e8(6,0x2c6767f9,0x2c6767cd,0x2c67665d,param_2);
+  return;
+}
+
+

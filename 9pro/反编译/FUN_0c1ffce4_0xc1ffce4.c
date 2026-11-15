@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMWZmY2U0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFmZmNlNChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIHVWYXIxID0gRlVOXzBjMWRlYmEwKCk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDM0KSA9IHVWYXIxOwogIGluZ29yZV9jYWxsX29yX21zZyh1VmFyMSwweDJjNjkxYzNlKTsKICBpZiAoKGNSYW0yMDBjOTAwOCA9PSAnXHQnKSB8fCAoY1JhbTIwMGM5MDA4ID09ICdceDExJykpIHsKICAgIHVWYXIxID0gMHhmOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMHhkOwogIH0KICBmdW5jXzB4MGMxYmM4YjgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDM0KSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MmMpLHVWYXIxLDAsOCk7CiAgdVZhcjEgPSBGVU5fMGMxZGViYmMocGFyYW1fMSk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDMwKSA9IHVWYXIxOwogIGZ1bmNfMHgwYzJlZWUxNCh1VmFyMSwweDIwMGM5MGI4LDB4ZmYsMCk7CiAgZnVuY18weDBjMWMzMDNhKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgzMCksMHhmZjY0NjQ2NCwwKTsKICBnZXRfY29ubmVjdF9zdGF0ZSgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MzApLDEpOwogIGZ1bmNfMHgwYzFiYWY1OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MzApLDB4MTA1LDB4MjUpOwogIGlmICgoY1JhbTIwMGM5MDA4ID09ICdcdCcpIHx8IChjUmFtMjAwYzkwMDggPT0gJ1x4MTEnKSkgewogICAgdVZhcjIgPSAweGZmZmZmZmZkOwogICAgdVZhcjEgPSAweDExOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMzsKICAgIHVWYXIxID0gMHgxNDsKICB9CiAgZnVuY18weDBjMWJjOGI4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgzMCksKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDM0KSx1VmFyMSx1VmFyMiwwKTsKICBmdW5jXzB4MGMxZmZkOGMocGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc1ffce4  (thumb)
+
+void FUN_0c1ffce4(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  uVar1 = FUN_0c1deba0();
+  *(undefined4 *)(param_1 + 0x34) = uVar1;
+  ingore_call_or_msg(uVar1,0x2c691c3e);
+  if ((cRam200c9008 == '\t') || (cRam200c9008 == '\x11')) {
+    uVar1 = 0xf;
+  }
+  else {
+    uVar1 = 0xd;
+  }
+  func_0x0c1bc8b8(*(undefined4 *)(param_1 + 0x34),*(undefined4 *)(param_1 + 0x2c),uVar1,0,8);
+  uVar1 = FUN_0c1debbc(param_1);
+  *(undefined4 *)(param_1 + 0x30) = uVar1;
+  func_0x0c2eee14(uVar1,0x200c90b8,0xff,0);
+  func_0x0c1c303a(*(undefined4 *)(param_1 + 0x30),0xff646464,0);
+  get_connect_state(*(undefined4 *)(param_1 + 0x30),1);
+  func_0x0c1baf58(*(undefined4 *)(param_1 + 0x30),0x105,0x25);
+  if ((cRam200c9008 == '\t') || (cRam200c9008 == '\x11')) {
+    uVar2 = 0xfffffffd;
+    uVar1 = 0x11;
+  }
+  else {
+    uVar2 = 3;
+    uVar1 = 0x14;
+  }
+  func_0x0c1bc8b8(*(undefined4 *)(param_1 + 0x30),*(undefined4 *)(param_1 + 0x34),uVar1,uVar2,0);
+  func_0x0c1ffd8c(param_1,param_2);
+  return;
+}
+
+

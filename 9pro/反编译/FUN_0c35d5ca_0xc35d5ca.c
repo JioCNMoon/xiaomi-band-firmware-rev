@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMzVkNWNhICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1ZDVjYShpbnQgcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChwYXJhbV8yICE9IChpbnQgKikweDApIHsKICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4MTApOwogICAgKihpbnQgKiopKGlWYXIxICsgNCkgPSBwYXJhbV8yOwogICAgKnBhcmFtXzIgPSBpVmFyMTsKICAgIHBhcmFtXzJbMV0gPSBwYXJhbV8xICsgMHgxMDsKICAgICooaW50ICoqKShwYXJhbV8xICsgMHgxMCkgPSBwYXJhbV8yOwogICAgKihpbnQgKikocGFyYW1fMSArIDgpID0gKihpbnQgKikocGFyYW1fMSArIDgpICsgMTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc35d5ca  (thumb)
+
+void FUN_0c35d5ca(int param_1,int *param_2)
+
+{
+  int iVar1;
+  
+  if (param_2 != (int *)0x0) {
+    iVar1 = *(int *)(param_1 + 0x10);
+    *(int **)(iVar1 + 4) = param_2;
+    *param_2 = iVar1;
+    param_2[1] = param_1 + 0x10;
+    *(int **)(param_1 + 0x10) = param_2;
+    *(int *)(param_1 + 8) = *(int *)(param_1 + 8) + 1;
+  }
+  return;
+}
+
+

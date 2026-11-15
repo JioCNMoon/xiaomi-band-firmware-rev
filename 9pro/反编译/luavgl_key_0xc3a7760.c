@@ -1,1 +1,23 @@
-Ly8gbHVhdmdsX2tleSBAIDB4YzNhNzc2MCAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIGx1YXZnbF9rZXkoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNDkxNmQ4KDB4MTQpOwogICpwdVZhcjEgPSAweDJjNzRhOWFjOwogIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KTsKICB1VmFyMyA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhjKTsKICB1VmFyNCA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMCk7CiAgcHVWYXIxWzFdID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KTsKICBwdVZhcjFbMl0gPSB1VmFyMjsKICBwdVZhcjFbM10gPSB1VmFyMzsKICBwdVZhcjFbNF0gPSB1VmFyNDsKICByZXR1cm4gcHVWYXIxOwp9CgoK
+// luavgl_key @ 0xc3a7760  (thumb)
+
+undefined4 * luavgl_key(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  
+  puVar1 = (undefined4 *)func_0x0c4916d8(0x14);
+  *puVar1 = 0x2c74a9ac;
+  uVar2 = *(undefined4 *)(param_1 + 8);
+  uVar3 = *(undefined4 *)(param_1 + 0xc);
+  uVar4 = *(undefined4 *)(param_1 + 0x10);
+  puVar1[1] = *(undefined4 *)(param_1 + 4);
+  puVar1[2] = uVar2;
+  puVar1[3] = uVar3;
+  puVar1[4] = uVar4;
+  return puVar1;
+}
+
+

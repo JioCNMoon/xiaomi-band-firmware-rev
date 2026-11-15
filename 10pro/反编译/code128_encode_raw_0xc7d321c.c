@@ -1,1 +1,10 @@
-Ly8gY29kZTEyOF9lbmNvZGVfcmF3IEAgMHhjN2QzMjFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjb2RlMTI4X2VuY29kZV9yYXcodm9pZCkKCnsKICBzdGF0ZV9jaGFuZ2VkX2NiKDB4YywweDJjZGE0MjNjKTsKICByZXR1cm47Cn0KCgo=
+// code128_encode_raw @ 0xc7d321c  (FUN_0c3a2658)
+
+void code128_encode_raw(void)
+
+{
+  state_changed_cb(0xc,0x2cda423c);
+  return;
+}
+
+

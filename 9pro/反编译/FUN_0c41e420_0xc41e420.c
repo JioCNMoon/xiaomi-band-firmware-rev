@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjNDFlNDIwICAodGh1bWIpCgppbnQgRlVOXzBjNDFlNDIwKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgKnVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICAKICBmdW5jXzB4MGMwNmI1NmUoKTsKICBpVmFyMSA9ICooaW50ICopKHVuYWZmX3I1ICsgNCk7CiAgKnVuYWZmX3I0ID0gKih1bmRlZmluZWQ0ICopKGlWYXIxICsgNCk7CiAgdW5hZmZfcjRbMV0gPSAodW5kZWZpbmVkNCAqKShpVmFyMSArIDQpOwogICoodW5kZWZpbmVkNCAqKikoKihpbnQgKikoaVZhcjEgKyA0KSArIDQpID0gdW5hZmZfcjQ7CiAgKih1bmRlZmluZWQ0ICoqKShpVmFyMSArIDQpID0gdW5hZmZfcjQ7CiAgZnVuY18weDBjMDNjYzI4KCooaW50ICopKHVuYWZmX3I1ICsgNCkgKyAweGMpOwogIGlWYXIxID0gZnVuY18weDBjMDliYTYwKCoqKHVuZGVmaW5lZDQgKiopKHVuYWZmX3I1ICsgNCkpOwogIHJldHVybiBpVmFyMSA+PiAweDFmOwp9CgoK
+//  @ 0xc41e420  (thumb)
+
+int FUN_0c41e420(void)
+
+{
+  int iVar1;
+  undefined4 *unaff_r4;
+  int unaff_r5;
+  
+  func_0x0c06b56e();
+  iVar1 = *(int *)(unaff_r5 + 4);
+  *unaff_r4 = *(undefined4 *)(iVar1 + 4);
+  unaff_r4[1] = (undefined4 *)(iVar1 + 4);
+  *(undefined4 **)(*(int *)(iVar1 + 4) + 4) = unaff_r4;
+  *(undefined4 **)(iVar1 + 4) = unaff_r4;
+  func_0x0c03cc28(*(int *)(unaff_r5 + 4) + 0xc);
+  iVar1 = func_0x0c09ba60(**(undefined4 **)(unaff_r5 + 4));
+  return iVar1 >> 0x1f;
+}
+
+

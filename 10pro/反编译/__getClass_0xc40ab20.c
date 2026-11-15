@@ -1,1 +1,23 @@
-Ly8gX19nZXRDbGFzcyBAIDB4YzQwYWIyMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgX19nZXRDbGFzcyh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0Yzc5ZTAoKTsKICBpVmFyMiA9ICooaW50ICopKGlWYXIxICsgNCk7CiAgaVZhcjEgPSBmdW5jXzB4MGM0YzgwMDAoKih1bmRlZmluZWQ0ICopKGlWYXIyICsgMHgzNCkpOwogIGlWYXIxID0gaVZhcjEgKyAqKGludCAqKShpVmFyMiArIDB4NTgpOwogIGlmICgqKGNoYXIgKikoaVZhcjIgKyAweDYwKSA9PSAnXDAnKSB7CiAgICBmdW5jXzB4MGM0YzkwYTgoKih1bmRlZmluZWQ0ICopKGlWYXIyICsgMHgzNCksaVZhcjEsMSk7CiAgfQogIGlmICgqKGNvZGUgKiopKGlWYXIyICsgMHg0YykgIT0gKGNvZGUgKikweDApIHsKICAgICgqKihjb2RlICoqKShpVmFyMiArIDB4NGMpKShpVmFyMSk7CiAgfQogIGlzU2VhbGVkKGlWYXIyKTsKICByZXR1cm47Cn0KCgo=
+// __getClass @ 0xc40ab20  (FUN_0c3a2658)
+
+void __getClass(void)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = func_0x0c4c79e0();
+  iVar2 = *(int *)(iVar1 + 4);
+  iVar1 = func_0x0c4c8000(*(undefined4 *)(iVar2 + 0x34));
+  iVar1 = iVar1 + *(int *)(iVar2 + 0x58);
+  if (*(char *)(iVar2 + 0x60) == '\0') {
+    func_0x0c4c90a8(*(undefined4 *)(iVar2 + 0x34),iVar1,1);
+  }
+  if (*(code **)(iVar2 + 0x4c) != (code *)0x0) {
+    (**(code **)(iVar2 + 0x4c))(iVar1);
+  }
+  isSealed(iVar2);
+  return;
+}
+
+

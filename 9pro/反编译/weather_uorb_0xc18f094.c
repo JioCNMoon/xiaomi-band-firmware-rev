@@ -1,1 +1,9 @@
-Ly8gd2VhdGhlcl91b3JiIEAgMHhjMThmMDk0ICAodGh1bWIpCgp2b2lkIHdlYXRoZXJfdW9yYih2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// weather_uorb @ 0xc18f094  (thumb)
+
+void weather_uorb(void)
+
+{
+  return;
+}
+
+

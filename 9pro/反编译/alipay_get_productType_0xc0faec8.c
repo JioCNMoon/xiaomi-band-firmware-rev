@@ -1,1 +1,26 @@
-Ly8gYWxpcGF5X2dldF9wcm9kdWN0VHlwZSBAIDB4YzBmYWVjOCAgKHRodW1iKQoKaW50IGFsaXBheV9nZXRfcHJvZHVjdFR5cGUKICAgICAgICAgICAgICAoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsdW5kZWZpbmVkNCBwYXJhbV81KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlWYXIzID0gcGFyYW1fMlsxXTsKICBpVmFyMSA9IGNvbmZpcm1fYnRuX2NsaWNrX2hhbmRsZXIKICAgICAgICAgICAgICAgICAgICAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDM0KSwqcGFyYW1fMixpVmFyMyxwYXJhbV8yICsgMiwweDEwLDB4N2ZmZiwKICAgICAgICAgICAgICAgICAgICAgMHgyYzY0YWE5MCk7CiAgaVZhcjIgPSBpVmFyMyAqIDB4MTA7CiAgKnBhcmFtXzIgPSBpVmFyMTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyBpVmFyMikgPSBwYXJhbV8zOwogICoodW5kZWZpbmVkNCAqKSgqcGFyYW1fMiArIGlWYXIyICsgOCkgPSBwYXJhbV80OwogICoodW5kZWZpbmVkMSAqKSgqcGFyYW1fMiArIGlWYXIyICsgMHhjKSA9ICoodW5kZWZpbmVkMSAqKSgqKGludCAqKShwYXJhbV8xICsgMHgzMCkgKyAweDMyKTsKICAqKHVuZGVmaW5lZDEgKikoKnBhcmFtXzIgKyBpVmFyMiArIDB4ZCkgPSAwOwogICoodW5kZWZpbmVkNCAqKSgqcGFyYW1fMiArIGlWYXIyICsgNCkgPSBwYXJhbV81OwogIHBhcmFtXzJbMV0gPSBpVmFyMyArIDE7CiAgcmV0dXJuIGlWYXIzOwp9CgoK
+// alipay_get_productType @ 0xc0faec8  (thumb)
+
+int alipay_get_productType
+              (int param_1,int *param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar3 = param_2[1];
+  iVar1 = confirm_btn_click_handler
+                    (*(undefined4 *)(param_1 + 0x34),*param_2,iVar3,param_2 + 2,0x10,0x7fff,
+                     0x2c64aa90);
+  iVar2 = iVar3 * 0x10;
+  *param_2 = iVar1;
+  *(undefined4 *)(iVar1 + iVar2) = param_3;
+  *(undefined4 *)(*param_2 + iVar2 + 8) = param_4;
+  *(undefined1 *)(*param_2 + iVar2 + 0xc) = *(undefined1 *)(*(int *)(param_1 + 0x30) + 0x32);
+  *(undefined1 *)(*param_2 + iVar2 + 0xd) = 0;
+  *(undefined4 *)(*param_2 + iVar2 + 4) = param_5;
+  param_2[1] = iVar3 + 1;
+  return iVar3;
+}
+
+

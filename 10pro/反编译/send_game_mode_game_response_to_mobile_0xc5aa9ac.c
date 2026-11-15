@@ -1,1 +1,11 @@
-Ly8gc2VuZF9nYW1lX21vZGVfZ2FtZV9yZXNwb25zZV90b19tb2JpbGUgQCAweGM1YWE5YWMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNlbmRfZ2FtZV9tb2RlX2dhbWVfcmVzcG9uc2VfdG9fbW9iaWxlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiZTczNzAsMHgyY2JlNmY5YywweDJjZDNlM2Y4LCpwYXJhbV8yKTsKICBmdW5jXzB4MGM1YWMwYzgoKTsKICByZXR1cm4gMTsKfQoKCg==
+// send_game_mode_game_response_to_mobile @ 0xc5aa9ac  (FUN_0c3a2658)
+
+undefined4 send_game_mode_game_response_to_mobile(undefined4 param_1,undefined4 *param_2)
+
+{
+  func_0x0c130d20(6,0x2cbe7370,0x2cbe6f9c,0x2cd3e3f8,*param_2);
+  func_0x0c5ac0c8();
+  return 1;
+}
+
+

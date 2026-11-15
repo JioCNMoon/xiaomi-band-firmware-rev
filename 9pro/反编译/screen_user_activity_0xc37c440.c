@@ -1,1 +1,37 @@
-Ly8gc2NyZWVuX3VzZXJfYWN0aXZpdHkgQCAweGMzN2M0NDAgICh0aHVtYikKCnVuZGVmaW5lZDQgc2NyZWVuX3VzZXJfYWN0aXZpdHkoaW50ICpwYXJhbV8xLGludCAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzIgKyA4KSkocGFyYW1fMik7CiAgaWYgKGlWYXIxID09IDB4NDMpIHsKICAgIGlmIChwYXJhbV8xWzB4OTVdID09IDApIHsKICAgICAgcGFyYW1fMVsweDk1XSA9IChpbnQpcGFyYW1fMjsKICAgICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxMzQpKShwYXJhbV8xLHBhcmFtXzIpOwogICAgICBwaVZhcjIgPSAoaW50ICopcGFyYW1fMVsweDk1XTsKTEFCXzBjMzdjNDdjOgogICAgICAoKiooY29kZSAqKikoKnBpVmFyMiArIDB4YmMpKShwaVZhcjIscGFyYW1fMSk7CiAgICAgIHJldHVybiAwOwogICAgfQogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gKCoqKGNvZGUgKiopKCpwYXJhbV8yICsgOCkpKHBhcmFtXzIpOwogICAgaWYgKGlWYXIxICE9IDB4NDIpIHsKICAgICAgdVZhcjMgPSBmdW5jXzB4MGMzODMwMzgocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMpOwogICAgICByZXR1cm4gdVZhcjM7CiAgICB9CiAgICBpZiAocGFyYW1fMVsweDk2XSA9PSAwKSB7CiAgICAgIHBhcmFtXzFbMHg5Nl0gPSAoaW50KXBhcmFtXzI7CiAgICAgICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MTM0KSkocGFyYW1fMSxwYXJhbV8yKTsKICAgICAgcGlWYXIyID0gKGludCAqKXBhcmFtXzFbMHg5Nl07CiAgICAgIGdvdG8gTEFCXzBjMzdjNDdjOwogICAgfQogIH0KICByZXR1cm4gMjsKfQoKCg==
+// screen_user_activity @ 0xc37c440  (thumb)
+
+undefined4 screen_user_activity(int *param_1,int *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  
+  iVar1 = (**(code **)(*param_2 + 8))(param_2);
+  if (iVar1 == 0x43) {
+    if (param_1[0x95] == 0) {
+      param_1[0x95] = (int)param_2;
+      (**(code **)(*param_1 + 0x134))(param_1,param_2);
+      piVar2 = (int *)param_1[0x95];
+LAB_0c37c47c:
+      (**(code **)(*piVar2 + 0xbc))(piVar2,param_1);
+      return 0;
+    }
+  }
+  else {
+    iVar1 = (**(code **)(*param_2 + 8))(param_2);
+    if (iVar1 != 0x42) {
+      uVar3 = func_0x0c383038(param_1,param_2,param_3);
+      return uVar3;
+    }
+    if (param_1[0x96] == 0) {
+      param_1[0x96] = (int)param_2;
+      (**(code **)(*param_1 + 0x134))(param_1,param_2);
+      piVar2 = (int *)param_1[0x96];
+      goto LAB_0c37c47c;
+    }
+  }
+  return 2;
+}
+
+

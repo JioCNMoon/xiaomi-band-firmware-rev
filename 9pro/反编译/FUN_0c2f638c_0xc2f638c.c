@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjMmY2MzhjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJmNjM4YyhjaGFyICpwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICBieXRlIGJWYXIxOwogIGNoYXIgY1ZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIAogIGJWYXIxID0gcGFyYW1fMVszXTsKICB1VmFyMyA9ICh1aW50KShieXRlKXBhcmFtXzFbMl0gKyAocGFyYW1fMiA+PiA4KTsKICB1VmFyNCA9IHVWYXIzICYgMHhmZjsKICBwYXJhbV8xWzNdID0gKGNoYXIpKGJWYXIxICsgcGFyYW1fMik7CiAgcGFyYW1fMVsyXSA9IChjaGFyKXVWYXIzOwogIGlmICgodVZhcjQgPCBwYXJhbV8yID4+IDgpICYmCiAgICAgKGNWYXIyID0gcGFyYW1fMVsxXSwgcGFyYW1fMVsxXSA9IGNWYXIyICsgJ1x4MDEnLCAoY2hhcikoY1ZhcjIgKyAnXHgwMScpID09ICdcMCcpKSB7CiAgICAqcGFyYW1fMSA9ICpwYXJhbV8xICsgJ1x4MDEnOwogIH0KICBpZiAoKCgoYlZhcjEgKyBwYXJhbV8yICYgMHhmZikgPCAocGFyYW1fMiAmIDB4ZmYpKSAmJgogICAgICAodVZhcjQgPSB1VmFyNCArIDEsIHBhcmFtXzFbMl0gPSAoY2hhcil1VmFyNCwgKHVWYXI0ICYgMHhmZikgPT0gMCkpICYmCiAgICAgKGNWYXIyID0gcGFyYW1fMVsxXSwgcGFyYW1fMVsxXSA9IGNWYXIyICsgJ1x4MDEnLCAoY2hhcikoY1ZhcjIgKyAnXHgwMScpID09ICdcMCcpKSB7CiAgICAqcGFyYW1fMSA9ICpwYXJhbV8xICsgJ1x4MDEnOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc2f638c  (thumb)
+
+void FUN_0c2f638c(char *param_1,uint param_2)
+
+{
+  byte bVar1;
+  char cVar2;
+  uint uVar3;
+  uint uVar4;
+  
+  bVar1 = param_1[3];
+  uVar3 = (uint)(byte)param_1[2] + (param_2 >> 8);
+  uVar4 = uVar3 & 0xff;
+  param_1[3] = (char)(bVar1 + param_2);
+  param_1[2] = (char)uVar3;
+  if ((uVar4 < param_2 >> 8) &&
+     (cVar2 = param_1[1], param_1[1] = cVar2 + '\x01', (char)(cVar2 + '\x01') == '\0')) {
+    *param_1 = *param_1 + '\x01';
+  }
+  if ((((bVar1 + param_2 & 0xff) < (param_2 & 0xff)) &&
+      (uVar4 = uVar4 + 1, param_1[2] = (char)uVar4, (uVar4 & 0xff) == 0)) &&
+     (cVar2 = param_1[1], param_1[1] = cVar2 + '\x01', (char)(cVar2 + '\x01') == '\0')) {
+    *param_1 = *param_1 + '\x01';
+  }
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gZ3VpX3NldF91dl9sb29wIEAgMHhjMzZkZTcwICAodGh1bWIpCgp2b2lkIGd1aV9zZXRfdXZfbG9vcCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// gui_set_uv_loop @ 0xc36de70  (thumb)
+
+void gui_set_uv_loop(void)
+
+{
+  return;
+}
+
+

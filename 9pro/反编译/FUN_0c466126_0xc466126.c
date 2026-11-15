@@ -1,1 +1,59 @@
-Ly8gIEAgMHhjNDY2MTI2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2NjEyNih1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICB1bmRlZmluZWQxICpwdVZhcjU7CiAgdW5kZWZpbmVkNCB1VmFyNjsKICB1bmRlZmluZWQxICpwdVZhcjc7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIAogIGlmIChwYXJhbV8xICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICB1VmFyMyA9IHBhcmFtXzFbMHg0MV07CiAgICB1VmFyNCA9IHBhcmFtXzFbMHg0Ml07CiAgICB1VmFyNiA9IHBhcmFtXzFbMHg0M107CiAgICBwYXJhbV8yWzB4MzNdID0gcGFyYW1fMVsweDQwXTsKICAgIHBhcmFtXzJbMHgzNF0gPSB1VmFyMzsKICAgIHBhcmFtXzJbMHgzNV0gPSB1VmFyNDsKICAgIHBhcmFtXzJbMHgzNl0gPSB1VmFyNjsKICAgIHVWYXIzID0gcGFyYW1fMVsweDQ1XTsKICAgIHVWYXI0ID0gcGFyYW1fMVsweDQ2XTsKICAgIHVWYXI2ID0gcGFyYW1fMVsweDQ3XTsKICAgIHBhcmFtXzJbMHgzN10gPSBwYXJhbV8xWzB4NDRdOwogICAgcGFyYW1fMlsweDM4XSA9IHVWYXIzOwogICAgcGFyYW1fMlsweDM5XSA9IHVWYXI0OwogICAgcGFyYW1fMlsweDNhXSA9IHVWYXI2OwogICAgdVZhcjMgPSBwYXJhbV8xWzB4NDldOwogICAgdVZhcjQgPSBwYXJhbV8xWzB4NGFdOwogICAgdVZhcjYgPSBwYXJhbV8xWzB4NGJdOwogICAgcGFyYW1fMlsweDNiXSA9IHBhcmFtXzFbMHg0OF07CiAgICBwYXJhbV8yWzB4M2NdID0gdVZhcjM7CiAgICBwYXJhbV8yWzB4M2RdID0gdVZhcjQ7CiAgICBwYXJhbV8yWzB4M2VdID0gdVZhcjY7CiAgICBwdVZhcjUgPSAodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweDZmKTsKICAgIHBhcmFtXzJbMHgzZl0gPSBwYXJhbV8xWzB4NGNdOwogICAgcHVWYXI3ID0gKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8yICsgMHg2Zik7CiAgICBwdVZhcjEgPSBwYXJhbV8xOwogICAgZG8gewogICAgICBwdVZhcjIgPSBwdVZhcjEgKyAxOwogICAgICAqcGFyYW1fMiA9ICpwdVZhcjE7CiAgICAgIHBhcmFtXzJbN10gPSBwdVZhcjFbN107CiAgICAgIHBhcmFtXzJbMHhlXSA9IHB1VmFyMVsweGVdOwogICAgICBwdVZhcjUgPSBwdVZhcjUgKyAxOwogICAgICBwdVZhcjcgPSBwdVZhcjcgKyAxOwogICAgICAqcHVWYXI3ID0gKnB1VmFyNTsKICAgICAgcGFyYW1fMlsweDFlXSA9IHB1VmFyMVsweDFlXTsKICAgICAgcGFyYW1fMlsweDI1XSA9IHB1VmFyMVsweDI1XTsKICAgICAgcGFyYW1fMlsweDJjXSA9IHB1VmFyMVsweDJjXTsKICAgICAgcGFyYW1fMlsweDE1XSA9IHB1VmFyMVsweDE1XTsKICAgICAgcHVWYXIxID0gcHVWYXIyOwogICAgICBwYXJhbV8yID0gcGFyYW1fMiArIDE7CiAgICB9IHdoaWxlIChwdVZhcjIgIT0gcGFyYW1fMSArIDcpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc466126  (thumb)
+
+void FUN_0c466126(undefined4 *param_1,undefined4 *param_2)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined1 *puVar5;
+  undefined4 uVar6;
+  undefined1 *puVar7;
+  undefined4 *puVar2;
+  
+  if (param_1 != (undefined4 *)0x0) {
+    uVar3 = param_1[0x41];
+    uVar4 = param_1[0x42];
+    uVar6 = param_1[0x43];
+    param_2[0x33] = param_1[0x40];
+    param_2[0x34] = uVar3;
+    param_2[0x35] = uVar4;
+    param_2[0x36] = uVar6;
+    uVar3 = param_1[0x45];
+    uVar4 = param_1[0x46];
+    uVar6 = param_1[0x47];
+    param_2[0x37] = param_1[0x44];
+    param_2[0x38] = uVar3;
+    param_2[0x39] = uVar4;
+    param_2[0x3a] = uVar6;
+    uVar3 = param_1[0x49];
+    uVar4 = param_1[0x4a];
+    uVar6 = param_1[0x4b];
+    param_2[0x3b] = param_1[0x48];
+    param_2[0x3c] = uVar3;
+    param_2[0x3d] = uVar4;
+    param_2[0x3e] = uVar6;
+    puVar5 = (undefined1 *)((int)param_1 + 0x6f);
+    param_2[0x3f] = param_1[0x4c];
+    puVar7 = (undefined1 *)((int)param_2 + 0x6f);
+    puVar1 = param_1;
+    do {
+      puVar2 = puVar1 + 1;
+      *param_2 = *puVar1;
+      param_2[7] = puVar1[7];
+      param_2[0xe] = puVar1[0xe];
+      puVar5 = puVar5 + 1;
+      puVar7 = puVar7 + 1;
+      *puVar7 = *puVar5;
+      param_2[0x1e] = puVar1[0x1e];
+      param_2[0x25] = puVar1[0x25];
+      param_2[0x2c] = puVar1[0x2c];
+      param_2[0x15] = puVar1[0x15];
+      puVar1 = puVar2;
+      param_2 = param_2 + 1;
+    } while (puVar2 != param_1 + 7);
+  }
+  return;
+}
+
+

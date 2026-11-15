@@ -1,1 +1,16 @@
-Ly8gcXVhcnRpY0luT3V0IEAgMHhjOWI0NzAwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBxdWFydGljSW5PdXQoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4Yyk7CiAgaWYgKCooaW50ICopKGlWYXIxICsgNCkgIT0gMCkgewogICAgYW5pbV9yZWdpc3Rlcl9ldmVudCgpOwogIH0KICBmdW5jXzB4MGMxMzhmZjgoaVZhcjEpOwogIHJldHVybjsKfQoKCg==
+// quarticInOut @ 0xc9b4700  (FUN_0c3a2658)
+
+void quarticInOut(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0xc);
+  if (*(int *)(iVar1 + 4) != 0) {
+    anim_register_event();
+  }
+  func_0x0c138ff8(iVar1);
+  return;
+}
+
+

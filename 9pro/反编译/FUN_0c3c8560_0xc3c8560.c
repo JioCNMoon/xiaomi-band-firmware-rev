@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjM2M4NTYwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjODU2MChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgcGFyYW1fMiA9IHBhcmFtXzIgJiB+KChpbnQpcGFyYW1fMiA+PiAweDFmKTsKICBpZiAoKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweDI4KSA8PSAoaW50KXBhcmFtXzIpIHsKICAgIHBhcmFtXzIgPSAodWludCkoc2hvcnQpKCooc2hvcnQgKikocGFyYW1fMSArIDB4MjgpICsgLTEpOwogIH0KICAqKHNob3J0ICopKHBhcmFtXzEgKyAweDJhKSA9IChzaG9ydClwYXJhbV8yOwogIEZVTl8wYzNjODQ0YygpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3c8560  (thumb)
+
+void FUN_0c3c8560(int param_1,uint param_2)
+
+{
+  param_2 = param_2 & ~((int)param_2 >> 0x1f);
+  if ((int)*(short *)(param_1 + 0x28) <= (int)param_2) {
+    param_2 = (uint)(short)(*(short *)(param_1 + 0x28) + -1);
+  }
+  *(short *)(param_1 + 0x2a) = (short)param_2;
+  FUN_0c3c844c();
+  return;
+}
+
+

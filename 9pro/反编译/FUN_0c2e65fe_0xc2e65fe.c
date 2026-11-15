@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMmU2NWZlICAodGh1bWIpCgpib29sIEZVTl8wYzJlNjVmZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgYm9vbCBiVmFyMTsKICAKICBiVmFyMSA9ICooY2hhciAqKShwYXJhbV8yICsgOCkgPT0gJzYnOwogIGlmIChiVmFyMSkgewogICAgZnVuY18weDBjM2M2YjE4KDApOwogIH0KICByZXR1cm4gYlZhcjE7Cn0KCgo=
+//  @ 0xc2e65fe  (thumb)
+
+bool FUN_0c2e65fe(undefined4 param_1,int param_2)
+
+{
+  bool bVar1;
+  
+  bVar1 = *(char *)(param_2 + 8) == '6';
+  if (bVar1) {
+    func_0x0c3c6b18(0);
+  }
+  return bVar1;
+}
+
+

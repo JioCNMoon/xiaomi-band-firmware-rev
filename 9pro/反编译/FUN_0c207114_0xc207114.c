@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjA3MTE0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzIwNzExNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHJldHVybiBwYXJhbV8yOwp9CgoK
+//  @ 0xc207114  (thumb)
+
+undefined4 FUN_0c207114(undefined4 param_1,undefined4 param_2)
+
+{
+  return param_2;
+}
+
+

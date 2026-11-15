@@ -1,1 +1,10 @@
-Ly8gYmVzX25hbmRfc2VjdG9yZXJhc2UgQCAweGMzNmYwZWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJlc19uYW5kX3NlY3RvcmVyYXNlKHZvaWQpCgp7CiAgZnVuY18weDBjNjdmY2VjKCk7CiAgcmV0dXJuOwp9CgoK
+// bes_nand_sectorerase @ 0xc36f0ec  (FUN_0c3a2658)
+
+void bes_nand_sectorerase(void)
+
+{
+  func_0x0c67fcec();
+  return;
+}
+
+

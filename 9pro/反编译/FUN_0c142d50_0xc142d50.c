@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMTQyZDUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzE0MmQ1MChjaGFyICpwYXJhbV8xKQoKewogIGNoYXIgKnBjVmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1VmFyMzsKICAKICBpZiAocGFyYW1fMSAhPSAoY2hhciAqKTB4MCkgewogICAgcGNWYXIxID0gcGFyYW1fMTsKICAgIGZvciAodVZhcjMgPSAwOyB1VmFyMyA8ICoodWludCAqKShwYXJhbV8xICsgMHhhZjApOyB1VmFyMyA9IHVWYXIzICsgMSkgewogICAgICBpZiAoKCpwY1ZhcjEgPT0gJ1x4MDEnKSAmJiAoKihpbnQgKikocGNWYXIxICsgOCkgIT0gMCkpIHsKICAgICAgICBpVmFyMiA9ICooaW50ICopKHBjVmFyMSArIDB4Yyk7CiAgICAgICAgd2hpbGUoIHRydWUgKSB7CiAgICAgICAgICBpVmFyMiA9IGlWYXIyICsgLTE7CiAgICAgICAgICBpZiAoaVZhcjIgPCAwKSBicmVhazsKICAgICAgICAgIGZ1bmNfMHgwYzA3MDc5MCgqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGNWYXIxICsgOCkgKyBpVmFyMiAqIDQpKTsKICAgICAgICAgICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwY1ZhcjEgKyA4KSArIGlWYXIyICogNCkgPSAwOwogICAgICAgIH0KICAgICAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICAgICAgICBwY1ZhcjFbOF0gPSAnXDAnOwogICAgICAgIHBjVmFyMVs5XSA9ICdcMCc7CiAgICAgICAgcGNWYXIxWzEwXSA9ICdcMCc7CiAgICAgICAgcGNWYXIxWzB4Yl0gPSAnXDAnOwogICAgICB9CiAgICAgIHBjVmFyMSA9IHBjVmFyMSArIDB4MWM7CiAgICB9CiAgICBmdW5jXzB4MGMwNzA3OTAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGFmOCkpOwogICAgcGFyYW1fMVsweGFmOF0gPSAnXDAnOwogICAgcGFyYW1fMVsweGFmOV0gPSAnXDAnOwogICAgcGFyYW1fMVsweGFmYV0gPSAnXDAnOwogICAgcGFyYW1fMVsweGFmYl0gPSAnXDAnOwogICAgZnVuY18weDBjMDcwNzkwKHBhcmFtXzEpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc142d50  (thumb)
+
+void FUN_0c142d50(char *param_1)
+
+{
+  char *pcVar1;
+  int iVar2;
+  uint uVar3;
+  
+  if (param_1 != (char *)0x0) {
+    pcVar1 = param_1;
+    for (uVar3 = 0; uVar3 < *(uint *)(param_1 + 0xaf0); uVar3 = uVar3 + 1) {
+      if ((*pcVar1 == '\x01') && (*(int *)(pcVar1 + 8) != 0)) {
+        iVar2 = *(int *)(pcVar1 + 0xc);
+        while( true ) {
+          iVar2 = iVar2 + -1;
+          if (iVar2 < 0) break;
+          func_0x0c070790(*(undefined4 *)(*(int *)(pcVar1 + 8) + iVar2 * 4));
+          *(undefined4 *)(*(int *)(pcVar1 + 8) + iVar2 * 4) = 0;
+        }
+        func_0x0c070790();
+        pcVar1[8] = '\0';
+        pcVar1[9] = '\0';
+        pcVar1[10] = '\0';
+        pcVar1[0xb] = '\0';
+      }
+      pcVar1 = pcVar1 + 0x1c;
+    }
+    func_0x0c070790(*(undefined4 *)(param_1 + 0xaf8));
+    param_1[0xaf8] = '\0';
+    param_1[0xaf9] = '\0';
+    param_1[0xafa] = '\0';
+    param_1[0xafb] = '\0';
+    func_0x0c070790(param_1);
+  }
+  return;
+}
+
+

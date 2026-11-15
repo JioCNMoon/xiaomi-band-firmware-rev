@@ -1,1 +1,61 @@
-Ly8gRlVOXzBjMzFiN2IwIEAgMHhjMzFiN2IwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMzMWI3YjAoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgYnl0ZSBiVmFyMTsKICB1aW50IHVWYXIyOwogIGJ5dGUgYlZhcjM7CiAgCiAgdVZhcjIgPSAodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDQpOwogIHN3aXRjaCh1VmFyMikgewogIGNhc2UgMToKICBjYXNlIDc6CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDUpID0gMHg4NDsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgNikgPSA0OwogICAgcmV0dXJuOwogIGNhc2UgMjoKICAgIGJWYXIzID0gMHgxNDsKICAgIGJWYXIxID0gYlZhcjM7CiAgICBicmVhazsKICBkZWZhdWx0OgogICAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I1ZjZhOCx1VmFyMix1VmFyMiAtIDEscGFyYW1fNCk7CiAgICBiVmFyMyA9IDB4ODQ7CiAgICBiVmFyMSA9IDB4ODQ7CiAgICBicmVhazsKICBjYXNlIDQ6CiAgICBiVmFyMyA9IDB4YzsKICAgIGJWYXIxID0gKihieXRlICopKHBhcmFtXzEgKyA0KTsKICAgIGJyZWFrOwogIGNhc2UgNToKICAgIGJWYXIzID0gODsKICAgIGJWYXIxID0gNDsKICAgIGJyZWFrOwogIGNhc2UgODoKICBjYXNlIDEwOgogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA1KSA9IDk7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDYpID0gNDsKICAgIHJldHVybjsKICBjYXNlIDk6CiAgY2FzZSAweGI6CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDUpID0gODsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgNikgPSAweGM7CiAgICByZXR1cm47CiAgY2FzZSAweGM6CiAgICBiVmFyMyA9IDg7CiAgICBiVmFyMSA9IDB4Mjg7CiAgICBicmVhazsKICBjYXNlIDB4ZDoKICAgIGJWYXIzID0gMHgyODsKICAgIGJWYXIxID0gNDsKICAgIGJyZWFrOwogIGNhc2UgMHgxMToKICAgIGJWYXIzID0gMHg2YzsKICAgIGJWYXIxID0gMHg2ODsKICB9CiAgKihieXRlICopKHBhcmFtXzEgKyA1KSA9IGJWYXIzOwogICooYnl0ZSAqKShwYXJhbV8xICsgNikgPSBiVmFyMTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c31b7b0 @ 0xc31b7b0  (FUN_0c3a2658)
+
+void FUN_0c31b7b0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  byte bVar1;
+  uint uVar2;
+  byte bVar3;
+  
+  uVar2 = (uint)*(byte *)(param_1 + 4);
+  switch(uVar2) {
+  case 1:
+  case 7:
+    *(undefined1 *)(param_1 + 5) = 0x84;
+    *(undefined1 *)(param_1 + 6) = 4;
+    return;
+  case 2:
+    bVar3 = 0x14;
+    bVar1 = bVar3;
+    break;
+  default:
+    func_0x0c130d20(3,0x2cb5f6a8,uVar2,uVar2 - 1,param_4);
+    bVar3 = 0x84;
+    bVar1 = 0x84;
+    break;
+  case 4:
+    bVar3 = 0xc;
+    bVar1 = *(byte *)(param_1 + 4);
+    break;
+  case 5:
+    bVar3 = 8;
+    bVar1 = 4;
+    break;
+  case 8:
+  case 10:
+    *(undefined1 *)(param_1 + 5) = 9;
+    *(undefined1 *)(param_1 + 6) = 4;
+    return;
+  case 9:
+  case 0xb:
+    *(undefined1 *)(param_1 + 5) = 8;
+    *(undefined1 *)(param_1 + 6) = 0xc;
+    return;
+  case 0xc:
+    bVar3 = 8;
+    bVar1 = 0x28;
+    break;
+  case 0xd:
+    bVar3 = 0x28;
+    bVar1 = 4;
+    break;
+  case 0x11:
+    bVar3 = 0x6c;
+    bVar1 = 0x68;
+  }
+  *(byte *)(param_1 + 5) = bVar3;
+  *(byte *)(param_1 + 6) = bVar1;
+  return;
+}
+
+

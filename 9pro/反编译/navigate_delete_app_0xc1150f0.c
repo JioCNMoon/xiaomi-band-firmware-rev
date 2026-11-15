@@ -1,1 +1,9 @@
-Ly8gbmF2aWdhdGVfZGVsZXRlX2FwcCBAIDB4YzExNTBmMCAgKHRodW1iKQoKdW5kZWZpbmVkNCBuYXZpZ2F0ZV9kZWxldGVfYXBwKHZvaWQpCgp7CiAgcmV0dXJuIDE7Cn0KCgo=
+// navigate_delete_app @ 0xc1150f0  (thumb)
+
+undefined4 navigate_delete_app(void)
+
+{
+  return 1;
+}
+
+

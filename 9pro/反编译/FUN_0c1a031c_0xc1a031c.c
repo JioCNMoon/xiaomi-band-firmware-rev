@@ -1,1 +1,26 @@
-Ly8gIEAgMHhjMWEwMzFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzFhMDMxYyhpbnQgcGFyYW1fMSkKCnsKICBpZiAoKCooY2hhciAqKShwYXJhbV8xICsgMHgxZSkgPT0gJ1wwJykgJiYKICAgICAoKCgoKihjaGFyICopKHBhcmFtXzEgKyAweDJjKSA9PSAnXDAnIHx8ICgqKGNoYXIgKikocGFyYW1fMSArIDB4MWYpICE9ICdcMCcpKSB8fAogICAgICAgKCooY2hhciAqKShwYXJhbV8xICsgMHgyMCkgIT0gJ1wwJykpIHx8ICgqKGNoYXIgKikocGFyYW1fMSArIDB4MmQpICE9ICdcMCcpKSkpIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NzY2ZmEsMHgyYzY3NjY3MSwqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MmUpKTsKICAgIGZ1bmNfMHgwYzQ0ZDNjOChwYXJhbV8xLDUsKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDJlKSwwLCoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgxYyksMCk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY3NjZlOSwweDJjNjc2NjcxLCoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyZSkpOwogICAgZnVuY18weDBjNDRkM2M4KHBhcmFtXzEsMywqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MmUpLDAsKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDFjKSwwKTsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgxZSkgPSAwOwogIH0KICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MzApID0gMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MzQpID0gMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQpID0gMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjgpID0gMDsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MWQpID0gMDsKICBoZWFydHJhdGVfb2ZmX2JvZHlfZW5hYmxlKHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc1a031c  (thumb)
+
+void FUN_0c1a031c(int param_1)
+
+{
+  if ((*(char *)(param_1 + 0x1e) == '\0') &&
+     ((((*(char *)(param_1 + 0x2c) == '\0' || (*(char *)(param_1 + 0x1f) != '\0')) ||
+       (*(char *)(param_1 + 0x20) != '\0')) || (*(char *)(param_1 + 0x2d) != '\0')))) {
+    func_0x0c06b0e8(6,0x2c6766fa,0x2c676671,*(undefined1 *)(param_1 + 0x2e));
+    func_0x0c44d3c8(param_1,5,*(undefined1 *)(param_1 + 0x2e),0,*(undefined1 *)(param_1 + 0x1c),0);
+  }
+  else {
+    func_0x0c06b0e8(6,0x2c6766e9,0x2c676671,*(undefined1 *)(param_1 + 0x2e));
+    func_0x0c44d3c8(param_1,3,*(undefined1 *)(param_1 + 0x2e),0,*(undefined1 *)(param_1 + 0x1c),0);
+    *(undefined1 *)(param_1 + 0x1e) = 0;
+  }
+  *(undefined4 *)(param_1 + 0x30) = 0;
+  *(undefined4 *)(param_1 + 0x34) = 0;
+  *(undefined4 *)(param_1 + 0x24) = 0;
+  *(undefined4 *)(param_1 + 0x28) = 0;
+  *(undefined1 *)(param_1 + 0x1d) = 0;
+  heartrate_off_body_enable(param_1);
+  return;
+}
+
+

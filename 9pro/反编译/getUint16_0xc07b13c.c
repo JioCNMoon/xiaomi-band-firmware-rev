@@ -1,1 +1,11 @@
-Ly8gZ2V0VWludDE2IEAgMHhjMDdiMTNjICAodGh1bWIpCgp1bmRlZmluZWQ0ICogZ2V0VWludDE2KHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjNWU3OTA0OwogIEZVTl8wYzA3YjEwYygpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// getUint16 @ 0xc07b13c  (thumb)
+
+undefined4 * getUint16(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c5e7904;
+  FUN_0c07b10c();
+  return param_1;
+}
+
+

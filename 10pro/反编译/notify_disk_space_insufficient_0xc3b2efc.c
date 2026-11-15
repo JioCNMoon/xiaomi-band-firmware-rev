@@ -1,1 +1,42 @@
-Ly8gbm90aWZ5X2Rpc2tfc3BhY2VfaW5zdWZmaWNpZW50IEAgMHhjM2IyZWZjICAoRlVOXzBjM2EyNjU4KQoKaW50IG5vdGlmeV9kaXNrX3NwYWNlX2luc3VmZmljaWVudCh2b2lkKQoKewogIGJvb2wgYlZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzU4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzU0OwogIHVuZGVmaW5lZDEgYXVTdGFja181MCBbNF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfNGM7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzQ0IFsxMl07CiAgaW50IGlTdGFja18zODsKICBpbnQgaVN0YWNrXzM0OwogIGludCBpU3RhY2tfMzA7CiAgCiAgaVZhcjIgPSBmdW5jXzB4MGMxMTBhOTgoMHgyY2I3MjgxYywxKTsKICBpZiAoLTEgPCBpVmFyMikgewogICAgYlZhcjEgPSBmYWxzZTsKICAgIHVWYXI0ID0gMDsKICAgIHdoaWxlIChpVmFyMyA9IGZ1bmNfMHgwYzExMTI5YyhpVmFyMixhdVN0YWNrXzUwLDB4YyksIDAgPCBpVmFyMykgewogICAgICBpZiAoaVZhcjMgIT0gMHhjKSB7CiAgICAgICAgZnVuY18weDBjMGY5ZTQ4KGlWYXIyKTsKICAgICAgICByZXR1cm4gMDsKICAgICAgfQogICAgICBiVmFyMSA9IHRydWU7CiAgICAgIHVWYXI0ID0gdVN0YWNrXzRjOwogICAgfQogICAgZnVuY18weDBjMGY5ZTQ4KGlWYXIyKTsKICAgIGlmIChiVmFyMSkgewogICAgICB1U3RhY2tfNTQgPSAwOwogICAgICB1U3RhY2tfNTggPSB1VmFyNDsKICAgICAgZnVuY18weDBjMTM0OWFjKCZ1U3RhY2tfNTgsYXVTdGFja180NCk7CiAgICAgIHJldHVybiAoaVN0YWNrXzMwICsgMHg3NmMpICogMTAwMDAgKyBpU3RhY2tfMzQgKiAxMDAgKyAxMDAgKyBpU3RhY2tfMzg7CiAgICB9CiAgfQogIHJldHVybiAwOwp9CgoK
+// notify_disk_space_insufficient @ 0xc3b2efc  (FUN_0c3a2658)
+
+int notify_disk_space_insufficient(void)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined1 auStack_50 [4];
+  undefined4 uStack_4c;
+  undefined1 auStack_44 [12];
+  int iStack_38;
+  int iStack_34;
+  int iStack_30;
+  
+  iVar2 = func_0x0c110a98(0x2cb7281c,1);
+  if (-1 < iVar2) {
+    bVar1 = false;
+    uVar4 = 0;
+    while (iVar3 = func_0x0c11129c(iVar2,auStack_50,0xc), 0 < iVar3) {
+      if (iVar3 != 0xc) {
+        func_0x0c0f9e48(iVar2);
+        return 0;
+      }
+      bVar1 = true;
+      uVar4 = uStack_4c;
+    }
+    func_0x0c0f9e48(iVar2);
+    if (bVar1) {
+      uStack_54 = 0;
+      uStack_58 = uVar4;
+      func_0x0c1349ac(&uStack_58,auStack_44);
+      return (iStack_30 + 0x76c) * 10000 + iStack_34 * 100 + 100 + iStack_38;
+    }
+  }
+  return 0;
+}
+
+

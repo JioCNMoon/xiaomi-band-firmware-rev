@@ -1,1 +1,44 @@
-Ly8gRlVOXzBjMDIzYzIwIEAgMHhjMDIzYzIwICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDIyYmY0KSAqLwoKdWludCBGVU5fMGMwMjNjMjAodWludCBwYXJhbV8xKQoKewogIGJvb2wgYlZhcjE7CiAgYnl0ZSBiVmFyMjsKICBpbnQgaVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzEwOwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgdVN0YWNrXzE0ID0gdVJhbTIwMGIwNGQyOwogIHVTdGFja18xMCA9IHVSYW0yMDBiMDRkNjsKICBpZiAoKHBhcmFtXzEgJiAweGYpID09IDApIHsKICAgIGJWYXIyID0gMTsKICB9CiAgZWxzZSB7CiAgICBiVmFyMiA9IDB4N2U7CiAgfQogIHVTdGFja19jID0gdVJhbTIwMGIwNGRhOwogIGlTdGFja18xOCA9ICh1aW50KWJWYXIyIDw8IDg7CiAgRlVOXzBjMDIzYmEwKCZpU3RhY2tfMTgsMSk7CiAgaWYgKChpbnQpKHBhcmFtXzEgPDwgMHgxZikgPCAwKSB7CiAgICBGVU5fMGMwMjNiYTAoJnVTdGFja18xNCwxKTsKICB9CiAgaWYgKChpbnQpKHBhcmFtXzEgPDwgMHgxZSkgPCAwKSB7CiAgICBGVU5fMGMwMjNiYTAoJnVTdGFja18xMCwxKTsKICB9CiAgaWYgKChpbnQpKHBhcmFtXzEgPDwgMHgxZCkgPCAwKSB7CiAgICBGVU5fMGMwMjNiYTAoJnVTdGFja19jLDEpOwogIH0KICBiVmFyMiA9IGZ1bmNfMHgwYzAyOGNlOCgpOwogIHVSYW00MDA4MDA0YyA9IHVSYW00MDA4MDA0YyB8IDB4MTAwMDAwMDsKICBiVmFyMSA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgaWYgKGJWYXIxKSB7CiAgICBzZXRCYXNlUHJpb3JpdHkoKHVpbnQpYlZhcjIpOwogIH0KICByZXR1cm4gKHVpbnQpYlZhcjI7Cn0KCgo=
+// FUN_0c023c20 @ 0xc023c20  (FUN_0c3a2658)
+
+/* WARNING: Removing unreachable block (ram,0x0c022bf4) */
+
+uint FUN_0c023c20(uint param_1)
+
+{
+  bool bVar1;
+  byte bVar2;
+  int iStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_14 = uRam200b04d2;
+  uStack_10 = uRam200b04d6;
+  if ((param_1 & 0xf) == 0) {
+    bVar2 = 1;
+  }
+  else {
+    bVar2 = 0x7e;
+  }
+  uStack_c = uRam200b04da;
+  iStack_18 = (uint)bVar2 << 8;
+  FUN_0c023ba0(&iStack_18,1);
+  if ((int)(param_1 << 0x1f) < 0) {
+    FUN_0c023ba0(&uStack_14,1);
+  }
+  if ((int)(param_1 << 0x1e) < 0) {
+    FUN_0c023ba0(&uStack_10,1);
+  }
+  if ((int)(param_1 << 0x1d) < 0) {
+    FUN_0c023ba0(&uStack_c,1);
+  }
+  bVar2 = func_0x0c028ce8();
+  uRam4008004c = uRam4008004c | 0x1000000;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)bVar2);
+  }
+  return (uint)bVar2;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gbGF5ZXJDb2xvciBAIDB4YzM0ZGYxOCAgKHRodW1iKQoKdm9pZCBsYXllckNvbG9yKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICAgdW5kZWZpbmVkMiBwYXJhbV81LHVuZGVmaW5lZDIgcGFyYW1fNikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IEZVTl8wYzM0MTNkMCg3KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgdVZhcjIgPSBGVU5fMGMzNDUxZTAocGFyYW1fMik7CiAgICBmdW5jXzB4MGMwNmIwZTgoNywweDJjNzA2ODkyLDB4MmM3MDk1ZmMsdVZhcjIscGFyYW1fNCxwYXJhbV81LHBhcmFtXzYscGFyYW1fMyk7CiAgfQogIHJldHVybjsKfQoKCg==
+// layerColor @ 0xc34df18  (thumb)
+
+void layerColor(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+               undefined2 param_5,undefined2 param_6)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = FUN_0c3413d0(7);
+  if (iVar1 != 0) {
+    uVar2 = FUN_0c3451e0(param_2);
+    func_0x0c06b0e8(7,0x2c706892,0x2c7095fc,uVar2,param_4,param_5,param_6,param_3);
+  }
+  return;
+}
+
+

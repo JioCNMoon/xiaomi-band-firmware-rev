@@ -1,1 +1,45 @@
-Ly8gYXJtX21lbWZhdWx0IEAgMHhjMDFiYTg4ICAodGh1bWIpCgp2b2lkIGFybV9tZW1mYXVsdChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCxpbnQgcGFyYW1fNSxpbnQgcGFyYW1fNiwKICAgICAgICAgICAgICAgICBpbnQgcGFyYW1fNyx1bmRlZmluZWQ0IHBhcmFtXzgsaW50IHBhcmFtXzkpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCAqcGlWYXI1OwogIGludCBpU3RhY2tfMzg7CiAgCiAgaVN0YWNrXzM4ID0gMDsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmICgocGFyYW1fMiA8IHBhcmFtXzMpICYmIChwYXJhbV85IDw9IHBhcmFtXzcpKSB7CiAgICAgIGlWYXI0ID0gcGFyYW1fMjsKICAgICAgcGlWYXI1ID0gKGludCAqKShwYXJhbV81ICsgKHBhcmFtXzIgKyAweDNmZmZmZmZmKSAqIDQpOwogICAgICBkbyB7CiAgICAgICAgcGlWYXI1ID0gcGlWYXI1ICsgMTsKICAgICAgICBpZiAoKCpwaVZhcjUgPCA4KSAmJiAoKihpbnQgKikocGFyYW1fNiArIGlWYXI0ICogNCkgPT0gaVN0YWNrXzM4KSkgewogICAgICAgICAgaVZhcjMgPSAwOwogICAgICAgICAgZG8gewogICAgICAgICAgICBpVmFyMSA9IGh5bml0cm9uX3dvcmtlcihwYXJhbV84LDEpOwogICAgICAgICAgICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyA4KSAqIGlWYXIzICsgaVZhcjQ7CiAgICAgICAgICAgIGlWYXIzID0gaVZhcjMgKyAxOwogICAgICAgICAgICAqKHNob3J0ICopKHBhcmFtXzQgKyBpVmFyMiAqIDIpID0KICAgICAgICAgICAgICAgICAoc2hvcnQpKChzaG9ydCkoaVZhcjEgPDwgMTApICsgLTB4MjAwID4+ICgqcGlWYXI1ICsgMVUgJiAweGZmKSkgKwogICAgICAgICAgICAgICAgICooc2hvcnQgKikocGFyYW1fNCArIGlWYXIyICogMik7CiAgICAgICAgICB9IHdoaWxlIChpVmFyMyA8IHBhcmFtXzkpOwogICAgICAgICAgaVZhcjMgPSAtKHBhcmFtXzkgKyAtMSk7CiAgICAgICAgICBpZiAocGFyYW1fOSA8IDEpIHsKICAgICAgICAgICAgaVZhcjMgPSAwOwogICAgICAgICAgfQogICAgICAgICAgcGFyYW1fNyA9IHBhcmFtXzcgKyAtMSArIGlWYXIzOwogICAgICAgIH0KICAgICAgfSB3aGlsZSAoKHBhcmFtXzMgIT0gaVZhcjQgKyAxKSAmJiAoaVZhcjQgPSBpVmFyNCArIDEsIHBhcmFtXzkgPD0gcGFyYW1fNykpOwogICAgfQogICAgaWYgKGlTdGFja18zOCAhPSAwKSBicmVhazsKICAgIGlTdGFja18zOCA9IDE7CiAgfQogIHJldHVybjsKfQoKCg==
+// arm_memfault @ 0xc01ba88  (thumb)
+
+void arm_memfault(int param_1,int param_2,int param_3,int param_4,int param_5,int param_6,
+                 int param_7,undefined4 param_8,int param_9)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int *piVar5;
+  int iStack_38;
+  
+  iStack_38 = 0;
+  while( true ) {
+    if ((param_2 < param_3) && (param_9 <= param_7)) {
+      iVar4 = param_2;
+      piVar5 = (int *)(param_5 + (param_2 + 0x3fffffff) * 4);
+      do {
+        piVar5 = piVar5 + 1;
+        if ((*piVar5 < 8) && (*(int *)(param_6 + iVar4 * 4) == iStack_38)) {
+          iVar3 = 0;
+          do {
+            iVar1 = hynitron_worker(param_8,1);
+            iVar2 = *(int *)(param_1 + 8) * iVar3 + iVar4;
+            iVar3 = iVar3 + 1;
+            *(short *)(param_4 + iVar2 * 2) =
+                 (short)((short)(iVar1 << 10) + -0x200 >> (*piVar5 + 1U & 0xff)) +
+                 *(short *)(param_4 + iVar2 * 2);
+          } while (iVar3 < param_9);
+          iVar3 = -(param_9 + -1);
+          if (param_9 < 1) {
+            iVar3 = 0;
+          }
+          param_7 = param_7 + -1 + iVar3;
+        }
+      } while ((param_3 != iVar4 + 1) && (iVar4 = iVar4 + 1, param_9 <= param_7));
+    }
+    if (iStack_38 != 0) break;
+    iStack_38 = 1;
+  }
+  return;
+}
+
+

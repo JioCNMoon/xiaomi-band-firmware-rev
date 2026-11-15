@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjM2ZmYzcwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNmZmM3MCh2b2lkKQoKewogIGJ5dGUgaW5fcjM7CiAgaW50IHVuYWZmX3I0OwogIHVpbnQgdW5hZmZfcjU7CiAgYnl0ZSBiU3RhY2swMDAwMDAxMjsKICBieXRlIGJTdGFjazAwMDAwMDIwOwogIAogIGJTdGFjazAwMDAwMDIwID0gaW5fcjM7CiAgZnVuY18weDBjNDQwMmE0KCk7CiAgYlN0YWNrMDAwMDAwMTIgPSBiU3RhY2swMDAwMDAyMDsKICBpZiAoYlN0YWNrMDAwMDAwMjAgPCB1bmFmZl9yNSkgewogICAgYlN0YWNrMDAwMDAwMTIgPSAoYnl0ZSl1bmFmZl9yNTsKICB9CiAgKihieXRlICopKHVuYWZmX3I0ICsgMHgzNCkgPSBiU3RhY2swMDAwMDAxMjsKICBGVU5fMGMzZmMyZTAoKTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc3ffc70  (thumb)
+
+undefined4 FUN_0c3ffc70(void)
+
+{
+  byte in_r3;
+  int unaff_r4;
+  uint unaff_r5;
+  byte bStack00000012;
+  byte bStack00000020;
+  
+  bStack00000020 = in_r3;
+  func_0x0c4402a4();
+  bStack00000012 = bStack00000020;
+  if (bStack00000020 < unaff_r5) {
+    bStack00000012 = (byte)unaff_r5;
+  }
+  *(byte *)(unaff_r4 + 0x34) = bStack00000012;
+  FUN_0c3fc2e0();
+  return 0;
+}
+
+

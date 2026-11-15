@@ -1,1 +1,15 @@
-Ly8gc3BvcnRzX3BheV9zY3JlZW5fc2Vzc2lvbl9hY3RpdmUgQCAweGMxNjg3MGEgICh0aHVtYikKCnZvaWQgc3BvcnRzX3BheV9zY3JlZW5fc2Vzc2lvbl9hY3RpdmUodm9pZCkKCnsKICBpbnQgdW5hZmZfcjExOwogIGludCBpbl9scjsKICAKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBDb3VsZCBub3QgcmVjb3ZlciBqdW1wdGFibGUgYXQgMHgwYzE2ODcwYS4gVG9vIG1hbnkgYnJhbmNoZXMgKi8KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBUcmVhdGluZyBpbmRpcmVjdCBqdW1wIGFzIGNhbGwgKi8KICAoKiooY29kZSAqKikodW5hZmZfcjExICsgaW5fbHIgKiA0KSkoKTsKICByZXR1cm47Cn0KCgo=
+// sports_pay_screen_session_active @ 0xc16870a  (thumb)
+
+void sports_pay_screen_session_active(void)
+
+{
+  int unaff_r11;
+  int in_lr;
+  
+                    /* WARNING: Could not recover jumptable at 0x0c16870a. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(unaff_r11 + in_lr * 4))();
+  return;
+}
+
+

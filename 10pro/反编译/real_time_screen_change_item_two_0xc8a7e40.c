@@ -1,1 +1,17 @@
-Ly8gcmVhbF90aW1lX3NjcmVlbl9jaGFuZ2VfaXRlbV90d28gQCAweGM4YTdlNDAgIChGVU5fMGMzYTI2NTgpCgppbnQgcmVhbF90aW1lX3NjcmVlbl9jaGFuZ2VfaXRlbV90d28odW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgdVZhcjIgPSAqcGFyYW1fMjsKICBpVmFyMSA9IGZ1bmNfMHgwYzY4OTY2NCgweDJhOCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzkxMDA3MChpVmFyMSx1VmFyMiwwKTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// real_time_screen_change_item_two @ 0xc8a7e40  (FUN_0c3a2658)
+
+int real_time_screen_change_item_two(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *param_2;
+  iVar1 = func_0x0c689664(0x2a8);
+  if (iVar1 != 0) {
+    func_0x0c910070(iVar1,uVar2,0);
+  }
+  return iVar1;
+}
+
+

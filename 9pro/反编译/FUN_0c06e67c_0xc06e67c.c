@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMDZlNjdjICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2ZTY3Yyh2b2lkKQoKewogIGludCBpVmFyMTsKICBib29sIGJWYXIyOwogIAogIGlWYXIxID0gMHgxNzsKICBkbyB7CiAgICBmdW5jXzB4MGMwNzYxZDgoaVZhcjEgKiAweGMgKyAweDIwMGI3YTk4KTsKICAgIGJWYXIyID0gaVZhcjEgIT0gMDsKICAgIGlWYXIxID0gaVZhcjEgKyAtMTsKICB9IHdoaWxlIChiVmFyMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc06e67c  (thumb)
+
+void FUN_0c06e67c(void)
+
+{
+  int iVar1;
+  bool bVar2;
+  
+  iVar1 = 0x17;
+  do {
+    func_0x0c0761d8(iVar1 * 0xc + 0x200b7a98);
+    bVar2 = iVar1 != 0;
+    iVar1 = iVar1 + -1;
+  } while (bVar2);
+  return;
+}
+
+

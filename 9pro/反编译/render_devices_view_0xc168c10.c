@@ -1,1 +1,9 @@
-Ly8gcmVuZGVyX2RldmljZXNfdmlldyBAIDB4YzE2OGMxMCAgKHRodW1iKQoKdW5kZWZpbmVkOCByZW5kZXJfZGV2aWNlc192aWV3KHZvaWQpCgp7CiAgcmV0dXJuIDB4MzAwMDAwMDAwOwp9CgoK
+// render_devices_view @ 0xc168c10  (thumb)
+
+undefined8 render_devices_view(void)
+
+{
+  return 0x300000000;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gYWxnb19zdGFuZCBAIDB4YzA5NmI3MiAgKHRodW1iKQoKdm9pZCBhbGdvX3N0YW5kKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQxIHVTdGFja185OwogIAogIHVTdGFja185ID0gMDsKICB1VmFyMSA9IEZVTl8wYzA5NWJkNCgpOwogIGZ1bmNfMHgwYzQzNDlmMCh1VmFyMSwmdVN0YWNrXzksMSk7CiAgcmV0dXJuOwp9CgoK
+// algo_stand @ 0xc096b72  (thumb)
+
+void algo_stand(void)
+
+{
+  undefined4 uVar1;
+  undefined1 uStack_9;
+  
+  uStack_9 = 0;
+  uVar1 = FUN_0c095bd4();
+  func_0x0c4349f0(uVar1,&uStack_9,1);
+  return;
+}
+
+

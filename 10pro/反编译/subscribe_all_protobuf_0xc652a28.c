@@ -1,1 +1,11 @@
-Ly8gc3Vic2NyaWJlX2FsbF9wcm90b2J1ZiBAIDB4YzY1MmEyOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3Vic2NyaWJlX2FsbF9wcm90b2J1ZgogICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzJmMGI4YyhwYXJhbV8xLDB4MjAxMjZlYTQsMHgxYixwYXJhbV80LHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// subscribe_all_protobuf @ 0xc652a28  (FUN_0c3a2658)
+
+void subscribe_all_protobuf
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c2f0b8c(param_1,0x20126ea4,0x1b,param_4,param_2);
+  return;
+}
+
+

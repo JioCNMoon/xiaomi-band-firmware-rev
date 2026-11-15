@@ -1,1 +1,12 @@
-Ly8gc2Nyb2xsX3RvX3ZpZXcgQCAweGM3ZDZjZTQgIChGVU5fMGMzYTI2NTgpCgpib29sIHNjcm9sbF90b192aWV3KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMWM1NGE4KCk7CiAgcmV0dXJuIGlWYXIxID09IDA7Cn0KCgo=
+// scroll_to_view @ 0xc7d6ce4  (FUN_0c3a2658)
+
+bool scroll_to_view(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c1c54a8();
+  return iVar1 == 0;
+}
+
+

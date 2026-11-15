@@ -1,1 +1,11 @@
-Ly8gdHZfc3VudGltZV9jcmVhdGVfdmlldyBAIDB4YzNlY2E2NCAgKHRodW1iKQoKdm9pZCB0dl9zdW50aW1lX2NyZWF0ZV92aWV3KHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogICpwYXJhbV8xID0gcGFyYW1fMjsKICBwYXJhbV8xWzFdID0gMHgxNjsKICByZXR1cm47Cn0KCgo=
+// tv_suntime_create_view @ 0xc3eca64  (thumb)
+
+void tv_suntime_create_view(undefined4 *param_1,undefined4 param_2)
+
+{
+  *param_1 = param_2;
+  param_1[1] = 0x16;
+  return;
+}
+
+

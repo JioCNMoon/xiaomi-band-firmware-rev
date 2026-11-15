@@ -1,1 +1,39 @@
-Ly8gdGVfZ3Bpb19pcnFfaGFuZGxlciBAIDB4YzUwOGNmNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgdGVfZ3Bpb19pcnFfaGFuZGxlcih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICB1UmFtMjAxMTc2MGMgPSBmdW5jXzB4MGM0YzhkNTgoKTsKICB9CiAgc3dpdGNoKHVSYW0yMDExNzUxOCkgewogIGNhc2UgMToKICAgIGZ1bmNfMHgwYzRjN2ZhMCh1UmFtMjAxMTc2MGMsMHgyY2JjMGU0OCk7CiAgICBicmVhazsKICBjYXNlIDI6CiAgICBmdW5jXzB4MGM0YzdmYTAodVJhbTIwMTE3NjBjLDB4MmNiYzBlNzgpOwogICAgYnJlYWs7CiAgY2FzZSAzOgogICAgZnVuY18weDBjNGM3ZmEwKHVSYW0yMDExNzYwYywweDJjYmMwZWE4KTsKICAgIGJyZWFrOwogIGNhc2UgNDoKICAgIGZ1bmNfMHgwYzRjN2ZhMCh1UmFtMjAxMTc2MGMsMHgyY2JjMGVkOCk7CiAgICBicmVhazsKICBjYXNlIDU6CiAgICBmdW5jXzB4MGM0YzdmYTAodVJhbTIwMTE3NjBjLDB4MmNiYzBmMDgpOwogICAgYnJlYWs7CiAgY2FzZSA2OgogICAgZnVuY18weDBjNGM3ZmEwKHVSYW0yMDExNzYwYywweDJjYmMwZjM4KTsKICAgIGJyZWFrOwogIGNhc2UgNzoKICAgIGZ1bmNfMHgwYzRjN2ZhMCh1UmFtMjAxMTc2MGMsMHgyY2JjMGY2OCk7CiAgICBicmVhazsKICBkZWZhdWx0OgogICAgZnVuY18weDBjNGM3ZmEwKHVSYW0yMDExNzYwYywweDJjYmMwMmQwKTsKICB9CiAgZnVuY18weDBjNGM4NjI4KHVSYW0yMDExNzYwYywweDE1MCwweDFlMCk7CiAgZnVuY18weDBjNGM5MTg4KHVSYW0yMDExNzYwYyw5LDAsMCxwYXJhbV80KTsKICByZXR1cm4gdVJhbTIwMTE3NjBjOwp9CgoK
+// te_gpio_irq_handler @ 0xc508cf4  (FUN_0c3a2658)
+
+undefined4 te_gpio_irq_handler(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_2 == 0) {
+    uRam2011760c = func_0x0c4c8d58();
+  }
+  switch(uRam20117518) {
+  case 1:
+    func_0x0c4c7fa0(uRam2011760c,0x2cbc0e48);
+    break;
+  case 2:
+    func_0x0c4c7fa0(uRam2011760c,0x2cbc0e78);
+    break;
+  case 3:
+    func_0x0c4c7fa0(uRam2011760c,0x2cbc0ea8);
+    break;
+  case 4:
+    func_0x0c4c7fa0(uRam2011760c,0x2cbc0ed8);
+    break;
+  case 5:
+    func_0x0c4c7fa0(uRam2011760c,0x2cbc0f08);
+    break;
+  case 6:
+    func_0x0c4c7fa0(uRam2011760c,0x2cbc0f38);
+    break;
+  case 7:
+    func_0x0c4c7fa0(uRam2011760c,0x2cbc0f68);
+    break;
+  default:
+    func_0x0c4c7fa0(uRam2011760c,0x2cbc02d0);
+  }
+  func_0x0c4c8628(uRam2011760c,0x150,0x1e0);
+  func_0x0c4c9188(uRam2011760c,9,0,0,param_4);
+  return uRam2011760c;
+}
+
+

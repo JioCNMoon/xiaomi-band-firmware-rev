@@ -1,1 +1,19 @@
-Ly8gY2hhcmdlcl93YWt1cCBAIDB4YzdhMjMxYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgY2hhcmdlcl93YWt1cChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICBmdW5jXzB4MGM3YTE5NzgoMywweDJjYzg4NWU0LDB4MmNjODg3YjgsMHgxNGIscGFyYW1fNCk7CiAgfQogIGVsc2UgewogICAgaWYgKC0xIDwgKihjaGFyICopKHBhcmFtXzEgKyAweDEzKSkgewogICAgICBmdW5jXzB4MGM3YTVkMzAoKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweDFjKSArIDB4YykscGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMpOwogICAgICByZXR1cm4gMTsKICAgIH0KICAgIGZ1bmNfMHgwYzdhMTk3OCgzLDB4MmNjODg2OGMsMHgyY2M4ODdiOCwweDE0YixwYXJhbV80KTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// charger_wakup @ 0xc7a231c  (FUN_0c3a2658)
+
+undefined4 charger_wakup(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_1 == 0) {
+    func_0x0c7a1978(3,0x2cc885e4,0x2cc887b8,0x14b,param_4);
+  }
+  else {
+    if (-1 < *(char *)(param_1 + 0x13)) {
+      func_0x0c7a5d30(*(undefined4 *)(*(int *)(param_1 + 0x1c) + 0xc),param_1,param_2,param_3);
+      return 1;
+    }
+    func_0x0c7a1978(3,0x2cc8868c,0x2cc887b8,0x14b,param_4);
+  }
+  return 0;
+}
+
+

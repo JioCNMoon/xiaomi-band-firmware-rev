@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjNGJkYWE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiZGFhNChpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIGludCBpVmFyMjsKICBib29sIGJWYXIzOwogIAogIGlWYXIyID0gODsKICB1VmFyMSA9IHBhcmFtXzEgPDwgMHgxODsKICBkbyB7CiAgICBiVmFyMyA9IChpbnQpdVZhcjEgPCAwOwogICAgdVZhcjEgPSB1VmFyMSA8PCAxOwogICAgaWYgKGJWYXIzKSB7CiAgICAgIHVWYXIxID0gdVZhcjEgXiAweDRjMTFkYjc7CiAgICB9CiAgICBpVmFyMiA9IGlWYXIyICsgLTE7CiAgfSB3aGlsZSAoaVZhcjIgIT0gMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4bdaa4  (thumb)
+
+void FUN_0c4bdaa4(int param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  bool bVar3;
+  
+  iVar2 = 8;
+  uVar1 = param_1 << 0x18;
+  do {
+    bVar3 = (int)uVar1 < 0;
+    uVar1 = uVar1 << 1;
+    if (bVar3) {
+      uVar1 = uVar1 ^ 0x4c11db7;
+    }
+    iVar2 = iVar2 + -1;
+  } while (iVar2 != 0);
+  return;
+}
+
+

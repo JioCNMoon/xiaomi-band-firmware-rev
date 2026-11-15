@@ -1,1 +1,13 @@
-Ly8gaGVhbHRoX2RiX2xvYWQgQCAweGM0MThjZDQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGhlYWx0aF9kYl9sb2FkKHZvaWQpCgp7CiAgaWYgKGlSYW0yMDEwZTU2NCAhPSAwKSB7CiAgICBmdW5jXzB4MGM0YzhkZTgoKTsKICAgIGlSYW0yMDEwZTU2NCA9IDA7CiAgfQogIHJldHVybjsKfQoKCg==
+// health_db_load @ 0xc418cd4  (FUN_0c3a2658)
+
+void health_db_load(void)
+
+{
+  if (iRam2010e564 != 0) {
+    func_0x0c4c8de8();
+    iRam2010e564 = 0;
+  }
+  return;
+}
+
+

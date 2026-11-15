@@ -1,1 +1,10 @@
-Ly8gZW5kc1dpdGggQCAweGM0MDY3MDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGVuZHNXaXRoKHZvaWQpCgp7CiAgZnVuY18weDBjM2Y4MDFjKCk7CiAgcmV0dXJuOwp9CgoK
+// endsWith @ 0xc406708  (FUN_0c3a2658)
+
+void endsWith(void)
+
+{
+  func_0x0c3f801c();
+  return;
+}
+
+

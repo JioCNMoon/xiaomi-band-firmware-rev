@@ -1,1 +1,13 @@
-Ly8gc3BvcnRfc29ydF9zYXZlIEAgMHhjMTcyOWJjICAodGh1bWIpCgp1bmRlZmluZWQ0IHNwb3J0X3NvcnRfc2F2ZSh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgZnVuY18weDBjMTRjMGQwKCk7CiAgdVZhcjEgPSBmdW5jXzB4MGMxNGQyMjIoKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// sport_sort_save @ 0xc1729bc  (thumb)
+
+undefined4 sport_sort_save(void)
+
+{
+  undefined4 uVar1;
+  
+  func_0x0c14c0d0();
+  uVar1 = func_0x0c14d222();
+  return uVar1;
+}
+
+

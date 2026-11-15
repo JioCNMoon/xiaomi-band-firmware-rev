@@ -1,1 +1,10 @@
-Ly8gcmVhbF90aW1lX3NjcmVlbl9tYWluX29uZSBAIDB4YzhhN2MwYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcmVhbF90aW1lX3NjcmVlbl9tYWluX29uZSh2b2lkKQoKewogIGZ1bmNfMHgwYzhjNzk2NCgpOwogIHJldHVybjsKfQoKCg==
+// real_time_screen_main_one @ 0xc8a7c0c  (FUN_0c3a2658)
+
+void real_time_screen_main_one(void)
+
+{
+  func_0x0c8c7964();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gY3JlYXRlX2xpdGVyYWxfY29uZmlnX29iaiBAIDB4YzM4Y2FlNCAgKHRodW1iKQoKdm9pZCBjcmVhdGVfbGl0ZXJhbF9jb25maWdfb2JqKGludCBwYXJhbV8xLHVuZGVmaW5lZDEgcGFyYW1fMikKCnsKICBmdW5jXzB4MGM0MTg0YmMoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSwmVU5LXzBjNDZjYTQxLDAscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// create_literal_config_obj @ 0xc38cae4  (thumb)
+
+void create_literal_config_obj(int param_1,undefined1 param_2)
+
+{
+  func_0x0c4184bc(*(undefined4 *)(param_1 + 8),&UNK_0c46ca41,0,param_2);
+  return;
+}
+
+

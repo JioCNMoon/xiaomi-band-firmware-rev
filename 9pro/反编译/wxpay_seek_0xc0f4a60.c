@@ -1,1 +1,38 @@
-Ly8gd3hwYXlfc2VlayBAIDB4YzBmNGE2MCAgKHRodW1iKQoKdm9pZCB3eHBheV9zZWVrKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCAqcGlWYXIxOwogIGludCBpVmFyMjsKICAKICBmdW5jXzB4MGMwNmI1NmUoMHgyMDBhMTY4MCk7CiAgaVZhcjIgPSBpUmFtMjAwYTE2N2M7CiAgZG8gewogICAgaWYgKGlWYXIyID09IDB4MjAwYTE2NzgpIHsKICAgICAgZnVuY18weDBjMDNjYzI4KDB4MjAwYTE2ODApOwogICAgICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjMDcxMTcwKDB4MTApOwogICAgICBpZiAocGlWYXIxICE9IChpbnQgKikweDApIHsKICAgICAgICBwaVZhcjFbMl0gPSBwYXJhbV8xOwogICAgICAgIHBpVmFyMVszXSA9IHBhcmFtXzI7CiAgICAgICAgZnVuY18weDBjMDZiNTZlKDB4MjAwYTE2ODApOwogICAgICAgICpwaVZhcjEgPSAoaW50KXBpUmFtMjAwYTE2Nzg7CiAgICAgICAgcGlWYXIxWzFdID0gMHgyMDBhMTY3ODsKICAgICAgICBwaVJhbTIwMGExNjc4WzFdID0gKGludClwaVZhcjE7CiAgICAgICAgcGlSYW0yMDBhMTY3OCA9IHBpVmFyMTsKTEFCXzBjMGY0YWIwOgogICAgICAgIGZ1bmNfMHgwYzAzY2MyOCgweDIwMGExNjgwKTsKICAgICAgfQogICAgICByZXR1cm47CiAgICB9CiAgICBmdW5jXzB4MGMwM2NjMjgoMHgyMDBhMTY4MCk7CiAgICBpZiAoKihpbnQgKikoaVZhcjIgKyA4KSA9PSBwYXJhbV8xKSB7CiAgICAgICooaW50ICopKGlWYXIyICsgMHhjKSA9IHBhcmFtXzI7CiAgICAgIGdvdG8gTEFCXzBjMGY0YWIwOwogICAgfQogICAgZnVuY18weDBjMDZiNTZlKDB4MjAwYTE2ODApOwogICAgaVZhcjIgPSAqKGludCAqKShpVmFyMiArIDQpOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+// wxpay_seek @ 0xc0f4a60  (thumb)
+
+void wxpay_seek(int param_1,int param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  func_0x0c06b56e(0x200a1680);
+  iVar2 = iRam200a167c;
+  do {
+    if (iVar2 == 0x200a1678) {
+      func_0x0c03cc28(0x200a1680);
+      piVar1 = (int *)func_0x0c071170(0x10);
+      if (piVar1 != (int *)0x0) {
+        piVar1[2] = param_1;
+        piVar1[3] = param_2;
+        func_0x0c06b56e(0x200a1680);
+        *piVar1 = (int)piRam200a1678;
+        piVar1[1] = 0x200a1678;
+        piRam200a1678[1] = (int)piVar1;
+        piRam200a1678 = piVar1;
+LAB_0c0f4ab0:
+        func_0x0c03cc28(0x200a1680);
+      }
+      return;
+    }
+    func_0x0c03cc28(0x200a1680);
+    if (*(int *)(iVar2 + 8) == param_1) {
+      *(int *)(iVar2 + 0xc) = param_2;
+      goto LAB_0c0f4ab0;
+    }
+    func_0x0c06b56e(0x200a1680);
+    iVar2 = *(int *)(iVar2 + 4);
+  } while( true );
+}
+
+

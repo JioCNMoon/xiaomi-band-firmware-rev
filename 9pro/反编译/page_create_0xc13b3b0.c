@@ -1,1 +1,9 @@
-Ly8gcGFnZV9jcmVhdGUgQCAweGMxM2IzYjAgICh0aHVtYikKCnVuZGVmaW5lZDQgcGFnZV9jcmVhdGUodm9pZCkKCnsKICByZXR1cm4gMDsKfQoKCg==
+// page_create @ 0xc13b3b0  (thumb)
+
+undefined4 page_create(void)
+
+{
+  return 0;
+}
+
+

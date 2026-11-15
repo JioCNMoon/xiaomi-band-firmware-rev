@@ -1,1 +1,11 @@
-Ly8gRlVOXzBjNzllODU0IEAgMHhjNzllODU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3OWU4NTQodm9pZCkKCnsKICBmdW5jXzB4MGM0YzgzMTAoKTsKICBoZWFydHJhdGVfdG9waWNfc2NyZWVuX3N0YXR1c19zdWJzY3JpYmUoKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c79e854 @ 0xc79e854  (FUN_0c3a2658)
+
+void FUN_0c79e854(void)
+
+{
+  func_0x0c4c8310();
+  heartrate_topic_screen_status_subscribe();
+  return;
+}
+
+

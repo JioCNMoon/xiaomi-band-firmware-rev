@@ -1,1 +1,11 @@
-Ly8gc2Vuc29yX29yaWVudGF0aW9uIEAgMHhjNDAxZDEwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzZW5zb3Jfb3JpZW50YXRpb24oaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogICooYnl0ZSAqKShwYXJhbV8xICsgMHg1ZCkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4NWQpICYgMHhmZCB8IChieXRlKSgocGFyYW1fMiAmIDEpIDw8IDEpOwogIGZ1bmNfMHgwYzRjN2FiOCgpOwogIHJldHVybjsKfQoKCg==
+// sensor_orientation @ 0xc401d10  (FUN_0c3a2658)
+
+void sensor_orientation(int param_1,uint param_2)
+
+{
+  *(byte *)(param_1 + 0x5d) = *(byte *)(param_1 + 0x5d) & 0xfd | (byte)((param_2 & 1) << 1);
+  func_0x0c4c7ab8();
+  return;
+}
+
+

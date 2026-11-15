@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMDNmYjAwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAzZmIwMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICBib29sIGJWYXIyOwogIGludCBpVmFyMzsKICBieXRlIGJWYXI0OwogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAxZjg7CiAgdW5kZWZpbmVkNCB1VmFyNTsKICAKICBiVmFyNCA9IDA7CiAgYlZhcjIgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMikgewogICAgdVZhcjUgPSBnZXRCYXNlUHJpb3JpdHkoKTsKICAgIGJWYXI0ID0gKGJ5dGUpdVZhcjU7CiAgfQogIGJWYXIyID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICBpZiAoYlZhcjIpIHsKICAgIHNldEJhc2VQcmlvcml0eSgweDgwKTsKICB9CiAgaVZhcjMgPSBGVU5fMGMwM2FiNzQocGFyYW1fMSxwYXJhbV8yLGluX3N0YWNrXzAwMDAwMWY4LDB4ODAscGFyYW1fNCk7CiAgaWYgKGlWYXIzID09IDApIHsKICAgIGJWYXIyID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICAgIGlmIChiVmFyMikgewogICAgICBzZXRCYXNlUHJpb3JpdHkoKHVpbnQpYlZhcjQpOwogICAgfQogICAgdVZhcjUgPSAweGZmZmZmZmZkOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gKih1bmRlZmluZWQxICopKGlWYXIzICsgMHgxYyk7CiAgICBGVU5fMGMwM2I3NWMoaVZhcjMsMCk7CiAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjMgKyAweDFjKSA9IHVWYXIxOwogICAgYlZhcjIgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogICAgaWYgKGJWYXIyKSB7CiAgICAgIHNldEJhc2VQcmlvcml0eSgodWludCliVmFyNCk7CiAgICB9CiAgICBGVU5fMGMwM2Y5NjgoaVZhcjMsMCk7CiAgICB1VmFyNSA9IEZVTl8wYzAzZjg5MChpVmFyMywqKHVzaG9ydCAqKShpVmFyMyArIDB4MWUpICYgMyk7CiAgfQogIHJldHVybiB1VmFyNTsKfQoKCg==
+//  @ 0xc03fb00  (thumb)
+
+undefined4 FUN_0c03fb00(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 uVar1;
+  bool bVar2;
+  int iVar3;
+  byte bVar4;
+  undefined4 in_stack_000001f8;
+  undefined4 uVar5;
+  
+  bVar4 = 0;
+  bVar2 = (bool)isCurrentModePrivileged();
+  if (bVar2) {
+    uVar5 = getBasePriority();
+    bVar4 = (byte)uVar5;
+  }
+  bVar2 = (bool)isCurrentModePrivileged();
+  if (bVar2) {
+    setBasePriority(0x80);
+  }
+  iVar3 = FUN_0c03ab74(param_1,param_2,in_stack_000001f8,0x80,param_4);
+  if (iVar3 == 0) {
+    bVar2 = (bool)isCurrentModePrivileged();
+    if (bVar2) {
+      setBasePriority((uint)bVar4);
+    }
+    uVar5 = 0xfffffffd;
+  }
+  else {
+    uVar1 = *(undefined1 *)(iVar3 + 0x1c);
+    FUN_0c03b75c(iVar3,0);
+    *(undefined1 *)(iVar3 + 0x1c) = uVar1;
+    bVar2 = (bool)isCurrentModePrivileged();
+    if (bVar2) {
+      setBasePriority((uint)bVar4);
+    }
+    FUN_0c03f968(iVar3,0);
+    uVar5 = FUN_0c03f890(iVar3,*(ushort *)(iVar3 + 0x1e) & 3);
+  }
+  return uVar5;
+}
+
+

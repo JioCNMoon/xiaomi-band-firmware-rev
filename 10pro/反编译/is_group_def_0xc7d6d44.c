@@ -1,1 +1,10 @@
-Ly8gaXNfZ3JvdXBfZGVmIEAgMHhjN2Q2ZDQ0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpc19ncm91cF9kZWYodm9pZCkKCnsKICBmdW5jXzB4MGMxZmZjYzAoKTsKICByZXR1cm47Cn0KCgo=
+// is_group_def @ 0xc7d6d44  (FUN_0c3a2658)
+
+void is_group_def(void)
+
+{
+  func_0x0c1ffcc0();
+  return;
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gc2V0UHJvdG90eXBlT2YgQCAweGMyNmQxMWMgICh0aHVtYikKCnZvaWQgc2V0UHJvdG90eXBlT2YoaW50IHBhcmFtXzEpCgp7CiAgYnl0ZSBiVmFyMTsKICAKICBiVmFyMSA9ICooYnl0ZSAqKShwYXJhbV8xICsgOCkgJiAweDdmOwogIGlmIChiVmFyMSAhPSA3KSB7CiAgICBpZiAoYlZhcjEgPT0gMHgyMykgewogICAgICB1UmFtMjAwY2RhODAgPSAwOwogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoYlZhcjEgIT0gMSkgewogICAgICByZXR1cm47CiAgICB9CiAgfQogIEZVTl8wYzI2ZDA4OCgpOwogIHJldHVybjsKfQoKCg==
+// setPrototypeOf @ 0xc26d11c  (thumb)
+
+void setPrototypeOf(int param_1)
+
+{
+  byte bVar1;
+  
+  bVar1 = *(byte *)(param_1 + 8) & 0x7f;
+  if (bVar1 != 7) {
+    if (bVar1 == 0x23) {
+      uRam200cda80 = 0;
+      return;
+    }
+    if (bVar1 != 1) {
+      return;
+    }
+  }
+  FUN_0c26d088();
+  return;
+}
+
+

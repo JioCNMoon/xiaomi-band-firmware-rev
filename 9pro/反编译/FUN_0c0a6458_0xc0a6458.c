@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMGE2NDU4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBhNjQ1OCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMiBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDIgdVN0YWNrX2E7CiAgCiAgdVN0YWNrX2EgPSBwYXJhbV8yOwogIGZ1bmNfMHgwYzQzNDlmMChwYXJhbV8xLCZ1U3RhY2tfYSwyKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0a6458  (thumb)
+
+void FUN_0c0a6458(undefined4 param_1,undefined2 param_2)
+
+{
+  undefined2 uStack_a;
+  
+  uStack_a = param_2;
+  func_0x0c4349f0(param_1,&uStack_a,2);
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gcGxheWVyX3NvdXJjZV9zaGFyZV9kZXZpY2VfY29udHJvbCBAIDB4YzM3Yzc0MCAgKHRodW1iKQoKdW5kZWZpbmVkNCBwbGF5ZXJfc291cmNlX3NoYXJlX2RldmljZV9jb250cm9sKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGMzN2M3MjgoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweGMpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// player_source_share_device_control @ 0xc37c740  (thumb)
+
+undefined4 player_source_share_device_control(undefined4 param_1)
+
+{
+  FUN_0c37c728();
+  func_0x0c4908d4(param_1,0xc);
+  return param_1;
+}
+
+

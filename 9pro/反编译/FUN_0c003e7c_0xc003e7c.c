@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMDAzZTdjICAodGh1bWIpCgp1bmRlZmluZWQxIEZVTl8wYzAwM2U3Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIHVuZGVmaW5lZDQgdVN0YWNrXzg7CiAgCiAgdVN0YWNrX2MgPSBwYXJhbV8yOwogIHVTdGFja184ID0gcGFyYW1fMzsKICBGVU5fMGMwMDNlMWMocGFyYW1fMSw1LChpbnQpJnVTdGFja19jICsgMywxLHBhcmFtXzEpOwogIHJldHVybiB1U3RhY2tfYy5fM18xXzsKfQoKCg==
+//  @ 0xc003e7c  (thumb)
+
+undefined1 FUN_0c003e7c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uStack_c;
+  undefined4 uStack_8;
+  
+  uStack_c = param_2;
+  uStack_8 = param_3;
+  FUN_0c003e1c(param_1,5,(int)&uStack_c + 3,1,param_1);
+  return uStack_c._3_1_;
+}
+
+

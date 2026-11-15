@@ -1,1 +1,11 @@
-Ly8gRlVOXzBjMThiMTU4IEAgMHhjMThiMTU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxOGIxNTgodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzE4OGU1NCgpOwogIHNzaChwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c18b158 @ 0xc18b158  (FUN_0c3a2658)
+
+void FUN_0c18b158(undefined4 param_1)
+
+{
+  func_0x0c188e54();
+  ssh(param_1);
+  return;
+}
+
+

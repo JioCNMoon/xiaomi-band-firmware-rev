@@ -1,1 +1,10 @@
-Ly8gaW5kaWNhdG9yVG9wIEAgMHhjOWQzY2E4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpbmRpY2F0b3JUb3Aodm9pZCkKCnsKICBmdW5jXzB4MGM5ZDA5YjgoKTsKICByZXR1cm47Cn0KCgo=
+// indicatorTop @ 0xc9d3ca8  (FUN_0c3a2658)
+
+void indicatorTop(void)
+
+{
+  func_0x0c9d09b8();
+  return;
+}
+
+

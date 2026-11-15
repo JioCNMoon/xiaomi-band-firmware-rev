@@ -1,1 +1,10 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzE1NjcyNCAgKHRodW1iKQoKdm9pZCBvbl9kZXN0cm95KHZvaWQpCgp7CiAgcmVzZXRfc2V0dGluZygpOwogIHJldHVybjsKfQoKCg==
+// on_destroy @ 0xc156724  (thumb)
+
+void on_destroy(void)
+
+{
+  reset_setting();
+  return;
+}
+
+

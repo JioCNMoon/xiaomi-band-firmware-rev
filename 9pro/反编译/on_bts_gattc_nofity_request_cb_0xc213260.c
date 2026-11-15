@@ -1,1 +1,10 @@
-Ly8gb25fYnRzX2dhdHRjX25vZml0eV9yZXF1ZXN0X2NiIEAgMHhjMjEzMjYwICAodGh1bWIpCgp2b2lkIG9uX2J0c19nYXR0Y19ub2ZpdHlfcmVxdWVzdF9jYih2b2lkKQoKewogIHNldF9wYWdlX3NjYW5fcGFyYW1ldGVycygpOwogIHJldHVybjsKfQoKCg==
+// on_bts_gattc_nofity_request_cb @ 0xc213260  (thumb)
+
+void on_bts_gattc_nofity_request_cb(void)
+
+{
+  set_page_scan_parameters();
+  return;
+}
+
+

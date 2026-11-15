@@ -1,1 +1,22 @@
-Ly8gbG9ja3NjcmVlbl9tYW5hZ2VyX3ZlcmlmeV9waW4gQCAweGM4MTg2NzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxvY2tzY3JlZW5fbWFuYWdlcl92ZXJpZnlfcGluKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIAogIGlWYXIxID0gZnVuY18weDBjN2Q2OWU0KCk7CiAgcGlWYXIyID0gKGludCAqKSpwYXJhbV8xOwogIGlmIChpVmFyMSA8IDApIHsKICAgIGlWYXIxID0gaVZhcjEgKyAweDNmZjsKICB9CiAgaWYgKCooY29kZSAqKikoKnBpVmFyMiArIDB4YWMpID09IChjb2RlICopJlVOS18wYzhkNzI1OSkgewogICAgcGlWYXIyWzB4NzZdID0gaVZhcjEgPj4gMTA7CiAgICByZXR1cm47CiAgfQogICgqKihjb2RlICoqKSgqcGlWYXIyICsgMHhhYykpKHBpVmFyMik7CiAgcmV0dXJuOwp9CgoK
+// lockscreen_manager_verify_pin @ 0xc818674  (FUN_0c3a2658)
+
+void lockscreen_manager_verify_pin(undefined4 *param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = func_0x0c7d69e4();
+  piVar2 = (int *)*param_1;
+  if (iVar1 < 0) {
+    iVar1 = iVar1 + 0x3ff;
+  }
+  if (*(code **)(*piVar2 + 0xac) == (code *)&UNK_0c8d7259) {
+    piVar2[0x76] = iVar1 >> 10;
+    return;
+  }
+  (**(code **)(*piVar2 + 0xac))(piVar2);
+  return;
+}
+
+

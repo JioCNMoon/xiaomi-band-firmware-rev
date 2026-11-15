@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjM2YzZjA4ICAodGh1bWIpCgp1bmRlZmluZWQ0ICoKRlVOXzBjM2YzZjA4KHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNDkxNmQ4KDB4MjFjKTsKICAqcHVWYXIxID0gKnBhcmFtXzE7CiAgKih1bmRlZmluZWQyICopKHB1VmFyMSArIDEpID0gKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAxKTsKICBwdVZhcjFbMl0gPSBwYXJhbV8xWzJdOwogIHB1VmFyMVszXSA9IHBhcmFtXzFbM107CiAgcHVWYXIxWzRdID0gcGFyYW1fMVs0XTsKICB1VmFyMyA9IHBhcmFtXzFbNV07CiAgcHVWYXIxWzVdID0gdVZhcjM7CiAgZnVuY18weDBjNDM0OWYwKHB1VmFyMSArIDYscGFyYW1fMSArIDYsMHhjMCx1VmFyMyxwYXJhbV80KTsKICBmdW5jXzB4MGM0MzQ5ZjAocHVWYXIxICsgMHgzNixwYXJhbV8xICsgMHgzNiwweDExYyk7CiAgcHVWYXIxWzB4N2RdID0gcGFyYW1fMVsweDdkXTsKICBwdVZhcjFbMHg3ZV0gPSBwYXJhbV8xWzB4N2VdOwogIGZ1bmNfMHgwYzM3NTEwNihwdVZhcjEgKyAweDdmLHBhcmFtXzEgKyAweDdmKTsKICBwdVZhcjFbMHg4Ml0gPSBwYXJhbV8xWzB4ODJdOwogIHVWYXIzID0gcGFyYW1fMVsweDg0XTsKICB1VmFyMiA9IHBhcmFtXzFbMHg4NV07CiAgdVZhcjQgPSBwYXJhbV8xWzB4ODZdOwogIHB1VmFyMVsweDgzXSA9IHBhcmFtXzFbMHg4M107CiAgcHVWYXIxWzB4ODRdID0gdVZhcjM7CiAgcHVWYXIxWzB4ODVdID0gdVZhcjI7CiAgcHVWYXIxWzB4ODZdID0gdVZhcjQ7CiAgcHVWYXIxWzB4N2VdID0gMDsKICByZXR1cm4gcHVWYXIxOwp9CgoK
+//  @ 0xc3f3f08  (thumb)
+
+undefined4 *
+FUN_0c3f3f08(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  
+  puVar1 = (undefined4 *)func_0x0c4916d8(0x21c);
+  *puVar1 = *param_1;
+  *(undefined2 *)(puVar1 + 1) = *(undefined2 *)(param_1 + 1);
+  puVar1[2] = param_1[2];
+  puVar1[3] = param_1[3];
+  puVar1[4] = param_1[4];
+  uVar3 = param_1[5];
+  puVar1[5] = uVar3;
+  func_0x0c4349f0(puVar1 + 6,param_1 + 6,0xc0,uVar3,param_4);
+  func_0x0c4349f0(puVar1 + 0x36,param_1 + 0x36,0x11c);
+  puVar1[0x7d] = param_1[0x7d];
+  puVar1[0x7e] = param_1[0x7e];
+  func_0x0c375106(puVar1 + 0x7f,param_1 + 0x7f);
+  puVar1[0x82] = param_1[0x82];
+  uVar3 = param_1[0x84];
+  uVar2 = param_1[0x85];
+  uVar4 = param_1[0x86];
+  puVar1[0x83] = param_1[0x83];
+  puVar1[0x84] = uVar3;
+  puVar1[0x85] = uVar2;
+  puVar1[0x86] = uVar4;
+  puVar1[0x7e] = 0;
+  return puVar1;
+}
+
+

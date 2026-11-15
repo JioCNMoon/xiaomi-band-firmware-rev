@@ -1,1 +1,20 @@
-Ly8gZGVzdHJveV9taXdlYXJfYWxhcm0gQCAweGM0MWJhZWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRlc3Ryb3lfbWl3ZWFyX2FsYXJtKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCBpbl9yMzsKICAKICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYjkwZTU0LDB4MmNiOGU4ODQsMHgyY2QxY2UwOCxpbl9yMyk7CiAgaWYgKGlSYW0yMDEwZTc1MCAhPSAwKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYjkwZGYwLDB4MmNiOGU4ODQsMHgyY2QxY2UwOCxpbl9yMyk7CiAgICByZXR1cm47CiAgfQogIGlSYW0yMDEwZTc1MCA9IGZ1bmNfMHgwYzRjN2VkMCgmVU5LXzBjNGRiNTA5LDMwMDApOwogIGZ1bmNfMHgwYzRjN2EyOChpUmFtMjAxMGU3NTAsMSk7CiAgZnVuY18weDBjNGM4YTMwKHVSYW0yMDEwZTc1Yyk7CiAgZnVuY18weDBjNDFiN2UwKHVSYW0yMDEwZTc1Yyk7CiAgcmV0dXJuOwp9CgoK
+// destroy_miwear_alarm @ 0xc41baec  (FUN_0c3a2658)
+
+void destroy_miwear_alarm(void)
+
+{
+  undefined4 in_r3;
+  
+  func_0x0c130d20(4,0x2cb90e54,0x2cb8e884,0x2cd1ce08,in_r3);
+  if (iRam2010e750 != 0) {
+    func_0x0c130d20(4,0x2cb90df0,0x2cb8e884,0x2cd1ce08,in_r3);
+    return;
+  }
+  iRam2010e750 = func_0x0c4c7ed0(&UNK_0c4db509,3000);
+  func_0x0c4c7a28(iRam2010e750,1);
+  func_0x0c4c8a30(uRam2010e75c);
+  func_0x0c41b7e0(uRam2010e75c);
+  return;
+}
+
+

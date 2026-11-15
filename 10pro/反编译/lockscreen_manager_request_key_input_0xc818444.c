@@ -1,1 +1,14 @@
-Ly8gbG9ja3NjcmVlbl9tYW5hZ2VyX3JlcXVlc3Rfa2V5X2lucHV0IEAgMHhjODE4NDQ0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsb2Nrc2NyZWVuX21hbmFnZXJfcmVxdWVzdF9rZXlfaW5wdXQKICAgICAgICAgICAgICAgKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzg1NDc1YygxLDB4MmNjOWMxMDQsMHgyY2JmYWVjMCwweDE2NCxwYXJhbV80KTsKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDEwMCkgIT0gMCkgewogICAgZnVuY18weDBjODUxYmEwKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// lockscreen_manager_request_key_input @ 0xc818444  (FUN_0c3a2658)
+
+void lockscreen_manager_request_key_input
+               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c85475c(1,0x2cc9c104,0x2cbfaec0,0x164,param_4);
+  if (*(int *)(param_1 + 100) != 0) {
+    func_0x0c851ba0();
+  }
+  return;
+}
+
+

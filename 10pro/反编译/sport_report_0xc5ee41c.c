@@ -1,1 +1,11 @@
-Ly8gc3BvcnRfcmVwb3J0IEAgMHhjNWVlNDFjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBzcG9ydF9yZXBvcnQodm9pZCkKCnsKICBmdW5jXzB4MGM1OGM3NDQoKTsKICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmZGQ3OCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// sport_report @ 0xc5ee41c  (FUN_0c3a2658)
+
+undefined4 sport_report(void)
+
+{
+  func_0x0c58c744();
+  func_0x0c5ed29c(0x2cbfdd78);
+  return 1;
+}
+
+

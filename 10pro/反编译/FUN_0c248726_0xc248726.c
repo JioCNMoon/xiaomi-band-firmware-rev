@@ -1,1 +1,12 @@
-Ly8gRlVOXzBjMjQ4NzI2IEAgMHhjMjQ4NzI2ICAoRlVOXzBjM2EyNjU4KQoKYm9vbCBGVU5fMGMyNDg3MjYodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMTMwYjQ4KHBhcmFtXzEscGFyYW1fMyk7CiAgcmV0dXJuIGlWYXIxID09IDA7Cn0KCgo=
+// FUN_0c248726 @ 0xc248726  (FUN_0c3a2658)
+
+bool FUN_0c248726(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c130b48(param_1,param_3);
+  return iVar1 == 0;
+}
+
+

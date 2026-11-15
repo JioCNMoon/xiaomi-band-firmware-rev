@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMjRlOGU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI0ZThlNCh2b2lkKQoKewogIGZ1bmNfMHgwYzNiZTZiYygpOwogIHVSYW0yMDBjYzU3MCA9IGZ1bmNfMHgwYzNiZTZhMCgpOwogIHVSYW0yMDBjYzU3NCA9IGZ1bmNfMHgwYzNiZTZhMCgpOwogIHVSYW0yMDBjYzU3OCA9IGZ1bmNfMHgwYzNiZTZhMCgpOwogIGZ1bmNfMHgwYzQyYWZiOCgpOwogIEZVTl8wYzI0ZTZjNCgpOwogIGZ1bmNfMHgwYzI0NzdiOCgpOwogIEZVTl8wYzI0YTkzYygpOwogIHVSYW0yMDBjY2JhNCA9IGZ1bmNfMHgwYzNiNDUzNCgweDE2MDAwZiwmVU5LXzBjMmNlN2Q1LDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc24e8e4  (thumb)
+
+void FUN_0c24e8e4(void)
+
+{
+  func_0x0c3be6bc();
+  uRam200cc570 = func_0x0c3be6a0();
+  uRam200cc574 = func_0x0c3be6a0();
+  uRam200cc578 = func_0x0c3be6a0();
+  func_0x0c42afb8();
+  FUN_0c24e6c4();
+  func_0x0c2477b8();
+  FUN_0c24a93c();
+  uRam200ccba4 = func_0x0c3b4534(0x16000f,&UNK_0c2ce7d5,0);
+  return;
+}
+
+

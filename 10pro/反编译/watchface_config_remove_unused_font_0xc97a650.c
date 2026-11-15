@@ -1,1 +1,10 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19yZW1vdmVfdW51c2VkX2ZvbnQgQCAweGM5N2E2NTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdhdGNoZmFjZV9jb25maWdfcmVtb3ZlX3VudXNlZF9mb250KHZvaWQpCgp7CiAgZnVuY18weDBjOTdhNjJjKDEsMHgyY2M4Y2I5OCwweDJjY2E4NzBjLDB4ZiwweDJjY2E4NzIwLDB4MmNjYTg3MGMpOwogIHJldHVybjsKfQoKCg==
+// watchface_config_remove_unused_font @ 0xc97a650  (FUN_0c3a2658)
+
+void watchface_config_remove_unused_font(void)
+
+{
+  func_0x0c97a62c(1,0x2cc8cb98,0x2cca870c,0xf,0x2cca8720,0x2cca870c);
+  return;
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gd2VhdGhlclRvZGF5VGVtcGVyYXR1cmVNaW5GYWhyZW5oZWl0IEAgMHhjMDczN2E4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3ZWF0aGVyVG9kYXlUZW1wZXJhdHVyZU1pbkZhaHJlbmhlaXQodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKGJSYW0yMDBjNzk4ZiA8IDIpIHsKICAgIGJSYW0yMDBjNzk4ZiA9IDA7CiAgfQogIGVsc2UgewogICAgYlJhbTIwMGM3OThmID0gYlJhbTIwMGM3OThmIC0gMTsKICAgIHVSYW0yMDBjNzk4NCA9IHVSYW0yMDBjNzk5MDsKICAgIGZ1bmNfMHgwYzBjN2U1MCgwLDB4MjAwYzc5ODQsMSk7CiAgICBmb3IgKGlWYXIxID0gMDsgaVZhcjEgPCAoaW50KShiUmFtMjAwYzc5OGYgLSAxKTsgaVZhcjEgPSBpVmFyMSArIDEpIHsKICAgICAgKih1bmRlZmluZWQxICopKGlWYXIxICsgMHgyMDBjNzk5MCkgPSAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyAweDIwMGM3OTkxKTsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// weatherTodayTemperatureMinFahrenheit @ 0xc0737a8  (FUN_0c3a2658)
+
+void weatherTodayTemperatureMinFahrenheit(void)
+
+{
+  int iVar1;
+  
+  if (bRam200c798f < 2) {
+    bRam200c798f = 0;
+  }
+  else {
+    bRam200c798f = bRam200c798f - 1;
+    uRam200c7984 = uRam200c7990;
+    func_0x0c0c7e50(0,0x200c7984,1);
+    for (iVar1 = 0; iVar1 < (int)(bRam200c798f - 1); iVar1 = iVar1 + 1) {
+      *(undefined1 *)(iVar1 + 0x200c7990) = *(undefined1 *)(iVar1 + 0x200c7991);
+    }
+  }
+  return;
+}
+
+

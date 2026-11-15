@@ -1,1 +1,14 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTE0Y2IyICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fNCArIDB4MWUwKSA9IHBhcmFtXzM7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzQgKyAweDFlNCkgPSBwYXJhbV8zOwogICooc2hvcnQgKikocGFyYW1fNCArIDB4MWU4KSA9IChzaG9ydClwYXJhbV8zOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV80ICsgMHgxZWEpID0gMHhmZTsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fNCArIDB4MWYyKSA9IDB4ZTA0OwogIHJldHVybjsKfQoKCg==
+// on_create @ 0xc114cb2  (thumb)
+
+void on_create(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  *(undefined4 *)(param_4 + 0x1e0) = param_3;
+  *(undefined4 *)(param_4 + 0x1e4) = param_3;
+  *(short *)(param_4 + 0x1e8) = (short)param_3;
+  *(undefined1 *)(param_4 + 0x1ea) = 0xfe;
+  *(undefined2 *)(param_4 + 0x1f2) = 0xe04;
+  return;
+}
+
+

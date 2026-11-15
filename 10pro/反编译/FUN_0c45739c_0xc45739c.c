@@ -1,1 +1,19 @@
-Ly8gRlVOXzBjNDU3MzljIEAgMHhjNDU3MzljICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM0NTczOWModm9pZCkKCnsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICB1U3RhY2tfMjAgPSB1UmFtMmNkMjAyYTA7CiAgdVN0YWNrXzFjID0gdVJhbTJjZDIwMmE0OwogIHVTdGFja18xOCA9IHVSYW0yY2QyMDJhODsKICB1U3RhY2tfMTQgPSB1UmFtMmNkMjAyYWM7CiAgKCpwY1JhbTIwMGViNjYwKSgweDIwMGQwY2NjLCZ1U3RhY2tfMjAsNCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c45739c @ 0xc45739c  (FUN_0c3a2658)
+
+void FUN_0c45739c(void)
+
+{
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_20 = uRam2cd202a0;
+  uStack_1c = uRam2cd202a4;
+  uStack_18 = uRam2cd202a8;
+  uStack_14 = uRam2cd202ac;
+  (*pcRam200eb660)(0x200d0ccc,&uStack_20,4);
+  return;
+}
+
+

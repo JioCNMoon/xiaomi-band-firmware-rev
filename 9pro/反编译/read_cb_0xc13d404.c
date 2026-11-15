@@ -1,1 +1,20 @@
-Ly8gcmVhZF9jYiBAIDB4YzEzZDQwNCAgKHRodW1iKQoKdW5kZWZpbmVkNCByZWFkX2NiKGludCAqcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzEyNDI4YygqcGFyYW1fMSk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHVWYXIyID0gMHhlOwogIH0KICBlbHNlIHsKICAgICpwYXJhbV8xID0gaVZhcjE7CiAgICB1VmFyMiA9IDA7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// read_cb @ 0xc13d404  (thumb)
+
+undefined4 read_cb(int *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c12428c(*param_1);
+  if (iVar1 == 0) {
+    uVar2 = 0xe;
+  }
+  else {
+    *param_1 = iVar1;
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

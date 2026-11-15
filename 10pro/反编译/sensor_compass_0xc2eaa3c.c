@@ -1,1 +1,10 @@
-Ly8gc2Vuc29yX2NvbXBhc3MgQCAweGMyZWFhM2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNlbnNvcl9jb21wYXNzKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzJmNmFjYyhwYXJhbV8yLHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+// sensor_compass @ 0xc2eaa3c  (FUN_0c3a2658)
+
+void sensor_compass(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c2f6acc(param_2,param_3);
+  return;
+}
+
+

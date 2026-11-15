@@ -1,1 +1,23 @@
-Ly8gZ3BzX25tZWFfbG9nXyBAIDB4YzAwOGRhYyAgKHRodW1iKQoKdm9pZCBncHNfbm1lYV9sb2dfKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzEwOwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgdW5kZWZpbmVkNCB1U3RhY2tfODsKICAKICB1U3RhY2tfMTAgPSBwYXJhbV8xOwogIHVTdGFja19jID0gcGFyYW1fMjsKICB1U3RhY2tfOCA9IHBhcmFtXzM7CiAgdzExeHhfaTJjX3dyaXRlX2JpdHMoKTsKICBGVU5fMGMwMDY1MDQoMHgzMDIyLDB4N2ZmZSk7CiAgaWYgKGNSYW0yMDA4MmM4YyAhPSAnXDAnKSB7CiAgICB1U3RhY2tfMTAgPSAweDFmMGMwMDAwOwogICAgdVN0YWNrX2MgPSA3OwogICAgRlVOXzBjMDA4YmQwKCZ1U3RhY2tfMTApOwogIH0KICByZXR1cm47Cn0KCgo=
+// gps_nmea_log_ @ 0xc008dac  (thumb)
+
+void gps_nmea_log_(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  undefined4 uStack_8;
+  
+  uStack_10 = param_1;
+  uStack_c = param_2;
+  uStack_8 = param_3;
+  w11xx_i2c_write_bits();
+  FUN_0c006504(0x3022,0x7ffe);
+  if (cRam20082c8c != '\0') {
+    uStack_10 = 0x1f0c0000;
+    uStack_c = 7;
+    FUN_0c008bd0(&uStack_10);
+  }
+  return;
+}
+
+

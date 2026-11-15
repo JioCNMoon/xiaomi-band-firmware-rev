@@ -1,1 +1,10 @@
-Ly8gQWR2ZXJ0aXNpbmdfRXZlbnRfUHJvcGVydGllcyBAIDB4YzRlOTM1YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgQWR2ZXJ0aXNpbmdfRXZlbnRfUHJvcGVydGllcyh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzRjOGJmOCgqcGFyYW1fMSwxKTsKICByZXR1cm47Cn0KCgo=
+// Advertising_Event_Properties @ 0xc4e935c  (FUN_0c3a2658)
+
+void Advertising_Event_Properties(undefined4 *param_1)
+
+{
+  func_0x0c4c8bf8(*param_1,1);
+  return;
+}
+
+

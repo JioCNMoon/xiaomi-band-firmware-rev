@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjNDFkYTljICAodGh1bWIpCgppbnQgRlVOXzBjNDFkYTljKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIAogIGlWYXIxID0gZnVuY18weDBjNDVmMDhjKCk7CiAgaWYgKGlWYXIxIDwgMCkgewogICAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzA2NDEyMCgpOwogICAgaVZhcjEgPSAtKnBpVmFyMjsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc41da9c  (thumb)
+
+int FUN_0c41da9c(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = func_0x0c45f08c();
+  if (iVar1 < 0) {
+    piVar2 = (int *)func_0x0c064120();
+    iVar1 = -*piVar2;
+  }
+  return iVar1;
+}
+
+

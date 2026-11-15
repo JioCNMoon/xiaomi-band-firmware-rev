@@ -1,1 +1,21 @@
-Ly8gYW5pbV9jYW5jZWwgQCAweGMzNWI4MzAgICh0aHVtYikKCnZvaWQgYW5pbV9jYW5jZWwoaW50IHBhcmFtXzEsdW5kZWZpbmVkMSBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDEgZXh0cmFvdXRfcjE7CiAgdW5kZWZpbmVkMSAqcHVWYXIxOwogIHVuZGVmaW5lZDEgKnB1VmFyMjsKICAKICBwdVZhcjIgPSAqKHVuZGVmaW5lZDEgKiopKHBhcmFtXzEgKyAweGMpOwogIHB1VmFyMSA9IHB1VmFyMiArIDE7CiAgaWYgKCoodW5kZWZpbmVkMSAqKikocGFyYW1fMSArIDB4MTApIDwgcHVWYXIxKSB7CiAgICBwYXJhbV8xID0gRlVOXzBjMzU1MGEwKCk7CiAgICBwYXJhbV8yID0gZXh0cmFvdXRfcjE7CiAgfQogICoodW5kZWZpbmVkMSAqKikocGFyYW1fMSArIDB4YykgPSBwdVZhcjE7CiAgKnB1VmFyMiA9IHBhcmFtXzI7CiAgcmV0dXJuOwp9CgoK
+// anim_cancel @ 0xc35b830  (thumb)
+
+void anim_cancel(int param_1,undefined1 param_2)
+
+{
+  undefined1 extraout_r1;
+  undefined1 *puVar1;
+  undefined1 *puVar2;
+  
+  puVar2 = *(undefined1 **)(param_1 + 0xc);
+  puVar1 = puVar2 + 1;
+  if (*(undefined1 **)(param_1 + 0x10) < puVar1) {
+    param_1 = FUN_0c3550a0();
+    param_2 = extraout_r1;
+  }
+  *(undefined1 **)(param_1 + 0xc) = puVar1;
+  *puVar2 = param_2;
+  return;
+}
+
+

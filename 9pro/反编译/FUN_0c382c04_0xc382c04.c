@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMzgyYzA0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4MmMwNChpbnQgcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHgyNCkgPDwgMHgxZikgPCAwKSB7CiAgICBwYXJhbV8xID0gKihpbnQgKikocGFyYW1fMSArIDB4MmMpOwogIH0KICBlbHNlIHsKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMHgyNTsKICB9CiAgKnBhcmFtXzIgPSBwYXJhbV8xOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc382c04  (thumb)
+
+void FUN_0c382c04(int param_1,int *param_2)
+
+{
+  if ((int)((uint)*(byte *)(param_1 + 0x24) << 0x1f) < 0) {
+    param_1 = *(int *)(param_1 + 0x2c);
+  }
+  else {
+    param_1 = param_1 + 0x25;
+  }
+  *param_2 = param_1;
+  return;
+}
+
+

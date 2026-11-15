@@ -1,1 +1,12 @@
-Ly8gY2FsZW5kYXJfYWN0aXZlIEAgMHhjMTA2MWQ0ICAodGh1bWIpCgppbnQgY2FsZW5kYXJfYWN0aXZlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gRlVOXzBjMGZmZDA0KCk7CiAgcmV0dXJuIGlWYXIxICsgLTE7Cn0KCgo=
+// calendar_active @ 0xc1061d4  (thumb)
+
+int calendar_active(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c0ffd04();
+  return iVar1 + -1;
+}
+
+

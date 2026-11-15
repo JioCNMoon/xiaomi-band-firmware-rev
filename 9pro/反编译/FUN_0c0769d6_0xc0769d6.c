@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMDc2OWQ2ICAodGh1bWIpCgp1aW50IEZVTl8wYzA3NjlkNihpbnQgKnBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICAKICBpZiAoKGJ5dGUgKilwYXJhbV8xWzNdID09IChieXRlICopcGFyYW1fMVs0XSkgewogICAgdVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDI0KSkoKTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9ICh1aW50KSooYnl0ZSAqKXBhcmFtXzFbM107CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc0769d6  (thumb)
+
+uint FUN_0c0769d6(int *param_1)
+
+{
+  uint uVar1;
+  
+  if ((byte *)param_1[3] == (byte *)param_1[4]) {
+    uVar1 = (**(code **)(*param_1 + 0x24))();
+  }
+  else {
+    uVar1 = (uint)*(byte *)param_1[3];
+  }
+  return uVar1;
+}
+
+

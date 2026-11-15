@@ -1,1 +1,20 @@
-Ly8gZXhlY3V0ZV9hbGFybV9jYWxsYmFjayBAIDB4YzEwY2U1NCAgKHRodW1iKQoKdm9pZCBleGVjdXRlX2FsYXJtX2NhbGxiYWNrKGNoYXIgcGFyYW1fMSxjaGFyICpwYXJhbV8yKQoKewogIGNoYXIgY1ZhcjE7CiAgY2hhciBjVmFyMjsKICAKICBjVmFyMiA9ICdceDAxJzsKICAqcGFyYW1fMiA9IHBhcmFtXzE7CiAgZG8gewogICAgY1ZhcjEgPSAqcGFyYW1fMiArIGNWYXIyOwogICAgY1ZhcjIgPSBjVmFyMiArICdceDAxJzsKICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgMTsKICAgICpwYXJhbV8yID0gY1ZhcjE7CiAgfSB3aGlsZSAoY1ZhcjIgIT0gJ1xiJyk7CiAgcmV0dXJuOwp9CgoK
+// execute_alarm_callback @ 0xc10ce54  (thumb)
+
+void execute_alarm_callback(char param_1,char *param_2)
+
+{
+  char cVar1;
+  char cVar2;
+  
+  cVar2 = '\x01';
+  *param_2 = param_1;
+  do {
+    cVar1 = *param_2 + cVar2;
+    cVar2 = cVar2 + '\x01';
+    param_2 = param_2 + 1;
+    *param_2 = cVar1;
+  } while (cVar2 != '\b');
+  return;
+}
+
+

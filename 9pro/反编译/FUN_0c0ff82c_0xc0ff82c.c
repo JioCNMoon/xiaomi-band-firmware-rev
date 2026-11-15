@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMGZmODJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmZjgyYyhpbnQgKnBhcmFtXzEsY2hhciAqcGFyYW1fMikKCnsKICBpZiAoKnBhcmFtXzIgPT0gJ1x4MTInKSB7CiAgICAqcGFyYW1fMiA9ICdcYic7CiAgICAqKHVpbnQgKikocGFyYW1fMiArIDgpID0KICAgICAgICAgKHVpbnQpKCooaW50ICopKCooaW50ICopKCpwYXJhbV8xICsgMHgzNCkgKyAqKGludCAqKShwYXJhbV8yICsgOCkgKiA0KSA8PCAweDExKSA+PiAweDE4OwogIH0KICBlbHNlIGlmICgqcGFyYW1fMiA9PSAnXHgxMycpIHsKICAgICoodWludCAqKSgqKGludCAqKSgqcGFyYW1fMSArIDB4MzQpICsgKihpbnQgKikocGFyYW1fMiArIDgpICogNCkgPQogICAgICAgICAqKHVpbnQgKikoKihpbnQgKikoKnBhcmFtXzEgKyAweDM0KSArICooaW50ICopKHBhcmFtXzIgKyA4KSAqIDQpICYgMHhmZmZmZmYgfCAweDIwMDAwMDA7CiAgICAqcGFyYW1fMiA9ICdceDExJzsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0ff82c  (thumb)
+
+void FUN_0c0ff82c(int *param_1,char *param_2)
+
+{
+  if (*param_2 == '\x12') {
+    *param_2 = '\b';
+    *(uint *)(param_2 + 8) =
+         (uint)(*(int *)(*(int *)(*param_1 + 0x34) + *(int *)(param_2 + 8) * 4) << 0x11) >> 0x18;
+  }
+  else if (*param_2 == '\x13') {
+    *(uint *)(*(int *)(*param_1 + 0x34) + *(int *)(param_2 + 8) * 4) =
+         *(uint *)(*(int *)(*param_1 + 0x34) + *(int *)(param_2 + 8) * 4) & 0xffffff | 0x2000000;
+    *param_2 = '\x11';
+  }
+  return;
+}
+
+

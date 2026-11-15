@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMWMzMDkyICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjMzA5Mih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgcnVfUlUocGFyYW1fMSwweDViKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc1c3092  (thumb)
+
+void FUN_0c1c3092(undefined4 param_1)
+
+{
+  ru_RU(param_1,0x5b);
+  return;
+}
+
+

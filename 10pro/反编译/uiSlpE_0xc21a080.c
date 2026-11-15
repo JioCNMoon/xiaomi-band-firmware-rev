@@ -1,1 +1,10 @@
-Ly8gdWlTbHBFIEAgMHhjMjFhMDgwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB1aVNscEUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgcG93ZXJfZXZlbnRfcmVwb3J0X2NhbGxiYWNrKHBhcmFtXzIscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// uiSlpE @ 0xc21a080  (FUN_0c3a2658)
+
+void uiSlpE(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  power_event_report_callback(param_2,param_3);
+  return;
+}
+
+

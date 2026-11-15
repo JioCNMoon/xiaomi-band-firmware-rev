@@ -1,1 +1,14 @@
-Ly8gd2F0Y2hfc3BvcnRfcmlkZSBAIDB4YzFiYjVhMCAgKHRodW1iKQoKdm9pZCB3YXRjaF9zcG9ydF9yaWRlKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I3OwogIAogIGZ1bmNfMHgwYzFjMGFkNCgpOwogIGZ1bmNfMHgwYzFkYmI1OCh1bmFmZl9yNyArIDB4NGMpOwogIGZ1bmNfMHgwYzFkYmI1OCgpOwogIHJldHVybjsKfQoKCg==
+// watch_sport_ride @ 0xc1bb5a0  (thumb)
+
+void watch_sport_ride(void)
+
+{
+  int unaff_r7;
+  
+  func_0x0c1c0ad4();
+  func_0x0c1dbb58(unaff_r7 + 0x4c);
+  func_0x0c1dbb58();
+  return;
+}
+
+

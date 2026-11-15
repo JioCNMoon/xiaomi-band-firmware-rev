@@ -1,1 +1,22 @@
-Ly8gUmVzdWx0VHlwZV9TWVNURU1fVFJVTkNBVElPTk5PVElGSUNBVElPTiBAIDB4YzYzMzljMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKUmVzdWx0VHlwZV9TWVNURU1fVFJVTkNBVElPTk5PVElGSUNBVElPTih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgKnBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMxMmJjZDgoKnBhcmFtXzMpOwogIGlmICgyIDwgKGludCl1VmFyMSkgewogICAgcmV0dXJuIDB4ZmZmZmZmZmY7CiAgfQogIGlWYXIyID0gZnVuY18weDBjMmVmNjRjKHBhcmFtXzEsdVZhcjEgJiAweGZmLDEpOwogIGlmIChpVmFyMiA9PSAwKSB7CiAgICBmdW5jXzB4MGMxMmE4MTAoMHgyY2MwOWJjYyx1VmFyMSk7CiAgICByZXR1cm4gMDsKICB9CiAgcmV0dXJuIDB4ZmZmZmZmZjc7Cn0KCgo=
+// ResultType_SYSTEM_TRUNCATIONNOTIFICATION @ 0xc6339c0  (FUN_0c3a2658)
+
+undefined4
+ResultType_SYSTEM_TRUNCATIONNOTIFICATION(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  uint uVar1;
+  int iVar2;
+  
+  uVar1 = func_0x0c12bcd8(*param_3);
+  if (2 < (int)uVar1) {
+    return 0xffffffff;
+  }
+  iVar2 = func_0x0c2ef64c(param_1,uVar1 & 0xff,1);
+  if (iVar2 == 0) {
+    func_0x0c12a810(0x2cc09bcc,uVar1);
+    return 0;
+  }
+  return 0xfffffff7;
+}
+
+

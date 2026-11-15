@@ -1,1 +1,10 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9pbml0X21lc3NhZ2UgQCAweGM0MjI3NTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx2eF9ub3RpZmljYXRpb25faW5pdF9tZXNzYWdlKHZvaWQpCgp7CiAgcGFyc2Vfc2xvdF9ncm91cF9jb25maWdfb2JqKCk7CiAgcmV0dXJuOwp9CgoK
+// lvx_notification_init_message @ 0xc422758  (FUN_0c3a2658)
+
+void lvx_notification_init_message(void)
+
+{
+  parse_slot_group_config_obj();
+  return;
+}
+
+

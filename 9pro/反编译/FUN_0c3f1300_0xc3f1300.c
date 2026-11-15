@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjM2YxMzAwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNmMTMwMChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixmbG9hdCAqcGFyYW1fMyx1aW50IHBhcmFtXzQsdXNob3J0IHBhcmFtXzUpCgp7CiAgZmxvYXQgKnBmVmFyMTsKICB1c2hvcnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICBpbnQgaVZhcjU7CiAgCiAgdVZhcjIgPSAwOwogIGlWYXIzID0gcGFyYW1fMSArIDB4MTA7CiAgaVZhcjUgPSBwYXJhbV8yICsgMHgxMDsKICBwZlZhcjEgPSBwYXJhbV8zOwogIGRvIHsKICAgIGRvIHsKICAgICAgKnBhcmFtXzMgPSAqKGZsb2F0ICopKGlWYXI1ICsgLTB4MTApICsgKnBhcmFtXzMgKiAqKGZsb2F0ICopKGlWYXIzICsgLTB4MTApOwogICAgICBwYXJhbV8zWzFdID0gKihmbG9hdCAqKShpVmFyNSArIC0weGMpICsgcGFyYW1fM1sxXSAqICooZmxvYXQgKikoaVZhcjMgKyAtMHhjKTsKICAgICAgcGFyYW1fM1syXSA9ICooZmxvYXQgKikoaVZhcjUgKyAtOCkgKyBwYXJhbV8zWzJdICogKihmbG9hdCAqKShpVmFyMyArIC04KTsKICAgICAgaVZhcjQgPSBpVmFyMyArIDB4MTA7CiAgICAgIHBhcmFtXzNbM10gPSAqKGZsb2F0ICopKGlWYXI1ICsgLTQpICsgcGFyYW1fM1szXSAqICooZmxvYXQgKikoaVZhcjMgKyAtNCk7CiAgICAgIGlWYXIzID0gaVZhcjQ7CiAgICAgIGlWYXI1ID0gaVZhcjUgKyAweDEwOwogICAgICBwYXJhbV8zID0gcGFyYW1fMyArIDQ7CiAgICB9IHdoaWxlIChpVmFyNCAhPSBwYXJhbV8xICsgMHgyMCArICgocGFyYW1fNSA+PiAyKSAtIDEgJiAweGZmZmYpICogMHgxMCk7CiAgICB1VmFyMiA9IHVWYXIyICsgMTsKICAgIHBhcmFtXzMgPSBwZlZhcjEgKyAodWludCkocGFyYW1fNSA+PiAyKSAqIDQ7CiAgICBpVmFyMyA9IHBhcmFtXzEgKyAweDEwOwogICAgaVZhcjUgPSBwYXJhbV8yICsgMHgxMDsKICAgIHBmVmFyMSA9IHBhcmFtXzM7CiAgfSB3aGlsZSAodVZhcjIgPCBwYXJhbV80KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3f1300  (thumb)
+
+void FUN_0c3f1300(int param_1,int param_2,float *param_3,uint param_4,ushort param_5)
+
+{
+  float *pfVar1;
+  ushort uVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  
+  uVar2 = 0;
+  iVar3 = param_1 + 0x10;
+  iVar5 = param_2 + 0x10;
+  pfVar1 = param_3;
+  do {
+    do {
+      *param_3 = *(float *)(iVar5 + -0x10) + *param_3 * *(float *)(iVar3 + -0x10);
+      param_3[1] = *(float *)(iVar5 + -0xc) + param_3[1] * *(float *)(iVar3 + -0xc);
+      param_3[2] = *(float *)(iVar5 + -8) + param_3[2] * *(float *)(iVar3 + -8);
+      iVar4 = iVar3 + 0x10;
+      param_3[3] = *(float *)(iVar5 + -4) + param_3[3] * *(float *)(iVar3 + -4);
+      iVar3 = iVar4;
+      iVar5 = iVar5 + 0x10;
+      param_3 = param_3 + 4;
+    } while (iVar4 != param_1 + 0x20 + ((param_5 >> 2) - 1 & 0xffff) * 0x10);
+    uVar2 = uVar2 + 1;
+    param_3 = pfVar1 + (uint)(param_5 >> 2) * 4;
+    iVar3 = param_1 + 0x10;
+    iVar5 = param_2 + 0x10;
+    pfVar1 = param_3;
+  } while (uVar2 < param_4);
+  return;
+}
+
+

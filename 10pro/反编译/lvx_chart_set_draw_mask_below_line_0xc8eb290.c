@@ -1,1 +1,14 @@
-Ly8gbHZ4X2NoYXJ0X3NldF9kcmF3X21hc2tfYmVsb3dfbGluZSBAIDB4YzhlYjI5MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbHZ4X2NoYXJ0X3NldF9kcmF3X21hc2tfYmVsb3dfbGluZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaWYgKHBhcmFtXzQgPT0gMCkgewogICAgZnVuY18weDBjMmUxYWM0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgOCksMCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzJlMWJhMCgoZmxvYXQpKGxvbmdsb25nKXBhcmFtXzEsKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyA4KSwwKTsKICByZXR1cm47Cn0KCgo=
+// lvx_chart_set_draw_mask_below_line @ 0xc8eb290  (FUN_0c3a2658)
+
+void lvx_chart_set_draw_mask_below_line(int param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  if (param_4 == 0) {
+    func_0x0c2e1ac4(*(undefined4 *)(param_2 + 8),0);
+    return;
+  }
+  func_0x0c2e1ba0((float)(longlong)param_1,*(undefined4 *)(param_2 + 8),0);
+  return;
+}
+
+

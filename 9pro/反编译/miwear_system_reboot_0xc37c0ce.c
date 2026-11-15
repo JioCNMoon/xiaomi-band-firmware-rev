@@ -1,1 +1,9 @@
-Ly8gbWl3ZWFyX3N5c3RlbV9yZWJvb3QgQCAweGMzN2MwY2UgICh0aHVtYikKCnVuZGVmaW5lZDQgbWl3ZWFyX3N5c3RlbV9yZWJvb3Qodm9pZCkKCnsKICByZXR1cm4gMHgyYzsKfQoKCg==
+// miwear_system_reboot @ 0xc37c0ce  (thumb)
+
+undefined4 miwear_system_reboot(void)
+
+{
+  return 0x2c;
+}
+
+

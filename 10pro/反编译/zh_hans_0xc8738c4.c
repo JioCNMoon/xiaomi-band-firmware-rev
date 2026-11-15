@@ -1,1 +1,25 @@
-Ly8gemhfaGFucyBAIDB4Yzg3MzhjNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgemhfaGFucyh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIGludCBpU3RhY2tfMTQ7CiAgCiAgdVZhcjIgPSAqcGFyYW1fMTsKICBmdW5jXzB4MGM5NzE1ODQoJnVTdGFja18xYyk7CiAgaVZhcjEgPSBpU3RhY2tfMTQ7CiAgaWYgKC0xIDwgKGludCkodVN0YWNrXzFjIDw8IDB4MWYpKSB7CiAgICBpVmFyMSA9IChpbnQpJnVTdGFja18xYyArIDE7CiAgfQogIGZ1bmNfMHgwYzhkMDRlNCh1VmFyMixpVmFyMSk7CiAgaWYgKC0xIDwgKGludCkodVN0YWNrXzFjIDw8IDB4MWYpKSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzY4ODg2NChpU3RhY2tfMTQsdVN0YWNrXzFjICYgMHhmZmZmZmZmZSk7CiAgcmV0dXJuOwp9CgoK
+// zh_hans @ 0xc8738c4  (FUN_0c3a2658)
+
+void zh_hans(undefined4 *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uStack_1c;
+  int iStack_14;
+  
+  uVar2 = *param_1;
+  func_0x0c971584(&uStack_1c);
+  iVar1 = iStack_14;
+  if (-1 < (int)(uStack_1c << 0x1f)) {
+    iVar1 = (int)&uStack_1c + 1;
+  }
+  func_0x0c8d04e4(uVar2,iVar1);
+  if (-1 < (int)(uStack_1c << 0x1f)) {
+    return;
+  }
+  func_0x0c688864(iStack_14,uStack_1c & 0xfffffffe);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gdG9GaXhlZCBAIDB4YzA3NjBhNiAgKHRodW1iKQoKdm9pZCB0b0ZpeGVkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB0b0V4cG9uZW50aWFsKHBhcmFtXzEsMCk7CiAgcmV0dXJuOwp9CgoK
+// toFixed @ 0xc0760a6  (thumb)
+
+void toFixed(undefined4 param_1)
+
+{
+  toExponential(param_1,0);
+  return;
+}
+
+

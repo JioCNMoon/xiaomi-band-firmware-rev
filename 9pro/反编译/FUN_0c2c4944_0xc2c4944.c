@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMmM0OTQ0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzJjNDk0NCh2b2lkKQoKewogIHVuZGVmaW5lZDggaW5fZDA7CiAgdW5kZWZpbmVkOCB1bmFmZl9kMTI7CiAgCiAgVmVjdG9yQWRkKGluX2QwLHVuYWZmX2QxMiwxLDEpOwogIHJldHVybiAxOwp9CgoK
+//  @ 0xc2c4944  (thumb)
+
+undefined4 FUN_0c2c4944(void)
+
+{
+  undefined8 in_d0;
+  undefined8 unaff_d12;
+  
+  VectorAdd(in_d0,unaff_d12,1,1);
+  return 1;
+}
+
+

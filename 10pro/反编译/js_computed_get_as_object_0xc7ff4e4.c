@@ -1,1 +1,18 @@
-Ly8ganNfY29tcHV0ZWRfZ2V0X2FzX29iamVjdCBAIDB4YzdmZjRlNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKgpqc19jb21wdXRlZF9nZXRfYXNfb2JqZWN0CiAgICAgICAgICAodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICAqcGFyYW1fMSA9IDB4MmNkYTc3MGM7CiAgaWYgKCh1aW50KXBhcmFtXzFbNV0gPCAweGZmZmZmZmY1KSB7CiAgICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDI4KTsKICAgIHJldHVybiBwYXJhbV8xOwogIH0KICBmdW5jXzB4MGM3ZDYzZjgocGFyYW1fMVs2XSxwYXJhbV8yLHBhcmFtXzFbNF0scGFyYW1fMVs1XSxwYXJhbV80KTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDI4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// js_computed_get_as_object @ 0xc7ff4e4  (FUN_0c3a2658)
+
+undefined4 *
+js_computed_get_as_object
+          (undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *param_1 = 0x2cda770c;
+  if ((uint)param_1[5] < 0xfffffff5) {
+    func_0x0c688864(param_1,0x28);
+    return param_1;
+  }
+  func_0x0c7d63f8(param_1[6],param_2,param_1[4],param_1[5],param_4);
+  func_0x0c688864(param_1,0x28);
+  return param_1;
+}
+
+

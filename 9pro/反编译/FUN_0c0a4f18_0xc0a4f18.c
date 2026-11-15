@@ -1,1 +1,30 @@
-Ly8gRlVOXzBjMGE0ZjE4IEAgMHhjMGE0ZjE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBhNGYxOChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCxpbnQgcGFyYW1fNSkKCnsKICB1aW50IHVWYXIxOwogIAogIHVWYXIxID0gKihpbnQgKikocGFyYW1fMSArIHBhcmFtXzIgKiA0KSArICooaW50ICopKHBhcmFtXzEgKyBwYXJhbV8zICogNCk7CiAgKih1aW50ICopKHBhcmFtXzEgKyBwYXJhbV8yICogNCkgPSB1VmFyMTsKICB1VmFyMSA9IHVWYXIxIF4gKih1aW50ICopKHBhcmFtXzEgKyBwYXJhbV81ICogNCk7CiAgdVZhcjEgPSB1VmFyMSA+PiAweDEwIHwgdVZhcjEgPDwgMHgxMDsKICAqKHVpbnQgKikocGFyYW1fMSArIHBhcmFtXzUgKiA0KSA9IHVWYXIxOwogIHVWYXIxID0gdVZhcjEgKyAqKGludCAqKShwYXJhbV8xICsgcGFyYW1fNCAqIDQpOwogICoodWludCAqKShwYXJhbV8xICsgcGFyYW1fNCAqIDQpID0gdVZhcjE7CiAgdVZhcjEgPSB1VmFyMSBeICoodWludCAqKShwYXJhbV8xICsgcGFyYW1fMyAqIDQpOwogIHVWYXIxID0gdVZhcjEgPj4gMHgxNCB8IHVWYXIxIDw8IDB4YzsKICAqKHVpbnQgKikocGFyYW1fMSArIHBhcmFtXzMgKiA0KSA9IHVWYXIxOwogIHVWYXIxID0gdVZhcjEgKyAqKGludCAqKShwYXJhbV8xICsgcGFyYW1fMiAqIDQpOwogICoodWludCAqKShwYXJhbV8xICsgcGFyYW1fMiAqIDQpID0gdVZhcjE7CiAgdVZhcjEgPSAqKHVpbnQgKikocGFyYW1fMSArIHBhcmFtXzUgKiA0KSBeIHVWYXIxOwogIHVWYXIxID0gdVZhcjEgPj4gMHgxOCB8IHVWYXIxIDw8IDg7CiAgKih1aW50ICopKHBhcmFtXzEgKyBwYXJhbV81ICogNCkgPSB1VmFyMTsKICB1VmFyMSA9IHVWYXIxICsgKihpbnQgKikocGFyYW1fMSArIHBhcmFtXzQgKiA0KTsKICAqKHVpbnQgKikocGFyYW1fMSArIHBhcmFtXzQgKiA0KSA9IHVWYXIxOwogIHVWYXIxID0gdVZhcjEgXiAqKHVpbnQgKikocGFyYW1fMSArIHBhcmFtXzMgKiA0KTsKICAqKHVpbnQgKikocGFyYW1fMSArIHBhcmFtXzMgKiA0KSA9IHVWYXIxID4+IDB4MTkgfCB1VmFyMSA8PCA3OwogIHJldHVybjsKfQoKCg==
+// FUN_0c0a4f18 @ 0xc0a4f18  (thumb)
+
+void FUN_0c0a4f18(int param_1,int param_2,int param_3,int param_4,int param_5)
+
+{
+  uint uVar1;
+  
+  uVar1 = *(int *)(param_1 + param_2 * 4) + *(int *)(param_1 + param_3 * 4);
+  *(uint *)(param_1 + param_2 * 4) = uVar1;
+  uVar1 = uVar1 ^ *(uint *)(param_1 + param_5 * 4);
+  uVar1 = uVar1 >> 0x10 | uVar1 << 0x10;
+  *(uint *)(param_1 + param_5 * 4) = uVar1;
+  uVar1 = uVar1 + *(int *)(param_1 + param_4 * 4);
+  *(uint *)(param_1 + param_4 * 4) = uVar1;
+  uVar1 = uVar1 ^ *(uint *)(param_1 + param_3 * 4);
+  uVar1 = uVar1 >> 0x14 | uVar1 << 0xc;
+  *(uint *)(param_1 + param_3 * 4) = uVar1;
+  uVar1 = uVar1 + *(int *)(param_1 + param_2 * 4);
+  *(uint *)(param_1 + param_2 * 4) = uVar1;
+  uVar1 = *(uint *)(param_1 + param_5 * 4) ^ uVar1;
+  uVar1 = uVar1 >> 0x18 | uVar1 << 8;
+  *(uint *)(param_1 + param_5 * 4) = uVar1;
+  uVar1 = uVar1 + *(int *)(param_1 + param_4 * 4);
+  *(uint *)(param_1 + param_4 * 4) = uVar1;
+  uVar1 = uVar1 ^ *(uint *)(param_1 + param_3 * 4);
+  *(uint *)(param_1 + param_3 * 4) = uVar1 >> 0x19 | uVar1 << 7;
+  return;
+}
+
+

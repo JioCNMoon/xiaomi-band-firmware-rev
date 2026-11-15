@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMTg3Y2ZhICAodGh1bWIpCgpsb25nbG9uZyBGVU5fMGMxODdjZmEodm9pZCkKCnsKICBsb25nbG9uZyBsVmFyMTsKICBsb25nbG9uZyBsVmFyMjsKICAKICBsVmFyMSA9IGZ1bmNfMHgwYzA2YjQ3MCgwKTsKICBsVmFyMiA9IEZVTl8wYzE4N2JjMCgpOwogIHJldHVybiBsVmFyMSAtIGxWYXIyOwp9CgoK
+//  @ 0xc187cfa  (thumb)
+
+longlong FUN_0c187cfa(void)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  
+  lVar1 = func_0x0c06b470(0);
+  lVar2 = FUN_0c187bc0();
+  return lVar1 - lVar2;
+}
+
+

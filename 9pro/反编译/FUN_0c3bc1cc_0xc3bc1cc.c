@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjM2JjMWNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiYzFjYyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKCooaW50ICopKHBhcmFtXzIgKyAweDNjKSAhPSAwKSB7CiAgICBmdW5jXzB4MGMxYzFjODgoKTsKICAgIG91dGxpbmVfd2lkdGgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDNjKSk7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4M2MpID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3bc1cc  (thumb)
+
+void FUN_0c3bc1cc(undefined4 param_1,int param_2)
+
+{
+  if (*(int *)(param_2 + 0x3c) != 0) {
+    func_0x0c1c1c88();
+    outline_width(*(undefined4 *)(param_2 + 0x3c));
+    *(undefined4 *)(param_2 + 0x3c) = 0;
+  }
+  return;
+}
+
+

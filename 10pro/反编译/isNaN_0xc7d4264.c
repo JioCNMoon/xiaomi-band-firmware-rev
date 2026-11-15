@@ -1,1 +1,10 @@
-Ly8gaXNOYU4gQCAweGM3ZDQyNjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGlzTmFOKHZvaWQpCgp7CiAgRlVOX3VucmVzb2x2ZWQoKTsKICByZXR1cm47Cn0KCgo=
+// isNaN @ 0xc7d4264  (FUN_0c3a2658)
+
+void isNaN(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

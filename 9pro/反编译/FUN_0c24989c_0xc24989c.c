@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjQ5ODljICAodGh1bWIpCgppbnQgRlVOXzBjMjQ5ODljKGludCBwYXJhbV8xKQoKewogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIHBhcmFtXzEgPSAxOwogIH0KICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc24989c  (thumb)
+
+int FUN_0c24989c(int param_1)
+
+{
+  if (param_1 != 0) {
+    param_1 = 1;
+  }
+  return param_1;
+}
+
+

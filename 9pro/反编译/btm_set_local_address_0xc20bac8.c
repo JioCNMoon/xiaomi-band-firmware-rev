@@ -1,1 +1,22 @@
-Ly8gYnRtX3NldF9sb2NhbF9hZGRyZXNzIEAgMHhjMjBiYWM4ICAodGh1bWIpCgp1aW50IGJ0bV9zZXRfbG9jYWxfYWRkcmVzcyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzUwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzRjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzQ4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzQ0OwogIHVuZGVmaW5lZDEgYXVTdGFja18zNCBbMTJdOwogIHVuZGVmaW5lZDEgdVN0YWNrXzI4OwogIGNoYXIgY1N0YWNrXzI0OwogIGludCBpU3RhY2tfMjA7CiAgCiAgZnVuY18weDBjMDNiMDk0KDAsJnVTdGFja180OCk7CiAgdVN0YWNrXzUwID0gdVN0YWNrXzQ4OwogIHVTdGFja180YyA9IHVTdGFja180NDsKICBmdW5jXzB4MGMwNzEyZDQoJnVTdGFja181MCxhdVN0YWNrXzM0KTsKICByZXR1cm4gaVN0YWNrXzIwICsgMHg3NmNVICYgMHhmZmZmIHwgKHVpbnQpQ09OQ0FUMTEodVN0YWNrXzI4LGNTdGFja18yNCArICdceDAxJykgPDwgMHgxMDsKfQoKCg==
+// btm_set_local_address @ 0xc20bac8  (thumb)
+
+uint btm_set_local_address(void)
+
+{
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined1 auStack_34 [12];
+  undefined1 uStack_28;
+  char cStack_24;
+  int iStack_20;
+  
+  func_0x0c03b094(0,&uStack_48);
+  uStack_50 = uStack_48;
+  uStack_4c = uStack_44;
+  func_0x0c0712d4(&uStack_50,auStack_34);
+  return iStack_20 + 0x76cU & 0xffff | (uint)CONCAT11(uStack_28,cStack_24 + '\x01') << 0x10;
+}
+
+

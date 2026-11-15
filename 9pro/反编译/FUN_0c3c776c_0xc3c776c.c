@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjM2M3NzZjICAodGh1bWIpCgppbnQgKiBGVU5fMGMzYzc3NmModm9pZCkKCnsKICBpbnQgKnBpVmFyMTsKICAKICBwaVZhcjEgPSAoaW50ICopRlVOXzBjM2M3NzQwKCk7CiAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICBwaVZhcjEgPSAoaW50ICopKnBpVmFyMTsKICB9CiAgcmV0dXJuIHBpVmFyMTsKfQoKCg==
+//  @ 0xc3c776c  (thumb)
+
+int * FUN_0c3c776c(void)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)FUN_0c3c7740();
+  if (piVar1 != (int *)0x0) {
+    piVar1 = (int *)*piVar1;
+  }
+  return piVar1;
+}
+
+

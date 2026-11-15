@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmM0MzU4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgdW5pbXBsZW1lbnRlZCBpbnN0cnVjdGlvbnMgKi8KCnZvaWQgRlVOXzBjMmM0MzU4KHZvaWQpCgp7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVW5pbXBsZW1lbnRlZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X3VuaW1wbGVtZW50ZWQoKTsKfQoKCg==
+//  @ 0xc2c4358  (thumb)
+
+/* WARNING: Control flow encountered unimplemented instructions */
+
+void FUN_0c2c4358(void)
+
+{
+                    /* WARNING: Unimplemented instruction - Truncating control flow here */
+  halt_unimplemented();
+}
+
+

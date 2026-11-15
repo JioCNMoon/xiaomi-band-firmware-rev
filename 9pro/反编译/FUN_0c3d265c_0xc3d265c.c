@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjM2QyNjVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkMjY1Yyh2b2lkKQoKewogIGNoYXIgY1ZhcjE7CiAgaW50IHVuYWZmX3I0OwogIGNoYXIgKnVuYWZmX3I1OwogIAogIGZ1bmNfMHgwYzQ0ZjE0MCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDI4KSwqKHVpbnQgKikodW5hZmZfcjUgKyA0KSB8IDB4ZmYwMDAwMDApOwogIGlmICgqKGludCAqKSh1bmFmZl9yNCArIDB4NGMpICE9IDApIHsKICAgIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikoKihpbnQgKikodW5hZmZfcjQgKyAweDRjKSArIDkpIDw8IDB4MWYpIDwgMCkgewogICAgICBjVmFyMSA9ICp1bmFmZl9yNTsKICAgICAgaWYgKGNWYXIxICE9ICdcMCcpIHsKICAgICAgICBjVmFyMSA9IC0xOwogICAgICB9CiAgICAgIGZ1bmNfMHgwYzQ0ZjEzMCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDNjKSxjVmFyMSk7CiAgICAgIGZ1bmNfMHgwYzQ0ZjE0MCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDNjKSwqKHVpbnQgKikodW5hZmZfcjUgKyA0KSB8IDB4ZmYwMDAwMDApOwogICAgfQogIH0KICBpZiAoKCooaW50ICopKHVuYWZmX3I0ICsgMHg2MCkgIT0gMCkgJiYKICAgICAoKGludCkoKHVpbnQpKihieXRlICopKCooaW50ICopKHVuYWZmX3I0ICsgMHg2MCkgKyA5KSA8PCAweDFmKSA8IDApKSB7CiAgICBjVmFyMSA9ICp1bmFmZl9yNTsKICAgIGlmIChjVmFyMSAhPSAnXDAnKSB7CiAgICAgIGNWYXIxID0gLTE7CiAgICB9CiAgICBmdW5jXzB4MGM0NGYxMzAoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHg1MCksY1ZhcjEpOwogICAgZnVuY18weDBjNDRmMTQwKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4NTApLCoodWludCAqKSh1bmFmZl9yNSArIDQpIHwgMHhmZjAwMDAwMCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3d265c  (thumb)
+
+void FUN_0c3d265c(void)
+
+{
+  char cVar1;
+  int unaff_r4;
+  char *unaff_r5;
+  
+  func_0x0c44f140(*(undefined4 *)(unaff_r4 + 0x28),*(uint *)(unaff_r5 + 4) | 0xff000000);
+  if (*(int *)(unaff_r4 + 0x4c) != 0) {
+    if ((int)((uint)*(byte *)(*(int *)(unaff_r4 + 0x4c) + 9) << 0x1f) < 0) {
+      cVar1 = *unaff_r5;
+      if (cVar1 != '\0') {
+        cVar1 = -1;
+      }
+      func_0x0c44f130(*(undefined4 *)(unaff_r4 + 0x3c),cVar1);
+      func_0x0c44f140(*(undefined4 *)(unaff_r4 + 0x3c),*(uint *)(unaff_r5 + 4) | 0xff000000);
+    }
+  }
+  if ((*(int *)(unaff_r4 + 0x60) != 0) &&
+     ((int)((uint)*(byte *)(*(int *)(unaff_r4 + 0x60) + 9) << 0x1f) < 0)) {
+    cVar1 = *unaff_r5;
+    if (cVar1 != '\0') {
+      cVar1 = -1;
+    }
+    func_0x0c44f130(*(undefined4 *)(unaff_r4 + 0x50),cVar1);
+    func_0x0c44f140(*(undefined4 *)(unaff_r4 + 0x50),*(uint *)(unaff_r5 + 4) | 0xff000000);
+  }
+  return;
+}
+
+

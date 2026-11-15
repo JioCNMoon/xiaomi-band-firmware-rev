@@ -1,1 +1,13 @@
-Ly8gbHZ4X2NoYXJ0X3NldF92YWx1ZV9ieV9pZDIgQCAweGMxNzMxMGMgICh0aHVtYikKCnZvaWQgbHZ4X2NoYXJ0X3NldF92YWx1ZV9ieV9pZDIKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICAgaW50IHBhcmFtXzUsdW5kZWZpbmVkNCAqcGFyYW1fNikKCnsKICBmdW5jXzB4MGMxNmYxYjAocGFyYW1fMSxwYXJhbV8yLCpwYXJhbV82LHBhcmFtXzZbMV0scGFyYW1fNSAtIDFVICYgfigoaW50KShwYXJhbV81IC0gMVUpID4+IDB4MWYpLAogICAgICAgICAgICAgICAgICBwYXJhbV82ICsgMiwyKTsKICByZXR1cm47Cn0KCgo=
+// lvx_chart_set_value_by_id2 @ 0xc17310c  (thumb)
+
+void lvx_chart_set_value_by_id2
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+               int param_5,undefined4 *param_6)
+
+{
+  func_0x0c16f1b0(param_1,param_2,*param_6,param_6[1],param_5 - 1U & ~((int)(param_5 - 1U) >> 0x1f),
+                  param_6 + 2,2);
+  return;
+}
+
+

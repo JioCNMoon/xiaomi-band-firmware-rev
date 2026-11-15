@@ -1,1 +1,9 @@
-Ly8gZ2V0X2JvX2xvd19hYm5vcm1hbCBAIDB4YzA0MmQ0MCAgKHRodW1iKQoKdW5kZWZpbmVkNCBnZXRfYm9fbG93X2Fibm9ybWFsKHZvaWQpCgp7CiAgcmV0dXJuIDA7Cn0KCgo=
+// get_bo_low_abnormal @ 0xc042d40  (thumb)
+
+undefined4 get_bo_low_abnormal(void)
+
+{
+  return 0;
+}
+
+

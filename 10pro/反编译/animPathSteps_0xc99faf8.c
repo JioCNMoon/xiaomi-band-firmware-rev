@@ -1,1 +1,11 @@
-Ly8gYW5pbVBhdGhTdGVwcyBAIDB4Yzk5ZmFmOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYW5pbVBhdGhTdGVwcyhpbnQgcGFyYW1fMSx1bmRlZmluZWQxIHBhcmFtXzIpCgp7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDQ4KSA9IHBhcmFtXzI7CiAgZnVuY18weDBjYTAxMDI4KCk7CiAgcmV0dXJuOwp9CgoK
+// animPathSteps @ 0xc99faf8  (FUN_0c3a2658)
+
+void animPathSteps(int param_1,undefined1 param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x48) = param_2;
+  func_0x0ca01028();
+  return;
+}
+
+

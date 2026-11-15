@@ -1,1 +1,10 @@
-Ly8gdG9waWNfZGF0YV9ociBAIDB4YzA4MzQxMCAgKHRodW1iKQoKdm9pZCB0b3BpY19kYXRhX2hyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMmZlMWI0KHBhcmFtXzEsMHhhODEscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// topic_data_hr @ 0xc083410  (thumb)
+
+void topic_data_hr(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c2fe1b4(param_1,0xa81,param_2);
+  return;
+}
+
+

@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMTFlMzQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzExZTM0NCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDEgdVZhcjM7CiAgY29kZSAqcGNWYXI0OwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIGNoYXIgaW5fWlI7CiAgCiAgaWYgKGluX1pSID09ICdcMCcpIHsKICAgIHVWYXIxID0gZHJhd19ub3RpZmljYXRpb25zX21haW5fbGlzdCgpOwogICAgcGNWYXI0ID0gKihjb2RlICoqKSh1bmFmZl9yNCArIDB4MWM0KTsKICAgIGlWYXIyID0gdW5hZmZfcjcgKyA4OwogIH0KICBlbHNlIHsKICAgICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNyArIDB4MTApID0gKih1bmRlZmluZWQxICopKHVuYWZmX3I3ICsgOCk7CiAgICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjcgKyAweDExKSA9IDI7CiAgICBpZiAoKihjaGFyICopKHVuYWZmX3I0ICsgMSkgPT0gJ1x0JykgewogICAgICB1VmFyMyA9IDI7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjMgPSA4OwogICAgfQogICAgKih1bmRlZmluZWQxICopKHVuYWZmX3I3ICsgMHgxYykgPSB1VmFyMzsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4MTQpID0gMDsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4MTgpID0gMDsKICAgIHVWYXIxID0gZHJhd19ub3RpZmljYXRpb25zX21haW5fbGlzdCgpOwogICAgcGNWYXI0ID0gKihjb2RlICoqKSh1bmFmZl9yNCArIDB4MWM0KTsKICAgIGlWYXIyID0gdW5hZmZfcjcgKyAweDEwOwogIH0KICAoKnBjVmFyNCkodVZhcjEsaVZhcjIpOwogIGlmICh1bmFmZl9yNiAhPSAwKSB7CiAgICBGVU5fMGMxMGU2MjAoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc11e344  (thumb)
+
+void FUN_0c11e344(void)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined1 uVar3;
+  code *pcVar4;
+  int unaff_r4;
+  int unaff_r6;
+  int unaff_r7;
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+    uVar1 = draw_notifications_main_list();
+    pcVar4 = *(code **)(unaff_r4 + 0x1c4);
+    iVar2 = unaff_r7 + 8;
+  }
+  else {
+    *(undefined1 *)(unaff_r7 + 0x10) = *(undefined1 *)(unaff_r7 + 8);
+    *(undefined1 *)(unaff_r7 + 0x11) = 2;
+    if (*(char *)(unaff_r4 + 1) == '\t') {
+      uVar3 = 2;
+    }
+    else {
+      uVar3 = 8;
+    }
+    *(undefined1 *)(unaff_r7 + 0x1c) = uVar3;
+    *(undefined4 *)(unaff_r7 + 0x14) = 0;
+    *(undefined4 *)(unaff_r7 + 0x18) = 0;
+    uVar1 = draw_notifications_main_list();
+    pcVar4 = *(code **)(unaff_r4 + 0x1c4);
+    iVar2 = unaff_r7 + 0x10;
+  }
+  (*pcVar4)(uVar1,iVar2);
+  if (unaff_r6 != 0) {
+    FUN_0c10e620();
+  }
+  return;
+}
+
+

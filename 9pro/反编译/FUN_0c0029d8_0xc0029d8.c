@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMDAyOWQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwMjlkOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ4IHVWYXIxOwogIAogIGRvIHsKICAgIHVWYXIxID0gZnVuY18weDBjMDAyOTM0KHBhcmFtXzMpOwogIH0gd2hpbGUgKCh1aW50KXVWYXIxIDwgKHVpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCkpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0029d8  (thumb)
+
+void FUN_0c0029d8(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined8 uVar1;
+  
+  do {
+    uVar1 = func_0x0c002934(param_3);
+  } while ((uint)uVar1 < (uint)((ulonglong)uVar1 >> 0x20));
+  return;
+}
+
+

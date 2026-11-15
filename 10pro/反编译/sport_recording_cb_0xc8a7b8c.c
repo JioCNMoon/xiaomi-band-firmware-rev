@@ -1,1 +1,11 @@
-Ly8gc3BvcnRfcmVjb3JkaW5nX2NiIEAgMHhjOGE3YjhjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcG9ydF9yZWNvcmRpbmdfY2IodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzhhMDAwNCgpOwogIGZ1bmNfMHgwYzhkMThjOChwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// sport_recording_cb @ 0xc8a7b8c  (FUN_0c3a2658)
+
+void sport_recording_cb(undefined4 param_1)
+
+{
+  func_0x0c8a0004();
+  func_0x0c8d18c8(param_1);
+  return;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19wZWVrX3dhdGNoZmFjZV9iYXNlX2luZm8gQCAweGMzOGUzYTggICh0aHVtYikKCnZvaWQgd2F0Y2hmYWNlX2NvbmZpZ19wZWVrX3dhdGNoZmFjZV9iYXNlX2luZm8KICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjc7CiAgCiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgNCkgPSBwYXJhbV8yOwogIGlWYXIxID0gRlVOXzBjMzdlM2ZjKHBhcmFtXzEsMHgyMDBkNWUwMCx1bmFmZl9yNyArIDQscGFyYW1fMyk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIEZVTl8wYzM4NjAwOChwYXJhbV8xLCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// watchface_config_peek_watchface_base_info @ 0xc38e3a8  (thumb)
+
+void watchface_config_peek_watchface_base_info
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int unaff_r7;
+  
+  *(undefined4 *)(unaff_r7 + 4) = param_2;
+  iVar1 = FUN_0c37e3fc(param_1,0x200d5e00,unaff_r7 + 4,param_3);
+  if (iVar1 != 0) {
+    FUN_0c386008(param_1,*(undefined4 *)(unaff_r7 + 4));
+  }
+  return;
+}
+
+

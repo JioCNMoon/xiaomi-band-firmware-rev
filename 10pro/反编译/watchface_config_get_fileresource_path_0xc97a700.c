@@ -1,1 +1,10 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19nZXRfZmlsZXJlc291cmNlX3BhdGggQCAweGM5N2E3MDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdhdGNoZmFjZV9jb25maWdfZ2V0X2ZpbGVyZXNvdXJjZV9wYXRoKHZvaWQpCgp7CiAgZnVuY18weDBjOTdhNjJjKDEsMHgyY2M4Y2I5OCwweDJjY2E4Nzc4LDB4MjEsMHgyY2NhODcyMCwweDJjY2E4Nzc4KTsKICByZXR1cm47Cn0KCgo=
+// watchface_config_get_fileresource_path @ 0xc97a700  (FUN_0c3a2658)
+
+void watchface_config_get_fileresource_path(void)
+
+{
+  func_0x0c97a62c(1,0x2cc8cb98,0x2cca8778,0x21,0x2cca8720,0x2cca8778);
+  return;
+}
+
+

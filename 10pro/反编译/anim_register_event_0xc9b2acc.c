@@ -1,1 +1,36 @@
-Ly8gYW5pbV9yZWdpc3Rlcl9ldmVudCBAIDB4YzliMmFjYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYW5pbV9yZWdpc3Rlcl9ldmVudChpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNjYWRiYTgsMHgyY2NhZDNiNCwweDJjZGJiZDU0LHBhcmFtXzFbMl0scGFyYW1fMSk7CiAgaWYgKCooY2hhciAqKSgoaW50KXBhcmFtXzEgKyAweDFkKSAhPSAnXDAnKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjY2FkYmE4LDB4MmNjYWQzYjQsMHgyY2RiYmQyOCxwYXJhbV8xWzJdLHBhcmFtXzEpOwogICAgaWYgKCooY2hhciAqKSgoaW50KXBhcmFtXzEgKyAweDFkKSAhPSAnXDAnKSB7CiAgICAgIGlWYXIxID0gKnBhcmFtXzE7CiAgICAgICooaW50ICopcGFyYW1fMVsxXSA9IGlWYXIxOwogICAgICAqKGludCAqKShpVmFyMSArIDQpID0gcGFyYW1fMVsxXTsKICAgICAgKnBhcmFtXzEgPSAwOwogICAgICBwYXJhbV8xWzFdID0gMDsKICAgICAgKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMSArIDB4MWQpID0gMDsKICAgICAgKnBhcmFtXzEgPSAoaW50KXBpUmFtMjAxM2Y0NDA7CiAgICAgIHBhcmFtXzFbMV0gPSAweDIwMTNmNDQwOwogICAgICBwaVJhbTIwMTNmNDQwWzFdID0gKGludClwYXJhbV8xOwogICAgICBwaVJhbTIwMTNmNDQwID0gcGFyYW1fMTsKICAgICAgZnVuY18weDBjOWIwZTBjKDEpOwogICAgICBmdW5jXzB4MGM5YjAxYzAoMSk7CiAgICAgIGZ1bmNfMHgwYzliMTRiNCgpOwogICAgICBmdW5jXzB4MGM5YjFhOTgoKTsKICAgICAgZnVuY18weDBjOWIwMzYwKCk7CiAgICB9CiAgfQogIGlWYXIxID0gKnBhcmFtXzE7CiAgKihpbnQgKilwYXJhbV8xWzFdID0gaVZhcjE7CiAgKihpbnQgKikoaVZhcjEgKyA0KSA9IHBhcmFtXzFbMV07CiAgZnVuY18weDBjMTM4ZmY4KHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// anim_register_event @ 0xc9b2acc  (FUN_0c3a2658)
+
+void anim_register_event(int *param_1)
+
+{
+  int iVar1;
+  
+  func_0x0c130d20(6,0x2ccadba8,0x2ccad3b4,0x2cdbbd54,param_1[2],param_1);
+  if (*(char *)((int)param_1 + 0x1d) != '\0') {
+    func_0x0c130d20(6,0x2ccadba8,0x2ccad3b4,0x2cdbbd28,param_1[2],param_1);
+    if (*(char *)((int)param_1 + 0x1d) != '\0') {
+      iVar1 = *param_1;
+      *(int *)param_1[1] = iVar1;
+      *(int *)(iVar1 + 4) = param_1[1];
+      *param_1 = 0;
+      param_1[1] = 0;
+      *(undefined1 *)((int)param_1 + 0x1d) = 0;
+      *param_1 = (int)piRam2013f440;
+      param_1[1] = 0x2013f440;
+      piRam2013f440[1] = (int)param_1;
+      piRam2013f440 = param_1;
+      func_0x0c9b0e0c(1);
+      func_0x0c9b01c0(1);
+      func_0x0c9b14b4();
+      func_0x0c9b1a98();
+      func_0x0c9b0360();
+    }
+  }
+  iVar1 = *param_1;
+  *(int *)param_1[1] = iVar1;
+  *(int *)(iVar1 + 4) = param_1[1];
+  func_0x0c138ff8(param_1);
+  return;
+}
+
+

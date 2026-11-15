@@ -1,1 +1,10 @@
-Ly8gbW90aW9uX2RldGVjdCBAIDB4YzMwNjAyYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbW90aW9uX2RldGVjdCh2b2lkKQoKewogIGZ1bmNfMHgwYzRjODk4MCgweDIwMTA0ZDgwLDAsMHg4MCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// motion_detect @ 0xc30602c  (FUN_0c3a2658)
+
+undefined4 motion_detect(void)
+
+{
+  func_0x0c4c8980(0x20104d80,0,0x80);
+  return 0;
+}
+
+

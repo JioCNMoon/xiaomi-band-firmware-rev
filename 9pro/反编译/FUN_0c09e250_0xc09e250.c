@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDllMjUwICAodGh1bWIpCgp1aW50IEZVTl8wYzA5ZTI1MCh1aW50IHBhcmFtXzEpCgp7CiAgaWYgKHBhcmFtXzEgIT0gMSkgewogICAgcGFyYW1fMSA9ICh1aW50KShwYXJhbV8xID09IDYpOwogIH0KICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc09e250  (thumb)
+
+uint FUN_0c09e250(uint param_1)
+
+{
+  if (param_1 != 1) {
+    param_1 = (uint)(param_1 == 6);
+  }
+  return param_1;
+}
+
+

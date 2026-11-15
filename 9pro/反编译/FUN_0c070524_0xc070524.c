@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDcwNTI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA3MDUyNChpbnQgcGFyYW1fMSkKCnsKICBpZiAoaVJhbTIwMGFmYjE0ID09IDApIHsKICAgIGZ0cF9lbnRyeV9wYXRoKHBhcmFtXzEgKyAweDI4KTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc070524  (thumb)
+
+void FUN_0c070524(int param_1)
+
+{
+  if (iRam200afb14 == 0) {
+    ftp_entry_path(param_1 + 0x28);
+  }
+  return;
+}
+
+

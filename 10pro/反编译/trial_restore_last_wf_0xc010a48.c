@@ -1,1 +1,14 @@
-Ly8gdHJpYWxfcmVzdG9yZV9sYXN0X3dmIEAgMHhjMDEwYTQ4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0cmlhbF9yZXN0b3JlX2xhc3Rfd2YKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDEgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaWYgKDB4MzIgPCAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHg0ZTgpKSB7CiAgICBmdW5jXzB4MGMwMTAzYWMocGFyYW1fMSwxLCpwYXJhbV8xLHBhcmFtXzQsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDMwKSwKICAgICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MzQpLCoodXNob3J0ICopKHBhcmFtXzEgKyAweDRlOCkscGFyYW1fMSArIDB4MzgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// trial_restore_last_wf @ 0xc010a48  (FUN_0c3a2658)
+
+void trial_restore_last_wf
+               (undefined1 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (0x32 < *(ushort *)(param_1 + 0x4e8)) {
+    func_0x0c0103ac(param_1,1,*param_1,param_4,*(undefined4 *)(param_1 + 0x30),
+                    *(undefined4 *)(param_1 + 0x34),*(ushort *)(param_1 + 0x4e8),param_1 + 0x38);
+  }
+  return;
+}
+
+

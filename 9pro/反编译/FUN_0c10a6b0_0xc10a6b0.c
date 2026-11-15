@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMTBhNmIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwYTZiMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgdW5hZmZfcjU7CiAgCiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSA9IHBhcmFtXzQ7CiAgaWYgKHVuYWZmX3I1ICE9IDApIHsKICAgIEZVTl8wYzBmZmUyMigpOwogICAgY29udHJvbF9idG5fY2xpY2tfaGFuZGxlcigpOwogIH0KICBjb250cm9sX2J0bl9jbGlja19oYW5kbGVyKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc10a6b0  (thumb)
+
+void FUN_0c10a6b0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int unaff_r5;
+  
+  *(undefined4 *)(param_1 + 4) = param_4;
+  if (unaff_r5 != 0) {
+    FUN_0c0ffe22();
+    control_btn_click_handler();
+  }
+  control_btn_click_handler();
+  return;
+}
+
+

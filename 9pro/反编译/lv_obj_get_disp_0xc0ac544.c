@@ -1,1 +1,19 @@
-Ly8gbHZfb2JqX2dldF9kaXNwIEAgMHhjMGFjNTQ0ICAodGh1bWIpCgp2b2lkIGx2X29ial9nZXRfZGlzcChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICB1aW50IHVWYXIxOwogIGJ5dGUgYlZhcjI7CiAgCiAgYlZhcjIgPSAwOwogIHdoaWxlKCB0cnVlICkgewogICAgdVZhcjEgPSAodWludCliVmFyMjsKICAgIGJWYXIyID0gYlZhcjIgKyAxOwogICAgaWYgKCh1aW50KShwYXJhbV8yIC0gcGFyYW1fMykgPD0gdVZhcjEpIGJyZWFrOwogICAgKihjaGFyICopKHVWYXIxICsgcGFyYW1fMSArIHBhcmFtXzMpID0gKGNoYXIpKHBhcmFtXzIgLSBwYXJhbV8zKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// lv_obj_get_disp @ 0xc0ac544  (thumb)
+
+void lv_obj_get_disp(int param_1,int param_2,int param_3)
+
+{
+  uint uVar1;
+  byte bVar2;
+  
+  bVar2 = 0;
+  while( true ) {
+    uVar1 = (uint)bVar2;
+    bVar2 = bVar2 + 1;
+    if ((uint)(param_2 - param_3) <= uVar1) break;
+    *(char *)(uVar1 + param_1 + param_3) = (char)(param_2 - param_3);
+  }
+  return;
+}
+
+

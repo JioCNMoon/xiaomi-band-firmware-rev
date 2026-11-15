@@ -1,1 +1,10 @@
-Ly8gZ2V0X2JhdHRlcnlfdGVtcCBAIDB4YzdhMjNjYSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X2JhdHRlcnlfdGVtcCh2b2lkKQoKewogIGZ1bmNfMHgwYzdhMTk3OCgzLDB4MmNjODg3ZTAsMHgyY2M4ODgyNCwweDE2Nyk7CiAgcmV0dXJuOwp9CgoK
+// get_battery_temp @ 0xc7a23ca  (FUN_0c3a2658)
+
+void get_battery_temp(void)
+
+{
+  func_0x0c7a1978(3,0x2cc887e0,0x2cc88824,0x167);
+  return;
+}
+
+

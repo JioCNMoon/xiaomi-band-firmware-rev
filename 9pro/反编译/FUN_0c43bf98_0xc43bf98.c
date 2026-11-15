@@ -1,1 +1,27 @@
-Ly8gIEAgMHhjNDNiZjk4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBHbG9iYWxzIHN0YXJ0aW5nIHdpdGggJ18nIG92ZXJsYXAgc21hbGxlciBzeW1ib2xzIGF0IHRoZSBzYW1lIGFkZHJlc3MgKi8KCnZvaWQgRlVOXzBjNDNiZjk4KHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBieXRlICp1bmFmZl9yMTE7CiAgCiAgZnVuY18weDBjMWRiYzM4KCk7CiAgZnVuY18weDBjMWUxN2Q4KCk7CiAgZnVuY18weDBjNDRmMTQwKCk7CiAgaWYgKCp1bmFmZl9yMTEgLSAxIDwgMikgewogICAgZnVuY18weDBjMWJiYWJhKCk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMWJiYTQ0KCk7CiAgfQogIGZ1bmNfMHgwYzA2NDVlMChfRlVOXzBjNDNiMzY4KTsKICB1VmFyMSA9IGZ1bmNfMHgwYzIyNzM1YygpOwogIGZ1bmNfMHgwYzFjMTE1OCgpOwogIGZ1bmNfMHgwYzFiYzhiOCh1VmFyMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc43bf98  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0c43bf98(void)
+
+{
+  undefined4 uVar1;
+  byte *unaff_r11;
+  
+  func_0x0c1dbc38();
+  func_0x0c1e17d8();
+  func_0x0c44f140();
+  if (*unaff_r11 - 1 < 2) {
+    func_0x0c1bbaba();
+  }
+  else {
+    func_0x0c1bba44();
+  }
+  func_0x0c0645e0(_FUN_0c43b368);
+  uVar1 = func_0x0c22735c();
+  func_0x0c1c1158();
+  func_0x0c1bc8b8(uVar1);
+  return;
+}
+
+

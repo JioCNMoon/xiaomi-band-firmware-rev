@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMjEwNGMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxMDRjMCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkOCB1bmFmZl9kODsKICB1bmRlZmluZWQ4IHVuYWZmX2QxNDsKICAKICBWZWN0b3JIYWx2aW5nQWRkKHVuYWZmX2QxNCx1bmFmZl9kOCwyLDEpOwogIGlmIChwYXJhbV8yID09IDB4MTIpIHsKICAgIEZVTl8wYzIxMDJmOCgweGMpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc2104c0  (thumb)
+
+void FUN_0c2104c0(undefined4 param_1,int param_2)
+
+{
+  undefined8 unaff_d8;
+  undefined8 unaff_d14;
+  
+  VectorHalvingAdd(unaff_d14,unaff_d8,2,1);
+  if (param_2 == 0x12) {
+    FUN_0c2102f8(0xc);
+  }
+  return;
+}
+
+

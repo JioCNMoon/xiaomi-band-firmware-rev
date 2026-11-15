@@ -1,1 +1,10 @@
-Ly8gb25SZWFkeSBAIDB4YzdmZjU2NCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgb25SZWFkeSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// onReady @ 0xc7ff564  (FUN_0c3a2658)
+
+undefined4 onReady(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,8,param_3,param_4,param_4);
+  return param_1;
+}
+
+

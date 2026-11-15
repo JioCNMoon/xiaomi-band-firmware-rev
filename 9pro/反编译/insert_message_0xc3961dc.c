@@ -1,1 +1,11 @@
-Ly8gaW5zZXJ0X21lc3NhZ2UgQCAweGMzOTYxZGMgICh0aHVtYikKCnVuZGVmaW5lZDQgKiBpbnNlcnRfbWVzc2FnZSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyYzc0NjAzYzsKICBmdW5jXzB4MGMwNzYxZDgocGFyYW1fMSArIDIpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// insert_message @ 0xc3961dc  (thumb)
+
+undefined4 * insert_message(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c74603c;
+  func_0x0c0761d8(param_1 + 2);
+  return param_1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzU0MDc4ICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzM1NDA3OChpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxNGNhMjQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE4KSk7CiAgcmV0dXJuIDB4MzAwMDAwMDAwOwp9CgoK
+//  @ 0xc354078  (thumb)
+
+undefined8 FUN_0c354078(int param_1)
+
+{
+  func_0x0c14ca24(*(undefined4 *)(param_1 + 0x18));
+  return 0x300000000;
+}
+
+

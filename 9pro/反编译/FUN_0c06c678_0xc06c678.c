@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDZjNjc4ICAodGh1bWIpCgppbnQgRlVOXzBjMDZjNjc4KGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGlmIChwYXJhbV8yIC0gMHg0MVUgPCAweDFhKSB7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDB4MjA7CiAgfQogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc06c678  (thumb)
+
+int FUN_0c06c678(int param_1,int param_2)
+
+{
+  if (param_2 - 0x41U < 0x1a) {
+    param_1 = param_1 + 0x20;
+  }
+  return param_1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMTNkNjRjIEAgMHhjMTNkNjRjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxM2Q2NGModm9pZCkKCnsKICBmdW5jXzB4MGMxM2Q2NjQoKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c13d64c @ 0xc13d64c  (FUN_0c3a2658)
+
+void FUN_0c13d64c(void)
+
+{
+  func_0x0c13d664();
+  return;
+}
+
+

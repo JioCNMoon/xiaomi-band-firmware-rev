@@ -1,1 +1,16 @@
-Ly8gd2VhdGhlclRvZGF5VGVtcGVyYXR1cmVNYXhGYWhyZW5oZWl0IEAgMHhjM2I3NjJjICAodGh1bWIpCgp2b2lkIHdlYXRoZXJUb2RheVRlbXBlcmF0dXJlTWF4RmFocmVuaGVpdCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzk0IFs0MF07CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzZjIFs0MF07CiAgCiAgZnVuY18weDBjMDY4MzUwKGF1U3RhY2tfNmMsMHgyNSwweDJjNWVhNGQ5LDB4MmM3NGFiOGIscGFyYW1fMSk7CiAgd2VhdGhlckN1cnJlbnREcmVzc0luZGV4KDB4MmM3NGI1ZjAsYXVTdGFja182Yyk7CiAgZnVuY18weDBjMDY4MzUwKGF1U3RhY2tfOTQsMHgyNSwweDJjNWVhNGQ5LDB4MmM3NGFiYTQscGFyYW1fMSk7CiAgd2VhdGhlckN1cnJlbnREcmVzc0luZGV4KDB4MmM3NGI1ZjAsYXVTdGFja185NCk7CiAgcmV0dXJuOwp9CgoK
+// weatherTodayTemperatureMaxFahrenheit @ 0xc3b762c  (thumb)
+
+void weatherTodayTemperatureMaxFahrenheit(undefined4 param_1)
+
+{
+  undefined1 auStack_94 [40];
+  undefined1 auStack_6c [40];
+  
+  func_0x0c068350(auStack_6c,0x25,0x2c5ea4d9,0x2c74ab8b,param_1);
+  weatherCurrentDressIndex(0x2c74b5f0,auStack_6c);
+  func_0x0c068350(auStack_94,0x25,0x2c5ea4d9,0x2c74aba4,param_1);
+  weatherCurrentDressIndex(0x2c74b5f0,auStack_94);
+  return;
+}
+
+

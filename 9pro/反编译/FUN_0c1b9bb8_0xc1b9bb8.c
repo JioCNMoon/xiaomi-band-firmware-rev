@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMWI5YmI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiOWJiOCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGlWYXIxID0gZnVuY18weDBjMWMwNmRjKCpwYXJhbV8xKTsKICB1VmFyMiA9IHNob3dfY3VyX2JhdHRlcnkoKTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDE0KSA9IHVWYXIyOwogIHVWYXIyID0gKnBhcmFtXzE7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxMCkgPSB1VmFyMjsKICBmdW5jXzB4MGMxYzBhZDQodVZhcjIsMHgyOCwwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc1b9bb8  (thumb)
+
+void FUN_0c1b9bb8(undefined4 *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c1c06dc(*param_1);
+  uVar2 = show_cur_battery();
+  *(undefined4 *)(iVar1 + 0x14) = uVar2;
+  uVar2 = *param_1;
+  *(undefined4 *)(iVar1 + 0x10) = uVar2;
+  func_0x0c1c0ad4(uVar2,0x28,0);
+  return;
+}
+
+

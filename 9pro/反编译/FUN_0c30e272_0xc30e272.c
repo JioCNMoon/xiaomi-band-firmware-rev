@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzBlMjcyICAodGh1bWIpCgp2b2lkIEZVTl8wYzMwZTI3MihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTE5KSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc30e272  (thumb)
+
+void FUN_0c30e272(int param_1,int param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x119) = *(undefined1 *)(param_2 + 1);
+  return;
+}
+
+

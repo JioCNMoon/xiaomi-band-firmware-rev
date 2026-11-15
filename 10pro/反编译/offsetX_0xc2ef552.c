@@ -1,1 +1,17 @@
-Ly8gb2Zmc2V0WCBAIDB4YzJlZjU1MiAgKEZVTl8wYzNhMjY1OCkKCmNoYXIgb2Zmc2V0WCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgY2hhciBjVmFyMTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMmNjIFsxMl07CiAgY2hhciBjU3RhY2tfMmMwOwogIAogIGNWYXIxID0gZnVuY18weDBjMmVjNDdjKHBhcmFtXzEsYXVTdGFja18yY2MsMHgxZik7CiAgaWYgKGNWYXIxID09ICdcMCcpIHsKICAgIGNWYXIxID0gY1N0YWNrXzJjMDsKICB9CiAgcmV0dXJuIGNWYXIxOwp9CgoK
+// offsetX @ 0xc2ef552  (FUN_0c3a2658)
+
+char offsetX(undefined4 param_1)
+
+{
+  char cVar1;
+  undefined1 auStack_2cc [12];
+  char cStack_2c0;
+  
+  cVar1 = func_0x0c2ec47c(param_1,auStack_2cc,0x1f);
+  if (cVar1 == '\0') {
+    cVar1 = cStack_2c0;
+  }
+  return cVar1;
+}
+
+

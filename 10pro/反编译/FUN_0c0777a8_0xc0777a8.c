@@ -1,1 +1,22 @@
-Ly8gRlVOXzBjMDc3N2E4IEAgMHhjMDc3N2E4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwNzc3YTgodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVN0YWNrXzE0OwogIAogIGlWYXIxID0gZnVuY18weDBjMGM3YmYwKHBhcmFtXzEsMiwmaVN0YWNrXzE0LDApOwogIGlmIChpVmFyMSA9PSAxKSB7CiAgICBpZiAoaVN0YWNrXzE0ID09IHBhcmFtXzIpIHsKICAgICAgcmV0dXJuOwogICAgfQogIH0KICBlbHNlIGlmIChpVmFyMSAhPSAwKSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzBjN2EyOChwYXJhbV8xLHBhcmFtXzIsMCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c0777a8 @ 0xc0777a8  (FUN_0c3a2658)
+
+void FUN_0c0777a8(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int iStack_14;
+  
+  iVar1 = func_0x0c0c7bf0(param_1,2,&iStack_14,0);
+  if (iVar1 == 1) {
+    if (iStack_14 == param_2) {
+      return;
+    }
+  }
+  else if (iVar1 != 0) {
+    return;
+  }
+  func_0x0c0c7a28(param_1,param_2,0);
+  return;
+}
+
+

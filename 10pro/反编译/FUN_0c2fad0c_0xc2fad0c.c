@@ -1,1 +1,15 @@
-Ly8gRlVOXzBjMmZhZDBjIEAgMHhjMmZhZDBjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyZmFkMGModW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVTdGFja18xMDsKICB1bmRlZmluZWQyIHVTdGFja19jOwogIAogIHVTdGFja18xMCA9ICpwYXJhbV8xOwogIHVTdGFja19jID0gKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAxKTsKICByZWdpc3Rlcl90ZXN0MSgmdVN0YWNrXzEwKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c2fad0c @ 0xc2fad0c  (FUN_0c3a2658)
+
+void FUN_0c2fad0c(undefined4 *param_1)
+
+{
+  undefined4 uStack_10;
+  undefined2 uStack_c;
+  
+  uStack_10 = *param_1;
+  uStack_c = *(undefined2 *)(param_1 + 1);
+  register_test1(&uStack_10);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gcmVuZGVyX3RhcmdldF9wcm9ncmVzc19iYXIgQCAweGMxNjlmMDggICh0aHVtYikKCnZvaWQgcmVuZGVyX3RhcmdldF9wcm9ncmVzc19iYXIodm9pZCkKCnsKICBzdGFydHVwX3VwZ3JhZGVfZmFpbF9jYigpOwogIHJldHVybjsKfQoKCg==
+// render_target_progress_bar @ 0xc169f08  (thumb)
+
+void render_target_progress_bar(void)
+
+{
+  startup_upgrade_fail_cb();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gYXBwSUQgQCAweGM3ZWY5ZDQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGFwcElEKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSw4LHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// appID @ 0xc7ef9d4  (FUN_0c3a2658)
+
+undefined4 appID(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,8,param_3,param_4,param_4);
+  return param_1;
+}
+
+

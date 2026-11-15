@@ -1,1 +1,10 @@
-Ly8gYmluYXJ5X3BhcnNlX2dldF9sYXlvdXRfYnlfaW5kZXggQCAweGMzOTZkMTggICh0aHVtYikKCnZvaWQgYmluYXJ5X3BhcnNlX2dldF9sYXlvdXRfYnlfaW5kZXgoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDc4M2JlKHBhcmFtXzEgKyAweDI0Yyk7CiAgcmV0dXJuOwp9CgoK
+// binary_parse_get_layout_by_index @ 0xc396d18  (thumb)
+
+void binary_parse_get_layout_by_index(int param_1)
+
+{
+  func_0x0c0783be(param_1 + 0x24c);
+  return;
+}
+
+

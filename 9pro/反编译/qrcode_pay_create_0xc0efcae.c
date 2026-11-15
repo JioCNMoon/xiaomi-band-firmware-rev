@@ -1,1 +1,20 @@
-Ly8gcXJjb2RlX3BheV9jcmVhdGUgQCAweGMwZWZjYWUgICh0aHVtYikKCnZvaWQgcXJjb2RlX3BheV9jcmVhdGUodW5kZWZpbmVkMSBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkMiBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQyIHVTdGFja18zNDsKICB1bmRlZmluZWQxIHVTdGFja18zMjsKICB1bmRlZmluZWQxIGF1U3RhY2tfMzAgWzM2XTsKICAKICB1U3RhY2tfMzQgPSBwYXJhbV80OwogIHVTdGFja18zMiA9IHBhcmFtXzE7CiAgaVZhcjEgPSBmdW5jXzB4MGMzYjUwMjAoMyw1LCZ1U3RhY2tfMzQsMyxhdVN0YWNrXzMwLDB4MjApOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGM0NTRlOGMoYXVTdGFja18zMCxpVmFyMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// qrcode_pay_create @ 0xc0efcae  (thumb)
+
+void qrcode_pay_create(undefined1 param_1,undefined4 param_2,undefined4 param_3,undefined2 param_4)
+
+{
+  int iVar1;
+  undefined2 uStack_34;
+  undefined1 uStack_32;
+  undefined1 auStack_30 [36];
+  
+  uStack_34 = param_4;
+  uStack_32 = param_1;
+  iVar1 = func_0x0c3b5020(3,5,&uStack_34,3,auStack_30,0x20);
+  if (iVar1 != 0) {
+    func_0x0c454e8c(auStack_30,iVar1);
+  }
+  return;
+}
+
+

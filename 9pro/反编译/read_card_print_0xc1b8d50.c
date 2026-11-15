@@ -1,1 +1,9 @@
-Ly8gcmVhZF9jYXJkX3ByaW50IEAgMHhjMWI4ZDUwICAodGh1bWIpCgp1bmRlZmluZWQ0IHJlYWRfY2FyZF9wcmludCh2b2lkKQoKewogIHJldHVybiAwOwp9CgoK
+// read_card_print @ 0xc1b8d50  (thumb)
+
+undefined4 read_card_print(void)
+
+{
+  return 0;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gdmlld190cmlhdGhsb25fcmVhZF9kYXRhZmlsZSBAIDB4YzEyOWQzNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgdmlld190cmlhdGhsb25fcmVhZF9kYXRhZmlsZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0Yzk1MTgocGFyYW1fMSwweDJjYmNkMDg0KTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSBmdW5jXzB4MGMxMjlkZjAoMCwwLDB4MmNiY2QwODQsMHgyY2JjZDA4NCwweDJjYjI5ZGIwLDB4MmNiMjlkYTQsMHgyY2JjZDA4NCk7CiAgICByZXR1cm4gdVZhcjI7CiAgfQogIHJldHVybiAwOwp9CgoK
+// view_triathlon_read_datafile @ 0xc129d34  (FUN_0c3a2658)
+
+undefined4 view_triathlon_read_datafile(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c4c9518(param_1,0x2cbcd084);
+  if (iVar1 == 0) {
+    uVar2 = func_0x0c129df0(0,0,0x2cbcd084,0x2cbcd084,0x2cb29db0,0x2cb29da4,0x2cbcd084);
+    return uVar2;
+  }
+  return 0;
+}
+
+

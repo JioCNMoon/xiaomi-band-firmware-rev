@@ -1,1 +1,10 @@
-Ly8gZGVjb2RlVVJJIEAgMHhjN2Q0Mjk0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkZWNvZGVVUkkodm9pZCkKCnsKICBmdW5jXzB4MGM3Y2QxYjAoKTsKICByZXR1cm47Cn0KCgo=
+// decodeURI @ 0xc7d4294  (FUN_0c3a2658)
+
+void decodeURI(void)
+
+{
+  func_0x0c7cd1b0();
+  return;
+}
+
+

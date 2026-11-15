@@ -1,1 +1,12 @@
-Ly8gd2F0Y2hmYWNlX3NldF9saXRlcmFsX3JlZnJlc2ggQCAweGMzOGQ4NTQgICh0aHVtYikKCnZvaWQgd2F0Y2hmYWNlX3NldF9saXRlcmFsX3JlZnJlc2goaW50IHBhcmFtXzEpCgp7CiAgaW50IGluX3MxNTsKICAKICBmdW5jXzB4MGMzZjA1MDgoKGZsb2F0KShsb25nbG9uZylpbl9zMTUsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSw4KTsKICByZXR1cm47Cn0KCgo=
+// watchface_set_literal_refresh @ 0xc38d854  (thumb)
+
+void watchface_set_literal_refresh(int param_1)
+
+{
+  int in_s15;
+  
+  func_0x0c3f0508((float)(longlong)in_s15,*(undefined4 *)(param_1 + 8),8);
+  return;
+}
+
+

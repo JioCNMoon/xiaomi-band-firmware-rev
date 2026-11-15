@@ -1,1 +1,17 @@
-Ly8gZ2V0X2FwcCBAIDB4YzExM2MxOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgZ2V0X2FwcChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzEyMzMwYygqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTgpICsgOCkpOwogIGlmICgtMSA8IGlWYXIxKSB7CiAgICByZXR1cm4gMDsKICB9CiAgdVZhcjIgPSBmdW5jXzB4MGMxMTQzZTAoKTsKICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// get_app @ 0xc113c18  (FUN_0c3a2658)
+
+undefined4 get_app(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c12330c(*(undefined4 *)(*(int *)(param_1 + 0x18) + 8));
+  if (-1 < iVar1) {
+    return 0;
+  }
+  uVar2 = func_0x0c1143e0();
+  return uVar2;
+}
+
+

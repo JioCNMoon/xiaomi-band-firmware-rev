@@ -1,1 +1,11 @@
-Ly8gdG9tYXRvdGltZXJfcGFnZV9kYXRhX2Rlc3RvcnkgQCAweGM1MWRmMDIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHRvbWF0b3RpbWVyX3BhZ2VfZGF0YV9kZXN0b3J5KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkMSBwYXJhbV8zKQoKewogIHVSYW0yMDBkODgxOCA9IHBhcmFtXzM7CiAgZnVuY18weDBjOWQ5ODYwKDB4MjIwMDA0KTsKICByZXR1cm47Cn0KCgo=
+// tomatotimer_page_data_destory @ 0xc51df02  (FUN_0c3a2658)
+
+void tomatotimer_page_data_destory(undefined4 param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  uRam200d8818 = param_3;
+  func_0x0c9d9860(0x220004);
+  return;
+}
+
+

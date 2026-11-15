@@ -1,1 +1,11 @@
-Ly8gc3lzdGVtX2ludGVyY29ubmVjdF9JbnRlckNvbm5faW50ZXJmYWNlX01pd2VhckNvbm5lY3Rfc2V0X29ub3BlbiBAIDB4YzNiM2FhMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBzeXN0ZW1faW50ZXJjb25uZWN0X0ludGVyQ29ubl9pbnRlcmZhY2VfTWl3ZWFyQ29ubmVjdF9zZXRfb25vcGVuKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjZDEzNzZjOwogIGZ1bmNfMHgwYzNiM2E0OCgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// system_interconnect_InterConn_interface_MiwearConnect_set_onopen @ 0xc3b3aa0  (FUN_0c3a2658)
+
+undefined4 * system_interconnect_InterConn_interface_MiwearConnect_set_onopen(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd1376c;
+  func_0x0c3b3a48();
+  return param_1;
+}
+
+

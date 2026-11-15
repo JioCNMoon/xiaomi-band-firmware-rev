@@ -1,1 +1,21 @@
-Ly8gb25fc2lnbmFsIEAgMHhjMTg5NzE0ICAodGh1bWIpCgppbnQgb25fc2lnbmFsKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDE4KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaWYgKCooY29kZSAqKikocGFyYW1fMSArIDB4MWMpICE9IChjb2RlICopMHgwKSB7CiAgICAgICgqKihjb2RlICoqKShwYXJhbV8xICsgMHgxYykpKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNCkpOwogICAgfQogICAgaVZhcjEgPSBhcHBfd2F0Y2hmYWNlX2dldF9zdXBwb3J0X2RhdGFfY2IocGFyYW1fMSk7CiAgICBpZiAoKihjb2RlICoqKShwYXJhbV8xICsgMHgyMCkgIT0gKGNvZGUgKikweDApIHsKICAgICAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyAweDIwKSkoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI0KSk7CiAgICB9CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// on_signal @ 0xc189714  (thumb)
+
+int on_signal(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x18);
+  if (iVar1 != 0) {
+    if (*(code **)(param_1 + 0x1c) != (code *)0x0) {
+      (**(code **)(param_1 + 0x1c))(*(undefined4 *)(param_1 + 0x24));
+    }
+    iVar1 = app_watchface_get_support_data_cb(param_1);
+    if (*(code **)(param_1 + 0x20) != (code *)0x0) {
+      (**(code **)(param_1 + 0x20))(*(undefined4 *)(param_1 + 0x24));
+    }
+  }
+  return iVar1;
+}
+
+

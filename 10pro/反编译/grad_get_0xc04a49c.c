@@ -1,1 +1,22 @@
-Ly8gZ3JhZF9nZXQgQCAweGMwNGE0OWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdyYWRfZ2V0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjE7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gMHgyMDBmOGFiYzsKICBpZiAoY1JhbTIwMGY4YWJjICE9ICdcMCcpIHsKICAgIGlmIChwYXJhbV8xICE9IDApIHsKICAgICAgZnVuY18weDBjMDI2Y2QwKDB4MTIsMHgyMDBjMzRjNCwweDIwMGMzNGE5LHBhcmFtXzEscGFyYW1fNCk7CiAgICAgIGlWYXIxID0gMHgyMDBjMzRkYjsKICAgICAgZnVuY18weDBjMDRjZWQ0KDB4MjAwYzM0YTksMHhjZTApOwogICAgICBwYXJhbV8yID0gZXh0cmFvdXRfcjE7CiAgICB9CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDM3YykgPSBwYXJhbV8yOwogIH0KICByZXR1cm47Cn0KCgo=
+// grad_get @ 0xc04a49c  (FUN_0c3a2658)
+
+void grad_get(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 extraout_r1;
+  int iVar1;
+  
+  iVar1 = 0x200f8abc;
+  if (cRam200f8abc != '\0') {
+    if (param_1 != 0) {
+      func_0x0c026cd0(0x12,0x200c34c4,0x200c34a9,param_1,param_4);
+      iVar1 = 0x200c34db;
+      func_0x0c04ced4(0x200c34a9,0xce0);
+      param_2 = extraout_r1;
+    }
+    *(undefined4 *)(iVar1 + 0x37c) = param_2;
+  }
+  return;
+}
+
+

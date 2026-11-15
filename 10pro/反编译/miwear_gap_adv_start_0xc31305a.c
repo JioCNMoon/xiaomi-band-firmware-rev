@@ -1,1 +1,14 @@
-Ly8gbWl3ZWFyX2dhcF9hZHZfc3RhcnQgQCAweGMzMTMwNWEgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IG1pd2Vhcl9nYXBfYWR2X3N0YXJ0KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IGluX3N0YWNrXzAwMDAwMDAwOwogIHVuZGVmaW5lZDEgKnB1U3RhY2tfMTA7CiAgCiAgcHVTdGFja18xMCA9ICZzdGFjazB4MDAwMDAwMDQ7CiAgZnVuY18weDBjMGU1MzQ4KDB4MTkscGFyYW1fMSxpbl9zdGFja18wMDAwMDAwMCwwLCZwdVN0YWNrXzEwKTsKICByZXR1cm4gMDsKfQoKCg==
+// miwear_gap_adv_start @ 0xc31305a  (FUN_0c3a2658)
+
+undefined4 miwear_gap_adv_start(undefined4 param_1)
+
+{
+  undefined4 in_stack_00000000;
+  undefined1 *puStack_10;
+  
+  puStack_10 = &stack0x00000004;
+  func_0x0c0e5348(0x19,param_1,in_stack_00000000,0,&puStack_10);
+  return 0;
+}
+
+

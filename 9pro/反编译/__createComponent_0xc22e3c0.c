@@ -1,1 +1,13 @@
-Ly8gX19jcmVhdGVDb21wb25lbnQgQCAweGMyMmUzYzAgICh0aHVtYikKCnZvaWQgX19jcmVhdGVDb21wb25lbnQodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja19jID0gMHgyMDBhNDI2ODsKICAoKnBjUmFtMjAwYTFkZjApKDB4MjAwYTQyMmMsJnVTdGFja19jLDEpOwogIHJldHVybjsKfQoKCg==
+// __createComponent @ 0xc22e3c0  (thumb)
+
+void __createComponent(void)
+
+{
+  undefined4 uStack_c;
+  
+  uStack_c = 0x200a4268;
+  (*pcRam200a1df0)(0x200a422c,&uStack_c,1);
+  return;
+}
+
+

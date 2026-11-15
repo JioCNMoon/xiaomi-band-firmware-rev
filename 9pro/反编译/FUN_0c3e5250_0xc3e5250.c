@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjM2U1MjUwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNlNTI1MChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmICgocGFyYW1fMSA9PSAwKSB8fCAoKihpbnQgKikocGFyYW1fMSArIDQpID09IDApKSB7CiAgICB1VmFyMSA9IDB4MTY7CiAgfQogIGVsc2UgewogICAgKih1c2hvcnQgKikoKihpbnQgKikocGFyYW1fMSArIDQpICsgMTAwKSA9CiAgICAgICAgICh1c2hvcnQpKDAuMCA8ICooZmxvYXQgKikocGFyYW1fMiArIDQpKSAqIChzaG9ydCkoaW50KSooZmxvYXQgKikocGFyYW1fMiArIDQpOwogICAgZnVuY18weDBjMWJiMzhhKCk7CiAgICB1VmFyMSA9IDA7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc3e5250  (thumb)
+
+undefined4 FUN_0c3e5250(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if ((param_1 == 0) || (*(int *)(param_1 + 4) == 0)) {
+    uVar1 = 0x16;
+  }
+  else {
+    *(ushort *)(*(int *)(param_1 + 4) + 100) =
+         (ushort)(0.0 < *(float *)(param_2 + 4)) * (short)(int)*(float *)(param_2 + 4);
+    func_0x0c1bb38a();
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

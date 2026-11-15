@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMWNmYTVhICAodGh1bWIpCgppbnQgRlVOXzBjMWNmYTVhKHVzaG9ydCAqcGFyYW1fMSx1c2hvcnQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmICgodWludCkqcGFyYW1fMSA9PSAodWludCkqcGFyYW1fMikgewogICAgaVZhcjEgPSAodWludClwYXJhbV8xWzFdIC0gKHVpbnQpcGFyYW1fMlsxXTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9ICh1aW50KSpwYXJhbV8xIC0gKHVpbnQpKnBhcmFtXzI7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc1cfa5a  (thumb)
+
+int FUN_0c1cfa5a(ushort *param_1,ushort *param_2)
+
+{
+  int iVar1;
+  
+  if ((uint)*param_1 == (uint)*param_2) {
+    iVar1 = (uint)param_1[1] - (uint)param_2[1];
+  }
+  else {
+    iVar1 = (uint)*param_1 - (uint)*param_2;
+  }
+  return iVar1;
+}
+
+

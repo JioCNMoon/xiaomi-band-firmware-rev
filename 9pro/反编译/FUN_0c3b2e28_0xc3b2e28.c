@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjM2IyZTI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiMmUyOChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICBpbnQgaVN0YWNrXzJjOwogIGludCBpU3RhY2tfMjg7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgaW50ICpwaVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIGlmICgoKihieXRlICopKHBhcmFtXzMgKyA4KSAmIDB4N2YpID09IDcpIHsKICAgIHVTdGFja18yMCA9IDB4NDAwOwogICAgdVN0YWNrXzFjID0gMDsKICAgIGlWYXIxID0gZnVuY18weDBjMzdkZmMyKHBhcmFtXzIsJnVTdGFja18yMCk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICBpU3RhY2tfMjggPSBwYXJhbV8xWzFdOwogICAgICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKGlTdGFja18yOCArIDB4MjRjKSA8PCAweDFmKSA8IDApIHsKICAgICAgICBpU3RhY2tfMmMgPSAqKGludCAqKShpU3RhY2tfMjggKyAweDI1NCk7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgaVN0YWNrXzJjID0gaVN0YWNrXzI4ICsgMHgyNGQ7CiAgICAgIH0KICAgICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShpU3RhY2tfMjggKyA2MDApIDw8IDB4MWYpIDwgMCkgewogICAgICAgIGlTdGFja18yOCA9ICooaW50ICopKGlTdGFja18yOCArIDB4MjYwKTsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBpU3RhY2tfMjggPSBpU3RhY2tfMjggKyAweDI1OTsKICAgICAgfQogICAgICB1U3RhY2tfMjQgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDEwKSkocGFyYW1fMSk7CiAgICAgIHVTdGFja18xNCA9IDA7CiAgICAgIHVTdGFja18yMCA9IDB4NDAwOwogICAgICB1U3RhY2tfMWMgPSAwOwogICAgICBwaVN0YWNrXzE4ID0gJmlTdGFja18yYzsKICAgICAgKCoqKGNvZGUgKiopKGlWYXIxICsgMHgxOCkpKHBhcmFtXzFbMV0sJnVTdGFja18yMCk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3b2e28  (thumb)
+
+void FUN_0c3b2e28(int *param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  int iStack_2c;
+  int iStack_28;
+  undefined1 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  int *piStack_18;
+  undefined4 uStack_14;
+  
+  if ((*(byte *)(param_3 + 8) & 0x7f) == 7) {
+    uStack_20 = 0x400;
+    uStack_1c = 0;
+    iVar1 = func_0x0c37dfc2(param_2,&uStack_20);
+    if (iVar1 != 0) {
+      iStack_28 = param_1[1];
+      if ((int)((uint)*(byte *)(iStack_28 + 0x24c) << 0x1f) < 0) {
+        iStack_2c = *(int *)(iStack_28 + 0x254);
+      }
+      else {
+        iStack_2c = iStack_28 + 0x24d;
+      }
+      if ((int)((uint)*(byte *)(iStack_28 + 600) << 0x1f) < 0) {
+        iStack_28 = *(int *)(iStack_28 + 0x260);
+      }
+      else {
+        iStack_28 = iStack_28 + 0x259;
+      }
+      uStack_24 = (**(code **)(*param_1 + 0x10))(param_1);
+      uStack_14 = 0;
+      uStack_20 = 0x400;
+      uStack_1c = 0;
+      piStack_18 = &iStack_2c;
+      (**(code **)(iVar1 + 0x18))(param_1[1],&uStack_20);
+    }
+  }
+  return;
+}
+
+

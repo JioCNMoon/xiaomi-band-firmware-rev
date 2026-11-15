@@ -1,1 +1,9 @@
-Ly8gbWF0Y2hBbGwgQCAweGMwNzQ1ZWMgICh0aHVtYikKCnZvaWQgbWF0Y2hBbGwodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// matchAll @ 0xc0745ec  (thumb)
+
+void matchAll(void)
+
+{
+  return;
+}
+
+

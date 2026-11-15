@@ -1,1 +1,51 @@
-Ly8gZGVhbF9qc29uX3dyaXRlX3dhdGNoZmFjZV9jb25maWcgQCAweGMzOGRkOTQgICh0aHVtYikKCnZvaWQgZGVhbF9qc29uX3dyaXRlX3dhdGNoZmFjZV9jb25maWcodm9pZCkKCnsKICB1bmRlZmluZWQ0ICoqKioqcHBwcHB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCAqKioqKnBwcHBwdVZhcjM7CiAgdW5kZWZpbmVkNCAqKioqKnBwcHBwdVZhcjQ7CiAgdW5kZWZpbmVkNCAqKioqKnBwcHBwdVZhcjU7CiAgdW5kZWZpbmVkNCAqKioqcHBwcHVTdGFja18xYzsKICB1bmRlZmluZWQ0ICoqKipwcHBwdVN0YWNrXzE4OwogIGludCBpU3RhY2tfMTQ7CiAgCiAgaVZhcjIgPSBpUmFtMjAwZDVkZjA7CiAgcHBwcHB1VmFyNSA9IHBwcHBwdVJhbTIwMGQ1ZGVjOwogIHBwcHBwdVZhcjEgPSBwcHBwcHVSYW0yMDBkNWRlODsKICBpU3RhY2tfMTQgPSBpUmFtMjAwZDVkZjA7CiAgaVJhbTIwMGQ1ZGYwID0gMDsKICBwcHBwdVN0YWNrXzFjID0gcHBwcHB1UmFtMjAwZDVkZTg7CiAgcHBwcHVTdGFja18xOCA9IHBwcHBwdVJhbTIwMGQ1ZGVjOwogIHBwcHBwdVZhcjMgPSAmcHBwcHVTdGFja18xYzsKICBwcHBwcHVWYXI0ID0gJnBwcHB1U3RhY2tfMWM7CiAgaWYgKGlWYXIyICE9IDApIHsKICAgIHBwcHBwdVJhbTIwMGQ1ZGU4ID0gJnBwcHB1U3RhY2tfMWM7CiAgICAqcHBwcHB1UmFtMjAwZDVkZWMgPSAmcHBwcHVTdGFja18xYzsKICAgIHBwcHBwdVJhbTIwMGQ1ZGVjID0gcHBwcHB1VmFyMzsKICAgIHBwcHBwdVZhcjFbMV0gPSAmcHBwcHVTdGFja18xYzsKICAgIHBwcHBwdVZhcjMgPSAodW5kZWZpbmVkNCAqKioqKilwcHBwdVN0YWNrXzFjOwogICAgcHBwcHB1VmFyNCA9ICh1bmRlZmluZWQ0ICoqKioqKXBwcHB1U3RhY2tfMTg7CiAgICBpZiAoaVJhbTIwMGQ1ZGYwICE9IDApIHsKICAgICAgKnBwcHBwdVJhbTIwMGQ1ZGVjID0gKHVuZGVmaW5lZDQgKioqKikweDIwMGQ1ZGU4OwogICAgICBwcHBwcHVSYW0yMDBkNWRlOFsxXSA9ICh1bmRlZmluZWQ0ICoqKiopMHgyMDBkNWRlODsKICAgICAgZ290byBMQUJfMGMzOGRkYmU7CiAgICB9CiAgfQogIHBwcHB1U3RhY2tfMTggPSBwcHBwcHVWYXI0OwogIHBwcHB1U3RhY2tfMWMgPSBwcHBwcHVWYXIzOwogIHBwcHBwdVJhbTIwMGQ1ZGU4ID0gKHVuZGVmaW5lZDQgKioqKiopMHgyMDBkNWRlODsKICBwcHBwcHVSYW0yMDBkNWRlYyA9ICh1bmRlZmluZWQ0ICoqKioqKTB4MjAwZDVkZTg7CiAgcHBwcHB1VmFyNSA9ICh1bmRlZmluZWQ0ICoqKioqKXBwcHB1U3RhY2tfMTg7CkxBQl8wYzM4ZGRiZToKICBmb3IgKDsgcHBwcHB1VmFyNSAhPSAmcHBwcHVTdGFja18xYzsgcHBwcHB1VmFyNSA9ICh1bmRlZmluZWQ0ICoqKioqKXBwcHBwdVZhcjVbMV0pIHsKICAgICgqKGNvZGUgKikoKnBwcHBwdVZhcjVbMl0pWzB4M2ZdKSgpOwogIH0KICBmdW5jXzB4MGMxOWZhODgoMHgyMDBkNWRlOCk7CiAgZnVuY18weDBjMTlmYTg4KHBwcHBwdVZhcjUpOwogIHJldHVybjsKfQoKCg==
+// deal_json_write_watchface_config @ 0xc38dd94  (thumb)
+
+void deal_json_write_watchface_config(void)
+
+{
+  undefined4 *****pppppuVar1;
+  int iVar2;
+  undefined4 *****pppppuVar3;
+  undefined4 *****pppppuVar4;
+  undefined4 *****pppppuVar5;
+  undefined4 ****ppppuStack_1c;
+  undefined4 ****ppppuStack_18;
+  int iStack_14;
+  
+  iVar2 = iRam200d5df0;
+  pppppuVar5 = pppppuRam200d5dec;
+  pppppuVar1 = pppppuRam200d5de8;
+  iStack_14 = iRam200d5df0;
+  iRam200d5df0 = 0;
+  ppppuStack_1c = pppppuRam200d5de8;
+  ppppuStack_18 = pppppuRam200d5dec;
+  pppppuVar3 = &ppppuStack_1c;
+  pppppuVar4 = &ppppuStack_1c;
+  if (iVar2 != 0) {
+    pppppuRam200d5de8 = &ppppuStack_1c;
+    *pppppuRam200d5dec = &ppppuStack_1c;
+    pppppuRam200d5dec = pppppuVar3;
+    pppppuVar1[1] = &ppppuStack_1c;
+    pppppuVar3 = (undefined4 *****)ppppuStack_1c;
+    pppppuVar4 = (undefined4 *****)ppppuStack_18;
+    if (iRam200d5df0 != 0) {
+      *pppppuRam200d5dec = (undefined4 ****)0x200d5de8;
+      pppppuRam200d5de8[1] = (undefined4 ****)0x200d5de8;
+      goto LAB_0c38ddbe;
+    }
+  }
+  ppppuStack_18 = pppppuVar4;
+  ppppuStack_1c = pppppuVar3;
+  pppppuRam200d5de8 = (undefined4 *****)0x200d5de8;
+  pppppuRam200d5dec = (undefined4 *****)0x200d5de8;
+  pppppuVar5 = (undefined4 *****)ppppuStack_18;
+LAB_0c38ddbe:
+  for (; pppppuVar5 != &ppppuStack_1c; pppppuVar5 = (undefined4 *****)pppppuVar5[1]) {
+    (*(code *)(*pppppuVar5[2])[0x3f])();
+  }
+  func_0x0c19fa88(0x200d5de8);
+  func_0x0c19fa88(pppppuVar5);
+  return;
+}
+
+

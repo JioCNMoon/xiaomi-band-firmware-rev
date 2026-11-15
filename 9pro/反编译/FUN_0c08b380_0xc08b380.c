@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDhiMzgwICAodGh1bWIpCgp2b2lkIEZVTl8wYzA4YjM4MChieXRlICpwYXJhbV8xLHNob3J0ICpwYXJhbV8yKQoKewogICpwYXJhbV8yID0gKHVzaG9ydClwYXJhbV8xWzFdICsgKHVzaG9ydCkqcGFyYW1fMSAqIDB4MTAwOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc08b380  (thumb)
+
+void FUN_0c08b380(byte *param_1,short *param_2)
+
+{
+  *param_2 = (ushort)param_1[1] + (ushort)*param_1 * 0x100;
+  return;
+}
+
+

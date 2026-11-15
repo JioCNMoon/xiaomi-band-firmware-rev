@@ -1,1 +1,11 @@
-Ly8gc2Nhbkluc3RhbGxlZEFwcCBAIDB4YzU3Mjg5NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2Nhbkluc3RhbGxlZEFwcCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdVJhbTIwMTFkMjExID0gKHVuZGVmaW5lZDEpcGFyYW1fMTsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmRiZjU0LDB4MmNiZGFjNzQsMHgyY2QzODE4NCxwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// scanInstalledApp @ 0xc572894  (FUN_0c3a2658)
+
+void scanInstalledApp(undefined4 param_1)
+
+{
+  uRam2011d211 = (undefined1)param_1;
+  func_0x0c130d20(6,0x2cbdbf54,0x2cbdac74,0x2cd38184,param_1);
+  return;
+}
+
+

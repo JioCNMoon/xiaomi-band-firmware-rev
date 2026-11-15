@@ -1,1 +1,15 @@
-Ly8gZ2V0X3ZpYnJhdG9yX2VmZmVjdF9zZWdtZW50cyBAIDB4YzFlNDA2YSAgKHRodW1iKQoKdm9pZCBnZXRfdmlicmF0b3JfZWZmZWN0X3NlZ21lbnRzKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgdW5hZmZfcjc7CiAgCiAgZnVuY18weDBjMDY2OWI0KHBhcmFtXzEsKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgNCkpOwogIGdldF9kb3dua2V5X2FwcGlkKCk7CiAgZGFfREsoKTsKICB3ZHRfY2IoKTsKICByZXR1cm47Cn0KCgo=
+// get_vibrator_effect_segments @ 0xc1e406a  (thumb)
+
+void get_vibrator_effect_segments(undefined4 param_1)
+
+{
+  int unaff_r7;
+  
+  func_0x0c0669b4(param_1,*(undefined4 *)(unaff_r7 + 4));
+  get_downkey_appid();
+  da_DK();
+  wdt_cb();
+  return;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gd3Jpc3RfZW5hYmxlIEAgMHhjMGU4ZDU0ICAodGh1bWIpCgp2b2lkIHdyaXN0X2VuYWJsZSh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzA3MTEwYygxLDB4NTgscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIGlmIChwdVZhcjEgIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICpwdVZhcjEgPSAweDY3NDUyMzAxOwogICAgcHVWYXIxWzFdID0gMHhlZmNkYWI4OTsKICAgIHB1VmFyMVsyXSA9IDB4OThiYWRjZmU7CiAgICBwdVZhcjFbM10gPSAweDEwMzI1NDc2OwogICAgcHVWYXIxWzRdID0gMDsKICAgIHB1VmFyMVs1XSA9IDA7CiAgfQogICpwYXJhbV8xID0gcHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// wrist_enable @ 0xc0e8d54  (thumb)
+
+void wrist_enable(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c07110c(1,0x58,param_3,param_4,param_4);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = 0x67452301;
+    puVar1[1] = 0xefcdab89;
+    puVar1[2] = 0x98badcfe;
+    puVar1[3] = 0x10325476;
+    puVar1[4] = 0;
+    puVar1[5] = 0;
+  }
+  *param_1 = puVar1;
+  return;
+}
+
+

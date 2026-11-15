@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjM2VjOTQwICAodGh1bWIpCgpib29sIEZVTl8wYzNlYzk0MChmbG9hdCAqcGFyYW1fMSxmbG9hdCBwYXJhbV8yLGZsb2F0IHBhcmFtXzMsc2hvcnQgcGFyYW1fNCxmbG9hdCBwYXJhbV81LAogICAgICAgICAgICAgICAgIGZsb2F0IHBhcmFtXzYpCgp7CiAgYm9vbCBiVmFyMTsKICAKICBpZiAoKE5BTigqcGFyYW1fMSkpICYmIChOQU4ocGFyYW1fMikpKSB7CiAgICBiVmFyMSA9ICooc2hvcnQgKikocGFyYW1fMSArIDIpID09IHBhcmFtXzQ7CiAgfQogIGVsc2UgaWYgKCooc2hvcnQgKikocGFyYW1fMSArIDIpID09IHBhcmFtXzQpIHsKICAgIGJWYXIxID0gKnBhcmFtXzEgPT0gcGFyYW1fMjsKICB9CiAgZWxzZSB7CiAgICBiVmFyMSA9IGZhbHNlOwogIH0KICBpZiAoKCghTkFOKHBhcmFtXzFbMV0pKSB8fCAoIU5BTihwYXJhbV8zKSkpICYmIChiVmFyMSAhPSBmYWxzZSkpIHsKICAgIGlmIChwYXJhbV8xWzFdID09IHBhcmFtXzMpIHsKICAgICAgYlZhcjEgPSB0cnVlOwogICAgfQogICAgZWxzZSB7CiAgICAgIGJWYXIxID0gZmFsc2U7CiAgICB9CiAgfQogIGlmICgoKCFOQU4ocGFyYW1fMVszXSkpIHx8ICghTkFOKHBhcmFtXzUpKSkgJiYgKGJWYXIxICE9IGZhbHNlKSkgewogICAgaWYgKHBhcmFtXzUgPT0gcGFyYW1fMVszXSkgewogICAgICBiVmFyMSA9IHRydWU7CiAgICB9CiAgICBlbHNlIHsKICAgICAgYlZhcjEgPSBmYWxzZTsKICAgIH0KICB9CiAgaWYgKCgoIU5BTihwYXJhbV8xWzRdKSkgfHwgKCFOQU4ocGFyYW1fNikpKSAmJiAoYlZhcjEgIT0gZmFsc2UpKSB7CiAgICBpZiAocGFyYW1fMVs0XSA9PSBwYXJhbV82KSB7CiAgICAgIGJWYXIxID0gdHJ1ZTsKICAgIH0KICAgIGVsc2UgewogICAgICBiVmFyMSA9IGZhbHNlOwogICAgfQogIH0KICByZXR1cm4gYlZhcjE7Cn0KCgo=
+//  @ 0xc3ec940  (thumb)
+
+bool FUN_0c3ec940(float *param_1,float param_2,float param_3,short param_4,float param_5,
+                 float param_6)
+
+{
+  bool bVar1;
+  
+  if ((NAN(*param_1)) && (NAN(param_2))) {
+    bVar1 = *(short *)(param_1 + 2) == param_4;
+  }
+  else if (*(short *)(param_1 + 2) == param_4) {
+    bVar1 = *param_1 == param_2;
+  }
+  else {
+    bVar1 = false;
+  }
+  if (((!NAN(param_1[1])) || (!NAN(param_3))) && (bVar1 != false)) {
+    if (param_1[1] == param_3) {
+      bVar1 = true;
+    }
+    else {
+      bVar1 = false;
+    }
+  }
+  if (((!NAN(param_1[3])) || (!NAN(param_5))) && (bVar1 != false)) {
+    if (param_5 == param_1[3]) {
+      bVar1 = true;
+    }
+    else {
+      bVar1 = false;
+    }
+  }
+  if (((!NAN(param_1[4])) || (!NAN(param_6))) && (bVar1 != false)) {
+    if (param_1[4] == param_6) {
+      bVar1 = true;
+    }
+    else {
+      bVar1 = false;
+    }
+  }
+  return bVar1;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gc2V0X2JhdHRlcnlfdmJ1c19zdGF0ZSBAIDB4YzdhMjM3OCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKc2V0X2JhdHRlcnlfdmJ1c19zdGF0ZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICByZXR1cm4gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KTsKICB9CiAgZnVuY18weDBjN2ExOTc4KDMsMHgyY2M4ODdlMCwweDJjYzg4N2M0LDB4MTU3LHBhcmFtXzQpOwogIHJldHVybiAwOwp9CgoK
+// set_battery_vbus_state @ 0xc7a2378  (FUN_0c3a2658)
+
+undefined4
+set_battery_vbus_state(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_1 != 0) {
+    return *(undefined4 *)(param_1 + 8);
+  }
+  func_0x0c7a1978(3,0x2cc887e0,0x2cc887c4,0x157,param_4);
+  return 0;
+}
+
+

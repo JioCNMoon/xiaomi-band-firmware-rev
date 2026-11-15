@@ -1,1 +1,17 @@
-Ly8gc3dpdGNoX2V2ZW50IEAgMHhjMTUyMzQ2ICAodGh1bWIpCgp1bmRlZmluZWQ0IHN3aXRjaF9ldmVudChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBpZiAoKHBhcmFtXzIgPT0gLTEpICYmICgqKHVzaG9ydCAqKShwYXJhbV8xICsgNikgPT0gcGFyYW1fMykpIHsKICAgIHVWYXIxID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI4KTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDA7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// switch_event @ 0xc152346  (thumb)
+
+undefined4 switch_event(int param_1,int param_2,uint param_3)
+
+{
+  undefined4 uVar1;
+  
+  if ((param_2 == -1) && (*(ushort *)(param_1 + 6) == param_3)) {
+    uVar1 = *(undefined4 *)(param_1 + 0x28);
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

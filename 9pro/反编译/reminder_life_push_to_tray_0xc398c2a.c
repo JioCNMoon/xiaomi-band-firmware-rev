@@ -1,1 +1,14 @@
-Ly8gcmVtaW5kZXJfbGlmZV9wdXNoX3RvX3RyYXkgQCAweGMzOThjMmEgICh0aHVtYikKCnZvaWQgcmVtaW5kZXJfbGlmZV9wdXNoX3RvX3RyYXkoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMwNjViMTYocGFyYW1fMik7CiAgdVZhcjEgPSBmdW5jXzB4MGMzOGU1ZDAocGFyYW1fMSx1VmFyMSk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI1MCkgPSB1VmFyMTsKICByZXR1cm47Cn0KCgo=
+// reminder_life_push_to_tray @ 0xc398c2a  (thumb)
+
+void reminder_life_push_to_tray(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c065b16(param_2);
+  uVar1 = func_0x0c38e5d0(param_1,uVar1);
+  *(undefined4 *)(param_1 + 0x250) = uVar1;
+  return;
+}
+
+

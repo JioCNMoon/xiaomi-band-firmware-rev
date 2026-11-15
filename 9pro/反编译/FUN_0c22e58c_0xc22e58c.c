@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMjJlNThjICAodGh1bWIpCgppbnQgRlVOXzBjMjJlNThjKHZvaWQpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMzZGI2ZTQodVJhbTIwMGNiNmI4LHVSYW0yMDBjYjZiYyk7CiAgaWYgKHVWYXIxIDwgMHhiKSB7CiAgICBpVmFyMiA9IChpbnQpKHNob3J0KSgoc2hvcnQpdVZhcjEgKyAxKTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMiA9IDB4YjsKICB9CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+//  @ 0xc22e58c  (thumb)
+
+int FUN_0c22e58c(void)
+
+{
+  uint uVar1;
+  int iVar2;
+  
+  uVar1 = func_0x0c3db6e4(uRam200cb6b8,uRam200cb6bc);
+  if (uVar1 < 0xb) {
+    iVar2 = (int)(short)((short)uVar1 + 1);
+  }
+  else {
+    iVar2 = 0xb;
+  }
+  return iVar2;
+}
+
+

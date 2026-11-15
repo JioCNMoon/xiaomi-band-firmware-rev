@@ -1,1 +1,39 @@
-Ly8gYWxnb19zcG9ydF9jb3VudGVyIEAgMHhjNWVkZTU4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBhbGdvX3Nwb3J0X2NvdW50ZXIoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNzQ7CiAgdW5kZWZpbmVkOCB1U3RhY2tfNzA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNjg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNjA7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzU4IFsyOF07CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzNjIFs0NF07CiAgCiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmFmN2MpOwogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gZnVuY18weDBjMTJhYjkwKHBhcmFtXzEsMHgyY2I5OTFmMCwmdVN0YWNrXzc0KTsKICAgIGlmIChpVmFyMSA9PSAxKSB7CiAgICAgIHVTdGFja182OCA9IHVTdGFja183NDsKICAgICAgdVN0YWNrXzY0ID0gMDsKICAgICAgdVN0YWNrXzYwID0gMDsKICAgICAgZnVuY18weDBjMTQxZTU0KDAsJnVTdGFja182OCk7CiAgICAgIHVTdGFja183MCA9IGZ1bmNfMHgwYzEzMTY2NCgwKTsKICAgICAgZnVuY18weDBjMTM0OWFjKCZ1U3RhY2tfNzAsYXVTdGFja18zYyk7CiAgICAgIHVWYXIyID0gZnVuY18weDBjMTMxNmY0KGF1U3RhY2tfM2MsYXVTdGFja181OCk7CiAgICAgIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZhZmI4LHVTdGFja183NCx1VmFyMik7CiAgICAgIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZhZmQwKTsKICAgICAgcmV0dXJuIDE7CiAgICB9CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYmZhZjkwLDB4MmNiZmMxY2MscGFyYW1fMSk7CiAgfQogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZhZmU0KTsKICByZXR1cm4gMDsKfQoKCg==
+// algo_sport_counter @ 0xc5ede58  (FUN_0c3a2658)
+
+undefined4 algo_sport_counter(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uStack_74;
+  undefined8 uStack_70;
+  undefined4 uStack_68;
+  undefined4 uStack_64;
+  undefined4 uStack_60;
+  undefined1 auStack_58 [28];
+  undefined1 auStack_3c [44];
+  
+  if (param_1 == 0) {
+    func_0x0c5ed29c(0x2cbfaf7c);
+  }
+  else {
+    iVar1 = func_0x0c12ab90(param_1,0x2cb991f0,&uStack_74);
+    if (iVar1 == 1) {
+      uStack_68 = uStack_74;
+      uStack_64 = 0;
+      uStack_60 = 0;
+      func_0x0c141e54(0,&uStack_68);
+      uStack_70 = func_0x0c131664(0);
+      func_0x0c1349ac(&uStack_70,auStack_3c);
+      uVar2 = func_0x0c1316f4(auStack_3c,auStack_58);
+      func_0x0c5ed29c(0x2cbfafb8,uStack_74,uVar2);
+      func_0x0c5ed29c(0x2cbfafd0);
+      return 1;
+    }
+    func_0x0c130d20(3,0x2cbfaf90,0x2cbfc1cc,param_1);
+  }
+  func_0x0c5ed29c(0x2cbfafe4);
+  return 0;
+}
+
+

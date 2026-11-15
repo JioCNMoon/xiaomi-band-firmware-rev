@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjM2JlNTFhICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiZTUxYShpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50ICpwaVZhcjM7CiAgdW5kZWZpbmVkNCAqcHVWYXI0OwogIAogIHVWYXIyID0gKihieXRlICopKHBhcmFtXzEgKyAweDg4KSAmIDc7CiAgaWYgKHVWYXIyICE9IHBhcmFtXzIpIHsKICAgIGlmICh1VmFyMiAtIDMgPCAzKSB7CiAgICAgIGZvciAocHVWYXI0ID0gKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgMHgyYyk7IHB1VmFyNCAhPSAodW5kZWZpbmVkNCAqKTB4MDsKICAgICAgICAgIHB1VmFyNCA9ICoodW5kZWZpbmVkNCAqKikoKGludClwdVZhcjQgKyAqKGludCAqKShwYXJhbV8xICsgMHgyNCkpKSB7CiAgICAgICAgZnVuY18weDBjMWQ4NDk4KCpwdVZhcjQpOwogICAgICAgICpwdVZhcjQgPSAwOwogICAgICB9CiAgICB9CiAgICBpZiAoKGludCkoKDB4MjhVID4+IChwYXJhbV8yICYgMHhmZikpIDw8IDB4MWYpIDwgMCkgewogICAgICBmb3IgKHBpVmFyMyA9ICooaW50ICoqKShwYXJhbV8xICsgMHgyYyk7IHBpVmFyMyAhPSAoaW50ICopMHgwOwogICAgICAgICAgcGlWYXIzID0gKihpbnQgKiopKChpbnQpcGlWYXIzICsgKihpbnQgKikocGFyYW1fMSArIDB4MjQpKSkgewogICAgICAgIGlWYXIxID0gZnVuY18weDBjMWQ3OGU4KCh1aW50KSoodXNob3J0ICopKHBhcmFtXzEgKyAweDgyKSA8PCAyKTsKICAgICAgICAqcGlWYXIzID0gaVZhcjE7CiAgICAgICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICAgICooYnl0ZSAqKShwYXJhbV8xICsgMHg4OCkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4ODgpICYgMHhmOCB8IChieXRlKXBhcmFtXzIgJiA3OwogICAgRlVOXzBjM2JlNTAwKHBhcmFtXzEpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3be51a  (thumb)
+
+void FUN_0c3be51a(int param_1,uint param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  int *piVar3;
+  undefined4 *puVar4;
+  
+  uVar2 = *(byte *)(param_1 + 0x88) & 7;
+  if (uVar2 != param_2) {
+    if (uVar2 - 3 < 3) {
+      for (puVar4 = *(undefined4 **)(param_1 + 0x2c); puVar4 != (undefined4 *)0x0;
+          puVar4 = *(undefined4 **)((int)puVar4 + *(int *)(param_1 + 0x24))) {
+        func_0x0c1d8498(*puVar4);
+        *puVar4 = 0;
+      }
+    }
+    if ((int)((0x28U >> (param_2 & 0xff)) << 0x1f) < 0) {
+      for (piVar3 = *(int **)(param_1 + 0x2c); piVar3 != (int *)0x0;
+          piVar3 = *(int **)((int)piVar3 + *(int *)(param_1 + 0x24))) {
+        iVar1 = func_0x0c1d78e8((uint)*(ushort *)(param_1 + 0x82) << 2);
+        *piVar3 = iVar1;
+        if (iVar1 == 0) {
+          return;
+        }
+      }
+    }
+    *(byte *)(param_1 + 0x88) = *(byte *)(param_1 + 0x88) & 0xf8 | (byte)param_2 & 7;
+    FUN_0c3be500(param_1);
+  }
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMTg5YWYyICAodGh1bWIpCgp2b2lkIEZVTl8wYzE4OWFmMihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDEgcGFyYW1fNCkKCnsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NTMpID0gcGFyYW1fNDsKICBlZGl0X2ltYWdlX21hc3NfZGF0YSgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc189af2  (thumb)
+
+void FUN_0c189af2(int param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  *(undefined1 *)(param_1 + 0x53) = param_4;
+  edit_image_mass_data();
+  return;
+}
+
+

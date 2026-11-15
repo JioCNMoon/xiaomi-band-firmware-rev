@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjM2JlY2E2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiZWNhNihpbnQgcGFyYW1fMSkKCnsKICBpZiAoKChwYXJhbV8xICE9IDApICYmICgqKGludCAqKShwYXJhbV8xICsgMHgxOCkgIT0gMCkpICYmICgqKGludCAqKShwYXJhbV8xICsgNCkgIT0gMCkpIHsKICAgIGx2X2NoZWNrYm94KHBhcmFtXzEsMCk7CiAgICAoKiooY29kZSAqKikocGFyYW1fMSArIDQpKSgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTgpLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCkpOwogICAgKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweDE4KSArIDB4MjQpID0gMDsKICAgIEZVTl8wYzNiY2I2OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTgpKTsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxOCkgPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3beca6  (thumb)
+
+void FUN_0c3beca6(int param_1)
+
+{
+  if (((param_1 != 0) && (*(int *)(param_1 + 0x18) != 0)) && (*(int *)(param_1 + 4) != 0)) {
+    lv_checkbox(param_1,0);
+    (**(code **)(param_1 + 4))(*(undefined4 *)(param_1 + 0x18),*(undefined4 *)(param_1 + 0x14));
+    *(undefined4 *)(*(int *)(param_1 + 0x18) + 0x24) = 0;
+    FUN_0c3bcb68(*(undefined4 *)(param_1 + 0x18));
+    *(undefined4 *)(param_1 + 0x18) = 0;
+  }
+  return;
+}
+
+

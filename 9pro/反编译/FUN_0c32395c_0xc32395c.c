@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMzIzOTVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyMzk1YyhpbnQgcGFyYW1fMSxzaG9ydCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICB1c2hvcnQgdVZhcjI7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMTg7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMTY7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMTU7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMTQ7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMTI7CiAgCiAgdVZhcjIgPSBwYXJhbV8yIC0gMVUgJiAweGZmOwogIGlmICgoKHBhcmFtXzEgPT0gMCkgfHwgKGlWYXIxID0gZnVuY18weDBjMzJjZTI0KHBhcmFtXzMpLCBpVmFyMSA9PSAwKSkgfHwKICAgICAoLTEgPCAqKGludCAqKShpVmFyMSArIDgpIDw8IDB4MWQpKSB7CiAgICBpZiAodVZhcjIgIT0gMCkgewogICAgICB1VmFyMiA9IDE7CiAgICB9CiAgICBmdW5jXzB4MGM0MjY4NjgocGFyYW1fMyx1VmFyMik7CiAgICBmdW5jXzB4MGMwNzA3OTAocGFyYW1fMyk7CiAgfQogIGVsc2UgewogICAgdVN0YWNrXzE4ID0gKih1bmRlZmluZWQyICopKGlWYXIxICsgMHhjKTsKICAgIHVTdGFja18xNiA9IDA7CiAgICB1U3RhY2tfMTIgPSAwOwogICAgdVN0YWNrXzE0ID0gKHVuZGVmaW5lZDEpKDEgPDwgKHNieXRlKSoodXNob3J0ICopKHBhcmFtXzMgKyA2KSk7CiAgICB1U3RhY2tfMTUgPSAodW5kZWZpbmVkMSkoMSA8PCAodWludCkoKih1c2hvcnQgKikocGFyYW1fMyArIDYpID4+IDgpKTsKICAgICoodXNob3J0ICopKHBhcmFtXzMgKyA2KSA9IHVWYXIyOwogICAgRlVOXzBjMzIzNWI0KHBhcmFtXzMsMHhhNmE5MjAzMiwmdVN0YWNrXzE4LDgsJlVOS18wYzNhMWQ4MSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc32395c  (thumb)
+
+void FUN_0c32395c(int param_1,short param_2,int param_3)
+
+{
+  int iVar1;
+  ushort uVar2;
+  undefined2 uStack_18;
+  undefined1 uStack_16;
+  undefined1 uStack_15;
+  undefined1 uStack_14;
+  undefined2 uStack_12;
+  
+  uVar2 = param_2 - 1U & 0xff;
+  if (((param_1 == 0) || (iVar1 = func_0x0c32ce24(param_3), iVar1 == 0)) ||
+     (-1 < *(int *)(iVar1 + 8) << 0x1d)) {
+    if (uVar2 != 0) {
+      uVar2 = 1;
+    }
+    func_0x0c426868(param_3,uVar2);
+    func_0x0c070790(param_3);
+  }
+  else {
+    uStack_18 = *(undefined2 *)(iVar1 + 0xc);
+    uStack_16 = 0;
+    uStack_12 = 0;
+    uStack_14 = (undefined1)(1 << (sbyte)*(ushort *)(param_3 + 6));
+    uStack_15 = (undefined1)(1 << (uint)(*(ushort *)(param_3 + 6) >> 8));
+    *(ushort *)(param_3 + 6) = uVar2;
+    FUN_0c3235b4(param_3,0xa6a92032,&uStack_18,8,&UNK_0c3a1d81);
+  }
+  return;
+}
+
+

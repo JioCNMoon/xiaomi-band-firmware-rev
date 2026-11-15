@@ -1,1 +1,14 @@
-Ly8gQnJlYW1IYW5kbGVyX1Byb3RvY29sUGFyc2UgQCAweGMwMGFlMzggICh0aHVtYikKCmJvb2wgQnJlYW1IYW5kbGVyX1Byb3RvY29sUGFyc2UodWludCBwYXJhbV8xKQoKewogIGlmICgweDFmID49IHBhcmFtXzEpIHsKICAgIGZ1bmNfMHgwYzAwYjE0YygpOwogICAgdVJhbTIwMDgyYmVjID0gMSA8PCAocGFyYW1fMSAmIDB4ZmYpIHwgdVJhbTIwMDgyYmVjOwogICAgZnVuY18weDBjMDBiMTVhKCk7CiAgfQogIHJldHVybiAweDFmIDwgcGFyYW1fMTsKfQoKCg==
+// BreamHandler_ProtocolParse @ 0xc00ae38  (thumb)
+
+bool BreamHandler_ProtocolParse(uint param_1)
+
+{
+  if (0x1f >= param_1) {
+    func_0x0c00b14c();
+    uRam20082bec = 1 << (param_1 & 0xff) | uRam20082bec;
+    func_0x0c00b15a();
+  }
+  return 0x1f < param_1;
+}
+
+

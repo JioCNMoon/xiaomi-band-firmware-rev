@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGMwOWJjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRjMDliYyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdGh1bmtfRlVOXzBjNGMwOGI0KHBhcmFtXzEscGFyYW1fMiwwLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc4c09bc  (thumb)
+
+undefined4 FUN_0c4c09bc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  thunk_FUN_0c4c08b4(param_1,param_2,0,param_4,param_4);
+  return 0;
+}
+
+

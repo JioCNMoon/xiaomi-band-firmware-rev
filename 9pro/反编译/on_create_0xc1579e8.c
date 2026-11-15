@@ -1,1 +1,13 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTU3OWU4ICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZSh2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fcjM7CiAgaW50IHVuYWZmX3I1OwogIAogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDB4MTApID0gaW5fcjM7CiAgcmV0dXJuOwp9CgoK
+// on_create @ 0xc1579e8  (thumb)
+
+void on_create(void)
+
+{
+  undefined4 in_r3;
+  int unaff_r5;
+  
+  *(undefined4 *)(unaff_r5 + 0x10) = in_r3;
+  return;
+}
+
+

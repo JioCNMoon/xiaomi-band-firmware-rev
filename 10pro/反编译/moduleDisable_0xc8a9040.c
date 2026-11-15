@@ -1,1 +1,11 @@
-Ly8gbW9kdWxlRGlzYWJsZSBAIDB4YzhhOTA0MCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKbW9kdWxlRGlzYWJsZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// moduleDisable @ 0xc8a9040  (FUN_0c3a2658)
+
+undefined4
+moduleDisable(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,8,param_3,param_4,param_4);
+  return param_1;
+}
+
+

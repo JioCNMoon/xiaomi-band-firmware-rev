@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjNDUyMDBjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ1MjAwYyhieXRlICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQxICpwYXJhbV8zKQoKewogIHVpbnQgdVZhcjE7CiAgYnl0ZSAqcGJWYXIyOwogIHVuZGVmaW5lZDEgKnB1VmFyMzsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzQzNDg4OCgpOwogIGlmICgweGZlIDwgdVZhcjEpIHsKICAgIHVWYXIxID0gMHhmZjsKICB9CiAgcGJWYXIyID0gcGFyYW1fMSArIHVWYXIxOwogIHB1VmFyMyA9IHBhcmFtXzM7CiAgZm9yICg7IHBiVmFyMiAhPSBwYXJhbV8xOyBwYXJhbV8xID0gcGFyYW1fMSArIDEpIHsKICAgICpwdVZhcjMgPSAqKHVuZGVmaW5lZDEgKikoKnBhcmFtXzEgKyAweDJjNjU2N2U5KTsKICAgIHB1VmFyMyA9IHB1VmFyMyArIDE7CiAgfQogIGZ1bmNfMHgwYzEzNjY1YyhwYXJhbV8zICsgdVZhcjEsNywweDJjNzVjOTI4LHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc45200c  (thumb)
+
+void FUN_0c45200c(byte *param_1,undefined4 param_2,undefined1 *param_3)
+
+{
+  uint uVar1;
+  byte *pbVar2;
+  undefined1 *puVar3;
+  
+  uVar1 = func_0x0c434888();
+  if (0xfe < uVar1) {
+    uVar1 = 0xff;
+  }
+  pbVar2 = param_1 + uVar1;
+  puVar3 = param_3;
+  for (; pbVar2 != param_1; param_1 = param_1 + 1) {
+    *puVar3 = *(undefined1 *)(*param_1 + 0x2c6567e9);
+    puVar3 = puVar3 + 1;
+  }
+  func_0x0c13665c(param_3 + uVar1,7,0x2c75c928,param_2);
+  return;
+}
+
+

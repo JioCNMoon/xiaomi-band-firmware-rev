@@ -1,1 +1,21 @@
-Ly8gbWl3ZWFyX3Bob25lX2NhbGxfaGFuZ191cCBAIDB4YzRkMzU1NiAgKHRodW1iKQoKaW50IG1pd2Vhcl9waG9uZV9jYWxsX2hhbmdfdXAodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkMiBpbl9yMzsKICB1bmRlZmluZWQyIHVTdGFja19hOwogIAogIHVTdGFja19hID0gaW5fcjM7CiAgaVZhcjEgPSBmdW5jXzB4MGMwZTk0OGMoMHgyYzdiMTM2MCwweDIwMGVlNGUwLCZ1U3RhY2tfYSk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIEZVTl8wYzRkMzIzNCgpOwogICAgcmV0dXJuIDA7CiAgfQogIGZ1bmNfMHgwYzQzNDljMCgweDIwMGVlNGUwLDAsdVN0YWNrX2EpOwogIEZVTl8wYzRkMzIzNCgpOwogIHJldHVybiBpVmFyMTsKfQoKCg==
+// miwear_phone_call_hang_up @ 0xc4d3556  (thumb)
+
+int miwear_phone_call_hang_up(void)
+
+{
+  int iVar1;
+  undefined2 in_r3;
+  undefined2 uStack_a;
+  
+  uStack_a = in_r3;
+  iVar1 = func_0x0c0e948c(0x2c7b1360,0x200ee4e0,&uStack_a);
+  if (iVar1 == 0) {
+    FUN_0c4d3234();
+    return 0;
+  }
+  func_0x0c4349c0(0x200ee4e0,0,uStack_a);
+  FUN_0c4d3234();
+  return iVar1;
+}
+
+

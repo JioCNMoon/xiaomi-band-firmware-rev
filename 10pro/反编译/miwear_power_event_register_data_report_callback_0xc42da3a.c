@@ -1,1 +1,11 @@
-Ly8gbWl3ZWFyX3Bvd2VyX2V2ZW50X3JlZ2lzdGVyX2RhdGFfcmVwb3J0X2NhbGxiYWNrIEAgMHhjNDJkYTNhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtaXdlYXJfcG93ZXJfZXZlbnRfcmVnaXN0ZXJfZGF0YV9yZXBvcnRfY2FsbGJhY2sodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzk4MTUxYygpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgNTAwKSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// miwear_power_event_register_data_report_callback @ 0xc42da3a  (FUN_0c3a2658)
+
+void miwear_power_event_register_data_report_callback(undefined4 param_1,int param_2)
+
+{
+  func_0x0c98151c();
+  *(undefined4 *)(param_2 + 500) = 0;
+  return;
+}
+
+

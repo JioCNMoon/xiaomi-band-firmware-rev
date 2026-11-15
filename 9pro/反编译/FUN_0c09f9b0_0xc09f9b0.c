@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMDlmOWIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5ZjliMChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBwYXJhbV8yICogMHhjICsgcGFyYW1fMTsKICBmb3IgKDsgcGFyYW1fMSAhPSBpVmFyMTsgcGFyYW1fMSA9IHBhcmFtXzEgKyAweGMpIHsKICAgIGZ1bmNfMHgwYzQ4NDY2NCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc09f9b0  (thumb)
+
+void FUN_0c09f9b0(int param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = param_2 * 0xc + param_1;
+  for (; param_1 != iVar1; param_1 = param_1 + 0xc) {
+    func_0x0c484664();
+  }
+  return;
+}
+
+

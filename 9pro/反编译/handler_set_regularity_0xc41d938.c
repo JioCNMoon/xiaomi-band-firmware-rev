@@ -1,1 +1,19 @@
-Ly8gaGFuZGxlcl9zZXRfcmVndWxhcml0eSBAIDB4YzQxZDkzOCAgKHRodW1iKQoKdW5kZWZpbmVkOCBoYW5kbGVyX3NldF9yZWd1bGFyaXR5KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50ICpwaVZhcjE7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNjsKICBpbnQgdW5hZmZfcjc7CiAgdW5kZWZpbmVkNCB1bmFmZl9yODsKICAKICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjMDY0MTIwKCk7CiAgaWYgKCgqcGlWYXIxICE9IDApIHx8ICgqKihjaGFyICoqKSh1bmFmZl9yNyArIDQpICE9ICdcMCcpKSB7CiAgICBwYXJhbV8yID0gdW5hZmZfcjY7CiAgICBwYXJhbV8xID0gdW5hZmZfcjg7CiAgfQogIHJldHVybiBDT05DQVQ0NChwYXJhbV8yLHBhcmFtXzEpOwp9CgoK
+// handler_set_regularity @ 0xc41d938  (thumb)
+
+undefined8 handler_set_regularity(undefined4 param_1,undefined4 param_2)
+
+{
+  int *piVar1;
+  undefined4 unaff_r6;
+  int unaff_r7;
+  undefined4 unaff_r8;
+  
+  piVar1 = (int *)func_0x0c064120();
+  if ((*piVar1 != 0) || (**(char **)(unaff_r7 + 4) != '\0')) {
+    param_2 = unaff_r6;
+    param_1 = unaff_r8;
+  }
+  return CONCAT44(param_2,param_1);
+}
+
+

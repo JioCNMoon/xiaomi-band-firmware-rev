@@ -1,1 +1,10 @@
-Ly8gRXhpdF9QYXJrX1N0YXRlIEAgMHhjODg5NjUwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBFeGl0X1BhcmtfU3RhdGUoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMCksKih1aW50ICopKHBhcmFtXzEgKyA4KSAmIDB4ZmZmZmZmZmUpOwogIHJldHVybjsKfQoKCg==
+// Exit_Park_State @ 0xc889650  (FUN_0c3a2658)
+
+void Exit_Park_State(int param_1)
+
+{
+  func_0x0c688864(*(undefined4 *)(param_1 + 0x10),*(uint *)(param_1 + 8) & 0xfffffffe);
+  return;
+}
+
+

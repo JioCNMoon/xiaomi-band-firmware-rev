@@ -1,1 +1,21 @@
-Ly8gc2V0X3BhcmVudCBAIDB4YzNmZGQzYSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2V0X3BhcmVudChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlTdGFja18xMTA7CiAgYnl0ZSBiU3RhY2tfMTBjOwogIAogIGlWYXIxID0gZnVuY18weDBjMzFhZGIwKDB4MmNiODc4ZjgsJmlTdGFja18xMTAsMHgyY2I5NmE5MCk7CiAgaWYgKC0xIDwgaVZhcjEpIHsKICAgIGlmICgoaVN0YWNrXzExMCAhPSAweDY1NzU3Mjc0KSB8fCAoYlN0YWNrXzEwYyAhPSAwKSkgewogICAgICBiU3RhY2tfMTBjID0gMTsKICAgIH0KICAgICooYnl0ZSAqKShwYXJhbV8xICsgMHhjKSA9IGJTdGFja18xMGMgXiAxOwogICAgZnVuY18weDBjOWE1NjAwKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// set_parent @ 0xc3fdd3a  (FUN_0c3a2658)
+
+void set_parent(int param_1)
+
+{
+  int iVar1;
+  int iStack_110;
+  byte bStack_10c;
+  
+  iVar1 = func_0x0c31adb0(0x2cb878f8,&iStack_110,0x2cb96a90);
+  if (-1 < iVar1) {
+    if ((iStack_110 != 0x65757274) || (bStack_10c != 0)) {
+      bStack_10c = 1;
+    }
+    *(byte *)(param_1 + 0xc) = bStack_10c ^ 1;
+    func_0x0c9a5600();
+  }
+  return;
+}
+
+

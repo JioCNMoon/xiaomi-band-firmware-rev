@@ -1,1 +1,17 @@
-Ly8gV3JpdGVfSW5xdWlyeV9TY2FuX1R5cGUgQCAweGMzOTI2NjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIFdyaXRlX0lucXVpcnlfU2Nhbl9UeXBlKGludCAqcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIAogIGNWYXIxID0gKGNoYXIpcGFyYW1fMVsweDE3Ml07CiAgaWYgKCgoY1ZhcjEgIT0gJ1x4MDEnKSAmJiAoY1ZhcjEgIT0gJ1x4MDInKSkgJiYgKGNWYXIxID09ICdcMCcpKSB7CiAgICBXcml0ZV9Wb2ljZV9TZXR0aW5nKCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzM4ZjAzNCgqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// Write_Inquiry_Scan_Type @ 0xc392660  (FUN_0c3a2658)
+
+void Write_Inquiry_Scan_Type(int *param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = (char)param_1[0x172];
+  if (((cVar1 != '\x01') && (cVar1 != '\x02')) && (cVar1 == '\0')) {
+    Write_Voice_Setting();
+    return;
+  }
+  func_0x0c38f034(*(int *)(*param_1 + -0xc) + (int)param_1);
+  return;
+}
+
+

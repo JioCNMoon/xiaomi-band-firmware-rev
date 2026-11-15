@@ -1,1 +1,13 @@
-Ly8gZ2V0X3Jhd2RhdGFfZGF0YSBAIDB4YzkyZmIzNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X3Jhd2RhdGFfZGF0YShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzk2ZmRkMChwYXJhbV8yKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MjU5KSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// get_rawdata_data @ 0xc92fb34  (FUN_0c3a2658)
+
+void get_rawdata_data(int param_1,undefined4 param_2)
+
+{
+  undefined1 uVar1;
+  
+  uVar1 = func_0x0c96fdd0(param_2);
+  *(undefined1 *)(param_1 + 0x259) = uVar1;
+  return;
+}
+
+

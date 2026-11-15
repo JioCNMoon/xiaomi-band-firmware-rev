@@ -1,1 +1,39 @@
-Ly8gX2Z1c2lvbl9jZW50ZXJfdXBkYXRlX2RldmljZSBAIDB4YzY3ZTg3OCAgKEZVTl8wYzNhMjY1OCkKCi8qIFdBUk5JTkc6IFBvc3NpYmxlIFBJQyBjb25zdHJ1Y3Rpb24gYXQgMHgwYzY3ZTg5YTogQ2hhbmdpbmcgY2FsbCB0byBicmFuY2ggKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNjdlODllKSAqLwoKdm9pZCBfZnVzaW9uX2NlbnRlcl91cGRhdGVfZGV2aWNlCiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVuYWZmX3I2OwogIHVuZGVmaW5lZDQgdW5hZmZfcjc7CiAgdW5kZWZpbmVkNCBpbl9scjsKICB1bmRlZmluZWQ4IHVWYXIyOwogIHVuZGVmaW5lZDQgdVN0YWNrXzEwOwogIAogIHVTdGFja18xMCA9IHBhcmFtXzQ7CiAgaVZhcjEgPSBmdW5jXzB4MGM2N2UzOTAocGFyYW1fMSxwYXJhbV8yLDAsMCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgLTB4ODAwMDAwMDA7CiAgICBpbl9sciA9IDB4YzY3ZTg5ZjsKICAgIHVuYWZmX3I0ID0gcGFyYW1fMTsKICAgIHJlZ2lzdGVyMHgwMDAwMDA1NCA9IChCQURTUEFDRUJBU0UgKikmdVN0YWNrXzEwOwogIH0KICAqKHVuZGVmaW5lZDQgKikoKGludClyZWdpc3RlcjB4MDAwMDAwNTQgKyAtNCkgPSBpbl9scjsKICAqKHVuZGVmaW5lZDQgKikoKGludClyZWdpc3RlcjB4MDAwMDAwNTQgKyAtOCkgPSB1bmFmZl9yNzsKICAqKHVuZGVmaW5lZDQgKikoKGludClyZWdpc3RlcjB4MDAwMDAwNTQgKyAtMHhjKSA9IHVuYWZmX3I2OwogICoodW5kZWZpbmVkNCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIC0weDEwKSA9IHVuYWZmX3I0OwogIF9mdXNpb25fYXN5bmNfY2IocGFyYW1fMSxwYXJhbV8yLDAsMHgzZGYwMDAwMCk7CiAgZnVuY18weDBjNjdlNDVjKCk7CiAgdVZhcjIgPSBmdW5jXzB4MGM2N2RkYjgoKTsKICB1VmFyMiA9IF9mdXNpb25fYXN5bmNfY2IoKGludCl1VmFyMiwoaW50KSgodWxvbmdsb25nKXVWYXIyID4+IDB4MjApLDAsMHg0MWYwMDAwMCk7CiAgZnVuY18weDBjNjdkYjNjKHBhcmFtXzEscGFyYW1fMiwoaW50KXVWYXIyLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCkpOwogIGZ1bmNfMHgwYzY3ZTQ1YygpOwogIHJldHVybjsKfQoKCg==
+// _fusion_center_update_device @ 0xc67e878  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c67e89a: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c67e89e) */
+
+void _fusion_center_update_device
+               (undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 unaff_r4;
+  undefined4 unaff_r6;
+  undefined4 unaff_r7;
+  undefined4 in_lr;
+  undefined8 uVar2;
+  undefined4 uStack_10;
+  
+  uStack_10 = param_4;
+  iVar1 = func_0x0c67e390(param_1,param_2,0,0);
+  if (iVar1 != 0) {
+    param_2 = param_2 + -0x80000000;
+    in_lr = 0xc67e89f;
+    unaff_r4 = param_1;
+    register0x00000054 = (BADSPACEBASE *)&uStack_10;
+  }
+  *(undefined4 *)((int)register0x00000054 + -4) = in_lr;
+  *(undefined4 *)((int)register0x00000054 + -8) = unaff_r7;
+  *(undefined4 *)((int)register0x00000054 + -0xc) = unaff_r6;
+  *(undefined4 *)((int)register0x00000054 + -0x10) = unaff_r4;
+  _fusion_async_cb(param_1,param_2,0,0x3df00000);
+  func_0x0c67e45c();
+  uVar2 = func_0x0c67ddb8();
+  uVar2 = _fusion_async_cb((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0,0x41f00000);
+  func_0x0c67db3c(param_1,param_2,(int)uVar2,(int)((ulonglong)uVar2 >> 0x20));
+  func_0x0c67e45c();
+  return;
+}
+
+

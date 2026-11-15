@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjM2M3OWU4ICAodGh1bWIpCgppbnQgRlVOXzBjM2M3OWU4KGludCBwYXJhbV8xKQoKewogIHJldHVybiBwYXJhbV8xID4+IDB4MWY7Cn0KCgo=
+//  @ 0xc3c79e8  (thumb)
+
+int FUN_0c3c79e8(int param_1)
+
+{
+  return param_1 >> 0x1f;
+}
+
+

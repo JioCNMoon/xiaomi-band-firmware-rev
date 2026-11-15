@@ -1,1 +1,16 @@
-Ly8gYWxnb19oYWkgQCAweGMwOTcyYmEgICh0aHVtYikKCnZvaWQgYWxnb19oYWkoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgKihpbnQgKikocGFyYW1fMSArIDB4MTQpID0gcGFyYW1fNCArIDE7CiAgKihjaGFyICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIHBhcmFtXzQpID0gKGNoYXIpKCh1aW50KXBhcmFtXzIgPj4gOCk7CiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgxNCk7CiAgKihpbnQgKikocGFyYW1fMSArIDB4MTQpID0gaVZhcjEgKyAxOwogICooY2hhciAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyBpVmFyMSkgPSAoY2hhcilwYXJhbV8yOwogIHJldHVybjsKfQoKCg==
+// algo_hai @ 0xc0972ba  (thumb)
+
+void algo_hai(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  
+  *(int *)(param_1 + 0x14) = param_4 + 1;
+  *(char *)(*(int *)(param_1 + 8) + param_4) = (char)((uint)param_2 >> 8);
+  iVar1 = *(int *)(param_1 + 0x14);
+  *(int *)(param_1 + 0x14) = iVar1 + 1;
+  *(char *)(*(int *)(param_1 + 8) + iVar1) = (char)param_2;
+  return;
+}
+
+

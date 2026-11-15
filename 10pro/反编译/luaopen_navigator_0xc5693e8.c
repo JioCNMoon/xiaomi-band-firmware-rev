@@ -1,1 +1,18 @@
-Ly8gbHVhb3Blbl9uYXZpZ2F0b3IgQCAweGM1NjkzZTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx1YW9wZW5fbmF2aWdhdG9yKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCBpbl9yMzsKICAKICBpZiAoaVJhbTIwMTFkMDRjICE9IDApIHsKICAgIGZ1bmNfMHgwYzllNTEwOCgpOwogICAgZnVuY18weDBjOWU1MTA4KHVSYW0yMDExZDA0OCk7CiAgICBpUmFtMjAxMWQwNGMgPSAwOwogICAgdVJhbTIwMTFkMDQ4ID0gMDsKICAgIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiZDliOGMsMHgyY2JkYTViNCwweDJjZDM3YTNjLGluX3IzKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// luaopen_navigator @ 0xc5693e8  (FUN_0c3a2658)
+
+void luaopen_navigator(void)
+
+{
+  undefined4 in_r3;
+  
+  if (iRam2011d04c != 0) {
+    func_0x0c9e5108();
+    func_0x0c9e5108(uRam2011d048);
+    iRam2011d04c = 0;
+    uRam2011d048 = 0;
+    func_0x0c130d20(6,0x2cbd9b8c,0x2cbda5b4,0x2cd37a3c,in_r3);
+  }
+  return;
+}
+
+

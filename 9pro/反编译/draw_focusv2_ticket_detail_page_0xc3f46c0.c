@@ -1,1 +1,9 @@
-Ly8gZHJhd19mb2N1c3YyX3RpY2tldF9kZXRhaWxfcGFnZSBAIDB4YzNmNDZjMCAgKHRodW1iKQoKdm9pZCBkcmF3X2ZvY3VzdjJfdGlja2V0X2RldGFpbF9wYWdlKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// draw_focusv2_ticket_detail_page @ 0xc3f46c0  (thumb)
+
+void draw_focusv2_ticket_detail_page(void)
+
+{
+  return;
+}
+
+

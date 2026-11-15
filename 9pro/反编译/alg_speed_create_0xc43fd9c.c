@@ -1,1 +1,13 @@
-Ly8gYWxnX3NwZWVkX2NyZWF0ZSBAIDB4YzQzZmQ5YyAgKHRodW1iKQoKdW5kZWZpbmVkNCBhbGdfc3BlZWRfY3JlYXRlKGludCBwYXJhbV8xKQoKewogIGlmIChwYXJhbV8xICE9IDApIHsKICAgICoodW5kZWZpbmVkICoqKShwYXJhbV8xICsgMHgxYykgPSAmVU5LXzBjMjI2ZDg5OwogICAgcmV0dXJuIDM7CiAgfQogIHJldHVybiA1Owp9CgoK
+// alg_speed_create @ 0xc43fd9c  (thumb)
+
+undefined4 alg_speed_create(int param_1)
+
+{
+  if (param_1 != 0) {
+    *(undefined **)(param_1 + 0x1c) = &UNK_0c226d89;
+    return 3;
+  }
+  return 5;
+}
+
+

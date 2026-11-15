@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMTg3OTVjICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzE4Nzk1YyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCx1bmRlZmluZWQ0IHBhcmFtXzUKICAgICAgICAgICAgKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIHVTdGFja18xNCA9IHBhcmFtXzU7CiAgdVN0YWNrXzE4ID0gcGFyYW1fMjsKICAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgNCkgKyAweDE0KSkKICAgICAgICAgICAgKCooaW50ICoqKShwYXJhbV8xICsgNCkscGFyYW1fMSwmdVN0YWNrXzE4LHBhcmFtXzMscGFyYW1fNCwmdVN0YWNrXzFjKTsKICByZXR1cm4gdVN0YWNrXzFjOwp9CgoK
+//  @ 0xc18795c  (thumb)
+
+undefined4
+FUN_0c18795c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
+            )
+
+{
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_14 = param_5;
+  uStack_18 = param_2;
+  (**(code **)(**(int **)(param_1 + 4) + 0x14))
+            (*(int **)(param_1 + 4),param_1,&uStack_18,param_3,param_4,&uStack_1c);
+  return uStack_1c;
+}
+
+

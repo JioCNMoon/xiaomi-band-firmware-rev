@@ -1,1 +1,14 @@
-Ly8gcGlja2VyX2NvbmZpcm1fY2IgQCAweGM3YTBmMDggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0CnBpY2tlcl9jb25maXJtX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjMTM4ZmNjKDB4OTQsMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgZnVuY18weDBjN2ExN2I4KHVWYXIxLHBhcmFtXzEpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// picker_confirm_cb @ 0xc7a0f08  (FUN_0c3a2658)
+
+undefined4
+picker_confirm_cb(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c138fcc(0x94,1,param_3,param_4,param_4);
+  func_0x0c7a17b8(uVar1,param_1);
+  return uVar1;
+}
+
+

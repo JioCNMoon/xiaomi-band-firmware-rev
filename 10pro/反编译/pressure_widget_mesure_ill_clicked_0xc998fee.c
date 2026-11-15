@@ -1,1 +1,11 @@
-Ly8gcHJlc3N1cmVfd2lkZ2V0X21lc3VyZV9pbGxfY2xpY2tlZCBAIDB4Yzk5OGZlZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcHJlc3N1cmVfd2lkZ2V0X21lc3VyZV9pbGxfY2xpY2tlZChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICAqKHVuZGVmaW5lZDQgKikoKnBhcmFtXzEgKyAweDUyYykgPSBwYXJhbV8zOwogIGZ1bmNfMHgwY2EwMTBlOCgqcGFyYW1fMSwweGIpOwogIHJldHVybjsKfQoKCg==
+// pressure_widget_mesure_ill_clicked @ 0xc998fee  (FUN_0c3a2658)
+
+void pressure_widget_mesure_ill_clicked(int *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  *(undefined4 *)(*param_1 + 0x52c) = param_3;
+  func_0x0ca010e8(*param_1,0xb);
+  return;
+}
+
+

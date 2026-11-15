@@ -1,1 +1,13 @@
-Ly8gb25fc3RhcnQgQCAweGMxMTY1ZDQgICh0aHVtYikKCnZvaWQgb25fc3RhcnQodm9pZCkKCnsKICB1bmRlZmluZWQxIHVuYWZmX3I2OwogIHVuZGVmaW5lZDEgKnVuYWZmX3I4OwogIAogICp1bmFmZl9yOCA9IHVuYWZmX3I2OwogIHJldHVybjsKfQoKCg==
+// on_start @ 0xc1165d4  (thumb)
+
+void on_start(void)
+
+{
+  undefined1 unaff_r6;
+  undefined1 *unaff_r8;
+  
+  *unaff_r8 = unaff_r6;
+  return;
+}
+
+

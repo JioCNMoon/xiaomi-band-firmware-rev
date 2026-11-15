@@ -1,1 +1,38 @@
-Ly8gRlVOXzBjMjFlZTMwIEAgMHhjMjFlZTMwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyMWVlMzAoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgKnB1VmFyMjsKICBpbnQgKnBpVmFyMzsKICBpbnQgKnBpU3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgCiAgcGlTdGFja18yMCA9ICooaW50ICoqKShwYXJhbV8xICsgMHgxMzApOwogIHBpVmFyMyA9IChpbnQgKikocGFyYW1fMSArIDB4MTMwKTsKICBpZiAocGlWYXIzICE9IHBpU3RhY2tfMjApIHsKICAgIHVTdGFja18xYyA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMzQpOwogICAgKihpbnQgKioqKXVTdGFja18xYyA9ICZwaVN0YWNrXzIwOwogICAgcHVWYXIyID0gKHVuZGVmaW5lZDQgKilwaVN0YWNrXzIwWzFdOwogICAgKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgMHgxMzQpID0gcHVWYXIyOwogICAgKnB1VmFyMiA9IHBpVmFyMzsKICAgIHBpU3RhY2tfMjBbMV0gPSAoaW50KSZwaVN0YWNrXzIwOwogICAgaWYgKChpbnQgKiopcGlTdGFja18yMCAhPSAmcGlTdGFja18yMCkgewogICAgICBkbyB7CiAgICAgICAgaVZhcjEgPSAqcGlTdGFja18yMDsKICAgICAgICAqKGludCAqKXBpU3RhY2tfMjBbMV0gPSBpVmFyMTsKICAgICAgICAqKGludCAqKShpVmFyMSArIDQpID0gcGlTdGFja18yMFsxXTsKICAgICAgICAqcGlTdGFja18yMCA9IChpbnQpcGlWYXIzOwogICAgICAgIHB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDB4MTM0KTsKICAgICAgICBwaVN0YWNrXzIwWzFdID0gKGludClwdVZhcjI7CiAgICAgICAgKnB1VmFyMiA9IHBpU3RhY2tfMjA7CiAgICAgICAgKihpbnQgKiopKHBhcmFtXzEgKyAweDEzNCkgPSBwaVN0YWNrXzIwOwogICAgICAgICgqKGNvZGUgKilwaVN0YWNrXzIwWy0xXSkocGlTdGFja18yMCArIC0weDE5KTsKICAgICAgfSB3aGlsZSAoKGludCAqKilwaVN0YWNrXzIwICE9ICZwaVN0YWNrXzIwKTsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c21ee30 @ 0xc21ee30  (FUN_0c3a2658)
+
+void FUN_0c21ee30(int param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  int *piVar3;
+  int *piStack_20;
+  undefined4 uStack_1c;
+  
+  piStack_20 = *(int **)(param_1 + 0x130);
+  piVar3 = (int *)(param_1 + 0x130);
+  if (piVar3 != piStack_20) {
+    uStack_1c = *(undefined4 *)(param_1 + 0x134);
+    *(int ***)uStack_1c = &piStack_20;
+    puVar2 = (undefined4 *)piStack_20[1];
+    *(undefined4 **)(param_1 + 0x134) = puVar2;
+    *puVar2 = piVar3;
+    piStack_20[1] = (int)&piStack_20;
+    if ((int **)piStack_20 != &piStack_20) {
+      do {
+        iVar1 = *piStack_20;
+        *(int *)piStack_20[1] = iVar1;
+        *(int *)(iVar1 + 4) = piStack_20[1];
+        *piStack_20 = (int)piVar3;
+        puVar2 = *(undefined4 **)(param_1 + 0x134);
+        piStack_20[1] = (int)puVar2;
+        *puVar2 = piStack_20;
+        *(int **)(param_1 + 0x134) = piStack_20;
+        (*(code *)piStack_20[-1])(piStack_20 + -0x19);
+      } while ((int **)piStack_20 != &piStack_20);
+    }
+  }
+  return;
+}
+
+

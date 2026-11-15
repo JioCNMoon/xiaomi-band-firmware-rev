@@ -1,1 +1,54 @@
-Ly8gY3JlYXRlX21lYXN1cmUgQCAweGMxOTMxYzggICh0aHVtYikKCnZvaWQgY3JlYXRlX21lYXN1cmUoaW50ICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGNoYXIgY1ZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgKnB1VmFyMzsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxOwogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjFfMDA7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICAKICBpZiAoKihjaGFyICopKChpbnQpcGFyYW1fMSArIDB4MzIxKSA9PSAnXHgwMScpIHsKICAgIGlWYXIyID0gY3JlYXRlX3dhcm5pbmdfcGFnZSgpOwogICAgcGFyYW1fMVsweGJiXSA9IGlWYXIyOwogIH0KICBlbHNlIGlmICgqKGNoYXIgKikoKGludClwYXJhbV8xICsgMHgzMjEpID09ICdceDAyJykgewogICAgaVZhcjIgPSBjcmVhdGVfd2FybmluZ19wYWdlKCk7CiAgICBwYXJhbV8xWzB4YmNdID0gaVZhcjI7CiAgfQogIGFwcF93YXRjaGZhY2VfZ2V0X3N1cHBvcnRfZGF0YV9jYigoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHg0OCk7CiAgRlVOXzBjMThhYWE0KChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDQ4LGV4dHJhb3V0X3IxLHBhcmFtXzFbMHhjNl0sCiAgICAgICAgICAgICAgIHBhcmFtXzFbMTk5XSwwKTsKICBpVmFyMiA9IG9uX3NpZ25hbCgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHg0OCwoaW50KXBhcmFtXzEgKyAweDMwNiw1KTsKICBpZiAoaVZhcjIgIT0gNSkgewogICAgdVZhcjQgPSAqKHVuZGVmaW5lZDQgKikoKGludClwYXJhbV8xICsgKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIDB4NTQwKTsKICAgIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjczMjQ1LDB4MmM2NzBlMzUsdVZhcjQsKnB1VmFyMyk7CiAgfQogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweDMwNykgPSAwOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhjMikgPSAwOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweDMwOSkgPSAwOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweDMwYSkgPSAwOwogIGFwcF93YXRjaGZhY2VfZ2V0X3N1cHBvcnRfZGF0YV9jYigoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHg0OCk7CiAgRlVOXzBjMThhYWE0KChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDQ4LGV4dHJhb3V0X3IxXzAwLDAsMCwyKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIDB4MTEpID0gMDsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIDB4MTIpID0gMHg3ZjsKICBjVmFyMSA9IChjaGFyKXBhcmFtXzFbMjAwXTsKICBpZiAoY1ZhcjEgPT0gJ1x4MDEnKSB7CiAgICByZW5ld19jaXR5a2V5X2xpc3QocGFyYW1fMSArIDB4MzcscGFyYW1fMik7CiAgfQogIGVsc2UgaWYgKGNWYXIxID09ICdceDAyJykgewogICAgcmV0dXJuX2NpdHlrZXlfbGlzdChwYXJhbV8xICsgMHg2MixwYXJhbV8yKTsKICB9CiAgZWxzZSBpZiAoY1ZhcjEgPT0gJ1wwJykgewogICAgbHZ4X3dtX2Zyb250X3ZpZXdfY3JlYXRlKHBhcmFtXzEscGFyYW1fMik7CiAgfQogIGVsc2UgewogICAgY2hlY2tfd21fcmVtaW5kZXIoKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIChpbnQpcGFyYW1fMSxwYXJhbV8yKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// create_measure @ 0xc1931c8  (thumb)
+
+void create_measure(int *param_1,int param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined4 extraout_r1;
+  undefined4 extraout_r1_00;
+  undefined4 uVar4;
+  
+  if (*(char *)((int)param_1 + 0x321) == '\x01') {
+    iVar2 = create_warning_page();
+    param_1[0xbb] = iVar2;
+  }
+  else if (*(char *)((int)param_1 + 0x321) == '\x02') {
+    iVar2 = create_warning_page();
+    param_1[0xbc] = iVar2;
+  }
+  app_watchface_get_support_data_cb((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48);
+  FUN_0c18aaa4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48,extraout_r1,param_1[0xc6],
+               param_1[199],0);
+  iVar2 = on_signal((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48,(int)param_1 + 0x306,5);
+  if (iVar2 != 5) {
+    uVar4 = *(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x540);
+    puVar3 = (undefined4 *)func_0x0c064120();
+    func_0x0c06b0e8(3,0x2c673245,0x2c670e35,uVar4,*puVar3);
+  }
+  *(undefined1 *)((int)param_1 + 0x307) = 0;
+  *(undefined1 *)(param_1 + 0xc2) = 0;
+  *(undefined1 *)((int)param_1 + 0x309) = 0;
+  *(undefined1 *)((int)param_1 + 0x30a) = 0;
+  app_watchface_get_support_data_cb((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48);
+  FUN_0c18aaa4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48,extraout_r1_00,0,0,2);
+  *(undefined1 *)(param_2 + 0x11) = 0;
+  *(undefined1 *)(param_2 + 0x12) = 0x7f;
+  cVar1 = (char)param_1[200];
+  if (cVar1 == '\x01') {
+    renew_citykey_list(param_1 + 0x37,param_2);
+  }
+  else if (cVar1 == '\x02') {
+    return_citykey_list(param_1 + 0x62,param_2);
+  }
+  else if (cVar1 == '\0') {
+    lvx_wm_front_view_create(param_1,param_2);
+  }
+  else {
+    check_wm_reminder(*(int *)(*param_1 + -0xc) + (int)param_1,param_2);
+  }
+  return;
+}
+
+

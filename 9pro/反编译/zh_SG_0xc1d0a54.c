@@ -1,1 +1,10 @@
-Ly8gemhfU0cgQCAweGMxZDBhNTQgICh0aHVtYikKCnZvaWQgemhfU0codm9pZCkKCnsKICBGVU5fMGMxYzJkMjgoKTsKICByZXR1cm47Cn0KCgo=
+// zh_SG @ 0xc1d0a54  (thumb)
+
+void zh_SG(void)
+
+{
+  FUN_0c1c2d28();
+  return;
+}
+
+

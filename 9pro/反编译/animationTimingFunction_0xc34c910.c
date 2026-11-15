@@ -1,1 +1,11 @@
-Ly8gYW5pbWF0aW9uVGltaW5nRnVuY3Rpb24gQCAweGMzNGM5MTAgICh0aHVtYikKCnVuZGVmaW5lZDQgYW5pbWF0aW9uVGltaW5nRnVuY3Rpb24odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzM0YzhiMCgpOwogIGZ1bmNfMHgwYzQ5MDhkNChwYXJhbV8xLDB4NjgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// animationTimingFunction @ 0xc34c910  (thumb)
+
+undefined4 animationTimingFunction(undefined4 param_1)
+
+{
+  func_0x0c34c8b0();
+  func_0x0c4908d4(param_1,0x68);
+  return param_1;
+}
+
+

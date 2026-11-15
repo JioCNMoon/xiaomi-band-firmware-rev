@@ -1,1 +1,11 @@
-Ly8gaG1hY1NIQTIyNCBAIDB4YzNmN2E3OCAgKHRodW1iKQoKdm9pZCBobWFjU0hBMjI0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGMxOGIzZTAoMiwweDJjNjc2OGI1LDB4MmM3NWM3OWIsMHg0OSwweDJjNjc2OGI1LCoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMSkscGFyYW1fMik7CiAgKihjaGFyICopKHBhcmFtXzEgKyAxKSA9IChjaGFyKXBhcmFtXzI7CiAgcmV0dXJuOwp9CgoK
+// hmacSHA224 @ 0xc3f7a78  (thumb)
+
+void hmacSHA224(int param_1,undefined4 param_2)
+
+{
+  func_0x0c18b3e0(2,0x2c6768b5,0x2c75c79b,0x49,0x2c6768b5,*(undefined1 *)(param_1 + 1),param_2);
+  *(char *)(param_1 + 1) = (char)param_2;
+  return;
+}
+
+

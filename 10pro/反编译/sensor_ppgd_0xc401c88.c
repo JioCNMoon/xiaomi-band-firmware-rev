@@ -1,1 +1,13 @@
-Ly8gc2Vuc29yX3BwZ2QgQCAweGM0MDFjODggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNlbnNvcl9wcGdkKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjNGM5MWY4KDB4MmNkMTk4NDgscGFyYW1fMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgZnVuY18weDBjNGM3ZDQwKHVWYXIxLDApOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// sensor_ppgd @ 0xc401c88  (FUN_0c3a2658)
+
+undefined4 sensor_ppgd(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c4c91f8(0x2cd19848,param_1,param_3,param_4,param_4);
+  func_0x0c4c7d40(uVar1,0);
+  return uVar1;
+}
+
+

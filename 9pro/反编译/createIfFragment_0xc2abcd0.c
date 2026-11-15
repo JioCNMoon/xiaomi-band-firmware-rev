@@ -1,1 +1,19 @@
-Ly8gY3JlYXRlSWZGcmFnbWVudCBAIDB4YzJhYmNkMCAgKHRodW1iKQoKdW5kZWZpbmVkOCBjcmVhdGVJZkZyYWdtZW50KHVpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgKnBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVN0YWNrXzEwOwogIGludCBpU3RhY2tfYzsKICAKICB1VmFyMiA9IHBhcmFtXzQgKiBwYXJhbV8zOwogIHVTdGFja18xMCA9IHVWYXIyICsgcGFyYW1fMTsKICBpU3RhY2tfYyA9IHBhcmFtXzIgKyAoKGludCl1VmFyMiA+PiAweDFmKSArICh1aW50KUNBUlJZNCh1VmFyMixwYXJhbV8xKTsKICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjMDZlNzE4KCZ1U3RhY2tfMTApOwogIHVWYXIyID0gcGlWYXIxWzJdICogMHhlMTAgKyBwaVZhcjFbMV0gKiAweDNjICsgKnBpVmFyMTsKICByZXR1cm4gQ09OQ0FUNDQoKGlTdGFja19jIC0gKChpbnQpdVZhcjIgPj4gMHgxZikpIC0gKHVpbnQpKHVTdGFja18xMCA8IHVWYXIyKSx1U3RhY2tfMTAgLSB1VmFyMik7Cn0KCgo=
+// createIfFragment @ 0xc2abcd0  (thumb)
+
+undefined8 createIfFragment(uint param_1,int param_2,int param_3,int param_4)
+
+{
+  int *piVar1;
+  uint uVar2;
+  uint uStack_10;
+  int iStack_c;
+  
+  uVar2 = param_4 * param_3;
+  uStack_10 = uVar2 + param_1;
+  iStack_c = param_2 + ((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar2,param_1);
+  piVar1 = (int *)func_0x0c06e718(&uStack_10);
+  uVar2 = piVar1[2] * 0xe10 + piVar1[1] * 0x3c + *piVar1;
+  return CONCAT44((iStack_c - ((int)uVar2 >> 0x1f)) - (uint)(uStack_10 < uVar2),uStack_10 - uVar2);
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gc3lzdGVtX2NyeXB0b193cmFwX2hhc2hEaWdlc3QgQCAweGMzYjc0MzggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogc3lzdGVtX2NyeXB0b193cmFwX2hhc2hEaWdlc3QodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMTM3ZDg7CiAgZnVuY18weDBjM2IzYTQ4KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// system_crypto_wrap_hashDigest @ 0xc3b7438  (FUN_0c3a2658)
+
+undefined4 * system_crypto_wrap_hashDigest(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd137d8;
+  func_0x0c3b3a48();
+  return param_1;
+}
+
+

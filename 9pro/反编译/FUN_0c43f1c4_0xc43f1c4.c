@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjNDNmMWM0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZjEyOWMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNmMTJhNCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2YxMmIyKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZjEyYjYpICovCgp2b2lkIEZVTl8wYzQzZjFjNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMixzaG9ydCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgZmxvYXQgZlZhcjM7CiAgZmxvYXQgZlZhcjQ7CiAgZmxvYXQgZlZhcjU7CiAgCiAgRlVOXzBjNDNmMDg4KCpwYXJhbV8yLHBhcmFtXzJbMV0scGFyYW1fMlsyXSxwYXJhbV8xLHBhcmFtXzQsKGludClwYXJhbV8zLDB4MjApOwogIGZWYXIzID0gMC4wOwogIGlWYXIxID0gcGFyYW1fNCArIDB4MTA7CiAgZG8gewogICAgZlZhcjQgPSAqKGZsb2F0ICopKGlWYXIxICsgLTB4MTApOwogICAgZlZhcjUgPSAqKGZsb2F0ICopKGlWYXIxICsgLTB4Yyk7CiAgICBpZiAoZlZhcjQgPT0gMC4wIHx8IGZWYXI0IDwgMC4wICE9IE5BTihmVmFyNCkpIHsKICAgICAgZlZhcjQgPSBmVmFyMzsKICAgIH0KICAgICooZmxvYXQgKikoaVZhcjEgKyAtMHgxMCkgPSBmVmFyNDsKICAgIGlmIChmVmFyNSA9PSAwLjAgfHwgZlZhcjUgPCAwLjAgIT0gTkFOKGZWYXI1KSkgewogICAgICBmVmFyNSA9IGZWYXIzOwogICAgfQogICAgZlZhcjQgPSAqKGZsb2F0ICopKGlWYXIxICsgLTgpOwogICAgKihmbG9hdCAqKShpVmFyMSArIC0weGMpID0gZlZhcjU7CiAgICBmVmFyNSA9ICooZmxvYXQgKikoaVZhcjEgKyAtNCk7CiAgICBpZiAoZlZhcjQgPT0gMC4wIHx8IGZWYXI0IDwgMC4wICE9IE5BTihmVmFyNCkpIHsKICAgICAgZlZhcjQgPSBmVmFyMzsKICAgIH0KICAgIGlmIChmVmFyNSA9PSAwLjAgfHwgZlZhcjUgPCAwLjAgIT0gTkFOKGZWYXI1KSkgewogICAgICBmVmFyNSA9IGZWYXIzOwogICAgfQogICAgKihmbG9hdCAqKShpVmFyMSArIC04KSA9IGZWYXI0OwogICAgaVZhcjIgPSBpVmFyMSArIDB4MTA7CiAgICAqKGZsb2F0ICopKGlWYXIxICsgLTQpID0gZlZhcjU7CiAgICBpVmFyMSA9IGlWYXIyOwogIH0gd2hpbGUgKGlWYXIyICE9IHBhcmFtXzQgKyAweDkwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc43f1c4  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c3f129c) */
+/* WARNING: Removing unreachable block (ram,0x0c3f12a4) */
+/* WARNING: Removing unreachable block (ram,0x0c3f12b2) */
+/* WARNING: Removing unreachable block (ram,0x0c3f12b6) */
+
+void FUN_0c43f1c4(undefined4 param_1,undefined4 *param_2,short param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  
+  FUN_0c43f088(*param_2,param_2[1],param_2[2],param_1,param_4,(int)param_3,0x20);
+  fVar3 = 0.0;
+  iVar1 = param_4 + 0x10;
+  do {
+    fVar4 = *(float *)(iVar1 + -0x10);
+    fVar5 = *(float *)(iVar1 + -0xc);
+    if (fVar4 == 0.0 || fVar4 < 0.0 != NAN(fVar4)) {
+      fVar4 = fVar3;
+    }
+    *(float *)(iVar1 + -0x10) = fVar4;
+    if (fVar5 == 0.0 || fVar5 < 0.0 != NAN(fVar5)) {
+      fVar5 = fVar3;
+    }
+    fVar4 = *(float *)(iVar1 + -8);
+    *(float *)(iVar1 + -0xc) = fVar5;
+    fVar5 = *(float *)(iVar1 + -4);
+    if (fVar4 == 0.0 || fVar4 < 0.0 != NAN(fVar4)) {
+      fVar4 = fVar3;
+    }
+    if (fVar5 == 0.0 || fVar5 < 0.0 != NAN(fVar5)) {
+      fVar5 = fVar3;
+    }
+    *(float *)(iVar1 + -8) = fVar4;
+    iVar2 = iVar1 + 0x10;
+    *(float *)(iVar1 + -4) = fVar5;
+    iVar1 = iVar2;
+  } while (iVar2 != param_4 + 0x90);
+  return;
+}
+
+

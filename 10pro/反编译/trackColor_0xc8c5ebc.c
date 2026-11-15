@@ -1,1 +1,18 @@
-Ly8gdHJhY2tDb2xvciBAIDB4YzhjNWViYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHJhY2tDb2xvcihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMyB1VmFyMTsKICB1bmRlZmluZWQxIGV4dHJhb3V0X3ZhcjsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGZ1bmNfMHgwYzk3MDRkOChwYXJhbV8yKTsKICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCk7CiAgdVZhcjEgPSBmdW5jXzB4MGM5NzE4NzgoKTsKICBmdW5jXzB4MGNhMDA3YjAodVZhcjIsdVZhcjEsMCk7CiAgZnVuY18weDBjYTAwOTA4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCksZXh0cmFvdXRfdmFyLDApOwogIHJldHVybjsKfQoKCg==
+// trackColor @ 0xc8c5ebc  (FUN_0c3a2658)
+
+void trackColor(int param_1,undefined4 param_2)
+
+{
+  undefined3 uVar1;
+  undefined1 extraout_var;
+  undefined4 uVar2;
+  
+  func_0x0c9704d8(param_2);
+  uVar2 = *(undefined4 *)(param_1 + 0x14);
+  uVar1 = func_0x0c971878();
+  func_0x0ca007b0(uVar2,uVar1,0);
+  func_0x0ca00908(*(undefined4 *)(param_1 + 0x14),extraout_var,0);
+  return;
+}
+
+

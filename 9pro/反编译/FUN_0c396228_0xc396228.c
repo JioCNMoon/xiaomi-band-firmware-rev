@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzk2MjI4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM5NjIyOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgY2hlY2tfYW5kX2ZpbmRfdG1wX2ZpbGUoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDE4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc396228  (thumb)
+
+undefined4 FUN_0c396228(undefined4 param_1)
+
+{
+  check_and_find_tmp_file();
+  func_0x0c4908d4(param_1,0x18);
+  return param_1;
+}
+
+

@@ -1,1 +1,25 @@
-Ly8gcHJpbnRfc3RyZXNzX2hpc3RvcnlfaXRlbSBAIDB4YzE0ZjdmNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcHJpbnRfc3RyZXNzX2hpc3RvcnlfaXRlbSh2b2lkKQoKewogIHVpbnQgKnB1VmFyMTsKICB1aW50ICpwdVZhcjI7CiAgCiAgcHVWYXIyID0gKHVpbnQgKikweDIwMGY3MDkwOwogIGRvIHsKICAgIHdoaWxlKCB0cnVlICkgewogICAgICBwdVZhcjEgPSBwdVZhcjIgKyAtMzsKICAgICAgaWYgKC0xIDwgKGludCkoKHVpbnQpKGJ5dGUpKnB1VmFyMSA8PCAweDFmKSkgYnJlYWs7CiAgICAgIGZ1bmNfMHgwYzY4ODg2NChwdVZhcjJbLTFdLCpwdVZhcjEgJiAweGZmZmZmZmZlKTsKICAgICAgcHVWYXIyID0gcHVWYXIxOwogICAgICBpZiAocHVWYXIxID09ICh1aW50ICopMHgyMDBmNmY3MCkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgfQogICAgcHVWYXIyID0gcHVWYXIxOwogIH0gd2hpbGUgKHB1VmFyMSAhPSAodWludCAqKTB4MjAwZjZmNzApOwogIHJldHVybjsKfQoKCg==
+// print_stress_history_item @ 0xc14f7f4  (FUN_0c3a2658)
+
+void print_stress_history_item(void)
+
+{
+  uint *puVar1;
+  uint *puVar2;
+  
+  puVar2 = (uint *)0x200f7090;
+  do {
+    while( true ) {
+      puVar1 = puVar2 + -3;
+      if (-1 < (int)((uint)(byte)*puVar1 << 0x1f)) break;
+      func_0x0c688864(puVar2[-1],*puVar1 & 0xfffffffe);
+      puVar2 = puVar1;
+      if (puVar1 == (uint *)0x200f6f70) {
+        return;
+      }
+    }
+    puVar2 = puVar1;
+  } while (puVar1 != (uint *)0x200f6f70);
+  return;
+}
+
+

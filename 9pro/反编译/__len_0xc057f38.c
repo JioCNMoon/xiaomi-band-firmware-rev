@@ -1,1 +1,14 @@
-Ly8gX19sZW4gQCAweGMwNTdmMzggICh0aHVtYikKCnZvaWQgX19sZW4odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGJ5dGUgYWJTdGFja18xMSBbNV07CiAgCiAgZnVuY18weDBjMDU2YmYyKHBhcmFtXzEsMHgxMDAxZiwxLGFiU3RhY2tfMTEpOwogIGFiU3RhY2tfMTFbMF0gPSBhYlN0YWNrXzExWzBdIHwgMHg4MDsKICBGVU5fMGMwNTdkODAocGFyYW1fMSwweDEwMDFmLDEsYWJTdGFja18xMSk7CiAgcmV0dXJuOwp9CgoK
+// __len @ 0xc057f38  (thumb)
+
+void __len(undefined4 param_1)
+
+{
+  byte abStack_11 [5];
+  
+  func_0x0c056bf2(param_1,0x1001f,1,abStack_11);
+  abStack_11[0] = abStack_11[0] | 0x80;
+  FUN_0c057d80(param_1,0x1001f,1,abStack_11);
+  return;
+}
+
+

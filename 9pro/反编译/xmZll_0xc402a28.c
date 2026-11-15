@@ -1,1 +1,28 @@
-Ly8geG1abGwgQCAweGM0MDJhMjggICh0aHVtYikKCmludCB4bVpsbCh1aW50IHBhcmFtXzEpCgp7CiAgYm9vbCBiVmFyMTsKICBmbG9hdCBmVmFyMjsKICBmbG9hdCBmVmFyMzsKICAKICBmVmFyMiA9IChmbG9hdCkobG9uZ2xvbmcpKGludClwYXJhbV8xOwogIGlmIChwYXJhbV8xIDwgMHgxMykgewogICAgZlZhcjIgPSBmVmFyMiAvIDEwLjA7CiAgICBmVmFyMyA9IDEuMDsKICB9CiAgZWxzZSBpZiAocGFyYW1fMSA8IDB4MTkpIHsKICAgIGZWYXIyID0gZlZhcjIgLyAxMC4wOwogICAgZlZhcjMgPSAxLjE7CiAgfQogIGVsc2UgewogICAgZlZhcjIgPSBmVmFyMiAqIDAuMDAwNCAqIGZWYXIyICsgZlZhcjIgKiAtNmUtMDYgKiBmVmFyMiAqIGZWYXIyICsgZlZhcjIgKiAwLjAzNTU7CiAgICBmVmFyMyA9IDIuNTAwNzsKICB9CiAgZlZhcjIgPSBmVmFyMiArIGZWYXIzOwogIGJWYXIxID0gZlZhcjIgPCA3Mi4wID09IE5BTihmVmFyMik7CiAgcmV0dXJuICh1aW50KWJWYXIxICogMHg0MGEwMDAwMCArICh1aW50KSFiVmFyMSAqIChpbnQpZlZhcjI7Cn0KCgo=
+// xmZll @ 0xc402a28  (thumb)
+
+int xmZll(uint param_1)
+
+{
+  bool bVar1;
+  float fVar2;
+  float fVar3;
+  
+  fVar2 = (float)(longlong)(int)param_1;
+  if (param_1 < 0x13) {
+    fVar2 = fVar2 / 10.0;
+    fVar3 = 1.0;
+  }
+  else if (param_1 < 0x19) {
+    fVar2 = fVar2 / 10.0;
+    fVar3 = 1.1;
+  }
+  else {
+    fVar2 = fVar2 * 0.0004 * fVar2 + fVar2 * -6e-06 * fVar2 * fVar2 + fVar2 * 0.0355;
+    fVar3 = 2.5007;
+  }
+  fVar2 = fVar2 + fVar3;
+  bVar1 = fVar2 < 72.0 == NAN(fVar2);
+  return (uint)bVar1 * 0x40a00000 + (uint)!bVar1 * (int)fVar2;
+}
+
+

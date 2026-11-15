@@ -1,1 +1,34 @@
-Ly8gY2hhcmdlcl9tYW5hZ2UgQCAweGMwMTlmMzggICh0aHVtYikKCnZvaWQgY2hhcmdlcl9tYW5hZ2UoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQsc2hvcnQgcGFyYW1fNSkKCnsKICBpbnQgaVZhcjE7CiAgc2hvcnQgc1ZhcjI7CiAgdW5kZWZpbmVkMiAqcHVWYXIzOwogIGludCBpVmFyNDsKICB1bmRlZmluZWQ0ICpwdVZhcjU7CiAgCiAgaVZhcjEgPSAweDFmIC0gTFpDT1VOVChwYXJhbV80KSA+PiAxOwogIGlmICgweDFmIC0gTFpDT1VOVChwYXJhbV80KSA8IDB4MTApIHsKICAgIHBhcmFtXzQgPSBwYXJhbV80IDw8ICgoNyAtIGlWYXIxKSAqIDIgJiAweGZmVSk7CiAgfQogIGVsc2UgewogICAgcGFyYW1fNCA9IHBhcmFtXzQgPj4gKChpVmFyMSArIC03KSAqIDIgJiAweGZmVSk7CiAgfQogIHNWYXIyID0gZnVuY18weDBjMDFiZWU0KHBhcmFtXzQpOwogIHB1VmFyMyA9ICh1bmRlZmluZWQyICopKHBhcmFtXzIgKyAtMik7CiAgaVZhcjQgPSAwOwogIHB1VmFyNSA9ICh1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAtNCk7CiAgZG8gewogICAgcHVWYXI1ID0gcHVWYXI1ICsgMTsKICAgIGlWYXI0ID0gaVZhcjQgKyAxOwogICAgcHVWYXIzID0gcHVWYXIzICsgMTsKICAgICpwdVZhcjMgPSAoc2hvcnQpKChpbnQpKHNob3J0KSgodWludCkoKChpbnQpc1ZhcjIgKiAoaW50KXBhcmFtXzUgKyAweDQwMDApICogMikgPj4gMHgxMCkgKgogICAgICAgICAgICAgICAgICAgICAgKGludCkoc2hvcnQpKnB1VmFyNSArICgoMSA8PCAoaVZhcjEgKyAxVSAmIDB4ZmYpKSA+PiAxKSA+PgogICAgICAgICAgICAgICAgICAgICAoKGludCkoc2hvcnQpKGlWYXIxICsgMVUpICYgMHhmZlUpKTsKICB9IHdoaWxlIChpVmFyNCA8IHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+// charger_manage @ 0xc019f38  (thumb)
+
+void charger_manage(int param_1,int param_2,int param_3,int param_4,short param_5)
+
+{
+  int iVar1;
+  short sVar2;
+  undefined2 *puVar3;
+  int iVar4;
+  undefined4 *puVar5;
+  
+  iVar1 = 0x1f - LZCOUNT(param_4) >> 1;
+  if (0x1f - LZCOUNT(param_4) < 0x10) {
+    param_4 = param_4 << ((7 - iVar1) * 2 & 0xffU);
+  }
+  else {
+    param_4 = param_4 >> ((iVar1 + -7) * 2 & 0xffU);
+  }
+  sVar2 = func_0x0c01bee4(param_4);
+  puVar3 = (undefined2 *)(param_2 + -2);
+  iVar4 = 0;
+  puVar5 = (undefined4 *)(param_1 + -4);
+  do {
+    puVar5 = puVar5 + 1;
+    iVar4 = iVar4 + 1;
+    puVar3 = puVar3 + 1;
+    *puVar3 = (short)((int)(short)((uint)(((int)sVar2 * (int)param_5 + 0x4000) * 2) >> 0x10) *
+                      (int)(short)*puVar5 + ((1 << (iVar1 + 1U & 0xff)) >> 1) >>
+                     ((int)(short)(iVar1 + 1U) & 0xffU));
+  } while (iVar4 < param_3);
+  return;
+}
+
+

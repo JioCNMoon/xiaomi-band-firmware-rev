@@ -1,1 +1,22 @@
-Ly8gc3lzdGVtX2luaXRfbGFuZ3VhZ2UgQCAweGM2MzdiZTQgIChGVU5fMGMzYTI2NTgpCgppbnQgc3lzdGVtX2luaXRfbGFuZ3VhZ2UoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMix1bmRlZmluZWQxIHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIHVuZGVmaW5lZDEgYXVTdGFja18xYyBbNF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgCiAgdVN0YWNrXzE4ID0gQ09OQ0FUMzEodVN0YWNrXzE4Ll8xXzNfLHBhcmFtXzMpOwogIGF1U3RhY2tfMWNbMF0gPSAweDEwOwogIGlWYXIxID0gZnVuY18weDBjMTEwMWE0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgzNzApLDB4ZTA4LGF1U3RhY2tfMWMpOwogIGlmICgtMSA8IGlWYXIxKSB7CiAgICAqcGFyYW1fMiA9IHVTdGFja18xODsKICAgIHJldHVybiBpVmFyMTsKICB9CiAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzEyNDViYygpOwogIHJldHVybiAtKnBpVmFyMjsKfQoKCg==
+// system_init_language @ 0xc637be4  (FUN_0c3a2658)
+
+int system_init_language(int param_1,undefined4 *param_2,undefined1 param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined1 auStack_1c [4];
+  undefined4 uStack_18;
+  
+  uStack_18 = CONCAT31(uStack_18._1_3_,param_3);
+  auStack_1c[0] = 0x10;
+  iVar1 = func_0x0c1101a4(*(undefined4 *)(param_1 + 0x370),0xe08,auStack_1c);
+  if (-1 < iVar1) {
+    *param_2 = uStack_18;
+    return iVar1;
+  }
+  piVar2 = (int *)func_0x0c1245bc();
+  return -*piVar2;
+}
+
+

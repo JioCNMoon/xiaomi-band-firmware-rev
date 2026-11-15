@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMjgxYjU4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI4MWI1OCh2b2lkKQoKewogIGlmIChpUmFtMjAwY2U2NTAgIT0gMCkgewogICAgZnVuY18weDBjMWQ4Njk4KCk7CiAgfQogIGlSYW0yMDBjZTY1MCA9IDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc281b58  (thumb)
+
+void FUN_0c281b58(void)
+
+{
+  if (iRam200ce650 != 0) {
+    func_0x0c1d8698();
+  }
+  iRam200ce650 = 0;
+  return;
+}
+
+

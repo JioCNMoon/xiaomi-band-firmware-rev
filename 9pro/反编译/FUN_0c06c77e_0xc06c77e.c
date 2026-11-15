@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDZjNzdlICAodGh1bWIpCgp1aW50IEZVTl8wYzA2Yzc3ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBpZiAoKHBhcmFtXzIgJiAweDgwKSA9PSAwKSB7CiAgICBwYXJhbV8zID0gcGFyYW1fMjsKICB9CiAgcmV0dXJuIHBhcmFtXzM7Cn0KCgo=
+//  @ 0xc06c77e  (thumb)
+
+uint FUN_0c06c77e(undefined4 param_1,uint param_2,uint param_3)
+
+{
+  if ((param_2 & 0x80) == 0) {
+    param_3 = param_2;
+  }
+  return param_3;
+}
+
+

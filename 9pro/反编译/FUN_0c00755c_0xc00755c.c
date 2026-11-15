@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMDA3NTVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwNzU1Yyh2b2lkKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIAogIGlmIChjUmFtMjAwODJhYzUgPT0gJ1wwJykgewogICAgRlVOXzBjMDA3NGY4KCk7CiAgfQogIGlWYXIxID0gaVJhbTQwMDAzMDA0OwogIHVWYXIyID0gKHVpbnQpKGlSYW00MDE2ODA1OCA8PCAweDFhKSA+PiAweDFiOwogIHVSYW00MDE2ODA1NCA9IHVWYXIyIDw8IDEwIHwgdVZhcjIgPDwgNSB8IHVWYXIyIHwgdVZhcjIgPDwgMHhmOwogIHVWYXIyID0gZnVuY18weDBjMDBiNGEwKCk7CiAgZG8gewogIH0gd2hpbGUgKCh1aW50KShpVmFyMSAtIGlSYW00MDAwMzAwNCkgPCAoKHVWYXIyIC8gNDAwMDAwKSAqIDEwMCkgLyAxMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc00755c  (thumb)
+
+void FUN_0c00755c(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  if (cRam20082ac5 == '\0') {
+    FUN_0c0074f8();
+  }
+  iVar1 = iRam40003004;
+  uVar2 = (uint)(iRam40168058 << 0x1a) >> 0x1b;
+  uRam40168054 = uVar2 << 10 | uVar2 << 5 | uVar2 | uVar2 << 0xf;
+  uVar2 = func_0x0c00b4a0();
+  do {
+  } while ((uint)(iVar1 - iRam40003004) < ((uVar2 / 400000) * 100) / 10);
+  return;
+}
+
+

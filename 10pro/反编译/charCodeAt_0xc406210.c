@@ -1,1 +1,10 @@
-Ly8gY2hhckNvZGVBdCBAIDB4YzQwNjIxMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY2hhckNvZGVBdCh2b2lkKQoKewogIGZ1bmNfMHgwYzEzOGZmOCgpOwogIHJldHVybjsKfQoKCg==
+// charCodeAt @ 0xc406210  (FUN_0c3a2658)
+
+void charCodeAt(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

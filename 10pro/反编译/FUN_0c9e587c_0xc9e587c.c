@@ -1,1 +1,40 @@
-Ly8gRlVOXzBjOWU1ODdjIEAgMHhjOWU1ODdjICAoRlVOXzBjM2EyNjU4KQoKdWludCBGVU5fMGM5ZTU4N2ModW5kZWZpbmVkNCAqcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVpbnQgZXh0cmFvdXRfcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzMwIFs0XTsKICB1aW50IHVTdGFja18yYzsKICB1bmRlZmluZWQ0IHVTdGFja18yODsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBpZiAocGFyYW1fMSA9PSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgZnVuY18weDBjMTI0MTgwKDB4MmNjYjhmOTgsMHhmYSwwKTsKICAgIHBhcmFtXzIgPSBleHRyYW91dF9yMTsKICB9CiAgZWxzZSBpZiAocGFyYW1fMiAhPSAwKSB7CiAgICBhdVN0YWNrXzMwWzBdID0gMDsKICAgIHVTdGFja18yOCA9ICpwYXJhbV8xOwogICAgdVN0YWNrXzI0ID0gcGFyYW1fMVsxXTsKICAgIHVTdGFja18yMCA9IHBhcmFtXzFbMl07CiAgICB1U3RhY2tfMWMgPSBwYXJhbV8xWzNdOwogICAgdVN0YWNrXzE4ID0gcGFyYW1fMVs0XTsKICAgIHVTdGFja18xNCA9IHBhcmFtXzFbNV07CiAgICB1U3RhY2tfMmMgPSBwYXJhbV8yOwogICAgZnVuY18weDBjOWU1OGY0KGF1U3RhY2tfMzApOwogICAgcmV0dXJuIHBhcmFtXzI7CiAgfQogIGZ1bmNfMHgwYzEyNDE4MCgweDJjY2I4Zjk4LDB4ZmIscGFyYW1fMik7CiAgaWYgKCoodXNob3J0ICopKHBhcmFtXzQgKyAweDNjKSAhPSAwKSB7CiAgICByZXR1cm4gKih1aW50ICopKCoodXNob3J0ICopKHBhcmFtXzQgKyAweDNjKSArIDB4MTgpOwogIH0KICBmdW5jXzB4MGMxMjQxODAoMHgyY2NiOGY5OCwweDEwYSwwKTsKICByZXR1cm4gKHVpbnQpKih1c2hvcnQgKikocGFyYW1fNCArIDB4M2MpOwp9CgoK
+// FUN_0c9e587c @ 0xc9e587c  (FUN_0c3a2658)
+
+uint FUN_0c9e587c(undefined4 *param_1,uint param_2,undefined4 param_3,int param_4)
+
+{
+  uint extraout_r1;
+  undefined1 auStack_30 [4];
+  uint uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  if (param_1 == (undefined4 *)0x0) {
+    func_0x0c124180(0x2ccb8f98,0xfa,0);
+    param_2 = extraout_r1;
+  }
+  else if (param_2 != 0) {
+    auStack_30[0] = 0;
+    uStack_28 = *param_1;
+    uStack_24 = param_1[1];
+    uStack_20 = param_1[2];
+    uStack_1c = param_1[3];
+    uStack_18 = param_1[4];
+    uStack_14 = param_1[5];
+    uStack_2c = param_2;
+    func_0x0c9e58f4(auStack_30);
+    return param_2;
+  }
+  func_0x0c124180(0x2ccb8f98,0xfb,param_2);
+  if (*(ushort *)(param_4 + 0x3c) != 0) {
+    return *(uint *)(*(ushort *)(param_4 + 0x3c) + 0x18);
+  }
+  func_0x0c124180(0x2ccb8f98,0x10a,0);
+  return (uint)*(ushort *)(param_4 + 0x3c);
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMThmZDc0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzE4ZmQ3NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgcGFyc2VfcHJvdG9idWYoKTsKICBGVU5fMGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc18fd74  (thumb)
+
+undefined4 FUN_0c18fd74(undefined4 param_1)
+
+{
+  parse_protobuf();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

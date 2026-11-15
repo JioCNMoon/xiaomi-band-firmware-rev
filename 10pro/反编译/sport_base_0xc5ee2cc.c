@@ -1,1 +1,38 @@
-Ly8gc3BvcnRfYmFzZSBAIDB4YzVlZTJjYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgc3BvcnRfYmFzZShjaGFyICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGNoYXIgY1ZhcjE7CiAgCiAgY1ZhcjEgPSAqcGFyYW1fMTsKICBpZiAoY1ZhcjEgPT0gJ1gnKSB7CiAgICBpZiAocGFyYW1fMVsxXSA9PSAnQScpIHsKICAgICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmIxNzQscGFyYW1fMSArIDIsMHg0MSwweDU4LHBhcmFtXzQpOwogICAgICBjVmFyMSA9ICpwYXJhbV8xOwogICAgfQogICAgaWYgKChjVmFyMSA9PSAnWCcpICYmIChwYXJhbV8xWzFdID09ICdEJykpIHsKICAgICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmIxODQscGFyYW1fMSArIDIsMHg0NCwweDU4LHBhcmFtXzQpOwogICAgICBjVmFyMSA9ICpwYXJhbV8xOwogICAgfQogIH0KICBpZiAoKGNWYXIxID09ICdZJykgJiYgKHBhcmFtXzFbMV0gPT0gJ0EnKSkgewogICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmIxOTQscGFyYW1fMSArIDIsMHg0MSwweDU5LHBhcmFtXzQpOwogICAgY1ZhcjEgPSAqcGFyYW1fMTsKICB9CiAgaWYgKChjVmFyMSA9PSAnSCcpICYmIChwYXJhbV8xWzFdID09ICdBJykpIHsKICAgIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZiMWE0LHBhcmFtXzEgKyAyLDB4NDEsMHg0OCxwYXJhbV80KTsKICAgIGNWYXIxID0gKnBhcmFtXzE7CiAgfQogIGlmICgoY1ZhcjEgPT0gJ1AnKSAmJiAocGFyYW1fMVsxXSA9PSAnQScpKSB7CiAgICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYjFiNCxwYXJhbV8xICsgMiwweDQxLDB4NTAscGFyYW1fNCk7CiAgICBjVmFyMSA9ICpwYXJhbV8xOwogIH0KICBpZiAoKGNWYXIxID09ICdDJykgJiYgKHBhcmFtXzFbMV0gPT0gJ0EnKSkgewogICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmIxYzQscGFyYW1fMSArIDIpOwogIH0KICBmdW5jXzB4MGM1MDQzMzAocGFyYW1fMSk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// sport_base @ 0xc5ee2cc  (FUN_0c3a2658)
+
+undefined4 sport_base(char *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  char cVar1;
+  
+  cVar1 = *param_1;
+  if (cVar1 == 'X') {
+    if (param_1[1] == 'A') {
+      func_0x0c5ed29c(0x2cbfb174,param_1 + 2,0x41,0x58,param_4);
+      cVar1 = *param_1;
+    }
+    if ((cVar1 == 'X') && (param_1[1] == 'D')) {
+      func_0x0c5ed29c(0x2cbfb184,param_1 + 2,0x44,0x58,param_4);
+      cVar1 = *param_1;
+    }
+  }
+  if ((cVar1 == 'Y') && (param_1[1] == 'A')) {
+    func_0x0c5ed29c(0x2cbfb194,param_1 + 2,0x41,0x59,param_4);
+    cVar1 = *param_1;
+  }
+  if ((cVar1 == 'H') && (param_1[1] == 'A')) {
+    func_0x0c5ed29c(0x2cbfb1a4,param_1 + 2,0x41,0x48,param_4);
+    cVar1 = *param_1;
+  }
+  if ((cVar1 == 'P') && (param_1[1] == 'A')) {
+    func_0x0c5ed29c(0x2cbfb1b4,param_1 + 2,0x41,0x50,param_4);
+    cVar1 = *param_1;
+  }
+  if ((cVar1 == 'C') && (param_1[1] == 'A')) {
+    func_0x0c5ed29c(0x2cbfb1c4,param_1 + 2);
+  }
+  func_0x0c504330(param_1);
+  return 1;
+}
+
+

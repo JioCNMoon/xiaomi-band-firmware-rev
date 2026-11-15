@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMGJmYWVlICAodGh1bWIpCgppbnQgRlVOXzBjMGJmYWVlKHVuZGVmaW5lZDQgcGFyYW1fMSx1c2hvcnQgKnBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGJ5dGUgYlZhcjE7CiAgdXNob3J0IHVWYXIyOwogIGludCBpU3RhY2tfMTQ7CiAgCiAgaVN0YWNrXzE0ID0gcGFyYW1fNDsKICBiVmFyMSA9IEZVTl8wYzBiNjI4YShwYXJhbV8xLCZpU3RhY2tfMTQpOwogIGlmIChpU3RhY2tfMTQgIT0gMCkgewogICAgcmV0dXJuIGlTdGFja18xNDsKICB9CiAgaWYgKGJWYXIxID09IDB4ZmQpIHsKICAgIHVWYXIyID0gRlVOXzBjMGI2MmQyKHBhcmFtXzEsJmlTdGFja18xNCk7CiAgICBpZiAoaVN0YWNrXzE0ICE9IDApIHsKICAgICAgcmV0dXJuIGlTdGFja18xNDsKICAgIH0KICB9CiAgZWxzZSBpZiAoYlZhcjEgPT0gMHhmZikgewogICAgYlZhcjEgPSBGVU5fMGMwYjYyOGEocGFyYW1fMSwmaVN0YWNrXzE0KTsKICAgIGlmIChpU3RhY2tfMTQgIT0gMCkgewogICAgICByZXR1cm4gaVN0YWNrXzE0OwogICAgfQogICAgdVZhcjIgPSBiVmFyMSArIDB4ZmQ7CiAgICBpU3RhY2tfMTQgPSAwOwogIH0KICBlbHNlIHsKICAgIGlmIChiVmFyMSAhPSAweGZlKSB7CiAgICAgICpwYXJhbV8yID0gKHVzaG9ydCliVmFyMTsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBiVmFyMSA9IEZVTl8wYzBiNjI4YShwYXJhbV8xLCZpU3RhY2tfMTQpOwogICAgaWYgKGlTdGFja18xNCAhPSAwKSB7CiAgICAgIHJldHVybiBpU3RhY2tfMTQ7CiAgICB9CiAgICB1VmFyMiA9IGJWYXIxICsgMHgxZmE7CiAgICBpU3RhY2tfMTQgPSAwOwogIH0KICAqcGFyYW1fMiA9IHVWYXIyOwogIHJldHVybiBpU3RhY2tfMTQ7Cn0KCgo=
+//  @ 0xc0bfaee  (thumb)
+
+int FUN_0c0bfaee(undefined4 param_1,ushort *param_2,undefined4 param_3,int param_4)
+
+{
+  byte bVar1;
+  ushort uVar2;
+  int iStack_14;
+  
+  iStack_14 = param_4;
+  bVar1 = FUN_0c0b628a(param_1,&iStack_14);
+  if (iStack_14 != 0) {
+    return iStack_14;
+  }
+  if (bVar1 == 0xfd) {
+    uVar2 = FUN_0c0b62d2(param_1,&iStack_14);
+    if (iStack_14 != 0) {
+      return iStack_14;
+    }
+  }
+  else if (bVar1 == 0xff) {
+    bVar1 = FUN_0c0b628a(param_1,&iStack_14);
+    if (iStack_14 != 0) {
+      return iStack_14;
+    }
+    uVar2 = bVar1 + 0xfd;
+    iStack_14 = 0;
+  }
+  else {
+    if (bVar1 != 0xfe) {
+      *param_2 = (ushort)bVar1;
+      return 0;
+    }
+    bVar1 = FUN_0c0b628a(param_1,&iStack_14);
+    if (iStack_14 != 0) {
+      return iStack_14;
+    }
+    uVar2 = bVar1 + 0x1fa;
+    iStack_14 = 0;
+  }
+  *param_2 = uVar2;
+  return iStack_14;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGZiYmE0ICAodGh1bWIpCgp2b2lkIHRodW5rX0ZVTl8wYzUwMGUxMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzUwMDVjYygwLHBhcmFtXzEscGFyYW1fMixwYXJhbV8zLCoodWludCAqKShwYXJhbV8zICsgNCkgPj4gMHgxZixwYXJhbV8yLHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc4fbba4  (thumb)
+
+void thunk_FUN_0c500e10(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  func_0x0c5005cc(0,param_1,param_2,param_3,*(uint *)(param_3 + 4) >> 0x1f,param_2,param_3);
+  return;
+}
+
+

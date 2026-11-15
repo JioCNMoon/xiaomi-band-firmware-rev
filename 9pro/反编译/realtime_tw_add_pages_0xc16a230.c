@@ -1,1 +1,13 @@
-Ly8gcmVhbHRpbWVfdHdfYWRkX3BhZ2VzIEAgMHhjMTZhMjMwICAodGh1bWIpCgp2b2lkIHJlYWx0aW1lX3R3X2FkZF9wYWdlcyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCAqaW5fc3RhY2tfMDAwMDAwMDQ7CiAgCiAgcmVuZGVyX2l0ZW1fdmlldyhwYXJhbV8xLHBhcmFtXzIsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAyMDApLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhjYyksCiAgICAgICAgICAgICAgICAgICAqaW5fc3RhY2tfMDAwMDAwMDQsaW5fc3RhY2tfMDAwMDAwMDRbMV0sMywweGZmZmZmZmZmKTsKICByZXR1cm47Cn0KCgo=
+// realtime_tw_add_pages @ 0xc16a230  (thumb)
+
+void realtime_tw_add_pages(int param_1,undefined4 param_2)
+
+{
+  undefined4 *in_stack_00000004;
+  
+  render_item_view(param_1,param_2,*(undefined4 *)(param_1 + 200),*(undefined4 *)(param_1 + 0xcc),
+                   *in_stack_00000004,in_stack_00000004[1],3,0xffffffff);
+  return;
+}
+
+

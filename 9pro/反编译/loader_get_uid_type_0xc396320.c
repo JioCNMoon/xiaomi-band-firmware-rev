@@ -1,1 +1,10 @@
-Ly8gbG9hZGVyX2dldF91aWRfdHlwZSBAIDB4YzM5NjMyMCAgKHRodW1iKQoKdm9pZCBsb2FkZXJfZ2V0X3VpZF90eXBlKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA3NjFkOChwYXJhbV8xICsgMHhjKTsKICByZXR1cm47Cn0KCgo=
+// loader_get_uid_type @ 0xc396320  (thumb)
+
+void loader_get_uid_type(int param_1)
+
+{
+  func_0x0c0761d8(param_1 + 0xc);
+  return;
+}
+
+

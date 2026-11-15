@@ -1,1 +1,11 @@
-Ly8gc2V0RXZlbnRQaGFzZSBAIDB4YzJiZmJhYSAgKHRodW1iKQoKdm9pZCBzZXRFdmVudFBoYXNlKHVuZGVmaW5lZDEgcGFyYW1fMSkKCnsKICB1UmFtMjAwY2Y5MDggPSBwYXJhbV8xOwogIEZVTl8wYzJiZmFmYygpOwogIHJldHVybjsKfQoKCg==
+// setEventPhase @ 0xc2bfbaa  (thumb)
+
+void setEventPhase(undefined1 param_1)
+
+{
+  uRam200cf908 = param_1;
+  FUN_0c2bfafc();
+  return;
+}
+
+

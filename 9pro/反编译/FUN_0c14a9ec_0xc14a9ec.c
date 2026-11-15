@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMTRhOWVjICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzE0YTllYyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCAqcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgaWYgKDB4ZmZmZmZmZjQgPCBwYXJhbV80KSB7CiAgICAqcGFyYW1fMyA9ICpwYXJhbV8zICsgMTsKICB9CiAgcmV0dXJuIENPTkNBVDQ0KHBhcmFtXzQscGFyYW1fMyk7Cn0KCgo=
+//  @ 0xc14a9ec  (thumb)
+
+undefined8 FUN_0c14a9ec(undefined4 param_1,undefined4 param_2,int *param_3,uint param_4)
+
+{
+  if (0xfffffff4 < param_4) {
+    *param_3 = *param_3 + 1;
+  }
+  return CONCAT44(param_4,param_3);
+}
+
+

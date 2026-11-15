@@ -1,1 +1,10 @@
-Ly8gcVNGWkYgQCAweGMxMDcxMGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHFTRlpGKHZvaWQpCgp7CiAgZnVuY18weDBjMGY5ZTQ4KCk7CiAgcmV0dXJuOwp9CgoK
+// qSFZF @ 0xc10710c  (FUN_0c3a2658)
+
+void qSFZF(void)
+
+{
+  func_0x0c0f9e48();
+  return;
+}
+
+

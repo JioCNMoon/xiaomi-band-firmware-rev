@@ -1,1 +1,24 @@
-Ly8gbWl3ZWFyX2FwcF9ub3RpZmljYXRpb25zX3N3aXRjaCBAIDB4YzRiMTY5YyAgKHRodW1iKQoKdW5kZWZpbmVkNCBtaXdlYXJfYXBwX25vdGlmaWNhdGlvbnNfc3dpdGNoKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGlmIChwYXJhbV8xID09IDEpIHsKICAgIGlWYXIxID0gZnVuY18weDBjNDM0NmIwKCk7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICB1VmFyMiA9IDQ7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjIgPSAxOwogICAgfQogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMDsKICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// miwear_app_notifications_switch @ 0xc4b169c  (thumb)
+
+undefined4 miwear_app_notifications_switch(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (param_1 == 1) {
+    iVar1 = func_0x0c4346b0();
+    if (iVar1 == 0) {
+      uVar2 = 4;
+    }
+    else {
+      uVar2 = 1;
+    }
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

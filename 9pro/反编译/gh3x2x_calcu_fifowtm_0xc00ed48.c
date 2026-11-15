@@ -1,1 +1,35 @@
-Ly8gZ2gzeDJ4X2NhbGN1X2ZpZm93dG0gQCAweGMwMGVkNDggICh0aHVtYikKCmludCBnaDN4MnhfY2FsY3VfZmlmb3d0bShieXRlICpwYXJhbV8xLGJ5dGUgKnBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDEgYXVTdGFja18xOSBbNV07CiAgCiAgaWYgKDAgPCBwYXJhbV8zKSB7CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDQpID09IDApIHsKICAgICAgKnBhcmFtXzEgPSAqcGFyYW1fMjsKICAgICAgdVZhcjIgPSBGVU5fMGMwMGU4YWMocGFyYW1fMiw4MDAwKTsKICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEyOCkgPSB1VmFyMjsKICAgIH0KICAgIGVsc2UgaWYgKCgoKnBhcmFtXzEgXiAqcGFyYW1fMikgJiAweGZjKSAhPSAwKSB7CiAgICAgIHJldHVybiAtNDsKICAgIH0KICAgIGlWYXIxID0gZnVuY18weDBjMDEzNjcwKHBhcmFtXzIscGFyYW1fMyk7CiAgICBpZiAoKDAgPCBpVmFyMSkgJiYKICAgICAgIChpVmFyMyA9ICooaW50ICopKHBhcmFtXzEgKyA0KSwgKihpbnQgKikocGFyYW1fMSArIDB4MTI4KSAqIChpVmFyMSArIGlWYXIzKSA8IDB4M2MxKSkgewogICAgICBpVmFyMyA9IGdoM3gyeF9zZWxmdGVzdChwYXJhbV8yLHBhcmFtXzMsMCxhdVN0YWNrXzE5LHBhcmFtXzEgKyAoaVZhcjMgKyAyKSAqIDQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhcmFtXzEgKyAoaVZhcjMgKyAxMDApICogMiwwLDApOwogICAgICBpZiAoMCA8IGlWYXIzKSB7CiAgICAgICAgKihpbnQgKikocGFyYW1fMSArIDQpID0gKihpbnQgKikocGFyYW1fMSArIDQpICsgaVZhcjE7CiAgICAgICAgcmV0dXJuIDA7CiAgICAgIH0KICAgICAgcmV0dXJuIGlWYXIzOwogICAgfQogIH0KICByZXR1cm4gLTQ7Cn0KCgo=
+// gh3x2x_calcu_fifowtm @ 0xc00ed48  (thumb)
+
+int gh3x2x_calcu_fifowtm(byte *param_1,byte *param_2,int param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined1 auStack_19 [5];
+  
+  if (0 < param_3) {
+    if (*(int *)(param_1 + 4) == 0) {
+      *param_1 = *param_2;
+      uVar2 = FUN_0c00e8ac(param_2,8000);
+      *(undefined4 *)(param_1 + 0x128) = uVar2;
+    }
+    else if (((*param_1 ^ *param_2) & 0xfc) != 0) {
+      return -4;
+    }
+    iVar1 = func_0x0c013670(param_2,param_3);
+    if ((0 < iVar1) &&
+       (iVar3 = *(int *)(param_1 + 4), *(int *)(param_1 + 0x128) * (iVar1 + iVar3) < 0x3c1)) {
+      iVar3 = gh3x2x_selftest(param_2,param_3,0,auStack_19,param_1 + (iVar3 + 2) * 4,
+                              param_1 + (iVar3 + 100) * 2,0,0);
+      if (0 < iVar3) {
+        *(int *)(param_1 + 4) = *(int *)(param_1 + 4) + iVar1;
+        return 0;
+      }
+      return iVar3;
+    }
+  }
+  return -4;
+}
+
+

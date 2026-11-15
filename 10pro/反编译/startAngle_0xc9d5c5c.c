@@ -1,1 +1,10 @@
-Ly8gc3RhcnRBbmdsZSBAIDB4YzlkNWM1YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3RhcnRBbmdsZSh2b2lkKQoKewogIGZ1bmNfMHgwYzliYWUyNCgpOwogIHJldHVybjsKfQoKCg==
+// startAngle @ 0xc9d5c5c  (FUN_0c3a2658)
+
+void startAngle(void)
+
+{
+  func_0x0c9bae24();
+  return;
+}
+
+

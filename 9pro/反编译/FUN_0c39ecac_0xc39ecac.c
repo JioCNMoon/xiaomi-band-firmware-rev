@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMzllY2FjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5ZWNhYyh1bmRlZmluZWQ0IHBhcmFtXzEsc2hvcnQgcGFyYW1fMikKCnsKICBzaG9ydCBzVmFyMTsKICAKICBzVmFyMSA9IGZ1bmNfMHgwYzFiYmNjOCgpOwogIEZVTl8wYzM5ZWM3NChwYXJhbV8xLChpbnQpKHNob3J0KShzVmFyMSAtIHBhcmFtXzIpLDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc39ecac  (thumb)
+
+void FUN_0c39ecac(undefined4 param_1,short param_2)
+
+{
+  short sVar1;
+  
+  sVar1 = func_0x0c1bbcc8();
+  FUN_0c39ec74(param_1,(int)(short)(sVar1 - param_2),0);
+  return;
+}
+
+

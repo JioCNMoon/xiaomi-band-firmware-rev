@@ -1,1 +1,17 @@
-Ly8gc2F2ZV9hcHBfaWNvbl9maWxlX2JpbiBAIDB4Yzk1MmNmMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2F2ZV9hcHBfaWNvbl9maWxlX2Jpbih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKiooaW50ICoqKShwYXJhbV8yICsgNCk7CiAgaWYgKC0xIDwgaVZhcjEpIHsKICAgIGJpZ19hZnRlcl93b3JrX2NiKHBhcmFtXzEsaVZhcjEsMSk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzkwODliNCgyLDB4MmNjYTdhNzQsMHgyY2NhN2E2MCxpVmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// save_app_icon_file_bin @ 0xc952cf0  (FUN_0c3a2658)
+
+void save_app_icon_file_bin(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = **(int **)(param_2 + 4);
+  if (-1 < iVar1) {
+    big_after_work_cb(param_1,iVar1,1);
+    return;
+  }
+  func_0x0c9089b4(2,0x2cca7a74,0x2cca7a60,iVar1);
+  return;
+}
+
+

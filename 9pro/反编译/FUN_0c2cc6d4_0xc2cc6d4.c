@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMmNjNmQ0ICAodGh1bWIpCgppbnQgRlVOXzBjMmNjNmQ0KHZvaWQpCgp7CiAgcmV0dXJuIChpbnQpKihzaG9ydCAqKShpUmFtMjAwZDAyYjAgKyAweDI4KTsKfQoKCg==
+//  @ 0xc2cc6d4  (thumb)
+
+int FUN_0c2cc6d4(void)
+
+{
+  return (int)*(short *)(iRam200d02b0 + 0x28);
+}
+
+

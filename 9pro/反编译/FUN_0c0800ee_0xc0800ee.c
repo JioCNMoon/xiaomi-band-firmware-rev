@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMDgwMGVlICAodGh1bWIpCgp1aW50IEZVTl8wYzA4MDBlZSh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjc7CiAgCiAgZnVuY18weDBjMDgzNDc4KHVuYWZmX3I3ICsgMHg1Yyk7CiAgaVZhcjEgPSBmdW5jXzB4MGMwM2E5MGEoKTsKICBmdW5jXzB4MGMwODM0NzgodW5hZmZfcjcgKyAweDVjLDMsKGlWYXIxIC0gKihpbnQgKikodW5hZmZfcjcgKyA0KSkgKiAxMDApOwogIGZ1bmNfMHgwYzJmZGJhNCgpOwogIEZVTl8wYzA3MDc5MCgpOwogIHJldHVybiAqKHVpbnQgKikodW5hZmZfcjcgKyAweDc4KSA+PiAweDFmOwp9CgoK
+//  @ 0xc0800ee  (thumb)
+
+uint FUN_0c0800ee(void)
+
+{
+  int iVar1;
+  int unaff_r7;
+  
+  func_0x0c083478(unaff_r7 + 0x5c);
+  iVar1 = func_0x0c03a90a();
+  func_0x0c083478(unaff_r7 + 0x5c,3,(iVar1 - *(int *)(unaff_r7 + 4)) * 100);
+  func_0x0c2fdba4();
+  FUN_0c070790();
+  return *(uint *)(unaff_r7 + 0x78) >> 0x1f;
+}
+
+

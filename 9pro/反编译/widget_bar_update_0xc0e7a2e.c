@@ -1,1 +1,9 @@
-Ly8gd2lkZ2V0X2Jhcl91cGRhdGUgQCAweGMwZTdhMmUgICh0aHVtYikKCnVuZGVmaW5lZDEgd2lkZ2V0X2Jhcl91cGRhdGUoaW50IHBhcmFtXzEpCgp7CiAgcmV0dXJuICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHg1Yik7Cn0KCgo=
+// widget_bar_update @ 0xc0e7a2e  (thumb)
+
+undefined1 widget_bar_update(int param_1)
+
+{
+  return *(undefined1 *)(param_1 + 0x5b);
+}
+
+

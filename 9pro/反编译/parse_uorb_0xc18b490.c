@@ -1,1 +1,18 @@
-Ly8gcGFyc2VfdW9yYiBAIDB4YzE4YjQ5MCAgKHRodW1iKQoKdW5kZWZpbmVkOCBwYXJzZV91b3JiKHZvaWQpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVTdGFja18xODsKICBpbnQgaVN0YWNrXzE0OwogIHVpbnQgdVN0YWNrXzEwOwogIAogIGZ1bmNfMHgwYzQzNDljMCgmdVN0YWNrXzE4LDAsMHgxMCk7CiAgZnVuY18weDBjMDNiMDk0KDAsJnVTdGFja18xOCk7CiAgdVZhcjEgPSAodWludCkoKHVsb25nbG9uZyl1U3RhY2tfMTggKiAxMDAwMDAwMDAwKTsKICByZXR1cm4gQ09OQ0FUNDQoaVN0YWNrXzE0ICogMTAwMDAwMDAwMCArIChpbnQpKCh1bG9uZ2xvbmcpdVN0YWNrXzE4ICogMTAwMDAwMDAwMCA+PiAweDIwKSArCiAgICAgICAgICAgICAgICAgICgoaW50KXVTdGFja18xMCA+PiAweDFmKSArICh1aW50KUNBUlJZNCh1VmFyMSx1U3RhY2tfMTApLHVWYXIxICsgdVN0YWNrXzEwKTsKfQoKCg==
+// parse_uorb @ 0xc18b490  (thumb)
+
+undefined8 parse_uorb(void)
+
+{
+  uint uVar1;
+  uint uStack_18;
+  int iStack_14;
+  uint uStack_10;
+  
+  func_0x0c4349c0(&uStack_18,0,0x10);
+  func_0x0c03b094(0,&uStack_18);
+  uVar1 = (uint)((ulonglong)uStack_18 * 1000000000);
+  return CONCAT44(iStack_14 * 1000000000 + (int)((ulonglong)uStack_18 * 1000000000 >> 0x20) +
+                  ((int)uStack_10 >> 0x1f) + (uint)CARRY4(uVar1,uStack_10),uVar1 + uStack_10);
+}
+
+

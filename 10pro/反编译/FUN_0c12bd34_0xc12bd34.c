@@ -1,1 +1,49 @@
-Ly8gRlVOXzBjMTJiZDM0IEAgMHhjMTJiZDM0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxMmJkMzQodWludCBwYXJhbV8xLHVuZGVmaW5lZDEgKnBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICB1bmRlZmluZWQxICpwdVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDEgKnB1VmFyNDsKICBpbnQgaVZhcjU7CiAgdW5kZWZpbmVkMSAqcHVWYXI2OwogIAogIGlmIChwYXJhbV8zIC0gMlUgPCAweDIzKSB7CiAgICBpVmFyMyA9IChwYXJhbV8xIF4gKGludClwYXJhbV8xID4+IDB4MWYpIC0gKChpbnQpcGFyYW1fMSA+PiAweDFmKTsKICAgIHB1VmFyNCA9IHBhcmFtXzI7CiAgICBkbyB7CiAgICAgIHB1VmFyMiA9IHB1VmFyNDsKICAgICAgaVZhcjUgPSBpVmFyMyAvIHBhcmFtXzM7CiAgICAgIHB1VmFyNCA9IHB1VmFyMiArIDE7CiAgICAgICpwdVZhcjIgPSAqKHVuZGVmaW5lZDEgKikoKGlWYXIzIC0gcGFyYW1fMyAqIGlWYXI1KSArIDB4MmNiMmExMjApOwogICAgICBpVmFyMyA9IGlWYXI1OwogICAgfSB3aGlsZSAoaVZhcjUgIT0gMCk7CiAgICBpZiAoKGludClwYXJhbV8xIDwgMCkgewogICAgICAqcHVWYXI0ID0gMHgyZDsKICAgICAgcHVWYXI0ID0gcHVWYXIyICsgMjsKICAgICAgaVZhcjMgPSAoaW50KXB1VmFyNCAtIChpbnQpcGFyYW1fMjsKICAgIH0KICAgIGVsc2UgewogICAgICBpVmFyMyA9IChpbnQpcHVWYXI0IC0gKGludClwYXJhbV8yOwogICAgfQogICAgaWYgKDEgPCBpVmFyMykgewogICAgICBwdVZhcjYgPSBwYXJhbV8yICsgLTE7CiAgICAgIHB1VmFyMiA9IHB1VmFyNDsKICAgICAgZG8gewogICAgICAgIHB1VmFyMiA9IHB1VmFyMiArIC0xOwogICAgICAgIHVWYXIxID0gKnB1VmFyMjsKICAgICAgICBwdVZhcjYgPSBwdVZhcjYgKyAxOwogICAgICAgICpwdVZhcjIgPSAqcHVWYXI2OwogICAgICAgICpwdVZhcjYgPSB1VmFyMTsKICAgICAgfSB3aGlsZSAoKGludCkocGFyYW1fMiArIChpVmFyMyAtIChpbnQpcHVWYXIyKSkgPCBpVmFyMyAvIDIpOwogICAgfQogICAgKnB1VmFyNCA9IDA7CiAgICByZXR1cm47CiAgfQogICpwYXJhbV8yID0gMDsKICByZXR1cm47Cn0KCgo=
+// FUN_0c12bd34 @ 0xc12bd34  (FUN_0c3a2658)
+
+void FUN_0c12bd34(uint param_1,undefined1 *param_2,int param_3)
+
+{
+  undefined1 uVar1;
+  undefined1 *puVar2;
+  int iVar3;
+  undefined1 *puVar4;
+  int iVar5;
+  undefined1 *puVar6;
+  
+  if (param_3 - 2U < 0x23) {
+    iVar3 = (param_1 ^ (int)param_1 >> 0x1f) - ((int)param_1 >> 0x1f);
+    puVar4 = param_2;
+    do {
+      puVar2 = puVar4;
+      iVar5 = iVar3 / param_3;
+      puVar4 = puVar2 + 1;
+      *puVar2 = *(undefined1 *)((iVar3 - param_3 * iVar5) + 0x2cb2a120);
+      iVar3 = iVar5;
+    } while (iVar5 != 0);
+    if ((int)param_1 < 0) {
+      *puVar4 = 0x2d;
+      puVar4 = puVar2 + 2;
+      iVar3 = (int)puVar4 - (int)param_2;
+    }
+    else {
+      iVar3 = (int)puVar4 - (int)param_2;
+    }
+    if (1 < iVar3) {
+      puVar6 = param_2 + -1;
+      puVar2 = puVar4;
+      do {
+        puVar2 = puVar2 + -1;
+        uVar1 = *puVar2;
+        puVar6 = puVar6 + 1;
+        *puVar2 = *puVar6;
+        *puVar6 = uVar1;
+      } while ((int)(param_2 + (iVar3 - (int)puVar2)) < iVar3 / 2);
+    }
+    *puVar4 = 0;
+    return;
+  }
+  *param_2 = 0;
+  return;
+}
+
+

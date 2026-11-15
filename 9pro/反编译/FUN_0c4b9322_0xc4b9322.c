@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjNGI5MzIyICAodGh1bWIpCgppbnQgRlVOXzBjNGI5MzIyKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHNob3J0IHNWYXIxOwogIGludCBpVmFyMjsKICBpbnQgKnBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgdWludCB1VmFyNTsKICBpbnQgaVZhcjY7CiAgaW50IGlWYXI3OwogIGludCBpVmFyODsKICBpbnQgaVN0YWNrXzI4OwogIGludCBpU3RhY2tfMjQ7CiAgCiAgaVZhcjcgPSAocGFyYW1fMyAtIHBhcmFtXzQpICsgMTsKICBpVmFyOCA9IHBhcmFtXzE7CiAgaVN0YWNrXzI4ID0gcGFyYW1fMzsKICBpU3RhY2tfMjQgPSBwYXJhbV80OwogIGlWYXIyID0gRlVOXzBjNGI3OGJjKGlWYXI3ICogNCk7CiAgZm9yIChzVmFyMSA9IChzaG9ydClwYXJhbV80ICsgLTE7IGlWYXI2ID0gKGludClzVmFyMSwgaVZhcjYgPCBwYXJhbV8zOyBzVmFyMSA9IHNWYXIxICsgMSkgewogICAgcGlWYXIzID0gKGludCAqKShpVmFyMiArICgoMSAtIHBhcmFtXzQpICsgaVZhcjYpICogNCk7CiAgICBmb3IgKGlWYXI0ID0gMDsgaVZhcjQgPCBwYXJhbV8yOyBpVmFyNCA9IGlWYXI0ICsgMSkgewogICAgICB1VmFyNSA9IGlWYXI0ICsgaVZhcjYgKiBwYXJhbV8yOwogICAgICAqcGlWYXIzID0gKH4oKGludCkodWludCkqKGJ5dGUgKikocGFyYW1fMSArICgoaW50KXVWYXI1ID4+IDMpKSA+PiAodVZhcjUgJiA3KSkgJiAxVSkgKyAqcGlWYXIzCiAgICAgIDsKICAgIH0KICB9CiAgaVN0YWNrXzI4ID0gMDsKICBpU3RhY2tfMjQgPSAwOwogIEZVTl8wYzRiNzVjMChpVmFyMixpVmFyNywmaVN0YWNrXzI0LCZpU3RhY2tfMjgsaVZhcjgpOwogIGZ1bmNfMHgwYzRiNzk2YyhpVmFyMik7CiAgcmV0dXJuIGlTdGFja18yOCArIHBhcmFtXzQ7Cn0KCgo=
+//  @ 0xc4b9322  (thumb)
+
+int FUN_0c4b9322(int param_1,int param_2,int param_3,int param_4)
+
+{
+  short sVar1;
+  int iVar2;
+  int *piVar3;
+  int iVar4;
+  uint uVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  int iStack_28;
+  int iStack_24;
+  
+  iVar7 = (param_3 - param_4) + 1;
+  iVar8 = param_1;
+  iStack_28 = param_3;
+  iStack_24 = param_4;
+  iVar2 = FUN_0c4b78bc(iVar7 * 4);
+  for (sVar1 = (short)param_4 + -1; iVar6 = (int)sVar1, iVar6 < param_3; sVar1 = sVar1 + 1) {
+    piVar3 = (int *)(iVar2 + ((1 - param_4) + iVar6) * 4);
+    for (iVar4 = 0; iVar4 < param_2; iVar4 = iVar4 + 1) {
+      uVar5 = iVar4 + iVar6 * param_2;
+      *piVar3 = (~((int)(uint)*(byte *)(param_1 + ((int)uVar5 >> 3)) >> (uVar5 & 7)) & 1U) + *piVar3
+      ;
+    }
+  }
+  iStack_28 = 0;
+  iStack_24 = 0;
+  FUN_0c4b75c0(iVar2,iVar7,&iStack_24,&iStack_28,iVar8);
+  func_0x0c4b796c(iVar2);
+  return iStack_28 + param_4;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjMjFjNTc0IEAgMHhjMjFjNTc0ICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzIxYzU3NCh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzExMGE5OChwYXJhbV8xLHBhcmFtXzIgfCAweDQwMCk7CiAgaWYgKGlWYXIxICE9IC0xKSB7CiAgICByZXR1cm4gaVZhcjE7CiAgfQogIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMxMjQ1YmMoKTsKICByZXR1cm4gLSpwaVZhcjI7Cn0KCgo=
+// FUN_0c21c574 @ 0xc21c574  (FUN_0c3a2658)
+
+int FUN_0c21c574(undefined4 param_1,uint param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = func_0x0c110a98(param_1,param_2 | 0x400);
+  if (iVar1 != -1) {
+    return iVar1;
+  }
+  piVar2 = (int *)func_0x0c1245bc();
+  return -*piVar2;
+}
+
+

@@ -1,1 +1,48 @@
-Ly8gIEAgMHhjMmY3MjQ0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzJmNzI0NChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgaW50IGlWYXI1OwogIHVpbnQgdVZhcjY7CiAgCiAgaVZhcjUgPSAqKGludCAqKShwYXJhbV8xICsgMHg5MCk7CiAgaVZhcjEgPSBmdW5jXzB4MGMxZTgyOGMocGFyYW1fMSArIDB4MjgpOwogIGlmIChpVmFyMSAtICooaW50ICopKHBhcmFtXzEgKyAxMDApIDwgMCkgewogICAgdVZhcjYgPSAqKGludCAqKShwYXJhbV8xICsgMTAwKSAtIGlWYXIxOwogIH0KICBlbHNlIHsKICAgIHVWYXI2ID0gMDsKICB9CiAgdVZhcjIgPSBGVU5fMGMyZjY2MWUoaVZhcjUscGFyYW1fMSk7CiAgaWYgKHVWYXI2IDwgdVZhcjIpIHsKICAgIHVWYXI0ID0gKih1aW50ICopKHBhcmFtXzEgKyAweDk0KTsKICAgIGlmICh1VmFyNCAhPSAwKSB7CiAgICAgIHVWYXI0ID0gKih1aW50ICopKHVWYXI0ICsgOCk7CiAgICB9CiAgICBpZiAodVZhcjQgPCAqKHVpbnQgKikocGFyYW1fMSArIDB4NzQpKSB7CiAgICAgIHVWYXI0ID0gKih1aW50ICopKHBhcmFtXzEgKyAweDc0KSAtIHVWYXI0OwogICAgICBpZiAoMHhmZmZlIDwgdVZhcjQpIHsKICAgICAgICB1VmFyNCA9IDB4ZmZmZjsKICAgICAgfQogICAgICBpZiAoKHVWYXIyIC0gdVZhcjYpICogMiA8IHVWYXI0KSB7CiAgICAgICAgaWYgKHVWYXIyIC0gdVZhcjYgPAogICAgICAgICAgICAoKCoodXNob3J0ICopKGlWYXI1ICsgMHgxYykgLSAweDI4KSAtICh1aW50KSooYnl0ZSAqKShpVmFyNSArIDB4MTkpICYgMHhmZmZmKSA8PCAxKSB7CiAgICAgICAgICByZXR1cm4gMDsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIDE7CiAgICAgIH0KICAgIH0KICAgIHVWYXIzID0gMTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMyA9IDA7CiAgfQogIHJldHVybiB1VmFyMzsKfQoKCg==
+//  @ 0xc2f7244  (thumb)
+
+undefined4 FUN_0c2f7244(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  int iVar5;
+  uint uVar6;
+  
+  iVar5 = *(int *)(param_1 + 0x90);
+  iVar1 = func_0x0c1e828c(param_1 + 0x28);
+  if (iVar1 - *(int *)(param_1 + 100) < 0) {
+    uVar6 = *(int *)(param_1 + 100) - iVar1;
+  }
+  else {
+    uVar6 = 0;
+  }
+  uVar2 = FUN_0c2f661e(iVar5,param_1);
+  if (uVar6 < uVar2) {
+    uVar4 = *(uint *)(param_1 + 0x94);
+    if (uVar4 != 0) {
+      uVar4 = *(uint *)(uVar4 + 8);
+    }
+    if (uVar4 < *(uint *)(param_1 + 0x74)) {
+      uVar4 = *(uint *)(param_1 + 0x74) - uVar4;
+      if (0xfffe < uVar4) {
+        uVar4 = 0xffff;
+      }
+      if ((uVar2 - uVar6) * 2 < uVar4) {
+        if (uVar2 - uVar6 <
+            ((*(ushort *)(iVar5 + 0x1c) - 0x28) - (uint)*(byte *)(iVar5 + 0x19) & 0xffff) << 1) {
+          return 0;
+        }
+        return 1;
+      }
+    }
+    uVar3 = 1;
+  }
+  else {
+    uVar3 = 0;
+  }
+  return uVar3;
+}
+
+

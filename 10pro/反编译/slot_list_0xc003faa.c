@@ -1,1 +1,12 @@
-Ly8gc2xvdF9saXN0IEAgMHhjMDAzZmFhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzbG90X2xpc3QoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDA1ODQyKCk7CiAgZG8gewogIH0gd2hpbGUgKCooaW50ICopKCooaW50ICopKHBhcmFtXzEgKiA0ICsgMHgyMDA5ZDhmMCkgKyAweGMpIDw8IDB4MWYgPCAwKTsKICByZXR1cm47Cn0KCgo=
+// slot_list @ 0xc003faa  (FUN_0c3a2658)
+
+void slot_list(int param_1)
+
+{
+  func_0x0c005842();
+  do {
+  } while (*(int *)(*(int *)(param_1 * 4 + 0x2009d8f0) + 0xc) << 0x1f < 0);
+  return;
+}
+
+

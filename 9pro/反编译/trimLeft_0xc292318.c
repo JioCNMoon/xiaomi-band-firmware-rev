@@ -1,1 +1,9 @@
-Ly8gdHJpbUxlZnQgQCAweGMyOTIzMTggICh0aHVtYikKCnVuZGVmaW5lZDQgdHJpbUxlZnQodm9pZCkKCnsKICByZXR1cm4gMHgyYzZjNjRiOTsKfQoKCg==
+// trimLeft @ 0xc292318  (thumb)
+
+undefined4 trimLeft(void)
+
+{
+  return 0x2c6c64b9;
+}
+
+

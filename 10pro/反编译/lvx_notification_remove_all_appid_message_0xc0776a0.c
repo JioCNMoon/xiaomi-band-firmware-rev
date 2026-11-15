@@ -1,1 +1,22 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9yZW1vdmVfYWxsX2FwcGlkX21lc3NhZ2UgQCAweGMwNzc2YTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx2eF9ub3RpZmljYXRpb25fcmVtb3ZlX2FsbF9hcHBpZF9tZXNzYWdlKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlTdGFja18xNDsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzBjN2JmMChwYXJhbV8xLDgsJmlTdGFja18xNCwwKTsKICBpZiAoaVZhcjEgPT0gMSkgewogICAgaWYgKGlTdGFja18xNCA9PSBwYXJhbV8yKSB7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgZWxzZSBpZiAoaVZhcjEgIT0gMCkgewogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGMwYzdlODgocGFyYW1fMSxwYXJhbV8yLDApOwogIHJldHVybjsKfQoKCg==
+// lvx_notification_remove_all_appid_message @ 0xc0776a0  (FUN_0c3a2658)
+
+void lvx_notification_remove_all_appid_message(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int iStack_14;
+  
+  iVar1 = func_0x0c0c7bf0(param_1,8,&iStack_14,0);
+  if (iVar1 == 1) {
+    if (iStack_14 == param_2) {
+      return;
+    }
+  }
+  else if (iVar1 != 0) {
+    return;
+  }
+  func_0x0c0c7e88(param_1,param_2,0);
+  return;
+}
+
+

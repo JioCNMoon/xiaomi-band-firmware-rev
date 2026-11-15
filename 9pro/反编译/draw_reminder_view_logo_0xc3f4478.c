@@ -1,1 +1,24 @@
-Ly8gZHJhd19yZW1pbmRlcl92aWV3X2xvZ28gQCAweGMzZjQ0NzggICh0aHVtYikKCnZvaWQgZHJhd19yZW1pbmRlcl92aWV3X2xvZ28oaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyA0KTsKICAgIGlWYXIyID0gaVZhcjE7CiAgICBpZiAoMCA8IGlWYXIxKSB7CiAgICAgIGlWYXIyID0gaVZhcjEgKyAtMTsKICAgIH0KICAgIGlmICgwIDwgaVZhcjEpIHsKICAgICAgKihpbnQgKikocGFyYW1fMSArIDQpID0gaVZhcjI7CiAgICB9CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzE4YjNlMCg0LDB4MmM3NWM0MjAsMHgyYzc1YzNmYywweDQ1LDB4MmM3NWM0MjAsMHgyYzc1YzQ0OCwweDY4LDB4MmM3NWM0YTQpOwogIHJldHVybjsKfQoKCg==
+// draw_reminder_view_logo @ 0xc3f4478  (thumb)
+
+void draw_reminder_view_logo(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  if (param_1 != 0) {
+    iVar1 = *(int *)(param_1 + 4);
+    iVar2 = iVar1;
+    if (0 < iVar1) {
+      iVar2 = iVar1 + -1;
+    }
+    if (0 < iVar1) {
+      *(int *)(param_1 + 4) = iVar2;
+    }
+    return;
+  }
+  func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x68,0x2c75c4a4);
+  return;
+}
+
+

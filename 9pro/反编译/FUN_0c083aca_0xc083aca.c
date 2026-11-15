@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMDgzYWNhICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA4M2FjYShpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAwMDA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgaW50IGlTdGFja18xYzsKICAKICB1U3RhY2tfMjQgPSA2OwogIHVTdGFja18yMCA9IDA7CiAgdVN0YWNrXzI4ID0gMDsKICBpU3RhY2tfMWMgPSBwYXJhbV8xICsgMHg0NDsKICBmdW5jXzB4MGM0NWJmNjgoJnVTdGFja18yOCxpbl9zdGFja18wMDAwMDAwMCwmc3RhY2sweDAwMDAwMDA0LDAsJnN0YWNrMHgwMDAwMDAwNCk7CiAgdVZhcjEgPSB1U3RhY2tfMjg7CiAgZnVuY18weDBjMDhiMTgwKHBhcmFtXzEgKyAweDQ0LDB4MmM2MjkyOWMsMSk7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc083aca  (thumb)
+
+undefined4 FUN_0c083aca(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 in_stack_00000000;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  int iStack_1c;
+  
+  uStack_24 = 6;
+  uStack_20 = 0;
+  uStack_28 = 0;
+  iStack_1c = param_1 + 0x44;
+  func_0x0c45bf68(&uStack_28,in_stack_00000000,&stack0x00000004,0,&stack0x00000004);
+  uVar1 = uStack_28;
+  func_0x0c08b180(param_1 + 0x44,0x2c62929c,1);
+  return uVar1;
+}
+
+

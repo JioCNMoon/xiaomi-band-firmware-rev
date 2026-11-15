@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjNDM0ZjUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzQzNGY1MCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIG51dHR4X2F1ZGlvX2RlY29kZV9vcGVuKCk7CiAgZnVuY18weDBjMWMyZjJhKHBhcmFtXzEscGFyYW1fMiwwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc434f50  (thumb)
+
+void FUN_0c434f50(undefined4 param_1,undefined4 param_2)
+
+{
+  nuttx_audio_decode_open();
+  func_0x0c1c2f2a(param_1,param_2,0);
+  return;
+}
+
+

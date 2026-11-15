@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMjAxYzg0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzIwMWM4NCh2b2lkKQoKewogIGludCAqdW5hZmZfcjQ7CiAgdWludCB1bmFmZl9yNTsKICBpbnQgKnVuYWZmX3I4OwogIAogIGRvIHsKICAgIEZVTl8wYzIwMWEyNCgqKHVuZGVmaW5lZDQgKikoKnVuYWZmX3I4ICsgdW5hZmZfcjUgKiA4KSwKICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDIgKikoKnVuYWZmX3I4ICsgdW5hZmZfcjUgKiA4ICsgNCkpOwogICAgdW5hZmZfcjUgPSB1bmFmZl9yNSArIDE7CiAgfSB3aGlsZSAodW5hZmZfcjUgPCAqdW5hZmZfcjQgLSAxVSk7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc201c84  (thumb)
+
+undefined4 FUN_0c201c84(void)
+
+{
+  int *unaff_r4;
+  uint unaff_r5;
+  int *unaff_r8;
+  
+  do {
+    FUN_0c201a24(*(undefined4 *)(*unaff_r8 + unaff_r5 * 8),
+                 *(undefined2 *)(*unaff_r8 + unaff_r5 * 8 + 4));
+    unaff_r5 = unaff_r5 + 1;
+  } while (unaff_r5 < *unaff_r4 - 1U);
+  return 0;
+}
+
+

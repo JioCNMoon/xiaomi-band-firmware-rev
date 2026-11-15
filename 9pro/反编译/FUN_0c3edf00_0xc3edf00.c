@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjM2VkZjAwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNlZGYwMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gRlVOXzBjM2U3NzIwKHBhcmFtXzEsMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgKihieXRlICopKCooaW50ICopKGlWYXIxICsgMHgzNCkgKyAweDE0KSA9ICooYnl0ZSAqKSgqKGludCAqKShpVmFyMSArIDB4MzQpICsgMHgxNCkgJiAweGZlOwogIGZ1bmNfMHgwYzFkODZiYygpOwogIGZ1bmNfMHgwYzNiN2MwNChpVmFyMSk7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc3edf00  (thumb)
+
+undefined4 FUN_0c3edf00(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c3e7720(param_1,1,param_3,param_4,param_4);
+  *(byte *)(*(int *)(iVar1 + 0x34) + 0x14) = *(byte *)(*(int *)(iVar1 + 0x34) + 0x14) & 0xfe;
+  func_0x0c1d86bc();
+  func_0x0c3b7c04(iVar1);
+  return 0;
+}
+
+

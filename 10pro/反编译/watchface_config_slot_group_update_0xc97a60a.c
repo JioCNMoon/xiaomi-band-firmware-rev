@@ -1,1 +1,12 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19zbG90X2dyb3VwX3VwZGF0ZSBAIDB4Yzk3YTYwYSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgd2F0Y2hmYWNlX2NvbmZpZ19zbG90X2dyb3VwX3VwZGF0ZSh2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAwMDA7CiAgCiAgZnVuY18weDBjMTMwY2Y4KDMsaW5fc3RhY2tfMDAwMDAwMDApOwogIHJldHVybjsKfQoKCg==
+// watchface_config_slot_group_update @ 0xc97a60a  (FUN_0c3a2658)
+
+void watchface_config_slot_group_update(void)
+
+{
+  undefined4 in_stack_00000000;
+  
+  func_0x0c130cf8(3,in_stack_00000000);
+  return;
+}
+
+

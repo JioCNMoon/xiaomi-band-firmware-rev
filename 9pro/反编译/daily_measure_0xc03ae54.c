@@ -1,1 +1,13 @@
-Ly8gZGFpbHlfbWVhc3VyZSBAIDB4YzAzYWU1NCAgKHRodW1iKQoKdW5kZWZpbmVkNCBkYWlseV9tZWFzdXJlKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDY0MTIwKCk7CiAgKnB1VmFyMSA9IDB4MTY7CiAgcmV0dXJuIDB4ZmZmZmZmZmY7Cn0KCgo=
+// daily_measure @ 0xc03ae54  (thumb)
+
+undefined4 daily_measure(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c064120();
+  *puVar1 = 0x16;
+  return 0xffffffff;
+}
+
+

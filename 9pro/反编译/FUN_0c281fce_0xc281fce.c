@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMjgxZmNlICAodGh1bWIpCgp2b2lkIEZVTl8wYzI4MWZjZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1UmFtMjAwY2U2NTAgPSBwYXJhbV8zOwogIEZVTl8wYzI4MWZhYygpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc281fce  (thumb)
+
+void FUN_0c281fce(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  uRam200ce650 = param_3;
+  FUN_0c281fac();
+  return;
+}
+
+

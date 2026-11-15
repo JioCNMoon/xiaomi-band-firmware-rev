@@ -1,1 +1,9 @@
-Ly8gdmlld192YWx1ZV9nZXRfYnlfaW5kZXggQCAweGMzZTg5ZGMgICh0aHVtYikKCnZvaWQgdmlld192YWx1ZV9nZXRfYnlfaW5kZXgodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// view_value_get_by_index @ 0xc3e89dc  (thumb)
+
+void view_value_get_by_index(void)
+
+{
+  return;
+}
+
+

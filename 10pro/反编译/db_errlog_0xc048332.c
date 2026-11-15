@@ -1,1 +1,10 @@
-Ly8gZGJfZXJybG9nIEAgMHhjMDQ4MzMyICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkYl9lcnJsb2codW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA0Nzc5MChwYXJhbV8xLDB4MWIpOwogIHJldHVybjsKfQoKCg==
+// db_errlog @ 0xc048332  (FUN_0c3a2658)
+
+void db_errlog(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x1b);
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gYmluYXJ5X3BhcnNlX2dldF93aWRnZXQgQCAweGMzOTczNDggICh0aHVtYikKCnZvaWQgYmluYXJ5X3BhcnNlX2dldF93aWRnZXQoaW50IHBhcmFtXzEpCgp7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICAKICBpZiAoKHVuYWZmX3I1ID09IHBhcmFtXzEpIHx8IChwYXJhbV8xIC0gdW5hZmZfcjYgPT0gLTEpKSB7CiAgICBGVU5fMGMzOTcyYTgoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// binary_parse_get_widget @ 0xc397348  (thumb)
+
+void binary_parse_get_widget(int param_1)
+
+{
+  int unaff_r5;
+  int unaff_r6;
+  
+  if ((unaff_r5 == param_1) || (param_1 - unaff_r6 == -1)) {
+    FUN_0c3972a8();
+  }
+  return;
+}
+
+

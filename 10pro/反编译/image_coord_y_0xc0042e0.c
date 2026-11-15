@@ -1,1 +1,16 @@
-Ly8gaW1hZ2VfY29vcmRfeSBAIDB4YzAwNDJlMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgaW1hZ2VfY29vcmRfeSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICAKICB1VmFyMiA9IGZ1bmNfMHgwYzAwNDI1MCgpOwogIHB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKikoKGludCl1VmFyMiAqIDQgKyAweDIwMDlkOGYwKTsKICBwdVZhcjFbMV0gPSBwdVZhcjFbMV0gJiAweGZlMDAwZmZmIHwgKHBhcmFtXzMgJiAweDFmZmYpIDw8IDB4YyB8IDE7CiAgKnB1VmFyMSA9IChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCk7CiAgcmV0dXJuOwp9CgoK
+// image_coord_y @ 0xc0042e0  (FUN_0c3a2658)
+
+void image_coord_y(undefined4 param_1,undefined4 param_2,uint param_3)
+
+{
+  undefined4 *puVar1;
+  undefined8 uVar2;
+  
+  uVar2 = func_0x0c004250();
+  puVar1 = *(undefined4 **)((int)uVar2 * 4 + 0x2009d8f0);
+  puVar1[1] = puVar1[1] & 0xfe000fff | (param_3 & 0x1fff) << 0xc | 1;
+  *puVar1 = (int)((ulonglong)uVar2 >> 0x20);
+  return;
+}
+
+

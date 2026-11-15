@@ -1,1 +1,10 @@
-Ly8gaGVhZGVyX2pzb24gQCAweGMwNjlmMDggICh0aHVtYikKCnZvaWQgaGVhZGVyX2pzb24odm9pZCkKCnsKICBGVU5fMGMwNjllZDQoMHgyMDA5N2NjYyk7CiAgcmV0dXJuOwp9CgoK
+// header_json @ 0xc069f08  (thumb)
+
+void header_json(void)
+
+{
+  FUN_0c069ed4(0x20097ccc);
+  return;
+}
+
+

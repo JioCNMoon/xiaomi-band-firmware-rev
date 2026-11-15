@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMDc4MzNhICAodGh1bWIpCgp2b2lkIEZVTl8wYzA3ODMzYSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGM0MzQ4ODgocGFyYW1fMik7CiAgZ2V0TW9udGgocGFyYW1fMSxwYXJhbV8yLHVWYXIxKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc07833a  (thumb)
+
+void FUN_0c07833a(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c434888(param_2);
+  getMonth(param_1,param_2,uVar1);
+  return;
+}
+
+

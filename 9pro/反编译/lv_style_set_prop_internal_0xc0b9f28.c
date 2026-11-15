@@ -1,1 +1,21 @@
-Ly8gbHZfc3R5bGVfc2V0X3Byb3BfaW50ZXJuYWwgQCAweGMwYjlmMjggICh0aHVtYikKCnZvaWQgbHZfc3R5bGVfc2V0X3Byb3BfaW50ZXJuYWwoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IDA7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4MjQpIDw9IGlWYXIxKSBicmVhazsKICAgIEZVTl8wYzBiNmMyOCgqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MjgpICsgaVZhcjEgKiA0KSk7CiAgICAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MjgpICsgaVZhcjEgKiA0KSA9IDA7CiAgICBpVmFyMSA9IGlWYXIxICsgMTsKICB9CiAgRlVOXzBjMGI2NmJhKHBhcmFtXzIpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNCkgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyOCkgPSAwOwogIHJldHVybjsKfQoKCg==
+// lv_style_set_prop_internal @ 0xc0b9f28  (thumb)
+
+void lv_style_set_prop_internal(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = 0;
+  while( true ) {
+    if (*(int *)(param_1 + 0x24) <= iVar1) break;
+    FUN_0c0b6c28(*(undefined4 *)(*(int *)(param_1 + 0x28) + iVar1 * 4));
+    *(undefined4 *)(*(int *)(param_1 + 0x28) + iVar1 * 4) = 0;
+    iVar1 = iVar1 + 1;
+  }
+  FUN_0c0b66ba(param_2);
+  *(undefined4 *)(param_1 + 0x24) = 0;
+  *(undefined4 *)(param_1 + 0x28) = 0;
+  return;
+}
+
+

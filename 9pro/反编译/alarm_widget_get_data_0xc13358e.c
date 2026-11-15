@@ -1,1 +1,15 @@
-Ly8gYWxhcm1fd2lkZ2V0X2dldF9kYXRhIEAgMHhjMTMzNThlICAodGh1bWIpCgp2b2lkIGFsYXJtX3dpZGdldF9nZXRfZGF0YShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgZm9yIChpVmFyMSA9IHBhcmFtXzQ7IGlWYXIxICE9IHBhcmFtXzM7IGlWYXIxID0gaVZhcjEgKyAxKSB7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIGlWYXIxICogMikgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIGlWYXIxKTsKICAgICooY2hhciAqKShwYXJhbV8xICsgMSArIGlWYXIxICogMikgPSAoY2hhcilwYXJhbV80OwogIH0KICByZXR1cm47Cn0KCgo=
+// alarm_widget_get_data @ 0xc13358e  (thumb)
+
+void alarm_widget_get_data(int param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  
+  for (iVar1 = param_4; iVar1 != param_3; iVar1 = iVar1 + 1) {
+    *(undefined1 *)(param_1 + iVar1 * 2) = *(undefined1 *)(param_2 + iVar1);
+    *(char *)(param_1 + 1 + iVar1 * 2) = (char)param_4;
+  }
+  return;
+}
+
+

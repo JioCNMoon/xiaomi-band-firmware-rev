@@ -1,1 +1,62 @@
-Ly8gIEAgMHhjMjEyZTRjICAodGh1bWIpCgovKiBXQVJOSU5HOiBHbG9iYWxzIHN0YXJ0aW5nIHdpdGggJ18nIG92ZXJsYXAgc21hbGxlciBzeW1ib2xzIGF0IHRoZSBzYW1lIGFkZHJlc3MgKi8KCnZvaWQgRlVOXzBjMjEyZTRjKHZvaWQpCgp7CiAgYnl0ZSBiVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICBpbnQgaVZhcjU7CiAgaW50IGlWYXI2OwogIHVuZGVmaW5lZDQgdVZhcjc7CiAgaW50IGluX3N0YWNrXzAwMDAwMjQ4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzJjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDEgKnB1U3RhY2tfMjA7CiAgCiAgcHVTdGFja18yMCA9ICZzdGFjazB4MDAwMDAwODA7CiAgaWYgKC0xIDwgKGludCkmc3RhY2sweDAwMDAwMDE3KSB7CiAgICBiVmFyMSA9ICooYnl0ZSAqKShpbl9zdGFja18wMDAwMDI0OCArIDgpOwogICAgaVZhcjYgPSAqKGludCAqKShpbl9zdGFja18wMDAwMDI0OCArIDQpOwogICAgaWYgKGlWYXI2ID09IDApIHsKICAgICAgdVZhcjcgPSAwOwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXI3ID0gKih1bmRlZmluZWQ0ICopKGlWYXI2ICsgNCk7CiAgICB9CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzFjMDczYyh1VmFyNyw2KTsKICAgIHVWYXIzID0gZnVuY18weDBjMWMwNzNjKHVWYXI3LDcpOwogICAgaVZhcjUgPSAyOwogICAgZG8gewogICAgICB1VmFyNCA9IGZ1bmNfMHgwYzFjMDczYyh1VmFyNyxpVmFyNSk7CiAgICAgIGlWYXI1ID0gaVZhcjUgKyAxOwogICAgICBmdW5jXzB4MGMxYmJhYmEodVZhcjQsMSk7CiAgICB9IHdoaWxlIChpVmFyNSAhPSA2KTsKICAgIGZ1bmNfMHgwYzFiYmE0NCh1VmFyMiwxKTsKICAgIGZ1bmNfMHgwYzFiYmE0NCh1VmFyMywxKTsKICAgIGZ1bmNfMHgwYzFiYmE0NChpVmFyNiwxKTsKICAgIGlmICgoYlZhcjEgJiAweDdmKSA9PSA3KSB7CiAgICAgIGZ1bmNfMHgwYzJlZWViMCgweDI2MDAwMCk7CiAgICAgIGlmIChpUmFtMjAwY2FjMjAgIT0gMCkgewogICAgICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2OTdkMTksMHgyYzdhZDRjMCwweDJjNjk5NGFhLDB4MmM2OTk4MDMpOwogICAgICAgIGZ1bmNfMHgwYzNjY2E4OChpUmFtMjAwY2FjMjApOwogICAgICB9CiAgICAgIHVTdGFja18yOCA9IDA7CiAgICAgIHVTdGFja18yNCA9IDA7CiAgICAgIHVTdGFja18yYyA9IDM7CiAgICAgIGZ1bmNfMHgwYzNkZGM2OCgmdVN0YWNrXzJjKTsKICAgICAgZnVuY18weDBjMjBmMzc4KCk7CiAgICAgIGZ1bmNfMHgwYzNkY2VhYygweDJjNjk5OTk4KTsKICAgICAgZnVuY18weDBjM2RjZWFjKDB4MmM2OTk5ZDApOwogICAgfQogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGMwNmIwZTgoaW5fc3RhY2tfMDAwMDAyNDgsX2dhdHRjX3N0YXJ0X3NjYW4pOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc212e4c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0c212e4c(void)
+
+{
+  byte bVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  int iVar5;
+  int iVar6;
+  undefined4 uVar7;
+  int in_stack_00000248;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  
+  puStack_20 = &stack0x00000080;
+  if (-1 < (int)&stack0x00000017) {
+    bVar1 = *(byte *)(in_stack_00000248 + 8);
+    iVar6 = *(int *)(in_stack_00000248 + 4);
+    if (iVar6 == 0) {
+      uVar7 = 0;
+    }
+    else {
+      uVar7 = *(undefined4 *)(iVar6 + 4);
+    }
+    uVar2 = func_0x0c1c073c(uVar7,6);
+    uVar3 = func_0x0c1c073c(uVar7,7);
+    iVar5 = 2;
+    do {
+      uVar4 = func_0x0c1c073c(uVar7,iVar5);
+      iVar5 = iVar5 + 1;
+      func_0x0c1bbaba(uVar4,1);
+    } while (iVar5 != 6);
+    func_0x0c1bba44(uVar2,1);
+    func_0x0c1bba44(uVar3,1);
+    func_0x0c1bba44(iVar6,1);
+    if ((bVar1 & 0x7f) == 7) {
+      func_0x0c2eeeb0(0x260000);
+      if (iRam200cac20 != 0) {
+        func_0x0c06b0e8(6,0x2c697d19,0x2c7ad4c0,0x2c6994aa,0x2c699803);
+        func_0x0c3cca88(iRam200cac20);
+      }
+      uStack_28 = 0;
+      uStack_24 = 0;
+      uStack_2c = 3;
+      func_0x0c3ddc68(&uStack_2c);
+      func_0x0c20f378();
+      func_0x0c3dceac(0x2c699998);
+      func_0x0c3dceac(0x2c6999d0);
+    }
+    return;
+  }
+  func_0x0c06b0e8(in_stack_00000248,_gattc_start_scan);
+  return;
+}
+
+

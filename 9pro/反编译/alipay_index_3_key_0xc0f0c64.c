@@ -1,1 +1,10 @@
-Ly8gYWxpcGF5X2luZGV4XzNfa2V5IEAgMHhjMGYwYzY0ICAodGh1bWIpCgp2b2lkIGFsaXBheV9pbmRleF8zX2tleSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NDc2N2EsMHgyYzc0MzljNSwweDJjNjQ5NjQ0LHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// alipay_index_3_key @ 0xc0f0c64  (thumb)
+
+void alipay_index_3_key(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c06b0e8(6,0x2c64767a,0x2c7439c5,0x2c649644,param_2);
+  return;
+}
+
+

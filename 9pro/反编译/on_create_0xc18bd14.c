@@ -1,1 +1,12 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMThiZDE0ICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIGFkZF93b3JsZGNsb2NrX2Nsb2NrX2NiCiAgICAgICAgICAgIChwYXJhbV8xLCpwYXJhbV8yLCoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzIgKyAweGYpLCooY2hhciAqKShwYXJhbV8xICsgMHhkKSA9PSAnXHgwMicKICAgICAgICAgICAgICwxKTsKICByZXR1cm47Cn0KCgo=
+// on_create @ 0xc18bd14  (thumb)
+
+void on_create(int param_1,undefined4 *param_2)
+
+{
+  add_worldclock_clock_cb
+            (param_1,*param_2,*(undefined1 *)((int)param_2 + 0xf),*(char *)(param_1 + 0xd) == '\x02'
+             ,1);
+  return;
+}
+
+

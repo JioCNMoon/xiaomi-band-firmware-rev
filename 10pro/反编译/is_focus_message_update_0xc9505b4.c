@@ -1,1 +1,17 @@
-Ly8gaXNfZm9jdXNfbWVzc2FnZV91cGRhdGUgQCAweGM5NTA1YjQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGlzX2ZvY3VzX21lc3NhZ2VfdXBkYXRlKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIGludCBpU3RhY2tfMTA7CiAgCiAgdVN0YWNrXzE4ID0gMHgyMDAwMDAwOwogIHVTdGFja18xNCA9IDA7CiAgaVN0YWNrXzEwID0gcGFyYW1fMSArIDB4YzsKICAoKiooY29kZSAqKikocGFyYW1fMSArIDgpKSgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpLCZ1U3RhY2tfMTgpOwogIHJldHVybiAwOwp9CgoK
+// is_focus_message_update @ 0xc9505b4  (FUN_0c3a2658)
+
+undefined4 is_focus_message_update(int param_1)
+
+{
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  int iStack_10;
+  
+  uStack_18 = 0x2000000;
+  uStack_14 = 0;
+  iStack_10 = param_1 + 0xc;
+  (**(code **)(param_1 + 8))(*(undefined4 *)(param_1 + 4),&uStack_18);
+  return 0;
+}
+
+

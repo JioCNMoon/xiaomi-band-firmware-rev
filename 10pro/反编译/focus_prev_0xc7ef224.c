@@ -1,1 +1,10 @@
-Ly8gZm9jdXNfcHJldiBAIDB4YzdlZjIyNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZm9jdXNfcHJldih2b2lkKQoKewogIGZ1bmNfMHgwYzdlMThkNCgpOwogIHJldHVybjsKfQoKCg==
+// focus_prev @ 0xc7ef224  (FUN_0c3a2658)
+
+void focus_prev(void)
+
+{
+  func_0x0c7e18d4();
+  return;
+}
+
+

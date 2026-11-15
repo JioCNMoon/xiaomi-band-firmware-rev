@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMTk4OGQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0ICogRlVOXzBjMTk4OGQ4KHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjNjc2Mzc0OwogIGxvYWRfcG9pbnRlcl9zbG90X2Zyb21fZmlsZShwYXJhbV8xWzldKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc1988d8  (thumb)
+
+undefined4 * FUN_0c1988d8(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c676374;
+  load_pointer_slot_from_file(param_1[9]);
+  return param_1;
+}
+
+

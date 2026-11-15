@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMWRlZjAwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFkZWYwMChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmICgocGFyYW1fMSA9PSAwKSB8fCAoKihpbnQgKikocGFyYW1fMSArIDQpID09IDApKSB7CiAgICB1VmFyMSA9IDB4MTY7CiAgfQogIGVsc2UgewogICAgcGxfUEwoKihpbnQgKikocGFyYW1fMSArIDQpLChpbnQpKHNob3J0KShpbnQpKCooZmxvYXQgKikocGFyYW1fMiArIDQpICogMTAuMCkpOwogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc1def00  (thumb)
+
+undefined4 FUN_0c1def00(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if ((param_1 == 0) || (*(int *)(param_1 + 4) == 0)) {
+    uVar1 = 0x16;
+  }
+  else {
+    pl_PL(*(int *)(param_1 + 4),(int)(short)(int)(*(float *)(param_2 + 4) * 10.0));
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gaGVfSUwgQCAweGM1YzY4ZTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGhlX0lMKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgZnVuY18weDBjNWM5ZDU0KCpwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// he_IL @ 0xc5c68e8  (FUN_0c3a2658)
+
+void he_IL(undefined4 *param_1)
+
+{
+  func_0x0c5c9d54(*param_1);
+  return;
+}
+
+

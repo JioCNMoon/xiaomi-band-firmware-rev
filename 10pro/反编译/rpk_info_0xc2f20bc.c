@@ -1,1 +1,13 @@
-Ly8gcnBrX2luZm8gQCAweGMyZjIwYmMgIChGVU5fMGMzYTI2NTgpCgppbnQgcnBrX2luZm8odm9pZCkKCnsKICBpbnQgYWlTdGFja18xOCBbMl07CiAgdWludCB1U3RhY2tfMTA7CiAgCiAgZnVuY18weDBjMTQxZmUwKDQsYWlTdGFja18xOCk7CiAgcmV0dXJuIGFpU3RhY2tfMThbMF0gKiAxMDAwICsgdVN0YWNrXzEwIC8gMTAwMDAwMDsKfQoKCg==
+// rpk_info @ 0xc2f20bc  (FUN_0c3a2658)
+
+int rpk_info(void)
+
+{
+  int aiStack_18 [2];
+  uint uStack_10;
+  
+  func_0x0c141fe0(4,aiStack_18);
+  return aiStack_18[0] * 1000 + uStack_10 / 1000000;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gdGV4dF9kZWNvciBAIDB4YzNiNGJjOCAgKHRodW1iKQoKdW5kZWZpbmVkNCB0ZXh0X2RlY29yKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDggdVZhcjI7CiAgCiAgdVZhcjIgPSBmdW5jXzB4MGMwNjY1NzgocGFyYW1fMSwwKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzQ4NjZjOCgoaW50KXVWYXIyLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCkpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// text_decor @ 0xc3b4bc8  (thumb)
+
+undefined4 text_decor(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  undefined8 uVar2;
+  
+  uVar2 = func_0x0c066578(param_1,0);
+  uVar1 = func_0x0c4866c8((int)uVar2,(int)((ulonglong)uVar2 >> 0x20));
+  return uVar1;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gZXZlbnRfdHJhY2tfc2Nyb2xsX3Nob3dfZGVzdHJveSBAIDB4YzBlNzhjNiAgKHRodW1iKQoKdm9pZCBldmVudF90cmFja19zY3JvbGxfc2hvd19kZXN0cm95KGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGZvciAoOyAoY2hhcilwYXJhbV80IDwgcGFyYW1fMzsgcGFyYW1fNCA9IHBhcmFtXzQgKyAxKSB7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIHBhcmFtXzQgKiA0KSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgcGFyYW1fNCAqIDQpOwogIH0KICByZXR1cm47Cn0KCgo=
+// event_track_scroll_show_destroy @ 0xc0e78c6  (thumb)
+
+void event_track_scroll_show_destroy(int param_1,int param_2,int param_3,int param_4)
+
+{
+  for (; (char)param_4 < param_3; param_4 = param_4 + 1) {
+    *(undefined4 *)(param_1 + param_4 * 4) = *(undefined4 *)(param_2 + param_4 * 4);
+  }
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gb25fc2lnbmFsIEAgMHhjMTVkYzJjICAodGh1bWIpCgp2b2lkIG9uX3NpZ25hbCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCB1bmFmZl9yNDsKICBieXRlICp1bmFmZl9yMTA7CiAgCiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgLTB4MTApID0gMTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAtMHhjKSA9IDE7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQ291bGQgbm90IHJlY292ZXIganVtcHRhYmxlIGF0IDB4MGMxNTk3NDQuIFRvbyBtYW55IGJyYW5jaGVzICovCiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVHJlYXRpbmcgaW5kaXJlY3QganVtcCBhcyBjYWxsICovCiAgKCoqKGNvZGUgKiopKCh1aW50KSp1bmFmZl9yMTAgKiA0ICsgMHgyYzY2MjE2MCkpKHBhcmFtXzEscGFyYW1fMix1bmFmZl9yMTAgKyAxKTsKICByZXR1cm47Cn0KCgo=
+// on_signal @ 0xc15dc2c  (thumb)
+
+void on_signal(undefined4 param_1,undefined4 param_2)
+
+{
+  int unaff_r4;
+  byte *unaff_r10;
+  
+  *(undefined4 *)(unaff_r4 + -0x10) = 1;
+  *(undefined4 *)(unaff_r4 + -0xc) = 1;
+                    /* WARNING: Could not recover jumptable at 0x0c159744. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)((uint)*unaff_r10 * 4 + 0x2c662160))(param_1,param_2,unaff_r10 + 1);
+  return;
+}
+
+

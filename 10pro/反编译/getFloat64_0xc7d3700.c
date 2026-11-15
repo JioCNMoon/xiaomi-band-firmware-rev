@@ -1,1 +1,10 @@
-Ly8gZ2V0RmxvYXQ2NCBAIDB4YzdkMzcwMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0RmxvYXQ2NCh2b2lkKQoKewogIGxmc19yYXdtb3VudCgpOwogIHJldHVybjsKfQoKCg==
+// getFloat64 @ 0xc7d3700  (FUN_0c3a2658)
+
+void getFloat64(void)
+
+{
+  lfs_rawmount();
+  return;
+}
+
+

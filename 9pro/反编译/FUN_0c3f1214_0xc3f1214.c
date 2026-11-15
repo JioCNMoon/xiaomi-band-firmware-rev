@@ -1,1 +1,58 @@
-Ly8gIEAgMHhjM2YxMjE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNmMTIxNChmbG9hdCAqcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgZmxvYXQgKnBmVmFyMTsKICBmbG9hdCAqcGZWYXIyOwogIHVpbnQgdVZhcjM7CiAgZmxvYXQgZlZhcjQ7CiAgZmxvYXQgZlZhcjU7CiAgZmxvYXQgZlZhcjY7CiAgCiAgdVZhcjMgPSBwYXJhbV8yID4+IDI7CiAgaWYgKHVWYXIzICE9IDApIHsKICAgIGZWYXI0ID0gMC4wOwogICAgcGZWYXIxID0gcGFyYW1fMSArIDQ7CiAgICBkbyB7CiAgICAgIGZWYXI1ID0gcGZWYXIxWy00XTsKICAgICAgZlZhcjYgPSBwZlZhcjFbLTNdOwogICAgICBpZiAoZlZhcjUgPT0gMC4wIHx8IGZWYXI1IDwgMC4wICE9IE5BTihmVmFyNSkpIHsKICAgICAgICBmVmFyNSA9IGZWYXI0OwogICAgICB9CiAgICAgIHBmVmFyMVstNF0gPSBmVmFyNTsKICAgICAgaWYgKGZWYXI2ID09IDAuMCB8fCBmVmFyNiA8IDAuMCAhPSBOQU4oZlZhcjYpKSB7CiAgICAgICAgZlZhcjYgPSBmVmFyNDsKICAgICAgfQogICAgICBmVmFyNSA9IHBmVmFyMVstMl07CiAgICAgIHBmVmFyMVstM10gPSBmVmFyNjsKICAgICAgZlZhcjYgPSBwZlZhcjFbLTFdOwogICAgICBpZiAoZlZhcjUgPT0gMC4wIHx8IGZWYXI1IDwgMC4wICE9IE5BTihmVmFyNSkpIHsKICAgICAgICBmVmFyNSA9IGZWYXI0OwogICAgICB9CiAgICAgIGlmIChmVmFyNiA9PSAwLjAgfHwgZlZhcjYgPCAwLjAgIT0gTkFOKGZWYXI2KSkgewogICAgICAgIGZWYXI2ID0gZlZhcjQ7CiAgICAgIH0KICAgICAgcGZWYXIxWy0yXSA9IGZWYXI1OwogICAgICBwZlZhcjIgPSBwZlZhcjEgKyA0OwogICAgICBwZlZhcjFbLTFdID0gZlZhcjY7CiAgICAgIHBmVmFyMSA9IHBmVmFyMjsKICAgIH0gd2hpbGUgKHBmVmFyMiAhPSBwYXJhbV8xICsgKHVWYXIzIC0gMSAmIDB4ZmZmZikgKiA0ICsgOCk7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIHVWYXIzICogNDsKICB9CiAgaWYgKChwYXJhbV8yICYgMykgIT0gMCkgewogICAgcGZWYXIxID0gcGFyYW1fMTsKICAgIGRvIHsKICAgICAgZlZhcjQgPSAqcGZWYXIxOwogICAgICBwZlZhcjIgPSBwZlZhcjEgKyAxOwogICAgICBpZiAoZlZhcjQgPT0gMC4wIHx8IGZWYXI0IDwgMC4wICE9IE5BTihmVmFyNCkpIHsKICAgICAgICBmVmFyNCA9IDAuMDsKICAgICAgfQogICAgICAqcGZWYXIxID0gZlZhcjQ7CiAgICAgIHBmVmFyMSA9IHBmVmFyMjsKICAgIH0gd2hpbGUgKHBmVmFyMiAhPSBwYXJhbV8xICsgKHBhcmFtXzIgJiAzKSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3f1214  (thumb)
+
+void FUN_0c3f1214(float *param_1,uint param_2)
+
+{
+  float *pfVar1;
+  float *pfVar2;
+  uint uVar3;
+  float fVar4;
+  float fVar5;
+  float fVar6;
+  
+  uVar3 = param_2 >> 2;
+  if (uVar3 != 0) {
+    fVar4 = 0.0;
+    pfVar1 = param_1 + 4;
+    do {
+      fVar5 = pfVar1[-4];
+      fVar6 = pfVar1[-3];
+      if (fVar5 == 0.0 || fVar5 < 0.0 != NAN(fVar5)) {
+        fVar5 = fVar4;
+      }
+      pfVar1[-4] = fVar5;
+      if (fVar6 == 0.0 || fVar6 < 0.0 != NAN(fVar6)) {
+        fVar6 = fVar4;
+      }
+      fVar5 = pfVar1[-2];
+      pfVar1[-3] = fVar6;
+      fVar6 = pfVar1[-1];
+      if (fVar5 == 0.0 || fVar5 < 0.0 != NAN(fVar5)) {
+        fVar5 = fVar4;
+      }
+      if (fVar6 == 0.0 || fVar6 < 0.0 != NAN(fVar6)) {
+        fVar6 = fVar4;
+      }
+      pfVar1[-2] = fVar5;
+      pfVar2 = pfVar1 + 4;
+      pfVar1[-1] = fVar6;
+      pfVar1 = pfVar2;
+    } while (pfVar2 != param_1 + (uVar3 - 1 & 0xffff) * 4 + 8);
+    param_1 = param_1 + uVar3 * 4;
+  }
+  if ((param_2 & 3) != 0) {
+    pfVar1 = param_1;
+    do {
+      fVar4 = *pfVar1;
+      pfVar2 = pfVar1 + 1;
+      if (fVar4 == 0.0 || fVar4 < 0.0 != NAN(fVar4)) {
+        fVar4 = 0.0;
+      }
+      *pfVar1 = fVar4;
+      pfVar1 = pfVar2;
+    } while (pfVar2 != param_1 + (param_2 & 3));
+  }
+  return;
+}
+
+

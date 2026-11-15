@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDcyMTg0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA3MjE4NChpbnQgcGFyYW1fMSkKCnsKICB3aGlsZSAocGFyYW1fMSAhPSAwKSB7CiAgICBwYXJhbV8xID0gRlVOXzBjMDcyMGY0KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc072184  (thumb)
+
+void FUN_0c072184(int param_1)
+
+{
+  while (param_1 != 0) {
+    param_1 = FUN_0c0720f4();
+  }
+  return;
+}
+
+

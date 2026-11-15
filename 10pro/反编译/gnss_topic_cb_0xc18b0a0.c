@@ -1,1 +1,10 @@
-Ly8gZ25zc190b3BpY19jYiBAIDB4YzE4YjBhMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ25zc190b3BpY19jYih2b2lkKQoKewogIGZ1bmNfMHgwYzE4Y2E2MCgpOwogIHJldHVybjsKfQoKCg==
+// gnss_topic_cb @ 0xc18b0a0  (FUN_0c3a2658)
+
+void gnss_topic_cb(void)
+
+{
+  func_0x0c18ca60();
+  return;
+}
+
+

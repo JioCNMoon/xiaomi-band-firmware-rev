@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMzM4YTc0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzOGE3NCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIGNoYXIgY1N0YWNrXzY1ODsKICBieXRlIGFiU3RhY2tfNjU3IFsyXTsKICB1c2hvcnQgdVN0YWNrXzY1NTsKICAKICBpVmFyMSA9IEZVTl8wYzMzOGEyMCgmY1N0YWNrXzY1OCwxKTsKICBpZiAoaVZhcjEgPT0gMSkgewogICAgaWYgKGNTdGFja182NTggPT0gJ1x4MDQnKSB7CiAgICAgIGlWYXIxID0gMjsKICAgIH0KICAgIGVsc2UgewogICAgICBpZiAoKGNTdGFja182NTggIT0gJ1x4MDInKSAmJiAoY1N0YWNrXzY1OCAhPSAnXHgwNScpKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGlWYXIxID0gNDsKICAgIH0KICAgIGlWYXIyID0gRlVOXzBjMzM4YTIwKGFiU3RhY2tfNjU3LGlWYXIxKTsKICAgIGlmIChpVmFyMSA9PSBpVmFyMikgewogICAgICBpZiAoY1N0YWNrXzY1OCA9PSAnXHgwNCcpIHsKICAgICAgICB1VmFyNCA9ICh1aW50KWFiU3RhY2tfNjU3WzFdOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlmICgoY1N0YWNrXzY1OCAhPSAnXHgwMicpICYmIChjU3RhY2tfNjU4ICE9ICdceDA1JykpIHsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgdVZhcjQgPSAodWludCl1U3RhY2tfNjU1OwogICAgICB9CiAgICAgIHVWYXIzID0gRlVOXzBjMzM4YTIwKGFiU3RhY2tfNjU3ICsgaVZhcjEsdVZhcjQpOwogICAgICBpZiAodVZhcjQgPT0gdVZhcjMpIHsKICAgICAgICBpUmFtMjAwZDU0MjQgPSBpUmFtMjAwZDU0MjQgKyAxOwogICAgICAgICgqcGNSYW0yMDBkNTQyMCkodVJhbTIwMGQ1NDFjLCZjU3RhY2tfNjU4LGlWYXIxICsgMSArIHVWYXI0KTsKICAgICAgfQogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc338a74  (thumb)
+
+void FUN_0c338a74(void)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  char cStack_658;
+  byte abStack_657 [2];
+  ushort uStack_655;
+  
+  iVar1 = FUN_0c338a20(&cStack_658,1);
+  if (iVar1 == 1) {
+    if (cStack_658 == '\x04') {
+      iVar1 = 2;
+    }
+    else {
+      if ((cStack_658 != '\x02') && (cStack_658 != '\x05')) {
+        return;
+      }
+      iVar1 = 4;
+    }
+    iVar2 = FUN_0c338a20(abStack_657,iVar1);
+    if (iVar1 == iVar2) {
+      if (cStack_658 == '\x04') {
+        uVar4 = (uint)abStack_657[1];
+      }
+      else {
+        if ((cStack_658 != '\x02') && (cStack_658 != '\x05')) {
+          return;
+        }
+        uVar4 = (uint)uStack_655;
+      }
+      uVar3 = FUN_0c338a20(abStack_657 + iVar1,uVar4);
+      if (uVar4 == uVar3) {
+        iRam200d5424 = iRam200d5424 + 1;
+        (*pcRam200d5420)(uRam200d541c,&cStack_658,iVar1 + 1 + uVar4);
+      }
+    }
+  }
+  return;
+}
+
+

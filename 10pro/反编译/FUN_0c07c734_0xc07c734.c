@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMDdjNzM0IEAgMHhjMDdjNzM0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMwN2M3MzQodm9pZCkKCnsKICBfX3R5cGVfZ2V0dGVyKCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// FUN_0c07c734 @ 0xc07c734  (FUN_0c3a2658)
+
+undefined4 FUN_0c07c734(void)
+
+{
+  __type_getter();
+  return 0;
+}
+
+

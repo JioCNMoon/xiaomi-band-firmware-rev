@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMzVkNjQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IHRodW5rX0ZVTl8wYzM1ZDYzNih2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBGVU5fMGMzNWQ1ZTYoKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc35d648  (thumb)
+
+undefined4 thunk_FUN_0c35d636(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c35d5e6();
+  return uVar1;
+}
+
+

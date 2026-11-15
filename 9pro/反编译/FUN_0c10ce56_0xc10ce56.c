@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMTBjZTU2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwY2U1NihjaGFyIHBhcmFtXzEsY2hhciAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsY2hhciBwYXJhbV80KQoKewogIGNoYXIgY1ZhcjE7CiAgCiAgKnBhcmFtXzIgPSBwYXJhbV8xOwogIGRvIHsKICAgIGNWYXIxID0gKnBhcmFtXzIgKyBwYXJhbV80OwogICAgcGFyYW1fNCA9IHBhcmFtXzQgKyAnXHgwMSc7CiAgICBwYXJhbV8yID0gcGFyYW1fMiArIDE7CiAgICAqcGFyYW1fMiA9IGNWYXIxOwogIH0gd2hpbGUgKHBhcmFtXzQgIT0gJ1xiJyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc10ce56  (thumb)
+
+void FUN_0c10ce56(char param_1,char *param_2,undefined4 param_3,char param_4)
+
+{
+  char cVar1;
+  
+  *param_2 = param_1;
+  do {
+    cVar1 = *param_2 + param_4;
+    param_4 = param_4 + '\x01';
+    param_2 = param_2 + 1;
+    *param_2 = cVar1;
+  } while (param_4 != '\b');
+  return;
+}
+
+

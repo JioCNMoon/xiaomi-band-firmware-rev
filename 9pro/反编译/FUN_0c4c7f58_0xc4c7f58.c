@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjNGM3ZjU4ICAodGh1bWIpCgppbnQgRlVOXzBjNGM3ZjU4KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGZ1bmNfMHgwYzBlYzM1NCh1UmFtMjAwZWU0MTgpOwogIGlWYXIxID0gaVJhbTIwMGVlNDE0OwogIGlSYW0yMDBlZTQxNCA9IGlSYW0yMDBlZTQxNCArIDE7CiAgZnVuY18weDBjMGVjMzdjKHVSYW0yMDBlZTQxOCk7CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc4c7f58  (thumb)
+
+int FUN_0c4c7f58(void)
+
+{
+  int iVar1;
+  
+  func_0x0c0ec354(uRam200ee418);
+  iVar1 = iRam200ee414;
+  iRam200ee414 = iRam200ee414 + 1;
+  func_0x0c0ec37c(uRam200ee418);
+  return iVar1;
+}
+
+

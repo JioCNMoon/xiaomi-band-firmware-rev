@@ -1,1 +1,57 @@
-Ly8gZXZlbnRidXNfaGFuZGxlX2NiIEAgMHhjMTgzZTE4ICAodGh1bWIpCgp2b2lkIGV2ZW50YnVzX2hhbmRsZV9jYihpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwNjRlYTgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSwweDJjNjVjMTY0KTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSA0OwogICAgdVZhcjQgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpOwogICAgdVZhcjMgPSAweDJjNjY3ODA2OwogIH0KICBlbHNlIHsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCgxLCoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgOCksaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDIsKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAxMCksaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDMsKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweGIpLGlWYXIxKTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCg0LCoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhjKSxpVmFyMSk7CiAgICB3YXRjaGZhY2VfdHJpYWxfc3RhcnQoNSwqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4ZCksaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDYsKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweGUpLGlWYXIxKTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCg3LCoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhmKSxpVmFyMSk7CiAgICB3YXRjaGZhY2VfdHJpYWxfc3RhcnQoOCwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpLGlWYXIxKTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCg5LCoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgxOCksaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDEwLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxYyksaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDB4YiwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjApLGlWYXIxKTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCgweGMsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI0KSxpVmFyMSk7CiAgICB3YXRjaGZhY2VfdHJpYWxfc3RhcnQoMHhkLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyOCksaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDB4ZSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MmMpLGlWYXIxKTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCgweGYsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDMwKSxpVmFyMSk7CiAgICB3YXRjaGZhY2VfdHJpYWxfc3RhcnQoMHgxMCwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MzQpLGlWYXIxKTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCgweDExLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgzOCksaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDB4MTIsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDNjKSxpVmFyMSk7CiAgICB3YXRjaGZhY2VfdHJpYWxfc3RhcnQoMHgxMywqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NDApLGlWYXIxKTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCgweDE0LCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0NCksaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDB4MTUsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDQ4KSxpVmFyMSk7CiAgICB3YXRjaGZhY2VfdHJpYWxfc3RhcnQoMHgxNiwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTApLGlWYXIxKTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCgweDE3LCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg1MCksaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDB4MTgsKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDRjKSxpVmFyMSk7CiAgICB3YXRjaGZhY2VfdHJpYWxfc3RhcnQoMHgxOSwqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NTQpLGlWYXIxKTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCgweDFhLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg1OCksaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDB4MWIsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDVjKSxpVmFyMSk7CiAgICB3YXRjaGZhY2VfdHJpYWxfc3RhcnQoMHgxYywqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NjApLGlWYXIxKTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCgweDFkLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMTAwKSxpVmFyMSk7CiAgICB3YXRjaGZhY2VfdHJpYWxfc3RhcnQoMHgxZSwqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NjgpLGlWYXIxKTsKICAgIGZ1bmNfMHgwYzA2YTFlMChpVmFyMSk7CiAgICB1VmFyMiA9IDc7CiAgICB1VmFyNCA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCk7CiAgICB1VmFyMyA9IDB4MmM2Njc4MWI7CiAgfQogIGZ1bmNfMHgwYzA2YjBlOCh1VmFyMix1VmFyMywweDJjNjY3NTc4LHVWYXI0KTsKICByZXR1cm47Cn0KCgo=
+// eventbus_handle_cb @ 0xc183e18  (thumb)
+
+void eventbus_handle_cb(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  
+  iVar1 = func_0x0c064ea8(*(undefined4 *)(param_1 + 4),0x2c65c164);
+  if (iVar1 == 0) {
+    uVar2 = 4;
+    uVar4 = *(undefined4 *)(param_1 + 4);
+    uVar3 = 0x2c667806;
+  }
+  else {
+    watchface_trial_start(1,*(undefined2 *)(param_1 + 8),iVar1);
+    watchface_trial_start(2,*(undefined1 *)(param_1 + 10),iVar1);
+    watchface_trial_start(3,*(undefined1 *)(param_1 + 0xb),iVar1);
+    watchface_trial_start(4,*(undefined1 *)(param_1 + 0xc),iVar1);
+    watchface_trial_start(5,*(undefined1 *)(param_1 + 0xd),iVar1);
+    watchface_trial_start(6,*(undefined1 *)(param_1 + 0xe),iVar1);
+    watchface_trial_start(7,*(undefined1 *)(param_1 + 0xf),iVar1);
+    watchface_trial_start(8,*(undefined4 *)(param_1 + 0x14),iVar1);
+    watchface_trial_start(9,*(undefined1 *)(param_1 + 0x18),iVar1);
+    watchface_trial_start(10,*(undefined4 *)(param_1 + 0x1c),iVar1);
+    watchface_trial_start(0xb,*(undefined4 *)(param_1 + 0x20),iVar1);
+    watchface_trial_start(0xc,*(undefined4 *)(param_1 + 0x24),iVar1);
+    watchface_trial_start(0xd,*(undefined4 *)(param_1 + 0x28),iVar1);
+    watchface_trial_start(0xe,*(undefined4 *)(param_1 + 0x2c),iVar1);
+    watchface_trial_start(0xf,*(undefined4 *)(param_1 + 0x30),iVar1);
+    watchface_trial_start(0x10,*(undefined4 *)(param_1 + 0x34),iVar1);
+    watchface_trial_start(0x11,*(undefined4 *)(param_1 + 0x38),iVar1);
+    watchface_trial_start(0x12,*(undefined4 *)(param_1 + 0x3c),iVar1);
+    watchface_trial_start(0x13,*(undefined4 *)(param_1 + 0x40),iVar1);
+    watchface_trial_start(0x14,*(undefined4 *)(param_1 + 0x44),iVar1);
+    watchface_trial_start(0x15,*(undefined4 *)(param_1 + 0x48),iVar1);
+    watchface_trial_start(0x16,*(undefined4 *)(param_1 + 0x10),iVar1);
+    watchface_trial_start(0x17,*(undefined4 *)(param_1 + 0x50),iVar1);
+    watchface_trial_start(0x18,*(undefined1 *)(param_1 + 0x4c),iVar1);
+    watchface_trial_start(0x19,*(undefined1 *)(param_1 + 0x54),iVar1);
+    watchface_trial_start(0x1a,*(undefined4 *)(param_1 + 0x58),iVar1);
+    watchface_trial_start(0x1b,*(undefined4 *)(param_1 + 0x5c),iVar1);
+    watchface_trial_start(0x1c,*(undefined4 *)(param_1 + 0x60),iVar1);
+    watchface_trial_start(0x1d,*(undefined4 *)(param_1 + 100),iVar1);
+    watchface_trial_start(0x1e,*(undefined1 *)(param_1 + 0x68),iVar1);
+    func_0x0c06a1e0(iVar1);
+    uVar2 = 7;
+    uVar4 = *(undefined4 *)(param_1 + 4);
+    uVar3 = 0x2c66781b;
+  }
+  func_0x0c06b0e8(uVar2,uVar3,0x2c667578,uVar4);
+  return;
+}
+
+

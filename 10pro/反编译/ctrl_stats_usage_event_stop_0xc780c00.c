@@ -1,1 +1,10 @@
-Ly8gY3RybF9zdGF0c191c2FnZV9ldmVudF9zdG9wIEAgMHhjNzgwYzAwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjdHJsX3N0YXRzX3VzYWdlX2V2ZW50X3N0b3AodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzcyYjk4OCh1UmFtMjAxM2M0OGMsJlVOS18wYzg0MDAzNSwmVU5LXzBjN2ViZDQxLHBhcmFtXzEsMSk7CiAgcmV0dXJuOwp9CgoK
+// ctrl_stats_usage_event_stop @ 0xc780c00  (FUN_0c3a2658)
+
+void ctrl_stats_usage_event_stop(undefined4 param_1)
+
+{
+  func_0x0c72b988(uRam2013c48c,&UNK_0c840035,&UNK_0c7ebd41,param_1,1);
+  return;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gd3hwYXlfc3RhdGUgQCAweGMwZjc0YWMgICh0aHVtYikKCmludCB3eHBheV9zdGF0ZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIxID0gKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MzApICsgMHgyYyk7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBpZiAoKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4NDQpICsgMHgxYykgPD0gaVZhcjEpIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBpVmFyMiA9ICooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDQ0KSArIDB4MTgpOwogICAgaWYgKCooaW50ICopKGlWYXIyICsgaVZhcjEgKiAweDEwKSA9PSBwYXJhbV8yKSBicmVhazsKICAgIGlWYXIxID0gaVZhcjEgKyAxOwogIH0KICByZXR1cm4gaVZhcjIgKyBpVmFyMSAqIDB4MTA7Cn0KCgo=
+// wxpay_state @ 0xc0f74ac  (thumb)
+
+int wxpay_state(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = *(int *)(*(int *)(param_1 + 0x30) + 0x2c);
+  while( true ) {
+    if (*(int *)(*(int *)(param_1 + 0x44) + 0x1c) <= iVar1) {
+      return 0;
+    }
+    iVar2 = *(int *)(*(int *)(param_1 + 0x44) + 0x18);
+    if (*(int *)(iVar2 + iVar1 * 0x10) == param_2) break;
+    iVar1 = iVar1 + 1;
+  }
+  return iVar2 + iVar1 * 0x10;
+}
+
+

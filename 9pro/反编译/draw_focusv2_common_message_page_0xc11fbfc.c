@@ -1,1 +1,13 @@
-Ly8gZHJhd19mb2N1c3YyX2NvbW1vbl9tZXNzYWdlX3BhZ2UgQCAweGMxMWZiZmMgICh0aHVtYikKCnZvaWQgZHJhd19mb2N1c3YyX2NvbW1vbl9tZXNzYWdlX3BhZ2UodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA2YjBlOCg0LDB4MmM2NTBiNDMsMHgyYzY1M2I0OSxwYXJhbV8xLHVSYW0yMDBiZDVlOCk7CiAgbWVkaWFfcHJvdG9jb2xfcGFyc2VfbGlzdF9hZGRfc29uZyhwYXJhbV8xKTsKICB1UmFtMjAwYmQ1ZTggPSAwOwogIGZ1bmNfMHgwYzA2YjBlOCg0LDB4MmM2NTBiODIsMHgyYzY1M2I0OSwwLDApOwogIHJldHVybjsKfQoKCg==
+// draw_focusv2_common_message_page @ 0xc11fbfc  (thumb)
+
+void draw_focusv2_common_message_page(undefined4 param_1)
+
+{
+  func_0x0c06b0e8(4,0x2c650b43,0x2c653b49,param_1,uRam200bd5e8);
+  media_protocol_parse_list_add_song(param_1);
+  uRam200bd5e8 = 0;
+  func_0x0c06b0e8(4,0x2c650b82,0x2c653b49,0,0);
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gbG9ja3NjcmVlbl9tYW5hZ2VyX3VubG9jayBAIDB4YzgxODQ4NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbG9ja3NjcmVlbl9tYW5hZ2VyX3VubG9jayhpbnQgcGFyYW1fMSkKCnsKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDEwMCkgIT0gMCkgewogICAgZnVuY18weDBjODUxNzA4KCk7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDEwMCkgPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+// lockscreen_manager_unlock @ 0xc818484  (FUN_0c3a2658)
+
+void lockscreen_manager_unlock(int param_1)
+
+{
+  if (*(int *)(param_1 + 100) != 0) {
+    func_0x0c851708();
+    *(undefined4 *)(param_1 + 100) = 0;
+  }
+  return;
+}
+
+

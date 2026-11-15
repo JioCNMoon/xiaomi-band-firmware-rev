@@ -1,1 +1,10 @@
-Ly8gcmVhZF9jdHJsX29yZGVyX2xpc3RfZnJvbV9zdG9yYWdlIEAgMHhjNzgwZDcyICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZWFkX2N0cmxfb3JkZXJfbGlzdF9mcm9tX3N0b3JhZ2Uodm9pZCkKCnsKICBmdW5jXzB4MGMxMmEzNTgoKTsKICByZXR1cm47Cn0KCgo=
+// read_ctrl_order_list_from_storage @ 0xc780d72  (FUN_0c3a2658)
+
+void read_ctrl_order_list_from_storage(void)
+
+{
+  func_0x0c12a358();
+  return;
+}
+
+

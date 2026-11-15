@@ -1,1 +1,30 @@
-Ly8gRlVOXzBjMzI2MWU2IEAgMHhjMzI2MWU2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMzMjYxZTYodm9pZCkKCnsKICB1aW50IHVWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVTdGFja18xMTg7CiAgaW50IGlTdGFja18xMTQ7CiAgaW50IGlTdGFja18xMTA7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzEwMiBbMjM4XTsKICAKICBmdW5jXzB4MGMxMzE1YzgoJnVTdGFja18xMTgsMCk7CiAgdVZhcjEgPSBpU3RhY2tfMTEwIC8gMTAwMDsKICBpVmFyMiA9IHVTdGFja18xMTggKiAxMDAwICsgdVZhcjE7CiAgaWYgKGlSYW0yMDEwNTcwNCA9PSAwICYmIGlSYW0yMDEwNTcwMCA9PSAwKSB7CiAgICBpUmFtMjAxMDU3MDAgPSBpVmFyMjsKICAgIGlSYW0yMDEwNTcwNCA9ICgoaVN0YWNrXzExNCArCiAgICAgICAgICAgICAgICAgICAgKCgoKGlTdGFja18xMTQgPDwgNSB8IHVTdGFja18xMTggPj4gMHgxYikgLSBpU3RhY2tfMTE0KSAtCiAgICAgICAgICAgICAgICAgICAgICh1aW50KSh1U3RhY2tfMTE4ICogMHgyMCA8IHVTdGFja18xMTgpKSAqIDQgfCB1U3RhY2tfMTE4ICogMHgxZiA+PiAweDFlKSArCiAgICAgICAgICAgICAgICAgICAgKHVpbnQpQ0FSUlk0KHVTdGFja18xMTggKiAweDdjLHVTdGFja18xMTgpKSAqIDggfCB1U3RhY2tfMTE4ICogMHg3ZCA+PiAweDFkKSArCiAgICAgICAgICAgICAgICAgICAoKGludCl1VmFyMSA+PiAweDFmKSArICh1aW50KUNBUlJZNCh1U3RhY2tfMTE4ICogMTAwMCx1VmFyMSk7CiAgfQogIGZ1bmNfMHgwYzEyYTgzYygmdVN0YWNrXzExOCwweDJjYjYwZjA4LGlWYXIyIC0gaVJhbTIwMTA1NzAwKTsKICBmdW5jXzB4MGMxMmE4ZmMoYXVTdGFja18xMDIsMHgyY2I2MGYxYyk7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I0MTdjNCwmdVN0YWNrXzExOCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c3261e6 @ 0xc3261e6  (FUN_0c3a2658)
+
+void FUN_0c3261e6(void)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uStack_118;
+  int iStack_114;
+  int iStack_110;
+  undefined1 auStack_102 [238];
+  
+  func_0x0c1315c8(&uStack_118,0);
+  uVar1 = iStack_110 / 1000;
+  iVar2 = uStack_118 * 1000 + uVar1;
+  if (iRam20105704 == 0 && iRam20105700 == 0) {
+    iRam20105700 = iVar2;
+    iRam20105704 = ((iStack_114 +
+                    ((((iStack_114 << 5 | uStack_118 >> 0x1b) - iStack_114) -
+                     (uint)(uStack_118 * 0x20 < uStack_118)) * 4 | uStack_118 * 0x1f >> 0x1e) +
+                    (uint)CARRY4(uStack_118 * 0x7c,uStack_118)) * 8 | uStack_118 * 0x7d >> 0x1d) +
+                   ((int)uVar1 >> 0x1f) + (uint)CARRY4(uStack_118 * 1000,uVar1);
+  }
+  func_0x0c12a83c(&uStack_118,0x2cb60f08,iVar2 - iRam20105700);
+  func_0x0c12a8fc(auStack_102,0x2cb60f1c);
+  func_0x0c130d20(6,0x2cb417c4,&uStack_118);
+  return;
+}
+
+

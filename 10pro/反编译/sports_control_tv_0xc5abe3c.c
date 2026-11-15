@@ -1,1 +1,13 @@
-Ly8gc3BvcnRzX2NvbnRyb2xfdHYgQCAweGM1YWJlM2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNwb3J0c19jb250cm9sX3R2KHZvaWQpCgp7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JlNzhjOCwweDJjYmU2ZjljLDB4MmNkM2U1YWMpOwogIGlmIChpUmFtMjAxMWZmMDQgIT0gMCkgewogICAgZnVuY18weDBjNGM4MGYwKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// sports_control_tv @ 0xc5abe3c  (FUN_0c3a2658)
+
+void sports_control_tv(void)
+
+{
+  func_0x0c130d20(6,0x2cbe78c8,0x2cbe6f9c,0x2cd3e5ac);
+  if (iRam2011ff04 != 0) {
+    func_0x0c4c80f0();
+  }
+  return;
+}
+
+

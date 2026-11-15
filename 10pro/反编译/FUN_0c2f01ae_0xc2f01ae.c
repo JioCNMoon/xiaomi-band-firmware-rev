@@ -1,1 +1,37 @@
-Ly8gRlVOXzBjMmYwMWFlIEAgMHhjMmYwMWFlICAoRlVOXzBjM2EyNjU4KQoKY2hhciBGVU5fMGMyZjAxYWUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMyx1bmRlZmluZWQ0ICpwYXJhbV80KQoKewogIGNoYXIgY1ZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzJkNCBbMTJdOwogIGNoYXIgY1N0YWNrXzJjODsKICB1bmRlZmluZWQ0IHVTdGFja18yOTg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjk0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI5MDsKICB1bmRlZmluZWQ0IHVTdGFja18yOGM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjg4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI4NDsKICB1bmRlZmluZWQ0IHVTdGFja18yODA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjdjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI3ODsKICB1bmRlZmluZWQyIHVTdGFja18yNzQ7CiAgCiAgdVN0YWNrXzI3NCA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICsgMSk7CiAgdVN0YWNrXzI3OCA9ICpwYXJhbV8yOwogIHVTdGFja18yOTQgPSBwYXJhbV8zWzFdOwogIHVTdGFja18yOTggPSAqcGFyYW1fMzsKICB1U3RhY2tfMjhjID0gcGFyYW1fM1szXTsKICB1U3RhY2tfMjkwID0gcGFyYW1fM1syXTsKICB1U3RhY2tfMjg4ID0gKnBhcmFtXzQ7CiAgdVN0YWNrXzI4NCA9IHBhcmFtXzRbMV07CiAgdVN0YWNrXzI4MCA9IHBhcmFtXzRbMl07CiAgdVN0YWNrXzI3YyA9IHBhcmFtXzRbM107CiAgY1ZhcjEgPSBmdW5jXzB4MGMyZWM0N2MocGFyYW1fMSxhdVN0YWNrXzJkNCwweDY2KTsKICBpZiAoY1ZhcjEgPT0gJ1wwJykgewogICAgY1ZhcjEgPSBjU3RhY2tfMmM4OwogIH0KICByZXR1cm4gY1ZhcjE7Cn0KCgo=
+// FUN_0c2f01ae @ 0xc2f01ae  (FUN_0c3a2658)
+
+char FUN_0c2f01ae(undefined4 param_1,undefined4 *param_2,undefined4 *param_3,undefined4 *param_4)
+
+{
+  char cVar1;
+  undefined1 auStack_2d4 [12];
+  char cStack_2c8;
+  undefined4 uStack_298;
+  undefined4 uStack_294;
+  undefined4 uStack_290;
+  undefined4 uStack_28c;
+  undefined4 uStack_288;
+  undefined4 uStack_284;
+  undefined4 uStack_280;
+  undefined4 uStack_27c;
+  undefined4 uStack_278;
+  undefined2 uStack_274;
+  
+  uStack_274 = *(undefined2 *)(param_2 + 1);
+  uStack_278 = *param_2;
+  uStack_294 = param_3[1];
+  uStack_298 = *param_3;
+  uStack_28c = param_3[3];
+  uStack_290 = param_3[2];
+  uStack_288 = *param_4;
+  uStack_284 = param_4[1];
+  uStack_280 = param_4[2];
+  uStack_27c = param_4[3];
+  cVar1 = func_0x0c2ec47c(param_1,auStack_2d4,0x66);
+  if (cVar1 == '\0') {
+    cVar1 = cStack_2c8;
+  }
+  return cVar1;
+}
+
+

@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMWU1MjYwICAodGh1bWIpCgp2b2lkIEZVTl8wYzFlNTI2MChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1c2hvcnQgdVZhcjE7CiAgdXNob3J0IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCB1VmFyNDsKICB1c2hvcnQgdVZhcjU7CiAgCiAgdVZhcjEgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgyNCk7CiAgdVZhcjMgPSAodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4MmEpIDw8IDB4MWY7CiAgaWYgKCgoaW50KXVWYXIzIDwgMCkgJiYgKHVWYXIzID0gdVZhcjEgLyA3LCBwYXJhbV8yIDwgdVZhcjMpKSB7CiAgICB1VmFyNSA9IChzaG9ydCkoKih1c2hvcnQgKikocGFyYW1fMSArIDB4MjYpIC8gdVZhcjMpICogKHNob3J0KXVWYXIzOwogICAgdVZhcjIgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgyNikgLSB1VmFyNTsKICAgIHVWYXI0ID0gKGludCkoc2hvcnQpdVZhcjIgLSBwYXJhbV8yOwogICAgaWYgKChpbnQpdVZhcjQgPCAwKSB7CiAgICAgIHVWYXI0ID0gLXVWYXI0OwogICAgfQogICAgaWYgKHVWYXIzID4+IDEgPCB1VmFyNCkgewogICAgICBpZiAocGFyYW1fMiA8IHVWYXIyKSB7CiAgICAgICAgcGFyYW1fMiA9IHBhcmFtXzIgKyB1VmFyMzsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBwYXJhbV8yID0gcGFyYW1fMiAtIHVWYXIzOwogICAgICB9CiAgICB9CiAgICBwYXJhbV8yID0gdVZhcjUgKyBwYXJhbV8yICYgMHhmZmZmOwogIH0KICBpZiAodVZhcjEgPD0gcGFyYW1fMikgewogICAgcGFyYW1fMiA9ICh1aW50KSh1c2hvcnQpKHVWYXIxIC0gMSk7CiAgfQogICooc2hvcnQgKikocGFyYW1fMSArIDB4MjYpID0gKHNob3J0KXBhcmFtXzI7CiAgKihzaG9ydCAqKShwYXJhbV8xICsgMHgyOCkgPSAoc2hvcnQpcGFyYW1fMjsKICBGVU5fMGMxZTUxNDgocGFyYW1fMSxwYXJhbV8zLHVWYXIzLHBhcmFtXzIscGFyYW1fNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1e5260  (thumb)
+
+void FUN_0c1e5260(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  ushort uVar1;
+  ushort uVar2;
+  uint uVar3;
+  uint uVar4;
+  ushort uVar5;
+  
+  uVar1 = *(ushort *)(param_1 + 0x24);
+  uVar3 = (uint)*(byte *)(param_1 + 0x2a) << 0x1f;
+  if (((int)uVar3 < 0) && (uVar3 = uVar1 / 7, param_2 < uVar3)) {
+    uVar5 = (short)(*(ushort *)(param_1 + 0x26) / uVar3) * (short)uVar3;
+    uVar2 = *(ushort *)(param_1 + 0x26) - uVar5;
+    uVar4 = (int)(short)uVar2 - param_2;
+    if ((int)uVar4 < 0) {
+      uVar4 = -uVar4;
+    }
+    if (uVar3 >> 1 < uVar4) {
+      if (param_2 < uVar2) {
+        param_2 = param_2 + uVar3;
+      }
+      else {
+        param_2 = param_2 - uVar3;
+      }
+    }
+    param_2 = uVar5 + param_2 & 0xffff;
+  }
+  if (uVar1 <= param_2) {
+    param_2 = (uint)(ushort)(uVar1 - 1);
+  }
+  *(short *)(param_1 + 0x26) = (short)param_2;
+  *(short *)(param_1 + 0x28) = (short)param_2;
+  FUN_0c1e5148(param_1,param_3,uVar3,param_2,param_4);
+  return;
+}
+
+

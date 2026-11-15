@@ -1,1 +1,10 @@
-Ly8gTEVfRXh0ZW5kZWRfQ3JlYXRlX0Nvbm5lY3Rpb24gQCAweGM4ODljOWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIExFX0V4dGVuZGVkX0NyZWF0ZV9Db25uZWN0aW9uKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDE4KTsKICByZXR1cm47Cn0KCgo=
+// LE_Extended_Create_Connection @ 0xc889c9c  (FUN_0c3a2658)
+
+void LE_Extended_Create_Connection(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x18);
+  return;
+}
+
+

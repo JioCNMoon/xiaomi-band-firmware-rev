@@ -1,1 +1,10 @@
-Ly8gcmVuZGVyZXJfc2V0X3Nsb3RfcG9zIEAgMHhjMzhkNDI4ICAodGh1bWIpCgp2b2lkIHJlbmRlcmVyX3NldF9zbG90X3BvcyhpbnQgKnBhcmFtXzEsc2hvcnQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGMxYjkxNmMoKih1bmRlZmluZWQ0ICopKCpwYXJhbV8xICsgMHgxNCksKGludClwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// renderer_set_slot_pos @ 0xc38d428  (thumb)
+
+void renderer_set_slot_pos(int *param_1,short param_2)
+
+{
+  func_0x0c1b916c(*(undefined4 *)(*param_1 + 0x14),(int)param_2);
+  return;
+}
+
+

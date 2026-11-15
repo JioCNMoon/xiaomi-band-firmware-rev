@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlX3NrdV93YXRjaGZhY2VfY29uZmlnIEAgMHhjMzhlYTEyICAodGh1bWIpCgp1bmRlZmluZWQ0IHVwZGF0ZV9za3Vfd2F0Y2hmYWNlX2NvbmZpZyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMzkyYTYwKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// update_sku_watchface_config @ 0xc38ea12  (thumb)
+
+undefined4 update_sku_watchface_config(undefined4 param_1)
+
+{
+  func_0x0c392a60();
+  return param_1;
+}
+
+

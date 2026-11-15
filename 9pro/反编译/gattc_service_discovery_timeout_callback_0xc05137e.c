@@ -1,1 +1,22 @@
-Ly8gZ2F0dGNfc2VydmljZV9kaXNjb3ZlcnlfdGltZW91dF9jYWxsYmFjayBAIDB4YzA1MTM3ZSAgKHRodW1iKQoKdm9pZCBnYXR0Y19zZXJ2aWNlX2Rpc2NvdmVyeV90aW1lb3V0X2NhbGxiYWNrKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgcGFyYW1fMSA9IHBhcmFtXzIgKiAweDNjICsgcGFyYW1fMTsKICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDM2KSA9PSAnXDAnKSB7CiAgICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDM3KSA9PSAnXDAnKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIHVWYXIxID0gMHgzMzsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDB4YmI7CiAgfQogIHN0YXJ0X3N0YXRlX2hhbmRsZV9ldmVudCgoY2hhcilwYXJhbV8yICsgJyYnLHVWYXIxKTsKICByZXR1cm47Cn0KCgo=
+// gattc_service_discovery_timeout_callback @ 0xc05137e  (thumb)
+
+void gattc_service_discovery_timeout_callback(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  param_1 = param_2 * 0x3c + param_1;
+  if (*(char *)(param_1 + 0x36) == '\0') {
+    if (*(char *)(param_1 + 0x37) == '\0') {
+      return;
+    }
+    uVar1 = 0x33;
+  }
+  else {
+    uVar1 = 0xbb;
+  }
+  start_state_handle_event((char)param_2 + '&',uVar1);
+  return;
+}
+
+

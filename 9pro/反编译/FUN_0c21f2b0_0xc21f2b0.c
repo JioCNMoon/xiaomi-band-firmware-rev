@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMjFmMmIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxZjJiMCh1bmRlZmluZWQ0IHBhcmFtXzEsc2hvcnQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGMxYzJlZGEocGFyYW1fMSwoaW50KXBhcmFtXzIsMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc21f2b0  (thumb)
+
+void FUN_0c21f2b0(undefined4 param_1,short param_2)
+
+{
+  func_0x0c1c2eda(param_1,(int)param_2,0);
+  return;
+}
+
+

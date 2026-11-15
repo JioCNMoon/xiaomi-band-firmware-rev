@@ -1,1 +1,13 @@
-Ly8gaGVhbHRoTWlzY1J1blBvd2VySW5kZXggQCAweGMzYjcyYTggICh0aHVtYikKCnZvaWQgaGVhbHRoTWlzY1J1blBvd2VySW5kZXgodm9pZCkKCnsKICB1bmRlZmluZWQ0IGluX3IzOwogIGludCB1bmFmZl9yNDsKICAKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDkwKSA9IGluX3IzOwogIHJldHVybjsKfQoKCg==
+// healthMiscRunPowerIndex @ 0xc3b72a8  (thumb)
+
+void healthMiscRunPowerIndex(void)
+
+{
+  undefined4 in_r3;
+  int unaff_r4;
+  
+  *(undefined4 *)(unaff_r4 + 0x90) = in_r3;
+  return;
+}
+
+

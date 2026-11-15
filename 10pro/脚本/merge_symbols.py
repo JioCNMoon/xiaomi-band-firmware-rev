@@ -1,1 +1,105 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIK5ZCI5bm25omA5pyJ5p2l5rqQ55qE56ym5Y+36KGoIC0+IOWNleS4gCBUU1YgKGFkZHIgXHQgbmFtZSksIOS+myBHaGlkcmEg5bu65Ye95pWwLgrlkIzml7bovpPlh7rluKbnva7kv6HluqYv5p2l5rqQ55qE5a6M5pW054mILgoiIiIKaW1wb3J0IGpzb24sIG9zLCBzeXMsIGNvbGxlY3Rpb25zCgpPVVQgPSBzeXMuYXJndlsxXSBpZiBsZW4oc3lzLmFyZ3YpID4gMSBlbHNlICdhbmFseXNpcycKb3MuY2hkaXIoT1VUKSBpZiBGYWxzZSBlbHNlIE5vbmUKCiMgKOaWh+S7tiwg5ZCN56ew5a2X5q61LCDmnYPph40pClNSQyA9IFsKICAgICgnMTEwX3JvbGwuanNvbicsICAgJ2FkZHInLCAzKSwgICAjIOa7muWKqOavlOS+i+WMuemFjSBjb25mPj0wLjYKICAgICgnMTIwX3N5bWJvbHNfZmluYWwuanNvbicsICdhZGRyJywgMyksCiAgICAoJzQxX3N5bXRhYl9jbGVhbi5qc29uJywgJ2FkZHInLCAyKSwKICAgICgnNDBfZmluYWxfc3ltdGFiLmpzb24nLCAnYWRkcicsIDIpLAogICAgKCc1NV9zeW10YWIuanNvbicsICdhZGRyJywgMiksCiAgICAoJzEwMF9zeW1ib2xzX3ZhbGlkYXRlZC5qc29uJywgJ2FkZHInLCAyKSwKICAgICgnNjBfdmFsaWRhdGVkLmpzb24nLCAnYWRkcicsIDEpLAogICAgKCc0Nl9zeW10YWIuanNvbicsICdhZGRyJywgMSksCl0KCnZvdGVzID0gY29sbGVjdGlvbnMuZGVmYXVsdGRpY3QoY29sbGVjdGlvbnMuQ291bnRlcikgICAjIG5hbWUgLT4ge2FkZHI6IHdlaWdodH0KZm9yIGZuLCBrZXksIHcgaW4gU1JDOgogICAgZnAgPSBvcy5wYXRoLmpvaW4oT1VULCBmbikKICAgIGlmIG5vdCBvcy5wYXRoLmV4aXN0cyhmcCk6IGNvbnRpbnVlCiAgICB0cnk6CiAgICAgICAgZCA9IGpzb24ubG9hZChvcGVuKGZwKSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBwcmludCgnICBza2lwJywgZm4sIGUpOyBjb250aW51ZQogICAgbiA9IDAKICAgIGZvciBrLCB2IGluIGQuaXRlbXMoKToKICAgICAgICBubSA9IE5vbmU7IGEgPSBOb25lCiAgICAgICAgaWYgaXNpbnN0YW5jZSh2LCBkaWN0KToKICAgICAgICAgICAgYSA9IHYuZ2V0KCdhZGRyJykKICAgICAgICAgICAgbm0gPSB2LmdldCgnbmFtZScpCiAgICAgICAgICAgIGlmIG5tIGlzIE5vbmU6CiAgICAgICAgICAgICAgICAjIG5hbWUta2V5ZWQg5b2i5byPOiB7bmFtZTogeydhZGRyJzouLn19CiAgICAgICAgICAgICAgICBubSA9IGsKICAgICAgICBlbHNlOgogICAgICAgICAgICBubSA9IHYKICAgICAgICAgICAgdHJ5OiBhID0gaW50KGspCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb246IGNvbnRpbnVlCiAgICAgICAgaWYgYSBpcyBOb25lOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHRyeTogYSA9IGludChhKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246IGNvbnRpbnVlCiAgICAgICAgaWYgbm90IG5tIG9yIG5vdCBpc2luc3RhbmNlKG5tLCBzdHIpOiBjb250aW51ZQogICAgICAgIGlmIG5vdCAoMHgwQzAwMDAxMCA8PSBhIDwgMHgwRDMwMDAwMCk6IGNvbnRpbnVlCiAgICAgICAgdm90ZXNbbm1dW2FdICs9IHcKICAgICAgICBuICs9IDEKICAgIHByaW50KCdbKl0gJS0zMHMgJWQgZW50cmllcycgJSAoZm4sIG4pKQoKcHJpbnQoJ1sqXSB0b3RhbCBkaXN0aW5jdCBuYW1lczogJWQnICUgbGVuKHZvdGVzKSkKCiMg6KOB5YazOiDmr4/kuKrlkI3lrZflj5bmnIDpq5jnpajlnLDlnYAKYmVzdCA9IHt9CmZvciBubSwgYyBpbiB2b3Rlcy5pdGVtcygpOgogICAgYSwgdyA9IGMubW9zdF9jb21tb24oMSlbMF0KICAgIHRvdCA9IHN1bShjLnZhbHVlcygpKQogICAgYmVzdFtubV0gPSB7J2FkZHInOiBhLCAnd2VpZ2h0JzogdywgJ3RvdGFsJzogdG90LCAnY29uZic6IHJvdW5kKHcvdG90LCAzKX0KCiMg5Zyw5Z2A5Yay56qB57uf6K6hCmFkZHIyID0gY29sbGVjdGlvbnMuZGVmYXVsdGRpY3QobGlzdCkKZm9yIG5tLCB2IGluIGJlc3QuaXRlbXMoKToKICAgIGFkZHIyW3ZbJ2FkZHInXV0uYXBwZW5kKG5tKQpwcmludCgnWypdIHVuaXF1ZSBhZGRyZXNzZXM6ICVkIChjb25mbGljdHM6ICVkKScgJSAobGVuKGFkZHIyKSwgbGVuKFthIGZvciBhIGluIGFkZHIyIGlmIGxlbihhZGRyMlthXSk+MV0pKSkKCndpdGggb3Blbihvcy5wYXRoLmpvaW4oT1VULCAnMTMwX3N5bWJvbHNfYWxsLnRzdicpLCAndycpIGFzIGY6CiAgICBmLndyaXRlKCdhZGRyXHRuYW1lXHR3ZWlnaHRcdHRvdGFsXHRjb25mXG4nKQogICAgZm9yIG5tIGluIHNvcnRlZChiZXN0LCBrZXk9bGFtYmRhIHg6IGJlc3RbeF1bJ2FkZHInXSk6CiAgICAgICAgdiA9IGJlc3Rbbm1dCiAgICAgICAgZi53cml0ZSgnMHglMDhYXHQlc1x0JWRcdCVkXHQlLjNmXG4nICUgKHZbJ2FkZHInXSwgbm0sIHZbJ3dlaWdodCddLCB2Wyd0b3RhbCddLCB2Wydjb25mJ10pKQoKIyBHaGlkcmEg6L6T5YWlOiDlj6rnlKjlnLDlnYDllK/kuIDnmoTjgIHlkI3lrZflg48gQyDmoIfor4bnrKbnmoQKZ2ggPSBbXQpmb3IgYSwgbnMgaW4gc29ydGVkKGFkZHIyLml0ZW1zKCkpOgogICAgaWYgbGVuKG5zKSA+IDE6IGNvbnRpbnVlCiAgICBubSA9IG5zWzBdCiAgICBpZiBub3QgYWxsKGMuaXNhbG51bSgpIG9yIGMgPT0gJ18nIGZvciBjIGluIG5tKTogY29udGludWUKICAgIGlmIG5vdCAobm1bMF0uaXNhbHBoYSgpIG9yIG5tWzBdID09ICdfJyk6IGNvbnRpbnVlCiAgICBnaC5hcHBlbmQoKGEsIG5tKSkKcHJpbnQoJ1sqXSBnaGlkcmEgaW5wdXQgc3ltYm9sczogJWQnICUgbGVuKGdoKSkKd2l0aCBvcGVuKG9zLnBhdGguam9pbihPVVQsICdzeW1ib2xzLnRzdicpLCAndycpIGFzIGY6CiAgICBmb3IgYSwgbm0gaW4gZ2g6CiAgICAgICAgZi53cml0ZSgnMHglMDhYXHQlc1xuJyAlIChhLCBubSkpCgojIOebruagh+espuWPt+ajgOafpQpUQVJHRVRTID0gWydhcHBfbGlzdF9jcmVhdGUnLCdhcHBfd2lkZ2V0X2xpc3RfY3JlYXRlJywnYXBwX2NvbnRyb2xfcGFnZV9jcmVhdGUnLAogICAgJ25vdGlmaWNhdGlvbnNfbWFpbl9saXN0JywndGlsZXZpZXdfc25hcF9tYWluX29uX2NyZWF0ZScsJ2luc21vZCcsJ2xzbW9kJywnbnNoX21haW4nLAogICAgJ2FwcF9mbGFzaF9yZWdpc3Rlcl9tb2R1bGUnLCdsdWFvcGVuX21pd2VhcicsJ2x1YW9wZW5fYWN0aXZpdHknLCdsdWFvcGVuX2RhdGFtYW4nLAogICAgJ2x1YW9wZW5fbmF2aWdhdG9yJywnbHVhb3Blbl9zY3JlZW4nLCdsdWFvcGVuX3RvcGljJywnbHVhb3Blbl92aWJyYXRvcicsJ21pd2Vhcl9sdWFfcnVuJywKICAgICdidF9zYWxfZ2F0dF9zZXJ2ZXJfYWRkX2VsZW1lbnRzJywnYnRfc2FsX2hpZF9kZXZpY2Vfc2VuZF9yZXBvcnQnLCdhMmRwX3N0YXRlJywKICAgICdtaXdlYXJfYmx1ZXRvb3RoX2FwX2luaXQnLCdhcHBfd2lkZ2V0X2NyZWF0ZScsJ3F1aWNrYXBwX3VuaW5zdGFsbCcsJ3Jwa19pbnN0YWxsX3Jlc3VsdF9jYWxsYmFjayddCnByaW50KCdcblsqXSB0YXJnZXQgY2hlY2s6JykKbmggPSAwCmZvciB0IGluIFRBUkdFVFM6CiAgICBpZiB0IGluIGJlc3Q6CiAgICAgICAgbmggKz0gMQogICAgICAgIHYgPSBiZXN0W3RdCiAgICAgICAgcHJpbnQoJyAgICUtMzRzIDB4JTA4WCAgY29uZj0lLjJmIHc9JWQvJWQnICUgKHQsIHZbJ2FkZHInXSwgdlsnY29uZiddLCB2Wyd3ZWlnaHQnXSwgdlsndG90YWwnXSkpCiAgICBlbHNlOgogICAgICAgIHByaW50KCcgICAlLTM0cyBNSVNTJyAlIHQpCnByaW50KCdbKl0gJWQvJWQnICUgKG5oLCBsZW4oVEFSR0VUUykpKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+合并所有来源的符号表 -> 单一 TSV (addr \t name), 供 Ghidra 建函数.
+同时输出带置信度/来源的完整版.
+"""
+import json, os, sys, collections
+
+OUT = sys.argv[1] if len(sys.argv) > 1 else 'analysis'
+os.chdir(OUT) if False else None
+
+# (文件, 名称字段, 权重)
+SRC = [
+    ('110_roll.json',   'addr', 3),   # 滚动比例匹配 conf>=0.6
+    ('120_symbols_final.json', 'addr', 3),
+    ('41_symtab_clean.json', 'addr', 2),
+    ('40_final_symtab.json', 'addr', 2),
+    ('55_symtab.json', 'addr', 2),
+    ('100_symbols_validated.json', 'addr', 2),
+    ('60_validated.json', 'addr', 1),
+    ('46_symtab.json', 'addr', 1),
+]
+
+votes = collections.defaultdict(collections.Counter)   # name -> {addr: weight}
+for fn, key, w in SRC:
+    fp = os.path.join(OUT, fn)
+    if not os.path.exists(fp): continue
+    try:
+        d = json.load(open(fp))
+    except Exception as e:
+        print('  skip', fn, e); continue
+    n = 0
+    for k, v in d.items():
+        nm = None; a = None
+        if isinstance(v, dict):
+            a = v.get('addr')
+            nm = v.get('name')
+            if nm is None:
+                # name-keyed 形式: {name: {'addr':..}}
+                nm = k
+        else:
+            nm = v
+            try: a = int(k)
+            except Exception: continue
+        if a is None:
+            continue
+        try: a = int(a)
+        except Exception: continue
+        if not nm or not isinstance(nm, str): continue
+        if not (0x0C000010 <= a < 0x0D300000): continue
+        votes[nm][a] += w
+        n += 1
+    print('[*] %-30s %d entries' % (fn, n))
+
+print('[*] total distinct names: %d' % len(votes))
+
+# 裁决: 每个名字取最高票地址
+best = {}
+for nm, c in votes.items():
+    a, w = c.most_common(1)[0]
+    tot = sum(c.values())
+    best[nm] = {'addr': a, 'weight': w, 'total': tot, 'conf': round(w/tot, 3)}
+
+# 地址冲突统计
+addr2 = collections.defaultdict(list)
+for nm, v in best.items():
+    addr2[v['addr']].append(nm)
+print('[*] unique addresses: %d (conflicts: %d)' % (len(addr2), len([a for a in addr2 if len(addr2[a])>1])))
+
+with open(os.path.join(OUT, '130_symbols_all.tsv'), 'w') as f:
+    f.write('addr\tname\tweight\ttotal\tconf\n')
+    for nm in sorted(best, key=lambda x: best[x]['addr']):
+        v = best[nm]
+        f.write('0x%08X\t%s\t%d\t%d\t%.3f\n' % (v['addr'], nm, v['weight'], v['total'], v['conf']))
+
+# Ghidra 输入: 只用地址唯一的、名字像 C 标识符的
+gh = []
+for a, ns in sorted(addr2.items()):
+    if len(ns) > 1: continue
+    nm = ns[0]
+    if not all(c.isalnum() or c == '_' for c in nm): continue
+    if not (nm[0].isalpha() or nm[0] == '_'): continue
+    gh.append((a, nm))
+print('[*] ghidra input symbols: %d' % len(gh))
+with open(os.path.join(OUT, 'symbols.tsv'), 'w') as f:
+    for a, nm in gh:
+        f.write('0x%08X\t%s\n' % (a, nm))
+
+# 目标符号检查
+TARGETS = ['app_list_create','app_widget_list_create','app_control_page_create',
+    'notifications_main_list','tileview_snap_main_on_create','insmod','lsmod','nsh_main',
+    'app_flash_register_module','luaopen_miwear','luaopen_activity','luaopen_dataman',
+    'luaopen_navigator','luaopen_screen','luaopen_topic','luaopen_vibrator','miwear_lua_run',
+    'bt_sal_gatt_server_add_elements','bt_sal_hid_device_send_report','a2dp_state',
+    'miwear_bluetooth_ap_init','app_widget_create','quickapp_uninstall','rpk_install_result_callback']
+print('\n[*] target check:')
+nh = 0
+for t in TARGETS:
+    if t in best:
+        nh += 1
+        v = best[t]
+        print('   %-34s 0x%08X  conf=%.2f w=%d/%d' % (t, v['addr'], v['conf'], v['weight'], v['total']))
+    else:
+        print('   %-34s MISS' % t)
+print('[*] %d/%d' % (nh, len(TARGETS)))

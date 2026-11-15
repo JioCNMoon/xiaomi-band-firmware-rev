@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMWU4MzMyICAodGh1bWIpCgpib29sIEZVTl8wYzFlODMzMihpbnQgcGFyYW1fMSxjaGFyICpwYXJhbV8yKQoKewogIGNoYXIgKnBjVmFyMTsKICBjaGFyICpwY1ZhcjI7CiAgYm9vbCBiVmFyMzsKICAKICBwY1ZhcjEgPSBwYXJhbV8yOwogIGRvIHsKICAgIHBjVmFyMiA9IHBjVmFyMTsKICAgIHBjVmFyMSA9IHBjVmFyMiArIDE7CiAgfSB3aGlsZSAoKnBjVmFyMiAhPSAnXDAnKTsKICBiVmFyMyA9IGZhbHNlOwogIGlmICgoKCgoaW50KXBjVmFyMiAtIChpbnQpcGFyYW1fMiA9PSA0KSAmJiAoKihjaGFyICopKHBhcmFtXzEgKyA0KSA9PSAqcGFyYW1fMikpICYmCiAgICAgICgqKGNoYXIgKikocGFyYW1fMSArIDUpID09IHBhcmFtXzJbMV0pKSAmJiAoKihjaGFyICopKHBhcmFtXzEgKyA2KSA9PSBwYXJhbV8yWzJdKSkgewogICAgYlZhcjMgPSAqKGNoYXIgKikocGFyYW1fMSArIDcpID09IHBhcmFtXzJbM107CiAgfQogIHJldHVybiBiVmFyMzsKfQoKCg==
+//  @ 0xc1e8332  (thumb)
+
+bool FUN_0c1e8332(int param_1,char *param_2)
+
+{
+  char *pcVar1;
+  char *pcVar2;
+  bool bVar3;
+  
+  pcVar1 = param_2;
+  do {
+    pcVar2 = pcVar1;
+    pcVar1 = pcVar2 + 1;
+  } while (*pcVar2 != '\0');
+  bVar3 = false;
+  if (((((int)pcVar2 - (int)param_2 == 4) && (*(char *)(param_1 + 4) == *param_2)) &&
+      (*(char *)(param_1 + 5) == param_2[1])) && (*(char *)(param_1 + 6) == param_2[2])) {
+    bVar3 = *(char *)(param_1 + 7) == param_2[3];
+  }
+  return bVar3;
+}
+
+

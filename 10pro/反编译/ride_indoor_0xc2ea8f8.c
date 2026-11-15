@@ -1,1 +1,10 @@
-Ly8gcmlkZV9pbmRvb3IgQCAweGMyZWE4ZjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJpZGVfaW5kb29yKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMmY1YTYwKHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// ride_indoor @ 0xc2ea8f8  (FUN_0c3a2658)
+
+void ride_indoor(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c2f5a60(param_2);
+  return;
+}
+
+

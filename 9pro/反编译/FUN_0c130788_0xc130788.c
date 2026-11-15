@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMTMwNzg4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzEzMDc4OChpbnQgKnBhcmFtXzEpCgp7CiAgaWYgKCpwYXJhbV8xICE9IDApIHsKICAgIGZ1bmNfMHgwYzAzY2QxYygpOwogICAgKCpwY1JhbTIwMGExOWNjKSgqcGFyYW1fMSk7CiAgfQogICgqcGNSYW0yMDBhMTljYykocGFyYW1fMVszXSk7CiAgaWYgKHBhcmFtXzFbOF0gIT0gMCkgewogICAgY2hhbmdlX3Ntc19kZWZhdWx0X3JlcGx5KCk7CiAgfQogIGlmIChwYXJhbV8xWzZdICE9IC0xKSB7CiAgICBmdW5jXzB4MGMyZmRiYTQoKTsKICB9CiAgZnVuY18weDBjNDM0OWMwKHBhcmFtXzEsMCwweDQ4KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc130788  (thumb)
+
+void FUN_0c130788(int *param_1)
+
+{
+  if (*param_1 != 0) {
+    func_0x0c03cd1c();
+    (*pcRam200a19cc)(*param_1);
+  }
+  (*pcRam200a19cc)(param_1[3]);
+  if (param_1[8] != 0) {
+    change_sms_default_reply();
+  }
+  if (param_1[6] != -1) {
+    func_0x0c2fdba4();
+  }
+  func_0x0c4349c0(param_1,0,0x48);
+  return;
+}
+
+

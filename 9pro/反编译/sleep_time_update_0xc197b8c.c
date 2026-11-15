@@ -1,1 +1,21 @@
-Ly8gc2xlZXBfdGltZV91cGRhdGUgQCAweGMxOTdiOGMgICh0aHVtYikKCnVuZGVmaW5lZDQgc2xlZXBfdGltZV91cGRhdGUoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKChwYXJhbV8zICsgMTAwVSA8IHBhcmFtXzIpICYmICgqKGNoYXIgKikocGFyYW1fMSArIDgpID09ICdcMCcpKSB7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fNCArIDB4NWMpID0gMDsKICAgICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyAweDY4KSA9CiAgICAgICAgICoodW5kZWZpbmVkNCAqKSgqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyAweDU0KSArIDB4MzQpOwogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA4KSA9IDE7CiAgICB1VmFyMSA9IDE7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// sleep_time_update @ 0xc197b8c  (thumb)
+
+undefined4 sleep_time_update(int param_1,uint param_2,int param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  
+  if ((param_3 + 100U < param_2) && (*(char *)(param_1 + 8) == '\0')) {
+    *(undefined1 *)(param_4 + 0x5c) = 0;
+    *(undefined4 *)(*(int *)(param_1 + 4) + 0x68) =
+         *(undefined4 *)(*(int *)(*(int *)(param_1 + 4) + 0x54) + 0x34);
+    *(undefined1 *)(param_1 + 8) = 1;
+    uVar1 = 1;
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

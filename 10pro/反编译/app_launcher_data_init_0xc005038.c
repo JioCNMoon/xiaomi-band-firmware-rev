@@ -1,1 +1,133 @@
-Ly8gYXBwX2xhdW5jaGVyX2RhdGFfaW5pdCBAIDB4YzAwNTAzOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKYXBwX2xhdW5jaGVyX2RhdGFfaW5pdChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgdWludCB1VmFyNjsKICB1bG9uZ2xvbmcgdVZhcjc7CiAgCiAgdVZhcjcgPSBmdW5jXzB4MGMwMDRiNjAoKTsKICB1VmFyMSA9ICh1aW50KXVWYXI3OwogIHVWYXIyID0gKHVpbnQpKHVWYXI3ID4+IDB4MjApICYgdVZhcjE7CiAgaWYgKChpbnQpKHVWYXIyIDw8IDB4MWEpIDwgMCkgewogICAgdVZhcjYgPSAweDIwOwogIH0KICBlbHNlIGlmICgoaW50KSh1VmFyMiA8PCAweDFiKSA8IDApIHsKICAgIHVWYXI2ID0gMHgxMDsKICB9CiAgZWxzZSBpZiAoKGludCkodVZhcjIgPDwgMHgxYykgPCAwKSB7CiAgICB1VmFyNiA9IDg7CiAgfQogIGVsc2UgaWYgKChpbnQpKHVWYXIyIDw8IDB4MWQpIDwgMCkgewogICAgdVZhcjYgPSA0OwogIH0KICBlbHNlIGlmICgoaW50KSh1VmFyMiA8PCAweDFlKSA8IDApIHsKICAgIHVWYXI2ID0gMjsKICB9CiAgZWxzZSB7CiAgICB1VmFyNiA9IHVWYXIyICYgMTsKICAgIGlmICh1VmFyNiA9PSAwKSB7CiAgICAgIHJldHVybiAxOwogICAgfQogIH0KICBpZiAoKGludCkodVZhcjIgPDwgMHhkKSA8IDApIHsKICAgIGlmICgodVZhcjYgJiAweDMwKSA9PSAwKSB7CiAgICAgIHJldHVybiAxOwogICAgfQogICAgdVZhcjQgPSAweDQwMDAwOwogIH0KICBlbHNlIGlmICgoaW50KSh1VmFyMiA8PCAweGUpIDwgMCkgewogICAgdVZhcjQgPSAweDIwMDAwOwogIH0KICBlbHNlIHsKICAgIGlmICgtMSA8IChpbnQpKHVWYXIyIDw8IDB4ZikpIHsKICAgICAgcmV0dXJuIDE7CiAgICB9CiAgICB1VmFyNCA9IDB4MTAwMDA7CiAgfQogIHVWYXI1ID0gdVZhcjIgJiAweDI4OwogIGlmICgodVZhcjUgIT0gMCkgJiYgKHVWYXI1ID0gdVZhcjIgJiAweDEwMDAsICh+dVZhcjIgJiAweDQwMjApID09IDApKSB7CiAgICB1VmFyNSA9IHVWYXI1IHwgMHg0MDAwOwogIH0KICB1VmFyNCA9IHVWYXI2IHwgdVZhcjQgfCB1VmFyNTsKICB1VmFyMiA9ICoodWludCAqKShwYXJhbV8xICogNCArIDB4MjAwYjEwNjgpOwogIGlmICh1VmFyMiA9PSB1VmFyNCkgZ290byBMQUJfMGMwMDUxMjQ7CiAgaWYgKCgodVZhcjcgJiAweDI4KSAhPSAwKSAmJiAoKGludCkodVZhcjEgPDwgMHgxMykgPCAwKSkgewogICAgbm9yZmxhc2hfYXBpX2ZsdXNoX2VuYWJsZShwYXJhbV8xLDAsdVZhcjEgPDwgMHgxMyx1VmFyMixwYXJhbV80KTsKICB9CiAgYXBwX2xhdW5jaGVyX3VwZGF0ZShwYXJhbV8xLDApOwogIG1pdWlfbG9nb19jb29yZF95KHBhcmFtXzEsMCk7CiAgaWYgKChpbnQpKHVWYXI0IDw8IDB4MWEpIDwgMCkgewogICAgZnVuY18weDBjMDA0YTc0KHBhcmFtXzEsMSk7CiAgICBhcHBfbGF1bmNoZXJfdXBkYXRlKHBhcmFtXzEsMSk7CiAgICBmdW5jXzB4MGMwMDQyNTAocGFyYW1fMSk7CiAgICBpZiAoKihpbnQgKikoKihpbnQgKikoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAweDIwMGIxMDc2KSAqIDQgKyAweDIwMGEyYTUwKSArIDB4MTQpIDw8IDIgPCAwKQogICAgewogICAgICBmdW5jXzB4MGMwMDQ2YjgocGFyYW1fMSw4KTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBpZiAoKGludCkodVZhcjQgPDwgMHgxYikgPCAwKSB7CiAgICAgIGZ1bmNfMHgwYzAwNGE3NChwYXJhbV8xLDEpOwogICAgICB1VmFyMyA9IDB4NmI7CkxBQl8wYzAwNTE2NjoKICAgICAgZnVuY18weDBjMDA0NTQ4KHBhcmFtXzEsdVZhcjMpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlmICgtMSA8IChpbnQpKHVWYXI0IDw8IDB4MWMpKSB7CiAgICAgICAgaWYgKChpbnQpKHVWYXI2IDw8IDB4MWQpIDwgMCkgewogICAgICAgICAgdVZhcjMgPSAweDNiOwogICAgICAgIH0KICAgICAgICBlbHNlIGlmICgoaW50KSh1VmFyNiA8PCAweDFlKSA8IDApIHsKICAgICAgICAgIHVWYXIzID0gMHhiOwogICAgICAgIH0KICAgICAgICBlbHNlIHsKICAgICAgICAgIGlmICgtMSA8IChpbnQpKHVWYXI2IDw8IDB4MWYpKSBnb3RvIExBQl8wYzAwNTBlYTsKICAgICAgICAgIHVWYXIzID0gMzsKICAgICAgICB9CiAgICAgICAgZ290byBMQUJfMGMwMDUxNjY7CiAgICAgIH0KICAgICAgbWl1aV9sb2dvX2Nvb3JkX3kocGFyYW1fMSwxKTsKICAgIH0KICAgIGZ1bmNfMHgwYzAwNDI1MChwYXJhbV8xKTsKICB9CkxBQl8wYzAwNTBlYToKICBmdW5jXzB4MGMwMDQ3ODQocGFyYW1fMSwwKTsKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICBmdW5jXzB4MGMwMjkwNjQoMCk7CiAgfQogIGlmICgoaW50KSh1VmFyMSA8PCAweDExKSA8IDApIHsKICAgIGlmICgodVZhcjUgJiAweDQwMDApID09IDApIHsKICAgICAgZnVuY18weDBjMDA0ZjcwKHBhcmFtXzEpOwogICAgICBnb3RvIExBQl8wYzAwNTFhMDsKICAgIH0KICAgIGZ1bmNfMHgwYzAwNGY3MChwYXJhbV8xLDB4MjApOwogICAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgICBmdW5jXzB4MGMwMjkwODQoMCk7CiAgICB9CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMDA0NjZjKHBhcmFtXzEpOwogICAgZnVuY18weDBjMDA0NjgwKHBhcmFtXzEpOwpMQUJfMGMwMDUxYTA6CiAgICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICAgIGZ1bmNfMHgwYzAyOTBhNCgwKTsKICAgIH0KICB9CiAgaWYgKChpbnQpKHVWYXI0IDw8IDB4MTMpIDwgMCkgewogICAgbm9yZmxhc2hfYXBpX2ZsdXNoX2VuYWJsZShwYXJhbV8xLDEpOwogIH0KICAqKHVpbnQgKikocGFyYW1fMSAqIDQgKyAweDIwMGIxMDY4KSA9IHVWYXI0OwpMQUJfMGMwMDUxMjQ6CiAgRlVOXzBjMDA0MzM4KHBhcmFtXzEpOwogIGZ1bmNfMHgwYzAwNGE1MChwYXJhbV8xKTsKICByZXR1cm4gMDsKfQoKCg==
+// app_launcher_data_init @ 0xc005038  (FUN_0c3a2658)
+
+undefined4
+app_launcher_data_init(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  ulonglong uVar7;
+  
+  uVar7 = func_0x0c004b60();
+  uVar1 = (uint)uVar7;
+  uVar2 = (uint)(uVar7 >> 0x20) & uVar1;
+  if ((int)(uVar2 << 0x1a) < 0) {
+    uVar6 = 0x20;
+  }
+  else if ((int)(uVar2 << 0x1b) < 0) {
+    uVar6 = 0x10;
+  }
+  else if ((int)(uVar2 << 0x1c) < 0) {
+    uVar6 = 8;
+  }
+  else if ((int)(uVar2 << 0x1d) < 0) {
+    uVar6 = 4;
+  }
+  else if ((int)(uVar2 << 0x1e) < 0) {
+    uVar6 = 2;
+  }
+  else {
+    uVar6 = uVar2 & 1;
+    if (uVar6 == 0) {
+      return 1;
+    }
+  }
+  if ((int)(uVar2 << 0xd) < 0) {
+    if ((uVar6 & 0x30) == 0) {
+      return 1;
+    }
+    uVar4 = 0x40000;
+  }
+  else if ((int)(uVar2 << 0xe) < 0) {
+    uVar4 = 0x20000;
+  }
+  else {
+    if (-1 < (int)(uVar2 << 0xf)) {
+      return 1;
+    }
+    uVar4 = 0x10000;
+  }
+  uVar5 = uVar2 & 0x28;
+  if ((uVar5 != 0) && (uVar5 = uVar2 & 0x1000, (~uVar2 & 0x4020) == 0)) {
+    uVar5 = uVar5 | 0x4000;
+  }
+  uVar4 = uVar6 | uVar4 | uVar5;
+  uVar2 = *(uint *)(param_1 * 4 + 0x200b1068);
+  if (uVar2 == uVar4) goto LAB_0c005124;
+  if (((uVar7 & 0x28) != 0) && ((int)(uVar1 << 0x13) < 0)) {
+    norflash_api_flush_enable(param_1,0,uVar1 << 0x13,uVar2,param_4);
+  }
+  app_launcher_update(param_1,0);
+  miui_logo_coord_y(param_1,0);
+  if ((int)(uVar4 << 0x1a) < 0) {
+    func_0x0c004a74(param_1,1);
+    app_launcher_update(param_1,1);
+    func_0x0c004250(param_1);
+    if (*(int *)(*(int *)((uint)*(byte *)(param_1 + 0x200b1076) * 4 + 0x200a2a50) + 0x14) << 2 < 0)
+    {
+      func_0x0c0046b8(param_1,8);
+    }
+  }
+  else {
+    if ((int)(uVar4 << 0x1b) < 0) {
+      func_0x0c004a74(param_1,1);
+      uVar3 = 0x6b;
+LAB_0c005166:
+      func_0x0c004548(param_1,uVar3);
+    }
+    else {
+      if (-1 < (int)(uVar4 << 0x1c)) {
+        if ((int)(uVar6 << 0x1d) < 0) {
+          uVar3 = 0x3b;
+        }
+        else if ((int)(uVar6 << 0x1e) < 0) {
+          uVar3 = 0xb;
+        }
+        else {
+          if (-1 < (int)(uVar6 << 0x1f)) goto LAB_0c0050ea;
+          uVar3 = 3;
+        }
+        goto LAB_0c005166;
+      }
+      miui_logo_coord_y(param_1,1);
+    }
+    func_0x0c004250(param_1);
+  }
+LAB_0c0050ea:
+  func_0x0c004784(param_1,0);
+  if (param_1 == 0) {
+    func_0x0c029064(0);
+  }
+  if ((int)(uVar1 << 0x11) < 0) {
+    if ((uVar5 & 0x4000) == 0) {
+      func_0x0c004f70(param_1);
+      goto LAB_0c0051a0;
+    }
+    func_0x0c004f70(param_1,0x20);
+    if (param_1 == 0) {
+      func_0x0c029084(0);
+    }
+  }
+  else {
+    func_0x0c00466c(param_1);
+    func_0x0c004680(param_1);
+LAB_0c0051a0:
+    if (param_1 == 0) {
+      func_0x0c0290a4(0);
+    }
+  }
+  if ((int)(uVar4 << 0x13) < 0) {
+    norflash_api_flush_enable(param_1,1);
+  }
+  *(uint *)(param_1 * 4 + 0x200b1068) = uVar4;
+LAB_0c005124:
+  FUN_0c004338(param_1);
+  func_0x0c004a50(param_1);
+  return 0;
+}
+
+

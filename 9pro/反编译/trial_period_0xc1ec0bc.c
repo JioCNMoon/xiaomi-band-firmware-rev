@@ -1,1 +1,16 @@
-Ly8gdHJpYWxfcGVyaW9kIEAgMHhjMWVjMGJjICAodGh1bWIpCgp1bmRlZmluZWQ0IHRyaWFsX3BlcmlvZCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICAKICBGVU5fMGMxZWJlY2MocGFyYW1fMSwoaW50KSooc2hvcnQgKikodW5hZmZfcjcgKyAweDYwKSx1bmFmZl9yNyArIDB4MjQsdW5hZmZfcjcgKyAweDEwKTsKICBpZiAodW5hZmZfcjUgPT0gMikgewogICAgZnVuY18weDBjMWQ5OWRjKCk7CiAgfQogIHJldHVybiAxOwp9CgoK
+// trial_period @ 0xc1ec0bc  (thumb)
+
+undefined4 trial_period(undefined4 param_1)
+
+{
+  int unaff_r5;
+  int unaff_r7;
+  
+  FUN_0c1ebecc(param_1,(int)*(short *)(unaff_r7 + 0x60),unaff_r7 + 0x24,unaff_r7 + 0x10);
+  if (unaff_r5 == 2) {
+    func_0x0c1d99dc();
+  }
+  return 1;
+}
+
+

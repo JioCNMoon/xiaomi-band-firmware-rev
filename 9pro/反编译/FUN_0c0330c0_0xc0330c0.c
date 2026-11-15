@@ -1,1 +1,40 @@
-Ly8gRlVOXzBjMDMzMGMwIEAgMHhjMDMzMGMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzAzMzBjMChpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGxvbmdsb25nIGxWYXIxOwogIGxvbmdsb25nIGxWYXIyOwogIGludCBpVmFyMzsKICBpbnQgKnBpVmFyNDsKICBpbnQgaVZhcjU7CiAgaW50ICpwaVZhcjY7CiAgaW50ICpwaVZhcjc7CiAgaW50IGlWYXI4OwogIAogIGlmICgoMCA8IHBhcmFtXzMpICYmICgqcGFyYW1fMSA9ICpwYXJhbV8yICogLTB4MTAwLCBwYXJhbV8zICE9IDEpKSB7CiAgICBpVmFyOCA9IDE7CiAgICBwaVZhcjQgPSBwYXJhbV8xICsgMTsKICAgIGRvIHsKICAgICAgaVZhcjggPSBpVmFyOCArIDE7CiAgICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgMTsKICAgICAgaVZhcjMgPSAqcGFyYW1fMjsKICAgICAgcGlWYXI2ID0gcGlWYXI0OwogICAgICBwaVZhcjcgPSBwYXJhbV8xICsgLTE7CiAgICAgIGRvIHsKICAgICAgICBwaVZhcjcgPSBwaVZhcjcgKyAxOwogICAgICAgIHBpVmFyNiA9IHBpVmFyNiArIC0xOwogICAgICAgIGlWYXI1ID0gKnBpVmFyNjsKICAgICAgICBsVmFyMSA9IChsb25nbG9uZylpVmFyNSAqIChsb25nbG9uZylpVmFyMzsKICAgICAgICBsVmFyMiA9IChsb25nbG9uZykqcGlWYXI3ICogKGxvbmdsb25nKWlWYXIzOwogICAgICAgICpwaVZhcjcgPSAqcGlWYXI3ICsgKGludCkoKHVsb25nbG9uZylsVmFyMSA+PiAweDIwKSAqIDB4MTAwMDAgKyAoKHVpbnQpbFZhcjEgPj4gMHgxMCk7CiAgICAgICAgKnBpVmFyNiA9IGlWYXI1ICsgKGludCkoKHVsb25nbG9uZylsVmFyMiA+PiAweDIwKSAqIDB4MTAwMDAgKyAoKHVpbnQpbFZhcjIgPj4gMHgxMCk7CiAgICAgIH0gd2hpbGUgKHBhcmFtXzEgKyAtMSArIChpVmFyOCA+PiAxKSAhPSBwaVZhcjcpOwogICAgICAqcGlWYXI0ID0gaVZhcjMgKiAtMHgxMDA7CiAgICAgIHBpVmFyNCA9IHBpVmFyNCArIDE7CiAgICB9IHdoaWxlIChwYXJhbV8zICE9IGlWYXI4KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c0330c0 @ 0xc0330c0  (thumb)
+
+void FUN_0c0330c0(int *param_1,int *param_2,int param_3)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  int iVar3;
+  int *piVar4;
+  int iVar5;
+  int *piVar6;
+  int *piVar7;
+  int iVar8;
+  
+  if ((0 < param_3) && (*param_1 = *param_2 * -0x100, param_3 != 1)) {
+    iVar8 = 1;
+    piVar4 = param_1 + 1;
+    do {
+      iVar8 = iVar8 + 1;
+      param_2 = param_2 + 1;
+      iVar3 = *param_2;
+      piVar6 = piVar4;
+      piVar7 = param_1 + -1;
+      do {
+        piVar7 = piVar7 + 1;
+        piVar6 = piVar6 + -1;
+        iVar5 = *piVar6;
+        lVar1 = (longlong)iVar5 * (longlong)iVar3;
+        lVar2 = (longlong)*piVar7 * (longlong)iVar3;
+        *piVar7 = *piVar7 + (int)((ulonglong)lVar1 >> 0x20) * 0x10000 + ((uint)lVar1 >> 0x10);
+        *piVar6 = iVar5 + (int)((ulonglong)lVar2 >> 0x20) * 0x10000 + ((uint)lVar2 >> 0x10);
+      } while (param_1 + -1 + (iVar8 >> 1) != piVar7);
+      *piVar4 = iVar3 * -0x100;
+      piVar4 = piVar4 + 1;
+    } while (param_3 != iVar8);
+  }
+  return;
+}
+
+

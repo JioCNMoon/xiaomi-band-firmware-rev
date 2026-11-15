@@ -1,1 +1,21 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9pbnNlcnRfbWVzc2FnZSBAIDB4YzQyMjc2NiAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKbHZ4X25vdGlmaWNhdGlvbl9pbnNlcnRfbWVzc2FnZQogICAgICAgICAgKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIHVuZGVmaW5lZDEgKnB1VmFyMjsKICAKICAqcGFyYW1fMiA9IHBhcmFtXzQ7CiAgcHVWYXIyID0gKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIC0xKTsKICBkbyB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzEyYzBlMCgpOwogICAgcHVWYXIyID0gcHVWYXIyICsgMTsKICAgICpwdVZhcjIgPSB1VmFyMTsKICB9IHdoaWxlIChwdVZhcjIgIT0gKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4ZikpOwogIHJldHVybiAxOwp9CgoK
+// lvx_notification_insert_message @ 0xc422766  (FUN_0c3a2658)
+
+undefined4
+lvx_notification_insert_message
+          (int param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 uVar1;
+  undefined1 *puVar2;
+  
+  *param_2 = param_4;
+  puVar2 = (undefined1 *)(param_1 + -1);
+  do {
+    uVar1 = func_0x0c12c0e0();
+    puVar2 = puVar2 + 1;
+    *puVar2 = uVar1;
+  } while (puVar2 != (undefined1 *)(param_1 + 0xf));
+  return 1;
+}
+
+

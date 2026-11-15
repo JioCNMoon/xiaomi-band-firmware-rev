@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMjIzZjM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIyM2YzOCh2b2lkKQoKewogIGJ5dGUgKnBiVmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDQgKnB1VmFyMzsKICAKICBwYlZhcjEgPSAoYnl0ZSAqKUZVTl8wYzIyMGY0YygpOwogIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopMHgyMDBjYWYxYzsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjlkMGQwLDB4MmM2OWVjYjAsMHgyYzY5ZTZhMSwqcGJWYXIxLGlSYW0yMDBjYWYxYywwKTsKICB1VmFyMiA9ICh1aW50KSpwYlZhcjE7CiAgaWYgKCh1VmFyMiA8IDIpIHx8ICh1VmFyMiAtIDUgPCAyKSkgewogICAgaWYgKGlSYW0yMDBjYWYxYyA9PSAwKSB7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBpZiAodVZhcjIgLSAzIDwgMikgewogICAgICBpZiAoaVJhbTIwMGNiNGQ0ICE9IDApIHsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgaVJhbTIwMGNiNGQ0ID0gZnVuY18weDBjMWRhMjg4KCZVTktfMGMyOWVmZDEsMzAwMDAwKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKHVWYXIyICE9IDIpIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKCooc2hvcnQgKikocGJWYXIxICsgMHg4NCkgPT0gMCkgewogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoaVJhbTIwMGNhZjFjID09IDApIHsKICAgICAgaVJhbTIwMGNhZjFjID0gMTsKICAgIH0KICAgIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopMHgyMDBjYjRkNDsKICAgIGlmIChpUmFtMjAwY2I0ZDQgPT0gMCkgewogICAgICByZXR1cm47CiAgICB9CiAgICBmdW5jXzB4MGMxZDg2OTgoKTsKICB9CiAgKnB1VmFyMyA9IDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc223f38  (thumb)
+
+void FUN_0c223f38(void)
+
+{
+  byte *pbVar1;
+  uint uVar2;
+  undefined4 *puVar3;
+  
+  pbVar1 = (byte *)FUN_0c220f4c();
+  puVar3 = (undefined4 *)0x200caf1c;
+  func_0x0c06b0e8(6,0x2c69d0d0,0x2c69ecb0,0x2c69e6a1,*pbVar1,iRam200caf1c,0);
+  uVar2 = (uint)*pbVar1;
+  if ((uVar2 < 2) || (uVar2 - 5 < 2)) {
+    if (iRam200caf1c == 0) {
+      return;
+    }
+  }
+  else {
+    if (uVar2 - 3 < 2) {
+      if (iRam200cb4d4 != 0) {
+        return;
+      }
+      iRam200cb4d4 = func_0x0c1da288(&UNK_0c29efd1,300000);
+      return;
+    }
+    if (uVar2 != 2) {
+      return;
+    }
+    if (*(short *)(pbVar1 + 0x84) == 0) {
+      return;
+    }
+    if (iRam200caf1c == 0) {
+      iRam200caf1c = 1;
+    }
+    puVar3 = (undefined4 *)0x200cb4d4;
+    if (iRam200cb4d4 == 0) {
+      return;
+    }
+    func_0x0c1d8698();
+  }
+  *puVar3 = 0;
+  return;
+}
+
+

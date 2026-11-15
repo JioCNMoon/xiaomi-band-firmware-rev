@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDllMjk0ICAodGh1bWIpCgpib29sIEZVTl8wYzA5ZTI5NChpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gcGFyYW1fMSAtIDJVIDwgMzsKfQoKCg==
+//  @ 0xc09e294  (thumb)
+
+bool FUN_0c09e294(int param_1)
+
+{
+  return param_1 - 2U < 3;
+}
+
+

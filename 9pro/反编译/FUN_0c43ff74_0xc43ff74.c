@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjNDNmZjc0ICAodGh1bWIpCgppbnQgRlVOXzBjNDNmZjc0KHNob3J0ICpwYXJhbV8xKQoKewogIGJvb2wgYlZhcjE7CiAgY2hhciBjVmFyMjsKICBzaG9ydCBzVmFyMzsKICBmbG9hdCBmVmFyNDsKICBmbG9hdCBmVmFyNTsKICAKICBpZiAocGFyYW1fMSA9PSAoc2hvcnQgKikweDApIHsKICAgIHJldHVybiAweDNmMzMzMzMzOwogIH0KICBzVmFyMyA9ICpwYXJhbV8xOwogIGNWYXIyID0gKGNoYXIpcGFyYW1fMVsxMF07CiAgZlZhcjQgPSAoZmxvYXQpKCh1aW50KShzVmFyMyA9PSA0KSAqIDB4M2ViODUxZWMgKyAodWludCkoc1ZhcjMgIT0gNCkgKiAweDNlZjBhM2Q3KTsKICBmVmFyNSA9ICooZmxvYXQgKikocGFyYW1fMSArIDQpOwogIGlmIChmVmFyNSA9PSAwLjApIHsKICAgIGlmIChjVmFyMiA9PSAnXDAnKSB7CiAgICAgIGZWYXI1ID0gMTc1LjA7CiAgICB9CiAgICBlbHNlIGlmIChjVmFyMiA9PSAnXHgwMScpIHsKICAgICAgZlZhcjUgPSAxNjUuMDsKICAgIH0KICAgIGVsc2UgewogICAgICBmVmFyNSA9IDE3MC4wOwogICAgfQogIH0KICBlbHNlIGlmIChjVmFyMiA9PSAnXDAnKSB7CiAgICBmVmFyNCA9IChmbG9hdCkoKHVpbnQpKHNWYXIzID09IDQpICogMHgzZWFlMTQ3YiArICh1aW50KShzVmFyMyAhPSA0KSAqIDB4M2VlNjY2NjYpOwogIH0KICBmVmFyNSA9IGZWYXI1ICogZlZhcjQ7CiAgaWYgKC0xIDwgKGludCkoKHVpbnQpKGZWYXI1IDwgMzAuMCkgPDwgMHgxZikpIHsKICAgIGJWYXIxID0gZlZhcjUgPCAxODAuMCA9PSBOQU4oZlZhcjUpOwogICAgcmV0dXJuICh1aW50KShmVmFyNSAhPSAxODAuMCAmJiBiVmFyMSkgKiAweDQzMzQwMDAwICsKICAgICAgICAgICAodWludCkoZlZhcjUgPT0gMTgwLjAgfHwgIWJWYXIxKSAqIChpbnQpZlZhcjU7CiAgfQogIHJldHVybiAweDQxZjAwMDAwOwp9CgoK
+//  @ 0xc43ff74  (thumb)
+
+int FUN_0c43ff74(short *param_1)
+
+{
+  bool bVar1;
+  char cVar2;
+  short sVar3;
+  float fVar4;
+  float fVar5;
+  
+  if (param_1 == (short *)0x0) {
+    return 0x3f333333;
+  }
+  sVar3 = *param_1;
+  cVar2 = (char)param_1[10];
+  fVar4 = (float)((uint)(sVar3 == 4) * 0x3eb851ec + (uint)(sVar3 != 4) * 0x3ef0a3d7);
+  fVar5 = *(float *)(param_1 + 4);
+  if (fVar5 == 0.0) {
+    if (cVar2 == '\0') {
+      fVar5 = 175.0;
+    }
+    else if (cVar2 == '\x01') {
+      fVar5 = 165.0;
+    }
+    else {
+      fVar5 = 170.0;
+    }
+  }
+  else if (cVar2 == '\0') {
+    fVar4 = (float)((uint)(sVar3 == 4) * 0x3eae147b + (uint)(sVar3 != 4) * 0x3ee66666);
+  }
+  fVar5 = fVar5 * fVar4;
+  if (-1 < (int)((uint)(fVar5 < 30.0) << 0x1f)) {
+    bVar1 = fVar5 < 180.0 == NAN(fVar5);
+    return (uint)(fVar5 != 180.0 && bVar1) * 0x43340000 +
+           (uint)(fVar5 == 180.0 || !bVar1) * (int)fVar5;
+  }
+  return 0x41f00000;
+}
+
+

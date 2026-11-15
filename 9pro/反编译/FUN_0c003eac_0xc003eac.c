@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMDAzZWFjICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzAwM2VhYyh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80LGludCBwYXJhbV81LGludCBwYXJhbV82LAogICAgICAgICAgICBpbnQgcGFyYW1fNykKCnsKICBieXRlIGJWYXIxOwogIGJ5dGUgYlZhcjI7CiAgdW5kZWZpbmVkMSB1VmFyMzsKICB1aW50IHVWYXI0OwogIGludCBpVmFyNTsKICBpbnQgaVZhcjY7CiAgdW5kZWZpbmVkNCB1VmFyNzsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICAKICB1VmFyNyA9IHBhcmFtXzE7CiAgdVN0YWNrXzI0ID0gcGFyYW1fMjsKICBGVU5fMGMwMDJiMzQoKTsKICBpZiAocGFyYW1fMyA9PSAwKSB7CiAgICBwYXJhbV80ID0gMDsKICB9CiAgZWxzZSBpZiAocGFyYW1fNCAhPSAwKSB7CiAgICBGVU5fMGMwMDI5N2MocGFyYW1fMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNyx1VmFyNyk7CiAgfQogIGlWYXI1ID0gMDsKICBzaG93X3Rhc2tzKHBhcmFtXzEscGFyYW1fMixwYXJhbV80LHBhcmFtXzcgKiAyKTsKICB1VmFyNCA9IDA7CiAgZm9yIChpVmFyNiA9IDA7IGlWYXI2ICE9IHBhcmFtXzcgKiAyOyBpVmFyNiA9IGlWYXI2ICsgMSkgewogICAgZnVuY18weDBjMDAyOWU4KHBhcmFtXzEpOwogICAgdVZhcjMgPSBmdW5jXzB4MGMwMDI5NDgocGFyYW1fMSk7CiAgICAqKHVuZGVmaW5lZDEgKikoKGludCkmdVN0YWNrXzI0ICsgdVZhcjQpID0gdVZhcjM7CiAgICBpZiAodVZhcjQgIT0gMCkgewogICAgICBiVmFyMSA9IHVTdGFja18yNC5fMV8xXyA+PiA0OwogICAgICBiVmFyMiA9IChieXRlKXVTdGFja18yNCA+PiA0OwogICAgICAqKGJ5dGUgKikocGFyYW1fNSArIGlWYXI1KSA9IHVTdGFja18yNC5fMV8xXyAmIDB4ZiB8IChieXRlKSgodVN0YWNrXzI0ICYgMHhmZikgPDwgNCk7CiAgICAgIHVTdGFja18yNCA9IENPTkNBVDMxKENPTkNBVDIxKHVTdGFja18yNC5fMl8yXyxiVmFyMSksYlZhcjIpOwogICAgICAqKGJ5dGUgKikocGFyYW1fNiArIGlWYXI1KSA9IGJWYXIxIHwgYlZhcjIgPDwgNDsKICAgICAgaVZhcjUgPSBpVmFyNSArIDE7CiAgICB9CiAgICB1VmFyNCA9ICh1aW50KSh1VmFyNCA9PSAwKTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc003eac  (thumb)
+
+undefined4
+FUN_0c003eac(undefined4 param_1,uint param_2,int param_3,int param_4,int param_5,int param_6,
+            int param_7)
+
+{
+  byte bVar1;
+  byte bVar2;
+  undefined1 uVar3;
+  uint uVar4;
+  int iVar5;
+  int iVar6;
+  undefined4 uVar7;
+  undefined4 uStack_24;
+  
+  uVar7 = param_1;
+  uStack_24 = param_2;
+  FUN_0c002b34();
+  if (param_3 == 0) {
+    param_4 = 0;
+  }
+  else if (param_4 != 0) {
+    FUN_0c00297c(param_1,param_3,param_4,param_7,uVar7);
+  }
+  iVar5 = 0;
+  show_tasks(param_1,param_2,param_4,param_7 * 2);
+  uVar4 = 0;
+  for (iVar6 = 0; iVar6 != param_7 * 2; iVar6 = iVar6 + 1) {
+    func_0x0c0029e8(param_1);
+    uVar3 = func_0x0c002948(param_1);
+    *(undefined1 *)((int)&uStack_24 + uVar4) = uVar3;
+    if (uVar4 != 0) {
+      bVar1 = uStack_24._1_1_ >> 4;
+      bVar2 = (byte)uStack_24 >> 4;
+      *(byte *)(param_5 + iVar5) = uStack_24._1_1_ & 0xf | (byte)((uStack_24 & 0xff) << 4);
+      uStack_24 = CONCAT31(CONCAT21(uStack_24._2_2_,bVar1),bVar2);
+      *(byte *)(param_6 + iVar5) = bVar1 | bVar2 << 4;
+      iVar5 = iVar5 + 1;
+    }
+    uVar4 = (uint)(uVar4 == 0);
+  }
+  return 0;
+}
+
+

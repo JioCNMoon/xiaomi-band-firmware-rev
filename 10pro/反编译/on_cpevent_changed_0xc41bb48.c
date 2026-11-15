@@ -1,1 +1,12 @@
-Ly8gb25fY3BldmVudF9jaGFuZ2VkIEAgMHhjNDFiYjQ4ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIG9uX2NwZXZlbnRfY2hhbmdlZCh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// on_cpevent_changed @ 0xc41bb48  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void on_cpevent_changed(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

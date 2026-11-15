@@ -1,1 +1,18 @@
-Ly8gc2hhZG93X3dpZHRoIEAgMHhjM2I0N2ZhICAodGh1bWIpCgp2b2lkIHNoYWRvd193aWR0aChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogICoodWludCAqKShwYXJhbV8xICsgMHgyOCkgPSBwYXJhbV8yOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyYykgPSBwYXJhbV8zOwogIGlmICgoKih1aW50ICopKHBhcmFtXzEgKyAweDQwKSA9PSAwKSB8fCAoKih1aW50ICopKHBhcmFtXzEgKyAweDQwKSA8IHBhcmFtXzIpKSB7CiAgICAqKHVpbnQgKikocGFyYW1fMSArIDB4NDApID0gcGFyYW1fMjsKICB9CiAgaWYgKCoodWludCAqKShwYXJhbV8xICsgMHgzMCkgPCBwYXJhbV8yKSB7CiAgICAqKHVpbnQgKikocGFyYW1fMSArIDB4MzApID0gcGFyYW1fMjsKICB9CiAgZnVuY18weDBjMWJiMzhhKCk7CiAgcmV0dXJuOwp9CgoK
+// shadow_width @ 0xc3b47fa  (thumb)
+
+void shadow_width(int param_1,uint param_2,undefined4 param_3)
+
+{
+  *(uint *)(param_1 + 0x28) = param_2;
+  *(undefined4 *)(param_1 + 0x2c) = param_3;
+  if ((*(uint *)(param_1 + 0x40) == 0) || (*(uint *)(param_1 + 0x40) < param_2)) {
+    *(uint *)(param_1 + 0x40) = param_2;
+  }
+  if (*(uint *)(param_1 + 0x30) < param_2) {
+    *(uint *)(param_1 + 0x30) = param_2;
+  }
+  func_0x0c1bb38a();
+  return;
+}
+
+

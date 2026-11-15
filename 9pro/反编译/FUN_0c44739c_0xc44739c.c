@@ -1,1 +1,58 @@
-Ly8gIEAgMHhjNDQ3MzljICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ0NzM5Yyh2b2lkKQoKewogIGJvb2wgYlZhcjE7CiAgYm9vbCBiVmFyMjsKICBib29sIGJWYXIzOwogIHNob3J0IHNWYXI0OwogIHNob3J0ICp1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVuYWZmX3I2OwogIHVuZGVmaW5lZDQgdW5hZmZfcjc7CiAgZmxvYXQgKnVuYWZmX3I4OwogIGZsb2F0ICp1bmFmZl9yOTsKICBmbG9hdCBmVmFyNTsKICBmbG9hdCBpbl9zMTQ7CiAgZmxvYXQgZlZhcjY7CiAgZmxvYXQgZlZhcjc7CiAgCiAgKnVuYWZmX3I5ID0gaW5fczE0OwogIGZWYXI2ID0gKnVuYWZmX3I4OwogIGZWYXI3ID0gKnVuYWZmX3I5OwogIGJWYXIxID0gZlZhcjcgPCBmVmFyNjsKICBiVmFyMiA9IGZWYXI3ID09IGZWYXI2OwogIGJWYXIzID0gTkFOKGZWYXI3KSB8fCBOQU4oZlZhcjYpOwogIGZWYXI1ID0gKihmbG9hdCAqKSh1bmFmZl9yNCArIDB4M2MpOwogIGlmICghYlZhcjIgJiYgYlZhcjEgPT0gYlZhcjMpIHsKICAgIGZWYXI1ID0gZlZhcjYgKyBmVmFyNTsKICB9CiAgaWYgKGJWYXIyIHx8IGJWYXIxICE9IGJWYXIzKSB7CiAgICBmVmFyNSA9IGZWYXI3ICsgZlZhcjU7CiAgfQogICooZmxvYXQgKikodW5hZmZfcjQgKyAweDNlKSA9IGZWYXI2ICsgKihmbG9hdCAqKSh1bmFmZl9yNCArIDB4M2UpOwogIGlmICghYlZhcjIgJiYgYlZhcjEgPT0gYlZhcjMpIHsKICAgICooZmxvYXQgKikodW5hZmZfcjQgKyAweDNjKSA9IGZWYXI1OwogIH0KICBpZiAoIWJWYXIyICYmIGJWYXIxID09IGJWYXIzKSB7CiAgICAqKGZsb2F0ICopKHVuYWZmX3I0ICsgMHg0MikgPSBmVmFyNjsKICAgIGZWYXI3ID0gZlZhcjY7CiAgfQogIGlmIChiVmFyMiB8fCBiVmFyMSAhPSBiVmFyMykgewogICAgKihmbG9hdCAqKSh1bmFmZl9yNCArIDB4M2MpID0gZlZhcjU7CiAgfQogIGlmIChiVmFyMiB8fCBiVmFyMSAhPSBiVmFyMykgewogICAgKihmbG9hdCAqKSh1bmFmZl9yNCArIDB4NDIpID0gZlZhcjY7CiAgfQogICooZmxvYXQgKikodW5hZmZfcjQgKyAweDQwKSA9IGZWYXI3OwogIHNWYXI0ID0gKnVuYWZmX3I0ICsgMTsKICBpZiAoc1ZhcjQgPT0gLTEpIHsKICAgIHNWYXI0ID0gMHgxZjsKICB9CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgOCkgPSB1bmFmZl9yNjsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAxMCkgPSB1bmFmZl9yNzsKICAqdW5hZmZfcjQgPSBzVmFyNDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc44739c  (thumb)
+
+void FUN_0c44739c(void)
+
+{
+  bool bVar1;
+  bool bVar2;
+  bool bVar3;
+  short sVar4;
+  short *unaff_r4;
+  undefined4 unaff_r6;
+  undefined4 unaff_r7;
+  float *unaff_r8;
+  float *unaff_r9;
+  float fVar5;
+  float in_s14;
+  float fVar6;
+  float fVar7;
+  
+  *unaff_r9 = in_s14;
+  fVar6 = *unaff_r8;
+  fVar7 = *unaff_r9;
+  bVar1 = fVar7 < fVar6;
+  bVar2 = fVar7 == fVar6;
+  bVar3 = NAN(fVar7) || NAN(fVar6);
+  fVar5 = *(float *)(unaff_r4 + 0x3c);
+  if (!bVar2 && bVar1 == bVar3) {
+    fVar5 = fVar6 + fVar5;
+  }
+  if (bVar2 || bVar1 != bVar3) {
+    fVar5 = fVar7 + fVar5;
+  }
+  *(float *)(unaff_r4 + 0x3e) = fVar6 + *(float *)(unaff_r4 + 0x3e);
+  if (!bVar2 && bVar1 == bVar3) {
+    *(float *)(unaff_r4 + 0x3c) = fVar5;
+  }
+  if (!bVar2 && bVar1 == bVar3) {
+    *(float *)(unaff_r4 + 0x42) = fVar6;
+    fVar7 = fVar6;
+  }
+  if (bVar2 || bVar1 != bVar3) {
+    *(float *)(unaff_r4 + 0x3c) = fVar5;
+  }
+  if (bVar2 || bVar1 != bVar3) {
+    *(float *)(unaff_r4 + 0x42) = fVar6;
+  }
+  *(float *)(unaff_r4 + 0x40) = fVar7;
+  sVar4 = *unaff_r4 + 1;
+  if (sVar4 == -1) {
+    sVar4 = 0x1f;
+  }
+  *(undefined4 *)(unaff_r4 + 8) = unaff_r6;
+  *(undefined4 *)(unaff_r4 + 10) = unaff_r7;
+  *unaff_r4 = sVar4;
+  return;
+}
+
+

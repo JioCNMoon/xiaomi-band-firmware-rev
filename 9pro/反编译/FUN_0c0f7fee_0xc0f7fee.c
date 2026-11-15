@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMGY3ZmVlICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmN2ZlZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIEZVTl8wYzBmN2ZjMChwYXJhbV8xLC0ocGFyYW1fNCAqIHBhcmFtXzIpKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0f7fee  (thumb)
+
+void FUN_0c0f7fee(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  FUN_0c0f7fc0(param_1,-(param_4 * param_2));
+  return;
+}
+
+

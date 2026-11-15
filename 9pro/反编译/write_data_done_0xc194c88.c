@@ -1,1 +1,17 @@
-Ly8gd3JpdGVfZGF0YV9kb25lIEAgMHhjMTk0Yzg4ICAodGh1bWIpCgp2b2lkIHdyaXRlX2RhdGFfZG9uZSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICBpbnQgdW5hZmZfcjc7CiAgCiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHhjKSA9ICpwYXJhbV8xOwogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDY0MTIwKCk7CiAgZnVuY18weDBjMDY4NDk0KCpwdVZhcjEpOwogIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2NzM3ZjQsMHgyYzY3MGUzNSwqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweGMpKTsKICBmdW5jXzB4MGMyZmRiYTQoKTsKICByZXR1cm47Cn0KCgo=
+// write_data_done @ 0xc194c88  (thumb)
+
+void write_data_done(undefined4 *param_1)
+
+{
+  undefined4 *puVar1;
+  int unaff_r7;
+  
+  *(undefined4 *)(unaff_r7 + 0xc) = *param_1;
+  puVar1 = (undefined4 *)func_0x0c064120();
+  func_0x0c068494(*puVar1);
+  func_0x0c06b0e8(3,0x2c6737f4,0x2c670e35,*(undefined4 *)(unaff_r7 + 0xc));
+  func_0x0c2fdba4();
+  return;
+}
+
+

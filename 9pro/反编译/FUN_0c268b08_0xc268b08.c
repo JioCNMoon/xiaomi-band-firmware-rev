@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjY4YjA4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2OGIwOCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGlmICgoKihieXRlICopKHBhcmFtXzEgKyAyKSAmIDB4N2YpID09IDEwKSB7CiAgICBmdW5jXzB4MGMzYmJhNDQoKnBhcmFtXzEpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc268b08  (thumb)
+
+void FUN_0c268b08(undefined4 *param_1)
+
+{
+  if ((*(byte *)(param_1 + 2) & 0x7f) == 10) {
+    func_0x0c3bba44(*param_1);
+  }
+  return;
+}
+
+

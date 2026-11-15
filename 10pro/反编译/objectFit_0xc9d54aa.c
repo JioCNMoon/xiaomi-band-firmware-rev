@@ -1,1 +1,13 @@
-Ly8gb2JqZWN0Rml0IEAgMHhjOWQ1NGFhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBvYmplY3RGaXQoaW50IHBhcmFtXzEpCgp7CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyA0KSAhPSAwKSB7CiAgICBmdW5jXzB4MGMxMzhmZjgoKTsKICB9CiAgZnVuY18weDBjMTM4ZmY4KHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// objectFit @ 0xc9d54aa  (FUN_0c3a2658)
+
+void objectFit(int param_1)
+
+{
+  if (*(int *)(param_1 + 4) != 0) {
+    func_0x0c138ff8();
+  }
+  func_0x0c138ff8(param_1);
+  return;
+}
+
+

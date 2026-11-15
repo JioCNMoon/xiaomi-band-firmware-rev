@@ -1,1 +1,12 @@
-Ly8gU2VBcGlfU2V0X0RlZmF1bENhcmRfbG93ZXJfbGF5ZXIgQCAweGM5ZDlkNWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIFNlQXBpX1NldF9EZWZhdWxDYXJkX2xvd2VyX2xheWVyKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjY2I1OWNjLDB4MmNiOTY5MzAsMHgyY2RiZjM2YyxwYXJhbV8xKTsKICB1UmFtMjAxNDAxMmMgPSAwOwogIHVSYW0yMDE0MDEzMCA9IDA7CiAgcmV0dXJuOwp9CgoK
+// SeApi_Set_DefaulCard_lower_layer @ 0xc9d9d5c  (FUN_0c3a2658)
+
+void SeApi_Set_DefaulCard_lower_layer(undefined4 param_1)
+
+{
+  func_0x0c130d20(6,0x2ccb59cc,0x2cb96930,0x2cdbf36c,param_1);
+  uRam2014012c = 0;
+  uRam20140130 = 0;
+  return;
+}
+
+

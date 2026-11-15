@@ -1,1 +1,14 @@
-Ly8gc2hhZG93X2NvbG9yIEAgMHhjM2I0ODMwICAodGh1bWIpCgp2b2lkIHNoYWRvd19jb2xvcihpbnQgcGFyYW1fMSkKCnsKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4NTApICE9IDApIHsKICAgIGZ1bmNfMHgwYzFkODY5OCgpOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDUwKSA9IDA7CiAgfQogICooYnl0ZSAqKShwYXJhbV8xICsgMHg2OCkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4NjgpICYgMHhmZTsKICByZXR1cm47Cn0KCgo=
+// shadow_color @ 0xc3b4830  (thumb)
+
+void shadow_color(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x50) != 0) {
+    func_0x0c1d8698();
+    *(undefined4 *)(param_1 + 0x50) = 0;
+  }
+  *(byte *)(param_1 + 0x68) = *(byte *)(param_1 + 0x68) & 0xfe;
+  return;
+}
+
+

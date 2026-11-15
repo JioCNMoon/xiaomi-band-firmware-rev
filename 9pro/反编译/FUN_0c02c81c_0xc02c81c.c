@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDJjODFjICAodGh1bWIpCgppbnQgRlVOXzBjMDJjODFjKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBzaG9ydCAqcHNWYXIxOwogIHNob3J0ICpwc1ZhcjI7CiAgc2hvcnQgKmluX3IxMjsKICAKICBwc1ZhcjEgPSAoc2hvcnQgKikocGFyYW1fMiArIC0yKTsKICBwc1ZhcjIgPSBpbl9yMTIgKyBwYXJhbV80OwogIGRvIHsKICAgIGluX3IxMiA9IGluX3IxMiArIDE7CiAgICBwc1ZhcjEgPSBwc1ZhcjEgKyAxOwogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAoKGludCkqaW5fcjEyICogKGludCkqcHNWYXIxID4+IChwYXJhbV8zICYgMHhmZikpOwogIH0gd2hpbGUgKHBzVmFyMiAhPSBpbl9yMTIpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc02c81c  (thumb)
+
+int FUN_0c02c81c(int param_1,int param_2,uint param_3,int param_4)
+
+{
+  short *psVar1;
+  short *psVar2;
+  short *in_r12;
+  
+  psVar1 = (short *)(param_2 + -2);
+  psVar2 = in_r12 + param_4;
+  do {
+    in_r12 = in_r12 + 1;
+    psVar1 = psVar1 + 1;
+    param_1 = param_1 + ((int)*in_r12 * (int)*psVar1 >> (param_3 & 0xff));
+  } while (psVar2 != in_r12);
+  return param_1;
+}
+
+

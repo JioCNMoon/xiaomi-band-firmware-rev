@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMDA0ZjE0ICAodGh1bWIpCgp1aW50IEZVTl8wYzAwNGYxNCh1aW50IHBhcmFtXzEpCgp7CiAgYm9vbCBiVmFyMTsKICBieXRlIGJWYXIyOwogIAogIGJWYXIyID0gZnVuY18weDBjMDBiMTRjKCk7CiAgdVJhbTQwMDAwMDVjID0gKHBhcmFtXzEgJiAweDNmKSA8PCAweDEyIHwgdVJhbTQwMDAwMDVjICYgMHhmZjAzZmZmZjsKICBiVmFyMSA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgaWYgKGJWYXIxKSB7CiAgICBzZXRCYXNlUHJpb3JpdHkoKHVpbnQpYlZhcjIpOwogIH0KICByZXR1cm4gKHVpbnQpYlZhcjI7Cn0KCgo=
+//  @ 0xc004f14  (thumb)
+
+uint FUN_0c004f14(uint param_1)
+
+{
+  bool bVar1;
+  byte bVar2;
+  
+  bVar2 = func_0x0c00b14c();
+  uRam4000005c = (param_1 & 0x3f) << 0x12 | uRam4000005c & 0xff03ffff;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)bVar2);
+  }
+  return (uint)bVar2;
+}
+
+

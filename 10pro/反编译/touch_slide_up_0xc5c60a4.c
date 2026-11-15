@@ -1,1 +1,20 @@
-Ly8gdG91Y2hfc2xpZGVfdXAgQCAweGM1YzYwYTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHRvdWNoX3NsaWRlX3VwKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgKnBpVmFyMTsKICAKICBwaVZhcjEgPSAqKGludCAqKikocGFyYW1fMSArIDQpOwogIGlmICgqKGNvZGUgKiopKCpwaVZhcjEgKyAweDQwKSA9PSAoY29kZSAqKSZVTktfMGM2ODVhYWQpIHsKICAgIHdyaXN0X2xpZnQoKTsKICB9CiAgZWxzZSB7CiAgICAoKiooY29kZSAqKikoKnBpVmFyMSArIDB4NDApKShwaVZhcjEscGlWYXIxWzhdKTsKICB9CiAgcGlWYXIxID0gKihpbnQgKiopKCooaW50ICopKHBhcmFtXzEgKyA0KSArIDB4MjgpOwogICgqKihjb2RlICoqKSgqcGlWYXIxICsgMHgyOCkpKHBpVmFyMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// touch_slide_up @ 0xc5c60a4  (FUN_0c3a2658)
+
+void touch_slide_up(int param_1,undefined4 param_2)
+
+{
+  int *piVar1;
+  
+  piVar1 = *(int **)(param_1 + 4);
+  if (*(code **)(*piVar1 + 0x40) == (code *)&UNK_0c685aad) {
+    wrist_lift();
+  }
+  else {
+    (**(code **)(*piVar1 + 0x40))(piVar1,piVar1[8]);
+  }
+  piVar1 = *(int **)(*(int *)(param_1 + 4) + 0x28);
+  (**(code **)(*piVar1 + 0x28))(piVar1,param_2);
+  return;
+}
+
+

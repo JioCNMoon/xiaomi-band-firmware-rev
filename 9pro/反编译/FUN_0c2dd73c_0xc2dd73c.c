@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMmRkNzNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJkZDczYyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgdVN0YWNrX2MgPSAweDIwMGFjODEwOwogICgqcGNSYW0yMDBhMWRmMCkoMHgyMDBhYzg4NCwmdVN0YWNrX2MsMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2dd73c  (thumb)
+
+void FUN_0c2dd73c(void)
+
+{
+  undefined4 uStack_c;
+  
+  uStack_c = 0x200ac810;
+  (*pcRam200a1df0)(0x200ac884,&uStack_c,1);
+  return;
+}
+
+

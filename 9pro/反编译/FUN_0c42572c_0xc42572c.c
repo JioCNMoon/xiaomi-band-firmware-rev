@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjNDI1NzJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQyNTcyYyhpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIHdoaWxlIChwYXJhbV8xICE9IChpbnQgKikweDApIHsKICAgIGlWYXIxID0gKnBhcmFtXzE7CiAgICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDEwKTsKICAgIHBhcmFtXzEgPSAoaW50ICopaVZhcjE7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc42572c  (thumb)
+
+void FUN_0c42572c(int *param_1)
+
+{
+  int iVar1;
+  
+  while (param_1 != (int *)0x0) {
+    iVar1 = *param_1;
+    func_0x0c4908d4(param_1,0x10);
+    param_1 = (int *)iVar1;
+  }
+  return;
+}
+
+

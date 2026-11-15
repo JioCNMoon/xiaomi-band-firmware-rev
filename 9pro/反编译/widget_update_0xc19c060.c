@@ -1,1 +1,12 @@
-Ly8gd2lkZ2V0X3VwZGF0ZSBAIDB4YzE5YzA2MCAgKHRodW1iKQoKdm9pZCB3aWRnZXRfdXBkYXRlKHZvaWQpCgp7CiAgY29kZSAqaW5fcjM7CiAgCiAgKCppbl9yMykoKTsKICByZXR1cm47Cn0KCgo=
+// widget_update @ 0xc19c060  (thumb)
+
+void widget_update(void)
+
+{
+  code *in_r3;
+  
+  (*in_r3)();
+  return;
+}
+
+

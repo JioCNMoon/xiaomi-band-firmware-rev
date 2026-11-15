@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMTQ2OTU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzE0Njk1NCh2b2lkKQoKewogIGludCB1bmFmZl9yOTsKICAKICBiYXR0ZXJ5X2FvZF9tb2RlKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yOSArIDB4MmM0KSk7CiAgZnVuY18weDBjMDcwNzkwKCk7CiAgcmV0dXJuIDQ7Cn0KCgo=
+//  @ 0xc146954  (thumb)
+
+undefined4 FUN_0c146954(void)
+
+{
+  int unaff_r9;
+  
+  battery_aod_mode(*(undefined4 *)(unaff_r9 + 0x2c4));
+  func_0x0c070790();
+  return 4;
+}
+
+

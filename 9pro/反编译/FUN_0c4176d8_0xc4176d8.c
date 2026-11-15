@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjNDE3NmQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQxNzZkOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I2OwogIGludCB1bmFmZl9yNzsKICB1bmRlZmluZWQ0ICp1bmFmZl9yODsKICAKICBkbyB7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fNCArIDgpID0gcGFyYW1fMzsKICAgIGRvIHsKICAgICAgKih1bmRlZmluZWQ0ICopdW5hZmZfcjRbMl0gPSB1bmFmZl9yNFsxXTsKICAgICAgZnVuY18weDBjMmZkY2U4KCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNiArIDB4YyksMiwqdW5hZmZfcjQsMCk7CiAgICAgIGZ1bmNfMHgwYzJmZGJhNCgqdW5hZmZfcjQpOwogICAgICBmdW5jXzB4MGMwNzA3OTAodW5hZmZfcjQpOwogICAgICBkbyB7CiAgICAgICAgdW5hZmZfcjQgPSB1bmFmZl9yODsKICAgICAgICBpZiAodW5hZmZfcjQgPT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgdW5hZmZfcjggPSAodW5kZWZpbmVkNCAqKXVuYWZmX3I0WzFdOwogICAgICAgIGlWYXIxID0gZnVuY18weDBjNDdlNjM4KHVuYWZmX3I0ICsgMyk7CiAgICAgIH0gd2hpbGUgKChpVmFyMSAhPSAwKSB8fCAoaVZhcjEgPSBmdW5jXzB4MGM0NWYyZDIoKnVuYWZmX3I0LHVuYWZmX3I3ICsgMHgxYyksIC0xIDwgaVZhcjEpKTsKICAgICAgcGFyYW1fNCA9IHVuYWZmX3I0WzFdOwogICAgfSB3aGlsZSAocGFyYW1fNCA9PSAwKTsKICAgIHBhcmFtXzMgPSB1bmFmZl9yNFsyXTsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc4176d8  (thumb)
+
+void FUN_0c4176d8(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  undefined4 *unaff_r4;
+  int unaff_r6;
+  int unaff_r7;
+  undefined4 *unaff_r8;
+  
+  do {
+    *(undefined4 *)(param_4 + 8) = param_3;
+    do {
+      *(undefined4 *)unaff_r4[2] = unaff_r4[1];
+      func_0x0c2fdce8(*(undefined4 *)(unaff_r6 + 0xc),2,*unaff_r4,0);
+      func_0x0c2fdba4(*unaff_r4);
+      func_0x0c070790(unaff_r4);
+      do {
+        unaff_r4 = unaff_r8;
+        if (unaff_r4 == (undefined4 *)0x0) {
+          return;
+        }
+        unaff_r8 = (undefined4 *)unaff_r4[1];
+        iVar1 = func_0x0c47e638(unaff_r4 + 3);
+      } while ((iVar1 != 0) || (iVar1 = func_0x0c45f2d2(*unaff_r4,unaff_r7 + 0x1c), -1 < iVar1));
+      param_4 = unaff_r4[1];
+    } while (param_4 == 0);
+    param_3 = unaff_r4[2];
+  } while( true );
+}
+
+

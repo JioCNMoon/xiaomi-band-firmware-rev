@@ -1,1 +1,13 @@
-Ly8gdGltZV9pbl9yYW5nZSBAIDB4YzhjNjk3YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdGltZV9pbl9yYW5nZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpZiAocGFyYW1fMyAhPSAwKSB7CiAgICBwYXJhbV8zID0gcGFyYW1fMyArIDB4MjI4OwogIH0KICBmdW5jXzB4MGM4ZjhjNjAocGFyYW1fMSArIDB4MjI4LHBhcmFtXzIgKyAweDIyOCxwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// time_in_range @ 0xc8c697c  (FUN_0c3a2658)
+
+void time_in_range(int param_1,int param_2,int param_3)
+
+{
+  if (param_3 != 0) {
+    param_3 = param_3 + 0x228;
+  }
+  func_0x0c8f8c60(param_1 + 0x228,param_2 + 0x228,param_3);
+  return;
+}
+
+

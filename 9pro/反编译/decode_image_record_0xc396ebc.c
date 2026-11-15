@@ -1,1 +1,20 @@
-Ly8gZGVjb2RlX2ltYWdlX3JlY29yZCBAIDB4YzM5NmViYyAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIGRlY29kZV9pbWFnZV9yZWNvcmQoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzQ5MTZkOCgweDEwKTsKICAqcHVWYXIxID0gMHgyYzc0NWZkMDsKICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCk7CiAgdVZhcjMgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4Yyk7CiAgcHVWYXIxWzFdID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KTsKICBwdVZhcjFbMl0gPSB1VmFyMjsKICBwdVZhcjFbM10gPSB1VmFyMzsKICByZXR1cm4gcHVWYXIxOwp9CgoK
+// decode_image_record @ 0xc396ebc  (thumb)
+
+undefined4 * decode_image_record(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  puVar1 = (undefined4 *)func_0x0c4916d8(0x10);
+  *puVar1 = 0x2c745fd0;
+  uVar2 = *(undefined4 *)(param_1 + 8);
+  uVar3 = *(undefined4 *)(param_1 + 0xc);
+  puVar1[1] = *(undefined4 *)(param_1 + 4);
+  puVar1[2] = uVar2;
+  puVar1[3] = uVar3;
+  return puVar1;
+}
+
+

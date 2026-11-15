@@ -1,1 +1,11 @@
-Ly8gYWxhcm1fbGlzdF9kYXRhX2luaXQgQCAweGMxMzMxODggICh0aHVtYikKCnZvaWQgYWxhcm1fbGlzdF9kYXRhX2luaXQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW5zZXJ0X21lc3NhZ2UocGFyYW1fMSArIDgsMCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgKCpwY1JhbTIwMGExOWNjKShwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// alarm_list_data_init @ 0xc133188  (thumb)
+
+void alarm_list_data_init(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  insert_message(param_1 + 8,0,param_3,param_4,param_4);
+  (*pcRam200a19cc)(param_1);
+  return;
+}
+
+

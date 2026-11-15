@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMDdiNGFlICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA3YjRhZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZ2V0VWludDMyKCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHg1OCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc07b4ae  (thumb)
+
+undefined4 FUN_0c07b4ae(undefined4 param_1)
+
+{
+  getUint32();
+  func_0x0c4908d4(param_1,0x58);
+  return param_1;
+}
+
+

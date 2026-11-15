@@ -1,1 +1,13 @@
-Ly8gc2VuZF9idF9ib25kZWRfZGV2aWNlcyBAIDB4YzA1NjY3YSAgKHRodW1iKQoKdm9pZCBzZW5kX2J0X2JvbmRlZF9kZXZpY2VzKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaWYgKCgodWludCliUmFtMjAwOTdiYWQgJiBwYXJhbV8zIDw8IHNSYW0yMDBiNTZiOSkgIT0gMCkgewogICAgYlJhbTIwMDk3YmFkID0gYlJhbTIwMDk3YmFkICYgfihieXRlKShwYXJhbV8zIDw8IHNSYW0yMDBiNTZiOSk7CiAgICBmdW5jXzB4MGM0NzhiNjQoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// send_bt_bonded_devices @ 0xc05667a  (thumb)
+
+void send_bt_bonded_devices(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  if (((uint)bRam20097bad & param_3 << sRam200b56b9) != 0) {
+    bRam20097bad = bRam20097bad & ~(byte)(param_3 << sRam200b56b9);
+    func_0x0c478b64();
+  }
+  return;
+}
+
+

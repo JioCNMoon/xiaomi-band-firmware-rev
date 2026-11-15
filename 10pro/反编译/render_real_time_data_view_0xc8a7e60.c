@@ -1,1 +1,15 @@
-Ly8gcmVuZGVyX3JlYWxfdGltZV9kYXRhX3ZpZXcgQCAweGM4YTdlNjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlbmRlcl9yZWFsX3RpbWVfZGF0YV92aWV3KHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNjg5NjY0KDgpOwogIGlmIChwdVZhcjEgIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICpwdVZhcjEgPSAweDJjZGIzMGMwOwogIH0KICByZXR1cm47Cn0KCgo=
+// render_real_time_data_view @ 0xc8a7e60  (FUN_0c3a2658)
+
+void render_real_time_data_view(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c689664(8);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = 0x2cdb30c0;
+  }
+  return;
+}
+
+

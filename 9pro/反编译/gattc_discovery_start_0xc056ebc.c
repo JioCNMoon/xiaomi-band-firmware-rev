@@ -1,1 +1,13 @@
-Ly8gZ2F0dGNfZGlzY292ZXJ5X3N0YXJ0IEAgMHhjMDU2ZWJjICAodGh1bWIpCgp2b2lkIGdhdHRjX2Rpc2NvdmVyeV9zdGFydCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGlmIChwY1JhbTIwMGI0OGUwICE9IChjb2RlICopMHgwKSB7CiAgICBidF9ldmVudF9jb21wYW5pb25fZGV2aWNlX2luZm9fdXBkYXRlKCk7CiAgICAoKnBjUmFtMjAwYjQ4ZTApKHBhcmFtXzEscGFyYW1fMik7CiAgfQogIHJldHVybjsKfQoKCg==
+// gattc_discovery_start @ 0xc056ebc  (thumb)
+
+void gattc_discovery_start(undefined4 param_1,undefined4 param_2)
+
+{
+  if (pcRam200b48e0 != (code *)0x0) {
+    bt_event_companion_device_info_update();
+    (*pcRam200b48e0)(param_1,param_2);
+  }
+  return;
+}
+
+

@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMjRiNGY4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMyNGI1MmEpICovCi8qIFdBUk5JTkc6IEdsb2JhbHMgc3RhcnRpbmcgd2l0aCAnXycgb3ZlcmxhcCBzbWFsbGVyIHN5bWJvbHMgYXQgdGhlIHNhbWUgYWRkcmVzcyAqLwoKdW5kZWZpbmVkNCBGVU5fMGMyNGI0ZjgodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgYm9vbCBpbl9aUjsKICBib29sIGluX0NZOwogIAogIGlmIChpbl9DWSAmJiAhaW5fWlIpIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NDI1ZGIsMHgyYzY5MjNiMywweDJjNmFkOGU4LCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgNCkpOwogICAgdVZhcjEgPSBmdW5jXzB4MGMxZDg0OTgodVJhbTIwMGNjODg0KTsKICAgIHVSYW0yMDBjYzg4NCA9IDA7CiAgICB1UmFtMjAwY2M5M2MgPSAwOwogICAgcmV0dXJuIHVWYXIxOwogIH0KICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNmE5YWYyLDB4MmM2OTIzYjMsMHgyYzZhZDhmMywweGMsNCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc24b4f8  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c24b52a) */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_0c24b4f8(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  bool in_ZR;
+  bool in_CY;
+  
+  if (in_CY && !in_ZR) {
+    func_0x0c06b0e8(6,0x2c6425db,0x2c6923b3,0x2c6ad8e8,*(undefined4 *)(param_2 + 4));
+    uVar1 = func_0x0c1d8498(uRam200cc884);
+    uRam200cc884 = 0;
+    uRam200cc93c = 0;
+    return uVar1;
+  }
+  func_0x0c06b0e8(3,0x2c6a9af2,0x2c6923b3,0x2c6ad8f3,0xc,4);
+  return 0;
+}
+
+

@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMDNiN2Q0ICAodGh1bWIpCgppbnQgRlVOXzBjMDNiN2Q0KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgd2hpbGUoIHRydWUgKSB7CiAgICBpVmFyMSA9IGlSYW0yMDBiMTFkMDsKICAgIGlmICgqKHNob3J0ICopKHBhcmFtXzEgKyAweDIyKSA8ICooc2hvcnQgKikocGFyYW1fMSArIDB4MjApKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaWYgKChwYXJhbV8yICYgMHg0MCkgIT0gMCkgYnJlYWs7CiAgICAqKGludCAqKShpUmFtMjAwYjExZDAgKyAweDRjKSA9IHBhcmFtXzE7CiAgICAqKHNob3J0ICopKHBhcmFtXzEgKyAweDEwKSA9ICooc2hvcnQgKikocGFyYW1fMSArIDB4MTApICsgMTsKICAgICoodW5kZWZpbmVkMiAqKShpVmFyMSArIDB4MjIpID0gMDsKICAgIGlmICgqKGludCAqKShpVmFyMSArIDB4YykgPCAxKSB7CiAgICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjNWQ4ZGU3LDB4MTBlLDAsKihpbnQgKikoaVZhcjEgKyAweGMpLHBhcmFtXzQpOwogICAgfQogICAgaVZhcjIgPSBGVU5fMGMwM2I3NWMoaVZhcjEsMSk7CiAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyAweDFjKSA9IDg7CiAgICBGVU5fMGMwM2I1MzgoaVZhcjEscGFyYW1fMSArIDgpOwogICAgaWYgKGlWYXIyICE9IDApIHsKICAgICAgZnVuY18weDBjMDZlYzdjKGlSYW0yMDBiMTFkMCxpVmFyMSk7CiAgICB9CiAgICBpZiAoKihzaG9ydCAqKShpVmFyMSArIDB4MjIpICE9IDApIHsKICAgICAgcmV0dXJuIC0oaW50KSooc2hvcnQgKikoaVZhcjEgKyAweDIyKTsKICAgIH0KICB9CiAgcmV0dXJuIC0weGI7Cn0KCgo=
+//  @ 0xc03b7d4  (thumb)
+
+int FUN_0c03b7d4(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  while( true ) {
+    iVar1 = iRam200b11d0;
+    if (*(short *)(param_1 + 0x22) < *(short *)(param_1 + 0x20)) {
+      return 0;
+    }
+    if ((param_2 & 0x40) != 0) break;
+    *(int *)(iRam200b11d0 + 0x4c) = param_1;
+    *(short *)(param_1 + 0x10) = *(short *)(param_1 + 0x10) + 1;
+    *(undefined2 *)(iVar1 + 0x22) = 0;
+    if (*(int *)(iVar1 + 0xc) < 1) {
+      func_0x0c064b8a(0x2c5d8de7,0x10e,0,*(int *)(iVar1 + 0xc),param_4);
+    }
+    iVar2 = FUN_0c03b75c(iVar1,1);
+    *(undefined1 *)(iVar1 + 0x1c) = 8;
+    FUN_0c03b538(iVar1,param_1 + 8);
+    if (iVar2 != 0) {
+      func_0x0c06ec7c(iRam200b11d0,iVar1);
+    }
+    if (*(short *)(iVar1 + 0x22) != 0) {
+      return -(int)*(short *)(iVar1 + 0x22);
+    }
+  }
+  return -0xb;
+}
+
+

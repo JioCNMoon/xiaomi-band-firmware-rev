@@ -1,1 +1,24 @@
-Ly8gRlVOXzBjMmVlMTY4IEAgMHhjMmVlMTY4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyZWUxNjgKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgKnBhcmFtXzQpCgp7CiAgc3dpdGNoKCpwYXJhbV80KSB7CiAgY2FzZSAweGQ4OgogICAgZnVuY18weDBjMmVhZmIwKCk7CiAgICByZXR1cm47CiAgY2FzZSAweGQ5OgogICAgZnVuY18weDBjMmVhZmMwKCk7CiAgICByZXR1cm47CiAgY2FzZSAweGRhOgogICAgZnVuY18weDBjMmVhZmQwKHBhcmFtXzMsKih1bmRlZmluZWQxICopKHBhcmFtXzQgKyAweGYpKTsKICAgIGJyZWFrOwogIGNhc2UgMHhkYjoKICAgIGZ1bmNfMHgwYzJlYWZkYyhwYXJhbV8zLCoodW5kZWZpbmVkMSAqKShwYXJhbV80ICsgMHhmKSk7CiAgICByZXR1cm47CiAgfQogIHJldHVybjsKfQoKCg==
+// FUN_0c2ee168 @ 0xc2ee168  (FUN_0c3a2658)
+
+void FUN_0c2ee168
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
+
+{
+  switch(*param_4) {
+  case 0xd8:
+    func_0x0c2eafb0();
+    return;
+  case 0xd9:
+    func_0x0c2eafc0();
+    return;
+  case 0xda:
+    func_0x0c2eafd0(param_3,*(undefined1 *)(param_4 + 0xf));
+    break;
+  case 0xdb:
+    func_0x0c2eafdc(param_3,*(undefined1 *)(param_4 + 0xf));
+    return;
+  }
+  return;
+}
+
+

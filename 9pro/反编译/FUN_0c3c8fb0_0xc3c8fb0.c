@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjM2M4ZmIwICAodGh1bWIpCgp1bmRlZmluZWQ0ICogRlVOXzBjM2M4ZmIwKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgd2hpbGUgKChwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzFjMDczYygpLCBwdVZhcjEgPT0gKHVuZGVmaW5lZDQgKikweDAgfHwKICAgICAgICAgKGlWYXIyID0gZnVuY18weDBjNDc0ODQ2KCpwdVZhcjEpLCBpVmFyMiA9PSAwKSkpIHsKICAgIHVuYWZmX3I0ID0gKGludCkoc2hvcnQpKChzaG9ydCl1bmFmZl9yNCArIC0xKTsKICAgIGlmICh1bmFmZl9yNCA8IDApIHsKICAgICAgcmV0dXJuICh1bmRlZmluZWQ0ICopMHgwOwogICAgfQogIH0KICByZXR1cm4gcHVWYXIxOwp9CgoK
+//  @ 0xc3c8fb0  (thumb)
+
+undefined4 * FUN_0c3c8fb0(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  int unaff_r4;
+  
+  while ((puVar1 = (undefined4 *)func_0x0c1c073c(), puVar1 == (undefined4 *)0x0 ||
+         (iVar2 = func_0x0c474846(*puVar1), iVar2 == 0))) {
+    unaff_r4 = (int)(short)((short)unaff_r4 + -1);
+    if (unaff_r4 < 0) {
+      return (undefined4 *)0x0;
+    }
+  }
+  return puVar1;
+}
+
+

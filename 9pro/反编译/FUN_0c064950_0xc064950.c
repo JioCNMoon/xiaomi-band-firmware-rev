@@ -1,1 +1,48 @@
-Ly8gIEAgMHhjMDY0OTUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2NDk1MCh1aW50ICpwYXJhbV8xLHVpbnQgKnBhcmFtXzIsaW50ICpwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIGludCBpVmFyMzsKICB1aW50IHVWYXI0OwogIGludCBpVmFyNTsKICB1aW50IHVWYXI2OwogIHVpbnQgdVZhcjc7CiAgdWludCB1VmFyODsKICB1aW50IHVWYXI5OwogIAogIHVWYXI0ID0gKnBhcmFtXzE7CiAgdVZhcjYgPSBwYXJhbV8xWzFdOwogIHVWYXI4ID0gKnBhcmFtXzI7CiAgdVZhcjkgPSBwYXJhbV8yWzFdOwogIGlmICgoaW50KSgodVZhcjYgLSB1VmFyOSkgLSAodWludCkodVZhcjQgPCB1VmFyOCkpIDwgMCA9PQogICAgICAoU0JPUlJPVzQodVZhcjYsdVZhcjkpICE9IFNCT1JST1c0KHVWYXI2IC0gdVZhcjksKHVpbnQpKHVWYXI0IDwgdVZhcjgpKSkpIHsKICAgIHVWYXI3ID0gcGFyYW1fMVsyXTsKICAgIHVWYXIyID0gcGFyYW1fMlsyXTsKICAgIGlmICgodVZhcjYgIT0gdVZhcjkgfHwgdVZhcjQgIT0gdVZhcjgpIHx8ICgoaW50KXVWYXIyIDwgKGludCl1VmFyNykpIHsKICAgICAgaVZhcjUgPSB1VmFyNCAtIHVWYXI4OwogICAgICBpVmFyMSA9ICh1VmFyNiAtIHVWYXI5KSAtICh1aW50KSh1VmFyNCA8IHVWYXI4KTsKICAgICAgaWYgKChpbnQpdVZhcjcgPCAoaW50KXVWYXIyKSB7CiAgICAgICAgaVZhcjEgPSBpVmFyMSAtICh1aW50KShpVmFyNSA9PSAwKTsKICAgICAgICBpVmFyMyA9ICh1VmFyNyArIDEwMDAwMDAwMDApIC0gdVZhcjI7CiAgICAgICAgaVZhcjUgPSBpVmFyNSArIC0xOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlWYXIzID0gdVZhcjcgLSB1VmFyMjsKICAgICAgfQogICAgICBnb3RvIExBQl8wYzA2NDk4YzsKICAgIH0KICB9CiAgaVZhcjEgPSAwOwogIGlWYXIzID0gaVZhcjE7CiAgaVZhcjUgPSBpVmFyMTsKTEFCXzBjMDY0OThjOgogICpwYXJhbV8zID0gaVZhcjU7CiAgcGFyYW1fM1sxXSA9IGlWYXIxOwogIHBhcmFtXzNbMl0gPSBpVmFyMzsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc064950  (thumb)
+
+void FUN_0c064950(uint *param_1,uint *param_2,int *param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  int iVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  
+  uVar4 = *param_1;
+  uVar6 = param_1[1];
+  uVar8 = *param_2;
+  uVar9 = param_2[1];
+  if ((int)((uVar6 - uVar9) - (uint)(uVar4 < uVar8)) < 0 ==
+      (SBORROW4(uVar6,uVar9) != SBORROW4(uVar6 - uVar9,(uint)(uVar4 < uVar8)))) {
+    uVar7 = param_1[2];
+    uVar2 = param_2[2];
+    if ((uVar6 != uVar9 || uVar4 != uVar8) || ((int)uVar2 < (int)uVar7)) {
+      iVar5 = uVar4 - uVar8;
+      iVar1 = (uVar6 - uVar9) - (uint)(uVar4 < uVar8);
+      if ((int)uVar7 < (int)uVar2) {
+        iVar1 = iVar1 - (uint)(iVar5 == 0);
+        iVar3 = (uVar7 + 1000000000) - uVar2;
+        iVar5 = iVar5 + -1;
+      }
+      else {
+        iVar3 = uVar7 - uVar2;
+      }
+      goto LAB_0c06498c;
+    }
+  }
+  iVar1 = 0;
+  iVar3 = iVar1;
+  iVar5 = iVar1;
+LAB_0c06498c:
+  *param_3 = iVar5;
+  param_3[1] = iVar1;
+  param_3[2] = iVar3;
+  return;
+}
+
+

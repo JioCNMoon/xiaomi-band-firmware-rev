@@ -1,1 +1,11 @@
-Ly8gdmlld19jcmVhdGVfZGVsYXkgQCAweGMxOWIzNDAgICh0aHVtYikKCnVuZGVmaW5lZDQgdmlld19jcmVhdGVfZGVsYXkodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHNob3J0c2xlZXBfY3JlYXRlX3ZpZXcoKTsKICBGVU5fMGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// view_create_delay @ 0xc19b340  (thumb)
+
+undefined4 view_create_delay(undefined4 param_1)
+
+{
+  shortsleep_create_view();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

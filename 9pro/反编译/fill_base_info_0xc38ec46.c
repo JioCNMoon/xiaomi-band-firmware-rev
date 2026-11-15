@@ -1,1 +1,15 @@
-Ly8gZmlsbF9iYXNlX2luZm8gQCAweGMzOGVjNDYgICh0aHVtYikKCnZvaWQgZmlsbF9iYXNlX2luZm8oaW50ICpwYXJhbV8xKQoKewogIGludCAqcGlWYXIxOwogIAogIGZvciAocGlWYXIxID0gKGludCAqKXBhcmFtXzFbMHhmXTsgcGFyYW1fMSArIDB4ZSAhPSBwaVZhcjE7IHBpVmFyMSA9IChpbnQgKilwaVZhcjFbMV0pIHsKICAgIGZpbGxfYmFzZV9pbmZvKHBpVmFyMVsyXSk7CiAgfQogICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4ZWMpKShwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// fill_base_info @ 0xc38ec46  (thumb)
+
+void fill_base_info(int *param_1)
+
+{
+  int *piVar1;
+  
+  for (piVar1 = (int *)param_1[0xf]; param_1 + 0xe != piVar1; piVar1 = (int *)piVar1[1]) {
+    fill_base_info(piVar1[2]);
+  }
+  (**(code **)(*param_1 + 0xec))(param_1);
+  return;
+}
+
+

@@ -1,1 +1,35 @@
-Ly8gbGlzdF9nZXRfbnVtIEAgMHhjMThjZjQ0ICAodGh1bWIpCgp2b2lkIGxpc3RfZ2V0X251bShpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVN0YWNrXzM0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzMwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzJjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIAogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NzI1NWUsMHgyYzY3MTBjMik7CiAgdVN0YWNrXzI0ID0gMDsKICB1U3RhY2tfMjAgPSAwOwogIHVTdGFja18zNCA9IDA7CiAgdVN0YWNrXzFjID0gMDsKICBmdW5jXzB4MGMwNjQ3NDQoJnVTdGFja18yNCk7CiAgdVN0YWNrXzFjID0gMHgxMDAwOwogIHVTdGFja18yNCA9IENPTkNBVDMxKHVTdGFja18yNC5fMV8zXyw5OSk7CiAgZnVuY18weDBjMDY2YTAwKCZ1U3RhY2tfMzQsJnVTdGFja18yNCwmVU5LXzBjMjA4NzE5LDApOwogIGZ1bmNfMHgwYzA0MDFhYyh1U3RhY2tfMzQpOwogIHVWYXIxID0gcmVmcmVzaF9jdXJfd2F0Y2hmYWNlKCk7CiAgd2F0Y2hmYWNlX2FvZF9zZXRfZGF0YV9tYW5hZ2VyX3N0YXR1cyh1VmFyMSx1UmFtMjAwYmU0MDgpOwogIHVSYW0yMDBiZTNiMCA9IDA7CiAgdVN0YWNrXzMwID0gd2lkZ2V0X2RheTIyX2VuYWJsZSgpOwogIHVTdGFja18yYyA9IDA7CiAgRlVOXzBjMTg3YWFhKDB4MmM2NzMwNTQsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSwmdVN0YWNrXzMwKTsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjcyNTY4LDB4MmM2NzEwYzIpOwogIGJpbmFyeV9zZWFyY2hfZHN0X2RhdGFfaW5kZXgocGFyYW1fMSw0KTsKICByZXR1cm47Cn0KCgo=
+// list_get_num @ 0xc18cf44  (thumb)
+
+void list_get_num(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  func_0x0c06b0e8(6,0x2c67255e,0x2c6710c2);
+  uStack_24 = 0;
+  uStack_20 = 0;
+  uStack_34 = 0;
+  uStack_1c = 0;
+  func_0x0c064744(&uStack_24);
+  uStack_1c = 0x1000;
+  uStack_24 = CONCAT31(uStack_24._1_3_,99);
+  func_0x0c066a00(&uStack_34,&uStack_24,&UNK_0c208719,0);
+  func_0x0c0401ac(uStack_34);
+  uVar1 = refresh_cur_watchface();
+  watchface_aod_set_data_manager_status(uVar1,uRam200be408);
+  uRam200be3b0 = 0;
+  uStack_30 = widget_day22_enable();
+  uStack_2c = 0;
+  FUN_0c187aaa(0x2c673054,*(undefined4 *)(param_1 + 0x14),&uStack_30);
+  func_0x0c06b0e8(6,0x2c672568,0x2c6710c2);
+  binary_search_dst_data_index(param_1,4);
+  return;
+}
+
+

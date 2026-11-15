@@ -1,1 +1,44 @@
-Ly8gc2V0TWlsbGlzZWNvbmRzIEAgMHhjMjliNjJjICAodGh1bWIpCgp1aW50IHNldE1pbGxpc2Vjb25kcyh1aW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQxIGF1U3RhY2tfMzQgWzEyXTsKICBpbnQgaVN0YWNrXzI4OwogIHVpbnQgdVN0YWNrXzI0OwogIGludCBpU3RhY2tfMjA7CiAgCiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgZnVuY18weDBjNDcxOGQwKHBhcmFtXzEsYXVTdGFja18zNCk7CiAgICBpZiAodVN0YWNrXzI0IDwgMikgewogICAgICBpVmFyMSA9IHVTdGFja18yNCArIDB4ZDsKICAgIH0KICAgIGVsc2UgewogICAgICBpVmFyMSA9IHVTdGFja18yNCArIDE7CiAgICB9CiAgICBpZiAodVN0YWNrXzI0IDwgMikgewogICAgICBpU3RhY2tfMjAgPSBpU3RhY2tfMjAgKyAweDc2YjsKICAgIH0KICAgIGVsc2UgewogICAgICBpU3RhY2tfMjAgPSBpU3RhY2tfMjAgKyAweDc2YzsKICAgIH0KICAgIGlWYXIyID0gaVN0YWNrXzIwOwogICAgaWYgKGlTdGFja18yMCA8IDApIHsKICAgICAgaVZhcjIgPSBpU3RhY2tfMjAgKyAzOwogICAgfQogICAgcGFyYW1fMSA9IChpU3RhY2tfMjggKyAxICsgaVZhcjEgKiAyICsgKChpVmFyMSArIDEpICogMykgLyA1ICsgaVN0YWNrXzIwICsgKGlWYXIyID4+IDIpICsKICAgICAgICAgICAgICAgaVN0YWNrXzIwIC8gLTEwMCArIGlTdGFja18yMCAvIDQwMCkgJSA3OwogICAgaWYgKGNSYW0yMDBjZWY1YyAhPSAnXDAnKSB7CiAgICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMTsKICAgIH0KICAgIGlmICgoaW50KXBhcmFtXzEgPCAwKSB7CiAgICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgNzsKICAgIH0KICAgIHBhcmFtXzEgPSBwYXJhbV8xICYgMHhmZjsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// setMilliseconds @ 0xc29b62c  (thumb)
+
+uint setMilliseconds(uint param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 auStack_34 [12];
+  int iStack_28;
+  uint uStack_24;
+  int iStack_20;
+  
+  if (param_1 != 0) {
+    func_0x0c4718d0(param_1,auStack_34);
+    if (uStack_24 < 2) {
+      iVar1 = uStack_24 + 0xd;
+    }
+    else {
+      iVar1 = uStack_24 + 1;
+    }
+    if (uStack_24 < 2) {
+      iStack_20 = iStack_20 + 0x76b;
+    }
+    else {
+      iStack_20 = iStack_20 + 0x76c;
+    }
+    iVar2 = iStack_20;
+    if (iStack_20 < 0) {
+      iVar2 = iStack_20 + 3;
+    }
+    param_1 = (iStack_28 + 1 + iVar1 * 2 + ((iVar1 + 1) * 3) / 5 + iStack_20 + (iVar2 >> 2) +
+               iStack_20 / -100 + iStack_20 / 400) % 7;
+    if (cRam200cef5c != '\0') {
+      param_1 = param_1 + 1;
+    }
+    if ((int)param_1 < 0) {
+      param_1 = param_1 + 7;
+    }
+    param_1 = param_1 & 0xff;
+  }
+  return param_1;
+}
+
+

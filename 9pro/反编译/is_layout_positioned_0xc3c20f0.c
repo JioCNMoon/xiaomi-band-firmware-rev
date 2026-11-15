@@ -1,1 +1,16 @@
-Ly8gaXNfbGF5b3V0X3Bvc2l0aW9uZWQgQCAweGMzYzIwZjAgICh0aHVtYikKCnZvaWQgaXNfbGF5b3V0X3Bvc2l0aW9uZWQoaW50IHBhcmFtXzEsdW5kZWZpbmVkMSBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHg5MikgPT0gJ1x4MDEnKSB7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4OWEpID0gcGFyYW1fMjsKICAgIHVTdGFja19jID0gMDsKICAgIHNjcm9sbF9ieV9yYXcocGFyYW1fMSwmdVN0YWNrX2MpOwogIH0KICByZXR1cm47Cn0KCgo=
+// is_layout_positioned @ 0xc3c20f0  (thumb)
+
+void is_layout_positioned(int param_1,undefined1 param_2)
+
+{
+  undefined4 uStack_c;
+  
+  if (*(char *)(param_1 + 0x92) == '\x01') {
+    *(undefined1 *)(param_1 + 0x9a) = param_2;
+    uStack_c = 0;
+    scroll_by_raw(param_1,&uStack_c);
+  }
+  return;
+}
+
+

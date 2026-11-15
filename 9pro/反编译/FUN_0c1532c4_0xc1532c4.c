@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMTUzMmM0ICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzE1MzJjNCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I2OwogIGludCB1bmFmZl9yNzsKICAKICBpZiAocGFyYW1fMiAhPSAwKSB7CiAgICBpVmFyMSA9IEZVTl8wYzE0ZTE5NChwYXJhbV8xLHBhcmFtXzIgPDwgMik7CiAgICBpZiAoaVZhcjEgPT0gMCkgewpMQUJfMGMxNTMzMDI6CiAgICAgIEZVTl8wYzE0YzBkMCgpOwogICAgICBwYXJhbV8zID0gMDsKICAgICAgcGFyYW1fNCA9IDY7CiAgICB9CiAgICBlbHNlIHsKICAgICAgKihpbnQgKikocGFyYW1fMyArIDB4MmMpID0gaVZhcjE7CiAgICAgIGZvciAoOyB1bmFmZl9yNCA8ICooaW50ICopKHVuYWZmX3I2ICsgMHg0NCk7IHVuYWZmX3I0ID0gdW5hZmZfcjQgKyAxKSB7CiAgICAgICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKSgqKGludCAqKSh1bmFmZl9yNiArIDB4MmMpICsgdW5hZmZfcjQgKiA4KSA8PCAweDFmKSA8IDApIHsKICAgICAgICAgIHBpVmFyMiA9IChpbnQgKilGVU5fMGMxNTMyMmMoKTsKICAgICAgICAgIGlmIChwaVZhcjIgPT0gKGludCAqKTB4MCkgZ290byBMQUJfMGMxNTMzMDI7CiAgICAgICAgfQogICAgICAgIGVsc2UgewogICAgICAgICAgcGlWYXIyID0gKihpbnQgKiopKCooaW50ICopKHVuYWZmX3I3ICsgMHgyNCkgKwogICAgICAgICAgICAgICAgICAgICAgICAgICAgKHVpbnQpKih1c2hvcnQgKikoKihpbnQgKikodW5hZmZfcjYgKyAweDJjKSArIHVuYWZmX3I0ICogOCArIDIpICogNCk7CiAgICAgICAgICAqcGlWYXIyID0gKnBpVmFyMiArIDE7CiAgICAgICAgfQogICAgICAgICooaW50ICoqKShpVmFyMSArIHVuYWZmX3I0ICogNCkgPSBwaVZhcjI7CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIENPTkNBVDQ0KHBhcmFtXzQscGFyYW1fMyk7Cn0KCgo=
+//  @ 0xc1532c4  (thumb)
+
+undefined8 FUN_0c1532c4(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int *piVar2;
+  int unaff_r4;
+  int unaff_r6;
+  int unaff_r7;
+  
+  if (param_2 != 0) {
+    iVar1 = FUN_0c14e194(param_1,param_2 << 2);
+    if (iVar1 == 0) {
+LAB_0c153302:
+      FUN_0c14c0d0();
+      param_3 = 0;
+      param_4 = 6;
+    }
+    else {
+      *(int *)(param_3 + 0x2c) = iVar1;
+      for (; unaff_r4 < *(int *)(unaff_r6 + 0x44); unaff_r4 = unaff_r4 + 1) {
+        if ((int)((uint)*(byte *)(*(int *)(unaff_r6 + 0x2c) + unaff_r4 * 8) << 0x1f) < 0) {
+          piVar2 = (int *)FUN_0c15322c();
+          if (piVar2 == (int *)0x0) goto LAB_0c153302;
+        }
+        else {
+          piVar2 = *(int **)(*(int *)(unaff_r7 + 0x24) +
+                            (uint)*(ushort *)(*(int *)(unaff_r6 + 0x2c) + unaff_r4 * 8 + 2) * 4);
+          *piVar2 = *piVar2 + 1;
+        }
+        *(int **)(iVar1 + unaff_r4 * 4) = piVar2;
+      }
+    }
+  }
+  return CONCAT44(param_4,param_3);
+}
+
+

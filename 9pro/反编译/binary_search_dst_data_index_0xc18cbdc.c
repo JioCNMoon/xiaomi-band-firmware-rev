@@ -1,1 +1,17 @@
-Ly8gYmluYXJ5X3NlYXJjaF9kc3RfZGF0YV9pbmRleCBAIDB4YzE4Y2JkYyAgKHRodW1iKQoKdm9pZCBiaW5hcnlfc2VhcmNoX2RzdF9kYXRhX2luZGV4KGludCBwYXJhbV8xLHVuZGVmaW5lZDEgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ4IHVTdGFja18yMDsKICB1bmRlZmluZWQxIHVTdGFja18xODsKICB1bmRlZmluZWQyIHVTdGFja18xNjsKICAKICB1U3RhY2tfMjAgPSBjcmVhdGVfd29ybGRjbG9ja19saXN0KCk7CiAgdVN0YWNrXzE2ID0gKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAxMCk7CiAgdVN0YWNrXzE4ID0gcGFyYW1fMjsKICBGVU5fMGMxODdhYWEoMHgyYzY3MzA0NCwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTgpLCZ1U3RhY2tfMjApOwogIHJldHVybjsKfQoKCg==
+// binary_search_dst_data_index @ 0xc18cbdc  (thumb)
+
+void binary_search_dst_data_index(int param_1,undefined1 param_2)
+
+{
+  undefined8 uStack_20;
+  undefined1 uStack_18;
+  undefined2 uStack_16;
+  
+  uStack_20 = create_worldclock_list();
+  uStack_16 = *(undefined2 *)(param_1 + 10);
+  uStack_18 = param_2;
+  FUN_0c187aaa(0x2c673044,*(undefined4 *)(param_1 + 0x18),&uStack_20);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbGluZV93aWR0aCBAIDB4YzdkZDlmOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbGluZV93aWR0aCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// line_width @ 0xc7dd9f8  (FUN_0c3a2658)
+
+undefined4 line_width(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,8,param_3,param_4,param_4);
+  return param_1;
+}
+
+

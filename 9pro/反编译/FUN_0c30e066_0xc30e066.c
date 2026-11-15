@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzBlMDY2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMwZTA2NihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4YjApID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAxKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc30e066  (thumb)
+
+void FUN_0c30e066(int param_1,int param_2)
+
+{
+  *(undefined1 *)(param_1 + 0xb0) = *(undefined1 *)(param_2 + 1);
+  return;
+}
+
+

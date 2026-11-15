@@ -1,1 +1,16 @@
-Ly8gTmZjX05mY0lEX1JFTU9WRV9DQVJEX1NXSVRDSEVSX1RJTUUgQCAweGMxYjJjNWMgICh0aHVtYikKCnZvaWQgTmZjX05mY0lEX1JFTU9WRV9DQVJEX1NXSVRDSEVSX1RJTUUKICAgICAgICAgICAgICAgKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGlmICgqKGludCAqKShwYXJhbV8xICsgMHgxMCkgIT0gMCkgewogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY3Njg5MiwweDJjNjdiMDkwLCooaW50ICopKHBhcmFtXzEgKyAweDEwKSxwYXJhbV80KTsKICAgIGZ1bmNfMHgwYzQwYTk3YygqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTApKTsKICAgIGZ1bmNfMHgwYzE4Nzk4OChwYXJhbV8xLDB4MmM1ZWJhOWMsMHgxOSwwKTsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMCkgPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+// Nfc_NfcID_REMOVE_CARD_SWITCHER_TIME @ 0xc1b2c5c  (thumb)
+
+void Nfc_NfcID_REMOVE_CARD_SWITCHER_TIME
+               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (*(int *)(param_1 + 0x10) != 0) {
+    func_0x0c06b0e8(6,0x2c676892,0x2c67b090,*(int *)(param_1 + 0x10),param_4);
+    func_0x0c40a97c(*(undefined4 *)(param_1 + 0x10));
+    func_0x0c187988(param_1,0x2c5eba9c,0x19,0);
+    *(undefined4 *)(param_1 + 0x10) = 0;
+  }
+  return;
+}
+
+

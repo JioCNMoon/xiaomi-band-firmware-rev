@@ -1,1 +1,64 @@
-Ly8gbHZfZ3B1X2xvYWRfdmdidWYgQCAweGMwYzBkNTAgICh0aHVtYikKCnZvaWQgbHZfZ3B1X2xvYWRfdmdidWYodWludCBwYXJhbV8xLHVpbnQgcGFyYW1fMixieXRlICpwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgKnB1VmFyMzsKICB1aW50IHVWYXI0OwogIGludCBpVmFyNTsKICB1bmRlZmluZWQxICpwdVZhcjY7CiAgdW5kZWZpbmVkMSAqcHVWYXI3OwogIHVuZGVmaW5lZDEgKnB1VmFyODsKICBpbnQgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkMSAqcHVWYXI5OwogIGludCB1bmFmZl9yNzsKICB1aW50IHVuYWZmX3I5OwogIGludCB1bmFmZl9yMTA7CiAgdWludCBpbl9yMTI7CiAgdWludCB1VmFyMTA7CiAgdWludCBpbl9scjsKICB1bmRlZmluZWQ4IHVWYXIxMTsKICAKICB1VmFyNCA9ICh1aW50KSpwYXJhbV8zIF4gcGFyYW1fMiBeICh1aW50KXBhcmFtXzNbMV0gPDwgODsKICBpVmFyMSA9IChwYXJhbV80IF4gdW5hZmZfcjkpICsKICAgICAgICAgIChwYXJhbV80IF4gaW5fcjEyIF4gKHVWYXI0ICogMHgyMzliOTYxYiA+PiAweDExIHwgdVZhcjQgKiAtMHgzNGYyODAwMCkgKiAtMHg1NGYxNjg3NykgKwogICAgICAgICAgKHBhcmFtXzQgXiBwYXJhbV8xKSArIChwYXJhbV80IF4gaW5fbHIpOwogIGlWYXI1ID0gKHBhcmFtXzQgXiBwYXJhbV8xKSArIGlWYXIxOwogIGlWYXIyID0gZnVuY18weDBjMGJlNmIwKGlWYXIxLChwYXJhbV80IF4gdW5hZmZfcjkpICsgaVZhcjEsaVZhcjUpOwogIGlWYXI1ID0gZnVuY18weDBjMGJlNmIwKGlWYXI1KTsKICB1VmFyMTEgPSBmdW5jXzB4MGMwYmU2YjAoKHBhcmFtXzQgXiBpbl9scikgKyBpVmFyMSk7CiAgaVZhcjEgPSBmdW5jXzB4MGMwYmU2YjAoKGludCkoKHVsb25nbG9uZyl1VmFyMTEgPj4gMHgyMCkpOwogIGlWYXIyID0gaVZhcjIgKyBpVmFyNSArIChpbnQpdVZhcjExICsgaVZhcjE7CiAgKihpbnQgKikodW5hZmZfcjcgKyAweDJjKSA9IGlWYXI1ICsgaVZhcjI7CiAgKihpbnQgKikodW5hZmZfcjcgKyAweDI4KSA9IGlWYXIyOwogIGlWYXI1ID0gKihpbnQgKikodW5hZmZfcjQgKyAweDJlYyk7CiAgKihpbnQgKikodW5hZmZfcjcgKyAweDM0KSA9IGlWYXIxICsgaVZhcjI7CiAgKihpbnQgKikodW5hZmZfcjcgKyAweDMwKSA9IChpbnQpdVZhcjExICsgaVZhcjI7CiAgcHVWYXI2ID0gKHVuZGVmaW5lZDEgKikodW5hZmZfcjEwICsgaVZhcjUpOwogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yMTAgKyBpVmFyNSkgPSAweDJkOwogIHB1VmFyNlsweDI0XSA9IDA7CiAgcHVWYXI2WzB4MjNdID0gMHgyZTsKICBwdVZhcjZbMHgyMl0gPSAweDJlOwogIHB1VmFyNyA9IHB1VmFyNiArIDB4MjA7CiAgcHVWYXI2WzB4MjFdID0gMHgyZTsKICBwdVZhcjMgPSAodWludCAqKSh1bmFmZl9yNyArIDB4MzgpOwogIGRvIHsKICAgIHB1VmFyMyA9IHB1VmFyMyArIC0xOwogICAgdVZhcjQgPSAqcHVWYXIzOwogICAgcHVWYXI5ID0gcHVWYXI3ICsgLTg7CiAgICBwdVZhcjggPSBwdVZhcjc7CiAgICBkbyB7CiAgICAgIHVWYXIxMCA9IHVWYXI0ICYgMHhmOwogICAgICB1VmFyNCA9IHVWYXI0ID4+IDQ7CiAgICAgIHB1VmFyNyA9IHB1VmFyOCArIC0xOwogICAgICAqcHVWYXI4ID0gKih1bmRlZmluZWQxICopKHVWYXIxMCArIDB4MmM2Mzg1ZmMpOwogICAgICBwdVZhcjggPSBwdVZhcjc7CiAgICB9IHdoaWxlIChwdVZhcjcgIT0gcHVWYXI5KTsKICB9IHdoaWxlIChwdVZhcjcgIT0gcHVWYXI2KTsKICAqKGludCAqKSh1bmFmZl9yNCArIDB4MmQwKSA9IHVuYWZmX3IxMDsKICByZXR1cm47Cn0KCgo=
+// lv_gpu_load_vgbuf @ 0xc0c0d50  (thumb)
+
+void lv_gpu_load_vgbuf(uint param_1,uint param_2,byte *param_3,uint param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  uint *puVar3;
+  uint uVar4;
+  int iVar5;
+  undefined1 *puVar6;
+  undefined1 *puVar7;
+  undefined1 *puVar8;
+  int unaff_r4;
+  undefined1 *puVar9;
+  int unaff_r7;
+  uint unaff_r9;
+  int unaff_r10;
+  uint in_r12;
+  uint uVar10;
+  uint in_lr;
+  undefined8 uVar11;
+  
+  uVar4 = (uint)*param_3 ^ param_2 ^ (uint)param_3[1] << 8;
+  iVar1 = (param_4 ^ unaff_r9) +
+          (param_4 ^ in_r12 ^ (uVar4 * 0x239b961b >> 0x11 | uVar4 * -0x34f28000) * -0x54f16877) +
+          (param_4 ^ param_1) + (param_4 ^ in_lr);
+  iVar5 = (param_4 ^ param_1) + iVar1;
+  iVar2 = func_0x0c0be6b0(iVar1,(param_4 ^ unaff_r9) + iVar1,iVar5);
+  iVar5 = func_0x0c0be6b0(iVar5);
+  uVar11 = func_0x0c0be6b0((param_4 ^ in_lr) + iVar1);
+  iVar1 = func_0x0c0be6b0((int)((ulonglong)uVar11 >> 0x20));
+  iVar2 = iVar2 + iVar5 + (int)uVar11 + iVar1;
+  *(int *)(unaff_r7 + 0x2c) = iVar5 + iVar2;
+  *(int *)(unaff_r7 + 0x28) = iVar2;
+  iVar5 = *(int *)(unaff_r4 + 0x2ec);
+  *(int *)(unaff_r7 + 0x34) = iVar1 + iVar2;
+  *(int *)(unaff_r7 + 0x30) = (int)uVar11 + iVar2;
+  puVar6 = (undefined1 *)(unaff_r10 + iVar5);
+  *(undefined1 *)(unaff_r10 + iVar5) = 0x2d;
+  puVar6[0x24] = 0;
+  puVar6[0x23] = 0x2e;
+  puVar6[0x22] = 0x2e;
+  puVar7 = puVar6 + 0x20;
+  puVar6[0x21] = 0x2e;
+  puVar3 = (uint *)(unaff_r7 + 0x38);
+  do {
+    puVar3 = puVar3 + -1;
+    uVar4 = *puVar3;
+    puVar9 = puVar7 + -8;
+    puVar8 = puVar7;
+    do {
+      uVar10 = uVar4 & 0xf;
+      uVar4 = uVar4 >> 4;
+      puVar7 = puVar8 + -1;
+      *puVar8 = *(undefined1 *)(uVar10 + 0x2c6385fc);
+      puVar8 = puVar7;
+    } while (puVar7 != puVar9);
+  } while (puVar7 != puVar6);
+  *(int *)(unaff_r4 + 0x2d0) = unaff_r10;
+  return;
+}
+
+

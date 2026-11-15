@@ -1,1 +1,10 @@
-Ly8gc2hvd19tZXNzYWdlX3Jlc3VsdCBAIDB4YzEyYjVkOCAgKHRodW1iKQoKdm9pZCBzaG93X21lc3NhZ2VfcmVzdWx0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogICgqcGNSYW0yMDBhMTljOCkocGFyYW1fMixwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// show_message_result @ 0xc12b5d8  (thumb)
+
+void show_message_result(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  (*pcRam200a19c8)(param_2,param_3);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMmVlMDY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlZTA2OCh2b2lkKQoKewogIGNSYW0yMDBkMTlkMiA9IGNSYW0yMDBkMTlkMiArICdceDAxJzsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2ee068  (thumb)
+
+void FUN_0c2ee068(void)
+
+{
+  cRam200d19d2 = cRam200d19d2 + '\x01';
+  return;
+}
+
+

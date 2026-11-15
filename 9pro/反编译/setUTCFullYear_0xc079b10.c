@@ -1,1 +1,21 @@
-Ly8gc2V0VVRDRnVsbFllYXIgQCAweGMwNzliMTAgICh0aHVtYikKCnVuZGVmaW5lZDQKc2V0VVRDRnVsbFllYXIodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQsCiAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV81LGludCBwYXJhbV82KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCBhdVN0YWNrXzI0IFsyXTsKICB1bmRlZmluZWQ0IGF1U3RhY2tfMWMgWzJdOwogIAogIGF1U3RhY2tfMWNbMF0gPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fNCArIDB4MWMpOwogIGF1U3RhY2tfMjRbMF0gPSBwYXJhbV8yOwogIEZVTl8wYzA3NmQ2YShhdVN0YWNrXzFjWzBdLDB4MjAwYjc5MzApOwogIHVWYXIxID0gRlVOXzBjMDczNWVjKGF1U3RhY2tfMWMpOwogIEZVTl8wYzA2ZjA4MihhdVN0YWNrXzFjKTsKICB0b0lTT1N0cmluZyhwYXJhbV8xLHBhcmFtXzYgKyAweDEwLGF1U3RhY2tfMjQscGFyYW1fMyxwYXJhbV81LHVWYXIxKTsKICByZXR1cm4gYXVTdGFja18yNFswXTsKfQoKCg==
+// setUTCFullYear @ 0xc079b10  (thumb)
+
+undefined4
+setUTCFullYear(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,
+              undefined4 param_5,int param_6)
+
+{
+  undefined4 uVar1;
+  undefined4 auStack_24 [2];
+  undefined4 auStack_1c [2];
+  
+  auStack_1c[0] = *(undefined4 *)(param_4 + 0x1c);
+  auStack_24[0] = param_2;
+  FUN_0c076d6a(auStack_1c[0],0x200b7930);
+  uVar1 = FUN_0c0735ec(auStack_1c);
+  FUN_0c06f082(auStack_1c);
+  toISOString(param_1,param_6 + 0x10,auStack_24,param_3,param_5,uVar1);
+  return auStack_24[0];
+}
+
+

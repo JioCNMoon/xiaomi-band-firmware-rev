@@ -1,1 +1,10 @@
-Ly8gdW9yYl93cmlzdF90aWx0X2hhbmRsZXIgQCAweGMxYzFjODggICh0aHVtYikKCnZvaWQgdW9yYl93cmlzdF90aWx0X2hhbmRsZXIodm9pZCkKCnsKICAoKnBjUmFtMjAwYmYzODQpKCk7CiAgcmV0dXJuOwp9CgoK
+// uorb_wrist_tilt_handler @ 0xc1c1c88  (thumb)
+
+void uorb_wrist_tilt_handler(void)
+
+{
+  (*pcRam200bf384)();
+  return;
+}
+
+

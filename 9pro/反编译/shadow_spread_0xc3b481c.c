@@ -1,1 +1,15 @@
-Ly8gc2hhZG93X3NwcmVhZCBAIDB4YzNiNDgxYyAgKHRodW1iKQoKdm9pZCBzaGFkb3dfc3ByZWFkKGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgaWYgKHBhcmFtXzIgPCBwYXJhbV8zKSB7CiAgICBwYXJhbV8yID0gcGFyYW1fMzsKICB9CiAgKih1aW50ICopKHBhcmFtXzEgKyAweDMwKSA9IHBhcmFtXzI7CiAgKih1aW50ICopKHBhcmFtXzEgKyAweDQwKSA9IHBhcmFtXzI7CiAgZnVuY18weDBjMWJiMzhhKCk7CiAgcmV0dXJuOwp9CgoK
+// shadow_spread @ 0xc3b481c  (thumb)
+
+void shadow_spread(int param_1,uint param_2,uint param_3)
+
+{
+  if (param_2 < param_3) {
+    param_2 = param_3;
+  }
+  *(uint *)(param_1 + 0x30) = param_2;
+  *(uint *)(param_1 + 0x40) = param_2;
+  func_0x0c1bb38a();
+  return;
+}
+
+

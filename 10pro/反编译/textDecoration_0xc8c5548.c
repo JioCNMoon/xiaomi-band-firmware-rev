@@ -1,1 +1,10 @@
-Ly8gdGV4dERlY29yYXRpb24gQCAweGM4YzU1NDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHRleHREZWNvcmF0aW9uKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDI4KTsKICByZXR1cm47Cn0KCgo=
+// textDecoration @ 0xc8c5548  (FUN_0c3a2658)
+
+void textDecoration(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x28);
+  return;
+}
+
+

@@ -1,1 +1,53 @@
-Ly8gIEAgMHhjNDY5NmYyICAodGh1bWIpCgppbnQgKiBGVU5fMGM0Njk2ZjIoaW50ICpwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICBpbnQgKnBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCB1VmFyNDsKICB1aW50IHVWYXI1OwogIAogIHVWYXIzID0gcGFyYW1fMVsxXTsKICBpZiAodVZhcjMgPT0gMCkgewogICAgcGlWYXIxID0gKGludCAqKTB4MDsKICB9CiAgZWxzZSB7CiAgICB1VmFyNSA9IHVWYXIzIC0gMTsKICAgIGlmICgodVZhcjMgJiB1VmFyNSkgPT0gMCkgewogICAgICB1VmFyNCA9IHVWYXI1ICYgcGFyYW1fMjsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyNCA9IHBhcmFtXzI7CiAgICAgIGlmICh1VmFyMyA8PSBwYXJhbV8yKSB7CiAgICAgICAgdVZhcjQgPSBwYXJhbV8yIC0gdVZhcjMgKiAocGFyYW1fMiAvIHVWYXIzKTsKICAgICAgfQogICAgfQogICAgcGlWYXIxID0gKihpbnQgKiopKCpwYXJhbV8xICsgdVZhcjQgKiA0KTsKICAgIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgICBkbyB7CiAgICAgICAgd2hpbGUoIHRydWUgKSB7CiAgICAgICAgICBwaVZhcjEgPSAoaW50ICopKnBpVmFyMTsKICAgICAgICAgIGlmIChwaVZhcjEgPT0gKGludCAqKTB4MCkgewogICAgICAgICAgICByZXR1cm4gKGludCAqKTB4MDsKICAgICAgICAgIH0KICAgICAgICAgIHVWYXIyID0gcGlWYXIxWzFdOwogICAgICAgICAgaWYgKHVWYXIyID09IHBhcmFtXzIpIGJyZWFrOwogICAgICAgICAgaWYgKCh1VmFyMyAmIHVWYXI1KSA9PSAwKSB7CiAgICAgICAgICAgIHVWYXIyID0gdVZhcjIgJiB1VmFyNTsKICAgICAgICAgIH0KICAgICAgICAgIGVsc2UgaWYgKHVWYXIzIDw9IHVWYXIyKSB7CiAgICAgICAgICAgIHVWYXIyID0gdVZhcjIgLSB1VmFyMyAqICh1VmFyMiAvIHVWYXIzKTsKICAgICAgICAgIH0KICAgICAgICAgIGlmICh1VmFyNCAhPSB1VmFyMikgewogICAgICAgICAgICByZXR1cm4gKGludCAqKTB4MDsKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0gd2hpbGUgKHBpVmFyMVsyXSAhPSBwYXJhbV8yKTsKICAgIH0KICB9CiAgcmV0dXJuIHBpVmFyMTsKfQoKCg==
+//  @ 0xc4696f2  (thumb)
+
+int * FUN_0c4696f2(int *param_1,uint param_2)
+
+{
+  int *piVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  
+  uVar3 = param_1[1];
+  if (uVar3 == 0) {
+    piVar1 = (int *)0x0;
+  }
+  else {
+    uVar5 = uVar3 - 1;
+    if ((uVar3 & uVar5) == 0) {
+      uVar4 = uVar5 & param_2;
+    }
+    else {
+      uVar4 = param_2;
+      if (uVar3 <= param_2) {
+        uVar4 = param_2 - uVar3 * (param_2 / uVar3);
+      }
+    }
+    piVar1 = *(int **)(*param_1 + uVar4 * 4);
+    if (piVar1 != (int *)0x0) {
+      do {
+        while( true ) {
+          piVar1 = (int *)*piVar1;
+          if (piVar1 == (int *)0x0) {
+            return (int *)0x0;
+          }
+          uVar2 = piVar1[1];
+          if (uVar2 == param_2) break;
+          if ((uVar3 & uVar5) == 0) {
+            uVar2 = uVar2 & uVar5;
+          }
+          else if (uVar3 <= uVar2) {
+            uVar2 = uVar2 - uVar3 * (uVar2 / uVar3);
+          }
+          if (uVar4 != uVar2) {
+            return (int *)0x0;
+          }
+        }
+      } while (piVar1[2] != param_2);
+    }
+  }
+  return piVar1;
+}
+
+

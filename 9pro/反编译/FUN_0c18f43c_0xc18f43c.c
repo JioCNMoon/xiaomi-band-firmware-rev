@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMThmNDNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzE4ZjQzYyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NjA4KSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMHgxNik7CiAgY2hlY2tfd21fcmVtaW5kZXIoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc18f43c  (thumb)
+
+void FUN_0c18f43c(int param_1,int param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x608) = *(undefined1 *)(param_2 + 0x16);
+  check_wm_reminder();
+  return;
+}
+
+

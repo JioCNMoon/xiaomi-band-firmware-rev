@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMjRhYmFhICAodGh1bWIpCgp2b2lkIEZVTl8wYzI0YWJhYShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDEgdVN0YWNrXzFjOwogIHVuZGVmaW5lZDMgdVN0YWNrXzFiOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIGlWYXIxID0gaVJhbTIwMGNjNTU4OwogIF91U3RhY2tfMWMgPSBDT05DQVQzMSgoaW50MykoKHVpbnQpcGFyYW1fMyA+PiA4KSwyKTsKICB1U3RhY2tfMTggPSBwYXJhbV8zOwogIHVTdGFja18xNCA9IHBhcmFtXzM7CiAgc3dpdGNoKCooYnl0ZSAqKShwYXJhbV8xICsgOCkgJiAweDdmKSB7CiAgY2FzZSA4OgogICAgZnVuY18weDBjM2RkYzY4KCZ1U3RhY2tfMWMpOwogICAgcmV0dXJuOwogIGNhc2UgOToKICAgIGlmIChpUmFtMjAwY2M1NTggIT0gMCkgewogICAgICB1VmFyMiA9IGZ1bmNfMHgwYzA2NDVlMCgweDJjNmFjMjY5KTsKICAgICAgZnVuY18weDBjMWUzZTA4KGlWYXIxLHVWYXIyKTsKY29kZV9yMHgwYzI0YWJmYzoKICAgICAgZnVuY18weDBjMWJiYWJhKGlSYW0yMDBjYzU1OCwxKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgYnJlYWs7CiAgY2FzZSAxMDoKICAgIGlmIChpUmFtMjAwY2M1NTggIT0gMCkgewogICAgICBmdW5jXzB4MGMxYmJhNDQoaVJhbTIwMGNjNTU4LDEpOwogICAgICByZXR1cm47CiAgICB9CiAgICBicmVhazsKICBjYXNlIDB4YjoKICAgIGlmIChpUmFtMjAwY2M1NTggIT0gMCkgZ290byBjb2RlX3IweDBjMjRhYmZjOwogICAgYnJlYWs7CiAgZGVmYXVsdDoKICAgIGdvdG8gTEFCXzBjMjRhYmU0OwogIH0KICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjlmMmMwLDB4MmM2YjFiOTEsMHgyYzZhZGI5ZiwweDJjNmE5YWQ0KTsKTEFCXzBjMjRhYmU0OgogIHJldHVybjsKfQoKCg==
+//  @ 0xc24abaa  (thumb)
+
+void FUN_0c24abaa(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined1 uStack_1c;
+  undefined3 uStack_1b;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  iVar1 = iRam200cc558;
+  _uStack_1c = CONCAT31((int3)((uint)param_3 >> 8),2);
+  uStack_18 = param_3;
+  uStack_14 = param_3;
+  switch(*(byte *)(param_1 + 8) & 0x7f) {
+  case 8:
+    func_0x0c3ddc68(&uStack_1c);
+    return;
+  case 9:
+    if (iRam200cc558 != 0) {
+      uVar2 = func_0x0c0645e0(0x2c6ac269);
+      func_0x0c1e3e08(iVar1,uVar2);
+code_r0x0c24abfc:
+      func_0x0c1bbaba(iRam200cc558,1);
+      return;
+    }
+    break;
+  case 10:
+    if (iRam200cc558 != 0) {
+      func_0x0c1bba44(iRam200cc558,1);
+      return;
+    }
+    break;
+  case 0xb:
+    if (iRam200cc558 != 0) goto code_r0x0c24abfc;
+    break;
+  default:
+    goto LAB_0c24abe4;
+  }
+  func_0x0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6adb9f,0x2c6a9ad4);
+LAB_0c24abe4:
+  return;
+}
+
+

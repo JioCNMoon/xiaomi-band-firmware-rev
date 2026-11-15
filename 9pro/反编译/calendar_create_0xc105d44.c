@@ -1,1 +1,16 @@
-Ly8gY2FsZW5kYXJfY3JlYXRlIEAgMHhjMTA1ZDQ0ICAodGh1bWIpCgp1bmRlZmluZWQ0CmNhbGVuZGFyX2NyZWF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50ICpwaVZhcjE7CiAgCiAgcGlWYXIxID0gKGludCAqKWZ1bmNfMHgwYzEwNTUxYyhwYXJhbV8xLDEsMHgyYzY0YjlhMSxwYXJhbV80LHBhcmFtXzQpOwogIGlmICgocGlWYXIxWzFdICE9IDApICYmICgqcGlWYXIxICE9IDApKSB7CiAgICBzaG93X2NhbGVuZGFycyhwYXJhbV8xKTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// calendar_create @ 0xc105d44  (thumb)
+
+undefined4
+calendar_create(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)func_0x0c10551c(param_1,1,0x2c64b9a1,param_4,param_4);
+  if ((piVar1[1] != 0) && (*piVar1 != 0)) {
+    show_calendars(param_1);
+  }
+  return 0;
+}
+
+

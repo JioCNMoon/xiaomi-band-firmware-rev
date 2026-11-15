@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfc2hhcmVfaWNvbl9zdGF0ZSBAIDB4YzUxYzQzOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWVkaWFfc2hhcmVfaWNvbl9zdGF0ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzlkOTg2MCgweDIyMDAxMSk7CiAgcmV0dXJuOwp9CgoK
+// media_share_icon_state @ 0xc51c438  (FUN_0c3a2658)
+
+void media_share_icon_state(void)
+
+{
+  func_0x0c9d9860(0x220011);
+  return;
+}
+
+

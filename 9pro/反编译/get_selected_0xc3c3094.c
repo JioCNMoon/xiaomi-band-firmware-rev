@@ -1,1 +1,20 @@
-Ly8gZ2V0X3NlbGVjdGVkIEAgMHhjM2MzMDk0ICAodGh1bWIpCgp2b2lkIGdldF9zZWxlY3RlZCh2b2lkKQoKewogIGludCBpVmFyMTsKICBjb2RlICppbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgKCppbl9yMykoKTsKICBpZiAoKCgqKHNob3J0ICopKHVuYWZmX3I0ICsgMHg4MCkgPT0gMCkgJiYgKGlWYXIxID0gZnVuY18weDBjMWJiZDAyKCksIGlWYXIxIDwgMCkpICYmCiAgICAgKCooY29kZSAqKikodW5hZmZfcjQgKyAweDYwKSAhPSAoY29kZSAqKTB4MCkpIHsKICAgICgqKihjb2RlICoqKSh1bmFmZl9yNCArIDB4NjApKSgpOwogIH0KICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDhhKSA9ICoodW5kZWZpbmVkNCAqKSgqKGludCAqKSh1bmFmZl9yNCArIDgpICsgMHgxMCk7CiAgRlVOXzBjM2JmMmYwKCk7CiAgcmV0dXJuOwp9CgoK
+// get_selected @ 0xc3c3094  (thumb)
+
+void get_selected(void)
+
+{
+  int iVar1;
+  code *in_r3;
+  int unaff_r4;
+  
+  (*in_r3)();
+  if (((*(short *)(unaff_r4 + 0x80) == 0) && (iVar1 = func_0x0c1bbd02(), iVar1 < 0)) &&
+     (*(code **)(unaff_r4 + 0x60) != (code *)0x0)) {
+    (**(code **)(unaff_r4 + 0x60))();
+  }
+  *(undefined4 *)(unaff_r4 + 0x8a) = *(undefined4 *)(*(int *)(unaff_r4 + 8) + 0x10);
+  FUN_0c3bf2f0();
+  return;
+}
+
+

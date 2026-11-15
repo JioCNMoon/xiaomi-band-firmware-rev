@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMDM4NjQwIEAgMHhjMDM4NjQwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwMzg2NDAodm9pZCkKCnsKICBzb2Z0d2FyZV9ia3B0KDcpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c038640 @ 0xc038640  (FUN_0c3a2658)
+
+void FUN_0c038640(void)
+
+{
+  software_bkpt(7);
+  return;
+}
+
+

@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjM2JlY2U0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiZWNlNChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgc2hvcnQgc1ZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlmICgqKGludCAqKShwYXJhbV8xICsgMHg1NCkgIT0gMCkgewogICAgc1ZhcjIgPSAwOwogICAgd2hpbGUoIHRydWUgKSB7CiAgICAgIGlWYXIxID0gKGludClzVmFyMjsKICAgICAgaWYgKCooc2hvcnQgKikocGFyYW1fMSArIDB4NTgpIDw9IGlWYXIxKSBicmVhazsKICAgICAgaVZhcjMgPSAqKGludCAqKSgqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgMHg1NCkgKyBpVmFyMSAqIDQpICsgMHgxOCk7CiAgICAgIEZVTl8wYzNiZWNhNigpOwogICAgICBGVU5fMGMzYmVjZDQoKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweDU0KSArIGlWYXIxICogNCkpOwogICAgICBmdW5jXzB4MGMxZDg0OTgoKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweDU0KSArIGlWYXIxICogNCkpOwogICAgICBpZiAoaVZhcjMgIT0gMCkgewogICAgICAgIGZ1bmNfMHgwYzFjMjc4NChpVmFyMyk7CiAgICAgIH0KICAgICAgc1ZhcjIgPSBzVmFyMiArIDE7CiAgICAgICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgMHg1NCkgKyBpVmFyMSAqIDQpID0gMDsKICAgIH0KICAgIGZ1bmNfMHgwYzFkODQ5OCgpOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDU0KSA9IDA7CiAgICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4NTgpID0gMDsKICAgICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHg1YykgPSAwOwogIH0KICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4NTApID0gMHhmZmZmOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0YykgPSAwOwogICooYnl0ZSAqKShwYXJhbV8xICsgMHg2OSkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4NjkpICYgMHhmZTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3bece4  (thumb)
+
+void FUN_0c3bece4(int param_1)
+
+{
+  int iVar1;
+  short sVar2;
+  int iVar3;
+  
+  if (*(int *)(param_1 + 0x54) != 0) {
+    sVar2 = 0;
+    while( true ) {
+      iVar1 = (int)sVar2;
+      if (*(short *)(param_1 + 0x58) <= iVar1) break;
+      iVar3 = *(int *)(*(int *)(*(int *)(param_1 + 0x54) + iVar1 * 4) + 0x18);
+      FUN_0c3beca6();
+      FUN_0c3becd4(*(undefined4 *)(*(int *)(param_1 + 0x54) + iVar1 * 4));
+      func_0x0c1d8498(*(undefined4 *)(*(int *)(param_1 + 0x54) + iVar1 * 4));
+      if (iVar3 != 0) {
+        func_0x0c1c2784(iVar3);
+      }
+      sVar2 = sVar2 + 1;
+      *(undefined4 *)(*(int *)(param_1 + 0x54) + iVar1 * 4) = 0;
+    }
+    func_0x0c1d8498();
+    *(undefined4 *)(param_1 + 0x54) = 0;
+    *(undefined2 *)(param_1 + 0x58) = 0;
+    *(undefined2 *)(param_1 + 0x5c) = 0;
+  }
+  *(undefined2 *)(param_1 + 0x50) = 0xffff;
+  *(undefined4 *)(param_1 + 0x4c) = 0;
+  *(byte *)(param_1 + 0x69) = *(byte *)(param_1 + 0x69) & 0xfe;
+  return;
+}
+
+

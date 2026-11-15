@@ -1,1 +1,20 @@
-Ly8gdGltZXJfZG9uZV9zY3JlZW5faG9sZCBAIDB4YzEwN2UxMCAgKHRodW1iKQoKdWludCB0aW1lcl9kb25lX3NjcmVlbl9ob2xkKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIAogIHVWYXIxID0gKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAweDE0KTsKICBpZiAoKHVWYXIxID09IDApICYmIChwYXJhbV8yICE9IDApKSB7CiAgICB1VmFyMSA9IDE7CiAgfQogIEZVTl8wYzEwMDlhOCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4YyksdVZhcjEsMHgyYzY0YmQ1OSxwYXJhbV80LHBhcmFtXzQpOwogIGZvciAodVZhcjIgPSAwOyB1VmFyMiAhPSB1VmFyMTsgdVZhcjIgPSB1VmFyMiArIDEpIHsKICAgIEZVTl8wYzEwN2RlYyhwYXJhbV8xLHVWYXIyLHBhcmFtXzIscGFyYW1fMyk7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// timer_done_screen_hold @ 0xc107e10  (thumb)
+
+uint timer_done_screen_hold(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  uVar1 = (uint)*(byte *)(param_1 + 0x14);
+  if ((uVar1 == 0) && (param_2 != 0)) {
+    uVar1 = 1;
+  }
+  FUN_0c1009a8(*(undefined4 *)(param_1 + 0xc),uVar1,0x2c64bd59,param_4,param_4);
+  for (uVar2 = 0; uVar2 != uVar1; uVar2 = uVar2 + 1) {
+    FUN_0c107dec(param_1,uVar2,param_2,param_3);
+  }
+  return uVar2;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gc3lzdGVtX3NldHVwd2l6YXJkIEAgMHhjMzQ0NDA4ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIHN5c3RlbV9zZXR1cHdpemFyZCh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// system_setupwizard @ 0xc344408  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void system_setupwizard(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

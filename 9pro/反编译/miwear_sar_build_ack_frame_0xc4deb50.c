@@ -1,1 +1,29 @@
-Ly8gbWl3ZWFyX3Nhcl9idWlsZF9hY2tfZnJhbWUgQCAweGM0ZGViNTAgICh0aHVtYikKCnVpbnQgbWl3ZWFyX3Nhcl9idWlsZF9hY2tfZnJhbWUodWludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1aW50ICpwYXJhbV8zLHVpbnQgKnBhcmFtXzQsaW50ICpwYXJhbV81KQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICBpbnQgaVZhcjY7CiAgdWludCB1U3RhY2tfMjg7CiAgCiAgaVZhcjYgPSAoaW50KSgodWxvbmdsb25nKXBhcmFtXzEgKiAodWxvbmdsb25nKXBhcmFtXzIgPj4gMHgyMCk7CiAgdVN0YWNrXzI4ID0gKHVpbnQpKCh1bG9uZ2xvbmcpcGFyYW1fMSAqICh1bG9uZ2xvbmcpcGFyYW1fMik7CiAgdVZhcjMgPSAqcGFyYW1fNDsKICB1VmFyMiA9ICpwYXJhbV8zOwogICpwYXJhbV81ID0gKnBhcmFtXzUgLSAoaVZhcjYgPj4gMHgxZik7CiAgdVZhcjEgPSB1U3RhY2tfMjggKiAyOwogIHVWYXI0ID0gaVZhcjYgKiAyICsgKHVpbnQpQ0FSUlk0KHVTdGFja18yOCx1U3RhY2tfMjgpOwogIHVWYXI1ID0gdVZhcjIgKyB1VmFyMTsKICB1VmFyMyA9IHVWYXIzICsgdVZhcjQgKyBDQVJSWTQodVZhcjIsdVZhcjEpOwogICpwYXJhbV81ID0gKnBhcmFtXzUgKyAodWludCkodVZhcjMgPD0gdVZhcjQgJiYgKHVpbnQpKHVWYXIxIDw9IHVWYXI1KSA8PSB1VmFyMyAtIHVWYXI0KTsKICAqcGFyYW1fNCA9IHVWYXIzOwogICpwYXJhbV8zID0gdVZhcjU7CiAgcmV0dXJuIHVWYXI1Owp9CgoK
+// miwear_sar_build_ack_frame @ 0xc4deb50  (thumb)
+
+uint miwear_sar_build_ack_frame(uint param_1,uint param_2,uint *param_3,uint *param_4,int *param_5)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  int iVar6;
+  uint uStack_28;
+  
+  iVar6 = (int)((ulonglong)param_1 * (ulonglong)param_2 >> 0x20);
+  uStack_28 = (uint)((ulonglong)param_1 * (ulonglong)param_2);
+  uVar3 = *param_4;
+  uVar2 = *param_3;
+  *param_5 = *param_5 - (iVar6 >> 0x1f);
+  uVar1 = uStack_28 * 2;
+  uVar4 = iVar6 * 2 + (uint)CARRY4(uStack_28,uStack_28);
+  uVar5 = uVar2 + uVar1;
+  uVar3 = uVar3 + uVar4 + CARRY4(uVar2,uVar1);
+  *param_5 = *param_5 + (uint)(uVar3 <= uVar4 && (uint)(uVar1 <= uVar5) <= uVar3 - uVar4);
+  *param_4 = uVar3;
+  *param_3 = uVar5;
+  return uVar5;
+}
+
+

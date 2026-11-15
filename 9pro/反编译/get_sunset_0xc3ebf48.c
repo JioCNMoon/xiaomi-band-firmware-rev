@@ -1,1 +1,16 @@
-Ly8gZ2V0X3N1bnNldCBAIDB4YzNlYmY0OCAgKHRodW1iKQoKaW50IGdldF9zdW5zZXQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBGVU5fMGMzZTkyYzgocGFyYW1fMSxwYXJhbV8yLDB4MmM3NWMxZTgsOSk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIEZVTl8wYzNlYmRlNChwYXJhbV8xLHBhcmFtXzIpOwogICAgaVZhcjEgPSAtMTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// get_sunset @ 0xc3ebf48  (thumb)
+
+int get_sunset(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c3e92c8(param_1,param_2,0x2c75c1e8,9);
+  if (iVar1 != 0) {
+    FUN_0c3ebde4(param_1,param_2);
+    iVar1 = -1;
+  }
+  return iVar1;
+}
+
+

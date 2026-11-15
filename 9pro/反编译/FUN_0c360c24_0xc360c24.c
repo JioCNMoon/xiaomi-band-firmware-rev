@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMzYwYzI0ICAodGh1bWIpCgp1bmRlZmluZWQ4CkZVTl8wYzM2MGMyNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80LGludCBwYXJhbV81LGludCBwYXJhbV82KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgaWYgKHBhcmFtXzUgPCAyKSB7CiAgICBmdW5jXzB4MGMxNGQ2ZmUocGFyYW1fMSwweDJjNzBjYzY4KTsKICAgIHVWYXIxID0gMDsKICAgIHVWYXIzID0gNjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV82ICsgOCk7CiAgICB1VmFyMyA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV82ICsgMHhjKTsKICAgIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNDkxNmQ4KDB4NjApOwogICAgKnB1VmFyMiA9IDB4MmM3MGY2NTQ7CiAgICBwdVZhcjJbMV0gPSBwdVZhcjIgKyAxOwogICAgcHVWYXIyWzJdID0gcHVWYXIyICsgMTsKICAgIHB1VmFyMlszXSA9IDA7CiAgICBwdVZhcjJbMHgxNl0gPSB1VmFyMTsKICAgIHB1VmFyMlsweDE3XSA9IHVWYXIzOwogICAgcHVWYXIyWzB4MTRdID0gcGFyYW1fMTsKICAgIHVWYXIxID0gRlVOXzBjMzYwOTYwKHBhcmFtXzEpOwogICAgZnVuY18weDBjMDliYzNjKHVWYXIxLHB1VmFyMiArIDQsJlVOS18wYzNkZTdiNSk7CiAgICB1VmFyMSA9IDE7CiAgICB1VmFyMyA9IDE7CiAgICBwdVZhcjJbNF0gPSBwdVZhcjI7CiAgICBpZiAocGFyYW1fNCA9PSAtMSkgewogICAgICAqKHVuZGVmaW5lZDQgKiopKHBhcmFtXzMgKyAweDI4KSA9IHB1VmFyMjsKICAgIH0KICB9CiAgcmV0dXJuIENPTkNBVDQ0KHVWYXIzLHVWYXIxKTsKfQoKCg==
+//  @ 0xc360c24  (thumb)
+
+undefined8
+FUN_0c360c24(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5,int param_6)
+
+{
+  undefined4 uVar1;
+  undefined4 *puVar2;
+  undefined4 uVar3;
+  
+  if (param_5 < 2) {
+    func_0x0c14d6fe(param_1,0x2c70cc68);
+    uVar1 = 0;
+    uVar3 = 6;
+  }
+  else {
+    uVar1 = *(undefined4 *)(param_6 + 8);
+    uVar3 = *(undefined4 *)(param_6 + 0xc);
+    puVar2 = (undefined4 *)func_0x0c4916d8(0x60);
+    *puVar2 = 0x2c70f654;
+    puVar2[1] = puVar2 + 1;
+    puVar2[2] = puVar2 + 1;
+    puVar2[3] = 0;
+    puVar2[0x16] = uVar1;
+    puVar2[0x17] = uVar3;
+    puVar2[0x14] = param_1;
+    uVar1 = FUN_0c360960(param_1);
+    func_0x0c09bc3c(uVar1,puVar2 + 4,&UNK_0c3de7b5);
+    uVar1 = 1;
+    uVar3 = 1;
+    puVar2[4] = puVar2;
+    if (param_4 == -1) {
+      *(undefined4 **)(param_3 + 0x28) = puVar2;
+    }
+  }
+  return CONCAT44(uVar3,uVar1);
+}
+
+

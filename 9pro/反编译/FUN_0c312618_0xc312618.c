@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMzEyNjE4ICAodGh1bWIpCgppbnQgRlVOXzBjMzEyNjE4KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDEgaW5fc3RhY2tfMDAwMDAyMWE7CiAgCiAgaVZhcjIgPSBpUmFtMDAwMDAwMDk7CiAgd2hpbGUgKChpVmFyMiAhPSAwICYmCiAgICAgICAgIChpVmFyMSA9IGZ1bmNfMHgwYzA2Njc0ZShpVmFyMiArIHBhcmFtXzIsJnN0YWNrMHgwMDAwMDIxOCxpbl9zdGFja18wMDAwMDIxYSksIGlWYXIxICE9IDApKSkKICB7CiAgICBpVmFyMiA9ICooaW50ICopKGlWYXIyICsgLTgpOwogIH0KICByZXR1cm4gaVZhcjI7Cn0KCgo=
+//  @ 0xc312618  (thumb)
+
+int FUN_0c312618(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 in_stack_0000021a;
+  
+  iVar2 = iRam00000009;
+  while ((iVar2 != 0 &&
+         (iVar1 = func_0x0c06674e(iVar2 + param_2,&stack0x00000218,in_stack_0000021a), iVar1 != 0)))
+  {
+    iVar2 = *(int *)(iVar2 + -8);
+  }
+  return iVar2;
+}
+
+

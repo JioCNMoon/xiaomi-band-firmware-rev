@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzYyNjM4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM2MjYzOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZ3VpX2xvb3BfY2xvc2UoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDI4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc362638  (thumb)
+
+undefined4 FUN_0c362638(undefined4 param_1)
+
+{
+  gui_loop_close();
+  func_0x0c4908d4(param_1,0x28);
+  return param_1;
+}
+
+

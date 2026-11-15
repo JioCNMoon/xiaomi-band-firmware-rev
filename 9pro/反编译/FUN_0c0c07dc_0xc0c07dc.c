@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMGMwN2RjICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMGMwN2RjKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMyArIDQpOwogICoodWludCAqKSh1bmFmZl9yNCArIDB4NDApID0gcGFyYW1fMyA+PiAweDEwOwogIHVWYXIxID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDcwKTsKICAqKGludCAqKShpVmFyMiArIDB4NzQpID0gdW5hZmZfcjQ7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgzNCkgPSB1VmFyMTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+//  @ 0xc0c07dc  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c0c07dc(int param_1,undefined4 param_2,uint param_3)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_3 + 4);
+  *(uint *)(unaff_r4 + 0x40) = param_3 >> 0x10;
+  uVar1 = *(undefined4 *)(param_1 + 0x70);
+  *(int *)(iVar2 + 0x74) = unaff_r4;
+  *(undefined4 *)(unaff_r4 + 0x34) = uVar1;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

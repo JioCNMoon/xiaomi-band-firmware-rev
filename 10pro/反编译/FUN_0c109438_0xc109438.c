@@ -1,1 +1,15 @@
-Ly8gRlVOXzBjMTA5NDM4IEAgMHhjMTA5NDM4ICAoRlVOXzBjM2EyNjU4KQoKdWludCBGVU5fMGMxMDk0MzgodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1aW50IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjMTJhYTQ0KHBhcmFtXzEscGFyYW1fMixwYXJhbV8zKTsKICBpZiAocGFyYW1fMiAtIDFVIDw9IHVWYXIxKSB7CiAgICB1VmFyMSA9IHBhcmFtXzIgLSAxVTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// FUN_0c109438 @ 0xc109438  (FUN_0c3a2658)
+
+uint FUN_0c109438(undefined4 param_1,int param_2,undefined4 param_3)
+
+{
+  uint uVar1;
+  
+  uVar1 = func_0x0c12aa44(param_1,param_2,param_3);
+  if (param_2 - 1U <= uVar1) {
+    uVar1 = param_2 - 1U;
+  }
+  return uVar1;
+}
+
+

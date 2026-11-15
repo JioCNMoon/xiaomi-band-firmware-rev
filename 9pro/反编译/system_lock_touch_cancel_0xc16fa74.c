@@ -1,1 +1,12 @@
-Ly8gc3lzdGVtX2xvY2tfdG91Y2hfY2FuY2VsIEAgMHhjMTZmYTc0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgc3lzdGVtX2xvY2tfdG91Y2hfY2FuY2VsKHZvaWQpCgp7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// system_lock_touch_cancel @ 0xc16fa74  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void system_lock_touch_cancel(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

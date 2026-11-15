@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMGVkOTY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBlZDk2OCh2b2lkKQoKewogIHVuZGVmaW5lZDIgdVZhcjE7CiAgdW5kZWZpbmVkMiB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgCiAgZnVuY18weDBjNDM0OWYwKCk7CiAgKih1bmRlZmluZWQyICopKHVuYWZmX3I1ICsgNikgPSB1bmFmZl9yNDsKICB1VmFyMSA9IEZVTl8wYzBlOTAwOCgpOwogICoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNSArIDgpID0gdVZhcjE7CiAgRlVOXzBjMGVkODM4KDEpOwogIHdpZGdldF9yZWZyZXNoX3JhaW5ib3coKTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc0ed968  (thumb)
+
+undefined4 FUN_0c0ed968(void)
+
+{
+  undefined2 uVar1;
+  undefined2 unaff_r4;
+  int unaff_r5;
+  
+  func_0x0c4349f0();
+  *(undefined2 *)(unaff_r5 + 6) = unaff_r4;
+  uVar1 = FUN_0c0e9008();
+  *(undefined2 *)(unaff_r5 + 8) = uVar1;
+  FUN_0c0ed838(1);
+  widget_refresh_rainbow();
+  return 0;
+}
+
+

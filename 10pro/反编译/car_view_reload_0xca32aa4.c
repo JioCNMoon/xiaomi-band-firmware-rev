@@ -1,1 +1,15 @@
-Ly8gY2FyX3ZpZXdfcmVsb2FkIEAgMHhjYTMyYWE0ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIGNhcl92aWV3X3JlbG9hZCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCB1bmFmZl9yNTsKICAKICAqKHNob3J0ICopKHBhcmFtXzMgKyA0KSA9IChzaG9ydCkodW5hZmZfcjUgPDwgMTApOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// car_view_reload @ 0xca32aa4  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void car_view_reload(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int unaff_r5;
+  
+  *(short *)(param_3 + 4) = (short)(unaff_r5 << 10);
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

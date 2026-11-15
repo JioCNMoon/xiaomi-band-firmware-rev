@@ -1,1 +1,23 @@
-Ly8gbHZfZnNfb3BlbiBAIDB4YzBiODU5OCAgKHRodW1iKQoKdm9pZCBsdl9mc19vcGVuKGludCAqcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmICgocGFyYW1fMSAhPSAoaW50ICopMHgwKSAmJiAocGFyYW1fMiAhPSAoaW50ICopMHgwKSkgewogICAgaVZhcjEgPSBwYXJhbV8xWzFdOwogICAgKnBhcmFtXzIgPSBpVmFyMTsKICAgIHBhcmFtXzJbMV0gPSAwOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgKnBhcmFtXzEgPSAoaW50KXBhcmFtXzI7CiAgICB9CiAgICBlbHNlIHsKICAgICAgKihpbnQgKiopKGlWYXIxICsgNCkgPSBwYXJhbV8yOwogICAgfQogICAgcGFyYW1fMVsxXSA9IChpbnQpcGFyYW1fMjsKICB9CiAgcmV0dXJuOwp9CgoK
+// lv_fs_open @ 0xc0b8598  (thumb)
+
+void lv_fs_open(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  
+  if ((param_1 != (int *)0x0) && (param_2 != (int *)0x0)) {
+    iVar1 = param_1[1];
+    *param_2 = iVar1;
+    param_2[1] = 0;
+    if (iVar1 == 0) {
+      *param_1 = (int)param_2;
+    }
+    else {
+      *(int **)(iVar1 + 4) = param_2;
+    }
+    param_1[1] = (int)param_2;
+  }
+  return;
+}
+
+

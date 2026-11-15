@@ -1,1 +1,10 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTA4NmUwICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMTA4NjljKHBhcmFtXzEsMSk7CiAgcmV0dXJuOwp9CgoK
+// on_create @ 0xc1086e0  (thumb)
+
+void on_create(undefined4 param_1)
+
+{
+  FUN_0c10869c(param_1,1);
+  return;
+}
+
+

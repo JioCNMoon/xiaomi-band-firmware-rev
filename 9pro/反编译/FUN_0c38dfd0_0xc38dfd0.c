@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMzhkZmQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4ZGZkMCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgYnl0ZSBiU3RhY2tfOTsKICAKICBiU3RhY2tfOSA9ICooYnl0ZSAqKShwYXJhbV8yICsgOCkgJiAweDdmOwogIEZVTl8wYzM4NjI3OChwYXJhbV8xLDB4MjAwZDVjMjQsJmJTdGFja185LHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc38dfd0  (thumb)
+
+void FUN_0c38dfd0(undefined4 param_1,int param_2)
+
+{
+  byte bStack_9;
+  
+  bStack_9 = *(byte *)(param_2 + 8) & 0x7f;
+  FUN_0c386278(param_1,0x200d5c24,&bStack_9,param_2);
+  return;
+}
+
+

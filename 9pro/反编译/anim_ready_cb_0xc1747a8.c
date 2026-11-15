@@ -1,1 +1,12 @@
-Ly8gYW5pbV9yZWFkeV9jYiBAIDB4YzE3NDdhOCAgKHRodW1iKQoKbG9uZ2xvbmcgYW5pbV9yZWFkeV9jYih2b2lkKQoKewogIGludCB1bmFmZl9yNzsKICAKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweGMpID0gNjsKICByZXR1cm4gKHVsb25nbG9uZykqKHVpbnQgKikodW5hZmZfcjcgKyAweGMpIDw8IDB4MjA7Cn0KCgo=
+// anim_ready_cb @ 0xc1747a8  (thumb)
+
+longlong anim_ready_cb(void)
+
+{
+  int unaff_r7;
+  
+  *(undefined4 *)(unaff_r7 + 0xc) = 6;
+  return (ulonglong)*(uint *)(unaff_r7 + 0xc) << 0x20;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gYml6U2lnbiBAIDB4YzI1MWZhYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYml6U2lnbihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM0Yzg5ODAocGFyYW1fMSwwLDB4MTcwLHBhcmFtXzQscGFyYW1fNCk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE2OCkgPSAxOwogIHJldHVybjsKfQoKCg==
+// bizSign @ 0xc251fac  (FUN_0c3a2658)
+
+void bizSign(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c4c8980(param_1,0,0x170,param_4,param_4);
+  *(undefined4 *)(param_1 + 0x168) = 1;
+  return;
+}
+
+

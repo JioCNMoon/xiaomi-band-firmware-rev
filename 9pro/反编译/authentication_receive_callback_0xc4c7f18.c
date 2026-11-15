@@ -1,1 +1,19 @@
-Ly8gYXV0aGVudGljYXRpb25fcmVjZWl2ZV9jYWxsYmFjayBAIDB4YzRjN2YxOCAgKHRodW1iKQoKdm9pZCBhdXRoZW50aWNhdGlvbl9yZWNlaXZlX2NhbGxiYWNrKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyA0KTsKICBmdW5jXzB4MGMwZWM3MzAoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgNCkpOwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDQpID0gMDsKICBGVU5fMGM0YzczOTgoaVZhcjEpOwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MTApID0gMDsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDljKSA9IDA7CiAgZnVuY18weDBjMGUwYWEwKGlWYXIxKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpID0gMDsKICByZXR1cm47Cn0KCgo=
+// authentication_receive_callback @ 0xc4c7f18  (thumb)
+
+void authentication_receive_callback(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 4);
+  func_0x0c0ec730(*(undefined4 *)(iVar1 + 4));
+  *(undefined4 *)(iVar1 + 4) = 0;
+  FUN_0c4c7398(iVar1);
+  *(undefined4 *)(iVar1 + 0x10) = 0;
+  *(undefined4 *)(iVar1 + 0x9c) = 0;
+  func_0x0c0e0aa0(iVar1);
+  *(undefined4 *)(param_1 + 4) = 0;
+  return;
+}
+
+

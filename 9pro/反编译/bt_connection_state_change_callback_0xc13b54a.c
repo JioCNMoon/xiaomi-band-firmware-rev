@@ -1,1 +1,12 @@
-Ly8gYnRfY29ubmVjdGlvbl9zdGF0ZV9jaGFuZ2VfY2FsbGJhY2sgQCAweGMxM2I1NGEgICh0aHVtYikKCnZvaWQgYnRfY29ubmVjdGlvbl9zdGF0ZV9jaGFuZ2VfY2FsbGJhY2soaW50IHBhcmFtXzEpCgp7CiAgaWYgKCgqKGludCAqKShwYXJhbV8xICsgMHg3NCkgIT0gMCkgJiYgKCooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDc0KSArIDQpIDw8IDB4MWIgPCAwKSkgewogICAgZnVuY18weDBjNDVjODdjKHBhcmFtXzEsNCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// bt_connection_state_change_callback @ 0xc13b54a  (thumb)
+
+void bt_connection_state_change_callback(int param_1)
+
+{
+  if ((*(int *)(param_1 + 0x74) != 0) && (*(int *)(*(int *)(param_1 + 0x74) + 4) << 0x1b < 0)) {
+    func_0x0c45c87c(param_1,4);
+  }
+  return;
+}
+
+

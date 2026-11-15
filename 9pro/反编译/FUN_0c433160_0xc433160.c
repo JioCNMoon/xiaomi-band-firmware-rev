@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjNDMzMTYwICAodGh1bWIpCgp2b2lkIEZVTl8wYzQzMzE2MCh2b2lkKQoKewogIGludCAqaW5fcjM7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgCiAgd2hpbGUoIHRydWUgKSB7CiAgICBydGNfdG1fdG9fYWxhcm1fdGltZSgqKHVuZGVmaW5lZDQgKikoKmluX3IzICsgdW5hZmZfcjUgKiA0KSk7CiAgICB1bmFmZl9yNSA9IHVuYWZmX3I1ICsgMTsKICAgIGlmICh1bmFmZl9yNiA9PSB1bmFmZl9yNSkgYnJlYWs7CiAgICBpbl9yMyA9ICooaW50ICoqKSh1bmFmZl9yNCArIDgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc433160  (thumb)
+
+void FUN_0c433160(void)
+
+{
+  int *in_r3;
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  
+  while( true ) {
+    rtc_tm_to_alarm_time(*(undefined4 *)(*in_r3 + unaff_r5 * 4));
+    unaff_r5 = unaff_r5 + 1;
+    if (unaff_r6 == unaff_r5) break;
+    in_r3 = *(int **)(unaff_r4 + 8);
+  }
+  return;
+}
+
+

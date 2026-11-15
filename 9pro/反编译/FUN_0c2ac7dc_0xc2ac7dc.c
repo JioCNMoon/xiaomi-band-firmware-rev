@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMmFjN2RjICAodGh1bWIpCgppbnQgRlVOXzBjMmFjN2RjKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMSA9IDA7CiAgaVZhcjIgPSBpUmFtMjAwY2Y1YzQ7CiAgZG8gewogICAgaVZhcjIgPSBpVmFyMiArIC0xOwogICAgaWYgKGlWYXIyIDwgMCkgewogICAgICByZXR1cm4gaVZhcjE7CiAgICB9CiAgICBpVmFyMSA9IGlWYXIyICogMHgxYyArIGlSYW0yMDBjZjVjODsKICB9IHdoaWxlICgoaVZhcjEgPT0gMCkgfHwgKCoodWludCAqKShpVmFyMSArIDQpIDwgMHgyYTMwKSk7CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc2ac7dc  (thumb)
+
+int FUN_0c2ac7dc(void)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = 0;
+  iVar2 = iRam200cf5c4;
+  do {
+    iVar2 = iVar2 + -1;
+    if (iVar2 < 0) {
+      return iVar1;
+    }
+    iVar1 = iVar2 * 0x1c + iRam200cf5c8;
+  } while ((iVar1 == 0) || (*(uint *)(iVar1 + 4) < 0x2a30));
+  return iVar1;
+}
+
+

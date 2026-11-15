@@ -1,1 +1,16 @@
-Ly8gZ25zc19wdXNoX2xhc3Rfc2F0ZWxsaXRlIEAgMHhjMGRkZTA4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnbnNzX3B1c2hfbGFzdF9zYXRlbGxpdGUoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gcGFyYW1fMSAqIDB4MTA7CiAgaWYgKCgqKGNvZGUgKiopKGlWYXIxICsgMHgyMDBlZDdkYykgIT0gKGNvZGUgKikweDApICYmICgqKGNoYXIgKikoaVZhcjEgKyAweDIwMGVkN2UxKSAhPSAnXDAnKSkgewogICAgKCoqKGNvZGUgKiopKGlWYXIxICsgMHgyMDBlZDdkYykpCiAgICAgICAgICAgICAgKDB4MjAwZWQ3ZDQscGFyYW1fMSwqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDIwMGVkN2U0KSxpVmFyMSArIDB4MjAwZWQ3ZDQscGFyYW1fNCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// gnss_push_last_satellite @ 0xc0dde08  (FUN_0c3a2658)
+
+void gnss_push_last_satellite(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = param_1 * 0x10;
+  if ((*(code **)(iVar1 + 0x200ed7dc) != (code *)0x0) && (*(char *)(iVar1 + 0x200ed7e1) != '\0')) {
+    (**(code **)(iVar1 + 0x200ed7dc))
+              (0x200ed7d4,param_1,*(undefined4 *)(iVar1 + 0x200ed7e4),iVar1 + 0x200ed7d4,param_4);
+  }
+  return;
+}
+
+

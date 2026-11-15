@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzdlM2ZjICAodGh1bWIpCgpib29sIEZVTl8wYzM3ZTNmYyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gbWl3ZWFyX21lZGlhX3Nlc3Npb25fcGxheWVyX2NvbnRyb2wocGFyYW1fMixwYXJhbV8zKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgKCoqKGNvZGUgKiopKGlWYXIxICsgMHgxMCkpKHBhcmFtXzEscGFyYW1fNCk7CiAgfQogIHJldHVybiBpVmFyMSA9PSAwOwp9CgoK
+//  @ 0xc37e3fc  (thumb)
+
+bool FUN_0c37e3fc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = miwear_media_session_player_control(param_2,param_3);
+  if (iVar1 != 0) {
+    (**(code **)(iVar1 + 0x10))(param_1,param_4);
+  }
+  return iVar1 == 0;
+}
+
+

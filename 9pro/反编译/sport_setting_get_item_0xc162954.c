@@ -1,1 +1,10 @@
-Ly8gc3BvcnRfc2V0dGluZ19nZXRfaXRlbSBAIDB4YzE2Mjk1NCAgKHRodW1iKQoKdm9pZCBzcG9ydF9zZXR0aW5nX2dldF9pdGVtKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBzcG9ydF9zZXR0aW5nX2dldF9pZF9ieV9pbmRleChwYXJhbV8xLDEpOwogIHJldHVybjsKfQoKCg==
+// sport_setting_get_item @ 0xc162954  (thumb)
+
+void sport_setting_get_item(undefined4 param_1)
+
+{
+  sport_setting_get_id_by_index(param_1,1);
+  return;
+}
+
+

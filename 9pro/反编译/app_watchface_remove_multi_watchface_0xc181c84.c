@@ -1,1 +1,15 @@
-Ly8gYXBwX3dhdGNoZmFjZV9yZW1vdmVfbXVsdGlfd2F0Y2hmYWNlIEAgMHhjMTgxYzg0ICAodGh1bWIpCgp2b2lkIGFwcF93YXRjaGZhY2VfcmVtb3ZlX211bHRpX3dhdGNoZmFjZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgKnB1U3RhY2tfYzsKICAKICBwdVN0YWNrX2MgPSBwYXJhbV8yOwogIGZ1bmNfMHgwYzE4Nzc5YShwYXJhbV8xICsgMHgxYywmcHVTdGFja19jKTsKICBsb2FkX3BvaW50ZXJfc2xvdF9mcm9tX2ZpbGUoKnB1U3RhY2tfYyk7CiAgZnVuY18weDBjMDk2MWU4KHB1U3RhY2tfYyArIDYsJlVOS18wYzIwMDQxOSk7CiAgcmV0dXJuOwp9CgoK
+// app_watchface_remove_multi_watchface @ 0xc181c84  (thumb)
+
+void app_watchface_remove_multi_watchface(int param_1,undefined4 *param_2)
+
+{
+  undefined4 *puStack_c;
+  
+  puStack_c = param_2;
+  func_0x0c18779a(param_1 + 0x1c,&puStack_c);
+  load_pointer_slot_from_file(*puStack_c);
+  func_0x0c0961e8(puStack_c + 6,&UNK_0c200419);
+  return;
+}
+
+

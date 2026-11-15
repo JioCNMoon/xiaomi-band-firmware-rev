@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjNGRlNWZjICAodGh1bWIpCgppbnQgRlVOXzBjNGRlNWZjKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gbWl3ZWFyX3RyYW5zX2Z1bmMoMHgyMDBhZjA5MCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4YykgPSAweDQwOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc4de5fc  (thumb)
+
+int FUN_0c4de5fc(void)
+
+{
+  int iVar1;
+  
+  iVar1 = miwear_trans_func(0x200af090);
+  if (iVar1 != 0) {
+    *(undefined4 *)(iVar1 + 0xc) = 0x40;
+  }
+  return iVar1;
+}
+
+

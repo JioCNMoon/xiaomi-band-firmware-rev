@@ -1,1 +1,17 @@
-Ly8gbHZfZXZlbnRfY2JfaWNvbl9jbGlja2VkIEAgMHhjMTk1ZWU4ICAodGh1bWIpCgp2b2lkIGx2X2V2ZW50X2NiX2ljb25fY2xpY2tlZAogICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdXNob3J0ICpwYXJhbV80KQoKewogIGludCB1bmFmZl9yNDsKICB1aW50IHVTdGFjazAwMDAwMDAwOwogIAogIHVTdGFjazAwMDAwMDAwID0gKHVpbnQpKnBhcmFtXzQ7CiAgZnVuY18weDBjMDZiMGU4KHBhcmFtXzEsMHgyYzY3M2MxNSwweDJjNjcwZTM1LDB4MmM2NzMwZjgpOwogIG9uX2Rlc3Ryb3koKTsKICBGVU5fMGMxODdhYWEoMHgyYzY3MzAwNCwqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDI0KSx1bmFmZl9yNCArIDB4NTgpOwogIHJldHVybjsKfQoKCg==
+// lv_event_cb_icon_clicked @ 0xc195ee8  (thumb)
+
+void lv_event_cb_icon_clicked
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,ushort *param_4)
+
+{
+  int unaff_r4;
+  uint uStack00000000;
+  
+  uStack00000000 = (uint)*param_4;
+  func_0x0c06b0e8(param_1,0x2c673c15,0x2c670e35,0x2c6730f8);
+  on_destroy();
+  FUN_0c187aaa(0x2c673004,*(undefined4 *)(unaff_r4 + 0x24),unaff_r4 + 0x58);
+  return;
+}
+
+

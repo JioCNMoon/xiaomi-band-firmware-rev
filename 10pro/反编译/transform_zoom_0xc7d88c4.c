@@ -1,1 +1,10 @@
-Ly8gdHJhbnNmb3JtX3pvb20gQCAweGM3ZDg4YzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHRyYW5zZm9ybV96b29tKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDM4KTsKICByZXR1cm47Cn0KCgo=
+// transform_zoom @ 0xc7d88c4  (FUN_0c3a2658)
+
+void transform_zoom(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x38);
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMWRlYjZhICAodGh1bWIpCgp2b2lkIEZVTl8wYzFkZWI2YShpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgKih1bmRlZmluZWQ0ICopKCpwYXJhbV8xICsgMHgyNCkgPSBwYXJhbV80OwogIGZ1bmNfMHgwYzFiYjM4YSgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc1deb6a  (thumb)
+
+void FUN_0c1deb6a(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)(*param_1 + 0x24) = param_4;
+  func_0x0c1bb38a();
+  return;
+}
+
+

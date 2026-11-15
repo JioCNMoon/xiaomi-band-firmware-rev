@@ -1,1 +1,44 @@
-Ly8gb25fcmVzdW1lIEAgMHhjMTY5MTE0ICAodGh1bWIpCgp1bmRlZmluZWQ4IG9uX3Jlc3VtZSh2b2lkKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICB1aW50ICp1bmFmZl9yNzsKICAKICBpVmFyMSA9IEZVTl8wYzE0ZGRhYygpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBmb3IgKHVWYXIyID0gMDsgdVZhcjIgPCAqdW5hZmZfcjc7IHVWYXIyID0gdVZhcjIgKyAxKSB7CiAgICAgIGlWYXIxID0gRlVOXzBjMTRkN2EwKCk7CiAgICAgIGlmIChpVmFyMSA8IDApIHsKICAgICAgICBGVU5fMGMxNGJjYTAoKTsKICAgICAgICBnb3RvIExBQl8wYzE2OTEyMDsKICAgICAgfQogICAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICAgIG9uX2xhbmd1YWdlX2NoYW5nZWQoKTsKICAgICAgICB1VmFyMyA9IDA7CiAgICAgICAgaWYgKCgoaW50KSh1bmFmZl9yN1syXSA8PCAweDFmKSA8IDApIHx8CiAgICAgICAgICAgKCh1bmFmZl9yN1sweDE0XSAhPSAwICYmICgoaW50KSh1bmFmZl9yN1syXSA8PCAweDFlKSA8IDApKSkpIGdvdG8gTEFCXzBjMTY5MThhOwogICAgICB9CiAgICB9CiAgICB1VmFyMyA9IEZVTl8wYzE0ZDJkYygpOwogICAgaWYgKC0xIDwgKGludCl1VmFyMykgewogICAgICB1VmFyMyA9IHVWYXIzIF4gMTsKTEFCXzBjMTY5MThhOgogICAgICBGVU5fMGMxNGJjYTAoKTsKICAgICAgdVZhcjIgPSAodWludCkodVZhcjMgIT0gMCk7CiAgICAgIHVWYXI0ID0gMTsKICAgICAgZ290byBMQUJfMGMxNjkxMjQ7CiAgICB9CiAgfQpMQUJfMGMxNjkxMjA6CiAgdVZhcjIgPSAwOwogIHVWYXI0ID0gNjsKTEFCXzBjMTY5MTI0OgogIHJldHVybiBDT05DQVQ0NCh1VmFyNCx1VmFyMik7Cn0KCgo=
+// on_resume @ 0xc169114  (thumb)
+
+undefined8 on_resume(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  undefined4 uVar4;
+  uint *unaff_r7;
+  
+  iVar1 = FUN_0c14ddac();
+  if (iVar1 == 0) {
+    for (uVar2 = 0; uVar2 < *unaff_r7; uVar2 = uVar2 + 1) {
+      iVar1 = FUN_0c14d7a0();
+      if (iVar1 < 0) {
+        FUN_0c14bca0();
+        goto LAB_0c169120;
+      }
+      if (iVar1 != 0) {
+        on_language_changed();
+        uVar3 = 0;
+        if (((int)(unaff_r7[2] << 0x1f) < 0) ||
+           ((unaff_r7[0x14] != 0 && ((int)(unaff_r7[2] << 0x1e) < 0)))) goto LAB_0c16918a;
+      }
+    }
+    uVar3 = FUN_0c14d2dc();
+    if (-1 < (int)uVar3) {
+      uVar3 = uVar3 ^ 1;
+LAB_0c16918a:
+      FUN_0c14bca0();
+      uVar2 = (uint)(uVar3 != 0);
+      uVar4 = 1;
+      goto LAB_0c169124;
+    }
+  }
+LAB_0c169120:
+  uVar2 = 0;
+  uVar4 = 6;
+LAB_0c169124:
+  return CONCAT44(uVar4,uVar2);
+}
+
+

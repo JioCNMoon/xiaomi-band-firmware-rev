@@ -1,1 +1,20 @@
-Ly8gY2l0eV9saXN0X2Rlc3RvcnkgQCAweGMxOGM3YzQgICh0aHVtYikKCnVuZGVmaW5lZDggY2l0eV9saXN0X2Rlc3Rvcnkodm9pZCkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1U3RhY2tfMTg7CiAgaW50IGlTdGFja18xNDsKICBpbnQgaVN0YWNrXzEwOwogIAogIGZ1bmNfMHgwYzQzNDljMCgmdVN0YWNrXzE4LDAsMHgxMCk7CiAgZnVuY18weDBjMDNiMDk0KDAsJnVTdGFja18xOCk7CiAgdVZhcjEgPSAodWludCkoKHVsb25nbG9uZyl1U3RhY2tfMTggKiAxMDAwKTsKICB1VmFyMiA9IGlTdGFja18xMCAvIDEwMDAwMDA7CiAgcmV0dXJuIENPTkNBVDQ0KGlTdGFja18xNCAqIDEwMDAgKyAoaW50KSgodWxvbmdsb25nKXVTdGFja18xOCAqIDEwMDAgPj4gMHgyMCkgKwogICAgICAgICAgICAgICAgICAoKGludCl1VmFyMiA+PiAweDFmKSArICh1aW50KUNBUlJZNCh1VmFyMSx1VmFyMiksdVZhcjEgKyB1VmFyMik7Cn0KCgo=
+// city_list_destory @ 0xc18c7c4  (thumb)
+
+undefined8 city_list_destory(void)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uStack_18;
+  int iStack_14;
+  int iStack_10;
+  
+  func_0x0c4349c0(&uStack_18,0,0x10);
+  func_0x0c03b094(0,&uStack_18);
+  uVar1 = (uint)((ulonglong)uStack_18 * 1000);
+  uVar2 = iStack_10 / 1000000;
+  return CONCAT44(iStack_14 * 1000 + (int)((ulonglong)uStack_18 * 1000 >> 0x20) +
+                  ((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar1,uVar2),uVar1 + uVar2);
+}
+
+

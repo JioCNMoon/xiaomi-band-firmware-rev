@@ -1,1 +1,10 @@
-Ly8gc3lzdGVtX2V4Y2hhbmdlX29uQ3JlYXRlIEAgMHhjNTY4MDE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzeXN0ZW1fZXhjaGFuZ2Vfb25DcmVhdGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGM1NjgyODgoMHgyY2JkOTVmOCwmVU5LXzBjNjI3ZjgxLHBhcmFtXzEscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// system_exchange_onCreate @ 0xc568018  (FUN_0c3a2658)
+
+void system_exchange_onCreate(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c568288(0x2cbd95f8,&UNK_0c627f81,param_1,param_2);
+  return;
+}
+
+

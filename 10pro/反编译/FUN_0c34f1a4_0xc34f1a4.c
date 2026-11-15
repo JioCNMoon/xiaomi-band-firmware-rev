@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjMzRmMWE0IEAgMHhjMzRmMWE0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMzNGYxYTQodWludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGlmICg3OTkgPCBwYXJhbV8xKSB7CiAgICBwYXJhbV8xID0gODAwOwogIH0KICBpZiAocGFyYW1fMSA8IDMpIHsKICAgIHBhcmFtXzEgPSAzOwogIH0KICBmdW5jXzB4MGMzNGViNjQoMTAscGFyYW1fMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgdVJhbTIwMTA3MTVjID0gKHNob3J0KXBhcmFtXzE7CiAgcmV0dXJuIDA7Cn0KCgo=
+// FUN_0c34f1a4 @ 0xc34f1a4  (FUN_0c3a2658)
+
+undefined4 FUN_0c34f1a4(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (799 < param_1) {
+    param_1 = 800;
+  }
+  if (param_1 < 3) {
+    param_1 = 3;
+  }
+  func_0x0c34eb64(10,param_1,param_3,param_4,param_4);
+  uRam2010715c = (short)param_1;
+  return 0;
+}
+
+

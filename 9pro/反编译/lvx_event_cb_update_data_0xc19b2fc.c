@@ -1,1 +1,11 @@
-Ly8gbHZ4X2V2ZW50X2NiX3VwZGF0ZV9kYXRhIEAgMHhjMTliMmZjICAodGh1bWIpCgp1bmRlZmluZWQ0ICogbHZ4X2V2ZW50X2NiX3VwZGF0ZV9kYXRhKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjNjc1ZWFjOwogIGxvbmdfY29udF9jb250ZW50X2NyZWF0ZSgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// lvx_event_cb_update_data @ 0xc19b2fc  (thumb)
+
+undefined4 * lvx_event_cb_update_data(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c675eac;
+  long_cont_content_create();
+  return param_1;
+}
+
+

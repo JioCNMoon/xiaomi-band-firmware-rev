@@ -1,1 +1,41 @@
-Ly8gbm90aWZpY2F0aW9uX21hbmFnZXJfcG9sbF9jYiBAIDB4YzM5NmE2YyAgKHRodW1iKQoKdm9pZCBub3RpZmljYXRpb25fbWFuYWdlcl9wb2xsX2NiKGZsb2F0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCB1bmFmZl9yNDsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjU7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjY7CiAgaW50ICp1bmFmZl9yMTA7CiAgY2hhciBpbl9ORzsKICBib29sIGluX1pSOwogIGNoYXIgaW5fT1Y7CiAgaW50IGluX3MxNTsKICBpbnQgdW5hZmZfczE2OwogIAogIGlmIChpbl9aUiB8fCBpbl9ORyAhPSBpbl9PVikgewogICAgcGFyYW1fMSA9IChmbG9hdCkobG9uZ2xvbmcpdW5hZmZfczE2OwogIH0KICBmdW5jXzB4MGMzYjNlOGMocGFyYW1fMSAvIChmbG9hdCkobG9uZ2xvbmcpaW5fczE1KTsKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHVuYWZmX3I0ICsgMHgyOTgpIDw8IDB4MWYpIDwgMCkgewogICAgZnVuY18weDBjNDkwOGQ0KCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MmEwKSwqKHVpbnQgKikodW5hZmZfcjQgKyAweDI5OCkgJiAweGZmZmZmZmZlKTsKICB9CiAgdVZhcjEgPSB1bmFmZl9yNVsxXTsKICB1VmFyMiA9IHVuYWZmX3I1WzJdOwogICp1bmFmZl9yNiA9ICp1bmFmZl9yNTsKICB1bmFmZl9yNlsxXSA9IHVWYXIxOwogIHVuYWZmX3I2WzJdID0gdVZhcjI7CiAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKSh1bmFmZl9yNCArIDB4Mjk4KSA8PCAweDFmKSA8IDApIHsKICAgIGlWYXIzID0gKihpbnQgKikodW5hZmZfcjQgKyAweDJhMCk7CiAgfQogIGVsc2UgewogICAgaVZhcjMgPSB1bmFmZl9yNCArIDB4Mjk5OwogIH0KICAqdW5hZmZfcjEwID0gaVZhcjM7CiAgcmV0dXJuOwp9CgoK
+// notification_manager_poll_cb @ 0xc396a6c  (thumb)
+
+void notification_manager_poll_cb(float param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int unaff_r4;
+  int iVar3;
+  undefined4 *unaff_r5;
+  undefined4 *unaff_r6;
+  int *unaff_r10;
+  char in_NG;
+  bool in_ZR;
+  char in_OV;
+  int in_s15;
+  int unaff_s16;
+  
+  if (in_ZR || in_NG != in_OV) {
+    param_1 = (float)(longlong)unaff_s16;
+  }
+  func_0x0c3b3e8c(param_1 / (float)(longlong)in_s15);
+  if ((int)((uint)*(byte *)(unaff_r4 + 0x298) << 0x1f) < 0) {
+    func_0x0c4908d4(*(undefined4 *)(unaff_r4 + 0x2a0),*(uint *)(unaff_r4 + 0x298) & 0xfffffffe);
+  }
+  uVar1 = unaff_r5[1];
+  uVar2 = unaff_r5[2];
+  *unaff_r6 = *unaff_r5;
+  unaff_r6[1] = uVar1;
+  unaff_r6[2] = uVar2;
+  if ((int)((uint)*(byte *)(unaff_r4 + 0x298) << 0x1f) < 0) {
+    iVar3 = *(int *)(unaff_r4 + 0x2a0);
+  }
+  else {
+    iVar3 = unaff_r4 + 0x299;
+  }
+  *unaff_r10 = iVar3;
+  return;
+}
+
+

@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjNDA1ODVjICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzQwNTg1Yyh2b2lkKQoKewogIGNoYXIgY1ZhcjE7CiAgaW50IHVuYWZmX3I0OwogIGZsb2F0IGZWYXIyOwogIGZsb2F0IGluX3MxNTsKICBmbG9hdCB1bmFmZl9zMTY7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwMDsKICB1bmRlZmluZWQ0IGluX3N0YWNrXzAwMDAwMDE0OwogIAogIGZWYXIyID0gKihmbG9hdCAqKSh1bmFmZl9yNCArIDB4MWQ0KTsKICBpZiAoLTEgPCAoaW50KSgodWludCkoZlZhcjIgPCAxLjUpIDw8IDB4MWYpKSB7CiAgICBmVmFyMiA9IDEuNTsKICB9CiAgaWYgKC0xIDwgKGludCkoKHVpbnQpKGluX3MxNSA8IHVuYWZmX3MxNiAqIGZWYXIyKSA8PCAweDFmKSkgewogICAgaW5fczE1ID0gdW5hZmZfczE2ICogZlZhcjI7CiAgfQogICooZmxvYXQgKikodW5hZmZfcjQgKyAweDFkMCkgPSBpbl9zMTU7CiAgKihmbG9hdCAqKSh1bmFmZl9yNCArIDB4MTc0KSA9ICooZmxvYXQgKikodW5hZmZfcjQgKyAweDE3NCkgKyBpbl9zMTU7CiAgaWYgKCooY2hhciAqKSh1bmFmZl9yNCArIDB4YykgPT0gJ1wwJykgewogICAgaWYgKCooc2hvcnQgKikodW5hZmZfcjQgKyAweDkwKSA9PSAwKSB7CiAgICAgIGNWYXIxID0gJ1wwJzsKICAgICAgaWYgKCdceDAyJyA8ICooY2hhciAqKSh1bmFmZl9yNCArIDB4NDgpKSB7CiAgICAgICAgY1ZhcjEgPSAqKGNoYXIgKikodW5hZmZfcjQgKyAweDQ4KSArIC0yOwogICAgICB9CiAgICAgICooY2hhciAqKSh1bmFmZl9yNCArIDB4NDgpID0gY1ZhcjE7CiAgICB9CiAgICBpZiAoKihjaGFyICopKHVuYWZmX3I0ICsgMHg0OCkgPCAnXHQnKSB7CiAgICAgICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDB4YykgPSAwOwogICAgfQogIH0KICB1U3RhY2swMDAwMDAwMCA9IGluX3N0YWNrXzAwMDAwMDE0OwogIEZVTl8wYzQwNGQwOCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyA4KSk7CiAgcmV0dXJuICoodW5kZWZpbmVkOCAqKSh1bmFmZl9yNCArIDB4MTc4KTsKfQoKCg==
+//  @ 0xc40585c  (thumb)
+
+undefined8 FUN_0c40585c(void)
+
+{
+  char cVar1;
+  int unaff_r4;
+  float fVar2;
+  float in_s15;
+  float unaff_s16;
+  undefined4 uStack00000000;
+  undefined4 in_stack_00000014;
+  
+  fVar2 = *(float *)(unaff_r4 + 0x1d4);
+  if (-1 < (int)((uint)(fVar2 < 1.5) << 0x1f)) {
+    fVar2 = 1.5;
+  }
+  if (-1 < (int)((uint)(in_s15 < unaff_s16 * fVar2) << 0x1f)) {
+    in_s15 = unaff_s16 * fVar2;
+  }
+  *(float *)(unaff_r4 + 0x1d0) = in_s15;
+  *(float *)(unaff_r4 + 0x174) = *(float *)(unaff_r4 + 0x174) + in_s15;
+  if (*(char *)(unaff_r4 + 0xc) == '\0') {
+    if (*(short *)(unaff_r4 + 0x90) == 0) {
+      cVar1 = '\0';
+      if ('\x02' < *(char *)(unaff_r4 + 0x48)) {
+        cVar1 = *(char *)(unaff_r4 + 0x48) + -2;
+      }
+      *(char *)(unaff_r4 + 0x48) = cVar1;
+    }
+    if (*(char *)(unaff_r4 + 0x48) < '\t') {
+      *(undefined1 *)(unaff_r4 + 0xc) = 0;
+    }
+  }
+  uStack00000000 = in_stack_00000014;
+  FUN_0c404d08(*(undefined4 *)(unaff_r4 + 8));
+  return *(undefined8 *)(unaff_r4 + 0x178);
+}
+
+

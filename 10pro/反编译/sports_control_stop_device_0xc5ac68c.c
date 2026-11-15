@@ -1,1 +1,20 @@
-Ly8gc3BvcnRzX2NvbnRyb2xfc3RvcF9kZXZpY2UgQCAweGM1YWM2OGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNwb3J0c19jb250cm9sX3N0b3BfZGV2aWNlKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDNjKTsKICBpZiAoKihpbnQgKikoaVZhcjEgKyA4KSAhPSAwKSB7CiAgICBmdW5jXzB4MGM5ZTUxMDgoKTsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDgpID0gMDsKICB9CiAgaWYgKCooaW50ICopKGlWYXIxICsgMHgxMCkgIT0gMCkgewogICAgZnVuY18weDBjNGM4YzA4KCk7CiAgfQogIGZ1bmNfMHgwYzEzOGZmOChpVmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// sports_control_stop_device @ 0xc5ac68c  (FUN_0c3a2658)
+
+void sports_control_stop_device(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x3c);
+  if (*(int *)(iVar1 + 8) != 0) {
+    func_0x0c9e5108();
+    *(undefined4 *)(iVar1 + 8) = 0;
+  }
+  if (*(int *)(iVar1 + 0x10) != 0) {
+    func_0x0c4c8c08();
+  }
+  func_0x0c138ff8(iVar1);
+  return;
+}
+
+

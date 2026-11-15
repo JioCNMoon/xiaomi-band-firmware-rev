@@ -1,1 +1,10 @@
-Ly8gYWRkX3dhdGNoZmFjZV90b19saXN0IEAgMHhjMzhlY2U4ICAodGh1bWIpCgp2b2lkIGFkZF93YXRjaGZhY2VfdG9fbGlzdCh2b2lkKQoKewogIHdhdGNoZmFjZV9ub3RpZnlfcGFnZV9zdGF0dXMoMHgyMDBkNWRkYyk7CiAgcmV0dXJuOwp9CgoK
+// add_watchface_to_list @ 0xc38ece8  (thumb)
+
+void add_watchface_to_list(void)
+
+{
+  watchface_notify_page_status(0x200d5ddc);
+  return;
+}
+
+

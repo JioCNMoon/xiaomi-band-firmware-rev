@@ -1,1 +1,18 @@
-Ly8gZHJhZ1JhdGUgQCAweGMzZGFhNzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRyYWdSYXRlKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDIwKSAhPSAwKSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiN2UwMDQsMHgyY2I3ZjBiMCk7CiAgdVZhcjEgPSBmdW5jXzB4MGM0YzkxMzAoJlVOS18wYzQ5YWRiNSxwYXJhbV8xKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjApID0gdVZhcjE7CiAgZnVuY18weDBjMzYwZTE0KHBhcmFtXzEsMHgyY2NmMmUyYywweDE5LDIwMDAwMCwwKTsKICByZXR1cm47Cn0KCgo=
+// dragRate @ 0xc3daa78  (FUN_0c3a2658)
+
+void dragRate(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (*(int *)(param_1 + 0x20) != 0) {
+    return;
+  }
+  func_0x0c130d20(6,0x2cb7e004,0x2cb7f0b0);
+  uVar1 = func_0x0c4c9130(&UNK_0c49adb5,param_1);
+  *(undefined4 *)(param_1 + 0x20) = uVar1;
+  func_0x0c360e14(param_1,0x2ccf2e2c,0x19,200000,0);
+  return;
+}
+
+

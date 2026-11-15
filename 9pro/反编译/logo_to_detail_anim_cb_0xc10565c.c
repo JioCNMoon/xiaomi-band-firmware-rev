@@ -1,1 +1,13 @@
-Ly8gbG9nb190b19kZXRhaWxfYW5pbV9jYiBAIDB4YzEwNTY1YyAgKHRodW1iKQoKdm9pZCBsb2dvX3RvX2RldGFpbF9hbmltX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQxIHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfOTsKICAKICB1U3RhY2tfOSA9IHBhcmFtXzI7CiAgcmVtaW5kZXJfcmVnaXN0ZXJfZGVsYXkocGFyYW1fMSwmdVN0YWNrXzksMSk7CiAgcmV0dXJuOwp9CgoK
+// logo_to_detail_anim_cb @ 0xc10565c  (thumb)
+
+void logo_to_detail_anim_cb(undefined4 param_1,undefined1 param_2)
+
+{
+  undefined1 uStack_9;
+  
+  uStack_9 = param_2;
+  reminder_register_delay(param_1,&uStack_9,1);
+  return;
+}
+
+

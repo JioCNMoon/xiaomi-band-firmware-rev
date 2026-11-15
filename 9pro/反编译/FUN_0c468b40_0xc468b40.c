@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjNDY4YjQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2OGI0MCh2b2lkKQoKewogIGludCBpVmFyMTsKICBjb2RlICppbl9yMzsKICBpbnQgKnVuYWZmX3I0OwogIAogIGRvIHsKICAgIGlWYXIxID0gKCppbl9yMykoKTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGRvIHsKICAgICAgdW5hZmZfcjQgPSAoaW50ICopKnVuYWZmX3I0OwogICAgICBpZiAodW5hZmZfcjQgPT0gKGludCAqKTB4MCkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBpbl9yMyA9IChjb2RlICopdW5hZmZfcjRbMHgxYV07CiAgICB9IHdoaWxlIChpbl9yMyA9PSAoY29kZSAqKTB4MCk7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+//  @ 0xc468b40  (thumb)
+
+void FUN_0c468b40(void)
+
+{
+  int iVar1;
+  code *in_r3;
+  int *unaff_r4;
+  
+  do {
+    iVar1 = (*in_r3)();
+    if (iVar1 != 0) {
+      return;
+    }
+    do {
+      unaff_r4 = (int *)*unaff_r4;
+      if (unaff_r4 == (int *)0x0) {
+        return;
+      }
+      in_r3 = (code *)unaff_r4[0x1a];
+    } while (in_r3 == (code *)0x0);
+  } while( true );
+}
+
+

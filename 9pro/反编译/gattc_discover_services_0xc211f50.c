@@ -1,1 +1,19 @@
-Ly8gZ2F0dGNfZGlzY292ZXJfc2VydmljZXMgQCAweGMyMTFmNTAgICh0aHVtYikKCnZvaWQgZ2F0dGNfZGlzY292ZXJfc2VydmljZXModW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaWYgKHBhcmFtXzIgPT0gMHgxMikgewogICAgZnVuY18weDBjMWMyY2YyKHVSYW0yMDBjYWJjMCk7CiAgICBpZiAoYlJhbTIwMGNhYWM4IC0gMyA8IDIpIHsKICAgICAgZ2F0dHNfcHJlc3N1cmVfbG9vcCh1UmFtMjAwY2FiYzApOwogICAgfQogICAgZWxzZSB7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2OTdmYWIsMHgyYzY5NzY5YywweDJjNjk5MGQxLHBhcmFtXzQpOwogICAgICBmdW5jXzB4MGMyMGVkMTAodVJhbTIwMGNhYmMwKTsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// gattc_discover_services @ 0xc211f50  (thumb)
+
+void gattc_discover_services(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_2 == 0x12) {
+    func_0x0c1c2cf2(uRam200cabc0);
+    if (bRam200caac8 - 3 < 2) {
+      gatts_pressure_loop(uRam200cabc0);
+    }
+    else {
+      func_0x0c06b0e8(6,0x2c697fab,0x2c69769c,0x2c6990d1,param_4);
+      func_0x0c20ed10(uRam200cabc0);
+    }
+  }
+  return;
+}
+
+

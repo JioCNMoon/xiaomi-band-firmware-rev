@@ -1,1 +1,10 @@
-Ly8gYWxpcGF5UGF5bWVudENvZGUgQCAweGMxN2E4YmEgICh0aHVtYikKCnZvaWQgYWxpcGF5UGF5bWVudENvZGUodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIEZVTl8wYzE3YTgwNigqcGFyYW1fMSxwYXJhbV8xWzFdLCpwYXJhbV8yLHBhcmFtXzJbMV0pOwogIHJldHVybjsKfQoKCg==
+// alipayPaymentCode @ 0xc17a8ba  (thumb)
+
+void alipayPaymentCode(undefined4 *param_1,undefined4 *param_2)
+
+{
+  FUN_0c17a806(*param_1,param_1[1],*param_2,param_2[1]);
+  return;
+}
+
+

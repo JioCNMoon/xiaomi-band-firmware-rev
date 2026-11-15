@@ -1,1 +1,19 @@
-Ly8gbWlzc2VkX3JlbWluZGVyX3N0YXJ0IEAgMHhjOWYzYzIwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBtaXNzZWRfcmVtaW5kZXJfc3RhcnQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIAogIHVWYXIxID0gaXNfdGVtcF9saXN0X2FkZF9tc2cocGFyYW1fMSwxKTsKICBpVmFyMiA9IGZ1bmNfMHgwYzYwOTNhOChwYXJhbV8xLDB4ZmZmZmZmZmYpOwogIGlmIChpVmFyMiAhPSA1KSB7CiAgICBmdW5jXzB4MGM2MGI4NjQocGFyYW1fMSwweDJjY2I5YTg4KTsKICAgIHJldHVybiAwOwogIH0KICBmdW5jXzB4MGM5ZWUzMmMocGFyYW1fMSwweGZmZmZmZmZmLDB4Y2FiM2M2NSx1VmFyMSk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// missed_reminder_start @ 0xc9f3c20  (FUN_0c3a2658)
+
+undefined4 missed_reminder_start(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  uVar1 = is_temp_list_add_msg(param_1,1);
+  iVar2 = func_0x0c6093a8(param_1,0xffffffff);
+  if (iVar2 != 5) {
+    func_0x0c60b864(param_1,0x2ccb9a88);
+    return 0;
+  }
+  func_0x0c9ee32c(param_1,0xffffffff,0xcab3c65,uVar1);
+  return 0;
+}
+
+

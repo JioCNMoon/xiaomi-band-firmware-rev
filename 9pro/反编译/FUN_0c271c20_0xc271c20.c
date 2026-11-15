@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMjcxYzIwICAodGh1bWIpCgp1aW50IHRodW5rX0ZVTl8wYzI3MWJlMCh2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgZmxvYXQgaW5fczE1OwogIAogIHVWYXIxID0gKHVpbnQpaW5fczE1OwogIHJldHVybiB1VmFyMSAmIDB4ZmYgfCAoKHVWYXIxIDw8IDB4MTApID4+IDB4MTgpIDw8IDggfCAoKHVWYXIxIDw8IDgpID4+IDB4MTgpIDw8IDB4MTAgfAogICAgICAgICB1VmFyMSAmIDB4ZmYwMDAwMDA7Cn0KCgo=
+//  @ 0xc271c20  (thumb)
+
+uint thunk_FUN_0c271be0(void)
+
+{
+  uint uVar1;
+  float in_s15;
+  
+  uVar1 = (uint)in_s15;
+  return uVar1 & 0xff | ((uVar1 << 0x10) >> 0x18) << 8 | ((uVar1 << 8) >> 0x18) << 0x10 |
+         uVar1 & 0xff000000;
+}
+
+

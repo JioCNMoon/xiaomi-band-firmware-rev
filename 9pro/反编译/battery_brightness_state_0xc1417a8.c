@@ -1,1 +1,15 @@
-Ly8gYmF0dGVyeV9icmlnaHRuZXNzX3N0YXRlIEAgMHhjMTQxN2E4ICAodGh1bWIpCgppbnQgYmF0dGVyeV9icmlnaHRuZXNzX3N0YXRlKGludCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBGVU5fMGMxNDE3NGMocGFyYW1fMSxwYXJhbV8yLDEwLHBhcmFtXzQscGFyYW1fNCk7CiAgaWYgKChpVmFyMSA9PSAwKSAmJiAoKnBhcmFtXzEgPCAwKSkgewogICAgaVZhcjEgPSAweGI7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// battery_brightness_state @ 0xc1417a8  (thumb)
+
+int battery_brightness_state(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c14174c(param_1,param_2,10,param_4,param_4);
+  if ((iVar1 == 0) && (*param_1 < 0)) {
+    iVar1 = 0xb;
+  }
+  return iVar1;
+}
+
+

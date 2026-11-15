@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMzRkNjI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM0ZDYyNChpbnQgcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgaW50ICp1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVuYWZmX3I1OwogIGludCBpVmFyMzsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNzsKICB1bmRlZmluZWQ0IHVuYWZmX3I4OwogIGJvb2wgYlZhcjQ7CiAgCiAgKihjaGFyICopKHBhcmFtXzEgKyAweDE2KSA9IChjaGFyKXVuYWZmX3I1OwogIGZ1bmNfMHgwYzQzNDljMChwYXJhbV8xICsgMHgyOCk7CiAgZnVuY18weDBjNDM0OWMwKHVuYWZmX3I0ICsgMHgxMik7CiAgKCoqKGNvZGUgKiopKCp1bmFmZl9yNCArIDB4MzApKSgpOwogICgqKihjb2RlICoqKSgqdW5hZmZfcjQgKyAweDUwKSkoKTsKICAoKiooY29kZSAqKikoKnVuYWZmX3I0ICsgMHgxMCkpKCk7CiAgKnVuYWZmX3I3ID0gdW5hZmZfcjg7CiAgcHVWYXIyID0gdW5hZmZfcjc7CiAgcGlWYXIxID0gKGludCAqKWZsZXhCYXNpcygpOwogIGlWYXIzID0gKnBpVmFyMTsKICBpZiAoaVZhcjMgPT0gMCkgewogICAgaVZhcjMgPSBmdW5jXzB4MGM0OTE2ZDgoMHgxOCk7CiAgICBiVmFyNCA9IGlWYXIzICE9IC0weDEwOwogICAgaWYgKGJWYXI0KSB7CiAgICAgIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopKnVuYWZmX3I3OwogICAgfQogICAgaWYgKGJWYXI0KSB7CiAgICAgICoodW5kZWZpbmVkNCAqKikoaVZhcjMgKyAweDEwKSA9IHB1VmFyMjsKICAgIH0KICAgIGlmIChiVmFyNCkgewogICAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjMgKyAweDE0KSA9IHVuYWZmX3I1OwogICAgfQogICAgZnVuY18weDBjMTgxNWNhKCk7CiAgfQogICooaW50ICoqKShpVmFyMyArIDB4MTQpID0gdW5hZmZfcjQ7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc34d624  (thumb)
+
+void FUN_0c34d624(int param_1)
+
+{
+  int *piVar1;
+  undefined4 *puVar2;
+  int *unaff_r4;
+  undefined4 unaff_r5;
+  int iVar3;
+  undefined4 *unaff_r7;
+  undefined4 unaff_r8;
+  bool bVar4;
+  
+  *(char *)(param_1 + 0x16) = (char)unaff_r5;
+  func_0x0c4349c0(param_1 + 0x28);
+  func_0x0c4349c0(unaff_r4 + 0x12);
+  (**(code **)(*unaff_r4 + 0x30))();
+  (**(code **)(*unaff_r4 + 0x50))();
+  (**(code **)(*unaff_r4 + 0x10))();
+  *unaff_r7 = unaff_r8;
+  puVar2 = unaff_r7;
+  piVar1 = (int *)flexBasis();
+  iVar3 = *piVar1;
+  if (iVar3 == 0) {
+    iVar3 = func_0x0c4916d8(0x18);
+    bVar4 = iVar3 != -0x10;
+    if (bVar4) {
+      puVar2 = (undefined4 *)*unaff_r7;
+    }
+    if (bVar4) {
+      *(undefined4 **)(iVar3 + 0x10) = puVar2;
+    }
+    if (bVar4) {
+      *(undefined4 *)(iVar3 + 0x14) = unaff_r5;
+    }
+    func_0x0c1815ca();
+  }
+  *(int **)(iVar3 + 0x14) = unaff_r4;
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gbmZjY2FyZF9yZW1pbmRlciBAIDB4YzQzYWYzYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbmZjY2FyZF9yZW1pbmRlcih2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzQzYTEzOCgpOwogIHJldHVybiAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyA4KTsKfQoKCg==
+// nfccard_reminder @ 0xc43af3c  (FUN_0c3a2658)
+
+undefined4 nfccard_reminder(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c43a138();
+  return *(undefined4 *)(iVar1 + 8);
+}
+
+

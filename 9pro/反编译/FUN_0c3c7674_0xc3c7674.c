@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjM2M3Njc0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNjNzY3NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCBhdVN0YWNrXzE0IFsyXTsKICAKICB1VmFyMiA9IDA7CiAgYXVTdGFja18xNFswXSA9IDA7CiAgaVZhcjEgPSBoZWFsdGhFeGVyY2lzZVRhcmdldCh1UmFtMjAwYTFkZTAscGFyYW1fMSxhdVN0YWNrXzE0KTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSBhdVN0YWNrXzE0WzBdOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+//  @ 0xc3c7674  (thumb)
+
+undefined4 FUN_0c3c7674(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 auStack_14 [2];
+  
+  uVar2 = 0;
+  auStack_14[0] = 0;
+  iVar1 = healthExerciseTarget(uRam200a1de0,param_1,auStack_14);
+  if (iVar1 == 0) {
+    uVar2 = auStack_14[0];
+  }
+  return uVar2;
+}
+
+

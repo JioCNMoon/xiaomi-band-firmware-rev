@@ -1,1 +1,10 @@
-Ly8gaXNfbmVlZF9yZXN1bWVfc3BvcnQgQCAweGM1YTc1NjIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGlzX25lZWRfcmVzdW1lX3Nwb3J0KHZvaWQpCgp7CiAgcnVuX2NvdXJzZV9uZXh0X3NlZygpOwogIHJldHVybjsKfQoKCg==
+// is_need_resume_sport @ 0xc5a7562  (FUN_0c3a2658)
+
+void is_need_resume_sport(void)
+
+{
+  run_course_next_seg();
+  return;
+}
+
+

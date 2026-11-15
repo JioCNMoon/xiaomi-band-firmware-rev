@@ -1,1 +1,43 @@
-Ly8gcmVuZGVyX290aGVyX2RhdGEgQCAweGM4OWNhODggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHJlbmRlcl9vdGhlcl9kYXRhKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDQgKnB1VmFyMzsKICB1bmRlZmluZWQ0IHVTdGFja183MDsKICB1bmRlZmluZWQ0IHVTdGFja182YzsKICB1bmRlZmluZWQ0IHVTdGFja182ODsKICB1bmRlZmluZWQ0IHVTdGFja182NDsKICB1bmRlZmluZWQ0IHVTdGFja182MDsKICB1bmRlZmluZWQ0IHVTdGFja181YzsKICB1bmRlZmluZWQ0IHVTdGFja181ODsKICB1bmRlZmluZWQ0IHVTdGFja181NDsKICB1bmRlZmluZWQ0IHVTdGFja181MDsKICB1bmRlZmluZWQ0IHVTdGFja180YzsKICB1bmRlZmluZWQ0IHVTdGFja180ODsKICB1bmRlZmluZWQ0IHVTdGFja180NDsKICB1bmRlZmluZWQxIGF1U3RhY2tfNDAgWzQ4XTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDEwKTsKICB1VmFyMiA9ICgqKGludCAqKShpVmFyMSArIDB4MTQpICsgKihpbnQgKikoaVZhcjEgKyAweDEwKSkgLSAxOwogIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopCiAgICAgICAgICAgKCooaW50ICopKCooaW50ICopKGlWYXIxICsgNCkgKyAodVZhcjIgLyAweDM4KSAqIDQpICsgKHVWYXIyICUgMHgzOCkgKiAweDQ4KTsKICBmdW5jXzB4MGM4OTQzODgoJnVTdGFja183MCxwdVZhcjMsYXVTdGFja180MCk7CiAgKnB1VmFyMyA9IHVTdGFja183MDsKICBwdVZhcjNbMV0gPSB1U3RhY2tfNmM7CiAgcHVWYXIzWzJdID0gdVN0YWNrXzY4OwogIHB1VmFyM1szXSA9IHVTdGFja182NDsKICBwdVZhcjNbNF0gPSB1U3RhY2tfNjA7CiAgcHVWYXIzWzVdID0gdVN0YWNrXzVjOwogIHB1VmFyM1s2XSA9IHVTdGFja181ODsKICBwdVZhcjNbN10gPSB1U3RhY2tfNTQ7CiAgcHVWYXIzWzhdID0gdVN0YWNrXzUwOwogIHB1VmFyM1s5XSA9IHVTdGFja180YzsKICBwdVZhcjNbMTBdID0gdVN0YWNrXzQ4OwogIHB1VmFyM1sweGJdID0gdVN0YWNrXzQ0OwogIHJldHVybiAwOwp9CgoK
+// render_other_data @ 0xc89ca88  (FUN_0c3a2658)
+
+undefined4 render_other_data(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined4 *puVar3;
+  undefined4 uStack_70;
+  undefined4 uStack_6c;
+  undefined4 uStack_68;
+  undefined4 uStack_64;
+  undefined4 uStack_60;
+  undefined4 uStack_5c;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined1 auStack_40 [48];
+  
+  iVar1 = *(int *)(param_1 + 0x10);
+  uVar2 = (*(int *)(iVar1 + 0x14) + *(int *)(iVar1 + 0x10)) - 1;
+  puVar3 = (undefined4 *)
+           (*(int *)(*(int *)(iVar1 + 4) + (uVar2 / 0x38) * 4) + (uVar2 % 0x38) * 0x48);
+  func_0x0c894388(&uStack_70,puVar3,auStack_40);
+  *puVar3 = uStack_70;
+  puVar3[1] = uStack_6c;
+  puVar3[2] = uStack_68;
+  puVar3[3] = uStack_64;
+  puVar3[4] = uStack_60;
+  puVar3[5] = uStack_5c;
+  puVar3[6] = uStack_58;
+  puVar3[7] = uStack_54;
+  puVar3[8] = uStack_50;
+  puVar3[9] = uStack_4c;
+  puVar3[10] = uStack_48;
+  puVar3[0xb] = uStack_44;
+  return 0;
+}
+
+

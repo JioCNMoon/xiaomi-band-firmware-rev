@@ -1,1 +1,60 @@
-Ly8gIEAgMHhjMjA3Y2Y0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBJbnN0cnVjdGlvbiBhdCAocmFtLDB4MGMyMDdkM2EpIG92ZXJsYXBzIGluc3RydWN0aW9uIGF0IChyYW0sMHgwYzIwN2QzOCkKICAgICovCgp2b2lkIEZVTl8wYzIwN2NmNChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50ICp1bmFmZl9yNDsKICB1aW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICBpbnQgKnBpVmFyMjsKICB1bmRlZmluZWQ0IHVuYWZmX3I3OwogIGludCB1bmFmZl9yODsKICBpbnQgKnVuYWZmX3I5OwogIGludCAqcGlWYXIzOwogIHVuZGVmaW5lZDQgaW5fbHI7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzI4IFsxMl07CiAgCiAgaVZhcjEgPSAoaW50KSooY2hhciAqKShwYXJhbV8yICsgcGFyYW1fMSk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzMgKyAweDdjKSA9IHVuYWZmX3I3OwogIGlmICh1bmFmZl9yNiAhPSAwKSB7CiAgICB1bmFmZl9yNSA9IDA7CiAgICByZWdpc3RlcjB4MDAwMDAwNTQgPSAoQkFEU1BBQ0VCQVNFICopYXVTdGFja18yODsKICAgIHVuYWZmX3I4ID0gMDsKICAgIHBpVmFyMiA9IChpbnQgKikweDIwMGExZTk4OwogICAgdW5hZmZfcjkgPSBwaVJhbTIwMGExZTljOwogICAgd2hpbGUgKHVuYWZmX3I5ICE9IChpbnQgKikweDApIHsKICAgICAgcGlWYXIzID0gKihpbnQgKiopKChpbnQpdW5hZmZfcjkgKyAqcGlWYXIyICsgNCk7CiAgICAgIEZVTl8wYzIwN2NiOCh1bmFmZl9yOSk7CiAgICAgIGlWYXIxID0gKnVuYWZmX3I5OwogICAgICB1bmFmZl9yNCA9IHVuYWZmX3I5OwogICAgICB1bmFmZl9yOSA9IHBpVmFyMzsKY29kZV9yMHgwYzIwN2QzZToKICAgICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgICBmdW5jXzB4MGMxZDg0OTgoKTsKICAgICAgICAqdW5hZmZfcjQgPSB1bmFmZl9yODsKICAgICAgfQogICAgICBpZiAodW5hZmZfcjRbMV0gIT0gMCkgewogICAgICAgIGZ1bmNfMHgwYzFkODQ5OCgpOwogICAgICAgIHVuYWZmX3I0WzFdID0gdW5hZmZfcjg7CiAgICAgIH0KICAgICAgaWYgKHVuYWZmX3I0WzJdICE9IDApIHsKICAgICAgICBmdW5jXzB4MGMxZDg0OTgoKTsKICAgICAgICB1bmFmZl9yNFsyXSA9IHVuYWZmX3I4OwogICAgICB9CiAgICAgIGZ1bmNfMHgwYzFkN2VjZShwaVZhcjIsdW5hZmZfcjQpOwogICAgICBmdW5jXzB4MGMxZDg0OTgodW5hZmZfcjQpOwogICAgICB1bmFmZl9yNSA9IHVuYWZmX3I1ICsgMTsKICAgIH0KICAgICoodWludCAqKXJlZ2lzdGVyMHgwMDAwMDA1NCA9IHVuYWZmX3I1ICYgMHhmZmZmOwogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY5NTFkZiwweDJjNjk1NjA4LDB4MmM2OTY5N2YpOwogICAgcmV0dXJuOwogIH0KICBwaVZhcjIgPSAoaW50ICopVmVjdG9yVGFibGVMb29rdXAoaVZhcjEsaW5fbHIsMSk7CiAgZ290byBjb2RlX3IweDBjMjA3ZDNlOwp9CgoK
+//  @ 0xc207cf4  (thumb)
+
+/* WARNING: Instruction at (ram,0x0c207d3a) overlaps instruction at (ram,0x0c207d38)
+    */
+
+void FUN_0c207cf4(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int *unaff_r4;
+  uint unaff_r5;
+  int unaff_r6;
+  int *piVar2;
+  undefined4 unaff_r7;
+  int unaff_r8;
+  int *unaff_r9;
+  int *piVar3;
+  undefined4 in_lr;
+  undefined1 auStack_28 [12];
+  
+  iVar1 = (int)*(char *)(param_2 + param_1);
+  *(undefined4 *)(param_3 + 0x7c) = unaff_r7;
+  if (unaff_r6 != 0) {
+    unaff_r5 = 0;
+    register0x00000054 = (BADSPACEBASE *)auStack_28;
+    unaff_r8 = 0;
+    piVar2 = (int *)0x200a1e98;
+    unaff_r9 = piRam200a1e9c;
+    while (unaff_r9 != (int *)0x0) {
+      piVar3 = *(int **)((int)unaff_r9 + *piVar2 + 4);
+      FUN_0c207cb8(unaff_r9);
+      iVar1 = *unaff_r9;
+      unaff_r4 = unaff_r9;
+      unaff_r9 = piVar3;
+code_r0x0c207d3e:
+      if (iVar1 != 0) {
+        func_0x0c1d8498();
+        *unaff_r4 = unaff_r8;
+      }
+      if (unaff_r4[1] != 0) {
+        func_0x0c1d8498();
+        unaff_r4[1] = unaff_r8;
+      }
+      if (unaff_r4[2] != 0) {
+        func_0x0c1d8498();
+        unaff_r4[2] = unaff_r8;
+      }
+      func_0x0c1d7ece(piVar2,unaff_r4);
+      func_0x0c1d8498(unaff_r4);
+      unaff_r5 = unaff_r5 + 1;
+    }
+    *(uint *)register0x00000054 = unaff_r5 & 0xffff;
+    func_0x0c06b0e8(6,0x2c6951df,0x2c695608,0x2c69697f);
+    return;
+  }
+  piVar2 = (int *)VectorTableLookup(iVar1,in_lr,1);
+  goto code_r0x0c207d3e;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9pZ25vcmVfY2IgQCAweGMxOTJhMWMgICh0aHVtYikKCnZvaWQgbHZ4X25vdGlmaWNhdGlvbl9pZ25vcmVfY2IodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgaW50IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMDA7CiAgCiAgdVN0YWNrMDAwMDAwMDAgPSBwYXJhbV8zOwogIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2NzMxZDIsMHgyYzY3MGUzNSk7CiAgKihpbnQgKikodW5hZmZfcjQgKyAweDViMCkgPSAqKGludCAqKSh1bmFmZl9yNCArIDB4NWIwKSArIDE7CiAgcmV0dXJuOwp9CgoK
+// lvx_notification_ignore_cb @ 0xc192a1c  (thumb)
+
+void lvx_notification_ignore_cb(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int unaff_r4;
+  undefined4 uStack00000000;
+  
+  uStack00000000 = param_3;
+  func_0x0c06b0e8(3,0x2c6731d2,0x2c670e35);
+  *(int *)(unaff_r4 + 0x5b0) = *(int *)(unaff_r4 + 0x5b0) + 1;
+  return;
+}
+
+

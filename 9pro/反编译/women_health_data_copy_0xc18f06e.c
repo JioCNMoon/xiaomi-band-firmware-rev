@@ -1,1 +1,9 @@
-Ly8gd29tZW5faGVhbHRoX2RhdGFfY29weSBAIDB4YzE4ZjA2ZSAgKHRodW1iKQoKdW5kZWZpbmVkNCB3b21lbl9oZWFsdGhfZGF0YV9jb3B5KHZvaWQpCgp7CiAgcmV0dXJuIDE7Cn0KCgo=
+// women_health_data_copy @ 0xc18f06e  (thumb)
+
+undefined4 women_health_data_copy(void)
+
+{
+  return 1;
+}
+
+

@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMzU1MDY0ICAodGh1bWIpCgp1aW50IEZVTl8wYzM1NTA2NCh2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgdW5hZmZfcjQ7CiAgdWludCB1VmFyMzsKICBpbnQgdW5hZmZfcjU7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I4OwogIHVuZGVmaW5lZDQgdW5hZmZfcjk7CiAgCiAgZG8gewogICAgdVZhcjMgPSB1bmFmZl9yNCAtIDB4NTc7CiAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgd2hpbGUoIHRydWUgKSB7CiAgICAgICAgZnVuY18weDBjNDY5YzQ4KCk7CiAgICAgICAgdW5hZmZfcjggPSB1bmFmZl9yOCArIC0xOwogICAgICAgIGlmICh1bmFmZl9yOCA9PSAwKSB7CiAgICAgICAgICByZXR1cm4gdVZhcjM7CiAgICAgICAgfQogICAgICAgIHVWYXIyID0gKHVpbnQpKihieXRlICopKnVuYWZmX3I2OwogICAgICAgIHVuYWZmX3I0ID0gdVZhcjIgKyB1VmFyMyAqIDB4MTA7CiAgICAgICAgaWYgKDkgPCB1VmFyMiAtIDB4MzApIGJyZWFrOwogICAgICAgIHVWYXIzID0gdW5hZmZfcjQgLSAweDMwOwogICAgICB9CiAgICAgIGlmICg1IDwgdVZhcjIgLSAweDQxKSBicmVhazsKICAgICAgdVZhcjMgPSB1bmFmZl9yNCAtIDB4Mzc7CiAgICB9CiAgfSB3aGlsZSAodVZhcjIgLSAweDYxIDwgNik7CiAgYlZhcjEgPSAqKGJ5dGUgKikodW5hZmZfcjUgKyAweDE4KTsKICBpZiAoYlZhcjEgIT0gMCkgewogICAgZnVuY18weDBjMDY0YjhhKDB4MmM3MDlmMjcsMHgzMDAsMCk7CiAgfQogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDB4MWMpID0gdW5hZmZfcjk7CiAgKih1bmRlZmluZWQxICopKHVuYWZmX3I1ICsgMHgxOCkgPSA4OwogIHJldHVybiAodWludCliVmFyMTsKfQoKCg==
+//  @ 0xc355064  (thumb)
+
+uint FUN_0c355064(void)
+
+{
+  byte bVar1;
+  uint uVar2;
+  int unaff_r4;
+  uint uVar3;
+  int unaff_r5;
+  undefined4 *unaff_r6;
+  int unaff_r8;
+  undefined4 unaff_r9;
+  
+  do {
+    uVar3 = unaff_r4 - 0x57;
+    while( true ) {
+      while( true ) {
+        func_0x0c469c48();
+        unaff_r8 = unaff_r8 + -1;
+        if (unaff_r8 == 0) {
+          return uVar3;
+        }
+        uVar2 = (uint)*(byte *)*unaff_r6;
+        unaff_r4 = uVar2 + uVar3 * 0x10;
+        if (9 < uVar2 - 0x30) break;
+        uVar3 = unaff_r4 - 0x30;
+      }
+      if (5 < uVar2 - 0x41) break;
+      uVar3 = unaff_r4 - 0x37;
+    }
+  } while (uVar2 - 0x61 < 6);
+  bVar1 = *(byte *)(unaff_r5 + 0x18);
+  if (bVar1 != 0) {
+    func_0x0c064b8a(0x2c709f27,0x300,0);
+  }
+  *(undefined4 *)(unaff_r5 + 0x1c) = unaff_r9;
+  *(undefined1 *)(unaff_r5 + 0x18) = 8;
+  return (uint)bVar1;
+}
+
+

@@ -1,1 +1,43 @@
-Ly8gaGVhcnRyYXRlX2hlYWx0aF9yZW1pbmRlciBAIDB4YzE5ZjY4OCAgKHRodW1iKQoKdm9pZCBoZWFydHJhdGVfaGVhbHRoX3JlbWluZGVyKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCAqcGlWYXIxOwogIGNoYXIgY1ZhcjI7CiAgaW50ICpwaVZhcjM7CiAgaW50ICpwaVZhcjQ7CiAgYm9vbCBiVmFyNTsKICBpbnQgKnBpU3RhY2tfMWM7CiAgCiAgcGlWYXIzID0gKihpbnQgKiopKHBhcmFtXzEgKyAweDFjKTsKICBwaVN0YWNrXzFjID0gKGludCAqKTB4MDsKICB3aGlsZSAoKHBpVmFyMSA9IHBpU3RhY2tfMWMsIHBpVmFyMyAhPSAoaW50ICopKHBhcmFtXzEgKyAweDIwKSAmJgogICAgICAgICAoKHBpVmFyMSA9IChpbnQgKilwaVZhcjNbNF0sICpwaVZhcjEgIT0gcGFyYW1fMiB8fCAocGlWYXIxWzFdICE9IHBhcmFtXzMpKSkpKSB7CiAgICBwaVZhcjEgPSAoaW50ICopcGlWYXIzWzFdOwogICAgcGlWYXI0ID0gcGlWYXIzOwogICAgaWYgKChpbnQgKilwaVZhcjNbMV0gPT0gKGludCAqKTB4MCkgewogICAgICBkbyB7CiAgICAgICAgcGlWYXIzID0gKGludCAqKXBpVmFyNFsyXTsKICAgICAgICBiVmFyNSA9IHBpVmFyNCAhPSAoaW50ICopKnBpVmFyMzsKICAgICAgICBwaVZhcjQgPSBwaVZhcjM7CiAgICAgIH0gd2hpbGUgKGJWYXI1KTsKICAgIH0KICAgIGVsc2UgewogICAgICBkbyB7CiAgICAgICAgcGlWYXIzID0gcGlWYXIxOwogICAgICAgIHBpVmFyMSA9IChpbnQgKikqcGlWYXIzOwogICAgICB9IHdoaWxlICgoaW50ICopKnBpVmFyMyAhPSAoaW50ICopMHgwKTsKICAgIH0KICB9CiAgcGlTdGFja18xYyA9IHBpVmFyMTsKICBpZiAoKHBpU3RhY2tfMWMgIT0gKGludCAqKTB4MCkgJiYKICAgICAoY1ZhcjIgPSAoY2hhcilwaVN0YWNrXzFjWzJdICsgLTEsICooY2hhciAqKShwaVN0YWNrXzFjICsgMikgPSBjVmFyMiwgY1ZhcjIgPT0gJ1wwJykpIHsKICAgIGZ1bmNfMHgwYzE4Nzc5YShwYXJhbV8xICsgMHgxYywmcGlTdGFja18xYyk7CiAgICBmdW5jXzB4MGMxODc5ODgocGFyYW1fMSxwYXJhbV8yLDAscGFyYW1fMyk7CiAgICBmdW5jXzB4MGMxN2ZkYWMocGlTdGFja18xYyk7CiAgfQogIHJldHVybjsKfQoKCg==
+// heartrate_health_reminder @ 0xc19f688  (thumb)
+
+void heartrate_health_reminder(int param_1,int param_2,int param_3)
+
+{
+  int *piVar1;
+  char cVar2;
+  int *piVar3;
+  int *piVar4;
+  bool bVar5;
+  int *piStack_1c;
+  
+  piVar3 = *(int **)(param_1 + 0x1c);
+  piStack_1c = (int *)0x0;
+  while ((piVar1 = piStack_1c, piVar3 != (int *)(param_1 + 0x20) &&
+         ((piVar1 = (int *)piVar3[4], *piVar1 != param_2 || (piVar1[1] != param_3))))) {
+    piVar1 = (int *)piVar3[1];
+    piVar4 = piVar3;
+    if ((int *)piVar3[1] == (int *)0x0) {
+      do {
+        piVar3 = (int *)piVar4[2];
+        bVar5 = piVar4 != (int *)*piVar3;
+        piVar4 = piVar3;
+      } while (bVar5);
+    }
+    else {
+      do {
+        piVar3 = piVar1;
+        piVar1 = (int *)*piVar3;
+      } while ((int *)*piVar3 != (int *)0x0);
+    }
+  }
+  piStack_1c = piVar1;
+  if ((piStack_1c != (int *)0x0) &&
+     (cVar2 = (char)piStack_1c[2] + -1, *(char *)(piStack_1c + 2) = cVar2, cVar2 == '\0')) {
+    func_0x0c18779a(param_1 + 0x1c,&piStack_1c);
+    func_0x0c187988(param_1,param_2,0,param_3);
+    func_0x0c17fdac(piStack_1c);
+  }
+  return;
+}
+
+

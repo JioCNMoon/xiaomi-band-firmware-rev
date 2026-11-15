@@ -1,1 +1,25 @@
-Ly8gdXNlcmluZm9fYWRkX3ByZXNzdXJlX2NvbmZpZyBAIDB4YzE5ODhhNiAgKHRodW1iKQoKdm9pZCB1c2VyaW5mb19hZGRfcHJlc3N1cmVfY29uZmlnKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdWludCB1VmFyMjsKICBib29sIGJWYXIzOwogIAogIHVWYXIxID0gd2lkZ2V0X2RheTIyX2VuYWJsZSgpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhiOCkgPSB1VmFyMTsKICAqKHVpbnQgKikocGFyYW1fMSArIDB4MTM0KSA9ICh1aW50KSoodXNob3J0ICopKHBhcmFtXzIgKyAweDE0KTsKICB1VmFyMiA9ICh1aW50KSoodXNob3J0ICopKHBhcmFtXzIgKyA4KTsKICBiVmFyMyA9IHVWYXIyID09IDM7CiAgaWYgKGJWYXIzKSB7CiAgICB1VmFyMiA9ICoodWludCAqKShwYXJhbV8xICsgMHhiYyk7CiAgfQogIGlmIChiVmFyMykgewogICAgKih1aW50ICopKHBhcmFtXzIgKyAweDFjKSA9IHVWYXIyOwogIH0KICBmdW5jXzB4MGM0MzQ5ZjAocGFyYW1fMSArIDB4MjI4LHBhcmFtXzIsMHg2OCk7CiAgcmV0dXJuOwp9CgoK
+// userinfo_add_pressure_config @ 0xc1988a6  (thumb)
+
+void userinfo_add_pressure_config(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  bool bVar3;
+  
+  uVar1 = widget_day22_enable();
+  *(undefined4 *)(param_1 + 0xb8) = uVar1;
+  *(uint *)(param_1 + 0x134) = (uint)*(ushort *)(param_2 + 0x14);
+  uVar2 = (uint)*(ushort *)(param_2 + 8);
+  bVar3 = uVar2 == 3;
+  if (bVar3) {
+    uVar2 = *(uint *)(param_1 + 0xbc);
+  }
+  if (bVar3) {
+    *(uint *)(param_2 + 0x1c) = uVar2;
+  }
+  func_0x0c4349f0(param_1 + 0x228,param_2,0x68);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gY29sbGVjdGlvbl9kZWxldGUgQCAweGMwNDg1NzYgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNvbGxlY3Rpb25fZGVsZXRlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDQwKTsKICByZXR1cm47Cn0KCgo=
+// collection_delete @ 0xc048576  (FUN_0c3a2658)
+
+void collection_delete(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x40);
+  return;
+}
+
+

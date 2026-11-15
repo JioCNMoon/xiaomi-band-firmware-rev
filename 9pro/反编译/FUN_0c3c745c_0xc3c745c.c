@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjM2M3NDVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjNzQ1Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICgqKihjb2RlICoqKShpUmFtMjAwYTFkZTggKyA0KSkoKTsKICBpZiAoKChpVmFyMSAhPSAwKSAmJiAoKihpbnQgKikoaVZhcjEgKyA4KSAhPSAwKSkgJiYgKCgqKGJ5dGUgKikoaVZhcjEgKyAweDM4KSAmIDEpICE9IHBhcmFtXzIpKSB7CiAgICAqKGJ5dGUgKikoaVZhcjEgKyAweDM4KSA9ICooYnl0ZSAqKShpVmFyMSArIDB4MzgpICYgMHhmZSB8IChieXRlKXBhcmFtXzIgJiAxOwogICAgYmdfaW1nX29wYSgweDE4IC0gcGFyYW1fMixwYXJhbV8xLDApOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3c745c  (thumb)
+
+void FUN_0c3c745c(undefined4 param_1,uint param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = (**(code **)(iRam200a1de8 + 4))();
+  if (((iVar1 != 0) && (*(int *)(iVar1 + 8) != 0)) && ((*(byte *)(iVar1 + 0x38) & 1) != param_2)) {
+    *(byte *)(iVar1 + 0x38) = *(byte *)(iVar1 + 0x38) & 0xfe | (byte)param_2 & 1;
+    bg_img_opa(0x18 - param_2,param_1,0);
+  }
+  return;
+}
+
+

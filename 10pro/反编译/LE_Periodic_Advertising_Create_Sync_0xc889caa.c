@@ -1,1 +1,15 @@
-Ly8gTEVfUGVyaW9kaWNfQWR2ZXJ0aXNpbmdfQ3JlYXRlX1N5bmMgQCAweGM4ODljYWEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIExFX1BlcmlvZGljX0FkdmVydGlzaW5nX0NyZWF0ZV9TeW5jCiAgICAgICAgICAgICAgIChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGNvZGUgKnBjVmFyMTsKICAKICBwY1ZhcjEgPSAqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDgpICsgMHhhNCk7CiAgKCpwY1ZhcjEpKCooaW50ICoqKShwYXJhbV8xICsgOCkscGNWYXIxLCoodW5kZWZpbmVkNCAqKShwYXJhbV80ICsgMHgxMCksCiAgICAgICAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV80ICsgMHgxNCkpOwogIHJldHVybjsKfQoKCg==
+// LE_Periodic_Advertising_Create_Sync @ 0xc889caa  (FUN_0c3a2658)
+
+void LE_Periodic_Advertising_Create_Sync
+               (int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  code *pcVar1;
+  
+  pcVar1 = *(code **)(**(int **)(param_1 + 8) + 0xa4);
+  (*pcVar1)(*(int **)(param_1 + 8),pcVar1,*(undefined4 *)(param_4 + 0x10),
+            *(undefined4 *)(param_4 + 0x14));
+  return;
+}
+
+

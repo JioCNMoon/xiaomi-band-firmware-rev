@@ -1,1 +1,20 @@
-Ly8gY29yZV9ydGNfd2F0Y2hkb2cgQCAweGM1NjhmYmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNvcmVfcnRjX3dhdGNoZG9nKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgCiAgdVN0YWNrXzFjID0gdVJhbTJjZDM3YTAwOwogIHVTdGFja18xOCA9IHVSYW0yY2QzN2EwNDsKICB1U3RhY2tfMTQgPSB1UmFtMmNkMzdhMDg7CiAgKCpwY1JhbTIwMGViNjYwKSgweDIwMGRhYjE0LCZ1U3RhY2tfMWMsMyk7CiAgdVN0YWNrXzIwID0gMHgyMDBkYWQwNDsKICAoKnBjUmFtMjAwZWI2NzQpKDB4MjAwZGFiMTQsJnVTdGFja18yMCwxKTsKICByZXR1cm47Cn0KCgo=
+// core_rtc_watchdog @ 0xc568fbc  (FUN_0c3a2658)
+
+void core_rtc_watchdog(void)
+
+{
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_1c = uRam2cd37a00;
+  uStack_18 = uRam2cd37a04;
+  uStack_14 = uRam2cd37a08;
+  (*pcRam200eb660)(0x200dab14,&uStack_1c,3);
+  uStack_20 = 0x200dad04;
+  (*pcRam200eb674)(0x200dab14,&uStack_20,1);
+  return;
+}
+
+

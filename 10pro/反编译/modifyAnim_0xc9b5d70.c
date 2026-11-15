@@ -1,1 +1,13 @@
-Ly8gbW9kaWZ5QW5pbSBAIDB4YzliNWQ3MCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbW9kaWZ5QW5pbSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwY2EwMDcxMCgweDJjZGJjMDM0LHBhcmFtXzEscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIGZ1bmNfMHgwY2EwMDBiOCh1VmFyMSwwKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// modifyAnim @ 0xc9b5d70  (FUN_0c3a2658)
+
+undefined4 modifyAnim(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0ca00710(0x2cdbc034,param_1,param_3,param_4,param_4);
+  func_0x0ca000b8(uVar1,0);
+  return uVar1;
+}
+
+

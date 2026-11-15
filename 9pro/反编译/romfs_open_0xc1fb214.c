@@ -1,1 +1,19 @@
-Ly8gcm9tZnNfb3BlbiBAIDB4YzFmYjIxNCAgKHRodW1iKQoKdm9pZCByb21mc19vcGVuKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVSYW0yMDBjOWVlNCA9IDA7CiAgaWYgKGlSYW0yMDBjOWU3NCA9PSAwKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjhmMjMyLDB4MmM2OGE4YjIsMHgyYzY5MTQ4ZCxwYXJhbV80KTsKICB9CiAgZWxzZSB7CiAgICBpZiAoKCooYnl0ZSAqKShwYXJhbV8xICsgOCkgJiAweDdmKSA9PSA3KSB7CiAgICAgIGZ1bmNfMHgwYzQzOGRlMCgpOwogICAgfQogICAgdVJhbTIwMGM5ZWUwID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// romfs_open @ 0xc1fb214  (thumb)
+
+void romfs_open(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uRam200c9ee4 = 0;
+  if (iRam200c9e74 == 0) {
+    func_0x0c06b0e8(3,0x2c68f232,0x2c68a8b2,0x2c69148d,param_4);
+  }
+  else {
+    if ((*(byte *)(param_1 + 8) & 0x7f) == 7) {
+      func_0x0c438de0();
+    }
+    uRam200c9ee0 = 0;
+  }
+  return;
+}
+
+

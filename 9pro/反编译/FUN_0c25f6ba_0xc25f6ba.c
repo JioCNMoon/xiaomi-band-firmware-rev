@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjVmNmJhICAodGh1bWIpCgppbnQgRlVOXzBjMjVmNmJhKGJ5dGUgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmICgqcGFyYW1fMSA8IDIpIHsKICAgIGlWYXIxID0gMDsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9ICpwYXJhbV8xIC0gNTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIGlWYXIxID0gMTsKICAgIH0KICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc25f6ba  (thumb)
+
+int FUN_0c25f6ba(byte *param_1)
+
+{
+  int iVar1;
+  
+  if (*param_1 < 2) {
+    iVar1 = 0;
+  }
+  else {
+    iVar1 = *param_1 - 5;
+    if (iVar1 != 0) {
+      iVar1 = 1;
+    }
+  }
+  return iVar1;
+}
+
+

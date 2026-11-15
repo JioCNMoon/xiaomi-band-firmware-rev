@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzllMGZhICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5ZTBmYShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDB4MmEwKSArIDB4MWMpKSgpOwogIGZ1bmNfMHgwYzA3ODNiZShwYXJhbV8xICsgMHgyNjQscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc39e0fa  (thumb)
+
+void FUN_0c39e0fa(int param_1,undefined4 param_2)
+
+{
+  (**(code **)(**(int **)(param_1 + 0x2a0) + 0x1c))();
+  func_0x0c0783be(param_1 + 0x264,param_2);
+  return;
+}
+
+

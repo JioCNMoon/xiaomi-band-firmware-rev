@@ -1,1 +1,17 @@
-Ly8gaGFsX2dwaW9fc2V0dXBfaXJxIEAgMHhjNTE2NDZlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBoYWxfZ3Bpb19zZXR1cF9pcnEodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQxIHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIAogIHVSYW0yMDExN2E5NSA9IHBhcmFtXzM7CiAgaVZhcjEgPSBmdW5jXzB4MGMyMjE1YTQoMHgyMDExN2E5OCk7CiAgaWYgKC0xIDwgaVZhcjEpIHsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2JjNDI1OCwweDJjYjg4NThjLDB4MmNkMmQyYzApOwogIHJldHVybjsKfQoKCg==
+// hal_gpio_setup_irq @ 0xc51646e  (FUN_0c3a2658)
+
+void hal_gpio_setup_irq(undefined4 param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  int iVar1;
+  
+  uRam20117a95 = param_3;
+  iVar1 = func_0x0c2215a4(0x20117a98);
+  if (-1 < iVar1) {
+    return;
+  }
+  func_0x0c130d20(3,0x2cbc4258,0x2cb8858c,0x2cd2d2c0);
+  return;
+}
+
+

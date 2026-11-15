@@ -1,1 +1,9 @@
-Ly8gY2hlY2tfaW5wdXRfdHdpY2UgQCAweGMxNThlNTAgICh0aHVtYikKCnVuZGVmaW5lZDQgY2hlY2tfaW5wdXRfdHdpY2Uodm9pZCkKCnsKICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+// check_input_twice @ 0xc158e50  (thumb)
+
+undefined4 check_input_twice(void)
+
+{
+  return 0xffffffff;
+}
+
+

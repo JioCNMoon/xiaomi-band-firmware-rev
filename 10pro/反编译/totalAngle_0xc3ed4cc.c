@@ -1,1 +1,11 @@
-Ly8gdG90YWxBbmdsZSBAIDB4YzNlZDRjYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiB0b3RhbEFuZ2xlKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjZDE4MzJjOwogIGZ1bmNfMHgwYzNmMDQ4NCgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// totalAngle @ 0xc3ed4cc  (FUN_0c3a2658)
+
+undefined4 * totalAngle(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd1832c;
+  func_0x0c3f0484();
+  return param_1;
+}
+
+

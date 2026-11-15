@@ -1,1 +1,17 @@
-Ly8gc2V0X2JhdHRlcnlfc3RhdGVfZnJvbV90b3BpY19kYXRhIEAgMHhjNWVlNjc4ICAoRlVOXzBjM2EyNjU4KQoKYm9vbCBzZXRfYmF0dGVyeV9zdGF0ZV9mcm9tX3RvcGljX2RhdGEodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTEgWzVdOwogIAogIGlWYXIxID0gZnVuY18weDBjMTJhYjkwKHBhcmFtXzEsMHgyY2IyZTViYyxhdVN0YWNrXzExKTsKICBpZiAoaVZhcjEgIT0gMSkgewogICAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2JmYWY5MCwweDJjYmZjMWNjLHBhcmFtXzEpOwogIH0KICBmdW5jXzB4MGM1ZjJmYzAoMHg0MDAwMCxhdVN0YWNrXzExLDApOwogIHJldHVybiBpVmFyMSA9PSAxOwp9CgoK
+// set_battery_state_from_topic_data @ 0xc5ee678  (FUN_0c3a2658)
+
+bool set_battery_state_from_topic_data(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_11 [5];
+  
+  iVar1 = func_0x0c12ab90(param_1,0x2cb2e5bc,auStack_11);
+  if (iVar1 != 1) {
+    func_0x0c130d20(3,0x2cbfaf90,0x2cbfc1cc,param_1);
+  }
+  func_0x0c5f2fc0(0x40000,auStack_11,0);
+  return iVar1 == 1;
+}
+
+

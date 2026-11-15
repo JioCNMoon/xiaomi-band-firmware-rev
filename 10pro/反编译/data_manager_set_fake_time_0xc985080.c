@@ -1,1 +1,11 @@
-Ly8gZGF0YV9tYW5hZ2VyX3NldF9mYWtlX3RpbWUgQCAweGM5ODUwODAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRhdGFfbWFuYWdlcl9zZXRfZmFrZV90aW1lKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjY2FhYTFjLDB4MmNjYWE2MzQsMHgyY2RiOTg5YyxwYXJhbV8xKTsKICBmdW5jXzB4MGM5ODRmOWMocGFyYW1fMSwweDIwMGViNDgwKTsKICByZXR1cm47Cn0KCgo=
+// data_manager_set_fake_time @ 0xc985080  (FUN_0c3a2658)
+
+void data_manager_set_fake_time(undefined4 param_1)
+
+{
+  func_0x0c130d20(6,0x2ccaaa1c,0x2ccaa634,0x2cdb989c,param_1);
+  func_0x0c984f9c(param_1,0x200eb480);
+  return;
+}
+
+

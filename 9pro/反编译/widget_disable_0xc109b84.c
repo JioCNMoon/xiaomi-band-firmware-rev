@@ -1,1 +1,16 @@
-Ly8gd2lkZ2V0X2Rpc2FibGUgQCAweGMxMDliODQgICh0aHVtYikKCnVuZGVmaW5lZDQKd2lkZ2V0X2Rpc2FibGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIEZVTl8wYzEwOGZjMChwYXJhbV8xLDB4ZmZmMGI5ZDgsMiwwLHBhcmFtXzQpOwogIEZVTl8wYzEwMDljYyhwYXJhbV8xLDB4MmM2NGM4ODQsMCk7CiAgRlVOXzBjMGZmZTIyKHBhcmFtXzEsMHhmZmZmZmZmZik7CiAgY29udHJvbF9idG5fY2xpY2tfaGFuZGxlcihwYXJhbV8xLDB4ZmZmZmZmZmUsMHgyYzY0YzEyNyk7CiAgdXBkYXRlX2Jhcl9jb2xvcihwYXJhbV8xLDB4MmM2NGMxMmEpOwogIGNvbnRyb2xfYnRuX2NsaWNrX2hhbmRsZXIocGFyYW1fMSwweGZmZmZmZmZlLDB4MmM2NWE3OTMpOwogIHJldHVybiAxOwp9CgoK
+// widget_disable @ 0xc109b84  (thumb)
+
+undefined4
+widget_disable(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  FUN_0c108fc0(param_1,0xfff0b9d8,2,0,param_4);
+  FUN_0c1009cc(param_1,0x2c64c884,0);
+  FUN_0c0ffe22(param_1,0xffffffff);
+  control_btn_click_handler(param_1,0xfffffffe,0x2c64c127);
+  update_bar_color(param_1,0x2c64c12a);
+  control_btn_click_handler(param_1,0xfffffffe,0x2c65a793);
+  return 1;
+}
+
+

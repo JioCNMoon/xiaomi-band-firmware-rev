@@ -1,1 +1,30 @@
-Ly8gc3ViX3NjZW5lX2xpc3QgQCAweGMxMGNlMTggICh0aHVtYikKCmludCBzdWJfc2NlbmVfbGlzdCh1aW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgaWYgKChwYXJhbV8xICYgMSkgPT0gMCkgewogICAgdVZhcjIgPSAwOwogICAgaWYgKCooYnl0ZSAqKShwYXJhbV8xIC0gNCkgPCA0KSB7CiAgICAgIHVWYXIyID0gKHVpbnQpKih1c2hvcnQgKikoKHVpbnQpKihieXRlICopKHBhcmFtXzEgLSA0KSAqIDB4MTAgKyAweDIwMGJiYzU4KTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDA7CiAgfQogIGlmICgoaW50KSgocGFyYW1fMSArIHVWYXIyKSAqIC0weDgwMDAwMDAwKSA8IDApIHsKICAgIGlWYXIxID0gMTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyB1VmFyMikgKyAweDIyNDUyMjQ2OwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgaVZhcjEgPSAxOwogICAgfQogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// sub_scene_list @ 0xc10ce18  (thumb)
+
+int sub_scene_list(uint param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  if ((param_1 & 1) == 0) {
+    uVar2 = 0;
+    if (*(byte *)(param_1 - 4) < 4) {
+      uVar2 = (uint)*(ushort *)((uint)*(byte *)(param_1 - 4) * 0x10 + 0x200bbc58);
+    }
+  }
+  else {
+    uVar2 = 0;
+  }
+  if ((int)((param_1 + uVar2) * -0x80000000) < 0) {
+    iVar1 = 1;
+  }
+  else {
+    iVar1 = *(int *)(param_1 + uVar2) + 0x22452246;
+    if (iVar1 != 0) {
+      iVar1 = 1;
+    }
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gbWl3ZWFyX2JsZV9uZXRfZmFzdF9yZXEgQCAweGM0YmU1MWMgICh0aHVtYikKCnVuZGVmaW5lZDQgKiBtaXdlYXJfYmxlX25ldF9mYXN0X3JlcSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGlmIChwYXJhbV8xICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICAqcGFyYW1fMSA9IDB4MjAwYWVkYjA7CiAgICBwYXJhbV8xID0gKHVuZGVmaW5lZDQgKikweDE7CiAgfQogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// miwear_ble_net_fast_req @ 0xc4be51c  (thumb)
+
+undefined4 * miwear_ble_net_fast_req(undefined4 *param_1)
+
+{
+  if (param_1 != (undefined4 *)0x0) {
+    *param_1 = 0x200aedb0;
+    param_1 = (undefined4 *)0x1;
+  }
+  return param_1;
+}
+
+

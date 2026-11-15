@@ -1,1 +1,30 @@
-Ly8gc3BvcnRfc3BlY19hY3Rpb25fZGF0YV9jYiBAIDB4YzVhYTZkNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3BvcnRfc3BlY19hY3Rpb25fZGF0YV9jYihpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmU3MmY4LDB4MmNiZTZmOWMsMHgyY2QzZTM4Yyk7CiAgaVZhcjIgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKTsKICBmdW5jXzB4MGM0YzdiYTgoKih1bmRlZmluZWQ0ICopKGlWYXIyICsgMHhjKSk7CiAgaWYgKCooY2hhciAqKShpVmFyMiArIDB4MTApICE9ICdcMCcpIHsKICAgIHNwb3J0c19jb250cm9sX2FsZ28oMTApOwogICAgZnVuY18weDBjNWE5ZmM4KDB4ZCk7CiAgICByZXR1cm47CiAgfQogICoodW5kZWZpbmVkMSAqKShpVmFyMiArIDB4MTApID0gMTsKICB1VmFyMSA9IGZ1bmNfMHgwYzRjODZlMCgqKHVuZGVmaW5lZDQgKikoaVZhcjIgKyA0KSwwKTsKICBmdW5jXzB4MGM0YzhhNzAodVZhcjEsMCwwKTsKICB1U3RhY2tfMTQgPSBDT05DQVQxMyh1U3RhY2tfMTQuXzNfMV8sMHhlNTAwMDApOwogIHVTdGFja18xNCA9IENPTkNBVDIyKHVTdGFja18xNC5fMl8yXywweDJjMjApOwogIGZ1bmNfMHgwYzRjOGNiOCgqKHVuZGVmaW5lZDQgKikoaVZhcjIgKyA0KSx1U3RhY2tfMTQsMCk7CiAgZnVuY18weDBjNGM4M2Y4KCoodW5kZWZpbmVkNCAqKShpVmFyMiArIDQpLDB4ZmYsMCk7CiAgZnVuY18weDBjNGM4MGYwKCoodW5kZWZpbmVkNCAqKShpVmFyMiArIDB4YykpOwogIGZ1bmNfMHgwYzRjODJjMCgqKHVuZGVmaW5lZDQgKikoaVZhcjIgKyAweGMpKTsKICByZXR1cm47Cn0KCgo=
+// sport_spec_action_data_cb @ 0xc5aa6d4  (FUN_0c3a2658)
+
+void sport_spec_action_data_cb(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 uStack_14;
+  
+  func_0x0c130d20(6,0x2cbe72f8,0x2cbe6f9c,0x2cd3e38c);
+  iVar2 = *(int *)(param_1 + 0xc);
+  func_0x0c4c7ba8(*(undefined4 *)(iVar2 + 0xc));
+  if (*(char *)(iVar2 + 0x10) != '\0') {
+    sports_control_algo(10);
+    func_0x0c5a9fc8(0xd);
+    return;
+  }
+  *(undefined1 *)(iVar2 + 0x10) = 1;
+  uVar1 = func_0x0c4c86e0(*(undefined4 *)(iVar2 + 4),0);
+  func_0x0c4c8a70(uVar1,0,0);
+  uStack_14 = CONCAT13(uStack_14._3_1_,0xe50000);
+  uStack_14 = CONCAT22(uStack_14._2_2_,0x2c20);
+  func_0x0c4c8cb8(*(undefined4 *)(iVar2 + 4),uStack_14,0);
+  func_0x0c4c83f8(*(undefined4 *)(iVar2 + 4),0xff,0);
+  func_0x0c4c80f0(*(undefined4 *)(iVar2 + 0xc));
+  func_0x0c4c82c0(*(undefined4 *)(iVar2 + 0xc));
+  return;
+}
+
+

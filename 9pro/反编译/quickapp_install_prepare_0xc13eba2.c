@@ -1,1 +1,45 @@
-Ly8gcXVpY2thcHBfaW5zdGFsbF9wcmVwYXJlIEAgMHhjMTNlYmEyICAodGh1bWIpCgppbnQgcXVpY2thcHBfaW5zdGFsbF9wcmVwYXJlKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICAKICBpZiAoKCgoKHBhcmFtXzMgPT0gKihieXRlICopKHBhcmFtXzIgKyAweDM4KSkgJiYKICAgICAgICAoKCgqKGJ5dGUgKikocGFyYW1fMSArIDB4MzkpIF4gKihieXRlICopKHBhcmFtXzIgKyAweDM5KSkgJiA3KSA9PSAwKSkgJiYKICAgICAgIChpVmFyMSA9IEZVTl8wYzEzZWI1OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjgpLCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgyOCkpLAogICAgICAgaVZhcjEgIT0gMCkpICYmCiAgICAgICgoKGlWYXIxID0gRlVOXzBjMTNlYjU4KCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MmMpLCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDB4MmMpKSwKICAgICAgICBpVmFyMSAhPSAwICYmCiAgICAgICAgKGlWYXIxID0gRlVOXzBjMTNlYjU4KCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MzApLCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDB4MzApKSwKICAgICAgICBpVmFyMSAhPSAwKSkgJiYKICAgICAgICgoaVZhcjEgPSBtZXNzYWdlX2J0bl9jYigqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyA4KSwqKHVuZGVmaW5lZDQgKikodW5hZmZfcjUgKyA4KSksCiAgICAgICAgaVZhcjEgIT0gMCAmJgogICAgICAgICgoaVZhcjEgPSBtZXNzYWdlX2J0bl9jYigqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweGMpLCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDB4YykpLAogICAgICAgICBpVmFyMSAhPSAwICYmCiAgICAgICAgIChpVmFyMSA9IG1lc3NhZ2VfYnRuX2NiKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MTApLCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDB4MTApKSwKICAgICAgICAgaVZhcjEgIT0gMCkpKSkpKSkpICYmCiAgICAgKChpVmFyMSA9IG1lc3NhZ2VfYnRuX2NiKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MTQpLCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDB4MTQpKSwKICAgICAgaVZhcjEgIT0gMCAmJgogICAgICAoKCgoaVZhcjEgPSBzY3JlZW5fc3RhdGVfb25fY2IoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxOCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjUgKyAweDE4KSksIGlWYXIxICE9IDAgJiYKICAgICAgICAgKGlWYXIxID0gc2NyZWVuX3N0YXRlX29uX2NiKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MWMpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I1ICsgMHgxYykpLCBpVmFyMSAhPSAwKSkgJiYKICAgICAgICAoaVZhcjEgPSBzY3JlZW5fc3RhdGVfb25fY2IoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgzNCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDB4MzQpKSwgaVZhcjEgIT0gMCkpICYmCiAgICAgICAoaVZhcjEgPSBzY3JlZW5fc3RhdGVfb25fY2IoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyNCksKih1bmRlZmluZWQ0ICopKHVuYWZmX3I1ICsgMHgyNCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICksIGlWYXIxICE9IDApKSkpKSkgewogICAgaVZhcjEgPSBzY3JlZW5fc3RhdGVfb25fY2IoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyMCksKih1bmRlZmluZWQ0ICopKHVuYWZmX3I1ICsgMHgyMCkpOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgaVZhcjEgPSAxOwogICAgfQogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gMDsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// quickapp_install_prepare @ 0xc13eba2  (thumb)
+
+int quickapp_install_prepare(int param_1,int param_2,uint param_3)
+
+{
+  int iVar1;
+  int unaff_r4;
+  int unaff_r5;
+  
+  if (((((param_3 == *(byte *)(param_2 + 0x38)) &&
+        (((*(byte *)(param_1 + 0x39) ^ *(byte *)(param_2 + 0x39)) & 7) == 0)) &&
+       (iVar1 = FUN_0c13eb58(*(undefined4 *)(param_1 + 0x28),*(undefined4 *)(param_2 + 0x28)),
+       iVar1 != 0)) &&
+      (((iVar1 = FUN_0c13eb58(*(undefined4 *)(unaff_r4 + 0x2c),*(undefined4 *)(unaff_r5 + 0x2c)),
+        iVar1 != 0 &&
+        (iVar1 = FUN_0c13eb58(*(undefined4 *)(unaff_r4 + 0x30),*(undefined4 *)(unaff_r5 + 0x30)),
+        iVar1 != 0)) &&
+       ((iVar1 = message_btn_cb(*(undefined4 *)(unaff_r4 + 8),*(undefined4 *)(unaff_r5 + 8)),
+        iVar1 != 0 &&
+        ((iVar1 = message_btn_cb(*(undefined4 *)(unaff_r4 + 0xc),*(undefined4 *)(unaff_r5 + 0xc)),
+         iVar1 != 0 &&
+         (iVar1 = message_btn_cb(*(undefined4 *)(unaff_r4 + 0x10),*(undefined4 *)(unaff_r5 + 0x10)),
+         iVar1 != 0)))))))) &&
+     ((iVar1 = message_btn_cb(*(undefined4 *)(unaff_r4 + 0x14),*(undefined4 *)(unaff_r5 + 0x14)),
+      iVar1 != 0 &&
+      ((((iVar1 = screen_state_on_cb(*(undefined4 *)(unaff_r4 + 0x18),
+                                     *(undefined4 *)(unaff_r5 + 0x18)), iVar1 != 0 &&
+         (iVar1 = screen_state_on_cb(*(undefined4 *)(unaff_r4 + 0x1c),
+                                     *(undefined4 *)(unaff_r5 + 0x1c)), iVar1 != 0)) &&
+        (iVar1 = screen_state_on_cb(*(undefined4 *)(unaff_r4 + 0x34),
+                                    *(undefined4 *)(unaff_r5 + 0x34)), iVar1 != 0)) &&
+       (iVar1 = screen_state_on_cb(*(undefined4 *)(unaff_r4 + 0x24),*(undefined4 *)(unaff_r5 + 0x24)
+                                  ), iVar1 != 0)))))) {
+    iVar1 = screen_state_on_cb(*(undefined4 *)(unaff_r4 + 0x20),*(undefined4 *)(unaff_r5 + 0x20));
+    if (iVar1 != 0) {
+      iVar1 = 1;
+    }
+  }
+  else {
+    iVar1 = 0;
+  }
+  return iVar1;
+}
+
+

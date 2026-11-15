@@ -1,1 +1,14 @@
-Ly8gbG9hZGVyX2dldF90aGVtZV9iZyBAIDB4YzM4ZGM0OCAgKHRodW1iKQoKdm9pZCBsb2FkZXJfZ2V0X3RoZW1lX2JnKGludCAqcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKSgqcGFyYW1fMSArIDB4MTQpOwogIGZ1bmNfMHgwYzFjMmY5YSh1VmFyMSxwYXJhbV8yLDApOwogIGZ1bmNfMHgwYzQ0ZjBmNCh1VmFyMSxwYXJhbV8yID4+IDB4MTgpOwogIHJldHVybjsKfQoKCg==
+// loader_get_theme_bg @ 0xc38dc48  (thumb)
+
+void loader_get_theme_bg(int *param_1,uint param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = *(undefined4 *)(*param_1 + 0x14);
+  func_0x0c1c2f9a(uVar1,param_2,0);
+  func_0x0c44f0f4(uVar1,param_2 >> 0x18);
+  return;
+}
+
+

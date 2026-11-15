@@ -1,1 +1,10 @@
-Ly8gbWF4RHJhZ1NpemUgQCAweGM5Yzg2NGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1heERyYWdTaXplKHZvaWQpCgp7CiAgZnVuY18weDBjN2EwNDc4KCk7CiAgcmV0dXJuOwp9CgoK
+// maxDragSize @ 0xc9c864c  (FUN_0c3a2658)
+
+void maxDragSize(void)
+
+{
+  func_0x0c7a0478();
+  return;
+}
+
+

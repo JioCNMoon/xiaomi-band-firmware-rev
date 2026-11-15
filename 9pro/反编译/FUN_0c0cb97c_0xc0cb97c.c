@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMGNiOTdjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBjYjk3YyhpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gcGFyYW1fMVsxXTsKICBpVmFyMSA9ICpwYXJhbV8xOwogIEZVTl8wYzBjYjMzYyhwYXJhbV8yLChpVmFyMSA8PCAyKSA+PiA4LChpVmFyMiA8PCAyKSA+PiA4LHBhcmFtXzQscGFyYW1fNCk7CiAgKihpbnQgKikocGFyYW1fMiArIDB4OTApID0gaVZhcjEgPDwgMjsKICAqKGludCAqKShwYXJhbV8yICsgMHg5NCkgPSBpVmFyMiA8PCAyOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc0cb97c  (thumb)
+
+undefined4 FUN_0c0cb97c(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = param_1[1];
+  iVar1 = *param_1;
+  FUN_0c0cb33c(param_2,(iVar1 << 2) >> 8,(iVar2 << 2) >> 8,param_4,param_4);
+  *(int *)(param_2 + 0x90) = iVar1 << 2;
+  *(int *)(param_2 + 0x94) = iVar2 << 2;
+  return 0;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZ2V0TGVuZ3RoIEAgMHhjMmZjNDljICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBnZXRMZW5ndGgodm9pZCkKCnsKICBmdW5jXzB4MGM3NTgwZjgoMCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// getLength @ 0xc2fc49c  (FUN_0c3a2658)
+
+undefined4 getLength(void)
+
+{
+  func_0x0c7580f8(0);
+  return 0;
+}
+
+

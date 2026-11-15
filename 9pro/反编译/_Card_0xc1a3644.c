@@ -1,1 +1,22 @@
-Ly8gX0NhcmQgQCAweGMxYTM2NDQgICh0aHVtYikKCnVuZGVmaW5lZDQgX0NhcmQodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCB1bmFmZl9yNDsKICBpbnQgaVN0YWNrMDAwMDAwMDA7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwNDsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDA4OwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMGM7CiAgCiAgaVN0YWNrMDAwMDAwMDAgPSBwYXJhbV8yICogcGFyYW1fMzsKICB1U3RhY2swMDAwMDAwOCA9IDE7CiAgdVN0YWNrMDAwMDAwMGMgPSAweDE1OwogIHVTdGFjazAwMDAwMDA0ID0gcGFyYW1fNDsKICB1VmFyMSA9IGZ1bmNfMHgwYzE4N2E1NCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyA0KSk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHg0YykgPSB1VmFyMTsKICByZXR1cm4gMDsKfQoKCg==
+// _Card @ 0xc1a3644  (thumb)
+
+undefined4 _Card(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  int iStack00000000;
+  undefined4 uStack00000004;
+  undefined4 uStack00000008;
+  undefined4 uStack0000000c;
+  
+  iStack00000000 = param_2 * param_3;
+  uStack00000008 = 1;
+  uStack0000000c = 0x15;
+  uStack00000004 = param_4;
+  uVar1 = func_0x0c187a54(*(undefined4 *)(unaff_r4 + 4));
+  *(undefined4 *)(unaff_r4 + 0x4c) = uVar1;
+  return 0;
+}
+
+

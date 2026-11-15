@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMmUxNTA4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlMTUwOCh2b2lkKQoKewogIGJ5dGUgZXh0cmFvdXRfcjE7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgdWludCB1bmFmZl9yNzsKICAKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjYgKyAweDJjKSA9IHVuYWZmX3I1OwogICooc2hvcnQgKikoKHVuYWZmX3I3ID4+IDB4YykgKyAweGMpID0gKHNob3J0KXVuYWZmX3I2OwogIEZVTl8wYzJkZDZmMCgxKTsKICAqKGJ5dGUgKikoaVJhbTIwMGQwN2IwICsgMHgxNCkgPSAqKGJ5dGUgKikoaVJhbTIwMGQwN2IwICsgMHgxNCkgfCBleHRyYW91dF9yMTsKICBGVU5fMGMyZGQ2Y2EoKTsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmU2MzFiLDB4MmM2ZTY4NTEsMHgyYzZlODNhNyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2e1508  (thumb)
+
+void FUN_0c2e1508(void)
+
+{
+  byte extraout_r1;
+  undefined4 unaff_r5;
+  int unaff_r6;
+  uint unaff_r7;
+  
+  *(undefined4 *)(unaff_r6 + 0x2c) = unaff_r5;
+  *(short *)((unaff_r7 >> 0xc) + 0xc) = (short)unaff_r6;
+  FUN_0c2dd6f0(1);
+  *(byte *)(iRam200d07b0 + 0x14) = *(byte *)(iRam200d07b0 + 0x14) | extraout_r1;
+  FUN_0c2dd6ca();
+  func_0x0c06b0e8(6,0x2c6e631b,0x2c6e6851,0x2c6e83a7);
+  return;
+}
+
+

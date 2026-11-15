@@ -1,1 +1,20 @@
-Ly8gbHZfbnV0dHhfdXZfdGltZXJfZGVpbml0IEAgMHhjMTRmYTQ4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkMSAqCmx2X251dHR4X3V2X3RpbWVyX2RlaW5pdAogICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMyx1bmRlZmluZWQxICpwYXJhbV80KQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICB1VmFyMiA9ICpwYXJhbV8zOwogIHVWYXIxID0gKih1bmRlZmluZWQxICopKHBhcmFtXzMgKyAxKTsKICAqcGFyYW1fNCA9IDEwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV80ICsgMSkgPSB1VmFyMjsKICBwYXJhbV80WzVdID0gdVZhcjE7CiAgcGFyYW1fNFs2XSA9IDA7CiAgcmV0dXJuIHBhcmFtXzQ7Cn0KCgo=
+// lv_nuttx_uv_timer_deinit @ 0xc14fa48  (FUN_0c3a2658)
+
+undefined1 *
+lv_nuttx_uv_timer_deinit
+          (undefined4 param_1,undefined4 param_2,undefined4 *param_3,undefined1 *param_4)
+
+{
+  undefined1 uVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *param_3;
+  uVar1 = *(undefined1 *)(param_3 + 1);
+  *param_4 = 10;
+  *(undefined4 *)(param_4 + 1) = uVar2;
+  param_4[5] = uVar1;
+  param_4[6] = 0;
+  return param_4;
+}
+
+

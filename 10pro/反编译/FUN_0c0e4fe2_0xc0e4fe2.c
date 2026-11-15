@@ -1,1 +1,11 @@
-Ly8gRlVOXzBjMGU0ZmUyIEAgMHhjMGU0ZmUyICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMwZTRmZTIoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDEgcGFyYW1fMykKCnsKICAqKih1bmRlZmluZWQxICoqKShwYXJhbV8xICsgMHg1NCkgPSBwYXJhbV8zOwogIGZ1bmNfMHgwYzEzYzk0OCgpOwogIHJldHVybiAwOwp9CgoK
+// FUN_0c0e4fe2 @ 0xc0e4fe2  (FUN_0c3a2658)
+
+undefined4 FUN_0c0e4fe2(int param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  **(undefined1 **)(param_1 + 0x54) = param_3;
+  func_0x0c13c948();
+  return 0;
+}
+
+

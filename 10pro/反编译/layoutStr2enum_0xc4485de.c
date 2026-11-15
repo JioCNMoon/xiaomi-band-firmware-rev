@@ -1,1 +1,12 @@
-Ly8gbGF5b3V0U3RyMmVudW0gQCAweGM0NDg1ZGUgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxheW91dFN0cjJlbnVtKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzEzMGQyMChwYXJhbV8zLDB4MmNiOTdiOTAsMHgyY2I5N2I4MCwweDJjZDFmMWY0KTsKICBmdW5jXzB4MGM0NGZkN2MoMCk7CiAgKCpwY1JhbTIwMGViNmYwKSgwKTsKICByZXR1cm47Cn0KCgo=
+// layoutStr2enum @ 0xc4485de  (FUN_0c3a2658)
+
+void layoutStr2enum(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c130d20(param_3,0x2cb97b90,0x2cb97b80,0x2cd1f1f4);
+  func_0x0c44fd7c(0);
+  (*pcRam200eb6f0)(0);
+  return;
+}
+
+

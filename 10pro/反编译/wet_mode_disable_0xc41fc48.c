@@ -1,1 +1,17 @@
-Ly8gd2V0X21vZGVfZGlzYWJsZSBAIDB4YzQxZmM0OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgd2V0X21vZGVfZGlzYWJsZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjNGM4MjEwKCk7CiAgZnVuY18weDBjNGM4MzEwKHBhcmFtXzEpOwogIGlmIChpVmFyMSAhPSA3KSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzQxZmFkMCgpOwogIHJldHVybjsKfQoKCg==
+// wet_mode_disable @ 0xc41fc48  (FUN_0c3a2658)
+
+void wet_mode_disable(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8210();
+  func_0x0c4c8310(param_1);
+  if (iVar1 != 7) {
+    return;
+  }
+  func_0x0c41fad0();
+  return;
+}
+
+

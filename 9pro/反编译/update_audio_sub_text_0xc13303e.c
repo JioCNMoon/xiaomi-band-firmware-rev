@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlX2F1ZGlvX3N1Yl90ZXh0IEAgMHhjMTMzMDNlICAodGh1bWIpCgp2b2lkIHVwZGF0ZV9hdWRpb19zdWJfdGV4dCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MmIwKSA9IHBhcmFtXzQ7CiAgcmV0dXJuOwp9CgoK
+// update_audio_sub_text @ 0xc13303e  (thumb)
+
+void update_audio_sub_text(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)(param_2 + 0x2b0) = param_4;
+  return;
+}
+
+

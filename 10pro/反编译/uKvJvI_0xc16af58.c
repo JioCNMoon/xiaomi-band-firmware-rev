@@ -1,1 +1,18 @@
-Ly8gdUt2SnZJIEAgMHhjMTZhZjU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB1S3ZKdkkoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIAogIHVWYXIyID0gcGFyYW1fMSArIDB4MThlVSB8IDB4MjAwMDsKICBmdW5jXzB4MGM0YzkwMTAodVZhcjIsJnN0YWNrMHhmZmZmZmZlNixwYXJhbV8zLHBhcmFtXzQscGFyYW1fMSxwYXJhbV8yKTsKICB1VmFyMSA9IHBhcmFtXzEgKyAweDE5NlUgfCAweDIwMDA7CiAgZnVuY18weDBjNGM4ODc4KHVWYXIyKTsKICBmdW5jXzB4MGM0YzkwMTAodVZhcjEsJnN0YWNrMHhmZmZmZmZlNik7CiAgZnVuY18weDBjNGM4ODc4KHVWYXIxKTsKICByZXR1cm47Cn0KCgo=
+// uKvJvI @ 0xc16af58  (FUN_0c3a2658)
+
+void uKvJvI(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  uVar2 = param_1 + 0x18eU | 0x2000;
+  func_0x0c4c9010(uVar2,&stack0xffffffe6,param_3,param_4,param_1,param_2);
+  uVar1 = param_1 + 0x196U | 0x2000;
+  func_0x0c4c8878(uVar2);
+  func_0x0c4c9010(uVar1,&stack0xffffffe6);
+  func_0x0c4c8878(uVar1);
+  return;
+}
+
+

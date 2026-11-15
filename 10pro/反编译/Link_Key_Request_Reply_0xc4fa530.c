@@ -1,1 +1,10 @@
-Ly8gTGlua19LZXlfUmVxdWVzdF9SZXBseSBAIDB4YzRmYTUzMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgTGlua19LZXlfUmVxdWVzdF9SZXBseSh2b2lkKQoKewogIGZ1bmNfMHgwYzRmYTNlOCgpOwogIHJldHVybjsKfQoKCg==
+// Link_Key_Request_Reply @ 0xc4fa530  (FUN_0c3a2658)
+
+void Link_Key_Request_Reply(void)
+
+{
+  func_0x0c4fa3e8();
+  return;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMjIwZGQwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzIyMGRkMCh1aW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBieXRlIGJTdGFja18xOTsKICAKICBpZiAoYlJhbTIwMGNiNGM0ICE9IHBhcmFtXzEpIHsKICAgIGJTdGFja18xOSA9IChieXRlKXBhcmFtXzE7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzNiNzQ3OCgweDJjNjljNTcxLDB4MmM2OWM1NjUsJmJTdGFja18xOSwxKTsKICAgIGlmIChpVmFyMSAhPSAxKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgYlJhbTIwMGNiNGM0ID0gKGJ5dGUpcGFyYW1fMTsKICAgIGZ1bmNfMHgwYzNiNDY2YygweDEwMDAwLDAscGFyYW1fMik7CiAgfQogIHJldHVybiAxOwp9CgoK
+//  @ 0xc220dd0  (thumb)
+
+undefined4 FUN_0c220dd0(uint param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  byte bStack_19;
+  
+  if (bRam200cb4c4 != param_1) {
+    bStack_19 = (byte)param_1;
+    iVar1 = func_0x0c3b7478(0x2c69c571,0x2c69c565,&bStack_19,1);
+    if (iVar1 != 1) {
+      return 0;
+    }
+    bRam200cb4c4 = (byte)param_1;
+    func_0x0c3b466c(0x10000,0,param_2);
+  }
+  return 1;
+}
+
+

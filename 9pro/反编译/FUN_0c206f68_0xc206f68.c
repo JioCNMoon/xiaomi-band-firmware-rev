@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjA2ZjY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwNmY2OCh2b2lkKQoKewogIGlmIChjUmFtMjAwY2EzNDUgIT0gJ1wwJykgewogICAgdHNfY2hlY2tfbmVlZF91cGdyYWRlKDB4Yyk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc206f68  (thumb)
+
+void FUN_0c206f68(void)
+
+{
+  if (cRam200ca345 != '\0') {
+    ts_check_need_upgrade(0xc);
+  }
+  return;
+}
+
+

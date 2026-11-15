@@ -1,1 +1,10 @@
-Ly8gbG9hZF93YXRjaGZhY2VfZnJvbV9maWxlIEAgMHhjOTgyZWM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsb2FkX3dhdGNoZmFjZV9mcm9tX2ZpbGUodm9pZCkKCnsKICBmdW5jXzB4MGNhMDA5MTgoKTsKICByZXR1cm47Cn0KCgo=
+// load_watchface_from_file @ 0xc982ec8  (FUN_0c3a2658)
+
+void load_watchface_from_file(void)
+
+{
+  func_0x0ca00918();
+  return;
+}
+
+

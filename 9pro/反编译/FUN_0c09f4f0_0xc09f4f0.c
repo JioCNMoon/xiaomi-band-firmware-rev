@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMDlmNGYwICAodGh1bWIpCgppbnQgRlVOXzBjMDlmNGYwKGludCAqcGFyYW1fMSxpbnQgKnBhcmFtXzIsdWludCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdWludCAqcHVWYXIyOwogIHVpbnQgKnB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgdWludCAqcHVWYXI2OwogIAogIGlmIChwYXJhbV8xICE9IHBhcmFtXzIpIHsKICAgIGlWYXIxID0gZnVuY18weDBjNDg0NjhhKHBhcmFtXzEscGFyYW1fMlsxXSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICByZXR1cm4gaVZhcjE7CiAgICB9CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzQ4NDY4YShwYXJhbV8yLHBhcmFtXzFbMV0pOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgcmV0dXJuIGlWYXIxOwogICAgfQogICAgdVZhcjQgPSAqcGFyYW1fMSArIDE7CiAgICAqcGFyYW1fMSA9ICgoKnBhcmFtXzIgKyAxVSBeIHVWYXI0KSAmIHBhcmFtXzMgPDwgMSBeIHVWYXI0KSAtIDE7CiAgICAqcGFyYW1fMiA9ICgodVZhcjQgXiAqcGFyYW1fMiArIDFVKSAmIHBhcmFtXzMgPDwgMSBeICpwYXJhbV8yICsgMVUpIC0gMTsKICAgIHB1VmFyMyA9ICh1aW50ICopcGFyYW1fMVsyXTsKICAgIGlmIChwdVZhcjMgIT0gKHVpbnQgKilwYXJhbV8yWzJdKSB7CiAgICAgIHVWYXI0ID0gKGludCkoLXBhcmFtXzMgfCBwYXJhbV8zKSA+PiAweDFmOwogICAgICBwdVZhcjIgPSAodWludCAqKXBhcmFtXzJbMl0gKyAtMTsKICAgICAgcHVWYXI2ID0gcHVWYXIzICsgcGFyYW1fMVsxXTsKICAgICAgZm9yICg7IHB1VmFyNiAhPSBwdVZhcjM7IHB1VmFyMyA9IHB1VmFyMyArIDEpIHsKICAgICAgICB1VmFyNSA9ICpwdVZhcjM7CiAgICAgICAgcHVWYXIyID0gcHVWYXIyICsgMTsKICAgICAgICAqcHVWYXIzID0gKCpwdVZhcjIgXiB1VmFyNSkgJiB1VmFyNCBeIHVWYXI1OwogICAgICAgICpwdVZhcjIgPSAodVZhcjUgXiAqcHVWYXIyKSAmIHVWYXI0IF4gKnB1VmFyMjsKICAgICAgfQogICAgfQogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc09f4f0  (thumb)
+
+int FUN_0c09f4f0(int *param_1,int *param_2,uint param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint *puVar2;
+  uint *puVar3;
+  uint uVar4;
+  uint uVar5;
+  uint *puVar6;
+  
+  if (param_1 != param_2) {
+    iVar1 = func_0x0c48468a(param_1,param_2[1],param_3,param_4,param_4);
+    if (iVar1 != 0) {
+      return iVar1;
+    }
+    iVar1 = func_0x0c48468a(param_2,param_1[1]);
+    if (iVar1 != 0) {
+      return iVar1;
+    }
+    uVar4 = *param_1 + 1;
+    *param_1 = ((*param_2 + 1U ^ uVar4) & param_3 << 1 ^ uVar4) - 1;
+    *param_2 = ((uVar4 ^ *param_2 + 1U) & param_3 << 1 ^ *param_2 + 1U) - 1;
+    puVar3 = (uint *)param_1[2];
+    if (puVar3 != (uint *)param_2[2]) {
+      uVar4 = (int)(-param_3 | param_3) >> 0x1f;
+      puVar2 = (uint *)param_2[2] + -1;
+      puVar6 = puVar3 + param_1[1];
+      for (; puVar6 != puVar3; puVar3 = puVar3 + 1) {
+        uVar5 = *puVar3;
+        puVar2 = puVar2 + 1;
+        *puVar3 = (*puVar2 ^ uVar5) & uVar4 ^ uVar5;
+        *puVar2 = (uVar5 ^ *puVar2) & uVar4 ^ *puVar2;
+      }
+    }
+  }
+  return 0;
+}
+
+

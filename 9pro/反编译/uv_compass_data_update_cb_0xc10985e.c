@@ -1,1 +1,17 @@
-Ly8gdXZfY29tcGFzc19kYXRhX3VwZGF0ZV9jYiBAIDB4YzEwOTg1ZSAgKHRodW1iKQoKdm9pZCB1dl9jb21wYXNzX2RhdGFfdXBkYXRlX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgRlVOXzBjMTA5N2RjKHBhcmFtXzEscGFyYW1fMiwqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDE4KSk7CiAgaWYgKC0xIDwgKihpbnQgKikodW5hZmZfcjQgKyAweDIwKSkgewogICAgdVZhcjEgPSBvbl9zaWduYWwoKTsKICAgIGNvbnRyb2xfYnRuX2NsaWNrX2hhbmRsZXIodVZhcjEsMHhmZmZmZmZmZSwweDJjNjRjMGVhKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// uv_compass_data_update_cb @ 0xc10985e  (thumb)
+
+void uv_compass_data_update_cb(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  
+  FUN_0c1097dc(param_1,param_2,*(undefined4 *)(unaff_r4 + 0x18));
+  if (-1 < *(int *)(unaff_r4 + 0x20)) {
+    uVar1 = on_signal();
+    control_btn_click_handler(uVar1,0xfffffffe,0x2c64c0ea);
+  }
+  return;
+}
+
+

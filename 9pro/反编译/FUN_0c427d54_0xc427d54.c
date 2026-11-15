@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjNDI3ZDU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQyN2Q1NCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIAogIGlWYXIxID0gRlVOXzBjNDIyMGI0KHVuYWZmX3I2ICsgcGFyYW1fMik7CiAgaVZhcjIgPSBGVU5fMGM0MjIwYjQodW5hZmZfcjYgKyAyLDEpOwogIGZ1bmNfMHgwYzA3NjFkOCh1bmFmZl9yNyArIDB4Yyk7CiAgKih1aW50ICopKHVuYWZmX3I1ICsgNCkgPQogICAgICAgdW5hZmZfcjQgJiAweGZmZmYwMDAwIHwgKGlWYXIxICogMHgxMSAmIDB4ZmZVKSA8PCA4IHwgaVZhcjIgKiAweDExICYgMHhmZlU7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc427d54  (thumb)
+
+void FUN_0c427d54(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  
+  iVar1 = FUN_0c4220b4(unaff_r6 + param_2);
+  iVar2 = FUN_0c4220b4(unaff_r6 + 2,1);
+  func_0x0c0761d8(unaff_r7 + 0xc);
+  *(uint *)(unaff_r5 + 4) =
+       unaff_r4 & 0xffff0000 | (iVar1 * 0x11 & 0xffU) << 8 | iVar2 * 0x11 & 0xffU;
+  return;
+}
+
+

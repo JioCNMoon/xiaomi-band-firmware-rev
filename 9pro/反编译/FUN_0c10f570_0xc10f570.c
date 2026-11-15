@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMTBmNTcwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwZjU3MCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkMSAqcHVTdGFja18xMjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTIwOwogIHVuZGVmaW5lZDEgYXVTdGFja18xMWMgWzI1Nl07CiAgCiAgd2hpbGUoIHRydWUgKSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzA2ZjRhYygpOwogICAgZnVuY18weDBjMDZhMGVjKGlWYXIxICsgMHgxYWMsMHgyYzY0YmIxMiwweDJjNjRjZmNkKTsKICAgIGlWYXIxID0gZnVuY18weDBjMDZmNGFjKCk7CiAgICBmdW5jXzB4MGMwNmEyZDAoaVZhcjEgKyAweDFhYyk7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzA2ZjRhYygpOwogICAgaVZhcjEgPSBmdW5jXzB4MGMwNjlmOTQoYXVTdGFja18xMWMsMHhmYSxpVmFyMSArIDB4YzQpOwogICAgaWYgKChpVmFyMSA9PSAwKSB8fCAoaVZhcjEgPSBmdW5jXzB4MGM0MzRjNzgoYXVTdGFja18xMWMsMHgyYzY0Y2ZkOSksIGlWYXIxID09IDApKSBicmVhazsKICAgIHVTdGFja18xMjAgPSBmdW5jXzB4MGM0MzQ4ODgoYXVTdGFja18xMWMpOwogICAgcHVTdGFja18xMjQgPSBhdVN0YWNrXzExYzsKICAgIGlWYXIxID0gRlVOXzBjMTA5ZjMwKHBhcmFtXzEsJlVOS18wYzE3ZTMxNSwmcHVTdGFja18xMjQsMHgyYzY0Y2ZkZiwwKTsKICAgIGlmICgoaVZhcjEgIT0gMCkgfHwgKGlWYXIxID0gZGVmYXVsdF9jb250cm9sX2J0bl9jbGlja19oYW5kbGVyKHBhcmFtXzEsMCwwLDAsMCwwKSwgaVZhcjEgIT0gMCkpCiAgICB7CiAgICAgIGlWYXIxID0gZnVuY18weDBjMDZmNGFjKCk7CiAgICAgIHVWYXIyID0gRlVOXzBjMTAwY2M4KHBhcmFtXzEsMHhmZmZmZmZmZiwwKTsKICAgICAgZnVuY18weDBjMDZhMGVjKGlWYXIxICsgMHgxYWMsMHgyYzcwNjMwNCx1VmFyMik7CiAgICAgIGlWYXIxID0gZnVuY18weDBjMDZmNGFjKCk7CiAgICAgIGZ1bmNfMHgwYzA2YTJkMChpVmFyMSArIDB4MWFjKTsKICAgIH0KICAgIEZVTl8wYzBmZmQxNihwYXJhbV8xLDApOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc10f570  (thumb)
+
+undefined4 FUN_0c10f570(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined1 *puStack_124;
+  undefined4 uStack_120;
+  undefined1 auStack_11c [256];
+  
+  while( true ) {
+    iVar1 = func_0x0c06f4ac();
+    func_0x0c06a0ec(iVar1 + 0x1ac,0x2c64bb12,0x2c64cfcd);
+    iVar1 = func_0x0c06f4ac();
+    func_0x0c06a2d0(iVar1 + 0x1ac);
+    iVar1 = func_0x0c06f4ac();
+    iVar1 = func_0x0c069f94(auStack_11c,0xfa,iVar1 + 0xc4);
+    if ((iVar1 == 0) || (iVar1 = func_0x0c434c78(auStack_11c,0x2c64cfd9), iVar1 == 0)) break;
+    uStack_120 = func_0x0c434888(auStack_11c);
+    puStack_124 = auStack_11c;
+    iVar1 = FUN_0c109f30(param_1,&UNK_0c17e315,&puStack_124,0x2c64cfdf,0);
+    if ((iVar1 != 0) || (iVar1 = default_control_btn_click_handler(param_1,0,0,0,0,0), iVar1 != 0))
+    {
+      iVar1 = func_0x0c06f4ac();
+      uVar2 = FUN_0c100cc8(param_1,0xffffffff,0);
+      func_0x0c06a0ec(iVar1 + 0x1ac,0x2c706304,uVar2);
+      iVar1 = func_0x0c06f4ac();
+      func_0x0c06a2d0(iVar1 + 0x1ac);
+    }
+    FUN_0c0ffd16(param_1,0);
+  }
+  return 0;
+}
+
+

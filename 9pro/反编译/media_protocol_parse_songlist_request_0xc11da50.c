@@ -1,1 +1,28 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfcGFyc2Vfc29uZ2xpc3RfcmVxdWVzdCBAIDB4YzExZGE1MCAgKHRodW1iKQoKdm9pZCBtZWRpYV9wcm90b2NvbF9wYXJzZV9zb25nbGlzdF9yZXF1ZXN0KGludCBwYXJhbV8xKQoKewogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjc7CiAgCiAgaWYgKHVuYWZmX3I1ID09IDMpIHsKICAgICooaW50ICopKHVuYWZmX3I3ICsgNCkgPSBwYXJhbV8xOwogICAgaG9tZV90b19ub3RpZnlfc3RhdHNfZXZlbnQoKTsKICAgIGlmICgqKGludCAqKSh1bmFmZl9yNyArIDQpID09IDApIHsKICAgICAgcGFyYW1fMSA9IG1lZGlhX3Byb3RvY29sX2ZpbmRfc29uZ2xpc3QoKTsKICAgICAgaWYgKHBhcmFtXzEgPT0gMHhlNSkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBGVU5fMGMxMWMzYTAoKTsKICAgICAgZ290byBMQUJfMGMxMWRkYjI7CiAgICB9CiAgfQogIGVsc2UgaWYgKHBhcmFtXzEgPT0gMCkgZ290byBMQUJfMGMxMWRkYjI7CiAgcGFyYW1fMSA9IDM7CkxBQl8wYzExZGRiMjoKICBub3RpZnlfY2FsZW5kYXJfaWNvbl93aXRoX251bShwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// media_protocol_parse_songlist_request @ 0xc11da50  (thumb)
+
+void media_protocol_parse_songlist_request(int param_1)
+
+{
+  int unaff_r5;
+  int unaff_r7;
+  
+  if (unaff_r5 == 3) {
+    *(int *)(unaff_r7 + 4) = param_1;
+    home_to_notify_stats_event();
+    if (*(int *)(unaff_r7 + 4) == 0) {
+      param_1 = media_protocol_find_songlist();
+      if (param_1 == 0xe5) {
+        return;
+      }
+      FUN_0c11c3a0();
+      goto LAB_0c11ddb2;
+    }
+  }
+  else if (param_1 == 0) goto LAB_0c11ddb2;
+  param_1 = 3;
+LAB_0c11ddb2:
+  notify_calendar_icon_with_num(param_1);
+  return;
+}
+
+

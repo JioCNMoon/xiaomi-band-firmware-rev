@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjM2M4NmQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjODZkNChpbnQgcGFyYW1fMSkKCnsKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4NTApICE9IDApIHsKICAgIGZ1bmNfMHgwYzFiOWI2OCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3c86d4  (thumb)
+
+void FUN_0c3c86d4(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x50) != 0) {
+    func_0x0c1b9b68();
+  }
+  return;
+}
+
+

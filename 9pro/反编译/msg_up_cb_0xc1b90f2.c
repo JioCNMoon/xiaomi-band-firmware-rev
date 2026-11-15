@@ -1,1 +1,10 @@
-Ly8gbXNnX3VwX2NiIEAgMHhjMWI5MGYyICAodGh1bWIpCgp2b2lkIG1zZ191cF9jYih1bmRlZmluZWQ0IHBhcmFtXzEsc2hvcnQgcGFyYW1fMikKCnsKICBuZmNjYXJkX2FkZF9tb3JlX2J5ZF9rZXlfc3VjY2VzcyhwYXJhbV8xLChpbnQpcGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// msg_up_cb @ 0xc1b90f2  (thumb)
+
+void msg_up_cb(undefined4 param_1,short param_2)
+
+{
+  nfccard_add_more_byd_key_success(param_1,(int)param_2);
+  return;
+}
+
+

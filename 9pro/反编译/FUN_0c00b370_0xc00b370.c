@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMDBiMzcwICAodGh1bWIpCgp1aW50IEZVTl8wYzAwYjM3MCh2b2lkKQoKewogIGJvb2wgYlZhcjE7CiAgYnl0ZSBiVmFyMjsKICAKICBiVmFyMiA9IExEMk9TX3dyaXRlRmlsZSgpOwogIHVSYW00MDAwMDA1YyA9IHVSYW00MDAwMDA1YyB8IDB4ODAwOwogIGJWYXIxID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICBpZiAoYlZhcjEpIHsKICAgIHNldEJhc2VQcmlvcml0eSgodWludCliVmFyMik7CiAgfQogIHJldHVybiAodWludCliVmFyMjsKfQoKCg==
+//  @ 0xc00b370  (thumb)
+
+uint FUN_0c00b370(void)
+
+{
+  bool bVar1;
+  byte bVar2;
+  
+  bVar2 = LD2OS_writeFile();
+  uRam4000005c = uRam4000005c | 0x800;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)bVar2);
+  }
+  return (uint)bVar2;
+}
+
+

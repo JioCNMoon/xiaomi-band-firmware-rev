@@ -1,1 +1,13 @@
-Ly8gbG9hZF9zbG90X3Bvc2l0aW9uX2Zyb21fZmlsZSBAIDB4YzE4MGRhMCAgKHRodW1iKQoKdm9pZCBsb2FkX3Nsb3RfcG9zaXRpb25fZnJvbV9maWxlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQxIHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfOTsKICAKICB1U3RhY2tfOSA9IHBhcmFtXzI7CiAgaW5pdF9sYW5ndWFnZV90ZXh0KHBhcmFtXzEsJnVTdGFja185LDEpOwogIHJldHVybjsKfQoKCg==
+// load_slot_position_from_file @ 0xc180da0  (thumb)
+
+void load_slot_position_from_file(undefined4 param_1,undefined1 param_2)
+
+{
+  undefined1 uStack_9;
+  
+  uStack_9 = param_2;
+  init_language_text(param_1,&uStack_9,1);
+  return;
+}
+
+

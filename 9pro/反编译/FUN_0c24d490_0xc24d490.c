@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjRkNDkwICAodGh1bWIpCgp2b2lkIEZVTl8wYzI0ZDQ5MChpbnQgKnBhcmFtXzEpCgp7CiAgaWYgKCpwYXJhbV8xID09IDB4MTYwMDE3KSB7CiAgICBGVU5fMGMyNGQyYjQoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc24d490  (thumb)
+
+void FUN_0c24d490(int *param_1)
+
+{
+  if (*param_1 == 0x160017) {
+    FUN_0c24d2b4();
+  }
+  return;
+}
+
+

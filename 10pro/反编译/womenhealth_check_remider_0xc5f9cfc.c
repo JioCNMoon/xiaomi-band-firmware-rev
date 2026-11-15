@@ -1,1 +1,10 @@
-Ly8gd29tZW5oZWFsdGhfY2hlY2tfcmVtaWRlciBAIDB4YzVmOWNmYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgd29tZW5oZWFsdGhfY2hlY2tfcmVtaWRlcih2b2lkKQoKewogIGZ1bmNfMHgwYzEzOGZjYygpOwogIHJldHVybjsKfQoKCg==
+// womenhealth_check_remider @ 0xc5f9cfc  (FUN_0c3a2658)
+
+void womenhealth_check_remider(void)
+
+{
+  func_0x0c138fcc();
+  return;
+}
+
+

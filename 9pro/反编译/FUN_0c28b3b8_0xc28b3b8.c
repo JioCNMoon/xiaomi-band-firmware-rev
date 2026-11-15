@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjhiM2I4ICAodGh1bWIpCgp1aW50IEZVTl8wYzI4YjNiOChpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKHVpbnQpKHBhcmFtXzEgPDwgMHgxNykgPj4gMHgxZjsKfQoKCg==
+//  @ 0xc28b3b8  (thumb)
+
+uint FUN_0c28b3b8(int param_1)
+
+{
+  return (uint)(param_1 << 0x17) >> 0x1f;
+}
+
+

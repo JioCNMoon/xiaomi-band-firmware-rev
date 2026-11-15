@@ -1,1 +1,10 @@
-Ly8gaXNfbG9uZyBAIDB4YzMxZDI5YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgaXNfbG9uZyh2b2lkKQoKewogIGZ1bmNfMHgwYzE0NzBkMCgweDIwMTA1MTdjKTsKICByZXR1cm47Cn0KCgo=
+// is_long @ 0xc31d29c  (FUN_0c3a2658)
+
+void is_long(void)
+
+{
+  func_0x0c1470d0(0x2010517c);
+  return;
+}
+
+

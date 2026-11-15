@@ -1,1 +1,21 @@
-Ly8gTEVfU2V0X0Nvbm5lY3Rpb25sZXNzX0NURV9UcmFuc21pdF9QYXJhbWV0ZXJzIEAgMHhjM2ExZGVjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNApMRV9TZXRfQ29ubmVjdGlvbmxlc3NfQ1RFX1RyYW5zbWl0X1BhcmFtZXRlcnMKICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdWludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVpbnQgdVZhcjE7CiAgCiAgdVZhcjEgPSAqKHVpbnQgKikoKihpbnQgKikocGFyYW1fMiArIDB4NzgpICsgMHgyYyk7CiAgaWYgKHVWYXIxIDwgKih1aW50ICopKHBhcmFtXzQgKyA4KSkgewogICAgcmV0dXJuIDA7CiAgfQogICoodWludCAqKShwYXJhbV80ICsgOCkgPSAodVZhcjEgLyBwYXJhbV8zKSAqIHBhcmFtXzMgKyBwYXJhbV8zOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMHg4NCkgPSA4OwogICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV80ICsgNCkgKyAweDkwKSA9CiAgICAgICAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikoKihpbnQgKikocGFyYW1fNCArIDQpICsgMHg3OCkgKyAweDJjKTsKICByZXR1cm4gMTsKfQoKCg==
+// LE_Set_Connectionless_CTE_Transmit_Parameters @ 0xc3a1dec  (FUN_0c3a2658)
+
+undefined4
+LE_Set_Connectionless_CTE_Transmit_Parameters
+          (undefined4 param_1,int param_2,uint param_3,int param_4)
+
+{
+  uint uVar1;
+  
+  uVar1 = *(uint *)(*(int *)(param_2 + 0x78) + 0x2c);
+  if (uVar1 < *(uint *)(param_4 + 8)) {
+    return 0;
+  }
+  *(uint *)(param_4 + 8) = (uVar1 / param_3) * param_3 + param_3;
+  *(undefined1 *)(param_2 + 0x84) = 8;
+  *(undefined4 *)(*(int *)(param_4 + 4) + 0x90) =
+       *(undefined4 *)(*(int *)(*(int *)(param_4 + 4) + 0x78) + 0x2c);
+  return 1;
+}
+
+

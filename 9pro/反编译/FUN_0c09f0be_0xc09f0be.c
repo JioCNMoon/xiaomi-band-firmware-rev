@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMDlmMGJlICAodGh1bWIpCgpib29sIEZVTl8wYzA5ZjBiZShpbnQgcGFyYW1fMSkKCnsKICBib29sIGJWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgdVZhcjIgPSAodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDEwKTsKICBpZiAodVZhcjIgPCA1KSB7CiAgICBpZiAodVZhcjIgPCAzKSB7CiAgICAgIGJWYXIxID0gZmFsc2U7CiAgICB9CiAgICBlbHNlIHsKICAgICAgYlZhcjEgPSB0cnVlOwogICAgfQogIH0KICBlbHNlIHsKICAgIGJWYXIxID0gdVZhcjIgLSA4IDwgNDsKICB9CiAgcmV0dXJuIGJWYXIxOwp9CgoK
+//  @ 0xc09f0be  (thumb)
+
+bool FUN_0c09f0be(int param_1)
+
+{
+  bool bVar1;
+  uint uVar2;
+  
+  uVar2 = (uint)*(byte *)(param_1 + 10);
+  if (uVar2 < 5) {
+    if (uVar2 < 3) {
+      bVar1 = false;
+    }
+    else {
+      bVar1 = true;
+    }
+  }
+  else {
+    bVar1 = uVar2 - 8 < 4;
+  }
+  return bVar1;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMDY2OWI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2NjliNChpbnQgcGFyYW1fMSxjaGFyICpwYXJhbV8yKQoKewogIGNoYXIgY1ZhcjE7CiAgY2hhciAqcGNWYXIyOwogIAogIHBjVmFyMiA9IChjaGFyICopKHBhcmFtXzEgKyAtMSk7CiAgZG8gewogICAgY1ZhcjEgPSAqcGFyYW1fMjsKICAgIHBjVmFyMiA9IHBjVmFyMiArIDE7CiAgICAqcGNWYXIyID0gY1ZhcjE7CiAgICBwYXJhbV8yID0gcGFyYW1fMiArIDE7CiAgfSB3aGlsZSAoY1ZhcjEgIT0gJ1wwJyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0669b4  (thumb)
+
+void FUN_0c0669b4(int param_1,char *param_2)
+
+{
+  char cVar1;
+  char *pcVar2;
+  
+  pcVar2 = (char *)(param_1 + -1);
+  do {
+    cVar1 = *param_2;
+    pcVar2 = pcVar2 + 1;
+    *pcVar2 = cVar1;
+    param_2 = param_2 + 1;
+  } while (cVar1 != '\0');
+  return;
+}
+
+

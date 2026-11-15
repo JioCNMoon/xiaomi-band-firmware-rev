@@ -1,1 +1,10 @@
-Ly8gRXhpdF9TbmlmZl9Nb2RlIEAgMHhjODg5NTM0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBFeGl0X1NuaWZmX01vZGUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDgpOwogIHJldHVybjsKfQoKCg==
+// Exit_Sniff_Mode @ 0xc889534  (FUN_0c3a2658)
+
+void Exit_Sniff_Mode(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

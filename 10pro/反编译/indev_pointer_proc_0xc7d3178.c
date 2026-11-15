@@ -1,1 +1,10 @@
-Ly8gaW5kZXZfcG9pbnRlcl9wcm9jIEAgMHhjN2QzMTc4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpbmRldl9wb2ludGVyX3Byb2ModW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGNoYXJnZXJfdGltZXJfc3RvcChwYXJhbV8xLDB4MjAwZTg0YjgpOwogIHJldHVybjsKfQoKCg==
+// indev_pointer_proc @ 0xc7d3178  (FUN_0c3a2658)
+
+void indev_pointer_proc(undefined4 param_1)
+
+{
+  charger_timer_stop(param_1,0x200e84b8);
+  return;
+}
+
+

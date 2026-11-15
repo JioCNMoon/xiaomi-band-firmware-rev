@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMzA3YmU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMwN2JlNChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBieXRlIGJWYXIxOwogIGJ5dGUgYlZhcjI7CiAgdWludCB1VmFyMzsKICAKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ZDdjKSA9IDE7CiAgdVZhcjMgPSAoKCh1aW50KSooYnl0ZSAqKShwYXJhbV8yICsgMykgPDwgMHgxYSkgPj4gMHgxZCkgKyAxICYgNzsKICBiVmFyMSA9ICooYnl0ZSAqKShwYXJhbV8yICsgMykgJiAxOTk7CiAgYlZhcjIgPSAoYnl0ZSkodVZhcjMgPDwgMyk7CiAgKihieXRlICopKHBhcmFtXzIgKyAzKSA9IGJWYXIxIHwgYlZhcjI7CiAgaWYgKDMgPCB1VmFyMykgewogICAgKihieXRlICopKHBhcmFtXzIgKyAzKSA9IGJWYXIxIHwgYlZhcjIgfCAxOwogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZmMjU5MSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc307be4  (thumb)
+
+void FUN_0c307be4(int param_1,int param_2)
+
+{
+  byte bVar1;
+  byte bVar2;
+  uint uVar3;
+  
+  *(undefined4 *)(param_1 + 0xd7c) = 1;
+  uVar3 = (((uint)*(byte *)(param_2 + 3) << 0x1a) >> 0x1d) + 1 & 7;
+  bVar1 = *(byte *)(param_2 + 3) & 199;
+  bVar2 = (byte)(uVar3 << 3);
+  *(byte *)(param_2 + 3) = bVar1 | bVar2;
+  if (3 < uVar3) {
+    *(byte *)(param_2 + 3) = bVar1 | bVar2 | 1;
+    func_0x0c06b0e8(6,0x2c6f2591);
+  }
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjNDAxZWQ4ICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0MDFlZDgoZmxvYXQgcGFyYW1fMSkKCnsKICBmbG9hdCBmVmFyMTsKICAKICBmVmFyMSA9IChmbG9hdCkoMHg1ZjM3NTlkZiAtICgodWludClwYXJhbV8xID4+IDEpKTsKICBmVmFyMSA9IGZWYXIxICogKC1mVmFyMSAqIGZWYXIxICogcGFyYW1fMSAqIDAuNSArIDEuNSk7CiAgcmV0dXJuIGZWYXIxICogKC1mVmFyMSAqIGZWYXIxICogcGFyYW1fMSAqIDAuNSArIDEuNSkgKiBwYXJhbV8xOwp9CgoK
+//  @ 0xc401ed8  (thumb)
+
+float FUN_0c401ed8(float param_1)
+
+{
+  float fVar1;
+  
+  fVar1 = (float)(0x5f3759df - ((uint)param_1 >> 1));
+  fVar1 = fVar1 * (-fVar1 * fVar1 * param_1 * 0.5 + 1.5);
+  return fVar1 * (-fVar1 * fVar1 * param_1 * 0.5 + 1.5) * param_1;
+}
+
+

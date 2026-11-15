@@ -1,1 +1,10 @@
-Ly8gYmFzZV9idG4gQCAweGMxODcxYTYgICh0aHVtYikKCnVuZGVmaW5lZDQgYmFzZV9idG4odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIEZVTl8wYzE3ZmRhYygpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// base_btn @ 0xc1871a6  (thumb)
+
+undefined4 base_btn(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

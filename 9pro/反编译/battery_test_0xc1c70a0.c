@@ -1,1 +1,42 @@
-Ly8gYmF0dGVyeV90ZXN0IEAgMHhjMWM3MGEwICAodGh1bWIpCgp2b2lkIGJhdHRlcnlfdGVzdChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgKnBhcmFtXzQsaW50ICpwYXJhbV81KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4MTgpOwogIGlmICgoKihpbnQgKikocGFyYW1fMSArIDB4MWMpID09IDApICYmIChpVmFyMiA9PSAweDEwMCkpIHsKICAgICpwYXJhbV80ID0gcGFyYW1fMiA8PCA4OwogICAgcGFyYW1fMyA9IHBhcmFtXzMgPDwgODsKICB9CiAgZWxzZSB7CiAgICBpVmFyMyA9ICooaW50ICopKHBhcmFtXzEgKyAweDIwKTsKICAgIHBhcmFtXzIgPSBwYXJhbV8yIC0gKihzaG9ydCAqKShwYXJhbV8xICsgMHgyOCk7CiAgICBwYXJhbV8zID0gcGFyYW1fMyAtICooc2hvcnQgKikocGFyYW1fMSArIDB4MmEpOwogICAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDFjKSA9PSAwKSB7CiAgICAgICpwYXJhbV80ID0gaVZhcjIgKiBwYXJhbV8yICsgaVZhcjM7CiAgICAgIHBhcmFtXzMgPSAqKGludCAqKShwYXJhbV8xICsgMHgxOCkgKiBwYXJhbV8zICsgKihpbnQgKikocGFyYW1fMSArIDB4MjQpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXIxID0gcGFyYW1fMiAqICooaW50ICopKHBhcmFtXzEgKyAweDE0KSAtICooaW50ICopKHBhcmFtXzEgKyAweDEwKSAqIHBhcmFtXzM7CiAgICAgIGlmIChpVmFyMiA9PSAweDEwMCkgewogICAgICAgICpwYXJhbV80ID0gaVZhcjMgKyAoaVZhcjEgPj4gMik7CiAgICAgICAgcGFyYW1fMyA9ICooaW50ICopKHBhcmFtXzEgKyAweDI0KSArCiAgICAgICAgICAgICAgICAgICgqKGludCAqKShwYXJhbV8xICsgMHgxMCkgKiBwYXJhbV8yICsgcGFyYW1fMyAqICooaW50ICopKHBhcmFtXzEgKyAweDE0KSA+PiAyKTsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICAqcGFyYW1fNCA9IGlWYXIzICsgKGlWYXIyICogaVZhcjEgPj4gMTApOwogICAgICAgIHBhcmFtXzMgPSAqKGludCAqKShwYXJhbV8xICsgMHgyNCkgKwogICAgICAgICAgICAgICAgICAoKihpbnQgKikocGFyYW1fMSArIDB4MTgpICoKICAgICAgICAgICAgICAgICAgICgqKGludCAqKShwYXJhbV8xICsgMHgxMCkgKiBwYXJhbV8yICsgKihpbnQgKikocGFyYW1fMSArIDB4MTQpICogcGFyYW1fMykgPj4gMTApOwogICAgICB9CiAgICB9CiAgfQogICpwYXJhbV81ID0gcGFyYW1fMzsKICByZXR1cm47Cn0KCgo=
+// battery_test @ 0xc1c70a0  (thumb)
+
+void battery_test(int param_1,int param_2,int param_3,int *param_4,int *param_5)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar2 = *(int *)(param_1 + 0x18);
+  if ((*(int *)(param_1 + 0x1c) == 0) && (iVar2 == 0x100)) {
+    *param_4 = param_2 << 8;
+    param_3 = param_3 << 8;
+  }
+  else {
+    iVar3 = *(int *)(param_1 + 0x20);
+    param_2 = param_2 - *(short *)(param_1 + 0x28);
+    param_3 = param_3 - *(short *)(param_1 + 0x2a);
+    if (*(int *)(param_1 + 0x1c) == 0) {
+      *param_4 = iVar2 * param_2 + iVar3;
+      param_3 = *(int *)(param_1 + 0x18) * param_3 + *(int *)(param_1 + 0x24);
+    }
+    else {
+      iVar1 = param_2 * *(int *)(param_1 + 0x14) - *(int *)(param_1 + 0x10) * param_3;
+      if (iVar2 == 0x100) {
+        *param_4 = iVar3 + (iVar1 >> 2);
+        param_3 = *(int *)(param_1 + 0x24) +
+                  (*(int *)(param_1 + 0x10) * param_2 + param_3 * *(int *)(param_1 + 0x14) >> 2);
+      }
+      else {
+        *param_4 = iVar3 + (iVar2 * iVar1 >> 10);
+        param_3 = *(int *)(param_1 + 0x24) +
+                  (*(int *)(param_1 + 0x18) *
+                   (*(int *)(param_1 + 0x10) * param_2 + *(int *)(param_1 + 0x14) * param_3) >> 10);
+      }
+    }
+  }
+  *param_5 = param_3;
+  return;
+}
+
+

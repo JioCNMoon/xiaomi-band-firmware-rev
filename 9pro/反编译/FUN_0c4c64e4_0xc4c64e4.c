@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjNGM2NGU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRjNjRlNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgKnB1VmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICB1aW50ICpwdVZhcjY7CiAgYnl0ZSBiVmFyNzsKICAKICBpVmFyMSA9IC0ocGFyYW1fMyAqIDQgKyA3ICYgMHg3ZjgpOwogIHB1VmFyMiA9ICh1aW50ICopKCZzdGFjazB4ZmZmZmZmZTggKyBpVmFyMSk7CiAgZnVuY18weDBjNDM0OWYwKCZzdGFjazB4ZmZmZmZmZTggKyBpVmFyMSxwYXJhbV8xKTsKICBpZiAoMSA8IHBhcmFtXzMpIHsKICAgIGJWYXI3ID0gMDsKICAgIHVWYXI1ID0gcGFyYW1fMyAtIDEgJiAweGZmOwogICAgaWYgKHBhcmFtXzMgPD0gdVZhcjUpIHsKICAgICAgdVZhcjUgPSBwYXJhbV8zOwogICAgfQogICAgdVZhcjQgPSAwOwogICAgcHVWYXI2ID0gKHVpbnQgKikoJnN0YWNrMHhmZmZmZmZlOCArIGlWYXIxKTsKICAgIGRvIHsKICAgICAgZG8gewogICAgICAgIHVWYXIzID0gKnB1VmFyNjsKICAgICAgICB1VmFyNCA9IHVWYXI0ICsgMSAmIDB4ZmY7CiAgICAgICAgaWYgKHVWYXIzIDwgKnB1VmFyMikgewogICAgICAgICAgKnB1VmFyNiA9ICpwdVZhcjI7CiAgICAgICAgICAqcHVWYXIyID0gdVZhcjM7CiAgICAgICAgfQogICAgICAgIHB1VmFyMiA9IHB1VmFyMiArIDE7CiAgICAgIH0gd2hpbGUgKHVWYXI0IDwgcGFyYW1fMyk7CiAgICAgIGJWYXI3ID0gYlZhcjcgKyAxOwogICAgICB1VmFyNCA9ICh1aW50KWJWYXI3OwogICAgICBwdVZhcjIgPSBwdVZhcjYgKyAxOwogICAgICBwdVZhcjYgPSBwdVZhcjI7CiAgICB9IHdoaWxlICh1VmFyNCA8IHVWYXI1KTsKICB9CiAgKnBhcmFtXzIgPSAqKHVuZGVmaW5lZDQgKikoJnN0YWNrMHhmZmZmZmZlOCArIChwYXJhbV8zID4+IDEpICogNCArIGlWYXIxKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4c64e4  (thumb)
+
+void FUN_0c4c64e4(undefined4 param_1,undefined4 *param_2,uint param_3)
+
+{
+  int iVar1;
+  uint *puVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint *puVar6;
+  byte bVar7;
+  
+  iVar1 = -(param_3 * 4 + 7 & 0x7f8);
+  puVar2 = (uint *)(&stack0xffffffe8 + iVar1);
+  func_0x0c4349f0(&stack0xffffffe8 + iVar1,param_1);
+  if (1 < param_3) {
+    bVar7 = 0;
+    uVar5 = param_3 - 1 & 0xff;
+    if (param_3 <= uVar5) {
+      uVar5 = param_3;
+    }
+    uVar4 = 0;
+    puVar6 = (uint *)(&stack0xffffffe8 + iVar1);
+    do {
+      do {
+        uVar3 = *puVar6;
+        uVar4 = uVar4 + 1 & 0xff;
+        if (uVar3 < *puVar2) {
+          *puVar6 = *puVar2;
+          *puVar2 = uVar3;
+        }
+        puVar2 = puVar2 + 1;
+      } while (uVar4 < param_3);
+      bVar7 = bVar7 + 1;
+      uVar4 = (uint)bVar7;
+      puVar2 = puVar6 + 1;
+      puVar6 = puVar2;
+    } while (uVar4 < uVar5);
+  }
+  *param_2 = *(undefined4 *)(&stack0xffffffe8 + (param_3 >> 1) * 4 + iVar1);
+  return;
+}
+
+

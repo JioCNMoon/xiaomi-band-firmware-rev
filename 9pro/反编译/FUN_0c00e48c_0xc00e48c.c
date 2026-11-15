@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMDBlNDhjICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwZTQ4YyhpbnQgcGFyYW1fMSkKCnsKICBjaGFyICpwY1ZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICB1c2hvcnQgKnB1VmFyNDsKICAKICBpZiAocGFyYW1fMSA9PSA0KSB7CiAgICBpVmFyMiA9IDA7CiAgICBwdVZhcjQgPSAodXNob3J0ICopMHgyMDBlYWYwMDsKICAgIHBjVmFyMSA9IChjaGFyICopMHgyMDBlYWY2NDsKICAgIGRvIHsKICAgICAgaWYgKCpwY1ZhcjEgIT0gJ1wwJykgewogICAgICAgIGlWYXIzID0gKihpbnQgKikoaVZhcjIgKiA0ICsgMHgyYzdhZDNjMCk7CiAgICAgICAgKih1aW50ICopKGlWYXIzICsgMHgzOCkgPSAodWludClwdVZhcjRbMl07CiAgICAgICAgKih1aW50ICopKGlWYXIzICsgMHgyNCkgPSAodWludClwdVZhcjRbM107CiAgICAgICAgKih1aW50ICopKGlWYXIzICsgMHgyOCkgPSAodWludCkoYnl0ZSlwdVZhcjRbNF07CiAgICAgICAgKih1aW50ICopKGlWYXIzICsgMHgzNCkgPSAodWludCkqKGJ5dGUgKikoKGludClwdVZhcjQgKyA5KTsKICAgICAgICAqKHVpbnQgKikoaVZhcjMgKyAweDQ4KSA9ICh1aW50KShieXRlKXB1VmFyNFs1XTsKICAgICAgICAqKHVpbnQgKikoaVZhcjMgKyAweDIwKSA9ICh1aW50KSooYnl0ZSAqKSgoaW50KXB1VmFyNCArIDB4Yik7CiAgICAgICAgKih1aW50ICopKGlWYXIzICsgMHg0YykgPSAodWludCkoYnl0ZSlwdVZhcjRbNl07CiAgICAgICAgKih1aW50ICopKGlWYXIzICsgMHg1MCkgPSAodWludCkqKGJ5dGUgKikoKGludClwdVZhcjQgKyAweGQpOwogICAgICAgICoodWludCAqKShpVmFyMyArIDB4NTQpID0gKHVpbnQpKGJ5dGUpcHVWYXI0WzddOwogICAgICAgICoodWludCAqKShpVmFyMyArIDB4MmMpID0gKHVpbnQpcHVWYXI0WzFdOwogICAgICAgICoodWludCAqKShpVmFyMyArIDB4MzApID0gKHVpbnQpKnB1VmFyNDsKICAgICAgfQogICAgICBpVmFyMiA9IGlWYXIyICsgMzsKICAgICAgcHVWYXI0ID0gcHVWYXI0ICsgODsKICAgICAgcGNWYXIxID0gcGNWYXIxICsgMTsKICAgIH0gd2hpbGUgKGlWYXIyICE9IDB4Yyk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc00e48c  (thumb)
+
+void FUN_0c00e48c(int param_1)
+
+{
+  char *pcVar1;
+  int iVar2;
+  int iVar3;
+  ushort *puVar4;
+  
+  if (param_1 == 4) {
+    iVar2 = 0;
+    puVar4 = (ushort *)0x200eaf00;
+    pcVar1 = (char *)0x200eaf64;
+    do {
+      if (*pcVar1 != '\0') {
+        iVar3 = *(int *)(iVar2 * 4 + 0x2c7ad3c0);
+        *(uint *)(iVar3 + 0x38) = (uint)puVar4[2];
+        *(uint *)(iVar3 + 0x24) = (uint)puVar4[3];
+        *(uint *)(iVar3 + 0x28) = (uint)(byte)puVar4[4];
+        *(uint *)(iVar3 + 0x34) = (uint)*(byte *)((int)puVar4 + 9);
+        *(uint *)(iVar3 + 0x48) = (uint)(byte)puVar4[5];
+        *(uint *)(iVar3 + 0x20) = (uint)*(byte *)((int)puVar4 + 0xb);
+        *(uint *)(iVar3 + 0x4c) = (uint)(byte)puVar4[6];
+        *(uint *)(iVar3 + 0x50) = (uint)*(byte *)((int)puVar4 + 0xd);
+        *(uint *)(iVar3 + 0x54) = (uint)(byte)puVar4[7];
+        *(uint *)(iVar3 + 0x2c) = (uint)puVar4[1];
+        *(uint *)(iVar3 + 0x30) = (uint)*puVar4;
+      }
+      iVar2 = iVar2 + 3;
+      puVar4 = puVar4 + 8;
+      pcVar1 = pcVar1 + 1;
+    } while (iVar2 != 0xc);
+  }
+  return;
+}
+
+

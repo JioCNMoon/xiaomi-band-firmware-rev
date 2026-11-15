@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMzFmZTEyICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxZmUxMih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGJ5dGUgYlZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgYnl0ZSBiVmFyNDsKICBpbnQgaVZhcjU7CiAgY2hhciBpbl9aUjsKICAKICBpZiAoaW5fWlIgPT0gJ1wwJykgewogICAgaVZhcjUgPSAxOwogIH0KICBlbHNlIHsKICAgIGlWYXI1ID0gMjsKICB9CiAgcHVWYXIyID0gKHVuZGVmaW5lZDQgKilvcGVuUGFnZShwYXJhbV8xLGlWYXI1KTsKICBpZiAocHVWYXIyID09ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICBwdVZhcjIgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzMwZTczZSgweDE0KTsKICAgICoodW5kZWZpbmVkMiAqKShwdVZhcjIgKyAzKSA9IDB4ZmZmZjsKICAgICoodXNob3J0ICopKChpbnQpcHVWYXIyICsgMHhlKSA9ICoodXNob3J0ICopKChpbnQpcHVWYXIyICsgMHhlKSB8ICh1c2hvcnQpKGlWYXI1IDw8IDgpOwogICAgZnVuY18weDBjNDM0OWYwKHB1VmFyMiArIDEscGFyYW1fMSw4KTsKICAgIGZ1bmNfMHgwYzMzOGFmNCh1UmFtMjAwZDRlYTApOwogICAgZnVuY18weDBjMzBlNzg4KCpwaVJhbTIwMGQ0ZWFjICsgMHgxMCxwdVZhcjIpOwogICAgZnVuY18weDBjMzM4YjAwKHVSYW0yMDBkNGVhMCk7CiAgfQogIGJWYXIxID0gKihieXRlICopKHB1VmFyMiArIDQpOwogIGJWYXI0ID0gYlZhcjE7CiAgaWYgKGJWYXIxIDwgMHhmZSkgewogICAgYlZhcjQgPSBiVmFyMSArIDE7CiAgfQogIGlmIChiVmFyMSA8IDB4ZmUpIHsKICAgICooYnl0ZSAqKShwdVZhcjIgKyA0KSA9IGJWYXI0OwogIH0KICB1VmFyMyA9IGZ1bmNfMHgwYzMxNjE3MChwdVZhcjIgKyAxLHBhcmFtXzIpOwogICpwdVZhcjIgPSB1VmFyMzsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc31fe12  (thumb)
+
+void FUN_0c31fe12(undefined4 param_1,undefined4 param_2)
+
+{
+  byte bVar1;
+  undefined4 *puVar2;
+  undefined4 uVar3;
+  byte bVar4;
+  int iVar5;
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+    iVar5 = 1;
+  }
+  else {
+    iVar5 = 2;
+  }
+  puVar2 = (undefined4 *)openPage(param_1,iVar5);
+  if (puVar2 == (undefined4 *)0x0) {
+    puVar2 = (undefined4 *)func_0x0c30e73e(0x14);
+    *(undefined2 *)(puVar2 + 3) = 0xffff;
+    *(ushort *)((int)puVar2 + 0xe) = *(ushort *)((int)puVar2 + 0xe) | (ushort)(iVar5 << 8);
+    func_0x0c4349f0(puVar2 + 1,param_1,8);
+    func_0x0c338af4(uRam200d4ea0);
+    func_0x0c30e788(*piRam200d4eac + 0x10,puVar2);
+    func_0x0c338b00(uRam200d4ea0);
+  }
+  bVar1 = *(byte *)(puVar2 + 4);
+  bVar4 = bVar1;
+  if (bVar1 < 0xfe) {
+    bVar4 = bVar1 + 1;
+  }
+  if (bVar1 < 0xfe) {
+    *(byte *)(puVar2 + 4) = bVar4;
+  }
+  uVar3 = func_0x0c316170(puVar2 + 1,param_2);
+  *puVar2 = uVar3;
+  return;
+}
+
+

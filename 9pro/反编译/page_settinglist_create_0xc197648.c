@@ -1,1 +1,9 @@
-Ly8gcGFnZV9zZXR0aW5nbGlzdF9jcmVhdGUgQCAweGMxOTc2NDggICh0aHVtYikKCnZvaWQgcGFnZV9zZXR0aW5nbGlzdF9jcmVhdGUodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// page_settinglist_create @ 0xc197648  (thumb)
+
+void page_settinglist_create(void)
+
+{
+  return;
+}
+
+

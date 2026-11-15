@@ -1,1 +1,9 @@
-Ly8gY2hlY2tfY29uZl9wYXRoIEAgMHhjMTNiM2NhICAodGh1bWIpCgp2b2lkIGNoZWNrX2NvbmZfcGF0aCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// check_conf_path @ 0xc13b3ca  (thumb)
+
+void check_conf_path(void)
+
+{
+  return;
+}
+
+

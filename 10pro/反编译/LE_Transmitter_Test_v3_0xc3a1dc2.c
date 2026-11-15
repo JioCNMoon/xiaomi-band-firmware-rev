@@ -1,1 +1,13 @@
-Ly8gTEVfVHJhbnNtaXR0ZXJfVGVzdF92MyBAIDB4YzNhMWRjMiAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgTEVfVHJhbnNtaXR0ZXJfVGVzdF92Myh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgKih1aW50ICopKHBhcmFtXzQgKyA4KSA9IHBhcmFtXzIgKyAodWludCkqKHVzaG9ydCAqKShwYXJhbV8zICsgMHgxMik7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzMgKyAweDg0KSA9IDc7CiAgKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzQgKyA0KSArIDB4OGMpID0KICAgICAgICoodW5kZWZpbmVkNCAqKSgqKGludCAqKSgqKGludCAqKShwYXJhbV80ICsgNCkgKyAweDc4KSArIDB4MWMpOwogIHJldHVybiAxOwp9CgoK
+// LE_Transmitter_Test_v3 @ 0xc3a1dc2  (FUN_0c3a2658)
+
+undefined4 LE_Transmitter_Test_v3(undefined4 param_1,int param_2,int param_3,int param_4)
+
+{
+  *(uint *)(param_4 + 8) = param_2 + (uint)*(ushort *)(param_3 + 0x12);
+  *(undefined1 *)(param_3 + 0x84) = 7;
+  *(undefined4 *)(*(int *)(param_4 + 4) + 0x8c) =
+       *(undefined4 *)(*(int *)(*(int *)(param_4 + 4) + 0x78) + 0x1c);
+  return 1;
+}
+
+

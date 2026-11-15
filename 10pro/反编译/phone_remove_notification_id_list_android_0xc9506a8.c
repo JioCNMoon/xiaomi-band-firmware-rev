@@ -1,1 +1,17 @@
-Ly8gcGhvbmVfcmVtb3ZlX25vdGlmaWNhdGlvbl9pZF9saXN0X2FuZHJvaWQgQCAweGM5NTA2YTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBob25lX3JlbW92ZV9ub3RpZmljYXRpb25faWRfbGlzdF9hbmRyb2lkKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzk2ZmJlYyhwYXJhbV8yKTsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgdVZhcjIgPSBmdW5jXzB4MGM4ZDAzNTAocGFyYW1fMSk7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjljKSA9IHVWYXIyOwogIH0KICByZXR1cm47Cn0KCgo=
+// phone_remove_notification_id_list_android @ 0xc9506a8  (FUN_0c3a2658)
+
+void phone_remove_notification_id_list_android(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c96fbec(param_2);
+  if (-1 < iVar1) {
+    uVar2 = func_0x0c8d0350(param_1);
+    *(undefined4 *)(param_1 + 0x29c) = uVar2;
+  }
+  return;
+}
+
+

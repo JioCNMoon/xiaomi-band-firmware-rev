@@ -1,1 +1,21 @@
-Ly8gZ2V0X25lc3RlZDIgQCAweGMyZmQ2MDAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGdldF9uZXN0ZWQyKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IGluX3IzOwogIAogIGlWYXIxID0gZnVuY18weDBjNzVjMzgwKCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHJldHVybiAwOwogIH0KICBpVmFyMiA9IGZ1bmNfMHgwYzMwNDJhNCgzKTsKICBpZiAoaVZhcjIgIT0gMCkgewogICAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I1NWM2NCwweDJjY2ZmYjNjLGlWYXIxLGluX3IzKTsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+// get_nested2 @ 0xc2fd600  (FUN_0c3a2658)
+
+undefined4 get_nested2(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 in_r3;
+  
+  iVar1 = func_0x0c75c380();
+  if (iVar1 == 0) {
+    return 0;
+  }
+  iVar2 = func_0x0c3042a4(3);
+  if (iVar2 != 0) {
+    func_0x0c130d20(3,0x2cb55c64,0x2ccffb3c,iVar1,in_r3);
+  }
+  return 1;
+}
+
+

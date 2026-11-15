@@ -1,1 +1,15 @@
-Ly8gZm9jdXNfbXNnX2RvdCBAIDB4Yzk1MDgyOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgZm9jdXNfbXNnX2RvdChpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDE4KSkoKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgKCoqKGNvZGUgKiopKCpwYXJhbV8yICsgMHgyMCkpKHBhcmFtXzIscGFyYW1fMyk7CiAgfQogIHJldHVybiAwOwp9CgoK
+// focus_msg_dot @ 0xc950828  (FUN_0c3a2658)
+
+undefined4 focus_msg_dot(int *param_1,int *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = (**(code **)(*param_1 + 0x18))();
+  if (iVar1 == 0) {
+    (**(code **)(*param_2 + 0x20))(param_2,param_3);
+  }
+  return 0;
+}
+
+

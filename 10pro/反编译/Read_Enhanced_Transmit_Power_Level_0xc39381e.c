@@ -1,1 +1,31 @@
-Ly8gUmVhZF9FbmhhbmNlZF9UcmFuc21pdF9Qb3dlcl9MZXZlbCBAIDB4YzM5MzgxZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgUmVhZF9FbmhhbmNlZF9UcmFuc21pdF9Qb3dlcl9MZXZlbAogICAgICAgICAgICAgICAoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDggdVZhcjI7CiAgaW50IGlTdGFja18yODsKICBpbnQgaVN0YWNrXzI0OwogIGludCBpU3RhY2tfMjA7CiAgaW50IGlTdGFja18xYzsKICAKICBpU3RhY2tfMjggPSBwYXJhbV80OwogIGlTdGFja18yNCA9IHBhcmFtXzQ7CiAgaVN0YWNrXzIwID0gcGFyYW1fNDsKICBpU3RhY2tfMWMgPSBwYXJhbV80OwogIGZ1bmNfMHgwYzE0MWZlMChwYXJhbV80LCZpU3RhY2tfMjgpOwogIHBhcmFtXzFbMHgxNjVdID0gaVN0YWNrXzI4OwogICoodW5kZWZpbmVkMiAqKSgoaW50KXBhcmFtXzEgKyAweDViMikgPSAweDEwMDsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTZkKSA9IDI7CiAgRlVOXzBjMzY2YmQ0KChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDMwKTsKICBpVmFyMSA9ICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzE7CiAgdVZhcjIgPSBmdW5jXzB4MGMxMTA1MjQoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgzNCksaVZhcjEsMCwwLDIpOwogICoodW5kZWZpbmVkOCAqKShwYXJhbV8xICsgMHgxNzApID0gdVZhcjI7CiAgZnVuY18weDBjMzY3NDFjKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDMwLHBhcmFtXzEgKyAweDE2NSwweDI2KTsKICBmdW5jXzB4MGMzOTM2OTQocGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// Read_Enhanced_Transmit_Power_Level @ 0xc39381e  (FUN_0c3a2658)
+
+void Read_Enhanced_Transmit_Power_Level
+               (int *param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  int iStack_28;
+  int iStack_24;
+  int iStack_20;
+  int iStack_1c;
+  
+  iStack_28 = param_4;
+  iStack_24 = param_4;
+  iStack_20 = param_4;
+  iStack_1c = param_4;
+  func_0x0c141fe0(param_4,&iStack_28);
+  param_1[0x165] = iStack_28;
+  *(undefined2 *)((int)param_1 + 0x5b2) = 0x100;
+  *(undefined1 *)(param_1 + 0x16d) = 2;
+  FUN_0c366bd4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30);
+  iVar1 = *(int *)(*param_1 + -0xc) + (int)param_1;
+  uVar2 = func_0x0c110524(*(undefined4 *)(iVar1 + 0x34),iVar1,0,0,2);
+  *(undefined8 *)(param_1 + 0x170) = uVar2;
+  func_0x0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,param_1 + 0x165,0x26);
+  func_0x0c393694(param_1,param_2);
+  return;
+}
+
+

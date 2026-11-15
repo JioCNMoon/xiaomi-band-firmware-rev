@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMDc1MTgwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA3NTE4MCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwMDsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDA0OwogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAwMTg7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAxYzsKICB1bmRlZmluZWQ0IGluX3N0YWNrXzAwMDAwMDIwOwogIAogIHVTdGFjazAwMDAwMDAwID0gcGFyYW1fMzsKICB1U3RhY2swMDAwMDAwNCA9IHBhcmFtXzQ7CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8yICsgMHgxMCkpCiAgICAgICAgICAgIChwYXJhbV8xLHBhcmFtXzIsaW5fc3RhY2tfMDAwMDAwMTgsaW5fc3RhY2tfMDAwMDAwMWMsMCxpbl9zdGFja18wMDAwMDAyMCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc075180  (thumb)
+
+undefined4 FUN_0c075180(undefined4 param_1,int *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack00000000;
+  undefined4 uStack00000004;
+  undefined4 in_stack_00000018;
+  undefined4 in_stack_0000001c;
+  undefined4 in_stack_00000020;
+  
+  uStack00000000 = param_3;
+  uStack00000004 = param_4;
+  (**(code **)(*param_2 + 0x10))
+            (param_1,param_2,in_stack_00000018,in_stack_0000001c,0,in_stack_00000020);
+  return param_1;
+}
+
+

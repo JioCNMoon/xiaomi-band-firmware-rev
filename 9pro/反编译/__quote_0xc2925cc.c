@@ -1,1 +1,10 @@
-Ly8gX19xdW90ZSBAIDB4YzI5MjVjYyAgKHRodW1iKQoKdm9pZCBfX3F1b3RlKHZvaWQpCgp7CiAgZnVuY18weDBjMDY0NWUwKDB4MmM2YzY1NmEpOwogIHJldHVybjsKfQoKCg==
+// __quote @ 0xc2925cc  (thumb)
+
+void __quote(void)
+
+{
+  func_0x0c0645e0(0x2c6c656a);
+  return;
+}
+
+

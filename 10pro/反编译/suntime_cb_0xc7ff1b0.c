@@ -1,1 +1,10 @@
-Ly8gc3VudGltZV9jYiBAIDB4YzdmZjFiMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3VudGltZV9jYih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCk7CiAgcmV0dXJuOwp9CgoK
+// suntime_cb @ 0xc7ff1b0  (FUN_0c3a2658)
+
+void suntime_cb(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

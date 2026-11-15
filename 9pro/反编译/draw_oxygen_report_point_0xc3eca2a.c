@@ -1,1 +1,11 @@
-Ly8gZHJhd19veHlnZW5fcmVwb3J0X3BvaW50IEAgMHhjM2VjYTJhICAodGh1bWIpCgp2b2lkIGRyYXdfb3h5Z2VuX3JlcG9ydF9wb2ludCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgKnBhcmFtXzEgPSBwYXJhbV8yOwogIHBhcmFtXzFbMV0gPSBwYXJhbV8zOwogIHJldHVybjsKfQoKCg==
+// draw_oxygen_report_point @ 0xc3eca2a  (thumb)
+
+void draw_oxygen_report_point(undefined4 *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  *param_1 = param_2;
+  param_1[1] = param_3;
+  return;
+}
+
+

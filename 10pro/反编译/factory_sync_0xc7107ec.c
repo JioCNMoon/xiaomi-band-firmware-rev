@@ -1,1 +1,49 @@
-Ly8gZmFjdG9yeV9zeW5jIEAgMHhjNzEwN2VjICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjNzEwN2Y0OiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM3MTA4MGM6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFBvc3NpYmxlIFBJQyBjb25zdHJ1Y3Rpb24gYXQgMHgwYzcxMDgyNDogQ2hhbmdpbmcgY2FsbCB0byBicmFuY2ggKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNzEwODEwKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM3MTA3ZjgpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzcxMDgyOCkgKi8KCnZvaWQgZmFjdG9yeV9zeW5jKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdW5hZmZfcjc7CiAgdW5kZWZpbmVkNCBpbl9scjsKICAKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDQpID09IDApIHsKICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgOCkgIT0gMCkgewogICAgICBmdW5jXzB4MGM1ZjljZjAoKTsKICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSA9IDA7CiAgICB9CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4YykgPT0gMCkgewogICAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4MTQpICE9IDApIHsKICAgICAgICBmdW5jXzB4MGM1ZjljZjAoKTsKICAgICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpID0gMDsKICAgICAgfQogICAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4MTgpICE9IDApIHsKICAgICAgICBpbl9sciA9IDB4YzcxMDgyOTsKICAgICAgICBwYXJhbV8xID0gKihpbnQgKikocGFyYW1fMSArIDB4MTgpOwogICAgICAgIHJlZ2lzdGVyMHgwMDAwMDA1NCA9IChCQURTUEFDRUJBU0UgKikmc3RhY2sweGZmZmZmZmY4OwogICAgICB9CiAgICB9CiAgICBlbHNlIHsKICAgICAgaW5fbHIgPSAweGM3MTA4MTE7CiAgICAgIHBhcmFtXzEgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKTsKICAgICAgcmVnaXN0ZXIweDAwMDAwMDU0ID0gKEJBRFNQQUNFQkFTRSAqKSZzdGFjazB4ZmZmZmZmZjg7CiAgICB9CiAgfQogIGVsc2UgewogICAgaW5fbHIgPSAweGM3MTA3Zjk7CiAgICBwYXJhbV8xID0gKihpbnQgKikocGFyYW1fMSArIDQpOwogICAgcmVnaXN0ZXIweDAwMDAwMDU0ID0gKEJBRFNQQUNFQkFTRSAqKSZzdGFjazB4ZmZmZmZmZjg7CiAgfQogICoodW5kZWZpbmVkNCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIC00KSA9IGluX2xyOwogICoodW5kZWZpbmVkNCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIC04KSA9IHVuYWZmX3I3OwogIGZ1bmNfMHgwYzEzOGZmOChwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// factory_sync @ 0xc7107ec  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c7107f4: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c71080c: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c710824: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c710810) */
+/* WARNING: Removing unreachable block (ram,0x0c7107f8) */
+/* WARNING: Removing unreachable block (ram,0x0c710828) */
+
+void factory_sync(int param_1)
+
+{
+  undefined4 unaff_r7;
+  undefined4 in_lr;
+  
+  if (*(int *)(param_1 + 4) == 0) {
+    if (*(int *)(param_1 + 8) != 0) {
+      func_0x0c5f9cf0();
+      *(undefined4 *)(param_1 + 8) = 0;
+    }
+    if (*(int *)(param_1 + 0xc) == 0) {
+      if (*(int *)(param_1 + 0x14) != 0) {
+        func_0x0c5f9cf0();
+        *(undefined4 *)(param_1 + 0x14) = 0;
+      }
+      if (*(int *)(param_1 + 0x18) != 0) {
+        in_lr = 0xc710829;
+        param_1 = *(int *)(param_1 + 0x18);
+        register0x00000054 = (BADSPACEBASE *)&stack0xfffffff8;
+      }
+    }
+    else {
+      in_lr = 0xc710811;
+      param_1 = *(int *)(param_1 + 0xc);
+      register0x00000054 = (BADSPACEBASE *)&stack0xfffffff8;
+    }
+  }
+  else {
+    in_lr = 0xc7107f9;
+    param_1 = *(int *)(param_1 + 4);
+    register0x00000054 = (BADSPACEBASE *)&stack0xfffffff8;
+  }
+  *(undefined4 *)((int)register0x00000054 + -4) = in_lr;
+  *(undefined4 *)((int)register0x00000054 + -8) = unaff_r7;
+  func_0x0c138ff8(param_1);
+  return;
+}
+
+

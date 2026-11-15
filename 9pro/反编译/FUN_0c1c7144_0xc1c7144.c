@@ -1,1 +1,48 @@
-Ly8gIEAgMHhjMWM3MTQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjNzE0NChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCxzaG9ydCAqcGFyYW1fNSxzaG9ydCAqcGFyYW1fNikKCnsKICBzaG9ydCBzVmFyMTsKICBzaG9ydCBzVmFyMjsKICAKICBpZiAoKHBhcmFtXzQgPCAyKSAmJiAocGFyYW1fMSAtIDNVIDwgMykpIHsKTEFCXzBjMWM3MTY2OgogICAgKnBhcmFtXzYgPSAwOwogICAgc1ZhcjIgPSAqcGFyYW1fNSArIChzaG9ydCkoKHBhcmFtXzIgLSBwYXJhbV8zKSAvIDIpOwogICAgZ290byBjb2RlX3IweDBjMWM3MTc2OwogIH0KICBzVmFyMiA9IChzaG9ydClwYXJhbV8yOwogIHNWYXIxID0gKHNob3J0KXBhcmFtXzM7CiAgc3dpdGNoKHBhcmFtXzEpIHsKICBjYXNlIDE6CiAgICAqcGFyYW1fNiA9IDA7CiAgICAqcGFyYW1fNSA9IChzVmFyMiAtIHNWYXIxKSArICpwYXJhbV81OwogICAgcmV0dXJuOwogIGNhc2UgMjoKICAgIGdvdG8gTEFCXzBjMWM3MTY2OwogIGNhc2UgMzoKICAgIHNWYXIyID0gKHNob3J0KShzVmFyMiAtIHNWYXIxKSAvIChzaG9ydCkoKHNob3J0KXBhcmFtXzQgKyAxKTsKICAgICpwYXJhbV82ID0gc1ZhcjI7CiAgICBzVmFyMiA9IHNWYXIyICsgKnBhcmFtXzU7CiAgICBicmVhazsKICBjYXNlIDQ6CiAgICBzVmFyMiA9IChzaG9ydCkoKGludCkoc2hvcnQpKHNWYXIyIC0gc1ZhcjEpIC8gcGFyYW1fNCkgKyAqcGFyYW1fNjsKICAgICpwYXJhbV82ID0gc1ZhcjI7CiAgICBzVmFyMiA9ICpwYXJhbV81ICsgc1ZhcjIgLyAyOwogICAgYnJlYWs7CiAgY2FzZSA1OgogICAgc1ZhcjIgPSAoc2hvcnQpKHNWYXIyIC0gc1ZhcjEpIC8gKHNob3J0KSgoc2hvcnQpcGFyYW1fNCArIC0xKTsKICAgIGdvdG8gTEFCXzBjMWM3MTk0OwogIGRlZmF1bHQ6CiAgICBzVmFyMiA9IDA7CkxBQl8wYzFjNzE5NDoKICAgICpwYXJhbV82ID0gc1ZhcjI7CiAgICByZXR1cm47CiAgfQpjb2RlX3IweDBjMWM3MTc2OgogICpwYXJhbV81ID0gc1ZhcjI7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1c7144  (thumb)
+
+void FUN_0c1c7144(int param_1,int param_2,int param_3,int param_4,short *param_5,short *param_6)
+
+{
+  short sVar1;
+  short sVar2;
+  
+  if ((param_4 < 2) && (param_1 - 3U < 3)) {
+LAB_0c1c7166:
+    *param_6 = 0;
+    sVar2 = *param_5 + (short)((param_2 - param_3) / 2);
+    goto code_r0x0c1c7176;
+  }
+  sVar2 = (short)param_2;
+  sVar1 = (short)param_3;
+  switch(param_1) {
+  case 1:
+    *param_6 = 0;
+    *param_5 = (sVar2 - sVar1) + *param_5;
+    return;
+  case 2:
+    goto LAB_0c1c7166;
+  case 3:
+    sVar2 = (short)(sVar2 - sVar1) / (short)((short)param_4 + 1);
+    *param_6 = sVar2;
+    sVar2 = sVar2 + *param_5;
+    break;
+  case 4:
+    sVar2 = (short)((int)(short)(sVar2 - sVar1) / param_4) + *param_6;
+    *param_6 = sVar2;
+    sVar2 = *param_5 + sVar2 / 2;
+    break;
+  case 5:
+    sVar2 = (short)(sVar2 - sVar1) / (short)((short)param_4 + -1);
+    goto LAB_0c1c7194;
+  default:
+    sVar2 = 0;
+LAB_0c1c7194:
+    *param_6 = sVar2;
+    return;
+  }
+code_r0x0c1c7176:
+  *param_5 = sVar2;
+  return;
+}
+
+

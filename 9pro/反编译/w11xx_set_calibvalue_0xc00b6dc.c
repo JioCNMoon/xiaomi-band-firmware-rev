@@ -1,1 +1,17 @@
-Ly8gdzExeHhfc2V0X2NhbGlidmFsdWUgQCAweGMwMGI2ZGMgICh0aHVtYikKCnVuZGVmaW5lZDQgdzExeHhfc2V0X2NhbGlidmFsdWUodWludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKHBhcmFtXzEgPCA0KSB7CiAgICB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICogNCArIDB4NDAwODAwMjQpOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMDsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// w11xx_set_calibvalue @ 0xc00b6dc  (thumb)
+
+undefined4 w11xx_set_calibvalue(uint param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 < 4) {
+    uVar1 = *(undefined4 *)(param_1 * 4 + 0x40080024);
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

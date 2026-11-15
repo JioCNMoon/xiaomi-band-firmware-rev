@@ -1,1 +1,21 @@
-Ly8gc2V0X2NoYXJnZXJfdm9sdGFnZSBAIDB4YzdhMjc1YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKgpzZXRfY2hhcmdlcl92b2x0YWdlKHVuZGVmaW5lZDQgKnBhcmFtXzEsaW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaWYgKHBhcmFtXzIgPT0gKGludCAqKTB4MCkgewogICAgZnVuY18weDBjN2ExOTc4KDMsMHgyY2M4ODVlNCwweDJjYzg4OGZjLDB4MWI5LHBhcmFtXzQpOwogICAgKnBhcmFtXzEgPSAwOwogICAgcGFyYW1fMVsxXSA9IDA7CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CiAgaWYgKCooY29kZSAqKikoKnBhcmFtXzIgKyAweGMpID09IChjb2RlICopJlVOS18wYzg2MTk1OSkgewogICAgRlVOXzBjN2ExMGU4KHBhcmFtXzEscGFyYW1fMlsyXSk7CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8yICsgMHhjKSkoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// set_charger_voltage @ 0xc7a275c  (FUN_0c3a2658)
+
+undefined4 *
+set_charger_voltage(undefined4 *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_2 == (int *)0x0) {
+    func_0x0c7a1978(3,0x2cc885e4,0x2cc888fc,0x1b9,param_4);
+    *param_1 = 0;
+    param_1[1] = 0;
+    return param_1;
+  }
+  if (*(code **)(*param_2 + 0xc) == (code *)&UNK_0c861959) {
+    FUN_0c7a10e8(param_1,param_2[2]);
+    return param_1;
+  }
+  (**(code **)(*param_2 + 0xc))();
+  return param_1;
+}
+
+

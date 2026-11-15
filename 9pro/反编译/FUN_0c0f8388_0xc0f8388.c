@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMGY4Mzg4ICAodGh1bWIpCgppbnQgKiBGVU5fMGMwZjgzODgoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yLGludCBwYXJhbV8zLGludCAqcGFyYW1fNCkKCnsKICBieXRlIGJWYXIxOwogIGludCAqcGlWYXIyOwogIGludCBpVmFyMzsKICAKICBpVmFyMyA9IDA7CiAgYlZhcjEgPSAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTApICsgMHg0Yyk7CiAgZG8gewogICAgcGlWYXIyID0gKGludCAqKSpwYXJhbV8yOwogICAgaWYgKHBpVmFyMiA9PSAoaW50ICopMHgwKSB7CiAgICAgIGlmIChwYXJhbV80ICE9IChpbnQgKikweDApIHsKTEFCXzBjMGY4M2I0OgogICAgICAgICpwYXJhbV80ID0gaVZhcjM7CiAgICAgICAgaWYgKCpwYXJhbV8yICE9IDApIHsKICAgICAgICAgIHJldHVybiBwYXJhbV8yOwogICAgICAgIH0KICAgICAgfQogICAgICByZXR1cm4gKGludCAqKTB4MDsKICAgIH0KICAgIGlmIChpVmFyMyA9PSBwYXJhbV8zKSB7CiAgICAgIGlmIChwYXJhbV80ID09IChpbnQgKikweDApIHsKICAgICAgICByZXR1cm4gcGFyYW1fMjsKICAgICAgfQogICAgICBnb3RvIExBQl8wYzBmODNiNDsKICAgIH0KICAgIGlmICgoKGJWYXIxIF4gMHgxOCkgJiAqKGJ5dGUgKikoKGludClwaVZhcjIgKyA1KSkgPT0gMCkgewogICAgICAqKGJ5dGUgKikoKGludClwaVZhcjIgKyA1KSA9IGJWYXIxICYgMHgxOCB8ICooYnl0ZSAqKSgoaW50KXBpVmFyMiArIDUpICYgMHhjMDsKICAgIH0KICAgIGVsc2UgewogICAgICAqcGFyYW1fMiA9ICpwaVZhcjI7CiAgICAgIEZVTl8wYzBmODI1NihwYXJhbV8xKTsKICAgICAgcGlWYXIyID0gcGFyYW1fMjsKICAgIH0KICAgIGlWYXIzID0gaVZhcjMgKyAxOwogICAgcGFyYW1fMiA9IHBpVmFyMjsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc0f8388  (thumb)
+
+int * FUN_0c0f8388(int param_1,int *param_2,int param_3,int *param_4)
+
+{
+  byte bVar1;
+  int *piVar2;
+  int iVar3;
+  
+  iVar3 = 0;
+  bVar1 = *(byte *)(*(int *)(param_1 + 0x10) + 0x4c);
+  do {
+    piVar2 = (int *)*param_2;
+    if (piVar2 == (int *)0x0) {
+      if (param_4 != (int *)0x0) {
+LAB_0c0f83b4:
+        *param_4 = iVar3;
+        if (*param_2 != 0) {
+          return param_2;
+        }
+      }
+      return (int *)0x0;
+    }
+    if (iVar3 == param_3) {
+      if (param_4 == (int *)0x0) {
+        return param_2;
+      }
+      goto LAB_0c0f83b4;
+    }
+    if (((bVar1 ^ 0x18) & *(byte *)((int)piVar2 + 5)) == 0) {
+      *(byte *)((int)piVar2 + 5) = bVar1 & 0x18 | *(byte *)((int)piVar2 + 5) & 0xc0;
+    }
+    else {
+      *param_2 = *piVar2;
+      FUN_0c0f8256(param_1);
+      piVar2 = param_2;
+    }
+    iVar3 = iVar3 + 1;
+    param_2 = piVar2;
+  } while( true );
+}
+
+

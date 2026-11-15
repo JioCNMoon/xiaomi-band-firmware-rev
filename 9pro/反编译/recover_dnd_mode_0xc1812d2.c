@@ -1,1 +1,22 @@
-Ly8gcmVjb3Zlcl9kbmRfbW9kZSBAIDB4YzE4MTJkMiAgKHRodW1iKQoKaW50ICogcmVjb3Zlcl9kbmRfbW9kZShpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMiA9ICpwYXJhbV8xOwogIGlmIChpVmFyMiAhPSAwKSB7CiAgICBpVmFyMSA9IHBhcmFtXzFbMV07CiAgICB3aGlsZSAoaVZhcjIgIT0gaVZhcjEpIHsKICAgICAgaVZhcjEgPSBpVmFyMSArIC0weGM7CiAgICAgIGZ1bmNfMHgwYzA3NjFkOChpVmFyMSk7CiAgICB9CiAgICBwYXJhbV8xWzFdID0gaVZhcjI7CiAgICBmdW5jXzB4MGM0OTA4ZDQoKnBhcmFtXzEscGFyYW1fMVsyXSAtICpwYXJhbV8xKTsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// recover_dnd_mode @ 0xc1812d2  (thumb)
+
+int * recover_dnd_mode(int *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = *param_1;
+  if (iVar2 != 0) {
+    iVar1 = param_1[1];
+    while (iVar2 != iVar1) {
+      iVar1 = iVar1 + -0xc;
+      func_0x0c0761d8(iVar1);
+    }
+    param_1[1] = iVar2;
+    func_0x0c4908d4(*param_1,param_1[2] - *param_1);
+  }
+  return param_1;
+}
+
+

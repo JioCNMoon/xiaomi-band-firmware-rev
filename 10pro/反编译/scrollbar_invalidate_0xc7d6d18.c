@@ -1,1 +1,10 @@
-Ly8gc2Nyb2xsYmFyX2ludmFsaWRhdGUgQCAweGM3ZDZkMTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNjcm9sbGJhcl9pbnZhbGlkYXRlKHZvaWQpCgp7CiAgZnVuY18weDBjMWQ0NjBjKCk7CiAgcmV0dXJuOwp9CgoK
+// scrollbar_invalidate @ 0xc7d6d18  (FUN_0c3a2658)
+
+void scrollbar_invalidate(void)
+
+{
+  func_0x0c1d460c();
+  return;
+}
+
+

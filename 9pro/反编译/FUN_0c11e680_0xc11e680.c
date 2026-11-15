@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMTFlNjgwICAodGh1bWIpCgp1bmRlZmluZWQxIEZVTl8wYzExZTY4MCh2b2lkKQoKewogIHJldHVybiB1UmFtMjAwYmQ0OTA7Cn0KCgo=
+//  @ 0xc11e680  (thumb)
+
+undefined1 FUN_0c11e680(void)
+
+{
+  return uRam200bd490;
+}
+
+

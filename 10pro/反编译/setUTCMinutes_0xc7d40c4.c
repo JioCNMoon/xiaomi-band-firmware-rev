@@ -1,1 +1,10 @@
-Ly8gc2V0VVRDTWludXRlcyBAIDB4YzdkNDBjNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2V0VVRDTWludXRlcyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjN2EyODk4KHBhcmFtXzEsMHgyY2RhNTk3MCk7CiAgcmV0dXJuOwp9CgoK
+// setUTCMinutes @ 0xc7d40c4  (FUN_0c3a2658)
+
+void setUTCMinutes(undefined4 param_1)
+
+{
+  FUN_0c7a2898(param_1,0x2cda5970);
+  return;
+}
+
+

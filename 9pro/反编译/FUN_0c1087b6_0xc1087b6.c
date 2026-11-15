@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTA4N2I2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwODdiNih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBGVU5fMGMxMDU0MWMocGFyYW1fMSwxLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBGVU5fMGMxMDU0MWMocGFyYW1fMSwyKTsKICB1VmFyMSA9IHJlbGVhc2VfdGltZXIocGFyYW1fMSwxLDIpOwogIG9uX3NpZ25hbChwYXJhbV8xLHVWYXIxKTsKICByZXR1cm4gMTsKfQoKCg==
+//  @ 0xc1087b6  (thumb)
+
+undefined4 FUN_0c1087b6(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  FUN_0c10541c(param_1,1,param_3,param_4,param_4);
+  FUN_0c10541c(param_1,2);
+  uVar1 = release_timer(param_1,1,2);
+  on_signal(param_1,uVar1);
+  return 1;
+}
+
+

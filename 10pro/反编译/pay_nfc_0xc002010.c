@@ -1,1 +1,12 @@
-Ly8gcGF5X25mYyBAIDB4YzAwMjAxMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcGF5X25mYyh1aW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDAyMjMwKCk7CiAgdVJhbTQwMDgwMDM4ID0gKHVSYW00MDA4MDAzOCB8IHBhcmFtXzEpICYgMHhmZmZmZmZmMDsKICAoKihjb2RlICopMHgyOWNmMTMpKCk7CiAgcmV0dXJuOwp9CgoK
+// pay_nfc @ 0xc002010  (FUN_0c3a2658)
+
+void pay_nfc(uint param_1)
+
+{
+  func_0x0c002230();
+  uRam40080038 = (uRam40080038 | param_1) & 0xfffffff0;
+  (*(code *)0x29cf13)();
+  return;
+}
+
+

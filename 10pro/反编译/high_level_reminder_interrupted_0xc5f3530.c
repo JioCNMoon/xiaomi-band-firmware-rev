@@ -1,1 +1,18 @@
-Ly8gaGlnaF9sZXZlbF9yZW1pbmRlcl9pbnRlcnJ1cHRlZCBAIDB4YzVmMzUzMCAgKEZVTl8wYzNhMjY1OCkKCmludCBoaWdoX2xldmVsX3JlbWluZGVyX2ludGVycnVwdGVkKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMSA9IEludGVycnVwX3VwbG9hZCgpOwogIGlmICgoaVZhcjEgIT0gMCkgJiYgKGlWYXIyID0gZnVuY18weDBjMzFhZDY0KDB4MmNiZmRjZTAsMHgyY2I0MDkwNCksIC0xIDwgaVZhcjIpKSB7CiAgICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmZGNmNCk7CiAgICByZXR1cm4gaVZhcjE7CiAgfQogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZkY2JjKTsKICByZXR1cm4gMDsKfQoKCg==
+// high_level_reminder_interrupted @ 0xc5f3530  (FUN_0c3a2658)
+
+int high_level_reminder_interrupted(void)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = Interrup_upload();
+  if ((iVar1 != 0) && (iVar2 = func_0x0c31ad64(0x2cbfdce0,0x2cb40904), -1 < iVar2)) {
+    func_0x0c5ed29c(0x2cbfdcf4);
+    return iVar1;
+  }
+  func_0x0c5ed29c(0x2cbfdcbc);
+  return 0;
+}
+
+

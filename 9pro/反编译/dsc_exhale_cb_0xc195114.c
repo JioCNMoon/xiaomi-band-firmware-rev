@@ -1,1 +1,25 @@
-Ly8gZHNjX2V4aGFsZV9jYiBAIDB4YzE5NTExNCAgKHRodW1iKQoKdm9pZCBkc2NfZXhoYWxlX2NiKGludCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpZiAoKihzaG9ydCAqKSgoaW50KXBhcmFtXzEgKyAweDVkKSA9PSAwKSB7CiAgICBwaWxsYXJfcmVmcmVzaCgqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xLDB4MTUscGFyYW1fMywqcGFyYW1fMSxwYXJhbV80KTsKICB9CiAgaWYgKCooaW50ICopKChpbnQpcGFyYW1fMSArIDB4NTkpID09IDApIHsKICAgIHBpbGxhcl9yZWZyZXNoKCooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzEsMHgxNCxwYXJhbV8zLCpwYXJhbV8xLHBhcmFtXzQpOwogIH0KICBpZiAoKihpbnQgKikoKGludClwYXJhbV8xICsgMHg1ZikgPT0gMCkgewogICAgcGlsbGFyX3JlZnJlc2goKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIChpbnQpcGFyYW1fMSwweDE2LHBhcmFtXzMsKnBhcmFtXzEscGFyYW1fNCk7CiAgfQogIGlmICgqKGludCAqKSgoaW50KXBhcmFtXzEgKyA5OSkgPT0gMCkgewogICAgcGlsbGFyX3JlZnJlc2goKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIChpbnQpcGFyYW1fMSwweDE3LHBhcmFtXzMsKnBhcmFtXzEscGFyYW1fNCk7CiAgfQogIGlmICgqKHNob3J0ICopKChpbnQpcGFyYW1fMSArIDB4NjcpID09IDApIHsKICAgIHBpbGxhcl9yZWZyZXNoKCooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzEsMHgxOCxwYXJhbV8zLCpwYXJhbV8xLHBhcmFtXzQpOwogIH0KICBhbGFybV9jYigqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// dsc_exhale_cb @ 0xc195114  (thumb)
+
+void dsc_exhale_cb(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (*(short *)((int)param_1 + 0x5d) == 0) {
+    pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x15,param_3,*param_1,param_4);
+  }
+  if (*(int *)((int)param_1 + 0x59) == 0) {
+    pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x14,param_3,*param_1,param_4);
+  }
+  if (*(int *)((int)param_1 + 0x5f) == 0) {
+    pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x16,param_3,*param_1,param_4);
+  }
+  if (*(int *)((int)param_1 + 99) == 0) {
+    pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x17,param_3,*param_1,param_4);
+  }
+  if (*(short *)((int)param_1 + 0x67) == 0) {
+    pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x18,param_3,*param_1,param_4);
+  }
+  alarm_cb(*(int *)(*param_1 + -0xc) + (int)param_1);
+  return;
+}
+
+

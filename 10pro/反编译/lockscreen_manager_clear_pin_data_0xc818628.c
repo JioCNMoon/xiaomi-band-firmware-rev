@@ -1,1 +1,21 @@
-Ly8gbG9ja3NjcmVlbl9tYW5hZ2VyX2NsZWFyX3Bpbl9kYXRhIEAgMHhjODE4NjI4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIGxvY2tzY3JlZW5fbWFuYWdlcl9jbGVhcl9waW5fZGF0YSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICAKICBwaVZhcjIgPSAoaW50ICopcGFyYW1fMVsyXTsKICAqcGFyYW1fMSA9IDB4MmNkYTdmYWM7CiAgaWYgKChwaVZhcjIgIT0gKGludCAqKTB4MCkgJiYgKGlWYXIxID0gcGlWYXIyWzFdLCBwaVZhcjJbMV0gPSBpVmFyMSArIC0xLCBpVmFyMSA9PSAwKSkgewogICAgKCoqKGNvZGUgKiopKCpwaVZhcjIgKyA4KSkocGlWYXIyKTsKICAgIGZ1bmNfMHgwYzE1Y2E2MChwaVZhcjIpOwogICAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxMCk7CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxMCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// lockscreen_manager_clear_pin_data @ 0xc818628  (FUN_0c3a2658)
+
+undefined4 * lockscreen_manager_clear_pin_data(undefined4 *param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  piVar2 = (int *)param_1[2];
+  *param_1 = 0x2cda7fac;
+  if ((piVar2 != (int *)0x0) && (iVar1 = piVar2[1], piVar2[1] = iVar1 + -1, iVar1 == 0)) {
+    (**(code **)(*piVar2 + 8))(piVar2);
+    func_0x0c15ca60(piVar2);
+    func_0x0c688864(param_1,0x10);
+    return param_1;
+  }
+  func_0x0c688864(param_1,0x10);
+  return param_1;
+}
+
+

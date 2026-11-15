@@ -1,1 +1,10 @@
-Ly8gbmZjX2ljb25fYnVzX2NhcmRfc2VsZWN0IEAgMHhjMWI4ZjE4ICAodGh1bWIpCgp1bmRlZmluZWQ0IG5mY19pY29uX2J1c19jYXJkX3NlbGVjdCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMTdmZGFjKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// nfc_icon_bus_card_select @ 0xc1b8f18  (thumb)
+
+undefined4 nfc_icon_bus_card_select(undefined4 param_1)
+
+{
+  func_0x0c17fdac();
+  return param_1;
+}
+
+

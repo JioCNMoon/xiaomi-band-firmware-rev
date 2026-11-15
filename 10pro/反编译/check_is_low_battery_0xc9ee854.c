@@ -1,1 +1,13 @@
-Ly8gY2hlY2tfaXNfbG93X2JhdHRlcnkgQCAweGM5ZWU4NTQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGNoZWNrX2lzX2xvd19iYXR0ZXJ5KHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZGV2aWNlX2lzX2FjdGl2ZSgpOwogIGZ1bmNfMHgwY2EwMDhlOCgqcHVWYXIxKTsKICByZXR1cm4gMDsKfQoKCg==
+// check_is_low_battery @ 0xc9ee854  (FUN_0c3a2658)
+
+undefined4 check_is_low_battery(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)device_is_active();
+  func_0x0ca008e8(*puVar1);
+  return 0;
+}
+
+

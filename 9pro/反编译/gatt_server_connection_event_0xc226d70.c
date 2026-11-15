@@ -1,1 +1,13 @@
-Ly8gZ2F0dF9zZXJ2ZXJfY29ubmVjdGlvbl9ldmVudCBAIDB4YzIyNmQ3MCAgKHRodW1iKQoKdm9pZCBnYXR0X3NlcnZlcl9jb25uZWN0aW9uX2V2ZW50KHZvaWQpCgp7CiAgY29kZSAqcGNWYXIxOwogIAogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IERvZXMgbm90IHJldHVybiAqLwogIHBjVmFyMSA9IChjb2RlICopc29mdHdhcmVfdWRmKDB4ZmYsMHhjMjI2ZDc2KTsKICAoKnBjVmFyMSkoKTsKfQoKCg==
+// gatt_server_connection_event @ 0xc226d70  (thumb)
+
+void gatt_server_connection_event(void)
+
+{
+  code *pcVar1;
+  
+                    /* WARNING: Does not return */
+  pcVar1 = (code *)software_udf(0xff,0xc226d76);
+  (*pcVar1)();
+}
+
+

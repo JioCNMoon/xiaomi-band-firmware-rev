@@ -1,1 +1,11 @@
-Ly8gYnJpZ2h0bmVzc19ub3RpZnlfc2NyZWVuX3N0YXRlIEAgMHhjNWVlYThjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBicmlnaHRuZXNzX25vdGlmeV9zY3JlZW5fc3RhdGUodm9pZCkKCnsKICBmdW5jXzB4MGM1ZWQyMjAoMywxKTsKICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYjQzYyk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// brightness_notify_screen_state @ 0xc5eea8c  (FUN_0c3a2658)
+
+undefined4 brightness_notify_screen_state(void)
+
+{
+  func_0x0c5ed220(3,1);
+  func_0x0c5ed29c(0x2cbfb43c);
+  return 1;
+}
+
+

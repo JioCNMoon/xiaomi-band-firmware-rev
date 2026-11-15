@@ -1,1 +1,9 @@
-Ly8gZm9yY2VfdXBncmFkZV9jYiBAIDB4YzEyYjZhYyAgKHRodW1iKQoKdm9pZCBmb3JjZV91cGdyYWRlX2NiKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// force_upgrade_cb @ 0xc12b6ac  (thumb)
+
+void force_upgrade_cb(void)
+
+{
+  return;
+}
+
+

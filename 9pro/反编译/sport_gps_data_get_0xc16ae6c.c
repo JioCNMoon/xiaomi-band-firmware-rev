@@ -1,1 +1,17 @@
-Ly8gc3BvcnRfZ3BzX2RhdGFfZ2V0IEAgMHhjMTZhZTZjICAodGh1bWIpCgp1bmRlZmluZWQ4IHNwb3J0X2dwc19kYXRhX2dldCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjc7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICAKICB1VmFyMiA9IEZVTl8wYzE0ZjEyOCgpOwogIHVWYXIxID0gKHVuZGVmaW5lZDQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgNCkgPSB1VmFyMTsKICBkcmF3X3JlY292ZXRpbWVfbGFiZWwocGFyYW1fMSx1VmFyMSwoaW50KXVWYXIyLHVWYXIxKTsKICByZXR1cm4gQ09OQ0FUNDQoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgNCksKGludCl1VmFyMik7Cn0KCgo=
+// sport_gps_data_get @ 0xc16ae6c  (thumb)
+
+undefined8 sport_gps_data_get(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  int unaff_r7;
+  undefined8 uVar2;
+  
+  uVar2 = FUN_0c14f128();
+  uVar1 = (undefined4)((ulonglong)uVar2 >> 0x20);
+  *(undefined4 *)(unaff_r7 + 4) = uVar1;
+  draw_recovetime_label(param_1,uVar1,(int)uVar2,uVar1);
+  return CONCAT44(*(undefined4 *)(unaff_r7 + 4),(int)uVar2);
+}
+
+

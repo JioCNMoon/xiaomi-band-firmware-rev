@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjNGJhNTM4ICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0YmE1MzgoZmxvYXQgcGFyYW1fMSxmbG9hdCBwYXJhbV8yLGZsb2F0IHBhcmFtXzMsZmxvYXQgcGFyYW1fNCkKCnsKICBmbG9hdCBmVmFyMTsKICAKICBpZiAoKGludCkoKHVpbnQpKHBhcmFtXzEgPCBwYXJhbV8yKSA8PCAweDFmKSA8IDApIHsKICAgIHBhcmFtXzQgPSBwYXJhbV8zOwogIH0KICBmVmFyMSA9IChmbG9hdClmdW5jXzB4MGM0OGMwMjgoLShwYXJhbV80ICogKHBhcmFtXzEgLSBwYXJhbV8yKSkpOwogIHJldHVybiAxMDAuMCAvIChmVmFyMSArIDEuMCk7Cn0KCgo=
+//  @ 0xc4ba538  (thumb)
+
+float FUN_0c4ba538(float param_1,float param_2,float param_3,float param_4)
+
+{
+  float fVar1;
+  
+  if ((int)((uint)(param_1 < param_2) << 0x1f) < 0) {
+    param_4 = param_3;
+  }
+  fVar1 = (float)func_0x0c48c028(-(param_4 * (param_1 - param_2)));
+  return 100.0 / (fVar1 + 1.0);
+}
+
+

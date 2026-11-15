@@ -1,1 +1,14 @@
-Ly8gYm9uZF9zdGF0dXNfaGFuZGxlciBAIDB4YzU5ZjI1MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYm9uZF9zdGF0dXNfaGFuZGxlcih2b2lkKQoKewogIGlmIChpUmFtMjAxMWY4NzAgIT0gMCkgewogICAgcmV0dXJuOwogIH0KICBpUmFtMjAxMWY4NzAgPSBmdW5jXzB4MGM5ZTUwNDgoMHgyY2Q0NjQ4YywmVU5LXzBjNjVlZmZkKTsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmUwYmI4LDB4MmNiOGQ0NzQsMHgyY2QzZDg0Yyk7CiAgcmV0dXJuOwp9CgoK
+// bond_status_handler @ 0xc59f250  (FUN_0c3a2658)
+
+void bond_status_handler(void)
+
+{
+  if (iRam2011f870 != 0) {
+    return;
+  }
+  iRam2011f870 = func_0x0c9e5048(0x2cd4648c,&UNK_0c65effd);
+  func_0x0c130d20(6,0x2cbe0bb8,0x2cb8d474,0x2cd3d84c);
+  return;
+}
+
+

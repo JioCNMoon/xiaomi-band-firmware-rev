@@ -1,1 +1,24 @@
-Ly8gYm9yZGVyUmFkaXVzIEAgMHhjMzI2MGQwICAodGh1bWIpCgp2b2lkIGJvcmRlclJhZGl1cyh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaW5fcjM7CiAgaW50IHVuYWZmX3I2OwogIAogIGlmICgqKHNob3J0ICopKGluX3IzICsgMHgxMCkgPT0gMHgyOTAyKSB7CiAgICBGVU5fMGMzMWVlY2MoKTsKICAgIGlWYXIxID0gZnVuY18weDBjMzJhNmNjKCk7CiAgICBpZiAoaVZhcjEgIT0gMHhjMCkgewogICAgICBmdW5jXzB4MGMzMmE2NGMoKTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBGVU5fMGMzMjFkOWMoKTsKICAgICgqKihjb2RlICoqKSh1bmFmZl9yNiArIDB4MTEwKSkoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// borderRadius @ 0xc3260d0  (thumb)
+
+void borderRadius(void)
+
+{
+  int iVar1;
+  int in_r3;
+  int unaff_r6;
+  
+  if (*(short *)(in_r3 + 0x10) == 0x2902) {
+    FUN_0c31eecc();
+    iVar1 = func_0x0c32a6cc();
+    if (iVar1 != 0xc0) {
+      func_0x0c32a64c();
+    }
+  }
+  else {
+    FUN_0c321d9c();
+    (**(code **)(unaff_r6 + 0x110))();
+  }
+  return;
+}
+
+

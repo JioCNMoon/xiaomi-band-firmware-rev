@@ -1,1 +1,19 @@
-Ly8gc3lzdGVtX2dlb2xvY2F0aW9uX29uVW5yZWdpc3RlciBAIDB4YzhlYWUxOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDgKc3lzdGVtX2dlb2xvY2F0aW9uX29uVW5yZWdpc3RlcgogICAgICAgICAgKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsdW5kZWZpbmVkNCBwYXJhbV81KQoKewogIGludCAqcGlWYXIxOwogIGludCBpU3RhY2tfMjA7CiAgaW50IGFpU3RhY2tfMWMgWzNdOwogIAogIGlTdGFja18yMCA9IHBhcmFtXzE7CiAgYWlTdGFja18xY1swXSA9IHBhcmFtXzI7CiAgcGlWYXIxID0gKGludCAqKWZ1bmNfMHgwYzJlMGNjOCgpOwogICgqKihjb2RlICoqKSgqcGlWYXIxICsgMHgxODQpKShwaVZhcjEsJmlTdGFja18yMCxwYXJhbV80LGFpU3RhY2tfMWMscGFyYW1fNSk7CiAgcmV0dXJuIENPTkNBVDQ0KChmbG9hdCkobG9uZ2xvbmcpYWlTdGFja18xY1swXSwoZmxvYXQpKGxvbmdsb25nKWlTdGFja18yMCk7Cn0KCgo=
+// system_geolocation_onUnregister @ 0xc8eae18  (FUN_0c3a2658)
+
+undefined8
+system_geolocation_onUnregister
+          (int param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5)
+
+{
+  int *piVar1;
+  int iStack_20;
+  int aiStack_1c [3];
+  
+  iStack_20 = param_1;
+  aiStack_1c[0] = param_2;
+  piVar1 = (int *)func_0x0c2e0cc8();
+  (**(code **)(*piVar1 + 0x184))(piVar1,&iStack_20,param_4,aiStack_1c,param_5);
+  return CONCAT44((float)(longlong)aiStack_1c[0],(float)(longlong)iStack_20);
+}
+
+

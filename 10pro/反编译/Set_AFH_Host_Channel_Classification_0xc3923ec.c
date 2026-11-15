@@ -1,1 +1,23 @@
-Ly8gU2V0X0FGSF9Ib3N0X0NoYW5uZWxfQ2xhc3NpZmljYXRpb24gQCAweGMzOTIzZWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIFNldF9BRkhfSG9zdF9DaGFubmVsX0NsYXNzaWZpY2F0aW9uKGludCBwYXJhbV8xKQoKewogIGNoYXIgY1ZhcjE7CiAgCiAgY1ZhcjEgPSAqKGNoYXIgKikocGFyYW1fMSArIDB4NWM4KTsKICBpZiAoY1ZhcjEgPT0gJ1x4MDEnKSB7CiAgICBMRV9SZXF1ZXN0X1BlZXJfU0NBX0NvbXBsZXRlKHBhcmFtXzEgKyAweDE4MCk7CiAgICByZXR1cm47CiAgfQogIGlmIChjVmFyMSAhPSAnXHgwMicpIHsKICAgIGlmIChjVmFyMSA9PSAnXDAnKSB7CiAgICAgIGZ1bmNfMHgwYzM5MWMyNCgpOwogICAgfQogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGMzODc4NDgocGFyYW1fMSArIDB4MjQ4KTsKICByZXR1cm47Cn0KCgo=
+// Set_AFH_Host_Channel_Classification @ 0xc3923ec  (FUN_0c3a2658)
+
+void Set_AFH_Host_Channel_Classification(int param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = *(char *)(param_1 + 0x5c8);
+  if (cVar1 == '\x01') {
+    LE_Request_Peer_SCA_Complete(param_1 + 0x180);
+    return;
+  }
+  if (cVar1 != '\x02') {
+    if (cVar1 == '\0') {
+      func_0x0c391c24();
+    }
+    return;
+  }
+  func_0x0c387848(param_1 + 0x248);
+  return;
+}
+
+

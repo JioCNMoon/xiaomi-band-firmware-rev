@@ -1,1 +1,13 @@
-Ly8gYWxhcm1fZGFpbHlfbGlnaHRfc2xlZXBfZW5hYmxlIEAgMHhjMTM0NTRlICAodGh1bWIpCgp2b2lkIGFsYXJtX2RhaWx5X2xpZ2h0X3NsZWVwX2VuYWJsZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwMDsKICB1bmRlZmluZWQ0IGluX3N0YWNrXzAwMDAwMDA0OwogIAogIG9uX2Rlc3Ryb3kocGFyYW1fMSxpbl9zdGFja18wMDAwMDAwMCxpbl9zdGFja18wMDAwMDAwNCk7CiAgcmV0dXJuOwp9CgoK
+// alarm_daily_light_sleep_enable @ 0xc13454e  (thumb)
+
+void alarm_daily_light_sleep_enable(undefined4 param_1)
+
+{
+  undefined4 in_stack_00000000;
+  undefined4 in_stack_00000004;
+  
+  on_destroy(param_1,in_stack_00000000,in_stack_00000004);
+  return;
+}
+
+

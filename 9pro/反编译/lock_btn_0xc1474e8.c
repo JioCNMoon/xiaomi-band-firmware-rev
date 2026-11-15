@@ -1,1 +1,19 @@
-Ly8gbG9ja19idG4gQCAweGMxNDc0ZTggICh0aHVtYikKCnZvaWQgbG9ja19idG4odm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3IxMTsKICAKICBmdW5jXzB4MGMwNzA3OTAoKTsKICBmdW5jXzB4MGMwNzA3OTAoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgzMCkpOwogIGZ1bmNfMHgwYzA3MDc5MCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDM4KSk7CiAgZnVuY18weDBjMDcwNzkwKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MTQ0KSk7CiAgaWYgKCooY2hhciAqKSh1bmFmZl9yMTEgKyAweDJjKSAhPSAnXDAnKSB7CiAgICBmdW5jXzB4MGMwNzA3OTAoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxNDgpKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// lock_btn @ 0xc1474e8  (thumb)
+
+void lock_btn(void)
+
+{
+  int unaff_r4;
+  int unaff_r11;
+  
+  func_0x0c070790();
+  func_0x0c070790(*(undefined4 *)(unaff_r4 + 0x30));
+  func_0x0c070790(*(undefined4 *)(unaff_r4 + 0x38));
+  func_0x0c070790(*(undefined4 *)(unaff_r4 + 0x144));
+  if (*(char *)(unaff_r11 + 0x2c) != '\0') {
+    func_0x0c070790(*(undefined4 *)(unaff_r4 + 0x148));
+  }
+  return;
+}
+
+

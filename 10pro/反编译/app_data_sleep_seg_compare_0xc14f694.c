@@ -1,1 +1,11 @@
-Ly8gYXBwX2RhdGFfc2xlZXBfc2VnX2NvbXBhcmUgQCAweGMxNGY2OTQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogYXBwX2RhdGFfc2xlZXBfc2VnX2NvbXBhcmUodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNjY2E3MmM7CiAgZnVuY18weDBjMTVjYTQ4KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// app_data_sleep_seg_compare @ 0xc14f694  (FUN_0c3a2658)
+
+undefined4 * app_data_sleep_seg_compare(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca72c;
+  func_0x0c15ca48();
+  return param_1;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzEwOTg4MiAgKHRodW1iKQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIG9uX2Rlc3Ryb3kodm9pZCkKCnsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// on_destroy @ 0xc109882  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void on_destroy(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

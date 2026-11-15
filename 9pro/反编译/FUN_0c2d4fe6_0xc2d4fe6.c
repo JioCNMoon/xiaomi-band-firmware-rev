@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMmQ0ZmU2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJkNGZlNihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsYnl0ZSAqcGFyYW1fMykKCnsKICAoKiooY29kZSAqKikocGFyYW1fMSAqICh1aW50KSpwYXJhbV8zICsgMHgyYzZlNTI5MCkpKHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2d4fe6  (thumb)
+
+void FUN_0c2d4fe6(int param_1,undefined4 param_2,byte *param_3)
+
+{
+  (**(code **)(param_1 * (uint)*param_3 + 0x2c6e5290))(param_2);
+  return;
+}
+
+

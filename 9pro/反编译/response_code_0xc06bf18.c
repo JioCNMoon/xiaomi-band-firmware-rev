@@ -1,1 +1,9 @@
-Ly8gcmVzcG9uc2VfY29kZSBAIDB4YzA2YmYxOCAgKHRodW1iKQoKdW5kZWZpbmVkNCByZXNwb25zZV9jb2RlKHZvaWQpCgp7CiAgcmV0dXJuIDB4ZmZmZmZmZGE7Cn0KCgo=
+// response_code @ 0xc06bf18  (thumb)
+
+undefined4 response_code(void)
+
+{
+  return 0xffffffda;
+}
+
+

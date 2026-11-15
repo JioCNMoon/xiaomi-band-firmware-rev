@@ -1,1 +1,10 @@
-Ly8gc2V0U2Vjb25kcyBAIDB4YzdkNDA5NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2V0U2Vjb25kcyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgY2hhcmdlcl90aW1lcl9zdG9wKHBhcmFtXzEsMHgyMDBlOWMzOCk7CiAgcmV0dXJuOwp9CgoK
+// setSeconds @ 0xc7d4094  (FUN_0c3a2658)
+
+void setSeconds(undefined4 param_1)
+
+{
+  charger_timer_stop(param_1,0x200e9c38);
+  return;
+}
+
+

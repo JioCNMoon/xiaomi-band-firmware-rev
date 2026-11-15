@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjNDU0OGQ4ICAodGh1bWIpCgp1aW50IEZVTl8wYzQ1NDhkOChjb2RlICpwYXJhbV8xKQoKewogIHVpbnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIGludCAqcGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICB1aW50IHVWYXI2OwogIGJ5dGUgYlN0YWNrXzFhNDsKICBieXRlIGFiU3RhY2tfMWEzIFszOTFdOwogIAogIHVWYXIxID0gZnVuY18weDBjNDFkNjljKCk7CiAgdVZhcjQgPSB1VmFyMTsKICBpZiAoLTEgPCAoaW50KXVWYXIxKSB7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzJmMDg3OCh1VmFyMSwweDJjNjVjNGFkLDEsMCk7CiAgICBpZiAoLTEgPCBpVmFyMikgewogICAgICB3aGlsZSAoaVZhcjIgPSBmdW5jXzB4MGM0MTdjZDgodVZhcjEsJmJTdGFja18xYTQsMCwyKSwgLTEgPCBpVmFyMikgewogICAgICAgIHVWYXI1ID0gKHVpbnQpYlN0YWNrXzFhNDsKICAgICAgICB1VmFyNiA9ICh1aW50KWFiU3RhY2tfMWEzWzBdOwogICAgICAgIHVWYXI0ID0gKHVpbnQpKGJTdGFja18xYTQgfCBhYlN0YWNrXzFhM1swXSk7CiAgICAgICAgaWYgKHVWYXI0ID09IDApIGdvdG8gTEFCXzBjNDU0OTAwOwogICAgICAgIGlmICh1VmFyNSA8IDB4ODApIHsKICAgICAgICAgIHVWYXI0ID0gZnVuY18weDBjNDE3Y2Q4KHVWYXIxLCZiU3RhY2tfMWE0LDIsdVZhcjUgKyB1VmFyNiArIDIpOwogICAgICAgICAgaWYgKChpbnQpdVZhcjQgPCAwKSBnb3RvIExBQl8wYzQ1NDkwMDsKICAgICAgICAgIGlmIChhYlN0YWNrXzFhM1t1VmFyNV0gPT0gMCkgewogICAgICAgICAgICBpZiAoKGFiU3RhY2tfMWEzICsgMSlbdVZhcjYgKyB1VmFyNSArIC0xXSA9PSAwKSB7CiAgICAgICAgICAgICAgKCpwYXJhbV8xKShhYlN0YWNrXzFhMyArIDEpOwogICAgICAgICAgICB9CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICBwaVZhcjMgPSAoaW50ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICB1VmFyNCA9IC0qcGlWYXIzOwpMQUJfMGM0NTQ5MDA6CiAgICBmdW5jXzB4MGMyZmRiYTQodVZhcjEpOwogIH0KICByZXR1cm4gdVZhcjQ7Cn0KCgo=
+//  @ 0xc4548d8  (thumb)
+
+uint FUN_0c4548d8(code *param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  int *piVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  byte bStack_1a4;
+  byte abStack_1a3 [391];
+  
+  uVar1 = func_0x0c41d69c();
+  uVar4 = uVar1;
+  if (-1 < (int)uVar1) {
+    iVar2 = func_0x0c2f0878(uVar1,0x2c65c4ad,1,0);
+    if (-1 < iVar2) {
+      while (iVar2 = func_0x0c417cd8(uVar1,&bStack_1a4,0,2), -1 < iVar2) {
+        uVar5 = (uint)bStack_1a4;
+        uVar6 = (uint)abStack_1a3[0];
+        uVar4 = (uint)(bStack_1a4 | abStack_1a3[0]);
+        if (uVar4 == 0) goto LAB_0c454900;
+        if (uVar5 < 0x80) {
+          uVar4 = func_0x0c417cd8(uVar1,&bStack_1a4,2,uVar5 + uVar6 + 2);
+          if ((int)uVar4 < 0) goto LAB_0c454900;
+          if (abStack_1a3[uVar5] == 0) {
+            if ((abStack_1a3 + 1)[uVar6 + uVar5 + -1] == 0) {
+              (*param_1)(abStack_1a3 + 1);
+            }
+          }
+        }
+      }
+    }
+    piVar3 = (int *)func_0x0c064120();
+    uVar4 = -*piVar3;
+LAB_0c454900:
+    func_0x0c2fdba4(uVar1);
+  }
+  return uVar4;
+}
+
+

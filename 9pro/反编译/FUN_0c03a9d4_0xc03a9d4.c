@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMDNhOWQ0ICAodGh1bWIpCgp1aW50IEZVTl8wYzAzYTlkNChpbnQgcGFyYW1fMSx1bmRlZmluZWQxICpwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGludCAqcGlWYXI0OwogIAogIGlmICgoKHBhcmFtXzEgPT0gMCkgfHwgKCooaW50ICopKHBhcmFtXzEgKyA4KSA9PSAwKSkgfHwKICAgICAoaVZhcjMgPSAqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDM0KSwgaVZhcjMgPT0gMCkpIHsKICAgICpwYXJhbV8yID0gMDsKICAgIHVWYXIxID0gMDsKICB9CiAgZWxzZSB7CiAgICBpZiAoKCoodXNob3J0ICopKHBhcmFtXzEgKyAweDFlKSAmIDMpID09IDEpIHsKICAgICAgdVZhcjIgPSBmdW5jXzB4MGMwNjgzNTAocGFyYW1fMixwYXJhbV8zLDB4MmM3YTJmNDQsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE4KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGI0KSk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgcGlWYXI0ID0gKihpbnQgKiopKGlWYXIzICsgMHgxMCk7CiAgICAgIGZvciAodVZhcjIgPSAwOyAocGlWYXI0ID0gcGlWYXI0ICsgMSwgKnBpVmFyNCAhPSAwICYmICh1VmFyMiA8IHBhcmFtXzMpKTsKICAgICAgICAgIHVWYXIyID0gdVZhcjIgKyBpVmFyMykgewogICAgICAgIGlWYXIzID0gZnVuY18weDBjMDY4MzUwKHBhcmFtXzIgKyB1VmFyMixwYXJhbV8zIC0gdVZhcjIsMHgyYzY1ODRmYSk7CiAgICAgIH0KICAgIH0KICAgIHVWYXIxID0gcGFyYW1fMyAtIDE7CiAgICBpZiAodVZhcjIgPD0gcGFyYW1fMyAtIDEpIHsKICAgICAgdVZhcjEgPSB1VmFyMjsKICAgIH0KICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc03a9d4  (thumb)
+
+uint FUN_0c03a9d4(int param_1,undefined1 *param_2,uint param_3)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  int *piVar4;
+  
+  if (((param_1 == 0) || (*(int *)(param_1 + 8) == 0)) ||
+     (iVar3 = *(int *)(*(int *)(param_1 + 8) + 0x34), iVar3 == 0)) {
+    *param_2 = 0;
+    uVar1 = 0;
+  }
+  else {
+    if ((*(ushort *)(param_1 + 0x1e) & 3) == 1) {
+      uVar2 = func_0x0c068350(param_2,param_3,0x2c7a2f44,*(undefined4 *)(param_1 + 0x18),
+                              *(undefined4 *)(param_1 + 0xb4));
+    }
+    else {
+      piVar4 = *(int **)(iVar3 + 0x10);
+      for (uVar2 = 0; (piVar4 = piVar4 + 1, *piVar4 != 0 && (uVar2 < param_3));
+          uVar2 = uVar2 + iVar3) {
+        iVar3 = func_0x0c068350(param_2 + uVar2,param_3 - uVar2,0x2c6584fa);
+      }
+    }
+    uVar1 = param_3 - 1;
+    if (uVar2 <= param_3 - 1) {
+      uVar1 = uVar2;
+    }
+  }
+  return uVar1;
+}
+
+

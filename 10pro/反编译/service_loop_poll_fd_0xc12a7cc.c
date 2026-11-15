@@ -1,1 +1,10 @@
-Ly8gc2VydmljZV9sb29wX3BvbGxfZmQgQCAweGMxMmE3Y2MgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNlcnZpY2VfbG9vcF9wb2xsX2ZkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxMjQxODAoMHgyY2IyOWZlNCwweDNhLHBhcmFtXzEpOwogIHJldHVybiAwOwp9CgoK
+// service_loop_poll_fd @ 0xc12a7cc  (FUN_0c3a2658)
+
+undefined4 service_loop_poll_fd(undefined4 param_1)
+
+{
+  func_0x0c124180(0x2cb29fe4,0x3a,param_1);
+  return 0;
+}
+
+

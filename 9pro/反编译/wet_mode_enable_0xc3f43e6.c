@@ -1,1 +1,10 @@
-Ly8gd2V0X21vZGVfZW5hYmxlIEAgMHhjM2Y0M2U2ICAodGh1bWIpCgp2b2lkIHdldF9tb2RlX2VuYWJsZSh2b2lkKQoKewogIGZ1bmNfMHgwYzE4YjNlMCg0LDB4MmM3NWM0MjAsMHgyYzc1YzNmYywweDQ1LDB4MmM3NWM0MjAsMHgyYzc1YzQ0OCwweDViLDB4MmM3NWM0YTQpOwogIHJldHVybjsKfQoKCg==
+// wet_mode_enable @ 0xc3f43e6  (thumb)
+
+void wet_mode_enable(void)
+
+{
+  func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x5b,0x2c75c4a4);
+  return;
+}
+
+

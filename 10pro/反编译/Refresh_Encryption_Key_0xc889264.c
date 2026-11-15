@@ -1,1 +1,10 @@
-Ly8gUmVmcmVzaF9FbmNyeXB0aW9uX0tleSBAIDB4Yzg4OTI2NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgUmVmcmVzaF9FbmNyeXB0aW9uX0tleShpbnQgcGFyYW1fMSkKCnsKICAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgMHgyNWMpICsgOCkpKCk7CiAgcmV0dXJuOwp9CgoK
+// Refresh_Encryption_Key @ 0xc889264  (FUN_0c3a2658)
+
+void Refresh_Encryption_Key(int param_1)
+
+{
+  (**(code **)(**(int **)(param_1 + 0x25c) + 8))();
+  return;
+}
+
+

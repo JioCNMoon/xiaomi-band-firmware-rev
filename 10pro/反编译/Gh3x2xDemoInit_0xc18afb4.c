@@ -1,1 +1,11 @@
-Ly8gR2gzeDJ4RGVtb0luaXQgQCAweGMxOGFmYjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIEdoM3gyeERlbW9Jbml0KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBoREYoKTsKICBzc2gocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// Gh3x2xDemoInit @ 0xc18afb4  (FUN_0c3a2658)
+
+void Gh3x2xDemoInit(undefined4 param_1)
+
+{
+  hDF();
+  ssh(param_1);
+  return;
+}
+
+

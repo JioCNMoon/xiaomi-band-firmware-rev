@@ -1,1 +1,32 @@
-Ly8gY29uc3Rfb2JqZWN0X3Rlc3Rfb25EZXN0cm95IEAgMHhjM2JlNDJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjb25zdF9vYmplY3RfdGVzdF9vbkRlc3Ryb3koaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4MzgpOwogIGlmIChpVmFyMSA8PCAweDFmIDwgMCkgewogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDlmKSA9IDE7CiAgICAqKHVpbnQgKikocGFyYW1fMSArIDB4MzQpID0gKih1aW50ICopKHBhcmFtXzEgKyAweDM0KSB8IDE7CiAgICBmdW5jXzB4MGMzNjBlMTQocGFyYW1fMSwweDJjY2YyZWVjLDAsMCwwKTsKICAgIGZ1bmNfMHgwYzM2MGUxNChwYXJhbV8xLDB4MmNjZjJlY2MsMCwwLDApOwogICAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgzOCk7CiAgfQogIGlmIChpVmFyMSA8PCAweDFlIDwgMCkgewogICAgKih1aW50ICopKHBhcmFtXzEgKyAweDM0KSA9ICoodWludCAqKShwYXJhbV8xICsgMHgzNCkgJiAweGZmZmZmZmZkOwogIH0KICBpZiAoaVZhcjEgPDwgMHgxZCA8IDApIHsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHg5ZikgPSAxOwogICAgKih1aW50ICopKHBhcmFtXzEgKyAweDM0KSA9ICoodWludCAqKShwYXJhbV8xICsgMHgzNCkgfCA0OwogICAgZnVuY18weDBjMzYwZTE0KHBhcmFtXzEsMHgyY2QxMTJlNCwwLDAsMSk7CiAgICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDM4KTsKICB9CiAgaWYgKGlWYXIxIDw8IDB4MWMgPCAwKSB7CiAgICAqKHVpbnQgKikocGFyYW1fMSArIDB4MzQpID0gKih1aW50ICopKHBhcmFtXzEgKyAweDM0KSAmIDB4ZmZmZmZmZjc7CiAgfQogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgzOCkgPSAwOwogIHJldHVybjsKfQoKCg==
+// const_object_test_onDestroy @ 0xc3be42c  (FUN_0c3a2658)
+
+void const_object_test_onDestroy(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x38);
+  if (iVar1 << 0x1f < 0) {
+    *(undefined1 *)(param_1 + 0x9f) = 1;
+    *(uint *)(param_1 + 0x34) = *(uint *)(param_1 + 0x34) | 1;
+    func_0x0c360e14(param_1,0x2ccf2eec,0,0,0);
+    func_0x0c360e14(param_1,0x2ccf2ecc,0,0,0);
+    iVar1 = *(int *)(param_1 + 0x38);
+  }
+  if (iVar1 << 0x1e < 0) {
+    *(uint *)(param_1 + 0x34) = *(uint *)(param_1 + 0x34) & 0xfffffffd;
+  }
+  if (iVar1 << 0x1d < 0) {
+    *(undefined1 *)(param_1 + 0x9f) = 1;
+    *(uint *)(param_1 + 0x34) = *(uint *)(param_1 + 0x34) | 4;
+    func_0x0c360e14(param_1,0x2cd112e4,0,0,1);
+    iVar1 = *(int *)(param_1 + 0x38);
+  }
+  if (iVar1 << 0x1c < 0) {
+    *(uint *)(param_1 + 0x34) = *(uint *)(param_1 + 0x34) & 0xfffffff7;
+  }
+  *(undefined4 *)(param_1 + 0x38) = 0;
+  return;
+}
+
+

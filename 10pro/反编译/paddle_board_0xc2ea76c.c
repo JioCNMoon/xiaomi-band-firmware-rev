@@ -1,1 +1,10 @@
-Ly8gcGFkZGxlX2JvYXJkIEAgMHhjMmVhNzZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBwYWRkbGVfYm9hcmQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgZnVuY18weDBjMmY1NjcwKHBhcmFtXzIscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// paddle_board @ 0xc2ea76c  (FUN_0c3a2658)
+
+void paddle_board(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c2f5670(param_2,param_3);
+  return;
+}
+
+

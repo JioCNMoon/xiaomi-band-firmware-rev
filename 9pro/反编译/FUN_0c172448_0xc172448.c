@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMTcyNDQ4ICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzE3MjQ0OCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgcmV0dXJuIENPTkNBVDQ0KDEsKHVpbnQpKChwYXJhbV8zICYgcGFyYW1fNCkgIT0gMCkpOwp9CgoK
+//  @ 0xc172448  (thumb)
+
+undefined8 FUN_0c172448(undefined4 param_1,undefined4 param_2,uint param_3,uint param_4)
+
+{
+  return CONCAT44(1,(uint)((param_3 & param_4) != 0));
+}
+
+

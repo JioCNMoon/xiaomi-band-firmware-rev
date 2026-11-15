@@ -1,1 +1,18 @@
-Ly8gRlVOXzBjN2IyMTg0IEAgMHhjN2IyMTg0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGM3YjIxODQodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAwMDA7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMyMWUxYjQoaW5fc3RhY2tfMDAwMDAwMDApOwogIGlWYXIyID0gZnVuY18weDBjNGM4NWIwKCk7CiAgdVZhcjMgPSBzdGF0ZV9jaGFuZ2VkX2NiKGlWYXIyICsgMSwweDM2KTsKICBmdW5jXzB4MGM0YzdmMTAodVZhcjMsdVZhcjEpOwogIHJldHVybiB1VmFyMzsKfQoKCg==
+// FUN_0c7b2184 @ 0xc7b2184  (FUN_0c3a2658)
+
+undefined4 FUN_0c7b2184(void)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 in_stack_00000000;
+  
+  uVar1 = func_0x0c21e1b4(in_stack_00000000);
+  iVar2 = func_0x0c4c85b0();
+  uVar3 = state_changed_cb(iVar2 + 1,0x36);
+  func_0x0c4c7f10(uVar3,uVar1);
+  return uVar3;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gYWxpcGF5X2dhdHRzX25vdGlmeSBAIDB4YzA1NzFjYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBhbGlwYXlfZ2F0dHNfbm90aWZ5KHNob3J0IHBhcmFtXzEsc2hvcnQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICBzaG9ydCBzVmFyMjsKICAKICBzVmFyMiA9ICgocGFyYW1fMiAtIDB4NzFVICYgMHhmZikgKyBwYXJhbV8xICogMHhlKSAqIDI7CiAgdVZhcjEgPSBibHVlbGV0X3JmY29tbV9kaXNjb25uZWN0KHNWYXIyKTsKICBnYXR0Y19kaXNjb3Zlcnlfc3RhcnQoc1ZhcjIsdVZhcjEgJiAweGZmMDAgfCBwYXJhbV8zKTsKICByZXR1cm4gMDsKfQoKCg==
+// alipay_gatts_notify @ 0xc0571cc  (thumb)
+
+undefined4 alipay_gatts_notify(short param_1,short param_2,uint param_3)
+
+{
+  uint uVar1;
+  short sVar2;
+  
+  sVar2 = ((param_2 - 0x71U & 0xff) + param_1 * 0xe) * 2;
+  uVar1 = bluelet_rfcomm_disconnect(sVar2);
+  gattc_discovery_start(sVar2,uVar1 & 0xff00 | param_3);
+  return 0;
+}
+
+

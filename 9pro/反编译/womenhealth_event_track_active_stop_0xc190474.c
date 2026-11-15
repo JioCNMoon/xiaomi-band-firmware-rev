@@ -1,1 +1,11 @@
-Ly8gd29tZW5oZWFsdGhfZXZlbnRfdHJhY2tfYWN0aXZlX3N0b3AgQCAweGMxOTA0NzQgICh0aHVtYikKCnVuZGVmaW5lZDQgd29tZW5oZWFsdGhfZXZlbnRfdHJhY2tfYWN0aXZlX3N0b3AodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIG9uX3BhdXNlKCk7CiAgRlVOXzBjMTdmZGFjKHBhcmFtXzEpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// womenhealth_event_track_active_stop @ 0xc190474  (thumb)
+
+undefined4 womenhealth_event_track_active_stop(undefined4 param_1)
+
+{
+  on_pause();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

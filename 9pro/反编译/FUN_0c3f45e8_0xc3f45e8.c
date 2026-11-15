@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjM2Y0NWU4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNmNDVlOChpbnQgKnBhcmFtXzEsZmxvYXQgKnBhcmFtXzIsZmxvYXQgKnBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgZmxvYXQgZlZhcjQ7CiAgZmxvYXQgZlZhcjU7CiAgZmxvYXQgZlZhcjY7CiAgCiAgaWYgKHBhcmFtXzEgPT0gKGludCAqKTB4MCkgewogICAgZnVuY18weDBjMThiM2UwKDQsMHgyYzc1YzQyMCwweDJjNzVjM2ZjLDB4NDUsMHgyYzc1YzQyMCwweDJjNzVjNDQ4LDB4OGEsMHgyYzc1YzRhNCk7CiAgfQogIGVsc2UgewogICAgZlZhcjQgPSAoZmxvYXQpRlVOXzBjM2Y0NGJjKHBhcmFtXzEsMCk7CiAgICBmVmFyNSA9IChmbG9hdClGVU5fMGMzZjQ0YmMocGFyYW1fMSwwKTsKICAgIGlWYXIyID0gcGFyYW1fMVsxXTsKICAgIGlmICgxIDwgaVZhcjIpIHsKICAgICAgaVZhcjEgPSAxOwogICAgICBkbyB7CiAgICAgICAgaWYgKCgqcGFyYW1fMSA9PSAwKSB8fCAoaVZhcjMgPSBwYXJhbV8xWzJdLCBpVmFyMyA8PSBpVmFyMSkpIHsKICAgICAgICAgIGZ1bmNfMHgwYzE4YjNlMCg0LDB4MmM3NWM0MjAsMHgyYzc1YzNmYywweDQ1LDB4MmM3NWM0MjAsMHgyYzc1YzQ0OCwweDdlLDB4MmM3NWM0YzQpOwogICAgICAgICAgaVZhcjIgPSBwYXJhbV8xWzFdOwogICAgICAgICAgZlZhcjYgPSAwLjA7CiAgICAgICAgfQogICAgICAgIGVsc2UgewogICAgICAgICAgZlZhcjYgPSAqKGZsb2F0ICopKCpwYXJhbV8xICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICgocGFyYW1fMVszXSArIGlWYXIxKSAtIGlWYXIzICogKChwYXJhbV8xWzNdICsgaVZhcjEpIC8gaVZhcjMpKSAqIDQpOwogICAgICAgIH0KICAgICAgICBpZiAoKGludCkoKHVpbnQpKGZWYXI0IDwgZlZhcjYpIDw8IDB4MWYpIDwgMCkgewogICAgICAgICAgZlZhcjQgPSBmVmFyNjsKICAgICAgICB9CiAgICAgICAgaVZhcjEgPSBpVmFyMSArIDE7CiAgICAgICAgaWYgKChpbnQpKCh1aW50KShmVmFyNiA8IGZWYXI1KSA8PCAweDFmKSA8IDApIHsKICAgICAgICAgIGZWYXI1ID0gZlZhcjY7CiAgICAgICAgfQogICAgICB9IHdoaWxlIChpVmFyMSA8IGlWYXIyKTsKICAgIH0KICAgICpwYXJhbV8yID0gZlZhcjQ7CiAgICAqcGFyYW1fMyA9IGZWYXI1OwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3f45e8  (thumb)
+
+void FUN_0c3f45e8(int *param_1,float *param_2,float *param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  float fVar4;
+  float fVar5;
+  float fVar6;
+  
+  if (param_1 == (int *)0x0) {
+    func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x8a,0x2c75c4a4);
+  }
+  else {
+    fVar4 = (float)FUN_0c3f44bc(param_1,0);
+    fVar5 = (float)FUN_0c3f44bc(param_1,0);
+    iVar2 = param_1[1];
+    if (1 < iVar2) {
+      iVar1 = 1;
+      do {
+        if ((*param_1 == 0) || (iVar3 = param_1[2], iVar3 <= iVar1)) {
+          func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
+          iVar2 = param_1[1];
+          fVar6 = 0.0;
+        }
+        else {
+          fVar6 = *(float *)(*param_1 +
+                            ((param_1[3] + iVar1) - iVar3 * ((param_1[3] + iVar1) / iVar3)) * 4);
+        }
+        if ((int)((uint)(fVar4 < fVar6) << 0x1f) < 0) {
+          fVar4 = fVar6;
+        }
+        iVar1 = iVar1 + 1;
+        if ((int)((uint)(fVar6 < fVar5) << 0x1f) < 0) {
+          fVar5 = fVar6;
+        }
+      } while (iVar1 < iVar2);
+    }
+    *param_2 = fVar4;
+    *param_3 = fVar5;
+  }
+  return;
+}
+
+

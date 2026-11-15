@@ -1,1 +1,10 @@
-Ly8gc3Vic2NyaWJlX3Byb3RvYnVmIEAgMHhjNWZjZWY2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzdWJzY3JpYmVfcHJvdG9idWYodm9pZCkKCnsKICBmdW5jXzB4MGMxMzhmZjgoKTsKICByZXR1cm47Cn0KCgo=
+// subscribe_protobuf @ 0xc5fcef6  (FUN_0c3a2658)
+
+void subscribe_protobuf(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

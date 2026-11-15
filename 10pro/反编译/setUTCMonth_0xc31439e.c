@@ -1,1 +1,32 @@
-Ly8gc2V0VVRDTW9udGggQCAweGMzMTQzOWUgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNldFVUQ01vbnRoKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDFmOCk7CiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHgxNjApID09ICdcMCcpIHsKICAgIGlmIChpVmFyMSA8IDApIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgfQogIGVsc2UgewogICAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHgxZmMpICE9ICdcMCcpIHsKICAgICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgICByZXR1cm4gMDsKICAgICAgfQogICAgICBmdW5jXzB4MGMyMmUyZTgoKTsKICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDFmOCkgPSAwOwogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlmIChpVmFyMSA8IDEpIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgfQogIGZ1bmNfMHgwYzBmOWU0OCgpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxZjgpID0gMHhmZmZmZmZmZjsKICByZXR1cm4gMDsKfQoKCg==
+// setUTCMonth @ 0xc31439e  (FUN_0c3a2658)
+
+undefined4 setUTCMonth(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x1f8);
+  if (*(char *)(param_1 + 0x160) == '\0') {
+    if (iVar1 < 0) {
+      return 0;
+    }
+  }
+  else {
+    if (*(char *)(param_1 + 0x1fc) != '\0') {
+      if (iVar1 == 0) {
+        return 0;
+      }
+      func_0x0c22e2e8();
+      *(undefined4 *)(param_1 + 0x1f8) = 0;
+      return 0;
+    }
+    if (iVar1 < 1) {
+      return 0;
+    }
+  }
+  func_0x0c0f9e48();
+  *(undefined4 *)(param_1 + 0x1f8) = 0xffffffff;
+  return 0;
+}
+
+

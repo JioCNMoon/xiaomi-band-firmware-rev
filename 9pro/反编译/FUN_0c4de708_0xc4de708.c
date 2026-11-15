@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjNGRlNzA4ICAodGh1bWIpCgppbnQgRlVOXzBjNGRlNzA4KGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzQ7CiAgCiAgZm9yICh1U3RhY2tfNCA9IHBhcmFtXzIgKyAtMTsgKC0xIDwgdVN0YWNrXzQgJiYgKCooaW50ICopKHVTdGFja180ICogNCArIHBhcmFtXzEpID09IDApKTsKICAgICAgdVN0YWNrXzQgPSB1U3RhY2tfNCArIC0xKSB7CiAgfQogIHJldHVybiB1U3RhY2tfNCArIDE7Cn0KCgo=
+//  @ 0xc4de708  (thumb)
+
+int FUN_0c4de708(int param_1,int param_2)
+
+{
+  undefined4 uStack_4;
+  
+  for (uStack_4 = param_2 + -1; (-1 < uStack_4 && (*(int *)(uStack_4 * 4 + param_1) == 0));
+      uStack_4 = uStack_4 + -1) {
+  }
+  return uStack_4 + 1;
+}
+
+

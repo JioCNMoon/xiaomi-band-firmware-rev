@@ -1,1 +1,10 @@
-Ly8gYmNoZGV2X3JlZ2lzdGVyIEAgMHhjMzZmMWQ4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiY2hkZXZfcmVnaXN0ZXIodm9pZCkKCnsKICBmdW5jXzB4MGM2ODcwYTgoKTsKICByZXR1cm47Cn0KCgo=
+// bchdev_register @ 0xc36f1d8  (FUN_0c3a2658)
+
+void bchdev_register(void)
+
+{
+  func_0x0c6870a8();
+  return;
+}
+
+

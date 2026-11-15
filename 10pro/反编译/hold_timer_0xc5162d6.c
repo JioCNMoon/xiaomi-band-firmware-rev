@@ -1,1 +1,13 @@
-Ly8gaG9sZF90aW1lciBAIDB4YzUxNjJkNiAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgaG9sZF90aW1lcih2b2lkKQoKewogIGZ1bmNfMHgwYzIyMzlkYygweDIwMTE3ZTQ4KTsKICB1UmFtMjAxMTgwOTQgPSAwOwogIHVSYW0yMDExN2E5MCA9IDA7CiAgZnVuY18weDBjOWI2ZGY4KCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// hold_timer @ 0xc5162d6  (FUN_0c3a2658)
+
+undefined4 hold_timer(void)
+
+{
+  func_0x0c2239dc(0x20117e48);
+  uRam20118094 = 0;
+  uRam20117a90 = 0;
+  func_0x0c9b6df8();
+  return 1;
+}
+
+

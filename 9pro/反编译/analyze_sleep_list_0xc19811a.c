@@ -1,1 +1,10 @@
-Ly8gYW5hbHl6ZV9zbGVlcF9saXN0IEAgMHhjMTk4MTFhICAodGh1bWIpCgp1bmRlZmluZWQ0IGFuYWx5emVfc2xlZXBfbGlzdCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMTdmZGFjKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// analyze_sleep_list @ 0xc19811a  (thumb)
+
+undefined4 analyze_sleep_list(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

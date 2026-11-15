@@ -1,1 +1,10 @@
-Ly8gb25fbm90aWZpY2F0aW9uX2hyX2NyZWF0ZSBAIDB4YzhmYTE1MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgb25fbm90aWZpY2F0aW9uX2hyX2NyZWF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxOCk7CiAgcmV0dXJuOwp9CgoK
+// on_notification_hr_create @ 0xc8fa150  (FUN_0c3a2658)
+
+void on_notification_hr_create(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x18);
+  return;
+}
+
+

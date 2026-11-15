@@ -1,1 +1,13 @@
-Ly8gZnJlZV90cmFpbmluZyBAIDB4YzM0NTNkOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZnJlZV90cmFpbmluZyh2b2lkKQoKewogIHB1UmFtMjAxMDcwYTAgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzEzOTBiYygweDIwKTsKICBpZiAocHVSYW0yMDEwNzBhMCAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgKnB1UmFtMjAxMDcwYTAgPSAweDJjZDA4ZTg0OwogIH0KICByZXR1cm47Cn0KCgo=
+// free_training @ 0xc3453d8  (FUN_0c3a2658)
+
+void free_training(void)
+
+{
+  puRam201070a0 = (undefined4 *)func_0x0c1390bc(0x20);
+  if (puRam201070a0 != (undefined4 *)0x0) {
+    *puRam201070a0 = 0x2cd08e84;
+  }
+  return;
+}
+
+

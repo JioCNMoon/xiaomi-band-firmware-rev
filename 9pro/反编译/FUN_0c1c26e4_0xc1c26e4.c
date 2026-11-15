@@ -1,1 +1,51 @@
-Ly8gIEAgMHhjMWMyNmU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjMjZlNChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgCiAgaWYgKCgqKGludCAqKShwYXJhbV8xICsgOCkgPT0gMCkgfHwgKCgqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgxOCkgJiAweDMwKSA9PSAwKSkgewogICAgaVZhcjEgPSBGVU5fMGMxYmJkMDIocGFyYW1fMSk7CiAgICBpVmFyMiA9IGRlbGF5X2J0bl9ldmVudF9jYihwYXJhbV8xKTsKICAgIGlmICgoaVZhcjIgPCAwKSAmJiAoMCA8IGlWYXIxKSkgewogICAgICBpVmFyMyA9IC1pVmFyMjsKICAgICAgaWYgKGlWYXIxIDw9IC1pVmFyMikgewogICAgICAgIGlWYXIzID0gaVZhcjE7CiAgICAgIH0KICAgICAgRlVOXzBjMWMyNGJjKHBhcmFtXzEsMCwoaW50KShzaG9ydClpVmFyMyk7CiAgICB9CiAgfQogIGlmICgoKihpbnQgKikocGFyYW1fMSArIDgpID09IDApIHx8ICgoKihieXRlICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MTgpICYgMHhjKSA9PSAwKSkgewogICAgaVZhcjEgPSBpbnRlcmNvbm5lY3Rfc3RhdGVfc2V0KHBhcmFtXzEpOwogICAgaVZhcjIgPSBmdW5jXzB4MGMxYzA4MjQocGFyYW1fMSk7CiAgICBpVmFyMyA9IHdhdGNoX3N0cmVzcyhwYXJhbV8xLDApOwogICAgaWYgKGlWYXIzID09IDEpIHsKICAgICAgaWYgKC0xIDwgaVZhcjEpIHsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgaWYgKGlWYXIyIDwgMSkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgfQogICAgZWxzZSB7CiAgICAgIGlmICgtMSA8IGlWYXIyKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGlmIChpVmFyMSA8IDEpIHsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgaVZhcjMgPSAtaVZhcjI7CiAgICAgIGlmIChpVmFyMSA8PSAtaVZhcjIpIHsKICAgICAgICBpVmFyMyA9IGlWYXIxOwogICAgICB9CiAgICAgIGlWYXIxID0gKGludCkoc2hvcnQpaVZhcjM7CiAgICB9CiAgICBGVU5fMGMxYzI0YmMocGFyYW1fMSxpVmFyMSwwLHBhcmFtXzIpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc1c26e4  (thumb)
+
+void FUN_0c1c26e4(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  if ((*(int *)(param_1 + 8) == 0) || ((*(byte *)(*(int *)(param_1 + 8) + 0x18) & 0x30) == 0)) {
+    iVar1 = FUN_0c1bbd02(param_1);
+    iVar2 = delay_btn_event_cb(param_1);
+    if ((iVar2 < 0) && (0 < iVar1)) {
+      iVar3 = -iVar2;
+      if (iVar1 <= -iVar2) {
+        iVar3 = iVar1;
+      }
+      FUN_0c1c24bc(param_1,0,(int)(short)iVar3);
+    }
+  }
+  if ((*(int *)(param_1 + 8) == 0) || ((*(byte *)(*(int *)(param_1 + 8) + 0x18) & 0xc) == 0)) {
+    iVar1 = interconnect_state_set(param_1);
+    iVar2 = func_0x0c1c0824(param_1);
+    iVar3 = watch_stress(param_1,0);
+    if (iVar3 == 1) {
+      if (-1 < iVar1) {
+        return;
+      }
+      if (iVar2 < 1) {
+        return;
+      }
+    }
+    else {
+      if (-1 < iVar2) {
+        return;
+      }
+      if (iVar1 < 1) {
+        return;
+      }
+      iVar3 = -iVar2;
+      if (iVar1 <= -iVar2) {
+        iVar3 = iVar1;
+      }
+      iVar1 = (int)(short)iVar3;
+    }
+    FUN_0c1c24bc(param_1,iVar1,0,param_2);
+  }
+  return;
+}
+
+

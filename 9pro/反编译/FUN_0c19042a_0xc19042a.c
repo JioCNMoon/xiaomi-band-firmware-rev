@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTkwNDJhICAodGh1bWIpCgp2b2lkIEZVTl8wYzE5MDQyYSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHdpZGdldF91cGRhdGUoKTsKICBGVU5fMGMxN2ZkYWMoKnBhcmFtXzEpOwogICpwYXJhbV8xID0gMDsKICBwYXJhbV8xWzFdID0gMDsKICBwYXJhbV8xWzJdID0gMDsKICBwYXJhbV8xWzNdID0gMDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc19042a  (thumb)
+
+void FUN_0c19042a(undefined4 *param_1)
+
+{
+  widget_update();
+  FUN_0c17fdac(*param_1);
+  *param_1 = 0;
+  param_1[1] = 0;
+  param_1[2] = 0;
+  param_1[3] = 0;
+  return;
+}
+
+

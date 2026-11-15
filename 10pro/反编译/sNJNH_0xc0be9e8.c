@@ -1,1 +1,13 @@
-Ly8gc05KTkggQCAweGMwYmU5ZTggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNOSk5IKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gRDJEKDB4MmNjZTZiYjQscGFyYW1fMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgZnVuY18weDBjMDc2NGI0KHVWYXIxLDApOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// sNJNH @ 0xc0be9e8  (FUN_0c3a2658)
+
+undefined4 sNJNH(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = D2D(0x2cce6bb4,param_1,param_3,param_4,param_4);
+  func_0x0c0764b4(uVar1,0);
+  return uVar1;
+}
+
+

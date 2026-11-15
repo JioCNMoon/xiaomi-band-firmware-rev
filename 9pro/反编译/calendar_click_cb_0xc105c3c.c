@@ -1,1 +1,35 @@
-Ly8gY2FsZW5kYXJfY2xpY2tfY2IgQCAweGMxMDVjM2MgICh0aHVtYikKCmludCBjYWxlbmRhcl9jbGlja19jYihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGJ5dGUgYlZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICBpbnQgaVN0YWNrXzE4OwogIGludCAqcGlTdGFja18xNDsKICAKICBpU3RhY2tfMTggPSAwOwogIHBpU3RhY2tfMTQgPSAoaW50ICopMHgwOwogIHVWYXIyID0gRlVOXzBjMGZmYmIwKCk7CiAgaVZhcjMgPSBmdW5jXzB4MGM0NGU5NTgodVZhcjIscGFyYW1fMywmcGlTdGFja18xNCwmaVN0YWNrXzE4KTsKICBpZiAoaVZhcjMgIT0gMCkgewogICAgaVZhcjUgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKTsKICAgICooaW50ICopKHBhcmFtXzEgKyAweGMpID0gaVZhcjUgKyAtMHgxMDsKICAgIGlWYXI0ID0gKihpbnQgKikoaVZhcjUgKyAtMHhjKTsKICAgICpwaVN0YWNrXzE0ID0gKihpbnQgKikoaVZhcjUgKyAtMHgxMCk7CiAgICBwaVN0YWNrXzE0WzFdID0gaVZhcjQ7CiAgICBiVmFyMSA9ICooYnl0ZSAqKShpVmFyNSArIC04KTsKICAgICooYnl0ZSAqKShwaVN0YWNrXzE0ICsgMikgPSBiVmFyMTsKICAgIGlmICgoKGludCkoKHVpbnQpYlZhcjEgPDwgMHgxOSkgPCAwKSAmJiAoKGludCkoKHVpbnQpKihieXRlICopKGlTdGFja18xOCArIDUpIDw8IDB4MWEpIDwgMCkpIHsKICAgICAgaWYgKCgqKGJ5dGUgKikoKnBpU3RhY2tfMTQgKyA1KSAmIDB4MTgpICE9IDApIHsKICAgICAgICBmdW5jXzB4MGMwZjgwYjQocGFyYW1fMSk7CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIGlWYXIzOwp9CgoK
+// calendar_click_cb @ 0xc105c3c  (thumb)
+
+int calendar_click_cb(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  byte bVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iStack_18;
+  int *piStack_14;
+  
+  iStack_18 = 0;
+  piStack_14 = (int *)0x0;
+  uVar2 = FUN_0c0ffbb0();
+  iVar3 = func_0x0c44e958(uVar2,param_3,&piStack_14,&iStack_18);
+  if (iVar3 != 0) {
+    iVar5 = *(int *)(param_1 + 0xc);
+    *(int *)(param_1 + 0xc) = iVar5 + -0x10;
+    iVar4 = *(int *)(iVar5 + -0xc);
+    *piStack_14 = *(int *)(iVar5 + -0x10);
+    piStack_14[1] = iVar4;
+    bVar1 = *(byte *)(iVar5 + -8);
+    *(byte *)(piStack_14 + 2) = bVar1;
+    if (((int)((uint)bVar1 << 0x19) < 0) && ((int)((uint)*(byte *)(iStack_18 + 5) << 0x1a) < 0)) {
+      if ((*(byte *)(*piStack_14 + 5) & 0x18) != 0) {
+        func_0x0c0f80b4(param_1);
+      }
+    }
+  }
+  return iVar3;
+}
+
+

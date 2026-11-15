@@ -1,1 +1,13 @@
-Ly8gY2FsZW5kYXJzX3BhZ2VfdGl0bGVfc3luY19yZWZyZXNoIEAgMHhjMTAyNWM0ICAodGh1bWIpCgp2b2lkIGNhbGVuZGFyc19wYWdlX3RpdGxlX3N5bmNfcmVmcmVzaAogICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBDb3VsZCBub3QgcmVjb3ZlciBqdW1wdGFibGUgYXQgMHgwYzEwMTVhZS4gVG9vIG1hbnkgYnJhbmNoZXMgKi8KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBUcmVhdGluZyBpbmRpcmVjdCBqdW1wIGFzIGNhbGwgKi8KICAoKiooY29kZSAqKikocGFyYW1fMyArIHBhcmFtXzQgKiA0KSkoKTsKICByZXR1cm47Cn0KCgo=
+// calendars_page_title_sync_refresh @ 0xc1025c4  (thumb)
+
+void calendars_page_title_sync_refresh
+               (undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0c1015ae. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(param_3 + param_4 * 4))();
+  return;
+}
+
+

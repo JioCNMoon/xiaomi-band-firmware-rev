@@ -1,1 +1,16 @@
-Ly8gZ2VzdHVyZV9yZWplY3QgQCAweGM5ZjQ0ZDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdlc3R1cmVfcmVqZWN0KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM5ZWMwYjgocGFyYW1fMSwweDJjZGJhMTg0LDB4MmNjYmM0MDQsMHgyY2RjMjE0MCwxKTsKICBmdW5jXzB4MGM2MDkwYmMocGFyYW1fMSwweGZmZmZmZmZlKTsKICBmdW5jXzB4MGM2MGEwZTgocGFyYW1fMSwweGZmZjBiOWQ4LDB4MmNjYjljOTQpOwogIGZ1bmNfMHgwYzYwYTBlOChwYXJhbV8xLDB4ZmZmZmZmZmYsMHgyY2MwNTQ2Yyk7CiAgZnVuY18weDBjNjA5ZWI0KHBhcmFtXzEsMHhjYWI0MjE5LDApOwogIGZ1bmNfMHgwYzYwYTZkOChwYXJhbV8xLDB4ZmZmZmZmZmUsMHgyY2NiYzQxMCk7CiAgZnVuY18weDBjNjA5MGJjKHBhcmFtXzEsMHhmZmZmZmZmZCk7CiAgcmV0dXJuOwp9CgoK
+// gesture_reject @ 0xc9f44d0  (FUN_0c3a2658)
+
+void gesture_reject(undefined4 param_1)
+
+{
+  func_0x0c9ec0b8(param_1,0x2cdba184,0x2ccbc404,0x2cdc2140,1);
+  func_0x0c6090bc(param_1,0xfffffffe);
+  func_0x0c60a0e8(param_1,0xfff0b9d8,0x2ccb9c94);
+  func_0x0c60a0e8(param_1,0xffffffff,0x2cc0546c);
+  func_0x0c609eb4(param_1,0xcab4219,0);
+  func_0x0c60a6d8(param_1,0xfffffffe,0x2ccbc410);
+  func_0x0c6090bc(param_1,0xfffffffd);
+  return;
+}
+
+

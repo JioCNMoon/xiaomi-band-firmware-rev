@@ -1,1 +1,74 @@
-Ly8gIEAgMHhjMGQ0NTM0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBkNDUzNCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1VmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIGNoYXIgY1ZhcjU7CiAgdWludCB1VmFyNjsKICBpbnQgaVZhcjc7CiAgaW50IGlWYXI4OwogIGJvb2wgYlZhcjk7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMmM7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwNzExMmMoMHgzOTgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzA3MTEyYygweGI4KTsKICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgIHVTdGFja18zMCA9IHVSYW0yYzYzYmU2MzsKICAgICAgdVN0YWNrXzJjID0gdVJhbTJjNjNiZTY3OwogICAgICB1VmFyNiA9IDA7CiAgICAgIGlWYXI3ID0gaVZhcjE7CiAgICAgIGRvIHsKICAgICAgICBpVmFyOCA9IGlWYXIyICsgdVZhcjYgKiA0OwogICAgICAgIGZ1bmNfMHgwYzA2ODM1MChpVmFyOCw0LDB4MmM3YWYwYWMsdVZhcjYpOwogICAgICAgICooaW50ICopKGlWYXI3ICsgOCkgPSBpVmFyODsKICAgICAgICBmdW5jXzB4MGM0MzQ5ZjAoaVZhcjcsJnVTdGFja18zMCw2KTsKICAgICAgICBpZiAodVZhcjYgPT0gMikgewogICAgICAgICAgdVZhcjQgPSAweDEwOwogICAgICAgICAgYlZhcjkgPSB0cnVlOwogICAgICAgICAgY1ZhcjUgPSAnXHgwMic7CiAgICAgICAgfQogICAgICAgIGVsc2UgaWYgKCh1VmFyNiAmIDB4ZmYpIDwgMHhkKSB7CiAgICAgICAgICBiVmFyOSA9IHRydWU7CiAgICAgICAgICB1VmFyMyA9IDEgPDwgKHVWYXI2ICYgMHhmZik7CiAgICAgICAgICBpZiAoKHVWYXIzICYgMHgxNTAwKSA9PSAwKSB7CiAgICAgICAgICAgIGJWYXI5ID0gKHVWYXIzICYgMHg1MCkgIT0gMDsKICAgICAgICAgICAgdVZhcjQgPSAweDEwOwogICAgICAgICAgICBjVmFyNSA9ICdcMCc7CiAgICAgICAgICB9CiAgICAgICAgICBlbHNlIHsKICAgICAgICAgICAgY1ZhcjUgPSAoKHVWYXI2ICYgMHhmZikgPT0gMTApICogJ1x4MDInOwogICAgICAgICAgICB1VmFyNCA9IDB4MTE7CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGVsc2UgewogICAgICAgICAgY1ZhcjUgPSAnXDAnOwogICAgICAgICAgYlZhcjkgPSBmYWxzZTsKICAgICAgICAgIHVWYXI0ID0gMHgxMDsKICAgICAgICB9CiAgICAgICAgdVZhcjMgPSB1VmFyNiArIDE7CiAgICAgICAgKih1bmRlZmluZWQxICopKGlWYXI3ICsgMHgxMikgPSAweGM0OwogICAgICAgICooY2hhciAqKShpVmFyNyArIDB4MTMpID0gKGNoYXIpdVZhcjY7CiAgICAgICAgKih1bmRlZmluZWQ0ICopKGlWYXI3ICsgMHhjKSA9IHVWYXI0OwogICAgICAgICooYm9vbCAqKShpVmFyNyArIDB4MTApID0gYlZhcjk7CiAgICAgICAgKihjaGFyICopKGlWYXI3ICsgMHgxMSkgPSBjVmFyNTsKICAgICAgICBpVmFyNyA9IGlWYXI3ICsgMHgxNDsKICAgICAgICB1VmFyNiA9IHVWYXIzOwogICAgICB9IHdoaWxlICh1VmFyMyAhPSAweDJlKTsKICAgICAgdVJhbTIwMGJhMDk4ID0gMHgyZTsKICAgICAgaVJhbTIwMGJhMDljID0gaVZhcjE7CiAgICAgIGZ1bmNfMHgwYzJkZDNkNCgpOwogICAgICBmdW5jXzB4MGMwNzA3OTAoaVZhcjIpOwogICAgfQogICAgZnVuY18weDBjMDcwNzkwKGlWYXIxKTsKICB9CiAgRlVOXzBjMGQyMjI4KDB4MmM2M2JlNTEpOwogIHJldHVybiAxOwp9CgoK
+//  @ 0xc0d4534  (thumb)
+
+undefined4 FUN_0c0d4534(void)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  undefined4 uVar4;
+  char cVar5;
+  uint uVar6;
+  int iVar7;
+  int iVar8;
+  bool bVar9;
+  undefined4 uStack_30;
+  undefined2 uStack_2c;
+  
+  iVar1 = func_0x0c07112c(0x398);
+  if (iVar1 != 0) {
+    iVar2 = func_0x0c07112c(0xb8);
+    if (iVar2 != 0) {
+      uStack_30 = uRam2c63be63;
+      uStack_2c = uRam2c63be67;
+      uVar6 = 0;
+      iVar7 = iVar1;
+      do {
+        iVar8 = iVar2 + uVar6 * 4;
+        func_0x0c068350(iVar8,4,0x2c7af0ac,uVar6);
+        *(int *)(iVar7 + 8) = iVar8;
+        func_0x0c4349f0(iVar7,&uStack_30,6);
+        if (uVar6 == 2) {
+          uVar4 = 0x10;
+          bVar9 = true;
+          cVar5 = '\x02';
+        }
+        else if ((uVar6 & 0xff) < 0xd) {
+          bVar9 = true;
+          uVar3 = 1 << (uVar6 & 0xff);
+          if ((uVar3 & 0x1500) == 0) {
+            bVar9 = (uVar3 & 0x50) != 0;
+            uVar4 = 0x10;
+            cVar5 = '\0';
+          }
+          else {
+            cVar5 = ((uVar6 & 0xff) == 10) * '\x02';
+            uVar4 = 0x11;
+          }
+        }
+        else {
+          cVar5 = '\0';
+          bVar9 = false;
+          uVar4 = 0x10;
+        }
+        uVar3 = uVar6 + 1;
+        *(undefined1 *)(iVar7 + 0x12) = 0xc4;
+        *(char *)(iVar7 + 0x13) = (char)uVar6;
+        *(undefined4 *)(iVar7 + 0xc) = uVar4;
+        *(bool *)(iVar7 + 0x10) = bVar9;
+        *(char *)(iVar7 + 0x11) = cVar5;
+        iVar7 = iVar7 + 0x14;
+        uVar6 = uVar3;
+      } while (uVar3 != 0x2e);
+      uRam200ba098 = 0x2e;
+      iRam200ba09c = iVar1;
+      func_0x0c2dd3d4();
+      func_0x0c070790(iVar2);
+    }
+    func_0x0c070790(iVar1);
+  }
+  FUN_0c0d2228(0x2c63be51);
+  return 1;
+}
+
+

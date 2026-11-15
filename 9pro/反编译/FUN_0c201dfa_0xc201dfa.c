@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMjAxZGZhICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzIwMWRmYShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICB1bmRlZmluZWQxICpwdVZhcjI7CiAgCiAgKnBhcmFtXzIgPSBwYXJhbV80OwogIHB1VmFyMiA9ICh1bmRlZmluZWQxICopKHBhcmFtXzEgKyAtMSk7CiAgd2hpbGUgKHB1VmFyMiAhPSAodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhmKSkgewogICAgdVZhcjEgPSBmdW5jXzB4MGMwNjUzYzAoKTsKICAgIHB1VmFyMiA9IHB1VmFyMiArIDE7CiAgICAqcHVWYXIyID0gdVZhcjE7CiAgfQogIHJldHVybiAxOwp9CgoK
+//  @ 0xc201dfa  (thumb)
+
+undefined4 FUN_0c201dfa(int param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 uVar1;
+  undefined1 *puVar2;
+  
+  *param_2 = param_4;
+  puVar2 = (undefined1 *)(param_1 + -1);
+  while (puVar2 != (undefined1 *)(param_1 + 0xf)) {
+    uVar1 = func_0x0c0653c0();
+    puVar2 = puVar2 + 1;
+    *puVar2 = uVar1;
+  }
+  return 1;
+}
+
+

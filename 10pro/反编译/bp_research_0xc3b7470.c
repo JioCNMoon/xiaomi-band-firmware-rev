@@ -1,1 +1,15 @@
-Ly8gYnBfcmVzZWFyY2ggQCAweGMzYjc0NzAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICoKYnBfcmVzZWFyY2godW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMTM3ZDg7CiAgcGFyYW1fMVsxXSA9IHBhcmFtXzI7CiAgcGFyYW1fMVsyXSA9IDB4ZmZmZmZmZmY7CiAgZnVuY18weDBjNGM4OTgwKHBhcmFtXzEgKyA0LDAsMHgyMCwweGZmZmZmZmZmLHBhcmFtXzQpOwogIHBhcmFtXzFbMHhjXSA9IDA7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// bp_research @ 0xc3b7470  (FUN_0c3a2658)
+
+undefined4 *
+bp_research(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *param_1 = 0x2cd137d8;
+  param_1[1] = param_2;
+  param_1[2] = 0xffffffff;
+  func_0x0c4c8980(param_1 + 4,0,0x20,0xffffffff,param_4);
+  param_1[0xc] = 0;
+  return param_1;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gb25fcmVtaW5kZXJfY3JlYXRlX2FmdGVyIEAgMHhjMGVmMzZhICAodGh1bWIpCgp2b2lkIG9uX3JlbWluZGVyX2NyZWF0ZV9hZnRlcih2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// on_reminder_create_after @ 0xc0ef36a  (thumb)
+
+void on_reminder_create_after(void)
+
+{
+  return;
+}
+
+

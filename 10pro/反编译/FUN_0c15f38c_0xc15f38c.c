@@ -1,1 +1,19 @@
-Ly8gRlVOXzBjMTVmMzhjIEAgMHhjMTVmMzhjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxNWYzOGMoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGZ1bmNfMHgwYzRjODgxOCgpOwogIGlWYXIxID0gaVJhbTIwMGY3MWI4ICsgcGFyYW1fMSAqIDB4MjA7CiAgKih1aW50ICopKGlWYXIxICsgOCkgPSAqKHVpbnQgKikoaVZhcjEgKyA4KSAmIDB4ZmZmZmZmN2Y7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHhjKSA9IDE7CiAgaWYgKC0xIDwgKGNoYXIpYlJhbTIwMGY3MWM0KSB7CiAgICAqKGludCAqKSgoKGJSYW0yMDBmNzFjNCA+PiA1KSArIDB4NjApICogNCArIC0weDFmZmYxZjAwKSA9IDEgPDwgKGJSYW0yMDBmNzFjNCAmIDB4MWYpOwogIH0KICAoKihjb2RlICopMHgyOWNmMTMpKCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c15f38c @ 0xc15f38c  (FUN_0c3a2658)
+
+void FUN_0c15f38c(int param_1)
+
+{
+  int iVar1;
+  
+  func_0x0c4c8818();
+  iVar1 = iRam200f71b8 + param_1 * 0x20;
+  *(uint *)(iVar1 + 8) = *(uint *)(iVar1 + 8) & 0xffffff7f;
+  *(undefined4 *)(iVar1 + 0xc) = 1;
+  if (-1 < (char)bRam200f71c4) {
+    *(int *)(((bRam200f71c4 >> 5) + 0x60) * 4 + -0x1fff1f00) = 1 << (bRam200f71c4 & 0x1f);
+  }
+  (*(code *)0x29cf13)();
+  return;
+}
+
+

@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjNGUzZWFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzRlM2VhYyh1aW50ICpwYXJhbV8xLGludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgYXVTdGFja182NCBbMTZdOwogIHVpbnQgdVN0YWNrXzI0OwogIHVpbnQgdVN0YWNrXzIwOwogIHVpbnQgdVN0YWNrXzFjOwogIAogIHVTdGFja18xYyA9ICpwYXJhbV8xICYgMHgzZjsKICB1VmFyMSA9ICpwYXJhbV8xOwogICpwYXJhbV8xID0gdVZhcjEgKyBwYXJhbV8zOwogIHBhcmFtXzFbMV0gPSBwYXJhbV8xWzFdICsgKHVpbnQpQ0FSUlk0KHVWYXIxLHBhcmFtXzMpOwogIGZvciAodVN0YWNrXzIwID0gMDsgdVN0YWNrXzIwIDwgcGFyYW1fMzsgdVN0YWNrXzIwID0gdVN0YWNrXzIwICsgMSkgewogICAgdVZhcjEgPSB1U3RhY2tfMWMgKyAxOwogICAgKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMSArIHVTdGFja18xYyArIDB4MTgpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyB1U3RhY2tfMjApOwogICAgdVN0YWNrXzFjID0gdVZhcjE7CiAgICBpZiAoKHVWYXIxICYgMHgzZikgPT0gMCkgewogICAgICBmb3IgKHVTdGFja18yNCA9IDA7IHVTdGFja18yNCA8IDB4MTA7IHVTdGFja18yNCA9IHVTdGFja18yNCArIDEpIHsKICAgICAgICBhdVN0YWNrXzY0W3VTdGFja18yNF0gPQogICAgICAgICAgICAgKHVpbnQpKGJ5dGUpcGFyYW1fMVt1U3RhY2tfMjQgKyA2XSB8CiAgICAgICAgICAgICAodWludCkqKGJ5dGUgKikoKGludClwYXJhbV8xICsgdVN0YWNrXzI0ICogNCArIDB4MTkpIDw8IDggfAogICAgICAgICAgICAgKHVpbnQpKihieXRlICopKChpbnQpcGFyYW1fMSArIHVTdGFja18yNCAqIDQgKyAweDFiKSA8PCAweDE4IHwKICAgICAgICAgICAgICh1aW50KSooYnl0ZSAqKSgoaW50KXBhcmFtXzEgKyB1U3RhY2tfMjQgKiA0ICsgMHgxYSkgPDwgMHgxMDsKICAgICAgfQogICAgICBmdW5jXzB4MGM0ZTQwZmMocGFyYW1fMSArIDIsYXVTdGFja182NCk7CiAgICAgIHVTdGFja18xYyA9IDA7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc4e3eac  (thumb)
+
+void FUN_0c4e3eac(uint *param_1,int param_2,uint param_3)
+
+{
+  uint uVar1;
+  uint auStack_64 [16];
+  uint uStack_24;
+  uint uStack_20;
+  uint uStack_1c;
+  
+  uStack_1c = *param_1 & 0x3f;
+  uVar1 = *param_1;
+  *param_1 = uVar1 + param_3;
+  param_1[1] = param_1[1] + (uint)CARRY4(uVar1,param_3);
+  for (uStack_20 = 0; uStack_20 < param_3; uStack_20 = uStack_20 + 1) {
+    uVar1 = uStack_1c + 1;
+    *(undefined1 *)((int)param_1 + uStack_1c + 0x18) = *(undefined1 *)(param_2 + uStack_20);
+    uStack_1c = uVar1;
+    if ((uVar1 & 0x3f) == 0) {
+      for (uStack_24 = 0; uStack_24 < 0x10; uStack_24 = uStack_24 + 1) {
+        auStack_64[uStack_24] =
+             (uint)(byte)param_1[uStack_24 + 6] |
+             (uint)*(byte *)((int)param_1 + uStack_24 * 4 + 0x19) << 8 |
+             (uint)*(byte *)((int)param_1 + uStack_24 * 4 + 0x1b) << 0x18 |
+             (uint)*(byte *)((int)param_1 + uStack_24 * 4 + 0x1a) << 0x10;
+      }
+      func_0x0c4e40fc(param_1 + 2,auStack_64);
+      uStack_1c = 0;
+    }
+  }
+  return;
+}
+
+

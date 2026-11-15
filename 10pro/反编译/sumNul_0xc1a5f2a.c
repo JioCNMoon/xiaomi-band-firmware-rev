@@ -1,1 +1,21 @@
-Ly8gc3VtTnVsIEAgMHhjMWE1ZjJhICAoRlVOXzBjM2EyNjU4KQoKaW50IHN1bU51bChpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmICgoKHBhcmFtXzIgIT0gMCkgJiYgKHBhcmFtXzFbMHhmXSAhPSAwKSkgJiYgKCooY2hhciAqKSgqcGFyYW1fMSArIDQpID09ICdcMCcpKSB7CiAgICBpZiAoKihjaGFyICopcGFyYW1fMVsweDEwXSAhPSAnXHgwMScpIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMxYTVjYmMoKTsKICAgICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgICAqKHVuZGVmaW5lZDEgKilwYXJhbV8xWzB4MTBdID0gMTsKICAgICAgfQogICAgICByZXR1cm4gaVZhcjE7CiAgICB9CiAgICByZXR1cm4gLTB4NzA4MDsKICB9CiAgcmV0dXJuIC0weDcxMDA7Cn0KCgo=
+// sumNul @ 0xc1a5f2a  (FUN_0c3a2658)
+
+int sumNul(int *param_1,int param_2)
+
+{
+  int iVar1;
+  
+  if (((param_2 != 0) && (param_1[0xf] != 0)) && (*(char *)(*param_1 + 4) == '\0')) {
+    if (*(char *)param_1[0x10] != '\x01') {
+      iVar1 = func_0x0c1a5cbc();
+      if (iVar1 == 0) {
+        *(undefined1 *)param_1[0x10] = 1;
+      }
+      return iVar1;
+    }
+    return -0x7080;
+  }
+  return -0x7100;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gd29ya2Zsb3dfbG9vcF9ydW4gQCAweGM5ZjhlY2UgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdvcmtmbG93X2xvb3BfcnVuKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgaWYgKHBhcmFtXzFbMV0gIT0gMCkgewogICAgZnVuY18weDBjMTM4ZmY4KCk7CiAgICAqcGFyYW1fMSA9IDA7CiAgICBwYXJhbV8xWzFdID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// workflow_loop_run @ 0xc9f8ece  (FUN_0c3a2658)
+
+void workflow_loop_run(undefined4 *param_1)
+
+{
+  if (param_1[1] != 0) {
+    func_0x0c138ff8();
+    *param_1 = 0;
+    param_1[1] = 0;
+  }
+  return;
+}
+
+

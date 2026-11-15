@@ -1,1 +1,10 @@
-Ly8gdXBkYXRhX25vdGlmaWNhdGlvbl9yZXBseV9zbXNfY2IgQCAweGM5ZjMxMGUgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHVwZGF0YV9ub3RpZmljYXRpb25fcmVwbHlfc21zX2NiKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgb3RhX2ZpbGVfcmVuYW1lKCpwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// updata_notification_reply_sms_cb @ 0xc9f310e  (FUN_0c3a2658)
+
+void updata_notification_reply_sms_cb(undefined4 *param_1)
+
+{
+  ota_file_rename(*param_1);
+  return;
+}
+
+

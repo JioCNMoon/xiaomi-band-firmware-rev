@@ -1,1 +1,14 @@
-Ly8gaW5kZXZfc2VhcmNoIEAgMHhjN2Q2ZGMwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkOCBpbmRldl9zZWFyY2godW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgKnBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIGlmIChwYXJhbV80IDwgMHhmZmZmZmZmNSkgewogICAgcmV0dXJuIENPTkNBVDQ0KHBhcmFtXzQscGFyYW1fMyk7CiAgfQogIGZ1bmNfMHgwYzIxNDdmOCgpOwogICpwYXJhbV8zID0gKnBhcmFtXzMgKyAxOwogIHJldHVybiBDT05DQVQ0NChwYXJhbV80LHBhcmFtXzMpOwp9CgoK
+// indev_search @ 0xc7d6dc0  (FUN_0c3a2658)
+
+undefined8 indev_search(undefined4 param_1,undefined4 param_2,int *param_3,uint param_4)
+
+{
+  if (param_4 < 0xfffffff5) {
+    return CONCAT44(param_4,param_3);
+  }
+  func_0x0c2147f8();
+  *param_3 = *param_3 + 1;
+  return CONCAT44(param_4,param_3);
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gY2FyX2N0cmxfaW5pdF9oZWFydHJhdGVfbHJ1IEAgMHhjM2E3M2EwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIGNhcl9jdHJsX2luaXRfaGVhcnRyYXRlX2xydSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2QxMzQ4MDsKICBmdW5jXzB4MGMyMjk2NTAocGFyYW1fMVs4XSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// car_ctrl_init_heartrate_lru @ 0xc3a73a0  (FUN_0c3a2658)
+
+undefined4 * car_ctrl_init_heartrate_lru(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd13480;
+  func_0x0c229650(param_1[8]);
+  return param_1;
+}
+
+

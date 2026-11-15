@@ -1,1 +1,35 @@
-Ly8gRlVOXzBjNGNiNzU0IEAgMHhjNGNiNzU0ICAoRlVOXzBjM2EyNjU4KQoKYm9vbCBGVU5fMGM0Y2I3NTQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzc4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzc0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzcwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzZjOwogIHVuZGVmaW5lZDEgYXVTdGFja182OCBbMTZdOwogIGludCBpU3RhY2tfNTg7CiAgaW50IGlTdGFja181NDsKICBpbnQgaVN0YWNrXzRjOwogIHVuZGVmaW5lZDEgYXVTdGFja18zYyBbMTZdOwogIGludCBpU3RhY2tfMmM7CiAgaW50IGlTdGFja18yODsKICBpbnQgaVN0YWNrXzIwOwogIAogIHVTdGFja183OCA9IHBhcmFtXzM7CiAgdVN0YWNrXzc0ID0gcGFyYW1fNDsKICB1U3RhY2tfNzAgPSBwYXJhbV8xOwogIHVTdGFja182YyA9IHBhcmFtXzI7CiAgZnVuY18weDBjNGM4OTgwKGF1U3RhY2tfNjgsMCwweDJjKTsKICBmdW5jXzB4MGMxMzQ5YWMoJnVTdGFja183MCxhdVN0YWNrXzY4KTsKICBmdW5jXzB4MGM0Yzg5ODAoYXVTdGFja18zYywwLDB4MmMpOwogIGZ1bmNfMHgwYzEzNDlhYygmdVN0YWNrXzc4LGF1U3RhY2tfM2MpOwogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiYjQ5NmMsMHgyY2I3YWEyNCwweDJjZDI4MDEwLGlTdGFja18yOCxpU3RhY2tfNTQsaVN0YWNrXzJjLGlTdGFja181OCwKICAgICAgICAgICAgICAgICAgaVN0YWNrXzIwLGlTdGFja180Yyk7CiAgaWYgKChpU3RhY2tfMjggPT0gaVN0YWNrXzU0KSAmJiAoaVN0YWNrXzJjID09IGlTdGFja181OCkpIHsKICAgIHJldHVybiBpU3RhY2tfMjAgPT0gaVN0YWNrXzRjOwogIH0KICByZXR1cm4gZmFsc2U7Cn0KCgo=
+// FUN_0c4cb754 @ 0xc4cb754  (FUN_0c3a2658)
+
+bool FUN_0c4cb754(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack_78;
+  undefined4 uStack_74;
+  undefined4 uStack_70;
+  undefined4 uStack_6c;
+  undefined1 auStack_68 [16];
+  int iStack_58;
+  int iStack_54;
+  int iStack_4c;
+  undefined1 auStack_3c [16];
+  int iStack_2c;
+  int iStack_28;
+  int iStack_20;
+  
+  uStack_78 = param_3;
+  uStack_74 = param_4;
+  uStack_70 = param_1;
+  uStack_6c = param_2;
+  func_0x0c4c8980(auStack_68,0,0x2c);
+  func_0x0c1349ac(&uStack_70,auStack_68);
+  func_0x0c4c8980(auStack_3c,0,0x2c);
+  func_0x0c1349ac(&uStack_78,auStack_3c);
+  func_0x0c130d20(3,0x2cbb496c,0x2cb7aa24,0x2cd28010,iStack_28,iStack_54,iStack_2c,iStack_58,
+                  iStack_20,iStack_4c);
+  if ((iStack_28 == iStack_54) && (iStack_2c == iStack_58)) {
+    return iStack_20 == iStack_4c;
+  }
+  return false;
+}
+
+

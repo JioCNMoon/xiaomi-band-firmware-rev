@@ -1,1 +1,17 @@
-Ly8gY3JlYXRlX3dhdGNoZmFjZV9saXN0X2pzb24gQCAweGM0MjhlNDggICh0aHVtYikKCnZvaWQgY3JlYXRlX3dhdGNoZmFjZV9saXN0X2pzb24odm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgYnl0ZSBpbl9DWTsKICAKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDQwKSA9IHVuYWZmX3I1OwogICoodWludCAqKSh1bmFmZl9yNCArIDB4NDQpID0gdW5hZmZfcjYgKyAodWludClpbl9DWTsKICAqKGNoYXIgKikodW5hZmZfcjQgKyAweDQ4KSA9ICooY2hhciAqKSh1bmFmZl9yNCArIDB4NDgpICsgJ1x4MDEnOwogIHJldHVybjsKfQoKCg==
+// create_watchface_list_json @ 0xc428e48  (thumb)
+
+void create_watchface_list_json(void)
+
+{
+  int unaff_r4;
+  undefined4 unaff_r5;
+  int unaff_r6;
+  byte in_CY;
+  
+  *(undefined4 *)(unaff_r4 + 0x40) = unaff_r5;
+  *(uint *)(unaff_r4 + 0x44) = unaff_r6 + (uint)in_CY;
+  *(char *)(unaff_r4 + 0x48) = *(char *)(unaff_r4 + 0x48) + '\x01';
+  return;
+}
+
+

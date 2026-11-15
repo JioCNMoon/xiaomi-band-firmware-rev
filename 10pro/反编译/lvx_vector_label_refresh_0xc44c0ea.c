@@ -1,1 +1,10 @@
-Ly8gbHZ4X3ZlY3Rvcl9sYWJlbF9yZWZyZXNoIEAgMHhjNDRjMGVhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdnhfdmVjdG9yX2xhYmVsX3JlZnJlc2godm9pZCkKCnsKICBmdW5jXzB4MGM0Yzg1NzAoKTsKICByZXR1cm47Cn0KCgo=
+// lvx_vector_label_refresh @ 0xc44c0ea  (FUN_0c3a2658)
+
+void lvx_vector_label_refresh(void)
+
+{
+  func_0x0c4c8570();
+  return;
+}
+
+

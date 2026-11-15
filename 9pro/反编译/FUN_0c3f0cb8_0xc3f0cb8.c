@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjM2YwY2I4ICAodGh1bWIpCgppbnQgRlVOXzBjM2YwY2I4KGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgZmxvYXQgKnBmVmFyMzsKICBmbG9hdCBmVmFyNDsKICAKICBpZiAoMSA8IHBhcmFtXzIpIHsKICAgIGlWYXIyID0gMTsKICAgIGlWYXIxID0gMDsKICAgIHBmVmFyMyA9IChmbG9hdCAqKShwYXJhbV8xICsgNCk7CiAgICBkbyB7CiAgICAgIGZWYXI0ID0gKnBmVmFyMzsKICAgICAgcGZWYXIzID0gcGZWYXIzICsgMTsKICAgICAgaWYgKChpbnQpKCh1aW50KShmVmFyNCA8ICooZmxvYXQgKikocGFyYW1fMSArIGlWYXIxICogNCkpIDw8IDB4MWYpIDwgMCkgewogICAgICAgIGlWYXIxID0gaVZhcjI7CiAgICAgIH0KICAgICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgICB9IHdoaWxlIChwYXJhbV8yICE9IGlWYXIyKTsKICAgIHJldHVybiBpVmFyMTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc3f0cb8  (thumb)
+
+int FUN_0c3f0cb8(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  float *pfVar3;
+  float fVar4;
+  
+  if (1 < param_2) {
+    iVar2 = 1;
+    iVar1 = 0;
+    pfVar3 = (float *)(param_1 + 4);
+    do {
+      fVar4 = *pfVar3;
+      pfVar3 = pfVar3 + 1;
+      if ((int)((uint)(fVar4 < *(float *)(param_1 + iVar1 * 4)) << 0x1f) < 0) {
+        iVar1 = iVar2;
+      }
+      iVar2 = iVar2 + 1;
+    } while (param_2 != iVar2);
+    return iVar1;
+  }
+  return 0;
+}
+
+

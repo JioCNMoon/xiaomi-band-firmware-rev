@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTIzNTdjICAodGh1bWIpCgpib29sIEZVTl8wYzEyMzU3Yyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50ICpwYXJhbV8zKQoKewogIGJvb2wgYlZhcjE7CiAgCiAgYlZhcjEgPSAqKGludCAqKShwYXJhbV8yICsgMHg0MCkgPT0gKnBhcmFtXzM7CiAgaWYgKGJWYXIxKSB7CiAgICBwYXJhbV8zWzFdID0gcGFyYW1fMjsKICB9CiAgcmV0dXJuIGJWYXIxOwp9CgoK
+//  @ 0xc12357c  (thumb)
+
+bool FUN_0c12357c(undefined4 param_1,int param_2,int *param_3)
+
+{
+  bool bVar1;
+  
+  bVar1 = *(int *)(param_2 + 0x40) == *param_3;
+  if (bVar1) {
+    param_3[1] = param_2;
+  }
+  return bVar1;
+}
+
+

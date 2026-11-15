@@ -1,1 +1,11 @@
-Ly8gbG9hZGVyX2ZyZWVfcmVzb3VyY2UgQCAweGMzOTg5NDAgICh0aHVtYikKCnZvaWQgbG9hZGVyX2ZyZWVfcmVzb3VyY2UoaW50IHBhcmFtXzEpCgp7CiAgbWl3ZWFyX2RmeF9maWxlX21hbmFnZXJfc2V0X2Nhbl9yZW1vdmVfZmlsZShwYXJhbV8xICsgNCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHgyMCk7CiAgcmV0dXJuOwp9CgoK
+// loader_free_resource @ 0xc398940  (thumb)
+
+void loader_free_resource(int param_1)
+
+{
+  miwear_dfx_file_manager_set_can_remove_file(param_1 + 4);
+  func_0x0c4908d4(param_1,0x20);
+  return;
+}
+
+

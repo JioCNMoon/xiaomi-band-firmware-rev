@@ -1,1 +1,10 @@
-Ly8gc2V0X3ByZXNzdXJlX21vbml0b3JfY2IgQCAweGMxOTgwMDIgICh0aHVtYikKCnZvaWQgc2V0X3ByZXNzdXJlX21vbml0b3JfY2IodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVSYW0yMDBiZTYwOCA9IHBhcmFtXzE7CiAgcmV0dXJuOwp9CgoK
+// set_pressure_monitor_cb @ 0xc198002  (thumb)
+
+void set_pressure_monitor_cb(undefined4 param_1)
+
+{
+  uRam200be608 = param_1;
+  return;
+}
+
+

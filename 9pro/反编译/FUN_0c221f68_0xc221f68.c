@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMjIxZjY4ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMyMjFmNjgoZmxvYXQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgZmxvYXQgZlZhcjE7CiAgCiAgaWYgKHBhcmFtXzEgPT0gKGZsb2F0ICopMHgwKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjljOWYxLDB4MmM2OWM5OTYsMHgyYzY5ZTNkMik7CiAgICBmVmFyMSA9IDAuMDsKICB9CiAgZWxzZSB7CiAgICBmVmFyMSA9IHBhcmFtXzFbMV0gKyAoZmxvYXQpKGxvbmdsb25nKXBhcmFtXzIgKiAqcGFyYW1fMTsKICB9CiAgcmV0dXJuIGZWYXIxOwp9CgoK
+//  @ 0xc221f68  (thumb)
+
+float FUN_0c221f68(float *param_1,int param_2)
+
+{
+  float fVar1;
+  
+  if (param_1 == (float *)0x0) {
+    func_0x0c06b0e8(3,0x2c69c9f1,0x2c69c996,0x2c69e3d2);
+    fVar1 = 0.0;
+  }
+  else {
+    fVar1 = param_1[1] + (float)(longlong)param_2 * *param_1;
+  }
+  return fVar1;
+}
+
+

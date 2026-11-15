@@ -1,1 +1,16 @@
-Ly8gdGV4dERlY29yYXRpb24gQCAweGMzNGY0NjAgICh0aHVtYikKCnZvaWQgdGV4dERlY29yYXRpb24odW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDggdVZhcjE7CiAgCiAgdVZhcjEgPSBDT05DQVQ0NChwYXJhbV8yLHBhcmFtXzEpOwogIGlmICgqKHNob3J0ICopKHBhcmFtXzIgKyAweGUpICE9IDQpIHsKICAgIHVWYXIxID0gZnVuY18weDBjMDY0YjhhKDB4MmM3MDcxYmYsMHg2NjUsMCk7CiAgfQogICoodW5kZWZpbmVkNCAqKXVWYXIxID0gKGludCkoKHVsb25nbG9uZyl1VmFyMSA+PiAweDIwKTsKICByZXR1cm47Cn0KCgo=
+// textDecoration @ 0xc34f460  (thumb)
+
+void textDecoration(undefined4 param_1,int param_2)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = CONCAT44(param_2,param_1);
+  if (*(short *)(param_2 + 0xe) != 4) {
+    uVar1 = func_0x0c064b8a(0x2c7071bf,0x665,0);
+  }
+  *(undefined4 *)uVar1 = (int)((ulonglong)uVar1 >> 0x20);
+  return;
+}
+
+

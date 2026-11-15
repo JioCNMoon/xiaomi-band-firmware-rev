@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMWM5NzM4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFjOTczOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMiBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1UmFtMjAwYmY1NDAgPSBwYXJhbV8zOwogIHVSYW0yMDBiZjU2NCA9IHBhcmFtXzQ7CiAgdVJhbTIwMGJmNjc2ID0gcGFyYW1fMjsKICB1VmFyMSA9IEZVTl8wYzFiZWY5MCgweDJjNjgyNWRjLHBhcmFtXzEscGFyYW1fMywweDIwMGJmNTQwLHBhcmFtXzQpOwogIHBhZ19tYWluX2FuaW1fc3RhdGVfY2hhbmdlZF9jYigpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc1c9738  (thumb)
+
+undefined4 FUN_0c1c9738(undefined4 param_1,undefined2 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uRam200bf540 = param_3;
+  uRam200bf564 = param_4;
+  uRam200bf676 = param_2;
+  uVar1 = FUN_0c1bef90(0x2c6825dc,param_1,param_3,0x200bf540,param_4);
+  pag_main_anim_state_changed_cb();
+  return uVar1;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gbWV0aG9kX2NhbGwgQCAweGM0ZTJjNDAgIChGVU5fMGMzYTI2NTgpCgp1c2hvcnQgbWV0aG9kX2NhbGwodm9pZCkKCnsKICB1c2hvcnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIAogIHVWYXIxID0gZnVuY18weDBjNGUxOWZjKCk7CiAgaWYgKDB4MTMgPCB1VmFyMSkgewogICAgdVZhcjEgPSAweDE1OwogIH0KICBpVmFyMiA9IGZ1bmNfMHgwYzRlMWEyNCgpOwogIGlmIChpVmFyMiAhPSAwKSB7CiAgICB1VmFyMSA9IHVWYXIxICsgMTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// method_call @ 0xc4e2c40  (FUN_0c3a2658)
+
+ushort method_call(void)
+
+{
+  ushort uVar1;
+  int iVar2;
+  
+  uVar1 = func_0x0c4e19fc();
+  if (0x13 < uVar1) {
+    uVar1 = 0x15;
+  }
+  iVar2 = func_0x0c4e1a24();
+  if (iVar2 != 0) {
+    uVar1 = uVar1 + 1;
+  }
+  return uVar1;
+}
+
+

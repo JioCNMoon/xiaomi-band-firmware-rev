@@ -1,1 +1,12 @@
-Ly8gRlVOXzBjMTk0N2IyIEAgMHhjMTk0N2IyICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxOTQ3YjIoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMTk0ODA4KCk7CiAgZnVuY18weDBjMTk5NmYwKHBhcmFtXzEsMTAwKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NTgpID0gMTAwMDA7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c1947b2 @ 0xc1947b2  (FUN_0c3a2658)
+
+void FUN_0c1947b2(int param_1)
+
+{
+  func_0x0c194808();
+  func_0x0c1996f0(param_1,100);
+  *(undefined4 *)(param_1 + 0x58) = 10000;
+  return;
+}
+
+

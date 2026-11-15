@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDg5OTk4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA4OTk5OChpbnQgKnBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxOCkpKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc089998  (thumb)
+
+void FUN_0c089998(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x18))();
+  return;
+}
+
+

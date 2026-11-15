@@ -1,1 +1,10 @@
-Ly8gbW9kaWZ5QW5pbSBAIDB4YzNiMjM5YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbW9kaWZ5QW5pbSh2b2lkKQoKewogIGZ1bmNfMHgwYzM2MGYxMCgpOwogIHJldHVybjsKfQoKCg==
+// modifyAnim @ 0xc3b239c  (FUN_0c3a2658)
+
+void modifyAnim(void)
+
+{
+  func_0x0c360f10();
+  return;
+}
+
+

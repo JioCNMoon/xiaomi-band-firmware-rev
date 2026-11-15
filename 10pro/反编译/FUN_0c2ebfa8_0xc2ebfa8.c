@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMmViZmE4IEAgMHhjMmViZmE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyZWJmYTgodm9pZCkKCnsKICBzc2goKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c2ebfa8 @ 0xc2ebfa8  (FUN_0c3a2658)
+
+void FUN_0c2ebfa8(void)
+
+{
+  ssh();
+  return;
+}
+
+

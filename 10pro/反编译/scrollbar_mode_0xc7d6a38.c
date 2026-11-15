@@ -1,1 +1,10 @@
-Ly8gc2Nyb2xsYmFyX21vZGUgQCAweGM3ZDZhMzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNjcm9sbGJhcl9tb2RlKHZvaWQpCgp7CiAgZnVuY18weDBjMWQ3MDI4KCk7CiAgcmV0dXJuOwp9CgoK
+// scrollbar_mode @ 0xc7d6a38  (FUN_0c3a2658)
+
+void scrollbar_mode(void)
+
+{
+  func_0x0c1d7028();
+  return;
+}
+
+

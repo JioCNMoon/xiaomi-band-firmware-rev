@@ -1,1 +1,39 @@
-Ly8gYWxhcm1fc21hcnRfdG9nZ2xlX2NiIEAgMHhjNTE5N2FjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhbGFybV9zbWFydF90b2dnbGVfY2Iodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmM0NzFjLDB4MmNiODg1OGMsMHgyY2QyZDMxMCk7CiAgaVZhcjEgPSBmdW5jXzB4MGM1MzM3ZDAoKTsKICBpZiAoKGlWYXIxICE9IDApICYmIChpUmFtMjAxMTgxOTAgPT0gMSkpIHsKICAgIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiYzQ3NDQsMHgyY2I4ODU4YywweDJjZDJkMzEwKTsKICAgIGZ1bmNfMHgwYzIyMzlkYygweDIwMTE3ZWQwKTsKICAgIGlmIChpUmFtMjAxMTgxYzAgPCA5OSkgewogICAgICB1VmFyMiA9IDI7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjIgPSAzOwogICAgfQogICAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JjNDU1MCwweDJjYjg4NThjLDB4MmNkMmQyZmMsdVZhcjIsMSk7CiAgICB1U3RhY2tfMTggPSAwOwogICAgdVN0YWNrXzE0ID0gMDsKICAgIGZ1bmNfMHgwYzEzMTY2NCgmdVN0YWNrXzE4KTsKICAgIGZ1bmNfMHgwYzMxYWY4MCgweDJjYjg2OTZjLHVTdGFja18xOCk7CiAgICBmdW5jXzB4MGMzMWFmODAoMHgyY2I4Njk1NCx1VmFyMik7CiAgICBmdW5jXzB4MGMzMWFlNDQoMHgyY2I4Njk4OCwxKTsKICAgIGZ1bmNfMHgwYzUxODlhYygxKTsKICAgIHJldHVybjsKICB9CiAgaVZhcjEgPSBmdW5jXzB4MGM1MzM3ZDAoKTsKICBpZiAoKGlWYXIxICE9IDApICYmIChpUmFtMjAxMTgxOTAgIT0gMSkpIHsKICAgIGZ1bmNfMHgwYzIyMzlkYygweDIwMTE3ZWQwKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// alarm_smart_toggle_cb @ 0xc5197ac  (FUN_0c3a2658)
+
+void alarm_smart_toggle_cb(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  func_0x0c130d20(6,0x2cbc471c,0x2cb8858c,0x2cd2d310);
+  iVar1 = func_0x0c5337d0();
+  if ((iVar1 != 0) && (iRam20118190 == 1)) {
+    func_0x0c130d20(6,0x2cbc4744,0x2cb8858c,0x2cd2d310);
+    func_0x0c2239dc(0x20117ed0);
+    if (iRam201181c0 < 99) {
+      uVar2 = 2;
+    }
+    else {
+      uVar2 = 3;
+    }
+    func_0x0c130d20(6,0x2cbc4550,0x2cb8858c,0x2cd2d2fc,uVar2,1);
+    uStack_18 = 0;
+    uStack_14 = 0;
+    func_0x0c131664(&uStack_18);
+    func_0x0c31af80(0x2cb8696c,uStack_18);
+    func_0x0c31af80(0x2cb86954,uVar2);
+    func_0x0c31ae44(0x2cb86988,1);
+    func_0x0c5189ac(1);
+    return;
+  }
+  iVar1 = func_0x0c5337d0();
+  if ((iVar1 != 0) && (iRam20118190 != 1)) {
+    func_0x0c2239dc(0x20117ed0);
+  }
+  return;
+}
+
+

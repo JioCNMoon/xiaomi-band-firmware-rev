@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMGY0ODA2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmNDgwNih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMSBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IHNuYXBzaG90X2NyZWF0ZV9xcmNvZGUoMCwweDExMCk7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgNCkgPSBwYXJhbV8xOwogICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDgpID0gMHhiOwogICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDB4YykgPSBwYXJhbV8yOwogIEZVTl8wYzBmMjNlOCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0f4806  (thumb)
+
+void FUN_0c0f4806(undefined4 param_1,undefined1 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = snapshot_create_qrcode(0,0x110);
+  *(undefined4 *)(iVar1 + 4) = param_1;
+  *(undefined1 *)(iVar1 + 8) = 0xb;
+  *(undefined1 *)(iVar1 + 0xc) = param_2;
+  FUN_0c0f23e8();
+  return;
+}
+
+

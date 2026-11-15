@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMjBmNzI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwZjcyOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxYzA3NWUocGFyYW1fMik7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzFjMmYzYShwYXJhbV8yLDB4ZmYxOTE5MTksMCk7CiAgICBmdW5jXzB4MGMxYzJmNGEocGFyYW1fMiwweGZmLDApOwogICAgZnVuY18weDBjMWMyZmFhKHBhcmFtXzIsMCwwKTsKICAgIHVWYXIyID0gRlVOXzBjMWRlYmEwKHBhcmFtXzIpOwogICAgaW5nb3JlX2NhbGxfb3JfbXNnKHVWYXIyLDB4MmM2OTc5ZGUpOwogICAgZnVuY18weDBjMWJhZmUyKHVWYXIyLDEsMHhkLDEwKTsKICAgIHVWYXIyID0gRlVOXzBjMWRlYmJjKHBhcmFtXzIpOwogICAgZnVuY18weDBjMWI5MTNhKHVWYXIyLDB4N2EpOwogICAgZ2V0X2Nvbm5lY3Rfc3RhdGUodVZhcjIsMyk7CiAgICBmdW5jXzB4MGMxYzMwN2EodVZhcjIsMHhmZmZmZmZmNiwwKTsKICAgIHVWYXIzID0gZnVuY18weDBjMWMxM2VjKCk7CiAgICBmdW5jXzB4MGMxYzMwM2EodVZhcjIsdVZhcjMsMCk7CiAgICBmdW5jXzB4MGMyZWVlMTQodVZhcjIsMHgyMDBiYTI4YywweGZmLDApOwogICAgdVZhcjMgPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzY5NzY5Myk7CiAgICBjaGVja19zdXBwb3J0X2xhbmd1YWdlKHVWYXIyLHVWYXIzKTsKICAgIGZ1bmNfMHgwYzFiYWZlMih1VmFyMiwyLDAsMHg2Mik7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSBmdW5jXzB4MGMxYzA3M2MocGFyYW1fMiwxKTsKICAgIHVWYXIzID0gZnVuY18weDBjMDY0NWUwKDB4MmM2OTc2OTMpOwogICAgY2hlY2tfc3VwcG9ydF9sYW5ndWFnZSh1VmFyMix1VmFyMyk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc20f728  (thumb)
+
+void FUN_0c20f728(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  iVar1 = func_0x0c1c075e(param_2);
+  if (iVar1 == 0) {
+    func_0x0c1c2f3a(param_2,0xff191919,0);
+    func_0x0c1c2f4a(param_2,0xff,0);
+    func_0x0c1c2faa(param_2,0,0);
+    uVar2 = FUN_0c1deba0(param_2);
+    ingore_call_or_msg(uVar2,0x2c6979de);
+    func_0x0c1bafe2(uVar2,1,0xd,10);
+    uVar2 = FUN_0c1debbc(param_2);
+    func_0x0c1b913a(uVar2,0x7a);
+    get_connect_state(uVar2,3);
+    func_0x0c1c307a(uVar2,0xfffffff6,0);
+    uVar3 = func_0x0c1c13ec();
+    func_0x0c1c303a(uVar2,uVar3,0);
+    func_0x0c2eee14(uVar2,0x200ba28c,0xff,0);
+    uVar3 = func_0x0c0645e0(0x2c697693);
+    check_support_language(uVar2,uVar3);
+    func_0x0c1bafe2(uVar2,2,0,0x62);
+  }
+  else {
+    uVar2 = func_0x0c1c073c(param_2,1);
+    uVar3 = func_0x0c0645e0(0x2c697693);
+    check_support_language(uVar2,uVar3);
+  }
+  return;
+}
+
+

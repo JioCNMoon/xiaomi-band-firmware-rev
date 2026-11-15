@@ -1,1 +1,13 @@
-Ly8gY3JlYXRlQmxvY2sgQCAweGMyNGI0NDAgICh0aHVtYikKCnZvaWQgY3JlYXRlQmxvY2sodm9pZCkKCnsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmFjOTg5LDB4MmM2OTIzYjMsMHgyYzZhZGJiZCk7CiAgdVJhbTIwMGNjNmIwID0gMDsKICB1UmFtMjAwY2M2YzQgPSAwOwogIHVSYW0yMDBjYzZhYyA9IDA7CiAgcmV0dXJuOwp9CgoK
+// createBlock @ 0xc24b440  (thumb)
+
+void createBlock(void)
+
+{
+  func_0x0c06b0e8(6,0x2c6ac989,0x2c6923b3,0x2c6adbbd);
+  uRam200cc6b0 = 0;
+  uRam200cc6c4 = 0;
+  uRam200cc6ac = 0;
+  return;
+}
+
+

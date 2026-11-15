@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMjhhOTVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI4YTk1Yyh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzFiYmFiYSgqcGFyYW1fMSwxLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICAoKihjb2RlICopcGFyYW1fMVs2XSkocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc28a95c  (thumb)
+
+void FUN_0c28a95c(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c1bbaba(*param_1,1,param_3,param_4,param_4);
+  (*(code *)param_1[6])(param_1);
+  return;
+}
+
+

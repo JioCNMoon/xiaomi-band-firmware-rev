@@ -1,1 +1,10 @@
-Ly8gaWNvbl9wYXRoIEAgMHhjMzNhZjQ0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpY29uX3BhdGgodm9pZCkKCnsKICBmdW5jXzB4MGMzM2FlOWMoKTsKICByZXR1cm47Cn0KCgo=
+// icon_path @ 0xc33af44  (FUN_0c3a2658)
+
+void icon_path(void)
+
+{
+  func_0x0c33ae9c();
+  return;
+}
+
+

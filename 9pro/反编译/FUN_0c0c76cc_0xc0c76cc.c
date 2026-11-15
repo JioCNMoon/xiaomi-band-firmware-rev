@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMGM3NmNjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBjNzZjYyhpbnQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgY29kZSAqcGNWYXIzOwogIAogIGlWYXIyID0gKnBhcmFtXzE7CiAgcGNWYXIzID0gKihjb2RlICoqKSgqKGludCAqKShpVmFyMiArIDB4MjIwKSArIDQpOwogIGlmIChwY1ZhcjMgPT0gKGNvZGUgKikweDApIHsKICAgIHVWYXIxID0gNzsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9ICgqcGNWYXIzKSgqKHVuZGVmaW5lZDQgKikoaVZhcjIgKyAxMDApLHBhcmFtXzEsKih1bmRlZmluZWQ0ICopKGlWYXIyICsgMHgxMCksCiAgICAgICAgICAgICAgICAgICAgICAmVU5LXzBjMTRhYzk5LDAsaVZhcjIpOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc0c76cc  (thumb)
+
+undefined4 FUN_0c0c76cc(int *param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  code *pcVar3;
+  
+  iVar2 = *param_1;
+  pcVar3 = *(code **)(*(int *)(iVar2 + 0x220) + 4);
+  if (pcVar3 == (code *)0x0) {
+    uVar1 = 7;
+  }
+  else {
+    uVar1 = (*pcVar3)(*(undefined4 *)(iVar2 + 100),param_1,*(undefined4 *)(iVar2 + 0x10),
+                      &UNK_0c14ac99,0,iVar2);
+  }
+  return uVar1;
+}
+
+

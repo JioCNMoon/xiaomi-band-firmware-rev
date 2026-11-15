@@ -1,1 +1,10 @@
-Ly8gbHVhb3Blbl9uYXZpZ2F0b3IgQCAweGMzYjdjYTQgICh0aHVtYikKCnZvaWQgbHVhb3Blbl9uYXZpZ2F0b3IoaW50IHBhcmFtXzEpCgp7CiAgbHVhX3ZpYnJhdG9yX3N0YXJ0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhjKSk7CiAgcmV0dXJuOwp9CgoK
+// luaopen_navigator @ 0xc3b7ca4  (thumb)
+
+void luaopen_navigator(int param_1)
+
+{
+  lua_vibrator_start(*(undefined4 *)(param_1 + 0xc));
+  return;
+}
+
+

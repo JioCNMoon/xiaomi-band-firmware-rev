@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMTM3MDk0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzEzNzA5NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgcHJlY2lzaW9uX2J0bihwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc137094  (thumb)
+
+void FUN_0c137094(undefined4 param_1)
+
+{
+  precision_btn(param_1);
+  return;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMmUwZjljICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlMGY5Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdXNob3J0ICpwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIAogIHVSYW0wMDAwMDAxOSA9ICh1aW50KSpwYXJhbV8yOwogIHVWYXIxID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzMgKyA0KTsKICAqKHVpbnQgKikodW5hZmZfcjQgKyAweGMpID0gdVJhbTAwMDAwMDE5OwogIHVSYW0yMDBkMGI5MCA9IDA7CiAgRlVOXzBjMmRkYmJjKDB4ZCx1VmFyMSk7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZlNjEwMywweDJjNmU2ODUxLDB4MmM2ZTgxNzYpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2e0f9c  (thumb)
+
+void FUN_0c2e0f9c(undefined4 param_1,ushort *param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  
+  uRam00000019 = (uint)*param_2;
+  uVar1 = *(undefined4 *)(param_3 + 4);
+  *(uint *)(unaff_r4 + 0xc) = uRam00000019;
+  uRam200d0b90 = 0;
+  FUN_0c2ddbbc(0xd,uVar1);
+  func_0x0c06b0e8(6,0x2c6e6103,0x2c6e6851,0x2c6e8176);
+  return;
+}
+
+

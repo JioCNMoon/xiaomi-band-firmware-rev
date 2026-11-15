@@ -1,1 +1,13 @@
-Ly8gb25fY2xpZW50X3BoeV9yZWFkX2NhbGxiYWNrIEAgMHhjMjE0MmY4ICAodGh1bWIpCgppbnQgb25fY2xpZW50X3BoeV9yZWFkX2NhbGxiYWNrKHZvaWQpCgp7CiAgaW50IGFpU3RhY2tfMTggWzJdOwogIGludCBpU3RhY2tfMTA7CiAgCiAgZnVuY18weDBjMDNiMDk0KDEsYWlTdGFja18xOCk7CiAgcmV0dXJuIChhaVN0YWNrXzE4WzBdIC0gaVJhbTIwMGNhYzM4KSAqIDEwMDAgKyAoaVN0YWNrXzEwIC0gaVJhbTIwMGNhYzQwKSAvIDEwMDAwMDA7Cn0KCgo=
+// on_client_phy_read_callback @ 0xc2142f8  (thumb)
+
+int on_client_phy_read_callback(void)
+
+{
+  int aiStack_18 [2];
+  int iStack_10;
+  
+  func_0x0c03b094(1,aiStack_18);
+  return (aiStack_18[0] - iRam200cac38) * 1000 + (iStack_10 - iRam200cac40) / 1000000;
+}
+
+

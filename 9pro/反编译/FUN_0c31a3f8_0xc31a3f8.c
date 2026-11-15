@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMzFhM2Y4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxYTNmOCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVzaG9ydCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1c2hvcnQgKikqcGFyYW1fMTsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmIChwdVZhcjEgPT0gKHVzaG9ydCAqKTB4MCkgewogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoKnB1VmFyMSA9PSBwYXJhbV8yKSBicmVhazsKICAgIHB1VmFyMSA9ICoodXNob3J0ICoqKShwdVZhcjEgKyAtMik7CiAgfQogIEZVTl8wYzMwZWEwNChwYXJhbV8xLHB1VmFyMSxwYXJhbV8zLCh1aW50KSpwdVZhcjEscGFyYW1fNCk7CiAgZnVuY18weDBjMDcwNzkwKHB1VmFyMSArIC0yKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc31a3f8  (thumb)
+
+void FUN_0c31a3f8(undefined4 *param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  ushort *puVar1;
+  
+  puVar1 = (ushort *)*param_1;
+  while( true ) {
+    if (puVar1 == (ushort *)0x0) {
+      return;
+    }
+    if (*puVar1 == param_2) break;
+    puVar1 = *(ushort **)(puVar1 + -2);
+  }
+  FUN_0c30ea04(param_1,puVar1,param_3,(uint)*puVar1,param_4);
+  func_0x0c070790(puVar1 + -2);
+  return;
+}
+
+

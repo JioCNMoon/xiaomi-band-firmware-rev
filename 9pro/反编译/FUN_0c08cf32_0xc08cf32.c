@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDhjZjMyICAodGh1bWIpCgp2b2lkIEZVTl8wYzA4Y2YzMihpbnQgKnBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgOCkpKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc08cf32  (thumb)
+
+void FUN_0c08cf32(int *param_1)
+
+{
+  (**(code **)(*param_1 + 8))();
+  return;
+}
+
+

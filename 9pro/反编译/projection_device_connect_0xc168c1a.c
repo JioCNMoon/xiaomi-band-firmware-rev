@@ -1,1 +1,13 @@
-Ly8gcHJvamVjdGlvbl9kZXZpY2VfY29ubmVjdCBAIDB4YzE2OGMxYSAgKHRodW1iKQoKdW5kZWZpbmVkOApwcm9qZWN0aW9uX2RldmljZV9jb25uZWN0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50ICpwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBpZiAoMHhmZmZmZmZmNCA8IHBhcmFtXzQpIHsKICAgICpwYXJhbV8zID0gKnBhcmFtXzMgKyAxOwogIH0KICByZXR1cm4gQ09OQ0FUNDQocGFyYW1fNCxwYXJhbV8zKTsKfQoKCg==
+// projection_device_connect @ 0xc168c1a  (thumb)
+
+undefined8
+projection_device_connect(undefined4 param_1,undefined4 param_2,int *param_3,uint param_4)
+
+{
+  if (0xfffffff4 < param_4) {
+    *param_3 = *param_3 + 1;
+  }
+  return CONCAT44(param_4,param_3);
+}
+
+

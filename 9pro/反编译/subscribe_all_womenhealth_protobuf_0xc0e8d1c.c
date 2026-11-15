@@ -1,1 +1,15 @@
-Ly8gc3Vic2NyaWJlX2FsbF93b21lbmhlYWx0aF9wcm90b2J1ZiBAIDB4YzBlOGQxYyAgKHRodW1iKQoKaW50IHN1YnNjcmliZV9hbGxfd29tZW5oZWFsdGhfcHJvdG9idWYodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwYTg3ODAoKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaVZhcjEgPSAxOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// subscribe_all_womenhealth_protobuf @ 0xc0e8d1c  (thumb)
+
+int subscribe_all_womenhealth_protobuf(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c0a8780();
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

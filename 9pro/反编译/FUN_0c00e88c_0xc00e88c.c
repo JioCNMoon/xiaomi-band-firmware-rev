@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMDBlODhjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAwZTg4Yyh1aW50IHBhcmFtXzEsdW5kZWZpbmVkMSAqcGFyYW1fMikKCnsKICBpZiAoKGludClwYXJhbV8xIDwgMHhmYykgewogICAgKnBhcmFtXzIgPSAoY2hhcilwYXJhbV8xOwogICAgcmV0dXJuIDE7CiAgfQogIHBhcmFtXzJbMV0gPSAoY2hhcikoKGludCkocGFyYW1fMSAtICgocGFyYW1fMSB8IDB4ZmZmZmZmZmMpICYgMHhmZikpID4+IDIpOwogICpwYXJhbV8yID0gKGNoYXIpKHBhcmFtXzEgfCAweGZmZmZmZmZjKTsKICByZXR1cm4gMjsKfQoKCg==
+//  @ 0xc00e88c  (thumb)
+
+undefined4 FUN_0c00e88c(uint param_1,undefined1 *param_2)
+
+{
+  if ((int)param_1 < 0xfc) {
+    *param_2 = (char)param_1;
+    return 1;
+  }
+  param_2[1] = (char)((int)(param_1 - ((param_1 | 0xfffffffc) & 0xff)) >> 2);
+  *param_2 = (char)(param_1 | 0xfffffffc);
+  return 2;
+}
+
+

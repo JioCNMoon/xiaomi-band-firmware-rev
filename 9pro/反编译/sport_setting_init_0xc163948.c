@@ -1,1 +1,46 @@
-Ly8gc3BvcnRfc2V0dGluZ19pbml0IEAgMHhjMTYzOTQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IHNwb3J0X3NldHRpbmdfaW5pdChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjQ7CiAgdWludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjc7CiAgaW50IGlTdGFjazAwMDAwMDAwOwogIGludCBpU3RhY2swMDAwMDAwNDsKICBpbnQgaVN0YWNrMDAwMDAwMDg7CiAgCiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgaVN0YWNrMDAwMDAwMDggPSAxOwogICAgaVN0YWNrMDAwMDAwMDAgPSB1bmFmZl9yNyArIDB4YzsKICAgIGlTdGFjazAwMDAwMDA0ID0gcGFyYW1fMTsKICAgIGlWYXIxID0gc2hpcF9tb2RlX3RpbWVyX3JlZnJlc2goKTsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIEZVTl8wYzE1ODRiZSgpOwogICAgICBpU3RhY2swMDAwMDAwNCA9IDI7CiAgICAgIGlTdGFjazAwMDAwMDAwID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHhjKTsKICAgICAgaVN0YWNrMDAwMDAwMDggPSBpVmFyMTsKICAgICAgc3BvcnRfc3RhdHNfY29udHJvbF9iZWhhdmlvcigpOwogICAgICBpZiAoKHVuYWZmX3I1ICYgMHgxOCkgPT0gMCkgewogICAgICAgIHJldHVybiAwOwogICAgICB9CiAgICAgIGlmICh1bmFmZl9yNFs0XSAhPSAtMHg1ZCkgewogICAgICAgIHJldHVybiAwOwogICAgICB9CiAgICAgIGlmICgoaW50KSh1bmFmZl9yNSA8PCAweDFiKSA8IDApIHsKICAgICAgICBGVU5fMGMxNGQxZDYoKnVuYWZmX3I0LDB4MmM2NjJhMGEpOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlWYXIxID0gb25fY3JlYXRlKCk7CiAgICAgICAgaWYgKChpVmFyMSA9PSAwKSAmJiAoaVZhcjEgPSBqb2luX2NvdXJzZV9jYigpLCBpVmFyMSA9PSAwKSkgewogICAgICAgICAgRlVOXzBjMTU4NGJlKCk7CiAgICAgICAgICByZXR1cm4gMDsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIDB4ZmZmZmZmZmY7Cn0KCgo=
+// sport_setting_init @ 0xc163948  (thumb)
+
+undefined4 sport_setting_init(int param_1)
+
+{
+  int iVar1;
+  undefined4 *unaff_r4;
+  uint unaff_r5;
+  int unaff_r7;
+  int iStack00000000;
+  int iStack00000004;
+  int iStack00000008;
+  
+  if (param_1 == 0) {
+    iStack00000008 = 1;
+    iStack00000000 = unaff_r7 + 0xc;
+    iStack00000004 = param_1;
+    iVar1 = ship_mode_timer_refresh();
+    if (iVar1 == 0) {
+      FUN_0c1584be();
+      iStack00000004 = 2;
+      iStack00000000 = *(undefined4 *)(unaff_r7 + 0xc);
+      iStack00000008 = iVar1;
+      sport_stats_control_behavior();
+      if ((unaff_r5 & 0x18) == 0) {
+        return 0;
+      }
+      if (unaff_r4[4] != -0x5d) {
+        return 0;
+      }
+      if ((int)(unaff_r5 << 0x1b) < 0) {
+        FUN_0c14d1d6(*unaff_r4,0x2c662a0a);
+      }
+      else {
+        iVar1 = on_create();
+        if ((iVar1 == 0) && (iVar1 = join_course_cb(), iVar1 == 0)) {
+          FUN_0c1584be();
+          return 0;
+        }
+      }
+    }
+  }
+  return 0xffffffff;
+}
+
+

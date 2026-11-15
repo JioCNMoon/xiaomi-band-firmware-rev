@@ -1,1 +1,48 @@
-Ly8gIEAgMHhjMDA2NTA0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAwNjUwNCh1aW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICAKICB1VmFyNCA9IChwYXJhbV8xIDw8IDB4MTQpID4+IDB4MWM7CiAgdVZhcjUgPSBwYXJhbV8xID4+IDB4YzsKICBpZiAoNSA8IHVWYXI0KSB7CiAgICByZXR1cm4gMHhmZmZmZmZmZjsKICB9CiAgdVZhcjEgPSBmdW5jXzB4MGMwMGIxNGMoKTsKICBpZiAoKHVWYXI1ID09IDIpICYmICh1VmFyNCAhPSAwKSkgewogICAgZnVuY18weDBjMDA1ZjcwKDEpOwogIH0KICBpZiAoYlJhbTIwMDgyYzk4ID09IHVWYXI1KSBnb3RvIExBQl8wYzAwNjU1NjsKICB1VmFyMyA9IGJSYW0yMDA4MmM5OCAtIDMgJiAweGZmOwogIGlmICh1VmFyNSAtIDMgPCAyKSB7CiAgICBpZiAoMSA8IHVWYXIzKSB7CiAgICAgIHVWYXIyID0gMHgyMDA4MmM5YzsKTEFCXzBjMDA2NTQ4OgogICAgICBmdW5jXzB4MGMwMDZkZTAodVZhcjIpOwogICAgfQogIH0KICBlbHNlIGlmICh1VmFyMyA8IDIpIHsKICAgIHVWYXIyID0gMHgyMDA4MmNiMDsKICAgIGdvdG8gTEFCXzBjMDA2NTQ4OwogIH0KICBmdW5jXzB4MGMwMDZkYTQodVZhcjUpOwogIGJSYW0yMDA4MmM5OCA9IChieXRlKXVWYXI1OwpMQUJfMGMwMDY1NTY6CiAgaWYgKHVWYXI0ICE9IDApIHsKICAgIEZVTl8wYzAwNjQzOCgwLCoodW5kZWZpbmVkMiAqKSh1VmFyNCAqIDIgKyAweDIwMDgwNDQ4KSk7CiAgfQogIHVWYXIyID0gRlVOXzBjMDA2NDM4KHBhcmFtXzEgJiAweGZmLHBhcmFtXzIpOwogIGlmICgodVZhcjQgIT0gMCkgJiYgKEZVTl8wYzAwNjQzOCgwLDB4YTAwMCksIHVWYXI1ID09IDIpKSB7CiAgICBmdW5jXzB4MGMwMDVmNWMoMSk7CiAgfQogIGZ1bmNfMHgwYzAwYjE1YSh1VmFyMSk7CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+//  @ 0xc006504  (thumb)
+
+undefined4 FUN_0c006504(uint param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  
+  uVar4 = (param_1 << 0x14) >> 0x1c;
+  uVar5 = param_1 >> 0xc;
+  if (5 < uVar4) {
+    return 0xffffffff;
+  }
+  uVar1 = func_0x0c00b14c();
+  if ((uVar5 == 2) && (uVar4 != 0)) {
+    func_0x0c005f70(1);
+  }
+  if (bRam20082c98 == uVar5) goto LAB_0c006556;
+  uVar3 = bRam20082c98 - 3 & 0xff;
+  if (uVar5 - 3 < 2) {
+    if (1 < uVar3) {
+      uVar2 = 0x20082c9c;
+LAB_0c006548:
+      func_0x0c006de0(uVar2);
+    }
+  }
+  else if (uVar3 < 2) {
+    uVar2 = 0x20082cb0;
+    goto LAB_0c006548;
+  }
+  func_0x0c006da4(uVar5);
+  bRam20082c98 = (byte)uVar5;
+LAB_0c006556:
+  if (uVar4 != 0) {
+    FUN_0c006438(0,*(undefined2 *)(uVar4 * 2 + 0x20080448));
+  }
+  uVar2 = FUN_0c006438(param_1 & 0xff,param_2);
+  if ((uVar4 != 0) && (FUN_0c006438(0,0xa000), uVar5 == 2)) {
+    func_0x0c005f5c(1);
+  }
+  func_0x0c00b15a(uVar1);
+  return uVar2;
+}
+
+

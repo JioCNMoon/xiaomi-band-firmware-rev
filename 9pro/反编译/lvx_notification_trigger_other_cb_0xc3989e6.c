@@ -1,1 +1,22 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl90cmlnZ2VyX290aGVyX2NiIEAgMHhjMzk4OWU2ICAodGh1bWIpCgp2b2lkIGx2eF9ub3RpZmljYXRpb25fdHJpZ2dlcl9vdGhlcl9jYih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICAKICB1U3RhY2tfMWMgPSAwOwogIHVTdGFja18xOCA9IDA7CiAgdVN0YWNrXzE0ID0gMDsKICB1U3RhY2tfMTAgPSAwOwogIHVTdGFja19jID0gMHgzZjgwMDAwMDsKICBmdW5jXzB4MGM0MjYxOTAoJnVTdGFja18xYyxwYXJhbV8xKTsKICBmdW5jXzB4MGMzOGVhMjAoJnVTdGFja18xYyk7CiAgcmV0dXJuOwp9CgoK
+// lvx_notification_trigger_other_cb @ 0xc3989e6  (thumb)
+
+void lvx_notification_trigger_other_cb(undefined4 param_1)
+
+{
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_1c = 0;
+  uStack_18 = 0;
+  uStack_14 = 0;
+  uStack_10 = 0;
+  uStack_c = 0x3f800000;
+  func_0x0c426190(&uStack_1c,param_1);
+  func_0x0c38ea20(&uStack_1c);
+  return;
+}
+
+

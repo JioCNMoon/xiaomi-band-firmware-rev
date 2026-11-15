@@ -1,1 +1,26 @@
-Ly8gRlVOXzBjNTljZWJjIEAgMHhjNTljZWJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM1OWNlYmModm9pZCkKCnsKICB1bmRlZmluZWQ0IHVTdGFja182ODsKICB1bmRlZmluZWQgKnB1U3RhY2tfNjQ7CiAgdW5kZWZpbmVkICpwdVN0YWNrXzU4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzQ0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzQwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzNjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzM4OwogIAogIGZ1bmNfMHgwYzRjODkzMCgmdVN0YWNrXzY4KTsKICBwdVN0YWNrXzY0ID0gJlVOS18wYzY1Y2YzOTsKICB1U3RhY2tfNjggPSAweDIwMTFmMTIwOwogIHVTdGFja180NCA9IDA7CiAgdVN0YWNrXzQwID0gMHg4MDAwMDAwMDsKICB1U3RhY2tfM2MgPSAweGZmOwogIHVTdGFja18zOCA9IDEwMDA7CiAgcHVTdGFja181OCA9ICZVTktfMGM2NWNmMDE7CiAgZnVuY18weDBjNGM3Y2UwKCZ1U3RhY2tfNjgpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c59cebc @ 0xc59cebc  (FUN_0c3a2658)
+
+void FUN_0c59cebc(void)
+
+{
+  undefined4 uStack_68;
+  undefined *puStack_64;
+  undefined *puStack_58;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  
+  func_0x0c4c8930(&uStack_68);
+  puStack_64 = &UNK_0c65cf39;
+  uStack_68 = 0x2011f120;
+  uStack_44 = 0;
+  uStack_40 = 0x80000000;
+  uStack_3c = 0xff;
+  uStack_38 = 1000;
+  puStack_58 = &UNK_0c65cf01;
+  func_0x0c4c7ce0(&uStack_68);
+  return;
+}
+
+

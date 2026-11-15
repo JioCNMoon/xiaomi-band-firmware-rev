@@ -1,1 +1,10 @@
-Ly8gZGJfdG90YWxfcmVjb3JkcyBAIDB4YzA0ODRkMiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGJfdG90YWxfcmVjb3Jkcyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDQ3NzkwKHBhcmFtXzEsMHgzNSk7CiAgcmV0dXJuOwp9CgoK
+// db_total_records @ 0xc0484d2  (FUN_0c3a2658)
+
+void db_total_records(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x35);
+  return;
+}
+
+

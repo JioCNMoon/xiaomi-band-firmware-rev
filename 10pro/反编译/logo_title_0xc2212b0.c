@@ -1,1 +1,38 @@
-Ly8gbG9nb190aXRsZSBAIDB4YzIyMTJiMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbG9nb190aXRsZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIGludCAqcGlWYXIzOwogIAogICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgNCkgPSA3OwogICooaW50ICopKHBhcmFtXzEgKyAweDEwKSA9ICooaW50ICopKHBhcmFtXzEgKyAweDEwKSArIDE7CiAgKihpbnQgKikocGFyYW1fMiArIDB4MjApID0gcGFyYW1fMTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MjQpID0gcGFyYW1fMzsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MjgpID0gcGFyYW1fNDsKICB1VmFyMSA9IGZ1bmNfMHgwYzIxZWEzOCgpOwogIEZVTl8wYzIxY2U3Yyh1VmFyMSwmVU5LXzBjMmUwZTlkKTsKICAqKGludCAqKShwYXJhbV8yICsgMHgzNCkgPSBwYXJhbV8xOwogICoodW5kZWZpbmVkICoqKShwYXJhbV8yICsgMHgyYykgPSAmVU5LXzBjMmUwYzVkOwogICoodW5kZWZpbmVkICoqKShwYXJhbV8yICsgMHgzMCkgPSAmVU5LXzBjMmUxMDY1OwogIGlWYXIyID0gZnVuY18weDBjMjFlYTM4KCk7CiAgZ2V0RWxlbWVudEJ5SWQoaVZhcjIgKyAweDM0KTsKICBpVmFyMiA9IGZ1bmNfMHgwYzIxZWEzOCgpOwogICooaW50ICopKHBhcmFtXzIgKyAweDM4KSA9IGlWYXIyICsgMHg2YzsKICBwaVZhcjMgPSAqKGludCAqKikoaVZhcjIgKyAweDcwKTsKICAqKGludCAqKikocGFyYW1fMiArIDB4M2MpID0gcGlWYXIzOwogICpwaVZhcjMgPSBwYXJhbV8yICsgMHgzODsKICAqKGludCAqKShpVmFyMiArIDB4NzApID0gcGFyYW1fMiArIDB4Mzg7CiAgaVZhcjIgPSBmdW5jXzB4MGMyMWVhMzgoKTsKICBpZiAoKihpbnQgKikoaVZhcjIgKyAweDUwKSAhPSAwKSB7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzIxZWEzOCgpOwogICAgZm9udF9tYW5hZ2VyX2RlbGV0ZShpVmFyMiArIDB4MjApOwogIH0KICBpVmFyMiA9IGZ1bmNfMHgwYzIxZWEzOCgpOwogIGluc2VydEJlZm9yZShpVmFyMiArIDB4MzQpOwogIHJldHVybiAwOwp9CgoK
+// logo_title @ 0xc2212b0  (FUN_0c3a2658)
+
+undefined4 logo_title(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int *piVar3;
+  
+  *(undefined1 *)(param_2 + 4) = 7;
+  *(int *)(param_1 + 0x10) = *(int *)(param_1 + 0x10) + 1;
+  *(int *)(param_2 + 0x20) = param_1;
+  *(undefined4 *)(param_2 + 0x24) = param_3;
+  *(undefined4 *)(param_2 + 0x28) = param_4;
+  uVar1 = func_0x0c21ea38();
+  FUN_0c21ce7c(uVar1,&UNK_0c2e0e9d);
+  *(int *)(param_2 + 0x34) = param_1;
+  *(undefined **)(param_2 + 0x2c) = &UNK_0c2e0c5d;
+  *(undefined **)(param_2 + 0x30) = &UNK_0c2e1065;
+  iVar2 = func_0x0c21ea38();
+  getElementById(iVar2 + 0x34);
+  iVar2 = func_0x0c21ea38();
+  *(int *)(param_2 + 0x38) = iVar2 + 0x6c;
+  piVar3 = *(int **)(iVar2 + 0x70);
+  *(int **)(param_2 + 0x3c) = piVar3;
+  *piVar3 = param_2 + 0x38;
+  *(int *)(iVar2 + 0x70) = param_2 + 0x38;
+  iVar2 = func_0x0c21ea38();
+  if (*(int *)(iVar2 + 0x50) != 0) {
+    iVar2 = func_0x0c21ea38();
+    font_manager_delete(iVar2 + 0x20);
+  }
+  iVar2 = func_0x0c21ea38();
+  insertBefore(iVar2 + 0x34);
+  return 0;
+}
+
+

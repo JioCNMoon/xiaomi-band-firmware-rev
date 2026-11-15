@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMjI4NzI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIyODcyOChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkNCAqcHVWYXI0OwogIAogIGlWYXIzID0gKihpbnQgKikocGFyYW1fMSArIDQpOwogIGlmIChpVmFyMyA9PSAwKSB7CiAgICB1VmFyMiA9IDB4MmM2NzVkYzQ7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSBmdW5jXzB4MGMxYmJjYzgoaVZhcjMpOwogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY5ZjMzMSwweDJjNmIxYjkxLDB4MmM2YTE2MDksaVZhcjEpOwogICAgcHVWYXI0ID0gKih1bmRlZmluZWQ0ICoqKShpVmFyMyArIDB4MTApOwogICAgaWYgKHB1VmFyNCAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgICBpZiAoMHg2ZiA8IGlWYXIxKSB7CiAgICAgICAgY1JhbTIwMGNiNzllID0gMDsKICAgICAgICBmdW5jXzB4MGMxYmVhMTQoaVZhcjMsMyk7CiAgICAgICAgZnVuY18weDBjNDZkOTU0KCpwdVZhcjQscHVWYXI0WzFdKTsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgZnVuY18weDBjMWJlYTE0KGlWYXIzLDIpOwogICAgICBpZiAoKGlWYXIxICE9IDApICYmIChjUmFtMjAwY2I3OWUgPT0gJ1wwJykpIHsKICAgICAgICBmdW5jXzB4MGMxYzI2YjQoaVZhcjMsMCwxKTsKICAgICAgICBjUmFtMjAwY2I3OWUgPSAxOwogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBjUmFtMjAwY2I3OWUgPSAwOwogICAgICByZXR1cm47CiAgICB9CiAgICB1VmFyMiA9IDB4MmM3OWJjYWM7CiAgfQogIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2OWYyYzAsMHgyYzZiMWI5MSwweDJjNmExNjA5LHVWYXIyKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc228728  (thumb)
+
+void FUN_0c228728(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 *puVar4;
+  
+  iVar3 = *(int *)(param_1 + 4);
+  if (iVar3 == 0) {
+    uVar2 = 0x2c675dc4;
+  }
+  else {
+    iVar1 = func_0x0c1bbcc8(iVar3);
+    func_0x0c06b0e8(6,0x2c69f331,0x2c6b1b91,0x2c6a1609,iVar1);
+    puVar4 = *(undefined4 **)(iVar3 + 0x10);
+    if (puVar4 != (undefined4 *)0x0) {
+      if (0x6f < iVar1) {
+        cRam200cb79e = 0;
+        func_0x0c1bea14(iVar3,3);
+        func_0x0c46d954(*puVar4,puVar4[1]);
+        return;
+      }
+      func_0x0c1bea14(iVar3,2);
+      if ((iVar1 != 0) && (cRam200cb79e == '\0')) {
+        func_0x0c1c26b4(iVar3,0,1);
+        cRam200cb79e = 1;
+        return;
+      }
+      cRam200cb79e = 0;
+      return;
+    }
+    uVar2 = 0x2c79bcac;
+  }
+  func_0x0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6a1609,uVar2);
+  return;
+}
+
+

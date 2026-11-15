@@ -1,1 +1,10 @@
-Ly8gbmZjX25mY2lkX2NvbW1hbmRfY2FsbGJhY2sgQCAweGMxYjhlZmMgICh0aHVtYikKCnVuZGVmaW5lZDQgbmZjX25mY2lkX2NvbW1hbmRfY2FsbGJhY2sodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzE3ZmRhYygpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// nfc_nfcid_command_callback @ 0xc1b8efc  (thumb)
+
+undefined4 nfc_nfcid_command_callback(undefined4 param_1)
+
+{
+  func_0x0c17fdac();
+  return param_1;
+}
+
+

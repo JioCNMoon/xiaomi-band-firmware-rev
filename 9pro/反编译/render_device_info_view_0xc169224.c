@@ -1,1 +1,10 @@
-Ly8gcmVuZGVyX2RldmljZV9pbmZvX3ZpZXcgQCAweGMxNjkyMjQgICh0aHVtYikKCnZvaWQgcmVuZGVyX2RldmljZV9pbmZvX3ZpZXcodm9pZCkKCnsKICBzcG9ydF9hdWRpb19wbGF5KCk7CiAgcmV0dXJuOwp9CgoK
+// render_device_info_view @ 0xc169224  (thumb)
+
+void render_device_info_view(void)
+
+{
+  sport_audio_play();
+  return;
+}
+
+

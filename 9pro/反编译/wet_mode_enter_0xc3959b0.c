@@ -1,1 +1,9 @@
-Ly8gd2V0X21vZGVfZW50ZXIgQCAweGMzOTU5YjAgICh0aHVtYikKCnVuZGVmaW5lZDQgd2V0X21vZGVfZW50ZXIodm9pZCkKCnsKICByZXR1cm4gMHgxZTsKfQoKCg==
+// wet_mode_enter @ 0xc3959b0  (thumb)
+
+undefined4 wet_mode_enter(void)
+
+{
+  return 0x1e;
+}
+
+

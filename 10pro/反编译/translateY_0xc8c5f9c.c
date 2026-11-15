@@ -1,1 +1,10 @@
-Ly8gdHJhbnNsYXRlWSBAIDB4YzhjNWY5YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHJhbnNsYXRlWShpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxNWQ5NzQocGFyYW1fMSArIDB4MjQpOwogIHJldHVybjsKfQoKCg==
+// translateY @ 0xc8c5f9c  (FUN_0c3a2658)
+
+void translateY(int param_1)
+
+{
+  func_0x0c15d974(param_1 + 0x24);
+  return;
+}
+
+

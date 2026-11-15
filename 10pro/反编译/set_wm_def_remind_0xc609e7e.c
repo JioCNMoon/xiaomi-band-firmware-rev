@@ -1,1 +1,16 @@
-Ly8gc2V0X3dtX2RlZl9yZW1pbmQgQCAweGM2MDllN2UgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNldF93bV9kZWZfcmVtaW5kKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwMDsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzYxOTFmNChwYXJhbV8xLGluX3N0YWNrXzAwMDAwMDAwKTsKICBpZiAoMCA8ICooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDEwKSArIDB4YykpIHsKICAgIGZ1bmNfMHgwYzYxNjVlNChwYXJhbV8xKTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// set_wm_def_remind @ 0xc609e7e  (FUN_0c3a2658)
+
+undefined4 set_wm_def_remind(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 in_stack_00000000;
+  
+  uVar1 = func_0x0c6191f4(param_1,in_stack_00000000);
+  if (0 < *(int *)(*(int *)(param_1 + 0x10) + 0xc)) {
+    func_0x0c6165e4(param_1);
+  }
+  return uVar1;
+}
+
+

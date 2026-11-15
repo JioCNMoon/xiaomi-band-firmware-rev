@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMWM3MzIwICAodGh1bWIpCgp1aW50IEZVTl8wYzFjNzMyMChzaG9ydCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIGJvb2wgYlZhcjQ7CiAgCiAgdVZhcjMgPSA3OwogIHVWYXIyID0gMDsKICBkbyB7CiAgICB1VmFyMSA9IHVWYXIzICYgMHhmZjsKICAgIGJWYXI0ID0gdVZhcjMgIT0gMDsKICAgIHVWYXIzID0gdVZhcjMgLSAxOwogICAgdVZhcjIgPSAoKHVWYXIyID4+IDcpICogMHgxZCBeICh1VmFyMiAmIDB4N2YpIDw8IDEgXgogICAgICAgICAgICAoaW50KShzaG9ydCkoKHVzaG9ydCkocGFyYW1fMiA+PiB1VmFyMSkgJiAxKSAqIChpbnQpcGFyYW1fMSkgJiAweGZmOwogIH0gd2hpbGUgKGJWYXI0KTsKICByZXR1cm4gdVZhcjI7Cn0KCgo=
+//  @ 0xc1c7320  (thumb)
+
+uint FUN_0c1c7320(short param_1,int param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  bool bVar4;
+  
+  uVar3 = 7;
+  uVar2 = 0;
+  do {
+    uVar1 = uVar3 & 0xff;
+    bVar4 = uVar3 != 0;
+    uVar3 = uVar3 - 1;
+    uVar2 = ((uVar2 >> 7) * 0x1d ^ (uVar2 & 0x7f) << 1 ^
+            (int)(short)((ushort)(param_2 >> uVar1) & 1) * (int)param_1) & 0xff;
+  } while (bVar4);
+  return uVar2;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjM2M2NTNjICAodGh1bWIpCgppbnQgRlVOXzBjM2M2NTNjKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSAwOwogIGlWYXIxID0gMHgyMDBkMjlkMDsKICBkbyB7CiAgICBpZiAoKihpbnQgKikoaVZhcjEgKyAweDE0KSA9PSBwYXJhbV8xKSB7CiAgICAgIHJldHVybiAoaW50KShjaGFyKWlWYXIyOwogICAgfQogICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgICBpVmFyMSA9IGlWYXIxICsgMHgzMDsKICB9IHdoaWxlIChpVmFyMiAhPSAweDE0KTsKICByZXR1cm4gLTE7Cn0KCgo=
+//  @ 0xc3c653c  (thumb)
+
+int FUN_0c3c653c(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = 0;
+  iVar1 = 0x200d29d0;
+  do {
+    if (*(int *)(iVar1 + 0x14) == param_1) {
+      return (int)(char)iVar2;
+    }
+    iVar2 = iVar2 + 1;
+    iVar1 = iVar1 + 0x30;
+  } while (iVar2 != 0x14);
+  return -1;
+}
+
+

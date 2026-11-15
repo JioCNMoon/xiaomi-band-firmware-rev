@@ -1,1 +1,15 @@
-Ly8gbHZfYW5pbSBAIDB4YzM5ZGVmOCAgKHRodW1iKQoKdm9pZCBsdl9hbmltKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBmdW5jXzB4MGMzYjNkY2MoJnN0YWNrMHgwMDAwMDAwNCwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4Mjc0KSk7CiAgdVZhcjEgPSBmdW5jXzB4MGMzN2U2MjAoKTsKICAqcGFyYW1fMiA9IHVWYXIxOwogIGZ1bmNfMHgwYzA3NjFkOCgmc3RhY2sweDAwMDAwMDA0KTsKICByZXR1cm47Cn0KCgo=
+// lv_anim @ 0xc39def8  (thumb)
+
+void lv_anim(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  
+  func_0x0c3b3dcc(&stack0x00000004,*(undefined4 *)(param_1 + 0x274));
+  uVar1 = func_0x0c37e620();
+  *param_2 = uVar1;
+  func_0x0c0761d8(&stack0x00000004);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc2NyZWVuX3Nlc3Npb25fc2V0X3dyaXN0X2Ryb3AgQCAweGMxMzljMWEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNjcmVlbl9zZXNzaW9uX3NldF93cmlzdF9kcm9wKHZvaWQpCgp7CiAgZnVuY18weDBjMTNhMGY4KCk7CiAgcmV0dXJuOwp9CgoK
+// screen_session_set_wrist_drop @ 0xc139c1a  (FUN_0c3a2658)
+
+void screen_session_set_wrist_drop(void)
+
+{
+  func_0x0c13a0f8();
+  return;
+}
+
+

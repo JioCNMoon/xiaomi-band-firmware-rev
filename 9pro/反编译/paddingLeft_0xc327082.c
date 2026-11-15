@@ -1,1 +1,11 @@
-Ly8gcGFkZGluZ0xlZnQgQCAweGMzMjcwODIgICh0aHVtYikKCnZvaWQgcGFkZGluZ0xlZnQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdVJhbTIwMGQ1MTZjID0gcGFyYW1fMzsKICB1UmFtMjAwZDUxNzAgPSBwYXJhbV8zOwogIHJldHVybjsKfQoKCg==
+// paddingLeft @ 0xc327082  (thumb)
+
+void paddingLeft(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  uRam200d516c = param_3;
+  uRam200d5170 = param_3;
+  return;
+}
+
+

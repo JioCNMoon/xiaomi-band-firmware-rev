@@ -1,1 +1,16 @@
-Ly8gd2F0ZXJfcG9sbyBAIDB4YzBjNzAwNiAgKHRodW1iKQoKdW5kZWZpbmVkNCB3YXRlcl9wb2xvKGludCBwYXJhbV8xLHVpbnQgKnBhcmFtXzIsdWludCBwYXJhbV8zKQoKewogIHVzaG9ydCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSAqKGludCAqKShwYXJhbV8xICsgMHgxMCk7CiAgcGFyYW1fMlsxXSA9IHBhcmFtXzM7CiAgdVZhcjEgPSAqKHVzaG9ydCAqKShpVmFyMiArIDQpOwogICpwYXJhbV8yID0gKHVWYXIxICYgMHhmZikgPDwgOCB8ICh1aW50KSh1VmFyMSA+PiA4KTsKICByZXR1cm4gMDsKfQoKCg==
+// water_polo @ 0xc0c7006  (thumb)
+
+undefined4 water_polo(int param_1,uint *param_2,uint param_3)
+
+{
+  ushort uVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_1 + 0x10);
+  param_2[1] = param_3;
+  uVar1 = *(ushort *)(iVar2 + 4);
+  *param_2 = (uVar1 & 0xff) << 8 | (uint)(uVar1 >> 8);
+  return 0;
+}
+
+

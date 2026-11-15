@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMTA4ODE4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwODgxOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIAogIGlWYXIxID0gc3RhcnRfdGltZXJfYWxhcm0ocGFyYW1fMSwxLDIpOwogIHBpVmFyMiA9IChpbnQgKilGVU5fMGMwZmZiYjAocGFyYW1fMSwxKTsKICBpZiAoKCooYnl0ZSAqKShwaVZhcjIgKyAyKSAmIDB4M2YpID09IDYpIHsKICAgIGlWYXIxID0gKihpbnQgKikoKnBpVmFyMiArIChpVmFyMSArIDMpICogNCk7CiAgfQogIGVsc2UgaWYgKCgqKGJ5dGUgKikocGlWYXIyICsgMikgJiAweDNmKSA9PSAweDI2KSB7CiAgICBpVmFyMSA9ICpwaVZhcjIgKyBpVmFyMSAqIDB4MTA7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSAwOwogIH0KICBGVU5fMGMxMDg4MDQocGFyYW1fMSxpVmFyMSk7CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc108818  (thumb)
+
+undefined4 FUN_0c108818(undefined4 param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = start_timer_alarm(param_1,1,2);
+  piVar2 = (int *)FUN_0c0ffbb0(param_1,1);
+  if ((*(byte *)(piVar2 + 2) & 0x3f) == 6) {
+    iVar1 = *(int *)(*piVar2 + (iVar1 + 3) * 4);
+  }
+  else if ((*(byte *)(piVar2 + 2) & 0x3f) == 0x26) {
+    iVar1 = *piVar2 + iVar1 * 0x10;
+  }
+  else {
+    iVar1 = 0;
+  }
+  FUN_0c108804(param_1,iVar1);
+  return 1;
+}
+
+

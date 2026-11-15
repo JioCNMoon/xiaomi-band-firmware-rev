@@ -1,1 +1,13 @@
-Ly8gZGVzQ0JDIEAgMHhjNmRjODJlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkZXNDQkMoaW50ICpwYXJhbV8xKQoKewogIGlmICgqcGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGM2ZGQxMmMoKTsKICAgICpwYXJhbV8xID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// desCBC @ 0xc6dc82e  (FUN_0c3a2658)
+
+void desCBC(int *param_1)
+
+{
+  if (*param_1 != 0) {
+    func_0x0c6dd12c();
+    *param_1 = 0;
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gdHJhbnNsYXRlWCBAIDB4YzlkNWU5YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHJhbnNsYXRlWCh2b2lkKQoKewogIGZ1bmNfMHgwYzliOTc1MCgpOwogIHJldHVybjsKfQoKCg==
+// translateX @ 0xc9d5e9c  (FUN_0c3a2658)
+
+void translateX(void)
+
+{
+  func_0x0c9b9750();
+  return;
+}
+
+

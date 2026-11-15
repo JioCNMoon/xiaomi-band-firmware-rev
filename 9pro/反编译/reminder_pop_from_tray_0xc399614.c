@@ -1,1 +1,17 @@
-Ly8gcmVtaW5kZXJfcG9wX2Zyb21fdHJheSBAIDB4YzM5OTYxNCAgKHRodW1iKQoKdm9pZCByZW1pbmRlcl9wb3BfZnJvbV90cmF5KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjE7CiAgCiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDI0MykgPSAwOwogIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4MjQyKSAhPSAnXDAnKSB7CiAgICBhcHBlbmRfc3lzdGVtX3RpbWVfdG9fYnVmZmVyKHBhcmFtXzEscGFyYW1fMiwweDEwMDAwLDAscGFyYW1fNCk7CiAgICBwYXJhbV8yID0gZXh0cmFvdXRfcjE7CiAgfQogIGFwcGVuZF9zeXN0ZW1fdGltZV90b19idWZmZXIocGFyYW1fMSxwYXJhbV8yLDB4MTAwMDAwLDAscGFyYW1fNCk7CiAgcmV0dXJuOwp9CgoK
+// reminder_pop_from_tray @ 0xc399614  (thumb)
+
+void reminder_pop_from_tray(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 extraout_r1;
+  
+  *(undefined1 *)(param_1 + 0x243) = 0;
+  if (*(char *)(param_1 + 0x242) != '\0') {
+    append_system_time_to_buffer(param_1,param_2,0x10000,0,param_4);
+    param_2 = extraout_r1;
+  }
+  append_system_time_to_buffer(param_1,param_2,0x100000,0,param_4);
+  return;
+}
+
+

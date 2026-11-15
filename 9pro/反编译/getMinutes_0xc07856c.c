@@ -1,1 +1,42 @@
-Ly8gZ2V0TWludXRlcyBAIDB4YzA3ODU2YyAgKHRodW1iKQoKdm9pZCBnZXRNaW51dGVzKGJ5dGUgKnBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDEgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICB1bmRlZmluZWQ0IHVTdGFja18xMDsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja18xNCA9IDA7CiAgdVN0YWNrXzEwID0gMDsKICB1U3RhY2tfYyA9IDA7CiAgaWYgKChpbnQpKCh1aW50KSpwYXJhbV8xIDw8IDB4MWYpIDwgMCkgewogICAgdVZhcjEgPSAqKHVpbnQgKikocGFyYW1fMSArIDQpOwogICAgcGFyYW1fMSA9ICooYnl0ZSAqKikocGFyYW1fMSArIDgpOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gKHVpbnQpKCpwYXJhbV8xID4+IDEpOwogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogIH0KICBnZXRUaW1lKCZ1U3RhY2tfMTQscGFyYW1fMSx1VmFyMSx1VmFyMSArIDB4ZSk7CiAgZ2V0TW9udGgoJnVTdGFja18xNCwweDJjNWU3NDg0LDB4ZSk7CiAgdVZhcjMgPSBnZXRIb3VycygmdVN0YWNrXzE0KTsKICAqKHVuZGVmaW5lZDEgKikoKGludCl1VmFyMyArIDB4MTIpID0gdW5hZmZfcjQ7CiAgaWYgKCooaW50ICopKChpbnQpdVZhcjMgKyAweDE4KSAhPSAwKSBnb3RvIExBQl8wYzA3ODVjNDsKICB1VmFyMSA9ICh1aW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApIHwgMTsKICB1VmFyMiA9IDE7CiAgd2hpbGUgKCoodWludCAqKSgoaW50KXVWYXIzICsgMHgxMCkgPSB1VmFyMSwKICAgICAgICAoKHVWYXIyIHwgKHVpbnQpKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCkpICYgKih1aW50ICopKChpbnQpdVZhcjMgKyAweDE0KSkgIT0gMCkgewogICAgdVZhcjMgPSBGVU5fMGMwNjRiODAoKTsKTEFCXzBjMDc4NWM0OgogICAgdVZhcjEgPSAodWludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKTsKICAgIHVWYXIyID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// getMinutes @ 0xc07856c  (thumb)
+
+void getMinutes(byte *param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 unaff_r4;
+  undefined8 uVar3;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_14 = 0;
+  uStack_10 = 0;
+  uStack_c = 0;
+  if ((int)((uint)*param_1 << 0x1f) < 0) {
+    uVar1 = *(uint *)(param_1 + 4);
+    param_1 = *(byte **)(param_1 + 8);
+  }
+  else {
+    uVar1 = (uint)(*param_1 >> 1);
+    param_1 = param_1 + 1;
+  }
+  getTime(&uStack_14,param_1,uVar1,uVar1 + 0xe);
+  getMonth(&uStack_14,0x2c5e7484,0xe);
+  uVar3 = getHours(&uStack_14);
+  *(undefined1 *)((int)uVar3 + 0x12) = unaff_r4;
+  if (*(int *)((int)uVar3 + 0x18) != 0) goto LAB_0c0785c4;
+  uVar1 = (uint)((ulonglong)uVar3 >> 0x20) | 1;
+  uVar2 = 1;
+  while (*(uint *)((int)uVar3 + 0x10) = uVar1,
+        ((uVar2 | (uint)((ulonglong)uVar3 >> 0x20)) & *(uint *)((int)uVar3 + 0x14)) != 0) {
+    uVar3 = FUN_0c064b80();
+LAB_0c0785c4:
+    uVar1 = (uint)((ulonglong)uVar3 >> 0x20);
+    uVar2 = 0;
+  }
+  return;
+}
+
+

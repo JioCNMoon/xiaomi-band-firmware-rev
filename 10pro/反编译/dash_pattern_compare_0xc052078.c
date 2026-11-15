@@ -1,1 +1,18 @@
-Ly8gZGFzaF9wYXR0ZXJuX2NvbXBhcmUgQCAweGMwNTIwNzggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGRhc2hfcGF0dGVybl9jb21wYXJlKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaW5fc3RhY2tfMDAwMDAwMDA7CiAgCiAgaWYgKGluX3N0YWNrXzAwMDAwMDAwIDwgMSkgewogICAgdVZhcjEgPSAweGZmZmZmZmZmOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gZnVuY18weDBjMDUxZTBjKCk7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// dash_pattern_compare @ 0xc052078  (FUN_0c3a2658)
+
+undefined4 dash_pattern_compare(void)
+
+{
+  undefined4 uVar1;
+  int in_stack_00000000;
+  
+  if (in_stack_00000000 < 1) {
+    uVar1 = 0xffffffff;
+  }
+  else {
+    uVar1 = func_0x0c051e0c();
+  }
+  return uVar1;
+}
+
+

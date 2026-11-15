@@ -1,1 +1,19 @@
-Ly8gcGVycGV0dWFsX2NhbGVuZGFyX2ZyZWVfZGF0YSBAIDB4YzI1NmEwNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgcGVycGV0dWFsX2NhbGVuZGFyX2ZyZWVfZGF0YShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzI1NWNiYygqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NzgpLHBhcmFtXzEpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICB1VmFyMiA9IDA7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAweDJhOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// perpetual_calendar_free_data @ 0xc256a04  (FUN_0c3a2658)
+
+undefined4 perpetual_calendar_free_data(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c255cbc(*(undefined4 *)(param_1 + 0x78),param_1);
+  if (iVar1 == 0) {
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = 0x2a;
+  }
+  return uVar2;
+}
+
+

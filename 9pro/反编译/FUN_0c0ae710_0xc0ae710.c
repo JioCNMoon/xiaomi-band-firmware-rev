@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMGFlNzEwICAodGh1bWIpCgpieXRlICogRlVOXzBjMGFlNzEwKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgYnl0ZSAqcGJWYXIxOwogIAogIHBiVmFyMSA9IChieXRlICopKnBhcmFtXzE7CiAgaWYgKHBiVmFyMSAhPSAoYnl0ZSAqKTB4MCkgewogICAgcGJWYXIxID0gKGJ5dGUgKikodWludCkqcGJWYXIxOwogIH0KICByZXR1cm4gcGJWYXIxOwp9CgoK
+//  @ 0xc0ae710  (thumb)
+
+byte * FUN_0c0ae710(undefined4 *param_1)
+
+{
+  byte *pbVar1;
+  
+  pbVar1 = (byte *)*param_1;
+  if (pbVar1 != (byte *)0x0) {
+    pbVar1 = (byte *)(uint)*pbVar1;
+  }
+  return pbVar1;
+}
+
+

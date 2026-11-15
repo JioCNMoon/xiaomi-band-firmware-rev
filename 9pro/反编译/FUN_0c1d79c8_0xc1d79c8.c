@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMWQ3OWM4ICAodGh1bWIpCgp1aW50IEZVTl8wYzFkNzljOCh1aW50IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVpbnQgdVZhcjE7CiAgCiAgdVZhcjEgPSAodWludCkocGFyYW1fNCAqIHBhcmFtXzIpIC8gcGFyYW1fMTsKICBpZiAoKHVpbnQpKHBhcmFtXzQgKiBwYXJhbV8yKSA8IHBhcmFtXzEpIHsKICAgIHVWYXIxID0gdVZhcjEgKyAxOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc1d79c8  (thumb)
+
+uint FUN_0c1d79c8(uint param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  uint uVar1;
+  
+  uVar1 = (uint)(param_4 * param_2) / param_1;
+  if ((uint)(param_4 * param_2) < param_1) {
+    uVar1 = uVar1 + 1;
+  }
+  return uVar1;
+}
+
+

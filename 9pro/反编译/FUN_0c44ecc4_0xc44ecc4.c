@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjNDRlY2M0ICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzQ0ZWNjNChpbnQgKnBhcmFtXzEsdWludCAqcGFyYW1fMix1aW50ICpwYXJhbV8zKQoKewogIGJvb2wgYlZhcjE7CiAgYm9vbCBiVmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICB1aW50IHVWYXI2OwogIAogIHVWYXIzID0gKnBhcmFtXzI7CiAgdVZhcjUgPSAqcGFyYW1fMzsKICAqcGFyYW1fMSA9IHVWYXIzIC0gdVZhcjU7CiAgdVZhcjQgPSBwYXJhbV8yWzFdOwogIHVWYXI2ID0gcGFyYW1fM1sxXTsKICBiVmFyMSA9IHVWYXI0IC0gdVZhcjYgPCAodWludCkodVZhcjUgPD0gdVZhcjMpOwogIHBhcmFtXzFbMV0gPSAodVZhcjQgLSB1VmFyNikgLSAodWludCkodVZhcjUgPiB1VmFyMyk7CiAgdVZhcjMgPSBwYXJhbV8yWzJdOwogIHVWYXI1ID0gcGFyYW1fM1syXTsKICBiVmFyMiA9IHVWYXIzIC0gdVZhcjUgPCAodWludCkodVZhcjYgPCB1VmFyNCB8fCBiVmFyMSk7CiAgcGFyYW1fMVsyXSA9ICh1VmFyMyAtIHVWYXI1KSAtICh1aW50KSh1VmFyNiA+PSB1VmFyNCAmJiAhYlZhcjEpOwogIHVWYXI0ID0gcGFyYW1fMlszXTsKICB1VmFyNiA9IHBhcmFtXzNbM107CiAgYlZhcjEgPSB1VmFyNCAtIHVWYXI2IDwgKHVpbnQpKHVWYXI1IDwgdVZhcjMgfHwgYlZhcjIpOwogIHBhcmFtXzFbM10gPSAodVZhcjQgLSB1VmFyNikgLSAodWludCkodVZhcjUgPj0gdVZhcjMgJiYgIWJWYXIyKTsKICB1VmFyMyA9IHBhcmFtXzJbNF07CiAgdVZhcjUgPSBwYXJhbV8zWzRdOwogIGJWYXIyID0gdVZhcjMgLSB1VmFyNSA8ICh1aW50KSh1VmFyNiA8IHVWYXI0IHx8IGJWYXIxKTsKICBwYXJhbV8xWzRdID0gKHVWYXIzIC0gdVZhcjUpIC0gKHVpbnQpKHVWYXI2ID49IHVWYXI0ICYmICFiVmFyMSk7CiAgdVZhcjQgPSBwYXJhbV8yWzVdOwogIHVWYXI2ID0gcGFyYW1fM1s1XTsKICBiVmFyMSA9IHVWYXI0IC0gdVZhcjYgPCAodWludCkodVZhcjUgPCB1VmFyMyB8fCBiVmFyMik7CiAgcGFyYW1fMVs1XSA9ICh1VmFyNCAtIHVWYXI2KSAtICh1aW50KSh1VmFyNSA+PSB1VmFyMyAmJiAhYlZhcjIpOwogIHVWYXIzID0gcGFyYW1fMls2XTsKICB1VmFyNSA9IHBhcmFtXzNbNl07CiAgYlZhcjIgPSB1VmFyMyAtIHVWYXI1IDwgKHVpbnQpKHVWYXI2IDwgdVZhcjQgfHwgYlZhcjEpOwogIHBhcmFtXzFbNl0gPSAodVZhcjMgLSB1VmFyNSkgLSAodWludCkodVZhcjYgPj0gdVZhcjQgJiYgIWJWYXIxKTsKICB1VmFyNCA9IHBhcmFtXzJbN107CiAgdVZhcjYgPSBwYXJhbV8zWzddOwogIHBhcmFtXzFbN10gPSAodVZhcjQgLSB1VmFyNikgLSAodWludCkodVZhcjUgPj0gdVZhcjMgJiYgIWJWYXIyKTsKICByZXR1cm4gQ09OQ0FUNDQocGFyYW1fMiArIDgsCiAgICAgICAgICAgICAgICAgICh1aW50KSh1VmFyNCA8PSB1VmFyNiAmJiAodWludCkodVZhcjUgPCB1VmFyMyB8fCBiVmFyMikgPD0gdVZhcjQgLSB1VmFyNikpOwp9CgoK
+//  @ 0xc44ecc4  (thumb)
+
+undefined8 FUN_0c44ecc4(int *param_1,uint *param_2,uint *param_3)
+
+{
+  bool bVar1;
+  bool bVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  
+  uVar3 = *param_2;
+  uVar5 = *param_3;
+  *param_1 = uVar3 - uVar5;
+  uVar4 = param_2[1];
+  uVar6 = param_3[1];
+  bVar1 = uVar4 - uVar6 < (uint)(uVar5 <= uVar3);
+  param_1[1] = (uVar4 - uVar6) - (uint)(uVar5 > uVar3);
+  uVar3 = param_2[2];
+  uVar5 = param_3[2];
+  bVar2 = uVar3 - uVar5 < (uint)(uVar6 < uVar4 || bVar1);
+  param_1[2] = (uVar3 - uVar5) - (uint)(uVar6 >= uVar4 && !bVar1);
+  uVar4 = param_2[3];
+  uVar6 = param_3[3];
+  bVar1 = uVar4 - uVar6 < (uint)(uVar5 < uVar3 || bVar2);
+  param_1[3] = (uVar4 - uVar6) - (uint)(uVar5 >= uVar3 && !bVar2);
+  uVar3 = param_2[4];
+  uVar5 = param_3[4];
+  bVar2 = uVar3 - uVar5 < (uint)(uVar6 < uVar4 || bVar1);
+  param_1[4] = (uVar3 - uVar5) - (uint)(uVar6 >= uVar4 && !bVar1);
+  uVar4 = param_2[5];
+  uVar6 = param_3[5];
+  bVar1 = uVar4 - uVar6 < (uint)(uVar5 < uVar3 || bVar2);
+  param_1[5] = (uVar4 - uVar6) - (uint)(uVar5 >= uVar3 && !bVar2);
+  uVar3 = param_2[6];
+  uVar5 = param_3[6];
+  bVar2 = uVar3 - uVar5 < (uint)(uVar6 < uVar4 || bVar1);
+  param_1[6] = (uVar3 - uVar5) - (uint)(uVar6 >= uVar4 && !bVar1);
+  uVar4 = param_2[7];
+  uVar6 = param_3[7];
+  param_1[7] = (uVar4 - uVar6) - (uint)(uVar5 >= uVar3 && !bVar2);
+  return CONCAT44(param_2 + 8,
+                  (uint)(uVar4 <= uVar6 && (uint)(uVar5 < uVar3 || bVar2) <= uVar4 - uVar6));
+}
+
+

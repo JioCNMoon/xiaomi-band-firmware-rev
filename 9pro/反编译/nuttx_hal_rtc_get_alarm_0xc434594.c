@@ -1,1 +1,16 @@
-Ly8gbnV0dHhfaGFsX3J0Y19nZXRfYWxhcm0gQCAweGM0MzQ1OTQgICh0aHVtYikKCnZvaWQgbnV0dHhfaGFsX3J0Y19nZXRfYWxhcm0odW5kZWZpbmVkMSBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMjggWzVdOwogIHVuZGVmaW5lZDEgdVN0YWNrXzIzOwogIAogIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzI4LDAsMHgxOCk7CiAgYXVTdGFja18yOFswXSA9IDE7CiAgdVN0YWNrXzIzID0gcGFyYW1fMTsKICBmdW5jXzB4MGMzZTljMzQoYXVTdGFja18yOCwwLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// nuttx_hal_rtc_get_alarm @ 0xc434594  (thumb)
+
+void nuttx_hal_rtc_get_alarm(undefined1 param_1,undefined4 param_2)
+
+{
+  undefined1 auStack_28 [5];
+  undefined1 uStack_23;
+  
+  func_0x0c4349c0(auStack_28,0,0x18);
+  auStack_28[0] = 1;
+  uStack_23 = param_1;
+  func_0x0c3e9c34(auStack_28,0,param_2);
+  return;
+}
+
+

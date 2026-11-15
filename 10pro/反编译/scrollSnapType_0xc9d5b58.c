@@ -1,1 +1,16 @@
-Ly8gc2Nyb2xsU25hcFR5cGUgQCAweGM5ZDViNTggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNjcm9sbFNuYXBUeXBlKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKChwYXJhbV8xICE9IDApICYmIChwYXJhbV8yICE9IDApKSB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzliOTZhNCgpOwogICAgcmV0dXJuIHVWYXIxOwogIH0KICBmdW5jXzB4MGMxMzBkMjAoMywweDJjY2I0OTI4LDB4MmNiODk5MWMsMHgyY2RiZjI5MCk7CiAgcmV0dXJuIDB4ZmZmZmZmZmY7Cn0KCgo=
+// scrollSnapType @ 0xc9d5b58  (FUN_0c3a2658)
+
+undefined4 scrollSnapType(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if ((param_1 != 0) && (param_2 != 0)) {
+    uVar1 = func_0x0c9b96a4();
+    return uVar1;
+  }
+  func_0x0c130d20(3,0x2ccb4928,0x2cb8991c,0x2cdbf290);
+  return 0xffffffff;
+}
+
+

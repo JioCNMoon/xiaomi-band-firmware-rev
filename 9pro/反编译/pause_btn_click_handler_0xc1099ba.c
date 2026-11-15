@@ -1,1 +1,44 @@
-Ly8gcGF1c2VfYnRuX2NsaWNrX2hhbmRsZXIgQCAweGMxMDk5YmEgICh0aHVtYikKCnVuZGVmaW5lZDQgcGF1c2VfYnRuX2NsaWNrX2hhbmRsZXIoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICB1VmFyMSA9IEZVTl8wYzBmZmY5NChwYXJhbV8xLDEpOwogIEZVTl8wYzBmZmQxNihwYXJhbV8xLDEpOwogIEZVTl8wYzEwODg5YyhwYXJhbV8xLDB4ZmZmMGI5ZDgsMHgyYzc1OThlYik7CiAgRlVOXzBjMTA4ODljKHBhcmFtXzEsMix1VmFyMSk7CiAgaVZhcjIgPSBGVU5fMGMwZmZmMWMocGFyYW1fMSwweGZmZmZmZmZmKTsKICBpZiAoaVZhcjIgPT0gMCkgewogICAgRlVOXzBjMGZmZDE2KHBhcmFtXzEsMHhmZmZmZmZmZSk7CiAgICBGVU5fMGMxMDkwMjQocGFyYW1fMSx1VmFyMSk7CiAgICBGVU5fMGMwZmZkOWUocGFyYW1fMSwweGZmZmZmZmZlLDEpOwogICAgRlVOXzBjMGZmZTIyKHBhcmFtXzEsMSk7CiAgICBGVU5fMGMwZmZlMjIocGFyYW1fMSwweGZmZmZmZmZkKTsKICAgIGZ1bmNfMHgwYzBmYTFhMChwYXJhbV8xLCooaW50ICopKHBhcmFtXzEgKyAweGMpICsgLTB4MzAsMSk7CiAgICBpVmFyMiA9IEZVTl8wYzBmZmVhNChwYXJhbV8xLDB4ZmZmZmZmZmYpOwogICAgaWYgKGlWYXIyID09IDApIHsKICAgICAgRlVOXzBjMGZmZDE2KHBhcmFtXzEsMHhmZmZmZmZmZSk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgY29udHJvbF9idG5fY2xpY2tfaGFuZGxlcihwYXJhbV8xLDIsdVZhcjEpOwogICAgfQogICAgaVZhcjIgPSBGVU5fMGMxMDg4OWMocGFyYW1fMSwyLHVWYXIxKTsKICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgIHVWYXIzID0gb25fc2lnbmFsKHBhcmFtXzEsMSk7CiAgICAgIGZ1bmNfMHgwYzQ0ZWIyYyh1VmFyMywweGZmZmZmZmZlKTsKICAgICAgY29udHJvbF9idG5fY2xpY2tfaGFuZGxlcihwYXJhbV8xLDIsdVZhcjEpOwogICAgfQogICAgRlVOXzBjMGZmZDllKHBhcmFtXzEsMHhmZmZmZmZmZSwxKTsKICAgIHVWYXIxID0gMjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDE7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// pause_btn_click_handler @ 0xc1099ba  (thumb)
+
+undefined4 pause_btn_click_handler(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  
+  uVar1 = FUN_0c0fff94(param_1,1);
+  FUN_0c0ffd16(param_1,1);
+  FUN_0c10889c(param_1,0xfff0b9d8,0x2c7598eb);
+  FUN_0c10889c(param_1,2,uVar1);
+  iVar2 = FUN_0c0fff1c(param_1,0xffffffff);
+  if (iVar2 == 0) {
+    FUN_0c0ffd16(param_1,0xfffffffe);
+    FUN_0c109024(param_1,uVar1);
+    FUN_0c0ffd9e(param_1,0xfffffffe,1);
+    FUN_0c0ffe22(param_1,1);
+    FUN_0c0ffe22(param_1,0xfffffffd);
+    func_0x0c0fa1a0(param_1,*(int *)(param_1 + 0xc) + -0x30,1);
+    iVar2 = FUN_0c0ffea4(param_1,0xffffffff);
+    if (iVar2 == 0) {
+      FUN_0c0ffd16(param_1,0xfffffffe);
+    }
+    else {
+      control_btn_click_handler(param_1,2,uVar1);
+    }
+    iVar2 = FUN_0c10889c(param_1,2,uVar1);
+    if (iVar2 == 0) {
+      uVar3 = on_signal(param_1,1);
+      func_0x0c44eb2c(uVar3,0xfffffffe);
+      control_btn_click_handler(param_1,2,uVar1);
+    }
+    FUN_0c0ffd9e(param_1,0xfffffffe,1);
+    uVar1 = 2;
+  }
+  else {
+    uVar1 = 1;
+  }
+  return uVar1;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gaGFuZGxlX3RvdWNocGFkX2xlZnRfZXZlbnQgQCAweGM1ZWQ5YjQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGhhbmRsZV90b3VjaHBhZF9sZWZ0X2V2ZW50KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18yOCBbMzJdOwogIAogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrXzI4LDAsMHgyMCk7CiAgaVZhcjEgPSBmdW5jXzB4MGMzMWFkYjAoMHgyY2JhZjg4MCxhdVN0YWNrXzI4LDApOwogIGlmICgwIDwgaVZhcjEpIHsKICAgIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZhYzJjLGF1U3RhY2tfMjgpOwogICAgcmV0dXJuIDE7CiAgfQogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZhYzIwKTsKICByZXR1cm4gMTsKfQoKCg==
+// handle_touchpad_left_event @ 0xc5ed9b4  (FUN_0c3a2658)
+
+undefined4 handle_touchpad_left_event(void)
+
+{
+  int iVar1;
+  undefined1 auStack_28 [32];
+  
+  func_0x0c4c8980(auStack_28,0,0x20);
+  iVar1 = func_0x0c31adb0(0x2cbaf880,auStack_28,0);
+  if (0 < iVar1) {
+    func_0x0c5ed29c(0x2cbfac2c,auStack_28);
+    return 1;
+  }
+  func_0x0c5ed29c(0x2cbfac20);
+  return 1;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjM2NmYTlhICAodGh1bWIpCgppbnQgRlVOXzBjM2NmYTlhKGNoYXIgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlTdGFja18xODsKICBjaGFyICpwY1N0YWNrX2M7CiAgCiAgaVN0YWNrXzE4ID0gcGFyYW1fMjsKICBwY1N0YWNrX2MgPSBwYXJhbV8xOwogIHdoaWxlICgoKnBjU3RhY2tfYyAhPSAnXDAnICYmIChpU3RhY2tfMTggIT0gMCkpKSB7CiAgICBwY1N0YWNrX2MgPSBwY1N0YWNrX2MgKyAxOwogICAgaVN0YWNrXzE4ID0gaVN0YWNrXzE4ICsgLTE7CiAgfQogIHJldHVybiAoaW50KXBjU3RhY2tfYyAtIChpbnQpcGFyYW1fMTsKfQoKCg==
+//  @ 0xc3cfa9a  (thumb)
+
+int FUN_0c3cfa9a(char *param_1,int param_2)
+
+{
+  int iStack_18;
+  char *pcStack_c;
+  
+  iStack_18 = param_2;
+  pcStack_c = param_1;
+  while ((*pcStack_c != '\0' && (iStack_18 != 0))) {
+    pcStack_c = pcStack_c + 1;
+    iStack_18 = iStack_18 + -1;
+  }
+  return (int)pcStack_c - (int)param_1;
+}
+
+

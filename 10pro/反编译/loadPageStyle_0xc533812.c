@@ -1,1 +1,10 @@
-Ly8gbG9hZFBhZ2VTdHlsZSBAIDB4YzUzMzgxMiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbG9hZFBhZ2VTdHlsZSh2b2lkKQoKewogIGZ1bmNfMHgwYzlkNWFiYygpOwogIHJldHVybjsKfQoKCg==
+// loadPageStyle @ 0xc533812  (FUN_0c3a2658)
+
+void loadPageStyle(void)
+
+{
+  func_0x0c9d5abc();
+  return;
+}
+
+

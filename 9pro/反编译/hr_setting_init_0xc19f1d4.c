@@ -1,1 +1,9 @@
-Ly8gaHJfc2V0dGluZ19pbml0IEAgMHhjMTlmMWQ0ICAodGh1bWIpCgp2b2lkIGhyX3NldHRpbmdfaW5pdCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// hr_setting_init @ 0xc19f1d4  (thumb)
+
+void hr_setting_init(void)
+
+{
+  return;
+}
+
+

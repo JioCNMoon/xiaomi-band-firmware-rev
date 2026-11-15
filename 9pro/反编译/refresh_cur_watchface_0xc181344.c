@@ -1,1 +1,12 @@
-Ly8gcmVmcmVzaF9jdXJfd2F0Y2hmYWNlIEAgMHhjMTgxMzQ0ICAodGh1bWIpCgppbnQgcmVmcmVzaF9jdXJfd2F0Y2hmYWNlKHZvaWQpCgp7CiAgaWYgKGlSYW0yMDBiZGM2NCA9PSAwKSB7CiAgICBvbl9kZXN0cm95KCk7CiAgfQogIHJldHVybiBpUmFtMjAwYmRjNjQ7Cn0KCgo=
+// refresh_cur_watchface @ 0xc181344  (thumb)
+
+int refresh_cur_watchface(void)
+
+{
+  if (iRam200bdc64 == 0) {
+    on_destroy();
+  }
+  return iRam200bdc64;
+}
+
+

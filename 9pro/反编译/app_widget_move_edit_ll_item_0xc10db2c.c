@@ -1,1 +1,19 @@
-Ly8gYXBwX3dpZGdldF9tb3ZlX2VkaXRfbGxfaXRlbSBAIDB4YzEwZGIyYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBhcHBfd2lkZ2V0X21vdmVfZWRpdF9sbF9pdGVtKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzJjOwogIHVuZGVmaW5lZDEgKnB1U3RhY2tfMjg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjQ7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzIwIFsxNl07CiAgCiAgZnVuY18weDBjMDY4MzUwKGF1U3RhY2tfMjAsMHgxMCwweDJjN2FhOTUxLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCkpOwogIHVTdGFja18yYyA9IDB4MmM3YTFkYmE7CiAgdVN0YWNrXzI0ID0gMDsKICBwdVN0YWNrXzI4ID0gYXVTdGFja18yMDsKICAoKiooY29kZSAqKikocGFyYW1fMSArIDQpKSgyLCZ1U3RhY2tfMmMpOwogIHJldHVybiAwOwp9CgoK
+// app_widget_move_edit_ll_item @ 0xc10db2c  (thumb)
+
+undefined4 app_widget_move_edit_ll_item(int param_1)
+
+{
+  undefined4 uStack_2c;
+  undefined1 *puStack_28;
+  undefined4 uStack_24;
+  undefined1 auStack_20 [16];
+  
+  func_0x0c068350(auStack_20,0x10,0x2c7aa951,*(undefined4 *)(param_1 + 8));
+  uStack_2c = 0x2c7a1dba;
+  uStack_24 = 0;
+  puStack_28 = auStack_20;
+  (**(code **)(param_1 + 4))(2,&uStack_2c);
+  return 0;
+}
+
+

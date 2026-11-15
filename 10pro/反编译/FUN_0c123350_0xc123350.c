@@ -1,1 +1,31 @@
-Ly8gRlVOXzBjMTIzMzUwIEAgMHhjMTIzMzUwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMxMjMzNTAodWludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1c2hvcnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgaVZhcjIgPSBmdW5jXzB4MGMxMTQ0MDgocGFyYW1fMiwweDQ4LDEpOwogIGlmICgtMSA8IGlWYXIyKSB7CiAgICBkZWNvZGVfc3RhcnRfbmV0d29ya2luZ19mcmFtZSgpOwogICAgaWYgKCgoKHBhcmFtXzEgPCAxMDApICYmICgwIDwgKihzaG9ydCAqKShwYXJhbV8xICogNCArIDB4MjAwZWVmZmEpKSkgJiYKICAgICAgICAodVZhcjEgPSAqKHVzaG9ydCAqKShwYXJhbV8xICogNCArIDB4MjAwZWVmZjgpLCB1VmFyMSA8IDEwMCkpICYmCiAgICAgICAoKCgwIDwgKGludCkoKHVpbnQpKih1c2hvcnQgKikoKHNob3J0KXVWYXIxICogMHgxMCArIDB4MjAwZWYxOGEpIDw8IDB4MTQpID4+IDB4MTYgJiYKICAgICAgICAgKGlWYXIyID0gKihpbnQgKikoKHNob3J0KXVWYXIxICogMHgxMCArIDB4MjAwZWYxODgpLCAodWludCkoaVZhcjIgPDwgMHhlKSA+PiAweDE0IDwgMTAwKSkKICAgICAgICAmJiAoaVZhcjIgPSAqKGludCAqKSgoKGlWYXIyIDw8IDB4ZSkgPj4gMHgxNCkgKiA4ICsgMHgyMDBlZjdjYyksIGlWYXIyICE9IDApKSkpIHsKICAgICAgdVZhcjMgPSBmdW5jXzB4MGMxMjE3YTQoaVZhcjIscGFyYW1fMik7CiAgICB9CiAgICBlbHNlIHsKICAgICAgZGVjb2RlX3VwZGF0ZV9kZXZpY2VfaW5mb19mcmFtZSgweGZmZmZmZmY3KTsKICAgICAgdVZhcjMgPSAweGZmZmZmZmZmOwogICAgfQogICAgZGVjb2RlX3JlbW92ZV9kZXZpY2VfaW5mb19mcmFtZSgpOwogICAgcmV0dXJuIHVWYXIzOwogIH0KICBkZWNvZGVfdXBkYXRlX2RldmljZV9pbmZvX2ZyYW1lKDB4ZmZmZmZmZjIpOwogIHJldHVybiAweGZmZmZmZmZmOwp9CgoK
+// FUN_0c123350 @ 0xc123350  (FUN_0c3a2658)
+
+undefined4 FUN_0c123350(uint param_1,undefined4 param_2)
+
+{
+  ushort uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  
+  iVar2 = func_0x0c114408(param_2,0x48,1);
+  if (-1 < iVar2) {
+    decode_start_networking_frame();
+    if ((((param_1 < 100) && (0 < *(short *)(param_1 * 4 + 0x200eeffa))) &&
+        (uVar1 = *(ushort *)(param_1 * 4 + 0x200eeff8), uVar1 < 100)) &&
+       (((0 < (int)((uint)*(ushort *)((short)uVar1 * 0x10 + 0x200ef18a) << 0x14) >> 0x16 &&
+         (iVar2 = *(int *)((short)uVar1 * 0x10 + 0x200ef188), (uint)(iVar2 << 0xe) >> 0x14 < 100))
+        && (iVar2 = *(int *)(((iVar2 << 0xe) >> 0x14) * 8 + 0x200ef7cc), iVar2 != 0)))) {
+      uVar3 = func_0x0c1217a4(iVar2,param_2);
+    }
+    else {
+      decode_update_device_info_frame(0xfffffff7);
+      uVar3 = 0xffffffff;
+    }
+    decode_remove_device_info_frame();
+    return uVar3;
+  }
+  decode_update_device_info_frame(0xfffffff2);
+  return 0xffffffff;
+}
+
+

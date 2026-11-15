@@ -1,1 +1,14 @@
-Ly8gZGVsYXllZF9sb2FkaW5nX29mX3JlcG9ydF9wYWdlIEAgMHhjN2Y5ZmQ4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIGRlbGF5ZWRfbG9hZGluZ19vZl9yZXBvcnRfcGFnZSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2RhNzNjYzsKICBwYXJhbV8xWzJdID0gMHgyY2RhNzQxYzsKICBnZXRfb2JqX2NvdW50KCk7CiAgZ2V0X2ZvY3VzZWQocGFyYW1fMSk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHg0MCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// delayed_loading_of_report_page @ 0xc7f9fd8  (FUN_0c3a2658)
+
+undefined4 * delayed_loading_of_report_page(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda73cc;
+  param_1[2] = 0x2cda741c;
+  get_obj_count();
+  get_focused(param_1);
+  func_0x0c688864(param_1,0x40);
+  return param_1;
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjNGIyOWRlICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiMjlkZShpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICB1aW50IHVWYXIyOwogIGludCBpVmFyMzsKICAKICB1VmFyMiA9IDA7CiAgZG8gewogICAgaVZhcjMgPSB1VmFyMiArIDM7CiAgICB1VmFyMSA9IEZVTl8wYzRiMjk5MCgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIGlWYXIzKSB8CiAgICAgICAgICAgICAgICAgICAgICAgICAodWludCkqKGJ5dGUgKikocGFyYW1fMSArIHVWYXIyICsgMikgPDwgOCB8CiAgICAgICAgICAgICAgICAgICAgICAgICAodWludCkqKGJ5dGUgKikocGFyYW1fMSArIHVWYXIyICsgMSkgPDwgMHgxMCk7CiAgICB1VmFyMiA9IHVWYXIyICsgNCAmIDB4ZmZmZjsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgaVZhcjMpID0gdVZhcjE7CiAgfSB3aGlsZSAodVZhcjIgPCBwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4b29de  (thumb)
+
+void FUN_0c4b29de(int param_1,uint param_2)
+
+{
+  undefined1 uVar1;
+  uint uVar2;
+  int iVar3;
+  
+  uVar2 = 0;
+  do {
+    iVar3 = uVar2 + 3;
+    uVar1 = FUN_0c4b2990((uint)*(byte *)(param_1 + iVar3) |
+                         (uint)*(byte *)(param_1 + uVar2 + 2) << 8 |
+                         (uint)*(byte *)(param_1 + uVar2 + 1) << 0x10);
+    uVar2 = uVar2 + 4 & 0xffff;
+    *(undefined1 *)(param_1 + iVar3) = uVar1;
+  } while (uVar2 < param_2);
+  return;
+}
+
+

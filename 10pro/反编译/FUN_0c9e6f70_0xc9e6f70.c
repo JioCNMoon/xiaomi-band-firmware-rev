@@ -1,1 +1,21 @@
-Ly8gRlVOXzBjOWU2ZjcwIEAgMHhjOWU2ZjcwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM5ZTZmNzAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpU3RhY2tfMjI0OwogIHVuZGVmaW5lZDEgYXVTdGFja18yMjAgWzhdOwogIGludCBpU3RhY2tfMjE4OwogIAogIGZ1bmNfMHgwYzYwYzYxNChwYXJhbV8xLGF1U3RhY2tfMjIwKTsKICBkbyB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzYwYzRiOChhdVN0YWNrXzIyMCwweDIwMCk7CiAgICBmdW5jXzB4MGNhMDAxNDAocGFyYW1fMix1VmFyMSwweDIwMCwmaVN0YWNrXzIyNCk7CiAgICBpU3RhY2tfMjE4ID0gaVN0YWNrXzIxOCArIGlTdGFja18yMjQ7CiAgfSB3aGlsZSAoaVN0YWNrXzIyNCA9PSAweDIwMCk7CiAgZnVuY18weDBjNjBjNTUwKGF1U3RhY2tfMjIwKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c9e6f70 @ 0xc9e6f70  (FUN_0c3a2658)
+
+void FUN_0c9e6f70(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  int iStack_224;
+  undefined1 auStack_220 [8];
+  int iStack_218;
+  
+  func_0x0c60c614(param_1,auStack_220);
+  do {
+    uVar1 = func_0x0c60c4b8(auStack_220,0x200);
+    func_0x0ca00140(param_2,uVar1,0x200,&iStack_224);
+    iStack_218 = iStack_218 + iStack_224;
+  } while (iStack_224 == 0x200);
+  func_0x0c60c550(auStack_220);
+  return;
+}
+
+

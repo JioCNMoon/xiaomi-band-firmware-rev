@@ -1,1 +1,15 @@
-Ly8gbm9yT2puIEAgMHhjNDBhOTdjICAodGh1bWIpCgp2b2lkIG5vck9qbihpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMzZjBjNmMocGFyYW1fMSArIDB4MTApOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEwKSA9IDA7CiAgICAoKnBjUmFtMjAwYTA4ZjQpKHBhcmFtXzEpOwogICAgcmV0dXJuOwogIH0KICByZXR1cm47Cn0KCgo=
+// norOjn @ 0xc40a97c  (thumb)
+
+void norOjn(int param_1)
+
+{
+  if (param_1 != 0) {
+    func_0x0c3f0c6c(param_1 + 0x10);
+    *(undefined4 *)(param_1 + 0x10) = 0;
+    (*pcRam200a08f4)(param_1);
+    return;
+  }
+  return;
+}
+
+

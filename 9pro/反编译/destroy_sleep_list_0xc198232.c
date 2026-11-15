@@ -1,1 +1,10 @@
-Ly8gZGVzdHJveV9zbGVlcF9saXN0IEAgMHhjMTk4MjMyICAodGh1bWIpCgp1bmRlZmluZWQ0IGRlc3Ryb3lfc2xlZXBfbGlzdCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMTdmZGFjKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// destroy_sleep_list @ 0xc198232  (thumb)
+
+undefined4 destroy_sleep_list(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

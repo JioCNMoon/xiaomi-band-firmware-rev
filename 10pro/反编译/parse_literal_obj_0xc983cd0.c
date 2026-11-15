@@ -1,1 +1,14 @@
-Ly8gcGFyc2VfbGl0ZXJhbF9vYmogQCAweGM5ODNjZDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBhcnNlX2xpdGVyYWxfb2JqKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKCgqKGNoYXIgKikocGFyYW1fMiArIDYpICE9ICdcMCcpIHx8IChpVmFyMSA9IGZ1bmNfMHgwY2EwMDM4OCgpLCBpVmFyMSA9PSAwKSkgewogICAgZnVuY18weDBjYTAwZGI4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgyYykpOwogIH0KICByZXR1cm47Cn0KCgo=
+// parse_literal_obj @ 0xc983cd0  (FUN_0c3a2658)
+
+void parse_literal_obj(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  
+  if ((*(char *)(param_2 + 6) != '\0') || (iVar1 = func_0x0ca00388(), iVar1 == 0)) {
+    func_0x0ca00db8(*(undefined4 *)(param_2 + 0x2c));
+  }
+  return;
+}
+
+

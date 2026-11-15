@@ -1,1 +1,24 @@
-Ly8gbWl3ZWFyX2dhdHRfbm90aWZ5IEAgMHhjNGQ1MWEwICAodGh1bWIpCgppbnQgbWl3ZWFyX2dhdHRfbm90aWZ5KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgcmV0dXJuIDA7CiAgfQogIGZ1bmNfMHgwYzBlYzM1NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ZjApKTsKICBpVmFyMSA9IHBhcmFtXzE7CiAgaWYgKCooYnl0ZSAqKShwYXJhbV8xICsgMHg1MCkgIT0gcGFyYW1fMikgewogICAgaWYgKCooYnl0ZSAqKShwYXJhbV8xICsgMjAwKSAhPSBwYXJhbV8yKSB7CiAgICAgIGZ1bmNfMHgwYzBlYzM3YygqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ZjApKTsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBpVmFyMSA9IHBhcmFtXzEgKyAweDc4OwogIH0KICBmdW5jXzB4MGMwZWMzN2MoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGYwKSk7CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// miwear_gatt_notify @ 0xc4d51a0  (thumb)
+
+int miwear_gatt_notify(int param_1,uint param_2)
+
+{
+  int iVar1;
+  
+  if (param_1 == 0) {
+    return 0;
+  }
+  func_0x0c0ec354(*(undefined4 *)(param_1 + 0xf0));
+  iVar1 = param_1;
+  if (*(byte *)(param_1 + 0x50) != param_2) {
+    if (*(byte *)(param_1 + 200) != param_2) {
+      func_0x0c0ec37c(*(undefined4 *)(param_1 + 0xf0));
+      return 0;
+    }
+    iVar1 = param_1 + 0x78;
+  }
+  func_0x0c0ec37c(*(undefined4 *)(param_1 + 0xf0));
+  return iVar1;
+}
+
+

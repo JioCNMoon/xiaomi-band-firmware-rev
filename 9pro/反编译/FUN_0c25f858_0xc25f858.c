@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjVmODU4ICAodGh1bWIpCgpjaGFyIEZVTl8wYzI1Zjg1OChpbnQgcGFyYW1fMSxjaGFyIHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCB1bmFmZl9yNzsKICAKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIHBhcmFtXzQgKiAyKSA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpOwogIHJldHVybiBwYXJhbV8yICsgJ1x4MDMnOwp9CgoK
+//  @ 0xc25f858  (thumb)
+
+char FUN_0c25f858(int param_1,char param_2,undefined4 param_3,int param_4)
+
+{
+  int unaff_r7;
+  
+  *(undefined4 *)(param_1 + param_4 * 2) = *(undefined4 *)(unaff_r7 + 4);
+  return param_2 + '\x03';
+}
+
+

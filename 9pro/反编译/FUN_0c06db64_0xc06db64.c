@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMDZkYjY0ICAodGh1bWIpCgp1aW50IEZVTl8wYzA2ZGI2NCh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgCiAgaWYgKChwYXJhbV8yIDwgMHg4MCkgJiYgKHVWYXIxID0gU2VBcGlfUHJvYmVzZWN0b3JfbG93ZXJfbGF5ZXIocGFyYW1fMiksIHBhcmFtXzIgIT0gdVZhcjEpKSB7CiAgICBwYXJhbV8yID0gcGFyYW1fMiAtIDB4MjA7CiAgfQogIHJldHVybiBwYXJhbV8yOwp9CgoK
+//  @ 0xc06db64  (thumb)
+
+uint FUN_0c06db64(undefined4 param_1,uint param_2)
+
+{
+  uint uVar1;
+  
+  if ((param_2 < 0x80) && (uVar1 = SeApi_Probesector_lower_layer(param_2), param_2 != uVar1)) {
+    param_2 = param_2 - 0x20;
+  }
+  return param_2;
+}
+
+

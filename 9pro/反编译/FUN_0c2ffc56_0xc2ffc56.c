@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMmZmYzU2ICAodGh1bWIpCgppbnQgRlVOXzBjMmZmYzU2KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgCiAgaVZhcjEgPSBGVU5fMGMyZmZjMWMocGFyYW1fMSxwYXJhbV8yLDAscGFyYW1fNCxwYXJhbV80KTsKICBpZiAoaVZhcjEgPCAwKSB7CiAgICBwaVZhcjIgPSAoaW50ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICAqcGlWYXIyID0gLWlWYXIxOwogICAgaVZhcjEgPSAtMTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc2ffc56  (thumb)
+
+int FUN_0c2ffc56(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = FUN_0c2ffc1c(param_1,param_2,0,param_4,param_4);
+  if (iVar1 < 0) {
+    piVar2 = (int *)func_0x0c064120();
+    *piVar2 = -iVar1;
+    iVar1 = -1;
+  }
+  return iVar1;
+}
+
+

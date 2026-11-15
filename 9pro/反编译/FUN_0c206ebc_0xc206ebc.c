@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMjA2ZWJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwNmViYyh2b2lkKQoKewogIHNob3J0IGluX3IzOwogIGludCB1bmFmZl9yNDsKICAKICBpZiAoMHgzOSA8IChzaG9ydCkoKGluX3IzICsgMSkgLSAqKHNob3J0ICopKHVuYWZmX3I0ICsgMHgxNikpKSB7CiAgICBmdW5jXzB4MGMxYmFmNTgoKTsKICAgIGdldF9jb25uZWN0X3N0YXRlKCk7CiAgfQogIEZVTl8wYzFmMDAwOCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc206ebc  (thumb)
+
+void FUN_0c206ebc(void)
+
+{
+  short in_r3;
+  int unaff_r4;
+  
+  if (0x39 < (short)((in_r3 + 1) - *(short *)(unaff_r4 + 0x16))) {
+    func_0x0c1baf58();
+    get_connect_state();
+  }
+  FUN_0c1f0008();
+  return;
+}
+
+

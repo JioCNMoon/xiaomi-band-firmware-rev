@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMDAxY2YwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAwMWNmMCh2b2lkKQoKewogIGJlc19ib2FyZF9uYW5kX2luaXRpYWxpemUoMCwxMCk7CiAgbW1fbWFwX2Rlc3Ryb3koMCk7CiAgRlVOXzBjMDAxODgwKDApOwogIEZVTl8wYzAwMTgzMCgpOwogIEZVTl8wYzAwMTg0NCgwKTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc001cf0  (thumb)
+
+undefined4 FUN_0c001cf0(void)
+
+{
+  bes_board_nand_initialize(0,10);
+  mm_map_destroy(0);
+  FUN_0c001880(0);
+  FUN_0c001830();
+  FUN_0c001844(0);
+  return 0;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gcG9pbnRlcl9jZmcgQCAweGMzOGMwMzYgICh0aHVtYikKCnZvaWQgcG9pbnRlcl9jZmcodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// pointer_cfg @ 0xc38c036  (thumb)
+
+void pointer_cfg(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,31 @@
-Ly8gYmx1ZWxldF9oaWRkX3dhdGNoX2luaXQgQCAweGMwNTZjNGMgICh0aHVtYikKCnZvaWQgYmx1ZWxldF9oaWRkX3dhdGNoX2luaXQodW5kZWZpbmVkNCBwYXJhbV8xLGJ5dGUgKnBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICBieXRlIGFiU3RhY2tfMTQgWzRdOwogIAogIGdhdHRjX2Rpc2NvdmVyX3RpbWVvdXQocGFyYW1fMSwweDEwMDJiLDEsYWJTdGFja18xNCk7CiAgdVZhcjEgPSAodWludClhYlN0YWNrXzE0WzBdOwogICpwYXJhbV8yID0gKGJ5dGUpKCh1VmFyMSA8PCAweDE5KSA+PiAweDFmKTsKICBwYXJhbV8yWzFdID0gKGJ5dGUpKCh1VmFyMSA8PCAweDFjKSA+PiAweDFmKTsKICBwYXJhbV8yWzJdID0gKGJ5dGUpKCh1VmFyMSA8PCAweDFkKSA+PiAweDFmKTsKICBwYXJhbV8yWzNdID0gKGJ5dGUpKCh1VmFyMSA8PCAweDFlKSA+PiAweDFmKTsKICBnYXR0Y19kaXNjb3Zlcl90aW1lb3V0KHBhcmFtXzEsMHgxMDAyYywxLGFiU3RhY2tfMTQpOwogIHVWYXIxID0gKHVpbnQpYWJTdGFja18xNFswXTsKICBwYXJhbV8yWzRdID0gKGJ5dGUpKCh1VmFyMSA8PCAweDFjKSA+PiAweDFmKTsKICBwYXJhbV8yWzVdID0gYWJTdGFja18xNFswXSAmIDE7CiAgcGFyYW1fMls2XSA9IChieXRlKSgodVZhcjEgPDwgMHgxZSkgPj4gMHgxZik7CiAgcGFyYW1fMls3XSA9IChieXRlKSgodVZhcjEgPDwgMHgxZCkgPj4gMHgxZik7CiAgZ2F0dGNfZGlzY292ZXJfdGltZW91dChwYXJhbV8xLDB4MmYsMSxhYlN0YWNrXzE0KTsKICB1VmFyMSA9ICh1aW50KWFiU3RhY2tfMTRbMF07CiAgcGFyYW1fMls4XSA9IGFiU3RhY2tfMTRbMF0gPj4gNzsKICBwYXJhbV8yWzldID0gKGJ5dGUpKCh1VmFyMSA8PCAweDE5KSA+PiAweDFmKTsKICBwYXJhbV8yWzEwXSA9IChieXRlKSgodVZhcjEgPDwgMHgxYSkgPj4gMHgxZik7CiAgcGFyYW1fMlsweGJdID0gKGJ5dGUpKCh1VmFyMSA8PCAweDFiKSA+PiAweDFmKTsKICBwYXJhbV8yWzB4Y10gPSAoYnl0ZSkoKHVWYXIxIDw8IDB4MWMpID4+IDB4MWYpOwogIHJldHVybjsKfQoKCg==
+// bluelet_hidd_watch_init @ 0xc056c4c  (thumb)
+
+void bluelet_hidd_watch_init(undefined4 param_1,byte *param_2)
+
+{
+  uint uVar1;
+  byte abStack_14 [4];
+  
+  gattc_discover_timeout(param_1,0x1002b,1,abStack_14);
+  uVar1 = (uint)abStack_14[0];
+  *param_2 = (byte)((uVar1 << 0x19) >> 0x1f);
+  param_2[1] = (byte)((uVar1 << 0x1c) >> 0x1f);
+  param_2[2] = (byte)((uVar1 << 0x1d) >> 0x1f);
+  param_2[3] = (byte)((uVar1 << 0x1e) >> 0x1f);
+  gattc_discover_timeout(param_1,0x1002c,1,abStack_14);
+  uVar1 = (uint)abStack_14[0];
+  param_2[4] = (byte)((uVar1 << 0x1c) >> 0x1f);
+  param_2[5] = abStack_14[0] & 1;
+  param_2[6] = (byte)((uVar1 << 0x1e) >> 0x1f);
+  param_2[7] = (byte)((uVar1 << 0x1d) >> 0x1f);
+  gattc_discover_timeout(param_1,0x2f,1,abStack_14);
+  uVar1 = (uint)abStack_14[0];
+  param_2[8] = abStack_14[0] >> 7;
+  param_2[9] = (byte)((uVar1 << 0x19) >> 0x1f);
+  param_2[10] = (byte)((uVar1 << 0x1a) >> 0x1f);
+  param_2[0xb] = (byte)((uVar1 << 0x1b) >> 0x1f);
+  param_2[0xc] = (byte)((uVar1 << 0x1c) >> 0x1f);
+  return;
+}
+
+

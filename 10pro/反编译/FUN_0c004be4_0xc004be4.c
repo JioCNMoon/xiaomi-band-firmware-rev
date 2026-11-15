@@ -1,1 +1,35 @@
-Ly8gRlVOXzBjMDA0YmU0IEAgMHhjMDA0YmU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwMDRiZTQoaW50IHBhcmFtXzEpCgp7CiAgRlVOXzBjMDA0MzY4KCk7CiAgaW1hZ2VfY29vcmRfeChwYXJhbV8xLDB4YWIsMCk7CiAgZnVuY18weDBjMDI5MWYwKDB4MjgpOwogIGZ1bmNfMHgwYzAwNDQ1MChwYXJhbV8xLDApOwogIGZ1bmNfMHgwYzAwNDU3MChwYXJhbV8xLDB4ZWIpOwogIGFwcF9sYXVuY2hlcl9hZGQocGFyYW1fMSwwKTsKICBhcHBfbGF1bmNoZXJfdXBkYXRlKHBhcmFtXzEsMCk7CiAgbWl1aV9sb2dvX2Nvb3JkX3kocGFyYW1fMSwwKTsKICBuZXRwcm9jZnNfb3BlbihwYXJhbV8xKTsKICBmdW5jXzB4MGMwMDQyNTAocGFyYW1fMSk7CiAgRlVOXzBjMDA0MzY4KHBhcmFtXzEpOwogIGxJRihwYXJhbV8xLDB4MjAwYTJhM2EsNCk7CiAgaW1hZ2VfY29vcmRfeShwYXJhbV8xLDB4ZmYsNCk7CiAgRlVOXzBjMDA0MzM4KHBhcmFtXzEpOwogIEZVTl8wYzAwNDM4NChwYXJhbV8xKTsKICBpbWFnZV9jb29yZF95KHBhcmFtXzEsMHg2NiwwKTsKICBpbWFnZV9jb29yZF95KHBhcmFtXzEsMHg5OSwwKTsKICBmdW5jXzB4MGMwMjkxZjAoMjAwKTsKICBpbWFnZV9jb29yZF95KHBhcmFtXzEsMHhlOSwwKTsKICBGVU5fMGMwMDQzMzgocGFyYW1fMSk7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDIwMGIxMDc2KSA9IDA7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDIwMGIxMDc0KSA9IDA7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDIwMGIxMDcyKSA9IDA7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDIwMGIxMDcwKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKiA0ICsgMHgyMDBiMTA2OCkgPSAwOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyMDBiMTA2NikgPSAwOwogIHJldHVybjsKfQoKCg==
+// FUN_0c004be4 @ 0xc004be4  (FUN_0c3a2658)
+
+void FUN_0c004be4(int param_1)
+
+{
+  FUN_0c004368();
+  image_coord_x(param_1,0xab,0);
+  func_0x0c0291f0(0x28);
+  func_0x0c004450(param_1,0);
+  func_0x0c004570(param_1,0xeb);
+  app_launcher_add(param_1,0);
+  app_launcher_update(param_1,0);
+  miui_logo_coord_y(param_1,0);
+  netprocfs_open(param_1);
+  func_0x0c004250(param_1);
+  FUN_0c004368(param_1);
+  lIF(param_1,0x200a2a3a,4);
+  image_coord_y(param_1,0xff,4);
+  FUN_0c004338(param_1);
+  FUN_0c004384(param_1);
+  image_coord_y(param_1,0x66,0);
+  image_coord_y(param_1,0x99,0);
+  func_0x0c0291f0(200);
+  image_coord_y(param_1,0xe9,0);
+  FUN_0c004338(param_1);
+  *(undefined1 *)(param_1 + 0x200b1076) = 0;
+  *(undefined1 *)(param_1 + 0x200b1074) = 0;
+  *(undefined1 *)(param_1 + 0x200b1072) = 0;
+  *(undefined1 *)(param_1 + 0x200b1070) = 0;
+  *(undefined4 *)(param_1 * 4 + 0x200b1068) = 0;
+  *(undefined1 *)(param_1 + 0x200b1066) = 0;
+  return;
+}
+
+

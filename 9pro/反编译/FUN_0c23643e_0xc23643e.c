@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjM2NDNlICAodGh1bWIpCgppbnQgRlVOXzBjMjM2NDNlKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICByZXR1cm4gKGludCkoc2hvcnQpKChzaG9ydCkqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MTApICsgMSk7Cn0KCgo=
+//  @ 0xc23643e  (thumb)
+
+int FUN_0c23643e(undefined4 param_1,int param_2)
+
+{
+  return (int)(short)((short)*(undefined4 *)(param_2 + 0x10) + 1);
+}
+
+

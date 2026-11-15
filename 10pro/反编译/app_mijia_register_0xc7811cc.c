@@ -1,1 +1,11 @@
-Ly8gYXBwX21pamlhX3JlZ2lzdGVyIEAgMHhjNzgxMWNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhcHBfbWlqaWFfcmVnaXN0ZXIodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGM3ODBmZjQoMSwweDJjYzgzZjQ4LDB4MmNjODQwNjgsMHhkNywweDJjYzgzZjY4LDB4MmNjODQwNjgpOwogIGhhbmRsZV9sb25nX3ByZXNzX2V2ZW50KHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// app_mijia_register @ 0xc7811cc  (FUN_0c3a2658)
+
+void app_mijia_register(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c780ff4(1,0x2cc83f48,0x2cc84068,0xd7,0x2cc83f68,0x2cc84068);
+  handle_long_press_event(param_2);
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMWNmYTcwICAodGh1bWIpCgppbnQgRlVOXzBjMWNmYTcwKHVzaG9ydCAqcGFyYW1fMSx1c2hvcnQgKnBhcmFtXzIpCgp7CiAgcmV0dXJuICh1aW50KSpwYXJhbV8xIC0gKHVpbnQpKnBhcmFtXzI7Cn0KCgo=
+//  @ 0xc1cfa70  (thumb)
+
+int FUN_0c1cfa70(ushort *param_1,ushort *param_2)
+
+{
+  return (uint)*param_1 - (uint)*param_2;
+}
+
+

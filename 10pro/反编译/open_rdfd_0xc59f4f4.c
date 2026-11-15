@@ -1,1 +1,19 @@
-Ly8gb3Blbl9yZGZkIEAgMHhjNTlmNGY0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBvcGVuX3JkZmQodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzNmYjgzNCgpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICB1VmFyMiA9IDB4MmNiZTUxMDg7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAweDJjYmU1MGQ0OwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// open_rdfd @ 0xc59f4f4  (FUN_0c3a2658)
+
+undefined4 open_rdfd(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c3fb834();
+  if (iVar1 == 0) {
+    uVar2 = 0x2cbe5108;
+  }
+  else {
+    uVar2 = 0x2cbe50d4;
+  }
+  return uVar2;
+}
+
+

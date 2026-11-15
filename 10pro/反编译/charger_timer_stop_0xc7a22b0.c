@@ -1,1 +1,16 @@
-Ly8gY2hhcmdlcl90aW1lcl9zdG9wIEAgMHhjN2EyMmIwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBjaGFyZ2VyX3RpbWVyX3N0b3AoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICB1VmFyMSA9ICgqKihjb2RlICoqKSgqKihpbnQgKiopKCooaW50ICopKHBhcmFtXzEgKyAweDFjKSArIDB4MTApICsgOCkpKCk7CiAgICByZXR1cm4gdVZhcjE7CiAgfQogIGZ1bmNfMHgwYzdhMTk3OCgzLDB4MmNjODg1ZTQsMHgyY2M4ODc4NCwweDEzOCxwYXJhbV80KTsKICByZXR1cm4gMDsKfQoKCg==
+// charger_timer_stop @ 0xc7a22b0  (FUN_0c3a2658)
+
+undefined4 charger_timer_stop(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 != 0) {
+    uVar1 = (**(code **)(**(int **)(*(int *)(param_1 + 0x1c) + 0x10) + 8))();
+    return uVar1;
+  }
+  func_0x0c7a1978(3,0x2cc885e4,0x2cc88784,0x138,param_4);
+  return 0;
+}
+
+

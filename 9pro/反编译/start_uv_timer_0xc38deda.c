@@ -1,1 +1,56 @@
-Ly8gc3RhcnRfdXZfdGltZXIgQCAweGMzOGRlZGEgICh0aHVtYikKCnZvaWQgc3RhcnRfdXZfdGltZXIoaW50ICoqKipwYXJhbV8xLGludCAqcGFyYW1fMikKCnsKICBpbnQgKioqKnBwcHBpVmFyMTsKICBpbnQgKioqKnBwcHBpVmFyMjsKICBpbnQgKioqKnBwcHBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgaW50ICoqKnBwcGlWYXI1OwogIGludCAqKioqcHBwcGlWYXI2OwogIGludCAqKipwcHBpU3RhY2tfMjQ7CiAgaW50ICoqKnBwcGlTdGFja18yMDsKICBpbnQgaVN0YWNrXzFjOwogIAogIGlTdGFja18xYyA9IDA7CiAgcHBwcGlWYXIxID0gKGludCAqKioqKXBhcmFtXzFbMV07CiAgcHBwaVN0YWNrXzI0ID0gKGludCAqKiopJnBwcGlTdGFja18yNDsKICBwcHBpU3RhY2tfMjAgPSAoaW50ICoqKikmcHBwaVN0YWNrXzI0OwogIGRvIHsKICAgIGRvIHsKICAgICAgcHBwcGlWYXIyID0gcHBwcGlWYXIxOwogICAgICBpZiAocGFyYW1fMSA9PSBwcHBwaVZhcjIpIHsKICAgICAgICBmdW5jXzB4MGMxOWZhODgoKTsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgcHBwcGlWYXIxID0gKGludCAqKioqKXBwcHBpVmFyMlsxXTsKICAgIH0gd2hpbGUgKHBwcHBpVmFyMlsyXSAhPSAoaW50ICoqKikqcGFyYW1fMik7CiAgICBmb3IgKDsgcHBwcGlWYXIxICE9IHBhcmFtXzE7IHBwcHBpVmFyMSA9IChpbnQgKioqKilwcHBwaVZhcjFbMV0pIHsKICAgICAgaWYgKChpbnQgKioqKSpwYXJhbV8yICE9IHBwcHBpVmFyMVsyXSkgewogICAgICAgIGlmIChwcHBwaVZhcjEgPT0gcHBwcGlWYXIyKSBnb3RvIExBQl8wYzM4ZGY1MjsKICAgICAgICBicmVhazsKICAgICAgfQogICAgfQogICAgaVZhcjQgPSAwOwogICAgcHBwcGlWYXIzID0gKGludCAqKioqKSpwcHBwaVZhcjE7CiAgICBmb3IgKHBwcHBpVmFyNiA9IHBwcHBpVmFyMjsgaVZhcjQgPSBpVmFyNCArIDEsIHBwcHBpVmFyMyAhPSBwcHBwaVZhcjY7CiAgICAgICAgcHBwcGlWYXI2ID0gKGludCAqKioqKXBwcHBpVmFyNlsxXSkgewogICAgfQogICAgcGFyYW1fMVsyXSA9IChpbnQgKioqKSgoaW50KXBhcmFtXzFbMl0gLSBpVmFyNCk7CiAgICBpU3RhY2tfMWMgPSBpVmFyNCArIGlTdGFja18xYzsKICAgIHBwcGlWYXI1ID0gcHBwcGlWYXIzWzFdOwogICAgKCpwcHBwaVZhcjIpWzFdID0gKGludCAqKilwcHBpVmFyNTsKICAgICpwcHBpVmFyNSA9IChpbnQgKiopKnBwcHBpVmFyMjsKICAgIHBwcGlTdGFja18yNFsxXSA9IChpbnQgKiopcHBwcGlWYXIyOwogICAgKnBwcHBpVmFyMiA9IHBwcGlTdGFja18yNDsKICAgIHBwcHBpVmFyM1sxXSA9IChpbnQgKioqKSZwcHBpU3RhY2tfMjQ7CiAgICBwcHBpU3RhY2tfMjQgPSAoaW50ICoqKilwcHBwaVZhcjM7CiAgICBpZiAocHBwcGlWYXIxICE9IHBhcmFtXzEpIHsKTEFCXzBjMzhkZjUyOgogICAgICBwcHBwaVZhcjEgPSAoaW50ICoqKiopcHBwcGlWYXIxWzFdOwogICAgfQogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+// start_uv_timer @ 0xc38deda  (thumb)
+
+void start_uv_timer(int ****param_1,int *param_2)
+
+{
+  int ****ppppiVar1;
+  int ****ppppiVar2;
+  int ****ppppiVar3;
+  int iVar4;
+  int ***pppiVar5;
+  int ****ppppiVar6;
+  int ***pppiStack_24;
+  int ***pppiStack_20;
+  int iStack_1c;
+  
+  iStack_1c = 0;
+  ppppiVar1 = (int ****)param_1[1];
+  pppiStack_24 = (int ***)&pppiStack_24;
+  pppiStack_20 = (int ***)&pppiStack_24;
+  do {
+    do {
+      ppppiVar2 = ppppiVar1;
+      if (param_1 == ppppiVar2) {
+        func_0x0c19fa88();
+        return;
+      }
+      ppppiVar1 = (int ****)ppppiVar2[1];
+    } while (ppppiVar2[2] != (int ***)*param_2);
+    for (; ppppiVar1 != param_1; ppppiVar1 = (int ****)ppppiVar1[1]) {
+      if ((int ***)*param_2 != ppppiVar1[2]) {
+        if (ppppiVar1 == ppppiVar2) goto LAB_0c38df52;
+        break;
+      }
+    }
+    iVar4 = 0;
+    ppppiVar3 = (int ****)*ppppiVar1;
+    for (ppppiVar6 = ppppiVar2; iVar4 = iVar4 + 1, ppppiVar3 != ppppiVar6;
+        ppppiVar6 = (int ****)ppppiVar6[1]) {
+    }
+    param_1[2] = (int ***)((int)param_1[2] - iVar4);
+    iStack_1c = iVar4 + iStack_1c;
+    pppiVar5 = ppppiVar3[1];
+    (*ppppiVar2)[1] = (int **)pppiVar5;
+    *pppiVar5 = (int **)*ppppiVar2;
+    pppiStack_24[1] = (int **)ppppiVar2;
+    *ppppiVar2 = pppiStack_24;
+    ppppiVar3[1] = (int ***)&pppiStack_24;
+    pppiStack_24 = (int ***)ppppiVar3;
+    if (ppppiVar1 != param_1) {
+LAB_0c38df52:
+      ppppiVar1 = (int ****)ppppiVar1[1];
+    }
+  } while( true );
+}
+
+

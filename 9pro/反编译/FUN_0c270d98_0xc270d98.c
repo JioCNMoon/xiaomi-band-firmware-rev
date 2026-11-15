@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMjcwZDk4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3MGQ5OChieXRlICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpZiAoKHBhcmFtXzIgIT0gMCkgJiYgKGlWYXIxID0gKihpbnQgKikocGFyYW1fMiArIDgpLCBpVmFyMSAhPSAwKSkgewogICAgaWYgKCpwYXJhbV8xID09IDQpIHsKICAgICAgRlVOXzBjMjcwYzlhKGlWYXIxLHBhcmFtXzEgKyAweDRjKTsKICAgIH0KICAgIGVsc2UgaWYgKCpwYXJhbV8xIC0gNyA8IDIpIHsKICAgICAgRlVOXzBjMjcwZDcwKGlWYXIxICsgMHg3MCk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc270d98  (thumb)
+
+void FUN_0c270d98(byte *param_1,int param_2)
+
+{
+  int iVar1;
+  
+  if ((param_2 != 0) && (iVar1 = *(int *)(param_2 + 8), iVar1 != 0)) {
+    if (*param_1 == 4) {
+      FUN_0c270c9a(iVar1,param_1 + 0x4c);
+    }
+    else if (*param_1 - 7 < 2) {
+      FUN_0c270d70(iVar1 + 0x70);
+    }
+  }
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gZ2V0RmxvYXQzMiBAIDB4YzA3YjVlMCAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIGdldEZsb2F0MzIodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmM1ZTdiNGM7CiAgcGFyYW1fMVsweGZdID0gMHgyYzVlN2I2MDsKICBGVU5fMGMwN2IwNzQocGFyYW1fMSArIDIpOwogIEZVTl8wYzA3NGZmOChwYXJhbV8xLDB4MmM1ZTc3NTApOwogIEZVTl8wYzA3YjQ0YyhwYXJhbV8xICsgMHhmKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// getFloat32 @ 0xc07b5e0  (thumb)
+
+undefined4 * getFloat32(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c5e7b4c;
+  param_1[0xf] = 0x2c5e7b60;
+  FUN_0c07b074(param_1 + 2);
+  FUN_0c074ff8(param_1,0x2c5e7750);
+  FUN_0c07b44c(param_1 + 0xf);
+  return param_1;
+}
+
+

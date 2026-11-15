@@ -1,1 +1,9 @@
-Ly8gZ2FwX2lmX2xpbmtfY29ubmVjdF9yZXF1ZXN0X2NhbGxiYWNrIEAgMHhjMjA4NzE4ICAodGh1bWIpCgp2b2lkIGdhcF9pZl9saW5rX2Nvbm5lY3RfcmVxdWVzdF9jYWxsYmFjayh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// gap_if_link_connect_request_callback @ 0xc208718  (thumb)
+
+void gap_if_link_connect_request_callback(void)
+
+{
+  return;
+}
+
+

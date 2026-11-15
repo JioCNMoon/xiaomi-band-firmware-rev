@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNDU5N2UyICAodGh1bWIpCgppbnQgRlVOXzBjNDU5N2UyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBzaG9ydCBzVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlWYXIyID0gZnVuY18weDBjMWJhMmM2KHBhcmFtXzEsMCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgc1ZhcjEgPSBmdW5jXzB4MGMxYmE2YWMocGFyYW1fMSwwKTsKICBpVmFyMyA9IGZ1bmNfMHgwYzFiYTc0YShwYXJhbV8xLDApOwogIGlmIChpVmFyMyA8PCAweDFjIDwgMCkgewogICAgaVZhcjIgPSAoaW50KShzaG9ydCkoKHNob3J0KWlWYXIyICsgc1ZhcjEpOwogIH0KICByZXR1cm4gaVZhcjI7Cn0KCgo=
+//  @ 0xc4597e2  (thumb)
+
+int FUN_0c4597e2(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  short sVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar2 = func_0x0c1ba2c6(param_1,0,param_3,param_4,param_4);
+  sVar1 = func_0x0c1ba6ac(param_1,0);
+  iVar3 = func_0x0c1ba74a(param_1,0);
+  if (iVar3 << 0x1c < 0) {
+    iVar2 = (int)(short)((short)iVar2 + sVar1);
+  }
+  return iVar2;
+}
+
+

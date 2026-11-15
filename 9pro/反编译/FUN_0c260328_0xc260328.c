@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMjYwMzI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2MDMyOChpbnQgcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgcGlWYXIxID0gKGludCAqKWZ1bmNfMHgwYzA3MTE3MChwYXJhbV8xICogMHgxMiArIDUpOwogIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgKnBpVmFyMSA9IHBhcmFtXzE7CiAgICAqKHVuZGVmaW5lZDEgKikocGlWYXIxICsgMSkgPSAwOwogICAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgICBpVmFyMiA9IChpbnQpcGlWYXIxICsgNTsKICAgICAgZG8gewogICAgICAgICoodW5kZWZpbmVkMSAqKShpVmFyMiArIDUpID0gMDsKICAgICAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyA0KSA9IDE7CiAgICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgNikgPSAwOwogICAgICAgICoodW5kZWZpbmVkMSAqKShpVmFyMiArIDcpID0gMDsKICAgICAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyA4KSA9IDA7CiAgICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgOSkgPSAwOwogICAgICAgICoodW5kZWZpbmVkMSAqKShpVmFyMiArIDEwKSA9IDA7CiAgICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgMHhiKSA9IDA7CiAgICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgMHhjKSA9IDA7CiAgICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgMHhkKSA9IDA7CiAgICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgMHhlKSA9IDA7CiAgICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgMHhmKSA9IDA7CiAgICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgMHgxMCkgPSAwOwogICAgICAgICoodW5kZWZpbmVkMSAqKShpVmFyMiArIDB4MTEpID0gMDsKICAgICAgICBpVmFyMiA9IGlWYXIyICsgMHgxMjsKICAgICAgfSB3aGlsZSAoaVZhcjIgIT0gKGludClwaVZhcjEgKyAocGFyYW1fMSAtIDFVICYgMHhmZikgKiAweDEyICsgMHgxNyk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc260328  (thumb)
+
+void FUN_0c260328(int param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  piVar1 = (int *)func_0x0c071170(param_1 * 0x12 + 5);
+  if (piVar1 != (int *)0x0) {
+    *piVar1 = param_1;
+    *(undefined1 *)(piVar1 + 1) = 0;
+    if (param_1 != 0) {
+      iVar2 = (int)piVar1 + 5;
+      do {
+        *(undefined1 *)(iVar2 + 5) = 0;
+        *(undefined1 *)(iVar2 + 4) = 1;
+        *(undefined1 *)(iVar2 + 6) = 0;
+        *(undefined1 *)(iVar2 + 7) = 0;
+        *(undefined1 *)(iVar2 + 8) = 0;
+        *(undefined1 *)(iVar2 + 9) = 0;
+        *(undefined1 *)(iVar2 + 10) = 0;
+        *(undefined1 *)(iVar2 + 0xb) = 0;
+        *(undefined1 *)(iVar2 + 0xc) = 0;
+        *(undefined1 *)(iVar2 + 0xd) = 0;
+        *(undefined1 *)(iVar2 + 0xe) = 0;
+        *(undefined1 *)(iVar2 + 0xf) = 0;
+        *(undefined1 *)(iVar2 + 0x10) = 0;
+        *(undefined1 *)(iVar2 + 0x11) = 0;
+        iVar2 = iVar2 + 0x12;
+      } while (iVar2 != (int)piVar1 + (param_1 - 1U & 0xff) * 0x12 + 0x17);
+    }
+  }
+  return;
+}
+
+

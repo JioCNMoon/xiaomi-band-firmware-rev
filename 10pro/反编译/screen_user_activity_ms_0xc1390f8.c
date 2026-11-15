@@ -1,1 +1,10 @@
-Ly8gc2NyZWVuX3VzZXJfYWN0aXZpdHlfbXMgQCAweGMxMzkwZjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNjcmVlbl91c2VyX2FjdGl2aXR5X21zKHZvaWQpCgp7CiAgZnVuY18weDBjMTM5MWI4KCk7CiAgcmV0dXJuOwp9CgoK
+// screen_user_activity_ms @ 0xc1390f8  (FUN_0c3a2658)
+
+void screen_user_activity_ms(void)
+
+{
+  func_0x0c1391b8();
+  return;
+}
+
+

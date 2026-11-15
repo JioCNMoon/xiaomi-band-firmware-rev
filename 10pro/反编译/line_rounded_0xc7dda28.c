@@ -1,1 +1,10 @@
-Ly8gbGluZV9yb3VuZGVkIEAgMHhjN2RkYTI4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBsaW5lX3JvdW5kZWQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MTQscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// line_rounded @ 0xc7dda28  (FUN_0c3a2658)
+
+undefined4 line_rounded(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x14,param_3,param_4,param_4);
+  return param_1;
+}
+
+

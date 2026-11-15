@@ -1,1 +1,44 @@
-Ly8gdG9EYXRlU3RyaW5nIEAgMHhjMDc3Yzg4ICAodGh1bWIpCgp2b2lkIHRvRGF0ZVN0cmluZyhpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yLGludCAqcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgaW50IGlWYXI0OwogIHVuZGVmaW5lZCAqcHVWYXI1OwogIAogIGlWYXIxID0gKnBhcmFtXzE7CiAgcHVWYXI1ID0gKHVuZGVmaW5lZCAqKXBhcmFtXzFbMV07CiAgaWYgKDB4N2ZmZmZmZmUgPCAodWludCkoKnBhcmFtXzMgLSBpVmFyMSkpIGdvdG8gTEFCXzBjMDc3Y2M4OwogIHVWYXIzID0gKCpwYXJhbV8zIC0gaVZhcjEpICogMjsKICBpZiAodVZhcjMgPT0gMCkgewogICAgdVZhcjMgPSA0OwogIH0KICB3aGlsZSggdHJ1ZSApIHsKICAgIGlWYXI0ID0gKnBhcmFtXzIgLSBpVmFyMTsKICAgIGlmIChwdVZhcjUgPT0gJlVOS18wYzBlY2ViNSkgewogICAgICBpVmFyMSA9IDA7CiAgICB9CiAgICBpVmFyMSA9IEZVTl8wYzA3MTBiYyhpVmFyMSx1VmFyMyk7CiAgICBpZiAoaVZhcjEgIT0gMCkgYnJlYWs7CiAgICBpVmFyMSA9IEZVTl8wYzA2NGI4MCgpOwpMQUJfMGMwNzdjYzg6CiAgICB1VmFyMyA9IDB4ZmZmZmZmZmY7CiAgfQogIGlmIChwdVZhcjUgIT0gJlVOS18wYzBlY2ViNSkgewogICAgKnBhcmFtXzEgPSAwOwogIH0KICBpVmFyMiA9ICpwYXJhbV8xOwogICpwYXJhbV8xID0gaVZhcjE7CiAgaWYgKGlWYXIyICE9IDApIHsKICAgICgqKGNvZGUgKilwYXJhbV8xWzFdKShpVmFyMik7CiAgfQogIHBhcmFtXzFbMV0gPSAoaW50KSZVTktfMGMwZjA3OTE7CiAgKnBhcmFtXzIgPSAqcGFyYW1fMSArIGlWYXI0OwogICpwYXJhbV8zID0gKnBhcmFtXzEgKyAodVZhcjMgJiAweGZmZmZmZmZjKTsKICByZXR1cm47Cn0KCgo=
+// toDateString @ 0xc077c88  (thumb)
+
+void toDateString(int *param_1,int *param_2,int *param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  undefined *puVar5;
+  
+  iVar1 = *param_1;
+  puVar5 = (undefined *)param_1[1];
+  if (0x7ffffffe < (uint)(*param_3 - iVar1)) goto LAB_0c077cc8;
+  uVar3 = (*param_3 - iVar1) * 2;
+  if (uVar3 == 0) {
+    uVar3 = 4;
+  }
+  while( true ) {
+    iVar4 = *param_2 - iVar1;
+    if (puVar5 == &UNK_0c0eceb5) {
+      iVar1 = 0;
+    }
+    iVar1 = FUN_0c0710bc(iVar1,uVar3);
+    if (iVar1 != 0) break;
+    iVar1 = FUN_0c064b80();
+LAB_0c077cc8:
+    uVar3 = 0xffffffff;
+  }
+  if (puVar5 != &UNK_0c0eceb5) {
+    *param_1 = 0;
+  }
+  iVar2 = *param_1;
+  *param_1 = iVar1;
+  if (iVar2 != 0) {
+    (*(code *)param_1[1])(iVar2);
+  }
+  param_1[1] = (int)&UNK_0c0f0791;
+  *param_2 = *param_1 + iVar4;
+  *param_3 = *param_1 + (uVar3 & 0xfffffffc);
+  return;
+}
+
+

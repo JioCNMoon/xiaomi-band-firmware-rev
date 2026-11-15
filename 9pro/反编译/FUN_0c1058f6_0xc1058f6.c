@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMTA1OGY2ICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzEwNThmNih1aW50ICpwYXJhbV8xKQoKewogIGxvbmdsb25nIGxWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgdWludCB1VmFyNjsKICB1aW50IHVWYXI3OwogIAogIHVWYXI0ID0gcGFyYW1fMVsyXTsKICB1VmFyNSA9IHBhcmFtXzFbM107CiAgdVZhcjcgPSB1VmFyNCBeIHBhcmFtXzFbNl07CiAgdVZhcjMgPSBwYXJhbV8xWzddIF4gdVZhcjU7CiAgdVZhcjYgPSBwYXJhbV8xWzVdIF4gcGFyYW1fMVsxXTsKICB1VmFyMiA9ICpwYXJhbV8xIF4gcGFyYW1fMVs0XTsKICAqcGFyYW1fMSA9ICpwYXJhbV8xIF4gdVZhcjc7CiAgcGFyYW1fMVsxXSA9IHBhcmFtXzFbMV0gXiB1VmFyMzsKICBwYXJhbV8xWzJdID0gdVZhcjQgXiB1VmFyMjsKICBwYXJhbV8xWzNdID0gdVZhcjUgXiB1VmFyNjsKICBwYXJhbV8xWzRdID0gdVZhcjIgXiB1VmFyNCA8PCAweDExOwogIHBhcmFtXzFbNV0gPSAodVZhcjUgPDwgMHgxMSB8IHVWYXI0ID4+IDB4ZikgXiB1VmFyNjsKICBwYXJhbV8xWzZdID0gdVZhcjcgPj4gMHgxMyB8IHVWYXIzIDw8IDB4ZDsKICBwYXJhbV8xWzddID0gdVZhcjMgPj4gMHgxMyB8IHVWYXI3IDw8IDB4ZDsKICB1VmFyMyA9ICh1aW50KSgodWxvbmdsb25nKXVWYXI0ICogNSk7CiAgdVZhcjIgPSB1VmFyNSAqIDUgKyAoaW50KSgodWxvbmdsb25nKXVWYXI0ICogNSA+PiAweDIwKTsKICBsVmFyMSA9ICh1bG9uZ2xvbmcpKHVWYXIzIDw8IDcgfCB1VmFyMiA+PiAweDE5KSAqIDk7CiAgcmV0dXJuIENPTkNBVDQ0KCh1VmFyMiAqIDB4ODAgfCB1VmFyMyA+PiAweDE5KSAqIDkgKyAoaW50KSgodWxvbmdsb25nKWxWYXIxID4+IDB4MjApLChpbnQpbFZhcjEpOwp9CgoK
+//  @ 0xc1058f6  (thumb)
+
+undefined8 FUN_0c1058f6(uint *param_1)
+
+{
+  longlong lVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  
+  uVar4 = param_1[2];
+  uVar5 = param_1[3];
+  uVar7 = uVar4 ^ param_1[6];
+  uVar3 = param_1[7] ^ uVar5;
+  uVar6 = param_1[5] ^ param_1[1];
+  uVar2 = *param_1 ^ param_1[4];
+  *param_1 = *param_1 ^ uVar7;
+  param_1[1] = param_1[1] ^ uVar3;
+  param_1[2] = uVar4 ^ uVar2;
+  param_1[3] = uVar5 ^ uVar6;
+  param_1[4] = uVar2 ^ uVar4 << 0x11;
+  param_1[5] = (uVar5 << 0x11 | uVar4 >> 0xf) ^ uVar6;
+  param_1[6] = uVar7 >> 0x13 | uVar3 << 0xd;
+  param_1[7] = uVar3 >> 0x13 | uVar7 << 0xd;
+  uVar3 = (uint)((ulonglong)uVar4 * 5);
+  uVar2 = uVar5 * 5 + (int)((ulonglong)uVar4 * 5 >> 0x20);
+  lVar1 = (ulonglong)(uVar3 << 7 | uVar2 >> 0x19) * 9;
+  return CONCAT44((uVar2 * 0x80 | uVar3 >> 0x19) * 9 + (int)((ulonglong)lVar1 >> 0x20),(int)lVar1);
+}
+
+

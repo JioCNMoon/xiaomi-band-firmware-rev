@@ -1,1 +1,10 @@
-Ly8gcmVuZGVyX2l0ZW1fdmlldyBAIDB4YzhhODEwYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcmVuZGVyX2l0ZW1fdmlldyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCk7CiAgcmV0dXJuOwp9CgoK
+// render_item_view @ 0xc8a810c  (FUN_0c3a2658)
+
+void render_item_view(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

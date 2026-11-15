@@ -1,1 +1,17 @@
-Ly8gbHZfaW5kZXYgQCAweGMzOWRkOGMgICh0aHVtYikKCnZvaWQgbHZfaW5kZXYoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmIChwYXJhbV8yICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICAqcGFyYW1fMiA9IDB4MmM3NDZmZTA7CiAgICB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCk7CiAgICBwYXJhbV8yWzFdID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KTsKICAgIHBhcmFtXzJbMl0gPSB1VmFyMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// lv_indev @ 0xc39dd8c  (thumb)
+
+void lv_indev(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (param_2 != (undefined4 *)0x0) {
+    *param_2 = 0x2c746fe0;
+    uVar1 = *(undefined4 *)(param_1 + 8);
+    param_2[1] = *(undefined4 *)(param_1 + 4);
+    param_2[2] = uVar1;
+  }
+  return;
+}
+
+

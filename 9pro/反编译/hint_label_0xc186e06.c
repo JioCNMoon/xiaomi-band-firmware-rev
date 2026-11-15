@@ -1,1 +1,9 @@
-Ly8gaGludF9sYWJlbCBAIDB4YzE4NmUwNiAgKHRodW1iKQoKdW5kZWZpbmVkNCBoaW50X2xhYmVsKHZvaWQpCgp7CiAgcmV0dXJuIDI7Cn0KCgo=
+// hint_label @ 0xc186e06  (thumb)
+
+undefined4 hint_label(void)
+
+{
+  return 2;
+}
+
+

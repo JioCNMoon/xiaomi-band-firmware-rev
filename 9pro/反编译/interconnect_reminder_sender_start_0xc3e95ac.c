@@ -1,1 +1,10 @@
-Ly8gaW50ZXJjb25uZWN0X3JlbWluZGVyX3NlbmRlcl9zdGFydCBAIDB4YzNlOTVhYyAgKHRodW1iKQoKdm9pZCBpbnRlcmNvbm5lY3RfcmVtaW5kZXJfc2VuZGVyX3N0YXJ0KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBzZXRfdml0YWxpdHlfbW9uaXRvcl9jYihwYXJhbV8xLCZVTktfMGMyNGZkZjUpOwogIHJldHVybjsKfQoKCg==
+// interconnect_reminder_sender_start @ 0xc3e95ac  (thumb)
+
+void interconnect_reminder_sender_start(undefined4 param_1)
+
+{
+  set_vitality_monitor_cb(param_1,&UNK_0c24fdf5);
+  return;
+}
+
+

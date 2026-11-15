@@ -1,1 +1,21 @@
-Ly8gX19jZl9fIEAgMHhjMmFlNzM0ICAodGh1bWIpCgp2b2lkIF9fY2ZfXyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCAqdW5hZmZfcjY7CiAgCiAgaWYgKHBhcmFtXzQgPT0gMikgewogICAgdVZhcjEgPSAweDJjNmQzNDgzOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMHgyYzZkMzQ4ZDsKICB9CiAgdVZhcjEgPSBmdW5jXzB4MGMwNjQ1ZTAodVZhcjEpOwogIGZ1bmNfMHgwYzFmNmFjYygqKHVuZGVmaW5lZDQgKikoKnVuYWZmX3I2ICsgNCkscGFyYW1fMSk7CiAgZnVuY18weDBjMWY2YWNjKCoodW5kZWZpbmVkNCAqKSgqdW5hZmZfcjYgKyA4KSx1VmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// __cf__ @ 0xc2ae734  (thumb)
+
+void __cf__(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  int *unaff_r6;
+  
+  if (param_4 == 2) {
+    uVar1 = 0x2c6d3483;
+  }
+  else {
+    uVar1 = 0x2c6d348d;
+  }
+  uVar1 = func_0x0c0645e0(uVar1);
+  func_0x0c1f6acc(*(undefined4 *)(*unaff_r6 + 4),param_1);
+  func_0x0c1f6acc(*(undefined4 *)(*unaff_r6 + 8),uVar1);
+  return;
+}
+
+

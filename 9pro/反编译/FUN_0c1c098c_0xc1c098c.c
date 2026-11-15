@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMWMwOThjICAodGh1bWIpCgpieXRlIEZVTl8wYzFjMDk4YyhpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpZiAocGFyYW1fMSAhPSAoaW50ICopMHgwKSBnb3RvIExBQl8wYzFjMDliMjsKICBwYXJhbV8xID0gKGludCAqKSoqKGludCAqKikocGFyYW1fMiArIDQpOwogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKHBhcmFtXzEgPT0gKGludCAqKTB4MCkgewogICAgICByZXR1cm4gMTsKICAgIH0KICAgIGlmIChwYXJhbV8xWzRdICE9IDApIGJyZWFrOwpMQUJfMGMxYzA5YjI6CiAgICBwYXJhbV8xID0gKGludCAqKSpwYXJhbV8xOwogIH0KICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4YykgPSAwOwogICgqKGNvZGUgKilwYXJhbV8xWzRdKShwYXJhbV8xLHBhcmFtXzIscGFyYW1fMywoY29kZSAqKXBhcmFtXzFbNF0scGFyYW1fNCk7CiAgcmV0dXJuIH4qKGJ5dGUgKikocGFyYW1fMiArIDB4MTgpICYgMTsKfQoKCg==
+//  @ 0xc1c098c  (thumb)
+
+byte FUN_0c1c098c(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_1 != (int *)0x0) goto LAB_0c1c09b2;
+  param_1 = (int *)**(int **)(param_2 + 4);
+  while( true ) {
+    if (param_1 == (int *)0x0) {
+      return 1;
+    }
+    if (param_1[4] != 0) break;
+LAB_0c1c09b2:
+    param_1 = (int *)*param_1;
+  }
+  *(undefined4 *)(param_2 + 0xc) = 0;
+  (*(code *)param_1[4])(param_1,param_2,param_3,(code *)param_1[4],param_4);
+  return ~*(byte *)(param_2 + 0x18) & 1;
+}
+
+

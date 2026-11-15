@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjNDY4NmI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2ODZiOCh1bmRlZmluZWQ0ICpwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVpbnQgdVZhcjE7CiAgCiAgdVZhcjEgPSBwYXJhbV8zIDw8IChwYXJhbV8xWzFdICYgMHhmZik7CiAgKih1aW50ICopKnBhcmFtXzEgPSAqKHVpbnQgKikqcGFyYW1fMSAmIH51VmFyMSB8IHBhcmFtXzIgPDwgKHBhcmFtXzFbMV0gJiAweGZmKSAmIHVWYXIxOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc4686b8  (thumb)
+
+void FUN_0c4686b8(undefined4 *param_1,int param_2,int param_3)
+
+{
+  uint uVar1;
+  
+  uVar1 = param_3 << (param_1[1] & 0xff);
+  *(uint *)*param_1 = *(uint *)*param_1 & ~uVar1 | param_2 << (param_1[1] & 0xff) & uVar1;
+  return;
+}
+
+

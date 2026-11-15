@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMWEwNDYwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFhMDQ2MChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGhyX3NldHRpbmdfaW5pdCgpOwogIHVWYXIxID0gZnVuY18weDBjNDQxMDcwKDB4MmM2NzMwMDQpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCkgPSB1VmFyMTsKICBzaG93X2hhc192YWx1ZV92aWV3KHBhcmFtXzEsMHgyYzY3MjRmNSk7CiAgaGlkZV9vYmoocGFyYW1fMSk7CiAgc2hvd19ub192YWx1ZV9tZWFzdXJpbmdfdmlldyhwYXJhbV8xKTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc1a0460  (thumb)
+
+undefined4 FUN_0c1a0460(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  hr_setting_init();
+  uVar1 = func_0x0c441070(0x2c673004);
+  *(undefined4 *)(param_1 + 8) = uVar1;
+  show_has_value_view(param_1,0x2c6724f5);
+  hide_obj(param_1);
+  show_no_value_measuring_view(param_1);
+  return 0;
+}
+
+

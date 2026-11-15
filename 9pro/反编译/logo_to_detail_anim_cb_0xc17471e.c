@@ -1,1 +1,9 @@
-Ly8gbG9nb190b19kZXRhaWxfYW5pbV9jYiBAIDB4YzE3NDcxZSAgKHRodW1iKQoKdm9pZCBsb2dvX3RvX2RldGFpbF9hbmltX2NiKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// logo_to_detail_anim_cb @ 0xc17471e  (thumb)
+
+void logo_to_detail_anim_cb(void)
+
+{
+  return;
+}
+
+

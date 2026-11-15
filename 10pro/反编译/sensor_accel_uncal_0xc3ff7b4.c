@@ -1,1 +1,19 @@
-Ly8gc2Vuc29yX2FjY2VsX3VuY2FsIEAgMHhjM2ZmN2I0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzZW5zb3JfYWNjZWxfdW5jYWwodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGlmIChjUmFtMjAxMGNjOWQgPT0gJ1wwJykgewogICAgZnVuY18weDBjNGM5Mzk4KDB4MjAxMGNjNzgpOwogICAgZnVuY18weDBjNGM5MGI4KDB4MjAxMGNjNzgsMHhmZik7CiAgICBmdW5jXzB4MGM0YzdlNDAoMHgyMDEwY2M3OCwwKTsKICAgIGZ1bmNfMHgwYzRjOGQ0MCgweDIwMTBjYzc4LDApOwogICAgZnVuY18weDBjNGM5MDI4KDB4MjAxMGNjNzgsMCk7CiAgICBjUmFtMjAxMGNjOWQgPSAnXHgwMSc7CiAgfQogIGZ1bmNfMHgwYzRjN2VmOChwYXJhbV8xLDB4MjAxMGNjNzgsMCk7CiAgZnVuY18weDBjNGM4OWYwKHBhcmFtXzEsMHgyMDEwY2M3OCwwKTsKICByZXR1cm47Cn0KCgo=
+// sensor_accel_uncal @ 0xc3ff7b4  (FUN_0c3a2658)
+
+void sensor_accel_uncal(undefined4 param_1)
+
+{
+  if (cRam2010cc9d == '\0') {
+    func_0x0c4c9398(0x2010cc78);
+    func_0x0c4c90b8(0x2010cc78,0xff);
+    func_0x0c4c7e40(0x2010cc78,0);
+    func_0x0c4c8d40(0x2010cc78,0);
+    func_0x0c4c9028(0x2010cc78,0);
+    cRam2010cc9d = '\x01';
+  }
+  func_0x0c4c7ef8(param_1,0x2010cc78,0);
+  func_0x0c4c89f0(param_1,0x2010cc78,0);
+  return;
+}
+
+

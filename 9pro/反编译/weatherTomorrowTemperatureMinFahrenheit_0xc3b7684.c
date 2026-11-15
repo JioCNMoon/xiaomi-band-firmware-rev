@@ -1,1 +1,31 @@
-Ly8gd2VhdGhlclRvbW9ycm93VGVtcGVyYXR1cmVNaW5GYWhyZW5oZWl0IEAgMHhjM2I3Njg0ICAodGh1bWIpCgp2b2lkIHdlYXRoZXJUb21vcnJvd1RlbXBlcmF0dXJlTWluRmFocmVuaGVpdChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixjb2RlICpwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkMSAqcHVWYXIzOwogIAogIGlmICgoKHBhcmFtXzEgIT0gMCkgJiYgKHBhcmFtXzIgIT0gMCkpICYmCiAgICAgKHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDcxMTJjKDB4NDApLCBwdVZhcjEgIT0gKHVuZGVmaW5lZDQgKikweDApKSB7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzQzNDg4OChwYXJhbV8yKTsKICAgIHB1VmFyMyA9ICh1bmRlZmluZWQxICopZnVuY18weDBjMDcxMTJjKGlWYXIyICsgOSk7CiAgICAqcHVWYXIxID0gcHVWYXIzOwogICAgaWYgKHB1VmFyMyAhPSAodW5kZWZpbmVkMSAqKTB4MCkgewogICAgICBmdW5jXzB4MGMwNjY5YjQocHVWYXIzICsgOCxwYXJhbV8yKTsKICAgICAgKnB1VmFyMyA9IDA7CiAgICAgICooY29kZSAqKikocHVWYXIzICsgNCkgPSBwYXJhbV8zOwogICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNzRiNjBhLDB4MmM3NGFiNzEsMHgyYzc0YzQwYyxwYXJhbV8yKTsKICAgICAgZnVuY18weDBjMDk5ODM4KHBhcmFtXzEscHVWYXIxLCZVTktfMGM0Mzc3NDUsJlVOS18wYzQzNTFkZCk7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGZ1bmNfMHgwYzA3MDc5MChwdVZhcjEpOwogIH0KICBpZiAocGFyYW1fMyAhPSAoY29kZSAqKTB4MCkgewogICAgKCpwYXJhbV8zKSgwKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// weatherTomorrowTemperatureMinFahrenheit @ 0xc3b7684  (thumb)
+
+void weatherTomorrowTemperatureMinFahrenheit(int param_1,int param_2,code *param_3)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  undefined1 *puVar3;
+  
+  if (((param_1 != 0) && (param_2 != 0)) &&
+     (puVar1 = (undefined4 *)func_0x0c07112c(0x40), puVar1 != (undefined4 *)0x0)) {
+    iVar2 = func_0x0c434888(param_2);
+    puVar3 = (undefined1 *)func_0x0c07112c(iVar2 + 9);
+    *puVar1 = puVar3;
+    if (puVar3 != (undefined1 *)0x0) {
+      func_0x0c0669b4(puVar3 + 8,param_2);
+      *puVar3 = 0;
+      *(code **)(puVar3 + 4) = param_3;
+      func_0x0c06b0e8(6,0x2c74b60a,0x2c74ab71,0x2c74c40c,param_2);
+      func_0x0c099838(param_1,puVar1,&UNK_0c437745,&UNK_0c4351dd);
+      return;
+    }
+    func_0x0c070790(puVar1);
+  }
+  if (param_3 != (code *)0x0) {
+    (*param_3)(0);
+  }
+  return;
+}
+
+

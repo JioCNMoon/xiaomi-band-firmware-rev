@@ -1,1 +1,21 @@
-Ly8gRlVOXzBjMGFhNGM4IEAgMHhjMGFhNGM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwYWE0YzgoaW50IHBhcmFtXzEsdW5kZWZpbmVkMiAqcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IGluX3IxMjsKICAKICBkbyB7CiAgICB1VmFyMSA9IGluX3IxMiArIHBhcmFtXzM7CiAgICBpZiAodVZhcjEgKiB1VmFyMSA8PSAodWludCkocGFyYW1fMSA8PCA4KSkgewogICAgICBpbl9yMTIgPSB1VmFyMTsKICAgIH0KICAgIHBhcmFtXzMgPSBwYXJhbV8zID4+IDE7CiAgfSB3aGlsZSAocGFyYW1fMyAhPSAwKTsKICAqcGFyYW1fMiA9IChzaG9ydCkoaW5fcjEyID4+IDQpOwogIHBhcmFtXzJbMV0gPSAodXNob3J0KShpbl9yMTIgPDwgNCkgJiAweGZmOwogIHJldHVybjsKfQoKCg==
+// FUN_0c0aa4c8 @ 0xc0aa4c8  (FUN_0c3a2658)
+
+void FUN_0c0aa4c8(int param_1,undefined2 *param_2,uint param_3)
+
+{
+  uint uVar1;
+  uint in_r12;
+  
+  do {
+    uVar1 = in_r12 + param_3;
+    if (uVar1 * uVar1 <= (uint)(param_1 << 8)) {
+      in_r12 = uVar1;
+    }
+    param_3 = param_3 >> 1;
+  } while (param_3 != 0);
+  *param_2 = (short)(in_r12 >> 4);
+  param_2[1] = (ushort)(in_r12 << 4) & 0xff;
+  return;
+}
+
+

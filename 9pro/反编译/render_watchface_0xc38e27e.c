@@ -1,1 +1,15 @@
-Ly8gcmVuZGVyX3dhdGNoZmFjZSBAIDB4YzM4ZTI3ZSAgKHRodW1iKQoKdm9pZCByZW5kZXJfd2F0Y2hmYWNlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gRlVOXzBjMzdlMWQ2KCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIEZVTl8wYzM4NTNkMCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// render_watchface @ 0xc38e27e  (thumb)
+
+void render_watchface(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c37e1d6();
+  if (iVar1 != 0) {
+    FUN_0c3853d0();
+  }
+  return;
+}
+
+

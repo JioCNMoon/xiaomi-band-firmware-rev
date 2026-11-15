@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMWMxMTFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjMTExYyh2b2lkKQoKewogIGlSYW0yMDBhMWNjYyA9IGlSYW0yMDBhMWNjYyArIDE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1c111c  (thumb)
+
+void FUN_0c1c111c(void)
+
+{
+  iRam200a1ccc = iRam200a1ccc + 1;
+  return;
+}
+
+

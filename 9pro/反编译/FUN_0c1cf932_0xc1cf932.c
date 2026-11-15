@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMWNmOTMyICAodGh1bWIpCgp1aW50IEZVTl8wYzFjZjkzMihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgdVZhcjEgPSAodWludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweDI4KTsKICBpZiAoKCh1VmFyMSAmIDB4NjAwMCkgPT0gMHgyMDAwKSAmJiAodVZhcjIgPSB1VmFyMSAmIDB4ZmZmZjlmZmYsIChpbnQpdVZhcjIgPCAweDdkMSkpIHsKICAgIGlmICgoKihieXRlICopKHBhcmFtXzEgKyAweDNjKSAmIDMpID09IDEpIHsKICAgICAgdVZhcjEgPSAwOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlmICgxMDAwIDwgKGludCl1VmFyMikgewogICAgICAgIHVWYXIyID0gMTAwMCAtIHVWYXIyOwogICAgICB9CiAgICAgIHVWYXIxID0gKHVpbnQpKHNob3J0KSgoaW50KSh1VmFyMiAqIHBhcmFtXzIpIC8gMTAwKTsKICAgIH0KICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc1cf932  (thumb)
+
+uint FUN_0c1cf932(int param_1,int param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  uVar1 = (uint)*(short *)(param_1 + 0x28);
+  if (((uVar1 & 0x6000) == 0x2000) && (uVar2 = uVar1 & 0xffff9fff, (int)uVar2 < 0x7d1)) {
+    if ((*(byte *)(param_1 + 0x3c) & 3) == 1) {
+      uVar1 = 0;
+    }
+    else {
+      if (1000 < (int)uVar2) {
+        uVar2 = 1000 - uVar2;
+      }
+      uVar1 = (uint)(short)((int)(uVar2 * param_2) / 100);
+    }
+  }
+  return uVar1;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gYmFyY29kZV9wYXlfY3JlYXRlIEAgMHhjMGVmMDU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGJhcmNvZGVfcGF5X2NyZWF0ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzA3MDc5MCgpOwogIGluaXRfY2hlY2tfdG9vbCgpOwogIHJldHVybiAxOwp9CgoK
+// barcode_pay_create @ 0xc0ef054  (thumb)
+
+undefined4 barcode_pay_create(void)
+
+{
+  func_0x0c070790();
+  init_check_tool();
+  return 1;
+}
+
+

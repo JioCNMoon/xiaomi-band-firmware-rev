@@ -1,1 +1,49 @@
-Ly8gZGF0YV9tYW5hZ2VyX2Rlc3Ryb3kgQCAweGMzOGZkMzggICh0aHVtYikKCnVuZGVmaW5lZDQgZGF0YV9tYW5hZ2VyX2Rlc3Ryb3koaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgY29kZSAqcGNWYXIzOwogIHVuZGVmaW5lZDQgYXVTdGFja18yNCBbMl07CiAgCiAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweGNjKSkoKTsKICB1VmFyMiA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV80ICsgOCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGlmICh1VmFyMiA9PSAwKSB7CiAgICAgIHJldHVybiA0OwogICAgfQogICAgcGNWYXIzID0gKihjb2RlICoqKSgqcGFyYW1fMSArIDIwMCk7CiAgfQogIGVsc2UgewogICAgaWYgKChpbnQpKHVWYXIyIDw8IDB4MWUpIDwgMCkgewogICAgICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAyMDApKShwYXJhbV8xLDIpOwogICAgfQogICAgaWYgKCgoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fNCArIDgpIDw8IDB4MWIpIDwgMCkgJiYKICAgICAgIChpVmFyMSA9IHJlbmRlcmVyX3NldF9yZWNvbG9yKHBhcmFtXzEpLCBpVmFyMSA9PSAwKSkgewogICAgICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAyMDApKShwYXJhbV8xLDB4MTApOwogICAgfQogICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV80ICsgOCkgPDwgMHgxYykgPCAwKSB7CiAgICAgIGF1U3RhY2tfMjRbMF0gPSBwYXJhbV8yOwogICAgICBpVmFyMSA9IG1pd2Vhcl9tZWRpYV9zZXNzaW9uX3BsYXllcl9jb250cm9sKDB4MjAwZDVlMjgsYXVTdGFja18yNCk7CiAgICAgIGlmICgoaVZhcjEgIT0gMCkgJiYgKGlWYXIxID0gKCoqKGNvZGUgKiopKGlWYXIxICsgMHhjKSkocGFyYW1fMSArIDB4MzkscGFyYW1fMyksIGlWYXIxID09IDApKQogICAgICB7CiAgICAgICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMjAwKSkocGFyYW1fMSw4KTsKICAgICAgICByZXR1cm4gMDsKICAgICAgfQogICAgfQogICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV80ICsgOCkgPDwgMHgxZCkgPCAwKSB7CiAgICAgICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDIwMCkpKHBhcmFtXzEsNCk7CiAgICB9CiAgICBpZiAoLTEgPCAoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fNCArIDgpIDw8IDB4MWEpKSB7CiAgICAgIHJldHVybiA0OwogICAgfQogICAgdVZhcjIgPSAweDIwOwogICAgcGNWYXIzID0gKihjb2RlICoqKSgqcGFyYW1fMSArIDIwMCk7CiAgfQogICgqcGNWYXIzKShwYXJhbV8xLHVWYXIyKTsKICByZXR1cm4gNDsKfQoKCg==
+// data_manager_destroy @ 0xc38fd38  (thumb)
+
+undefined4 data_manager_destroy(int *param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  code *pcVar3;
+  undefined4 auStack_24 [2];
+  
+  iVar1 = (**(code **)(*param_1 + 0xcc))();
+  uVar2 = (uint)*(byte *)(param_4 + 8);
+  if (iVar1 == 0) {
+    if (uVar2 == 0) {
+      return 4;
+    }
+    pcVar3 = *(code **)(*param_1 + 200);
+  }
+  else {
+    if ((int)(uVar2 << 0x1e) < 0) {
+      (**(code **)(*param_1 + 200))(param_1,2);
+    }
+    if (((int)((uint)*(byte *)(param_4 + 8) << 0x1b) < 0) &&
+       (iVar1 = renderer_set_recolor(param_1), iVar1 == 0)) {
+      (**(code **)(*param_1 + 200))(param_1,0x10);
+    }
+    if ((int)((uint)*(byte *)(param_4 + 8) << 0x1c) < 0) {
+      auStack_24[0] = param_2;
+      iVar1 = miwear_media_session_player_control(0x200d5e28,auStack_24);
+      if ((iVar1 != 0) && (iVar1 = (**(code **)(iVar1 + 0xc))(param_1 + 0x39,param_3), iVar1 == 0))
+      {
+        (**(code **)(*param_1 + 200))(param_1,8);
+        return 0;
+      }
+    }
+    if ((int)((uint)*(byte *)(param_4 + 8) << 0x1d) < 0) {
+      (**(code **)(*param_1 + 200))(param_1,4);
+    }
+    if (-1 < (int)((uint)*(byte *)(param_4 + 8) << 0x1a)) {
+      return 4;
+    }
+    uVar2 = 0x20;
+    pcVar3 = *(code **)(*param_1 + 200);
+  }
+  (*pcVar3)(param_1,uVar2);
+  return 4;
+}
+
+

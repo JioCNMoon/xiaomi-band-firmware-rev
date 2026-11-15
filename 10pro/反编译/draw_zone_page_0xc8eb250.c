@@ -1,1 +1,14 @@
-Ly8gZHJhd196b25lX3BhZ2UgQCAweGM4ZWIyNTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRyYXdfem9uZV9wYWdlKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpZiAocGFyYW1fNCA9PSAwKSB7CiAgICBmdW5jXzB4MGMyZTFhYzQoKTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMmUxYmEwKChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fMSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDgpLDIpOwogIHJldHVybjsKfQoKCg==
+// draw_zone_page @ 0xc8eb250  (FUN_0c3a2658)
+
+void draw_zone_page(int param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  if (param_4 == 0) {
+    func_0x0c2e1ac4();
+    return;
+  }
+  func_0x0c2e1ba0((float)(longlong)param_1,*(undefined4 *)(param_2 + 8),2);
+  return;
+}
+
+

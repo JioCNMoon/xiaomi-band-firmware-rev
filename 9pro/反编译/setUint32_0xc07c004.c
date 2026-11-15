@@ -1,1 +1,15 @@
-Ly8gc2V0VWludDMyIEAgMHhjMDdjMDA0ICAodGh1bWIpCgppbnQgc2V0VWludDMyKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMDNlMjQ0KDB4MmM1ZWE0MzIpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBpVmFyMSA9IDB4MmM1ZWEzZjY7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// setUint32 @ 0xc07c004  (thumb)
+
+int setUint32(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c03e244(0x2c5ea432);
+  if (iVar1 == 0) {
+    iVar1 = 0x2c5ea3f6;
+  }
+  return iVar1;
+}
+
+

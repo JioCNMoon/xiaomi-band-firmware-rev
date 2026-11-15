@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzI3MzJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyNzMyYyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChwYXJhbV8yID09IDApIHsKICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDgpOwogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMiArIC00KTsKICB9CiAgZm9yICg7ICgoaVZhcjEgIT0gMCAmJiAoKCoodXNob3J0ICopKGlWYXIxICsgMikgJiA3KSAhPSBwYXJhbV8zKSkgJiYKICAgICAgICAgKChwYXJhbV8zICE9IDEgfHwgKCgqKHVzaG9ydCAqKShpVmFyMSArIDIpICYgNykgIT0gMCkpKSk7IGlWYXIxID0gKihpbnQgKikoaVZhcjEgKyAtNCkpIHsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc32732c  (thumb)
+
+void FUN_0c32732c(int param_1,int param_2,uint param_3)
+
+{
+  int iVar1;
+  
+  if (param_2 == 0) {
+    iVar1 = *(int *)(param_1 + 8);
+  }
+  else {
+    iVar1 = *(int *)(param_2 + -4);
+  }
+  for (; ((iVar1 != 0 && ((*(ushort *)(iVar1 + 2) & 7) != param_3)) &&
+         ((param_3 != 1 || ((*(ushort *)(iVar1 + 2) & 7) != 0)))); iVar1 = *(int *)(iVar1 + -4)) {
+  }
+  return;
+}
+
+

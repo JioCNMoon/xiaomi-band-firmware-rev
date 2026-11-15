@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMTRhZTkwICAodGh1bWIpCgp2b2lkIEZVTl8wYzE0YWU5MChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaWYgKCgoaW50KXVSYW0yMDBiZGMzOCA8PSAoaW50KXBhcmFtXzIpICYmICh1UmFtMjAwYmRjMzggPD0gcGFyYW1fMikpIHsKICAgIGZ1bmNfMHgwYzE3ZDQ0MCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTgpKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc14ae90  (thumb)
+
+void FUN_0c14ae90(int param_1,uint param_2)
+
+{
+  if (((int)uRam200bdc38 <= (int)param_2) && (uRam200bdc38 <= param_2)) {
+    func_0x0c17d440(*(undefined4 *)(param_1 + 0x18));
+  }
+  return;
+}
+
+

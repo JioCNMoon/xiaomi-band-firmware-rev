@@ -1,1 +1,12 @@
-Ly8gYmluYXJ5X3BhcnNlX2dldF9sYXlvdXRfbGlzdCBAIDB4YzM5NjhmZSAgKHRodW1iKQoKdm9pZCBiaW5hcnlfcGFyc2VfZ2V0X2xheW91dF9saXN0KGludCBwYXJhbV8xLHNob3J0IHBhcmFtXzIpCgp7CiAgKihzaG9ydCAqKShwYXJhbV8xICsgMHgyNCkgPSBwYXJhbV8yOwogIGZ1bmNfMHgwYzFiYjM4YSgpOwogIGZ1bmNfMHgwYzFkY2EyYShwYXJhbV8xLChpbnQpcGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// binary_parse_get_layout_list @ 0xc3968fe  (thumb)
+
+void binary_parse_get_layout_list(int param_1,short param_2)
+
+{
+  *(short *)(param_1 + 0x24) = param_2;
+  func_0x0c1bb38a();
+  func_0x0c1dca2a(param_1,(int)param_2);
+  return;
+}
+
+

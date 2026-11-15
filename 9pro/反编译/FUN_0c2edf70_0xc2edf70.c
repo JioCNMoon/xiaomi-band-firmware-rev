@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMmVkZjcwICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlZGY3MChpbnQgKnBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHg0MCkpKHBhcmFtXzEscGFyYW1fMVs2XSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2edf70  (thumb)
+
+void FUN_0c2edf70(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x40))(param_1,param_1[6]);
+  return;
+}
+
+

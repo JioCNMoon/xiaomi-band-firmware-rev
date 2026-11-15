@@ -1,1 +1,10 @@
-Ly8gd21fbWFpbl9wYWdlX2luaXQgQCAweGM1Zjc2M2MgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHdtX21haW5fcGFnZV9pbml0KHZvaWQpCgp7CiAgKCpwY1JhbTIwMTA2ZWY0KSg0KTsKICByZXR1cm4gMTsKfQoKCg==
+// wm_main_page_init @ 0xc5f763c  (FUN_0c3a2658)
+
+undefined4 wm_main_page_init(void)
+
+{
+  (*pcRam20106ef4)(4);
+  return 1;
+}
+
+

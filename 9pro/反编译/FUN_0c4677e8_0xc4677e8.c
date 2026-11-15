@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjNDY3N2U4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2NzdlOChmbG9hdCBwYXJhbV8xLGZsb2F0IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQsaW50IHBhcmFtXzUpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgZmxvYXQgZlZhcjQ7CiAgCiAgaWYgKHBhcmFtXzMgIT0gMCkgewogICAgKihjaGFyICopKHBhcmFtXzMgKyAweDQ0KSA9IChjaGFyKXBhcmFtXzQ7CiAgICAqKGZsb2F0ICopKHBhcmFtXzMgKyAweDQ4KSA9IHBhcmFtXzE7CiAgICAqKGZsb2F0ICopKHBhcmFtXzMgKyAweDRjKSA9IHBhcmFtXzI7CiAgICAqKGNoYXIgKikocGFyYW1fMyArIDB4NTQpID0gKGNoYXIpcGFyYW1fNTsKICAgIHVWYXIzID0gZnVuY18weDBjM2ZmYTZjKHBhcmFtXzMgKyAweDQ0LDB4ODIpOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzMgKyAweDUwKSA9IHVWYXIzOwogICAgaWYgKCooY2hhciAqKShwYXJhbV8zICsgMHgxYykgPT0gJ1wwJykgewogICAgICB1VmFyMSA9IHBhcmFtXzQgLSAxOwogICAgICB1VmFyMiA9IHVWYXIxOwogICAgICBpZiAodVZhcjEgPCAxMDApIHsKICAgICAgICB1VmFyMiA9IDB4ZGMgLSBwYXJhbV80OwogICAgICB9CiAgICAgIGlmICh1VmFyMSA8IDEwMCkgewogICAgICAgICooY2hhciAqKShwYXJhbV8zICsgMHgxOCkgPSAoY2hhcil1VmFyMjsKICAgICAgfQogICAgfQogICAgZlZhcjQgPSAocGFyYW1fMSAqIDYuMjUgKyBwYXJhbV8yICogMTAuMCkgLSAoZmxvYXQpKGxvbmdsb25nKShwYXJhbV80ICogNSk7CiAgICBpZiAocGFyYW1fNSA9PSAwKSB7CiAgICAgIGZWYXI0ID0gZlZhcjQgKyA1LjA7CiAgICB9CiAgICBlbHNlIHsKICAgICAgZlZhcjQgPSBmVmFyNCAtIDE2MS4wOwogICAgfQogICAgKihmbG9hdCAqKShwYXJhbV8zICsgMHgyOCkgPSAoZlZhcjQgLyAxNDQwLjApIC8gNjAuMDsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4677e8  (thumb)
+
+void FUN_0c4677e8(float param_1,float param_2,int param_3,int param_4,int param_5)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  float fVar4;
+  
+  if (param_3 != 0) {
+    *(char *)(param_3 + 0x44) = (char)param_4;
+    *(float *)(param_3 + 0x48) = param_1;
+    *(float *)(param_3 + 0x4c) = param_2;
+    *(char *)(param_3 + 0x54) = (char)param_5;
+    uVar3 = func_0x0c3ffa6c(param_3 + 0x44,0x82);
+    *(undefined4 *)(param_3 + 0x50) = uVar3;
+    if (*(char *)(param_3 + 0x1c) == '\0') {
+      uVar1 = param_4 - 1;
+      uVar2 = uVar1;
+      if (uVar1 < 100) {
+        uVar2 = 0xdc - param_4;
+      }
+      if (uVar1 < 100) {
+        *(char *)(param_3 + 0x18) = (char)uVar2;
+      }
+    }
+    fVar4 = (param_1 * 6.25 + param_2 * 10.0) - (float)(longlong)(param_4 * 5);
+    if (param_5 == 0) {
+      fVar4 = fVar4 + 5.0;
+    }
+    else {
+      fVar4 = fVar4 - 161.0;
+    }
+    *(float *)(param_3 + 0x28) = (fVar4 / 1440.0) / 60.0;
+  }
+  return;
+}
+
+

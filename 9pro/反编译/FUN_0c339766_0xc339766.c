@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMzM5NzY2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzOTc2NihieXRlICpwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGJ5dGUgYlZhcjE7CiAgdWludCB1VmFyMjsKICBieXRlICpwYlZhcjM7CiAgYnl0ZSAqcGJWYXI0OwogIGludCBpVmFyNTsKICB1aW50IHVWYXI2OwogIHVpbnQgdVZhcjc7CiAgdWludCB1VmFyODsKICAKICB1VmFyNiA9IDA7CiAgcGJWYXIzID0gcGFyYW1fMTsKICB1VmFyMiA9IDA7CiAgZG8gewogICAgdVZhcjggPSB1VmFyMjsKICAgIGlmIChwYlZhcjMgPT0gcGFyYW1fMSArIHBhcmFtXzIpIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgdVZhcjcgPSAwOwogICAgcGJWYXI0ID0gcGJWYXIzICsgMTsKICAgIGJWYXIxID0gKnBiVmFyMzsKICAgIGRvIHsKICAgICAgaVZhcjUgPSAoaW50KSgxIDw8ICh1VmFyNyAmIDB4ZmYpICYgKHVpbnQpYlZhcjEpID4+ICh1VmFyNyAmIDB4ZmYpOwogICAgICBwYlZhcjMgPSBwYlZhcjQ7CiAgICAgIGlmICh1VmFyOCA8IDgpIHsKICAgICAgICAqKGJ5dGUgKikocGFyYW1fMyArIHVWYXI2KSA9ICooYnl0ZSAqKShwYXJhbV8zICsgdVZhcjYpIHwgKGJ5dGUpKGlWYXI1IDw8IHVWYXI4KTsKICAgICAgICB1VmFyOCA9IHVWYXI4ICsgMSAmIDB4ZmY7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgKihjaGFyICopKHBhcmFtXzQgKyB1VmFyNikgPSAoY2hhcilpVmFyNTsKICAgICAgICB1VmFyNiA9IHVWYXI2ICsgMTsKICAgICAgICB1VmFyOCA9IDA7CiAgICAgICAgdVZhcjIgPSAwOwogICAgICAgIGlmICgodWludCkocGFyYW1fMiA8PCAzKSAvIDkgPT0gdVZhcjYpIGJyZWFrOwogICAgICB9CiAgICAgIHVWYXI3ID0gdVZhcjcgKyAxOwogICAgICB1VmFyMiA9IHVWYXI4OwogICAgfSB3aGlsZSAodVZhcjcgIT0gOCk7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+//  @ 0xc339766  (thumb)
+
+void FUN_0c339766(byte *param_1,int param_2,int param_3,int param_4)
+
+{
+  byte bVar1;
+  uint uVar2;
+  byte *pbVar3;
+  byte *pbVar4;
+  int iVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  
+  uVar6 = 0;
+  pbVar3 = param_1;
+  uVar2 = 0;
+  do {
+    uVar8 = uVar2;
+    if (pbVar3 == param_1 + param_2) {
+      return;
+    }
+    uVar7 = 0;
+    pbVar4 = pbVar3 + 1;
+    bVar1 = *pbVar3;
+    do {
+      iVar5 = (int)(1 << (uVar7 & 0xff) & (uint)bVar1) >> (uVar7 & 0xff);
+      pbVar3 = pbVar4;
+      if (uVar8 < 8) {
+        *(byte *)(param_3 + uVar6) = *(byte *)(param_3 + uVar6) | (byte)(iVar5 << uVar8);
+        uVar8 = uVar8 + 1 & 0xff;
+      }
+      else {
+        *(char *)(param_4 + uVar6) = (char)iVar5;
+        uVar6 = uVar6 + 1;
+        uVar8 = 0;
+        uVar2 = 0;
+        if ((uint)(param_2 << 3) / 9 == uVar6) break;
+      }
+      uVar7 = uVar7 + 1;
+      uVar2 = uVar8;
+    } while (uVar7 != 8);
+  } while( true );
+}
+
+

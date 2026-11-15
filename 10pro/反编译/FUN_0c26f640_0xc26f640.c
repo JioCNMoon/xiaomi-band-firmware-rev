@@ -1,1 +1,35 @@
-Ly8gRlVOXzBjMjZmNjQwIEAgMHhjMjZmNjQwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMyNmY2NDAoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCxpbnQgcGFyYW1fNSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICBib29sIGJWYXIzOwogIAogIGlmIChwYXJhbV81ID09IDEpIHsKICAgIGJWYXIzID0gQ0FSUlk0KHBhcmFtXzMsKih1aW50ICopKHBhcmFtXzEgKyAweDM4KSk7CiAgICBwYXJhbV8zID0gcGFyYW1fMyArICoodWludCAqKShwYXJhbV8xICsgMHgzOCk7CiAgICBwYXJhbV80ID0gcGFyYW1fNCArICooaW50ICopKHBhcmFtXzEgKyAweDNjKSArICh1aW50KWJWYXIzOwogIH0KICBlbHNlIGlmIChwYXJhbV81ID09IDIpIHsKICAgIGJWYXIzID0gQ0FSUlk0KHBhcmFtXzMsKih1aW50ICopKHBhcmFtXzEgKyAweDMwKSk7CiAgICBwYXJhbV8zID0gcGFyYW1fMyArICoodWludCAqKShwYXJhbV8xICsgMHgzMCk7CiAgICBwYXJhbV80ID0gcGFyYW1fNCArICooaW50ICopKHBhcmFtXzEgKyAweDM0KSArICh1aW50KWJWYXIzOwogIH0KICBpZiAoLTEgPCBwYXJhbV80KSB7CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4YykgPT0gMCkgewogICAgICB1VmFyMSA9IGVudigwKTsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGMxMmIxOTgodVZhcjEsKihpbnQgKikocGFyYW1fMSArIDB4MjgpICsgcGFyYW1fMywwKTsKICAgICAgaWYgKGlWYXIyICE9IDApIHsKICAgICAgICByZXR1cm4gMjsKICAgICAgfQogICAgfQogICAgKih1aW50ICopKHBhcmFtXzEgKyAweDM4KSA9IHBhcmFtXzM7CiAgICAqKGludCAqKShwYXJhbV8xICsgMHgzYykgPSBwYXJhbV80OwogICAgcmV0dXJuIDA7CiAgfQogIHJldHVybiAyOwp9CgoK
+// FUN_0c26f640 @ 0xc26f640  (FUN_0c3a2658)
+
+undefined4 FUN_0c26f640(int param_1,undefined4 param_2,uint param_3,int param_4,int param_5)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  bool bVar3;
+  
+  if (param_5 == 1) {
+    bVar3 = CARRY4(param_3,*(uint *)(param_1 + 0x38));
+    param_3 = param_3 + *(uint *)(param_1 + 0x38);
+    param_4 = param_4 + *(int *)(param_1 + 0x3c) + (uint)bVar3;
+  }
+  else if (param_5 == 2) {
+    bVar3 = CARRY4(param_3,*(uint *)(param_1 + 0x30));
+    param_3 = param_3 + *(uint *)(param_1 + 0x30);
+    param_4 = param_4 + *(int *)(param_1 + 0x34) + (uint)bVar3;
+  }
+  if (-1 < param_4) {
+    if (*(int *)(param_1 + 0xc) == 0) {
+      uVar1 = env(0);
+      iVar2 = func_0x0c12b198(uVar1,*(int *)(param_1 + 0x28) + param_3,0);
+      if (iVar2 != 0) {
+        return 2;
+      }
+    }
+    *(uint *)(param_1 + 0x38) = param_3;
+    *(int *)(param_1 + 0x3c) = param_4;
+    return 0;
+  }
+  return 2;
+}
+
+

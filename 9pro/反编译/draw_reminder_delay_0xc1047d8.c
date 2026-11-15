@@ -1,1 +1,9 @@
-Ly8gZHJhd19yZW1pbmRlcl9kZWxheSBAIDB4YzEwNDdkOCAgKHRodW1iKQoKdm9pZCBkcmF3X3JlbWluZGVyX2RlbGF5KHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// draw_reminder_delay @ 0xc1047d8  (thumb)
+
+void draw_reminder_delay(void)
+
+{
+  return;
+}
+
+

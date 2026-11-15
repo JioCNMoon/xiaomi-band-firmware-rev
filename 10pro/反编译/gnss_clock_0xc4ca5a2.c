@@ -1,1 +1,20 @@
-Ly8gZ25zc19jbG9jayBAIDB4YzRjYTVhMiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ25zc19jbG9jayhpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQyIHVWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18zYyBbNF07CiAgdW5kZWZpbmVkMiB1U3RhY2tfMzg7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMzY7CiAgCiAgdVZhcjEgPSAqKHVuZGVmaW5lZDIgKikoKihpbnQgKikocGFyYW1fMSArIDQpICsgMHgxNCk7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JiNDQ2YywweDJjYjdhYTI0LDB4MmNkMjdlOTQsdVZhcjEpOwogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrXzNjLDAsMHgyYyk7CiAgdVN0YWNrXzM2ID0gMHhmOwogIHVTdGFja18zOCA9IHVWYXIxOwogICgqcGNSYW0yMDBlYjZlMCkoYXVTdGFja18zYyk7CiAgcmV0dXJuOwp9CgoK
+// gnss_clock @ 0xc4ca5a2  (FUN_0c3a2658)
+
+void gnss_clock(int param_1)
+
+{
+  undefined2 uVar1;
+  undefined1 auStack_3c [4];
+  undefined2 uStack_38;
+  undefined2 uStack_36;
+  
+  uVar1 = *(undefined2 *)(*(int *)(param_1 + 4) + 0x14);
+  func_0x0c130d20(6,0x2cbb446c,0x2cb7aa24,0x2cd27e94,uVar1);
+  func_0x0c4c8980(auStack_3c,0,0x2c);
+  uStack_36 = 0xf;
+  uStack_38 = uVar1;
+  (*pcRam200eb6e0)(auStack_3c);
+  return;
+}
+
+

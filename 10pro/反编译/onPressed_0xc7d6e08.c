@@ -1,1 +1,10 @@
-Ly8gb25QcmVzc2VkIEAgMHhjN2Q2ZTA4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBvblByZXNzZWQodm9pZCkKCnsKICBmdW5jXzB4MGMxZDZlODQoKTsKICByZXR1cm47Cn0KCgo=
+// onPressed @ 0xc7d6e08  (FUN_0c3a2658)
+
+void onPressed(void)
+
+{
+  func_0x0c1d6e84();
+  return;
+}
+
+

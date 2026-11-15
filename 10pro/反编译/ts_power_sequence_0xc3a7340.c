@@ -1,1 +1,11 @@
-Ly8gdHNfcG93ZXJfc2VxdWVuY2UgQCAweGMzYTczNDAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0CnRzX3Bvd2VyX3NlcXVlbmNlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDJjLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// ts_power_sequence @ 0xc3a7340  (FUN_0c3a2658)
+
+undefined4
+ts_power_sequence(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x2c,param_3,param_4,param_4);
+  return param_1;
+}
+
+

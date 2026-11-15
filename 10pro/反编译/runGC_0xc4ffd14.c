@@ -1,1 +1,19 @@
-Ly8gcnVuR0MgQCAweGM0ZmZkMTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJ1bkdDKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgdVZhcjIgPSBwYXJhbV8xWzFdOwogIGZ1bmNfMHgwYzRmODViOCh1VmFyMiwweDNhKTsKICBpVmFyMSA9IGZ1bmNfMHgwYzRmNzY2YygqcGFyYW1fMSwweDNhKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGM0Zjg1YjgodVZhcjIsMHgyNik7CiAgcmV0dXJuOwp9CgoK
+// runGC @ 0xc4ffd14  (FUN_0c3a2658)
+
+void runGC(undefined4 *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  uVar2 = param_1[1];
+  func_0x0c4f85b8(uVar2,0x3a);
+  iVar1 = func_0x0c4f766c(*param_1,0x3a);
+  if (iVar1 == 0) {
+    return;
+  }
+  func_0x0c4f85b8(uVar2,0x26);
+  return;
+}
+
+

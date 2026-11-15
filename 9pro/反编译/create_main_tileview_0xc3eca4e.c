@@ -1,1 +1,11 @@
-Ly8gY3JlYXRlX21haW5fdGlsZXZpZXcgQCAweGMzZWNhNGUgICh0aHVtYikKCnZvaWQgY3JlYXRlX21haW5fdGlsZXZpZXcodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogICpwYXJhbV8xID0gcGFyYW1fMjsKICBwYXJhbV8xWzFdID0gcGFyYW1fMzsKICByZXR1cm47Cn0KCgo=
+// create_main_tileview @ 0xc3eca4e  (thumb)
+
+void create_main_tileview(undefined4 *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  *param_1 = param_2;
+  param_1[1] = param_3;
+  return;
+}
+
+

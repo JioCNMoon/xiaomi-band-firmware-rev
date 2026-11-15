@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMGZiNTk0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBmYjU5NCh2b2lkKQoKewogIGludCBpVmFyMTsKICBieXRlICpwYlZhcjI7CiAgdWludCAqdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNTsKICAKICBwYlZhcjIgPSAqKGJ5dGUgKiopKHVuYWZmX3I0WzB4ZV0gKyA0KTsKICAqKGJ5dGUgKiopKHVuYWZmX3I0WzB4ZV0gKyA0KSA9IHBiVmFyMiArIDE7CiAgKnVuYWZmX3I0ID0gKHVpbnQpKnBiVmFyMjsKICBpVmFyMSA9IEZVTl8wYzBmNzk5MCgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICB1bmFmZl9yNSA9IDB4MTFkOwogIH0KICByZXR1cm4gdW5hZmZfcjU7Cn0KCgo=
+//  @ 0xc0fb594  (thumb)
+
+undefined4 FUN_0c0fb594(void)
+
+{
+  int iVar1;
+  byte *pbVar2;
+  uint *unaff_r4;
+  undefined4 unaff_r5;
+  
+  pbVar2 = *(byte **)(unaff_r4[0xe] + 4);
+  *(byte **)(unaff_r4[0xe] + 4) = pbVar2 + 1;
+  *unaff_r4 = (uint)*pbVar2;
+  iVar1 = FUN_0c0f7990();
+  if (iVar1 != 0) {
+    unaff_r5 = 0x11d;
+  }
+  return unaff_r5;
+}
+
+

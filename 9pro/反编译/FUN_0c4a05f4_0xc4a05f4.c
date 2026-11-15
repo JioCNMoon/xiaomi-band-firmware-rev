@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjNGEwNWY0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0YTA2MGE6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFBvc3NpYmxlIFBJQyBjb25zdHJ1Y3Rpb24gYXQgMHgwYzRhMDYyYTogQ2hhbmdpbmcgY2FsbCB0byBicmFuY2ggKi8KLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjNGEwNjUwOiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0YTA2OTY6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhMDY1NCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGEwNjJlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YTA2MzQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhMDY0YSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGEwNjBlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YTA2OWEpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhMDY1YSkgKi8KCnZvaWQgRlVOXzBjNGEwNWY0KGludCBwYXJhbV8xKQoKewogIHVpbnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICAKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzRhMjE1MCgpOwogICAgdVZhcjEgPSB1VmFyMSAmIDB4ZmZmZmZmZmQ7CiAgfQogIGVsc2UgewogICAgaVZhcjIgPSAweGI7CiAgICBpVmFyMyA9IDE7CiAgICB3aGlsZSAoKHVWYXIxID0gZnVuY18weDBjNGEyMTUwKDQpLCAofnVWYXIxICYgMHhiMDUpICE9IDAgJiYgKGlWYXIyID0gaVZhcjIgKyAtMSwgaVZhcjIgIT0gMCkpKQogICAgewogICAgICBmdW5jXzB4MGM0YTFmM2MoaVZhcjMpOwogICAgICBpVmFyMyA9IGlWYXIzIDw8IDE7CiAgICB9CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzRhMjE1MCgwKTsKICAgIHVWYXIxID0gdVZhcjEgJiAweGZmZmYwMDAwIHwgdVZhcjEgJiAweGZjMDMgfCAweDIwNDsKICB9CiAgZnVuY18weDBjNGEyYTUwKCk7CiAgKih1aW50ICopKnB1UmFtMjAwZTUzYjQgPSB1VmFyMTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4a05f4  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4a060a: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c4a062a: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c4a0650: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c4a0696: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4a0654) */
+/* WARNING: Removing unreachable block (ram,0x0c4a062e) */
+/* WARNING: Removing unreachable block (ram,0x0c4a0634) */
+/* WARNING: Removing unreachable block (ram,0x0c4a064a) */
+/* WARNING: Removing unreachable block (ram,0x0c4a060e) */
+/* WARNING: Removing unreachable block (ram,0x0c4a069a) */
+/* WARNING: Removing unreachable block (ram,0x0c4a065a) */
+
+void FUN_0c4a05f4(int param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  
+  if (param_1 == 0) {
+    uVar1 = func_0x0c4a2150();
+    uVar1 = uVar1 & 0xfffffffd;
+  }
+  else {
+    iVar2 = 0xb;
+    iVar3 = 1;
+    while ((uVar1 = func_0x0c4a2150(4), (~uVar1 & 0xb05) != 0 && (iVar2 = iVar2 + -1, iVar2 != 0)))
+    {
+      func_0x0c4a1f3c(iVar3);
+      iVar3 = iVar3 << 1;
+    }
+    uVar1 = func_0x0c4a2150(0);
+    uVar1 = uVar1 & 0xffff0000 | uVar1 & 0xfc03 | 0x204;
+  }
+  func_0x0c4a2a50();
+  *(uint *)*puRam200e53b4 = uVar1;
+  return;
+}
+
+

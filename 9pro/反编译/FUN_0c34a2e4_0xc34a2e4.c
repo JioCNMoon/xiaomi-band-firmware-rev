@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzRhMmU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM0YTJlNCh2b2lkKQoKewogICgqKihjb2RlICoqKShpUmFtMjAwZDU3NTQgKyAweDIwKSkoKTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc34a2e4  (thumb)
+
+undefined4 FUN_0c34a2e4(void)
+
+{
+  (**(code **)(iRam200d5754 + 0x20))();
+  return 0;
+}
+
+

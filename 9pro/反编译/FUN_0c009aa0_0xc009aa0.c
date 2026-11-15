@@ -1,1 +1,63 @@
-Ly8gIEAgMHhjMDA5YWEwICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMwMDlhYmU6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOWFjMikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5Mjk4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkyYWEpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTJiMCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5Mzc2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkyYjgpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTM3YykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5MmJjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkzODQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTM3OCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5MmMyKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkzODgpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTJjNikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5MmNlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkyZDApICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTJkMikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5MmQ0KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkyZDYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTJlNCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5MmU2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkzYjApICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTNjYykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5MzIwKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkzMzIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTMzNCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5MzhlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkzOTApICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTM5ZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5M2EwKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkzYTYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTNhYykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5MzNlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkzNDYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTM0OCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5MzU2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDkzNTgpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwOTM2NCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA5MzZhKSAqLwoKdWludCBGVU5fMGMwMDlhYTAodWludCBwYXJhbV8xKQoKewogIGJvb2wgYlZhcjE7CiAgYnl0ZSBiVmFyMjsKICAKICBiVmFyMiA9IGZ1bmNfMHgwYzAwYjE0YygpOwogIGlmIChwYXJhbV8xIDwgOTYwMDAwMDApIHsKICAgIHVSYW0yMDA4MmM4OCA9IHVSYW0yMDA4MmM4OCAmIDB4ZmJmZjsKICB9CiAgZWxzZSB7CiAgICB1UmFtMjAwODJjODggPSB1UmFtMjAwODJjODggfCAweDQwMDsKICB9CiAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMSkgewogICAgc2V0QmFzZVByaW9yaXR5KCh1aW50KWJWYXIyKTsKICB9CiAgcmV0dXJuICh1aW50KWJWYXIyOwp9CgoK
+//  @ 0xc009aa0  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c009abe: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c009ac2) */
+/* WARNING: Removing unreachable block (ram,0x0c009298) */
+/* WARNING: Removing unreachable block (ram,0x0c0092aa) */
+/* WARNING: Removing unreachable block (ram,0x0c0092b0) */
+/* WARNING: Removing unreachable block (ram,0x0c009376) */
+/* WARNING: Removing unreachable block (ram,0x0c0092b8) */
+/* WARNING: Removing unreachable block (ram,0x0c00937c) */
+/* WARNING: Removing unreachable block (ram,0x0c0092bc) */
+/* WARNING: Removing unreachable block (ram,0x0c009384) */
+/* WARNING: Removing unreachable block (ram,0x0c009378) */
+/* WARNING: Removing unreachable block (ram,0x0c0092c2) */
+/* WARNING: Removing unreachable block (ram,0x0c009388) */
+/* WARNING: Removing unreachable block (ram,0x0c0092c6) */
+/* WARNING: Removing unreachable block (ram,0x0c0092ce) */
+/* WARNING: Removing unreachable block (ram,0x0c0092d0) */
+/* WARNING: Removing unreachable block (ram,0x0c0092d2) */
+/* WARNING: Removing unreachable block (ram,0x0c0092d4) */
+/* WARNING: Removing unreachable block (ram,0x0c0092d6) */
+/* WARNING: Removing unreachable block (ram,0x0c0092e4) */
+/* WARNING: Removing unreachable block (ram,0x0c0092e6) */
+/* WARNING: Removing unreachable block (ram,0x0c0093b0) */
+/* WARNING: Removing unreachable block (ram,0x0c0093cc) */
+/* WARNING: Removing unreachable block (ram,0x0c009320) */
+/* WARNING: Removing unreachable block (ram,0x0c009332) */
+/* WARNING: Removing unreachable block (ram,0x0c009334) */
+/* WARNING: Removing unreachable block (ram,0x0c00938e) */
+/* WARNING: Removing unreachable block (ram,0x0c009390) */
+/* WARNING: Removing unreachable block (ram,0x0c00939e) */
+/* WARNING: Removing unreachable block (ram,0x0c0093a0) */
+/* WARNING: Removing unreachable block (ram,0x0c0093a6) */
+/* WARNING: Removing unreachable block (ram,0x0c0093ac) */
+/* WARNING: Removing unreachable block (ram,0x0c00933e) */
+/* WARNING: Removing unreachable block (ram,0x0c009346) */
+/* WARNING: Removing unreachable block (ram,0x0c009348) */
+/* WARNING: Removing unreachable block (ram,0x0c009356) */
+/* WARNING: Removing unreachable block (ram,0x0c009358) */
+/* WARNING: Removing unreachable block (ram,0x0c009364) */
+/* WARNING: Removing unreachable block (ram,0x0c00936a) */
+
+uint FUN_0c009aa0(uint param_1)
+
+{
+  bool bVar1;
+  byte bVar2;
+  
+  bVar2 = func_0x0c00b14c();
+  if (param_1 < 96000000) {
+    uRam20082c88 = uRam20082c88 & 0xfbff;
+  }
+  else {
+    uRam20082c88 = uRam20082c88 | 0x400;
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)bVar2);
+  }
+  return (uint)bVar2;
+}
+
+

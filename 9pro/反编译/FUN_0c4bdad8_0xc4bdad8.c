@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjNGJkYWQ4ICAodGh1bWIpCgp1aW50IEZVTl8wYzRiZGFkOChieXRlICpwYXJhbV8xLGludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICB1aW50IHVWYXIxOwogIGJ5dGUgKnBiVmFyMjsKICAKICBwYlZhcjIgPSBwYXJhbV8xICsgcGFyYW1fMjsKICBmb3IgKDsgcGFyYW1fMSAhPSBwYlZhcjI7IHBhcmFtXzEgPSBwYXJhbV8xICsgMSkgewogICAgdVZhcjEgPSBGVU5fMGM0YmRhYTQoKHVpbnQpKnBhcmFtXzEgXiBwYXJhbV8zID4+IDB4MTgpOwogICAgcGFyYW1fMyA9IHBhcmFtXzMgPDwgOCBeIHVWYXIxOwogIH0KICByZXR1cm4gcGFyYW1fMzsKfQoKCg==
+//  @ 0xc4bdad8  (thumb)
+
+uint FUN_0c4bdad8(byte *param_1,int param_2,uint param_3)
+
+{
+  uint uVar1;
+  byte *pbVar2;
+  
+  pbVar2 = param_1 + param_2;
+  for (; param_1 != pbVar2; param_1 = param_1 + 1) {
+    uVar1 = FUN_0c4bdaa4((uint)*param_1 ^ param_3 >> 0x18);
+    param_3 = param_3 << 8 ^ uVar1;
+  }
+  return param_3;
+}
+
+

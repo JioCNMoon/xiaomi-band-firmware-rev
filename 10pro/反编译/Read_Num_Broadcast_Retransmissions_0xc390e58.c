@@ -1,1 +1,12 @@
-Ly8gUmVhZF9OdW1fQnJvYWRjYXN0X1JldHJhbnNtaXNzaW9ucyBAIDB4YzM5MGU1OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgUmVhZF9OdW1fQnJvYWRjYXN0X1JldHJhbnNtaXNzaW9ucyhpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzM4ZjFmOCgqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xLHBhcmFtXzEgKyAweDJjKTsKICBwYXJhbV8xWzB4NWVdID0gMDsKICBmdW5jXzB4MGMzOGY0ZjAoKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIChpbnQpcGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// Read_Num_Broadcast_Retransmissions @ 0xc390e58  (FUN_0c3a2658)
+
+void Read_Num_Broadcast_Retransmissions(int *param_1,undefined4 param_2)
+
+{
+  func_0x0c38f1f8(*(int *)(*param_1 + -0xc) + (int)param_1,param_1 + 0x2c);
+  param_1[0x5e] = 0;
+  func_0x0c38f4f0(*(int *)(*param_1 + -0xc) + (int)param_1,param_2);
+  return;
+}
+
+

@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjNDFlN2Y4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQxZTdmOCh1aW50IHBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICBmbG9hdCBmVmFyMjsKICB1aW50IHVWYXIzOwogIAogIGlmIChwYXJhbV8xID09IDEpIHsKICAgIHBhcmFtXzEgPSAyOwogIH0KICBlbHNlIGlmICgocGFyYW1fMSAtIDEgJiBwYXJhbV8xKSAhPSAwKSB7CiAgICBwYXJhbV8xID0gZnVuY18weDBjMDdjOGRjKCk7CiAgfQogIHVWYXIxID0gdVJhbTIwMGQ1ZDE4OwogIGlmIChwYXJhbV8xIDw9IHVSYW0yMDBkNWQxOCkgewogICAgaWYgKHBhcmFtXzEgPiB1UmFtMjAwZDVkMTggfHwgdVJhbTIwMGQ1ZDE4ID09IHBhcmFtXzEpIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKCh1UmFtMjAwZDVkMTggPCAzKSB8fCAoKHVSYW0yMDBkNWQxOCAtIDEgJiB1UmFtMjAwZDVkMTgpICE9IDApKSB7CiAgICAgIGZWYXIyID0gKGZsb2F0KWZ1bmNfMHgwYzQ4ODIzOCgoZmxvYXQpdVJhbTIwMGQ1ZDIwIC8gZlJhbTIwMGQ1ZDI0KTsKICAgICAgdVZhcjMgPSBmdW5jXzB4MGMwN2M4ZGMoKHVpbnQpKDAuMCA8IGZWYXIyKSAqIChpbnQpZlZhcjIpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGZWYXIyID0gKGZsb2F0KWZ1bmNfMHgwYzQ4ODIzOCgoZmxvYXQpdVJhbTIwMGQ1ZDIwIC8gZlJhbTIwMGQ1ZDI0KTsKICAgICAgdVZhcjMgPSAodWludCkoMC4wIDwgZlZhcjIpICogKGludClmVmFyMjsKICAgICAgaWYgKDEgPCB1VmFyMykgewogICAgICAgIHVWYXIzID0gMSA8PCAoMHgyMFUgLSBMWkNPVU5UKHVWYXIzIC0gMSkgJiAweGZmKTsKICAgICAgfQogICAgfQogICAgaWYgKHVWYXIzIDwgcGFyYW1fMSkgewogICAgICB1VmFyMyA9IHBhcmFtXzE7CiAgICB9CiAgICBwYXJhbV8xID0gdVZhcjM7CiAgICBpZiAodVZhcjEgPD0gcGFyYW1fMSkgewogICAgICByZXR1cm47CiAgICB9CiAgfQogIEZVTl8wYzQxZTcxMChwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc41e7f8  (thumb)
+
+void FUN_0c41e7f8(uint param_1)
+
+{
+  uint uVar1;
+  float fVar2;
+  uint uVar3;
+  
+  if (param_1 == 1) {
+    param_1 = 2;
+  }
+  else if ((param_1 - 1 & param_1) != 0) {
+    param_1 = func_0x0c07c8dc();
+  }
+  uVar1 = uRam200d5d18;
+  if (param_1 <= uRam200d5d18) {
+    if (param_1 > uRam200d5d18 || uRam200d5d18 == param_1) {
+      return;
+    }
+    if ((uRam200d5d18 < 3) || ((uRam200d5d18 - 1 & uRam200d5d18) != 0)) {
+      fVar2 = (float)func_0x0c488238((float)uRam200d5d20 / fRam200d5d24);
+      uVar3 = func_0x0c07c8dc((uint)(0.0 < fVar2) * (int)fVar2);
+    }
+    else {
+      fVar2 = (float)func_0x0c488238((float)uRam200d5d20 / fRam200d5d24);
+      uVar3 = (uint)(0.0 < fVar2) * (int)fVar2;
+      if (1 < uVar3) {
+        uVar3 = 1 << (0x20U - LZCOUNT(uVar3 - 1) & 0xff);
+      }
+    }
+    if (uVar3 < param_1) {
+      uVar3 = param_1;
+    }
+    param_1 = uVar3;
+    if (uVar1 <= param_1) {
+      return;
+    }
+  }
+  FUN_0c41e710(param_1);
+  return;
+}
+
+

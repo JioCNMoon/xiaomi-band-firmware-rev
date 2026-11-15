@@ -1,1 +1,27 @@
-Ly8gc2Nyb2xsX2J5X3JhdyBAIDB4YzNmZTY2MCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgc2Nyb2xsX2J5X3Jhdyh1bmRlZmluZWQxIHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIHN3aXRjaChwYXJhbV8xKSB7CiAgY2FzZSAwOgogIGNhc2UgMToKICAgIGlWYXIxID0gMDsKICAgIGJyZWFrOwogIGRlZmF1bHQ6CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjg3YTUwLDB4MmNiODc3ZTgsMHgyY2QxOTdkMCxwYXJhbV8xKTsKICAgIHJldHVybiAweGZmZmZmZmZmOwogIGNhc2UgMHgxMDoKICBjYXNlIDB4MTU6CiAgICBpVmFyMSA9IDE7CiAgICBicmVhazsKICBjYXNlIDB4MTE6CiAgY2FzZSAweDEyOgogICAgaVZhcjEgPSAyOwogIH0KICByZXR1cm4gKih1bmRlZmluZWQ0ICopKGlWYXIxICogOCArIDB4MjAxMGM5OWMpOwp9CgoK
+// scroll_by_raw @ 0xc3fe660  (FUN_0c3a2658)
+
+undefined4 scroll_by_raw(undefined1 param_1)
+
+{
+  int iVar1;
+  
+  switch(param_1) {
+  case 0:
+  case 1:
+    iVar1 = 0;
+    break;
+  default:
+    func_0x0c130d20(3,0x2cb87a50,0x2cb877e8,0x2cd197d0,param_1);
+    return 0xffffffff;
+  case 0x10:
+  case 0x15:
+    iVar1 = 1;
+    break;
+  case 0x11:
+  case 0x12:
+    iVar1 = 2;
+  }
+  return *(undefined4 *)(iVar1 * 8 + 0x2010c99c);
+}
+
+

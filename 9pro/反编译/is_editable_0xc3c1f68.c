@@ -1,1 +1,14 @@
-Ly8gaXNfZWRpdGFibGUgQCAweGMzYzFmNjggICh0aHVtYikKCnZvaWQgaXNfZWRpdGFibGUodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgKihieXRlICopKHVuYWZmX3I0ICsgMTk5KSA9ICooYnl0ZSAqKSh1bmFmZl9yNCArIDE5OSkgJiAweGZiOwogIHJlbW92ZV9zdHlsZV9hbGwoKTsKICBGVU5fMGMzYmYyZjAoKTsKICByZXR1cm47Cn0KCgo=
+// is_editable @ 0xc3c1f68  (thumb)
+
+void is_editable(void)
+
+{
+  int unaff_r4;
+  
+  *(byte *)(unaff_r4 + 199) = *(byte *)(unaff_r4 + 199) & 0xfb;
+  remove_style_all();
+  FUN_0c3bf2f0();
+  return;
+}
+
+

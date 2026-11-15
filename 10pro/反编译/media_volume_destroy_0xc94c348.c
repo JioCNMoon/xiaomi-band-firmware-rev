@@ -1,1 +1,19 @@
-Ly8gbWVkaWFfdm9sdW1lX2Rlc3Ryb3kgQCAweGM5NGMzNDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1lZGlhX3ZvbHVtZV9kZXN0cm95KGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzY4OTY2NCgweDNjKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjODZlZjU0KGlWYXIxLHBhcmFtXzEpOwogIH0KICAqKGludCAqKShwYXJhbV8xICsgMHgyNjQpID0gaVZhcjE7CiAgZnVuY18weDBjOGNiOGQ0KHBhcmFtXzEsMSwwKTsKICBmdW5jXzB4MGNhMDAwYzAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSwxKTsKICBmdW5jXzB4MGM4YzkxZTQocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// media_volume_destroy @ 0xc94c348  (FUN_0c3a2658)
+
+void media_volume_destroy(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c689664(0x3c);
+  if (iVar1 != 0) {
+    func_0x0c86ef54(iVar1,param_1);
+  }
+  *(int *)(param_1 + 0x264) = iVar1;
+  func_0x0c8cb8d4(param_1,1,0);
+  func_0x0ca000c0(*(undefined4 *)(param_1 + 0x14),1);
+  func_0x0c8c91e4(param_1);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gaWRfSUQgQCAweGM1YzY5MDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGlkX0lEKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgZnVuY18weDBjNWM3NDE0KCpwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// id_ID @ 0xc5c6900  (FUN_0c3a2658)
+
+void id_ID(undefined4 *param_1)
+
+{
+  func_0x0c5c7414(*param_1);
+  return;
+}
+
+

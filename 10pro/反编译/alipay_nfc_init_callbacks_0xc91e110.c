@@ -1,1 +1,17 @@
-Ly8gYWxpcGF5X25mY19pbml0X2NhbGxiYWNrcyBAIDB4YzkxZTExMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYWxpcGF5X25mY19pbml0X2NhbGxiYWNrcyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzk3MDRkOChwYXJhbV8yKTsKICAqKGJ5dGUgKikocGFyYW1fMSArIDB4Mjc2KSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgyNzYpIHwgMjsKICAqKGNoYXIgKikocGFyYW1fMSArIDB4MjZhKSA9IChjaGFyKXVWYXIxOwogICooY2hhciAqKShwYXJhbV8xICsgMHgyNmIpID0gKGNoYXIpKCh1aW50KXVWYXIxID4+IDgpOwogICooY2hhciAqKShwYXJhbV8xICsgMHgyNmMpID0gKGNoYXIpKCh1aW50KXVWYXIxID4+IDB4MTApOwogICooY2hhciAqKShwYXJhbV8xICsgMHgyNmQpID0gKGNoYXIpKCh1aW50KXVWYXIxID4+IDB4MTgpOwogIHJldHVybjsKfQoKCg==
+// alipay_nfc_init_callbacks @ 0xc91e110  (FUN_0c3a2658)
+
+void alipay_nfc_init_callbacks(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c9704d8(param_2);
+  *(byte *)(param_1 + 0x276) = *(byte *)(param_1 + 0x276) | 2;
+  *(char *)(param_1 + 0x26a) = (char)uVar1;
+  *(char *)(param_1 + 0x26b) = (char)((uint)uVar1 >> 8);
+  *(char *)(param_1 + 0x26c) = (char)((uint)uVar1 >> 0x10);
+  *(char *)(param_1 + 0x26d) = (char)((uint)uVar1 >> 0x18);
+  return;
+}
+
+

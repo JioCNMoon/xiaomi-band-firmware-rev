@@ -1,1 +1,21 @@
-Ly8gbG9ja3NjcmVlbl9zdGF0ZV9jaGFuZ2VfY2IgQCAweGMxNzE1ODQgICh0aHVtYikKCnVuZGVmaW5lZDQgbG9ja3NjcmVlbl9zdGF0ZV9jaGFuZ2VfY2IodW5kZWZpbmVkNCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjc7CiAgY2hhciBpbl9ORzsKICBjaGFyIGluX09WOwogIAogIGlmIChpbl9ORyA9PSBpbl9PVikgewogICAgcGFyYW1fMiA9ICh1aW50KSooYnl0ZSAqKSh1bmFmZl9yNCArIDB4MTApOwogIH0KICBmdW5jXzB4MGMxNGU4NmEodW5hZmZfcjcgKyA4LHBhcmFtXzIpOwogIGZ1bmNfMHgwYzE0YzBkMCgpOwogIHVWYXIxID0gZnVuY18weDBjMTRlZmIwKHVuYWZmX3I3ICsgOCk7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// lockscreen_state_change_cb @ 0xc171584  (thumb)
+
+undefined4 lockscreen_state_change_cb(undefined4 param_1,uint param_2)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  int unaff_r7;
+  char in_NG;
+  char in_OV;
+  
+  if (in_NG == in_OV) {
+    param_2 = (uint)*(byte *)(unaff_r4 + 0x10);
+  }
+  func_0x0c14e86a(unaff_r7 + 8,param_2);
+  func_0x0c14c0d0();
+  uVar1 = func_0x0c14efb0(unaff_r7 + 8);
+  return uVar1;
+}
+
+

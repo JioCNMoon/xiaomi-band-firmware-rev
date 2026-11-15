@@ -1,1 +1,10 @@
-Ly8gaGVhbHRoU3RlcENvdW50RGlnaXQxIEAgMHhjM2I2NDMwICAodGh1bWIpCgp2b2lkIGhlYWx0aFN0ZXBDb3VudERpZ2l0MSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgbWlzY2RhdGVZZXN0YXJkYXkocGFyYW1fMSwwKTsKICByZXR1cm47Cn0KCgo=
+// healthStepCountDigit1 @ 0xc3b6430  (thumb)
+
+void healthStepCountDigit1(undefined4 param_1)
+
+{
+  miscdateYestarday(param_1,0);
+  return;
+}
+
+

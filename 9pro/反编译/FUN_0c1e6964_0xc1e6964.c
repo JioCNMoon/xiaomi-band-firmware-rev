@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMWU2OTY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFlNjk2NChmbG9hdCBwYXJhbV8xLGZsb2F0IHBhcmFtXzIsdW5kZWZpbmVkMiAqcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsCiAgICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV81LGludCBwYXJhbV82KQoKewogIGludCBpVmFyMTsKICBzaG9ydCBzVmFyMjsKICBmbG9hdCBmVmFyMzsKICAKICBmVmFyMyA9IChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fNjsKICBpZiAoZlZhcjMgPT0gcGFyYW1fMSB8fCBmVmFyMyA8IHBhcmFtXzEgIT0gKE5BTihmVmFyMykgfHwgTkFOKHBhcmFtXzEpKSkgewogICAgc1ZhcjIgPSBwYXJhbV8zWzJdOwogICAgaVZhcjEgPSAodWludCkoKGZsb2F0KShsb25nbG9uZykoaW50KXNWYXIyIDwgcGFyYW1fMSkgPDwgMHgxZjsKICAgIGlmIChpVmFyMSA8IDApIHsKICAgICAgc1ZhcjIgPSAoc2hvcnQpKGludClwYXJhbV8xOwogICAgfQogICAgaWYgKGlWYXIxIDwgMCkgewogICAgICBwYXJhbV8zWzJdID0gc1ZhcjI7CiAgICB9CiAgfQogIGVsc2UgewogICAgKnBhcmFtXzMgPSAoc2hvcnQpKGludClwYXJhbV8xOwogIH0KICBmVmFyMyA9IChmbG9hdCkobG9uZ2xvbmcpKGludCkoc2hvcnQpcGFyYW1fM1sxXTsKICBpZiAoZlZhcjMgPT0gcGFyYW1fMiB8fCBmVmFyMyA8IHBhcmFtXzIgIT0gKE5BTihmVmFyMykgfHwgTkFOKHBhcmFtXzIpKSkgewogICAgc1ZhcjIgPSBwYXJhbV8zWzNdOwogICAgZlZhcjMgPSAoZmxvYXQpKGxvbmdsb25nKShpbnQpc1ZhcjI7CiAgICBpZiAocGFyYW1fMiAhPSBmVmFyMyAmJiBwYXJhbV8yIDwgZlZhcjMgPT0gKE5BTihwYXJhbV8yKSB8fCBOQU4oZlZhcjMpKSkgewogICAgICBzVmFyMiA9IChzaG9ydCkoaW50KXBhcmFtXzI7CiAgICB9CiAgICBpZiAocGFyYW1fMiAhPSBmVmFyMyAmJiBwYXJhbV8yIDwgZlZhcjMgPT0gKE5BTihwYXJhbV8yKSB8fCBOQU4oZlZhcjMpKSkgewogICAgICBwYXJhbV8zWzNdID0gc1ZhcjI7CiAgICB9CiAgfQogIGVsc2UgewogICAgcGFyYW1fM1sxXSA9IChzaG9ydCkoaW50KXBhcmFtXzI7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc1e6964  (thumb)
+
+void FUN_0c1e6964(float param_1,float param_2,undefined2 *param_3,undefined4 param_4,
+                 undefined4 param_5,int param_6)
+
+{
+  int iVar1;
+  short sVar2;
+  float fVar3;
+  
+  fVar3 = (float)(longlong)param_6;
+  if (fVar3 == param_1 || fVar3 < param_1 != (NAN(fVar3) || NAN(param_1))) {
+    sVar2 = param_3[2];
+    iVar1 = (uint)((float)(longlong)(int)sVar2 < param_1) << 0x1f;
+    if (iVar1 < 0) {
+      sVar2 = (short)(int)param_1;
+    }
+    if (iVar1 < 0) {
+      param_3[2] = sVar2;
+    }
+  }
+  else {
+    *param_3 = (short)(int)param_1;
+  }
+  fVar3 = (float)(longlong)(int)(short)param_3[1];
+  if (fVar3 == param_2 || fVar3 < param_2 != (NAN(fVar3) || NAN(param_2))) {
+    sVar2 = param_3[3];
+    fVar3 = (float)(longlong)(int)sVar2;
+    if (param_2 != fVar3 && param_2 < fVar3 == (NAN(param_2) || NAN(fVar3))) {
+      sVar2 = (short)(int)param_2;
+    }
+    if (param_2 != fVar3 && param_2 < fVar3 == (NAN(param_2) || NAN(fVar3))) {
+      param_3[3] = sVar2;
+    }
+  }
+  else {
+    param_3[1] = (short)(int)param_2;
+  }
+  return;
+}
+
+

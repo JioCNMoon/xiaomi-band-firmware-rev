@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMWQxZWJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzFkMWViYyhpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHNob3J0IHNWYXIxOwogIHNob3J0IHNWYXIyOwogIHNob3J0IHNWYXIzOwogIGludCBpVmFyNDsKICBpbnQgaVZhcjU7CiAgdW5kZWZpbmVkNCB1VmFyNjsKICBzaG9ydCBzVmFyNzsKICAKICBpZiAoKih1c2hvcnQgKikocGFyYW1fMSArIDB4MjgpIDw9IHBhcmFtXzIpIHsKICAgIHBhcmFtXzIgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgyOCkgLSAxOwogIH0KICBzVmFyNyA9IChzaG9ydClwYXJhbV8yOwogIEZVTl8wYzFiYzg4MCgpOwogIGlWYXI0ID0gRlVOXzBjMWMwNzNjKHBhcmFtXzEsMSk7CiAgaWYgKGlWYXI0ICE9IDApIHsKICAgIGlmICgoKihieXRlICopKHBhcmFtXzEgKyAweDJjKSAmIDB4YykgPT0gMCkgewogICAgICBzVmFyMyA9IGZ1bmNfMHgwYzQzNGVmMCgpOwogICAgICBzVmFyMSA9IEZVTl8wYzFiYjAyNChpVmFyNCk7CiAgICAgIEZVTl8wYzFjMmNhMChpVmFyNCwoaW50KShzaG9ydCkoKHNWYXIxICsgc1ZhcjMpICogc1ZhcjcpLHBhcmFtXzMpOwogICAgfQogICAgZWxzZSB7CiAgICAgIHNWYXIxID0gRlVOXzBjMWM5NmIwKGlWYXI0LDApOwogICAgICBzVmFyMiA9IHdhdGNoX3NsZWVwKGlWYXI0KTsKICAgICAgaVZhcjUgPSB3YXRjaF9zdHJlc3MocGFyYW1fMSwwKTsKICAgICAgc1ZhcjMgPSBzVmFyNzsKICAgICAgaWYgKGlWYXI1ID09IDEpIHsKICAgICAgICBzVmFyMyA9IC1zVmFyNzsKICAgICAgfQogICAgICBGVU5fMGMxYzI2YjQoaVZhcjQsKGludCkoc2hvcnQpKChzVmFyMSArIHNWYXIyKSAqIHNWYXIzKSxwYXJhbV8zKTsKICAgIH0KICAgIHVWYXI2ID0gRlVOXzBjMWQxZWIwKHBhcmFtXzEpOwogICAgZnVuY18weDBjMWRkY2U0KHVWYXI2LHBhcmFtXzIgJiAweGZmZmYsMHg4MCk7CiAgICAqKHNob3J0ICopKHBhcmFtXzEgKyAweDJhKSA9IHNWYXI3OwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc1d1ebc  (thumb)
+
+void FUN_0c1d1ebc(int param_1,uint param_2,undefined4 param_3)
+
+{
+  short sVar1;
+  short sVar2;
+  short sVar3;
+  int iVar4;
+  int iVar5;
+  undefined4 uVar6;
+  short sVar7;
+  
+  if (*(ushort *)(param_1 + 0x28) <= param_2) {
+    param_2 = *(ushort *)(param_1 + 0x28) - 1;
+  }
+  sVar7 = (short)param_2;
+  FUN_0c1bc880();
+  iVar4 = FUN_0c1c073c(param_1,1);
+  if (iVar4 != 0) {
+    if ((*(byte *)(param_1 + 0x2c) & 0xc) == 0) {
+      sVar3 = func_0x0c434ef0();
+      sVar1 = FUN_0c1bb024(iVar4);
+      FUN_0c1c2ca0(iVar4,(int)(short)((sVar1 + sVar3) * sVar7),param_3);
+    }
+    else {
+      sVar1 = FUN_0c1c96b0(iVar4,0);
+      sVar2 = watch_sleep(iVar4);
+      iVar5 = watch_stress(param_1,0);
+      sVar3 = sVar7;
+      if (iVar5 == 1) {
+        sVar3 = -sVar7;
+      }
+      FUN_0c1c26b4(iVar4,(int)(short)((sVar1 + sVar2) * sVar3),param_3);
+    }
+    uVar6 = FUN_0c1d1eb0(param_1);
+    func_0x0c1ddce4(uVar6,param_2 & 0xffff,0x80);
+    *(short *)(param_1 + 0x2a) = sVar7;
+  }
+  return;
+}
+
+

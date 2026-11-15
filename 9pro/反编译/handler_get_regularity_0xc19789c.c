@@ -1,1 +1,12 @@
-Ly8gaGFuZGxlcl9nZXRfcmVndWxhcml0eSBAIDB4YzE5Nzg5YyAgKHRodW1iKQoKdm9pZCBoYW5kbGVyX2dldF9yZWd1bGFyaXR5KGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGlmICgoKHBhcmFtXzIgPT0gMHgyYzY3NjQ0OCkgJiYgKHBhcmFtXzMgPT0gMCkpICYmICgqKGludCAqKikocGFyYW1fMSArIDB4MTQpICE9IChpbnQgKikweDApKSB7CiAgICAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgMHgxNCkgKyAweDJjKSkoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// handler_get_regularity @ 0xc19789c  (thumb)
+
+void handler_get_regularity(int param_1,int param_2,int param_3)
+
+{
+  if (((param_2 == 0x2c676448) && (param_3 == 0)) && (*(int **)(param_1 + 0x14) != (int *)0x0)) {
+    (**(code **)(**(int **)(param_1 + 0x14) + 0x2c))();
+  }
+  return;
+}
+
+

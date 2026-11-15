@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMDY2NWI2ICAodGh1bWIpCgppbnQgRlVOXzBjMDY2NWI2KGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBjaGFyICpwY1ZhcjI7CiAgY2hhciAqcGNWYXIzOwogIAogIGlWYXIxID0gZnVuY18weDBjNDM0ODg4KCk7CiAgcGNWYXIyID0gKGNoYXIgKikocGFyYW1fMiArIC0xKTsKICBwY1ZhcjMgPSAoY2hhciAqKShwYXJhbV8xICsgaVZhcjEpOwogIHdoaWxlKCB0cnVlICkgewogICAgcGNWYXIyID0gcGNWYXIyICsgMTsKICAgIGlmICgqcGNWYXIyID09ICdcMCcpIGJyZWFrOwogICAgKnBjVmFyMyA9ICpwY1ZhcjI7CiAgICBwY1ZhcjMgPSBwY1ZhcjMgKyAxOwogIH0KICAqcGNWYXIzID0gJ1wwJzsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc0665b6  (thumb)
+
+int FUN_0c0665b6(int param_1,int param_2)
+
+{
+  int iVar1;
+  char *pcVar2;
+  char *pcVar3;
+  
+  iVar1 = func_0x0c434888();
+  pcVar2 = (char *)(param_2 + -1);
+  pcVar3 = (char *)(param_1 + iVar1);
+  while( true ) {
+    pcVar2 = pcVar2 + 1;
+    if (*pcVar2 == '\0') break;
+    *pcVar3 = *pcVar2;
+    pcVar3 = pcVar3 + 1;
+  }
+  *pcVar3 = '\0';
+  return param_1;
+}
+
+

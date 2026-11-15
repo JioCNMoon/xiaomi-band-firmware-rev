@@ -1,1 +1,19 @@
-Ly8gc3RhdGVfZXJyb3IgQCAweGMxM2I3NzQgICh0aHVtYikKCnVuZGVmaW5lZDQgc3RhdGVfZXJyb3Iodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzQ1MWZiMCgpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICB1VmFyMiA9ICgqKihjb2RlICoqKShpUmFtMjAwYTFhMDggKyAweDEwKSkoKTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDE7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// state_error @ 0xc13b774  (thumb)
+
+undefined4 state_error(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c451fb0();
+  if (iVar1 == 0) {
+    uVar2 = (**(code **)(iRam200a1a08 + 0x10))();
+  }
+  else {
+    uVar2 = 1;
+  }
+  return uVar2;
+}
+
+

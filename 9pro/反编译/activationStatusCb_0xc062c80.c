@@ -1,1 +1,15 @@
-Ly8gYWN0aXZhdGlvblN0YXR1c0NiIEAgMHhjMDYyYzgwICAodGh1bWIpCgp2b2lkIGFjdGl2YXRpb25TdGF0dXNDYih1aW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDY5ZGZjKDB4MjAwOTdiZTApOwogIHVSYW0yMDBiNTlhNCA9IHVSYW0yMDBiNTlhNCAmIH4oMSA8PCAocGFyYW1fMSAmIDB4ZmYpKTsKICBpZiAoKHVSYW0yMDBiNTlhNCA9PSAwKSAmJiAoY1JhbTIwMDk3YmYwID09ICdcMCcpKSB7CiAgICBmdW5jXzB4MGM0MzQ4ZDgoKTsKICB9CiAgZnVuY18weDBjMDY5ZThjKDB4MjAwOTdiZTApOwogIHJldHVybjsKfQoKCg==
+// activationStatusCb @ 0xc062c80  (thumb)
+
+void activationStatusCb(uint param_1)
+
+{
+  func_0x0c069dfc(0x20097be0);
+  uRam200b59a4 = uRam200b59a4 & ~(1 << (param_1 & 0xff));
+  if ((uRam200b59a4 == 0) && (cRam20097bf0 == '\0')) {
+    func_0x0c4348d8();
+  }
+  func_0x0c069e8c(0x20097be0);
+  return;
+}
+
+

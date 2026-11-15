@@ -1,1 +1,10 @@
-Ly8gcmVmcmVzaF9zZXR0aW5nc19wYWdlX2Zvcl9sYW5ndWFnZSBAIDB4YzBlZTY0OCAgKHRodW1iKQoKdW5kZWZpbmVkNCByZWZyZXNoX3NldHRpbmdzX3BhZ2VfZm9yX2xhbmd1YWdlKHZvaWQpCgp7CiAgb25fZGV0YWlsc19kZXN0cm95KCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// refresh_settings_page_for_language @ 0xc0ee648  (thumb)
+
+undefined4 refresh_settings_page_for_language(void)
+
+{
+  on_details_destroy();
+  return 1;
+}
+
+

@@ -1,1 +1,62 @@
-Ly8gIEAgMHhjMDNhZDA4ICAodGh1bWIpCgppbnQgRlVOXzBjMDNhZDA4KHVpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgaW50ICpwaVZhcjQ7CiAgdWludCB1VmFyNTsKICBjb2RlICpwY1ZhcjY7CiAgaW50IGlWYXI3OwogIGJvb2wgYlZhcjg7CiAgCiAgYlZhcjggPSBDQVJSWTQodVJhbTIwMGIyYzM4LHBhcmFtXzEpOwogIHVSYW0yMDBiMmMzOCA9IHVSYW0yMDBiMmMzOCArIHBhcmFtXzE7CiAgaVJhbTIwMGIyYzNjID0gaVJhbTIwMGIyYzNjICsgKChpbnQpcGFyYW1fMSA+PiAweDFmKSArICh1aW50KWJWYXI4OwogIHBpVmFyNCA9IChpbnQgKilpUmFtMjAwYjJjMTA7CiAgZm9yICg7IChwaVZhcjQgIT0gKGludCAqKTB4MCAmJiAoMCA8IChpbnQpcGFyYW1fMSkpOyBwYXJhbV8xID0gcGFyYW1fMSAtIHVWYXIzKSB7CiAgICB1VmFyNSA9IHBpVmFyNFs0XTsKICAgIGlWYXIyID0gcGlWYXI0WzVdOwogICAgaVZhcjEgPSAoaW50KXBhcmFtXzEgPj4gMHgxZjsKICAgIHVWYXIzID0gcGFyYW1fMTsKICAgIGlmICgoaW50KSgoaVZhcjIgLSBpVmFyMSkgLSAodWludCkodVZhcjUgPCBwYXJhbV8xKSkgPCAwICE9CiAgICAgICAgKFNCT1JST1c0KGlWYXIyLGlWYXIxKSAhPSBTQk9SUk9XNChpVmFyMiAtIGlWYXIxLCh1aW50KSh1VmFyNSA8IHBhcmFtXzEpKSkpIHsKICAgICAgdVZhcjMgPSB1VmFyNTsKICAgIH0KICAgIHBpVmFyNFs0XSA9IHVWYXI1IC0gdVZhcjM7CiAgICBwaVZhcjRbNV0gPSAoaVZhcjIgLSAoKGludCl1VmFyMyA+PiAweDFmKSkgLSAodWludCkodVZhcjUgPCB1VmFyMyk7CiAgICBwaVZhcjQgPSAoaW50ICopKnBpVmFyNDsKICB9CiAgaWYgKHBhcmFtXzIgPT0gMCkgewogICAgd2hpbGUgKChpUmFtMjAwYjJjMTAgIT0gMCAmJgogICAgICAgICAgICgqKGludCAqKShpUmFtMjAwYjJjMTAgKyAweDE0KSA8IChpbnQpKHVpbnQpKCooaW50ICopKGlSYW0yMDBiMmMxMCArIDB4MTApID09IDApKSkpIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMwNjQ4OTgoMHgyMDBiMmMxMCk7CiAgICAgIGlWYXIyID0gaVJhbTIwMGIyYzEwOwogICAgICBpZiAoaVJhbTIwMGIyYzEwICE9IDApIHsKICAgICAgICB1VmFyNSA9ICoodWludCAqKShpUmFtMjAwYjJjMTAgKyAweDEwKTsKICAgICAgICBwaVZhcjQgPSAoaW50ICopKGlSYW0yMDBiMmMxMCArIDB4MTQpOwogICAgICAgIHVWYXIzID0gKih1aW50ICopKGlWYXIxICsgMHgxMCk7CiAgICAgICAgaVZhcjcgPSAqKGludCAqKShpVmFyMSArIDB4MTQpOwogICAgICAgICoodWludCAqKShpUmFtMjAwYjJjMTAgKyAweDEwKSA9IHVWYXI1ICsgdVZhcjM7CiAgICAgICAgKih1aW50ICopKGlWYXIyICsgMHgxNCkgPSAqcGlWYXI0ICsgaVZhcjcgKyAodWludClDQVJSWTQodVZhcjUsdVZhcjMpOwogICAgICB9CiAgICAgIHBjVmFyNiA9ICooY29kZSAqKikoaVZhcjEgKyA4KTsKICAgICAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgOCkgPSAwOwogICAgICAoKnBjVmFyNikoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgNCkpOwogICAgfQogIH0KICBpZiAoaVJhbTIwMGIyYzEwID09IDApIHsKICAgIGlWYXIyID0gMDsKICB9CiAgZWxzZSB7CiAgICBpVmFyMiA9ICooaW50ICopKGlSYW0yMDBiMmMxMCArIDB4MTApOwogICAgaWYgKCooaW50ICopKGlSYW0yMDBiMmMxMCArIDB4MTQpIDwgKGludCkodWludCkoaVZhcjIgPT0gMCkpIHsKICAgICAgaVZhcjIgPSAxOwogICAgfQogIH0KICByZXR1cm4gaVZhcjI7Cn0KCgo=
+//  @ 0xc03ad08  (thumb)
+
+int FUN_0c03ad08(uint param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  int *piVar4;
+  uint uVar5;
+  code *pcVar6;
+  int iVar7;
+  bool bVar8;
+  
+  bVar8 = CARRY4(uRam200b2c38,param_1);
+  uRam200b2c38 = uRam200b2c38 + param_1;
+  iRam200b2c3c = iRam200b2c3c + ((int)param_1 >> 0x1f) + (uint)bVar8;
+  piVar4 = (int *)iRam200b2c10;
+  for (; (piVar4 != (int *)0x0 && (0 < (int)param_1)); param_1 = param_1 - uVar3) {
+    uVar5 = piVar4[4];
+    iVar2 = piVar4[5];
+    iVar1 = (int)param_1 >> 0x1f;
+    uVar3 = param_1;
+    if ((int)((iVar2 - iVar1) - (uint)(uVar5 < param_1)) < 0 !=
+        (SBORROW4(iVar2,iVar1) != SBORROW4(iVar2 - iVar1,(uint)(uVar5 < param_1)))) {
+      uVar3 = uVar5;
+    }
+    piVar4[4] = uVar5 - uVar3;
+    piVar4[5] = (iVar2 - ((int)uVar3 >> 0x1f)) - (uint)(uVar5 < uVar3);
+    piVar4 = (int *)*piVar4;
+  }
+  if (param_2 == 0) {
+    while ((iRam200b2c10 != 0 &&
+           (*(int *)(iRam200b2c10 + 0x14) < (int)(uint)(*(int *)(iRam200b2c10 + 0x10) == 0)))) {
+      iVar1 = func_0x0c064898(0x200b2c10);
+      iVar2 = iRam200b2c10;
+      if (iRam200b2c10 != 0) {
+        uVar5 = *(uint *)(iRam200b2c10 + 0x10);
+        piVar4 = (int *)(iRam200b2c10 + 0x14);
+        uVar3 = *(uint *)(iVar1 + 0x10);
+        iVar7 = *(int *)(iVar1 + 0x14);
+        *(uint *)(iRam200b2c10 + 0x10) = uVar5 + uVar3;
+        *(uint *)(iVar2 + 0x14) = *piVar4 + iVar7 + (uint)CARRY4(uVar5,uVar3);
+      }
+      pcVar6 = *(code **)(iVar1 + 8);
+      *(undefined4 *)(iVar1 + 8) = 0;
+      (*pcVar6)(*(undefined4 *)(iVar1 + 4));
+    }
+  }
+  if (iRam200b2c10 == 0) {
+    iVar2 = 0;
+  }
+  else {
+    iVar2 = *(int *)(iRam200b2c10 + 0x10);
+    if (*(int *)(iRam200b2c10 + 0x14) < (int)(uint)(iVar2 == 0)) {
+      iVar2 = 1;
+    }
+  }
+  return iVar2;
+}
+
+

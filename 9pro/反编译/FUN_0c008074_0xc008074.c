@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMDA4MDc0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAwODA3NChjaGFyIHBhcmFtXzEpCgp7CiAgYnl0ZSBiVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGJWYXIxID0gcGFyYW1fMSAtIDE7CiAgaWYgKGJWYXIxIDwgMykgewogICAgYlJhbTIwMDgwYTUxID0gYlZhcjE7CiAgICB1VmFyMiA9ICgqKGNvZGUgKikweGM1MzA1M2QpKGJWYXIxLDB4MjAwODBhYzApOwogICAgcmV0dXJuIHVWYXIyOwogIH0KICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+//  @ 0xc008074  (thumb)
+
+undefined4 FUN_0c008074(char param_1)
+
+{
+  byte bVar1;
+  undefined4 uVar2;
+  
+  bVar1 = param_1 - 1;
+  if (bVar1 < 3) {
+    bRam20080a51 = bVar1;
+    uVar2 = (*(code *)0xc53053d)(bVar1,0x20080ac0);
+    return uVar2;
+  }
+  return 0xffffffff;
+}
+
+

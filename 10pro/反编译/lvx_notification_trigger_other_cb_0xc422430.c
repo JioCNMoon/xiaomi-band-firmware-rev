@@ -1,1 +1,15 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl90cmlnZ2VyX290aGVyX2NiIEAgMHhjNDIyNDMwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdnhfbm90aWZpY2F0aW9uX3RyaWdnZXJfb3RoZXJfY2Iodm9pZCkKCnsKICB1bmRlZmluZWQ0IGluX3IzOwogIAogIGlmIChpUmFtMjAxMGU5ZmMgIT0gMCkgewogICAgcmV0dXJuOwogIH0KICBpUmFtMjAxMGU5ZmMgPSBmdW5jXzB4MGM5ZTUyNTgoMHhiLCZVTktfMGM0ZTIxNDUsMCxpbl9yMyxpbl9yMyk7CiAgcmV0dXJuOwp9CgoK
+// lvx_notification_trigger_other_cb @ 0xc422430  (FUN_0c3a2658)
+
+void lvx_notification_trigger_other_cb(void)
+
+{
+  undefined4 in_r3;
+  
+  if (iRam2010e9fc != 0) {
+    return;
+  }
+  iRam2010e9fc = func_0x0c9e5258(0xb,&UNK_0c4e2145,0,in_r3,in_r3);
+  return;
+}
+
+

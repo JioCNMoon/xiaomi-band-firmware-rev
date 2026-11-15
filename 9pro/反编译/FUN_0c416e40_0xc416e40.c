@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjNDE2ZTQwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQxNmU0MChmbG9hdCBwYXJhbV8xLGZsb2F0IHBhcmFtXzIsZmxvYXQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmIChwYXJhbV8xID09IHBhcmFtXzMpIHsKICAgIGlmIChwYXJhbV8xICE9IDMuNSAmJiBwYXJhbV8xIDwgMy41ID09IE5BTihwYXJhbV8xKSkgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlmIChwYXJhbV8yID09IHBhcmFtXzMpIHsKICAgICAgaWYgKHBhcmFtXzIgPT0gMy41IHx8IHBhcmFtXzIgPCAzLjUgIT0gTkFOKHBhcmFtXzIpKSB7CiAgICAgICAgdVZhcjEgPSAyOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHVWYXIxID0gMTsKICAgICAgfQogICAgICByZXR1cm4gdVZhcjE7CiAgICB9CiAgfQogIHJldHVybiAyOwp9CgoK
+//  @ 0xc416e40  (thumb)
+
+undefined4 FUN_0c416e40(float param_1,float param_2,float param_3)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 == param_3) {
+    if (param_1 != 3.5 && param_1 < 3.5 == NAN(param_1)) {
+      return 0;
+    }
+    if (param_2 == param_3) {
+      if (param_2 == 3.5 || param_2 < 3.5 != NAN(param_2)) {
+        uVar1 = 2;
+      }
+      else {
+        uVar1 = 1;
+      }
+      return uVar1;
+    }
+  }
+  return 2;
+}
+
+

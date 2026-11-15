@@ -1,1 +1,27 @@
-Ly8gZml0bmVzc193cml0ZV9zZXR0aW5nc19hc3luY193b3JrIEAgMHhjMTk0ZmE0ICAodGh1bWIpCgp2b2lkIGZpdG5lc3Nfd3JpdGVfc2V0dGluZ3NfYXN5bmNfd29yayh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICAKICBpZiAoKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4NjI1KSA9PSAwKSB7CiAgICBwaWxsYXJfcmVmcmVzaCgpOwogIH0KICBpZiAoKihpbnQgKikodW5hZmZfcjQgKyAweDYyNykgPT0gMCkgewogICAgcGlsbGFyX3JlZnJlc2goKTsKICB9CiAgaWYgKCooaW50ICopKHVuYWZmX3I0ICsgMHg2MmIpID09IDApIHsKICAgIHBpbGxhcl9yZWZyZXNoKCk7CiAgfQogIGlmICgqKGZsb2F0ICopKHVuYWZmX3I0ICsgMHg2MmYpID09IDAuMCkgewogICAgcGlsbGFyX3JlZnJlc2goKTsKICB9CiAgaWYgKCooc2hvcnQgKikodW5hZmZfcjQgKyAweDYzMykgPT0gMCkgewogICAgcGlsbGFyX3JlZnJlc2goKTsKICB9CiAgYWxhcm1fY2IoKTsKICByZXR1cm47Cn0KCgo=
+// fitness_write_settings_async_work @ 0xc194fa4  (thumb)
+
+void fitness_write_settings_async_work(void)
+
+{
+  int unaff_r4;
+  
+  if (*(short *)(unaff_r4 + 0x625) == 0) {
+    pillar_refresh();
+  }
+  if (*(int *)(unaff_r4 + 0x627) == 0) {
+    pillar_refresh();
+  }
+  if (*(int *)(unaff_r4 + 0x62b) == 0) {
+    pillar_refresh();
+  }
+  if (*(float *)(unaff_r4 + 0x62f) == 0.0) {
+    pillar_refresh();
+  }
+  if (*(short *)(unaff_r4 + 0x633) == 0) {
+    pillar_refresh();
+  }
+  alarm_cb();
+  return;
+}
+
+

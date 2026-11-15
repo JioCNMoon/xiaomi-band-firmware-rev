@@ -1,1 +1,60 @@
-Ly8gIEAgMHhjNGJlOGRjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRiZThkYyhmbG9hdCAqcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBieXRlIGJWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgZmxvYXQgZlZhcjQ7CiAgY2hhciBjVmFyNTsKICBmbG9hdCBmVmFyNjsKICBpbnQgaVZhcjc7CiAgCiAgaWYgKHBhcmFtXzEgIT0gKGZsb2F0ICopMHgwKSB7CiAgICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICAgIGlmIChwYXJhbV8zID09IDApIHsKICAgICAgICBpZiAocGFyYW1fNCAhPSAwKSB7CiAgICAgICAgICBpVmFyNyA9IHBhcmFtXzQ7CiAgICAgICAgICBmb3IgKGlWYXIzID0gMDsgaVZhcjMgPCBwYXJhbV80OyBpVmFyMyA9IGlWYXIzICsgMSkgewogICAgICAgICAgICBmVmFyNiA9ICpwYXJhbV8xOwogICAgICAgICAgICBmVmFyNCA9IHBhcmFtXzFbMV07CiAgICAgICAgICAgIGlWYXIyID0gZnVuY18weDBjNDg2NWY4KGZWYXI2LGZWYXI0LDAsMCxpVmFyNyk7CiAgICAgICAgICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaVZhcjIgPSBmdW5jXzB4MGM0ODY1YmMoZlZhcjYsZlZhcjQsMCwwKTsKICAgICAgICAgICAgaWYgKGlWYXIyICE9IDApIHsKICAgICAgICAgICAgICByZXR1cm4gMDsKICAgICAgICAgICAgfQogICAgICAgICAgICBwYXJhbV8xID0gcGFyYW1fMSArIDI7CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGZvciAoaVZhcjMgPSAwOyBpVmFyMyA8IHBhcmFtXzM7IGlWYXIzID0gaVZhcjMgKyAxKSB7CiAgICAgICAgICBmVmFyNiA9ICpwYXJhbV8xOwogICAgICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogICAgICAgICAgYlZhcjEgPSAoYnl0ZSkoKCh1aW50KShmVmFyNiA9PSAwLjApIDw8IDB4MWUpID4+IDB4MTgpOwogICAgICAgICAgY1ZhcjUgPSAtKChjaGFyKSgoYnl0ZSkoKCh1aW50KShmVmFyNiA8IDAuMCkgPDwgMHgxZikgPj4gMHgxOCkgfCBiVmFyMSkgPj4gNyk7CiAgICAgICAgICBpZiAoIShib29sKShiVmFyMSA+PiA2KSAmJiAoYm9vbCljVmFyNSA9PSBOQU4oZlZhcjYpKSB7CiAgICAgICAgICAgIHJldHVybiAwOwogICAgICAgICAgfQogICAgICAgICAgaWYgKGNWYXI1ICE9ICdcMCcpIHsKICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICBlbHNlIHsKICAgICAgZm9yIChpVmFyMyA9IDA7IGlWYXIzIDwgcGFyYW1fMjsgaVZhcjMgPSBpVmFyMyArIDEpIHsKICAgICAgICBpZiAocGFyYW1fMVtpVmFyM10gIT0gMC4wKSB7CiAgICAgICAgICByZXR1cm4gMDsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc4be8dc  (thumb)
+
+undefined4 FUN_0c4be8dc(float *param_1,int param_2,int param_3,int param_4)
+
+{
+  byte bVar1;
+  int iVar2;
+  int iVar3;
+  float fVar4;
+  char cVar5;
+  float fVar6;
+  int iVar7;
+  
+  if (param_1 != (float *)0x0) {
+    if (param_2 == 0) {
+      if (param_3 == 0) {
+        if (param_4 != 0) {
+          iVar7 = param_4;
+          for (iVar3 = 0; iVar3 < param_4; iVar3 = iVar3 + 1) {
+            fVar6 = *param_1;
+            fVar4 = param_1[1];
+            iVar2 = func_0x0c4865f8(fVar6,fVar4,0,0,iVar7);
+            if (iVar2 != 0) {
+              return 0;
+            }
+            iVar2 = func_0x0c4865bc(fVar6,fVar4,0,0);
+            if (iVar2 != 0) {
+              return 0;
+            }
+            param_1 = param_1 + 2;
+          }
+        }
+      }
+      else {
+        for (iVar3 = 0; iVar3 < param_3; iVar3 = iVar3 + 1) {
+          fVar6 = *param_1;
+          param_1 = param_1 + 1;
+          bVar1 = (byte)(((uint)(fVar6 == 0.0) << 0x1e) >> 0x18);
+          cVar5 = -((char)((byte)(((uint)(fVar6 < 0.0) << 0x1f) >> 0x18) | bVar1) >> 7);
+          if (!(bool)(bVar1 >> 6) && (bool)cVar5 == NAN(fVar6)) {
+            return 0;
+          }
+          if (cVar5 != '\0') {
+            return 0;
+          }
+        }
+      }
+    }
+    else {
+      for (iVar3 = 0; iVar3 < param_2; iVar3 = iVar3 + 1) {
+        if (param_1[iVar3] != 0.0) {
+          return 0;
+        }
+      }
+    }
+  }
+  return 1;
+}
+
+

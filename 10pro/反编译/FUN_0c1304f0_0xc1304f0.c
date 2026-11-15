@@ -1,1 +1,66 @@
-Ly8gRlVOXzBjMTMwNGYwIEAgMHhjMTMwNGYwICAoRlVOXzBjM2EyNjU4KQoKaW50ICogRlVOXzBjMTMwNGYwKHVpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1aW50ICpwdVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdW5kZWZpbmVkICpwdVZhcjU7CiAgdW5kZWZpbmVkOCB1VmFyNjsKICAKICBpZiAoKHBhcmFtXzEgIT0gKHVpbnQgKikweDApICYmICh1VmFyNCA9IHBhcmFtXzFbNl0sIHVWYXI0ICE9IDApKSB7CiAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzEyYjU0YyhwYXJhbV8yLDEscGFyYW1fMyx1VmFyNCk7CiAgICAgIGlmICgtMSA8IChpbnQpcGlWYXIyKSB7CiAgICAgICAgdVZhcjQgPSAqcGFyYW1fMTsKICAgICAgICAqcGFyYW1fMSA9IHVWYXI0ICsgKGludClwaVZhcjI7CiAgICAgICAgcGFyYW1fMVsxXSA9IHBhcmFtXzFbMV0gKyAoKGludClwaVZhcjIgPj4gMHgxZikgKyAodWludClDQVJSWTQodVZhcjQsKHVpbnQpcGlWYXIyKTsKICAgICAgICByZXR1cm4gcGlWYXIyOwogICAgICB9CiAgICAgIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMxMjQ1YmMoKTsKICAgICAgaWYgKCpwaVZhcjIgIT0gNCkgYnJlYWs7CiAgICAgIHVWYXI0ID0gcGFyYW1fMVs2XTsKICAgIH0KICAgIHJldHVybiAoaW50ICopLSpwaVZhcjI7CiAgfQogIHVWYXI2ID0gZnVuY18weDBjMTI0MTgwKDB4MmNiMmEzMDAsMHg1MSwwKTsKICBwdVZhcjEgPSAodWludCAqKXVWYXI2OwogIGlmICgocHVWYXIxICE9ICh1aW50ICopMHgwKSAmJiAodVZhcjQgPSBwdVZhcjFbNl0sIHVWYXI0ICE9IDApKSB7CiAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgaVZhcjMgPSBqMmooKGludCkoKHVsb25nbG9uZyl1VmFyNiA+PiAweDIwKSx1VmFyNCk7CiAgICAgIGlmICgoaW50ICopKGlWYXIzICsgMSkgIT0gKGludCAqKTB4MCkgewogICAgICAgIHVWYXI0ID0gKnB1VmFyMTsKICAgICAgICAqcHVWYXIxID0gdVZhcjQgKyAxOwogICAgICAgIHB1VmFyMVsxXSA9IHB1VmFyMVsxXSArICh1aW50KSgweGZmZmZmZmZlIDwgdVZhcjQpOwogICAgICAgIHJldHVybiAoaW50ICopKGlWYXIzICsgMSk7CiAgICAgIH0KICAgICAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzEyNDViYygpOwogICAgICBpZiAoKnBpVmFyMiAhPSA0KSBicmVhazsKICAgICAgdVZhcjQgPSBwdVZhcjFbNl07CiAgICB9CiAgICByZXR1cm4gcGlWYXIyOwogIH0KICB1VmFyNiA9IGZ1bmNfMHgwYzEyNDE4MCgweDJjYjJhMzAwLDB4MzAsMCk7CiAgaVZhcjMgPSAoaW50KSgodWxvbmdsb25nKXVWYXI2ID4+IDB4MjApOwogIHBpVmFyMiA9IChpbnQgKil1VmFyNjsKICBwaVZhcjJbMl0gPSAoaW50KSZVTktfMGMxZjA1NDE7CiAgcGlWYXIyWzNdID0gKGludCkmVU5LXzBjMWYwNGYxOwogIGlmICgqKGludCAqKShpVmFyMyArIDB4MmMpID09IDApIHsKICAgIHB1VmFyNSA9ICZVTktfMGMxZWQ3MWQ7CiAgfQogIGVsc2UgewogICAgcHVWYXI1ID0gJlVOS18wYzFmMDRkMTsKICAgIGlmICgoKih1c2hvcnQgKikoaVZhcjMgKyAweDdjKSAmIDB4MTAwKSA9PSAwKSB7CiAgICAgIHB1VmFyNSA9ICZVTktfMGMxZWQ3MWQ7CiAgICB9CiAgfQogIHBpVmFyMls0XSA9IChpbnQpcHVWYXI1OwogIHBpVmFyMlswXSA9IDA7CiAgcGlWYXIyWzFdID0gMDsKICBwaVZhcjJbNl0gPSBpVmFyMzsKICByZXR1cm4gcGlWYXIyOwp9CgoK
+// FUN_0c1304f0 @ 0xc1304f0  (FUN_0c3a2658)
+
+int * FUN_0c1304f0(uint *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  uint *puVar1;
+  int *piVar2;
+  int iVar3;
+  uint uVar4;
+  undefined *puVar5;
+  undefined8 uVar6;
+  
+  if ((param_1 != (uint *)0x0) && (uVar4 = param_1[6], uVar4 != 0)) {
+    while( true ) {
+      piVar2 = (int *)func_0x0c12b54c(param_2,1,param_3,uVar4);
+      if (-1 < (int)piVar2) {
+        uVar4 = *param_1;
+        *param_1 = uVar4 + (int)piVar2;
+        param_1[1] = param_1[1] + ((int)piVar2 >> 0x1f) + (uint)CARRY4(uVar4,(uint)piVar2);
+        return piVar2;
+      }
+      piVar2 = (int *)func_0x0c1245bc();
+      if (*piVar2 != 4) break;
+      uVar4 = param_1[6];
+    }
+    return (int *)-*piVar2;
+  }
+  uVar6 = func_0x0c124180(0x2cb2a300,0x51,0);
+  puVar1 = (uint *)uVar6;
+  if ((puVar1 != (uint *)0x0) && (uVar4 = puVar1[6], uVar4 != 0)) {
+    while( true ) {
+      iVar3 = j2j((int)((ulonglong)uVar6 >> 0x20),uVar4);
+      if ((int *)(iVar3 + 1) != (int *)0x0) {
+        uVar4 = *puVar1;
+        *puVar1 = uVar4 + 1;
+        puVar1[1] = puVar1[1] + (uint)(0xfffffffe < uVar4);
+        return (int *)(iVar3 + 1);
+      }
+      piVar2 = (int *)func_0x0c1245bc();
+      if (*piVar2 != 4) break;
+      uVar4 = puVar1[6];
+    }
+    return piVar2;
+  }
+  uVar6 = func_0x0c124180(0x2cb2a300,0x30,0);
+  iVar3 = (int)((ulonglong)uVar6 >> 0x20);
+  piVar2 = (int *)uVar6;
+  piVar2[2] = (int)&UNK_0c1f0541;
+  piVar2[3] = (int)&UNK_0c1f04f1;
+  if (*(int *)(iVar3 + 0x2c) == 0) {
+    puVar5 = &UNK_0c1ed71d;
+  }
+  else {
+    puVar5 = &UNK_0c1f04d1;
+    if ((*(ushort *)(iVar3 + 0x7c) & 0x100) == 0) {
+      puVar5 = &UNK_0c1ed71d;
+    }
+  }
+  piVar2[4] = (int)puVar5;
+  piVar2[0] = 0;
+  piVar2[1] = 0;
+  piVar2[6] = iVar3;
+  return piVar2;
+}
+
+

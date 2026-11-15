@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMTc3ZmY0ICAodGh1bWIpCgp1bmRlZmluZWQxIEZVTl8wYzE3N2ZmNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMSAqcGFyYW1fMikKCnsKICByZXR1cm4gKnBhcmFtXzI7Cn0KCgo=
+//  @ 0xc177ff4  (thumb)
+
+undefined1 FUN_0c177ff4(undefined4 param_1,undefined1 *param_2)
+
+{
+  return *param_2;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gZnVzaW9uX2NlbnRlcl9yZWdpc3Rlcl9hbGxfbGlzdF9jYiBAIDB4YzY3ZmJhNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgZnVzaW9uX2NlbnRlcl9yZWdpc3Rlcl9hbGxfbGlzdF9jYih2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzY3Zjg3NCgpOwogIHJldHVybiAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDQ4KTsKfQoKCg==
+// fusion_center_register_all_list_cb @ 0xc67fba4  (FUN_0c3a2658)
+
+undefined4 fusion_center_register_all_list_cb(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c67f874();
+  return *(undefined4 *)(iVar1 + 0x48);
+}
+
+

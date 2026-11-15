@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMzk3MmE4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM5NzJhOChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIGludCAqcGlWYXIzOwogIHVuZGVmaW5lZDEgYXVTdGFja18yNCBbMTZdOwogIAogIGlWYXIyID0gcGFyYW1fMVsweDk5XTsKICBpZiAoaVZhcjIgPT0gMCkgewogICAgdVZhcjEgPSAxOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gZnVuY18weDBjNDM0ODg4KHBhcmFtXzIpOwogICAgZnVuY18weDBjMDc4MWE4KGF1U3RhY2tfMjQscGFyYW1fMix1VmFyMSk7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzNhNjA0NChpVmFyMixhdVN0YWNrXzI0LHBhcmFtXzEgKyAweDlmKTsKICAgIGZ1bmNfMHgwYzA3NjFkOChhdVN0YWNrXzI0KTsKICAgIGlmICgoY2hhcilwYXJhbV8xWzB4OWZdICE9ICdcMCcpIHsKICAgICAgZm9yIChwaVZhcjMgPSAoaW50ICopcGFyYW1fMVsweDljXTsgcGlWYXIzICE9IChpbnQgKikweDA7IHBpVmFyMyA9IChpbnQgKikqcGlWYXIzKSB7CiAgICAgICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwaVZhcjMgKyAzKSA8PCAweDFmKSA8IDApIHsKICAgICAgICAgIGlWYXIyID0gcGlWYXIzWzVdOwogICAgICAgIH0KICAgICAgICBlbHNlIHsKICAgICAgICAgIGlWYXIyID0gKGludClwaVZhcjMgKyAweGQ7CiAgICAgICAgfQogICAgICAgICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4NGMpKShwYXJhbV8xLHBpVmFyM1syXSxpVmFyMik7CiAgICAgIH0KICAgICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDlmKSA9IDA7CiAgICB9CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc3972a8  (thumb)
+
+undefined4 FUN_0c3972a8(int *param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int *piVar3;
+  undefined1 auStack_24 [16];
+  
+  iVar2 = param_1[0x99];
+  if (iVar2 == 0) {
+    uVar1 = 1;
+  }
+  else {
+    uVar1 = func_0x0c434888(param_2);
+    func_0x0c0781a8(auStack_24,param_2,uVar1);
+    uVar1 = func_0x0c3a6044(iVar2,auStack_24,param_1 + 0x9f);
+    func_0x0c0761d8(auStack_24);
+    if ((char)param_1[0x9f] != '\0') {
+      for (piVar3 = (int *)param_1[0x9c]; piVar3 != (int *)0x0; piVar3 = (int *)*piVar3) {
+        if ((int)((uint)*(byte *)(piVar3 + 3) << 0x1f) < 0) {
+          iVar2 = piVar3[5];
+        }
+        else {
+          iVar2 = (int)piVar3 + 0xd;
+        }
+        (**(code **)(*param_1 + 0x4c))(param_1,piVar3[2],iVar2);
+      }
+      *(undefined1 *)(param_1 + 0x9f) = 0;
+    }
+  }
+  return uVar1;
+}
+
+

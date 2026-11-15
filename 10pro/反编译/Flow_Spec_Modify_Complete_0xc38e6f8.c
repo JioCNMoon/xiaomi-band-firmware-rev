@@ -1,1 +1,10 @@
-Ly8gRmxvd19TcGVjX01vZGlmeV9Db21wbGV0ZSBAIDB4YzM4ZTZmOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgRmxvd19TcGVjX01vZGlmeV9Db21wbGV0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I3NWZkMCwweDJjYjcxYjUwLDB4MmNjMDNhZGMsKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyA4KSk7CiAgcmV0dXJuOwp9CgoK
+// Flow_Spec_Modify_Complete @ 0xc38e6f8  (FUN_0c3a2658)
+
+void Flow_Spec_Modify_Complete(undefined4 param_1,int param_2)
+
+{
+  func_0x0c130d20(6,0x2cb75fd0,0x2cb71b50,0x2cc03adc,*(undefined2 *)(param_2 + 8));
+  return;
+}
+
+

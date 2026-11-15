@@ -1,1 +1,15 @@
-Ly8gcG11X3NldF9zYXJfYWRjX3ZyZWYgQCAweGMyZmFjYzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBtdV9zZXRfc2FyX2FkY192cmVmKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgdW5kZWZpbmVkMiB1U3RhY2tfYzsKICAKICB1U3RhY2tfMTAgPSAqcGFyYW1fMTsKICB1U3RhY2tfYyA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMSk7CiAgc2luZ2xlVGFzaygmdVN0YWNrXzEwKTsKICByZXR1cm47Cn0KCgo=
+// pmu_set_sar_adc_vref @ 0xc2facc8  (FUN_0c3a2658)
+
+void pmu_set_sar_adc_vref(undefined4 *param_1)
+
+{
+  undefined4 uStack_10;
+  undefined2 uStack_c;
+  
+  uStack_10 = *param_1;
+  uStack_c = *(undefined2 *)(param_1 + 1);
+  singleTask(&uStack_10);
+  return;
+}
+
+

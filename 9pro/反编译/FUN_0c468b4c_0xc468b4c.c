@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjNDY4YjRjICAodGh1bWIpCgp1aW50IEZVTl8wYzQ2OGI0Yyh1aW50IHBhcmFtXzEpCgp7CiAgcGFyYW1fMSA9IHBhcmFtXzEgJiAweDQwMDAxOwogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIHBhcmFtXzEgPSAxOwogIH0KICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc468b4c  (thumb)
+
+uint FUN_0c468b4c(uint param_1)
+
+{
+  param_1 = param_1 & 0x40001;
+  if (param_1 != 0) {
+    param_1 = 1;
+  }
+  return param_1;
+}
+
+

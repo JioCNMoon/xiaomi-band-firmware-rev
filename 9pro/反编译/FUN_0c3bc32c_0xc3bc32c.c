@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjM2JjMzJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiYzMyYyhpbnQgcGFyYW1fMSx1bmRlZmluZWQyIHBhcmFtXzIpCgp7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAxMDApID0gcGFyYW1fMjsKICBmdW5jXzB4MGMxYmIzOGEoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3bc32c  (thumb)
+
+void FUN_0c3bc32c(int param_1,undefined2 param_2)
+
+{
+  *(undefined2 *)(param_1 + 100) = param_2;
+  func_0x0c1bb38a();
+  return;
+}
+
+

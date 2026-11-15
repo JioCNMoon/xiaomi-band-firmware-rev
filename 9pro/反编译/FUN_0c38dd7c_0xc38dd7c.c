@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzhkZDdjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4ZGQ3Yyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgd2ZfZ2V0X2RlZmF1bHRfc2t1X3dhdGNoZmFjZSgpOwogIGZ1bmNfMHgwYzQ5MDhkNChwYXJhbV8xLDB4MjY4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc38dd7c  (thumb)
+
+undefined4 FUN_0c38dd7c(undefined4 param_1)
+
+{
+  wf_get_default_sku_watchface();
+  func_0x0c4908d4(param_1,0x268);
+  return param_1;
+}
+
+

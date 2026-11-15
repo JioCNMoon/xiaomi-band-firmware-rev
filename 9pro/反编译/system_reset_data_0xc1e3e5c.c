@@ -1,1 +1,19 @@
-Ly8gc3lzdGVtX3Jlc2V0X2RhdGEgQCAweGMxZTNlNWMgICh0aHVtYikKCnZvaWQgc3lzdGVtX3Jlc2V0X2RhdGEoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCB1bmFmZl9yNDsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzFkNzhlOChwYXJhbV8xICsgMSk7CiAgKihpbnQgKikodW5hZmZfcjQgKyAweDI0KSA9IGlWYXIxOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMwNjY5YjQoKTsKICAgICooYnl0ZSAqKSh1bmFmZl9yNCArIDB4NTApID0gKihieXRlICopKHVuYWZmX3I0ICsgMHg1MCkgJiAweGY3OwogICAgdG9tYXRvdGltZXJfd3JpdGVfZGF0YSgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// system_reset_data @ 0xc1e3e5c  (thumb)
+
+void system_reset_data(int param_1)
+
+{
+  int iVar1;
+  int unaff_r4;
+  
+  iVar1 = func_0x0c1d78e8(param_1 + 1);
+  *(int *)(unaff_r4 + 0x24) = iVar1;
+  if (iVar1 != 0) {
+    func_0x0c0669b4();
+    *(byte *)(unaff_r4 + 0x50) = *(byte *)(unaff_r4 + 0x50) & 0xf7;
+    tomatotimer_write_data();
+  }
+  return;
+}
+
+

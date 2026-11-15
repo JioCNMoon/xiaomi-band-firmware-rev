@@ -1,1 +1,11 @@
-Ly8gZGVzdG9yeV9zcG9ydHNfcmVhbHRpbWVfdmlldyBAIDB4YzhhMzlkNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGVzdG9yeV9zcG9ydHNfcmVhbHRpbWVfdmlldyh2b2lkKQoKewogIG9wZW5fYXBwX3N0YXR1cygweDIwMTNkMjUwKTsKICBtZXRyb25vbWVfb25fZGVzdHJveSgweDIwMTNkMjNjKTsKICByZXR1cm47Cn0KCgo=
+// destory_sports_realtime_view @ 0xc8a39d4  (FUN_0c3a2658)
+
+void destory_sports_realtime_view(void)
+
+{
+  open_app_status(0x2013d250);
+  metronome_on_destroy(0x2013d23c);
+  return;
+}
+
+

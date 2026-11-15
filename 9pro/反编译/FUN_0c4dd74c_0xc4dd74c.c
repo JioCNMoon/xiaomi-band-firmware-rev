@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGRkNzRjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRkZDc0Yyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IEZVTl8wYzRkZDVlYyhwYXJhbV8xLDAsMCk7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc4dd74c  (thumb)
+
+undefined4 FUN_0c4dd74c(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c4dd5ec(param_1,0,0);
+  return uVar1;
+}
+
+

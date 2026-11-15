@@ -1,1 +1,10 @@
-Ly8gZ2V0T3duUHJvcGVydHlEZXNjcmlwdG9yIEAgMHhjMjcwNzc4ICAodGh1bWIpCgp2b2lkIGdldE93blByb3BlcnR5RGVzY3JpcHRvcihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDIgcGFyYW1fNCkKCnsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4MmEpID0gcGFyYW1fNDsKICByZXR1cm47Cn0KCgo=
+// getOwnPropertyDescriptor @ 0xc270778  (thumb)
+
+void getOwnPropertyDescriptor(int param_1,undefined4 param_2,undefined4 param_3,undefined2 param_4)
+
+{
+  *(undefined2 *)(param_1 + 0x2a) = param_4;
+  return;
+}
+
+

@@ -1,1 +1,37 @@
-Ly8gRlVOXzBjN2NiZjk0IEAgMHhjN2NiZjk0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3Y2JmOTQoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGNoYXIgKnBjVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlWYXIzID0gKnBhcmFtXzE7CiAgaWYgKGlWYXIzICE9IDApIHsKICAgIGlWYXIyID0gKihpbnQgKikoaVZhcjMgKyAweDY4KTsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMyArIDB4NDApID0gMDsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMyArIDB4NDgpID0gMDsKICAgIGlmIChpVmFyMiA9PSA2KSB7CiAgICAgIEZVTl91bnJlc29sdmVkKCoodW5kZWZpbmVkNCAqKShpVmFyMyArIDB4NGMpLGlWYXIzLDAsNixwYXJhbV80KTsKICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKGlWYXIyIDwgNykgewogICAgICBpZiAoaVZhcjIgLSA0VSA8IDIpIHsKICAgICAgICBwY1ZhcjEgPSAoY2hhciAqKWZ1bmNfMHgwYzdjYmEzOCgqKHVuZGVmaW5lZDQgKikoaVZhcjMgKyAweDRjKSxpVmFyMyk7CiAgICAgICAgKihjaGFyICoqKShpVmFyMyArIDB4NTQpID0gcGNWYXIxOwogICAgICAgIGlmICgocGNWYXIxICE9IChjaGFyICopMHgwKSAmJiAoKnBjVmFyMSA9PSAnXHgwMScpKSB7CiAgICAgICAgICBmdW5jXzB4MGM3Y2JiMzgoKih1bmRlZmluZWQ0ICopKGlWYXIzICsgMHg0YyksaVZhcjMscGNWYXIxICsgMHgyOCk7CiAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICBlbHNlIGlmIChpVmFyMiA9PSA3KSB7CiAgICAgIGZ1bmNfMHgwYzdjYjk0YygqKHVuZGVmaW5lZDQgKikoaVZhcjMgKyAweDRjKSxpVmFyMyk7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c7cbf94 @ 0xc7cbf94  (FUN_0c3a2658)
+
+void FUN_0c7cbf94(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  char *pcVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar3 = *param_1;
+  if (iVar3 != 0) {
+    iVar2 = *(int *)(iVar3 + 0x68);
+    *(undefined4 *)(iVar3 + 0x40) = 0;
+    *(undefined4 *)(iVar3 + 0x48) = 0;
+    if (iVar2 == 6) {
+      FUN_unresolved(*(undefined4 *)(iVar3 + 0x4c),iVar3,0,6,param_4);
+      return;
+    }
+    if (iVar2 < 7) {
+      if (iVar2 - 4U < 2) {
+        pcVar1 = (char *)func_0x0c7cba38(*(undefined4 *)(iVar3 + 0x4c),iVar3);
+        *(char **)(iVar3 + 0x54) = pcVar1;
+        if ((pcVar1 != (char *)0x0) && (*pcVar1 == '\x01')) {
+          func_0x0c7cbb38(*(undefined4 *)(iVar3 + 0x4c),iVar3,pcVar1 + 0x28);
+          return;
+        }
+      }
+    }
+    else if (iVar2 == 7) {
+      func_0x0c7cb94c(*(undefined4 *)(iVar3 + 0x4c),iVar3);
+      return;
+    }
+  }
+  return;
+}
+
+

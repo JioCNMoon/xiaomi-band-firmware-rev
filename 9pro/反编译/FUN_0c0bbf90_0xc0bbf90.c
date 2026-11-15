@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjMGJiZjkwICAodGh1bWIpCgppbnQgRlVOXzBjMGJiZjkwKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1aW50ICpwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCx1bmRlZmluZWQ0IHBhcmFtXzUsCiAgICAgICAgICAgICAgICB1bmRlZmluZWQxIHBhcmFtXzYpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzJjIFsxNl07CiAgCiAgaVZhcjEgPSB2aWV3X3Nwb3J0X2hpc3RvcnlfdXBkYXRlX2luZGV4KHBhcmFtXzYpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICB1VmFyMiA9IDA7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAodWludCkqKGJ5dGUgKikoaVZhcjEgKyA1KTsKICB9CiAgKnBhcmFtXzMgPSB1VmFyMjsKICBGVU5fMGMwYTYxNmMoYXVTdGFja18yYyk7CiAgaVZhcjEgPSBGVU5fMGMwYTZjMDAoYXVTdGFja18yYyxpVmFyMSwwKTsKICBpZiAoKCgoaVZhcjEgPT0gMCkgJiYgKGlWYXIxID0gX2x2X2Rpc3BfZ2V0X3JlZnJfdGltZXIoYXVTdGFja18yYyksIGlWYXIxID09IDApKSAmJgogICAgICAoaVZhcjEgPSBGVU5fMGMwYTkwNzgoYXVTdGFja18yYywqKGludCAqKShwYXJhbV8xICsgMHg0MCkgKyAweDMyYywweDQwKSwgaVZhcjEgPT0gMCkpICYmCiAgICAgKGlWYXIxID0gRlVOXzBjMGE5MDc4KGF1U3RhY2tfMmMscGFyYW1fNCxwYXJhbV81KSwgaVZhcjEgPT0gMCkpIHsKICAgIGlWYXIxID0gbHZfZnJlZXR5cGVfaW5pdChhdVN0YWNrXzJjLHBhcmFtXzIpOwogIH0KICBGVU5fMGMwYTZiNzAoYXVTdGFja18yYyk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzBhYTM3NChwYXJhbV8xLDIsMHg1MCk7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc0bbf90  (thumb)
+
+int FUN_0c0bbf90(int param_1,undefined4 param_2,uint *param_3,undefined4 param_4,undefined4 param_5,
+                undefined1 param_6)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined1 auStack_2c [16];
+  
+  iVar1 = view_sport_history_update_index(param_6);
+  if (iVar1 == 0) {
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = (uint)*(byte *)(iVar1 + 5);
+  }
+  *param_3 = uVar2;
+  FUN_0c0a616c(auStack_2c);
+  iVar1 = FUN_0c0a6c00(auStack_2c,iVar1,0);
+  if ((((iVar1 == 0) && (iVar1 = _lv_disp_get_refr_timer(auStack_2c), iVar1 == 0)) &&
+      (iVar1 = FUN_0c0a9078(auStack_2c,*(int *)(param_1 + 0x40) + 0x32c,0x40), iVar1 == 0)) &&
+     (iVar1 = FUN_0c0a9078(auStack_2c,param_4,param_5), iVar1 == 0)) {
+    iVar1 = lv_freetype_init(auStack_2c,param_2);
+  }
+  FUN_0c0a6b70(auStack_2c);
+  if (iVar1 != 0) {
+    func_0x0c0aa374(param_1,2,0x50);
+  }
+  return iVar1;
+}
+
+

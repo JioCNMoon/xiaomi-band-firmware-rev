@@ -1,1 +1,10 @@
-Ly8gY2hlY2tfdG1wX2ZpbGUgQCAweGMzOTViMDYgICh0aHVtYikKCnZvaWQgY2hlY2tfdG1wX2ZpbGUodm9pZCkKCnsKICBmdW5jXzB4MGMzOGM3YTQoKTsKICByZXR1cm47Cn0KCgo=
+// check_tmp_file @ 0xc395b06  (thumb)
+
+void check_tmp_file(void)
+
+{
+  func_0x0c38c7a4();
+  return;
+}
+
+

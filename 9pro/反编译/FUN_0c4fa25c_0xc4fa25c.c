@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNGZhMjVjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRmYTI1Yyh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGlWYXIxID0gZnVuY18weDBjMWZmYjFjKCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHVWYXIyID0gMDsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDk5OwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+//  @ 0xc4fa25c  (thumb)
+
+undefined4 FUN_0c4fa25c(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c1ffb1c();
+  if (iVar1 == 0) {
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = 99;
+  }
+  return uVar2;
+}
+
+

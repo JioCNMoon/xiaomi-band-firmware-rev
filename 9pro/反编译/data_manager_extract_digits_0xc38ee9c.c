@@ -1,1 +1,20 @@
-Ly8gZGF0YV9tYW5hZ2VyX2V4dHJhY3RfZGlnaXRzIEAgMHhjMzhlZTljICAodGh1bWIpCgp2b2lkIGRhdGFfbWFuYWdlcl9leHRyYWN0X2RpZ2l0cyh2b2lkKQoKewogIHNob3J0IHNWYXIxOwogIHNob3J0IHNWYXIyOwogIGludCB1bmFmZl9yNTsKICB1bmRlZmluZWQ0IHVWYXIzOwogIAogIHVWYXIzID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I1ICsgMHgxNCk7CiAgc1ZhcjEgPSBmdW5jXzB4MGMxYmJkMDIodVZhcjMpOwogIHNWYXIyID0gZnVuY18weDBjMWMxZDY4KHVWYXIzKTsKICBmdW5jXzB4MGMxYzI1ZDgoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I1ICsgMHgxNCksMCwKICAgICAgICAgICAgICAgICAgKGludCkoc2hvcnQpLShzVmFyMSArIHNWYXIyICYgfigoc2hvcnQpKHNWYXIxICsgc1ZhcjIpID4+IDB4ZikpKTsKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjUgKyAweDQ4KSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// data_manager_extract_digits @ 0xc38ee9c  (thumb)
+
+void data_manager_extract_digits(void)
+
+{
+  short sVar1;
+  short sVar2;
+  int unaff_r5;
+  undefined4 uVar3;
+  
+  uVar3 = *(undefined4 *)(unaff_r5 + 0x14);
+  sVar1 = func_0x0c1bbd02(uVar3);
+  sVar2 = func_0x0c1c1d68(uVar3);
+  func_0x0c1c25d8(*(undefined4 *)(unaff_r5 + 0x14),0,
+                  (int)(short)-(sVar1 + sVar2 & ~((short)(sVar1 + sVar2) >> 0xf)));
+  *(undefined1 *)(unaff_r5 + 0x48) = 0;
+  return;
+}
+
+

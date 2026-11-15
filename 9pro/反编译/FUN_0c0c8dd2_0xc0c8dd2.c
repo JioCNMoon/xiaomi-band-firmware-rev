@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMGM4ZGQyICAodGh1bWIpCgp2b2lkIEZVTl8wYzBjOGRkMih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkMSBhdVN0YWNrX2MgWzRdOwogIAogIGx2X2NoYXJ0X2dldF9wb2ludF9wb3NfYnlfaWQocGFyYW1fMSxwYXJhbV8zICogcGFyYW1fMixhdVN0YWNrX2MpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0c8dd2  (thumb)
+
+void FUN_0c0c8dd2(undefined4 param_1,int param_2,int param_3)
+
+{
+  undefined1 auStack_c [4];
+  
+  lv_chart_get_point_pos_by_id(param_1,param_3 * param_2,auStack_c);
+  return;
+}
+
+

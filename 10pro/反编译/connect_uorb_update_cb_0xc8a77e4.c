@@ -1,1 +1,10 @@
-Ly8gY29ubmVjdF91b3JiX3VwZGF0ZV9jYiBAIDB4YzhhNzdlNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY29ubmVjdF91b3JiX3VwZGF0ZV9jYih2b2lkKQoKewogIGZ1bmNfMHgwYzhjN2E5YygpOwogIHJldHVybjsKfQoKCg==
+// connect_uorb_update_cb @ 0xc8a77e4  (FUN_0c3a2658)
+
+void connect_uorb_update_cb(void)
+
+{
+  func_0x0c8c7a9c();
+  return;
+}
+
+

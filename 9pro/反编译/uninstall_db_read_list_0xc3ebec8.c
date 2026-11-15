@@ -1,1 +1,15 @@
-Ly8gdW5pbnN0YWxsX2RiX3JlYWRfbGlzdCBAIDB4YzNlYmVjOCAgKHRodW1iKQoKdm9pZCB1bmluc3RhbGxfZGJfcmVhZF9saXN0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gRlVOXzBjM2U5MmM4KHBhcmFtXzEscGFyYW1fMiwweDJjNzViZjk4LDUpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBGVU5fMGMzZWJkZTQocGFyYW1fMSxwYXJhbV8yKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// uninstall_db_read_list @ 0xc3ebec8  (thumb)
+
+void uninstall_db_read_list(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c3e92c8(param_1,param_2,0x2c75bf98,5);
+  if (iVar1 != 0) {
+    FUN_0c3ebde4(param_1,param_2);
+  }
+  return;
+}
+
+

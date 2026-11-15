@@ -1,1 +1,15 @@
-Ly8gc3Vic2NyaWJlTGlnaHQgQCAweGMyZmNiZmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHN1YnNjcmliZUxpZ2h0KHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDIgKnBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgdW5kZWZpbmVkMiB1U3RhY2tfYzsKICAKICB1U3RhY2tfMTAgPSAqcGFyYW1fMTsKICB1U3RhY2tfYyA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMSk7CiAgZnVuY18weDBjMzAwNDYwKCZ1U3RhY2tfMTAscGFyYW1fMiwqcGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// subscribeLight @ 0xc2fcbfc  (FUN_0c3a2658)
+
+void subscribeLight(undefined4 *param_1,undefined4 param_2,undefined2 *param_3)
+
+{
+  undefined4 uStack_10;
+  undefined2 uStack_c;
+  
+  uStack_10 = *param_1;
+  uStack_c = *(undefined2 *)(param_1 + 1);
+  func_0x0c300460(&uStack_10,param_2,*param_3);
+  return;
+}
+
+

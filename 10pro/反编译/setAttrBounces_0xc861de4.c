@@ -1,1 +1,23 @@
-Ly8gc2V0QXR0ckJvdW5jZXMgQCAweGM4NjFkZTQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNldEF0dHJCb3VuY2VzKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIHVTdGFja18xYyA9IDA7CiAgdVN0YWNrXzE4ID0gMDsKICB1U3RhY2tfMTQgPSAwOwogIHVTdGFja18yMCA9IHBhcmFtXzE7CiAgdVN0YWNrXzFjID0gZnVuY18weDBjNGM5M2E4KCk7CiAgdVN0YWNrXzE4ID0gZnVuY18weDBjNGM3ZjIwKDApOwogIHVWYXIxID0gZnVuY18weDBjNGM5M2YwKCZ1U3RhY2tfMjApOwogIGZ1bmNfMHgwYzdhMDdhNChwYXJhbV8xKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// setAttrBounces @ 0xc861de4  (FUN_0c3a2658)
+
+undefined4 setAttrBounces(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_1c = 0;
+  uStack_18 = 0;
+  uStack_14 = 0;
+  uStack_20 = param_1;
+  uStack_1c = func_0x0c4c93a8();
+  uStack_18 = func_0x0c4c7f20(0);
+  uVar1 = func_0x0c4c93f0(&uStack_20);
+  func_0x0c7a07a4(param_1);
+  return uVar1;
+}
+
+

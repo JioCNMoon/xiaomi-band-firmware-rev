@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjMGZlZDI0ICAodGh1bWIpCgp1aW50IEZVTl8wYzBmZWQyNCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgY2hhciBjVmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgY1ZhcjEgPSAqKGNoYXIgKikocGFyYW1fMSArIDIpOwogIGlmIChjVmFyMSA9PSAnXHgxMycpIHsKICAgIHVWYXIyID0gRlVOXzBjMGZlY2EwKCpwYXJhbV8xLHBhcmFtXzFbMV0scGFyYW1fMik7CiAgfQogIGVsc2UgewogICAgaWYgKGNWYXIxID09ICdceDAzJykgewogICAgICB1VmFyMyA9IHBhcmFtXzFbMV07CiAgICAgICpwYXJhbV8yID0gKnBhcmFtXzE7CiAgICAgIHBhcmFtXzJbMV0gPSB1VmFyMzsKICAgIH0KICAgIHVWYXIyID0gKHVpbnQpKGNWYXIxID09ICdceDAzJyk7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+//  @ 0xc0fed24  (thumb)
+
+uint FUN_0c0fed24(undefined4 *param_1,undefined4 *param_2)
+
+{
+  char cVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  
+  cVar1 = *(char *)(param_1 + 2);
+  if (cVar1 == '\x13') {
+    uVar2 = FUN_0c0feca0(*param_1,param_1[1],param_2);
+  }
+  else {
+    if (cVar1 == '\x03') {
+      uVar3 = param_1[1];
+      *param_2 = *param_1;
+      param_2[1] = uVar3;
+    }
+    uVar2 = (uint)(cVar1 == '\x03');
+  }
+  return uVar2;
+}
+
+

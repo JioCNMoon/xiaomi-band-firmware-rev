@@ -1,1 +1,38 @@
-Ly8gZ2V0X3RyYW5zbGF0aW9uIEAgMHhjMzk3NzA4ICAodGh1bWIpCgp2b2lkIGdldF90cmFuc2xhdGlvbihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDEgdVN0YWNrXzM0OwogIHVuZGVmaW5lZDEgYXVTdGFja18zMyBbM107CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMmM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjg7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzI0IFsxNl07CiAgCiAgdVN0YWNrXzM0ID0gKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweGMwKTsKICBmdW5jXzB4MGMwNzc0ZDAoYXVTdGFja18yNCwmdVN0YWNrXzM0LGF1U3RhY2tfMzMpOwogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDc4MzNhKGF1U3RhY2tfMjQsMHgyYzZiYTVkYyk7CiAgdVN0YWNrXzMwID0gKnB1VmFyMTsKICB1U3RhY2tfMmMgPSBwdVZhcjFbMV07CiAgdVN0YWNrXzI4ID0gcHVWYXIxWzJdOwogICpwdVZhcjEgPSAwOwogIHB1VmFyMVsxXSA9IDA7CiAgcHVWYXIxWzJdID0gMDsKICBmdW5jXzB4MGMwNzYxZDgoYXVTdGFja18yNCk7CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweGM0KSA9PSAwKSB7CiAgICB1VmFyMiA9IDB4MmM3NDRhMjA7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAweDJjNzQ0YTJhOwogIH0KICBmdW5jXzB4MGMwNzgzM2EoJnVTdGFja18zMCx1VmFyMik7CiAgdVZhcjIgPSBmdW5jXzB4MGMzN2U2MjAocGFyYW1fMSwmdVN0YWNrXzMwKTsKICAqcGFyYW1fMiA9IHVWYXIyOwogIGZ1bmNfMHgwYzA3NjFkOCgmdVN0YWNrXzMwKTsKICByZXR1cm47Cn0KCgo=
+// get_translation @ 0xc397708  (thumb)
+
+void get_translation(int param_1,undefined4 *param_2)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  undefined1 uStack_34;
+  undefined1 auStack_33 [3];
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined1 auStack_24 [16];
+  
+  uStack_34 = *(undefined1 *)(param_1 + 0xc0);
+  func_0x0c0774d0(auStack_24,&uStack_34,auStack_33);
+  puVar1 = (undefined4 *)func_0x0c07833a(auStack_24,0x2c6ba5dc);
+  uStack_30 = *puVar1;
+  uStack_2c = puVar1[1];
+  uStack_28 = puVar1[2];
+  *puVar1 = 0;
+  puVar1[1] = 0;
+  puVar1[2] = 0;
+  func_0x0c0761d8(auStack_24);
+  if (*(int *)(param_1 + 0xc4) == 0) {
+    uVar2 = 0x2c744a20;
+  }
+  else {
+    uVar2 = 0x2c744a2a;
+  }
+  func_0x0c07833a(&uStack_30,uVar2);
+  uVar2 = func_0x0c37e620(param_1,&uStack_30);
+  *param_2 = uVar2;
+  func_0x0c0761d8(&uStack_30);
+  return;
+}
+
+

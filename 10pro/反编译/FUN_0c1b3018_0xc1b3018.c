@@ -1,1 +1,12 @@
-Ly8gRlVOXzBjMWIzMDE4IEAgMHhjMWIzMDE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxYjMwMTgodm9pZCkKCnsKICBjb2RlICppbl9zdGFja18wMDAwMDAwMDsKICAKICAoKmluX3N0YWNrXzAwMDAwMDAwKSgpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c1b3018 @ 0xc1b3018  (FUN_0c3a2658)
+
+void FUN_0c1b3018(void)
+
+{
+  code *in_stack_00000000;
+  
+  (*in_stack_00000000)();
+  return;
+}
+
+

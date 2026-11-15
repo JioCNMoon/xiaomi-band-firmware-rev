@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjOTcxZDU0IEAgMHhjOTcxZDU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM5NzFkNTQoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMTVkOTc0KHBhcmFtXzEgKyAweDI4MCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c971d54 @ 0xc971d54  (FUN_0c3a2658)
+
+void FUN_0c971d54(int param_1)
+
+{
+  func_0x0c15d974(param_1 + 0x280);
+  return;
+}
+
+

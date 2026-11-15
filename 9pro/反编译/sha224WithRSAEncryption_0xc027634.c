@@ -1,1 +1,64 @@
-Ly8gc2hhMjI0V2l0aFJTQUVuY3J5cHRpb24gQCAweGMwMjc2MzQgICh0aHVtYikKCnZvaWQgc2hhMjI0V2l0aFJTQUVuY3J5cHRpb24oc2hvcnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80LGludCBwYXJhbV81KQoKewogIHVuZGVmaW5lZDIgdVZhcjE7CiAgaW50IGlWYXIyOwogIHNob3J0ICpwc1ZhcjM7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICBpbnQgaVZhcjY7CiAgdW5kZWZpbmVkMiAqcHVWYXI3OwogIHVuZGVmaW5lZDIgKnB1VmFyODsKICAKICBpZiAoMCA8IHBhcmFtXzUgPj4gMSkgewogICAgcHVWYXI4ID0gKHVuZGVmaW5lZDIgKikocGFyYW1fNCArIC0yKTsKICAgIHB1VmFyNyA9ICh1bmRlZmluZWQyICopKHBhcmFtXzMgKyAtMik7CiAgICBwc1ZhcjMgPSBwYXJhbV8xICsgKHBhcmFtXzUgPj4gMSkgKiAyOwogICAgZG8gewogICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICBpVmFyNiA9ICpwYXJhbV8yOwogICAgICAgIGlWYXI0ID0gKnBhcmFtXzEgKiAweDQwMCAtIGlWYXI2OwogICAgICAgIGlWYXI1ID0gKGludCkoKHVpbnQ2KSgoaW50NilpVmFyNCAqIC0weDVlZTIgKyAoaW50NilpVmFyNCAqIDB4MTAwMDApID4+IDB4MTApOwogICAgICAgICpwYXJhbV8yID0gaVZhcjUgKyAqcGFyYW1fMSAqIDB4NDAwOwogICAgICAgIGlWYXI1ID0gaVZhcjUgKyBpVmFyNjsKICAgICAgICBpVmFyNCA9IChpbnQpKCh1bG9uZ2xvbmcpKChsb25nbG9uZykocGFyYW1fMVsxXSAqIDB4NDAwIC0gcGFyYW1fMlsxXSkgKiAweDJhMjQpID4+IDB4MTApOwogICAgICAgIGlWYXIyID0gcGFyYW1fMlsxXSArIGlWYXI0OwogICAgICAgIGlWYXI2ID0gKGlWYXI1ICsgaVZhcjIgPj4gMTApICsgMTsKICAgICAgICBwYXJhbV8yWzFdID0gaVZhcjQgKyBwYXJhbV8xWzFdICogMHg0MDA7CiAgICAgICAgaVZhcjQgPSBpVmFyNiA+PiAxOwogICAgICAgIGlmIChpVmFyNiA8IDB4MTAwMDApIHsKICAgICAgICAgIHVWYXIxID0gMHg4MDAwOwogICAgICAgICAgaWYgKGlWYXI0ICsgMHg4MDAwIDwgMCA9PSBTQ0FSUlk0KGlWYXI0LDB4ODAwMCkpIHsKICAgICAgICAgICAgdVZhcjEgPSAoc2hvcnQpaVZhcjQ7CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGVsc2UgewogICAgICAgICAgdVZhcjEgPSAweDdmZmY7CiAgICAgICAgfQogICAgICAgIGlWYXI2ID0gKGlWYXIyIC0gaVZhcjUgPj4gMTApICsgMTsKICAgICAgICBwdVZhcjcgPSBwdVZhcjcgKyAxOwogICAgICAgICpwdVZhcjcgPSB1VmFyMTsKICAgICAgICBpVmFyNCA9IGlWYXI2ID4+IDE7CiAgICAgICAgaWYgKGlWYXI2IDwgMHgxMDAwMCkgYnJlYWs7CiAgICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAyOwogICAgICAgIHB1VmFyOCA9IHB1VmFyOCArIDE7CiAgICAgICAgKnB1VmFyOCA9IDB4N2ZmZjsKICAgICAgICBpZiAocHNWYXIzID09IHBhcmFtXzEpIHsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgIH0KICAgICAgdVZhcjEgPSAweDgwMDA7CiAgICAgIGlmIChpVmFyNCArIDB4ODAwMCA8IDAgPT0gU0NBUlJZNChpVmFyNCwweDgwMDApKSB7CiAgICAgICAgdVZhcjEgPSAoc2hvcnQpaVZhcjQ7CiAgICAgIH0KICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAyOwogICAgICBwdVZhcjggPSBwdVZhcjggKyAxOwogICAgICAqcHVWYXI4ID0gdVZhcjE7CiAgICB9IHdoaWxlIChwc1ZhcjMgIT0gcGFyYW1fMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// sha224WithRSAEncryption @ 0xc027634  (thumb)
+
+void sha224WithRSAEncryption(short *param_1,int *param_2,int param_3,int param_4,int param_5)
+
+{
+  undefined2 uVar1;
+  int iVar2;
+  short *psVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  undefined2 *puVar7;
+  undefined2 *puVar8;
+  
+  if (0 < param_5 >> 1) {
+    puVar8 = (undefined2 *)(param_4 + -2);
+    puVar7 = (undefined2 *)(param_3 + -2);
+    psVar3 = param_1 + (param_5 >> 1) * 2;
+    do {
+      while( true ) {
+        iVar6 = *param_2;
+        iVar4 = *param_1 * 0x400 - iVar6;
+        iVar5 = (int)((uint6)((int6)iVar4 * -0x5ee2 + (int6)iVar4 * 0x10000) >> 0x10);
+        *param_2 = iVar5 + *param_1 * 0x400;
+        iVar5 = iVar5 + iVar6;
+        iVar4 = (int)((ulonglong)((longlong)(param_1[1] * 0x400 - param_2[1]) * 0x2a24) >> 0x10);
+        iVar2 = param_2[1] + iVar4;
+        iVar6 = (iVar5 + iVar2 >> 10) + 1;
+        param_2[1] = iVar4 + param_1[1] * 0x400;
+        iVar4 = iVar6 >> 1;
+        if (iVar6 < 0x10000) {
+          uVar1 = 0x8000;
+          if (iVar4 + 0x8000 < 0 == SCARRY4(iVar4,0x8000)) {
+            uVar1 = (short)iVar4;
+          }
+        }
+        else {
+          uVar1 = 0x7fff;
+        }
+        iVar6 = (iVar2 - iVar5 >> 10) + 1;
+        puVar7 = puVar7 + 1;
+        *puVar7 = uVar1;
+        iVar4 = iVar6 >> 1;
+        if (iVar6 < 0x10000) break;
+        param_1 = param_1 + 2;
+        puVar8 = puVar8 + 1;
+        *puVar8 = 0x7fff;
+        if (psVar3 == param_1) {
+          return;
+        }
+      }
+      uVar1 = 0x8000;
+      if (iVar4 + 0x8000 < 0 == SCARRY4(iVar4,0x8000)) {
+        uVar1 = (short)iVar4;
+      }
+      param_1 = param_1 + 2;
+      puVar8 = puVar8 + 1;
+      *puVar8 = uVar1;
+    } while (psVar3 != param_1);
+  }
+  return;
+}
+
+

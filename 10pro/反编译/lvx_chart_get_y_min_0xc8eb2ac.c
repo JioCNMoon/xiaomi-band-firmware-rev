@@ -1,1 +1,13 @@
-Ly8gbHZ4X2NoYXJ0X2dldF95X21pbiBAIDB4YzhlYjJhYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbHZ4X2NoYXJ0X2dldF95X21pbihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpZiAocGFyYW1fMiAhPSAwKSB7CiAgICBwYXJhbV8yID0gMTsKICB9CiAgZnVuY18weDBjMmUxN2Q4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCkscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// lvx_chart_get_y_min @ 0xc8eb2ac  (FUN_0c3a2658)
+
+void lvx_chart_get_y_min(int param_1,int param_2)
+
+{
+  if (param_2 != 0) {
+    param_2 = 1;
+  }
+  func_0x0c2e17d8(*(undefined4 *)(param_1 + 8),param_2);
+  return;
+}
+
+

@@ -1,1 +1,47 @@
-Ly8gcXVpbnRpY0luT3V0IEAgMHhjOWI0OGQ0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBxdWludGljSW5PdXQoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMmM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjg7CiAgaW50IGlTdGFja18yNDsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICAKICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweGMpOwogIHVWYXI0ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEwKTsKICBpVmFyMSA9ICooaW50ICopKGlWYXIyICsgNCk7CiAgdVZhcjMgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICB1U3RhY2tfMjggPSAweGZmZmZmZmZmOwogICAgaVN0YWNrXzI0ID0gMDsKICB9CiAgZWxzZSB7CiAgICBpU3RhY2tfMjQgPSBmdW5jXzB4MGM5YjJlNjQoaVZhcjEpOwogICAgaWYgKGlTdGFja18yNCA8IDApIHsKICAgICAgaVN0YWNrXzI0ID0gY2lyY2x1bGFyT3V0KCk7CiAgICAgIHVTdGFja18yOCA9IDA7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVN0YWNrXzI4ID0gMDsKICAgIH0KICB9CiAgdVN0YWNrXzM0ID0gKih1bmRlZmluZWQ0ICopKGlWYXIyICsgOCk7CiAgdVN0YWNrXzM4ID0gMHhjYTc0NWQ1OwogIHVTdGFja18zMCA9IDA7CiAgdVN0YWNrXzFjID0gNDsKICB1U3RhY2tfMmMgPSB1VmFyNDsKICB1U3RhY2tfMjAgPSB1VmFyMzsKICBhbGlwYXlfcXVlcnlfYmluZGluZ19yZXN1bHQoJnVTdGFja18zOCk7CiAgcmV0dXJuOwp9CgoK
+// quinticInOut @ 0xc9b48d4  (FUN_0c3a2658)
+
+void quinticInOut(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  int iStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  iVar2 = *(int *)(param_1 + 0xc);
+  uVar4 = *(undefined4 *)(param_1 + 0x10);
+  iVar1 = *(int *)(iVar2 + 4);
+  uVar3 = *(undefined4 *)(param_1 + 0x14);
+  if (iVar1 == 0) {
+    uStack_28 = 0xffffffff;
+    iStack_24 = 0;
+  }
+  else {
+    iStack_24 = func_0x0c9b2e64(iVar1);
+    if (iStack_24 < 0) {
+      iStack_24 = circlularOut();
+      uStack_28 = 0;
+    }
+    else {
+      uStack_28 = 0;
+    }
+  }
+  uStack_34 = *(undefined4 *)(iVar2 + 8);
+  uStack_38 = 0xca745d5;
+  uStack_30 = 0;
+  uStack_1c = 4;
+  uStack_2c = uVar4;
+  uStack_20 = uVar3;
+  alipay_query_binding_result(&uStack_38);
+  return;
+}
+
+

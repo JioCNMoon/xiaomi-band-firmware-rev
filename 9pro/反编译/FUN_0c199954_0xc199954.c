@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMTk5OTU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzE5OTk1NCh2b2lkKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICB1bmRlZmluZWQ0IHVuYWZmX3I5OwogIAogIGZ1bmNfMHgwYzA2YjBlOCgpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpID0gdW5hZmZfcjk7CiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKiljcmVhdGVfc2V0dGluZygpOwogICgqKihjb2RlICoqKSgqKGludCAqKSpwdVZhcjEgKyAweDI0KSkoKTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA0KSA9IDB4MmM2NzY0MzA7CiAgaVZhcjIgPSBGVU5fMGMxODc1MzAoKTsKICBpZiAodW5hZmZfcjUgIT0gaVZhcjIpIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NzUwMWIsMHgyYzY3NGQ1NSwweDFmKTsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpID0gMHgyYzY3NjQzMDsKICAgIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopY3JlYXRlX3NldHRpbmcoKTsKICAgICgqKihjb2RlICoqKSgqKGludCAqKSpwdVZhcjEgKyAweDI0KSkoKTsKICB9CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgNCkgPSAweDJjNjc2NDM4OwogIGlWYXIyID0gRlVOXzBjMTg3NTMwKCk7CiAgaWYgKHVuYWZmX3I1ICE9IGlWYXIyKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjc1MDJkLDB4MmM2NzRkNTUsMSk7CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA0KSA9IDB4MmM2NzY0Mzg7CiAgICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWNyZWF0ZV9zZXR0aW5nKCk7CiAgICAoKiooY29kZSAqKikoKihpbnQgKikqcHVWYXIxICsgMHgyNCkpKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc199954  (thumb)
+
+void FUN_0c199954(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  int unaff_r5;
+  int unaff_r7;
+  undefined4 unaff_r9;
+  
+  func_0x0c06b0e8();
+  *(undefined4 *)(unaff_r7 + 4) = unaff_r9;
+  puVar1 = (undefined4 *)create_setting();
+  (**(code **)(*(int *)*puVar1 + 0x24))();
+  *(undefined4 *)(unaff_r7 + 4) = 0x2c676430;
+  iVar2 = FUN_0c187530();
+  if (unaff_r5 != iVar2) {
+    func_0x0c06b0e8(6,0x2c67501b,0x2c674d55,0x1f);
+    *(undefined4 *)(unaff_r7 + 4) = 0x2c676430;
+    puVar1 = (undefined4 *)create_setting();
+    (**(code **)(*(int *)*puVar1 + 0x24))();
+  }
+  *(undefined4 *)(unaff_r7 + 4) = 0x2c676438;
+  iVar2 = FUN_0c187530();
+  if (unaff_r5 != iVar2) {
+    func_0x0c06b0e8(6,0x2c67502d,0x2c674d55,1);
+    *(undefined4 *)(unaff_r7 + 4) = 0x2c676438;
+    puVar1 = (undefined4 *)create_setting();
+    (**(code **)(*(int *)*puVar1 + 0x24))();
+  }
+  return;
+}
+
+

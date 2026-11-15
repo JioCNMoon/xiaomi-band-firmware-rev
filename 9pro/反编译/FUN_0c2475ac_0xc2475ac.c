@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjQ3NWFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI0NzVhYyhpbnQgKnBhcmFtXzEpCgp7CiAgaWYgKCpwYXJhbV8xID09IDB4MTYwMDA4KSB7CiAgICBGVU5fMGMyNDc1NzgoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2475ac  (thumb)
+
+void FUN_0c2475ac(int *param_1)
+
+{
+  if (*param_1 == 0x160008) {
+    FUN_0c247578();
+  }
+  return;
+}
+
+

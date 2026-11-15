@@ -1,1 +1,10 @@
-Ly8gc2VkZW50YXJ5X3NlbmRfc2Vuc29yIEAgMHhjMjE4ZDIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzZWRlbnRhcnlfc2VuZF9zZW5zb3IodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGhWSihwYXJhbV8xLDB4MmNjZjIxYWMsMHgyY2NmMjE2OCwweDE2KTsKICByZXR1cm47Cn0KCgo=
+// sedentary_send_sensor @ 0xc218d20  (FUN_0c3a2658)
+
+void sedentary_send_sensor(undefined4 param_1)
+
+{
+  hVJ(param_1,0x2ccf21ac,0x2ccf2168,0x16);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfcHJvY2VzcyBAIDB4YzMzYWFiZSAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbWVkaWFfcHJvY2Vzcyh2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNjY2NDAsMHgyY2QwNjNhYyk7CiAgcmV0dXJuIDB4ZmZmZmZmZmY7Cn0KCgo=
+// media_process @ 0xc33aabe  (FUN_0c3a2658)
+
+undefined4 media_process(void)
+
+{
+  func_0x0c130d20(3,0x2cb66640,0x2cd063ac);
+  return 0xffffffff;
+}
+
+

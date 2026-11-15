@@ -1,1 +1,216 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIK55uu5qCH56ym5Y+35a6a5L2N5ZmoIOKAlOKAlCDnm7TmjqXlnKggdmVsYV9hcC5iaW4g5Lit5a6a5L2NIuW8leeUqOS6huebruagh+Wtl+espuS4sueahOS7o+eggSIKCuWOn+eQhjoKICBOdXR0WC9UaHVtYi0xIOS7o+eggemAmui/hyBQQyDnm7jlr7kgTERSIOeahOWtl+mdoumHj+axoOW8leeUqOWtl+espuS4sjoKICAgICAgbGRyICByMCwgW3BjLCAjaW1tXSAgIDsgcGMgPSAoYWRkcis0KSAmIH4zCiAgICAgIC53b3JkIDzlrZfnrKbkuLLlnLDlnYDmiJblgY/np7s+CiAg5pys6ISa5pysOgogICAgMS4g6aKE5YWI5bu656uLICJmbGFzaCDlnLDlnYAv5YGP56e7IC0+IOWtl+espuS4siIg55qE5Y+N5p+l6KGoCiAgICAyLiDpgY3ljoblhajmlofku7bnmoTlrZfpnaLph4/msaDmp73kvY0sIOaJvuWIsOaMh+WQkeebruagh+Wtl+espuS4sueahOanvQogICAgMy4g5Y+N5ZCR5p+l5om+5ZOq5p2hIExEUiDmjIfku6TlvJXnlKjkuobov5nkuKrmp70gKFBDIOebuOWvuSkKICAgIDQuIOivpeaMh+S7pOWcsOWdgOWNsyLkvb/nlKjmraTlrZfnrKbkuLLnmoTku6PnoIHlnLDlnYAiOyDlho3lkJHkuIrmib7lh73mlbDlhaXlj6MgKHB1c2gg5bqP6KiAKQoK6L+Z5piv6Z2Z5oCB5o+Q5Y+WICLlnLDlnYDmjIfnurkv5Zyw5Z2A6KGoIiDnmoTmoIflh4blgZrms5XjgIIKIiIiCmltcG9ydCBzdHJ1Y3QsIGpzb24sIG9zLCBzeXMsIGNvbGxlY3Rpb25zLCBiaXNlY3QKCkFQID0gMHgwQzAwMDAwMAoKVEFSR0VUX0dST1VQUyA9IHsKICAgICMg5q+b546755KDIDQg5Liq5pS75Ye755uu5qCH6aG1CiAgICAnZnJvc3RlZF90YXJnZXRfcGFnZXMnOiBbCiAgICAgICAgJ2FwcF9saXN0X2NyZWF0ZScsICdhcHBfd2lkZ2V0X2xpc3RfY3JlYXRlJywgJ2FwcF9jb250cm9sX3BhZ2VfY3JlYXRlJywKICAgICAgICAnbm90aWZpY2F0aW9uc19tYWluX2xpc3QnLCAnbm90aWZ5X3BhZ2UnLCAndGlsZXZpZXdfc25hcF9tYWluX29uX2NyZWF0ZScsCiAgICAgICAgJ29uX25vdGlmaWNhdGlvbl9jcmVhdGUnLCAnaG9tZV9wYWdlX2NyZWF0ZScsCiAgICBdLAogICAgIyBOdXR0WCDmqKHlnZfliqDovb0gKGluc21vZCDot6/nur8pCiAgICAnbnNoX21vZHVsZV9sb2FkaW5nJzogWwogICAgICAgICdpbnNtb2QnLCAncm1tb2QnLCAnbHNtb2QnLCAnbW9kaGFuZGxlJywgJ25zaF9tYWluJywKICAgICAgICAnYXBwX2ZsYXNoX3JlZ2lzdGVyX21vZHVsZScsICdhcHBfZmxhc2hfdW5yZWdpc3Rlcl9tb2R1bGUnLAogICAgICAgICdtb2RsaWJfbG9hZCcsICdtb2RsaWJfaW5zZXJ0JywgJ21vZGxpYl9zeW10YWInLCAnbW9kbGliX3JlbW92ZScsCiAgICBdLAogICAgIyBMdWEg5qih5Z2X5YWl5Y+jCiAgICAnbHVhX21vZHVsZXMnOiBbCiAgICAgICAgJ2x1YW9wZW5fbWl3ZWFyJywgJ2x1YW9wZW5fYWN0aXZpdHknLCAnbHVhb3Blbl9kYXRhbWFuJywKICAgICAgICAnbHVhb3Blbl9uYXZpZ2F0b3InLCAnbHVhb3Blbl9zY3JlZW4nLCAnbHVhb3Blbl90b3BpYycsCiAgICAgICAgJ2x1YW9wZW5fdmlicmF0b3InLCAnbWl3ZWFyX2x1YV9ydW4nLCAncG1haW4nLAogICAgXSwKICAgICMg6JOd54mZIEdBVFQgLyBISUQKICAgICdibHVldG9vdGgnOiBbCiAgICAgICAgJ2J0X3NhbF9nYXR0X3NlcnZlcl9hZGRfZWxlbWVudHMnLCAnYnRfc2FsX2dhdHRfc2VydmVyX3NlbmRfbm90aWZpY2F0aW9uJywKICAgICAgICAnYnRfc2FsX2dhdHRfc2VydmVyX3NlbmRfaW5kaWNhdGlvbicsICdidF9zYWxfZ2F0dF9jbGllbnRfd3JpdGVfZWxlbWVudCcsCiAgICAgICAgJ2J0X3NhbF9nYXR0X2NsaWVudF9yZWdpc3Rlcl9ub3RpZmljYXRpb25zJywKICAgICAgICAnYnRfc2FsX2dhdHRfY2xpZW50X2Rpc2NvdmVyX3NlcnZpY2VfYnlfdXVpZCcsCiAgICAgICAgJ2J0X3NhbF9sZV9hZGRfd2hpdGVfbGlzdCcsICdidF9zYWxfaGlkX2RldmljZV9zZW5kX3JlcG9ydCcsCiAgICBdLAogICAgIyBhcHAg5rOo5YaM6KGoCiAgICAnYXBwX3JlZ2lzdHJ5JzogWwogICAgICAgICdwcm90b2J1Zl9zZXRfb3JkZXJlZF9hcHBfbGlzdCcsICdwcm90b2J1Zl9nZXRfb3JkZXJlZF9hcHBfbGlzdCcsCiAgICBdLAogICAgIyDlhbblroPlhbPplK7plJrngrkKICAgICdtaXNjX2FuY2hvcnMnOiBbCiAgICAgICAgJ3JvLmJ1aWxkLnZlcnNpb24nLCAnQUlPVCBieXRlY29kZScsICdsdWFvcGVuXyVzJywKICAgICAgICAnL3Jlc291cmNlL2FwcC9sYXVuY2hlcicsICdhY3Rpdml0aWVzX21haW5fY3JlYXRlJywgJ2FwcF9hY3Rpdml0aWVzX2RhdGFfaW5pdCcsCiAgICBdLAp9CgoKZGVmIGJ1aWxkX3N0cmluZ19pbmRleChkYXRhKToKICAgICIiIntmbGFzaF9vZmZzZXQ6IHN0cmluZ30g5ZKMIHtmbGFzaF9vZmZzZXQ6IHN0cmluZ19vZmZzZXRfb2Zfc3VmZml4fSIiIgogICAgaWR4ID0ge30KICAgIGksIG4gPSAwLCBsZW4oZGF0YSkKICAgIHdoaWxlIGkgPCBuOgogICAgICAgIGlmIDB4MjAgPD0gZGF0YVtpXSA8IDB4N2Y6CiAgICAgICAgICAgIGogPSBpCiAgICAgICAgICAgIHdoaWxlIGogPCBuIGFuZCAweDIwIDw9IGRhdGFbal0gPCAweDdmOgogICAgICAgICAgICAgICAgaiArPSAxCiAgICAgICAgICAgIGlmIGogPCBuIGFuZCBkYXRhW2pdID09IDAgYW5kIChqIC0gaSkgPj0gMzoKICAgICAgICAgICAgICAgIGlkeFtpXSA9IGRhdGFbaTpqXS5kZWNvZGUoJ2FzY2lpJywgJ2lnbm9yZScpCiAgICAgICAgICAgIGkgPSBqICsgMQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGkgKz0gMQogICAgcmV0dXJuIGlkeAoKCmRlZiBmaW5kX3Bvb2xfc2xvdHMoZGF0YSwgc3RyX2lkeCwgdGFyZ2V0KToKICAgICIiIuaJvuWHuuWtl+mdoumHj+axoOS4reaMh+WQkSB0YXJnZXQg5a2X56ym5LiyICjmiJblhbblkI7nvIApIOeahOanveS9jSIiIgogICAgc2xvdHMgPSBbXQogICAgIyDnsr7noa7ljLnphY0KICAgIGV4YWN0ID0gW29mZiBmb3Igb2ZmLCBzIGluIHN0cl9pZHguaXRlbXMoKSBpZiBzID09IHRhcmdldF0KICAgICMg5ZCO57yA5Yy56YWNICh0YWlsIG1lcmdpbmc6IOaMh+mSiOWPr+iDveaMh+WQkeWtl+espuS4suS4remDqCkKICAgIHN1ZmZpeCA9IFtvZmYgZm9yIG9mZiwgcyBpbiBzdHJfaWR4Lml0ZW1zKCkgaWYgcy5lbmRzd2l0aCh0YXJnZXQpIGFuZCBzICE9IHRhcmdldF0KICAgIGZvciBvZmYgaW4gZXhhY3Q6CiAgICAgICAgc2xvdHMuYXBwZW5kKChvZmYsIFRydWUpKQogICAgZm9yIG9mZiBpbiBzdWZmaXg6CiAgICAgICAgc2xvdHMuYXBwZW5kKChvZmYsIEZhbHNlKSkKICAgIHJldHVybiBzbG90cwoKCmRlZiBtYWluKCk6CiAgICBzcmMgPSBzeXMuYXJndlsxXSBpZiBsZW4oc3lzLmFyZ3YpID4gMSBlbHNlICd2ZWxhX2FwLmJpbicKICAgIG91dGRpciA9IHN5cy5hcmd2WzJdIGlmIGxlbihzeXMuYXJndikgPiAyIGVsc2UgJ2FuYWx5c2lzJwogICAgb3MubWFrZWRpcnMob3V0ZGlyLCBleGlzdF9vaz1UcnVlKQogICAgd2l0aCBvcGVuKHNyYywgJ3JiJykgYXMgZjoKICAgICAgICBkYXRhID0gZi5yZWFkKCkKICAgIE4gPSBsZW4oZGF0YSkKICAgIHByaW50KGYnWypdIHtzcmN9OiB7TjosfSBieXRlcycpCgogICAgc3RyX2lkeCA9IGJ1aWxkX3N0cmluZ19pbmRleChkYXRhKQogICAgcHJpbnQoZidbKl0g5a2X56ym5LiyIHtsZW4oc3RyX2lkeCl9IOS4qicpCgogICAgIyDmraXpqqQxOiDmib7lh7rmiYDmnIkgIuanveS9jeWcsOWdgCAtPiDlrZfnrKbkuLLlgY/np7siIOeahOaYoOWwhAogICAgIyDmp73kvY3mmK8gNCDlrZfoioLlr7npvZDnmoQgdTMyLCDlgLzlj6/og73mmK86CiAgICAjICAgYSkgZmxhc2gg5YGP56e7ICgweDAwMDAwMC0weDBGRkZGRkYpCiAgICAjICAgYikgZmxhc2gg57ud5a+55Zyw5Z2AICgweDBDMDAwMDAwKykKICAgICMgICBjKSBSQU0g5Zyw5Z2AICjpnIDph43lrprkvY0sIOi/memHjOWBmuWQr+WPkeW8jzog5YC8LTB4MjAwMDAwMDAg5LmL57G755qE5YGP56e7KQogICAgc2xvdF9tYXAgPSB7fSAgICMgc2xvdF9vZmYgLT4gc3RyX29mZgogICAgZm9yIG9mZiBpbiByYW5nZSgweDEwLCBtaW4oTiAtIDQsIDB4QTAwMDAwKSwgNCk6CiAgICAgICAgdiA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBkYXRhLCBvZmYpWzBdCiAgICAgICAgaWYgdiBpbiBzdHJfaWR4OgogICAgICAgICAgICBzbG90X21hcFtvZmZdID0gdgogICAgICAgIGVsaWYgQVAgPD0gdiA8IEFQICsgTjoKICAgICAgICAgICAgbyA9IHYgLSBBUAogICAgICAgICAgICBpZiBvIGluIHN0cl9pZHg6CiAgICAgICAgICAgICAgICBzbG90X21hcFtvZmZdID0gbwogICAgcHJpbnQoZidbKl0g5a2X6Z2i6YeP5rGg5qe95L2NKOaMh+WQkeWtl+espuS4sik6IHtsZW4oc2xvdF9tYXApfSDkuKonKQoKICAgICMg5q2l6aqkMjog5bu656uLICLmjIfku6TlnLDlnYAgLT4g5rGg5Zyw5Z2AIiDnmoTlj43lkJHntKLlvJUKICAgICMg5omr5omA5pyJ5Y+v6IO955qEIExEUiDmjIfku6TkvY3nva4KICAgIGluc25fdG9fcG9vbCA9IHt9ICAgIyBpbnNuX2FkZHIgLT4gcG9vbF9vZmYKICAgIGZvciBvZmYgaW4gcmFuZ2UoMHgxMCwgbWluKE4sIDB4QTAwMDAwKSwgMik6CiAgICAgICAgaHcgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxIJywgZGF0YSwgb2ZmKVswXQogICAgICAgICMgMTYtYml0IExEUiByWCxbcGMsI2ltbV06IDB4NDh4eC0weDRGeHgsIGltbTgqNAogICAgICAgIGlmIDB4NDgwMCA8PSBodyA8PSAweDRGRkY6CiAgICAgICAgICAgIGltbSA9IChodyA+PiA2KSAmIDB4M0YKICAgICAgICAgICAgcGMgPSAoKEFQICsgb2ZmICsgNCkgJiB+MykKICAgICAgICAgICAgcG9vbCA9IHBjICsgaW1tICogNAogICAgICAgICAgICBwb2ZmID0gcG9vbCAtIEFQCiAgICAgICAgICAgIGlmIDAgPD0gcG9mZiA8IE4gLSA0OgogICAgICAgICAgICAgICAgaW5zbl90b19wb29sW0FQICsgb2ZmXSA9IHBvZmYKICAgIHByaW50KGYnWypdIExEUltwY10g5oyH5LukOiB7bGVuKGluc25fdG9fcG9vbCl9IOS4qicpCgogICAgIyDlj43mn6U6IHN0cl9vZmYgLT4gW2luc25fYWRkcl0KICAgIHN0cl90b19pbnNucyA9IGNvbGxlY3Rpb25zLmRlZmF1bHRkaWN0KGxpc3QpCiAgICBmb3IgaWEsIHBvZmYgaW4gaW5zbl90b19wb29sLml0ZW1zKCk6CiAgICAgICAgaWYgcG9mZiBpbiBzbG90X21hcDoKICAgICAgICAgICAgc3RyX3RvX2luc25zW3Nsb3RfbWFwW3BvZmZdXS5hcHBlbmQoaWEpCiAgICBwcmludChmJ1sqXSDpgJrov4fmp73kvY3lhbPogZTliLDmjIfku6TnmoTlrZfnrKbkuLI6IHtsZW4oc3RyX3RvX2luc25zKX0g5LiqJykKCiAgICAjIOatpemqpDM6IOaJvuWHveaVsOWFpeWPoyAocHVzaCB7Li4uLGxyfSkg5L6b5b2S5bGeCiAgICBmdW5jX2VuZHMgPSBbXQogICAgZm9yIG9mZiBpbiByYW5nZSgweDEwLCBtaW4oTiwgMHhBMDAwMDApLCAyKToKICAgICAgICBodyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEgnLCBkYXRhLCBvZmYpWzBdCiAgICAgICAgaWYgKGh3ICYgMHhGRjAwKSA9PSAweEI1MDA6CiAgICAgICAgICAgIGZ1bmNfZW5kcy5hcHBlbmQoQVAgKyBvZmYpCiAgICBwcmludChmJ1sqXSBwdXNoIOW6j+iogCjlh73mlbDlhaXlj6PlgJnpgIkpOiB7bGVuKGZ1bmNfZW5kcyl9JykKICAgIGVudHMgPSBzb3J0ZWQoZnVuY19lbmRzKQoKICAgICMg5q2l6aqkNDog6L6T5Ye6CiAgICBvdXQgPSB7fQogICAgbGluZXMgPSBbXQogICAgbGluZXMuYXBwZW5kKCc9JyAqIDc4KQogICAgbGluZXMuYXBwZW5kKCflsI/nsbPmiYvnjq8gMTAgUHJvIChCRVMgQkVTVDE1MDMpIOKAlCDnm67moIfnrKblj7flnLDlnYDooagnKQogICAgbGluZXMuYXBwZW5kKGYn5Zu65Lu2IHtzcmN9ICAoe046LH0gYnl0ZXMpJykKICAgIGxpbmVzLmFwcGVuZChmJ+WfuuWdgCBBUF9YSVBfQkFTRSA9IDB4e0FQOjA4WH0nKQogICAgbGluZXMuYXBwZW5kKGYnYm9vdF9zcCA9IDB4e3N0cnVjdC51bnBhY2tfZnJvbSgiPEkiLCBkYXRhLCAweDBDKVswXTowOFh9JykKICAgIGxpbmVzLmFwcGVuZChmJ+Wtl+mdoumHj+axoOanveS9jSB7bGVuKHNsb3RfbWFwKX0gfCBMRFIg5oyH5LukIHtsZW4oaW5zbl90b19wb29sKX0gfCDlh73mlbDlhaXlj6Mge2xlbihlbnRzKX0nKQogICAgbGluZXMuYXBwZW5kKCc9JyAqIDc4KQoKICAgIGZvciBncm91cCwgbmFtZXMgaW4gVEFSR0VUX0dST1VQUy5pdGVtcygpOgogICAgICAgIGxpbmVzLmFwcGVuZCgnJykKICAgICAgICBsaW5lcy5hcHBlbmQoZifjgJB7Z3JvdXB944CRJykKICAgICAgICBsaW5lcy5hcHBlbmQoJy0nICogNzgpCiAgICAgICAgb3V0W2dyb3VwXSA9IHt9CiAgICAgICAgZm9yIG5hbWUgaW4gbmFtZXM6CiAgICAgICAgICAgIHNsb3RzID0gZmluZF9wb29sX3Nsb3RzKGRhdGEsIHN0cl9pZHgsIG5hbWUpCiAgICAgICAgICAgIHJlYyA9IHsnc3RyaW5nJzogbmFtZSwgJ2hpdHMnOiBbXX0KICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYnXG4gIOKWuCB7bmFtZX0nKQogICAgICAgICAgICBpZiBub3Qgc2xvdHM6CiAgICAgICAgICAgICAgICBsaW5lcy5hcHBlbmQoJyAgICAgICjlm7rku7bkuK3ml6Dor6XlrZfnrKbkuLIpJykKICAgICAgICAgICAgICAgIG91dFtncm91cF1bbmFtZV0gPSByZWMKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGZvciBzb2ZmLCBleGFjdCBpbiBzbG90czoKICAgICAgICAgICAgICAgIGlhX2xpc3QgPSBzdHJfdG9faW5zbnMuZ2V0KHNvZmYsIFtdKQogICAgICAgICAgICAgICAgbGluZSA9IGYnICAgICAg5a2X56ym5LiyQDB4e3NvZmY6MDhYfSAoIntzdHJfaWR4W3NvZmZdWzo1MF19IiknICsgKCcnIGlmIGV4YWN0IGVsc2UgJyBbdGFpbC1tZXJnZWRdJykKICAgICAgICAgICAgICAgIGxpbmVzLmFwcGVuZChsaW5lKQogICAgICAgICAgICAgICAgZm9yIGlhIGluIGlhX2xpc3RbOjhdOgogICAgICAgICAgICAgICAgICAgIGlkeCA9IGJpc2VjdC5iaXNlY3RfcmlnaHQoZW50cywgaWEpIC0gMQogICAgICAgICAgICAgICAgICAgIGZuID0gZW50c1tpZHhdIGlmIGlkeCA+PSAwIGVsc2UgTm9uZQogICAgICAgICAgICAgICAgICAgIGZzID0gZicweHtmbjowOFh9JyBpZiBmbiBlbHNlICc/JwogICAgICAgICAgICAgICAgICAgIGxpbmVzLmFwcGVuZChmJyAgICAgICAgICBMRFIgQCAweHtpYTowOFh9ICAg5omA5bGe5Ye95pWw5YWl5Y+jIH4ge2ZzfScpCiAgICAgICAgICAgICAgICAgICAgcmVjWydoaXRzJ10uYXBwZW5kKHsKICAgICAgICAgICAgICAgICAgICAgICAgJ3N0cl9vZmYnOiBzb2ZmLCAnZXhhY3QnOiBleGFjdCwgJ2xkcl9hZGRyJzogaWEsCiAgICAgICAgICAgICAgICAgICAgICAgICdmdW5jX2VudHJ5JzogZm4sICdmdW5jX2VudHJ5X3N0cic6IGZzLAogICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgIG91dFtncm91cF1bbmFtZV0gPSByZWMKCiAgICB3aXRoIG9wZW4ob3MucGF0aC5qb2luKG91dGRpciwgJzE3X3RhcmdldF9hZGRyZXNzZXMudHh0JyksICd3JykgYXMgZjoKICAgICAgICBmLndyaXRlKCdcbicuam9pbihsaW5lcykgKyAnXG4nKQogICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbihvdXRkaXIsICcxN190YXJnZXRfYWRkcmVzc2VzLmpzb24nKSwgJ3cnKSBhcyBmOgogICAgICAgIGpzb24uZHVtcChvdXQsIGYsIGluZGVudD0xLCBlbnN1cmVfYXNjaWk9RmFsc2UpCgogICAgIyDnu5/orqHlkb3kuK3njocKICAgIHRvdGFsID0gaGl0ID0gMAogICAgZm9yIGcsIG5hbWVzIGluIFRBUkdFVF9HUk9VUFMuaXRlbXMoKToKICAgICAgICBmb3IgbiBpbiBuYW1lczoKICAgICAgICAgICAgdG90YWwgKz0gMQogICAgICAgICAgICBpZiBvdXRbZ11bbl1bJ2hpdHMnXToKICAgICAgICAgICAgICAgIGhpdCArPSAxCiAgICBwcmludChmJ1xuWypdIOebruagh+espuWPt+WRveS4rToge2hpdH0ve3RvdGFsfScpCgogICAgIyDpop3lpJY6IOaKiuaJgOacieiiq+W8leeUqOWtl+espuS4suaMiSLmmK/lkKblkb3kuK3nm67moIci5a+85Ye65a6M5pW06KGoCiAgICB3aXRoIG9wZW4ob3MucGF0aC5qb2luKG91dGRpciwgJzE4X2FsbF9zdHJpbmdfeHJlZnMudHh0JyksICd3JykgYXMgZjoKICAgICAgICBmLndyaXRlKGYnPT09PT0g5YWo6YOo6KKr5byV55So5a2X56ym5LiyIC0+IExEUiDmjIfku6TlnLDlnYAgKHtsZW4oc3RyX3RvX2luc25zKX0g5LiqKSA9PT09PVxuXG4nKQogICAgICAgIGZvciBzb2ZmIGluIHNvcnRlZChzdHJfdG9faW5zbnMpOgogICAgICAgICAgICBmLndyaXRlKGYnWzB4e3NvZmY6MDhYfV0gIntzdHJfaWR4W3NvZmZdWzoxMDBdfSJcbicpCiAgICAgICAgICAgIGZvciBpYSBpbiBzb3J0ZWQoc3RyX3RvX2luc25zW3NvZmZdKVs6MTJdOgogICAgICAgICAgICAgICAgZi53cml0ZShmJyAgICAgIExEUiBAIDB4e2lhOjA4WH1cbicpCgogICAgcHJpbnQoZidbKl0gLT4ge291dGRpcn0vMTdfdGFyZ2V0X2FkZHJlc3Nlcy50eHQnKQogICAgcHJpbnQoZidbKl0gLT4ge291dGRpcn0vMThfYWxsX3N0cmluZ194cmVmcy50eHQnKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""
+目标符号定位器 —— 直接在 vela_ap.bin 中定位"引用了目标字符串的代码"
+
+原理:
+  NuttX/Thumb-1 代码通过 PC 相对 LDR 的字面量池引用字符串:
+      ldr  r0, [pc, #imm]   ; pc = (addr+4) & ~3
+      .word <字符串地址或偏移>
+  本脚本:
+    1. 预先建立 "flash 地址/偏移 -> 字符串" 的反查表
+    2. 遍历全文件的字面量池槽位, 找到指向目标字符串的槽
+    3. 反向查找哪条 LDR 指令引用了这个槽 (PC 相对)
+    4. 该指令地址即"使用此字符串的代码地址"; 再向上找函数入口 (push 序言)
+
+这是静态提取 "地址指纹/地址表" 的标准做法。
+"""
+import struct, json, os, sys, collections, bisect
+
+AP = 0x0C000000
+
+TARGET_GROUPS = {
+    # 毛玻璃 4 个攻击目标页
+    'frosted_target_pages': [
+        'app_list_create', 'app_widget_list_create', 'app_control_page_create',
+        'notifications_main_list', 'notify_page', 'tileview_snap_main_on_create',
+        'on_notification_create', 'home_page_create',
+    ],
+    # NuttX 模块加载 (insmod 路线)
+    'nsh_module_loading': [
+        'insmod', 'rmmod', 'lsmod', 'modhandle', 'nsh_main',
+        'app_flash_register_module', 'app_flash_unregister_module',
+        'modlib_load', 'modlib_insert', 'modlib_symtab', 'modlib_remove',
+    ],
+    # Lua 模块入口
+    'lua_modules': [
+        'luaopen_miwear', 'luaopen_activity', 'luaopen_dataman',
+        'luaopen_navigator', 'luaopen_screen', 'luaopen_topic',
+        'luaopen_vibrator', 'miwear_lua_run', 'pmain',
+    ],
+    # 蓝牙 GATT / HID
+    'bluetooth': [
+        'bt_sal_gatt_server_add_elements', 'bt_sal_gatt_server_send_notification',
+        'bt_sal_gatt_server_send_indication', 'bt_sal_gatt_client_write_element',
+        'bt_sal_gatt_client_register_notifications',
+        'bt_sal_gatt_client_discover_service_by_uuid',
+        'bt_sal_le_add_white_list', 'bt_sal_hid_device_send_report',
+    ],
+    # app 注册表
+    'app_registry': [
+        'protobuf_set_ordered_app_list', 'protobuf_get_ordered_app_list',
+    ],
+    # 其它关键锚点
+    'misc_anchors': [
+        'ro.build.version', 'AIOT bytecode', 'luaopen_%s',
+        '/resource/app/launcher', 'activities_main_create', 'app_activities_data_init',
+    ],
+}
+
+
+def build_string_index(data):
+    """{flash_offset: string} 和 {flash_offset: string_offset_of_suffix}"""
+    idx = {}
+    i, n = 0, len(data)
+    while i < n:
+        if 0x20 <= data[i] < 0x7f:
+            j = i
+            while j < n and 0x20 <= data[j] < 0x7f:
+                j += 1
+            if j < n and data[j] == 0 and (j - i) >= 3:
+                idx[i] = data[i:j].decode('ascii', 'ignore')
+            i = j + 1
+        else:
+            i += 1
+    return idx
+
+
+def find_pool_slots(data, str_idx, target):
+    """找出字面量池中指向 target 字符串 (或其后缀) 的槽位"""
+    slots = []
+    # 精确匹配
+    exact = [off for off, s in str_idx.items() if s == target]
+    # 后缀匹配 (tail merging: 指针可能指向字符串中部)
+    suffix = [off for off, s in str_idx.items() if s.endswith(target) and s != target]
+    for off in exact:
+        slots.append((off, True))
+    for off in suffix:
+        slots.append((off, False))
+    return slots
+
+
+def main():
+    src = sys.argv[1] if len(sys.argv) > 1 else 'vela_ap.bin'
+    outdir = sys.argv[2] if len(sys.argv) > 2 else 'analysis'
+    os.makedirs(outdir, exist_ok=True)
+    with open(src, 'rb') as f:
+        data = f.read()
+    N = len(data)
+    print(f'[*] {src}: {N:,} bytes')
+
+    str_idx = build_string_index(data)
+    print(f'[*] 字符串 {len(str_idx)} 个')
+
+    # 步骤1: 找出所有 "槽位地址 -> 字符串偏移" 的映射
+    # 槽位是 4 字节对齐的 u32, 值可能是:
+    #   a) flash 偏移 (0x000000-0x0FFFFFF)
+    #   b) flash 绝对地址 (0x0C000000+)
+    #   c) RAM 地址 (需重定位, 这里做启发式: 值-0x20000000 之类的偏移)
+    slot_map = {}   # slot_off -> str_off
+    for off in range(0x10, min(N - 4, 0xA00000), 4):
+        v = struct.unpack_from('<I', data, off)[0]
+        if v in str_idx:
+            slot_map[off] = v
+        elif AP <= v < AP + N:
+            o = v - AP
+            if o in str_idx:
+                slot_map[off] = o
+    print(f'[*] 字面量池槽位(指向字符串): {len(slot_map)} 个')
+
+    # 步骤2: 建立 "指令地址 -> 池地址" 的反向索引
+    # 扫所有可能的 LDR 指令位置
+    insn_to_pool = {}   # insn_addr -> pool_off
+    for off in range(0x10, min(N, 0xA00000), 2):
+        hw = struct.unpack_from('<H', data, off)[0]
+        # 16-bit LDR rX,[pc,#imm]: 0x48xx-0x4Fxx, imm8*4
+        if 0x4800 <= hw <= 0x4FFF:
+            imm = (hw >> 6) & 0x3F
+            pc = ((AP + off + 4) & ~3)
+            pool = pc + imm * 4
+            poff = pool - AP
+            if 0 <= poff < N - 4:
+                insn_to_pool[AP + off] = poff
+    print(f'[*] LDR[pc] 指令: {len(insn_to_pool)} 个')
+
+    # 反查: str_off -> [insn_addr]
+    str_to_insns = collections.defaultdict(list)
+    for ia, poff in insn_to_pool.items():
+        if poff in slot_map:
+            str_to_insns[slot_map[poff]].append(ia)
+    print(f'[*] 通过槽位关联到指令的字符串: {len(str_to_insns)} 个')
+
+    # 步骤3: 找函数入口 (push {...,lr}) 供归属
+    func_ends = []
+    for off in range(0x10, min(N, 0xA00000), 2):
+        hw = struct.unpack_from('<H', data, off)[0]
+        if (hw & 0xFF00) == 0xB500:
+            func_ends.append(AP + off)
+    print(f'[*] push 序言(函数入口候选): {len(func_ends)}')
+    ents = sorted(func_ends)
+
+    # 步骤4: 输出
+    out = {}
+    lines = []
+    lines.append('=' * 78)
+    lines.append('小米手环 10 Pro (BES BEST1503) — 目标符号地址表')
+    lines.append(f'固件 {src}  ({N:,} bytes)')
+    lines.append(f'基址 AP_XIP_BASE = 0x{AP:08X}')
+    lines.append(f'boot_sp = 0x{struct.unpack_from("<I", data, 0x0C)[0]:08X}')
+    lines.append(f'字面量池槽位 {len(slot_map)} | LDR 指令 {len(insn_to_pool)} | 函数入口 {len(ents)}')
+    lines.append('=' * 78)
+
+    for group, names in TARGET_GROUPS.items():
+        lines.append('')
+        lines.append(f'【{group}】')
+        lines.append('-' * 78)
+        out[group] = {}
+        for name in names:
+            slots = find_pool_slots(data, str_idx, name)
+            rec = {'string': name, 'hits': []}
+            lines.append(f'\n  ▸ {name}')
+            if not slots:
+                lines.append('      (固件中无该字符串)')
+                out[group][name] = rec
+                continue
+            for soff, exact in slots:
+                ia_list = str_to_insns.get(soff, [])
+                line = f'      字符串@0x{soff:08X} ("{str_idx[soff][:50]}")' + ('' if exact else ' [tail-merged]')
+                lines.append(line)
+                for ia in ia_list[:8]:
+                    idx = bisect.bisect_right(ents, ia) - 1
+                    fn = ents[idx] if idx >= 0 else None
+                    fs = f'0x{fn:08X}' if fn else '?'
+                    lines.append(f'          LDR @ 0x{ia:08X}   所属函数入口 ~ {fs}')
+                    rec['hits'].append({
+                        'str_off': soff, 'exact': exact, 'ldr_addr': ia,
+                        'func_entry': fn, 'func_entry_str': fs,
+                    })
+            out[group][name] = rec
+
+    with open(os.path.join(outdir, '17_target_addresses.txt'), 'w') as f:
+        f.write('\n'.join(lines) + '\n')
+    with open(os.path.join(outdir, '17_target_addresses.json'), 'w') as f:
+        json.dump(out, f, indent=1, ensure_ascii=False)
+
+    # 统计命中率
+    total = hit = 0
+    for g, names in TARGET_GROUPS.items():
+        for n in names:
+            total += 1
+            if out[g][n]['hits']:
+                hit += 1
+    print(f'\n[*] 目标符号命中: {hit}/{total}')
+
+    # 额外: 把所有被引用字符串按"是否命中目标"导出完整表
+    with open(os.path.join(outdir, '18_all_string_xrefs.txt'), 'w') as f:
+        f.write(f'===== 全部被引用字符串 -> LDR 指令地址 ({len(str_to_insns)} 个) =====\n\n')
+        for soff in sorted(str_to_insns):
+            f.write(f'[0x{soff:08X}] "{str_idx[soff][:100]}"\n')
+            for ia in sorted(str_to_insns[soff])[:12]:
+                f.write(f'      LDR @ 0x{ia:08X}\n')
+
+    print(f'[*] -> {outdir}/17_target_addresses.txt')
+    print(f'[*] -> {outdir}/18_all_string_xrefs.txt')
+
+
+if __name__ == '__main__':
+    main()

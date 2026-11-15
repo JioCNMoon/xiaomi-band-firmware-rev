@@ -1,1 +1,16 @@
-Ly8gYWxpcGF5X2luZGV4XzE2X2tleSBAIDB4YzBmMzFjMCAgKHRodW1iKQoKLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMGYzMWY0KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwZjMyMGMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzBmMzIxNikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMGYzMWZhKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwZjMxZDApICovCgp2b2lkIGFsaXBheV9pbmRleF8xNl9rZXkodm9pZCkKCnsKICBmdW5jXzB4MGM1MTI4YTQoMHgyYzY0NGRiZCwweDIwMGJiMzA4KTsKICByZXR1cm47Cn0KCgo=
+// alipay_index_16_key @ 0xc0f31c0  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c0f31f4) */
+/* WARNING: Removing unreachable block (ram,0x0c0f320c) */
+/* WARNING: Removing unreachable block (ram,0x0c0f3216) */
+/* WARNING: Removing unreachable block (ram,0x0c0f31fa) */
+/* WARNING: Removing unreachable block (ram,0x0c0f31d0) */
+
+void alipay_index_16_key(void)
+
+{
+  func_0x0c5128a4(0x2c644dbd,0x200bb308);
+  return;
+}
+
+

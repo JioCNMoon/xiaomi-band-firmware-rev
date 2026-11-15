@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMzRkNDU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM0ZDQ1NChpbnQgKnBhcmFtXzEpCgp7CiAgZnVuY18weDBjNDc0ZTM4KHBhcmFtXzFbMV0pOwogICpwYXJhbV8xID0gKGludCkocGFyYW1fMSArIDEpOwogIHBhcmFtXzFbMV0gPSAwOwogIHBhcmFtXzFbMl0gPSAwOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc34d454  (thumb)
+
+void FUN_0c34d454(int *param_1)
+
+{
+  func_0x0c474e38(param_1[1]);
+  *param_1 = (int)(param_1 + 1);
+  param_1[1] = 0;
+  param_1[2] = 0;
+  return;
+}
+
+

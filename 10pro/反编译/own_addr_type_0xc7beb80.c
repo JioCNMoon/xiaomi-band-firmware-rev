@@ -1,1 +1,10 @@
-Ly8gb3duX2FkZHJfdHlwZSBAIDB4YzdiZWI4MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgb3duX2FkZHJfdHlwZSh2b2lkKQoKewogIGZ1bmNfMHgwYzdiZjA1OCgpOwogIHJldHVybjsKfQoKCg==
+// own_addr_type @ 0xc7beb80  (FUN_0c3a2658)
+
+void own_addr_type(void)
+
+{
+  func_0x0c7bf058();
+  return;
+}
+
+

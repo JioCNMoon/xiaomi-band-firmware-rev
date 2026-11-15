@@ -1,1 +1,19 @@
-Ly8gRlVOXzBjNDE2Zjg0IEAgMHhjNDE2Zjg0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQxNmY4NChmbG9hdCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBwYXJhbV8xID0gcGFyYW1fMSAqIDEuNzQ3Njk0OwogIGlmIChwYXJhbV8xID09IDAuMCB8fCBwYXJhbV8xIDwgMC4wICE9IE5BTihwYXJhbV8xKSkgewogICAgcGFyYW1fMSA9IC1wYXJhbV8xOwogIH0KICBpZiAocGFyYW1fMSA9PSAxMjguMCB8fCBwYXJhbV8xIDwgMTI4LjAgIT0gTkFOKHBhcmFtXzEpKSB7CiAgICBpZiAoLTEgPCAoaW50KSgodWludCkocGFyYW1fMSA8IDQuMCkgPDwgMHgxZikpIHsKICAgICAgcmV0dXJuIHBhcmFtXzI7CiAgICB9CiAgICByZXR1cm4gcGFyYW1fMjsKICB9CiAgcmV0dXJuIHBhcmFtXzI7Cn0KCgo=
+// FUN_0c416f84 @ 0xc416f84  (thumb)
+
+undefined4 FUN_0c416f84(float param_1,undefined4 param_2)
+
+{
+  param_1 = param_1 * 1.747694;
+  if (param_1 == 0.0 || param_1 < 0.0 != NAN(param_1)) {
+    param_1 = -param_1;
+  }
+  if (param_1 == 128.0 || param_1 < 128.0 != NAN(param_1)) {
+    if (-1 < (int)((uint)(param_1 < 4.0) << 0x1f)) {
+      return param_2;
+    }
+    return param_2;
+  }
+  return param_2;
+}
+
+

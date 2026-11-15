@@ -1,1 +1,11 @@
-Ly8gaW1nX3JlY29sb3Jfb3BhIEAgMHhjN2RkOWU4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNAppbWdfcmVjb2xvcl9vcGEodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDgscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// img_recolor_opa @ 0xc7dd9e8  (FUN_0c3a2658)
+
+undefined4
+img_recolor_opa(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,8,param_3,param_4,param_4);
+  return param_1;
+}
+
+

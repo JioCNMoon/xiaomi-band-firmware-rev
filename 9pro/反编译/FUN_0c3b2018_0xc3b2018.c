@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjM2IyMDE4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNiMjAxOCh2b2lkKQoKewogIHJldHVybiAxOwp9CgoK
+//  @ 0xc3b2018  (thumb)
+
+undefined4 FUN_0c3b2018(void)
+
+{
+  return 1;
+}
+
+

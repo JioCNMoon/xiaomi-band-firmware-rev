@@ -1,1 +1,145 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIK5Lik57qn5byV55So6Kej5p6QICjkv67mraPniYgpLgoK5YWz6ZSu5LqL5a6eICjlt7Lpqozor4EpOgogICogTERSIFJ0LCBbUEMsICNpbW1dIOWKoOi9veeahOaYryAqKmZsYXNoIOWBj+enuyoqIOWkhOeahCB1MzIsIOS4jeaYryBmbGFzaCDnu53lr7nlnLDlnYAuCiAgICBmbGFzaF9vZmZzZXQgPT0gcnVudGltZV9SQU1fYWRkcmVzcyAo5L2O5Zyw5Z2A5q615LiA5LiA5a+55bqULCBkaWZmPTAg5bey6aqM6K+BKS4KICAqIOivpSB1MzIg6Iul5YC85Li6IDB4MEN4eHh4eHgsIOWImeaYr+aMh+WQkSBmbGFzaCDmn5DlpITnmoQqKue7neWvueWcsOWdgCoqICjlrZfnrKbkuLIv6KGoL+WHveaVsCkuCiAgKiDlm6DmraTlvJXnlKjpk77kuLo6ICBMRFJASSAtPiBzbG90X29mZiAtPiB2YWx1ZSg9MHgwQ3h4eHh4eCkgLT4g55uu5qCH57ud5a+55Zyw5Z2ALgoK55So5rOVOgogIOebruagh+Wtl+espuS4sue7neWvueWcsOWdgCA9IDB4MEMwMDAwMDAgKyBzdHJfZmxhc2hfb2Zmc2V0CiIiIgppbXBvcnQgc3RydWN0LCBqc29uLCBzeXMsIG9zLCBjb2xsZWN0aW9ucywgYmlzZWN0CgpCQVNFID0gMHgwQzAwMDAwMAoKZGVmIGxvYWQocCk6IHJldHVybiBvcGVuKHAsICdyYicpLnJlYWQoKQoKZGVmIGJ1aWxkX3N0cmluZ3MoZGF0YSk6CiAgICBpZHggPSB7fQogICAgbiA9IGxlbihkYXRhKTsgaSA9IDAKICAgIHdoaWxlIGkgPCBuOgogICAgICAgIGlmIDMyIDw9IGRhdGFbaV0gPCAxMjc6CiAgICAgICAgICAgIGogPSBpCiAgICAgICAgICAgIHdoaWxlIGogPCBuIGFuZCAzMiA8PSBkYXRhW2pdIDwgMTI3OiBqICs9IDEKICAgICAgICAgICAgaWYgaiA8IG4gYW5kIGRhdGFbal0gPT0gMCBhbmQgKGogLSBpKSA+PSA0OgogICAgICAgICAgICAgICAgcyA9IGRhdGFbaTpqXS5kZWNvZGUoJ2FzY2lpJywgJ2lnbm9yZScpCiAgICAgICAgICAgICAgICBpZHguc2V0ZGVmYXVsdChzLCBpKQogICAgICAgICAgICBpID0gaiArIDEKICAgICAgICBlbHNlOgogICAgICAgICAgICBpICs9IDEKICAgIHJldHVybiBpZHgKCmRlZiBidWlsZF9lbnRyaWVzKGRhdGEsIGNvZGVfZW5kKToKICAgIGVudHMgPSBbXQogICAgZm9yIG9mZiBpbiByYW5nZSgweDEwLCBjb2RlX2VuZCAtIDIsIDIpOgogICAgICAgIGh3ID0gc3RydWN0LnVucGFja19mcm9tKCc8SCcsIGRhdGEsIG9mZilbMF0KICAgICAgICBpZiAoaHcgJiAweEZGMDApID09IDB4QjUwMDogZW50cy5hcHBlbmQob2ZmKQogICAgZW50cy5zb3J0KCkKICAgIHJldHVybiBlbnRzCgpkZWYgc2Nhbl9sZHJzKGRhdGEsIGNvZGVfZW5kKToKICAgICIiImluc25fb2ZmIC0+IHNsb3Rfb2ZmIiIiCiAgICBvdXQgPSB7fQogICAgb2ZmID0gMHgxMAogICAgd2hpbGUgb2ZmIDwgY29kZV9lbmQ6CiAgICAgICAgaHcgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxIJywgZGF0YSwgb2ZmKVswXQogICAgICAgIGlmIChodyAmIDB4RjgwMCkgPT0gMHg0ODAwOgogICAgICAgICAgICBvdXRbb2ZmXSA9ICgob2ZmICsgNCkgJiB+MykgKyAoaHcgJiAweEZGKSAqIDQKICAgICAgICBvZmYgKz0gMgogICAgcmV0dXJuIG91dAoKZGVmIG1haW4oKToKICAgIGZ3ID0gc3lzLmFyZ3ZbMV0gaWYgbGVuKHN5cy5hcmd2KSA+IDEgZWxzZSAndmVsYV9hcC5iaW4nCiAgICBvdXRkaXIgPSBzeXMuYXJndlsyXSBpZiBsZW4oc3lzLmFyZ3YpID4gMiBlbHNlICdhbmFseXNpcycKICAgIGRhdGEgPSBsb2FkKGZ3KTsgbiA9IGxlbihkYXRhKQogICAgY29kZV9lbmQgPSBtaW4obiwgMHhEMzAwMDApCiAgICBwcmludCgnWypdIGZpcm13YXJlICVkIGJ5dGVzJyAlIG4pCgogICAgc2lkeCA9IGJ1aWxkX3N0cmluZ3MoZGF0YSkKICAgIHByaW50KCdbKl0gc3RyaW5nczogJWQnICUgbGVuKHNpZHgpKQogICAgIyDlrZfnrKbkuLLnu53lr7nlnLDlnYAgLT4gZmxhc2ggb2Zmc2V0CiAgICBhYnNhZGRyID0ge0JBU0UgKyBvZmY6IHMgZm9yIHMsIG9mZiBpbiBzaWR4Lml0ZW1zKCl9CgogICAgZW50cyA9IGJ1aWxkX2VudHJpZXMoZGF0YSwgY29kZV9lbmQpCiAgICBsZHJzID0gc2Nhbl9sZHJzKGRhdGEsIGNvZGVfZW5kKQogICAgcHJpbnQoJ1sqXSBlbnRyaWVzICVkLCBMRFJzICVkJyAlIChsZW4oZW50cyksIGxlbihsZHJzKSkpCgogICAgIyDkuKTnuqc6IExEUiAtPiBzbG90X29mZiAtPiB2YWx1ZQogICAgeHJlZnMgPSBjb2xsZWN0aW9ucy5kZWZhdWx0ZGljdChsaXN0KSAgICMgc3RyIC0+IFsoaW5zbl9vZmYsIHNsb3Rfb2ZmKV0KICAgIHZhbGNhY2hlID0ge30KICAgIGZvciBpb2ZmLCBzb2ZmIGluIGxkcnMuaXRlbXMoKToKICAgICAgICBpZiBzb2ZmICsgNCA8PSBuOgogICAgICAgICAgICB2ID0gdmFsY2FjaGUuZ2V0KHNvZmYpCiAgICAgICAgICAgIGlmIHYgaXMgTm9uZToKICAgICAgICAgICAgICAgIHYgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgc29mZilbMF0KICAgICAgICAgICAgICAgIHZhbGNhY2hlW3NvZmZdID0gdgogICAgICAgICAgICBzID0gYWJzYWRkci5nZXQodikKICAgICAgICAgICAgaWYgczoKICAgICAgICAgICAgICAgIHhyZWZzW3NdLmFwcGVuZCgoaW9mZiwgc29mZikpCgogICAgcHJpbnQoJ1sqXSBzdHJpbmdzIHJlZmVyZW5jZWQgdmlhIExEUi1saXRlcmFsOiAlZCcgJSBsZW4oeHJlZnMpKQogICAgdG90YWwgPSBzdW0obGVuKHYpIGZvciB2IGluIHhyZWZzLnZhbHVlcygpKQogICAgcHJpbnQoJ1sqXSB0b3RhbCB4cmVmIGVkZ2VzOiAlZCcgJSB0b3RhbCkKCiAgICBkZWYgbmVhcmVzdChvZmYsIG1heGJhY2s9MHg2MDApOgogICAgICAgIGkgPSBiaXNlY3QuYmlzZWN0X3JpZ2h0KGVudHMsIG9mZikgLSAxCiAgICAgICAgaWYgaSA8IDA6IHJldHVybiBOb25lCiAgICAgICAgaWYgb2ZmIC0gZW50c1tpXSA+IG1heGJhY2s6IHJldHVybiBOb25lCiAgICAgICAgcmV0dXJuIGVudHNbaV0KCiAgICAjIOW9kuWxngogICAgZnVuYzJzeW1zID0gY29sbGVjdGlvbnMuZGVmYXVsdGRpY3Qoc2V0KQogICAgZm9yIHMsIGxzdCBpbiB4cmVmcy5pdGVtcygpOgogICAgICAgIGZvciBpb2ZmLCBzb2ZmIGluIGxzdDoKICAgICAgICAgICAgZSA9IG5lYXJlc3QoaW9mZikKICAgICAgICAgICAgaWYgZSBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgIGZ1bmMyc3ltc1tCQVNFICsgZV0uYWRkKHMpCiAgICBwcmludCgnWypdIGZ1bmN0aW9ucyB3aXRoIHN0cmluZyByZWZzOiAlZCcgJSBsZW4oZnVuYzJzeW1zKSkKCiAgICBvcy5tYWtlZGlycyhvdXRkaXIsIGV4aXN0X29rPVRydWUpCiAgICB3aXRoIG9wZW4ob3MucGF0aC5qb2luKG91dGRpciwgJzUxX3hyZWZzLnRzdicpLCAndycpIGFzIGY6CiAgICAgICAgZi53cml0ZSgnc3ltYm9sXHRzdHJfYWJzXHRpbnNuXHRmdW5jX2VudHJ5XG4nKQogICAgICAgIGZvciBzIGluIHNvcnRlZCh4cmVmcyk6CiAgICAgICAgICAgIGZvciBpb2ZmLCBzb2ZmIGluIHNvcnRlZCh4cmVmc1tzXSk6CiAgICAgICAgICAgICAgICBlID0gbmVhcmVzdChpb2ZmKQogICAgICAgICAgICAgICAgZmUgPSAoJzB4JTA4WCcgJSAoQkFTRSArIGUpKSBpZiBlIGlzIG5vdCBOb25lIGVsc2UgJy0nCiAgICAgICAgICAgICAgICBmLndyaXRlKCclc1x0MHglMDhYXHQweCUwOFhcdCVzXG4nICUgKHMsIEJBU0UgKyBzaWR4W3NdLCBCQVNFICsgaW9mZiwgZmUpKQoKICAgIGpzb24uZHVtcCh7czogW1tCQVNFICsgaSwgc29dIGZvciBpLCBzbyBpbiB2XSBmb3IgcywgdiBpbiB4cmVmcy5pdGVtcygpfSwKICAgICAgICAgICAgICBvcGVuKG9zLnBhdGguam9pbihvdXRkaXIsICc1MV94cmVmcy5qc29uJyksICd3JykpCgogICAgVEFSR0VUUyA9IFsnYXBwX2xpc3RfY3JlYXRlJywnYXBwX3dpZGdldF9saXN0X2NyZWF0ZScsJ2FwcF9jb250cm9sX3BhZ2VfY3JlYXRlJywKICAgICAgICAnbm90aWZpY2F0aW9uc19tYWluX2xpc3QnLCd0aWxldmlld19zbmFwX21haW5fb25fY3JlYXRlJywnaW5zbW9kJywnbHNtb2QnLAogICAgICAgICduc2hfbWFpbicsJ21vZGxpYl9zeW10YWInLCdhcHBfZmxhc2hfcmVnaXN0ZXJfbW9kdWxlJywnbHVhb3Blbl9taXdlYXInLAogICAgICAgICdsdWFvcGVuX2FjdGl2aXR5JywnbHVhb3Blbl9kYXRhbWFuJywnbHVhb3Blbl9uYXZpZ2F0b3InLCdsdWFvcGVuX3NjcmVlbicsCiAgICAgICAgJ2x1YW9wZW5fdG9waWMnLCdsdWFvcGVuX3ZpYnJhdG9yJywnbWl3ZWFyX2x1YV9ydW4nLCdsdWFfcGFuaWMnLAogICAgICAgICdidF9zYWxfZ2F0dF9zZXJ2ZXJfYWRkX2VsZW1lbnRzJywnYnRfc2FsX2dhdHRfY2xpZW50X3dyaXRlX2VsZW1lbnQnLAogICAgICAgICdidF9zYWxfaGlkX2RldmljZV9zZW5kX3JlcG9ydCcsJ2J0X3NhbF9sZV9hZGRfd2hpdGVfbGlzdCcsJ2EyZHBfc3RhdGUnLAogICAgICAgICdtaXdlYXJfYmx1ZXRvb3RoX2FwX2luaXQnLCdhcHBfd2lkZ2V0X2NyZWF0ZScsJ2FwcF9zY3JlZW5fY3JlYXRlJywKICAgICAgICAncXVpY2thcHBfdW5pbnN0YWxsJywncnBrX2luc3RhbGxfcmVzdWx0X2NhbGxiYWNrJywnSWRsZV9UYXNrJ10KICAgIHByaW50KCdcblsqXSB0YXJnZXQgY2hlY2s6JykKICAgIGhpdCA9IDAKICAgIGZvciB0IGluIFRBUkdFVFM6CiAgICAgICAgaWYgdCBpbiB4cmVmczoKICAgICAgICAgICAgaGl0ICs9IDEKICAgICAgICAgICAgaW9mZiA9IHNvcnRlZCh4cmVmc1t0XSlbMF1bMF0KICAgICAgICAgICAgZSA9IG5lYXJlc3QoaW9mZikKICAgICAgICAgICAgcHJpbnQoJyAgIEhJVCAgJS0zNHMgc3RyQDB4JTA4WCByZWZzPSVkIGZ1bmM9JXMnICUKICAgICAgICAgICAgICAgICAgKHQsIEJBU0UgKyBzaWR4W3RdLCBsZW4oeHJlZnNbdF0pLCAoJzB4JTA4WCcgJSAoQkFTRSArIGUpKSBpZiBlIGVsc2UgJz8nKSkKICAgICAgICBlbHNlOgogICAgICAgICAgICBwcmludCgnICAgbWlzcyAlLTM0cycgJSB0KQogICAgcHJpbnQoJ1sqXSBoaXQgJWQvJWQnICUgKGhpdCwgbGVuKFRBUkdFVFMpKSkKCiAgICAjIOWFqOmHj+WHveaVsC3lrZfnrKbkuLLmmKDlsIQgKOS9nOS4uiLluKbms6jph4rnmoTnrKblj7fooagi5Z+656GAKQogICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbihvdXRkaXIsICc1Ml9mdW5jX3N0cmluZ3MudHN2JyksICd3JykgYXMgZjoKICAgICAgICBmLndyaXRlKCdmdW5jX2VudHJ5XHRuX3N0cmluZ3NcdHN5bWJvbHNcbicpCiAgICAgICAgZm9yIGZlIGluIHNvcnRlZChmdW5jMnN5bXMpOgogICAgICAgICAgICBzeW1zID0gc29ydGVkKGZ1bmMyc3ltc1tmZV0pCiAgICAgICAgICAgIGYud3JpdGUoJzB4JTA4WFx0JWRcdCVzXG4nICUgKGZlLCBsZW4oc3ltcyksICcgfCAnLmpvaW4oc3ltcykpKQoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+两级引用解析 (修正版).
+
+关键事实 (已验证):
+  * LDR Rt, [PC, #imm] 加载的是 **flash 偏移** 处的 u32, 不是 flash 绝对地址.
+    flash_offset == runtime_RAM_address (低地址段一一对应, diff=0 已验证).
+  * 该 u32 若值为 0x0Cxxxxxx, 则是指向 flash 某处的**绝对地址** (字符串/表/函数).
+  * 因此引用链为:  LDR@I -> slot_off -> value(=0x0Cxxxxxx) -> 目标绝对地址.
+
+用法:
+  目标字符串绝对地址 = 0x0C000000 + str_flash_offset
+"""
+import struct, json, sys, os, collections, bisect
+
+BASE = 0x0C000000
+
+def load(p): return open(p, 'rb').read()
+
+def build_strings(data):
+    idx = {}
+    n = len(data); i = 0
+    while i < n:
+        if 32 <= data[i] < 127:
+            j = i
+            while j < n and 32 <= data[j] < 127: j += 1
+            if j < n and data[j] == 0 and (j - i) >= 4:
+                s = data[i:j].decode('ascii', 'ignore')
+                idx.setdefault(s, i)
+            i = j + 1
+        else:
+            i += 1
+    return idx
+
+def build_entries(data, code_end):
+    ents = []
+    for off in range(0x10, code_end - 2, 2):
+        hw = struct.unpack_from('<H', data, off)[0]
+        if (hw & 0xFF00) == 0xB500: ents.append(off)
+    ents.sort()
+    return ents
+
+def scan_ldrs(data, code_end):
+    """insn_off -> slot_off"""
+    out = {}
+    off = 0x10
+    while off < code_end:
+        hw = struct.unpack_from('<H', data, off)[0]
+        if (hw & 0xF800) == 0x4800:
+            out[off] = ((off + 4) & ~3) + (hw & 0xFF) * 4
+        off += 2
+    return out
+
+def main():
+    fw = sys.argv[1] if len(sys.argv) > 1 else 'vela_ap.bin'
+    outdir = sys.argv[2] if len(sys.argv) > 2 else 'analysis'
+    data = load(fw); n = len(data)
+    code_end = min(n, 0xD30000)
+    print('[*] firmware %d bytes' % n)
+
+    sidx = build_strings(data)
+    print('[*] strings: %d' % len(sidx))
+    # 字符串绝对地址 -> flash offset
+    absaddr = {BASE + off: s for s, off in sidx.items()}
+
+    ents = build_entries(data, code_end)
+    ldrs = scan_ldrs(data, code_end)
+    print('[*] entries %d, LDRs %d' % (len(ents), len(ldrs)))
+
+    # 两级: LDR -> slot_off -> value
+    xrefs = collections.defaultdict(list)   # str -> [(insn_off, slot_off)]
+    valcache = {}
+    for ioff, soff in ldrs.items():
+        if soff + 4 <= n:
+            v = valcache.get(soff)
+            if v is None:
+                v = struct.unpack_from('<I', data, soff)[0]
+                valcache[soff] = v
+            s = absaddr.get(v)
+            if s:
+                xrefs[s].append((ioff, soff))
+
+    print('[*] strings referenced via LDR-literal: %d' % len(xrefs))
+    total = sum(len(v) for v in xrefs.values())
+    print('[*] total xref edges: %d' % total)
+
+    def nearest(off, maxback=0x600):
+        i = bisect.bisect_right(ents, off) - 1
+        if i < 0: return None
+        if off - ents[i] > maxback: return None
+        return ents[i]
+
+    # 归属
+    func2syms = collections.defaultdict(set)
+    for s, lst in xrefs.items():
+        for ioff, soff in lst:
+            e = nearest(ioff)
+            if e is not None:
+                func2syms[BASE + e].add(s)
+    print('[*] functions with string refs: %d' % len(func2syms))
+
+    os.makedirs(outdir, exist_ok=True)
+    with open(os.path.join(outdir, '51_xrefs.tsv'), 'w') as f:
+        f.write('symbol\tstr_abs\tinsn\tfunc_entry\n')
+        for s in sorted(xrefs):
+            for ioff, soff in sorted(xrefs[s]):
+                e = nearest(ioff)
+                fe = ('0x%08X' % (BASE + e)) if e is not None else '-'
+                f.write('%s\t0x%08X\t0x%08X\t%s\n' % (s, BASE + sidx[s], BASE + ioff, fe))
+
+    json.dump({s: [[BASE + i, so] for i, so in v] for s, v in xrefs.items()},
+              open(os.path.join(outdir, '51_xrefs.json'), 'w'))
+
+    TARGETS = ['app_list_create','app_widget_list_create','app_control_page_create',
+        'notifications_main_list','tileview_snap_main_on_create','insmod','lsmod',
+        'nsh_main','modlib_symtab','app_flash_register_module','luaopen_miwear',
+        'luaopen_activity','luaopen_dataman','luaopen_navigator','luaopen_screen',
+        'luaopen_topic','luaopen_vibrator','miwear_lua_run','lua_panic',
+        'bt_sal_gatt_server_add_elements','bt_sal_gatt_client_write_element',
+        'bt_sal_hid_device_send_report','bt_sal_le_add_white_list','a2dp_state',
+        'miwear_bluetooth_ap_init','app_widget_create','app_screen_create',
+        'quickapp_uninstall','rpk_install_result_callback','Idle_Task']
+    print('\n[*] target check:')
+    hit = 0
+    for t in TARGETS:
+        if t in xrefs:
+            hit += 1
+            ioff = sorted(xrefs[t])[0][0]
+            e = nearest(ioff)
+            print('   HIT  %-34s str@0x%08X refs=%d func=%s' %
+                  (t, BASE + sidx[t], len(xrefs[t]), ('0x%08X' % (BASE + e)) if e else '?'))
+        else:
+            print('   miss %-34s' % t)
+    print('[*] hit %d/%d' % (hit, len(TARGETS)))
+
+    # 全量函数-字符串映射 (作为"带注释的符号表"基础)
+    with open(os.path.join(outdir, '52_func_strings.tsv'), 'w') as f:
+        f.write('func_entry\tn_strings\tsymbols\n')
+        for fe in sorted(func2syms):
+            syms = sorted(func2syms[fe])
+            f.write('0x%08X\t%d\t%s\n' % (fe, len(syms), ' | '.join(syms)))
+
+if __name__ == '__main__':
+    main()

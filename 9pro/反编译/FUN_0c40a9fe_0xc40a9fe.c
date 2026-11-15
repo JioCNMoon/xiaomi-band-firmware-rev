@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjNDBhOWZlICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwYTlmZSh1c2hvcnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgYnl0ZSBiVmFyMTsKICBieXRlIGJWYXIyOwogIGludCBpVmFyMzsKICB1c2hvcnQgdVZhcjQ7CiAgdXNob3J0IHVWYXI1OwogIHVpbnQgdVZhcjY7CiAgdWludCB1VmFyNzsKICBib29sIGJWYXI4OwogIAogIHVWYXI3ID0gKHVpbnQpKCpwYXJhbV8xID4+IDMpOwogIGJWYXIxID0gKihieXRlICopKChpbnQpcGFyYW1fMSArIDkpOwogIGJWYXIyID0gKihieXRlICopKCooaW50ICopKHBhcmFtXzEgKyA2KSArIHVWYXI3KTsKICB1VmFyNiA9ICpwYXJhbV8xICYgNzsKICAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDYpICsgdVZhcjcpID0gYlZhcjIgJiB+KGJWYXIxIDw8IHVWYXI2KTsKICAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDYpICsgdVZhcjcpID0KICAgICAgICooYnl0ZSAqKSgqKGludCAqKShwYXJhbV8xICsgNikgKyB1VmFyNykgfCAoYnl0ZSkocGFyYW1fMiA8PCB1VmFyNik7CiAgaVZhcjMgPSAocGFyYW1fMiArICh1aW50KXBhcmFtXzFbMV0pIC0gKCh1aW50KWJWYXIxICYgKGludCkodWludCliVmFyMiA+PiB1VmFyNik7CiAgcGFyYW1fMVsxXSA9ICh1c2hvcnQpaVZhcjM7CiAgdVZhcjUgPSAodXNob3J0KShieXRlKXBhcmFtXzFbNF0gKyAqcGFyYW1fMTsKICAqcGFyYW1fMSA9IHVWYXI1OwogIGlmICgoY2hhcilwYXJhbV8xWzVdID09ICdcMCcpIHsKICAgIHVWYXI0ID0gcGFyYW1fMVsyXSArIDE7CiAgfQogIGVsc2UgewogICAgdVZhcjQgPSBwYXJhbV8xWzJdOwogIH0KICBwYXJhbV8xWzJdID0gdVZhcjQ7CiAgdVZhcjQgPSBwYXJhbV8xWzNdOwogIGJWYXI4ID0gdVZhcjQgPD0gdVZhcjU7CiAgaWYgKGJWYXI4KSB7CiAgICBpVmFyMyA9IDE7CiAgICB1VmFyNSA9IHVWYXI1IC0gdVZhcjQ7CiAgfQogIGlmIChiVmFyOCkgewogICAgKihjaGFyICopKHBhcmFtXzEgKyA1KSA9IChjaGFyKWlWYXIzOwogICAgKnBhcmFtXzEgPSB1VmFyNTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc40a9fe  (thumb)
+
+void FUN_0c40a9fe(ushort *param_1,int param_2)
+
+{
+  byte bVar1;
+  byte bVar2;
+  int iVar3;
+  ushort uVar4;
+  ushort uVar5;
+  uint uVar6;
+  uint uVar7;
+  bool bVar8;
+  
+  uVar7 = (uint)(*param_1 >> 3);
+  bVar1 = *(byte *)((int)param_1 + 9);
+  bVar2 = *(byte *)(*(int *)(param_1 + 6) + uVar7);
+  uVar6 = *param_1 & 7;
+  *(byte *)(*(int *)(param_1 + 6) + uVar7) = bVar2 & ~(bVar1 << uVar6);
+  *(byte *)(*(int *)(param_1 + 6) + uVar7) =
+       *(byte *)(*(int *)(param_1 + 6) + uVar7) | (byte)(param_2 << uVar6);
+  iVar3 = (param_2 + (uint)param_1[1]) - ((uint)bVar1 & (int)(uint)bVar2 >> uVar6);
+  param_1[1] = (ushort)iVar3;
+  uVar5 = (ushort)(byte)param_1[4] + *param_1;
+  *param_1 = uVar5;
+  if ((char)param_1[5] == '\0') {
+    uVar4 = param_1[2] + 1;
+  }
+  else {
+    uVar4 = param_1[2];
+  }
+  param_1[2] = uVar4;
+  uVar4 = param_1[3];
+  bVar8 = uVar4 <= uVar5;
+  if (bVar8) {
+    iVar3 = 1;
+    uVar5 = uVar5 - uVar4;
+  }
+  if (bVar8) {
+    *(char *)(param_1 + 5) = (char)iVar3;
+    *param_1 = uVar5;
+  }
+  return;
+}
+
+

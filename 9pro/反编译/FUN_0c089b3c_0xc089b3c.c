@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMDg5YjNjICAodGh1bWIpCgppbnQgRlVOXzBjMDg5YjNjKGJ5dGUgKnBhcmFtXzEsYnl0ZSAqcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBkbyB7CiAgICBpZiAocGFyYW1fMyA9PSAwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaWYgKCpwYXJhbV8xICE9ICpwYXJhbV8yKSB7CkxBQl8wYzA4OWI1YToKICAgICAgcmV0dXJuICh1aW50KSpwYXJhbV8xIC0gKHVpbnQpKnBhcmFtXzI7CiAgICB9CiAgICBpZiAocGFyYW1fMyA9PSAxKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaWYgKHBhcmFtXzFbMV0gIT0gcGFyYW1fMlsxXSkgewogICAgICBwYXJhbV8xID0gcGFyYW1fMSArIDE7CiAgICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgMTsKICAgICAgZ290byBMQUJfMGMwODliNWE7CiAgICB9CiAgICBpZiAocGFyYW1fMyA9PSAyKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaWYgKHBhcmFtXzFbMl0gIT0gcGFyYW1fMlsyXSkgewogICAgICBwYXJhbV8xID0gcGFyYW1fMSArIDI7CiAgICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgMjsKICAgICAgZ290byBMQUJfMGMwODliNWE7CiAgICB9CiAgICBpZiAocGFyYW1fMyA9PSAzKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaWYgKHBhcmFtXzFbM10gIT0gcGFyYW1fMlszXSkgewogICAgICBwYXJhbV8xID0gcGFyYW1fMSArIDM7CiAgICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgMzsKICAgICAgZ290byBMQUJfMGMwODliNWE7CiAgICB9CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDQ7CiAgICBwYXJhbV8yID0gcGFyYW1fMiArIDQ7CiAgICBwYXJhbV8zID0gcGFyYW1fMyArIC00OwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc089b3c  (thumb)
+
+int FUN_0c089b3c(byte *param_1,byte *param_2,int param_3)
+
+{
+  do {
+    if (param_3 == 0) {
+      return 0;
+    }
+    if (*param_1 != *param_2) {
+LAB_0c089b5a:
+      return (uint)*param_1 - (uint)*param_2;
+    }
+    if (param_3 == 1) {
+      return 0;
+    }
+    if (param_1[1] != param_2[1]) {
+      param_1 = param_1 + 1;
+      param_2 = param_2 + 1;
+      goto LAB_0c089b5a;
+    }
+    if (param_3 == 2) {
+      return 0;
+    }
+    if (param_1[2] != param_2[2]) {
+      param_1 = param_1 + 2;
+      param_2 = param_2 + 2;
+      goto LAB_0c089b5a;
+    }
+    if (param_3 == 3) {
+      return 0;
+    }
+    if (param_1[3] != param_2[3]) {
+      param_1 = param_1 + 3;
+      param_2 = param_2 + 3;
+      goto LAB_0c089b5a;
+    }
+    param_1 = param_1 + 4;
+    param_2 = param_2 + 4;
+    param_3 = param_3 + -4;
+  } while( true );
+}
+
+

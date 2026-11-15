@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMTUyMTcyICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzE1MjE3Mih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCx1bmRlZmluZWQ0IHBhcmFtXzUKICAgICAgICAgICAgKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdWludCAqcHVWYXIyOwogIHVuZGVmaW5lZDQgKnB1VmFyMzsKICB1aW50IHVWYXI0OwogIGludCBpVmFyNTsKICB1bmRlZmluZWQ4IHVWYXI2OwogIAogIGlWYXI1ID0gKihpbnQgKikocGFyYW1fMiArIDB4MzApOwogIHB1VmFyMiA9ICoodWludCAqKikocGFyYW1fMiArIDB4MWMpOwogIHVWYXI0ID0gaVZhcjUgKyAxOwogIGlmICgocHVWYXIyWzFdID09IDApICYmICgqcHVWYXIyIDwgdVZhcjQpKSB7CiAgICBpZiAoKCooYnl0ZSAqKSgqKGludCAqKShwYXJhbV8yICsgMHgxOCkgKyAweDNiKSAmIDgpID09IDApIHsKICAgICAgRlVOXzBjMTRjMGQwKCk7CiAgICAgIHVWYXIxID0gRlVOXzBjMTRkMjcwKHBhcmFtXzEscGFyYW1fNSwweDMyKTsKICAgICAgcmV0dXJuIHVWYXIxOwogICAgfQogICAgKnB1VmFyMiA9IHVWYXI0OwogIH0KICBpZiAoKih1aW50ICopKHBhcmFtXzIgKyAweDI4KSA8IHVWYXI0KSB7CiAgICB1VmFyNiA9IG9uX2xhbmd1YWdlX2NoYW5nZWQocGFyYW1fMSxwYXJhbV8yLHVWYXI0LCoodWludCAqKShwYXJhbV8yICsgMHgyOCkscGFyYW1fNCk7CiAgICBpZiAoKGludCl1VmFyNiAhPSAwKSB7CiAgICAgIEZVTl8wYzE0YzBkMChwYXJhbV8xLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjYgPj4gMHgyMCkscGFyYW1fMyxwYXJhbV80KTsKICAgICAgcmV0dXJuIDB4ZmZmZmZmZmY7CiAgICB9CiAgfQogIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzIgKyAweDJjKSArIGlWYXI1ICogOCk7CiAgKnB1VmFyMyA9IHBhcmFtXzM7CiAgcHVWYXIzWzFdID0gcGFyYW1fNDsKICAqKHVpbnQgKikocGFyYW1fMiArIDB4MzApID0gdVZhcjQ7CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc152172  (thumb)
+
+undefined4
+FUN_0c152172(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
+            )
+
+{
+  undefined4 uVar1;
+  uint *puVar2;
+  undefined4 *puVar3;
+  uint uVar4;
+  int iVar5;
+  undefined8 uVar6;
+  
+  iVar5 = *(int *)(param_2 + 0x30);
+  puVar2 = *(uint **)(param_2 + 0x1c);
+  uVar4 = iVar5 + 1;
+  if ((puVar2[1] == 0) && (*puVar2 < uVar4)) {
+    if ((*(byte *)(*(int *)(param_2 + 0x18) + 0x3b) & 8) == 0) {
+      FUN_0c14c0d0();
+      uVar1 = FUN_0c14d270(param_1,param_5,0x32);
+      return uVar1;
+    }
+    *puVar2 = uVar4;
+  }
+  if (*(uint *)(param_2 + 0x28) < uVar4) {
+    uVar6 = on_language_changed(param_1,param_2,uVar4,*(uint *)(param_2 + 0x28),param_4);
+    if ((int)uVar6 != 0) {
+      FUN_0c14c0d0(param_1,(int)((ulonglong)uVar6 >> 0x20),param_3,param_4);
+      return 0xffffffff;
+    }
+  }
+  puVar3 = (undefined4 *)(*(int *)(param_2 + 0x2c) + iVar5 * 8);
+  *puVar3 = param_3;
+  puVar3[1] = param_4;
+  *(uint *)(param_2 + 0x30) = uVar4;
+  return 1;
+}
+
+

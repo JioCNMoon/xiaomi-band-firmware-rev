@@ -1,1 +1,25 @@
-Ly8gcmVtb3ZlQ3VycmVudE5vdGlmaWNhdGlvbiBAIDB4Yzc0NjhkYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgcmVtb3ZlQ3VycmVudE5vdGlmaWNhdGlvbihjaGFyICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgYXVTdGFja18yMCBbNV07CiAgCiAgZnVuY18weDBjNzQ4MjE4KGF1U3RhY2tfMjApOwogIGF1U3RhY2tfMjBbMF0gPSAqKHVuZGVmaW5lZDQgKilwYXJhbV8xOwogIGlWYXIxID0gZnVuY18weDBjMTMwYjQ4KGF1U3RhY2tfMjAscGFyYW1fMSwweDEwKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgcmV0dXJuIDB4MTA7CiAgfQogIGlmICgqcGFyYW1fMSA9PSAnXDAnICYmIHBhcmFtXzFbMV0gPT0gJ1wwJykgewogICAgdVZhcjIgPSAyOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gNDsKICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// removeCurrentNotification @ 0xc7468dc  (FUN_0c3a2658)
+
+undefined4 removeCurrentNotification(char *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 auStack_20 [5];
+  
+  func_0x0c748218(auStack_20);
+  auStack_20[0] = *(undefined4 *)param_1;
+  iVar1 = func_0x0c130b48(auStack_20,param_1,0x10);
+  if (iVar1 != 0) {
+    return 0x10;
+  }
+  if (*param_1 == '\0' && param_1[1] == '\0') {
+    uVar2 = 2;
+  }
+  else {
+    uVar2 = 4;
+  }
+  return uVar2;
+}
+
+

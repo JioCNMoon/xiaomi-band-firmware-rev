@@ -1,1 +1,10 @@
-Ly8gbWl3ZWFyX3N5c3RlbV9yZXNldCBAIDB4YzM3ZDdhYyAgKHRodW1iKQoKdm9pZCBtaXdlYXJfc3lzdGVtX3Jlc2V0KGludCBwYXJhbV8xKQoKewogICgqKihjb2RlICoqKSgqKihpbnQgKiopKHBhcmFtXzEgKyA0KSArIDB4MTQpKSgpOwogIHJldHVybjsKfQoKCg==
+// miwear_system_reset @ 0xc37d7ac  (thumb)
+
+void miwear_system_reset(int param_1)
+
+{
+  (**(code **)(**(int **)(param_1 + 4) + 0x14))();
+  return;
+}
+
+

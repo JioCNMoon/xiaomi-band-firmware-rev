@@ -1,1 +1,35 @@
-Ly8gRmx1c2hfT2NjdXJyZWQgQCAweGMzODhhMjggIChGVU5fMGMzYTI2NTgpCgppbnQgRmx1c2hfT2NjdXJyZWQoaW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKCpwYXJhbV8xICsgLTB4Yyk7CiAgKih1bmRlZmluZWQ0ICopKChpbnQpcGFyYW1fMSArIGlWYXIxKSA9IDB4MmNkMTFlNDQ7CiAgaVZhcjEgPSBpVmFyMSArIChpbnQpcGFyYW1fMTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDM1MCkgPSAweDJjZDEyMjI0OwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4M2I4KSA9IDB4MmNkMTE0NjQ7CiAgaWYgKDAgPCAqKGludCAqKShpVmFyMSArIDB4M2JjKSkgewogICAgZnVuY18weDBjMzY2ZjFjKGlWYXIxICsgMHgzYjgpOwogIH0KICBnX21uZmNfaGFzaG1hcF9pZChpVmFyMSArIDB4M2I4KTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDM5YykgPSAweDJjZDExNDY0OwogIGlmICgwIDwgKihpbnQgKikoaVZhcjEgKyAweDNhMCkpIHsKICAgIGZ1bmNfMHgwYzM2NmYxYyhpVmFyMSArIDB4MzljKTsKICB9CiAgZ19tbmZjX2hhc2htYXBfaWQoaVZhcjEgKyAweDM5Yyk7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgzODApID0gMHgyY2QxMTQ2NDsKICBpZiAoMCA8ICooaW50ICopKGlWYXIxICsgOTAwKSkgewogICAgZnVuY18weDBjMzY2ZjFjKGlWYXIxICsgMHgzODApOwogIH0KICBnX21uZmNfaGFzaG1hcF9pZChpVmFyMSArIDB4MzgwKTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDM1OCkgPSAweDJjZDExNDY0OwogIGlmICgwIDwgKihpbnQgKikoaVZhcjEgKyAweDM1YykpIHsKICAgIGZ1bmNfMHgwYzM2NmYxYyhpVmFyMSArIDB4MzU4KTsKICB9CiAgZ19tbmZjX2hhc2htYXBfaWQoaVZhcjEgKyAweDM1OCk7CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// Flush_Occurred @ 0xc388a28  (FUN_0c3a2658)
+
+int Flush_Occurred(int *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(*param_1 + -0xc);
+  *(undefined4 *)((int)param_1 + iVar1) = 0x2cd11e44;
+  iVar1 = iVar1 + (int)param_1;
+  *(undefined4 *)(iVar1 + 0x350) = 0x2cd12224;
+  *(undefined4 *)(iVar1 + 0x3b8) = 0x2cd11464;
+  if (0 < *(int *)(iVar1 + 0x3bc)) {
+    func_0x0c366f1c(iVar1 + 0x3b8);
+  }
+  g_mnfc_hashmap_id(iVar1 + 0x3b8);
+  *(undefined4 *)(iVar1 + 0x39c) = 0x2cd11464;
+  if (0 < *(int *)(iVar1 + 0x3a0)) {
+    func_0x0c366f1c(iVar1 + 0x39c);
+  }
+  g_mnfc_hashmap_id(iVar1 + 0x39c);
+  *(undefined4 *)(iVar1 + 0x380) = 0x2cd11464;
+  if (0 < *(int *)(iVar1 + 900)) {
+    func_0x0c366f1c(iVar1 + 0x380);
+  }
+  g_mnfc_hashmap_id(iVar1 + 0x380);
+  *(undefined4 *)(iVar1 + 0x358) = 0x2cd11464;
+  if (0 < *(int *)(iVar1 + 0x35c)) {
+    func_0x0c366f1c(iVar1 + 0x358);
+  }
+  g_mnfc_hashmap_id(iVar1 + 0x358);
+  return iVar1;
+}
+
+

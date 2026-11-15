@@ -1,1 +1,51 @@
-Ly8gIEAgMHhjM2QxNTc0ICAodGh1bWIpCgp1aW50IEZVTl8wYzNkMTU3NCh1aW50IHBhcmFtXzEpCgp7CiAgYnl0ZSBiVmFyMTsKICB1aW50IHVWYXIyOwogIAogIGJWYXIxID0gYlJhbTIwMGQ2YzYxOwogIGlmIChwYXJhbV8xID09IDB4MzEyMCkgewpMQUJfMGMzZDE1ZWE6CiAgICB1VmFyMiA9ICh1aW50KWJWYXIxOwogIH0KICBlbHNlIHsKICAgIGlmIChwYXJhbV8xIDwgMHgzMTIxKSB7CiAgICAgIGJWYXIxID0gYlJhbTIwMGQ2YzA4OwogICAgICBpZiAocGFyYW1fMSAhPSAweDI3MTgpIHsKICAgICAgICBpZiAocGFyYW1fMSA8IDB4MjcxOSkgewogICAgICAgICAgaWYgKChwYXJhbV8xICE9IDB4MjcwOCkgJiYgKHBhcmFtXzEgIT0gMTAwMDApKSB7CiAgICAgICAgICAgIHJldHVybiAwOwogICAgICAgICAgfQogICAgICAgICAgZ290byBMQUJfMGMzZDE1ZWE7CiAgICAgICAgfQogICAgICAgIGlmIChwYXJhbV8xICE9IDB4MjcyMCkgewogICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICBlbHNlIHsKICAgICAgaWYgKHBhcmFtXzEgPT0gMHgzMjIwKSBnb3RvIExBQl8wYzNkMTVlYTsKICAgICAgaWYgKHBhcmFtXzEgPCAweDMyMjEpIHsKICAgICAgICBpZiAocGFyYW1fMSAhPSAweDMxZDApIHsKICAgICAgICAgIGlmIChwYXJhbV8xICE9IDB4MzIxOCkgewogICAgICAgICAgICByZXR1cm4gMDsKICAgICAgICAgIH0KICAgICAgICAgIGdvdG8gTEFCXzBjM2QxNWVhOwogICAgICAgIH0KICAgICAgfQogICAgICBlbHNlIGlmICgocGFyYW1fMSAhPSAweDMyNjgpICYmIChwYXJhbV8xICE9IDB4MzI3MCkpIHsKICAgICAgICByZXR1cm4gMDsKICAgICAgfQogICAgfQogICAgdVZhcjIgPSBiVmFyMSAtIDE7CiAgfQogIGlmICh1VmFyMiAhPSAwKSB7CiAgICB1VmFyMiA9IDE7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+//  @ 0xc3d1574  (thumb)
+
+uint FUN_0c3d1574(uint param_1)
+
+{
+  byte bVar1;
+  uint uVar2;
+  
+  bVar1 = bRam200d6c61;
+  if (param_1 == 0x3120) {
+LAB_0c3d15ea:
+    uVar2 = (uint)bVar1;
+  }
+  else {
+    if (param_1 < 0x3121) {
+      bVar1 = bRam200d6c08;
+      if (param_1 != 0x2718) {
+        if (param_1 < 0x2719) {
+          if ((param_1 != 0x2708) && (param_1 != 10000)) {
+            return 0;
+          }
+          goto LAB_0c3d15ea;
+        }
+        if (param_1 != 0x2720) {
+          return 0;
+        }
+      }
+    }
+    else {
+      if (param_1 == 0x3220) goto LAB_0c3d15ea;
+      if (param_1 < 0x3221) {
+        if (param_1 != 0x31d0) {
+          if (param_1 != 0x3218) {
+            return 0;
+          }
+          goto LAB_0c3d15ea;
+        }
+      }
+      else if ((param_1 != 0x3268) && (param_1 != 0x3270)) {
+        return 0;
+      }
+    }
+    uVar2 = bVar1 - 1;
+  }
+  if (uVar2 != 0) {
+    uVar2 = 1;
+  }
+  return uVar2;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gX25vcmZsYXNoX29wZW4gQCAweGMzMDk0ZTggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogX25vcmZsYXNoX29wZW4odW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMDA2ZjQ7CiAgZnVuY18weDBjMTVjYTU0KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// _norflash_open @ 0xc3094e8  (FUN_0c3a2658)
+
+undefined4 * _norflash_open(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd006f4;
+  func_0x0c15ca54();
+  return param_1;
+}
+
+

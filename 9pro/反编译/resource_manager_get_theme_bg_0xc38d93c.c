@@ -1,1 +1,11 @@
-Ly8gcmVzb3VyY2VfbWFuYWdlcl9nZXRfdGhlbWVfYmcgQCAweGMzOGQ5M2MgICh0aHVtYikKCnVuZGVmaW5lZDQgcmVzb3VyY2VfbWFuYWdlcl9nZXRfdGhlbWVfYmcodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIEZVTl8wYzM4ZDkyNCgpOwogIGZ1bmNfMHgwYzQ5MDhkNChwYXJhbV8xLDB4MjYwKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// resource_manager_get_theme_bg @ 0xc38d93c  (thumb)
+
+undefined4 resource_manager_get_theme_bg(undefined4 param_1)
+
+{
+  FUN_0c38d924();
+  func_0x0c4908d4(param_1,0x260);
+  return param_1;
+}
+
+

@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMDNiZjVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzAzYmY1Yyh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICB1aW50IHVWYXIzOwogIGNvZGUgKnBjVmFyNDsKICB1aW50IHVWYXI1OwogIHVpbnQgdVN0YWNrXzI4OwogIGludCBpU3RhY2tfMjQ7CiAgaW50IGlTdGFja18yMDsKICAKICBpVmFyMSA9IGlSYW0yMDBiMTI1ODsKICBpZiAocGlSYW0yMDBiMGU3MCAhPSAoaW50ICopMHgwKSB7CiAgICBwY1ZhcjQgPSAqKGNvZGUgKiopKCpwaVJhbTIwMGIwZTcwICsgMHgxOCk7CiAgICBpZiAocGNWYXI0ID09IChjb2RlICopMHgwKSB7CiAgICAgIHBjVmFyNCA9ICooY29kZSAqKikoKnBpUmFtMjAwYjBlNzAgKyA4KTsKICAgICAgcGlWYXIyID0gcGlSYW0yMDBiMGU3MDsKICAgICAgaWYgKHBjVmFyNCA9PSAoY29kZSAqKTB4MCkgewogICAgICAgIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMwNjRiOGEoMHgyYzVkOGViOSwweDE2MSk7CiAgICAgIH0KICAgICAgKCpwY1ZhcjQpKHBpVmFyMiwmdVN0YWNrXzI4KTsKICAgICAgdVZhcjUgPSAodWludCkoKHVsb25nbG9uZyl1U3RhY2tfMjggKiAxMDAwMCk7CiAgICAgIHVWYXIzID0gaVN0YWNrXzIwIC8gMTAwMDAwOwogICAgICBpUmFtMjAwYjEyNTggPSB1VmFyNSArIHVWYXIzOwogICAgICBpUmFtMjAwYjEyNWMgPSBpU3RhY2tfMjQgKiAxMDAwMCArIChpbnQpKCh1bG9uZ2xvbmcpdVN0YWNrXzI4ICogMTAwMDAgPj4gMHgyMCkgKwogICAgICAgICAgICAgICAgICAgICAoKGludCl1VmFyMyA+PiAweDFmKSArICh1aW50KUNBUlJZNCh1VmFyNSx1VmFyMyk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgKCpwY1ZhcjQpKHBpUmFtMjAwYjBlNzAsMHgyMDBiMTI1OCk7CiAgICB9CiAgICBpZiAoKihjb2RlICoqKSgqcGlSYW0yMDBiMGU3MCArIDB4MWMpID09IChjb2RlICopMHgwKSB7CiAgICAgIGZ1bmNfMHgwYzA0NDRiNChwaVJhbTIwMGIwZTcwLDB4MjAwYjEyNTgpOwogICAgfQogICAgZWxzZSB7CiAgICAgICgqKihjb2RlICoqKSgqcGlSYW0yMDBiMGU3MCArIDB4MWMpKSgpOwogICAgfQogIH0KICBGVU5fMGMwM2FkMDgoaVJhbTIwMGIxMjU4IC0gaVZhcjEsMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc03bf5c  (thumb)
+
+void FUN_0c03bf5c(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  uint uVar3;
+  code *pcVar4;
+  uint uVar5;
+  uint uStack_28;
+  int iStack_24;
+  int iStack_20;
+  
+  iVar1 = iRam200b1258;
+  if (piRam200b0e70 != (int *)0x0) {
+    pcVar4 = *(code **)(*piRam200b0e70 + 0x18);
+    if (pcVar4 == (code *)0x0) {
+      pcVar4 = *(code **)(*piRam200b0e70 + 8);
+      piVar2 = piRam200b0e70;
+      if (pcVar4 == (code *)0x0) {
+        piVar2 = (int *)func_0x0c064b8a(0x2c5d8eb9,0x161);
+      }
+      (*pcVar4)(piVar2,&uStack_28);
+      uVar5 = (uint)((ulonglong)uStack_28 * 10000);
+      uVar3 = iStack_20 / 100000;
+      iRam200b1258 = uVar5 + uVar3;
+      iRam200b125c = iStack_24 * 10000 + (int)((ulonglong)uStack_28 * 10000 >> 0x20) +
+                     ((int)uVar3 >> 0x1f) + (uint)CARRY4(uVar5,uVar3);
+    }
+    else {
+      (*pcVar4)(piRam200b0e70,0x200b1258);
+    }
+    if (*(code **)(*piRam200b0e70 + 0x1c) == (code *)0x0) {
+      func_0x0c0444b4(piRam200b0e70,0x200b1258);
+    }
+    else {
+      (**(code **)(*piRam200b0e70 + 0x1c))();
+    }
+  }
+  FUN_0c03ad08(iRam200b1258 - iVar1,1);
+  return;
+}
+
+

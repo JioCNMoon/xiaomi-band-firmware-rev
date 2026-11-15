@@ -1,1 +1,10 @@
-Ly8gdG9QcmVjaXNpb24gQCAweGMwNzYwYjIgICh0aHVtYikKCnZvaWQgdG9QcmVjaXNpb24odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHRvRXhwb25lbnRpYWwocGFyYW1fMSwxKTsKICByZXR1cm47Cn0KCgo=
+// toPrecision @ 0xc0760b2  (thumb)
+
+void toPrecision(undefined4 param_1)
+
+{
+  toExponential(param_1,1);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMGM3NmZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzBjNzZmYyhpbnQgKnBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKCooaW50ICopKCpwYXJhbV8xICsgMHgyMjApICsgOCkpKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0c76fc  (thumb)
+
+void FUN_0c0c76fc(int *param_1)
+
+{
+  (**(code **)(*(int *)(*param_1 + 0x220) + 8))();
+  return;
+}
+
+

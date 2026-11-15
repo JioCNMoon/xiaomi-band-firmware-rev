@@ -1,1 +1,11 @@
-Ly8gemhfaGFucyBAIDB4YzFkMjg3MiAgKHRodW1iKQoKdm9pZCB6aF9oYW5zKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMWQ5ZTE4KCk7CiAgZnVuY18weDBjMWQ5ZTI2KHBhcmFtXzEscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// zh_hans @ 0xc1d2872  (thumb)
+
+void zh_hans(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c1d9e18();
+  func_0x0c1d9e26(param_1,param_2);
+  return;
+}
+
+

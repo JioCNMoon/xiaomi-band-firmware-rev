@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMDBlYTVlICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwZWE1ZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50ICpwYXJhbV8zLHVuZGVmaW5lZDEgKnBhcmFtXzQpCgp7CiAgc2hvcnQgKnBzVmFyMTsKICBpbnQgKnBpVmFyMjsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIHNob3J0ICpwc1ZhcjM7CiAgaW50IHVuYWZmX3I2OwogIGludCAqcGlWYXI0OwogIHVuZGVmaW5lZDEgdW5hZmZfcjg7CiAgaW50IGluX3IxMjsKICBpbnQgaW5fc3RhY2tfMDAwMDAwMzA7CiAgaW50ICppbl9zdGFja18wMDAwMDAzYzsKICAKICAqcGFyYW1fMyA9IHVuYWZmX3I0IC0gcGFyYW1fMTsKICBpZiAoaW5fc3RhY2tfMDAwMDAwMzAgPT0gMCkgewogICAgcHNWYXIzID0gKHNob3J0ICopKHVuYWZmX3I1ICsgLTIpOwogICAgcHNWYXIxID0gcHNWYXIzICsgdW5hZmZfcjY7CiAgICBkbyB7CiAgICAgIHBzVmFyMyA9IHBzVmFyMyArIDE7CiAgICAgIHVuYWZmX3I0ID0gdW5hZmZfcjQgKyAqcHNWYXIzOwogICAgfSB3aGlsZSAocHNWYXIxICE9IHBzVmFyMyk7CiAgfQogIGVsc2UgewogICAgcGlWYXIyID0gKGludCAqKShpbl9zdGFja18wMDAwMDAzMCArIC00KTsKICAgIHBzVmFyMyA9IChzaG9ydCAqKSh1bmFmZl9yNSArIC0yKTsKICAgIHBpVmFyNCA9IHBpVmFyMiArIHVuYWZmX3I2OwogICAgZG8gewogICAgICBwaVZhcjIgPSBwaVZhcjIgKyAxOwogICAgICAqcGlWYXIyID0gdW5hZmZfcjQ7CiAgICAgIHBzVmFyMyA9IHBzVmFyMyArIDE7CiAgICAgIHVuYWZmX3I0ID0gdW5hZmZfcjQgKyAqcHNWYXIzOwogICAgfSB3aGlsZSAocGlWYXI0ICE9IHBpVmFyMik7CiAgfQogIGlmIChpbl9zdGFja18wMDAwMDAzYyAhPSAoaW50ICopMHgwKSB7CiAgICAqaW5fc3RhY2tfMDAwMDAwM2MgPSAodW5hZmZfcjQgLSBwYXJhbV8xKSArIGluX3IxMjsKICB9CiAgaWYgKHBhcmFtXzQgIT0gKHVuZGVmaW5lZDEgKikweDApIHsKICAgICpwYXJhbV80ID0gdW5hZmZfcjg7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc00ea5e  (thumb)
+
+void FUN_0c00ea5e(int param_1,undefined4 param_2,int *param_3,undefined1 *param_4)
+
+{
+  short *psVar1;
+  int *piVar2;
+  int unaff_r4;
+  int unaff_r5;
+  short *psVar3;
+  int unaff_r6;
+  int *piVar4;
+  undefined1 unaff_r8;
+  int in_r12;
+  int in_stack_00000030;
+  int *in_stack_0000003c;
+  
+  *param_3 = unaff_r4 - param_1;
+  if (in_stack_00000030 == 0) {
+    psVar3 = (short *)(unaff_r5 + -2);
+    psVar1 = psVar3 + unaff_r6;
+    do {
+      psVar3 = psVar3 + 1;
+      unaff_r4 = unaff_r4 + *psVar3;
+    } while (psVar1 != psVar3);
+  }
+  else {
+    piVar2 = (int *)(in_stack_00000030 + -4);
+    psVar3 = (short *)(unaff_r5 + -2);
+    piVar4 = piVar2 + unaff_r6;
+    do {
+      piVar2 = piVar2 + 1;
+      *piVar2 = unaff_r4;
+      psVar3 = psVar3 + 1;
+      unaff_r4 = unaff_r4 + *psVar3;
+    } while (piVar4 != piVar2);
+  }
+  if (in_stack_0000003c != (int *)0x0) {
+    *in_stack_0000003c = (unaff_r4 - param_1) + in_r12;
+  }
+  if (param_4 != (undefined1 *)0x0) {
+    *param_4 = unaff_r8;
+  }
+  return;
+}
+
+

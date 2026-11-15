@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMmFiY2NjICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzJhYmNjYyh1aW50IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50ICpwaVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVTdGFja18xMDsKICBpbnQgaVN0YWNrX2M7CiAgCiAgdVZhcjIgPSBwYXJhbV8zICogOTAwOwogIHVTdGFja18xMCA9IHVWYXIyICsgcGFyYW1fMTsKICBpU3RhY2tfYyA9IHBhcmFtXzIgKyAoKGludCl1VmFyMiA+PiAweDFmKSArICh1aW50KUNBUlJZNCh1VmFyMixwYXJhbV8xKTsKICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjMDZlNzE4KCZ1U3RhY2tfMTApOwogIHVWYXIyID0gcGlWYXIxWzJdICogMHhlMTAgKyBwaVZhcjFbMV0gKiAweDNjICsgKnBpVmFyMTsKICByZXR1cm4gQ09OQ0FUNDQoKGlTdGFja19jIC0gKChpbnQpdVZhcjIgPj4gMHgxZikpIC0gKHVpbnQpKHVTdGFja18xMCA8IHVWYXIyKSx1U3RhY2tfMTAgLSB1VmFyMik7Cn0KCgo=
+//  @ 0xc2abccc  (thumb)
+
+undefined8 FUN_0c2abccc(uint param_1,int param_2,int param_3)
+
+{
+  int *piVar1;
+  uint uVar2;
+  uint uStack_10;
+  int iStack_c;
+  
+  uVar2 = param_3 * 900;
+  uStack_10 = uVar2 + param_1;
+  iStack_c = param_2 + ((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar2,param_1);
+  piVar1 = (int *)func_0x0c06e718(&uStack_10);
+  uVar2 = piVar1[2] * 0xe10 + piVar1[1] * 0x3c + *piVar1;
+  return CONCAT44((iStack_c - ((int)uVar2 >> 0x1f)) - (uint)(uStack_10 < uVar2),uStack_10 - uVar2);
+}
+
+

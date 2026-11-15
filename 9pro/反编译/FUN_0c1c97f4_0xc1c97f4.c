@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjMWM5N2Y0ICAodGh1bWIpCgppbnQgKiBGVU5fMGMxYzk3ZjQoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlWYXIzID0gKnBhcmFtXzE7CiAgcGlWYXIxID0gKGludCAqKWd5cm9fdGVzdChwYXJhbV8yKTsKICBpZiAocGlWYXIxICE9IChpbnQgKikweDApIHsKICAgIGlWYXIyID0gZnVuY18weDBjMGJjMTQwKCpwaVZhcjEsaVZhcjMsMHgyMDgwMDgpOwogICAgaWYgKGlWYXIyID09IDApIHsKICAgICAgaVZhcjIgPSAqKGludCAqKSgqcGlWYXIxICsgMHg1NCk7CiAgICAgICooc2hvcnQgKikocGFyYW1fMSArIDMpID0gKHNob3J0KSgqKGludCAqKShpVmFyMiArIDB4MjgpID4+IDYpOwogICAgICBwaVZhcjEgPSAoaW50ICopMHgxOwogICAgICAqKHNob3J0ICopKHBhcmFtXzEgKyA0KSA9IChzaG9ydCkoKihpbnQgKikoaVZhcjIgKyAweDFjKSA+PiA2KTsKICAgICAgKihzaG9ydCAqKSgoaW50KXBhcmFtXzEgKyAweGUpID0gKHNob3J0KSgqKGludCAqKShpVmFyMiArIDB4MTgpID4+IDYpOwogICAgICAqKHNob3J0ICopKChpbnQpcGFyYW1fMSArIDB4MTIpID0gKHNob3J0KSgqKGludCAqKShpVmFyMiArIDB4MjApID4+IDYpOwogICAgICAqKHNob3J0ICopKHBhcmFtXzEgKyA1KSA9IChzaG9ydCkoKihpbnQgKikoaVZhcjIgKyAweDI0KSAtICooaW50ICopKGlWYXIyICsgMHgxYykgPj4gNik7CiAgICAgICooYnl0ZSAqKSgoaW50KXBhcmFtXzEgKyAweDE2KSA9CiAgICAgICAgICAgKGlWYXIzID09IDApIDw8IDQgfCA4VSB8ICooYnl0ZSAqKSgoaW50KXBhcmFtXzEgKyAweDE2KSAmIDB4ZTA7CiAgICB9CiAgICBlbHNlIHsKICAgICAgZnVuY18weDBjMWQ5N2VjKDMsMHgyYzY4MThhYSwweDE0OCwweDJjNjgyMWExLDB4MmM2ODE4ZGQsaVZhcjIpOwogICAgICBwaVZhcjEgPSAoaW50ICopMHgwOwogICAgfQogIH0KICByZXR1cm4gcGlWYXIxOwp9CgoK
+//  @ 0xc1c97f4  (thumb)
+
+int * FUN_0c1c97f4(int *param_1,undefined4 param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar3 = *param_1;
+  piVar1 = (int *)gyro_test(param_2);
+  if (piVar1 != (int *)0x0) {
+    iVar2 = func_0x0c0bc140(*piVar1,iVar3,0x208008);
+    if (iVar2 == 0) {
+      iVar2 = *(int *)(*piVar1 + 0x54);
+      *(short *)(param_1 + 3) = (short)(*(int *)(iVar2 + 0x28) >> 6);
+      piVar1 = (int *)0x1;
+      *(short *)(param_1 + 4) = (short)(*(int *)(iVar2 + 0x1c) >> 6);
+      *(short *)((int)param_1 + 0xe) = (short)(*(int *)(iVar2 + 0x18) >> 6);
+      *(short *)((int)param_1 + 0x12) = (short)(*(int *)(iVar2 + 0x20) >> 6);
+      *(short *)(param_1 + 5) = (short)(*(int *)(iVar2 + 0x24) - *(int *)(iVar2 + 0x1c) >> 6);
+      *(byte *)((int)param_1 + 0x16) =
+           (iVar3 == 0) << 4 | 8U | *(byte *)((int)param_1 + 0x16) & 0xe0;
+    }
+    else {
+      func_0x0c1d97ec(3,0x2c6818aa,0x148,0x2c6821a1,0x2c6818dd,iVar2);
+      piVar1 = (int *)0x0;
+    }
+  }
+  return piVar1;
+}
+
+

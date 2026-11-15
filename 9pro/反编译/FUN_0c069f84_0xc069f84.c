@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMDY5Zjg0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2OWY4NCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzA2ZjRhYygpOwogIEZVTl8wYzA2OWY1MihpVmFyMSArIDB4YzQpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc069f84  (thumb)
+
+void FUN_0c069f84(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c06f4ac();
+  FUN_0c069f52(iVar1 + 0xc4);
+  return;
+}
+
+

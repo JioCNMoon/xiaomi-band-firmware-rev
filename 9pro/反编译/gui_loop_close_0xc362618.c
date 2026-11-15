@@ -1,1 +1,12 @@
-Ly8gZ3VpX2xvb3BfY2xvc2UgQCAweGMzNjI2MTggICh0aHVtYikKCnVuZGVmaW5lZDQgKiBndWlfbG9vcF9jbG9zZSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyYzcwZjY3NDsKICBGVU5fMGMzNjI1OWEoKTsKICBmdW5jXzB4MGM0NjlmMjgocGFyYW1fMSArIDYpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// gui_loop_close @ 0xc362618  (thumb)
+
+undefined4 * gui_loop_close(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c70f674;
+  FUN_0c36259a();
+  func_0x0c469f28(param_1 + 6);
+  return param_1;
+}
+
+

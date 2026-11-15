@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjM2YwYWQ4ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzZjBhZDgodW5kZWZpbmVkNCBwYXJhbV8xLHVpbnQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgKnB1VmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIHVpbnQgdVZhcjU7CiAgZmxvYXQgKnBmVmFyNjsKICB1aW50IHVWYXI3OwogIGludCBpVmFyODsKICAKICB1VmFyNyA9ICpwYXJhbV8yOwogIGlWYXI4ID0gdVZhcjcgLSAxOwogIGlmICgwIDwgaVZhcjgpIHsKICAgIGlWYXIzID0gKHVWYXI3ICsgMHgzZmZmZmZmZSkgKiA0OwogICAgaVZhcjQgPSBpVmFyODsKICAgIGRvIHsKICAgICAgcHVWYXIyID0gKHVuZGVmaW5lZDQgKikocGFyYW1fMlsyXSArIGlWYXIzKTsKICAgICAgaVZhcjEgPSBpVmFyNCAqIDQ7CiAgICAgIGlWYXI0ID0gaVZhcjQgKyAtMTsKICAgICAgaVZhcjMgPSBpVmFyMyArIC00OwogICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMlsyXSArIGlWYXIxKSA9ICpwdVZhcjI7CiAgICB9IHdoaWxlIChpVmFyNCAhPSAwKTsKICB9CiAgKih1bmRlZmluZWQ0ICopcGFyYW1fMlsyXSA9IHBhcmFtXzE7CiAgaWYgKCooZmxvYXQgKikocGFyYW1fMlsyXSArICh1VmFyNyAtIHBhcmFtXzJbMV0pICogNCArIC00KSA9PSAwLjApIHsKICAgIHJldHVybiAwLjA7CiAgfQogIGZ1bmNfMHgwYzQzNDlmMChwYXJhbV8yWzNdLHBhcmFtXzJbMl0sdVZhcjcgPDwgMik7CiAgRlVOXzBjM2YwYTJjKHBhcmFtXzJbM10sdVZhcjcpOwogIHVWYXI1ID0gdVZhcjcgJiAxOwogIGlmICgoaW50KXVWYXI3IDwgMCkgewogICAgdVZhcjUgPSAtdVZhcjU7CiAgfQogIGlmICh1VmFyNSAhPSAxKSB7CiAgICBwZlZhcjYgPSAoZmxvYXQgKikocGFyYW1fMlszXSArICgoaW50KXVWYXI3IC8gMikgKiA0KTsKICAgIHJldHVybiAocGZWYXI2Wy0xXSArICpwZlZhcjYpICogMC41OwogIH0KICByZXR1cm4gKihmbG9hdCAqKShwYXJhbV8yWzNdICsgKGlWYXI4IC8gMikgKiA0KTsKfQoKCg==
+//  @ 0xc3f0ad8  (thumb)
+
+float FUN_0c3f0ad8(undefined4 param_1,uint *param_2)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  float *pfVar6;
+  uint uVar7;
+  int iVar8;
+  
+  uVar7 = *param_2;
+  iVar8 = uVar7 - 1;
+  if (0 < iVar8) {
+    iVar3 = (uVar7 + 0x3ffffffe) * 4;
+    iVar4 = iVar8;
+    do {
+      puVar2 = (undefined4 *)(param_2[2] + iVar3);
+      iVar1 = iVar4 * 4;
+      iVar4 = iVar4 + -1;
+      iVar3 = iVar3 + -4;
+      *(undefined4 *)(param_2[2] + iVar1) = *puVar2;
+    } while (iVar4 != 0);
+  }
+  *(undefined4 *)param_2[2] = param_1;
+  if (*(float *)(param_2[2] + (uVar7 - param_2[1]) * 4 + -4) == 0.0) {
+    return 0.0;
+  }
+  func_0x0c4349f0(param_2[3],param_2[2],uVar7 << 2);
+  FUN_0c3f0a2c(param_2[3],uVar7);
+  uVar5 = uVar7 & 1;
+  if ((int)uVar7 < 0) {
+    uVar5 = -uVar5;
+  }
+  if (uVar5 != 1) {
+    pfVar6 = (float *)(param_2[3] + ((int)uVar7 / 2) * 4);
+    return (pfVar6[-1] + *pfVar6) * 0.5;
+  }
+  return *(float *)(param_2[3] + (iVar8 / 2) * 4);
+}
+
+

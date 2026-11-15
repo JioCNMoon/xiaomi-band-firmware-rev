@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMGU5ODhjICAodGh1bWIpCgp2b2lkIEZVTl8wYzBlOTg4Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMiBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzRjYzc3OCh1UmFtMjAwYTA5NWEscGFyYW1fMSxwYXJhbV8yKTsKICBzdWJzY3JpYmVfYWxsX3NsZWVwX3Byb3RvYnVmKDEpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0e988c  (thumb)
+
+void FUN_0c0e988c(undefined4 param_1,undefined2 param_2)
+
+{
+  func_0x0c4cc778(uRam200a095a,param_1,param_2);
+  subscribe_all_sleep_protobuf(1);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMmY2ZjI0IEAgMHhjMmY2ZjI0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyZjZmMjQodm9pZCkKCnsKICBmdW5jXzB4MGMyZmJkMjQoKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c2f6f24 @ 0xc2f6f24  (FUN_0c3a2658)
+
+void FUN_0c2f6f24(void)
+
+{
+  func_0x0c2fbd24();
+  return;
+}
+
+

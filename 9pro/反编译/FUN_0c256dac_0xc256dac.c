@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMjU2ZGFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI1NmRhYyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzZjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzY4OwogIHVuZGVmaW5lZDEgYXVTdGFja182NCBbODBdOwogIAogIGZ1bmNfMHgwYzQzNDlmMChhdVN0YWNrXzY0LDB4MmM2YjM2YjAsMHg0Yyk7CiAgKCpwY1JhbTIwMGExZGYwKSgweDIwMGE2OTY4LGF1U3RhY2tfNjQsMHgxMyk7CiAgdVN0YWNrXzZjID0gdVJhbTJjNmIzNmZjOwogIHVTdGFja182OCA9IHVSYW0yYzZiMzcwMDsKICAoKnBjUmFtMjAwYTFlMDQpKDB4MjAwYTY5NjgsJnVTdGFja182YywyKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc256dac  (thumb)
+
+void FUN_0c256dac(void)
+
+{
+  undefined4 uStack_6c;
+  undefined4 uStack_68;
+  undefined1 auStack_64 [80];
+  
+  func_0x0c4349f0(auStack_64,0x2c6b36b0,0x4c);
+  (*pcRam200a1df0)(0x200a6968,auStack_64,0x13);
+  uStack_6c = uRam2c6b36fc;
+  uStack_68 = uRam2c6b3700;
+  (*pcRam200a1e04)(0x200a6968,&uStack_6c,2);
+  return;
+}
+
+

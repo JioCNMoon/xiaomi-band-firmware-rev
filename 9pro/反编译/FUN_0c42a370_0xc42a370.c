@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjNDJhMzcwICAodGh1bWIpCgppbnQgRlVOXzBjNDJhMzcwKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgKnBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1aW50ICpwdVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgdWludCB1U3RhY2tfNjg7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzY0IFs2NF07CiAgCiAgaVZhcjMgPSAqcGFyYW1fMzsKICB1VmFyNCA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8zWzFdICsgMHgxYyk7CiAgdVZhcjEgPSBmdW5jXzB4MGMyNjFhYzQodVZhcjQsaVZhcjMpOwogIGlmIChpVmFyMyA9PSAweDExKSB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzA2NDVlMCgweDJjNzZiYzY2KTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzI2MDkwMCh1VmFyMSxpVmFyMyw5KTsKICB9CiAgcHVWYXIyID0gJnVTdGFja182ODsKICB1U3RhY2tfNjggPSAwOwogIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzY0LDAsMHgzYyk7CiAgZnVuY18weDBjMjYyN2YwKHVWYXI0LGlWYXIzLHB1VmFyMiwweDQwKTsKICBpZiAoKHVTdGFja182OCAmIDB4ZmYpID09IDApIHsKICAgIHB1VmFyMiA9ICh1aW50ICopMHgwOwogIH0KICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICBwYXJhbV8yID0gZnVuY18weDBjMWYwMmI0KHBhcmFtXzEpOwogICAgZnVuY18weDBjMWY1YWQ0KHBhcmFtXzIsMCx1VmFyMSxwdVZhcjIsMCwwLDApOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzFmNmFiOChwYXJhbV8yLHVWYXIxKTsKICAgIGZ1bmNfMHgwYzFmNmFjYyhwYXJhbV8yLHB1VmFyMik7CiAgfQogIGZ1bmNfMHgwYzFmNjdmOChwYXJhbV8yLDIpOwogIHJldHVybiBwYXJhbV8yOwp9CgoK
+//  @ 0xc42a370  (thumb)
+
+int FUN_0c42a370(undefined4 param_1,int param_2,int *param_3)
+
+{
+  undefined4 uVar1;
+  uint *puVar2;
+  int iVar3;
+  undefined4 uVar4;
+  uint uStack_68;
+  undefined1 auStack_64 [64];
+  
+  iVar3 = *param_3;
+  uVar4 = *(undefined4 *)(param_3[1] + 0x1c);
+  uVar1 = func_0x0c261ac4(uVar4,iVar3);
+  if (iVar3 == 0x11) {
+    uVar1 = func_0x0c0645e0(0x2c76bc66);
+  }
+  else {
+    uVar1 = func_0x0c260900(uVar1,iVar3,9);
+  }
+  puVar2 = &uStack_68;
+  uStack_68 = 0;
+  func_0x0c4349c0(auStack_64,0,0x3c);
+  func_0x0c2627f0(uVar4,iVar3,puVar2,0x40);
+  if ((uStack_68 & 0xff) == 0) {
+    puVar2 = (uint *)0x0;
+  }
+  if (param_2 == 0) {
+    param_2 = func_0x0c1f02b4(param_1);
+    func_0x0c1f5ad4(param_2,0,uVar1,puVar2,0,0,0);
+  }
+  else {
+    func_0x0c1f6ab8(param_2,uVar1);
+    func_0x0c1f6acc(param_2,puVar2);
+  }
+  func_0x0c1f67f8(param_2,2);
+  return param_2;
+}
+
+

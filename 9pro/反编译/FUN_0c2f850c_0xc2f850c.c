@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMmY4NTBjICAodGh1bWIpCgppbnQgRlVOXzBjMmY4NTBjKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgKnBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50ICpwaVZhcjM7CiAgaW50IGlWYXI0OwogIAogIHBpVmFyMyA9IHBhcmFtXzM7CiAgaWYgKHBhcmFtXzIgIT0gMCkgZ290byBMQUJfMGMyZjg1MjY7CiAgdVZhcjIgPSAweDQ5OwogIGRvIHsKICAgIHBpVmFyMyA9IChpbnQgKikweDA7CiAgICBmdW5jXzB4MGMwNjRiOGEoMHgyYzZmMDIwNyx1VmFyMik7CkxBQl8wYzJmODUyNjoKICAgIGlWYXI0ID0gKnBpVmFyMzsKTEFCXzBjMmY4NTI4OgogICAgd2hpbGUoIHRydWUgKSB7CiAgICAgIGlmIChpVmFyNCA8IDEpIGdvdG8gTEFCXzBjMmY4NTVlOwogICAgICBpVmFyMSA9IGZ1bmNfMHgwYzJmZjM4OChwYXJhbV8xLHBhcmFtXzIsaVZhcjQpOwogICAgICBpZiAoLTEgPCBpVmFyMSkgYnJlYWs7CiAgICAgIGlmIChpVmFyMSAhPSAtNCkgZ290byBMQUJfMGMyZjg1M2U7CiAgICB9CiAgICBpZiAoaVZhcjEgPT0gMCkgZ290byBMQUJfMGMyZjg1M2U7CiAgICBpZiAoaVZhcjEgPD0gaVZhcjQpIGJyZWFrOwogICAgdVZhcjIgPSAweDZjOwogIH0gd2hpbGUoIHRydWUgKTsKICBpVmFyNCA9IGlWYXI0IC0gaVZhcjE7CiAgcGFyYW1fMiA9IHBhcmFtXzIgKyBpVmFyMTsKICBpZiAocGFyYW1fNCAhPSAwKSB7CkxBQl8wYzJmODU1ZToKICAgIGlWYXIxID0gMDsKTEFCXzBjMmY4NTNlOgogICAgKnBhcmFtXzMgPSAqcGFyYW1fMyAtIGlWYXI0OwogICAgcmV0dXJuIGlWYXIxOwogIH0KICBnb3RvIExBQl8wYzJmODUyODsKfQoKCg==
+//  @ 0xc2f850c  (thumb)
+
+int FUN_0c2f850c(undefined4 param_1,int param_2,int *param_3,int param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int *piVar3;
+  int iVar4;
+  
+  piVar3 = param_3;
+  if (param_2 != 0) goto LAB_0c2f8526;
+  uVar2 = 0x49;
+  do {
+    piVar3 = (int *)0x0;
+    func_0x0c064b8a(0x2c6f0207,uVar2);
+LAB_0c2f8526:
+    iVar4 = *piVar3;
+LAB_0c2f8528:
+    while( true ) {
+      if (iVar4 < 1) goto LAB_0c2f855e;
+      iVar1 = func_0x0c2ff388(param_1,param_2,iVar4);
+      if (-1 < iVar1) break;
+      if (iVar1 != -4) goto LAB_0c2f853e;
+    }
+    if (iVar1 == 0) goto LAB_0c2f853e;
+    if (iVar1 <= iVar4) break;
+    uVar2 = 0x6c;
+  } while( true );
+  iVar4 = iVar4 - iVar1;
+  param_2 = param_2 + iVar1;
+  if (param_4 != 0) {
+LAB_0c2f855e:
+    iVar1 = 0;
+LAB_0c2f853e:
+    *param_3 = *param_3 - iVar4;
+    return iVar1;
+  }
+  goto LAB_0c2f8528;
+}
+
+

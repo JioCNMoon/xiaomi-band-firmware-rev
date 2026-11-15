@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjM2U0MjhjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNlNDI4Yyh1bmRlZmluZWQxIHBhcmFtXzEsdW5kZWZpbmVkMSAqcGFyYW1fMikKCnsKICAqcGFyYW1fMiA9IHBhcmFtXzE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3e428c  (thumb)
+
+void FUN_0c3e428c(undefined1 param_1,undefined1 *param_2)
+
+{
+  *param_2 = param_1;
+  return;
+}
+
+

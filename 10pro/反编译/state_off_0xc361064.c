@@ -1,1 +1,10 @@
-Ly8gc3RhdGVfb2ZmIEAgMHhjMzYxMDY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzdGF0ZV9vZmYodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzIyMzlkYyhwYXJhbV8yICsgMHgxOCk7CiAgcmV0dXJuOwp9CgoK
+// state_off @ 0xc361064  (FUN_0c3a2658)
+
+void state_off(undefined4 param_1,int param_2)
+
+{
+  func_0x0c2239dc(param_2 + 0x18);
+  return;
+}
+
+

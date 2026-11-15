@@ -1,1 +1,33 @@
-Ly8gRlVOXzBjNGQwY2EyIEAgMHhjNGQwY2EyICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM0ZDBjYTIodW5kZWZpbmVkNCBwYXJhbV8xLGNoYXIgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBpZiAoKnBhcmFtXzIgPT0gJ1wwJykgewogICAgdVN0YWNrXzIwID0gQ09OQ0FUMTModVN0YWNrXzIwLl8zXzFfLDB4MjIwMDAwKTsKICAgIHVTdGFja18yMCA9IENPTkNBVDIyKHVTdGFja18yMC5fMl8yXywweDIyMjIpOwogICAgZnVuY18weDBjNGM4Y2I4KHBhcmFtXzEsdVN0YWNrXzIwLDApOwogICAgdVZhcjEgPSBmdW5jXzB4MGM0MDhhZTAocGFyYW1fMSk7CiAgICBmdW5jXzB4MGM0YzhhNzAodVZhcjEsMHhmZmZmZmYsMCk7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzQwOGE5NChwYXJhbV8xKTsKICAgIGZ1bmNfMHgwYzRjOGUzMCh1VmFyMSwweGZmLDApOwogICAgcmV0dXJuOwogIH0KICB1U3RhY2tfMTggPSBDT05DQVQxMyh1U3RhY2tfMTguXzNfMV8sMHgxNDAwMDApOwogIHVTdGFja18xOCA9IENPTkNBVDIyKHVTdGFja18xOC5fMl8yXywweDE0MTQpOwogIGZ1bmNfMHgwYzRjOGNiOChwYXJhbV8xLHVTdGFja18xOCwwKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzQwOGFlMChwYXJhbV8xKTsKICB1U3RhY2tfMTQgPSBDT05DQVQxMyh1U3RhY2tfMTQuXzNfMV8sMHg2NjAwMDApOwogIHVTdGFja18xNCA9IENPTkNBVDIyKHVTdGFja18xNC5fMl8yXywweDY2NjYpOwogIGZ1bmNfMHgwYzRjOGE3MCh1VmFyMSx1U3RhY2tfMTQsMCk7CiAgdVZhcjEgPSBmdW5jXzB4MGM0MDhhOTQocGFyYW1fMSk7CiAgZnVuY18weDBjNGM4ZTMwKHVWYXIxLDB4NjYsMCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c4d0ca2 @ 0xc4d0ca2  (FUN_0c3a2658)
+
+void FUN_0c4d0ca2(undefined4 param_1,char *param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack_20;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  if (*param_2 == '\0') {
+    uStack_20 = CONCAT13(uStack_20._3_1_,0x220000);
+    uStack_20 = CONCAT22(uStack_20._2_2_,0x2222);
+    func_0x0c4c8cb8(param_1,uStack_20,0);
+    uVar1 = func_0x0c408ae0(param_1);
+    func_0x0c4c8a70(uVar1,0xffffff,0);
+    uVar1 = func_0x0c408a94(param_1);
+    func_0x0c4c8e30(uVar1,0xff,0);
+    return;
+  }
+  uStack_18 = CONCAT13(uStack_18._3_1_,0x140000);
+  uStack_18 = CONCAT22(uStack_18._2_2_,0x1414);
+  func_0x0c4c8cb8(param_1,uStack_18,0);
+  uVar1 = func_0x0c408ae0(param_1);
+  uStack_14 = CONCAT13(uStack_14._3_1_,0x660000);
+  uStack_14 = CONCAT22(uStack_14._2_2_,0x6666);
+  func_0x0c4c8a70(uVar1,uStack_14,0);
+  uVar1 = func_0x0c408a94(param_1);
+  func_0x0c4c8e30(uVar1,0x66,0);
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMTJkZjI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzEyZGYyNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDEgdVN0YWNrXzE5OwogIAogIGRvIHsKICAgIHVTdGFja18xOSA9IDA7CiAgICBpVmFyMSA9IEZVTl8wYzEyZGIwOChwYXJhbV80LHBhcmFtXzEscGFyYW1fMywmdVN0YWNrXzE5KTsKICB9IHdoaWxlIChpVmFyMSA9PSAtMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc12df24  (thumb)
+
+void FUN_0c12df24(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined1 uStack_19;
+  
+  do {
+    uStack_19 = 0;
+    iVar1 = FUN_0c12db08(param_4,param_1,param_3,&uStack_19);
+  } while (iVar1 == -2);
+  return;
+}
+
+

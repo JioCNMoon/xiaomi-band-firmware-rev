@@ -1,1 +1,24 @@
-Ly8gYWRkX3ZpYnJhdG9yX2NiIEAgMHhjMTc0ODI2ICAodGh1bWIpCgp2b2lkIGFkZF92aWJyYXRvcl9jYih2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIGludCAqdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIGludCAqdW5hZmZfcjExOwogIAogIGlmICgweGZmZmZmZmY0IDwgKih1aW50ICopKHVuYWZmX3I3ICsgOCkpIHsKICAgICp1bmFmZl9yMTEgPSAqdW5hZmZfcjExICsgMTsKICB9CiAgdVZhcjEgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA4KTsKICAqKGludCAqKikodW5hZmZfcjQgKyAweDI4KSA9IHVuYWZmX3IxMTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDJjKSA9IHVWYXIxOwogIGlmICgweGZmZmZmZmY0IDwgKih1aW50ICopKHVuYWZmX3I3ICsgMHhjKSkgewogICAgKnVuYWZmX3I2ID0gKnVuYWZmX3I2ICsgMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// add_vibrator_cb @ 0xc174826  (thumb)
+
+void add_vibrator_cb(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  int *unaff_r6;
+  int unaff_r7;
+  int *unaff_r11;
+  
+  if (0xfffffff4 < *(uint *)(unaff_r7 + 8)) {
+    *unaff_r11 = *unaff_r11 + 1;
+  }
+  uVar1 = *(undefined4 *)(unaff_r7 + 8);
+  *(int **)(unaff_r4 + 0x28) = unaff_r11;
+  *(undefined4 *)(unaff_r4 + 0x2c) = uVar1;
+  if (0xfffffff4 < *(uint *)(unaff_r7 + 0xc)) {
+    *unaff_r6 = *unaff_r6 + 1;
+  }
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gc2xlZXBfZmluZF9zdGFnZXMgQCAweGMxOTc5OGMgICh0aHVtYikKCnZvaWQgc2xlZXBfZmluZF9zdGFnZXMoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGZsb2F0IGZWYXIyOwogIAogIGZWYXIyID0gKihmbG9hdCAqKSgqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyAweDU0KSArIDB4MzApOwogICoodWludCAqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyAweDYwKSA9ICh1aW50KSgwLjAgPCBmVmFyMikgKiAoaW50KWZWYXIyOwogICoodW5kZWZpbmVkMSAqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyAweDVjKSA9IDB4YzsKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyA0KTsKICBmVmFyMiA9ICgqKGZsb2F0ICopKCooaW50ICopKGlWYXIxICsgMHg1NCkgKyAweDMwKSAvIChmbG9hdCkqKHVpbnQgKikoaVZhcjEgKyAweDIwKSkgKiAxMDAuMDsKICAqKHVpbnQgKikoaVZhcjEgKyAweDY4KSA9ICh1aW50KSgwLjAgPCBmVmFyMikgKiAoaW50KWZWYXIyOwogIEZVTl8wYzE5NzhiOCgpOwogIHJldHVybjsKfQoKCg==
+// sleep_find_stages @ 0xc19798c  (thumb)
+
+void sleep_find_stages(int param_1)
+
+{
+  int iVar1;
+  float fVar2;
+  
+  fVar2 = *(float *)(*(int *)(*(int *)(param_1 + 4) + 0x54) + 0x30);
+  *(uint *)(*(int *)(param_1 + 4) + 0x60) = (uint)(0.0 < fVar2) * (int)fVar2;
+  *(undefined1 *)(*(int *)(param_1 + 4) + 0x5c) = 0xc;
+  iVar1 = *(int *)(param_1 + 4);
+  fVar2 = (*(float *)(*(int *)(iVar1 + 0x54) + 0x30) / (float)*(uint *)(iVar1 + 0x20)) * 100.0;
+  *(uint *)(iVar1 + 0x68) = (uint)(0.0 < fVar2) * (int)fVar2;
+  FUN_0c1978b8();
+  return;
+}
+
+

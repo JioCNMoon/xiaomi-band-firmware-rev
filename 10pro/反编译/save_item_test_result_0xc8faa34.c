@@ -1,1 +1,16 @@
-Ly8gc2F2ZV9pdGVtX3Rlc3RfcmVzdWx0IEAgMHhjOGZhYTM0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzYXZlX2l0ZW1fdGVzdF9yZXN1bHQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjYTAwYTQ4KHBhcmFtXzIsMHgyY2JhYjBhMCxwYXJhbV8zLHBhcmFtXzIscGFyYW1fNCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGlWYXIxID0gMTsKICB9CiAgKihjaGFyICopKHBhcmFtXzEgKyAweDI4MCkgPSAoY2hhcilpVmFyMTsKICByZXR1cm47Cn0KCgo=
+// save_item_test_result @ 0xc8faa34  (FUN_0c3a2658)
+
+void save_item_test_result(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0ca00a48(param_2,0x2cbab0a0,param_3,param_2,param_4);
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  *(char *)(param_1 + 0x280) = (char)iVar1;
+  return;
+}
+
+

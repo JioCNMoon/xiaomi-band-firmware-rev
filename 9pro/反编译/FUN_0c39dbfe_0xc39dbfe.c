@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzlkYmZlICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5ZGJmZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDEgcGFyYW1fNCkKCnsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MjY0KSA9IHBhcmFtXzQ7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc39dbfe  (thumb)
+
+void FUN_0c39dbfe(int param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  *(undefined1 *)(param_1 + 0x264) = param_4;
+  return;
+}
+
+

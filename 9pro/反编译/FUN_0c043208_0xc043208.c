@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMDQzMjA4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA0MzIwOCh2b2lkKQoKewogIHVSYW0yMDBiM2Y0OCA9IDE7CiAgZG90c19zYW1wbGUoMCwweDIwMGIzOWE4LCZVTktfMGMwYzNhOTEsMCwxMDAwLDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc043208  (thumb)
+
+void FUN_0c043208(void)
+
+{
+  uRam200b3f48 = 1;
+  dots_sample(0,0x200b39a8,&UNK_0c0c3a91,0,1000,0);
+  return;
+}
+
+

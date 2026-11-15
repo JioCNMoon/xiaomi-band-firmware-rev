@@ -1,1 +1,21 @@
-Ly8gbHZfaW1nX2RlY29kZXJfYnVpbHRfaW5fbGluZV90cnVlX2NvbG9yIEAgMHhjMGFjNDljICAodGh1bWIpCgp2b2lkIGx2X2ltZ19kZWNvZGVyX2J1aWx0X2luX2xpbmVfdHJ1ZV9jb2xvcihpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIGNoYXIgKnBjVmFyMjsKICAKICBwY1ZhcjIgPSAoY2hhciAqKShwYXJhbV8xICsgMHgxMCk7CiAgZG8gewogICAgcGNWYXIyID0gcGNWYXIyICsgLTE7CiAgICBjVmFyMSA9ICpwY1ZhcjI7CiAgICAqcGNWYXIyID0gY1ZhcjEgKyAnXHgwMSc7CiAgICBpZiAoKGNoYXIpKGNWYXIxICsgJ1x4MDEnKSAhPSAnXDAnKSB7CiAgICAgIHJldHVybjsKICAgIH0KICB9IHdoaWxlIChwY1ZhcjIgIT0gKGNoYXIgKikocGFyYW1fMSArIDB4YykpOwogIHJldHVybjsKfQoKCg==
+// lv_img_decoder_built_in_line_true_color @ 0xc0ac49c  (thumb)
+
+void lv_img_decoder_built_in_line_true_color(int param_1)
+
+{
+  char cVar1;
+  char *pcVar2;
+  
+  pcVar2 = (char *)(param_1 + 0x10);
+  do {
+    pcVar2 = pcVar2 + -1;
+    cVar1 = *pcVar2;
+    *pcVar2 = cVar1 + '\x01';
+    if ((char)(cVar1 + '\x01') != '\0') {
+      return;
+    }
+  } while (pcVar2 != (char *)(param_1 + 0xc));
+  return;
+}
+
+

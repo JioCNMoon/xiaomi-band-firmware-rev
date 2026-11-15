@@ -1,1 +1,11 @@
-Ly8gd2F0Y2hmYWNlX2RhdGFfc3dpdGNoIEAgMHhjMThmZDg4ICAodGh1bWIpCgp1bmRlZmluZWQ0ICogd2F0Y2hmYWNlX2RhdGFfc3dpdGNoKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjNjc0ODNjOwogIEZVTl8wYzE4ZmI4NCgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// watchface_data_switch @ 0xc18fd88  (thumb)
+
+undefined4 * watchface_data_switch(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c67483c;
+  FUN_0c18fb84();
+  return param_1;
+}
+
+

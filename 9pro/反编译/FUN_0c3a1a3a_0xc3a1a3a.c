@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjM2ExYTNhICAodGh1bWIpCgppbnQgRlVOXzBjM2ExYTNhKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50ICpwaVZhcjM7CiAgdWludCB1VmFyNDsKICBpbnQgaVZhcjU7CiAgCiAgdVZhcjQgPSAqKHVpbnQgKikocGFyYW1fMSArIDB4MjYwKTsKICBpZiAodVZhcjQgPT0gMCkgewogICAgcmV0dXJuIDA7CiAgfQogIHBpVmFyMyA9ICooaW50ICoqKShwYXJhbV8xICsgMHgyNWMpOwogIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4MmFjKSA9PSAnXDAnKSB7CiAgICBpVmFyNSA9ICooaW50ICopKHBhcmFtXzEgKyAweDJkNCk7CiAgICBpZiAoaVZhcjUgPCAxKSBnb3RvIExBQl8wYzNhMWE3YTsKICAgIGlWYXIxID0gZnVuY18weDBjMWJiY2M4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNDApKTsKICAgIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4MmM0KTsKICB9CiAgZWxzZSB7CiAgICBpVmFyNSA9ICooaW50ICopKHBhcmFtXzEgKyAweDJkOCk7CiAgICBpZiAoaVZhcjUgPCAxKSBnb3RvIExBQl8wYzNhMWE3YTsKICAgIGlWYXIxID0gZnVuY18weDBjMWJiZDAyKCk7CiAgICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweDJjOCk7CiAgfQogIGlWYXI1ID0gKGlWYXIxICsgaVZhcjIgLyAyKSAvIGlWYXI1OwogIGlmIChpVmFyNSA8IDApIHsKICAgIGRvIHsKICAgICAgaVZhcjUgPSBpVmFyNSArIDE7CiAgICAgIHBpVmFyMyA9IChpbnQgKikqcGlWYXIzOwogICAgfSB3aGlsZSAoaVZhcjUgIT0gMCk7CiAgfQogIGVsc2UgewogICAgZm9yICg7IGlWYXI1ICE9IDA7IGlWYXI1ID0gaVZhcjUgKyAtMSkgewogICAgICBwaVZhcjMgPSAoaW50ICopcGlWYXIzWzFdOwogICAgfQogIH0KTEFCXzBjM2ExYTdhOgogIHJldHVybiBwaVZhcjNbMl0gLSB1VmFyNCAqICgodWludClwaVZhcjNbMl0gLyB1VmFyNCk7Cn0KCgo=
+//  @ 0xc3a1a3a  (thumb)
+
+int FUN_0c3a1a3a(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+  uint uVar4;
+  int iVar5;
+  
+  uVar4 = *(uint *)(param_1 + 0x260);
+  if (uVar4 == 0) {
+    return 0;
+  }
+  piVar3 = *(int **)(param_1 + 0x25c);
+  if (*(char *)(param_1 + 0x2ac) == '\0') {
+    iVar5 = *(int *)(param_1 + 0x2d4);
+    if (iVar5 < 1) goto LAB_0c3a1a7a;
+    iVar1 = func_0x0c1bbcc8(*(undefined4 *)(param_1 + 0x240));
+    iVar2 = *(int *)(param_1 + 0x2c4);
+  }
+  else {
+    iVar5 = *(int *)(param_1 + 0x2d8);
+    if (iVar5 < 1) goto LAB_0c3a1a7a;
+    iVar1 = func_0x0c1bbd02();
+    iVar2 = *(int *)(param_1 + 0x2c8);
+  }
+  iVar5 = (iVar1 + iVar2 / 2) / iVar5;
+  if (iVar5 < 0) {
+    do {
+      iVar5 = iVar5 + 1;
+      piVar3 = (int *)*piVar3;
+    } while (iVar5 != 0);
+  }
+  else {
+    for (; iVar5 != 0; iVar5 = iVar5 + -1) {
+      piVar3 = (int *)piVar3[1];
+    }
+  }
+LAB_0c3a1a7a:
+  return piVar3[2] - uVar4 * ((uint)piVar3[2] / uVar4);
+}
+
+

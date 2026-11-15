@@ -1,1 +1,9 @@
-Ly8gRlVOXzBjMjY3ZGMyIEAgMHhjMjY3ZGMyICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2N2RjMih2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// FUN_0c267dc2 @ 0xc267dc2  (thumb)
+
+void FUN_0c267dc2(void)
+
+{
+  return;
+}
+
+

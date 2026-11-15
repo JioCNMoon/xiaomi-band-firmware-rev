@@ -1,1 +1,21 @@
-Ly8gc3Vic2NyaWJlUHJlc3N1cmUgQCAweGMzMGVhZmMgICh0aHVtYikKCnZvaWQgc3Vic2NyaWJlUHJlc3N1cmUoaW50ICpwYXJhbV8xKQoKewogIGludCAqcGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIAogIHBpVmFyMSA9IChpbnQgKikqcGFyYW1fMTsKICAqKHVuZGVmaW5lZDEgKikoKGludClwaVZhcjEgKyA2KSA9IDA7CiAgdVZhcjIgPSAoKihieXRlICopKHBpVmFyMSArIDEpICsgMSkgJSAweDE0OwogICooY2hhciAqKShwaVZhcjEgKyAxKSA9IChjaGFyKXVWYXIyOwogIGlmICgoKihieXRlICopKChpbnQpcGlWYXIxICsgNSkgPT0gdVZhcjIpICYmIChpVmFyMyA9ICpwaVZhcjEsIGlWYXIzICE9IDApKSB7CiAgICBmdW5jXzB4MGMwNzA3OTAoKnBhcmFtXzEpOwogICAgKnBhcmFtXzEgPSBpVmFyMzsKICB9CiAgcmV0dXJuOwp9CgoK
+// subscribePressure @ 0xc30eafc  (thumb)
+
+void subscribePressure(int *param_1)
+
+{
+  int *piVar1;
+  uint uVar2;
+  int iVar3;
+  
+  piVar1 = (int *)*param_1;
+  *(undefined1 *)((int)piVar1 + 6) = 0;
+  uVar2 = (*(byte *)(piVar1 + 1) + 1) % 0x14;
+  *(char *)(piVar1 + 1) = (char)uVar2;
+  if ((*(byte *)((int)piVar1 + 5) == uVar2) && (iVar3 = *piVar1, iVar3 != 0)) {
+    func_0x0c070790(*param_1);
+    *param_1 = iVar3;
+  }
+  return;
+}
+
+

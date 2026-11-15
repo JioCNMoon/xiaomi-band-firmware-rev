@@ -1,1 +1,9 @@
-Ly8gcGFnZV9vdXRfdGltZXIgQCAweGMxN2ZkZDQgICh0aHVtYikKCmludCBwYWdlX291dF90aW1lcihpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gcGFyYW1fMSArIDB4MTA7Cn0KCgo=
+// page_out_timer @ 0xc17fdd4  (thumb)
+
+int page_out_timer(int param_1)
+
+{
+  return param_1 + 0x10;
+}
+
+

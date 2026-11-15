@@ -1,1 +1,23 @@
-Ly8gVEFJX2Nsb3NlIEAgMHhjNDMyNTcwICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgVEFJX2Nsb3NlKHZvaWQpCgp7CiAgY2hhciBpbl9aUjsKICAKICBpZiAoaW5fWlIgPT0gJ1wwJykgewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICAgIGhhbHRfYmFkZGF0YSgpOwogIH0KICBmdW5jXzB4MGMzYmRiNzgoKTsKICBmdW5jXzB4MGMxYzMwOWEoKTsKICBmdW5jXzB4MGMxYzEzZWMoKTsKICBmdW5jXzB4MGMzYmRiMzAoKTsKICBmdW5jXzB4MGMxYmJhNDQoKTsKICBmdW5jXzB4MGMxYzExNTgoKTsKICByZXR1cm47Cn0KCgo=
+// TAI_close @ 0xc432570  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void TAI_close(void)
+
+{
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+                    /* WARNING: Bad instruction - Truncating control flow here */
+    halt_baddata();
+  }
+  func_0x0c3bdb78();
+  func_0x0c1c309a();
+  func_0x0c1c13ec();
+  func_0x0c3bdb30();
+  func_0x0c1bba44();
+  func_0x0c1c1158();
+  return;
+}
+
+

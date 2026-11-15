@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMzI5NTIyICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyOTUyMih1bmRlZmluZWQxIHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDEgcGFyYW1fMykKCnsKICB1bmRlZmluZWQxICphcHVTdGFja18xYyBbMl07CiAgCiAgRlVOXzBjMzI5NTA4KDUsYXB1U3RhY2tfMWMpOwogICphcHVTdGFja18xY1swXSA9IDE7CiAgYXB1U3RhY2tfMWNbMF1bMV0gPSBwYXJhbV8xOwogIGFwdVN0YWNrXzFjWzBdWzNdID0gKGNoYXIpKCh1aW50KXBhcmFtXzIgPj4gOCk7CiAgYXB1U3RhY2tfMWNbMF1bMl0gPSAoY2hhcilwYXJhbV8yOwogIGFwdVN0YWNrXzFjWzBdWzRdID0gcGFyYW1fMzsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc329522  (thumb)
+
+void FUN_0c329522(undefined1 param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  undefined1 *apuStack_1c [2];
+  
+  FUN_0c329508(5,apuStack_1c);
+  *apuStack_1c[0] = 1;
+  apuStack_1c[0][1] = param_1;
+  apuStack_1c[0][3] = (char)((uint)param_2 >> 8);
+  apuStack_1c[0][2] = (char)param_2;
+  apuStack_1c[0][4] = param_3;
+  return;
+}
+
+

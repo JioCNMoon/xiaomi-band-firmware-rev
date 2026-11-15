@@ -1,1 +1,18 @@
-Ly8gbHZ4X3RpbGV2aWV3X3VwZGF0ZSBAIDB4YzM3NTRiOCAgKHRodW1iKQoKdm9pZCBsdnhfdGlsZXZpZXdfdXBkYXRlKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweDI0KSArIDQpOwogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNDkxNmQ4KDgpOwogIHB1VmFyMVsxXSA9IHVWYXIyOwogICpwdVZhcjEgPSAweDJjNzQyNjU0OwogICoodW5kZWZpbmVkNCAqKikoKihpbnQgKikocGFyYW1fMSArIDB4MjQpICsgNCkgPSBwdVZhcjE7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI0KSA9ICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgMHgyNCkgKyA0KTsKICByZXR1cm47Cn0KCgo=
+// lvx_tileview_update @ 0xc3754b8  (thumb)
+
+void lvx_tileview_update(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *(undefined4 *)(*(int *)(param_1 + 0x24) + 4);
+  puVar1 = (undefined4 *)func_0x0c4916d8(8);
+  puVar1[1] = uVar2;
+  *puVar1 = 0x2c742654;
+  *(undefined4 **)(*(int *)(param_1 + 0x24) + 4) = puVar1;
+  *(undefined4 *)(param_1 + 0x24) = *(undefined4 *)(*(int *)(param_1 + 0x24) + 4);
+  return;
+}
+
+

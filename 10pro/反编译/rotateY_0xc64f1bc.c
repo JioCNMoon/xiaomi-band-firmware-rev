@@ -1,1 +1,10 @@
-Ly8gcm90YXRlWSBAIDB4YzY0ZjFiYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcm90YXRlWSh2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNjMTU1N2MsMHgyY2I5ZGE1OCwweDJjZDRiMTU0KTsKICByZXR1cm47Cn0KCgo=
+// rotateY @ 0xc64f1bc  (FUN_0c3a2658)
+
+void rotateY(void)
+
+{
+  func_0x0c130d20(6,0x2cc1557c,0x2cb9da58,0x2cd4b154);
+  return;
+}
+
+

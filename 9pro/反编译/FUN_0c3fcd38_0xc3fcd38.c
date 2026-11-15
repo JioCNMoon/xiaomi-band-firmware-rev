@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjM2ZjZDM4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2ZjZDA2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZmNkMGMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNmY2QwZSkgKi8KCnZvaWQgRlVOXzBjM2ZjZDM4KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogICoodW5kZWZpbmVkNCAqKShwYXJhbV80ICsgMHgxMCkgPSBwYXJhbV8zOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc3fcd38  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Removing unreachable block (ram,0x0c3fcd06) */
+/* WARNING: Removing unreachable block (ram,0x0c3fcd0c) */
+/* WARNING: Removing unreachable block (ram,0x0c3fcd0e) */
+
+void FUN_0c3fcd38(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  *(undefined4 *)(param_4 + 0x10) = param_3;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjM2IxZmI4ICAodGh1bWIpCgp1c2hvcnQgRlVOXzBjM2IxZmI4KGludCBwYXJhbV8xKQoKewogIHJldHVybiAqKHVzaG9ydCAqKSgqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyAweDE0KSArIDB4MjApICYgMTsKfQoKCg==
+//  @ 0xc3b1fb8  (thumb)
+
+ushort FUN_0c3b1fb8(int param_1)
+
+{
+  return *(ushort *)(*(int *)(*(int *)(param_1 + 4) + 0x14) + 0x20) & 1;
+}
+
+

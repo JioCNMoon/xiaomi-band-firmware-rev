@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjM2Q0NDVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkNDQ1YyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMmM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjg7CiAgCiAgaWYgKChwYXJhbV8yWzFdICE9ICooaW50ICopKHBhcmFtXzEgKyAweDIwKSkgfHwKICAgICAoKihjaGFyICopKChpbnQpcGFyYW1fMiArIDkpICE9ICooY2hhciAqKShwYXJhbV8xICsgMHgyNSkpKSB7CiAgICB1VmFyMSA9IHBhcmFtXzJbMV07CiAgICB1VmFyMiA9IHBhcmFtXzJbMl07CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MWMpID0gKnBhcmFtXzI7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjApID0gdVZhcjE7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQpID0gdVZhcjI7CiAgICB1U3RhY2tfMmMgPSAqcGFyYW1fMjsKICAgIHVTdGFja18yOCA9IHBhcmFtXzJbMV07CiAgICB1VmFyMSA9IHBhcmFtXzJbMl07CiAgICBmb3IgKGlWYXIzID0gKihpbnQgKikocGFyYW1fMSArIDB4Yyk7IGlWYXIzICE9IHBhcmFtXzEgKyA4OyBpVmFyMyA9ICooaW50ICopKGlWYXIzICsgNCkpIHsKICAgICAgdVN0YWNrXzJjID0gQ09OQ0FUMjIodVN0YWNrXzJjLl8yXzJfLCoodW5kZWZpbmVkMiAqKShpVmFyMyArIDgpKTsKICAgICAgaWYgKCooY2hhciAqKShwYXJhbV8yICsgMikgPT0gJ1wwJykgewogICAgICAgIHVTdGFja18yOCA9IEZVTl8wYzNkNDMyNChwYXJhbV8yWzFdKTsKICAgICAgfQogICAgICBpZiAoKihjb2RlICoqKShpVmFyMyArIDB4MTApICE9IChjb2RlICopMHgwKSB7CiAgICAgICAgKCoqKGNvZGUgKiopKGlWYXIzICsgMHgxMCkpCiAgICAgICAgICAgICAgICAgICgqKHVuZGVmaW5lZDQgKikoaVZhcjMgKyAweGMpLHVTdGFja18yYyx1U3RhY2tfMjgsdVZhcjEsCiAgICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjMgKyAweDE4KSk7CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3d445c  (thumb)
+
+void FUN_0c3d445c(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  
+  if ((param_2[1] != *(int *)(param_1 + 0x20)) ||
+     (*(char *)((int)param_2 + 9) != *(char *)(param_1 + 0x25))) {
+    uVar1 = param_2[1];
+    uVar2 = param_2[2];
+    *(undefined4 *)(param_1 + 0x1c) = *param_2;
+    *(undefined4 *)(param_1 + 0x20) = uVar1;
+    *(undefined4 *)(param_1 + 0x24) = uVar2;
+    uStack_2c = *param_2;
+    uStack_28 = param_2[1];
+    uVar1 = param_2[2];
+    for (iVar3 = *(int *)(param_1 + 0xc); iVar3 != param_1 + 8; iVar3 = *(int *)(iVar3 + 4)) {
+      uStack_2c = CONCAT22(uStack_2c._2_2_,*(undefined2 *)(iVar3 + 8));
+      if (*(char *)(param_2 + 2) == '\0') {
+        uStack_28 = FUN_0c3d4324(param_2[1]);
+      }
+      if (*(code **)(iVar3 + 0x10) != (code *)0x0) {
+        (**(code **)(iVar3 + 0x10))
+                  (*(undefined4 *)(iVar3 + 0xc),uStack_2c,uStack_28,uVar1,
+                   *(undefined4 *)(iVar3 + 0x18));
+      }
+    }
+  }
+  return;
+}
+
+

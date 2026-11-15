@@ -1,1 +1,14 @@
-Ly8gcHJvZ3Jlc3NDb2xvciBAIDB4YzlkNWE1OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcHJvZ3Jlc3NDb2xvcih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdVJhbTIwMTQwMTE4ID0gcGFyYW1fNDsKICB1UmFtMjAxNDAxMWMgPSBwYXJhbV8zOwogIGZ1bmNfMHgwYzljMTExNCgpOwogIGZ1bmNfMHgwYzliY2NjOChwYXJhbV8xLHBhcmFtXzIpOwogIGZ1bmNfMHgwYzljNzQzYygpOwogIHJldHVybjsKfQoKCg==
+// progressColor @ 0xc9d5a58  (FUN_0c3a2658)
+
+void progressColor(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uRam20140118 = param_4;
+  uRam2014011c = param_3;
+  func_0x0c9c1114();
+  func_0x0c9bccc8(param_1,param_2);
+  func_0x0c9c743c();
+  return;
+}
+
+

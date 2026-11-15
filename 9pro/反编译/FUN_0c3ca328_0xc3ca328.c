@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjM2NhMzI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjYTMyOCh2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpbl9yMzsKICB1aW50IHVuYWZmX3I0OwogIGJ5dGUgKnVuYWZmX3I1OwogIGludCAqdW5hZmZfcjY7CiAgY2hhciBjVmFyMzsKICB1bmRlZmluZWQ0ICpwdVZhcjQ7CiAgY2hhciBpbl9ORzsKICB1bmRlZmluZWQxIGluX1pSOwogIGNoYXIgaW5fT1Y7CiAgCiAgd2hpbGUgKCEoYm9vbClpbl9aUiAmJiBpbl9ORyA9PSBpbl9PVikgewogICAgYlZhcjEgPSAoY2hhcilpbl9yMyAtIDE7CiAgICBpVmFyMiA9ICp1bmFmZl9yNjsKICAgICp1bmFmZl9yNSA9IGJWYXIxOwogICAgcHVWYXI0ID0gKHVuZGVmaW5lZDQgKikweDIwMGQ2YjY4OwogICAgZm9yIChjVmFyMyA9ICdcMCc7IGNWYXIzIDwgKGNoYXIpYlZhcjE7IGNWYXIzID0gY1ZhcjMgKyAnXHgwMScpIHsKICAgICAgKnB1VmFyNCA9IHB1VmFyNFsxXTsKICAgICAgcHVWYXI0ID0gcHVWYXI0ICsgMTsKICAgIH0KICAgIHVuYWZmX3I2WyhzaG9ydCkodXNob3J0KWJWYXIxXSA9IHVuYWZmX3I0OwogICAgaWYgKGlWYXIyID09IDApIHsKICAgICAgaWYgKGJWYXIxID09IDApIGJyZWFrOwogICAgfQogICAgZWxzZSB7CiAgICAgICooYnl0ZSAqKShpVmFyMiArIDB4MTgpID0gKihieXRlICopKGlWYXIyICsgMHgxOCkgJiAweGJmIHwgKGJ5dGUpKCh1bmFmZl9yNCAmIDEpIDw8IDYpOwogICAgICBGVU5fMGMzY2ExNDAoKTsKICAgIH0KICAgIGluX3IzID0gKGludCkoY2hhcikqdW5hZmZfcjU7CiAgICBpbl9ORyA9IGluX3IzIDwgMDsKICAgIGluX09WID0gJ1wwJzsKICAgIGluX1pSID0gaW5fcjMgPT0gMDsKICB9CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzc0ZWRmYSwweDJjNzRlYTJjLDB4MmM3NTBiN2EpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3ca328  (thumb)
+
+void FUN_0c3ca328(void)
+
+{
+  byte bVar1;
+  int iVar2;
+  int in_r3;
+  uint unaff_r4;
+  byte *unaff_r5;
+  int *unaff_r6;
+  char cVar3;
+  undefined4 *puVar4;
+  char in_NG;
+  undefined1 in_ZR;
+  char in_OV;
+  
+  while (!(bool)in_ZR && in_NG == in_OV) {
+    bVar1 = (char)in_r3 - 1;
+    iVar2 = *unaff_r6;
+    *unaff_r5 = bVar1;
+    puVar4 = (undefined4 *)0x200d6b68;
+    for (cVar3 = '\0'; cVar3 < (char)bVar1; cVar3 = cVar3 + '\x01') {
+      *puVar4 = puVar4[1];
+      puVar4 = puVar4 + 1;
+    }
+    unaff_r6[(short)(ushort)bVar1] = unaff_r4;
+    if (iVar2 == 0) {
+      if (bVar1 == 0) break;
+    }
+    else {
+      *(byte *)(iVar2 + 0x18) = *(byte *)(iVar2 + 0x18) & 0xbf | (byte)((unaff_r4 & 1) << 6);
+      FUN_0c3ca140();
+    }
+    in_r3 = (int)(char)*unaff_r5;
+    in_NG = in_r3 < 0;
+    in_OV = '\0';
+    in_ZR = in_r3 == 0;
+  }
+  func_0x0c06b0e8(6,0x2c74edfa,0x2c74ea2c,0x2c750b7a);
+  return;
+}
+
+

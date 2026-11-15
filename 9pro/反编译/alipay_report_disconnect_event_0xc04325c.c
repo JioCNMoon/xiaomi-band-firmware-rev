@@ -1,1 +1,46 @@
-Ly8gYWxpcGF5X3JlcG9ydF9kaXNjb25uZWN0X2V2ZW50IEAgMHhjMDQzMjVjICAodGh1bWIpCgp2b2lkIGFsaXBheV9yZXBvcnRfZGlzY29ubmVjdF9ldmVudChpbnQgcGFyYW1fMSkKCnsKICBib29sIGJWYXIxOwogIGJ5dGUgYlZhcjI7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICB1bmRlZmluZWQxICpwdVZhcjY7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICBwdVZhcjYgPSAqKHVuZGVmaW5lZDEgKiopKHBhcmFtXzEgKyAweDk4KTsKICBpZiAoKGludCkoKih1aW50ICopKHBhcmFtXzEgKyAweDE0KSA8PCAweDFkKSA8IDApIHsKICAgICoodWludCAqKShwYXJhbV8xICsgMHgxNCkgPSAqKHVpbnQgKikocGFyYW1fMSArIDB4MTQpICYgMHhmZmZmZmZmYjsKICAgIGZ1bmNfMHgwYzJmOGRhOCgpOwogICAgZnVuY18weDBjNDViZGVjKHBhcmFtXzEpOwogICAgaVZhcjUgPSAweDEwOwogICAgaVZhcjQgPSAweDIwMGIzNzYwOwogICAgZG8gewogICAgICBpZiAocGFyYW1fMSA9PSAqKGludCAqKShpVmFyNCArIDB4MTgpKSB7CiAgICAgICAgZnVuY18weDBjNDM0OWMwKGlWYXI0LDAsMHgyMCk7CiAgICAgIH0KICAgICAgaVZhcjUgPSBpVmFyNSArIC0xOwogICAgICBpVmFyNCA9IGlWYXI0ICsgMHgyMDsKICAgIH0gd2hpbGUgKGlWYXI1ICE9IDApOwogIH0KICBiVmFyMiA9IDA7CiAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMSkgewogICAgdVZhcjMgPSBnZXRCYXNlUHJpb3JpdHkoKTsKICAgIGJWYXIyID0gKGJ5dGUpdVZhcjM7CiAgfQogIGJWYXIxID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICBpZiAoYlZhcjEpIHsKICAgIHNldEJhc2VQcmlvcml0eSgweDgwKTsKICB9CiAgKnB1VmFyNiA9IDA7CiAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMSkgewogICAgc2V0QmFzZVByaW9yaXR5KCh1aW50KWJWYXIyKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// alipay_report_disconnect_event @ 0xc04325c  (thumb)
+
+void alipay_report_disconnect_event(int param_1)
+
+{
+  bool bVar1;
+  byte bVar2;
+  int iVar4;
+  int iVar5;
+  undefined1 *puVar6;
+  undefined4 uVar3;
+  
+  puVar6 = *(undefined1 **)(param_1 + 0x98);
+  if ((int)(*(uint *)(param_1 + 0x14) << 0x1d) < 0) {
+    *(uint *)(param_1 + 0x14) = *(uint *)(param_1 + 0x14) & 0xfffffffb;
+    func_0x0c2f8da8();
+    func_0x0c45bdec(param_1);
+    iVar5 = 0x10;
+    iVar4 = 0x200b3760;
+    do {
+      if (param_1 == *(int *)(iVar4 + 0x18)) {
+        func_0x0c4349c0(iVar4,0,0x20);
+      }
+      iVar5 = iVar5 + -1;
+      iVar4 = iVar4 + 0x20;
+    } while (iVar5 != 0);
+  }
+  bVar2 = 0;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    uVar3 = getBasePriority();
+    bVar2 = (byte)uVar3;
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority(0x80);
+  }
+  *puVar6 = 0;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)bVar2);
+  }
+  return;
+}
+
+

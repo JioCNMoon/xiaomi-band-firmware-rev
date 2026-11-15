@@ -1,1 +1,68 @@
-Ly8gIEAgMHhjM2YwZjUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNmMGY1MCh2b2lkKQoKewogIGZsb2F0ICpwZlZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgdWludCB1bmFmZl9yNzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgdWludCB1bmFmZl9yOTsKICB1aW50IHVWYXI2OwogIGZsb2F0ICpwZlZhcjc7CiAgdWludCB1VmFyODsKICBmbG9hdCAqcGZWYXI5OwogIGZsb2F0IGZWYXIxMDsKICBmbG9hdCBmVmFyMTE7CiAgZmxvYXQgZlZhcjEyOwogIGZsb2F0IGZWYXIxMzsKICBmbG9hdCBmVmFyMTQ7CiAgZmxvYXQgZlZhcjE1OwogIGZsb2F0IGZWYXIxNjsKICAKICBpZiAodW5hZmZfcjkgIT0gMCkgewogICAgdVZhcjYgPSAwOwogICAgZG8gewogICAgICB1VmFyNCA9IDEgPDwgKHVWYXI2ICYgMHhmZik7CiAgICAgIHVWYXI1ID0gdVZhcjQgJiAweGZmZmY7CiAgICAgIGZWYXIxMCA9IChmbG9hdClmdW5jXzB4MGM0OGMyNGMoMy4xNDE1OTI3IC8gKGZsb2F0KXVWYXI1KTsKICAgICAgZlZhcjExID0gKGZsb2F0KWZ1bmNfMHgwYzQ4YzQ3OCgzLjE0MTU5MjcgLyAoZmxvYXQpdVZhcjUpOwogICAgICBpZiAodVZhcjUgIT0gMCkgewogICAgICAgIHVWYXIyID0gMDsKICAgICAgICBmVmFyMTMgPSAwLjA7CiAgICAgICAgZlZhcjEyID0gMS4wOwogICAgICAgIHVWYXIzID0gdVZhcjI7CiAgICAgICAgZG8gewogICAgICAgICAgZm9yICg7IHVWYXIyIDwgdW5hZmZfcjc7IHVWYXIyID0gdVZhcjIgKyAodVZhcjQgJiAweDdmZmYpICogMiAmIDB4ZmZmZikgewogICAgICAgICAgICB1VmFyOCA9IHVWYXI1ICsgdVZhcjIgJiAweGZmZmY7CiAgICAgICAgICAgIHBmVmFyMSA9IChmbG9hdCAqKSh1bmFmZl9yNSArIHVWYXI4ICogNCk7CiAgICAgICAgICAgIGZWYXIxNiA9ICpwZlZhcjE7CiAgICAgICAgICAgIHBmVmFyOSA9IChmbG9hdCAqKSh1bmFmZl9yNCArIHVWYXI4ICogNCk7CiAgICAgICAgICAgIGZWYXIxNCA9ICpwZlZhcjk7CiAgICAgICAgICAgIHBmVmFyNyA9IChmbG9hdCAqKSh1bmFmZl9yNCArIHVWYXIyICogNCk7CiAgICAgICAgICAgIGZWYXIxNSA9IC0oZlZhcjEzICogZlZhcjE2KSArIGZWYXIxNCAqIGZWYXIxMjsKICAgICAgICAgICAgKnBmVmFyOSA9ICpwZlZhcjcgLSBmVmFyMTU7CiAgICAgICAgICAgIHBmVmFyOSA9IChmbG9hdCAqKSh1bmFmZl9yNSArIHVWYXIyICogNCk7CiAgICAgICAgICAgIGZWYXIxNCA9IGZWYXIxNiAqIGZWYXIxMiArIGZWYXIxNCAqIGZWYXIxMzsKICAgICAgICAgICAgKnBmVmFyMSA9ICpwZlZhcjkgLSBmVmFyMTQ7CiAgICAgICAgICAgICpwZlZhcjcgPSAqcGZWYXI3ICsgZlZhcjE1OwogICAgICAgICAgICAqcGZWYXI5ID0gKnBmVmFyOSArIGZWYXIxNDsKICAgICAgICAgIH0KICAgICAgICAgIGZWYXIxNCA9IGZWYXIxMyAqIC1mVmFyMTE7CiAgICAgICAgICB1VmFyMiA9IHVWYXIzICsgMSAmIDB4ZmZmZjsKICAgICAgICAgIGZWYXIxMyA9IGZWYXIxMCAqIGZWYXIxMyArIC1mVmFyMTEgKiBmVmFyMTI7CiAgICAgICAgICBmVmFyMTIgPSAtZlZhcjE0ICsgZlZhcjEwICogZlZhcjEyOwogICAgICAgICAgdVZhcjMgPSB1VmFyMjsKICAgICAgICB9IHdoaWxlICh1VmFyNSAhPSB1VmFyMik7CiAgICAgIH0KICAgICAgdVZhcjYgPSB1VmFyNiArIDE7CiAgICB9IHdoaWxlICgodVZhcjYgJiAweGZmZmYpIDwgdW5hZmZfcjkpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3f0f50  (thumb)
+
+void FUN_0c3f0f50(void)
+
+{
+  float *pfVar1;
+  uint uVar2;
+  uint uVar3;
+  int unaff_r4;
+  int unaff_r5;
+  uint unaff_r7;
+  uint uVar4;
+  uint uVar5;
+  uint unaff_r9;
+  uint uVar6;
+  float *pfVar7;
+  uint uVar8;
+  float *pfVar9;
+  float fVar10;
+  float fVar11;
+  float fVar12;
+  float fVar13;
+  float fVar14;
+  float fVar15;
+  float fVar16;
+  
+  if (unaff_r9 != 0) {
+    uVar6 = 0;
+    do {
+      uVar4 = 1 << (uVar6 & 0xff);
+      uVar5 = uVar4 & 0xffff;
+      fVar10 = (float)func_0x0c48c24c(3.1415927 / (float)uVar5);
+      fVar11 = (float)func_0x0c48c478(3.1415927 / (float)uVar5);
+      if (uVar5 != 0) {
+        uVar2 = 0;
+        fVar13 = 0.0;
+        fVar12 = 1.0;
+        uVar3 = uVar2;
+        do {
+          for (; uVar2 < unaff_r7; uVar2 = uVar2 + (uVar4 & 0x7fff) * 2 & 0xffff) {
+            uVar8 = uVar5 + uVar2 & 0xffff;
+            pfVar1 = (float *)(unaff_r5 + uVar8 * 4);
+            fVar16 = *pfVar1;
+            pfVar9 = (float *)(unaff_r4 + uVar8 * 4);
+            fVar14 = *pfVar9;
+            pfVar7 = (float *)(unaff_r4 + uVar2 * 4);
+            fVar15 = -(fVar13 * fVar16) + fVar14 * fVar12;
+            *pfVar9 = *pfVar7 - fVar15;
+            pfVar9 = (float *)(unaff_r5 + uVar2 * 4);
+            fVar14 = fVar16 * fVar12 + fVar14 * fVar13;
+            *pfVar1 = *pfVar9 - fVar14;
+            *pfVar7 = *pfVar7 + fVar15;
+            *pfVar9 = *pfVar9 + fVar14;
+          }
+          fVar14 = fVar13 * -fVar11;
+          uVar2 = uVar3 + 1 & 0xffff;
+          fVar13 = fVar10 * fVar13 + -fVar11 * fVar12;
+          fVar12 = -fVar14 + fVar10 * fVar12;
+          uVar3 = uVar2;
+        } while (uVar5 != uVar2);
+      }
+      uVar6 = uVar6 + 1;
+    } while ((uVar6 & 0xffff) < unaff_r9);
+  }
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gbHZ4X3pvb21fcGlja2VyX3NldF9vcHRpb25zIEAgMHhjMzcxY2Y0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgbHZ4X3pvb21fcGlja2VyX3NldF9vcHRpb25zKHZvaWQpCgp7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// lvx_zoom_picker_set_options @ 0xc371cf4  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void lvx_zoom_picker_set_options(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

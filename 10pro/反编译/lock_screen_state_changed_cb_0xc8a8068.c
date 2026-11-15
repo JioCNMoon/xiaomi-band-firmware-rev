@@ -1,1 +1,15 @@
-Ly8gbG9ja19zY3JlZW5fc3RhdGVfY2hhbmdlZF9jYiBAIDB4YzhhODA2OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbG9ja19zY3JlZW5fc3RhdGVfY2hhbmdlZF9jYih2b2lkKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzY4OTY2NCg4KTsKICBpZiAocHVWYXIxICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICAqcHVWYXIxID0gMHgyY2RiMzAwYzsKICB9CiAgcmV0dXJuOwp9CgoK
+// lock_screen_state_changed_cb @ 0xc8a8068  (FUN_0c3a2658)
+
+void lock_screen_state_changed_cb(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c689664(8);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = 0x2cdb300c;
+  }
+  return;
+}
+
+

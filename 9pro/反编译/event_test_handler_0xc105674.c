@@ -1,1 +1,23 @@
-Ly8gZXZlbnRfdGVzdF9oYW5kbGVyIEAgMHhjMTA1Njc0ICAodGh1bWIpCgp2b2lkIGV2ZW50X3Rlc3RfaGFuZGxlcih1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBieXRlIGJWYXIxOwogIGludCBpVmFyMjsKICBieXRlIGFiU3RhY2tfMTggWzRdOwogIGJ5dGUgYlN0YWNrXzE0OwogIAogIGRvIHsKICAgIGlWYXIyID0gcGFyYW1fNDsKICAgIGJWYXIxID0gKGJ5dGUpcGFyYW1fMjsKICAgIHBhcmFtXzIgPSBwYXJhbV8yID4+IDc7CiAgICBhYlN0YWNrXzE4W2lWYXIyXSA9IGJWYXIxICYgMHg3ZjsKICAgIHBhcmFtXzQgPSBpVmFyMiArIC0xOwogIH0gd2hpbGUgKHBhcmFtXzIgIT0gMCk7CiAgYlN0YWNrXzE0ID0gYlN0YWNrXzE0IHwgMHg4MDsKICByZW1pbmRlcl9yZWdpc3Rlcl9kZWxheShwYXJhbV8xLGFiU3RhY2tfMTggKyBpVmFyMiw1IC0gaVZhcjIpOwogIHJldHVybjsKfQoKCg==
+// event_test_handler @ 0xc105674  (thumb)
+
+void event_test_handler(undefined4 param_1,uint param_2,undefined4 param_3,int param_4)
+
+{
+  byte bVar1;
+  int iVar2;
+  byte abStack_18 [4];
+  byte bStack_14;
+  
+  do {
+    iVar2 = param_4;
+    bVar1 = (byte)param_2;
+    param_2 = param_2 >> 7;
+    abStack_18[iVar2] = bVar1 & 0x7f;
+    param_4 = iVar2 + -1;
+  } while (param_2 != 0);
+  bStack_14 = bStack_14 | 0x80;
+  reminder_register_delay(param_1,abStack_18 + iVar2,5 - iVar2);
+  return;
+}
+
+

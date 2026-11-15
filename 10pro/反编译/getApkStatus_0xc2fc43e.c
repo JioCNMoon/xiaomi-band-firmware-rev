@@ -1,1 +1,24 @@
-Ly8gZ2V0QXBrU3RhdHVzIEAgMHhjMmZjNDNlICAoRlVOXzBjM2EyNjU4KQoKaW50IGdldEFwa1N0YXR1cyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIHVTdGFja18xOCA9ICpwYXJhbV8yOwogIHVTdGFja18xNCA9IHBhcmFtXzJbMV07CiAgaVZhcjEgPSBmdW5jXzB4MGM3NTc4MGMocGFyYW1fMSwqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIDIpLCZ1U3RhY2tfMTgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzMwNDJhNCgzKTsKICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNTU5MmMsMHgyY2NmZjBkMCxpVmFyMSk7CiAgICB9CiAgICBpVmFyMSA9IDE7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// getApkStatus @ 0xc2fc43e  (FUN_0c3a2658)
+
+int getApkStatus(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_18 = *param_2;
+  uStack_14 = param_2[1];
+  iVar1 = func_0x0c75780c(param_1,*(undefined1 *)(param_2 + 2),&uStack_18);
+  if (iVar1 != 0) {
+    iVar2 = func_0x0c3042a4(3);
+    if (iVar2 != 0) {
+      func_0x0c130d20(3,0x2cb5592c,0x2ccff0d0,iVar1);
+    }
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gY2FsY19yb3dzIEAgMHhjN2QzMWM0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjYWxjX3Jvd3Modm9pZCkKCnsKICBmdW5jXzB4MGM3YjkwMjgoKTsKICByZXR1cm47Cn0KCgo=
+// calc_rows @ 0xc7d31c4  (FUN_0c3a2658)
+
+void calc_rows(void)
+
+{
+  func_0x0c7b9028();
+  return;
+}
+
+

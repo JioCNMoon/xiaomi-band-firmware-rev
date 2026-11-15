@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzlkYWJjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM5ZGFiYyhpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDE4KSkoKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgKCoqKGNvZGUgKiopKCpwYXJhbV8yICsgMHgyMCkpKHBhcmFtXzIscGFyYW1fMyk7CiAgfQogIHJldHVybiAwOwp9CgoK
+//  @ 0xc39dabc  (thumb)
+
+undefined4 FUN_0c39dabc(int *param_1,int *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = (**(code **)(*param_1 + 0x18))();
+  if (iVar1 == 0) {
+    (**(code **)(*param_2 + 0x20))(param_2,param_3);
+  }
+  return 0;
+}
+
+

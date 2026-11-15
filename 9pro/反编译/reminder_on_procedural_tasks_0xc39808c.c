@@ -1,1 +1,17 @@
-Ly8gcmVtaW5kZXJfb25fcHJvY2VkdXJhbF90YXNrcyBAIDB4YzM5ODA4YyAgKHRodW1iKQoKaW50IHJlbWluZGVyX29uX3Byb2NlZHVyYWxfdGFza3MoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gRlVOXzBjMzk4MDU0KCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIEZVTl8wYzM5Nzc4NChwYXJhbV8xKTsKICAgIGZ1bmNfMHgwYzM4ZTlkMChwYXJhbV8xLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMjAwKSk7CiAgICByZXBvcnRfdXNhZ2Vfc3RhdHNfZmlsZV9jYihwYXJhbV8xLDB4MmM2NTk5ZGQpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// reminder_on_procedural_tasks @ 0xc39808c  (thumb)
+
+int reminder_on_procedural_tasks(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c398054();
+  if (iVar1 == 0) {
+    FUN_0c397784(param_1);
+    func_0x0c38e9d0(param_1,*(undefined4 *)(param_1 + 200));
+    report_usage_stats_file_cb(param_1,0x2c6599dd);
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMzMyMDA2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMzMjAwNihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1c2hvcnQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1aW50IHVWYXIzOwogIAogIHN3aXRjaCgqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIDMpKSB7CiAgY2FzZSA4OgogICAgdVZhcjIgPSAxOwogICAgYnJlYWs7CiAgY2FzZSA5OgogICAgdVZhcjIgPSAyOwogICAgYnJlYWs7CiAgY2FzZSAxMDoKICAgIHVWYXIxID0gKih1c2hvcnQgKikocGFyYW1fMSArIDB4MjgpOwogICAgaWYgKHVWYXIxICE9IDgpIHsKICAgICAgKih1c2hvcnQgKikocGFyYW1fMSArIDB4MjYpID0gKHVzaG9ydCkoMSA8PCAodVZhcjEgJiAweGZmKSkgfCAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgyNik7CiAgICAgICoodXNob3J0ICopKHBhcmFtXzEgKyAweDI4KSA9IHVWYXIxICsgMTsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICByZXR1cm4gMHhmZmZmZmZmZjsKICBjYXNlIDB4YjoKICAgIHVWYXIyID0gMzsKICAgIGJyZWFrOwogIGNhc2UgMHhjOgogICAgaWYgKCoodXNob3J0ICopKHBhcmFtXzEgKyAweDI4KSA9PSAwKSB7CiAgICAgIHJldHVybiAweGZmZmZmZmZmOwogICAgfQogICAgdVZhcjMgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgyOCkgLSAxOwogICAgKihzaG9ydCAqKShwYXJhbV8xICsgMHgyOCkgPSAoc2hvcnQpdVZhcjM7CiAgICAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgyNikgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgyNikgJiB+KHVzaG9ydCkoMSA8PCAodVZhcjMgJiAweGZmKSk7CiAgZGVmYXVsdDoKICAgIHJldHVybiAwOwogIH0KICB1VmFyMiA9IEZVTl8wYzMzMWZiYShwYXJhbV8xLHVWYXIyKTsKICByZXR1cm4gdVZhcjI7Cn0KCgo=
+//  @ 0xc332006  (thumb)
+
+undefined4 FUN_0c332006(int param_1,int param_2)
+
+{
+  ushort uVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  
+  switch(*(undefined1 *)(param_2 + 3)) {
+  case 8:
+    uVar2 = 1;
+    break;
+  case 9:
+    uVar2 = 2;
+    break;
+  case 10:
+    uVar1 = *(ushort *)(param_1 + 0x28);
+    if (uVar1 != 8) {
+      *(ushort *)(param_1 + 0x26) = (ushort)(1 << (uVar1 & 0xff)) | *(ushort *)(param_1 + 0x26);
+      *(ushort *)(param_1 + 0x28) = uVar1 + 1;
+      return 0;
+    }
+    return 0xffffffff;
+  case 0xb:
+    uVar2 = 3;
+    break;
+  case 0xc:
+    if (*(ushort *)(param_1 + 0x28) == 0) {
+      return 0xffffffff;
+    }
+    uVar3 = *(ushort *)(param_1 + 0x28) - 1;
+    *(short *)(param_1 + 0x28) = (short)uVar3;
+    *(ushort *)(param_1 + 0x26) = *(ushort *)(param_1 + 0x26) & ~(ushort)(1 << (uVar3 & 0xff));
+  default:
+    return 0;
+  }
+  uVar2 = FUN_0c331fba(param_1,uVar2);
+  return uVar2;
+}
+
+

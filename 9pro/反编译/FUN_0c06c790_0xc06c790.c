@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDZjNzkwICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2Yzc5MChieXRlICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixieXRlICpwYXJhbV8zLGJ5dGUgcGFyYW1fNCxieXRlICpwYXJhbV81KQoKewogIGJ5dGUgYlZhcjE7CiAgCiAgd2hpbGUgKHBhcmFtXzEgIT0gcGFyYW1fMykgewogICAgYlZhcjEgPSAqcGFyYW1fMTsKICAgIGlmICgoKnBhcmFtXzEgJiAweDgwKSAhPSAwKSB7CiAgICAgIGJWYXIxID0gcGFyYW1fNDsKICAgIH0KICAgICpwYXJhbV81ID0gYlZhcjE7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDE7CiAgICBwYXJhbV81ID0gcGFyYW1fNSArIDE7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc06c790  (thumb)
+
+void FUN_0c06c790(byte *param_1,undefined4 param_2,byte *param_3,byte param_4,byte *param_5)
+
+{
+  byte bVar1;
+  
+  while (param_1 != param_3) {
+    bVar1 = *param_1;
+    if ((*param_1 & 0x80) != 0) {
+      bVar1 = param_4;
+    }
+    *param_5 = bVar1;
+    param_1 = param_1 + 1;
+    param_5 = param_5 + 1;
+  }
+  return;
+}
+
+

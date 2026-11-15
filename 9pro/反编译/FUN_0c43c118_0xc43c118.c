@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjNDNjMTE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQzYzExOCh2b2lkKQoKewogIG51dHR4X2hhbF9ydGNfc2V0KCk7CiAgZnVuY18weDBjMWJhZmUyKCk7CiAgZnVuY18weDBjMWNhNTcwKCk7CiAgZnVuY18weDBjMWMyZjlhKCk7CiAgZnVuY18weDBjMWMyZmFhKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc43c118  (thumb)
+
+void FUN_0c43c118(void)
+
+{
+  nuttx_hal_rtc_set();
+  func_0x0c1bafe2();
+  func_0x0c1ca570();
+  func_0x0c1c2f9a();
+  func_0x0c1c2faa();
+  return;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjM2ZmYTk4ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzZmZhOTgoZmxvYXQgcGFyYW1fMSkKCnsKICBjaGFyIGluX1pSOwogIGZsb2F0IGZWYXIxOwogIAogIGlmIChpbl9aUiA9PSAnXDAnKSB7CiAgICBmVmFyMSA9IDcwLjA7CiAgfQogIGVsc2UgewogICAgZlZhcjEgPSA2NS4wOwogIH0KICByZXR1cm4gKGZWYXIxICogcGFyYW1fMSkgLyAxMDAuMDsKfQoKCg==
+//  @ 0xc3ffa98  (thumb)
+
+float FUN_0c3ffa98(float param_1)
+
+{
+  char in_ZR;
+  float fVar1;
+  
+  if (in_ZR == '\0') {
+    fVar1 = 70.0;
+  }
+  else {
+    fVar1 = 65.0;
+  }
+  return (fVar1 * param_1) / 100.0;
+}
+
+

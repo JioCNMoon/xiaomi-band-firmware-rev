@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMzIzMWUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyMzFlMCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICB1c2hvcnQgdVZhcjQ7CiAgaW50IHVuYWZmX3I3OwogIGludCB1bmFmZl9yODsKICAKICBpZiAoKihzaG9ydCAqKSh1bmFmZl9yNSArIDIpICE9IDApIHsKICAgIHVWYXI0ID0gKihzaG9ydCAqKSh1bmFmZl9yNSArIDIpICsgKihzaG9ydCAqKSh1bmFmZl9yNCArIDIpOwogICAgaVZhcjIgPSB1VmFyNCArIDc7CiAgICAqKGludCAqKSh1bmFmZl9yNyArIDQpID0gaVZhcjI7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzA3MTE3MChpVmFyMik7CiAgICB1VmFyMyA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpOwogICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I4ICsgMHhjKSA9IHVWYXIxOwogICAgZnVuY18weDBjNDM0OWMwKHVWYXIxLDAsdVZhcjMpOwogICAgaVZhcjIgPSAqKGludCAqKSh1bmFmZl9yOCArIDB4YykgKyA3OwogICAgKih1c2hvcnQgKikoKihpbnQgKikodW5hZmZfcjggKyAweGMpICsgMikgPSB1VmFyNDsKICAgIGZ1bmNfMHgwYzQzNDlmMChpVmFyMix1bmFmZl9yNCArIDcsKih1bmRlZmluZWQyICopKHVuYWZmX3I0ICsgMikpOwogICAgZnVuY18weDBjNDM0OWYwKCh1aW50KSoodXNob3J0ICopKHVuYWZmX3I0ICsgMikgKyBpVmFyMix1bmFmZl9yNSArIDcsCiAgICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQyICopKHVuYWZmX3I1ICsgMikpOwogICAgZnVuY18weDBjMDcwNzkwKCk7CiAgfQogIGZ1bmNfMHgwYzA3MDc5MCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3231e0  (thumb)
+
+void FUN_0c3231e0(void)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int unaff_r4;
+  int unaff_r5;
+  ushort uVar4;
+  int unaff_r7;
+  int unaff_r8;
+  
+  if (*(short *)(unaff_r5 + 2) != 0) {
+    uVar4 = *(short *)(unaff_r5 + 2) + *(short *)(unaff_r4 + 2);
+    iVar2 = uVar4 + 7;
+    *(int *)(unaff_r7 + 4) = iVar2;
+    uVar1 = func_0x0c071170(iVar2);
+    uVar3 = *(undefined4 *)(unaff_r7 + 4);
+    *(undefined4 *)(unaff_r8 + 0xc) = uVar1;
+    func_0x0c4349c0(uVar1,0,uVar3);
+    iVar2 = *(int *)(unaff_r8 + 0xc) + 7;
+    *(ushort *)(*(int *)(unaff_r8 + 0xc) + 2) = uVar4;
+    func_0x0c4349f0(iVar2,unaff_r4 + 7,*(undefined2 *)(unaff_r4 + 2));
+    func_0x0c4349f0((uint)*(ushort *)(unaff_r4 + 2) + iVar2,unaff_r5 + 7,
+                    *(undefined2 *)(unaff_r5 + 2));
+    func_0x0c070790();
+  }
+  func_0x0c070790();
+  return;
+}
+
+

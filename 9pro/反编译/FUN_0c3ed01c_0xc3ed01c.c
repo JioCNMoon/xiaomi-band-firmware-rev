@@ -1,1 +1,60 @@
-Ly8gIEAgMHhjM2VkMDFjICAodGh1bWIpCgovKiBXQVJOSU5HOiBUeXBlIHByb3BhZ2F0aW9uIGFsZ29yaXRobSBub3Qgc2V0dGxpbmcgKi8KCmludCBGVU5fMGMzZWQwMWMoY2hhciAqcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBmbG9hdCBmVmFyMjsKICBmbG9hdCBleHRyYW91dF9zMTI7CiAgaW50IGlWYXIzOwogIGZsb2F0IGZWYXI0OwogIAogIGZWYXIyID0gKGZsb2F0KShsb25nbG9uZykocGFyYW1fMiAqIDB4MTkpIC8gKGZsb2F0KShsb25nbG9uZylwYXJhbV8zOwogIGlmICgoKihpbnQgKikocGFyYW1fMSArIDB4NjApIDwgMikgJiYgKDIgPCAqKGludCAqKShwYXJhbV8xICsgMHg2OCkpKSB7CiAgICBpZiAoZlZhcjIgPT0gMi41IHx8IGZWYXIyIDwgMi41ICE9IE5BTihmVmFyMikpIHsKICAgICAgaWYgKDk5OSA8ICooaW50ICopKHBhcmFtXzEgKyAweDc4KSkgewogICAgICAgIHJldHVybiAwOwogICAgICB9CiAgICAgIGdvdG8gTEFCXzBjM2VkMDYyOwogICAgfQogICAgaWYgKGZWYXIyIDwgMy4yID09IE5BTihmVmFyMikpIGdvdG8gTEFCXzBjM2VkMDcwOwpMQUJfMGMzZWQwYmE6CiAgICBpVmFyMyA9IChpbnQpKGZWYXIyICogNDAwMC4wKTsKICAgIHVWYXIxID0gMHg1MDsKICB9CiAgZWxzZSB7CkxBQl8wYzNlZDA2MjoKICAgIGlmIChmVmFyMiA8IDMuMiA9PSBOQU4oZlZhcjIpKSB7CkxBQl8wYzNlZDA3MDoKICAgICAgaVZhcjMgPSAoaW50KShmVmFyMiAqIDcwMDAuMCk7CiAgICAgIHVWYXIxID0gMHg2ZTsKICAgIH0KICAgIGVsc2UgewogICAgICBpZiAoZlZhcjIgPCAyLjUgPT0gTkFOKGZWYXIyKSkgZ290byBMQUJfMGMzZWQwYmE7CiAgICAgIGlmIChmVmFyMiA8IDIuMCA9PSBOQU4oZlZhcjIpKSB7CiAgICAgICAgZlZhcjQgPSAxMDAwLjA7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgaWYgKGZWYXIyIDwgMS44ICE9IE5BTihmVmFyMikpIGdvdG8gTEFCXzBjM2VkMDhhOwogICAgICAgIGZWYXI0ID0gNjAwLjA7CiAgICAgIH0KICAgICAgaVZhcjMgPSAoaW50KShmVmFyMiAqIGZWYXI0KTsKICAgICAgdVZhcjEgPSAweDE0OwogICAgfQogIH0KICBpVmFyMyA9IEZVTl8wYzNlY2Y2YyhwYXJhbV8xICsgNCxwYXJhbV80LHVWYXIxLGlWYXIzKTsKICBmVmFyMiA9IGV4dHJhb3V0X3MxMjsKICBpZiAoaVZhcjMgIT0gMCkgewogICAgcmV0dXJuIGlWYXIzOwogIH0KTEFCXzBjM2VkMDhhOgogIGlmICgoKnBhcmFtXzEgIT0gJ1wwJykgJiYgKGZWYXIyID09IDEuMyB8fCBmVmFyMiA8IDEuMyAhPSBOQU4oZlZhcjIpKSkgewogICAgcmV0dXJuIDA7CiAgfQogIGlWYXIzID0gRlVOXzBjM2VjY2FjKHBhcmFtXzEpOwogIHJldHVybiAodWludCkoaVZhcjMgPT0gMCkgPDwgMjsKfQoKCg==
+//  @ 0xc3ed01c  (thumb)
+
+/* WARNING: Type propagation algorithm not settling */
+
+int FUN_0c3ed01c(char *param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  float fVar2;
+  float extraout_s12;
+  int iVar3;
+  float fVar4;
+  
+  fVar2 = (float)(longlong)(param_2 * 0x19) / (float)(longlong)param_3;
+  if ((*(int *)(param_1 + 0x60) < 2) && (2 < *(int *)(param_1 + 0x68))) {
+    if (fVar2 == 2.5 || fVar2 < 2.5 != NAN(fVar2)) {
+      if (999 < *(int *)(param_1 + 0x78)) {
+        return 0;
+      }
+      goto LAB_0c3ed062;
+    }
+    if (fVar2 < 3.2 == NAN(fVar2)) goto LAB_0c3ed070;
+LAB_0c3ed0ba:
+    iVar3 = (int)(fVar2 * 4000.0);
+    uVar1 = 0x50;
+  }
+  else {
+LAB_0c3ed062:
+    if (fVar2 < 3.2 == NAN(fVar2)) {
+LAB_0c3ed070:
+      iVar3 = (int)(fVar2 * 7000.0);
+      uVar1 = 0x6e;
+    }
+    else {
+      if (fVar2 < 2.5 == NAN(fVar2)) goto LAB_0c3ed0ba;
+      if (fVar2 < 2.0 == NAN(fVar2)) {
+        fVar4 = 1000.0;
+      }
+      else {
+        if (fVar2 < 1.8 != NAN(fVar2)) goto LAB_0c3ed08a;
+        fVar4 = 600.0;
+      }
+      iVar3 = (int)(fVar2 * fVar4);
+      uVar1 = 0x14;
+    }
+  }
+  iVar3 = FUN_0c3ecf6c(param_1 + 4,param_4,uVar1,iVar3);
+  fVar2 = extraout_s12;
+  if (iVar3 != 0) {
+    return iVar3;
+  }
+LAB_0c3ed08a:
+  if ((*param_1 != '\0') && (fVar2 == 1.3 || fVar2 < 1.3 != NAN(fVar2))) {
+    return 0;
+  }
+  iVar3 = FUN_0c3eccac(param_1);
+  return (uint)(iVar3 == 0) << 2;
+}
+
+

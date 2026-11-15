@@ -1,1 +1,10 @@
-Ly8gYmVzX25hbmRfaXNiYWQgQCAweGMzNmYxMjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJlc19uYW5kX2lzYmFkKHZvaWQpCgp7CiAgZnVuY18weDBjNjgxMzU4KCk7CiAgcmV0dXJuOwp9CgoK
+// bes_nand_isbad @ 0xc36f128  (FUN_0c3a2658)
+
+void bes_nand_isbad(void)
+
+{
+  func_0x0c681358();
+  return;
+}
+
+

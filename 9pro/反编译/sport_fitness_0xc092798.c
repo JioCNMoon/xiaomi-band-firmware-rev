@@ -1,1 +1,18 @@
-Ly8gc3BvcnRfZml0bmVzcyBAIDB4YzA5Mjc5OCAgKHRodW1iKQoKaW50IHNwb3J0X2ZpdG5lc3MoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVN0YWNrXzE0OwogIAogIGlmICgocGFyYW1fMSA9PSAwKSB8fCAoaVZhcjEgPSBwYXJhbV8xLCBwYXJhbV8yID09IChpbnQgKikweDApKSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNjI0NjU1LDB4ODcsMCk7CiAgfQogIGZ1bmNfMHgwYzQzNDlmMCgmaVN0YWNrXzE0LGlWYXIxKTsKICBwYXJhbV8yWzFdID0gaVN0YWNrXzE0OwogICpwYXJhbV8yID0gcGFyYW1fMSArIDQ7CiAgcmV0dXJuIGlTdGFja18xNCArIHBhcmFtXzEgKyA0Owp9CgoK
+// sport_fitness @ 0xc092798  (thumb)
+
+int sport_fitness(int param_1,int *param_2)
+
+{
+  int iVar1;
+  int iStack_14;
+  
+  if ((param_1 == 0) || (iVar1 = param_1, param_2 == (int *)0x0)) {
+    iVar1 = func_0x0c064b8a(0x2c624655,0x87,0);
+  }
+  func_0x0c4349f0(&iStack_14,iVar1);
+  param_2[1] = iStack_14;
+  *param_2 = param_1 + 4;
+  return iStack_14 + param_1 + 4;
+}
+
+

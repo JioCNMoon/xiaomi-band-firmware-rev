@@ -1,1 +1,13 @@
-Ly8gbGlua190aW1lb3V0X3JlZnJlc2ggQCAweGM5OTIxNDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxpbmtfdGltZW91dF9yZWZyZXNoKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgaW5fczE1OwogIAogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMTAwKSA9IGluX3MxNTsKICBmdW5jXzB4MGNhMDEwMjgoKTsKICByZXR1cm47Cn0KCgo=
+// link_timeout_refresh @ 0xc992140  (FUN_0c3a2658)
+
+void link_timeout_refresh(int param_1)
+
+{
+  undefined4 in_s15;
+  
+  *(undefined4 *)(param_1 + 100) = in_s15;
+  func_0x0ca01028();
+  return;
+}
+
+

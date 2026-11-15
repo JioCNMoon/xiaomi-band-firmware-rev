@@ -1,1 +1,14 @@
-Ly8gbF9tZXNzYWdlIEAgMHhjOTdhNWIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsX21lc3NhZ2Uodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgKmluX3N0YWNrXzAwMDAwMDA4OwogIAogIHVWYXIxID0gZnVuY18weDBjOTc5ZWE4KCk7CiAgKmluX3N0YWNrXzAwMDAwMDA4ID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// l_message @ 0xc97a5b0  (FUN_0c3a2658)
+
+void l_message(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_stack_00000008;
+  
+  uVar1 = func_0x0c979ea8();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gc2Nyb2xsUmlnaHQgQCAweGMzZTBmMTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNjcm9sbFJpZ2h0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiN2I4ZjAsMHgyY2I3ZmIxMCxwYXJhbV80LHBhcmFtXzQpOwogIGZ1bmNfMHgwYzEzOGZmOCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NDApKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NDApID0gMDsKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4MjApIDwgMSkgewogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGMyMjk2NTAoKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjApID0gMHhmZmZmZmZmZjsKICByZXR1cm47Cn0KCgo=
+// scrollRight @ 0xc3e0f10  (FUN_0c3a2658)
+
+void scrollRight(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c130d20(6,0x2cb7b8f0,0x2cb7fb10,param_4,param_4);
+  func_0x0c138ff8(*(undefined4 *)(param_1 + 0x40));
+  *(undefined4 *)(param_1 + 0x40) = 0;
+  if (*(int *)(param_1 + 0x20) < 1) {
+    return;
+  }
+  func_0x0c229650();
+  *(undefined4 *)(param_1 + 0x20) = 0xffffffff;
+  return;
+}
+
+

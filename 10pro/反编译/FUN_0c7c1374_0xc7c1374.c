@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjN2MxMzc0IEAgMHhjN2MxMzc0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3YzEzNzQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1UmFtMjAxM2NlNDAgPSBnZXRfd2VhdGhlcl93aWRnZXRfYmdfYnlfdmFsdWUocGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c7c1374 @ 0xc7c1374  (FUN_0c3a2658)
+
+void FUN_0c7c1374(undefined4 param_1,undefined4 param_2)
+
+{
+  uRam2013ce40 = get_weather_widget_bg_by_value(param_2);
+  return;
+}
+
+

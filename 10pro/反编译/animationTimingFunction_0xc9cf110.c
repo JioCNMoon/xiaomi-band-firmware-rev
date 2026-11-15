@@ -1,1 +1,18 @@
-Ly8gYW5pbWF0aW9uVGltaW5nRnVuY3Rpb24gQCAweGM5Y2YxMTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFuaW1hdGlvblRpbWluZ0Z1bmN0aW9uKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgZnVuY18weDBjYTAwMGMwKHBhcmFtXzIsMHg0MDAwLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICAqKHVpbnQgKikocGFyYW1fMiArIDB4MmMpID0gKih1aW50ICopKHBhcmFtXzIgKyAweDJjKSAmIDB4ZmZmZmZmZmQ7CiAgZnVuY18weDBjYTAwMGMwKHBhcmFtXzIsMHgxMDAwMDApOwogIHVWYXIxID0gZnVuY18weDBjYTAwMmI4KHBhcmFtXzIpOwogIGZ1bmNfMHgwY2EwMDBjMCh1VmFyMSwweDEwMDAwMCk7CiAgdVZhcjEgPSBmdW5jXzB4MGNhMDAyYjgocGFyYW1fMik7CiAgZnVuY18weDBjYTAwMmQwKHVWYXIxLDB4Y2E0NzE0OSwweDE2LDApOwogIHJldHVybjsKfQoKCg==
+// animationTimingFunction @ 0xc9cf110  (FUN_0c3a2658)
+
+void animationTimingFunction(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  func_0x0ca000c0(param_2,0x4000,param_3,param_4,param_4);
+  *(uint *)(param_2 + 0x2c) = *(uint *)(param_2 + 0x2c) & 0xfffffffd;
+  func_0x0ca000c0(param_2,0x100000);
+  uVar1 = func_0x0ca002b8(param_2);
+  func_0x0ca000c0(uVar1,0x100000);
+  uVar1 = func_0x0ca002b8(param_2);
+  func_0x0ca002d0(uVar1,0xca47149,0x16,0);
+  return;
+}
+
+

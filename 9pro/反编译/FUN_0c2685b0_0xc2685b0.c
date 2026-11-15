@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMjY4NWIwICAodGh1bWIpCgp1aW50IEZVTl8wYzI2ODViMChpbnQgcGFyYW1fMSkKCnsKICBieXRlIGJWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgaW50IGlWYXI1OwogIAogIHVWYXI0ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KTsKICBiVmFyMSA9IGZ1bmNfMHgwYzI2MDZhYyg1KTsKICB1VmFyMiA9ICh1aW50KWJWYXIxOwogIGlmICh1VmFyMiA8IDQpIHsKICAgIGlmICh1VmFyMiA9PSAwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogIH0KICBlbHNlIHsKICAgIGlmICgzIDwgKHVWYXIyICsgMHg3ZiAmIDB4ZmYpKSB7CiAgICAgIHJldHVybiB1VmFyMjsKICAgIH0KICAgIHN3aXRjaCh1VmFyMiAtIDB4ODIpIHsKICAgIGNhc2UgMDoKICAgIGNhc2UgMjoKICAgICAgcmV0dXJuIHVWYXIyIC0gMHg4MjsKICAgIGNhc2UgMToKICAgICAgaVZhcjUgPSAwOwogICAgICBkbyB7CiAgICAgICAgaVZhcjMgPSBmdW5jXzB4MGM0MzRjNzgoKTsKICAgICAgICBpZiAoaVZhcjMgPT0gMCkgewogICAgICAgICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZlOTczYSwweDJjNmU5NzJhLDB4MmM2ZWJhMGIpOwogICAgICAgICAgcmV0dXJuICoodWludCAqKShpVmFyNSAqIDQgKyAweDJjNmVkMjY4KTsKICAgICAgICB9CiAgICAgICAgaVZhcjUgPSBpVmFyNSArIDE7CiAgICAgIH0gd2hpbGUgKGlWYXI1ICE9IDgpOwogICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmU5NzRiLDB4MmM2ZTk3MmEsMHgyYzZlYmEwYik7CiAgICAgIHJldHVybiAwOwogICAgfQogIH0KICB1VmFyMiA9IEZVTl8wYzI2ODU2Yyh1VmFyNCk7CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+//  @ 0xc2685b0  (thumb)
+
+uint FUN_0c2685b0(int param_1)
+
+{
+  byte bVar1;
+  uint uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  int iVar5;
+  
+  uVar4 = *(undefined4 *)(param_1 + 4);
+  bVar1 = func_0x0c2606ac(5);
+  uVar2 = (uint)bVar1;
+  if (uVar2 < 4) {
+    if (uVar2 == 0) {
+      return 0;
+    }
+  }
+  else {
+    if (3 < (uVar2 + 0x7f & 0xff)) {
+      return uVar2;
+    }
+    switch(uVar2 - 0x82) {
+    case 0:
+    case 2:
+      return uVar2 - 0x82;
+    case 1:
+      iVar5 = 0;
+      do {
+        iVar3 = func_0x0c434c78();
+        if (iVar3 == 0) {
+          func_0x0c06b0e8(6,0x2c6e973a,0x2c6e972a,0x2c6eba0b);
+          return *(uint *)(iVar5 * 4 + 0x2c6ed268);
+        }
+        iVar5 = iVar5 + 1;
+      } while (iVar5 != 8);
+      func_0x0c06b0e8(6,0x2c6e974b,0x2c6e972a,0x2c6eba0b);
+      return 0;
+    }
+  }
+  uVar2 = FUN_0c26856c(uVar4);
+  return uVar2;
+}
+
+

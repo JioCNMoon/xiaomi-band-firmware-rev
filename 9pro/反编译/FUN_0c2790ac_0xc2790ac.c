@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMjc5MGFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3OTBhYyh1bmRlZmluZWQxICpwYXJhbV8xLHVuZGVmaW5lZDEgcGFyYW1fMikKCnsKICAqcGFyYW1fMSA9IHBhcmFtXzI7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2790ac  (thumb)
+
+void FUN_0c2790ac(undefined1 *param_1,undefined1 param_2)
+
+{
+  *param_1 = param_2;
+  return;
+}
+
+

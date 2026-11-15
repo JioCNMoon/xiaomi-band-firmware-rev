@@ -1,1 +1,11 @@
-Ly8gX2dldF9saXRlcmFsX2luX2NvbmZpZyBAIDB4YzM5NjIzZSAgKHRodW1iKQoKdm9pZCBfZ2V0X2xpdGVyYWxfaW5fY29uZmlnKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA3NjFkOChwYXJhbV8xICsgOCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHgxOCk7CiAgcmV0dXJuOwp9CgoK
+// _get_literal_in_config @ 0xc39623e  (thumb)
+
+void _get_literal_in_config(int param_1)
+
+{
+  func_0x0c0761d8(param_1 + 8);
+  func_0x0c4908d4(param_1,0x18);
+  return;
+}
+
+

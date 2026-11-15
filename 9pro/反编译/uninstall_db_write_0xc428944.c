@@ -1,1 +1,36 @@
-Ly8gdW5pbnN0YWxsX2RiX3dyaXRlIEAgMHhjNDI4OTQ0ICAodGh1bWIpCgp2b2lkIHVuaW5zdGFsbF9kYl93cml0ZShpbnQgcGFyYW1fMSx1bmRlZmluZWQxICpwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICBib29sIGJWYXI2OwogIAogIHVWYXIyID0gMDsKICB1VmFyMSA9IDA7CiAgdVZhcjQgPSAwOwogIHVWYXIzID0gMDsKICBkbyB7CiAgICB1VmFyNSA9ICh1aW50KSooYnl0ZSAqKSgqKGJ5dGUgKikocGFyYW1fMSArIHVWYXIxKSArIDB4MmM2ZjY1YWIpOwogICAgdVZhcjMgPSB1VmFyMyBeIHVWYXI1OwogICAgYlZhcjYgPSAoaW50KSh1VmFyNSA8PCAweDFmKSA8IDA7CiAgICBpZiAoYlZhcjYpIHsKICAgICAgdVZhcjIgPSB1VmFyMiBeIHVWYXIxOwogICAgICB1VmFyNCA9IHVWYXI0IF4gdVZhcjE7CiAgICB9CiAgICB1VmFyMSA9IHVWYXIxICsgMTsKICAgIGlmIChiVmFyNikgewogICAgICB1VmFyMiA9IH51VmFyMjsKICAgIH0KICB9IHdoaWxlICh1VmFyMSAhPSAweDEwKTsKICAqKHVpbnQgKikocGFyYW1fMiArIDQpID0gdVZhcjQ7CiAgKih1aW50ICopKHBhcmFtXzIgKyA4KSA9IHVWYXIyOwogICpwYXJhbV8yID0gKGNoYXIpKHVWYXIzID4+IDIpOwogIHJldHVybjsKfQoKCg==
+// uninstall_db_write @ 0xc428944  (thumb)
+
+void uninstall_db_write(int param_1,undefined1 *param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  bool bVar6;
+  
+  uVar2 = 0;
+  uVar1 = 0;
+  uVar4 = 0;
+  uVar3 = 0;
+  do {
+    uVar5 = (uint)*(byte *)(*(byte *)(param_1 + uVar1) + 0x2c6f65ab);
+    uVar3 = uVar3 ^ uVar5;
+    bVar6 = (int)(uVar5 << 0x1f) < 0;
+    if (bVar6) {
+      uVar2 = uVar2 ^ uVar1;
+      uVar4 = uVar4 ^ uVar1;
+    }
+    uVar1 = uVar1 + 1;
+    if (bVar6) {
+      uVar2 = ~uVar2;
+    }
+  } while (uVar1 != 0x10);
+  *(uint *)(param_2 + 4) = uVar4;
+  *(uint *)(param_2 + 8) = uVar2;
+  *param_2 = (char)(uVar3 >> 2);
+  return;
+}
+
+

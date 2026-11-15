@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDA3ODAyICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwNzgwMihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgZm9yICg7IHBhcmFtXzQgIT0gcGFyYW1fMjsgcGFyYW1fNCA9IHBhcmFtXzQgKyAxKSB7CiAgICB1UmFtNDAxNjAwMTQgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIHBhcmFtXzQgKiA0KTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc007802  (thumb)
+
+void FUN_0c007802(int param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  for (; param_4 != param_2; param_4 = param_4 + 1) {
+    uRam40160014 = *(undefined4 *)(param_1 + param_4 * 4);
+  }
+  return;
+}
+
+

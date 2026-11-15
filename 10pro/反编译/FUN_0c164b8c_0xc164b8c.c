@@ -1,1 +1,11 @@
-Ly8gRlVOXzBjMTY0YjhjIEAgMHhjMTY0YjhjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxNjRiOGModm9pZCkKCnsKICBmdW5jXzB4MGM0YzdmMDAoMHgxOCk7CiAgKCooY29kZSAqKTB4Mjk3M2ZmKSgpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c164b8c @ 0xc164b8c  (FUN_0c3a2658)
+
+void FUN_0c164b8c(void)
+
+{
+  func_0x0c4c7f00(0x18);
+  (*(code *)0x2973ff)();
+  return;
+}
+
+

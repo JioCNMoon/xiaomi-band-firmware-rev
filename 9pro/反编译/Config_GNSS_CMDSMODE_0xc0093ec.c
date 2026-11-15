@@ -1,1 +1,17 @@
-Ly8gQ29uZmlnX0dOU1NfQ01EU01PREUgQCAweGMwMDkzZWMgICh0aHVtYikKCnZvaWQgQ29uZmlnX0dOU1NfQ01EU01PREUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIHVSYW0yMDA4MTIzOCA9ICh1bmRlZmluZWQyKXBhcmFtXzQ7CiAgaVZhcjEgPSAoaW50KXNSYW0yMDA4MmM4MDsKICBGVU5fMGMwMDY0NTQoMHgzMTMzLCZzdGFjazB4ZmZmZmZmZjYsMHgyMDA4MmM4MCxwYXJhbV80LHBhcmFtXzEscGFyYW1fMik7CiAgVW5zaWduZWRTYXR1cmF0ZShpVmFyMSArIHBhcmFtXzQsOSk7CiAgVW5zaWduZWREb2VzU2F0dXJhdGUoaVZhcjEgKyBwYXJhbV80LDkpOwogIEZVTl8wYzAwNjUwNCgweDMxMzMpOwogIHJldHVybjsKfQoKCg==
+// Config_GNSS_CMDSMODE @ 0xc0093ec  (thumb)
+
+void Config_GNSS_CMDSMODE(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  
+  uRam20081238 = (undefined2)param_4;
+  iVar1 = (int)sRam20082c80;
+  FUN_0c006454(0x3133,&stack0xfffffff6,0x20082c80,param_4,param_1,param_2);
+  UnsignedSaturate(iVar1 + param_4,9);
+  UnsignedDoesSaturate(iVar1 + param_4,9);
+  FUN_0c006504(0x3133);
+  return;
+}
+
+

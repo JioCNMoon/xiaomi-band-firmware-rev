@@ -1,1 +1,30 @@
-Ly8gIEAgMHhjMWY5OWEwICAodGh1bWIpCgp2b2lkIHRodW5rX0ZVTl8wYzFmOTg1Nih2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQxIHVuYWZmX3I1OwogIHVuZGVmaW5lZDEgKnVuYWZmX3I3OwogIAogIGZ1bmNfMHgwYzJhOGFjOCgpOwogIHVuYWZmX3I3WzB4NjhdID0gdW5hZmZfcjU7CiAgZnVuY18weDBjNDRmNTNlKHVuYWZmX3I3ICsgMHg2MCk7CiAgZnVuY18weDBjNDM0OWMwKCk7CiAgKnVuYWZmX3I3ID0gNTsKICB1bmFmZl9yN1s4XSA9IDB4MTU7CiAgKih1c2hvcnQgKikodW5hZmZfcjcgKyAweDQyKSA9CiAgICAgICAodXNob3J0KSooYnl0ZSAqKSh1bmFmZl9yNCArIDB4MjcpICsgKHVzaG9ydCkqKGJ5dGUgKikodW5hZmZfcjQgKyAweDI2KSAqIDB4M2M7CiAgKih1c2hvcnQgKikodW5hZmZfcjcgKyAweDQ0KSA9CiAgICAgICAodXNob3J0KSooYnl0ZSAqKSh1bmFmZl9yNCArIDB4MzEpICsgKHVzaG9ydCkqKGJ5dGUgKikodW5hZmZfcjQgKyAweDMwKSAqIDB4M2M7CiAgKih1c2hvcnQgKikodW5hZmZfcjcgKyAweDNjKSA9CiAgICAgICAodXNob3J0KSooYnl0ZSAqKSh1bmFmZl9yNCArIDB4MTMpICsgKHVzaG9ydCkqKGJ5dGUgKikodW5hZmZfcjQgKyAweDEyKSAqIDB4M2M7CiAgKih1c2hvcnQgKikodW5hZmZfcjcgKyAweDNlKSA9CiAgICAgICAodXNob3J0KSooYnl0ZSAqKSh1bmFmZl9yNCArIDB4MWIpICsgKHVzaG9ydCkqKGJ5dGUgKikodW5hZmZfcjQgKyAweDFhKSAqIDB4M2M7CiAgdW5hZmZfcjdbMHgzYV0gPSAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjQgKyAweDEwKTsKICB1bmFmZl9yN1sweDQwXSA9ICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDB4MjIpOwogIGZ1bmNfMHgwYzJmNDBmYygpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc1f99a0  (thumb)
+
+void thunk_FUN_0c1f9856(void)
+
+{
+  int unaff_r4;
+  undefined1 unaff_r5;
+  undefined1 *unaff_r7;
+  
+  func_0x0c2a8ac8();
+  unaff_r7[0x68] = unaff_r5;
+  func_0x0c44f53e(unaff_r7 + 0x60);
+  func_0x0c4349c0();
+  *unaff_r7 = 5;
+  unaff_r7[8] = 0x15;
+  *(ushort *)(unaff_r7 + 0x42) =
+       (ushort)*(byte *)(unaff_r4 + 0x27) + (ushort)*(byte *)(unaff_r4 + 0x26) * 0x3c;
+  *(ushort *)(unaff_r7 + 0x44) =
+       (ushort)*(byte *)(unaff_r4 + 0x31) + (ushort)*(byte *)(unaff_r4 + 0x30) * 0x3c;
+  *(ushort *)(unaff_r7 + 0x3c) =
+       (ushort)*(byte *)(unaff_r4 + 0x13) + (ushort)*(byte *)(unaff_r4 + 0x12) * 0x3c;
+  *(ushort *)(unaff_r7 + 0x3e) =
+       (ushort)*(byte *)(unaff_r4 + 0x1b) + (ushort)*(byte *)(unaff_r4 + 0x1a) * 0x3c;
+  unaff_r7[0x3a] = *(undefined1 *)(unaff_r4 + 0x10);
+  unaff_r7[0x40] = *(undefined1 *)(unaff_r4 + 0x22);
+  func_0x0c2f40fc();
+  return;
+}
+
+

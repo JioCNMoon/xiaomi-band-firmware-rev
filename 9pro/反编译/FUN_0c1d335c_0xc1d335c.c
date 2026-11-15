@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMWQzMzVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzFkMzM1YyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDcwKSA8IDEwKSB7CiAgICBpVmFyMSA9IDE7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHg3MCkgLyAxMDsKICB9CiAgKihpbnQgKikocGFyYW1fMSArIDB4NzApID0gaVZhcjE7CiAgRlVOXzBjMWQzMjQ4KCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1d335c  (thumb)
+
+void FUN_0c1d335c(int param_1)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 0x70) < 10) {
+    iVar1 = 1;
+  }
+  else {
+    iVar1 = *(int *)(param_1 + 0x70) / 10;
+  }
+  *(int *)(param_1 + 0x70) = iVar1;
+  FUN_0c1d3248();
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gdW5zdWJzY3JpYmVfZXZlbnRidXMgQCAweGMwZTc4YTQgICh0aHVtYikKCmJvb2wgdW5zdWJzY3JpYmVfZXZlbnRidXMoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgdVZhcjEgPSAwOwogIGZvciAoaVZhcjIgPSAwOyAoY2hhcilpVmFyMiA8IHBhcmFtXzI7IGlWYXIyID0gaVZhcjIgKyAxKSB7CiAgICB1VmFyMSA9IHVWYXIxIHwgKih1aW50ICopKHBhcmFtXzEgKyBpVmFyMiAqIDQpOwogIH0KICByZXR1cm4gdVZhcjEgPT0gMDsKfQoKCg==
+// unsubscribe_eventbus @ 0xc0e78a4  (thumb)
+
+bool unsubscribe_eventbus(int param_1,int param_2)
+
+{
+  uint uVar1;
+  int iVar2;
+  
+  uVar1 = 0;
+  for (iVar2 = 0; (char)iVar2 < param_2; iVar2 = iVar2 + 1) {
+    uVar1 = uVar1 | *(uint *)(param_1 + iVar2 * 4);
+  }
+  return uVar1 == 0;
+}
+
+

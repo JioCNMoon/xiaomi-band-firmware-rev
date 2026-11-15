@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjM2U2MTZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNlNjE2Yyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopRlVOXzBjM2U0ZDQwKHBhcmFtXzEsMSk7CiAgZnVuY18weDBjMTA4ODA0KHBhcmFtXzEsKnB1VmFyMSk7CiAgZnVuY18weDBjMTA2ZWE4KHBhcmFtXzEpOwogIGZ1bmNfMHgwYzEwOWM0NChwYXJhbV8xLDB4ZmZmMGI5ZDgpOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXB1VmFyMSArIDUpID0gMTsKICBmdW5jXzB4MGMxYmI2ZGMoKnB1VmFyMSk7CiAgKnB1VmFyMSA9IDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3e616c  (thumb)
+
+void FUN_0c3e616c(undefined4 param_1)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)FUN_0c3e4d40(param_1,1);
+  func_0x0c108804(param_1,*puVar1);
+  func_0x0c106ea8(param_1);
+  func_0x0c109c44(param_1,0xfff0b9d8);
+  *(undefined1 *)((int)puVar1 + 5) = 1;
+  func_0x0c1bb6dc(*puVar1);
+  *puVar1 = 0;
+  return;
+}
+
+

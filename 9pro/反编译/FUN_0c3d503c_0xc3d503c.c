@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjM2Q1MDNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkNTAzYyhpbnQgcGFyYW1fMSkKCnsKICB1c2hvcnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIAogIHVWYXIxID0gKih1c2hvcnQgKikocGFyYW1fMSArIDB4MTgpOwogIGlmICh1VmFyMSA9PSAweDI0MTApIHsKICAgIHVWYXIzID0gKHVpbnQpdVJhbTIwMGQ2YmZlOwogICAgdVZhcjIgPSAodWludCl1UmFtMjAwZDZjMDQ7CiAgfQogIGVsc2UgaWYgKHVWYXIxIDwgMHgyNDExKSB7CiAgICBpZiAodVZhcjEgPT0gMHgyMTEwKSB7CiAgICAgIHVWYXIyID0gKHVpbnQpdVJhbTIwMGQ2YzAyOwogICAgICB1VmFyMyA9IHVSYW0yMDBkNmJmMDsKICAgIH0KICAgIGVsc2UgewogICAgICBpZiAodVZhcjEgIT0gMHgyMzEwKSBnb3RvIExBQl8wYzNkNTA1ZTsKICAgICAgdVZhcjIgPSAodWludCl1UmFtMjAwZDZjMDA7CiAgICAgIHVWYXIzID0gKHVpbnQpKDAuMCA8IGZSYW0yMDBkNmJmOCkgKiAoaW50KWZSYW0yMDBkNmJmODsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBpZiAodVZhcjEgIT0gMHgyOTEwKSB7CkxBQl8wYzNkNTA1ZToKICAgICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzc1MjE5OCwweDJjNjlkYzY3LDB4MmM3NTQ2NGIsdVZhcjEpOwogICAgICByZXR1cm47CiAgICB9CiAgICB1VmFyMyA9ICh1aW50KXVSYW0yMDBkNmJmYzsKICAgIHVWYXIyID0gKHVpbnQpdVJhbTIwMGQ2YzA2OwogIH0KICBpZiAodVZhcjIgIT0gMCkgewogICAgdVZhcjIgPSAoaW50KSh1VmFyMyAqIDEwMCkgLyAoaW50KXVWYXIyOwogICAgaWYgKDk5IDwgdVZhcjIpIHsKICAgICAgdVZhcjIgPSAxMDA7CiAgICB9CiAgICBGVU5fMGMzZDQ1MjgocGFyYW1fMSx1VmFyMiwwKTsKICAgIGZ1bmNfMHgwYzNkMmQ0MCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3d503c  (thumb)
+
+void FUN_0c3d503c(int param_1)
+
+{
+  ushort uVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar1 = *(ushort *)(param_1 + 0x18);
+  if (uVar1 == 0x2410) {
+    uVar3 = (uint)uRam200d6bfe;
+    uVar2 = (uint)uRam200d6c04;
+  }
+  else if (uVar1 < 0x2411) {
+    if (uVar1 == 0x2110) {
+      uVar2 = (uint)uRam200d6c02;
+      uVar3 = uRam200d6bf0;
+    }
+    else {
+      if (uVar1 != 0x2310) goto LAB_0c3d505e;
+      uVar2 = (uint)uRam200d6c00;
+      uVar3 = (uint)(0.0 < fRam200d6bf8) * (int)fRam200d6bf8;
+    }
+  }
+  else {
+    if (uVar1 != 0x2910) {
+LAB_0c3d505e:
+      func_0x0c06b0e8(3,0x2c752198,0x2c69dc67,0x2c75464b,uVar1);
+      return;
+    }
+    uVar3 = (uint)uRam200d6bfc;
+    uVar2 = (uint)uRam200d6c06;
+  }
+  if (uVar2 != 0) {
+    uVar2 = (int)(uVar3 * 100) / (int)uVar2;
+    if (99 < uVar2) {
+      uVar2 = 100;
+    }
+    FUN_0c3d4528(param_1,uVar2,0);
+    func_0x0c3d2d40();
+  }
+  return;
+}
+
+

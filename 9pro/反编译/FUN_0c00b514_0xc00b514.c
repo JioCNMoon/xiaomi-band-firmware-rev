@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMDBiNTE0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMGI1MjYpICovCgp2b2lkIEZVTl8wYzAwYjUxNCh2b2lkKQoKewogIExEMk9TX3dyaXRlRmlsZSgpOwogIGRvIHsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc00b514  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c00b526) */
+
+void FUN_0c00b514(void)
+
+{
+  LD2OS_writeFile();
+  do {
+  } while( true );
+}
+
+

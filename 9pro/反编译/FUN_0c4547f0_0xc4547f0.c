@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjNDU0N2YwICAodGh1bWIpCgovKiBXQVJOSU5HOiBUeXBlIHByb3BhZ2F0aW9uIGFsZ29yaXRobSBub3Qgc2V0dGxpbmcgKi8KCmJvb2wgRlVOXzBjNDU0N2YwKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIGludCBhaVN0YWNrXzE4IFszXTsKICAKICBhaVN0YWNrXzE4WzBdID0gMDsKICBhaVN0YWNrXzE4WzFdID0gNDsKICBpVmFyMSA9IEZVTl8wYzQ1NDZlMChwYXJhbV8xLDQsYWlTdGFja18xOCxhaVN0YWNrXzE4ICsgMSk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMwNjQxMjAoKTsKICAgIGFpU3RhY2tfMThbMF0gPSAqcGlWYXIyOwogIH0KICAqcGFyYW1fMiA9IGFpU3RhY2tfMThbMF07CiAgcmV0dXJuIGFpU3RhY2tfMThbMF0gPT0gMCB8fCBhaVN0YWNrXzE4WzBdID09IDB4NmE7Cn0KCgo=
+//  @ 0xc4547f0  (thumb)
+
+/* WARNING: Type propagation algorithm not settling */
+
+bool FUN_0c4547f0(undefined4 param_1,int *param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  int aiStack_18 [3];
+  
+  aiStack_18[0] = 0;
+  aiStack_18[1] = 4;
+  iVar1 = FUN_0c4546e0(param_1,4,aiStack_18,aiStack_18 + 1);
+  if (iVar1 != 0) {
+    piVar2 = (int *)func_0x0c064120();
+    aiStack_18[0] = *piVar2;
+  }
+  *param_2 = aiStack_18[0];
+  return aiStack_18[0] == 0 || aiStack_18[0] == 0x6a;
+}
+
+

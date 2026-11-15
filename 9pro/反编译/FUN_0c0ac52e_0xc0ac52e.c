@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMGFjNTJlICAodGh1bWIpCgp2b2lkIEZVTl8wYzBhYzUyZSh1aW50ICpwYXJhbV8xLHVpbnQgcGFyYW1fMixjaGFyICpwYXJhbV8zLGNoYXIgcGFyYW1fNCkKCnsKICBpZiAoKnBhcmFtXzEgPCBwYXJhbV8yKSB7CiAgICBwYXJhbV80ID0gcGFyYW1fNCArIC0xOwogIH0KICAqcGFyYW1fMyA9IHBhcmFtXzQ7CiAgKnBhcmFtXzEgPSAqcGFyYW1fMSAtIHBhcmFtXzI7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0ac52e  (thumb)
+
+void FUN_0c0ac52e(uint *param_1,uint param_2,char *param_3,char param_4)
+
+{
+  if (*param_1 < param_2) {
+    param_4 = param_4 + -1;
+  }
+  *param_3 = param_4;
+  *param_1 = *param_1 - param_2;
+  return;
+}
+
+

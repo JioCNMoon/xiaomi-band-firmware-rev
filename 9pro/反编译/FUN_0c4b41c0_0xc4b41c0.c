@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNGI0MWMwICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0YjQxYzAoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgZmxvYXQgZlZhcjE7CiAgZmxvYXQgZlZhcjI7CiAgCiAgaWYgKChwYXJhbV8xICE9IDApICYmIChwYXJhbV8yICE9IDApKSB7CiAgICBmVmFyMSA9IChmbG9hdClmdW5jXzB4MGMzZjBkZWMoKTsKICAgIGZWYXIyID0gKGZsb2F0KWZ1bmNfMHgwYzNmMGRiMChwYXJhbV8xLHBhcmFtXzIpOwogICAgaWYgKGZWYXIyICE9IDAuMCkgewogICAgICByZXR1cm4gZlZhcjEgLyBBQlMoZlZhcjIpOwogICAgfQogIH0KICByZXR1cm4gMC4wOwp9CgoK
+//  @ 0xc4b41c0  (thumb)
+
+float FUN_0c4b41c0(int param_1,int param_2)
+
+{
+  float fVar1;
+  float fVar2;
+  
+  if ((param_1 != 0) && (param_2 != 0)) {
+    fVar1 = (float)func_0x0c3f0dec();
+    fVar2 = (float)func_0x0c3f0db0(param_1,param_2);
+    if (fVar2 != 0.0) {
+      return fVar1 / ABS(fVar2);
+    }
+  }
+  return 0.0;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjM2U1ZDMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNlNWQzMCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IHVuYWZmX3I3OwogIAogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4MTQpID0gcGFyYW1fMTsKICBkbyB7CiAgICBmdW5jXzB4MGMxMDBiNWModW5hZmZfcjcgKyA4LDB4MjAwKTsKICAgIGZ1bmNfMHgwYzFkYmQ0NigpOwogICAgKihpbnQgKikodW5hZmZfcjcgKyAweDEwKSA9ICooaW50ICopKHVuYWZmX3I3ICsgMHgxMCkgKyAqKGludCAqKSh1bmFmZl9yNyArIDQpOwogIH0gd2hpbGUgKCooaW50ICopKHVuYWZmX3I3ICsgNCkgPT0gMHgyMDApOwogIGZ1bmNfMHgwYzBmZmQ2ZSh1bmFmZl9yNyArIDgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3e5d30  (thumb)
+
+void FUN_0c3e5d30(undefined4 param_1)
+
+{
+  int unaff_r7;
+  
+  *(undefined4 *)(unaff_r7 + 0x14) = param_1;
+  do {
+    func_0x0c100b5c(unaff_r7 + 8,0x200);
+    func_0x0c1dbd46();
+    *(int *)(unaff_r7 + 0x10) = *(int *)(unaff_r7 + 0x10) + *(int *)(unaff_r7 + 4);
+  } while (*(int *)(unaff_r7 + 4) == 0x200);
+  func_0x0c0ffd6e(unaff_r7 + 8);
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMmYzYjIwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzJmM2IyMCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxYmE1OWUocGFyYW1fMSwweDU3LCZ1U3RhY2tfYyk7CiAgaWYgKGlWYXIxICE9IDEpIHsKICAgIHVTdGFja19jID0gMDsKICB9CiAgcmV0dXJuIHVTdGFja19jOwp9CgoK
+//  @ 0xc2f3b20  (thumb)
+
+undefined4 FUN_0c2f3b20(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uStack_c;
+  
+  iVar1 = func_0x0c1ba59e(param_1,0x57,&uStack_c);
+  if (iVar1 != 1) {
+    uStack_c = 0;
+  }
+  return uStack_c;
+}
+
+

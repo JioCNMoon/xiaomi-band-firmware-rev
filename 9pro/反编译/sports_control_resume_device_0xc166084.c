@@ -1,1 +1,24 @@
-Ly8gc3BvcnRzX2NvbnRyb2xfcmVzdW1lX2RldmljZSBAIDB4YzE2NjA4NCAgKHRodW1iKQoKdW5kZWZpbmVkNCBzcG9ydHNfY29udHJvbF9yZXN1bWVfZGV2aWNlKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I0OwogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjc7CiAgaW50IHVuYWZmX3I4OwogIAogIGZ1bmNfMHgwYzE4MGRhMCgpOwogIEZVTl8wYzE0YWU2YygpOwogIEZVTl8wYzE0YWJlYygpOwogIEZVTl8wYzE0YWJkNigpOwogIGlWYXIxID0gKihpbnQgKikodW5hZmZfcjcgKyAweDE0KTsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgZnVuY18weDBjMTgwZGEwKCk7CiAgICBGVU5fMGMxNGFiZWMoKTsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSAqIDB4MTQgKyAqKGludCAqKSh1bmFmZl9yOCArIDB4MTI0KSArIDgpID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgNCk7CiAgfQogIHJldHVybiAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDUwKTsKfQoKCg==
+// sports_control_resume_device @ 0xc166084  (thumb)
+
+undefined4 sports_control_resume_device(void)
+
+{
+  int unaff_r4;
+  int iVar1;
+  int unaff_r7;
+  int unaff_r8;
+  
+  func_0x0c180da0();
+  FUN_0c14ae6c();
+  FUN_0c14abec();
+  FUN_0c14abd6();
+  iVar1 = *(int *)(unaff_r7 + 0x14);
+  if (-1 < iVar1) {
+    func_0x0c180da0();
+    FUN_0c14abec();
+    *(undefined4 *)(iVar1 * 0x14 + *(int *)(unaff_r8 + 0x124) + 8) = *(undefined4 *)(unaff_r4 + 4);
+  }
+  return *(undefined4 *)(unaff_r7 + 0x50);
+}
+
+

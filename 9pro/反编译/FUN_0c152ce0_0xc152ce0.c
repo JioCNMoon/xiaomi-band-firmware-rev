@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMTUyY2UwICAodGh1bWIpCgp2b2lkIEZVTl8wYzE1MmNlMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCAqcGFyYW1fMyx1aW50IHBhcmFtXzQsaW50ICpwYXJhbV81LAogICAgICAgICAgICAgICAgIHVpbnQgcGFyYW1fNikKCnsKICBpZiAoMHhmZmZmZmZmNCA8IHBhcmFtXzQpIHsKICAgICpwYXJhbV8zID0gKnBhcmFtXzMgKyAxOwogIH0KICBpZiAoMHhmZmZmZmZmNCA8IHBhcmFtXzYpIHsKICAgICpwYXJhbV81ID0gKnBhcmFtXzUgKyAxOwogIH0KICByZXNldF9zZXR0aW5nKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc152ce0  (thumb)
+
+void FUN_0c152ce0(undefined4 param_1,undefined4 param_2,int *param_3,uint param_4,int *param_5,
+                 uint param_6)
+
+{
+  if (0xfffffff4 < param_4) {
+    *param_3 = *param_3 + 1;
+  }
+  if (0xfffffff4 < param_6) {
+    *param_5 = *param_5 + 1;
+  }
+  reset_setting();
+  return;
+}
+
+

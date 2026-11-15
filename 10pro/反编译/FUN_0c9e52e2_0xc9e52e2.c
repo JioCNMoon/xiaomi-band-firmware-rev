@@ -1,1 +1,24 @@
-Ly8gRlVOXzBjOWU1MmUyIEAgMHhjOWU1MmUyICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGM5ZTUyZTIodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGJ5dGUgaW5fcjEyOwogIHVpbnQgdVN0YWNrXzI4OwogIHVpbnQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIHVTdGFja18xYyA9IDA7CiAgdVN0YWNrXzE4ID0gMDsKICB1U3RhY2tfMjggPSAodWludClpbl9yMTI7CiAgdVN0YWNrXzI0ID0gKHVpbnQpaW5fcjEyOwogIHVTdGFja18xNCA9IDA7CiAgdVN0YWNrXzIwID0gcGFyYW1fMTsKICBmdW5jXzB4MGM5ZTRkNjAoJnVTdGFja18yOCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// FUN_0c9e52e2 @ 0xc9e52e2  (FUN_0c3a2658)
+
+undefined4 FUN_0c9e52e2(undefined4 param_1)
+
+{
+  byte in_r12;
+  uint uStack_28;
+  uint uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_1c = 0;
+  uStack_18 = 0;
+  uStack_28 = (uint)in_r12;
+  uStack_24 = (uint)in_r12;
+  uStack_14 = 0;
+  uStack_20 = param_1;
+  func_0x0c9e4d60(&uStack_28);
+  return 0;
+}
+
+

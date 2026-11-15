@@ -1,1 +1,10 @@
-Ly8gdmlzaWJsZV9jbnQgQCAweGM3ZDZlZWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHZpc2libGVfY250KHZvaWQpCgp7CiAgZnVuY18weDBjMjEwMmFjKCk7CiAgcmV0dXJuOwp9CgoK
+// visible_cnt @ 0xc7d6eec  (FUN_0c3a2658)
+
+void visible_cnt(void)
+
+{
+  func_0x0c2102ac();
+  return;
+}
+
+

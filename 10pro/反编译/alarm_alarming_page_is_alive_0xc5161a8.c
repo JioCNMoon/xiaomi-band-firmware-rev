@@ -1,1 +1,38 @@
-Ly8gYWxhcm1fYWxhcm1pbmdfcGFnZV9pc19hbGl2ZSBAIDB4YzUxNjFhOCAgKEZVTl8wYzNhMjY1OCkKCmludCBhbGFybV9hbGFybWluZ19wYWdlX2lzX2FsaXZlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVN0YWNrXzExYzsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTE4IFsyNjBdOwogIAogIGlWYXIxID0gZnVuY18weDBjMTJhZGNjKHBhcmFtXzEsMHgyY2M5NzEwMCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGlWYXIyID0gZnVuY18weDBjMTJiNDEwKGF1U3RhY2tfMTE4LDB4MTAwLGlWYXIxKTsKICAgIGlWYXIzID0gNDsKICAgIGlmIChpVmFyMiA9PSAwKSB7CkxBQl8wYzUxNjIxODoKICAgICAgZnVuY18weDBjMTJhZWEwKGlWYXIxKTsKICAgIH0KICAgIGVsc2UgewogICAgICBkbyB7CiAgICAgICAgaVZhcjIgPSBmdW5jXzB4MGMxMmI0MTAoYXVTdGFja18xMTgsMHgxMDAsaVZhcjEpOwogICAgICAgIGlmIChpVmFyMiA9PSAwKSBnb3RvIExBQl8wYzUxNjIxODsKICAgICAgICBpVmFyMyA9IGlWYXIzICsgLTE7CiAgICAgIH0gd2hpbGUgKGlWYXIzICE9IDApOwogICAgICBmdW5jXzB4MGMxMmFlYTAoaVZhcjEpOwogICAgICBpU3RhY2tfMTFjID0gLTE7CiAgICAgIGZ1bmNfMHgwYzEyYWI5MChhdVN0YWNrXzExOCwweDJjYmM0MTQ0LCZpU3RhY2tfMTFjKTsKICAgICAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JjNDE2NCwweDJjYjg4NThjLDB4MmNkMmQwMzgsaVN0YWNrXzExYyxwYXJhbV8xKTsKICAgICAgaWYgKDAgPCBpU3RhY2tfMTFjKSB7CiAgICAgICAgcmV0dXJuIGlTdGFja18xMWM7CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIC0xOwp9CgoK
+// alarm_alarming_page_is_alive @ 0xc5161a8  (FUN_0c3a2658)
+
+int alarm_alarming_page_is_alive(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iStack_11c;
+  undefined1 auStack_118 [260];
+  
+  iVar1 = func_0x0c12adcc(param_1,0x2cc97100);
+  if (iVar1 != 0) {
+    iVar2 = func_0x0c12b410(auStack_118,0x100,iVar1);
+    iVar3 = 4;
+    if (iVar2 == 0) {
+LAB_0c516218:
+      func_0x0c12aea0(iVar1);
+    }
+    else {
+      do {
+        iVar2 = func_0x0c12b410(auStack_118,0x100,iVar1);
+        if (iVar2 == 0) goto LAB_0c516218;
+        iVar3 = iVar3 + -1;
+      } while (iVar3 != 0);
+      func_0x0c12aea0(iVar1);
+      iStack_11c = -1;
+      func_0x0c12ab90(auStack_118,0x2cbc4144,&iStack_11c);
+      func_0x0c130d20(6,0x2cbc4164,0x2cb8858c,0x2cd2d038,iStack_11c,param_1);
+      if (0 < iStack_11c) {
+        return iStack_11c;
+      }
+    }
+  }
+  return -1;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMTA5ODZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwOTg2Yyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBvbl9zaWduYWwoKTsKICBjb250cm9sX2J0bl9jbGlja19oYW5kbGVyKHVWYXIxLDB4ZmZmZmZmZmUsMHgyYzY0YzBlYSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc10986c  (thumb)
+
+void FUN_0c10986c(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = on_signal();
+  control_btn_click_handler(uVar1,0xfffffffe,0x2c64c0ea);
+  return;
+}
+
+

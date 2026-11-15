@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMWEzOTFlICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFhMzkxZSh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQxIHVuYWZmX3I4OwogIAogIGhlYXJ0cmF0ZV9oZWFsdGhfcmVtaW5kZXIoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgNCkpOwogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDB4NDMpID0gdW5hZmZfcjg7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc1a391e  (thumb)
+
+undefined4 FUN_0c1a391e(void)
+
+{
+  int unaff_r4;
+  undefined1 unaff_r8;
+  
+  heartrate_health_reminder(*(undefined4 *)(unaff_r4 + 4));
+  *(undefined1 *)(unaff_r4 + 0x43) = unaff_r8;
+  return 0;
+}
+
+

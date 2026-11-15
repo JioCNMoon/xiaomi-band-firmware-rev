@@ -1,1 +1,14 @@
-Ly8gcmVtaW5kZXJfcmVtb3ZlX2Zyb21fdHJheSBAIDB4YzM5NzAxYyAgKHRodW1iKQoKdm9pZCByZW1pbmRlcl9yZW1vdmVfZnJvbV90cmF5KGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzQ5MTZkOCg4KTsKICAqcHVWYXIxID0gMHgyYzc0NWQ5MDsKICBwdVZhcjFbMV0gPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpOwogIHJldHVybjsKfQoKCg==
+// reminder_remove_from_tray @ 0xc39701c  (thumb)
+
+void reminder_remove_from_tray(int param_1)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c4916d8(8);
+  *puVar1 = 0x2c745d90;
+  puVar1[1] = *(undefined4 *)(param_1 + 4);
+  return;
+}
+
+

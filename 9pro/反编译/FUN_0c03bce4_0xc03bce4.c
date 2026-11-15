@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMDNiY2U0ICAodGh1bWIpCgppbnQgRlVOXzBjMDNiY2U0KGludCAqcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzEgIT0gKGludCAqKTB4MCkgewogICAgRlVOXzBjMDNiYWNjKCk7CiAgICBmb3IgKHBhcmFtXzEgPSAqKGludCAqKikoKGludClwYXJhbV8xICsgMHgzOCk7CiAgICAgICAgKHBhcmFtXzEgIT0gKGludCAqKTB4MCAmJiAoKihieXRlICopKHBhcmFtXzEgKyA1KSAhPSBwYXJhbV8yKSk7IHBhcmFtXzEgPSAoaW50ICopKnBhcmFtXzEpIHsKICAgIH0KICAgIEZVTl8wYzAzYjkwMCgpOwogIH0KICByZXR1cm4gKGludClwYXJhbV8xOwp9CgoK
+//  @ 0xc03bce4  (thumb)
+
+int FUN_0c03bce4(int *param_1,uint param_2)
+
+{
+  if (param_1 != (int *)0x0) {
+    FUN_0c03bacc();
+    for (param_1 = *(int **)((int)param_1 + 0x38);
+        (param_1 != (int *)0x0 && (*(byte *)(param_1 + 5) != param_2)); param_1 = (int *)*param_1) {
+    }
+    FUN_0c03b900();
+  }
+  return (int)param_1;
+}
+
+

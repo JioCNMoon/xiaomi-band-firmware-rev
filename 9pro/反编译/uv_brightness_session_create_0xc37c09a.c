@@ -1,1 +1,9 @@
-Ly8gdXZfYnJpZ2h0bmVzc19zZXNzaW9uX2NyZWF0ZSBAIDB4YzM3YzA5YSAgKHRodW1iKQoKdW5kZWZpbmVkNCB1dl9icmlnaHRuZXNzX3Nlc3Npb25fY3JlYXRlKHZvaWQpCgp7CiAgcmV0dXJuIDB4MTk7Cn0KCgo=
+// uv_brightness_session_create @ 0xc37c09a  (thumb)
+
+undefined4 uv_brightness_session_create(void)
+
+{
+  return 0x19;
+}
+
+

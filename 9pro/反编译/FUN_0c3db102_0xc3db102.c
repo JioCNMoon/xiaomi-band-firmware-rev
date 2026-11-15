@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjM2RiMTAyICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkYjEwMihpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAwOwogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKChpbnQpKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyA5KSA8PSBpVmFyMSkgYnJlYWs7CiAgICBpZiAoKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTApICsgaVZhcjEgKiA4ICsgNCkgIT0gMCkgewogICAgICBmdW5jXzB4MGMxZThhYmMoKTsKICAgIH0KICAgIGlWYXIxID0gaVZhcjEgKyAxOwogIH0KICBmdW5jXzB4MGMwNzA3OTAoKTsKICBmdW5jXzB4MGMwNzA3OTAocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3db102  (thumb)
+
+void FUN_0c3db102(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = 0;
+  while( true ) {
+    if ((int)(uint)*(byte *)(param_1 + 9) <= iVar1) break;
+    if (*(int *)(*(int *)(param_1 + 0x10) + iVar1 * 8 + 4) != 0) {
+      func_0x0c1e8abc();
+    }
+    iVar1 = iVar1 + 1;
+  }
+  func_0x0c070790();
+  func_0x0c070790(param_1);
+  return;
+}
+
+

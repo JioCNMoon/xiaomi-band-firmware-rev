@@ -1,1 +1,15 @@
-Ly8gaWNvbl9jbGlja19jYiBAIDB4YzEyYzI4MCAgKHRodW1iKQoKYnl0ZSAqIGljb25fY2xpY2tfY2Iodm9pZCkKCnsKICBieXRlICpwYlZhcjE7CiAgCiAgcGJWYXIxID0gKGJ5dGUgKilmdW5jXzB4MGMwM2UyNDQoKTsKICBpZiAoKHBiVmFyMSAhPSAoYnl0ZSAqKTB4MCkgJiYgKHBiVmFyMSA9IChieXRlICopKHVpbnQpKnBiVmFyMSwgcGJWYXIxICE9IChieXRlICopMHgwKSkgewogICAgcGJWYXIxID0gKGJ5dGUgKikoKnBjUmFtMjAwYTFhMDQpKCk7CiAgfQogIHJldHVybiBwYlZhcjE7Cn0KCgo=
+// icon_click_cb @ 0xc12c280  (thumb)
+
+byte * icon_click_cb(void)
+
+{
+  byte *pbVar1;
+  
+  pbVar1 = (byte *)func_0x0c03e244();
+  if ((pbVar1 != (byte *)0x0) && (pbVar1 = (byte *)(uint)*pbVar1, pbVar1 != (byte *)0x0)) {
+    pbVar1 = (byte *)(*pcRam200a1a04)();
+  }
+  return pbVar1;
+}
+
+

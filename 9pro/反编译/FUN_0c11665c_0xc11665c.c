@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMTE2NjVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzExNjY1Yyh2b2lkKQoKewogIGNoYXIgKnBjVmFyMTsKICBjaGFyIGNWYXIyOwogIAogIGNWYXIyID0gJ1x4MDUnOwogIHBjVmFyMSA9IChjaGFyICopMHgyMDBhMTkzZDsKICBkbyB7CiAgICBwY1ZhcjEgPSBwY1ZhcjEgKyAxOwogICAgaWYgKCpwY1ZhcjEgIT0gJ1wwJykgewogICAgICByZXR1cm47CiAgICB9CiAgICBjVmFyMiA9IGNWYXIyICsgLTE7CiAgfSB3aGlsZSAoY1ZhcjIgIT0gJ1wwJyk7CiAgaWYgKGNSYW0yMDBhMTkzZCAhPSAnXDAnKSB7CiAgICAoKiooY29kZSAqKikoaVJhbTIwMGExOTI0ICsgOCkpKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc11665c  (thumb)
+
+void FUN_0c11665c(void)
+
+{
+  char *pcVar1;
+  char cVar2;
+  
+  cVar2 = '\x05';
+  pcVar1 = (char *)0x200a193d;
+  do {
+    pcVar1 = pcVar1 + 1;
+    if (*pcVar1 != '\0') {
+      return;
+    }
+    cVar2 = cVar2 + -1;
+  } while (cVar2 != '\0');
+  if (cRam200a193d != '\0') {
+    (**(code **)(iRam200a1924 + 8))();
+  }
+  return;
+}
+
+

@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjNGM0ZTc4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRjNGU3OChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSBpUmFtMjAwZWUyYzA7CiAgaWYgKHBhcmFtXzEgLSAweDQzVSA8IDUpIHsKICAgIGlmIChwYXJhbV8yID09IDApIHsKICAgICAgaVJhbTIwMGVlMmNjID0gaVJhbTIwMGVlMmNjICsgLTE7CiAgICAgIHVSYW0yMDBlZTJiYyA9IHVSYW0yMDBlZTJiYyAmIH4oaW50KSooY2hhciAqKShwYXJhbV8xICsgMHgyYzdhZjU2OSk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgaVJhbTIwMGVlMmNjID0gaVJhbTIwMGVlMmNjICsgMTsKICAgICAgdVJhbTIwMGVlMmJjID0gdVJhbTIwMGVlMmJjIHwgKGludCkqKGNoYXIgKikocGFyYW1fMSArIDB4MmM3YWY1NjkpOwogICAgfQogICAgaWYgKGlSYW0yMDBlZTJjYyA9PSAxKSB7CiAgICAgIHVWYXIxID0gMTsKICAgICAgaWYgKGlSYW0yMDBlZTJjMCA9PSAwKSB7CiAgICAgICAgaVJhbTIwMGVlMmMwID0gaVJhbTIwMGVlMmNjOwogICAgICAgIGZ1bmNfMHgwYzQzNDljMCh1UmFtMjAwZWUyYzQsMCx1UmFtMjAwZWUyYzgsdVJhbTIwMGVlMmM0LHBhcmFtXzEsMCxwYXJhbV8zKTsKICAgICAgICBGVU5fMGM0YzE5N2MoKTsKICAgICAgICBGVU5fMGM0YzRkNzAoaVZhcjIpOwogICAgICB9CiAgICB9CiAgICBlbHNlIGlmICgoaVJhbTIwMGVlMmNjID09IDApICYmIChpUmFtMjAwZWUyYzAgPT0gMSkpIHsKICAgICAgaVJhbTIwMGVlMmMwID0gMDsKICAgICAgdVJhbTIwMGVlMmJjID0gMDsKICAgICAgdVZhcjEgPSAxOwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXIxID0gMTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDA7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc4c4e78  (thumb)
+
+undefined4 FUN_0c4c4e78(int param_1,int param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  iVar2 = iRam200ee2c0;
+  if (param_1 - 0x43U < 5) {
+    if (param_2 == 0) {
+      iRam200ee2cc = iRam200ee2cc + -1;
+      uRam200ee2bc = uRam200ee2bc & ~(int)*(char *)(param_1 + 0x2c7af569);
+    }
+    else {
+      iRam200ee2cc = iRam200ee2cc + 1;
+      uRam200ee2bc = uRam200ee2bc | (int)*(char *)(param_1 + 0x2c7af569);
+    }
+    if (iRam200ee2cc == 1) {
+      uVar1 = 1;
+      if (iRam200ee2c0 == 0) {
+        iRam200ee2c0 = iRam200ee2cc;
+        func_0x0c4349c0(uRam200ee2c4,0,uRam200ee2c8,uRam200ee2c4,param_1,0,param_3);
+        FUN_0c4c197c();
+        FUN_0c4c4d70(iVar2);
+      }
+    }
+    else if ((iRam200ee2cc == 0) && (iRam200ee2c0 == 1)) {
+      iRam200ee2c0 = 0;
+      uRam200ee2bc = 0;
+      uVar1 = 1;
+    }
+    else {
+      uVar1 = 1;
+    }
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

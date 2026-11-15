@@ -1,1 +1,14 @@
-Ly8gc3lzdGVtX2FsbF9zdGF0ZSBAIDB4YzI0OGY5NiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3lzdGVtX2FsbF9zdGF0ZShpbnQgcGFyYW1fMSx1bmRlZmluZWQxICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQxIHBhcmFtXzQpCgp7CiAgKnBhcmFtXzIgPSBwYXJhbV80OwogIGlmICgqKGludCAqKShwYXJhbV8xICsgNCkgIT0gMikgewogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGMxMjhhM2MoMiwqKGludCAqKShwYXJhbV8xICsgMHgxOCkgKyA0LHBhcmFtXzIscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// system_all_state @ 0xc248f96  (FUN_0c3a2658)
+
+void system_all_state(int param_1,undefined1 *param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  *param_2 = param_4;
+  if (*(int *)(param_1 + 4) != 2) {
+    return;
+  }
+  func_0x0c128a3c(2,*(int *)(param_1 + 0x18) + 4,param_2,param_3);
+  return;
+}
+
+

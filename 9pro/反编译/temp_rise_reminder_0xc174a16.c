@@ -1,1 +1,41 @@
-Ly8gdGVtcF9yaXNlX3JlbWluZGVyIEAgMHhjMTc0YTE2ICAodGh1bWIpCgp2b2lkIHRlbXBfcmlzZV9yZW1pbmRlcih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjE7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxXzAwOwogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjFfMDE7CiAgaW50ICpwaVZhcjI7CiAgaW50ICpwaVZhcjM7CiAgaW50ICpwaVZhcjQ7CiAgCiAgcGlWYXIzID0gKihpbnQgKiopKHBhcmFtXzMgKyAweDI4KTsKICBpZiAocGlWYXIzICE9IChpbnQgKikweDApIHsKICAgIHBpVmFyMiA9IChpbnQgKilwaVZhcjNbMl07CiAgICBwaVZhcjQgPSAoaW50ICopKChpbnQgKilwaVZhcjNbMl0pWzFdOwogICAgd2hpbGUgKHBpVmFyMiAhPSBwaVZhcjMgKyAxKSB7CiAgICAgIGlmIChwaVZhcjJbLTNdID09IDApIHsKICAgICAgICBpZiAoKnBpVmFyMyA9PSAwKSB7CiAgICAgICAgICBmdW5jXzB4MGMxNGMxYTAocGFyYW1fMSxwYXJhbV8yLHBpVmFyMls0XSxwaVZhcjJbNV0pOwogICAgICAgICAgdVZhcjEgPSBleHRyYW91dF9yMV8wMTsKICAgICAgICB9CiAgICAgICAgZWxzZSB7CiAgICAgICAgICBmdW5jXzB4MGM0NGNjMmMocGlWYXIyICsgLTQpOwogICAgICAgICAgdVZhcjEgPSBleHRyYW91dF9yMTsKICAgICAgICB9CiAgICAgICAgZnVuY18weDBjMTRjMWEwKHBhcmFtXzEsdVZhcjEscGlWYXIyWzZdLHBpVmFyMls3XSk7CiAgICAgIH0KICAgICAgZnVuY18weDBjMTRhZDU0KHBhcmFtXzEscGlWYXIyICsgLTQpOwogICAgICBwYXJhbV8yID0gZXh0cmFvdXRfcjFfMDA7CiAgICAgIHBpVmFyMiA9IHBpVmFyNDsKICAgICAgcGlWYXI0ID0gKGludCAqKXBpVmFyNFsxXTsKICAgIH0KICAgIGZ1bmNfMHgwYzE0YWQ1NChwYXJhbV8xLHBpVmFyM1s0XSk7CiAgICBmdW5jXzB4MGMxNGFkNTQocGFyYW1fMSxwaVZhcjMpOwogIH0KICByZXR1cm47Cn0KCgo=
+// temp_rise_reminder @ 0xc174a16  (thumb)
+
+void temp_rise_reminder(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 extraout_r1;
+  undefined4 uVar1;
+  undefined4 extraout_r1_00;
+  undefined4 extraout_r1_01;
+  int *piVar2;
+  int *piVar3;
+  int *piVar4;
+  
+  piVar3 = *(int **)(param_3 + 0x28);
+  if (piVar3 != (int *)0x0) {
+    piVar2 = (int *)piVar3[2];
+    piVar4 = (int *)((int *)piVar3[2])[1];
+    while (piVar2 != piVar3 + 1) {
+      if (piVar2[-3] == 0) {
+        if (*piVar3 == 0) {
+          func_0x0c14c1a0(param_1,param_2,piVar2[4],piVar2[5]);
+          uVar1 = extraout_r1_01;
+        }
+        else {
+          func_0x0c44cc2c(piVar2 + -4);
+          uVar1 = extraout_r1;
+        }
+        func_0x0c14c1a0(param_1,uVar1,piVar2[6],piVar2[7]);
+      }
+      func_0x0c14ad54(param_1,piVar2 + -4);
+      param_2 = extraout_r1_00;
+      piVar2 = piVar4;
+      piVar4 = (int *)piVar4[1];
+    }
+    func_0x0c14ad54(param_1,piVar3[4]);
+    func_0x0c14ad54(param_1,piVar3);
+  }
+  return;
+}
+
+

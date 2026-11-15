@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMzYyMzE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM2MjMxNCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICBpbnQgaVZhcjE7CiAgaW50IHVuYWZmX3I1OwogIGludCBpVmFyMjsKICBpbnQgdW5hZmZfcjY7CiAgCiAgd2hpbGUgKHVuYWZmX3I2ICE9IHVuYWZmX3I1KSB7CiAgICB1bmFmZl9yNSA9IHVuYWZmX3I1ICsgLTB4MjA7CiAgICBmdW5jXzB4MGM0Njk3ZGEodW5hZmZfcjUpOwogIH0KICAqKGludCAqKSh1bmFmZl9yNCArIDB4MTI0KSA9IHVuYWZmX3I2OwogIGZ1bmNfMHgwYzQ5MDhkNCgqKGludCAqKSh1bmFmZl9yNCArIDB4MTIwKSwqKGludCAqKSh1bmFmZl9yNCArIDB4MTI4KSAtICooaW50ICopKHVuYWZmX3I0ICsgMHgxMjApCiAgICAgICAgICAgICAgICAgKTsKICBpVmFyMiA9ICooaW50ICopKHVuYWZmX3I0ICsgMHhiYyk7CiAgaWYgKGlWYXIyICE9IDApIHsKICAgIGlWYXIxID0gKihpbnQgKikodW5hZmZfcjQgKyAweGMwKTsKICAgIHdoaWxlIChpVmFyMiAhPSBpVmFyMSkgewogICAgICBpVmFyMSA9IGlWYXIxICsgLTB4MTg7CiAgICAgIGZ1bmNfMHgwYzQ2OTdmNihpVmFyMSk7CiAgICB9CiAgICAqKGludCAqKSh1bmFmZl9yNCArIDB4YzApID0gaVZhcjI7CiAgICBmdW5jXzB4MGM0OTA4ZDQoKihpbnQgKikodW5hZmZfcjQgKyAweGJjKSwqKGludCAqKSh1bmFmZl9yNCArIDB4YzQpIC0gKihpbnQgKikodW5hZmZfcjQgKyAweGJjKSkKICAgIDsKICB9CiAgZnVuY18weDBjMTg3NTE4KHVuYWZmX3I0ICsgMHg1Yyk7CiAgZnVuY18weDBjMDNjZDFjKHVuYWZmX3I0ICsgMHg0NCk7CiAgZnVuY18weDBjMDc2MWQ4KHVuYWZmX3I0ICsgMHgzOCk7CiAgZnVuY18weDBjNDY5NzhlKHVuYWZmX3I0ICsgMHgzMCk7CiAgZnVuY18weDBjMDc2MWQ4KHVuYWZmX3I0ICsgMHgxOCk7CiAgZnVuY18weDBjMTgxMmQyKHVuYWZmX3I0ICsgMHhjKTsKICBmdW5jXzB4MGMzNzE0OGMoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc362314  (thumb)
+
+void FUN_0c362314(void)
+
+{
+  int unaff_r4;
+  int iVar1;
+  int unaff_r5;
+  int iVar2;
+  int unaff_r6;
+  
+  while (unaff_r6 != unaff_r5) {
+    unaff_r5 = unaff_r5 + -0x20;
+    func_0x0c4697da(unaff_r5);
+  }
+  *(int *)(unaff_r4 + 0x124) = unaff_r6;
+  func_0x0c4908d4(*(int *)(unaff_r4 + 0x120),*(int *)(unaff_r4 + 0x128) - *(int *)(unaff_r4 + 0x120)
+                 );
+  iVar2 = *(int *)(unaff_r4 + 0xbc);
+  if (iVar2 != 0) {
+    iVar1 = *(int *)(unaff_r4 + 0xc0);
+    while (iVar2 != iVar1) {
+      iVar1 = iVar1 + -0x18;
+      func_0x0c4697f6(iVar1);
+    }
+    *(int *)(unaff_r4 + 0xc0) = iVar2;
+    func_0x0c4908d4(*(int *)(unaff_r4 + 0xbc),*(int *)(unaff_r4 + 0xc4) - *(int *)(unaff_r4 + 0xbc))
+    ;
+  }
+  func_0x0c187518(unaff_r4 + 0x5c);
+  func_0x0c03cd1c(unaff_r4 + 0x44);
+  func_0x0c0761d8(unaff_r4 + 0x38);
+  func_0x0c46978e(unaff_r4 + 0x30);
+  func_0x0c0761d8(unaff_r4 + 0x18);
+  func_0x0c1812d2(unaff_r4 + 0xc);
+  func_0x0c37148c();
+  return;
+}
+
+

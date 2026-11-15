@@ -1,1 +1,9 @@
-Ly8gbHZfZHJhd19tYXNrX2FkZCBAIDB4YzBhYzcwYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBsdl9kcmF3X21hc2tfYWRkKHZvaWQpCgp7CiAgcmV0dXJuIDB4ZmZmZjhmODA7Cn0KCgo=
+// lv_draw_mask_add @ 0xc0ac70c  (thumb)
+
+undefined4 lv_draw_mask_add(void)
+
+{
+  return 0xffff8f80;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gc2V0X3dvcmtfbW9kZSBAIDB4YzkyZmJhYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2V0X3dvcmtfbW9kZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzk2ZmRkMChwYXJhbV8yKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MjY4KSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// set_work_mode @ 0xc92fbac  (FUN_0c3a2658)
+
+void set_work_mode(int param_1,undefined4 param_2)
+
+{
+  undefined1 uVar1;
+  
+  uVar1 = func_0x0c96fdd0(param_2);
+  *(undefined1 *)(param_1 + 0x268) = uVar1;
+  return;
+}
+
+

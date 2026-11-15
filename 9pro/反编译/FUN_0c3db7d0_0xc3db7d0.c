@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjM2RiN2QwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkYjdkMCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKCooaW50ICopKHBhcmFtXzIgKyAweDI0KSAhPSAwKSB7CiAgICBGVU5fMGMzZGI3OTAoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3db7d0  (thumb)
+
+void FUN_0c3db7d0(undefined4 param_1,int param_2)
+
+{
+  if (*(int *)(param_2 + 0x24) != 0) {
+    FUN_0c3db790();
+  }
+  return;
+}
+
+

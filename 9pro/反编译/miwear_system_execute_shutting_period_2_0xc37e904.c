@@ -1,1 +1,12 @@
-Ly8gbWl3ZWFyX3N5c3RlbV9leGVjdXRlX3NodXR0aW5nX3BlcmlvZF8yIEAgMHhjMzdlOTA0ICAodGh1bWIpCgp1bmRlZmluZWQ0Cm1pd2Vhcl9zeXN0ZW1fZXhlY3V0ZV9zaHV0dGluZ19wZXJpb2RfMih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBmdW5jXzB4MGMwNjRiODAoKTsKICBGVU5fMGMzN2Q3MzgocGFyYW1fMyk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// miwear_system_execute_shutting_period_2 @ 0xc37e904  (thumb)
+
+undefined4
+miwear_system_execute_shutting_period_2(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c064b80();
+  FUN_0c37d738(param_3);
+  return 1;
+}
+
+

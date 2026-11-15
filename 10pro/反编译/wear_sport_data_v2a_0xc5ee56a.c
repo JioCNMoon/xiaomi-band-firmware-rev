@@ -1,1 +1,10 @@
-Ly8gd2Vhcl9zcG9ydF9kYXRhX3YyYSBAIDB4YzVlZTU2YSAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgd2Vhcl9zcG9ydF9kYXRhX3YyYSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBmdW5jXzB4MGM1ZjJmYzAoMHg4MDAwMCxwYXJhbV8zKTsKICByZXR1cm4gMTsKfQoKCg==
+// wear_sport_data_v2a @ 0xc5ee56a  (FUN_0c3a2658)
+
+undefined4 wear_sport_data_v2a(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c5f2fc0(0x80000,param_3);
+  return 1;
+}
+
+

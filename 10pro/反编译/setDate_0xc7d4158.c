@@ -1,1 +1,10 @@
-Ly8gc2V0RGF0ZSBAIDB4YzdkNDE1OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2V0RGF0ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzdjYjI1YygpOwogIHJldHVybjsKfQoKCg==
+// setDate @ 0xc7d4158  (FUN_0c3a2658)
+
+void setDate(void)
+
+{
+  func_0x0c7cb25c();
+  return;
+}
+
+

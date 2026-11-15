@@ -1,1 +1,22 @@
-Ly8gZXZlbnRidXNfYmF0dGVyeV9jYiBAIDB4YzVmNDg5YyAgKEZVTl8wYzNhMjY1OCkKCmNoYXIgZXZlbnRidXNfYmF0dGVyeV9jYih2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpZiAoY1JhbTIwMTI0ZDcwICE9ICdcMCcpIHsKICAgIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZlNjU0KTsKICAgIHJldHVybiBjUmFtMjAxMjRkNzA7CiAgfQogIGlWYXIxID0gcmVjb3JkZXJfb3B0X3BhdXNlKCk7CiAgY1JhbTIwMTI0ZDcwID0gMTsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmU2YTQpOwogICAgcmV0dXJuICdceDAxJzsKICB9CiAgZnVuY18weDBjNWVkMjljKDB4MmNiZmU2ODQpOwogIHJldHVybiAnXDAnOwp9CgoK
+// eventbus_battery_cb @ 0xc5f489c  (FUN_0c3a2658)
+
+char eventbus_battery_cb(void)
+
+{
+  int iVar1;
+  
+  if (cRam20124d70 != '\0') {
+    func_0x0c5ed29c(0x2cbfe654);
+    return cRam20124d70;
+  }
+  iVar1 = recorder_opt_pause();
+  cRam20124d70 = 1;
+  if (-1 < iVar1) {
+    func_0x0c5ed29c(0x2cbfe6a4);
+    return '\x01';
+  }
+  func_0x0c5ed29c(0x2cbfe684);
+  return '\0';
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gZ29fdG9fc2h1dGRvd25fc3lzdGVtX2NvbmZpcm1fZWNiIEAgMHhjMTU2NGE4ICAodGh1bWIpCgp1bmRlZmluZWQ4CmdvX3RvX3NodXRkb3duX3N5c3RlbV9jb25maXJtX2VjYgogICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBjaGFyIGluX05HOwogIGNoYXIgaW5fT1Y7CiAgCiAgaWYgKGluX05HICE9IGluX09WKSB7CiAgICBGVU5fMGMxNGMwZDAoKTsKICAgIHBhcmFtXzMgPSAwOwogICAgcGFyYW1fNCA9IDY7CiAgfQogIHJldHVybiBDT05DQVQ0NChwYXJhbV80LHBhcmFtXzMpOwp9CgoK
+// go_to_shutdown_system_confirm_ecb @ 0xc1564a8  (thumb)
+
+undefined8
+go_to_shutdown_system_confirm_ecb
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  char in_NG;
+  char in_OV;
+  
+  if (in_NG != in_OV) {
+    FUN_0c14c0d0();
+    param_3 = 0;
+    param_4 = 6;
+  }
+  return CONCAT44(param_4,param_3);
+}
+
+

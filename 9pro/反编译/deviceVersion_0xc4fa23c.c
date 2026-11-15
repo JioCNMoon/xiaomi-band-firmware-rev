@@ -1,1 +1,19 @@
-Ly8gZGV2aWNlVmVyc2lvbiBAIDB4YzRmYTIzYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBkZXZpY2VWZXJzaW9uKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzFmZmE0MChwYXJhbV8xKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSAwOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMzsKICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// deviceVersion @ 0xc4fa23c  (thumb)
+
+undefined4 deviceVersion(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c1ffa40(param_1);
+  if (iVar1 == 0) {
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = 3;
+  }
+  return uVar2;
+}
+
+

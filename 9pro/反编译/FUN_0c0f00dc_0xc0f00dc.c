@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMGYwMGRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmMDBkYyh2b2lkKQoKewogIGNoYW5nZV9jb2RlX2NsaWNrX3FyY29kZSgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0f00dc  (thumb)
+
+void FUN_0c0f00dc(void)
+
+{
+  change_code_click_qrcode();
+  return;
+}
+
+

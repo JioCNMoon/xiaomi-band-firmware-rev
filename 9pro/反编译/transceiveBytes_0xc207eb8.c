@@ -1,1 +1,13 @@
-Ly8gdHJhbnNjZWl2ZUJ5dGVzIEAgMHhjMjA3ZWI4ICAodGh1bWIpCgp2b2lkIHRyYW5zY2VpdmVCeXRlcyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgKnBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogICpwYXJhbV8zID0gcGFyYW1fNDsKICB1UmFtMjAwY2E4MGMgPSBwYXJhbV80OwogIHVSYW0yMDBjYTgxOCA9IHBhcmFtXzQ7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY5NTI0YywweDJjNjk1NjA4LDB4MmM2OTY5OTMpOwogIHJldHVybjsKfQoKCg==
+// transceiveBytes @ 0xc207eb8  (thumb)
+
+void transceiveBytes(undefined4 param_1,undefined4 param_2,undefined4 *param_3,undefined4 param_4)
+
+{
+  *param_3 = param_4;
+  uRam200ca80c = param_4;
+  uRam200ca818 = param_4;
+  func_0x0c06b0e8(6,0x2c69524c,0x2c695608,0x2c696993);
+  return;
+}
+
+

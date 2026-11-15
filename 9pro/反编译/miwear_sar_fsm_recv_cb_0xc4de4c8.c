@@ -1,1 +1,12 @@
-Ly8gbWl3ZWFyX3Nhcl9mc21fcmVjdl9jYiBAIDB4YzRkZTRjOCAgKHRodW1iKQoKdW5kZWZpbmVkNCBtaXdlYXJfc2FyX2ZzbV9yZWN2X2NiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBGVU5fMGM0ZGU0MWUocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMsMHgyMDBhZjA5MCwwKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// miwear_sar_fsm_recv_cb @ 0xc4de4c8  (thumb)
+
+undefined4 miwear_sar_fsm_recv_cb(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c4de41e(param_1,param_2,param_3,0x200af090,0);
+  return uVar1;
+}
+
+

@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjMGI0MDllICAodGh1bWIpCgp2b2lkIEZVTl8wYzBiNDA5ZShpbnQgcGFyYW1fMSkKCnsKICBzaG9ydCBzVmFyMTsKICBzaG9ydCBzVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIAogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIHNWYXIxID0gKihzaG9ydCAqKShwYXJhbV8xICsgMHgxNik7CiAgICBzVmFyMiA9ICooc2hvcnQgKikocGFyYW1fMSArIDB4MzgpOwogICAgKihzaG9ydCAqKShwYXJhbV8xICsgMHgxNikgPSAqKHNob3J0ICopKHBhcmFtXzEgKyAweDNhKSArIHNWYXIxOwogICAgKihzaG9ydCAqKShwYXJhbV8xICsgMHgxNCkgPSAqKHNob3J0ICopKHBhcmFtXzEgKyAweDE0KSArIHNWYXIyOwogICAgKihpbnQgKikocGFyYW1fMSArIDB4MzApID0gKihpbnQgKikocGFyYW1fMSArIDB4MzApICsgKihpbnQgKikocGFyYW1fMSArIDB4NTQpOwogICAgZm9yIChpVmFyMyA9IDA7IGlWYXIzIDwgc1ZhcjI7IGlWYXIzID0gaVZhcjMgKyAxKSB7CiAgICAgICooc2hvcnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4NDQpICsgaVZhcjMgKiAyKSA9CiAgICAgICAgICAgKihzaG9ydCAqKSgqKGludCAqKShwYXJhbV8xICsgMHg0NCkgKyBpVmFyMyAqIDIpICsgc1ZhcjE7CiAgICB9CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MzgpID0gMDsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg1NCkgPSAwOwogICAgaVZhcjMgPSBGVU5fMGMwYjQwNTgoKTsKICAgIGlWYXI0ID0gKihpbnQgKikoaVZhcjMgKyAweDM0KTsKICAgIGlmIChpVmFyNCAhPSAwKSB7CiAgICAgIGlWYXI0ID0gaVZhcjQgKyAqKGludCAqKShpVmFyMyArIDB4MzApICogMHgyMDsKICAgIH0KICAgICooaW50ICopKGlWYXIzICsgMHg1OCkgPSBpVmFyNDsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0b409e  (thumb)
+
+void FUN_0c0b409e(int param_1)
+
+{
+  short sVar1;
+  short sVar2;
+  int iVar3;
+  int iVar4;
+  
+  if (param_1 != 0) {
+    sVar1 = *(short *)(param_1 + 0x16);
+    sVar2 = *(short *)(param_1 + 0x38);
+    *(short *)(param_1 + 0x16) = *(short *)(param_1 + 0x3a) + sVar1;
+    *(short *)(param_1 + 0x14) = *(short *)(param_1 + 0x14) + sVar2;
+    *(int *)(param_1 + 0x30) = *(int *)(param_1 + 0x30) + *(int *)(param_1 + 0x54);
+    for (iVar3 = 0; iVar3 < sVar2; iVar3 = iVar3 + 1) {
+      *(short *)(*(int *)(param_1 + 0x44) + iVar3 * 2) =
+           *(short *)(*(int *)(param_1 + 0x44) + iVar3 * 2) + sVar1;
+    }
+    *(undefined4 *)(param_1 + 0x38) = 0;
+    *(undefined4 *)(param_1 + 0x54) = 0;
+    iVar3 = FUN_0c0b4058();
+    iVar4 = *(int *)(iVar3 + 0x34);
+    if (iVar4 != 0) {
+      iVar4 = iVar4 + *(int *)(iVar3 + 0x30) * 0x20;
+    }
+    *(int *)(iVar3 + 0x58) = iVar4;
+  }
+  return;
+}
+
+

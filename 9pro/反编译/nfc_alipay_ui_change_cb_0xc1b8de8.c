@@ -1,1 +1,9 @@
-Ly8gbmZjX2FsaXBheV91aV9jaGFuZ2VfY2IgQCAweGMxYjhkZTggICh0aHVtYikKCnZvaWQgbmZjX2FsaXBheV91aV9jaGFuZ2VfY2Iodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// nfc_alipay_ui_change_cb @ 0xc1b8de8  (thumb)
+
+void nfc_alipay_ui_change_cb(void)
+
+{
+  return;
+}
+
+

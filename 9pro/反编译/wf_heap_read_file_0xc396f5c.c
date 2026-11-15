@@ -1,1 +1,20 @@
-Ly8gd2ZfaGVhcF9yZWFkX2ZpbGUgQCAweGMzOTZmNWMgICh0aHVtYikKCnVuZGVmaW5lZDQgKiB3Zl9oZWFwX3JlYWRfZmlsZShpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNDkxNmQ4KDB4MTApOwogICpwdVZhcjEgPSAweDJjNzQ2MTVjOwogIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KTsKICB1VmFyMyA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhjKTsKICBwdVZhcjFbMV0gPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpOwogIHB1VmFyMVsyXSA9IHVWYXIyOwogIHB1VmFyMVszXSA9IHVWYXIzOwogIHJldHVybiBwdVZhcjE7Cn0KCgo=
+// wf_heap_read_file @ 0xc396f5c  (thumb)
+
+undefined4 * wf_heap_read_file(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  puVar1 = (undefined4 *)func_0x0c4916d8(0x10);
+  *puVar1 = 0x2c74615c;
+  uVar2 = *(undefined4 *)(param_1 + 8);
+  uVar3 = *(undefined4 *)(param_1 + 0xc);
+  puVar1[1] = *(undefined4 *)(param_1 + 4);
+  puVar1[2] = uVar2;
+  puVar1[3] = uVar3;
+  return puVar1;
+}
+
+

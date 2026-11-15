@@ -1,1 +1,23 @@
-Ly8gUmVhZF9Mb2NhbF9PT0JfRGF0YSBAIDB4YzM5MmVhNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgUmVhZF9Mb2NhbF9PT0JfRGF0YShpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIAogIGNWYXIxID0gKihjaGFyICopKHBhcmFtXzEgKyAweDM4MCk7CiAgaWYgKGNWYXIxID09ICdceDAxJykgewogICAgTEVfQklHX1N5bmNfTG9zdChwYXJhbV8xICsgLTIwMCk7CiAgICByZXR1cm47CiAgfQogIGlmIChjVmFyMSAhPSAnXHgwMicpIHsKICAgIGlmIChjVmFyMSA9PSAnXDAnKSB7CiAgICAgIGZ1bmNfMHgwYzM4ZTZhNCgqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgLTB4MjQ4KSArIC0weGMpICsgLTB4MjQ4ICsgcGFyYW1fMSk7CiAgICB9CiAgICByZXR1cm47CiAgfQogIFFvU19TZXR1cF9Db21wbGV0ZSgpOwogIHJldHVybjsKfQoKCg==
+// Read_Local_OOB_Data @ 0xc392ea4  (FUN_0c3a2658)
+
+void Read_Local_OOB_Data(int param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = *(char *)(param_1 + 0x380);
+  if (cVar1 == '\x01') {
+    LE_BIG_Sync_Lost(param_1 + -200);
+    return;
+  }
+  if (cVar1 != '\x02') {
+    if (cVar1 == '\0') {
+      func_0x0c38e6a4(*(int *)(*(int *)(param_1 + -0x248) + -0xc) + -0x248 + param_1);
+    }
+    return;
+  }
+  QoS_Setup_Complete();
+  return;
+}
+
+

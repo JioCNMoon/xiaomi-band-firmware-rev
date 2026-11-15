@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMDQyZDE2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA0MmQxNihpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgZG8gewogICAgaVZhcjEgPSAoKiooY29kZSAqKikoKihpbnQgKikocGFyYW1fMSArIDB4YWMpICsgMHgzOCkpKHBhcmFtXzEpOwogIH0gd2hpbGUgKGlWYXIxID09IDApOwogICgqKihjb2RlICoqKSgqKGludCAqKShwYXJhbV8xICsgMHhhYykgKyAweDMwKSkocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc042d16  (thumb)
+
+void FUN_0c042d16(int param_1)
+
+{
+  int iVar1;
+  
+  do {
+    iVar1 = (**(code **)(*(int *)(param_1 + 0xac) + 0x38))(param_1);
+  } while (iVar1 == 0);
+  (**(code **)(*(int *)(param_1 + 0xac) + 0x30))(param_1);
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gb25fcmVtaW5kZXJfc2lsZW50X290YV9kZXN0cm95IEAgMHhjMTJkNGU2ICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX3JlbWluZGVyX3NpbGVudF9vdGFfZGVzdHJveSh2b2lkKQoKewogIHJldHVybiAwOwp9CgoK
+// on_reminder_silent_ota_destroy @ 0xc12d4e6  (thumb)
+
+undefined4 on_reminder_silent_ota_destroy(void)
+
+{
+  return 0;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjM2IzZGI0ICAodGh1bWIpCgppbnQgRlVOXzBjM2IzZGI0KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0MzRjNzgocGFyYW1fMSwweDJjNmFmMzcyKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaVZhcjEgPSAxOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc3b3db4  (thumb)
+
+int FUN_0c3b3db4(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c434c78(param_1,0x2c6af372);
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

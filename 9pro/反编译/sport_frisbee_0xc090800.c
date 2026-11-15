@@ -1,1 +1,16 @@
-Ly8gc3BvcnRfZnJpc2JlZSBAIDB4YzA5MDgwMCAgKHRodW1iKQoKdm9pZCBzcG9ydF9mcmlzYmVlKHVuZGVmaW5lZDQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IChwYXJhbV8yID4+IDIpICogMzsKICB1VmFyMiA9IGZ1bmNfMHgwYzA3MTE3MChpVmFyMSk7CiAgKnBhcmFtXzMgPSB1VmFyMjsKICBmdW5jXzB4MGMwYjRjN2ModVZhcjIsaVZhcjEscGFyYW1fMyArIDEscGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// sport_frisbee @ 0xc090800  (thumb)
+
+void sport_frisbee(undefined4 param_1,uint param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = (param_2 >> 2) * 3;
+  uVar2 = func_0x0c071170(iVar1);
+  *param_3 = uVar2;
+  func_0x0c0b4c7c(uVar2,iVar1,param_3 + 1,param_1,param_2);
+  return;
+}
+
+

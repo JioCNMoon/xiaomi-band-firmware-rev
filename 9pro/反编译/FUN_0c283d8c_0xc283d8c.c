@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMjgzZDhjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI4M2Q4YyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgY2hhciBjU3RhY2tfMTg7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMTc7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTU7CiAgCiAgdVN0YWNrXzE3ID0gMDsKICB1U3RhY2tfMTUgPSAwOwogIGNTdGFja18xOCA9ICdceDAyJyAtIChjaGFyKXBhcmFtXzI7CiAgZnVuY18weDBjNDM0OWYwKCZ1U3RhY2tfMTcsKihpbnQgKikocGFyYW1fMSArIDB4YykgKyAweGMsNik7CiAgZnVuY18weDBjM2I0NjZjKDB4MjIsJmNTdGFja18xOCwxKTsKICBGVU5fMGMyODNkNTgocGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc283d8c  (thumb)
+
+void FUN_0c283d8c(int param_1,undefined4 param_2)
+
+{
+  char cStack_18;
+  undefined2 uStack_17;
+  undefined4 uStack_15;
+  
+  uStack_17 = 0;
+  uStack_15 = 0;
+  cStack_18 = '\x02' - (char)param_2;
+  func_0x0c4349f0(&uStack_17,*(int *)(param_1 + 0xc) + 0xc,6);
+  func_0x0c3b466c(0x22,&cStack_18,1);
+  FUN_0c283d58(param_2);
+  return;
+}
+
+

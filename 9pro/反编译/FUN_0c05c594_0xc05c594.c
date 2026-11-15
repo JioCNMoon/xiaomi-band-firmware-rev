@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDVjNTk0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA1YzU5NCh2b2lkKQoKewogIHJldHVybiAwOwp9CgoK
+//  @ 0xc05c594  (thumb)
+
+undefined4 FUN_0c05c594(void)
+
+{
+  return 0;
+}
+
+

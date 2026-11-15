@@ -1,1 +1,36 @@
-Ly8gbWFzc19kYXRhX2ZsYXNoX3NwYWNlX2lzX2Vub3VnaCBAIDB4YzA0NGEyNCAgKHRodW1iKQoKdWludCBtYXNzX2RhdGFfZmxhc2hfc3BhY2VfaXNfZW5vdWdoKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlTdGFja18yNDsKICB1aW50IHVTdGFja18yMDsKICAKICBpZiAoKHBhcmFtXzEgPT0gMCkgfHwgKHBhcmFtXzQgPSAqKGludCAqKShwYXJhbV8xICsgMHgxMCksIHBhcmFtXzQgPT0gMCkpIHsKICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjNWRhMTFkLDB4ZTAsMCk7CiAgfQogIHVWYXIxID0gRlVOXzBjMDQ0OWFjKCoodW5kZWZpbmVkNCAqKShwYXJhbV80ICsgMHgxYyksJmlTdGFja18yNCk7CiAgaWYgKC0xIDwgKGludCl1VmFyMSkgewogICAgdVZhcjIgPSAqKHVpbnQgKikocGFyYW1fMSArIDgpOwogICAgaWYgKHVWYXIyIDwgdVN0YWNrXzIwKSB7CiAgICAgIGlmICh1U3RhY2tfMjAgPCBwYXJhbV8zICsgdVZhcjIpIHsKICAgICAgICB1VmFyMSA9IHVTdGFja18yMCAtIHVWYXIyOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHVWYXIxID0gKHBhcmFtXzMgKyB1VmFyMikgLSB1VmFyMjsKICAgICAgfQogICAgICBmdW5jXzB4MGM0MzQ5ZjAocGFyYW1fMixpU3RhY2tfMjQgKyB1VmFyMix1VmFyMSk7CiAgICAgIHVWYXIyID0gKih1aW50ICopKHBhcmFtXzEgKyA4KTsKICAgICAgKih1aW50ICopKHBhcmFtXzEgKyA4KSA9IHVWYXIyICsgdVZhcjE7CiAgICAgICoodWludCAqKShwYXJhbV8xICsgMHhjKSA9ICooaW50ICopKHBhcmFtXzEgKyAweGMpICsgKHVpbnQpQ0FSUlk0KHVWYXIyLHVWYXIxKTsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyMSA9IDA7CiAgICB9CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// mass_data_flash_space_is_enough @ 0xc044a24  (thumb)
+
+uint mass_data_flash_space_is_enough(int param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iStack_24;
+  uint uStack_20;
+  
+  if ((param_1 == 0) || (param_4 = *(int *)(param_1 + 0x10), param_4 == 0)) {
+    func_0x0c064b8a(0x2c5da11d,0xe0,0);
+  }
+  uVar1 = FUN_0c0449ac(*(undefined4 *)(param_4 + 0x1c),&iStack_24);
+  if (-1 < (int)uVar1) {
+    uVar2 = *(uint *)(param_1 + 8);
+    if (uVar2 < uStack_20) {
+      if (uStack_20 < param_3 + uVar2) {
+        uVar1 = uStack_20 - uVar2;
+      }
+      else {
+        uVar1 = (param_3 + uVar2) - uVar2;
+      }
+      func_0x0c4349f0(param_2,iStack_24 + uVar2,uVar1);
+      uVar2 = *(uint *)(param_1 + 8);
+      *(uint *)(param_1 + 8) = uVar2 + uVar1;
+      *(uint *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + (uint)CARRY4(uVar2,uVar1);
+    }
+    else {
+      uVar1 = 0;
+    }
+  }
+  return uVar1;
+}
+
+

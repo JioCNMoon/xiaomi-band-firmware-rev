@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjNDU5Yjc4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQ1OWI3OChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgzMCkgPSAwOwogIHVWYXIxID0gZnVuY18weDBjMDgzYTY4KHBhcmFtXzIpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgzNCkgPSB1VmFyMTsKICB1VmFyMSA9IGZ1bmNfMHgwYzA4M2E2OChwYXJhbV8yICsgNCk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDM4KSA9IHVWYXIxOwogIHVWYXIxID0gZnVuY18weDBjMDgzYTY4KHBhcmFtXzIgKyA4KTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4M2MpID0gdVZhcjE7CiAgZnVuY18weDBjMGE2NGIwKHBhcmFtXzEgKyAweDQwKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ODApID0gMHg0MDsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc459b78  (thumb)
+
+undefined4 FUN_0c459b78(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  *(undefined4 *)(param_1 + 0x30) = 0;
+  uVar1 = func_0x0c083a68(param_2);
+  *(undefined4 *)(param_1 + 0x34) = uVar1;
+  uVar1 = func_0x0c083a68(param_2 + 4);
+  *(undefined4 *)(param_1 + 0x38) = uVar1;
+  uVar1 = func_0x0c083a68(param_2 + 8);
+  *(undefined4 *)(param_1 + 0x3c) = uVar1;
+  func_0x0c0a64b0(param_1 + 0x40);
+  *(undefined4 *)(param_1 + 0x80) = 0x40;
+  return 0;
+}
+
+

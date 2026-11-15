@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjM2NhNjU0ICAodGh1bWIpCgp1aW50IEZVTl8wYzNjYTY1NCh2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgCiAgdVZhcjEgPSBGVU5fMGMzY2E1YWMoMHhmZmZmZmZmZik7CiAgaWYgKHVWYXIxICE9IDApIHsKICAgIHVWYXIxID0gKHVpbnQpKCgqKHVzaG9ydCAqKSh1VmFyMSArIDB4MTgpICYgMHgxODApID09IDB4ODApOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc3ca654  (thumb)
+
+uint FUN_0c3ca654(void)
+
+{
+  uint uVar1;
+  
+  uVar1 = FUN_0c3ca5ac(0xffffffff);
+  if (uVar1 != 0) {
+    uVar1 = (uint)((*(ushort *)(uVar1 + 0x18) & 0x180) == 0x80);
+  }
+  return uVar1;
+}
+
+

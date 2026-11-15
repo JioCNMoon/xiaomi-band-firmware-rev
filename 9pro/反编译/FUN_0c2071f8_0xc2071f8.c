@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjA3MWY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzIwNzFmOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHJldHVybiBwYXJhbV8yOwp9CgoK
+//  @ 0xc2071f8  (thumb)
+
+undefined4 FUN_0c2071f8(undefined4 param_1,undefined4 param_2)
+
+{
+  return param_2;
+}
+
+

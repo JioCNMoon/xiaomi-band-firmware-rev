@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjNDViMjI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ1YjIyOChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCAqdW5hZmZfcjU7CiAgCiAgaWYgKC0xIDwgcGFyYW1fNCA8PCAweDFkKSB7CiAgICBpZiAocGFyYW1fMSA8IDB4NDUpIHsKICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAyMDAwOwogICAgfQogICAgZWxzZSBpZiAocGFyYW1fMSAtIDB4NDVVIDwgMHgxZikgewogICAgICBwYXJhbV8xID0gcGFyYW1fMSArIDB4NzZjOwogICAgfQogICAgKnVuYWZmX3I1ID0gcGFyYW1fMSArIC0weDc2YzsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc45b228  (thumb)
+
+void FUN_0c45b228(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int *unaff_r5;
+  
+  if (-1 < param_4 << 0x1d) {
+    if (param_1 < 0x45) {
+      param_1 = param_1 + 2000;
+    }
+    else if (param_1 - 0x45U < 0x1f) {
+      param_1 = param_1 + 0x76c;
+    }
+    *unaff_r5 = param_1 + -0x76c;
+  }
+  return;
+}
+
+

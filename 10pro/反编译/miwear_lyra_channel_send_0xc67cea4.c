@@ -1,1 +1,14 @@
-Ly8gbWl3ZWFyX2x5cmFfY2hhbm5lbF9zZW5kIEAgMHhjNjdjZWE0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtaXdlYXJfbHlyYV9jaGFubmVsX3NlbmQKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDEgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1UmFtMjAxMjhlYjAgPSBwYXJhbV8xOwogIHVSYW0yMDEyOGViNCA9IHBhcmFtXzI7CiAgdVJhbTIwMTI4ZWI4ID0gcGFyYW1fMzsKICBmdW5jXzB4MGM2NzUxYzQoaVJhbTIwMGUwYmFjICsgMHg1OCwweGQsMHgyMDEyOGViMCxwYXJhbV8zLHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+// miwear_lyra_channel_send @ 0xc67cea4  (FUN_0c3a2658)
+
+void miwear_lyra_channel_send
+               (undefined1 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uRam20128eb0 = param_1;
+  uRam20128eb4 = param_2;
+  uRam20128eb8 = param_3;
+  func_0x0c6751c4(iRam200e0bac + 0x58,0xd,0x20128eb0,param_3,param_4);
+  return;
+}
+
+

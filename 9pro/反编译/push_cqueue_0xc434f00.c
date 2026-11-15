@@ -1,1 +1,10 @@
-Ly8gcHVzaF9jcXVldWUgQCAweGM0MzRmMDAgICh0aHVtYikKCnZvaWQgcHVzaF9jcXVldWUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGMxYzJlOGEocGFyYW1fMSwweDUxLDEscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// push_cqueue @ 0xc434f00  (thumb)
+
+void push_cqueue(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c1c2e8a(param_1,0x51,1,param_2);
+  return;
+}
+
+

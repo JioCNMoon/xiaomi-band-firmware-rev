@@ -1,1 +1,20 @@
-Ly8gcnNhX3ZlcmlmeV9maWxlIEAgMHhjMjQ5MjI4ICAodGh1bWIpCgp2b2lkIHJzYV92ZXJpZnlfZmlsZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1UmFtMjAwY2M4NjAgPSBmdW5jXzB4MGMwNzExNzAoMHg1OCk7CiAgZnVuY18weDBjMDY2NzQwKHVSYW0yMDBjYzg2MCwweDU4KTsKICB1VmFyMSA9IGZ1bmNfMHgwYzNiZTZhMChwYXJhbV8yKTsKICB1UmFtMjAwY2M5NDQgPSB1VmFyMTsKICBmdW5jXzB4MGMxYzJlZmEodVZhcjEsMHg2ZSwwLDB4MjAwY2M5NDQscGFyYW1fNCk7CiAgRlVOXzBjMjQ3MTE4KCk7CiAgRlVOXzBjMjQ4MTkwKHVWYXIxKTsKICBGVU5fMGMyNDc1NzgoKTsKICB1UmFtMjAwY2M1NjggPSBmdW5jXzB4MGMzYjQ1MzQoMHgxNjAwMDgsJlVOS18wYzJjNzVhZCwwLHVWYXIxKTsKICByZXR1cm47Cn0KCgo=
+// rsa_verify_file @ 0xc249228  (thumb)
+
+void rsa_verify_file(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uRam200cc860 = func_0x0c071170(0x58);
+  func_0x0c066740(uRam200cc860,0x58);
+  uVar1 = func_0x0c3be6a0(param_2);
+  uRam200cc944 = uVar1;
+  func_0x0c1c2efa(uVar1,0x6e,0,0x200cc944,param_4);
+  FUN_0c247118();
+  FUN_0c248190(uVar1);
+  FUN_0c247578();
+  uRam200cc568 = func_0x0c3b4534(0x160008,&UNK_0c2c75ad,0,uVar1);
+  return;
+}
+
+

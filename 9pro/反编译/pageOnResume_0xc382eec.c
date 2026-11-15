@@ -1,1 +1,10 @@
-Ly8gcGFnZU9uUmVzdW1lIEAgMHhjMzgyZWVjICAodGh1bWIpCgp2b2lkIHBhZ2VPblJlc3VtZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogICpwYXJhbV8yID0gcGFyYW1fNDsKICByZXR1cm47Cn0KCgo=
+// pageOnResume @ 0xc382eec  (thumb)
+
+void pageOnResume(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *param_2 = param_4;
+  return;
+}
+
+

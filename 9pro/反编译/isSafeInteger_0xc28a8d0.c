@@ -1,1 +1,13 @@
-Ly8gaXNTYWZlSW50ZWdlciBAIDB4YzI4YThkMCAgKHRodW1iKQoKdm9pZCBpc1NhZmVJbnRlZ2VyKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzFjMTI2MCgpOwogIGZ1bmNfMHgwYzFiYTE3OCh1VmFyMSwwKTsKICByZXR1cm47Cn0KCgo=
+// isSafeInteger @ 0xc28a8d0  (thumb)
+
+void isSafeInteger(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c1c1260();
+  func_0x0c1ba178(uVar1,0);
+  return;
+}
+
+

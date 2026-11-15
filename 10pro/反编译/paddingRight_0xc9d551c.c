@@ -1,1 +1,16 @@
-Ly8gcGFkZGluZ1JpZ2h0IEAgMHhjOWQ1NTFjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBwYWRkaW5nUmlnaHQoaW50IHBhcmFtXzEsdW5kZWZpbmVkMSBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgdVZhcjEgPSBibG9ja0NvbG9yKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkscGFyYW1fMik7CiAgICByZXR1cm4gdVZhcjE7CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNjYjQ1ODgsMHgyY2I4OTkxYywweDJjZGJlY2E0KTsKICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+// paddingRight @ 0xc9d551c  (FUN_0c3a2658)
+
+undefined4 paddingRight(int param_1,undefined1 param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 != 0) {
+    uVar1 = blockColor(*(undefined4 *)(param_1 + 4),param_2);
+    return uVar1;
+  }
+  func_0x0c130d20(3,0x2ccb4588,0x2cb8991c,0x2cdbeca4);
+  return 0xffffffff;
+}
+
+

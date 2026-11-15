@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMGVmMDRlICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBlZjA0ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzA5NjFlOCgpOwogIGZ1bmNfMHgwYzA3MDc5MCgpOwogIGluaXRfY2hlY2tfdG9vbCgpOwogIHJldHVybiAxOwp9CgoK
+//  @ 0xc0ef04e  (thumb)
+
+undefined4 FUN_0c0ef04e(void)
+
+{
+  func_0x0c0961e8();
+  func_0x0c070790();
+  init_check_tool();
+  return 1;
+}
+
+

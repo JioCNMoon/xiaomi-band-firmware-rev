@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMzZkZWQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzM2ZGVkMCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgdW5hZmZfcjU7CiAgCiAgaWYgKHVuYWZmX3I0ID09IHBhcmFtXzQpIHsKICAgICpwYXJhbV8xID0gdW5hZmZfcjU7CiAgfQogIHBhcmFtXzFbMl0gPSBwYXJhbV8xWzJdICsgLTE7CiAgZnVuY18weDBjMTg3NjFhKHBhcmFtXzFbMV0pOwogIGZ1bmNfMHgwYzQ2OTgwYSh1bmFmZl9yNCArIDB4MTApOwogIGZ1bmNfMHgwYzQ5MDhkNCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc36ded0  (thumb)
+
+void FUN_0c36ded0(undefined4 *param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int unaff_r4;
+  undefined4 unaff_r5;
+  
+  if (unaff_r4 == param_4) {
+    *param_1 = unaff_r5;
+  }
+  param_1[2] = param_1[2] + -1;
+  func_0x0c18761a(param_1[1]);
+  func_0x0c46980a(unaff_r4 + 0x10);
+  func_0x0c4908d4();
+  return;
+}
+
+

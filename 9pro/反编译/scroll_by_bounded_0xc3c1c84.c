@@ -1,1 +1,20 @@
-Ly8gc2Nyb2xsX2J5X2JvdW5kZWQgQCAweGMzYzFjODQgICh0aHVtYikKCnZvaWQgc2Nyb2xsX2J5X2JvdW5kZWQodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yODsKICAKICBkbyB7CiAgICBpZiAoKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4ODIpIDwgdW5hZmZfcjgpIHsKICAgICAgKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4ODIpID0gKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4ODIpICsgMTsKICAgICAgZnVuY18weDBjNDcyMWE4KCk7CiAgICB9CiAgICB1bmFmZl9yNSA9IChpbnQpKHNob3J0KSgoc2hvcnQpdW5hZmZfcjUgKyAxKTsKICB9IHdoaWxlICh1bmFmZl9yNSA8ICooc2hvcnQgKikodW5hZmZfcjQgKyAweGIwKSk7CiAgcmV0dXJuOwp9CgoK
+// scroll_by_bounded @ 0xc3c1c84  (thumb)
+
+void scroll_by_bounded(void)
+
+{
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r8;
+  
+  do {
+    if (*(short *)(unaff_r4 + 0x82) < unaff_r8) {
+      *(short *)(unaff_r4 + 0x82) = *(short *)(unaff_r4 + 0x82) + 1;
+      func_0x0c4721a8();
+    }
+    unaff_r5 = (int)(short)((short)unaff_r5 + 1);
+  } while (unaff_r5 < *(short *)(unaff_r4 + 0xb0));
+  return;
+}
+
+

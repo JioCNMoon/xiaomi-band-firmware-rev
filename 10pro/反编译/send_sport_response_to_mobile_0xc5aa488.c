@@ -1,1 +1,20 @@
-Ly8gc2VuZF9zcG9ydF9yZXNwb25zZV90b19tb2JpbGUgQCAweGM1YWE0ODggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNlbmRfc3BvcnRfcmVzcG9uc2VfdG9fbW9iaWxlKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDNjKTsKICBpZiAoKihpbnQgKikoaVZhcjEgKyA4KSAhPSAwKSB7CiAgICBmdW5jXzB4MGM5ZTUxMDgoKTsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDgpID0gMDsKICB9CiAgaWYgKCooaW50ICopKGlWYXIxICsgMHgxMCkgIT0gMCkgewogICAgZnVuY18weDBjNGM4YzA4KCk7CiAgfQogIGZ1bmNfMHgwYzEzOGZmOChpVmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// send_sport_response_to_mobile @ 0xc5aa488  (FUN_0c3a2658)
+
+void send_sport_response_to_mobile(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x3c);
+  if (*(int *)(iVar1 + 8) != 0) {
+    func_0x0c9e5108();
+    *(undefined4 *)(iVar1 + 8) = 0;
+  }
+  if (*(int *)(iVar1 + 0x10) != 0) {
+    func_0x0c4c8c08();
+  }
+  func_0x0c138ff8(iVar1);
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMGViNmE0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBlYjZhNCh2b2lkKQoKewogIGludCBhaVN0YWNrXzE4IFsyXTsKICBpbnQgaVN0YWNrXzEwOwogIAogIGZ1bmNfMHgwYzAzYjA5NCg0LGFpU3RhY2tfMTgpOwogIGlSYW0yMDBiNzhiOCA9IGFpU3RhY2tfMThbMF0gKyBpU3RhY2tfMTA7CiAgcHVSYW0yMDBiYWQ4YyA9ICZVTktfMGMxNmI2OTc7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc0eb6a4  (thumb)
+
+undefined4 FUN_0c0eb6a4(void)
+
+{
+  int aiStack_18 [2];
+  int iStack_10;
+  
+  func_0x0c03b094(4,aiStack_18);
+  iRam200b78b8 = aiStack_18[0] + iStack_10;
+  puRam200bad8c = &UNK_0c16b697;
+  return 0;
+}
+
+

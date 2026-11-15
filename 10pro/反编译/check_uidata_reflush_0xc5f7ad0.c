@@ -1,1 +1,10 @@
-Ly8gY2hlY2tfdWlkYXRhX3JlZmx1c2ggQCAweGM1ZjdhZDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNoZWNrX3VpZGF0YV9yZWZsdXNoKHZvaWQpCgp7CiAgZnVuY18weDBjNWY3NmU0KCk7CiAgcmV0dXJuOwp9CgoK
+// check_uidata_reflush @ 0xc5f7ad0  (FUN_0c3a2658)
+
+void check_uidata_reflush(void)
+
+{
+  func_0x0c5f76e4();
+  return;
+}
+
+

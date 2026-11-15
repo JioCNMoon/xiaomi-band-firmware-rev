@@ -1,1 +1,15 @@
-Ly8gbWVtaW5mb19vcGVuIEAgMHhjMWZiYjc0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgbWVtaW5mb19vcGVuKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkMiB1bmFmZl9yNDsKICAKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMyArIDB4YykgPSB1bmFmZl9yNDsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// meminfo_open @ 0xc1fbb74  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void meminfo_open(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined2 unaff_r4;
+  
+  *(undefined2 *)(param_3 + 0xc) = unaff_r4;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gYW5pbVBhdGhTdGVwRW5kIEAgMHhjOTlmYjA4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhbmltUGF0aFN0ZXBFbmQoaW50IHBhcmFtXzEsdW5kZWZpbmVkMSBwYXJhbV8yKQoKewogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHg0OSkgPSBwYXJhbV8yOwogIGZ1bmNfMHgwY2EwMTAyOCgpOwogIHJldHVybjsKfQoKCg==
+// animPathStepEnd @ 0xc99fb08  (FUN_0c3a2658)
+
+void animPathStepEnd(int param_1,undefined1 param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x49) = param_2;
+  func_0x0ca01028();
+  return;
+}
+
+

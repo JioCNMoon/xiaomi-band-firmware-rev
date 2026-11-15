@@ -1,1 +1,16 @@
-Ly8gbmZjX2RhdGFfaW5pdCBAIDB4YzBlYjEzOCAgKHRodW1iKQoKdm9pZCBuZmNfZGF0YV9pbml0KGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja19jIFs0XTsKICAKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBwYXJhbV8xID0gMzsKICB9CiAgYXVTdGFja19jWzBdID0gKHVuZGVmaW5lZDEpcGFyYW1fMTsKICBGVU5fMGMwZWIwNTgoNSxhdVN0YWNrX2MpOwogIHJldHVybjsKfQoKCg==
+// nfc_data_init @ 0xc0eb138  (thumb)
+
+void nfc_data_init(int param_1)
+
+{
+  undefined1 auStack_c [4];
+  
+  if (param_1 != 0) {
+    param_1 = 3;
+  }
+  auStack_c[0] = (undefined1)param_1;
+  FUN_0c0eb058(5,auStack_c);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gaHVfSFUgQCAweGMwNDgyYmEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGh1X0hVKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDE0KTsKICByZXR1cm47Cn0KCgo=
+// hu_HU @ 0xc0482ba  (FUN_0c3a2658)
+
+void hu_HU(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x14);
+  return;
+}
+
+

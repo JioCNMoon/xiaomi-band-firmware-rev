@@ -1,1 +1,43 @@
-Ly8gc3VjY2Vzc19idG5fY2IgQCAweGM1OWY0MDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHN1Y2Nlc3NfYnRuX2NiKHVpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgYXVTdGFja18xYyBbMl07CiAgCiAgaWYgKGlSYW0yMDExZjg4MCA9PSAwKSB7CiAgICBpUmFtMjAxMWY4ODAgPSBmdW5jXzB4MGM0MDY3MzQoMHgxZSwweDJjYmU1MGM0KTsKICAgIGlmIChwYXJhbV8xID09IDApIGdvdG8gTEFCXzBjNTlmNDI2OwogICAgdVZhcjEgPSAodWludCliUmFtMjAxMWY4N2Q7CiAgICBpZiAodVZhcjEgPT0gcGFyYW1fMSkgewogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAodVZhcjEgPT0gMCkgZ290byBMQUJfMGM1OWY0MWE7CiAgICBpZiAoaVJhbTIwMTFmODgwID09IDApIHsKICAgICAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2JkODNlYywweDJjYmQ4M2Q0LDB4MmNkM2Q4ZmMpOwogICAgICBnb3RvIExBQl8wYzU5ZjQxYTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBpZiAocGFyYW1fMSA9PSAwKSB7CkxBQl8wYzU5ZjQyNjoKICAgICAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2JiNDY1OCwweDJjYmQ4M2Q0LDB4MmNkM2Q5MWMpOwogICAgICByZXR1cm47CiAgICB9CiAgICB1VmFyMSA9ICh1aW50KWJSYW0yMDExZjg3ZDsKICAgIGlmIChwYXJhbV8xID09IHVWYXIxKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICh1VmFyMSA9PSAwKSBnb3RvIExBQl8wYzU5ZjQxYTsKICB9CiAgYlJhbTIwMTFmODdkID0gMDsKICBhdVN0YWNrXzFjWzBdID0gdVZhcjE7CiAgZnVuY18weDBjNDA2YWIwKGlSYW0yMDExZjg4MCxhdVN0YWNrXzFjLDEsMyk7CkxBQl8wYzU5ZjQxYToKICBiUmFtMjAxMWY4N2QgPSAoYnl0ZSlwYXJhbV8xOwogIGZ1bmNfMHgwYzQwNmExNChpUmFtMjAxMWY4ODApOwogIHJldHVybjsKfQoKCg==
+// success_btn_cb @ 0xc59f400  (FUN_0c3a2658)
+
+void success_btn_cb(uint param_1)
+
+{
+  uint uVar1;
+  uint auStack_1c [2];
+  
+  if (iRam2011f880 == 0) {
+    iRam2011f880 = func_0x0c406734(0x1e,0x2cbe50c4);
+    if (param_1 == 0) goto LAB_0c59f426;
+    uVar1 = (uint)bRam2011f87d;
+    if (uVar1 == param_1) {
+      return;
+    }
+    if (uVar1 == 0) goto LAB_0c59f41a;
+    if (iRam2011f880 == 0) {
+      func_0x0c130d20(4,0x2cbd83ec,0x2cbd83d4,0x2cd3d8fc);
+      goto LAB_0c59f41a;
+    }
+  }
+  else {
+    if (param_1 == 0) {
+LAB_0c59f426:
+      func_0x0c130d20(4,0x2cbb4658,0x2cbd83d4,0x2cd3d91c);
+      return;
+    }
+    uVar1 = (uint)bRam2011f87d;
+    if (param_1 == uVar1) {
+      return;
+    }
+    if (uVar1 == 0) goto LAB_0c59f41a;
+  }
+  bRam2011f87d = 0;
+  auStack_1c[0] = uVar1;
+  func_0x0c406ab0(iRam2011f880,auStack_1c,1,3);
+LAB_0c59f41a:
+  bRam2011f87d = (byte)param_1;
+  func_0x0c406a14(iRam2011f880);
+  return;
+}
+
+

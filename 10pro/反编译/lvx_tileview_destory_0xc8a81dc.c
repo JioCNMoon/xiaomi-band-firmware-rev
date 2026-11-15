@@ -1,1 +1,10 @@
-Ly8gbHZ4X3RpbGV2aWV3X2Rlc3RvcnkgQCAweGM4YTgxZGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx2eF90aWxldmlld19kZXN0b3J5KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSw4KTsKICByZXR1cm47Cn0KCgo=
+// lvx_tileview_destory @ 0xc8a81dc  (FUN_0c3a2658)
+
+void lvx_tileview_destory(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

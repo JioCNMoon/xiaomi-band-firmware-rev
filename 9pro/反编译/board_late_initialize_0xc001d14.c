@@ -1,1 +1,9 @@
-Ly8gYm9hcmRfbGF0ZV9pbml0aWFsaXplIEAgMHhjMDAxZDE0ICAodGh1bWIpCgp1aW50IGJvYXJkX2xhdGVfaW5pdGlhbGl6ZSh1aW50IHBhcmFtXzEpCgp7CiAgcmV0dXJuIHBhcmFtXzEgPj4gMHgxMDsKfQoKCg==
+// board_late_initialize @ 0xc001d14  (thumb)
+
+uint board_late_initialize(uint param_1)
+
+{
+  return param_1 >> 0x10;
+}
+
+

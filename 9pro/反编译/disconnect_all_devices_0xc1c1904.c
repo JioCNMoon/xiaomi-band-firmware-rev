@@ -1,1 +1,12 @@
-Ly8gZGlzY29ubmVjdF9hbGxfZGV2aWNlcyBAIDB4YzFjMTkwNCAgKHRodW1iKQoKdm9pZCBkaXNjb25uZWN0X2FsbF9kZXZpY2VzKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGlmICgoKihzaG9ydCAqKShwYXJhbV8yICsgNCkgIT0gMCkgJiYgKDIgPCAqKGJ5dGUgKikocGFyYW1fMiArIDEwKSkpIHsKICAgICgqKihjb2RlICoqKShwYXJhbV8xICsgMHgyNCkpKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// disconnect_all_devices @ 0xc1c1904  (thumb)
+
+void disconnect_all_devices(int param_1,int param_2)
+
+{
+  if ((*(short *)(param_2 + 4) != 0) && (2 < *(byte *)(param_2 + 10))) {
+    (**(code **)(param_1 + 0x24))();
+  }
+  return;
+}
+
+

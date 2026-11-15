@@ -1,1 +1,10 @@
-Ly8gY2FuY2VsQW5pbVByb3BlcnR5IEAgMHhjMzViYjQ2ICAodGh1bWIpCgp2b2lkIGNhbmNlbEFuaW1Qcm9wZXJ0eSh2b2lkKQoKewogIGZ1bmNfMHgwYzE1MDJlYygpOwogIHJldHVybjsKfQoKCg==
+// cancelAnimProperty @ 0xc35bb46  (thumb)
+
+void cancelAnimProperty(void)
+
+{
+  func_0x0c1502ec();
+  return;
+}
+
+

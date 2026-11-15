@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjNGFlMzE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRhZTMxNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCAqcGlWYXIyOwogIGNvZGUgKnBjVmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgCiAgdVZhcjUgPSAwOwogIHBpVmFyMiA9IChpbnQgKikweDJjN2FjZGEwOwogIGRvIHsKICAgIGlmICgtMSA8ICooY2hhciAqKSgoaW50KXBpVmFyMiArIDEwKSkgewogICAgICBpZiAoKGludCkoKCoodWludCAqKSgoKCh1aW50KShpbnQpKihjaGFyICopKChpbnQpcGlWYXIyICsgMTApID4+IDUpICsgMHg4MCkgKiA0ICsgLTB4MWZmZjFmMDApCiAgICAgICAgICAgICAgICA+PiAoKihieXRlICopKChpbnQpcGlWYXIyICsgMTApICYgMHgxZikpIDw8IDB4MWYpIDwgMCkgewogICAgICAgIHVWYXI0ID0gKih1aW50ICopKCpwaVZhcjIgKyAweDM0KTsKICAgICAgICBwY1ZhcjMgPSAqKGNvZGUgKiopKHVWYXI1ICogNCArIDB4MjAwZWFhNzgpOwogICAgICAgIHVWYXIxID0gRlVOXzBjNGFlMjg0KHVWYXI1ICYgMHhmZik7CiAgICAgICAgaWYgKHBjVmFyMyAhPSAoY29kZSAqKTB4MCkgewogICAgICAgICAgZnVuY18weDBjNDM0NjMwKDB4NDQsMHgyYzdhYzliOCwweDJjN2FjZDUxLHVWYXI1LHVWYXI0LHVWYXIxLHBhcmFtXzMpOwogICAgICAgICAgKCpwY1ZhcjMpKHVWYXI1ICYgMHhmZix1VmFyNCAmIDB4ZmZmZix1VmFyMSk7CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICB1VmFyNSA9IHVWYXI1ICsgMTsKICAgIHBpVmFyMiA9IHBpVmFyMiArIDM7CiAgfSB3aGlsZSAodVZhcjUgIT0gOCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4ae314  (thumb)
+
+void FUN_0c4ae314(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  code *pcVar3;
+  uint uVar4;
+  uint uVar5;
+  
+  uVar5 = 0;
+  piVar2 = (int *)0x2c7acda0;
+  do {
+    if (-1 < *(char *)((int)piVar2 + 10)) {
+      if ((int)((*(uint *)((((uint)(int)*(char *)((int)piVar2 + 10) >> 5) + 0x80) * 4 + -0x1fff1f00)
+                >> (*(byte *)((int)piVar2 + 10) & 0x1f)) << 0x1f) < 0) {
+        uVar4 = *(uint *)(*piVar2 + 0x34);
+        pcVar3 = *(code **)(uVar5 * 4 + 0x200eaa78);
+        uVar1 = FUN_0c4ae284(uVar5 & 0xff);
+        if (pcVar3 != (code *)0x0) {
+          func_0x0c434630(0x44,0x2c7ac9b8,0x2c7acd51,uVar5,uVar4,uVar1,param_3);
+          (*pcVar3)(uVar5 & 0xff,uVar4 & 0xffff,uVar1);
+        }
+      }
+    }
+    uVar5 = uVar5 + 1;
+    piVar2 = piVar2 + 3;
+  } while (uVar5 != 8);
+  return;
+}
+
+

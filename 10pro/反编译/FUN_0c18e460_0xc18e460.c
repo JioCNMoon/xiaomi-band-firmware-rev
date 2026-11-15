@@ -1,1 +1,21 @@
-Ly8gRlVOXzBjMThlNDYwIEAgMHhjMThlNDYwICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzE4ZTQ2MChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIxID0gZnVuY18weDBjMTg1MmQ0KHBhcmFtXzIscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQscGFyYW1fNCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHdoaWxlIChpVmFyMiA9IGZ1bmNfMHgwYzE4NGRiNChwYXJhbV8yLHBhcmFtXzEgKyA0KSwgLTEgPCBpVmFyMikgewogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzE4NGZmOChwYXJhbV8yLHBhcmFtXzIscGFyYW1fMSArIDQpOwogICAgICBpZiAoaVZhcjIgIT0gMCkgewogICAgICAgIHJldHVybiBpVmFyMjsKICAgICAgfQogICAgfQogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// FUN_0c18e460 @ 0xc18e460  (FUN_0c3a2658)
+
+int FUN_0c18e460(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = func_0x0c1852d4(param_2,param_3,param_4,param_4,param_4);
+  if (iVar1 == 0) {
+    while (iVar2 = func_0x0c184db4(param_2,param_1 + 4), -1 < iVar2) {
+      iVar2 = func_0x0c184ff8(param_2,param_2,param_1 + 4);
+      if (iVar2 != 0) {
+        return iVar2;
+      }
+    }
+  }
+  return iVar1;
+}
+
+

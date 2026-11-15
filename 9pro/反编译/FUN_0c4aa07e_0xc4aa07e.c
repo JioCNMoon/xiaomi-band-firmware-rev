@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjNGFhMDdlICAodGh1bWIpCgp2b2lkIEZVTl8wYzRhYTA3ZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkMSAqcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICBjaGFyIGluX05HOwogIGJvb2wgYlZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICAKICBpZiAoaW5fTkcgIT0gJ1wwJykgewogICAgKnBhcmFtXzQgPSAoY2hhcilwYXJhbV8yOwogIH0KICBpVmFyMSA9IHBhcmFtXzEgPDwgMHgxZTsKICBiVmFyMyA9IGlWYXIxIDwgMDsKICBpZiAoYlZhcjMpIHsKICAgIGlWYXIxID0gMHgyMDBlOWU1YzsKICB9CiAgaWYgKGJWYXIzKSB7CiAgICAqKGNoYXIgKikoaVZhcjEgKyAxKSA9IChjaGFyKXBhcmFtXzI7CiAgfQogIGlmICgodVJhbTQwMzAwMGJjICYgOCkgPT0gMCkgewogICAgdVZhcjIgPSAwOwogICAgaWYgKGNSYW0yMDBlOWU0YyA9PSAnXDAnKSB7CiAgICAgIHVWYXI0ID0gRlVOXzBjNGFhMDM0KChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fMik7CiAgICAgIHVWYXI0ID0gRlBUb0ZpeGVkKHVWYXI0LDB4MjAsMHgyMCwweGUsMCwzKTsKICAgICAgdVZhcjIgPSBTaWduZWRTYXR1cmF0ZSh1VmFyNCwweDEzKTsKICAgICAgU2lnbmVkRG9lc1NhdHVyYXRlKHVWYXI0LDB4MTMpOwogICAgfQogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMDsKICB9CiAgdVJhbTQwMzAwMGI0ID0gdVJhbTQwMzAwMGI0ICYgMHhmZmRmZmZmZjsKICBGVU5fMGM0YTllNTgoKTsKICBpZiAocGFyYW1fMSA8PCAweDFmIDwgMCkgewogICAgdVJhbTQwMzAwMGI0ID0gdVJhbTQwMzAwMGI0ICYgMHhmZmYwMDAwMCB8IHVWYXIyICYgMHhmZmZmZjsKICB9CiAgdVJhbTQwMzAwMGI0ID0gdVJhbTQwMzAwMGI0IHwgMHgyMDAwMDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4aa07e  (thumb)
+
+void FUN_0c4aa07e(int param_1,int param_2,undefined4 param_3,undefined1 *param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  char in_NG;
+  bool bVar3;
+  undefined4 uVar4;
+  
+  if (in_NG != '\0') {
+    *param_4 = (char)param_2;
+  }
+  iVar1 = param_1 << 0x1e;
+  bVar3 = iVar1 < 0;
+  if (bVar3) {
+    iVar1 = 0x200e9e5c;
+  }
+  if (bVar3) {
+    *(char *)(iVar1 + 1) = (char)param_2;
+  }
+  if ((uRam403000bc & 8) == 0) {
+    uVar2 = 0;
+    if (cRam200e9e4c == '\0') {
+      uVar4 = FUN_0c4aa034((float)(longlong)param_2);
+      uVar4 = FPToFixed(uVar4,0x20,0x20,0xe,0,3);
+      uVar2 = SignedSaturate(uVar4,0x13);
+      SignedDoesSaturate(uVar4,0x13);
+    }
+  }
+  else {
+    uVar2 = 0;
+  }
+  uRam403000b4 = uRam403000b4 & 0xffdfffff;
+  FUN_0c4a9e58();
+  if (param_1 << 0x1f < 0) {
+    uRam403000b4 = uRam403000b4 & 0xfff00000 | uVar2 & 0xfffff;
+  }
+  uRam403000b4 = uRam403000b4 | 0x200000;
+  return;
+}
+
+

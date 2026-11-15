@@ -1,1 +1,35 @@
-Ly8gRlVOXzBjNjEyOTIwIEAgMHhjNjEyOTIwICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIEZVTl8wYzYxMjkyMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ4ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ4ICpwdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzYxZTgzMChwYXJhbV8xLHBhcmFtXzIsMHgxNyk7CiAgaWYgKCgqKGJ5dGUgKikocHVWYXIxICsgMikgJiAweGYpICE9IDApIHsKICAgIHB1VmFyMiA9ICoodW5kZWZpbmVkOCAqKikocGFyYW1fMSArIDB4Yyk7CiAgICBpZiAocGFyYW1fMiA8IHB1VmFyMikgewogICAgICBkbyB7CiAgICAgICAgKnB1VmFyMiA9IHB1VmFyMlstMl07CiAgICAgICAgKih1bmRlZmluZWQxICopKHB1VmFyMiArIDEpID0gKih1bmRlZmluZWQxICopKHB1VmFyMiArIC0xKTsKICAgICAgICBwdVZhcjIgPSBwdVZhcjIgKyAtMjsKICAgICAgfSB3aGlsZSAocGFyYW1fMiA8IHB1VmFyMik7CiAgICAgIHB1VmFyMiA9ICoodW5kZWZpbmVkOCAqKikocGFyYW1fMSArIDB4Yyk7CiAgICB9CiAgICAqKHVuZGVmaW5lZDggKiopKHBhcmFtXzEgKyAweGMpID0gcHVWYXIyICsgMjsKICAgIHVWYXIzID0gcHVWYXIxWzFdOwogICAgKih1bmRlZmluZWQ0ICopcGFyYW1fMiA9ICpwdVZhcjE7CiAgICAqKHVuZGVmaW5lZDQgKikoKGludClwYXJhbV8yICsgNCkgPSB1VmFyMzsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMSkgPSAqKHVuZGVmaW5lZDEgKikocHVWYXIxICsgMik7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzYxMjA0OChwYXJhbV8xLHBhcmFtXzIsMHgyY2I0ZmMxMCk7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBGVU5fMGMxMjRmZDggZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// FUN_0c612920 @ 0xc612920  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c612920(int param_1,undefined8 *param_2)
+
+{
+  undefined4 *puVar1;
+  undefined8 *puVar2;
+  undefined4 uVar3;
+  
+  puVar1 = (undefined4 *)func_0x0c61e830(param_1,param_2,0x17);
+  if ((*(byte *)(puVar1 + 2) & 0xf) != 0) {
+    puVar2 = *(undefined8 **)(param_1 + 0xc);
+    if (param_2 < puVar2) {
+      do {
+        *puVar2 = puVar2[-2];
+        *(undefined1 *)(puVar2 + 1) = *(undefined1 *)(puVar2 + -1);
+        puVar2 = puVar2 + -2;
+      } while (param_2 < puVar2);
+      puVar2 = *(undefined8 **)(param_1 + 0xc);
+    }
+    *(undefined8 **)(param_1 + 0xc) = puVar2 + 2;
+    uVar3 = puVar1[1];
+    *(undefined4 *)param_2 = *puVar1;
+    *(undefined4 *)((int)param_2 + 4) = uVar3;
+    *(undefined1 *)(param_2 + 1) = *(undefined1 *)(puVar1 + 2);
+    return;
+  }
+  func_0x0c612048(param_1,param_2,0x2cb4fc10);
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

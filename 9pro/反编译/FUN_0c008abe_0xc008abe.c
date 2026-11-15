@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDA4YWJlICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwOGFiZShpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGluX05HOwogIAogIGlmICgoaW5fTkcgIT0gJ1wwJykgJiYgKHBjUmFtMjAwODJiNjQgIT0gKGNvZGUgKikweDApKSB7CiAgICAoKnBjUmFtMjAwODJiNjQpKDB4NTApOwogIH0KICBpZiAoKHBhcmFtXzEgPDwgMHgxMSA8IDApICYmIChwY1JhbTIwMDgyYjY4ICE9IChjb2RlICopMHgwKSkgewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCByZWNvdmVyIGp1bXB0YWJsZSBhdCAweDBjMDA4YWRlLiBUb28gbWFueSBicmFuY2hlcyAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICAgKCpwY1JhbTIwMDgyYjY4KSgweDUxKTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc008abe  (thumb)
+
+void FUN_0c008abe(int param_1)
+
+{
+  char in_NG;
+  
+  if ((in_NG != '\0') && (pcRam20082b64 != (code *)0x0)) {
+    (*pcRam20082b64)(0x50);
+  }
+  if ((param_1 << 0x11 < 0) && (pcRam20082b68 != (code *)0x0)) {
+                    /* WARNING: Could not recover jumptable at 0x0c008ade. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*pcRam20082b68)(0x51);
+    return;
+  }
+  return;
+}
+
+

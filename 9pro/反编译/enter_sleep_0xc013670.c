@@ -1,1 +1,21 @@
-Ly8gZW50ZXJfc2xlZXAgQCAweGMwMTM2NzAgICh0aHVtYikKCnVpbnQgZW50ZXJfc2xlZXAoYnl0ZSAqcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpZiAocGFyYW1fMiA8IDEpIHsKICAgIHJldHVybiAweGZmZmZmZmZmOwogIH0KICBpZiAoKCpwYXJhbV8xICYgMykgPT0gMCkgewogICAgcmV0dXJuIDE7CiAgfQogIGlmICgoKnBhcmFtXzEgJiAzKSAhPSAzKSB7CiAgICByZXR1cm4gMjsKICB9CiAgaWYgKHBhcmFtXzIgIT0gMSkgewogICAgcmV0dXJuIHBhcmFtXzFbMV0gJiAweDNmOwogIH0KICByZXR1cm4gMHhmZmZmZmZmYzsKfQoKCg==
+// enter_sleep @ 0xc013670  (thumb)
+
+uint enter_sleep(byte *param_1,int param_2)
+
+{
+  if (param_2 < 1) {
+    return 0xffffffff;
+  }
+  if ((*param_1 & 3) == 0) {
+    return 1;
+  }
+  if ((*param_1 & 3) != 3) {
+    return 2;
+  }
+  if (param_2 != 1) {
+    return param_1[1] & 0x3f;
+  }
+  return 0xfffffffc;
+}
+
+

@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMzE4NmI0ICAodGh1bWIpCgp1aW50IEZVTl8wYzMxODZiNChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgdXNob3J0ICpwdVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIGJ5dGUgKnBiVmFyNDsKICB1aW50IHVWYXI1OwogIAogIHVWYXIzID0gMDsKICB1VmFyMiA9IDA7CiAgcGJWYXI0ID0gKGJ5dGUgKikweDJjNmY3ZTU4OwogIHdoaWxlKCB0cnVlICkgewogICAgdVZhcjUgPSAodWludCkqcGJWYXI0OwogICAgaWYgKChjaGFyKSpwYlZhcjQgPCAnXDAnKSB7CiAgICAgIHVWYXI1ID0gdVZhcjUgJiAweDdmOwogICAgICBpZiAocGJWYXI0WzFdID09IDApIHsKICAgICAgICB1VmFyMiA9IDA7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgdVZhcjIgPSB1VmFyMiAmIDB4ZmYwMCB8ICh1aW50KXBiVmFyNFsxXTsKICAgICAgfQogICAgICBwYlZhcjQgPSBwYlZhcjQgKyAyOwogICAgfQogICAgZWxzZSB7CiAgICAgIHB1VmFyMSA9ICh1c2hvcnQgKikocGJWYXI0ICsgMSk7CiAgICAgIHBiVmFyNCA9IHBiVmFyNCArIDM7CiAgICAgIHVWYXIyID0gKCpwdVZhcjEgJiAweGZmKSA8PCA4IHwgKHVpbnQpKCpwdVZhcjEgPj4gOCk7CiAgICB9CiAgICBpZiAoKHVWYXIyIDw9IHBhcmFtXzIpICYmICgoaW50KShwYXJhbV8yIC0gdVZhcjIpIDwgKGludCl1VmFyNSkpIGJyZWFrOwogICAgdVZhcjMgPSB1VmFyMyArIHVWYXI1ICYgMHhmZmZmOwogICAgaWYgKChieXRlICopMHgyYzZmN2YyOSA8IHBiVmFyNCkgewogICAgICB1VmFyMyA9IDB4MWZmOwpMQUJfMGMzMTg2ZWE6CiAgICAgIHJldHVybiAodWludCkqKGJ5dGUgKikocGFyYW1fMSArICh1VmFyMyA+PiAzKSArIDB4YjEpICYgMSA8PCAodVZhcjMgJiA3KTsKICAgIH0KICB9CiAgdVZhcjMgPSB1VmFyMyArIChwYXJhbV8yIC0gdVZhcjIpOwogIGdvdG8gTEFCXzBjMzE4NmVhOwp9CgoK
+//  @ 0xc3186b4  (thumb)
+
+uint FUN_0c3186b4(int param_1,uint param_2)
+
+{
+  ushort *puVar1;
+  uint uVar2;
+  uint uVar3;
+  byte *pbVar4;
+  uint uVar5;
+  
+  uVar3 = 0;
+  uVar2 = 0;
+  pbVar4 = (byte *)0x2c6f7e58;
+  while( true ) {
+    uVar5 = (uint)*pbVar4;
+    if ((char)*pbVar4 < '\0') {
+      uVar5 = uVar5 & 0x7f;
+      if (pbVar4[1] == 0) {
+        uVar2 = 0;
+      }
+      else {
+        uVar2 = uVar2 & 0xff00 | (uint)pbVar4[1];
+      }
+      pbVar4 = pbVar4 + 2;
+    }
+    else {
+      puVar1 = (ushort *)(pbVar4 + 1);
+      pbVar4 = pbVar4 + 3;
+      uVar2 = (*puVar1 & 0xff) << 8 | (uint)(*puVar1 >> 8);
+    }
+    if ((uVar2 <= param_2) && ((int)(param_2 - uVar2) < (int)uVar5)) break;
+    uVar3 = uVar3 + uVar5 & 0xffff;
+    if ((byte *)0x2c6f7f29 < pbVar4) {
+      uVar3 = 0x1ff;
+LAB_0c3186ea:
+      return (uint)*(byte *)(param_1 + (uVar3 >> 3) + 0xb1) & 1 << (uVar3 & 7);
+    }
+  }
+  uVar3 = uVar3 + (param_2 - uVar2);
+  goto LAB_0c3186ea;
+}
+
+

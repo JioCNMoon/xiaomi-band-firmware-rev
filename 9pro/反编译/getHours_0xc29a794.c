@@ -1,1 +1,9 @@
-Ly8gZ2V0SG91cnMgQCAweGMyOWE3OTQgICh0aHVtYikKCnVuZGVmaW5lZDQgZ2V0SG91cnModm9pZCkKCnsKICByZXR1cm4gMHgyYzZjYjcyMTsKfQoKCg==
+// getHours @ 0xc29a794  (thumb)
+
+undefined4 getHours(void)
+
+{
+  return 0x2c6cb721;
+}
+
+

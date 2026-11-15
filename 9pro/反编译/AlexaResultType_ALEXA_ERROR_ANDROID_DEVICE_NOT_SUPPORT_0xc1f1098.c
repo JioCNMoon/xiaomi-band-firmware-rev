@@ -1,1 +1,18 @@
-Ly8gQWxleGFSZXN1bHRUeXBlX0FMRVhBX0VSUk9SX0FORFJPSURfREVWSUNFX05PVF9TVVBQT1JUIEAgMHhjMWYxMDk4ICAodGh1bWIpCgp2b2lkIEFsZXhhUmVzdWx0VHlwZV9BTEVYQV9FUlJPUl9BTkRST0lEX0RFVklDRV9OT1RfU1VQUE9SVCh2b2lkKQoKewogIHVuZGVmaW5lZDQgKnVuYWZmX3I1OwogIAogIGZ1bmNfMHgwYzFjMmZhYSgpOwogIEZVTl8wYzFmMDA3NCgqdW5hZmZfcjUpOwogIGZ1bmNfMHgwYzFiYmFiYSgqdW5hZmZfcjUsMHgxMCk7CiAgZnVuY18weDBjMWJlOWVlKCp1bmFmZl9yNSk7CiAgZnVuY18weDBjMWMxMTU4KCp1bmFmZl9yNSwmVU5LXzBjMjcwZmI5LDB4MjMpOwogIGZ1bmNfMHgwYzQzYTUxMCgqdW5hZmZfcjUpOwogIGZ1bmNfMHgwYzI4YjNjNCgpOwogIHJldHVybjsKfQoKCg==
+// AlexaResultType_ALEXA_ERROR_ANDROID_DEVICE_NOT_SUPPORT @ 0xc1f1098  (thumb)
+
+void AlexaResultType_ALEXA_ERROR_ANDROID_DEVICE_NOT_SUPPORT(void)
+
+{
+  undefined4 *unaff_r5;
+  
+  func_0x0c1c2faa();
+  FUN_0c1f0074(*unaff_r5);
+  func_0x0c1bbaba(*unaff_r5,0x10);
+  func_0x0c1be9ee(*unaff_r5);
+  func_0x0c1c1158(*unaff_r5,&UNK_0c270fb9,0x23);
+  func_0x0c43a510(*unaff_r5);
+  func_0x0c28b3c4();
+  return;
+}
+
+

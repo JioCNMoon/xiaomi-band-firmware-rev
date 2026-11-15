@@ -1,1 +1,16 @@
-Ly8gUmVhZF9BdXRvbWF0aWNfRmx1c2hfVGltZW91dCBAIDB4YzM5MGRmOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgUmVhZF9BdXRvbWF0aWNfRmx1c2hfVGltZW91dChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzE7CiAgaWYgKCooY2hhciAqKShpVmFyMSArIDB4NjdjKSA9PSAnXHgwNScpIHsKICAgIGZ1bmNfMHgwYzM4ZjAzNChpVmFyMSxwYXJhbV8xICsgMHgyYyk7CiAgfQogIGZ1bmNfMHgwYzRjOGRiMChwYXJhbV8xICsgMHgyYyxwYXJhbV8yLDB4YzApOwogIHJldHVybiAwOwp9CgoK
+// Read_Automatic_Flush_Timeout @ 0xc390df8  (FUN_0c3a2658)
+
+undefined4 Read_Automatic_Flush_Timeout(int *param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(*param_1 + -0xc) + (int)param_1;
+  if (*(char *)(iVar1 + 0x67c) == '\x05') {
+    func_0x0c38f034(iVar1,param_1 + 0x2c);
+  }
+  func_0x0c4c8db0(param_1 + 0x2c,param_2,0xc0);
+  return 0;
+}
+
+

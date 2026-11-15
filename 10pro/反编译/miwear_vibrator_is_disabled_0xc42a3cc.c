@@ -1,1 +1,22 @@
-Ly8gbWl3ZWFyX3ZpYnJhdG9yX2lzX2Rpc2FibGVkIEAgMHhjNDJhM2NjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtaXdlYXJfdmlicmF0b3JfaXNfZGlzYWJsZWQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzRjODIxMCgpOwogIGlmIChpVmFyMSA9PSA3KSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzRjODMxMChwYXJhbV8xKTsKICAgICooY2hhciAqKShpVmFyMSArIDB4MzApID0gKihjaGFyICopKGlWYXIxICsgMHgzMCkgKyAnXHgwMSc7CiAgICAqKGludCAqKShpVmFyMSArIDB4MTgpID0gKihpbnQgKikoaVZhcjEgKyAweDE4KSArIC0xMDsKICAgIGRuZF9ydWxlX2Zyb21fanNvbigpOwogICAgaWYgKCooY2hhciAqKShpVmFyMSArIDB4MzApID09ICdceDAyJykgewogICAgICBkbmRfcnVsZV9zbGVlcF9pbml0KCk7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// miwear_vibrator_is_disabled @ 0xc42a3cc  (FUN_0c3a2658)
+
+void miwear_vibrator_is_disabled(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8210();
+  if (iVar1 == 7) {
+    iVar1 = func_0x0c4c8310(param_1);
+    *(char *)(iVar1 + 0x30) = *(char *)(iVar1 + 0x30) + '\x01';
+    *(int *)(iVar1 + 0x18) = *(int *)(iVar1 + 0x18) + -10;
+    dnd_rule_from_json();
+    if (*(char *)(iVar1 + 0x30) == '\x02') {
+      dnd_rule_sleep_init();
+      return;
+    }
+  }
+  return;
+}
+
+

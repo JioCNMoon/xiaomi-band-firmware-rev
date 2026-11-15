@@ -1,1 +1,12 @@
-Ly8gZnVzaW9uX2NlbnRlcl9yZWdpc3Rlcl9jaXJfbGlzdF9jYiBAIDB4YzY3Zjg1YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgZnVzaW9uX2NlbnRlcl9yZWdpc3Rlcl9jaXJfbGlzdF9jYih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICAKICBmdW5jXzB4MGM2N2VmYzgocGFyYW1fMSwwLDB4YywwLCZ1U3RhY2tfYyk7CiAgcmV0dXJuIHVTdGFja19jOwp9CgoK
+// fusion_center_register_cir_list_cb @ 0xc67f85c  (FUN_0c3a2658)
+
+undefined4 fusion_center_register_cir_list_cb(undefined4 param_1)
+
+{
+  undefined4 uStack_c;
+  
+  func_0x0c67efc8(param_1,0,0xc,0,&uStack_c);
+  return uStack_c;
+}
+
+

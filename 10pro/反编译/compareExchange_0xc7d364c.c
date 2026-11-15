@@ -1,1 +1,10 @@
-Ly8gY29tcGFyZUV4Y2hhbmdlIEAgMHhjN2QzNjRjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjb21wYXJlRXhjaGFuZ2Uodm9pZCkKCnsKICBGVU5fMGM3YzQ5ZjAoKTsKICByZXR1cm47Cn0KCgo=
+// compareExchange @ 0xc7d364c  (FUN_0c3a2658)
+
+void compareExchange(void)
+
+{
+  FUN_0c7c49f0();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gYWxhcm1fc2V0X2RhaWx5X21lYXN1cmVfc3RhdGUgQCAweGMzZjQ0ZGUgICh0aHVtYikKCnVuZGVmaW5lZDQgYWxhcm1fc2V0X2RhaWx5X21lYXN1cmVfc3RhdGUodm9pZCkKCnsKICBmdW5jXzB4MGMxOGIzZTAoNCwweDJjNzVjNDIwLDB4MmM3NWMzZmMsMHg0NSwweDJjNzVjNDIwLDB4MmM3NWM0NDgsMHg3ZSwweDJjNzVjNGM0KTsKICByZXR1cm4gMDsKfQoKCg==
+// alarm_set_daily_measure_state @ 0xc3f44de  (thumb)
+
+undefined4 alarm_set_daily_measure_state(void)
+
+{
+  func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
+  return 0;
+}
+
+

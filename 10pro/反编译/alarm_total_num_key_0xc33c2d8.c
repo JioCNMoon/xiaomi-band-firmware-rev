@@ -1,1 +1,15 @@
-Ly8gYWxhcm1fdG90YWxfbnVtX2tleSBAIDB4YzMzYzJkOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYWxhcm1fdG90YWxfbnVtX2tleSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMTE7CiAgCiAgdVN0YWNrXzExID0gMDsKICBmdW5jXzB4MGMzM2QzYzgocGFyYW1fMSwyLDEsJnVTdGFja18xMSk7CiAgdVN0YWNrXzExID0gMDsKICBmdW5jXzB4MGMzM2Q0NmMocGFyYW1fMSwzLDB4ZmYsMCk7CiAgcmV0dXJuOwp9CgoK
+// alarm_total_num_key @ 0xc33c2d8  (FUN_0c3a2658)
+
+void alarm_total_num_key(undefined4 param_1)
+
+{
+  undefined1 uStack_11;
+  
+  uStack_11 = 0;
+  func_0x0c33d3c8(param_1,2,1,&uStack_11);
+  uStack_11 = 0;
+  func_0x0c33d46c(param_1,3,0xff,0);
+  return;
+}
+
+

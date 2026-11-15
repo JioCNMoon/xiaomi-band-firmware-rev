@@ -1,1 +1,16 @@
-Ly8gT2FRN00gQCAweGMzY2E3YWMgICh0aHVtYikKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBPYVE3TSh2b2lkKQoKewogIHVuZGVmaW5lZDEgaW5fcTYgWzE2XTsKICB1bmRlZmluZWQxIGluX3ExMCBbMTZdOwogIAogIHZlY3RvckZ1c2VkTXVsdGlwbHlBY2N1bXVsYXRlKGluX3E2LGluX3ExMCwyKTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// OaQ7M @ 0xc3ca7ac  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void OaQ7M(void)
+
+{
+  undefined1 in_q6 [16];
+  undefined1 in_q10 [16];
+  
+  vectorFusedMultiplyAccumulate(in_q6,in_q10,2);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

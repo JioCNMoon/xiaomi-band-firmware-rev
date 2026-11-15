@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMTA4ODljICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwODg5Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gRlVOXzBjMGZmYmIwKCk7CiAgbG9nb19hbmltX2NiKHBhcmFtXzEsdVZhcjEscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc10889c  (thumb)
+
+void FUN_0c10889c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c0ffbb0();
+  logo_anim_cb(param_1,uVar1,param_3);
+  return;
+}
+
+

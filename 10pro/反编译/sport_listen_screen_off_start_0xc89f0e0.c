@@ -1,1 +1,18 @@
-Ly8gc3BvcnRfbGlzdGVuX3NjcmVlbl9vZmZfc3RhcnQgQCAweGM4OWYwZTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNwb3J0X2xpc3Rlbl9zY3JlZW5fb2ZmX3N0YXJ0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0YzhiMDgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI1YykpOwogIHVWYXIyID0gMHgyY2IyZDIwNDsKICBpZiAoaVZhcjEgPT0gMikgewogICAgdVZhcjIgPSAweDJjY2FhZTFjOwogIH0KICAqcGFyYW1fMiA9IHVWYXIyOwogIHJldHVybjsKfQoKCg==
+// sport_listen_screen_off_start @ 0xc89f0e0  (FUN_0c3a2658)
+
+void sport_listen_screen_off_start(int param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c4c8b08(*(undefined4 *)(param_1 + 0x25c));
+  uVar2 = 0x2cb2d204;
+  if (iVar1 == 2) {
+    uVar2 = 0x2ccaae1c;
+  }
+  *param_2 = uVar2;
+  return;
+}
+
+

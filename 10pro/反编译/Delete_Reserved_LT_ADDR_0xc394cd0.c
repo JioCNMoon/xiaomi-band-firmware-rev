@@ -1,1 +1,32 @@
-Ly8gRGVsZXRlX1Jlc2VydmVkX0xUX0FERFIgQCAweGMzOTRjZDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIERlbGV0ZV9SZXNlcnZlZF9MVF9BRERSKHVuZGVmaW5lZDEgKnBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjE7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxXzAwOwogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjFfMDE7CiAgCiAgaWYgKHBhcmFtXzIgPT0gMCkgewogICAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I3NjliMCwweDJjYjc2N2E0LCpwYXJhbV8xLHBhcmFtXzQpOwogICAgdVZhcjEgPSBleHRyYW91dF9yMTsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjc2OWM0LDB4MmNiNzY3YTQsKnBhcmFtXzEscGFyYW1fNCk7CiAgICB1VmFyMSA9IGV4dHJhb3V0X3IxXzAwOwogIH0KICBpZiAoKCooY2hhciAqKShwYXJhbV8zICsgMHgxYWMpICE9ICdcMCcpICYmCiAgICAgKCoodWludCAqKShwYXJhbV8zICsgMHgzNCkgPCAqKHVpbnQgKikocGFyYW1fMyArIDB4MjApKSkgewogICAgZnVuY18weDBjMTI0NWU4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8zICsgMHg3YyksdVZhcjEsMSwwKTsKICAgIHVWYXIxID0gZXh0cmFvdXRfcjFfMDE7CiAgfQogIGlmICgoKihjaGFyICopKHBhcmFtXzMgKyAweDFhZCkgIT0gJ1wwJykgJiYKICAgICAoKih1aW50ICopKHBhcmFtXzMgKyAweDM4KSA8ICoodWludCAqKShwYXJhbV8zICsgMHgyYykpKSB7CiAgICBmdW5jXzB4MGMxMjQ1ZTgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzMgKyAweDgwKSx1VmFyMSwxLDApOwogICAgcmV0dXJuOwogIH0KICByZXR1cm47Cn0KCgo=
+// Delete_Reserved_LT_ADDR @ 0xc394cd0  (FUN_0c3a2658)
+
+void Delete_Reserved_LT_ADDR(undefined1 *param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 extraout_r1;
+  undefined4 uVar1;
+  undefined4 extraout_r1_00;
+  undefined4 extraout_r1_01;
+  
+  if (param_2 == 0) {
+    func_0x0c130d20(6,0x2cb769b0,0x2cb767a4,*param_1,param_4);
+    uVar1 = extraout_r1;
+  }
+  else {
+    func_0x0c130d20(3,0x2cb769c4,0x2cb767a4,*param_1,param_4);
+    uVar1 = extraout_r1_00;
+  }
+  if ((*(char *)(param_3 + 0x1ac) != '\0') &&
+     (*(uint *)(param_3 + 0x34) < *(uint *)(param_3 + 0x20))) {
+    func_0x0c1245e8(*(undefined4 *)(param_3 + 0x7c),uVar1,1,0);
+    uVar1 = extraout_r1_01;
+  }
+  if ((*(char *)(param_3 + 0x1ad) != '\0') &&
+     (*(uint *)(param_3 + 0x38) < *(uint *)(param_3 + 0x2c))) {
+    func_0x0c1245e8(*(undefined4 *)(param_3 + 0x80),uVar1,1,0);
+    return;
+  }
+  return;
+}
+
+

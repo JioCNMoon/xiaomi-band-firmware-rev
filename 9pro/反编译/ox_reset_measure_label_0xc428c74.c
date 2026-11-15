@@ -1,1 +1,11 @@
-Ly8gb3hfcmVzZXRfbWVhc3VyZV9sYWJlbCBAIDB4YzQyOGM3NCAgKHRodW1iKQoKdm9pZCBveF9yZXNldF9tZWFzdXJlX2xhYmVsKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzJmNzk2NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjApLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNCkpOwogIGZ1bmNfMHgwYzJmNzAwMCgpOwogIHJldHVybjsKfQoKCg==
+// ox_reset_measure_label @ 0xc428c74  (thumb)
+
+void ox_reset_measure_label(int param_1)
+
+{
+  func_0x0c2f7964(*(undefined4 *)(param_1 + 0x20),*(undefined4 *)(param_1 + 0x24));
+  func_0x0c2f7000();
+  return;
+}
+
+

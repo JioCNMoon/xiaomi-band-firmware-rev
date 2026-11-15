@@ -1,1 +1,103 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIK55Sf5oiQIEdoaWRyYSDlj6/lr7zlhaXnmoTliIbmrrUgRUxGOgogIC0g5q2j56Gu55qEIGVfZmxhZ3MgKEVBQkk1KQogIC0g5LiA5LiqIC50ZXh0IHNlY3Rpb24gKFNIVF9QUk9HQklUUywgU0hGX0FMTE9DfFNIRl9FWEVDSU5TVFIpCiAgLSDkuIDkuKogLnN5bXRhYiAoU1RUX0ZVTkMpLCDkvr/kuo4gR2hpZHJhIOivhuWIqwrlnLDlnYDku43kuLrnnJ/lrp7lnLDlnYAgMHgwQzAwMDAwMCtvZmYsIOS/neivgei3qOauteWcsOWdgOS4gOiHtC4KIiIiCmltcG9ydCBzdHJ1Y3QsIHN5cywgb3MKCkJBU0UgPSAweDBDMDAwMDAwCkZXID0gc3lzLmFyZ3ZbMV0KT1VURElSID0gc3lzLmFyZ3ZbMl0KU0VHID0gaW50KHN5cy5hcmd2WzNdLCAwKSBpZiBsZW4oc3lzLmFyZ3YpID4gMyBlbHNlIDB4MTgwMDAwCgpkYXRhID0gb3BlbihGVywgJ3JiJykucmVhZCgpCm9zLm1ha2VkaXJzKE9VVERJUiwgZXhpc3Rfb2s9VHJ1ZSkKClNIX05VTEwsIFNIX1BST0dCSVRTLCBTSF9TWU1UQUIsIFNIX1NUUlRBQiA9IDAsIDEsIDIsIDMKU0hGX0FMTE9DLCBTSEZfRVhFQ0lOU1RSID0gMHgyLCAweDQKCgpkZWYgbWFrZV9lbGYocGF0aCwgb2ZmLCBzaXplLCB2YWRkcik6CiAgICBib2R5ID0gZGF0YVtvZmY6b2ZmICsgc2l6ZV0KCiAgICAjIOauteWGheWPr+ivhuWIq+eahOWHveaVsOWFpeWPoyAocHVzaCDluo/oqIApIC0+IOeUn+aIkCBzeW10YWIKICAgIGltcG9ydCBzdHJ1Y3QgYXMgX3MKICAgIGVudHMgPSBbXQogICAgZm9yIG8gaW4gcmFuZ2UoMCwgbGVuKGJvZHkpIC0gMiwgMik6CiAgICAgICAgaHcgPSBfcy51bnBhY2tfZnJvbSgnPEgnLCBib2R5LCBvKVswXQogICAgICAgIGlmIChodyAmIDB4RkYwMCkgPT0gMHhCNTAwOgogICAgICAgICAgICBlbnRzLmFwcGVuZChvKQoKICAgIG5hbWVzID0gW10KICAgIHN0cnRhYiA9IGJ5dGVhcnJheShiJ1x4MDAnKQogICAgZm9yIGksIGUgaW4gZW51bWVyYXRlKGVudHMpOgogICAgICAgIG5tID0gJ3N1Yl8lMDhYJyAlICh2YWRkciArIGUpCiAgICAgICAgbmFtZXMuYXBwZW5kKChlLCBubSkpCiAgICAgICAgc3RydGFiICs9IG5tLmVuY29kZSgpICsgYidceDAwJwoKICAgICMgRUxGIOW4g+WxgDogZWhkciB8IHBoZHIgfCBib2R5IHwgc2hzdHJ0YWIgfCBzdHJ0YWIgfCBzeW10YWIgfCBzaGRycwogICAgRUhEUiwgUEhEUiwgU0hEUiA9IDUyLCAzMiwgNDAKICAgIG9mZl9ib2R5ID0gRUhEUiArIFBIRFIKICAgIG9mZl9zaHN0ciA9IG9mZl9ib2R5ICsgbGVuKGJvZHkpCiAgICBzaHN0ciA9IGInXHgwMC50ZXh0XHgwMC5zeW10YWJceDAwLnN0cnRhYlx4MDAuc2hzdHJ0YWJceDAwJwogICAgb2ZmX3N0ciA9IG9mZl9zaHN0ciArIGxlbihzaHN0cikKICAgIG9mZl9zeW0gPSBvZmZfc3RyICsgbGVuKHN0cnRhYikKICAgICMgc3ltdGFiOiDmr4/pobkgMTYgYnl0ZXM6IHN0X25hbWUoNCkgc3RfdmFsdWUoNCkgc3Rfc2l6ZSg0KSBzdF9pbmZvKDEpIHN0X290aGVyKDEpIHN0X3NobmR4KDIpCiAgICBzeW1kYXRhID0gYnl0ZWFycmF5KGInXHgwMCcgKiAxNikKICAgIHN0cm9mZiA9IHt9CiAgICBwID0gMQogICAgZm9yIGUsIG5tIGluIG5hbWVzOgogICAgICAgIHN0cm9mZltubV0gPSBwCiAgICAgICAgcCArPSBsZW4obm0pICsgMQogICAgc3ltZGF0YSA9IGJ5dGVhcnJheSgpCiAgICBmb3IgZSwgbm0gaW4gbmFtZXM6CiAgICAgICAgc3ltZGF0YSArPSBzdHJ1Y3QucGFjaygnPElJSScsIHN0cm9mZltubV0sIHZhZGRyICsgZSwgMCkKICAgICAgICBzeW1kYXRhICs9IGJ5dGVzKFsweDEyLCAwXSkgICAgICAgICAgICAgICAgICAgICAgIyBTVEJfR0xPQkFMLCBTVFRfRlVOQwogICAgICAgIHN5bWRhdGEgKz0gc3RydWN0LnBhY2soJzxIJywgMSkgICAgICAgICAgICAgICAgICAgIyBzaG5keCA9IC50ZXh0CiAgICBzeW1kYXRhICs9IGInXHgwMCcgKiAxNiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIyDmnKvlsL4gbnVsbCBzeW0KICAgIG9mZl9zaGRyID0gb2ZmX3N5bSArIGxlbihzeW1kYXRhKQogICAgbnNoID0gNQogICAgc2hlbnRzaXplID0gU0hEUgoKICAgIGVoID0gYicnCiAgICBlaCArPSBiJ1x4N2ZFTEYnICsgYnl0ZXMoWzEsIDEsIDEsIDBdKSArIGJ5dGVzKFswXSkKICAgIGVoICs9IHN0cnVjdC5wYWNrKCc8SCcsIDQwKSArIHN0cnVjdC5wYWNrKCc8SCcsIDQwKSArIHN0cnVjdC5wYWNrKCc8SScsIDEpCiAgICBlaCArPSBzdHJ1Y3QucGFjaygnPEknLCB2YWRkciArIDB4MTApCiAgICBlaCArPSBzdHJ1Y3QucGFjaygnPEknLCBFSERSKSArIHN0cnVjdC5wYWNrKCc8SScsIG9mZl9zaGRyKQogICAgZWggKz0gc3RydWN0LnBhY2soJzxJJywgMHgwNTAwMDAwMCkKICAgIGVoICs9IHN0cnVjdC5wYWNrKCc8SCcsIEVIRFIpICsgc3RydWN0LnBhY2soJzxIJywgUEhEUikgKyBzdHJ1Y3QucGFjaygnPEgnLCAxKQogICAgZWggKz0gc3RydWN0LnBhY2soJzxIJywgc2hlbnRzaXplKSArIHN0cnVjdC5wYWNrKCc8SCcsIG5zaCkgKyBzdHJ1Y3QucGFjaygnPEgnLCA0KQoKICAgIHBoID0gc3RydWN0LnBhY2soJzxJSUlJSUlJSScsIDEsIDAsIHZhZGRyLCB2YWRkciwgbGVuKGJvZHkpLCBsZW4oYm9keSksIDcsIDB4MTAwMCkKCiAgICBzaCA9IGInJwogICAgc2ggKz0gc3RydWN0LnBhY2soJzxJSUlJSUlJSUlJJywgMCwgMCwgMCwgMCwgMCwgMCwgMCwgMCwgMCwgMCkgICAjIE5VTEwKICAgIHNoICs9IHN0cnVjdC5wYWNrKCc8SUlJSUlJSUlJSScsIDEsIFNIX1BST0dCSVRTLCBTSEZfQUxMT0MgfCBTSEZfRVhFQ0lOU1RSLAogICAgICAgICAgICAgICAgICAgICAgb2ZmX2JvZHksIGxlbihib2R5KSwgMCwgMCwgNCwgMCwgMCkgICAgICAgICAgICMgLnRleHQKICAgIHNoICs9IHN0cnVjdC5wYWNrKCc8SUlJSUlJSUlJSScsIDIsIFNIX1NZTVRBQiwgMCwgb2ZmX3N5bSwgbGVuKHN5bWRhdGEpLAogICAgICAgICAgICAgICAgICAgICAgMywgMSwgNCwgMTYsIDApICAgICAgICAgICAgICAgICAgICAgICAgICAgICMgLnN5bXRhYiAobGluaz0zIHN0cnRhYiwgaW5mbz0xKQogICAgc2ggKz0gc3RydWN0LnBhY2soJzxJSUlJSUlJSUlJJywgMywgU0hfU1RSVEFCLCAwLCBvZmZfc3RyLCBsZW4oc3RydGFiKSwKICAgICAgICAgICAgICAgICAgICAgIDAsIDAsIDEsIDAsIDApICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIyAuc3RydGFiCiAgICBzaCArPSBzdHJ1Y3QucGFjaygnPElJSUlJSUlJSUknLCA0LCBTSF9TVFJUQUIsIDAsIG9mZl9zaHN0ciwgbGVuKHNoc3RyKSwKICAgICAgICAgICAgICAgICAgICAgIDAsIDAsIDEsIDAsIDApICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIyAuc2hzdHJ0YWIKCiAgICB3aXRoIG9wZW4ocGF0aCwgJ3diJykgYXMgZjoKICAgICAgICBmLndyaXRlKGVoICsgcGggKyBib2R5ICsgc2hzdHIgKyBieXRlcyhzdHJ0YWIpICsgYnl0ZXMoc3ltZGF0YSkgKyBzaCkKICAgIHJldHVybiBsZW4oZW50cykKCgppZHggPSAwCm9mZiA9IDB4MTAKd2hpbGUgb2ZmIDwgMHhEMzAwMDA6CiAgICBzaXplID0gbWluKFNFRywgMHhEMzAwMDAgLSBvZmYpCiAgICBpZiBzaXplIDw9IDA6IGJyZWFrCiAgICBwID0gb3MucGF0aC5qb2luKE9VVERJUiwgJ3NlZ18lMDJkLmVsZicgJSBpZHgpCiAgICBuID0gbWFrZV9lbGYocCwgb2ZmLCBzaXplLCBCQVNFICsgb2ZmKQogICAgcHJpbnQoJ1srXSBzZWclMDJkIG9mZj0weCVYIHNpemU9MHglWCB2YWRkcj0weCVYIHN5bXM9JWQnICUgKGlkeCwgb2ZmLCBzaXplLCBCQVNFICsgb2ZmLCBuKSkKICAgIG9mZiArPSBzaXplCiAgICBpZHggKz0gMQpwcmludCgnWytdICVkIHNlZ21lbnRzJyAlIGlkeCkK
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+生成 Ghidra 可导入的分段 ELF:
+  - 正确的 e_flags (EABI5)
+  - 一个 .text section (SHT_PROGBITS, SHF_ALLOC|SHF_EXECINSTR)
+  - 一个 .symtab (STT_FUNC), 便于 Ghidra 识别
+地址仍为真实地址 0x0C000000+off, 保证跨段地址一致.
+"""
+import struct, sys, os
+
+BASE = 0x0C000000
+FW = sys.argv[1]
+OUTDIR = sys.argv[2]
+SEG = int(sys.argv[3], 0) if len(sys.argv) > 3 else 0x180000
+
+data = open(FW, 'rb').read()
+os.makedirs(OUTDIR, exist_ok=True)
+
+SH_NULL, SH_PROGBITS, SH_SYMTAB, SH_STRTAB = 0, 1, 2, 3
+SHF_ALLOC, SHF_EXECINSTR = 0x2, 0x4
+
+
+def make_elf(path, off, size, vaddr):
+    body = data[off:off + size]
+
+    # 段内可识别的函数入口 (push 序言) -> 生成 symtab
+    import struct as _s
+    ents = []
+    for o in range(0, len(body) - 2, 2):
+        hw = _s.unpack_from('<H', body, o)[0]
+        if (hw & 0xFF00) == 0xB500:
+            ents.append(o)
+
+    names = []
+    strtab = bytearray(b'\x00')
+    for i, e in enumerate(ents):
+        nm = 'sub_%08X' % (vaddr + e)
+        names.append((e, nm))
+        strtab += nm.encode() + b'\x00'
+
+    # ELF 布局: ehdr | phdr | body | shstrtab | strtab | symtab | shdrs
+    EHDR, PHDR, SHDR = 52, 32, 40
+    off_body = EHDR + PHDR
+    off_shstr = off_body + len(body)
+    shstr = b'\x00.text\x00.symtab\x00.strtab\x00.shstrtab\x00'
+    off_str = off_shstr + len(shstr)
+    off_sym = off_str + len(strtab)
+    # symtab: 每项 16 bytes: st_name(4) st_value(4) st_size(4) st_info(1) st_other(1) st_shndx(2)
+    symdata = bytearray(b'\x00' * 16)
+    stroff = {}
+    p = 1
+    for e, nm in names:
+        stroff[nm] = p
+        p += len(nm) + 1
+    symdata = bytearray()
+    for e, nm in names:
+        symdata += struct.pack('<III', stroff[nm], vaddr + e, 0)
+        symdata += bytes([0x12, 0])                      # STB_GLOBAL, STT_FUNC
+        symdata += struct.pack('<H', 1)                   # shndx = .text
+    symdata += b'\x00' * 16                             # 末尾 null sym
+    off_shdr = off_sym + len(symdata)
+    nsh = 5
+    shentsize = SHDR
+
+    eh = b''
+    eh += b'\x7fELF' + bytes([1, 1, 1, 0]) + bytes([0])
+    eh += struct.pack('<H', 40) + struct.pack('<H', 40) + struct.pack('<I', 1)
+    eh += struct.pack('<I', vaddr + 0x10)
+    eh += struct.pack('<I', EHDR) + struct.pack('<I', off_shdr)
+    eh += struct.pack('<I', 0x05000000)
+    eh += struct.pack('<H', EHDR) + struct.pack('<H', PHDR) + struct.pack('<H', 1)
+    eh += struct.pack('<H', shentsize) + struct.pack('<H', nsh) + struct.pack('<H', 4)
+
+    ph = struct.pack('<IIIIIIII', 1, 0, vaddr, vaddr, len(body), len(body), 7, 0x1000)
+
+    sh = b''
+    sh += struct.pack('<IIIIIIIIII', 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)   # NULL
+    sh += struct.pack('<IIIIIIIIII', 1, SH_PROGBITS, SHF_ALLOC | SHF_EXECINSTR,
+                      off_body, len(body), 0, 0, 4, 0, 0)           # .text
+    sh += struct.pack('<IIIIIIIIII', 2, SH_SYMTAB, 0, off_sym, len(symdata),
+                      3, 1, 4, 16, 0)                            # .symtab (link=3 strtab, info=1)
+    sh += struct.pack('<IIIIIIIIII', 3, SH_STRTAB, 0, off_str, len(strtab),
+                      0, 0, 1, 0, 0)                              # .strtab
+    sh += struct.pack('<IIIIIIIIII', 4, SH_STRTAB, 0, off_shstr, len(shstr),
+                      0, 0, 1, 0, 0)                              # .shstrtab
+
+    with open(path, 'wb') as f:
+        f.write(eh + ph + body + shstr + bytes(strtab) + bytes(symdata) + sh)
+    return len(ents)
+
+
+idx = 0
+off = 0x10
+while off < 0xD30000:
+    size = min(SEG, 0xD30000 - off)
+    if size <= 0: break
+    p = os.path.join(OUTDIR, 'seg_%02d.elf' % idx)
+    n = make_elf(p, off, size, BASE + off)
+    print('[+] seg%02d off=0x%X size=0x%X vaddr=0x%X syms=%d' % (idx, off, size, BASE + off, n))
+    off += size
+    idx += 1
+print('[+] %d segments' % idx)

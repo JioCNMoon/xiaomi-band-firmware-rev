@@ -1,1 +1,22 @@
-Ly8gc2hhZG93X29wYSBAIDB4YzdkZDliMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKgpzaGFkb3dfb3BhKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gMHgyY2RhNmExODsKICBwaVZhcjEgPSAoaW50ICopcGFyYW1fMVsyXTsKICAqcGFyYW1fMSA9IDB4MmNkYTZhMTg7CiAgaWYgKChwaVZhcjEgIT0gKGludCAqKTB4MCkgJiYgKGlWYXIyID0gcGFyYW1fMVsxXSwgaVZhcjIgIT0gMCkpIHsKICAgICpwaVZhcjEgPSBpVmFyMjsKICAgIHBpVmFyMSA9IChpbnQgKilwYXJhbV8xWzJdOwogICAgKihpbnQgKiopKGlWYXIyICsgNCkgPSBwaVZhcjE7CiAgfQogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4YyxwaVZhcjEsaVZhcjIscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// shadow_opa @ 0xc7dd9b0  (FUN_0c3a2658)
+
+undefined4 *
+shadow_opa(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  iVar2 = 0x2cda6a18;
+  piVar1 = (int *)param_1[2];
+  *param_1 = 0x2cda6a18;
+  if ((piVar1 != (int *)0x0) && (iVar2 = param_1[1], iVar2 != 0)) {
+    *piVar1 = iVar2;
+    piVar1 = (int *)param_1[2];
+    *(int **)(iVar2 + 4) = piVar1;
+  }
+  func_0x0c688864(param_1,0xc,piVar1,iVar2,param_4);
+  return param_1;
+}
+
+

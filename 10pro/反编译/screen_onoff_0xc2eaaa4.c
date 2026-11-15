@@ -1,1 +1,10 @@
-Ly8gc2NyZWVuX29ub2ZmIEAgMHhjMmVhYWE0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzY3JlZW5fb25vZmYodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGMyZjZlYjAocGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// screen_onoff @ 0xc2eaaa4  (FUN_0c3a2658)
+
+void screen_onoff(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c2f6eb0(param_2);
+  return;
+}
+
+

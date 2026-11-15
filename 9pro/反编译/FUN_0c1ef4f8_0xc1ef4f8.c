@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMWVmNGY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFlZjRmOChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgxMCk7CiAgaWYgKCgoKGlWYXIxICE9IDApICYmICgqKGludCAqKShpVmFyMSArIDgpID09IDYpKSAmJiAoKihpbnQgKikoaVZhcjEgKyAweDM0KSA9PSAweDYwMDAwKSkgJiYKICAgICAoKCooaW50ICopKGlWYXIxICsgMHgzOCkgPT0gMiB8fCAoKihpbnQgKikoaVZhcjEgKyAweDM4KSA9PSA0KSkpKSB7CiAgICBpZiAoKihpbnQgKikoaVZhcjEgKyAweDQwKSAhPSAwKSB7CiAgICAgICooaW50ICopKGlWYXIxICsgMHg0MCkgPSAqKGludCAqKShpVmFyMSArIDB4NDApICsgMTsKICAgIH0KICAgIGZ1bmNfMHgwYzA2ODM1MCgqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDJjKSwweDEwLDB4MmM2OWM3MTcsKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHg0MCkpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc1ef4f8  (thumb)
+
+void FUN_0c1ef4f8(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x10);
+  if ((((iVar1 != 0) && (*(int *)(iVar1 + 8) == 6)) && (*(int *)(iVar1 + 0x34) == 0x60000)) &&
+     ((*(int *)(iVar1 + 0x38) == 2 || (*(int *)(iVar1 + 0x38) == 4)))) {
+    if (*(int *)(iVar1 + 0x40) != 0) {
+      *(int *)(iVar1 + 0x40) = *(int *)(iVar1 + 0x40) + 1;
+    }
+    func_0x0c068350(*(undefined4 *)(iVar1 + 0x2c),0x10,0x2c69c717,*(undefined4 *)(iVar1 + 0x40));
+  }
+  return;
+}
+
+

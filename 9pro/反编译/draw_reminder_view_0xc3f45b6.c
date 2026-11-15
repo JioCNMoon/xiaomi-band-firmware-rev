@@ -1,1 +1,10 @@
-Ly8gZHJhd19yZW1pbmRlcl92aWV3IEAgMHhjM2Y0NWI2ICAodGh1bWIpCgp2b2lkIGRyYXdfcmVtaW5kZXJfdmlldyh2b2lkKQoKewogIGZ1bmNfMHgwYzE4YjNlMCg0LDB4MmM3NWM0MjAsMHgyYzc1YzNmYywweDQ1LDB4MmM3NWM0MjAsMHgyYzc1YzQ0OCwweDg0LDB4MmM3NWM0YzQpOwogIHJldHVybjsKfQoKCg==
+// draw_reminder_view @ 0xc3f45b6  (thumb)
+
+void draw_reminder_view(void)
+
+{
+  func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x84,0x2c75c4c4);
+  return;
+}
+
+

@@ -1,1 +1,33 @@
-Ly8gZmFzdF9kbmRfbW9kZV9hbGFybV9jYiBAIDB4YzM5NzRlMCAgKHRodW1iKQoKdm9pZCBmYXN0X2RuZF9tb2RlX2FsYXJtX2NiKGludCBwYXJhbV8xLGludCAqcGFyYW1fMikKCnsKICBieXRlIGJWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICAKICBpVmFyMiA9ICooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDI2NCkgKyAweDFjKTsKICBpZiAoaVZhcjIgIT0gMCkgewogICAgYlZhcjEgPSBmdW5jXzB4MGMxYzQyN2MoaVZhcjIsMCwweDQ2KTsKICAgIGZ1bmNfMHgwYzNiM2U4YygoZmxvYXQpYlZhcjEgLyAyNTUuMCwmdVN0YWNrXzI0LDIpOwogICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHgyOTgpIDw8IDB4MWYpIDwgMCkgewogICAgICBmdW5jXzB4MGM0OTA4ZDQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJhMCksKih1aW50ICopKHBhcmFtXzEgKyAweDI5OCkgJiAweGZmZmZmZmZlKTsKICAgIH0KICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyOTgpID0gdVN0YWNrXzI0OwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI5YykgPSB1U3RhY2tfMjA7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MmEwKSA9IHVTdGFja18xYzsKICAgIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4Mjk4KSA8PCAweDFmKSA8IDApIHsKICAgICAgcGFyYW1fMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDJhMCk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAweDI5OTsKICAgIH0KICAgICpwYXJhbV8yID0gcGFyYW1fMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// fast_dnd_mode_alarm_cb @ 0xc3974e0  (thumb)
+
+void fast_dnd_mode_alarm_cb(int param_1,int *param_2)
+
+{
+  byte bVar1;
+  int iVar2;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  iVar2 = *(int *)(*(int *)(param_1 + 0x264) + 0x1c);
+  if (iVar2 != 0) {
+    bVar1 = func_0x0c1c427c(iVar2,0,0x46);
+    func_0x0c3b3e8c((float)bVar1 / 255.0,&uStack_24,2);
+    if ((int)((uint)*(byte *)(param_1 + 0x298) << 0x1f) < 0) {
+      func_0x0c4908d4(*(undefined4 *)(param_1 + 0x2a0),*(uint *)(param_1 + 0x298) & 0xfffffffe);
+    }
+    *(undefined4 *)(param_1 + 0x298) = uStack_24;
+    *(undefined4 *)(param_1 + 0x29c) = uStack_20;
+    *(undefined4 *)(param_1 + 0x2a0) = uStack_1c;
+    if ((int)((uint)*(byte *)(param_1 + 0x298) << 0x1f) < 0) {
+      param_1 = *(int *)(param_1 + 0x2a0);
+    }
+    else {
+      param_1 = param_1 + 0x299;
+    }
+    *param_2 = param_1;
+  }
+  return;
+}
+
+

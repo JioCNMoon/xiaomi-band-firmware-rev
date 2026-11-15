@@ -1,1 +1,18 @@
-Ly8gYWZfc3RyZWFtX2Nsb3NlIEAgMHhjNDVkNjc0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0NWQ2N2M6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFBvc3NpYmxlIFBJQyBjb25zdHJ1Y3Rpb24gYXQgMHgwYzQ1ZDY4ODogQ2hhbmdpbmcgY2FsbCB0byBicmFuY2ggKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNDVkNjgwKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0NWQ2OGMpICovCgp2b2lkIGFmX3N0cmVhbV9jbG9zZShpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMxN2ZkYWMoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGMpKTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+// af_stream_close @ 0xc45d674  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c45d67c: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c45d688: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c45d680) */
+/* WARNING: Removing unreachable block (ram,0x0c45d68c) */
+
+void af_stream_close(int param_1)
+
+{
+  if (param_1 != 0) {
+    func_0x0c17fdac(*(undefined4 *)(param_1 + 0xc));
+    return;
+  }
+  return;
+}
+
+

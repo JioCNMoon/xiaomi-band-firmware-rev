@@ -1,1 +1,13 @@
-Ly8gYm9yZGVyTGVmdFdpZHRoIEAgMHhjOWNmZDNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBib3JkZXJMZWZ0V2lkdGgoaW50IHBhcmFtXzEpCgp7CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDFjKSAhPSAwKSB7CiAgICBmdW5jXzB4MGMxMzhmZjgoKTsKICB9CiAgZnVuY18weDBjMTM4ZmY4KHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// borderLeftWidth @ 0xc9cfd3c  (FUN_0c3a2658)
+
+void borderLeftWidth(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x1c) != 0) {
+    func_0x0c138ff8();
+  }
+  func_0x0c138ff8(param_1);
+  return;
+}
+
+

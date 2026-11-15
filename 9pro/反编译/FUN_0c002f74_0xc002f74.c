@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMDAyZjc0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwMmY3NCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ4IHVWYXIyOwogIAogIHVWYXIyID0gZnVuY18weDBjMDAyOWZjKCk7CiAgaVZhcjEgPSAqKGludCAqKSgoaW50KXVWYXIyICogNCArIDB4MjAwN2ZhMjApOwogICoodWludCAqKShpVmFyMSArIDB4MjA0KSA9CiAgICAgICAoKHVpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCkgJiAweGYpIDw8IDEgfCAqKHVpbnQgKikoaVZhcjEgKyAweDIwNCkgJiAweGZmZmZmZmUxOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc002f74  (thumb)
+
+void FUN_0c002f74(void)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  uVar2 = func_0x0c0029fc();
+  iVar1 = *(int *)((int)uVar2 * 4 + 0x2007fa20);
+  *(uint *)(iVar1 + 0x204) =
+       ((uint)((ulonglong)uVar2 >> 0x20) & 0xf) << 1 | *(uint *)(iVar1 + 0x204) & 0xffffffe1;
+  return;
+}
+
+

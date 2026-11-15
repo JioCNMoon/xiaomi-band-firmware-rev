@@ -1,1 +1,22 @@
-Ly8gaGVhZHNldF9tb2RlX3NldF9oaWdobGlnaHQgQCAweGM1MWNlYzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGhlYWRzZXRfbW9kZV9zZXRfaGlnaGxpZ2h0KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IGluX3IzOwogIAogIGlmIChjUmFtMjAwZDg3ZjkgIT0gY1JhbTIwMGQ4N2ZiKSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzMxYWU0NCgweDJjYmM1Nzc0LChpbnQpY1JhbTIwMGQ4N2ZiLDB4MjAwZDg3ZmIsY1JhbTIwMGQ4N2Y5LGluX3IzKTsKICAgIGlWYXIyID0gZnVuY18weDBjMzFhZTQ0KDB4MmNiYzU3YTQsKGludCljUmFtMjAwZDg3ZmEpOwogICAgaWYgKGlWYXIxICE9IDAgfHwgaVZhcjIgIT0gMCkgewogICAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYmM1N2U4LDB4MmNiYzU3ZDAsMHgyY2QyZDczOCk7CiAgICB9CiAgfQogIHVSYW0yMDBkODdmOCA9IDA7CiAgZnVuY18weDBjOWQ5ODYwKDB4MjIwMDAzKTsKICByZXR1cm47Cn0KCgo=
+// headset_mode_set_highlight @ 0xc51cec8  (FUN_0c3a2658)
+
+void headset_mode_set_highlight(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 in_r3;
+  
+  if (cRam200d87f9 != cRam200d87fb) {
+    iVar1 = func_0x0c31ae44(0x2cbc5774,(int)cRam200d87fb,0x200d87fb,cRam200d87f9,in_r3);
+    iVar2 = func_0x0c31ae44(0x2cbc57a4,(int)cRam200d87fa);
+    if (iVar1 != 0 || iVar2 != 0) {
+      func_0x0c130d20(3,0x2cbc57e8,0x2cbc57d0,0x2cd2d738);
+    }
+  }
+  uRam200d87f8 = 0;
+  func_0x0c9d9860(0x220003);
+  return;
+}
+
+

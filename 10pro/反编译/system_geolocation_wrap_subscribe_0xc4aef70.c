@@ -1,1 +1,11 @@
-Ly8gc3lzdGVtX2dlb2xvY2F0aW9uX3dyYXBfc3Vic2NyaWJlIEAgMHhjNGFlZjcwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzeXN0ZW1fZ2VvbG9jYXRpb25fd3JhcF9zdWJzY3JpYmUodm9pZCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmFlYjI4LDB4MmNiYThiZTAsMHgyY2QyNWQ3OCk7CiAgdVJhbTIwMTEzNDI4ID0gMDsKICByZXR1cm47Cn0KCgo=
+// system_geolocation_wrap_subscribe @ 0xc4aef70  (FUN_0c3a2658)
+
+void system_geolocation_wrap_subscribe(void)
+
+{
+  func_0x0c130d20(6,0x2cbaeb28,0x2cba8be0,0x2cd25d78);
+  uRam20113428 = 0;
+  return;
+}
+
+

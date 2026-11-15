@@ -1,1 +1,16 @@
-Ly8gYWxpcGF5X2lubmVyX2JpbmRfZW52X2RlaW5pdCBAIDB4YzRlNzA0YSAgKHRodW1iKQoKdm9pZCBhbGlwYXlfaW5uZXJfYmluZF9lbnZfZGVpbml0KGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIGlWYXIxID0gYWxpcGF5X2lubmVyX2JpbmRfZW52X2luaXQocGFyYW1fMik7CiAgZm9yICh1U3RhY2tfYyA9IGlWYXIxOyAwIDwgdVN0YWNrX2M7IHVTdGFja19jID0gdVN0YWNrX2MgKyAtMSkgewogICAgKihjaGFyICopKCgoaVZhcjEgKyBwYXJhbV8yKSAtIHVTdGFja19jKSArIHBhcmFtXzEpID0gKGNoYXIpaVZhcjE7CiAgfQogIHJldHVybjsKfQoKCg==
+// alipay_inner_bind_env_deinit @ 0xc4e704a  (thumb)
+
+void alipay_inner_bind_env_deinit(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uStack_c;
+  
+  iVar1 = alipay_inner_bind_env_init(param_2);
+  for (uStack_c = iVar1; 0 < uStack_c; uStack_c = uStack_c + -1) {
+    *(char *)(((iVar1 + param_2) - uStack_c) + param_1) = (char)iVar1;
+  }
+  return;
+}
+
+

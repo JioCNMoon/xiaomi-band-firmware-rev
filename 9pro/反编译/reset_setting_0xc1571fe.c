@@ -1,1 +1,16 @@
-Ly8gcmVzZXRfc2V0dGluZyBAIDB4YzE1NzFmZSAgKHRodW1iKQoKdm9pZCByZXNldF9zZXR0aW5nKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LAogICAgICAgICAgICAgICAgICB1bmRlZmluZWQ0IHBhcmFtXzUpCgp7CiAgY2hhciAqcGNWYXIxOwogIAogIHBjVmFyMSA9ICooY2hhciAqKikocGFyYW1fMyArIDB4MjgpOwogIGlmICgocGNWYXIxICE9IChjaGFyICopMHgwKSAmJiAoKnBjVmFyMSAhPSAnXHgwNCcpKSB7CiAgICBpdGVtX2NyZWF0ZShwYXJhbV8xLHBjVmFyMSArIDgscGFyYW1fNSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// reset_setting @ 0xc1571fe  (thumb)
+
+void reset_setting(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,
+                  undefined4 param_5)
+
+{
+  char *pcVar1;
+  
+  pcVar1 = *(char **)(param_3 + 0x28);
+  if ((pcVar1 != (char *)0x0) && (*pcVar1 != '\x04')) {
+    item_create(param_1,pcVar1 + 8,param_5);
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc3lzdGVtX3NlbnNvcl93cmFwX2dldFJlY2VudERhdGEgQCAweGM1NTAxMjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHN5c3RlbV9zZW5zb3Jfd3JhcF9nZXRSZWNlbnREYXRhKHZvaWQpCgp7CiAgZnVuY18weDBjMTI1YzM4KDB4MmNiZDJhNDgpOwogIHJldHVybjsKfQoKCg==
+// system_sensor_wrap_getRecentData @ 0xc550120  (FUN_0c3a2658)
+
+void system_sensor_wrap_getRecentData(void)
+
+{
+  func_0x0c125c38(0x2cbd2a48);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZXZlbnRfbG9nIEAgMHhjMmVhOThjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBldmVudF9sb2codW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgZnVuY18weDBjMmY2MDBjKHBhcmFtXzIscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// event_log @ 0xc2ea98c  (FUN_0c3a2658)
+
+void event_log(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c2f600c(param_2,param_3);
+  return;
+}
+
+

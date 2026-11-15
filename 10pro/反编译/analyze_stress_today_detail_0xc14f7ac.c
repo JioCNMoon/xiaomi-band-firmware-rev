@@ -1,1 +1,15 @@
-Ly8gYW5hbHl6ZV9zdHJlc3NfdG9kYXlfZGV0YWlsIEAgMHhjMTRmN2FjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIGFuYWx5emVfc3RyZXNzX3RvZGF5X2RldGFpbCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2NjYTc2MDsKICBpZiAoKHBhcmFtXzFbMl0gIT0gMCkgJiYgKCooY2hhciAqKShwYXJhbV8xICsgMykgIT0gJ1wwJykpIHsKICAgIGZ1bmNfMHgwYzY4ODg2OCgpOwogIH0KICAqcGFyYW1fMSA9IDB4MmNjY2E3MmM7CiAgZnVuY18weDBjMTVjYTQ4KHBhcmFtXzEpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// analyze_stress_today_detail @ 0xc14f7ac  (FUN_0c3a2658)
+
+undefined4 * analyze_stress_today_detail(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca760;
+  if ((param_1[2] != 0) && (*(char *)(param_1 + 3) != '\0')) {
+    func_0x0c688868();
+  }
+  *param_1 = 0x2ccca72c;
+  func_0x0c15ca48(param_1);
+  return param_1;
+}
+
+

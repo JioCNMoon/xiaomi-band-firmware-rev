@@ -1,1 +1,9 @@
-Ly8gdm9pY2Vfb25vZmYgQCAweGMwM2E5YzAgICh0aHVtYikKCnVuZGVmaW5lZDQgdm9pY2Vfb25vZmYodm9pZCkKCnsKICByZXR1cm4gKih1bmRlZmluZWQ0ICopKCooaW50ICopKGlSYW0yMDBiMTFkMCArIDgpICsgMHg0OCk7Cn0KCgo=
+// voice_onoff @ 0xc03a9c0  (thumb)
+
+undefined4 voice_onoff(void)
+
+{
+  return *(undefined4 *)(*(int *)(iRam200b11d0 + 8) + 0x48);
+}
+
+

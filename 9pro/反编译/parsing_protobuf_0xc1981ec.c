@@ -1,1 +1,10 @@
-Ly8gcGFyc2luZ19wcm90b2J1ZiBAIDB4YzE5ODFlYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBwYXJzaW5nX3Byb3RvYnVmKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGMxN2ZkYWMoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// parsing_protobuf @ 0xc1981ec  (thumb)
+
+undefined4 parsing_protobuf(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

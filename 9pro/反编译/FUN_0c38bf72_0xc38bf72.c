@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzhiZjcyICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4YmY3MihpbnQgcGFyYW1fMSxieXRlIHBhcmFtXzIpCgp7CiAgKihieXRlICopKHBhcmFtXzEgKyAweDIwZCkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4MjBkKSAmIH5wYXJhbV8yOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc38bf72  (thumb)
+
+void FUN_0c38bf72(int param_1,byte param_2)
+
+{
+  *(byte *)(param_1 + 0x20d) = *(byte *)(param_1 + 0x20d) & ~param_2;
+  return;
+}
+
+

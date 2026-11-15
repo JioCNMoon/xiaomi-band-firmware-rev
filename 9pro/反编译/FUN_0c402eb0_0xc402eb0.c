@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjNDAyZWIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwMmViMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQxICpwdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDIgKnB1VmFyMzsKICAKICBmdW5jXzB4MGM0MzQ5YzAocGFyYW1fMSArIDB4NDg4LDAsMHg0YjAscGFyYW1fNCxwYXJhbV80KTsKICBpVmFyMiA9IDA7CiAgcHVWYXIxID0gKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4OTM4KTsKICBwdVZhcjMgPSAodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHg5NDIpOwogIGRvIHsKICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHg5MzgpID0gMHgxNDsKICAgICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDkzYikgPSAweDNjOwogICAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4OTNlKSA9IDB4Nzg7CiAgICAgICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHg5NDIpID0gMzAwOwogICAgICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4OTQ4KSA9IDYwMDsKICAgICAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDk0ZSkgPSA5MDA7CiAgICAgICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHg5NTQpID0gMHg0YjA7CiAgICB9CiAgICBlbHNlIHsKICAgICAgKnB1VmFyMSA9IDA7CiAgICAgIHB1VmFyMVszXSA9IDA7CiAgICAgIHB1VmFyMVs2XSA9IDA7CiAgICAgICpwdVZhcjMgPSAwOwogICAgICBwdVZhcjNbM10gPSAwOwogICAgICBwdVZhcjNbNl0gPSAwOwogICAgICBwdVZhcjNbOV0gPSAwOwogICAgfQogICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgICBwdVZhcjEgPSBwdVZhcjEgKyAxOwogICAgcHVWYXIzID0gcHVWYXIzICsgMTsKICB9IHdoaWxlIChpVmFyMiAhPSAzKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc402eb0  (thumb)
+
+void FUN_0c402eb0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  undefined2 *puVar3;
+  
+  func_0x0c4349c0(param_1 + 0x488,0,0x4b0,param_4,param_4);
+  iVar2 = 0;
+  puVar1 = (undefined1 *)(param_1 + 0x938);
+  puVar3 = (undefined2 *)(param_1 + 0x942);
+  do {
+    if (iVar2 == 0) {
+      *(undefined1 *)(param_1 + 0x938) = 0x14;
+      *(undefined1 *)(param_1 + 0x93b) = 0x3c;
+      *(undefined1 *)(param_1 + 0x93e) = 0x78;
+      *(undefined2 *)(param_1 + 0x942) = 300;
+      *(undefined2 *)(param_1 + 0x948) = 600;
+      *(undefined2 *)(param_1 + 0x94e) = 900;
+      *(undefined2 *)(param_1 + 0x954) = 0x4b0;
+    }
+    else {
+      *puVar1 = 0;
+      puVar1[3] = 0;
+      puVar1[6] = 0;
+      *puVar3 = 0;
+      puVar3[3] = 0;
+      puVar3[6] = 0;
+      puVar3[9] = 0;
+    }
+    iVar2 = iVar2 + 1;
+    puVar1 = puVar1 + 1;
+    puVar3 = puVar3 + 1;
+  } while (iVar2 != 3);
+  return;
+}
+
+

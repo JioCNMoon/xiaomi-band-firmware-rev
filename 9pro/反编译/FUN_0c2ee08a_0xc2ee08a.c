@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMmVlMDhhICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlZTA4YShpbnQgcGFyYW1fMSkKCnsKICAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgNCkgKyAweGMpKSgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2ee08a  (thumb)
+
+void FUN_0c2ee08a(int param_1)
+
+{
+  (**(code **)(**(int **)(param_1 + 4) + 0xc))();
+  return;
+}
+
+

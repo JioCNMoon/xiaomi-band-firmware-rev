@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMzM1NDJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzNTQyYyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzFjIFsyXTsKICBieXRlIGJTdGFja18xYTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTggWzE2XTsKICAKICBmdW5jXzB4MGMzMTBiODQoKnBpUmFtMjAwZDUzNTAgKyAweDFjKTsKICBGVU5fMGMzMzRkY2MoYXVTdGFja18xOCk7CiAgZnVuY18weDBjMzBlYjhjKGF1U3RhY2tfMWMsMyk7CiAgYlN0YWNrXzFhID0gYlN0YWNrXzFhICYgMHg3ZiB8IDB4NDA7CiAgX19kb19ub3RoaW5nX18oYXVTdGFja18xOCxhdVN0YWNrXzFjLHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc33542c  (thumb)
+
+void FUN_0c33542c(undefined4 param_1)
+
+{
+  undefined1 auStack_1c [2];
+  byte bStack_1a;
+  undefined1 auStack_18 [16];
+  
+  func_0x0c310b84(*piRam200d5350 + 0x1c);
+  FUN_0c334dcc(auStack_18);
+  func_0x0c30eb8c(auStack_1c,3);
+  bStack_1a = bStack_1a & 0x7f | 0x40;
+  __do_nothing__(auStack_18,auStack_1c,param_1);
+  return;
+}
+
+

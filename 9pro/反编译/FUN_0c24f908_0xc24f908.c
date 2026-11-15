@@ -1,1 +1,63 @@
-Ly8gIEAgMHhjMjRmOTA4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBJbnN0cnVjdGlvbiBhdCAocmFtLDB4MGMyNGY5Y2EpIG92ZXJsYXBzIGluc3RydWN0aW9uIGF0IChyYW0sMHgwYzI0ZjljOCkKICAgICovCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMyNGY5MTYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzI0ZjkwZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMjRmOTEyKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMyNGY5MWEpICovCgp2b2lkIEZVTl8wYzI0ZjkwOCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaW5fcjM7CiAgdWludCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNTsKICBjaGFyIGluX1pSOwogIHVuZGVmaW5lZDEgYXVTdGFja18xOCBbOF07CiAgCiAgaWYgKGluX1pSICE9ICdcMCcpIHsKICAgIHNvZnR3YXJlX2ludGVycnVwdCgweGVlKTsKICAgIGlmICgweDY5IDwgdW5hZmZfcjQpIHsKICAgICAgKih1bmRlZmluZWQ0ICoqKShpbl9yMyArIDB4YykgPSB1bmFmZl9yNTsKICAgICAgcmVnaXN0ZXIweDAwMDAwMDU0ID0gKEJBRFNQQUNFQkFTRSAqKWF1U3RhY2tfMTg7CiAgICAgIHVuYWZmX3I1ID0gKHVuZGVmaW5lZDQgKikweDIwMGNkMTY4OwogICAgICB1UmFtMjAwY2QxNWYgPSAwOwogICAgICBpZiAoaVJhbTIwMGNkMTY4ICE9IDApIHsKICAgICAgICBmdW5jXzB4MGMxYzI3ODQoKTsKICAgICAgICBpUmFtMjAwY2QxNjggPSBmdW5jXzB4MGMzYmU2YTAodVJhbTIwMGNkMTA4KTsKICAgICAgfQogICAgICBmdW5jXzB4MGMxYmJhNDQodVJhbTIwMGNkMTYwLDEpOwogICAgICBmdW5jXzB4MGMxYmJhNDQodVJhbTIwMGNkMTY0LDEpOwogICAgfQogICAgZnVuY18weDBjMWJiYTQ0KHVSYW0yMDBjZDE2YywxKTsKICAgIGZ1bmNfMHgwYzFiYmFiYSgqdW5hZmZfcjUsMSk7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzFkZWJhMCgqdW5hZmZfcjUpOwogICAgZnVuY18weDBjMWUxN2Q4KHVWYXIxLDB4MmM2YWRmYzYpOwogICAgdVZhcjIgPSAqdW5hZmZfcjU7CiAgICAqKHVuZGVmaW5lZDQgKilyZWdpc3RlcjB4MDAwMDAwNTQgPSAweDllOwogICAgZnVuY18weDBjMWJjOGI4KHVWYXIxLHVWYXIyLDIsMCk7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzFkZWJiYygqdW5hZmZfcjUpOwogICAgZnVuY18weDBjMmVlZTE0KHVWYXIxLDB4MjAwYzkwYTgsMHhmZiwwKTsKICAgIGZ1bmNfMHgwYzFiYWY1OCh1VmFyMSwweDEzMCwweDI3ZDEpOwogICAgdVZhcjIgPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzZhZTAwMik7CiAgICBmdW5jXzB4MGMxZTNlMDgodVZhcjEsdVZhcjIpOwogICAgZnVuY18weDBjMWMzMDhhKHVWYXIxLDIsMCk7CiAgICBmdW5jXzB4MGMxZTQ0ZDgodVZhcjEsMCk7CiAgICAqKHVuZGVmaW5lZDQgKilyZWdpc3RlcjB4MDAwMDAwNTQgPSAweDExMjsKICAgIGZ1bmNfMHgwYzFiYzhiOCh1VmFyMSwqdW5hZmZfcjUsMiwwKTsKICAgIGlmIChpUmFtMjAwY2QzMWMgIT0gMCkgewogICAgICBmdW5jXzB4MGMxZDg2OTgoKTsKICAgICAgaVJhbTIwMGNkMzFjID0gMDsKICAgIH0KICAgIGlSYW0yMDBjZDMxYyA9IGZ1bmNfMHgwYzFkYTI4OCgmVU5LXzBjMmQ2MGRkLDMwMDAsMCk7CiAgICByZXR1cm47CiAgfQogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc24f908  (thumb)
+
+/* WARNING: Instruction at (ram,0x0c24f9ca) overlaps instruction at (ram,0x0c24f9c8)
+    */
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Removing unreachable block (ram,0x0c24f916) */
+/* WARNING: Removing unreachable block (ram,0x0c24f90e) */
+/* WARNING: Removing unreachable block (ram,0x0c24f912) */
+/* WARNING: Removing unreachable block (ram,0x0c24f91a) */
+
+void FUN_0c24f908(void)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int in_r3;
+  uint unaff_r4;
+  undefined4 *unaff_r5;
+  char in_ZR;
+  undefined1 auStack_18 [8];
+  
+  if (in_ZR != '\0') {
+    software_interrupt(0xee);
+    if (0x69 < unaff_r4) {
+      *(undefined4 **)(in_r3 + 0xc) = unaff_r5;
+      register0x00000054 = (BADSPACEBASE *)auStack_18;
+      unaff_r5 = (undefined4 *)0x200cd168;
+      uRam200cd15f = 0;
+      if (iRam200cd168 != 0) {
+        func_0x0c1c2784();
+        iRam200cd168 = func_0x0c3be6a0(uRam200cd108);
+      }
+      func_0x0c1bba44(uRam200cd160,1);
+      func_0x0c1bba44(uRam200cd164,1);
+    }
+    func_0x0c1bba44(uRam200cd16c,1);
+    func_0x0c1bbaba(*unaff_r5,1);
+    uVar1 = func_0x0c1deba0(*unaff_r5);
+    func_0x0c1e17d8(uVar1,0x2c6adfc6);
+    uVar2 = *unaff_r5;
+    *(undefined4 *)register0x00000054 = 0x9e;
+    func_0x0c1bc8b8(uVar1,uVar2,2,0);
+    uVar1 = func_0x0c1debbc(*unaff_r5);
+    func_0x0c2eee14(uVar1,0x200c90a8,0xff,0);
+    func_0x0c1baf58(uVar1,0x130,0x27d1);
+    uVar2 = func_0x0c0645e0(0x2c6ae002);
+    func_0x0c1e3e08(uVar1,uVar2);
+    func_0x0c1c308a(uVar1,2,0);
+    func_0x0c1e44d8(uVar1,0);
+    *(undefined4 *)register0x00000054 = 0x112;
+    func_0x0c1bc8b8(uVar1,*unaff_r5,2,0);
+    if (iRam200cd31c != 0) {
+      func_0x0c1d8698();
+      iRam200cd31c = 0;
+    }
+    iRam200cd31c = func_0x0c1da288(&UNK_0c2d60dd,3000,0);
+    return;
+  }
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

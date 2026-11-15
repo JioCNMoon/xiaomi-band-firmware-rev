@@ -1,1 +1,12 @@
-Ly8gZ2V0X3JlYWx0aW1lX3dhcm11cF9zdHJldGNoX3NlZ192YWx1ZSBAIDB4YzE2MDg1NCAgKHRodW1iKQoKaW50IGdldF9yZWFsdGltZV93YXJtdXBfc3RyZXRjaF9zZWdfdmFsdWUKICAgICAgICAgICAgICAoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBieXRlIGluX0NZOwogIAogIHJldHVybiBwYXJhbV8xICsgcGFyYW1fNCArICh1aW50KWluX0NZOwp9CgoK
+// get_realtime_warmup_stretch_seg_value @ 0xc160854  (thumb)
+
+int get_realtime_warmup_stretch_seg_value
+              (int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  byte in_CY;
+  
+  return param_1 + param_4 + (uint)in_CY;
+}
+
+

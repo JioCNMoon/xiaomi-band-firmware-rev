@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMjBmNGU2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwZjRlNih2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQyIGluX3IzOwogIHVuZGVmaW5lZDIgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkMiB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjc7CiAgaW50IHVuYWZmX3I4OwogIHVuZGVmaW5lZDQgdW5hZmZfcjk7CiAgCiAgKih1bmRlZmluZWQyICopKHVuYWZmX3I3ICsgMikgPSBpbl9yMzsKICAqKHVuZGVmaW5lZDIgKikoKGludCl1bmFmZl9yNyArIDB4MTIpID0gdW5hZmZfcjU7CiAgKih1bmRlZmluZWQyICopKHVuYWZmX3I3ICsgNSkgPSB1bmFmZl9yNDsKICBmdW5jXzB4MGM0MzQ5YzAodW5hZmZfcjcgKyA5LDApOwogIHVuYWZmX3I3WzB4ZV0gPSAmVU5LXzBjNDNiMTM5OwogICooc2hvcnQgKikodW5hZmZfcjcgKyAxMCkgPSAoc2hvcnQpdW5hZmZfcjg7CiAgdW5hZmZfcjdbMHgxMV0gPSAmVU5LXzBjNDNiMWRkOwogICooc2hvcnQgKikoKGludCl1bmFmZl9yNyArIDB4MmEpID0gKHNob3J0KXVuYWZmX3I2OwogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNyArIDB4YikgPSAzOwogIHVuYWZmX3I3WzB4Zl0gPSB1bmFmZl9yOTsKICBmdW5jXzB4MGMzY2E3YjQodW5hZmZfcjcgKyA5KTsKICAqKHVuZGVmaW5lZDIgKil1bmFmZl9yNyA9IHVuYWZmX3I1OwogIGlWYXIxID0gaVJhbTIwMGExZDQwOwogICoodW5kZWZpbmVkMiAqKSgoaW50KXVuYWZmX3I3ICsgMikgPSB1bmFmZl9yNDsKICAoKiooY29kZSAqKikoaVZhcjEgKyAweDJjKSkoMHgxMDAwMDAsKnVuYWZmX3I3KTsKICBpZiAoKHVuYWZmX3I2ICE9IDB4MTYpIHx8ICgodW5hZmZfcjggIT0gMHgyMCAmJiAodW5hZmZfcjggIT0gMHgyYykpKSkgewogICAgZnVuY18weDBjMjE5MzQ0KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc20f4e6  (thumb)
+
+void FUN_0c20f4e6(void)
+
+{
+  int iVar1;
+  undefined2 in_r3;
+  undefined2 unaff_r4;
+  undefined2 unaff_r5;
+  int unaff_r6;
+  undefined4 *unaff_r7;
+  int unaff_r8;
+  undefined4 unaff_r9;
+  
+  *(undefined2 *)(unaff_r7 + 2) = in_r3;
+  *(undefined2 *)((int)unaff_r7 + 0x12) = unaff_r5;
+  *(undefined2 *)(unaff_r7 + 5) = unaff_r4;
+  func_0x0c4349c0(unaff_r7 + 9,0);
+  unaff_r7[0xe] = &UNK_0c43b139;
+  *(short *)(unaff_r7 + 10) = (short)unaff_r8;
+  unaff_r7[0x11] = &UNK_0c43b1dd;
+  *(short *)((int)unaff_r7 + 0x2a) = (short)unaff_r6;
+  *(undefined1 *)(unaff_r7 + 0xb) = 3;
+  unaff_r7[0xf] = unaff_r9;
+  func_0x0c3ca7b4(unaff_r7 + 9);
+  *(undefined2 *)unaff_r7 = unaff_r5;
+  iVar1 = iRam200a1d40;
+  *(undefined2 *)((int)unaff_r7 + 2) = unaff_r4;
+  (**(code **)(iVar1 + 0x2c))(0x100000,*unaff_r7);
+  if ((unaff_r6 != 0x16) || ((unaff_r8 != 0x20 && (unaff_r8 != 0x2c)))) {
+    func_0x0c219344();
+  }
+  return;
+}
+
+

@@ -1,1 +1,25 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzEzMzFlZSAgKHRodW1iKQoKdW5kZWZpbmVkNCBvbl9kZXN0cm95KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzEwOwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgdVN0YWNrXzEwID0gMDsKICB1U3RhY2tfYyA9IDA7CiAgdVN0YWNrXzE0ID0gcGFyYW1fMTsKICBkbyB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzEyYzU5NigmdVN0YWNrXzE0KTsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgcHVWYXIyID0gKih1bmRlZmluZWQ0ICoqKSgqKGludCAqKShpVmFyMSArIDB4YykgKyA4KTsKICB9IHdoaWxlIChwdVZhcjIgPT0gKHVuZGVmaW5lZDQgKikweDApOwogIHJldHVybiAqcHVWYXIyOwp9CgoK
+// on_destroy @ 0xc1331ee  (thumb)
+
+undefined4 on_destroy(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_10 = 0;
+  uStack_c = 0;
+  uStack_14 = param_1;
+  do {
+    iVar1 = func_0x0c12c596(&uStack_14);
+    if (iVar1 == 0) {
+      return 0;
+    }
+    puVar2 = *(undefined4 **)(*(int *)(iVar1 + 0xc) + 8);
+  } while (puVar2 == (undefined4 *)0x0);
+  return *puVar2;
+}
+
+

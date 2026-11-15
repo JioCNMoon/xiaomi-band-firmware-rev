@@ -1,1 +1,13 @@
-Ly8gYXJjX29wYSBAIDB4YzNiNDlkNCAgKHRodW1iKQoKdW5kZWZpbmVkNCBhcmNfb3BhKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjMWJlZjkwKDB4MmM2ZWQyNDgscGFyYW1fMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgZnVuY18weDBjMWJlOTA4KCk7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// arc_opa @ 0xc3b49d4  (thumb)
+
+undefined4 arc_opa(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c1bef90(0x2c6ed248,param_1,param_3,param_4,param_4);
+  func_0x0c1be908();
+  return uVar1;
+}
+
+

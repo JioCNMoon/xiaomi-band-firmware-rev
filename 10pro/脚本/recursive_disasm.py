@@ -1,1 +1,219 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKdmVsYV9hcC5iaW4g6YCS5b2S5LiL6ZmN5Y+N57yW6K+R5ZmoIOKAlOKAlCDlsI/nsbPmiYvnjq8gMTAgUHJvIChCRVMgQkVTVDE1MDMgLyBOdXR0WCAxMi54KQoK55u45q+U57q/5oCn5Y+N5rGH57yW77yM6YCS5b2S5LiL6ZmN5Y+q6Lef6ZqP55yf5a6e5o6n5Yi25rWB77yM6YG/5YWN5oqK5pWw5o2uL+Wtl+mdoumHj+axoOW9k+S7o+egge+8jArku47ogIzog73mraPnoa7ov5jljp8gUEMg55u45a+5IExEUiDnmoTlrZfpnaLph4/msaDlvJXnlKjvvIzlvpfliLDnnJ/lrp7nmoTlrZfnrKbkuLLlvJXnlKjlm77jgIIKCuWfuuWdgOadpeiHqiBiZXMtcWVtdTogcWVtdS9tYWNoaW5lL21pYmFuZC5jOjUwICBBUF9YSVBfQkFTRSAweDBjMDAwMDAwCiIiIgppbXBvcnQgc3RydWN0LCBqc29uLCByZSwgb3MsIHN5cywgY29sbGVjdGlvbnMKZnJvbSBjYXBzdG9uZSBpbXBvcnQgKgpmcm9tIGNhcHN0b25lLmFybSBpbXBvcnQgKgoKQVBfWElQX0JBU0UgPSAweDBDMDAwMDAwCkhEUl9TSVpFICAgID0gMHgxMApGTEFTSF9TSVpFICA9IGxlbihvcGVuKCd2ZWxhX2FwLmJpbicsJ3JiJykucmVhZCgpKQoKbWQgPSBDcyhDU19BUkNIX0FSTSwgQ1NfTU9ERV9USFVNQikKbWQuZGV0YWlsID0gVHJ1ZQptZC5za2lwZGF0YSA9IEZhbHNlCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5pWw5o2u57uT5p6ECmNsYXNzIEZ1bmM6CiAgICBfX3Nsb3RzX18gPSAoJ3N0YXJ0JywgJ2luc25zJywgJ2NhbGxzJywgJ3N0cl9yZWZzJywgJ3JhbmdlcycpCiAgICBkZWYgX19pbml0X18oc2VsZiwgc3RhcnQpOgogICAgICAgIHNlbGYuc3RhcnQgPSBzdGFydAogICAgICAgIHNlbGYuaW5zbnMgPSB7fSAgICAgIyBhZGRyIC0+IGluc24KICAgICAgICBzZWxmLmNhbGxzID0gc2V0KCkKICAgICAgICBzZWxmLnN0cl9yZWZzID0gW10gICMgKGluc25fYWRkciwgc3RyX29mZiwgc3RyKQogICAgICAgIHNlbGYucmFuZ2VzID0gc2V0KCkgIyDlsZ7kuo7mnKzlh73mlbDnmoTlnLDlnYDlnZcKCmNsYXNzIEFuYWx5emVyOgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGRhdGEsIHN0cmluZ3MpOgogICAgICAgIHNlbGYuZGF0YSA9IGRhdGEKICAgICAgICBzZWxmLnN0cmluZ3MgPSBzdHJpbmdzCiAgICAgICAgc2VsZi5mdW5jcyA9IHt9ICAgICAgICAgICAgICAgICAjIGFkZHIgLT4gRnVuYwogICAgICAgIHNlbGYucXVldWUgPSBjb2xsZWN0aW9ucy5kZXF1ZSgpCiAgICAgICAgc2VsZi5hbGxfaW5zbnMgPSB7fSAgICAgICAgICAgICAjIGFkZHIgLT4gaW5zbgogICAgICAgIHNlbGYucGNfdGFyZ2V0cyA9IHt9ICAgICAgICAgICAgIyBpbnNuX2FkZHIgLT4gbGl0ZXJhbCBwb29sIGFkZHIKICAgICAgICBzZWxmLmxpdGVyYWxfdmFscyA9IHt9ICAgICAgICAgICMgcG9vbF9hZGRyIC0+IHUzMiB2YWx1ZQoKICAgICMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5a2X56ym5Liy6KGoCiAgICBAc3RhdGljbWV0aG9kCiAgICBkZWYgYnVpbGRfc3RyaW5ncyhkYXRhKToKICAgICAgICBvdXQgPSB7fQogICAgICAgIGksIG4gPSAwLCBsZW4oZGF0YSkKICAgICAgICB3aGlsZSBpIDwgbjoKICAgICAgICAgICAgaWYgMHgyMCA8PSBkYXRhW2ldIDwgMHg3ZjoKICAgICAgICAgICAgICAgIGogPSBpCiAgICAgICAgICAgICAgICB3aGlsZSBqIDwgbiBhbmQgMHgyMCA8PSBkYXRhW2pdIDwgMHg3ZjoKICAgICAgICAgICAgICAgICAgICBqICs9IDEKICAgICAgICAgICAgICAgIGlmIGogPCBuIGFuZCBkYXRhW2pdID09IDAgYW5kIChqIC0gaSkgPj0gNDoKICAgICAgICAgICAgICAgICAgICBvdXRbaV0gPSBkYXRhW2k6al0uZGVjb2RlKCdhc2NpaScsICdpZ25vcmUnKQogICAgICAgICAgICAgICAgaSA9IGogKyAxCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBpICs9IDEKICAgICAgICByZXR1cm4gb3V0CgogICAgIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDlrZfpnaLph4/msaDop6PmnpAKICAgIGRlZiByZWFkX2xpdGVyYWwoc2VsZiwgcG9vbF9hZGRyKToKICAgICAgICAiIiLlrZfpnaLph4/msaDlnLDlnYAgLT4gKGZsYXNoX29mZnNldCwgdTMyIHZhbHVlLCDlj6/og73nmoTlrZfnrKbkuLIpIiIiCiAgICAgICAgb2ZmID0gcG9vbF9hZGRyIC0gQVBfWElQX0JBU0UKICAgICAgICBpZiBub3QgKDAgPD0gb2ZmIDw9IGxlbihzZWxmLmRhdGEpIC0gNCk6CiAgICAgICAgICAgIHJldHVybiBOb25lCiAgICAgICAgdmFsID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIHNlbGYuZGF0YSwgb2ZmKVswXQogICAgICAgICMg5oOF5b2iIEE6IOWAvOacrOi6q+aYryBmbGFzaCDlhoXnmoTlrZfnrKbkuLLlgY/np7sKICAgICAgICByZXMgPSB7J29mZic6IG9mZiwgJ3ZhbCc6IHZhbH0KICAgICAgICBmb3IgY2FuZCBpbiAodmFsLCB2YWwgJiB+MSk6CiAgICAgICAgICAgIGlmIGNhbmQgaW4gc2VsZi5zdHJpbmdzOgogICAgICAgICAgICAgICAgcmVzWydzdHJfb2ZmJ10gPSBjYW5kCiAgICAgICAgICAgICAgICByZXNbJ3N0ciddID0gc2VsZi5zdHJpbmdzW2NhbmRdCiAgICAgICAgICAgICAgICBicmVhawogICAgICAgIGVsc2U6CiAgICAgICAgICAgICMg5oOF5b2iIEI6IOWtl+mdoumHj+axoOanveS9jeebtOaOpeaMh+WQkeWtl+espuS4su+8iOWAvOWNs+Wtl+espuS4suaJgOWcqCBmbGFzaCDlnLDlnYDvvIkKICAgICAgICAgICAgIyBOdXR0WCDluLjnlKg6IOWAvCA9IGZsYXNoIOWBj+enuyArIOWfuuWdgD8g5YWI6K+V55u45a+5CiAgICAgICAgICAgIHBhc3MKICAgICAgICAjIOaDheW9oiBDOiDlgLzmmK/nu53lr7kgUkFNIOWcsOWdgO+8jOaXoOazleebtOaOpeaYoOWwhCAtPiDot7Pov4cKICAgICAgICByZXR1cm4gcmVzCgogICAgIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDpgJLlvZLkuIvpmY0KICAgIGRlZiBlbnF1ZXVlKHNlbGYsIGFkZHIsIGZ1bmNfc3RhcnQ9Tm9uZSk6CiAgICAgICAgYWRkciAmPSB+MQogICAgICAgIGlmIGFkZHIgPCBBUF9YSVBfQkFTRSArIEhEUl9TSVpFIG9yIGFkZHIgPj0gQVBfWElQX0JBU0UgKyBGTEFTSF9TSVpFOgogICAgICAgICAgICByZXR1cm4KICAgICAgICBzZWxmLnF1ZXVlLmFwcGVuZCgoYWRkciwgZnVuY19zdGFydCkpCgogICAgZGVmIHJ1bihzZWxmLCBtYXhfaW5zbnM9NF8wMDBfMDAwKToKICAgICAgICB3aGlsZSBzZWxmLnF1ZXVlIGFuZCBsZW4oc2VsZi5hbGxfaW5zbnMpIDwgbWF4X2luc25zOgogICAgICAgICAgICBhZGRyLCBmc3RhcnQgPSBzZWxmLnF1ZXVlLnBvcGxlZnQoKQogICAgICAgICAgICBpZiBhZGRyIGluIHNlbGYuYWxsX2luc25zOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgb2ZmID0gYWRkciAtIEFQX1hJUF9CQVNFCiAgICAgICAgICAgIGlmIG5vdCAoMCA8PSBvZmYgPCBsZW4oc2VsZi5kYXRhKSk6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBjb2RlID0gc2VsZi5kYXRhW29mZjpvZmYrOF0KICAgICAgICAgICAgaWYgbGVuKGNvZGUpIDwgMjoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGlucyA9IE5vbmUKICAgICAgICAgICAgZm9yIGkgaW4gbWQuZGlzYXNtKGNvZGUsIGFkZHIsIGNvdW50PTEpOgogICAgICAgICAgICAgICAgaW5zID0gaQogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgaWYgaW5zIGlzIE5vbmU6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBpZiBpbnMuc2l6ZSAhPSAyIGFuZCBpbnMuc2l6ZSAhPSA0OgogICAgICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgICAgIHNlbGYuYWxsX2luc25zW2FkZHJdID0gaW5zCgogICAgICAgICAgICAjIOiusOW9lSBMRFIg5a2X6Z2i6YeP5rGgCiAgICAgICAgICAgIGlmIGlucy5tbmVtb25pYyA9PSAnbGRyJyBhbmQgbGVuKGlucy5vcGVyYW5kcykgPT0gMjoKICAgICAgICAgICAgICAgIG9wID0gaW5zLm9wZXJhbmRzWzFdCiAgICAgICAgICAgICAgICBpZiBvcC50eXBlID09IEFSTV9PUF9NRU0gYW5kIG9wLm1lbS5iYXNlID09IEFSTV9SRUdfUEM6CiAgICAgICAgICAgICAgICAgICAgcG9vbCA9ICgoYWRkciArIDQpICYgfjMpICsgb3AubWVtLmRpc3AKICAgICAgICAgICAgICAgICAgICBzZWxmLnBjX3RhcmdldHNbYWRkcl0gPSBwb29sCiAgICAgICAgICAgICAgICAgICAgaWYgcG9vbCBub3QgaW4gc2VsZi5saXRlcmFsX3ZhbHM6CiAgICAgICAgICAgICAgICAgICAgICAgIHIgPSBzZWxmLnJlYWRfbGl0ZXJhbChwb29sKQogICAgICAgICAgICAgICAgICAgICAgICBpZiByOgogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZi5saXRlcmFsX3ZhbHNbcG9vbF0gPSByCgogICAgICAgICAgICAjIOi3n+maj+aOp+WItua1gQogICAgICAgICAgICBtID0gaW5zLm1uZW1vbmljCiAgICAgICAgICAgIGlmIG0gaW4gKCdiJywgJ2J4Jyk6CiAgICAgICAgICAgICAgICBpZiBtID09ICdiJzoKICAgICAgICAgICAgICAgICAgICBzZWxmLmVucXVldWUoaW5zLm9wZXJhbmRzWzBdLmltbSAmIH4xLCBmc3RhcnQpCiAgICAgICAgICAgICAgICAgICAgY29udGludWUgICAgICAgICAgIyDml6AgZmFsbC10aHJvdWdoCiAgICAgICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlICAgICAgICAgICMgYnggclg6IOmXtOaOpe+8jOe7k+adnwogICAgICAgICAgICBlbGlmIG0gaW4gKCdibCcsICdibHgnKToKICAgICAgICAgICAgICAgIGlmIGlucy5vcGVyYW5kcyBhbmQgaW5zLm9wZXJhbmRzWzBdLnR5cGUgPT0gQVJNX09QX0lNTToKICAgICAgICAgICAgICAgICAgICBzZWxmLmVucXVldWUoaW5zLm9wZXJhbmRzWzBdLmltbSAmIH4xLCBpbnMub3BlcmFuZHNbMF0uaW1tICYgfjEpCiAgICAgICAgICAgICAgICBzZWxmLmVucXVldWUoYWRkciArIGlucy5zaXplLCBmc3RhcnQpICAgIyBmYWxsLXRocm91Z2gKICAgICAgICAgICAgZWxpZiBtIGluICgnY2J6JywgJ2NibnonLCAndGJiJywgJ3RiaCcpOgogICAgICAgICAgICAgICAgc2VsZi5lbnF1ZXVlKGFkZHIgKyBpbnMuc2l6ZSwgZnN0YXJ0KQogICAgICAgICAgICBlbGlmIG0uc3RhcnRzd2l0aCgnYicpIGFuZCBtIG5vdCBpbiAoJ2JsJywnYmx4JywnYmZpJywnYmljJyk6CiAgICAgICAgICAgICAgICAjIOadoeS7tuWIhuaUrwogICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgIHNlbGYuZW5xdWV1ZShpbnMub3BlcmFuZHNbMF0uaW1tICYgfjEsIGZzdGFydCkKICAgICAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgICAgICAgICAgcGFzcwogICAgICAgICAgICAgICAgc2VsZi5lbnF1ZXVlKGFkZHIgKyBpbnMuc2l6ZSwgZnN0YXJ0KQogICAgICAgICAgICBlbGlmIG0gaW4gKCdwb3AnLCAnYngnKToKICAgICAgICAgICAgICAgIHBhc3MKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIHNlbGYuZW5xdWV1ZShhZGRyICsgaW5zLnNpemUsIGZzdGFydCkKCiAgICAgICAgcmV0dXJuIGxlbihzZWxmLmFsbF9pbnNucykKCiAgICAjIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIOWQjuWkhOeQhgogICAgZGVmIGJ1aWxkX3N0cmluZ19yZWZzKHNlbGYpOgogICAgICAgICIiIui/lOWbniB75Ye95pWw6LW35aeL5Zyw5Z2AOiBbKOaMh+S7pOWcsOWdgCwg5a2X56ym5LiyKV19IiIiCiAgICAgICAgcmVmcyA9IGNvbGxlY3Rpb25zLmRlZmF1bHRkaWN0KGxpc3QpCiAgICAgICAgZm9yIHBjLCBwb29sIGluIHNlbGYucGNfdGFyZ2V0cy5pdGVtcygpOgogICAgICAgICAgICBpbmZvID0gc2VsZi5saXRlcmFsX3ZhbHMuZ2V0KHBvb2wpCiAgICAgICAgICAgIGlmIGluZm8gYW5kICdzdHInIGluIGluZm86CiAgICAgICAgICAgICAgICAjIOaJvuWIsOWMheWQq+ivpSBwYyDnmoTlh73mlbAKICAgICAgICAgICAgICAgIHJlZnNbcGNdID0gKGluZm9bJ3N0cl9vZmYnXSwgaW5mb1snc3RyJ10pCiAgICAgICAgcmV0dXJuIHJlZnMKCiAgICBkZWYgZmluZF9mdW5jX3N0YXJ0X2ZvcihzZWxmLCBwYyk6CiAgICAgICAgIiIi5ZCR5YmN5om+5pyA6L+R55qE5Ye95pWw6L6555WM77yIYmwg55uu5qCHIC8g5YWl5Y+j77yJIiIiCiAgICAgICAgcmV0dXJuIHBjCgoKZGVmIG1haW4oKToKICAgIHNyYyA9ICd2ZWxhX2FwLmJpbicKICAgIG91dGRpciA9ICdhbmFseXNpcycKICAgIG9zLm1ha2VkaXJzKG91dGRpciwgZXhpc3Rfb2s9VHJ1ZSkKICAgIHdpdGggb3BlbihzcmMsICdyYicpIGFzIGY6CiAgICAgICAgZGF0YSA9IGYucmVhZCgpCiAgICBwcmludChmJ1sqXSB7c3JjfToge2xlbihkYXRhKX0gYnl0ZXMnKQoKICAgIGhkciA9IHsKICAgICAgICAnd29yZF8wMCc6IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBkYXRhLCAweDAwKVswXSwKICAgICAgICAnd29yZF8wNCc6IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBkYXRhLCAweDA0KVswXSwKICAgICAgICAnd29yZF8wOCc6IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBkYXRhLCAweDA4KVswXSwKICAgICAgICAnYm9vdF9zcCc6IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBkYXRhLCAweDBDKVswXSwKICAgIH0KICAgIHByaW50KGYnWypdIGJvb3QgaGVhZGVyOiB7aGRyfScpCgogICAgc3RyaW5ncyA9IEFuYWx5emVyLmJ1aWxkX3N0cmluZ3MoZGF0YSkKICAgIHByaW50KGYnWypdIOWtl+espuS4siB7bGVuKHN0cmluZ3MpfSDkuKonKQoKICAgIGF6ID0gQW5hbHl6ZXIoZGF0YSwgc3RyaW5ncykKICAgICMg5YWl5Y+jOiBib290IGhlYWRlciB3b3JkXzA4ICsg5Z+65Z2APyDku44gMHgxMCDlvIDlp4vvvIzlubbliqDlhaXlt7Lnn6XlhaXlj6MKICAgIGF6LmVucXVldWUoQVBfWElQX0JBU0UgKyBIRFJfU0laRSkKICAgICMg5bi46KeB5YWl5Y+j5YCZ6YCJOiAweDEwIOaYr+WFpeWPoyB0cmFtcG9saW5lCiAgICBuID0gYXoucnVuKCkKICAgIHByaW50KGYnWypdIOmAkuW9kuS4i+mZjeWPjeaxh+e8luWHuiB7bn0g5p2h5oyH5LukLCB7bGVuKGF6LnBjX3RhcmdldHMpfSDkuKogTERSIOWtl+mdoumHj+W8leeUqCcpCgogICAgcmVmcyA9IGF6LmJ1aWxkX3N0cmluZ19yZWZzKCkKICAgIHByaW50KGYnWypdIOino+aekOWHuuWtl+espuS4suW8leeUqCB7bGVuKHJlZnMpfSDlpIQnKQoKICAgICMg57uf6K6h5ZOq5Lqb5a2X56ym5Liy6KKr5byV55SoCiAgICBoaXRfc3RyaW5ncyA9IHt9CiAgICBmb3IgcGMsIChvZmYsIHMpIGluIHJlZnMuaXRlbXMoKToKICAgICAgICBoaXRfc3RyaW5ncy5zZXRkZWZhdWx0KG9mZiwgW10pLmFwcGVuZChwYykKCiAgICB3aXRoIG9wZW4ob3MucGF0aC5qb2luKG91dGRpciwgJzExX3JlY3Vyc2l2ZV9kaXNhc20uanNvbicpLCAndycpIGFzIGY6CiAgICAgICAganNvbi5kdW1wKHsKICAgICAgICAgICAgJ2hlYWRlcic6IGhkciwKICAgICAgICAgICAgJ2luc25fY291bnQnOiBuLAogICAgICAgICAgICAnbGl0X3JlZl9jb3VudCc6IGxlbihyZWZzKSwKICAgICAgICAgICAgJ3N0cmluZ3MnOiB7c3RyKGspOiB2IGZvciBrLCB2IGluIGhpdF9zdHJpbmdzLml0ZW1zKCl9LAogICAgICAgIH0sIGYsIGluZGVudD0xKQoKICAgICMg6L6T5Ye65Y+v6K+75oql5ZGKCiAgICB3aXRoIG9wZW4ob3MucGF0aC5qb2luKG91dGRpciwgJzExX3JlY3Vyc2l2ZV9kaXNhc20udHh0JyksICd3JykgYXMgZjoKICAgICAgICBmLndyaXRlKCc9PT09PSDpgJLlvZLkuIvpmY3lj43msYfnvJbvvJrlrZfnrKbkuLLlvJXnlKjooaggPT09PT1cbicpCiAgICAgICAgZi53cml0ZShmJ+aMh+S7pOaAu+aVsDoge259XG7lrZfnrKbkuLLlvJXnlKjmlbA6IHtsZW4ocmVmcyl9XG5cbicpCiAgICAgICAgZm9yIG9mZiBpbiBzb3J0ZWQoaGl0X3N0cmluZ3MpOgogICAgICAgICAgICBmLndyaXRlKGYnWzB4e29mZjowOFh9XSAie3N0cmluZ3Nbb2ZmXVs6OTBdfSJcbicpCiAgICAgICAgICAgIGZvciBwYyBpbiBzb3J0ZWQoaGl0X3N0cmluZ3Nbb2ZmXSk6CiAgICAgICAgICAgICAgICBmLndyaXRlKGYnICAgICAgPC0gMHh7cGM6MDhYfVxuJykKCiAgICBwcmludChmJ1sqXSAtPiB7b3V0ZGlyfS8xMV9yZWN1cnNpdmVfZGlzYXNtLnR4dCcpCiAgICByZXR1cm4gYXosIHN0cmluZ3MsIHJlZnMKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""
+vela_ap.bin 递归下降反编译器 —— 小米手环 10 Pro (BES BEST1503 / NuttX 12.x)
+
+相比线性反汇编，递归下降只跟随真实控制流，避免把数据/字面量池当代码，
+从而能正确还原 PC 相对 LDR 的字面量池引用，得到真实的字符串引用图。
+
+基址来自 bes-qemu: qemu/machine/miband.c:50  AP_XIP_BASE 0x0c000000
+"""
+import struct, json, re, os, sys, collections
+from capstone import *
+from capstone.arm import *
+
+AP_XIP_BASE = 0x0C000000
+HDR_SIZE    = 0x10
+FLASH_SIZE  = len(open('vela_ap.bin','rb').read())
+
+md = Cs(CS_ARCH_ARM, CS_MODE_THUMB)
+md.detail = True
+md.skipdata = False
+
+# ---------------------------------------------------------------- 数据结构
+class Func:
+    __slots__ = ('start', 'insns', 'calls', 'str_refs', 'ranges')
+    def __init__(self, start):
+        self.start = start
+        self.insns = {}     # addr -> insn
+        self.calls = set()
+        self.str_refs = []  # (insn_addr, str_off, str)
+        self.ranges = set() # 属于本函数的地址块
+
+class Analyzer:
+    def __init__(self, data, strings):
+        self.data = data
+        self.strings = strings
+        self.funcs = {}                 # addr -> Func
+        self.queue = collections.deque()
+        self.all_insns = {}             # addr -> insn
+        self.pc_targets = {}            # insn_addr -> literal pool addr
+        self.literal_vals = {}          # pool_addr -> u32 value
+
+    # -------------------------------------------------- 字符串表
+    @staticmethod
+    def build_strings(data):
+        out = {}
+        i, n = 0, len(data)
+        while i < n:
+            if 0x20 <= data[i] < 0x7f:
+                j = i
+                while j < n and 0x20 <= data[j] < 0x7f:
+                    j += 1
+                if j < n and data[j] == 0 and (j - i) >= 4:
+                    out[i] = data[i:j].decode('ascii', 'ignore')
+                i = j + 1
+            else:
+                i += 1
+        return out
+
+    # -------------------------------------------------- 字面量池解析
+    def read_literal(self, pool_addr):
+        """字面量池地址 -> (flash_offset, u32 value, 可能的字符串)"""
+        off = pool_addr - AP_XIP_BASE
+        if not (0 <= off <= len(self.data) - 4):
+            return None
+        val = struct.unpack_from('<I', self.data, off)[0]
+        # 情形 A: 值本身是 flash 内的字符串偏移
+        res = {'off': off, 'val': val}
+        for cand in (val, val & ~1):
+            if cand in self.strings:
+                res['str_off'] = cand
+                res['str'] = self.strings[cand]
+                break
+        else:
+            # 情形 B: 字面量池槽位直接指向字符串（值即字符串所在 flash 地址）
+            # NuttX 常用: 值 = flash 偏移 + 基址? 先试相对
+            pass
+        # 情形 C: 值是绝对 RAM 地址，无法直接映射 -> 跳过
+        return res
+
+    # -------------------------------------------------- 递归下降
+    def enqueue(self, addr, func_start=None):
+        addr &= ~1
+        if addr < AP_XIP_BASE + HDR_SIZE or addr >= AP_XIP_BASE + FLASH_SIZE:
+            return
+        self.queue.append((addr, func_start))
+
+    def run(self, max_insns=4_000_000):
+        while self.queue and len(self.all_insns) < max_insns:
+            addr, fstart = self.queue.popleft()
+            if addr in self.all_insns:
+                continue
+            off = addr - AP_XIP_BASE
+            if not (0 <= off < len(self.data)):
+                continue
+            code = self.data[off:off+8]
+            if len(code) < 2:
+                continue
+            ins = None
+            for i in md.disasm(code, addr, count=1):
+                ins = i
+                break
+            if ins is None:
+                continue
+            if ins.size != 2 and ins.size != 4:
+                continue
+
+            self.all_insns[addr] = ins
+
+            # 记录 LDR 字面量池
+            if ins.mnemonic == 'ldr' and len(ins.operands) == 2:
+                op = ins.operands[1]
+                if op.type == ARM_OP_MEM and op.mem.base == ARM_REG_PC:
+                    pool = ((addr + 4) & ~3) + op.mem.disp
+                    self.pc_targets[addr] = pool
+                    if pool not in self.literal_vals:
+                        r = self.read_literal(pool)
+                        if r:
+                            self.literal_vals[pool] = r
+
+            # 跟随控制流
+            m = ins.mnemonic
+            if m in ('b', 'bx'):
+                if m == 'b':
+                    self.enqueue(ins.operands[0].imm & ~1, fstart)
+                    continue          # 无 fall-through
+                else:
+                    continue          # bx rX: 间接，结束
+            elif m in ('bl', 'blx'):
+                if ins.operands and ins.operands[0].type == ARM_OP_IMM:
+                    self.enqueue(ins.operands[0].imm & ~1, ins.operands[0].imm & ~1)
+                self.enqueue(addr + ins.size, fstart)   # fall-through
+            elif m in ('cbz', 'cbnz', 'tbb', 'tbh'):
+                self.enqueue(addr + ins.size, fstart)
+            elif m.startswith('b') and m not in ('bl','blx','bfi','bic'):
+                # 条件分支
+                try:
+                    self.enqueue(ins.operands[0].imm & ~1, fstart)
+                except Exception:
+                    pass
+                self.enqueue(addr + ins.size, fstart)
+            elif m in ('pop', 'bx'):
+                pass
+            else:
+                self.enqueue(addr + ins.size, fstart)
+
+        return len(self.all_insns)
+
+    # -------------------------------------------------- 后处理
+    def build_string_refs(self):
+        """返回 {函数起始地址: [(指令地址, 字符串)]}"""
+        refs = collections.defaultdict(list)
+        for pc, pool in self.pc_targets.items():
+            info = self.literal_vals.get(pool)
+            if info and 'str' in info:
+                # 找到包含该 pc 的函数
+                refs[pc] = (info['str_off'], info['str'])
+        return refs
+
+    def find_func_start_for(self, pc):
+        """向前找最近的函数边界（bl 目标 / 入口）"""
+        return pc
+
+
+def main():
+    src = 'vela_ap.bin'
+    outdir = 'analysis'
+    os.makedirs(outdir, exist_ok=True)
+    with open(src, 'rb') as f:
+        data = f.read()
+    print(f'[*] {src}: {len(data)} bytes')
+
+    hdr = {
+        'word_00': struct.unpack_from('<I', data, 0x00)[0],
+        'word_04': struct.unpack_from('<I', data, 0x04)[0],
+        'word_08': struct.unpack_from('<I', data, 0x08)[0],
+        'boot_sp': struct.unpack_from('<I', data, 0x0C)[0],
+    }
+    print(f'[*] boot header: {hdr}')
+
+    strings = Analyzer.build_strings(data)
+    print(f'[*] 字符串 {len(strings)} 个')
+
+    az = Analyzer(data, strings)
+    # 入口: boot header word_08 + 基址? 从 0x10 开始，并加入已知入口
+    az.enqueue(AP_XIP_BASE + HDR_SIZE)
+    # 常见入口候选: 0x10 是入口 trampoline
+    n = az.run()
+    print(f'[*] 递归下降反汇编出 {n} 条指令, {len(az.pc_targets)} 个 LDR 字面量引用')
+
+    refs = az.build_string_refs()
+    print(f'[*] 解析出字符串引用 {len(refs)} 处')
+
+    # 统计哪些字符串被引用
+    hit_strings = {}
+    for pc, (off, s) in refs.items():
+        hit_strings.setdefault(off, []).append(pc)
+
+    with open(os.path.join(outdir, '11_recursive_disasm.json'), 'w') as f:
+        json.dump({
+            'header': hdr,
+            'insn_count': n,
+            'lit_ref_count': len(refs),
+            'strings': {str(k): v for k, v in hit_strings.items()},
+        }, f, indent=1)
+
+    # 输出可读报告
+    with open(os.path.join(outdir, '11_recursive_disasm.txt'), 'w') as f:
+        f.write('===== 递归下降反汇编：字符串引用表 =====\n')
+        f.write(f'指令总数: {n}\n字符串引用数: {len(refs)}\n\n')
+        for off in sorted(hit_strings):
+            f.write(f'[0x{off:08X}] "{strings[off][:90]}"\n')
+            for pc in sorted(hit_strings[off]):
+                f.write(f'      <- 0x{pc:08X}\n')
+
+    print(f'[*] -> {outdir}/11_recursive_disasm.txt')
+    return az, strings, refs
+
+if __name__ == '__main__':
+    main()

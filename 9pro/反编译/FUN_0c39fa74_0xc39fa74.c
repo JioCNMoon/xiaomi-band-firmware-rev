@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMzlmYTc0ICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzM5ZmE3NCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50ICpwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80LHVuZGVmaW5lZDQgcGFyYW1fNSxpbnQgKnBhcmFtXzYKICAgICAgICAgICAgKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICBpbnQgKnBpVmFyMzsKICBpbnQgKnBpVmFyNDsKICBpbnQgKnVuYWZmX3I0OwogIAogIGlWYXIxID0gKCoqKGNvZGUgKiopKHBhcmFtXzQgKyA4KSkocGFyYW1fMik7CiAgaWYgKGlWYXIxICE9IDB4MmYpIHsKICAgIHJldHVybiAxOwogIH0KICBwaVZhcjIgPSAoaW50ICopdW5hZmZfcjRbMHg5NF07CiAgd2hpbGUgKHBpVmFyMyA9IChpbnQgKil1bmFmZl9yNFsweDk0XSwgKGludCAqKXVuYWZmX3I0WzB4OTVdICE9IHBpVmFyMikgewogICAgcGlWYXIzID0gKGludCAqKSpwaVZhcjI7CiAgICBwaVZhcjIgPSBwaVZhcjIgKyAxOwogICAgaWYgKHBhcmFtXzIgPT0gcGlWYXIzKSB7CiAgICAgIHJldHVybiAyOwogICAgfQogIH0KICBkbyB7CiAgICBwaVZhcjQgPSBwaVZhcjM7CiAgICBpZiAocGlWYXIyID09IHBpVmFyNCkgYnJlYWs7CiAgICBwaVZhcjMgPSBwaVZhcjQgKyAxOwogIH0gd2hpbGUgKHBhcmFtXzMgIT0gKnBpVmFyNCk7CiAgcGFyYW1fNiA9IHBhcmFtXzI7CiAgZnVuY18weDBjMzY0ODQ4KHVuYWZmX3I0ICsgMHg5NCxwaVZhcjQsJnBhcmFtXzYpOwogIHBpVmFyMiA9IHBhcmFtXzY7CiAgKCoqKGNvZGUgKiopKCpwYXJhbV82ICsgMHhiYykpKHBhcmFtXzYpOwogIGZ1bmNfMHgwYzFjMjg0MChwaVZhcjJbNV0sdW5hZmZfcjRbNV0pOwogICgqKihjb2RlICoqKSgqdW5hZmZfcjQgKyAyMDApKSgpOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc39fa74  (thumb)
+
+undefined4
+FUN_0c39fa74(undefined4 param_1,int *param_2,int param_3,int param_4,undefined4 param_5,int *param_6
+            )
+
+{
+  int iVar1;
+  int *piVar2;
+  int *piVar3;
+  int *piVar4;
+  int *unaff_r4;
+  
+  iVar1 = (**(code **)(param_4 + 8))(param_2);
+  if (iVar1 != 0x2f) {
+    return 1;
+  }
+  piVar2 = (int *)unaff_r4[0x94];
+  while (piVar3 = (int *)unaff_r4[0x94], (int *)unaff_r4[0x95] != piVar2) {
+    piVar3 = (int *)*piVar2;
+    piVar2 = piVar2 + 1;
+    if (param_2 == piVar3) {
+      return 2;
+    }
+  }
+  do {
+    piVar4 = piVar3;
+    if (piVar2 == piVar4) break;
+    piVar3 = piVar4 + 1;
+  } while (param_3 != *piVar4);
+  param_6 = param_2;
+  func_0x0c364848(unaff_r4 + 0x94,piVar4,&param_6);
+  piVar2 = param_6;
+  (**(code **)(*param_6 + 0xbc))(param_6);
+  func_0x0c1c2840(piVar2[5],unaff_r4[5]);
+  (**(code **)(*unaff_r4 + 200))();
+  return 0;
+}
+
+

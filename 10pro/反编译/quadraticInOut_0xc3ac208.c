@@ -1,1 +1,11 @@
-Ly8gcXVhZHJhdGljSW5PdXQgQCAweGMzYWMyMDggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogcXVhZHJhdGljSW5PdXQodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMTM1NjA7CiAgZnVuY18weDBjM2EzOGNjKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// quadraticInOut @ 0xc3ac208  (FUN_0c3a2658)
+
+undefined4 * quadraticInOut(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd13560;
+  func_0x0c3a38cc();
+  return param_1;
+}
+
+

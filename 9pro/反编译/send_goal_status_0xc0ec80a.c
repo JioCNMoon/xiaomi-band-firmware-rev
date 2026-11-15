@@ -1,1 +1,11 @@
-Ly8gc2VuZF9nb2FsX3N0YXR1cyBAIDB4YzBlYzgwYSAgKHRodW1iKQoKdm9pZCBzZW5kX2dvYWxfc3RhdHVzKHZvaWQpCgp7CiAgZnVuY18weDBjMDcwNzkwKCk7CiAgZnVuY18weDBjMGYwNzkwKCk7CiAgcmV0dXJuOwp9CgoK
+// send_goal_status @ 0xc0ec80a  (thumb)
+
+void send_goal_status(void)
+
+{
+  func_0x0c070790();
+  func_0x0c0f0790();
+  return;
+}
+
+

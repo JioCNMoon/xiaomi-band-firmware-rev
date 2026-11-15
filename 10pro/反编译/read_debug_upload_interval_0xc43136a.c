@@ -1,1 +1,10 @@
-Ly8gcmVhZF9kZWJ1Z191cGxvYWRfaW50ZXJ2YWwgQCAweGM0MzEzNmEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlYWRfZGVidWdfdXBsb2FkX2ludGVydmFsKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzQzMTBhMChwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// read_debug_upload_interval @ 0xc43136a  (FUN_0c3a2658)
+
+void read_debug_upload_interval(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c4310a0(param_3);
+  return;
+}
+
+

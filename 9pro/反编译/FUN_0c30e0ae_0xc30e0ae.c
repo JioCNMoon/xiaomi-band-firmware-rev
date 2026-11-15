@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzBlMGFlICAodGh1bWIpCgp2b2lkIEZVTl8wYzMwZTBhZShpbnQgcGFyYW1fMSkKCnsKICAqKHVpbnQgKikocGFyYW1fMSArIDB4OGMpID0gKih1aW50ICopKHBhcmFtXzEgKyAweDhjKSB8IDE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc30e0ae  (thumb)
+
+void FUN_0c30e0ae(int param_1)
+
+{
+  *(uint *)(param_1 + 0x8c) = *(uint *)(param_1 + 0x8c) | 1;
+  return;
+}
+
+

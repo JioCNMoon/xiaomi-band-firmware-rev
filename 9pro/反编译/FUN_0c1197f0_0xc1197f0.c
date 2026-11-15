@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMTE5N2YwICAodGh1bWIpCgp2b2lkIEZVTl8wYzExOTdmMCh2b2lkKQoKewogIGNoYXIgKmV4dHJhb3V0X3IxOwogIGNoYXIgY1ZhcjE7CiAgaW50IHVuYWZmX3I3OwogIAogIGxhdW5jaGVyX3BhZ2VfZ2V0X2ljb25fYXBwaWQoKTsKICBjVmFyMSA9ICpleHRyYW91dF9yMTsKICBpZiAoY1ZhcjEgIT0gJ1wwJykgewogICAgY1ZhcjEgPSAnXHgwMyc7CiAgfQogICooY2hhciAqKSh1bmFmZl9yNyArIDQpID0gY1ZhcjE7CiAgaWYgKGNSYW0yMDBiYzZiMCA9PSAnXHgwMicpIHsKICAgIHVSYW0yMDBiYzZlOCA9IHVSYW0yMDBiYzZmODsKICB9CiAgbWVkaWFfZGF0YV93cml0ZV9tYW5hZ2VfZmlsZSgweGMsdW5hZmZfcjcgKyA0KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc1197f0  (thumb)
+
+void FUN_0c1197f0(void)
+
+{
+  char *extraout_r1;
+  char cVar1;
+  int unaff_r7;
+  
+  launcher_page_get_icon_appid();
+  cVar1 = *extraout_r1;
+  if (cVar1 != '\0') {
+    cVar1 = '\x03';
+  }
+  *(char *)(unaff_r7 + 4) = cVar1;
+  if (cRam200bc6b0 == '\x02') {
+    uRam200bc6e8 = uRam200bc6f8;
+  }
+  media_data_write_manage_file(0xc,unaff_r7 + 4);
+  return;
+}
+
+

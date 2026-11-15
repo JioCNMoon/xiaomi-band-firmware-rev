@@ -1,1 +1,10 @@
-Ly8gcmVhZGp1c3Rfc2Nyb2xsIEAgMHhjN2Q2ZDJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZWFkanVzdF9zY3JvbGwodm9pZCkKCnsKICBmdW5jXzB4MGMxZDdlZWMoKTsKICByZXR1cm47Cn0KCgo=
+// readjust_scroll @ 0xc7d6d2c  (FUN_0c3a2658)
+
+void readjust_scroll(void)
+
+{
+  func_0x0c1d7eec();
+  return;
+}
+
+

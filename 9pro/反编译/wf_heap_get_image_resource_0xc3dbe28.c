@@ -1,1 +1,18 @@
-Ly8gd2ZfaGVhcF9nZXRfaW1hZ2VfcmVzb3VyY2UgQCAweGMzZGJlMjggICh0aHVtYikKCnVuZGVmaW5lZDQgd2ZfaGVhcF9nZXRfaW1hZ2VfcmVzb3VyY2UodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmIChwYXJhbV8xID09ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNzU0Y2U5LDB4MmM2OWRjNjcsMHgyYzc1ODU1Yyk7CiAgICB1VmFyMSA9IDB4ZmZmZmZmZmY7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSBGVU5fMGMzZGJkZjQoKnBhcmFtXzEpOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// wf_heap_get_image_resource @ 0xc3dbe28  (thumb)
+
+undefined4 wf_heap_get_image_resource(undefined4 *param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 == (undefined4 *)0x0) {
+    func_0x0c06b0e8(3,0x2c754ce9,0x2c69dc67,0x2c75855c);
+    uVar1 = 0xffffffff;
+  }
+  else {
+    uVar1 = FUN_0c3dbdf4(*param_1);
+  }
+  return uVar1;
+}
+
+

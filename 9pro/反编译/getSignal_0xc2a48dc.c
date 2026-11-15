@@ -1,1 +1,19 @@
-Ly8gZ2V0U2lnbmFsIEAgMHhjMmE0OGRjICAodGh1bWIpCgp2b2lkIGdldFNpZ25hbChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgOCkgPT0gJ1xhJykgewogICAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgNCk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICBpVmFyMSA9ICooaW50ICopKGlWYXIxICsgNCk7CiAgICB9CiAgICBmdW5jXzB4MGMxZjAyZWMoKih1bmRlZmluZWQ0ICopKGlSYW0yMDBjZjIzMCArIDB4YyksMCxwYXJhbV8zLGlSYW0yMDBjZjIzMCxwYXJhbV80KTsKICAgIGZ1bmNfMHgwYzFjMjc4NChpVmFyMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// getSignal @ 0xc2a48dc  (thumb)
+
+void getSignal(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  if (*(char *)(param_1 + 8) == '\a') {
+    iVar1 = *(int *)(param_1 + 4);
+    if (iVar1 != 0) {
+      iVar1 = *(int *)(iVar1 + 4);
+    }
+    func_0x0c1f02ec(*(undefined4 *)(iRam200cf230 + 0xc),0,param_3,iRam200cf230,param_4);
+    func_0x0c1c2784(iVar1);
+  }
+  return;
+}
+
+

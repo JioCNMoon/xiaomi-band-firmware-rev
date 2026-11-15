@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMzFmNTU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMxZjU1NChpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBGVU5fMGMzMWY0ZjgoKTsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc31f554  (thumb)
+
+undefined4 FUN_0c31f554(int param_1)
+
+{
+  if (param_1 != 0) {
+    FUN_0c31f4f8();
+  }
+  return 1;
+}
+
+

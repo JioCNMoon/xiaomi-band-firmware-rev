@@ -1,1 +1,16 @@
-Ly8gc3lzdGVtX3NlbnNvcl9vblJlZ2lzdGVyIEAgMHhjMThhZmM4ICAoRlVOXzBjM2EyNjU4KQoKaW50IHN5c3RlbV9zZW5zb3Jfb25SZWdpc3RlcgogICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gRlVOXzBjMTM4ZmNjKDEsMHhlOCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzE4OWZiMCgpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// system_sensor_onRegister @ 0xc18afc8  (FUN_0c3a2658)
+
+int system_sensor_onRegister
+              (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c138fcc(1,0xe8,param_3,param_4,param_4);
+  if (iVar1 != 0) {
+    func_0x0c189fb0();
+  }
+  return iVar1;
+}
+
+

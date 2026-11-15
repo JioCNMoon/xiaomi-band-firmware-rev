@@ -1,1 +1,15 @@
-Ly8gY29sb3JfaGV4IEAgMHhjMzg4YzVjICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgY29sb3JfaGV4KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IHVuYWZmX3I0OwogIAogICoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNCArIHBhcmFtXzMpID0gMHg4ZDU0OwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// color_hex @ 0xc388c5c  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void color_hex(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int unaff_r4;
+  
+  *(undefined2 *)(unaff_r4 + param_3) = 0x8d54;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

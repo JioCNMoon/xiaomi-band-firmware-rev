@@ -1,1 +1,18 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzE1MzA1NCAgKHRodW1iKQoKdm9pZCBvbl9kZXN0cm95KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNzsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIGludCBpU3RhY2swMDAwMDAwYzsKICAKICAqdW5hZmZfcjcgPSAwOwogIHVuYWZmX3I3WzFdID0gMzsKICBpU3RhY2swMDAwMDAwYyA9IChpbnQpKihzaG9ydCAqKShwYXJhbV8yICsgMHgzMik7CiAgdVN0YWNrMDAwMDAwMDAgPSBwYXJhbV8xOwogICgqKihjb2RlICoqKShwYXJhbV8yICsgMHgyYykpKCk7CiAgcmV0dXJuOwp9CgoK
+// on_destroy @ 0xc153054  (thumb)
+
+void on_destroy(undefined4 param_1,int param_2)
+
+{
+  undefined4 *unaff_r7;
+  undefined4 uStack00000000;
+  int iStack0000000c;
+  
+  *unaff_r7 = 0;
+  unaff_r7[1] = 3;
+  iStack0000000c = (int)*(short *)(param_2 + 0x32);
+  uStack00000000 = param_1;
+  (**(code **)(param_2 + 0x2c))();
+  return;
+}
+
+

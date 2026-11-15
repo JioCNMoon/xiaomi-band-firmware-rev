@@ -1,1 +1,20 @@
-Ly8gdHJpYWxfc3RvcCBAIDB4YzQyNjgxNCAgKHRodW1iKQoKdm9pZCB0cmlhbF9zdG9wKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLHVuZGVmaW5lZDEgcGFyYW1fNCkKCnsKICBpbnQgKnBpVmFyMTsKICAKICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjMDcxMTcwKDB4MTQpOwogIGZ1bmNfMHgwYzQzNDljMChwaVZhcjEsMCwweDE0KTsKICBwaVZhcjFbM10gPSAwOwogICpwaVZhcjEgPSBwYXJhbV8xOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBpVmFyMSArIDB4MTEpID0gMTsKICBwaVZhcjFbMV0gPSBwYXJhbV8xICsgcGFyYW1fMjsKICBwaVZhcjFbMl0gPSBwYXJhbV8zOwogICoodW5kZWZpbmVkMSAqKShwaVZhcjEgKyA0KSA9IHBhcmFtXzQ7CiAgZnVuY18weDBjMzE2Yjg4KHVSYW0yMDBkNTEzYywmVU5LXzBjM2FlNjc1LCZVTktfMGMzYWU2NzUscGlWYXIxLDEpOwogIHJldHVybjsKfQoKCg==
+// trial_stop @ 0xc426814  (thumb)
+
+void trial_stop(int param_1,int param_2,int param_3,undefined1 param_4)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)func_0x0c071170(0x14);
+  func_0x0c4349c0(piVar1,0,0x14);
+  piVar1[3] = 0;
+  *piVar1 = param_1;
+  *(undefined1 *)((int)piVar1 + 0x11) = 1;
+  piVar1[1] = param_1 + param_2;
+  piVar1[2] = param_3;
+  *(undefined1 *)(piVar1 + 4) = param_4;
+  func_0x0c316b88(uRam200d513c,&UNK_0c3ae675,&UNK_0c3ae675,piVar1,1);
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gcGFpcl9jb250aW51ZV90aW1lcl9kZWxldGUgQCAweGMxNWVjYWMgICh0aHVtYikKCnZvaWQgcGFpcl9jb250aW51ZV90aW1lcl9kZWxldGUKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBzd2l0Y2hfZXZlbnQocGFyYW1fMyxwYXJhbV80LDB4MzIscGFyYW1fNCxwYXJhbV80KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgX2hhbmRsZV9zcG9ydF9hbGdvX2RhdGEocGFyYW1fMSxpVmFyMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// pair_continue_timer_delete @ 0xc15ecac  (thumb)
+
+void pair_continue_timer_delete
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = switch_event(param_3,param_4,0x32,param_4,param_4);
+  if (iVar1 != 0) {
+    _handle_sport_algo_data(param_1,iVar1);
+  }
+  return;
+}
+
+

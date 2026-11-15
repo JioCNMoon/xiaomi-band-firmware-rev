@@ -1,1 +1,23 @@
-Ly8gcGF5Y29kZV9jbGlja191cGRhdGVfcXJfY2IgQCAweGMwZWY3MmMgICh0aHVtYikKCnZvaWQgcGF5Y29kZV9jbGlja191cGRhdGVfcXJfY2Iodm9pZCkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIHVuZGVmaW5lZDEgdW5hZmZfcjQ7CiAgCiAgdVJhbTAwMDAwMDEzID0gdW5hZmZfcjQ7CiAgcHVWYXIyID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGMwNzExNzAoMHhjKTsKICBpZiAocHVWYXIyICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICBwdVZhcjJbMl0gPSAweGI7CiAgICAqcHVWYXIyID0gcHVSYW0yMDBhMTYwYzsKICAgIHB1VmFyMlsxXSA9IDB4MjAwYTE2MGM7CiAgICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKSgoaW50KXB1UmFtMjAwYTE2MGMgKyA0KTsKICAgIHB1UmFtMjAwYTE2MGMgPSBwdVZhcjI7CiAgICAqcHVWYXIxID0gcHVWYXIyOwogIH0KICByZXR1cm47Cn0KCgo=
+// paycode_click_update_qr_cb @ 0xc0ef72c  (thumb)
+
+void paycode_click_update_qr_cb(void)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  undefined1 unaff_r4;
+  
+  uRam00000013 = unaff_r4;
+  puVar2 = (undefined4 *)func_0x0c071170(0xc);
+  if (puVar2 != (undefined4 *)0x0) {
+    puVar2[2] = 0xb;
+    *puVar2 = puRam200a160c;
+    puVar2[1] = 0x200a160c;
+    puVar1 = (undefined4 *)((int)puRam200a160c + 4);
+    puRam200a160c = puVar2;
+    *puVar1 = puVar2;
+  }
+  return;
+}
+
+

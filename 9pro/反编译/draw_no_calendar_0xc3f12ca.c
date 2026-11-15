@@ -1,1 +1,19 @@
-Ly8gZHJhd19ub19jYWxlbmRhciBAIDB4YzNmMTJjYSAgKHRodW1iKQoKdm9pZCBkcmF3X25vX2NhbGVuZGFyKGZsb2F0ICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBmbG9hdCBmVmFyMjsKICAKICBpVmFyMSA9IDA7CiAgZG8gewogICAgZlZhcjIgPSAoZmxvYXQpZnVuY18weDBjNDhjMDI4KC0qcGFyYW1fMSk7CiAgICBpVmFyMSA9IGlWYXIxICsgMTsKICAgICpwYXJhbV8xID0gMS4wIC8gKGZWYXIyICsgMS4wKTsKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMTsKICB9IHdoaWxlIChpVmFyMSAhPSBwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// draw_no_calendar @ 0xc3f12ca  (thumb)
+
+void draw_no_calendar(float *param_1,int param_2)
+
+{
+  int iVar1;
+  float fVar2;
+  
+  iVar1 = 0;
+  do {
+    fVar2 = (float)func_0x0c48c028(-*param_1);
+    iVar1 = iVar1 + 1;
+    *param_1 = 1.0 / (fVar2 + 1.0);
+    param_1 = param_1 + 1;
+  } while (iVar1 != param_2);
+  return;
+}
+
+

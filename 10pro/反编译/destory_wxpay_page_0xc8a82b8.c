@@ -1,1 +1,17 @@
-Ly8gZGVzdG9yeV93eHBheV9wYWdlIEAgMHhjOGE4MmI4ICAoRlVOXzBjM2EyNjU4KQoKaW50IGRlc3Rvcnlfd3hwYXlfcGFnZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICB1VmFyMiA9ICpwYXJhbV8yOwogIGlWYXIxID0gZnVuY18weDBjNjg5NjY0KDB4Mjc4KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjOTMwM2Q0KGlWYXIxLHVWYXIyLDApOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// destory_wxpay_page @ 0xc8a82b8  (FUN_0c3a2658)
+
+int destory_wxpay_page(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *param_2;
+  iVar1 = func_0x0c689664(0x278);
+  if (iVar1 != 0) {
+    func_0x0c9303d4(iVar1,uVar2,0);
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMzFhMjY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxYTI2NChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICBzaG9ydCAqcHNWYXIzOwogIHVuZGVmaW5lZDEgKnB1VmFyNDsKICB1bmRlZmluZWQxICpwdVZhcjU7CiAgaW50IGlWYXI2OwogIAogIGlWYXI2ID0gKnBhcmFtXzE7CiAgdVZhcjEgPSBmdW5jXzB4MGM0NmEzY2MoKnBhcmFtXzIpOwogIGlWYXIyID0gcGFnZUZ1bmNDYWNoZShpVmFyNiw2LHVWYXIxKTsKICBwdVZhcjQgPSAodW5kZWZpbmVkMSAqKShpVmFyNiArIGlWYXIyKTsKICBmb3IgKHBzVmFyMyA9IChzaG9ydCAqKSpwYXJhbV8yOyBwc1ZhcjMgIT0gKHNob3J0ICopMHgwOyBwc1ZhcjMgPSAqKHNob3J0ICoqKShwc1ZhcjMgKyAtNCkpIHsKICAgIGlmIChwc1ZhcjNbMV0gPT0gKnBzVmFyMykgewogICAgICAqcHVWYXI0ID0gOTsKICAgICAgcHVWYXI1ID0gcHVWYXI0ICsgMzsKICAgICAgcHVWYXI0WzFdID0gKGNoYXIpKCh1c2hvcnQpKnBzVmFyMyA+PiA4KTsKICAgICAgcHVWYXI0WzJdID0gKGNoYXIpKnBzVmFyMzsKICAgIH0KICAgIGVsc2UgewogICAgICAqcHVWYXI0ID0gMTA7CiAgICAgIHB1VmFyNSA9IHB1VmFyNCArIDU7CiAgICAgIHB1VmFyNFsxXSA9IChjaGFyKSgodXNob3J0KSpwc1ZhcjMgPj4gOCk7CiAgICAgIHB1VmFyNFsyXSA9IChjaGFyKSpwc1ZhcjM7CiAgICAgIHB1VmFyNFszXSA9IChjaGFyKSgodXNob3J0KXBzVmFyM1sxXSA+PiA4KTsKICAgICAgcHVWYXI0WzRdID0gKGNoYXIpcHNWYXIzWzFdOwogICAgfQogICAgcHVWYXI0ID0gcHVWYXI1OwogIH0KICAqcGFyYW1fMSA9IChpbnQpcHVWYXI0OwogIHJldHVybjsKfQoKCg==
+//  @ 0xc31a264  (thumb)
+
+void FUN_0c31a264(int *param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  short *psVar3;
+  undefined1 *puVar4;
+  undefined1 *puVar5;
+  int iVar6;
+  
+  iVar6 = *param_1;
+  uVar1 = func_0x0c46a3cc(*param_2);
+  iVar2 = pageFuncCache(iVar6,6,uVar1);
+  puVar4 = (undefined1 *)(iVar6 + iVar2);
+  for (psVar3 = (short *)*param_2; psVar3 != (short *)0x0; psVar3 = *(short **)(psVar3 + -4)) {
+    if (psVar3[1] == *psVar3) {
+      *puVar4 = 9;
+      puVar5 = puVar4 + 3;
+      puVar4[1] = (char)((ushort)*psVar3 >> 8);
+      puVar4[2] = (char)*psVar3;
+    }
+    else {
+      *puVar4 = 10;
+      puVar5 = puVar4 + 5;
+      puVar4[1] = (char)((ushort)*psVar3 >> 8);
+      puVar4[2] = (char)*psVar3;
+      puVar4[3] = (char)((ushort)psVar3[1] >> 8);
+      puVar4[4] = (char)psVar3[1];
+    }
+    puVar4 = puVar5;
+  }
+  *param_1 = (int)puVar4;
+  return;
+}
+
+

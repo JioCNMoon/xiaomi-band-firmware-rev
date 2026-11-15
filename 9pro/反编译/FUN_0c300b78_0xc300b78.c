@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMzAwYjc4ICAodGh1bWIpCgppbnQgRlVOXzBjMzAwYjc4KGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCBpVmFyMzsKICAKICBpVmFyMyA9ICooaW50ICopKHBhcmFtXzEgKyAweDE0KTsKICBpZiAoKGlWYXIzICE9IDApICYmICgqKGludCAqKShwYXJhbV8xICsgMHgxMCkgIT0gMCkpIGdvdG8gTEFCXzBjMzAwYjkyOwogIHVWYXIyID0gMHg1ODk7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBmdW5jXzB4MGMwNjRiOGEoMHgyYzZmMGQ5Mix1VmFyMiwwKTsKTEFCXzBjMzAwYjkyOgogICAgaVZhcjEgPSBmdW5jXzB4MGMwNjllNDAoaVZhcjMpOwogICAgaWYgKGlWYXIxIDwgMCkgYnJlYWs7CiAgICBpZiAoKihjaGFyICopKGlWYXIzICsgMHgxOSkgIT0gJ1wwJykgewogICAgICAqKGNoYXIgKikoaVZhcjMgKyAweDE5KSA9ICooY2hhciAqKShpVmFyMyArIDB4MTkpICsgLTE7CiAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCkgPSAwOwogICAgICBpZiAoKCooY2hhciAqKShpVmFyMyArIDB4MTkpID09ICdcMCcpICYmICgoaW50KSgodWludCkqKGJ5dGUgKikoaVZhcjMgKyAweDFhKSA8PCAweDFmKSA8IDApKSB7CiAgICAgICAgZnVuY18weDBjNDgxYjVjKCk7CiAgICAgICAgZnVuY18weDBjMDcwNzkwKCoodW5kZWZpbmVkNCAqKShpVmFyMyArIDB4MjApKTsKICAgICAgICBmdW5jXzB4MGMwNzA3OTAoaVZhcjMpOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGZ1bmNfMHgwYzA2OWVkNChpVmFyMyk7CiAgICAgIH0KICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICB1VmFyMiA9IDB4NTk5OwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc300b78  (thumb)
+
+int FUN_0c300b78(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  
+  iVar3 = *(int *)(param_1 + 0x14);
+  if ((iVar3 != 0) && (*(int *)(param_1 + 0x10) != 0)) goto LAB_0c300b92;
+  uVar2 = 0x589;
+  while( true ) {
+    func_0x0c064b8a(0x2c6f0d92,uVar2,0);
+LAB_0c300b92:
+    iVar1 = func_0x0c069e40(iVar3);
+    if (iVar1 < 0) break;
+    if (*(char *)(iVar3 + 0x19) != '\0') {
+      *(char *)(iVar3 + 0x19) = *(char *)(iVar3 + 0x19) + -1;
+      *(undefined4 *)(param_1 + 0x14) = 0;
+      if ((*(char *)(iVar3 + 0x19) == '\0') && ((int)((uint)*(byte *)(iVar3 + 0x1a) << 0x1f) < 0)) {
+        func_0x0c481b5c();
+        func_0x0c070790(*(undefined4 *)(iVar3 + 0x20));
+        func_0x0c070790(iVar3);
+      }
+      else {
+        func_0x0c069ed4(iVar3);
+      }
+      return 0;
+    }
+    uVar2 = 0x599;
+  }
+  return iVar1;
+}
+
+

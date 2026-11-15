@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMmVlZWM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlZWVjNChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgKnVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBpbnQgaVZhcjI7CiAgY2hhciBpbl9aUjsKICAKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmIChpbl9aUiAhPSAnXDAnKSB7CiAgICAgIGlWYXIyID0gKihpbnQgKikodW5hZmZfcjUgKyA4KTsKICAgICAgZnVuY18weDBjMWQ3ZWNlKDB4MjAwYWNkYzQsdW5hZmZfcjQpOwogICAgICBpZiAoKGNvZGUgKil1bmFmZl9yNFs0XSAhPSAoY29kZSAqKTB4MCkgewogICAgICAgICgqKGNvZGUgKil1bmFmZl9yNFs0XSkodW5hZmZfcjQsdW5hZmZfcjRbNl0sdW5hZmZfcjRbMV0pOwogICAgICB9CiAgICAgIGlmICh1bmFmZl9yNFs2XSAhPSAwKSB7CiAgICAgICAgZnVuY18weDBjNDc0NTRjKCZVTktfMGMyNDI4MzUpOwogICAgICB9CiAgICAgIGZ1bmNfMHgwYzFkODQ5OCh1bmFmZl9yNCk7CiAgICAgIGlWYXIxID0gKihpbnQgKikodW5hZmZfcjUgKyA4KTsKICAgICAgaWYgKCgoaVZhcjEgIT0gMCkgJiYgKGlWYXIxICE9IGlWYXIyKSkgJiYgKCooaW50ICopKGlWYXIxICsgMHgxOCkgIT0gMCkpIHsKICAgICAgICBmdW5jXzB4MGMxYmJhYmEoKihpbnQgKikoaVZhcjEgKyAweDE4KSwxKTsKICAgICAgfQogICAgICByZXR1cm47CiAgICB9CiAgICB1bmFmZl9yNCA9ICooaW50ICoqKSgoaW50KXVuYWZmX3I0ICsgcGFyYW1fNCk7CiAgICBpZiAodW5hZmZfcjQgPT0gKGludCAqKTB4MCkgYnJlYWs7CiAgICBpbl9aUiA9IHBhcmFtXzEgPT0gKnVuYWZmX3I0OwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc2eeec4  (thumb)
+
+void FUN_0c2eeec4(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  int *unaff_r4;
+  int unaff_r5;
+  int iVar2;
+  char in_ZR;
+  
+  while( true ) {
+    if (in_ZR != '\0') {
+      iVar2 = *(int *)(unaff_r5 + 8);
+      func_0x0c1d7ece(0x200acdc4,unaff_r4);
+      if ((code *)unaff_r4[4] != (code *)0x0) {
+        (*(code *)unaff_r4[4])(unaff_r4,unaff_r4[6],unaff_r4[1]);
+      }
+      if (unaff_r4[6] != 0) {
+        func_0x0c47454c(&UNK_0c242835);
+      }
+      func_0x0c1d8498(unaff_r4);
+      iVar1 = *(int *)(unaff_r5 + 8);
+      if (((iVar1 != 0) && (iVar1 != iVar2)) && (*(int *)(iVar1 + 0x18) != 0)) {
+        func_0x0c1bbaba(*(int *)(iVar1 + 0x18),1);
+      }
+      return;
+    }
+    unaff_r4 = *(int **)((int)unaff_r4 + param_4);
+    if (unaff_r4 == (int *)0x0) break;
+    in_ZR = param_1 == *unaff_r4;
+  }
+  return;
+}
+
+

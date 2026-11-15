@@ -1,1 +1,11 @@
-Ly8gX19jZl9fIEAgMHhjMDIzY2Q0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBfX2NmX18odW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIEZVTl8wYzAyM2JhMCgweDIwMGIwMjU0LDIscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHVSYW00MDA4NjA1MCA9IHVSYW00MDA4NjA1MCB8IDB4MjAwMDsKICByZXR1cm47Cn0KCgo=
+// __cf__ @ 0xc023cd4  (FUN_0c3a2658)
+
+void __cf__(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  FUN_0c023ba0(0x200b0254,2,param_3,param_4,param_4);
+  uRam40086050 = uRam40086050 | 0x2000;
+  return;
+}
+
+

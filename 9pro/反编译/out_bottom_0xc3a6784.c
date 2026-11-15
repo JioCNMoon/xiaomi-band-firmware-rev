@@ -1,1 +1,10 @@
-Ly8gb3V0X2JvdHRvbSBAIDB4YzNhNjc4NCAgKHRodW1iKQoKdm9pZCBvdXRfYm90dG9tKGludCBwYXJhbV8xKQoKewogIEZVTl8wYzNhNjc1OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjRjKSk7CiAgcmV0dXJuOwp9CgoK
+// out_bottom @ 0xc3a6784  (thumb)
+
+void out_bottom(int param_1)
+
+{
+  FUN_0c3a6758(*(undefined4 *)(param_1 + 0x24c));
+  return;
+}
+
+

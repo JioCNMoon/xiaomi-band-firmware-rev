@@ -1,1 +1,12 @@
-Ly8gbHZfZ3JhZGllbnRfY2FsY3VsYXRlIEAgMHhjMGFlZTk2ICAodGh1bWIpCgp2b2lkIGx2X2dyYWRpZW50X2NhbGN1bGF0ZShpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBGVU5fMGMwYTY0YjAocGFyYW1fMSwweGQ4KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// lv_gradient_calculate @ 0xc0aee96  (thumb)
+
+void lv_gradient_calculate(int param_1)
+
+{
+  if (param_1 != 0) {
+    FUN_0c0a64b0(param_1,0xd8);
+  }
+  return;
+}
+
+

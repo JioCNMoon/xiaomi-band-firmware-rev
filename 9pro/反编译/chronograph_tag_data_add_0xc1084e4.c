@@ -1,1 +1,41 @@
-Ly8gY2hyb25vZ3JhcGhfdGFnX2RhdGFfYWRkIEAgMHhjMTA4NGU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGNocm9ub2dyYXBoX3RhZ19kYXRhX2FkZCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICBpbnQgaVZhcjQ7CiAgdWludCB1VmFyNTsKICB1bmRlZmluZWQ4IHVWYXI2OwogIGxvbmdsb25nIGxWYXI3OwogIHVpbnQgdVN0YWNrXzFjOwogIAogIGlWYXIxID0gRlVOXzBjMGZmZjk0KHBhcmFtXzEsMSwmdVN0YWNrXzFjKTsKICB1VmFyNiA9IGNhbGN1bGF0ZV93aGV0aGVyX2hhdmVfZmVzKHBhcmFtXzEsMik7CiAgdVZhcjIgPSBnZXRfZmVzX3R5cGUoKGludCl1VmFyNiwoaW50KSgodWxvbmdsb25nKXVWYXI2ID4+IDB4MjApLHVTdGFja18xYyk7CiAgbFZhcjcgPSBuZXdfZHJhd19kZXRhaWxfdGltZShwYXJhbV8xLDMsMHhmZmZmZmZmZiwweGZmZmZmZmZmKTsKICBpVmFyNCA9IChpbnQpKCh1bG9uZ2xvbmcpbFZhcjcgPj4gMHgyMCk7CiAgdVZhcjMgPSAodWludClsVmFyNzsKICB1VmFyNSA9IHVTdGFja18xYzsKICBpZiAoKChpbnQpKHVpbnQpKHVTdGFja18xYyA8IHVWYXIzKSA8PSAtaVZhcjQpICYmICh1VmFyNSA9IHVWYXIzLCBsVmFyNyA8IDApKSB7CiAgICB1VmFyNSA9ICh1aW50KSh1U3RhY2tfMWMgIT0gMCk7CiAgICBpZiAoKGludCkoKGlWYXI0ICsgdVZhcjUpIC0gKHVpbnQpKHVWYXIzIDwgLXVTdGFja18xYykpIDwgMCA9PQogICAgICAgIChTQk9SUk9XNChpVmFyNCwtdVZhcjUpICE9IFNCT1JST1c0KGlWYXI0ICsgdVZhcjUsKHVpbnQpKHVWYXIzIDwgLXVTdGFja18xYykpKSkgewogICAgICB1VmFyNSA9IHVTdGFja18xYyArIDEgKyB1VmFyMzsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyNSA9IDA7CiAgICB9CiAgfQogIGlmICh1VmFyNSA8IHVWYXIyKSB7CiAgICB1cGRhdGVfYmFyX2NvbG9yKHBhcmFtXzEsMHgyYzYyOTk2ZSk7CiAgfQogIGVsc2UgewogICAgdGltZXJfc2NyZWVuX3JlbGVhc2UocGFyYW1fMSwodVZhcjIgLSAxKSArIGlWYXIxLCgxIC0gdVZhcjIpICsgdVZhcjUpOwogIH0KICByZXR1cm4gMTsKfQoKCg==
+// chronograph_tag_data_add @ 0xc1084e4  (thumb)
+
+undefined4 chronograph_tag_data_add(undefined4 param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+  uint uVar5;
+  undefined8 uVar6;
+  longlong lVar7;
+  uint uStack_1c;
+  
+  iVar1 = FUN_0c0fff94(param_1,1,&uStack_1c);
+  uVar6 = calculate_whether_have_fes(param_1,2);
+  uVar2 = get_fes_type((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),uStack_1c);
+  lVar7 = new_draw_detail_time(param_1,3,0xffffffff,0xffffffff);
+  iVar4 = (int)((ulonglong)lVar7 >> 0x20);
+  uVar3 = (uint)lVar7;
+  uVar5 = uStack_1c;
+  if (((int)(uint)(uStack_1c < uVar3) <= -iVar4) && (uVar5 = uVar3, lVar7 < 0)) {
+    uVar5 = (uint)(uStack_1c != 0);
+    if ((int)((iVar4 + uVar5) - (uint)(uVar3 < -uStack_1c)) < 0 ==
+        (SBORROW4(iVar4,-uVar5) != SBORROW4(iVar4 + uVar5,(uint)(uVar3 < -uStack_1c)))) {
+      uVar5 = uStack_1c + 1 + uVar3;
+    }
+    else {
+      uVar5 = 0;
+    }
+  }
+  if (uVar5 < uVar2) {
+    update_bar_color(param_1,0x2c62996e);
+  }
+  else {
+    timer_screen_release(param_1,(uVar2 - 1) + iVar1,(1 - uVar2) + uVar5);
+  }
+  return 1;
+}
+
+

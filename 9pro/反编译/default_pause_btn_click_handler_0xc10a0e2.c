@@ -1,1 +1,14 @@
-Ly8gZGVmYXVsdF9wYXVzZV9idG5fY2xpY2tfaGFuZGxlciBAIDB4YzEwYTBlMiAgKHRodW1iKQoKdm9pZCBkZWZhdWx0X3BhdXNlX2J0bl9jbGlja19oYW5kbGVyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgCiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzMgKyA0KSA9IHVuYWZmX3I0OwogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNSArIDB4NTEpID0gMDsKICByZXR1cm47Cn0KCgo=
+// default_pause_btn_click_handler @ 0xc10a0e2  (thumb)
+
+void default_pause_btn_click_handler(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 unaff_r4;
+  int unaff_r5;
+  
+  *(undefined4 *)(param_3 + 4) = unaff_r4;
+  *(undefined1 *)(unaff_r5 + 0x51) = 0;
+  return;
+}
+
+

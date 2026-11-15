@@ -1,1 +1,10 @@
-Ly8gYXBwX3dpZGdldF9tYW5hZ2VyX3ZpZXdfaXNfYWN0aXZlIEAgMHhjNDIyOGQ4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhcHBfd2lkZ2V0X21hbmFnZXJfdmlld19pc19hY3RpdmUodm9pZCkKCnsKICBmdW5jXzB4MGMxMjVjMzgoMHgyY2I5MWNkOCk7CiAgcmV0dXJuOwp9CgoK
+// app_widget_manager_view_is_active @ 0xc4228d8  (FUN_0c3a2658)
+
+void app_widget_manager_view_is_active(void)
+
+{
+  func_0x0c125c38(0x2cb91cd8);
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gYWxpcGF5X3N0b3BfYWR2IEAgMHhjMGZkNWYyICAodGh1bWIpCgp2b2lkIGFsaXBheV9zdG9wX2FkdihpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMjggWzI4XTsKICAKICBzeXN0ZW1fcmVzZXRfYWxpcGF5X3Jlc2V0X2FsbChwYXJhbV8xLGF1U3RhY2tfMjgpOwogIGZ1bmNfMHgwYzEwNDllNigqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MzApLGF1U3RhY2tfMjgpOwogIHJldHVybjsKfQoKCg==
+// alipay_stop_adv @ 0xc0fd5f2  (thumb)
+
+void alipay_stop_adv(int param_1)
+
+{
+  undefined1 auStack_28 [28];
+  
+  system_reset_alipay_reset_all(param_1,auStack_28);
+  func_0x0c1049e6(*(undefined4 *)(param_1 + 0x30),auStack_28);
+  return;
+}
+
+

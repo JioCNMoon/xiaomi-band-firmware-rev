@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMWQxZGNhICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFkMWRjYSh1aW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGJ5dGUgcGFyYW1fMykKCnsKICB1aW50IHVWYXIxOwogIAogIGRvIHsKICAgIHVWYXIxID0gKHVpbnQpcGFyYW1fMzsKICAgIGlmICgqKGJ5dGUgKikodVZhcjEgKyAweDJjNjgyOWFlKSA9PSAwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgcGFyYW1fMyA9IHBhcmFtXzMgKyAxOwogIH0gd2hpbGUgKCooYnl0ZSAqKSh1VmFyMSArIDB4MmM2ODI5YWUpICE9IHBhcmFtXzEpOwogIHJldHVybiAxOwp9CgoK
+//  @ 0xc1d1dca  (thumb)
+
+undefined4 FUN_0c1d1dca(uint param_1,undefined4 param_2,byte param_3)
+
+{
+  uint uVar1;
+  
+  do {
+    uVar1 = (uint)param_3;
+    if (*(byte *)(uVar1 + 0x2c6829ae) == 0) {
+      return 0;
+    }
+    param_3 = param_3 + 1;
+  } while (*(byte *)(uVar1 + 0x2c6829ae) != param_1);
+  return 1;
+}
+
+

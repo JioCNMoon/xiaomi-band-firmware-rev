@@ -1,1 +1,12 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzBmOWEzNCAgKHRodW1iKQoKaW50IG9uX2Rlc3Ryb3kodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgd3hwYXlfZ2V0X3NuKCk7CiAgcmV0dXJuICooaW50ICopKHVuYWZmX3I0ICsgMTAwKSArIDE7Cn0KCgo=
+// on_destroy @ 0xc0f9a34  (thumb)
+
+int on_destroy(void)
+
+{
+  int unaff_r4;
+  
+  wxpay_get_sn();
+  return *(int *)(unaff_r4 + 100) + 1;
+}
+
+

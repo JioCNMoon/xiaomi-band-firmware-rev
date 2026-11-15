@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMmYwYTUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzJmMGE1MCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IGluX3IzOwogIGludCB1bmFmZl9yNDsKICAKICBkbyB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNmVkZTBiLDB4YWYpOwogICAgKih1bmRlZmluZWQxICopKGlWYXIxICsgMHgzMCkgPSAxOwogIH0gd2hpbGUgKCooaW50ICopKHVuYWZmX3I0ICsgNCkgIT0gMCk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgNCkgPSBpbl9yMzsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2f0a50  (thumb)
+
+void FUN_0c2f0a50(void)
+
+{
+  int iVar1;
+  undefined4 in_r3;
+  int unaff_r4;
+  
+  do {
+    iVar1 = func_0x0c064b8a(0x2c6ede0b,0xaf);
+    *(undefined1 *)(iVar1 + 0x30) = 1;
+  } while (*(int *)(unaff_r4 + 4) != 0);
+  *(undefined4 *)(unaff_r4 + 4) = in_r3;
+  return;
+}
+
+

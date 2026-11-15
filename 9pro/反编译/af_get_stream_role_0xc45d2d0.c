@@ -1,1 +1,20 @@
-Ly8gYWZfZ2V0X3N0cmVhbV9yb2xlIEAgMHhjNDVkMmQwICAodGh1bWIpCgp2b2lkIGFmX2dldF9zdHJlYW1fcm9sZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCAqcGlWYXIxOwogIGludCBpVmFyMjsKICAKICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjM2RiNjJjKCk7CiAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICBmb3IgKGlWYXIyID0gcGlWYXIxWzFdOyBpVmFyMiAhPSAwOyBpVmFyMiA9ICooaW50ICopKGlWYXIyICsgKnBpVmFyMSArIDQpKSB7CiAgICAgIGlmICgqKGludCAqKShpVmFyMiArIDgpID09IHBhcmFtXzMpIHsKICAgICAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjIgKyAweDU0KSA9IDA7CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// af_get_stream_role @ 0xc45d2d0  (thumb)
+
+void af_get_stream_role(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  piVar1 = (int *)func_0x0c3db62c();
+  if (piVar1 != (int *)0x0) {
+    for (iVar2 = piVar1[1]; iVar2 != 0; iVar2 = *(int *)(iVar2 + *piVar1 + 4)) {
+      if (*(int *)(iVar2 + 8) == param_3) {
+        *(undefined4 *)(iVar2 + 0x54) = 0;
+      }
+    }
+  }
+  return;
+}
+
+

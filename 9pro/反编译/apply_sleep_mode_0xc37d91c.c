@@ -1,1 +1,11 @@
-Ly8gYXBwbHlfc2xlZXBfbW9kZSBAIDB4YzM3ZDkxYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBhcHBseV9zbGVlcF9tb2RlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMzN2Q5MDQoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDI0KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// apply_sleep_mode @ 0xc37d91c  (thumb)
+
+undefined4 apply_sleep_mode(undefined4 param_1)
+
+{
+  func_0x0c37d904();
+  func_0x0c4908d4(param_1,0x24);
+  return param_1;
+}
+
+

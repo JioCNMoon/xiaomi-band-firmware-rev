@@ -1,1 +1,52 @@
-Ly8gIEAgMHhjMmE0YmI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJhNGJiNChpbnQgKnBhcmFtXzEpCgp7CiAgdXNob3J0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpU3RhY2tfYjA7CiAgdW5kZWZpbmVkICpwdVN0YWNrX2FjOwogIHVuZGVmaW5lZCAqcHVTdGFja185NDsKICB1bmRlZmluZWQ0IHVTdGFja185MDsKICB1bmRlZmluZWQ0IHVTdGFja184YzsKICB1bmRlZmluZWQ0IHVTdGFja184ODsKICB1bmRlZmluZWQ0IHVTdGFja184NDsKICBpbnQgaVN0YWNrXzY0OwogIHVuZGVmaW5lZCAqcHVTdGFja182MDsKICB1bmRlZmluZWQgKnB1U3RhY2tfNDg7CiAgdWludCB1U3RhY2tfNDQ7CiAgdWludCB1U3RhY2tfNDA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfM2M7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzg7CiAgCiAgaWYgKCgqKGJ5dGUgKikocGFyYW1fMSArIDIpICYgMHg3ZikgPT0gdVJhbTIwMGM4YjY4KSB7CiAgICBpVmFyMyA9ICpwYXJhbV8xOwogICAgdVZhcjIgPSBmdW5jXzB4MGMxYmFlMzIoaVZhcjMsMCk7CiAgICBmdW5jXzB4MGM0MzQ5YzAoJmlTdGFja19iMCwwLDB4NGMpOwogICAgZnVuY18weDBjMWQ5MjE4KCZpU3RhY2tfYjApOwogICAgdVN0YWNrXzg4ID0gMHhmZmZmZmZmMDsKICAgIHVTdGFja184NCA9IDMwMDsKICAgIHB1U3RhY2tfYWMgPSAmVU5LXzBjMzIzN2ExOwogICAgcHVTdGFja185NCA9ICZVTktfMGMyNTgzNTk7CiAgICBpU3RhY2tfYjAgPSBpVmFyMzsKICAgIHVTdGFja185MCA9IHVWYXIyOwogICAgdVN0YWNrXzhjID0gdVZhcjI7CiAgICBmdW5jXzB4MGMxZGJiNTgoJmlTdGFja19iMCk7CiAgICB1VmFyMSA9ICoodXNob3J0ICopKGlWYXIzICsgMHgzNik7CiAgICBmdW5jXzB4MGM0MzQ5YzAoJmlTdGFja182NCwwKTsKICAgIGZ1bmNfMHgwYzFkOTIxOCgmaVN0YWNrXzY0KTsKICAgIHVTdGFja18zYyA9IDB4ODA7CiAgICB1U3RhY2tfMzggPSAzMDA7CiAgICBwdVN0YWNrXzYwID0gJlVOS18wYzMyMzQzZDsKICAgIHB1U3RhY2tfNDggPSAmVU5LXzBjMjU4MzU5OwogICAgaVN0YWNrXzY0ID0gaVZhcjM7CiAgICB1U3RhY2tfNDQgPSAodWludCl1VmFyMTsKICAgIHVTdGFja180MCA9ICh1aW50KXVWYXIxOwogICAgZnVuY18weDBjMWRiYjU4KCZpU3RhY2tfNjQpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc2a4bb4  (thumb)
+
+void FUN_0c2a4bb4(int *param_1)
+
+{
+  ushort uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iStack_b0;
+  undefined *puStack_ac;
+  undefined *puStack_94;
+  undefined4 uStack_90;
+  undefined4 uStack_8c;
+  undefined4 uStack_88;
+  undefined4 uStack_84;
+  int iStack_64;
+  undefined *puStack_60;
+  undefined *puStack_48;
+  uint uStack_44;
+  uint uStack_40;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  
+  if ((*(byte *)(param_1 + 2) & 0x7f) == uRam200c8b68) {
+    iVar3 = *param_1;
+    uVar2 = func_0x0c1bae32(iVar3,0);
+    func_0x0c4349c0(&iStack_b0,0,0x4c);
+    func_0x0c1d9218(&iStack_b0);
+    uStack_88 = 0xfffffff0;
+    uStack_84 = 300;
+    puStack_ac = &UNK_0c3237a1;
+    puStack_94 = &UNK_0c258359;
+    iStack_b0 = iVar3;
+    uStack_90 = uVar2;
+    uStack_8c = uVar2;
+    func_0x0c1dbb58(&iStack_b0);
+    uVar1 = *(ushort *)(iVar3 + 0x36);
+    func_0x0c4349c0(&iStack_64,0);
+    func_0x0c1d9218(&iStack_64);
+    uStack_3c = 0x80;
+    uStack_38 = 300;
+    puStack_60 = &UNK_0c32343d;
+    puStack_48 = &UNK_0c258359;
+    iStack_64 = iVar3;
+    uStack_44 = (uint)uVar1;
+    uStack_40 = (uint)uVar1;
+    func_0x0c1dbb58(&iStack_64);
+  }
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gdXBkYXRlRmluaXNoIEAgMHhjMzQ1MjBjICAodGh1bWIpCgp2b2lkIHVwZGF0ZUZpbmlzaCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// updateFinish @ 0xc34520c  (thumb)
+
+void updateFinish(void)
+
+{
+  return;
+}
+
+

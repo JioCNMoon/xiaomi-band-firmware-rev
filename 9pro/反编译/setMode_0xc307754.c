@@ -1,1 +1,21 @@
-Ly8gc2V0TW9kZSBAIDB4YzMwNzc1NCAgKHRodW1iKQoKaW50ICogc2V0TW9kZSh2b2lkKQoKewogIGludCAqcGlWYXIxOwogIAogIHBpVmFyMSA9IChpbnQgKilGVU5fMGMzMDc3MWMoKTsKICBpZiAocGlWYXIxICE9IChpbnQgKikweDApIHsKICAgIGlmICgoKGludCkoKHVpbnQpKih1c2hvcnQgKikoKGludClwaVZhcjEgKyAyKSA8PCAweDE0KSA+PiAweDE2IDwgMSkgfHwKICAgICAgICg5OSA8ICh1aW50KSgqcGlWYXIxIDw8IDB4ZSkgPj4gMHgxNCkpIHsKICAgICAgcGlWYXIxID0gKGludCAqKTB4MDsKICAgIH0KICAgIGVsc2UgewogICAgICBwaVZhcjEgPSAqKGludCAqKikoKCgqcGlWYXIxIDw8IDB4ZSkgPj4gMHgxNCkgKiA4ICsgMHgyMDBkNGIyOCk7CiAgICB9CiAgfQogIHJldHVybiBwaVZhcjE7Cn0KCgo=
+// setMode @ 0xc307754  (thumb)
+
+int * setMode(void)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)FUN_0c30771c();
+  if (piVar1 != (int *)0x0) {
+    if (((int)((uint)*(ushort *)((int)piVar1 + 2) << 0x14) >> 0x16 < 1) ||
+       (99 < (uint)(*piVar1 << 0xe) >> 0x14)) {
+      piVar1 = (int *)0x0;
+    }
+    else {
+      piVar1 = *(int **)(((*piVar1 << 0xe) >> 0x14) * 8 + 0x200d4b28);
+    }
+  }
+  return piVar1;
+}
+
+

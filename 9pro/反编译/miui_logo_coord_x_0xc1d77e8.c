@@ -1,1 +1,18 @@
-Ly8gbWl1aV9sb2dvX2Nvb3JkX3ggQCAweGMxZDc3ZTggICh0aHVtYikKCnZvaWQgbWl1aV9sb2dvX2Nvb3JkX3godW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1aW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LAogICAgICAgICAgICAgICAgICAgICAgc2hvcnQgcGFyYW1fNSx1bmRlZmluZWQ0IHBhcmFtXzYsYnl0ZSBwYXJhbV83KQoKewogIHVpbnQgYXVTdGFja18xNCBbMl07CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICAKICBpZiAoMiA8IHBhcmFtXzcpIHsKICAgIGF1U3RhY2tfMTRbMF0gPSAocGFyYW1fMyAmIDB4N2ZmKSA8PCAxMCB8IDB4YiB8IGF1U3RhY2tfMTRbMF0gJiAweGZmZTAwM2UwOwogICAgdVN0YWNrX2MgPSBwYXJhbV8yOwogICAgRlVOXzBjMWQ3NmFjKGF1U3RhY2tfMTQscGFyYW1fNCwoaW50KXBhcmFtXzUscGFyYW1fNixwYXJhbV83KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// miui_logo_coord_x @ 0xc1d77e8  (thumb)
+
+void miui_logo_coord_x(undefined4 param_1,undefined4 param_2,uint param_3,undefined4 param_4,
+                      short param_5,undefined4 param_6,byte param_7)
+
+{
+  uint auStack_14 [2];
+  undefined4 uStack_c;
+  
+  if (2 < param_7) {
+    auStack_14[0] = (param_3 & 0x7ff) << 10 | 0xb | auStack_14[0] & 0xffe003e0;
+    uStack_c = param_2;
+    FUN_0c1d76ac(auStack_14,param_4,(int)param_5,param_6,param_7);
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9tYW5hZ2VyX2luaXQgQCAweGM0MjI3YTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx2eF9ub3RpZmljYXRpb25fbWFuYWdlcl9pbml0KHZvaWQpCgp7CiAgZnVuY18weDBjMTM4ZmY4KCk7CiAgcmV0dXJuOwp9CgoK
+// lvx_notification_manager_init @ 0xc4227a4  (FUN_0c3a2658)
+
+void lvx_notification_manager_init(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

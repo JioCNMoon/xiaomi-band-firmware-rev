@@ -1,1 +1,11 @@
-Ly8gaWdub3JlX2J0bl9ldmVudF9jYiBAIDB4YzQxYWJiNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgaWdub3JlX2J0bl9ldmVudF9jYih2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiODVmNDgsMHgyY2I4ZTg4NCwweDJjZDFjY2Y4KTsKICBjaGFuZ2Vfc3RhdHVzX2J0bl9jYih1UmFtMjAxMGU3NDQpOwogIHJldHVybjsKfQoKCg==
+// ignore_btn_event_cb @ 0xc41abb4  (FUN_0c3a2658)
+
+void ignore_btn_event_cb(void)
+
+{
+  func_0x0c130d20(4,0x2cb85f48,0x2cb8e884,0x2cd1ccf8);
+  change_status_btn_cb(uRam2010e744);
+  return;
+}
+
+

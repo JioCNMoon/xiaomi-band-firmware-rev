@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMWNhMTAwICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjYTEwMChieXRlICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKHBhcmFtXzEgIT0gKGJ5dGUgKikweDApIGdvdG8gTEFCXzBjMWNhMTEyOwogIHVWYXIxID0gMHgyZTQ7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBwYXJhbV8xID0gKGJ5dGUgKilmdW5jXzB4MGMwNjRiOGEoMHgyYzY4MTk0Yyx1VmFyMSwwKTsKTEFCXzBjMWNhMTEyOgogICAgaWYgKCpwYXJhbV8xIC0gMHgxNSA8IDB4OWQpIGJyZWFrOwogICAgdVZhcjEgPSAweDJlNjsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1ca100  (thumb)
+
+void FUN_0c1ca100(byte *param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 != (byte *)0x0) goto LAB_0c1ca112;
+  uVar1 = 0x2e4;
+  while( true ) {
+    param_1 = (byte *)func_0x0c064b8a(0x2c68194c,uVar1,0);
+LAB_0c1ca112:
+    if (*param_1 - 0x15 < 0x9d) break;
+    uVar1 = 0x2e6;
+  }
+  return;
+}
+
+

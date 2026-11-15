@@ -1,1 +1,10 @@
-Ly8gZGlzdHVyYl90aW1zZXQgQCAweGMyOTA3NTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRpc3R1cmJfdGltc2V0KGludCAqcGFyYW1fMSkKCnsKICAoKiooY29kZSAqKikoKihpbnQgKikoKnBhcmFtXzEgKyAweDIyMCkgKyA4KSkoKTsKICByZXR1cm47Cn0KCgo=
+// disturb_timset @ 0xc290758  (FUN_0c3a2658)
+
+void disturb_timset(int *param_1)
+
+{
+  (**(code **)(*(int *)(*param_1 + 0x220) + 8))();
+  return;
+}
+
+

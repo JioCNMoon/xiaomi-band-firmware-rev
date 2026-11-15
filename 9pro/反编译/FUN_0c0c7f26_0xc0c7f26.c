@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMGM3ZjI2ICAodGh1bWIpCgpib29sIEZVTl8wYzBjN2YyNihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICByZXR1cm4gKihpbnQgKikocGFyYW1fMSArIDB4YykgPT0gcGFyYW1fMjsKfQoKCg==
+//  @ 0xc0c7f26  (thumb)
+
+bool FUN_0c0c7f26(int param_1,int param_2)
+
+{
+  return *(int *)(param_1 + 0xc) == param_2;
+}
+
+

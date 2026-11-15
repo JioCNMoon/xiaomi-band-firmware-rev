@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMjA3YTI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwN2EyOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBib29sIGJWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIGludCBpVmFyNTsKICBpbnQgaVZhcjY7CiAgdW5kZWZpbmVkNCB1U3RhY2tfM2M7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMmM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjg7CiAgCiAgdVN0YWNrXzNjID0gcGFyYW1fMzsKICB1U3RhY2tfMzggPSBwYXJhbV8zOwogIHVTdGFja18zNCA9IHBhcmFtXzI7CiAgZnVuY18weDBjNDMzYzE0KCZ1U3RhY2tfMzQsJnVTdGFja18zOCwmdVN0YWNrXzNjKTsKICB1VmFyNCA9IHVTdGFja18zNDsKICB1VmFyMyA9IHVTdGFja18zODsKICB1VmFyMiA9IHVTdGFja18zYzsKICBGVU5fMGMyMDc4ZDQoJnVTdGFja18zMCx1U3RhY2tfMzQsdVN0YWNrXzM4LHVTdGFja18zYyk7CiAgaVZhcjUgPSBmdW5jXzB4MGM0NzQwODQodVN0YWNrXzMwLHVTdGFja18yYyx1U3RhY2tfMjgpOwogIGlWYXI2ID0gbTY3X2h5bml0cm9uX3JlZ2lzdGVyKHVWYXI0LHVWYXIzLHVWYXIyKTsKICBpUmFtMjAwY2E5ZDggPSBGVU5fMGMyMDcyZDQodVZhcjQsdVZhcjMsdVZhcjIpOwogIGJWYXIxID0gaVJhbTIwMGNhOWQ4ID09IDA7CiAgaWYgKChpVmFyNSA9PSAwICYmIGlWYXI2ID09IDApICYmIGJWYXIxKSB7CiAgICBpUmFtMjAwY2E5ZDggPSAxOwogIH0KICBpZiAoKGlWYXI1ICE9IDAgfHwgaVZhcjYgIT0gMCkgfHwgIWJWYXIxKSB7CiAgICBpUmFtMjAwY2E5ZDggPSAyOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc207a28  (thumb)
+
+void FUN_0c207a28(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  bool bVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  int iVar5;
+  int iVar6;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  
+  uStack_3c = param_3;
+  uStack_38 = param_3;
+  uStack_34 = param_2;
+  func_0x0c433c14(&uStack_34,&uStack_38,&uStack_3c);
+  uVar4 = uStack_34;
+  uVar3 = uStack_38;
+  uVar2 = uStack_3c;
+  FUN_0c2078d4(&uStack_30,uStack_34,uStack_38,uStack_3c);
+  iVar5 = func_0x0c474084(uStack_30,uStack_2c,uStack_28);
+  iVar6 = m67_hynitron_register(uVar4,uVar3,uVar2);
+  iRam200ca9d8 = FUN_0c2072d4(uVar4,uVar3,uVar2);
+  bVar1 = iRam200ca9d8 == 0;
+  if ((iVar5 == 0 && iVar6 == 0) && bVar1) {
+    iRam200ca9d8 = 1;
+  }
+  if ((iVar5 != 0 || iVar6 != 0) || !bVar1) {
+    iRam200ca9d8 = 2;
+  }
+  return;
+}
+
+

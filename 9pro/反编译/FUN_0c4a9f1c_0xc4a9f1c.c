@@ -1,1 +1,49 @@
-Ly8gIEAgMHhjNGE5ZjFjICAodGh1bWIpCgp1aW50IEZVTl8wYzRhOWYxYyh2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgYnl0ZSBiVmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICB1aW50IHVWYXI2OwogIGJvb2wgYlZhcjc7CiAgCiAgYlZhcjEgPSBmdW5jXzB4MGM0OWQ4YjQoKTsKICB1VmFyNiA9ICh1aW50KWJWYXIxOwogIHVWYXI0ID0gMSA8PCB1VmFyNjsKICBpZiAoKHVWYXI0ICYgdVJhbTIwMGU5ZTQ4KSAhPSAwKSB7CiAgICBiVmFyMiA9IGZ1bmNfMHgwYzQ5ZDhiNCgweDEwMCk7CiAgICBiVmFyNyA9IGJWYXIyIDw9IHVWYXI2OwogICAgaWYgKGJWYXI3KSB7CiAgICAgIHVWYXI2ID0gKHVpbnQpKGJ5dGUpKGJWYXIxIC0gYlZhcjIpOwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXI0ID0gMDsKICAgIH0KICAgIHVWYXIzID0gMDsKICAgIGlmIChiVmFyNykgewogICAgICB1VmFyNCA9IDE7CiAgICB9CiAgICBkbyB7CiAgICAgIGlmICgoKDEgPDwgKHVWYXIzICYgMHhmZikgJiB1UmFtMjAwZTllM2MpICE9IDApICYmCiAgICAgICAgICgoKDB4MTAwIDw8ICh1VmFyMyAmIDB4ZmYpICYgdVJhbTQwMzAwMGM0KSAhPSAwKSA9PSB1VmFyNCkpIHsKICAgICAgICBpZiAodVZhcjQgPT0gMCkgewogICAgICAgICAgdVZhcjUgPSAodWludCkoKihpbnQgKikodVZhcjMgKiA0ICsgMHg0MDMwMDA4NCkgPDwgMHgxYykgPj4gMHgxZDsKICAgICAgICB9CiAgICAgICAgZWxzZSB7CiAgICAgICAgICB1VmFyNSA9ICg3IDw8ICh1VmFyMyAqIDMgJiAweGZmKSAmIHVSYW00MDMwMDBjOCkgPj4gKHVWYXIzICogMyAmIDB4ZmYpICYgMHhmZjsKICAgICAgICB9CiAgICAgICAgaWYgKHVWYXI2ID09IHVWYXI1KSB7CiAgICAgICAgICByZXR1cm4gdVZhcjMgJiAweGZmOwogICAgICAgIH0KICAgICAgfQogICAgICB1VmFyMyA9IHVWYXIzICsgMTsKICAgIH0gd2hpbGUgKHVWYXIzICE9IDMpOwogIH0KICByZXR1cm4gNDsKfQoKCg==
+//  @ 0xc4a9f1c  (thumb)
+
+uint FUN_0c4a9f1c(void)
+
+{
+  byte bVar1;
+  byte bVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  bool bVar7;
+  
+  bVar1 = func_0x0c49d8b4();
+  uVar6 = (uint)bVar1;
+  uVar4 = 1 << uVar6;
+  if ((uVar4 & uRam200e9e48) != 0) {
+    bVar2 = func_0x0c49d8b4(0x100);
+    bVar7 = bVar2 <= uVar6;
+    if (bVar7) {
+      uVar6 = (uint)(byte)(bVar1 - bVar2);
+    }
+    else {
+      uVar4 = 0;
+    }
+    uVar3 = 0;
+    if (bVar7) {
+      uVar4 = 1;
+    }
+    do {
+      if (((1 << (uVar3 & 0xff) & uRam200e9e3c) != 0) &&
+         (((0x100 << (uVar3 & 0xff) & uRam403000c4) != 0) == uVar4)) {
+        if (uVar4 == 0) {
+          uVar5 = (uint)(*(int *)(uVar3 * 4 + 0x40300084) << 0x1c) >> 0x1d;
+        }
+        else {
+          uVar5 = (7 << (uVar3 * 3 & 0xff) & uRam403000c8) >> (uVar3 * 3 & 0xff) & 0xff;
+        }
+        if (uVar6 == uVar5) {
+          return uVar3 & 0xff;
+        }
+      }
+      uVar3 = uVar3 + 1;
+    } while (uVar3 != 3);
+  }
+  return 4;
+}
+
+

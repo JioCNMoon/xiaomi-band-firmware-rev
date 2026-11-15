@@ -1,1 +1,41 @@
-Ly8gX19sb2FkX2FmdGVyX3dvcmtfY2IgQCAweGMxNDJiMzggIChGVU5fMGMzYTI2NTgpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnVuZGVmaW5lZDQKX19sb2FkX2FmdGVyX3dvcmtfY2IoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgYm9vbCBiVmFyMTsKICBieXRlIGJWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyA4KSA9PSAwKSB7CiAgICBmdW5jXzB4MGMxMjQxODAoMHgyY2IyYjZkOCwweGEwLDAscGFyYW1fNCxwYXJhbV80KTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIEZVTl8wYzEyNGZkOCBmbG93IGhlcmUgKi8KICAgIGhhbHRfYmFkZGF0YSgpOwogIH0KICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDgpIDw8IDB4MWMpIDwgMCkgewogICAgcmV0dXJuIDA7CiAgfQogIGJWYXIyID0gMDsKICBiVmFyMSA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgaWYgKGJWYXIxKSB7CiAgICB1VmFyMyA9IGdldEJhc2VQcmlvcml0eSgpOwogICAgYlZhcjIgPSAoYnl0ZSl1VmFyMzsKICB9CiAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMSkgewogICAgc2V0QmFzZVByaW9yaXR5KDB4ODApOwogIH0KICAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgOCkgPSAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgOCkgfCA4OwogIHVWYXIzID0gZmlsZV9hY2Nlc3Nfb3JfZGVsZXRlCiAgICAgICAgICAgICAgICAgICAgKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCksJlVOS18wYzIwMmIwMSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MmMpKTsKICBiVmFyMSA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgaWYgKGJWYXIxKSB7CiAgICBzZXRCYXNlUHJpb3JpdHkoKHVpbnQpYlZhcjIpOwogIH0KICByZXR1cm4gdVZhcjM7Cn0KCgo=
+// __load_after_work_cb @ 0xc142b38  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+undefined4
+__load_after_work_cb(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  bool bVar1;
+  byte bVar2;
+  undefined4 uVar3;
+  
+  if (*(int *)(param_1 + 8) == 0) {
+    func_0x0c124180(0x2cb2b6d8,0xa0,0,param_4,param_4);
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+    halt_baddata();
+  }
+  if ((int)((uint)*(byte *)(*(int *)(param_1 + 8) + 8) << 0x1c) < 0) {
+    return 0;
+  }
+  bVar2 = 0;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    uVar3 = getBasePriority();
+    bVar2 = (byte)uVar3;
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority(0x80);
+  }
+  *(byte *)(*(int *)(param_1 + 8) + 8) = *(byte *)(*(int *)(param_1 + 8) + 8) | 8;
+  uVar3 = file_access_or_delete
+                    (*(undefined4 *)(param_1 + 8),&UNK_0c202b01,*(undefined4 *)(param_1 + 0x2c));
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)bVar2);
+  }
+  return uVar3;
+}
+
+

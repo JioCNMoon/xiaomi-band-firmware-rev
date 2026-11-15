@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlX3Bob25lbXV0ZV9zdGF0ZSBAIDB4YzQxNjI2OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdXBkYXRlX3Bob25lbXV0ZV9zdGF0ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzEyNWMzOCgweDJjYjhlZjZjKTsKICByZXR1cm47Cn0KCgo=
+// update_phonemute_state @ 0xc416268  (FUN_0c3a2658)
+
+void update_phonemute_state(void)
+
+{
+  func_0x0c125c38(0x2cb8ef6c);
+  return;
+}
+
+

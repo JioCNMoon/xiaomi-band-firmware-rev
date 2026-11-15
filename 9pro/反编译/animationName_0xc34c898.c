@@ -1,1 +1,11 @@
-Ly8gYW5pbWF0aW9uTmFtZSBAIDB4YzM0Yzg5OCAgKHRodW1iKQoKdW5kZWZpbmVkNCBhbmltYXRpb25OYW1lKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGMzNGM4ODAoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDM4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// animationName @ 0xc34c898  (thumb)
+
+undefined4 animationName(undefined4 param_1)
+
+{
+  FUN_0c34c880();
+  func_0x0c4908d4(param_1,0x38);
+  return param_1;
+}
+
+

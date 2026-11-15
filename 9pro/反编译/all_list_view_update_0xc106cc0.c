@@ -1,1 +1,10 @@
-Ly8gYWxsX2xpc3Rfdmlld191cGRhdGUgQCAweGMxMDZjYzAgICh0aHVtYikKCnZvaWQgYWxsX2xpc3Rfdmlld191cGRhdGUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIEZVTl8wYzEwNmI0OChwYXJhbV8xLDB4YywweDJjNjRhZTllKTsKICByZXR1cm47Cn0KCgo=
+// all_list_view_update @ 0xc106cc0  (thumb)
+
+void all_list_view_update(undefined4 param_1)
+
+{
+  FUN_0c106b48(param_1,0xc,0x2c64ae9e);
+  return;
+}
+
+

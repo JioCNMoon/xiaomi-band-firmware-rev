@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjNGZmNzVhICAodGh1bWIpCgppbnQgRlVOXzBjNGZmNzVhKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVWYXIzOwogIGludCBpVmFyNDsKICAKICB1VmFyMyA9IDA7CiAgaVZhcjIgPSAwOwogIGZvciAocGFyYW1fMyA9IHBhcmFtXzMgKyBwYXJhbV8yOyBwYXJhbV8zICE9IHBhcmFtXzI7IHBhcmFtXzMgPSBwYXJhbV8zICsgLTEpIHsKICAgIGlmICh1VmFyMyA9PSAwKSB7CiAgICAgICoodWludCAqKShwYXJhbV8xICsgaVZhcjIgKiA0KSA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8zICsgLTEpOwogICAgICBpVmFyMiA9IGlWYXIyICsgMTsKICAgICAgdVZhcjMgPSBwYXJhbV80OwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXI0ID0gaVZhcjIgKyAweDNmZmZmZmZmOwogICAgICB1VmFyMSA9IHVWYXIzICYgMHhmZjsKICAgICAgdVZhcjMgPSB1VmFyMyArIHBhcmFtXzQ7CiAgICAgICoodWludCAqKShwYXJhbV8xICsgaVZhcjQgKiA0KSA9CiAgICAgICAgICAgKih1aW50ICopKHBhcmFtXzEgKyBpVmFyNCAqIDQpIHwgKHVpbnQpKihieXRlICopKHBhcmFtXzMgKyAtMSkgPDwgdVZhcjE7CiAgICAgIGlmICgoMHgxZiA8IHVWYXIzKSAmJiAodVZhcjMgPSB1VmFyMyAtIDB4MjAsIHVWYXIzICE9IDApKSB7CiAgICAgICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgICAgICAgKih1aW50ICopKHBhcmFtXzEgKyBpVmFyNCAqIDQgKyA0KSA9CiAgICAgICAgICAgICAodWludCkoKihieXRlICopKHBhcmFtXzMgKyAtMSkgPj4gKHBhcmFtXzQgLSB1VmFyMyAmIDB4ZmYpKTsKICAgICAgfQogICAgfQogIH0KICBmb3IgKDsgKDAgPCBpVmFyMiAmJiAoKihpbnQgKikocGFyYW1fMSArIC00ICsgaVZhcjIgKiA0KSA9PSAwKSk7IGlWYXIyID0gaVZhcjIgKyAtMSkgewogIH0KICByZXR1cm4gaVZhcjI7Cn0KCgo=
+//  @ 0xc4ff75a  (thumb)
+
+int FUN_0c4ff75a(int param_1,int param_2,int param_3,uint param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  
+  uVar3 = 0;
+  iVar2 = 0;
+  for (param_3 = param_3 + param_2; param_3 != param_2; param_3 = param_3 + -1) {
+    if (uVar3 == 0) {
+      *(uint *)(param_1 + iVar2 * 4) = (uint)*(byte *)(param_3 + -1);
+      iVar2 = iVar2 + 1;
+      uVar3 = param_4;
+    }
+    else {
+      iVar4 = iVar2 + 0x3fffffff;
+      uVar1 = uVar3 & 0xff;
+      uVar3 = uVar3 + param_4;
+      *(uint *)(param_1 + iVar4 * 4) =
+           *(uint *)(param_1 + iVar4 * 4) | (uint)*(byte *)(param_3 + -1) << uVar1;
+      if ((0x1f < uVar3) && (uVar3 = uVar3 - 0x20, uVar3 != 0)) {
+        iVar2 = iVar2 + 1;
+        *(uint *)(param_1 + iVar4 * 4 + 4) =
+             (uint)(*(byte *)(param_3 + -1) >> (param_4 - uVar3 & 0xff));
+      }
+    }
+  }
+  for (; (0 < iVar2 && (*(int *)(param_1 + -4 + iVar2 * 4) == 0)); iVar2 = iVar2 + -1) {
+  }
+  return iVar2;
+}
+
+

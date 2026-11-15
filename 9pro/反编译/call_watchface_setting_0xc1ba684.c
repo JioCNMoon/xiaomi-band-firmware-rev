@@ -1,1 +1,10 @@
-Ly8gY2FsbF93YXRjaGZhY2Vfc2V0dGluZyBAIDB4YzFiYTY4NCAgKHRodW1iKQoKdm9pZCBjYWxsX3dhdGNoZmFjZV9zZXR0aW5nKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMWM0MjdjKHBhcmFtXzEscGFyYW1fMiwweDIwKTsKICByZXR1cm47Cn0KCgo=
+// call_watchface_setting @ 0xc1ba684  (thumb)
+
+void call_watchface_setting(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c1c427c(param_1,param_2,0x20);
+  return;
+}
+
+

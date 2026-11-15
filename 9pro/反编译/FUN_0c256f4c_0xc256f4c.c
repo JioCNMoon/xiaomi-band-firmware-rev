@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMjU2ZjRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI1NmY0YyhpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIGNoYXIgKnBjVmFyMjsKICAKICBwY1ZhcjIgPSAoY2hhciAqKShwYXJhbV8xICsgLTEpOwogIHdoaWxlKCB0cnVlICkgewogICAgcGNWYXIyID0gcGNWYXIyICsgMTsKICAgIGlmICgqcGNWYXIyID09ICdcMCcpIGJyZWFrOwogICAgY1ZhcjEgPSBmdW5jXzB4MGMwNjQwZmUoKTsKICAgICpwY1ZhcjIgPSBjVmFyMTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc256f4c  (thumb)
+
+void FUN_0c256f4c(int param_1)
+
+{
+  char cVar1;
+  char *pcVar2;
+  
+  pcVar2 = (char *)(param_1 + -1);
+  while( true ) {
+    pcVar2 = pcVar2 + 1;
+    if (*pcVar2 == '\0') break;
+    cVar1 = func_0x0c0640fe();
+    *pcVar2 = cVar1;
+  }
+  return;
+}
+
+

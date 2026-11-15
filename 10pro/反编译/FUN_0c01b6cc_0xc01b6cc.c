@@ -1,1 +1,37 @@
-Ly8gRlVOXzBjMDFiNmNjIEAgMHhjMDFiNmNjICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMDFiNzBjOiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMWI3MTApICovCgp2b2lkIEZVTl8wYzAxYjZjYyhpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIAogIGZ1bmNfMHgwYzAyOTQ2NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDYwMCkpOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyMSkgPSAwOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyNCkgPSAwOwogIGZ1bmNfMHgwYzAyOTQwYyhwYXJhbV8xICsgMHg2MCwwLDB4YTApOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgzMCkgPSAwOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgyZSkgPSAwOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyNSkgPSAwOwogIGZ1bmNfMHgwYzAyOTQwYyhwYXJhbV8xICsgMHgyNiwwLDUpOwogIHB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDB4MjFjKTsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4MmMpID0gMHhmYzE4OwogICpwdVZhcjEgPSAwOwogICoodW5kZWZpbmVkMiAqKShwdVZhcjEgKyAxKSA9IDA7CiAgKih1bmRlZmluZWQxICopKChpbnQpcHVWYXIxICsgMTApID0gMDsKICB1VmFyMiA9ICh1aW50KSgqKHVzaG9ydCAqKSgoaW50KXB1VmFyMSArIDYpID4+IDMpOwogIHVWYXIzID0gMDsKICBpZiAoKCoodXNob3J0ICopKChpbnQpcHVWYXIxICsgNikgJiA3KSAhPSAwKSB7CiAgICB1VmFyMiA9IHVWYXIyICsgMTsKICB9CiAgZm9yICg7ICh1VmFyMyAmIDB4ZmZmZikgPCB1VmFyMjsgdVZhcjMgPSB1VmFyMyArIDEpIHsKICAgICoodW5kZWZpbmVkMSAqKShwdVZhcjFbM10gKyB1VmFyMykgPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+// FUN_0c01b6cc @ 0xc01b6cc  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c01b70c: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c01b710) */
+
+void FUN_0c01b6cc(int param_1)
+
+{
+  undefined4 *puVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  func_0x0c029464(*(undefined4 *)(param_1 + 600));
+  *(undefined1 *)(param_1 + 0x21) = 0;
+  *(undefined1 *)(param_1 + 0x24) = 0;
+  func_0x0c02940c(param_1 + 0x60,0,0xa0);
+  *(undefined2 *)(param_1 + 0x30) = 0;
+  *(undefined2 *)(param_1 + 0x2e) = 0;
+  *(undefined1 *)(param_1 + 0x25) = 0;
+  func_0x0c02940c(param_1 + 0x26,0,5);
+  puVar1 = *(undefined4 **)(param_1 + 0x21c);
+  *(undefined2 *)(param_1 + 0x2c) = 0xfc18;
+  *puVar1 = 0;
+  *(undefined2 *)(puVar1 + 1) = 0;
+  *(undefined1 *)((int)puVar1 + 10) = 0;
+  uVar2 = (uint)(*(ushort *)((int)puVar1 + 6) >> 3);
+  uVar3 = 0;
+  if ((*(ushort *)((int)puVar1 + 6) & 7) != 0) {
+    uVar2 = uVar2 + 1;
+  }
+  for (; (uVar3 & 0xffff) < uVar2; uVar3 = uVar3 + 1) {
+    *(undefined1 *)(puVar1[3] + uVar3) = 0;
+  }
+  return;
+}
+
+

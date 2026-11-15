@@ -1,1 +1,14 @@
-Ly8gc2VuZF9ub3RpY2VfdGltZXJfY2IgQCAweGM1YWFjM2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNlbmRfbm90aWNlX3RpbWVyX2NiKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjNGM4MzEwKCk7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHg0YykgPSAyOwogIGhhbmRsZV9nYW1lX21vZGVfc2VuZF9nYW1lZXZlbnQoKTsKICByZXR1cm47Cn0KCgo=
+// send_notice_timer_cb @ 0xc5aac3c  (FUN_0c3a2658)
+
+void send_notice_timer_cb(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8310();
+  *(undefined4 *)(iVar1 + 0x4c) = 2;
+  handle_game_mode_send_gameevent();
+  return;
+}
+
+

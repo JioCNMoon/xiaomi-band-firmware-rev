@@ -1,1 +1,15 @@
-Ly8gYXVkaW9fY29udHJvbCBAIDB4YzNlODg5YyAgKHRodW1iKQoKdW5kZWZpbmVkNCBhdWRpb19jb250cm9sKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgdVZhcjIgPSBGVU5fMGMzZTc3MjAocGFyYW1fMSwxKTsKICB1VmFyMSA9IEZVTl8wYzNlODJiNChwYXJhbV8xLDIpOwogIGZ1bmNfMHgwYzFjMmM0MCh1VmFyMix1VmFyMSk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// audio_control @ 0xc3e889c  (thumb)
+
+undefined4 audio_control(undefined4 param_1)
+
+{
+  undefined1 uVar1;
+  undefined4 uVar2;
+  
+  uVar2 = FUN_0c3e7720(param_1,1);
+  uVar1 = FUN_0c3e82b4(param_1,2);
+  func_0x0c1c2c40(uVar2,uVar1);
+  return 0;
+}
+
+

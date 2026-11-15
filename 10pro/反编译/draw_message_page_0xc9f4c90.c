@@ -1,1 +1,24 @@
-Ly8gZHJhd19tZXNzYWdlX3BhZ2UgQCAweGM5ZjRjOTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGRyYXdfbWVzc2FnZV9wYWdlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYWM7CiAgCiAgZnVuY18weDBjYTAwYzA4KCZ1U3RhY2tfYjAsMCwweDk4KTsKICB1U3RhY2tfYjAgPSAweDcwMDA4OwogIHVWYXIyID0gMzsKICB1U3RhY2tfYWMgPSAzOwogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNjYmM1ZDQsMHgyY2JmNWY1MCwweDJjZGMyMzVjLDgsMyk7CiAgaVZhcjEgPSBmdW5jXzB4MGM5ZjcyNTQoJnVTdGFja19iMCk7CiAgaWYgKC0xIDwgaVZhcjEpIHsKICAgIHJldHVybiAxOwogIH0KICBmdW5jXzB4MGMxMzBkMjAoMywweDJjY2JjNWVjLDB4MmNiZjVmNTAsMHgyY2RjMjM1YyxpVmFyMSx1VmFyMik7CiAgcmV0dXJuIDA7Cn0KCgo=
+// draw_message_page @ 0xc9f4c90  (FUN_0c3a2658)
+
+undefined4 draw_message_page(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uStack_b0;
+  undefined4 uStack_ac;
+  
+  func_0x0ca00c08(&uStack_b0,0,0x98);
+  uStack_b0 = 0x70008;
+  uVar2 = 3;
+  uStack_ac = 3;
+  func_0x0c130d20(6,0x2ccbc5d4,0x2cbf5f50,0x2cdc235c,8,3);
+  iVar1 = func_0x0c9f7254(&uStack_b0);
+  if (-1 < iVar1) {
+    return 1;
+  }
+  func_0x0c130d20(3,0x2ccbc5ec,0x2cbf5f50,0x2cdc235c,iVar1,uVar2);
+  return 0;
+}
+
+

@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjNDMzYzE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQzM2MxNChpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yLGludCAqcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgaW50IGlWYXI1OwogIAogIGlWYXI1ID0gMTsKICBpVmFyMyA9IDE7CiAgaVZhcjQgPSAyMDAwOwpMQUJfMGM0MzNjMmM6CiAgZG8gewogICAgaWYgKHBhcmFtXzQgPT0gMCkgewpMQUJfMGM0MzNjNmE6CiAgICAgICpwYXJhbV8xID0gaVZhcjQ7CiAgICAgICpwYXJhbV8yID0gaVZhcjM7CiAgICAgICpwYXJhbV8zID0gaVZhcjU7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGlWYXIxID0gZnVuY18weDBjMWQyNTI4KGlWYXI0KTsKICAgIGlWYXIyID0gKihpbnQgKikoaVZhcjEgKiAweDM0ICsgMHgyYzc3MDBjOCk7CiAgICBpZiAoaVZhcjIgPD0gcGFyYW1fNCkgewogICAgICBwYXJhbV80ID0gcGFyYW1fNCAtIGlWYXIyOwogICAgICBpVmFyNCA9IGlWYXI0ICsgMTsKICAgICAgZ290byBMQUJfMGM0MzNjMmM7CiAgICB9CiAgICBpVmFyMSA9ICooaW50ICopKChpVmFyMSAqIDB4ZCArIGlWYXIzKSAqIDQgKyAweDJjNzcwMGM4KTsKICAgIGlmIChwYXJhbV80IDwgaVZhcjEpIHsKICAgICAgaVZhcjUgPSBwYXJhbV80ICsgMTsKICAgICAgZ290byBMQUJfMGM0MzNjNmE7CiAgICB9CiAgICBpVmFyMyA9IGlWYXIzICsgMTsKICAgIHBhcmFtXzQgPSBwYXJhbV80IC0gaVZhcjE7CiAgICBpZiAoaVZhcjMgPT0gMHhkKSB7CiAgICAgIGlWYXIzID0gMTsKICAgICAgaVZhcjQgPSBpVmFyNCArIDE7CiAgICB9CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+//  @ 0xc433c14  (thumb)
+
+void FUN_0c433c14(int *param_1,int *param_2,int *param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  
+  iVar5 = 1;
+  iVar3 = 1;
+  iVar4 = 2000;
+LAB_0c433c2c:
+  do {
+    if (param_4 == 0) {
+LAB_0c433c6a:
+      *param_1 = iVar4;
+      *param_2 = iVar3;
+      *param_3 = iVar5;
+      return;
+    }
+    iVar1 = func_0x0c1d2528(iVar4);
+    iVar2 = *(int *)(iVar1 * 0x34 + 0x2c7700c8);
+    if (iVar2 <= param_4) {
+      param_4 = param_4 - iVar2;
+      iVar4 = iVar4 + 1;
+      goto LAB_0c433c2c;
+    }
+    iVar1 = *(int *)((iVar1 * 0xd + iVar3) * 4 + 0x2c7700c8);
+    if (param_4 < iVar1) {
+      iVar5 = param_4 + 1;
+      goto LAB_0c433c6a;
+    }
+    iVar3 = iVar3 + 1;
+    param_4 = param_4 - iVar1;
+    if (iVar3 == 0xd) {
+      iVar3 = 1;
+      iVar4 = iVar4 + 1;
+    }
+  } while( true );
+}
+
+

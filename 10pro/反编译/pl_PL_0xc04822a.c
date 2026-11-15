@@ -1,1 +1,10 @@
-Ly8gcGxfUEwgQCAweGMwNDgyMmEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBsX1BMKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDZmKTsKICByZXR1cm47Cn0KCgo=
+// pl_PL @ 0xc04822a  (FUN_0c3a2658)
+
+void pl_PL(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x6f);
+  return;
+}
+
+

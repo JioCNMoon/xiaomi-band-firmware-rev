@@ -1,1 +1,30 @@
-Ly8gIEAgMHhjMzM2MDVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzNjA1Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlTdGFja18yMDsKICB1bmRlZmluZWQ0IGF1U3RhY2tfMWMgWzJdOwogIAogIEZVTl8wYzMzMTAzYygodWludCkocGFyYW1fMyA8PCAweDEwKSA+PiAweDE4LGF1U3RhY2tfMWMsJmlTdGFja18yMCk7CiAgaWYgKGlTdGFja18yMCAhPSAwKSB7CiAgICBpZiAoKHVpbnQpKHBhcmFtXzMgPDwgOCkgPj4gMHgxOCA9PSAyKSB7CiAgICAgIEZVTl8wYzMzNWYzYyhhdVN0YWNrXzFjWzBdLCoodW5kZWZpbmVkMSAqKShwYXJhbV80ICsgMikpOwogICAgfQogICAgZWxzZSBpZiAoNiA8ICoodXNob3J0ICopKHBhcmFtXzQgKyAyKSkgewogICAgICB1VmFyMSA9IGZ1bmNfMHgwYzA3MTE3MCgweDE4KTsKICAgICAgKih1bmRlZmluZWQ0ICopKGlTdGFja18yMCArIDB4MjQpID0gdVZhcjE7CiAgICAgIGZ1bmNfMHgwYzQzNDljMCh1VmFyMSwwLDB4MTgpOwogICAgICAqKih1bmRlZmluZWQyICoqKShpU3RhY2tfMjAgKyAweDI0KSA9IDB4MTg7CiAgICAgICoodXNob3J0ICopKCooaW50ICopKGlTdGFja18yMCArIDB4MjQpICsgMHgxMCkgPSAodXNob3J0KSooYnl0ZSAqKShwYXJhbV80ICsgNyk7CiAgICAgICoodW5kZWZpbmVkMiAqKSgqKGludCAqKShpU3RhY2tfMjAgKyAweDI0KSArIDEwKSA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV80ICsgOCk7CiAgICAgICoodW5kZWZpbmVkMiAqKSgqKGludCAqKShpU3RhY2tfMjAgKyAweDI0KSArIDB4YykgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fNCArIDEwKTsKICAgICAgKih1bmRlZmluZWQyICopKCooaW50ICopKGlTdGFja18yMCArIDB4MjQpICsgMHhlKSA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV80ICsgMHhjKTsKICAgIH0KICB9CiAgZnVuY18weDBjMDcwNzkwKHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc33605c  (thumb)
+
+void FUN_0c33605c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  int iStack_20;
+  undefined4 auStack_1c [2];
+  
+  FUN_0c33103c((uint)(param_3 << 0x10) >> 0x18,auStack_1c,&iStack_20);
+  if (iStack_20 != 0) {
+    if ((uint)(param_3 << 8) >> 0x18 == 2) {
+      FUN_0c335f3c(auStack_1c[0],*(undefined1 *)(param_4 + 2));
+    }
+    else if (6 < *(ushort *)(param_4 + 2)) {
+      uVar1 = func_0x0c071170(0x18);
+      *(undefined4 *)(iStack_20 + 0x24) = uVar1;
+      func_0x0c4349c0(uVar1,0,0x18);
+      **(undefined2 **)(iStack_20 + 0x24) = 0x18;
+      *(ushort *)(*(int *)(iStack_20 + 0x24) + 0x10) = (ushort)*(byte *)(param_4 + 7);
+      *(undefined2 *)(*(int *)(iStack_20 + 0x24) + 10) = *(undefined2 *)(param_4 + 8);
+      *(undefined2 *)(*(int *)(iStack_20 + 0x24) + 0xc) = *(undefined2 *)(param_4 + 10);
+      *(undefined2 *)(*(int *)(iStack_20 + 0x24) + 0xe) = *(undefined2 *)(param_4 + 0xc);
+    }
+  }
+  func_0x0c070790(param_4);
+  return;
+}
+
+

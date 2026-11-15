@@ -1,1 +1,13 @@
-Ly8gX3RpbWVvdXRIYW5kbGVycyBAIDB4YzJmNjIyMiAgKHRodW1iKQoKdm9pZCBfdGltZW91dEhhbmRsZXJzKHVuZGVmaW5lZDEgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogICpwYXJhbV8xID0gKGNoYXIpKCh1aW50KXBhcmFtXzIgPj4gMHgxOCk7CiAgcGFyYW1fMVsxXSA9IChjaGFyKSgodWludClwYXJhbV8yID4+IDB4MTApOwogIHBhcmFtXzFbMl0gPSAoY2hhcikoKHVpbnQpcGFyYW1fMiA+PiA4KTsKICBwYXJhbV8xWzNdID0gKGNoYXIpcGFyYW1fMjsKICByZXR1cm47Cn0KCgo=
+// _timeoutHandlers @ 0xc2f6222  (thumb)
+
+void _timeoutHandlers(undefined1 *param_1,undefined4 param_2)
+
+{
+  *param_1 = (char)((uint)param_2 >> 0x18);
+  param_1[1] = (char)((uint)param_2 >> 0x10);
+  param_1[2] = (char)((uint)param_2 >> 8);
+  param_1[3] = (char)param_2;
+  return;
+}
+
+

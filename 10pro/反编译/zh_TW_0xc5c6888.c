@@ -1,1 +1,10 @@
-Ly8gemhfVFcgQCAweGM1YzY4ODggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHpoX1RXKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgZnVuY18weDBjNWM4YjNjKCpwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// zh_TW @ 0xc5c6888  (FUN_0c3a2658)
+
+void zh_TW(undefined4 *param_1)
+
+{
+  func_0x0c5c8b3c(*param_1);
+  return;
+}
+
+

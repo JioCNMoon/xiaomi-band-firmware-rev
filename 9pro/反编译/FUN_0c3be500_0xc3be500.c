@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjM2JlNTAwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiZTUwMChpbnQgcGFyYW1fMSkKCnsKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAweDk0KSA8PCAweDFmKSA8IDApIHsKICAgICooYnl0ZSAqKShwYXJhbV8xICsgMHg5NCkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4OTQpIHwgMjsKICB9CiAgZnVuY18weDBjMWJiMzhhKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3be500  (thumb)
+
+void FUN_0c3be500(int param_1)
+
+{
+  if ((int)((uint)*(byte *)(param_1 + 0x94) << 0x1f) < 0) {
+    *(byte *)(param_1 + 0x94) = *(byte *)(param_1 + 0x94) | 2;
+  }
+  func_0x0c1bb38a();
+  return;
+}
+
+

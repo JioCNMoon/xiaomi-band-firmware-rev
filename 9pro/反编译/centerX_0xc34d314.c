@@ -1,1 +1,13 @@
-Ly8gY2VudGVyWCBAIDB4YzM0ZDMxNCAgKHRodW1iKQoKdm9pZCBjZW50ZXJYKGludCAqcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM0NjlmMGEocGFyYW1fMVsxXSk7CiAgKnBhcmFtXzEgPSAoaW50KShwYXJhbV8xICsgMSk7CiAgcGFyYW1fMVsxXSA9IDA7CiAgcGFyYW1fMVsyXSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// centerX @ 0xc34d314  (thumb)
+
+void centerX(int *param_1)
+
+{
+  func_0x0c469f0a(param_1[1]);
+  *param_1 = (int)(param_1 + 1);
+  param_1[1] = 0;
+  param_1[2] = 0;
+  return;
+}
+
+

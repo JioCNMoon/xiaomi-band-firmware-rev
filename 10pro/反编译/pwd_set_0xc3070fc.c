@@ -1,1 +1,40 @@
-Ly8gcHdkX3NldCBAIDB4YzMwNzBmYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgcHdkX3NldCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgKnBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIGJvb2wgYlZhcjU7CiAgdWludCB1U3RhY2tfMjA7CiAgaW50IGlTdGFja18xYzsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzEyYmNkOCgqcGFyYW1fMyk7CiAgdVZhcjIgPSBmdW5jXzB4MGMxMmJjZDgocGFyYW1fM1sxXSk7CiAgaWYgKChpbnQpKHVWYXIxIHwgdVZhcjIpIDwgMCkgewogICAgdVZhcjQgPSAweGZmZmZmZmZmOwogIH0KICBlbHNlIHsKICAgIGlWYXIzID0gZnVuY18weDBjMTM5MDNjKDB4MjApOwogICAgaWYgKGlWYXIzICE9IDApIHsKICAgICAgKihzaG9ydCAqKShpVmFyMyArIDEwKSA9IChzaG9ydCl1VmFyMTsKICAgICAgKihzaG9ydCAqKShpVmFyMyArIDB4MTQpID0gKHNob3J0KXVWYXIyOwogICAgICBmdW5jXzB4MGMyZWE1ZWMoMHgyMDEwNGVhOCwmVU5LXzBjM2M3MTg5KTsKICAgICAgZnVuY18weDBjMTQxZmUwKDAsJnVTdGFja18yMCk7CiAgICAgIGJWYXI1ID0gMHhmZmZmZmZmZCA8IHVTdGFja18yMDsKICAgICAgdVN0YWNrXzIwID0gdVN0YWNrXzIwICsgMjsKICAgICAgaVN0YWNrXzFjID0gaVN0YWNrXzFjICsgKHVpbnQpYlZhcjU7CiAgICAgIGlWYXIzID0gZnVuY18weDBjMTJhM2IwKDB4MjAxMDUxMWMsJnVTdGFja18yMCk7CiAgICAgIGlmICgtMSA8IGlWYXIzKSB7CiAgICAgICAgcmV0dXJuIDA7CiAgICAgIH0KICAgICAgZnVuY18weDBjNGM4OTgwKDB4MjAxMDRlNzgsMCwweDMwKTsKICAgIH0KICAgIHVWYXI0ID0gMHhmZmZmZmZmNzsKICB9CiAgcmV0dXJuIHVWYXI0Owp9CgoK
+// pwd_set @ 0xc3070fc  (FUN_0c3a2658)
+
+undefined4 pwd_set(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  bool bVar5;
+  uint uStack_20;
+  int iStack_1c;
+  
+  uVar1 = func_0x0c12bcd8(*param_3);
+  uVar2 = func_0x0c12bcd8(param_3[1]);
+  if ((int)(uVar1 | uVar2) < 0) {
+    uVar4 = 0xffffffff;
+  }
+  else {
+    iVar3 = func_0x0c13903c(0x20);
+    if (iVar3 != 0) {
+      *(short *)(iVar3 + 10) = (short)uVar1;
+      *(short *)(iVar3 + 0x14) = (short)uVar2;
+      func_0x0c2ea5ec(0x20104ea8,&UNK_0c3c7189);
+      func_0x0c141fe0(0,&uStack_20);
+      bVar5 = 0xfffffffd < uStack_20;
+      uStack_20 = uStack_20 + 2;
+      iStack_1c = iStack_1c + (uint)bVar5;
+      iVar3 = func_0x0c12a3b0(0x2010511c,&uStack_20);
+      if (-1 < iVar3) {
+        return 0;
+      }
+      func_0x0c4c8980(0x20104e78,0,0x30);
+    }
+    uVar4 = 0xfffffff7;
+  }
+  return uVar4;
+}
+
+

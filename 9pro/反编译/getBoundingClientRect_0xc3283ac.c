@@ -1,1 +1,16 @@
-Ly8gZ2V0Qm91bmRpbmdDbGllbnRSZWN0IEAgMHhjMzI4M2FjICAodGh1bWIpCgp2b2lkIGdldEJvdW5kaW5nQ2xpZW50UmVjdCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTggWzZdOwogIHVuZGVmaW5lZDIgdVN0YWNrXzEyOwogIAogIHVTdGFja18xMiA9IDB4MjAwOwogIGZ1bmNfMHgwYzQzNDlmMChhdVN0YWNrXzE4LHBhcmFtXzMsNik7CiAgRlVOXzBjMzIzYTQwKGF1U3RhY2tfMTgsMiwwKTsKICBmdW5jXzB4MGMwNzA3OTAocGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// getBoundingClientRect @ 0xc3283ac  (thumb)
+
+void getBoundingClientRect(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined1 auStack_18 [6];
+  undefined2 uStack_12;
+  
+  uStack_12 = 0x200;
+  func_0x0c4349f0(auStack_18,param_3,6);
+  FUN_0c323a40(auStack_18,2,0);
+  func_0x0c070790(param_3);
+  return;
+}
+
+

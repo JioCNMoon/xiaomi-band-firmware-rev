@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjN2QzOWQwIEAgMHhjN2QzOWQwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3ZDM5ZDAodm9pZCkKCnsKICBzdGF0ZV9jaGFuZ2VkX2NiKDQsMHgyY2RhNTNhOCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c7d39d0 @ 0xc7d39d0  (FUN_0c3a2658)
+
+void FUN_0c7d39d0(void)
+
+{
+  state_changed_cb(4,0x2cda53a8);
+  return;
+}
+
+

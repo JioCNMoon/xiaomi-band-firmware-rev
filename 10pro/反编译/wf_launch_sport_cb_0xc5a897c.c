@@ -1,1 +1,16 @@
-Ly8gd2ZfbGF1bmNoX3Nwb3J0X2NiIEAgMHhjNWE4OTdjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3Zl9sYXVuY2hfc3BvcnRfY2IodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGM0YzgzMTAoKTsKICBmdW5jXzB4MGM0MDhjNzAodVZhcjEsMCk7CiAgZnVuY18weDBjNGM4Y2U4KHBhcmFtXzEpOwogIGZ1bmNfMHgwYzRjOTU3OCgpOwogIGZ1bmNfMHgwYzRjOGRlOCgpOwogIHJldHVybjsKfQoKCg==
+// wf_launch_sport_cb @ 0xc5a897c  (FUN_0c3a2658)
+
+void wf_launch_sport_cb(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c4c8310();
+  func_0x0c408c70(uVar1,0);
+  func_0x0c4c8ce8(param_1);
+  func_0x0c4c9578();
+  func_0x0c4c8de8();
+  return;
+}
+
+

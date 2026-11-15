@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDNmMDIyICAodGh1bWIpCgppbnQgRlVOXzBjMDNmMDIyKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNjsKICAKICByZXR1cm4gdW5hZmZfcjQgLyAoaW50KSh1aW50KSoodXNob3J0ICopKHVuYWZmX3I2ICsgMHgyMCk7Cn0KCgo=
+//  @ 0xc03f022  (thumb)
+
+int FUN_0c03f022(void)
+
+{
+  int unaff_r4;
+  int unaff_r6;
+  
+  return unaff_r4 / (int)(uint)*(ushort *)(unaff_r6 + 0x20);
+}
+
+

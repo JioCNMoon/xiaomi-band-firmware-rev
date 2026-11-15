@@ -1,1 +1,14 @@
-Ly8gd2lkZ2V0MzJfdXBkYXRlIEAgMHhjMTlmMTg0ICAodGh1bWIpCgp2b2lkIHdpZGdldDMyX3VwZGF0ZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgZm9yIChpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDE0KTsgaVZhcjEgIT0gcGFyYW1fMSArIDB4MTA7IGlWYXIxID0gKihpbnQgKikoaVZhcjEgKyA0KSkgewogICAgKCoqKGNvZGUgKiopKCoqKGludCAqKikoaVZhcjEgKyA4KSArIDB4MTQpKSgqKGludCAqKikoaVZhcjEgKyA4KSxwYXJhbV8yLHBhcmFtXzMscGFyYW1fNCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// widget32_update @ 0xc19f184  (thumb)
+
+void widget32_update(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  for (iVar1 = *(int *)(param_1 + 0x14); iVar1 != param_1 + 0x10; iVar1 = *(int *)(iVar1 + 4)) {
+    (**(code **)(**(int **)(iVar1 + 8) + 0x14))(*(int **)(iVar1 + 8),param_2,param_3,param_4);
+  }
+  return;
+}
+
+

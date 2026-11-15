@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMjE4NDI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxODQyNCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjc7CiAgCiAgZnVuY18weDBjMDZiMGU4KDYpOwogIGlWYXIxID0gZnVuY18weDBjM2U5ZmQ4KDB4MTQsMHhmLCZVTktfMGMyOTg1MWQsMCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHVWYXIyID0gMzsKICAgIHVWYXIzID0gMHgyYzY5OWUxNjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDY7CiAgICB1VmFyMyA9IDB4MmM2OTllNDE7CiAgfQogIGZ1bmNfMHgwYzA2YjBlOCh1VmFyMix1VmFyMywweDJjNjk5ZGEwLDB4MmM2OWJjMTgpOwogIGlSYW0yMDBjYWRlMCA9IGlWYXIxOwogIGZ1bmNfMHgwYzQzNDljMCgpOwogICp1bmFmZl9yNyA9IDB4MTYwZTE0OwogICoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNyArIDIpID0gMHhlOwogIHVWYXIyID0gcGFyYW1fMVsxXTsKICB1bmFmZl9yN1s0XSA9ICpwYXJhbV8xOwogIHVuYWZmX3I3WzVdID0gdVZhcjI7CiAgdVZhcjIgPSBwYXJhbV8xWzNdOwogIHVuYWZmX3I3WzZdID0gcGFyYW1fMVsyXTsKICB1bmFmZl9yN1s3XSA9IHVWYXIyOwogIGlWYXIxID0gZnVuY18weDBjNDRmNTNlKCk7CiAgaWYgKGlWYXIxIDwgMCkgewogICAgdVZhcjIgPSAzOwogICAgdVZhcjMgPSAweDJjNjk5ZTZkOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gNjsKICAgIHVWYXIzID0gMHgyYzY5OWU5MjsKICB9CiAgZnVuY18weDBjMDZiMGU4KHVWYXIyLHVWYXIzLDB4MmM2OTlkYTAsMHgyYzY5YmNmZCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc218424  (thumb)
+
+void FUN_0c218424(undefined4 *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 *unaff_r7;
+  
+  func_0x0c06b0e8(6);
+  iVar1 = func_0x0c3e9fd8(0x14,0xf,&UNK_0c29851d,0);
+  if (iVar1 == 0) {
+    uVar2 = 3;
+    uVar3 = 0x2c699e16;
+  }
+  else {
+    uVar2 = 6;
+    uVar3 = 0x2c699e41;
+  }
+  func_0x0c06b0e8(uVar2,uVar3,0x2c699da0,0x2c69bc18);
+  iRam200cade0 = iVar1;
+  func_0x0c4349c0();
+  *unaff_r7 = 0x160e14;
+  *(undefined2 *)(unaff_r7 + 2) = 0xe;
+  uVar2 = param_1[1];
+  unaff_r7[4] = *param_1;
+  unaff_r7[5] = uVar2;
+  uVar2 = param_1[3];
+  unaff_r7[6] = param_1[2];
+  unaff_r7[7] = uVar2;
+  iVar1 = func_0x0c44f53e();
+  if (iVar1 < 0) {
+    uVar2 = 3;
+    uVar3 = 0x2c699e6d;
+  }
+  else {
+    uVar2 = 6;
+    uVar3 = 0x2c699e92;
+  }
+  func_0x0c06b0e8(uVar2,uVar3,0x2c699da0,0x2c69bcfd);
+  return;
+}
+
+

@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMDliYTA0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5YmEwNChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQ4IHVWYXI0OwogIAogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIC0weDIwKTsKICBpVmFyMyA9IHBhcmFtXzEgKyAtMHgyMDsKICBpVmFyMiA9ICooaW50ICopKGlWYXIxICsgMHgzMCk7CiAgaWYgKGlWYXIyID09IGlWYXIzKSB7CiAgICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweDIwMCk7CiAgICAqKGludCAqKShpVmFyMSArIDB4MzApID0gaVZhcjI7CiAgICBpZiAoKGlWYXIyID09IDApICYmICgoKih1aW50ICopKGlWYXIxICsgMHgyYykgJiAzKSAhPSAwKSkgewogICAgICBGVU5fMGMwOTI3ZDAoaVZhcjEpOwogICAgfQogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gKihpbnQgKikoaVZhcjIgKyAweDIyMCk7CiAgICB3aGlsZSAodVZhcjQgPSBDT05DQVQ0NChpVmFyMSxwYXJhbV8xKSwgaVZhcjEgIT0gaVZhcjMpIHsKICAgICAgaWYgKCooaW50ICopKGlWYXIyICsgMHgyMjApID09IDApIHsKICAgICAgICB1VmFyNCA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNjI0ZjQ1LDB4ZmEsMCxpVmFyMixwYXJhbV80KTsKICAgICAgfQogICAgICBpVmFyMiA9IChpbnQpKCh1bG9uZ2xvbmcpdVZhcjQgPj4gMHgyMCk7CiAgICAgIHBhcmFtXzEgPSAoaW50KXVWYXI0OwogICAgICBpVmFyMSA9ICooaW50ICopKGlWYXIyICsgMHgyMjApOwogICAgfQogICAgKih1bmRlZmluZWQ0ICopKGlWYXIyICsgMHgyMjApID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDIwMCk7CiAgfQogIEZVTl8wYzA5MWUyYyhpVmFyMyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc09ba04  (thumb)
+
+void FUN_0c09ba04(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined8 uVar4;
+  
+  iVar1 = *(int *)(param_1 + -0x20);
+  iVar3 = param_1 + -0x20;
+  iVar2 = *(int *)(iVar1 + 0x30);
+  if (iVar2 == iVar3) {
+    iVar2 = *(int *)(param_1 + 0x200);
+    *(int *)(iVar1 + 0x30) = iVar2;
+    if ((iVar2 == 0) && ((*(uint *)(iVar1 + 0x2c) & 3) != 0)) {
+      FUN_0c0927d0(iVar1);
+    }
+  }
+  else {
+    iVar1 = *(int *)(iVar2 + 0x220);
+    while (uVar4 = CONCAT44(iVar1,param_1), iVar1 != iVar3) {
+      if (*(int *)(iVar2 + 0x220) == 0) {
+        uVar4 = func_0x0c064b8a(0x2c624f45,0xfa,0,iVar2,param_4);
+      }
+      iVar2 = (int)((ulonglong)uVar4 >> 0x20);
+      param_1 = (int)uVar4;
+      iVar1 = *(int *)(iVar2 + 0x220);
+    }
+    *(undefined4 *)(iVar2 + 0x220) = *(undefined4 *)(param_1 + 0x200);
+  }
+  FUN_0c091e2c(iVar3);
+  return;
+}
+
+

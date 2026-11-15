@@ -1,1 +1,17 @@
-Ly8gZ2gzeDJ4X3NldF9pbnRlcnZhbCBAIDB4YzAwZTAwYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBnaDN4Mnhfc2V0X2ludGVydmFsKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKHBhcmFtXzMgPT0gcGFyYW1fMikgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlmICgoKih1aW50ICopKHBhcmFtXzMgKiA0ICsgLTB4MWZmZjFmMDApICYgKih1aW50ICopKHBhcmFtXzMgKiA0ICsgLTB4MWZmZjFkODApICYKICAgICAgICAqKHVpbnQgKikocGFyYW1fMSArIHBhcmFtXzMgKiA0KSkgIT0gMCkgYnJlYWs7CiAgICBwYXJhbV8zID0gcGFyYW1fMyArIDE7CiAgfQogIHJldHVybiAxOwp9CgoK
+// gh3x2x_set_interval @ 0xc00e00c  (thumb)
+
+undefined4 gh3x2x_set_interval(int param_1,int param_2,int param_3)
+
+{
+  while( true ) {
+    if (param_3 == param_2) {
+      return 0;
+    }
+    if ((*(uint *)(param_3 * 4 + -0x1fff1f00) & *(uint *)(param_3 * 4 + -0x1fff1d80) &
+        *(uint *)(param_1 + param_3 * 4)) != 0) break;
+    param_3 = param_3 + 1;
+  }
+  return 1;
+}
+
+

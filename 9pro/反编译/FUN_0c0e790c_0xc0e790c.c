@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMGU3OTBjICAodGh1bWIpCgp2b2lkIEZVTl8wYzBlNzkwYyh1aW50ICpwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgdWludCAqcHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgcHVWYXIxID0gcGFyYW1fMSArIHBhcmFtXzI7CiAgd2hpbGUgKHBhcmFtXzEgPCBwdVZhcjEpIHsKICAgIHB1VmFyMSA9IHB1VmFyMSArIC0xOwogICAgdVZhcjIgPSAqcHVWYXIxOwogICAgKnB1VmFyMSA9IHBhcmFtXzQgfCB1VmFyMiA+PiAxOwogICAgcGFyYW1fNCA9IHVWYXIyIDw8IDB4MWY7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc0e790c  (thumb)
+
+void FUN_0c0e790c(uint *param_1,int param_2,undefined4 param_3,uint param_4)
+
+{
+  uint *puVar1;
+  uint uVar2;
+  
+  puVar1 = param_1 + param_2;
+  while (param_1 < puVar1) {
+    puVar1 = puVar1 + -1;
+    uVar2 = *puVar1;
+    *puVar1 = param_4 | uVar2 >> 1;
+    param_4 = uVar2 << 0x1f;
+  }
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gZ2V0X3NsZWVwX2JpbmFyeV9vbGRfZGF0YSBAIDB4YzE0Zjc1NCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBnZXRfc2xlZXBfYmluYXJ5X29sZF9kYXRhKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjY2NhNzJjOwogIGZ1bmNfMHgwYzE1Y2E0OCgpOwogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// get_sleep_binary_old_data @ 0xc14f754  (FUN_0c3a2658)
+
+undefined4 * get_sleep_binary_old_data(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca72c;
+  func_0x0c15ca48();
+  func_0x0c688864(param_1,8);
+  return param_1;
+}
+
+

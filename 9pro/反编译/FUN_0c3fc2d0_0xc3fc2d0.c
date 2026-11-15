@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjM2ZjMmQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNmYzJkMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsZmxvYXQgKnBhcmFtXzMsZmxvYXQgKnBhcmFtXzQpCgp7CiAgZmxvYXQgKnVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBmbG9hdCBpbl9zMTQ7CiAgZmxvYXQgaW5fczE1OwogIAogIHdoaWxlKCB0cnVlICkgewogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAtNDsKICAgIGluX3MxNSA9IGluX3MxNSArIC0qcGFyYW1fNCAqIGluX3MxNDsKICAgICp1bmFmZl9yNCA9IGluX3MxNTsKICAgIGlmIChwYXJhbV8xID09IDApIGJyZWFrOwogICAgaW5fczE0ID0gKnBhcmFtXzM7CiAgICBwYXJhbV8zID0gcGFyYW1fMyArIDE7CiAgICBwYXJhbV80ID0gKGZsb2F0ICopKCooaW50ICopKHVuYWZmX3I1ICsgNCkgKyBwYXJhbV8xKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3fc2d0  (thumb)
+
+void FUN_0c3fc2d0(int param_1,undefined4 param_2,float *param_3,float *param_4)
+
+{
+  float *unaff_r4;
+  int unaff_r5;
+  float in_s14;
+  float in_s15;
+  
+  while( true ) {
+    param_1 = param_1 + -4;
+    in_s15 = in_s15 + -*param_4 * in_s14;
+    *unaff_r4 = in_s15;
+    if (param_1 == 0) break;
+    in_s14 = *param_3;
+    param_3 = param_3 + 1;
+    param_4 = (float *)(*(int *)(unaff_r5 + 4) + param_1);
+  }
+  return;
+}
+
+

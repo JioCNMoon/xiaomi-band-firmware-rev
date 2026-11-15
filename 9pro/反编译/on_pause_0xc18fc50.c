@@ -1,1 +1,11 @@
-Ly8gb25fcGF1c2UgQCAweGMxOGZjNTAgICh0aHVtYikKCnVuZGVmaW5lZDQgKiBvbl9wYXVzZSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyYzY3NGE1ODsKICBGVU5fMGMxOGZiODQoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// on_pause @ 0xc18fc50  (thumb)
+
+undefined4 * on_pause(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c674a58;
+  FUN_0c18fb84();
+  return param_1;
+}
+
+

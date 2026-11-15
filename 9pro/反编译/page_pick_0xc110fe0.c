@@ -1,1 +1,10 @@
-Ly8gcGFnZV9waWNrIEAgMHhjMTEwZmUwICAodGh1bWIpCgp2b2lkIHBhZ2VfcGljayh2b2lkKQoKewogIEZVTl8wYzExMGRkYygpOwogIHJldHVybjsKfQoKCg==
+// page_pick @ 0xc110fe0  (thumb)
+
+void page_pick(void)
+
+{
+  FUN_0c110ddc();
+  return;
+}
+
+

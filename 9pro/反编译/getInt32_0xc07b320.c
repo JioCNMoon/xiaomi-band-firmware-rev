@@ -1,1 +1,35 @@
-Ly8gZ2V0SW50MzIgQCAweGMwN2IzMjAgICh0aHVtYikKCmludCAqIGdldEludDMyKGludCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50ICpwaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICB1bmRlZmluZWQ0IHVTdGFja18yYzsKICBjaGFyIGFjU3RhY2tfMjggWzhdOwogIAogIGZ1bmNfMHgwYzQ3N2Y5NihhY1N0YWNrXzI4LHBhcmFtXzEpOwogIGlmIChhY1N0YWNrXzI4WzBdICE9ICdcMCcpIHsKICAgIGlWYXIzID0gKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKTsKICAgIHVWYXI0ID0gKih1bmRlZmluZWQ0ICopKChpbnQpcGFyYW1fMSArIGlWYXIzICsgMHgxOCk7CiAgICBpZiAoKihpbnQgKikoKGludClwYXJhbV8xICsgaVZhcjMgKyAweDRjKSA9PSAtMSkgewogICAgICB1U3RhY2tfMmMgPSAqKHVuZGVmaW5lZDQgKikoKGludClwYXJhbV8xICsgaVZhcjMgKyAweDFjKTsKICAgICAgRlVOXzBjMDc2ZDZhKHVTdGFja18yYywweDIwMGI3OTI4KTsKICAgICAgcGlWYXIxID0gKGludCAqKUZVTl8wYzA3MzVlYygmdVN0YWNrXzJjKTsKICAgICAgdVZhcjIgPSAoKiooY29kZSAqKikoKnBpVmFyMSArIDB4MWMpKShwaVZhcjEsMHgyMCk7CiAgICAgIEZVTl8wYzA2ZjA4MigmdVN0YWNrXzJjKTsKICAgICAgKih1bmRlZmluZWQ0ICopKChpbnQpcGFyYW1fMSArIGlWYXIzICsgMHg0YykgPSB1VmFyMjsKICAgIH0KICAgIGlWYXIzID0gZ2V0T3duUHJvcGVydHlOYW1lcyh1VmFyNCxwYXJhbV8yKTsKICAgIGlmIChpVmFyMyA9PSAwKSB7CiAgICAgIGlWYXIzID0gKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIChpbnQpcGFyYW1fMTsKICAgICAgZ2V0VVRDTWludXRlcyhpVmFyMywqKHVpbnQgKikoaVZhcjMgKyAweDEwKSB8IDUpOwogICAgfQogIH0KICBmdW5jXzB4MGM0NzdlZjQoYWNTdGFja18yOCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// getInt32 @ 0xc07b320  (thumb)
+
+int * getInt32(int *param_1,undefined4 param_2)
+
+{
+  int *piVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 uStack_2c;
+  char acStack_28 [8];
+  
+  func_0x0c477f96(acStack_28,param_1);
+  if (acStack_28[0] != '\0') {
+    iVar3 = *(int *)(*param_1 + -0xc);
+    uVar4 = *(undefined4 *)((int)param_1 + iVar3 + 0x18);
+    if (*(int *)((int)param_1 + iVar3 + 0x4c) == -1) {
+      uStack_2c = *(undefined4 *)((int)param_1 + iVar3 + 0x1c);
+      FUN_0c076d6a(uStack_2c,0x200b7928);
+      piVar1 = (int *)FUN_0c0735ec(&uStack_2c);
+      uVar2 = (**(code **)(*piVar1 + 0x1c))(piVar1,0x20);
+      FUN_0c06f082(&uStack_2c);
+      *(undefined4 *)((int)param_1 + iVar3 + 0x4c) = uVar2;
+    }
+    iVar3 = getOwnPropertyNames(uVar4,param_2);
+    if (iVar3 == 0) {
+      iVar3 = *(int *)(*param_1 + -0xc) + (int)param_1;
+      getUTCMinutes(iVar3,*(uint *)(iVar3 + 0x10) | 5);
+    }
+  }
+  func_0x0c477ef4(acStack_28);
+  return param_1;
+}
+
+

@@ -1,1 +1,59 @@
-Ly8gYXBwbHlfdG91Y2hwYWRfZ2VzdHVyZSBAIDB4YzM3ZGZjMiAgKHRodW1iKQoKaW50ICogYXBwbHlfdG91Y2hwYWRfZ2VzdHVyZShpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgdWludCB1VmFyNjsKICBpbnQgaVN0YWNrXzI4OwogIGludCBpU3RhY2tfMjQ7CiAgCiAgaVN0YWNrXzI4ID0gKnBhcmFtXzI7CiAgaVN0YWNrXzI0ID0gcGFyYW1fMlsxXTsKICB1VmFyMSA9IGZ1bmNfMHgwYzQ1MmFlMCgmaVN0YWNrXzI4LDgpOwogIHVWYXI0ID0gcGFyYW1fMVsxXTsKICBpZiAodVZhcjQgPT0gMCkgewogICAgcGlWYXIyID0gKGludCAqKTB4MDsKICB9CiAgZWxzZSB7CiAgICB1VmFyNSA9IHVWYXI0IC0gMTsKICAgIGlmICgodVZhcjUgJiB1VmFyNCkgPT0gMCkgewogICAgICB1VmFyNiA9IHVWYXI1ICYgdVZhcjE7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjYgPSB1VmFyMTsKICAgICAgaWYgKHVWYXI0IDw9IHVWYXIxKSB7CiAgICAgICAgdVZhcjYgPSB1VmFyMSAtIHVWYXI0ICogKHVWYXIxIC8gdVZhcjQpOwogICAgICB9CiAgICB9CiAgICBwaVZhcjIgPSAqKGludCAqKikoKnBhcmFtXzEgKyB1VmFyNiAqIDQpOwogICAgaWYgKHBpVmFyMiAhPSAoaW50ICopMHgwKSB7CiAgICAgIGRvIHsKICAgICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICAgIHBpVmFyMiA9IChpbnQgKikqcGlWYXIyOwogICAgICAgICAgaWYgKHBpVmFyMiA9PSAoaW50ICopMHgwKSB7CiAgICAgICAgICAgIHJldHVybiAoaW50ICopMHgwOwogICAgICAgICAgfQogICAgICAgICAgdVZhcjMgPSBwaVZhcjJbMV07CiAgICAgICAgICBpZiAodVZhcjEgPT0gdVZhcjMpIGJyZWFrOwogICAgICAgICAgaWYgKCh1VmFyNSAmIHVWYXI0KSA9PSAwKSB7CiAgICAgICAgICAgIHVWYXIzID0gdVZhcjMgJiB1VmFyNTsKICAgICAgICAgIH0KICAgICAgICAgIGVsc2UgaWYgKHVWYXI0IDw9IHVWYXIzKSB7CiAgICAgICAgICAgIHVWYXIzID0gdVZhcjMgLSB1VmFyNCAqICh1VmFyMyAvIHVWYXI0KTsKICAgICAgICAgIH0KICAgICAgICAgIGlmICh1VmFyNiAhPSB1VmFyMykgewogICAgICAgICAgICByZXR1cm4gKGludCAqKTB4MDsKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0gd2hpbGUgKHBpVmFyMlszXSAhPSBwYXJhbV8yWzFdIHx8IHBpVmFyMlsyXSAhPSAqcGFyYW1fMik7CiAgICB9CiAgfQogIHJldHVybiBwaVZhcjI7Cn0KCgo=
+// apply_touchpad_gesture @ 0xc37dfc2  (thumb)
+
+int * apply_touchpad_gesture(int *param_1,int *param_2)
+
+{
+  uint uVar1;
+  int *piVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  int iStack_28;
+  int iStack_24;
+  
+  iStack_28 = *param_2;
+  iStack_24 = param_2[1];
+  uVar1 = func_0x0c452ae0(&iStack_28,8);
+  uVar4 = param_1[1];
+  if (uVar4 == 0) {
+    piVar2 = (int *)0x0;
+  }
+  else {
+    uVar5 = uVar4 - 1;
+    if ((uVar5 & uVar4) == 0) {
+      uVar6 = uVar5 & uVar1;
+    }
+    else {
+      uVar6 = uVar1;
+      if (uVar4 <= uVar1) {
+        uVar6 = uVar1 - uVar4 * (uVar1 / uVar4);
+      }
+    }
+    piVar2 = *(int **)(*param_1 + uVar6 * 4);
+    if (piVar2 != (int *)0x0) {
+      do {
+        while( true ) {
+          piVar2 = (int *)*piVar2;
+          if (piVar2 == (int *)0x0) {
+            return (int *)0x0;
+          }
+          uVar3 = piVar2[1];
+          if (uVar1 == uVar3) break;
+          if ((uVar5 & uVar4) == 0) {
+            uVar3 = uVar3 & uVar5;
+          }
+          else if (uVar4 <= uVar3) {
+            uVar3 = uVar3 - uVar4 * (uVar3 / uVar4);
+          }
+          if (uVar6 != uVar3) {
+            return (int *)0x0;
+          }
+        }
+      } while (piVar2[3] != param_2[1] || piVar2[2] != *param_2);
+    }
+  }
+  return piVar2;
+}
+
+

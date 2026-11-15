@@ -1,1 +1,74 @@
-Ly8gIEAgMHhjMTAwZTljICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMxMDBlZTA6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzEwMGVlNCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMTAwZWVhKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxMDBlZjIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzEwMGVmZSkgKi8KCnVpbnQgRlVOXzBjMTAwZTljKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgKnBpVmFyMjsKICBpbnQgaVZhcjM7CiAgYnl0ZSAqcGJWYXI0OwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgdWludCB1bmFmZl9yNjsKICBpbnQgKnVuYWZmX3I3OwogIGludCAqcGlWYXI1OwogIGludCBpbl9scjsKICBpbnQgaVZhcjY7CiAgdW5kZWZpbmVkOCB1VmFyNzsKICBpbnQgaVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIGludCBpU3RhY2tfMTA7CiAgCiAgcGlWYXI1ID0gJmlTdGFja18xODsKICBpU3RhY2tfMTggPSBwYXJhbV8xOwogIHVTdGFja18xNCA9IHBhcmFtXzM7CiAgaVN0YWNrXzEwID0gcGFyYW1fNDsKICB3aGlsZSggdHJ1ZSApIHsKICAgIHBpVmFyNVstMV0gPSBpbl9scjsKICAgIHBpVmFyNVstMl0gPSAoaW50KXVuYWZmX3I3OwogICAgcGlWYXI1Wy0zXSA9IHVuYWZmX3I0OwogICAgcGlWYXI1Wy00XSA9IHBhcmFtXzQ7CiAgICBwaVZhcjIgPSAqKGludCAqKikocGFyYW1fMSArIDQpOwogICAgaVZhcjMgPSAqcGlWYXIyOwogICAgKnBpVmFyMiA9IGlWYXIzICsgLTE7CiAgICBpZiAoaVZhcjMgIT0gMCkgYnJlYWs7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzEwYWE2OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpKTsKICAgIHBhcmFtXzQgPSB1VmFyMSArIDE7CiAgICBpZiAocGFyYW1fNCAhPSAwKSBnb3RvIExBQl8wYzEwMGViYTsKICAgIGlWYXI2ID0gMHhjMTAwZWQxOwogICAgdVZhcjcgPSBGVU5fMGMxMDBlMjAocGFyYW1fMSwweDJjNjRiNTNkKTsKICAgIGlWYXIzID0gKGludCl1VmFyNzsKICAgIHBpVmFyNVstNV0gPSBpVmFyNjsKICAgIHBpVmFyNVstNl0gPSB1bmFmZl9yNTsKICAgIHBpVmFyNVstN10gPSBwYXJhbV8xOwogICAgcGlWYXI1Wy04XSA9IHBhcmFtXzQ7CiAgICBwaVZhcjVbLTldID0gKGludClwaVZhcjI7CiAgICBwaVZhcjVbLTEwXSA9IGlWYXIzOwogICAgcGlWYXI1Wy0weGJdID0gaVZhcjY7CiAgICBwaVZhcjVbLTB4Y10gPSAoaW50KShwaVZhcjUgKyAtNCk7CiAgICBwaVZhcjVbLTB4ZF0gPSB1bmFmZl9yNjsKICAgIHBpVmFyNVstMHhlXSA9IHVuYWZmX3I1OwogICAgcGlWYXI1Wy0weGZdID0gcGFyYW1fMTsKICAgIHVuYWZmX3I3ID0gcGlWYXI1ICsgLTB4MTA7CiAgICAqdW5hZmZfcjcgPSBwYXJhbV80OwogICAgdW5hZmZfcjQgPSAwOwogICAgdW5hZmZfcjYgPSAodWludCkoKHVsb25nbG9uZyl1VmFyNyA+PiAweDI3KTsKICAgIGluX2xyID0gMHhjMTAwZWU1OwogICAgcGFyYW1fMSA9IGlWYXIzOwogICAgdW5hZmZfcjUgPSBpVmFyMzsKICAgIHBpVmFyNSA9IHVuYWZmX3I3OwogIH0KICBwYlZhcjQgPSAqKGJ5dGUgKiopKCooaW50ICopKHBhcmFtXzEgKyA0KSArIDQpOwogICooYnl0ZSAqKikoKihpbnQgKikocGFyYW1fMSArIDQpICsgNCkgPSBwYlZhcjQgKyAxOwogIHVWYXIxID0gKHVpbnQpKnBiVmFyNDsKTEFCXzBjMTAwZWJhOgogIHJldHVybiB1VmFyMSAmIDB4ZmY7Cn0KCgo=
+//  @ 0xc100e9c  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c100ee0: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c100ee4) */
+/* WARNING: Removing unreachable block (ram,0x0c100eea) */
+/* WARNING: Removing unreachable block (ram,0x0c100ef2) */
+/* WARNING: Removing unreachable block (ram,0x0c100efe) */
+
+uint FUN_0c100e9c(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  uint uVar1;
+  int *piVar2;
+  int iVar3;
+  byte *pbVar4;
+  int unaff_r4;
+  int unaff_r5;
+  uint unaff_r6;
+  int *unaff_r7;
+  int *piVar5;
+  int in_lr;
+  int iVar6;
+  undefined8 uVar7;
+  int iStack_18;
+  undefined4 uStack_14;
+  int iStack_10;
+  
+  piVar5 = &iStack_18;
+  iStack_18 = param_1;
+  uStack_14 = param_3;
+  iStack_10 = param_4;
+  while( true ) {
+    piVar5[-1] = in_lr;
+    piVar5[-2] = (int)unaff_r7;
+    piVar5[-3] = unaff_r4;
+    piVar5[-4] = param_4;
+    piVar2 = *(int **)(param_1 + 4);
+    iVar3 = *piVar2;
+    *piVar2 = iVar3 + -1;
+    if (iVar3 != 0) break;
+    uVar1 = func_0x0c10aa68(*(undefined4 *)(param_1 + 4));
+    param_4 = uVar1 + 1;
+    if (param_4 != 0) goto LAB_0c100eba;
+    iVar6 = 0xc100ed1;
+    uVar7 = FUN_0c100e20(param_1,0x2c64b53d);
+    iVar3 = (int)uVar7;
+    piVar5[-5] = iVar6;
+    piVar5[-6] = unaff_r5;
+    piVar5[-7] = param_1;
+    piVar5[-8] = param_4;
+    piVar5[-9] = (int)piVar2;
+    piVar5[-10] = iVar3;
+    piVar5[-0xb] = iVar6;
+    piVar5[-0xc] = (int)(piVar5 + -4);
+    piVar5[-0xd] = unaff_r6;
+    piVar5[-0xe] = unaff_r5;
+    piVar5[-0xf] = param_1;
+    unaff_r7 = piVar5 + -0x10;
+    *unaff_r7 = param_4;
+    unaff_r4 = 0;
+    unaff_r6 = (uint)((ulonglong)uVar7 >> 0x27);
+    in_lr = 0xc100ee5;
+    param_1 = iVar3;
+    unaff_r5 = iVar3;
+    piVar5 = unaff_r7;
+  }
+  pbVar4 = *(byte **)(*(int *)(param_1 + 4) + 4);
+  *(byte **)(*(int *)(param_1 + 4) + 4) = pbVar4 + 1;
+  uVar1 = (uint)*pbVar4;
+LAB_0c100eba:
+  return uVar1 & 0xff;
+}
+
+

@@ -1,1 +1,40 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfcGFyc2Vfc2Vzc2lvbl9pbmZvIEAgMHhjMTFlNTVjICAodGh1bWIpCgp2b2lkIG1lZGlhX3Byb3RvY29sX3BhcnNlX3Nlc3Npb25faW5mbyh2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgY2hhciBjVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCBpbl9yMzsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNDsKICB1bmRlZmluZWQxIHVuYWZmX3I2OwogIHVuZGVmaW5lZDEgKnVuYWZmX3I3OwogIAogIGlWYXIzID0gcGFyc2luZ19wcm90b2J1ZigqKHVuZGVmaW5lZDIgKikoaW5fcjMgKyAyKSk7CiAgaWYgKGlWYXIzICE9IDApIHsKICAgIGlWYXI0ID0gdW5hZmZfcjRbNl07CiAgICBmdW5jXzB4MGM0MzQ5ZjAoaVZhcjMsaVZhcjQsKHVpbnQpKih1c2hvcnQgKikoaVZhcjQgKyA0KSArICh1aW50KSoodXNob3J0ICopKGlWYXI0ICsgMikgKyA4KTsKICAgIGlWYXI0ID0gYWRkX25vdGlmaWNhdGlvbl9yZXBseV9zbXNfY2IoaVZhcjMpOwogICAgaWYgKGlWYXI0ID09IDApIHsKICAgICAganVkZ2VfdG9wX2hpZGVfaWNvbih1bmFmZl9yNCArIDcsMHg2YSwqdW5hZmZfcjQpOwogICAgICByZXR1cm47CiAgICB9CiAgICBGVU5fMGMxMGU2MjAoaVZhcjMpOwogIH0KICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjQgKyA1KSA9IDE7CiAgYlZhcjEgPSAqKGJ5dGUgKikoKGludCl1bmFmZl9yNCArIDB4MTYpOwogIGlmIChiVmFyMSA8IDEwKSB7CiAgICAqdW5hZmZfcjcgPSB1bmFmZl9yNjsKICAgIGNWYXIyID0gKihjaGFyICopKGJWYXIxICsgMHgyYzY1M2QxNik7CiAgICBpZiAoY1ZhcjIgPT0gJ2QnKSB7CiAgICAgIHVuYWZmX3I3WzB4Y10gPSA4OwogICAgICByZXNldF9zd2lwZV9saW5lKHVuYWZmX3I3ICsgMHhjKTsKICAgIH0KICAgICgqKGNvZGUgKil1bmFmZl9yNFsweDcxXSkoY1ZhcjIpOwogIH0KICByZXR1cm47Cn0KCgo=
+// media_protocol_parse_session_info @ 0xc11e55c  (thumb)
+
+void media_protocol_parse_session_info(void)
+
+{
+  byte bVar1;
+  char cVar2;
+  int iVar3;
+  int iVar4;
+  int in_r3;
+  undefined4 *unaff_r4;
+  undefined1 unaff_r6;
+  undefined1 *unaff_r7;
+  
+  iVar3 = parsing_protobuf(*(undefined2 *)(in_r3 + 2));
+  if (iVar3 != 0) {
+    iVar4 = unaff_r4[6];
+    func_0x0c4349f0(iVar3,iVar4,(uint)*(ushort *)(iVar4 + 4) + (uint)*(ushort *)(iVar4 + 2) + 8);
+    iVar4 = add_notification_reply_sms_cb(iVar3);
+    if (iVar4 == 0) {
+      judge_top_hide_icon(unaff_r4 + 7,0x6a,*unaff_r4);
+      return;
+    }
+    FUN_0c10e620(iVar3);
+  }
+  *(undefined1 *)(unaff_r4 + 5) = 1;
+  bVar1 = *(byte *)((int)unaff_r4 + 0x16);
+  if (bVar1 < 10) {
+    *unaff_r7 = unaff_r6;
+    cVar2 = *(char *)(bVar1 + 0x2c653d16);
+    if (cVar2 == 'd') {
+      unaff_r7[0xc] = 8;
+      reset_swipe_line(unaff_r7 + 0xc);
+    }
+    (*(code *)unaff_r4[0x71])(cVar2);
+  }
+  return;
+}
+
+

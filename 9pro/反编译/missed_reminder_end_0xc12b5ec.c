@@ -1,1 +1,10 @@
-Ly8gbWlzc2VkX3JlbWluZGVyX2VuZCBAIDB4YzEyYjVlYyAgKHRodW1iKQoKdm9pZCBtaXNzZWRfcmVtaW5kZXJfZW5kKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgKCpwY1JhbTIwMGExOWNjKShwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// missed_reminder_end @ 0xc12b5ec  (thumb)
+
+void missed_reminder_end(undefined4 param_1,undefined4 param_2)
+
+{
+  (*pcRam200a19cc)(param_2);
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjNDY5NTFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2OTUxYyh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICAKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjQgKyA0KSA9IDc7CiAgZnVuY18weDBjMzZmZjljKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc46951c  (thumb)
+
+void FUN_0c46951c(void)
+
+{
+  int unaff_r4;
+  
+  *(undefined1 *)(unaff_r4 + 4) = 7;
+  func_0x0c36ff9c();
+  return;
+}
+
+

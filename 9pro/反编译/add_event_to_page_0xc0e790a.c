@@ -1,1 +1,21 @@
-Ly8gYWRkX2V2ZW50X3RvX3BhZ2UgQCAweGMwZTc5MGEgICh0aHVtYikKCnZvaWQgYWRkX2V2ZW50X3RvX3BhZ2UodWludCAqcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1aW50ICpwdVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIAogIHVWYXIzID0gMDsKICBwdVZhcjEgPSBwYXJhbV8xICsgcGFyYW1fMjsKICB3aGlsZSAocGFyYW1fMSA8IHB1VmFyMSkgewogICAgcHVWYXIxID0gcHVWYXIxICsgLTE7CiAgICB1VmFyMiA9ICpwdVZhcjE7CiAgICAqcHVWYXIxID0gdVZhcjMgfCB1VmFyMiA+PiAxOwogICAgdVZhcjMgPSB1VmFyMiA8PCAweDFmOwogIH0KICByZXR1cm47Cn0KCgo=
+// add_event_to_page @ 0xc0e790a  (thumb)
+
+void add_event_to_page(uint *param_1,int param_2)
+
+{
+  uint *puVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar3 = 0;
+  puVar1 = param_1 + param_2;
+  while (param_1 < puVar1) {
+    puVar1 = puVar1 + -1;
+    uVar2 = *puVar1;
+    *puVar1 = uVar3 | uVar2 >> 1;
+    uVar3 = uVar2 << 0x1f;
+  }
+  return;
+}
+
+

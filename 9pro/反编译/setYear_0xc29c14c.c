@@ -1,1 +1,15 @@
-Ly8gc2V0WWVhciBAIDB4YzI5YzE0YyAgKHRodW1iKQoKdm9pZCBzZXRZZWFyKHZvaWQpCgp7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZjYzYxOSwweDJjNmNkMDYyLDB4MmM2Y2Y1MzkpOwogIGZ1bmNfMHgwYzNkY2VhYygweDJjNmNmYTA0KTsKICBmdW5jXzB4MGMzZGNlYWMoMHgyYzZjZmEzYyk7CiAgZnVuY18weDBjM2RjZWFjKDB4MmM2Y2ZhNzQpOwogIGZ1bmNfMHgwYzNkY2VhYygweDJjNmNmYWFjKTsKICBmdW5jXzB4MGMzZGNlYWMoMHgyYzZjZmFlNCk7CiAgcmV0dXJuOwp9CgoK
+// setYear @ 0xc29c14c  (thumb)
+
+void setYear(void)
+
+{
+  func_0x0c06b0e8(6,0x2c6cc619,0x2c6cd062,0x2c6cf539);
+  func_0x0c3dceac(0x2c6cfa04);
+  func_0x0c3dceac(0x2c6cfa3c);
+  func_0x0c3dceac(0x2c6cfa74);
+  func_0x0c3dceac(0x2c6cfaac);
+  func_0x0c3dceac(0x2c6cfae4);
+  return;
+}
+
+

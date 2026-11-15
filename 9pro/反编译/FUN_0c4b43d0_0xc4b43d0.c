@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjNGI0M2QwICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0YjQzZDAoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGZsb2F0ICpwZlZhcjE7CiAgZmxvYXQgZlZhcjI7CiAgCiAgaWYgKChwYXJhbV8xID09IDApIHx8IChwYXJhbV8yID09IDApKSB7CiAgICBmVmFyMiA9IDAuMDsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMzZjExYjgoKTsKICAgIGlmICgoaW50KShwYXJhbV8yIDw8IDB4MWYpIDwgMCkgewogICAgICBmVmFyMiA9ICooZmxvYXQgKikocGFyYW1fMSArICgoaW50KShwYXJhbV8yIC0gMSkgPj4gMSkgKiA0KTsKICAgIH0KICAgIGVsc2UgewogICAgICBwZlZhcjEgPSAoZmxvYXQgKikocGFyYW1fMSArIChwYXJhbV8yID4+IDEpICogNCk7CiAgICAgIGZWYXIyID0gKHBmVmFyMVstMV0gKyAqcGZWYXIxKSAqIDAuNTsKICAgIH0KICB9CiAgcmV0dXJuIGZWYXIyOwp9CgoK
+//  @ 0xc4b43d0  (thumb)
+
+float FUN_0c4b43d0(int param_1,uint param_2)
+
+{
+  float *pfVar1;
+  float fVar2;
+  
+  if ((param_1 == 0) || (param_2 == 0)) {
+    fVar2 = 0.0;
+  }
+  else {
+    func_0x0c3f11b8();
+    if ((int)(param_2 << 0x1f) < 0) {
+      fVar2 = *(float *)(param_1 + ((int)(param_2 - 1) >> 1) * 4);
+    }
+    else {
+      pfVar1 = (float *)(param_1 + (param_2 >> 1) * 4);
+      fVar2 = (pfVar1[-1] + *pfVar1) * 0.5;
+    }
+  }
+  return fVar2;
+}
+
+

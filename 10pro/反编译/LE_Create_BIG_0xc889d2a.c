@@ -1,1 +1,14 @@
-Ly8gTEVfQ3JlYXRlX0JJRyBAIDB4Yzg4OWQyYSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgTEVfQ3JlYXRlX0JJRyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGNvZGUgKnBjVmFyMTsKICAKICBwY1ZhcjEgPSAqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDgpICsgMHhhMCk7CiAgKCpwY1ZhcjEpKCooaW50ICoqKShwYXJhbV8xICsgOCkscGNWYXIxLCoodW5kZWZpbmVkNCAqKShwYXJhbV80ICsgMHgxMCksCiAgICAgICAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV80ICsgMHgxNCkpOwogIHJldHVybjsKfQoKCg==
+// LE_Create_BIG @ 0xc889d2a  (FUN_0c3a2658)
+
+void LE_Create_BIG(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  code *pcVar1;
+  
+  pcVar1 = *(code **)(**(int **)(param_1 + 8) + 0xa0);
+  (*pcVar1)(*(int **)(param_1 + 8),pcVar1,*(undefined4 *)(param_4 + 0x10),
+            *(undefined4 *)(param_4 + 0x14));
+  return;
+}
+
+

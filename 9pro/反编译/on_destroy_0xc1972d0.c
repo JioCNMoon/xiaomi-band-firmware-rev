@@ -1,1 +1,16 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzE5NzJkMCAgKHRodW1iKQoKdm9pZCBvbl9kZXN0cm95KGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICBwYXJhbV8zID0gKih1aW50ICopKHBhcmFtXzEgKyAweDIwKSAmIH5wYXJhbV8zOwogIH0KICBlbHNlIHsKICAgIHBhcmFtXzMgPSBwYXJhbV8zIHwgKih1aW50ICopKHBhcmFtXzEgKyAweDIwKTsKICB9CiAgKih1aW50ICopKHBhcmFtXzEgKyAweDIwKSA9IHBhcmFtXzM7CiAgcmV0dXJuOwp9CgoK
+// on_destroy @ 0xc1972d0  (thumb)
+
+void on_destroy(int param_1,int param_2,uint param_3)
+
+{
+  if (param_2 == 0) {
+    param_3 = *(uint *)(param_1 + 0x20) & ~param_3;
+  }
+  else {
+    param_3 = param_3 | *(uint *)(param_1 + 0x20);
+  }
+  *(uint *)(param_1 + 0x20) = param_3;
+  return;
+}
+
+

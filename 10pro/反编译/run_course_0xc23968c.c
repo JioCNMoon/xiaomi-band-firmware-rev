@@ -1,1 +1,10 @@
-Ly8gcnVuX2NvdXJzZSBAIDB4YzIzOTY4YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcnVuX2NvdXJzZShpbnQgKnBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgzNCkpKCk7CiAgcmV0dXJuOwp9CgoK
+// run_course @ 0xc23968c  (FUN_0c3a2658)
+
+void run_course(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x34))();
+  return;
+}
+
+

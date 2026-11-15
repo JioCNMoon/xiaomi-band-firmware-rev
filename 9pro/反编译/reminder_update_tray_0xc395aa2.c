@@ -1,1 +1,10 @@
-Ly8gcmVtaW5kZXJfdXBkYXRlX3RyYXkgQCAweGMzOTVhYTIgICh0aHVtYikKCnZvaWQgcmVtaW5kZXJfdXBkYXRlX3RyYXkodm9pZCkKCnsKICBmdW5jXzB4MGMzOGRmZDAoKTsKICByZXR1cm47Cn0KCgo=
+// reminder_update_tray @ 0xc395aa2  (thumb)
+
+void reminder_update_tray(void)
+
+{
+  func_0x0c38dfd0();
+  return;
+}
+
+

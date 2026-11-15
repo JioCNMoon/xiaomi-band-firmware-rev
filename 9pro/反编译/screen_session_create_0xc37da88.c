@@ -1,1 +1,11 @@
-Ly8gc2NyZWVuX3Nlc3Npb25fY3JlYXRlIEAgMHhjMzdkYTg4ICAodGh1bWIpCgp1bmRlZmluZWQ0IHNjcmVlbl9zZXNzaW9uX2NyZWF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMzdkYTcwKCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHhjKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// screen_session_create @ 0xc37da88  (thumb)
+
+undefined4 screen_session_create(undefined4 param_1)
+
+{
+  FUN_0c37da70();
+  func_0x0c4908d4(param_1,0xc);
+  return param_1;
+}
+
+

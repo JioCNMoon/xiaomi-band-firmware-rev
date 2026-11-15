@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjN2Y0MmY0IEAgMHhjN2Y0MmY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3ZjQyZjQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDgpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c7f42f4 @ 0xc7f42f4  (FUN_0c3a2658)
+
+void FUN_0c7f42f4(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

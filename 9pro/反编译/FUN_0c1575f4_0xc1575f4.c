@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMTU3NWY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzE1NzVmNCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzUwIFs2OF07CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGM0NGNjMjAoKnBhcmFtXzEsYXVTdGFja181MCxwYXJhbV8xWzhdKTsKICBjb21tb25fZWNiKHBhcmFtXzEsMHgyYzY2MTk1Zix1VmFyMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1575f4  (thumb)
+
+void FUN_0c1575f4(undefined4 *param_1)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_50 [68];
+  
+  uVar1 = func_0x0c44cc20(*param_1,auStack_50,param_1[8]);
+  common_ecb(param_1,0x2c66195f,uVar1);
+  return;
+}
+
+

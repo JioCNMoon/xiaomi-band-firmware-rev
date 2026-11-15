@@ -1,1 +1,12 @@
-Ly8gdXBkYXRlU3ViTGlzdFN0YXR1cyBAIDB4YzFiOTA4YyAgKHRodW1iKQoKaW50IHVwZGF0ZVN1Ykxpc3RTdGF0dXModW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBzaG9ydCBzVmFyMTsKICAKICBzVmFyMSA9IGZ1bmNfMHgwYzFjNDI3YyhwYXJhbV8xLHBhcmFtXzIsMHgxYSk7CiAgcmV0dXJuIChpbnQpc1ZhcjE7Cn0KCgo=
+// updateSubListStatus @ 0xc1b908c  (thumb)
+
+int updateSubListStatus(undefined4 param_1,undefined4 param_2)
+
+{
+  short sVar1;
+  
+  sVar1 = func_0x0c1c427c(param_1,param_2,0x1a);
+  return (int)sVar1;
+}
+
+

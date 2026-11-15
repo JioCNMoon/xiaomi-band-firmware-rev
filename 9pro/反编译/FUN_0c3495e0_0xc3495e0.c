@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMzQ5NWUwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM0OTVlMCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0ICpwdVZhcjM7CiAgCiAgaWYgKGlSYW0yMDBkNTVmOCA9PSAwKSB7CiAgICBmdW5jXzB4MGMzMzk5NWMoKTsKICAgIGlSYW0yMDBkNTVmOCA9IEZVTl8wYzM0MWZmOCgpOwogIH0KICB3aGlsZSAoaVZhcjEgPSBmdW5jXzB4MGM0NWViYTQocGFyYW1fMixwYXJhbV8zLDB4MmM2NWMyNjgsMHgyMDBhZDVmYywwLDEpLCBpVmFyMSAhPSAtMSkgewogICAgaWYgKGlWYXIxID09IDB4NjgpIGdvdG8gTEFCXzBjMzQ5NjM2OwogIH0KICBpZiAocGFyYW1fMiA8IDIpIGdvdG8gTEFCXzBjMzQ5NjI2OwogIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopMHgyYzcwNTRlYzsKICBpVmFyMSA9IC0xOwogIGRvIHsKICAgIGlWYXIyID0gZnVuY18weDBjNDM0Yzc4KCpwdVZhcjMsKih1bmRlZmluZWQ0ICopKHBhcmFtXzMgKyA0KSk7CiAgICBpZiAoKGlWYXIyID09IDApICYmICgoY29kZSAqKXB1VmFyM1sxXSAhPSAoY29kZSAqKTB4MCkpIHsKICAgICAgaVZhcjEgPSAoKihjb2RlICopcHVWYXIzWzFdKShwYXJhbV8xLHBhcmFtXzIgKyAtMixwYXJhbV8zICsgOCk7CiAgICB9CiAgICBwdVZhcjMgPSBwdVZhcjMgKyAzOwogIH0gd2hpbGUgKHB1VmFyMyAhPSAodW5kZWZpbmVkNCAqKTB4MmM3MDU1ODgpOwogIGlmIChpVmFyMSA8IDApIHsKTEFCXzBjMzQ5NjI2OgogICAgZnVuY18weDBjMDZhMDljKDB4MmM3MDM1Y2QsKih1bmRlZmluZWQ0ICopKHBhcmFtXzMgKyA0KSk7CkxBQl8wYzM0OTYzNjoKICAgIEZVTl8wYzM0OTVhOCgpOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc3495e0  (thumb)
+
+undefined4 FUN_0c3495e0(undefined4 param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  
+  if (iRam200d55f8 == 0) {
+    func_0x0c33995c();
+    iRam200d55f8 = FUN_0c341ff8();
+  }
+  while (iVar1 = func_0x0c45eba4(param_2,param_3,0x2c65c268,0x200ad5fc,0,1), iVar1 != -1) {
+    if (iVar1 == 0x68) goto LAB_0c349636;
+  }
+  if (param_2 < 2) goto LAB_0c349626;
+  puVar3 = (undefined4 *)0x2c7054ec;
+  iVar1 = -1;
+  do {
+    iVar2 = func_0x0c434c78(*puVar3,*(undefined4 *)(param_3 + 4));
+    if ((iVar2 == 0) && ((code *)puVar3[1] != (code *)0x0)) {
+      iVar1 = (*(code *)puVar3[1])(param_1,param_2 + -2,param_3 + 8);
+    }
+    puVar3 = puVar3 + 3;
+  } while (puVar3 != (undefined4 *)0x2c705588);
+  if (iVar1 < 0) {
+LAB_0c349626:
+    func_0x0c06a09c(0x2c7035cd,*(undefined4 *)(param_3 + 4));
+LAB_0c349636:
+    FUN_0c3495a8();
+  }
+  return 0;
+}
+
+

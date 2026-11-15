@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMzUyNmIyICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1MjZiMihpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKnBhcmFtXzE7CiAgKihpbnQgKilwYXJhbV8xWzFdID0gaVZhcjE7CiAgKihpbnQgKikoaVZhcjEgKyA0KSA9IHBhcmFtXzFbMV07CiAgKnBhcmFtXzEgPSAwOwogIHBhcmFtXzFbMV0gPSAwOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3526b2  (thumb)
+
+void FUN_0c3526b2(int *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *param_1;
+  *(int *)param_1[1] = iVar1;
+  *(int *)(iVar1 + 4) = param_1[1];
+  *param_1 = 0;
+  param_1[1] = 0;
+  return;
+}
+
+

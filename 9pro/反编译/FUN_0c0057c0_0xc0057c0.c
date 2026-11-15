@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMDA1N2MwICAodGh1bWIpCgppbnQgRlVOXzBjMDA1N2MwKGludCBwYXJhbV8xKQoKewogIGNoYXIgaW5fWlI7CiAgCiAgaWYgKGluX1pSID09ICdcMCcpIHsKICAgIHJldHVybiBwYXJhbV8xICsgMTsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc0057c0  (thumb)
+
+int FUN_0c0057c0(int param_1)
+
+{
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+    return param_1 + 1;
+  }
+  return param_1;
+}
+
+

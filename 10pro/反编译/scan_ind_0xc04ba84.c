@@ -1,1 +1,24 @@
-Ly8gc2Nhbl9pbmQgQCAweGMwNGJhODQgIChGVU5fMGMzYTI2NTgpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwNGJhYmUpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzA0YmFjNCkgKi8KCnZvaWQgc2Nhbl9pbmQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChwYXJhbV8yICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzA0Y2M4NCgpOwogICAgdVJhbWUwMDAxMDA0ID0gMDsKICAgIHVSYW1lMDAwMTAwMCA9IHVSYW1lMDAwMTAwMCAmIDB4ZmZmZmZmZmU7CiAgICAqcGFyYW1fMiA9IDA7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICBmdW5jXzB4MGMwNGNkMzQoKTsKICAgIH0KICB9CiAgZG8gewogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+// scan_ind @ 0xc04ba84  (FUN_0c3a2658)
+
+/* WARNING: Removing unreachable block (ram,0x0c04babe) */
+/* WARNING: Removing unreachable block (ram,0x0c04bac4) */
+
+void scan_ind(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  
+  if (param_2 != (undefined4 *)0x0) {
+    iVar1 = func_0x0c04cc84();
+    uRame0001004 = 0;
+    uRame0001000 = uRame0001000 & 0xfffffffe;
+    *param_2 = 0;
+    if (iVar1 == 0) {
+      func_0x0c04cd34();
+    }
+  }
+  do {
+  } while( true );
+}
+
+

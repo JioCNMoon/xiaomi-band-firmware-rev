@@ -1,1 +1,14 @@
-Ly8gcGFnZV9jbGlja19jYiBAIDB4YzE2Y2EwMCAgKHRodW1iKQoKdm9pZCBwYWdlX2NsaWNrX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCAqaW5fc3RhY2tfMDAwMDAwMDQ7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwODsKICAKICBzcG9ydF9yZW1pbmRlcl9oYW5kbGUKICAgICAgICAgICAgKHBhcmFtXzEscGFyYW1fMiwqaW5fc3RhY2tfMDAwMDAwMDQsaW5fc3RhY2tfMDAwMDAwMDRbMV0sMHgxMSxpbl9zdGFja18wMDAwMDAwOCk7CiAgcmV0dXJuOwp9CgoK
+// page_click_cb @ 0xc16ca00  (thumb)
+
+void page_click_cb(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 *in_stack_00000004;
+  undefined4 in_stack_00000008;
+  
+  sport_reminder_handle
+            (param_1,param_2,*in_stack_00000004,in_stack_00000004[1],0x11,in_stack_00000008);
+  return;
+}
+
+

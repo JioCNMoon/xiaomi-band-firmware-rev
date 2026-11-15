@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMWRlYTAyICAodGh1bWIpCgp2b2lkIEZVTl8wYzFkZWEwMihpbnQgcGFyYW1fMSx1c2hvcnQgKnBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgYnl0ZSBiVmFyMTsKICBzaG9ydCBzVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICAKICBpVmFyNSA9ICooaW50ICopKHBhcmFtXzEgKyAweGMpOwogIGJWYXIxID0gKihieXRlICopKHBhcmFtXzMgKyA5KTsKICBpZiAoKGJWYXIxICYgMykgPT0gMCkgewogICAgaWYgKChpbnQpKCh1aW50KWJWYXIxIDw8IDB4MWQpIDwgMCkgewogICAgICAqKGJ5dGUgKikoaVZhcjUgKyAweDI5KSA9IGJWYXIxICYgMzsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBzVmFyMiA9ICgoc2hvcnQgKikqKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgMHgxMCkpWzFdOwogICAgaVZhcjQgPSAoaW50KShzaG9ydCkoKihzaG9ydCAqKSoqKHVuZGVmaW5lZDQgKiopKHBhcmFtXzEgKyAweDEwKSArIC0xKTsKICAgIGlmICgqKHNob3J0ICopKHBhcmFtXzMgKyAxMCkgPD0gaVZhcjQpIHsKICAgICAgaVZhcjQgPSAoaW50KSooc2hvcnQgKikocGFyYW1fMyArIDEwKTsKICAgIH0KICAgICpwYXJhbV8yID0gKHVzaG9ydClpVmFyNCAmIH4odXNob3J0KShpVmFyNCA+PiAweDFmKTsKICAgIGlWYXIzID0gKGludCkoc2hvcnQpKHNWYXIyICsgLTEpOwogICAgaVZhcjQgPSAoaW50KSooc2hvcnQgKikocGFyYW1fMyArIDB4Yyk7CiAgICBpZiAoaVZhcjMgPD0gKihzaG9ydCAqKShwYXJhbV8zICsgMHhjKSkgewogICAgICBpVmFyNCA9IGlWYXIzOwogICAgfQogICAgcGFyYW1fMlsxXSA9ICh1c2hvcnQpaVZhcjQgJiB+KHVzaG9ydCkoaVZhcjQgPj4gMHgxZik7CiAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjUgKyAweDI5KSA9IDE7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc1dea02  (thumb)
+
+void FUN_0c1dea02(int param_1,ushort *param_2,int param_3)
+
+{
+  byte bVar1;
+  short sVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  
+  iVar5 = *(int *)(param_1 + 0xc);
+  bVar1 = *(byte *)(param_3 + 9);
+  if ((bVar1 & 3) == 0) {
+    if ((int)((uint)bVar1 << 0x1d) < 0) {
+      *(byte *)(iVar5 + 0x29) = bVar1 & 3;
+    }
+  }
+  else {
+    sVar2 = ((short *)**(undefined4 **)(param_1 + 0x10))[1];
+    iVar4 = (int)(short)(*(short *)**(undefined4 **)(param_1 + 0x10) + -1);
+    if (*(short *)(param_3 + 10) <= iVar4) {
+      iVar4 = (int)*(short *)(param_3 + 10);
+    }
+    *param_2 = (ushort)iVar4 & ~(ushort)(iVar4 >> 0x1f);
+    iVar3 = (int)(short)(sVar2 + -1);
+    iVar4 = (int)*(short *)(param_3 + 0xc);
+    if (iVar3 <= *(short *)(param_3 + 0xc)) {
+      iVar4 = iVar3;
+    }
+    param_2[1] = (ushort)iVar4 & ~(ushort)(iVar4 >> 0x1f);
+    *(undefined1 *)(iVar5 + 0x29) = 1;
+  }
+  return;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gc2Nyb2xsTGVmdCBAIDB4YzNlMGVjYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2Nyb2xsTGVmdChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIHVWYXIxID0gZnVuY18weDBjMTM5MDNjKDEwMCk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDQwKSA9IHVWYXIxOwogIHVTdGFja18xNCA9IDA7CiAgdVZhcjEgPSBmdW5jXzB4MGMyMjk2NWMoMHgyY2QxMTM5YywwLCZ1U3RhY2tfMTQsMSwwKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjApID0gdVZhcjE7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I3ZjVjYywweDJjYjdmYjEwKTsKICByZXR1cm47Cn0KCgo=
+// scrollLeft @ 0xc3e0ecc  (FUN_0c3a2658)
+
+void scrollLeft(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack_14;
+  
+  uVar1 = func_0x0c13903c(100);
+  *(undefined4 *)(param_1 + 0x40) = uVar1;
+  uStack_14 = 0;
+  uVar1 = func_0x0c22965c(0x2cd1139c,0,&uStack_14,1,0);
+  *(undefined4 *)(param_1 + 0x20) = uVar1;
+  func_0x0c130d20(6,0x2cb7f5cc,0x2cb7fb10);
+  return;
+}
+
+

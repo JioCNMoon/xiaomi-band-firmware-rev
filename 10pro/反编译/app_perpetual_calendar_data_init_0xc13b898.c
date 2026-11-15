@@ -1,1 +1,10 @@
-Ly8gYXBwX3BlcnBldHVhbF9jYWxlbmRhcl9kYXRhX2luaXQgQCAweGMxM2I4OTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFwcF9wZXJwZXR1YWxfY2FsZW5kYXJfZGF0YV9pbml0KHZvaWQpCgp7CiAgZnVuY18weDBjMTNhNTBjKCk7CiAgcmV0dXJuOwp9CgoK
+// app_perpetual_calendar_data_init @ 0xc13b898  (FUN_0c3a2658)
+
+void app_perpetual_calendar_data_init(void)
+
+{
+  func_0x0c13a50c();
+  return;
+}
+
+

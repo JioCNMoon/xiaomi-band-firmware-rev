@@ -1,1 +1,18 @@
-Ly8gUmVmcmVzaF9FbmNyeXB0aW9uX0tleSBAIDB4YzM4ZTcyNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgUmVmcmVzaF9FbmNyeXB0aW9uX0tleSh1bmRlZmluZWQ0ICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja19mYyBbMjMyXTsKICAKICBmdW5jXzB4MGMxMmE4YmMoYXVTdGFja19mYywweGUyLDB4MmNiNzVmZjQsdVJhbTIwMGNjNTkwLDB4MjAxMGE3OTQpOwogIGZ1bmNfMHgwYzEyYThiYyhwYXJhbV8yLDB4MTAwLDB4MmNiNzYwMDAsYXVTdGFja19mYywqcGFyYW1fMSwqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDEpLAogICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8xICsgNikpOwogIGZ1bmNfMHgwYzEyYThiYyhwYXJhbV8yICsgMHgxMDAsMHgxMDAsMHgyY2I3NjAxOCxhdVN0YWNrX2ZjLCpwYXJhbV8xLCoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMSksCiAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyA3KSk7CiAgZnVuY18weDBjMTJhOGJjKHBhcmFtXzIgKyAweDIwMCwweDEwMCwweDJjYjc2MDMwLGF1U3RhY2tfZmMsKnBhcmFtXzEsKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAxKSwKICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAyKSk7CiAgcmV0dXJuOwp9CgoK
+// Refresh_Encryption_Key @ 0xc38e724  (FUN_0c3a2658)
+
+void Refresh_Encryption_Key(undefined4 *param_1,int param_2)
+
+{
+  undefined1 auStack_fc [232];
+  
+  func_0x0c12a8bc(auStack_fc,0xe2,0x2cb75ff4,uRam200cc590,0x2010a794);
+  func_0x0c12a8bc(param_2,0x100,0x2cb76000,auStack_fc,*param_1,*(undefined1 *)(param_1 + 1),
+                  *(undefined1 *)((int)param_1 + 6));
+  func_0x0c12a8bc(param_2 + 0x100,0x100,0x2cb76018,auStack_fc,*param_1,*(undefined1 *)(param_1 + 1),
+                  *(undefined1 *)((int)param_1 + 7));
+  func_0x0c12a8bc(param_2 + 0x200,0x100,0x2cb76030,auStack_fc,*param_1,*(undefined1 *)(param_1 + 1),
+                  *(undefined1 *)(param_1 + 2));
+  return;
+}
+
+

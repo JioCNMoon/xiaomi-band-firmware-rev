@@ -1,1 +1,26 @@
-Ly8gY3JlYXRlRWxlbWVudCBAIDB4YzI0YTg1YyAgKHRodW1iKQoKdWludCBjcmVhdGVFbGVtZW50KGludCBwYXJhbV8xKQoKewogIHVpbnQgdVZhcjE7CiAgCiAgaWYgKGNSYW0yMDBjOGRhMCA9PSAnXDAnKSB7CiAgICB1VmFyMSA9IEZVTl8wYzI0YTdmOCgpOwogIH0KICBlbHNlIGlmIChwYXJhbV8xID09IDIpIHsKICAgIHVWYXIxID0gKHVpbnQpYlJhbTIwMGM4ZDllOwogIH0KICBlbHNlIGlmIChwYXJhbV8xID09IDMpIHsKICAgIHVWYXIxID0gKHVpbnQpYlJhbTIwMGM4ZDlmOwogIH0KICBlbHNlIGlmIChwYXJhbV8xID09IDEpIHsKICAgIHVWYXIxID0gKHVpbnQpYlJhbTIwMGM4ZDlkOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gKHVpbnQpYlJhbTIwMGM4ZDljOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// createElement @ 0xc24a85c  (thumb)
+
+uint createElement(int param_1)
+
+{
+  uint uVar1;
+  
+  if (cRam200c8da0 == '\0') {
+    uVar1 = FUN_0c24a7f8();
+  }
+  else if (param_1 == 2) {
+    uVar1 = (uint)bRam200c8d9e;
+  }
+  else if (param_1 == 3) {
+    uVar1 = (uint)bRam200c8d9f;
+  }
+  else if (param_1 == 1) {
+    uVar1 = (uint)bRam200c8d9d;
+  }
+  else {
+    uVar1 = (uint)bRam200c8d9c;
+  }
+  return uVar1;
+}
+
+

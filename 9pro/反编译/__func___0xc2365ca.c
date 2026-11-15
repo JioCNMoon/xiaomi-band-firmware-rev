@@ -1,1 +1,10 @@
-Ly8gX19mdW5jX18gQCAweGMyMzY1Y2EgICh0aHVtYikKCnZvaWQgX19mdW5jX18odW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzQ3M2U4OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4NjgpKTsKICByZXR1cm47Cn0KCgo=
+// __func__ @ 0xc2365ca  (thumb)
+
+void __func__(undefined4 param_1,int param_2)
+
+{
+  func_0x0c473e88(*(undefined4 *)(param_2 + 0x68));
+  return;
+}
+
+

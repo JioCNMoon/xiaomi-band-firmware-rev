@@ -1,1 +1,41 @@
-Ly8gb25fYnRzX2dhdHRzX25vdGlmeV9zZW50IEAgMHhjMjExMzEyICAodGh1bWIpCgp2b2lkIG9uX2J0c19nYXR0c19ub3RpZnlfc2VudCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50ICp1bmFmZl9yOTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzFjMDczYygpOwogIGZ1bmNfMHgwYzA2NDVlMCgweDJjNjk3NjdmKTsKICBmdW5jXzB4MGMxZTNlMDgoKTsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjQ4MTk0LDB4MmM2OTdmMWUsMHgyYzY5OTBiOSk7CiAgaWYgKGNSYW0yMDBiOTcxOCA9PSAnXDAnKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjk3ZjRkLDB4MmM2OTdmMzUsMHgyYzY5OTBiOSk7CiAgICBmdW5jXzB4MGMxYmJhNDQodVZhcjEsMSk7CiAgICBmdW5jXzB4MGMxYmJhYmEoKTsKICAgIGZ1bmNfMHgwYzNiZGE5NigpOwogICAgZnVuY18weDBjMWJhZmUyKCk7CiAgICBmdW5jXzB4MGMxZTQ0NTAoKTsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjk3ZjZlLDB4MmM2OTdmMzUsMHgyYzY5OTBiOSk7CiAgICBmdW5jXzB4MGMxYmJhYmEodVZhcjEsMSk7CiAgICBmdW5jXzB4MGMxYmJhYmEoKTsKICAgIGZ1bmNfMHgwYzFiYWZlMih1VmFyMSw0LDB4MTYsMHhmZmZmZmZmMSk7CiAgICBmdW5jXzB4MGMxYmFmZTIoKTsKICAgIGlmIChjUmFtMjAwYjk3MTggPT0gJ1x4MDEnKSB7CiAgICAgIGZ1bmNfMHgwYzNiZGE5NigpOwogICAgICAqKGJ5dGUgKikoKnVuYWZmX3I5ICsgMHgxNCkgPSAqKGJ5dGUgKikoKnVuYWZmX3I5ICsgMHgxNCkgJiAweGZlOwogICAgICBmdW5jXzB4MGMxZDg2YmMoKTsKICAgIH0KICAgIGVsc2UgewogICAgICBmdW5jXzB4MGMzYmRhOTYoKTsKICAgIH0KICB9CiAgZnVuY18weDBjNDczZjk4KCk7CiAgZnVuY18weDBjMWYwMDA4KCk7CiAgcmV0dXJuOwp9CgoK
+// on_bts_gatts_notify_sent @ 0xc211312  (thumb)
+
+void on_bts_gatts_notify_sent(void)
+
+{
+  undefined4 uVar1;
+  int *unaff_r9;
+  
+  uVar1 = func_0x0c1c073c();
+  func_0x0c0645e0(0x2c69767f);
+  func_0x0c1e3e08();
+  func_0x0c06b0e8(6,0x2c648194,0x2c697f1e,0x2c6990b9);
+  if (cRam200b9718 == '\0') {
+    func_0x0c06b0e8(6,0x2c697f4d,0x2c697f35,0x2c6990b9);
+    func_0x0c1bba44(uVar1,1);
+    func_0x0c1bbaba();
+    func_0x0c3bda96();
+    func_0x0c1bafe2();
+    func_0x0c1e4450();
+  }
+  else {
+    func_0x0c06b0e8(6,0x2c697f6e,0x2c697f35,0x2c6990b9);
+    func_0x0c1bbaba(uVar1,1);
+    func_0x0c1bbaba();
+    func_0x0c1bafe2(uVar1,4,0x16,0xfffffff1);
+    func_0x0c1bafe2();
+    if (cRam200b9718 == '\x01') {
+      func_0x0c3bda96();
+      *(byte *)(*unaff_r9 + 0x14) = *(byte *)(*unaff_r9 + 0x14) & 0xfe;
+      func_0x0c1d86bc();
+    }
+    else {
+      func_0x0c3bda96();
+    }
+  }
+  func_0x0c473f98();
+  func_0x0c1f0008();
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gYmx1ZWxldF9oaWRkX2luaXQgQCAweGMwNTcyNjQgICh0aHVtYikKCnZvaWQgYmx1ZWxldF9oaWRkX2luaXQoYnl0ZSAqcGFyYW1fMSxieXRlICpwYXJhbV8yKQoKewogIGJ5dGUgYlZhcjE7CiAgCiAgYlZhcjEgPSBzeXN0ZW1fZXZlbnRfcG9sbF9jYWxsYmFjaygweDY5MiwwLDEpOwogICpwYXJhbV8xID0gYlZhcjE7CiAgYlZhcjEgPSBzeXN0ZW1fZXZlbnRfcG9sbF9jYWxsYmFjaygweDY5Miw0LDUpOwogICpwYXJhbV8yID0gYlZhcjE7CiAgKnBhcmFtXzEgPSAqKGJ5dGUgKikoKnBhcmFtXzEgKyAweDJjNWRlYTY0KTsKICAqcGFyYW1fMiA9ICooYnl0ZSAqKSgqcGFyYW1fMiArIDB4MmM1ZGVhNjQpOwogIHJldHVybjsKfQoKCg==
+// bluelet_hidd_init @ 0xc057264  (thumb)
+
+void bluelet_hidd_init(byte *param_1,byte *param_2)
+
+{
+  byte bVar1;
+  
+  bVar1 = system_event_poll_callback(0x692,0,1);
+  *param_1 = bVar1;
+  bVar1 = system_event_poll_callback(0x692,4,5);
+  *param_2 = bVar1;
+  *param_1 = *(byte *)(*param_1 + 0x2c5dea64);
+  *param_2 = *(byte *)(*param_2 + 0x2c5dea64);
+  return;
+}
+
+

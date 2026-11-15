@@ -1,1 +1,10 @@
-Ly8gc2F2ZV9wcmV2aWV3X2Zyb21fd2F0Y2hmYWNlX2ZpbGUgQCAweGM5N2RiN2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNhdmVfcHJldmlld19mcm9tX3dhdGNoZmFjZV9maWxlKHZvaWQpCgp7CiAgdHJ5X3NldF9kZWZhdWx0X3dhdGNoZmFjZSgpOwogIHJldHVybjsKfQoKCg==
+// save_preview_from_watchface_file @ 0xc97db7c  (FUN_0c3a2658)
+
+void save_preview_from_watchface_file(void)
+
+{
+  try_set_default_watchface();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGUxYmZlICAodGh1bWIpCgp2b2lkIEZVTl8wYzRlMWJmZSh2b2lkKQoKewogIG1pd2Vhcl9zYXJfZnNtX2RlZmF1bHRfY2IoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4e1bfe  (thumb)
+
+void FUN_0c4e1bfe(void)
+
+{
+  miwear_sar_fsm_default_cb();
+  return;
+}
+
+

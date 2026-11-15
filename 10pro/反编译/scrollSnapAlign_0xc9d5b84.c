@@ -1,1 +1,10 @@
-Ly8gc2Nyb2xsU25hcEFsaWduIEAgMHhjOWQ1Yjg0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzY3JvbGxTbmFwQWxpZ24odm9pZCkKCnsKICBmdW5jXzB4MGM5Yjg5OTAoKTsKICByZXR1cm47Cn0KCgo=
+// scrollSnapAlign @ 0xc9d5b84  (FUN_0c3a2658)
+
+void scrollSnapAlign(void)
+
+{
+  func_0x0c9b8990();
+  return;
+}
+
+

@@ -1,1 +1,57 @@
-Ly8gIEAgMHhjNGI5OGE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiOThhNCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIGZsb2F0ICpwZlZhcjI7CiAgYnl0ZSBiVmFyMzsKICB1c2hvcnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICBmbG9hdCBmVmFyNjsKICBmbG9hdCBmVmFyNzsKICAKICBGVU5fMGM0Yjk3OWMoKnBhcmFtXzEscGFyYW1fMixwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCxwYXJhbV8xKTsKICBmVmFyNiA9IChmbG9hdClwYXJhbV8xWzFdOwogIHVWYXI1ID0gKih1aW50ICopKHBhcmFtXzMgKyAweDU0KTsKICB1VmFyMSA9IChwYXJhbV8yIC8gdVZhcjUpICogdVZhcjU7CiAgaWYgKHBhcmFtXzIgPT0gdVZhcjEpIHsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV80ICsgMHg1MCkgPSAwOwogIH0KICBmVmFyNiA9IGZWYXI2ICsgKihmbG9hdCAqKShwYXJhbV80ICsgMHg1MCk7CiAgKihmbG9hdCAqKShwYXJhbV80ICsgMHg1MCkgPSBmVmFyNjsKICBpZiAocGFyYW1fMiAtIHVWYXIxID09IHVWYXI1IC0gMSkgewogICAgZlZhcjYgPSBmVmFyNiAvIChmbG9hdCkobG9uZ2xvbmcpKGludCl1VmFyNTsKICAgIGlmICgoKHVpbnQpKihieXRlICopKHBhcmFtXzQgKyAweDVkKSAtCiAgICAgICAgICh1aW50KSooYnl0ZSAqKShwYXJhbV80ICsgMHg1YykgKgogICAgICAgICAoKHVpbnQpKihieXRlICopKHBhcmFtXzQgKyAweDVkKSAvICh1aW50KSooYnl0ZSAqKShwYXJhbV80ICsgMHg1YykpICYgMHhmZikgPT0gMCkgewogICAgICB1VmFyNCA9ICoodXNob3J0ICopKHBhcmFtXzQgKyAweDU4KTsKICAgICAgcGZWYXIyID0gKihmbG9hdCAqKikocGFyYW1fNCArIDB4NTQpOwogICAgICBpZiAoKHVpbnQpdVZhcjQgPCAodWludCkqKHVzaG9ydCAqKShwYXJhbV80ICsgMHg1YSkpIHsKICAgICAgICBwZlZhcjJbdVZhcjRdID0gZlZhcjY7CiAgICAgICAgKihmbG9hdCAqKShwYXJhbV80ICsgMHg2MCkgPSAqKGZsb2F0ICopKHBhcmFtXzQgKyAweDYwKSArIGZWYXI2OwogICAgICAgICoodXNob3J0ICopKHBhcmFtXzQgKyAweDU4KSA9IHVWYXI0ICsgMTsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBmVmFyNyA9ICpwZlZhcjI7CiAgICAgICAgZnVuY18weDBjNDM0OWYwKHBmVmFyMixwZlZhcjIgKyAxLCgqKHVzaG9ydCAqKShwYXJhbV80ICsgMHg1YSkgLSAxKSAqIDQpOwogICAgICAgICooZmxvYXQgKikoKihpbnQgKikocGFyYW1fNCArIDB4NTQpICsgKHVpbnQpKih1c2hvcnQgKikocGFyYW1fNCArIDB4NWEpICogNCArIC00KSA9IGZWYXI2OwogICAgICAgICooZmxvYXQgKikocGFyYW1fNCArIDB4NjApID0gKGZWYXI2ICsgKihmbG9hdCAqKShwYXJhbV80ICsgMHg2MCkpIC0gZlZhcjc7CiAgICAgIH0KICAgICAgdVZhcjQgPSAqKHNob3J0ICopKHBhcmFtXzQgKyAweDVlKSArIDE7CiAgICAgIGlmICgqKHVzaG9ydCAqKShwYXJhbV80ICsgMHg1YSkgPD0gdVZhcjQpIHsKICAgICAgICB1VmFyNCA9IDA7CiAgICAgIH0KICAgICAgKih1c2hvcnQgKikocGFyYW1fNCArIDB4NWUpID0gdVZhcjQ7CiAgICB9CiAgICBiVmFyMyA9ICooY2hhciAqKShwYXJhbV80ICsgMHg1ZCkgKyAxOwogICAgaWYgKCooYnl0ZSAqKShwYXJhbV80ICsgMHg1YykgPD0gYlZhcjMpIHsKICAgICAgYlZhcjMgPSAwOwogICAgfQogICAgKihieXRlICopKHBhcmFtXzQgKyAweDVkKSA9IGJWYXIzOwogICAgcmV0dXJuOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4b98a4  (thumb)
+
+void FUN_0c4b98a4(undefined4 *param_1,uint param_2,int param_3,int param_4)
+
+{
+  uint uVar1;
+  float *pfVar2;
+  byte bVar3;
+  ushort uVar4;
+  uint uVar5;
+  float fVar6;
+  float fVar7;
+  
+  FUN_0c4b979c(*param_1,param_2,param_3,param_4,param_4,param_1);
+  fVar6 = (float)param_1[1];
+  uVar5 = *(uint *)(param_3 + 0x54);
+  uVar1 = (param_2 / uVar5) * uVar5;
+  if (param_2 == uVar1) {
+    *(undefined4 *)(param_4 + 0x50) = 0;
+  }
+  fVar6 = fVar6 + *(float *)(param_4 + 0x50);
+  *(float *)(param_4 + 0x50) = fVar6;
+  if (param_2 - uVar1 == uVar5 - 1) {
+    fVar6 = fVar6 / (float)(longlong)(int)uVar5;
+    if (((uint)*(byte *)(param_4 + 0x5d) -
+         (uint)*(byte *)(param_4 + 0x5c) *
+         ((uint)*(byte *)(param_4 + 0x5d) / (uint)*(byte *)(param_4 + 0x5c)) & 0xff) == 0) {
+      uVar4 = *(ushort *)(param_4 + 0x58);
+      pfVar2 = *(float **)(param_4 + 0x54);
+      if ((uint)uVar4 < (uint)*(ushort *)(param_4 + 0x5a)) {
+        pfVar2[uVar4] = fVar6;
+        *(float *)(param_4 + 0x60) = *(float *)(param_4 + 0x60) + fVar6;
+        *(ushort *)(param_4 + 0x58) = uVar4 + 1;
+      }
+      else {
+        fVar7 = *pfVar2;
+        func_0x0c4349f0(pfVar2,pfVar2 + 1,(*(ushort *)(param_4 + 0x5a) - 1) * 4);
+        *(float *)(*(int *)(param_4 + 0x54) + (uint)*(ushort *)(param_4 + 0x5a) * 4 + -4) = fVar6;
+        *(float *)(param_4 + 0x60) = (fVar6 + *(float *)(param_4 + 0x60)) - fVar7;
+      }
+      uVar4 = *(short *)(param_4 + 0x5e) + 1;
+      if (*(ushort *)(param_4 + 0x5a) <= uVar4) {
+        uVar4 = 0;
+      }
+      *(ushort *)(param_4 + 0x5e) = uVar4;
+    }
+    bVar3 = *(char *)(param_4 + 0x5d) + 1;
+    if (*(byte *)(param_4 + 0x5c) <= bVar3) {
+      bVar3 = 0;
+    }
+    *(byte *)(param_4 + 0x5d) = bVar3;
+    return;
+  }
+  return;
+}
+
+

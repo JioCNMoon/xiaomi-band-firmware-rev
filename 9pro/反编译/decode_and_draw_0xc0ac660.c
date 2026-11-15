@@ -1,1 +1,18 @@
-Ly8gZGVjb2RlX2FuZF9kcmF3IEAgMHhjMGFjNjYwICAodGh1bWIpCgp1bmRlZmluZWQ0IGRlY29kZV9hbmRfZHJhdyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmICgocGFyYW1fMSA9PSAwKSB8fCAocGFyYW1fMyA9PSAodW5kZWZpbmVkNCAqKTB4MCkpIHsKICAgIHVWYXIxID0gMHhmZmZmOWYwMDsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDA7CiAgICAqcGFyYW1fMyA9IHBhcmFtXzI7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// decode_and_draw @ 0xc0ac660  (thumb)
+
+undefined4 decode_and_draw(int param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  undefined4 uVar1;
+  
+  if ((param_1 == 0) || (param_3 == (undefined4 *)0x0)) {
+    uVar1 = 0xffff9f00;
+  }
+  else {
+    uVar1 = 0;
+    *param_3 = param_2;
+  }
+  return uVar1;
+}
+
+

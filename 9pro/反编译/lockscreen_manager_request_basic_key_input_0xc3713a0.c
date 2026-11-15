@@ -1,1 +1,12 @@
-Ly8gbG9ja3NjcmVlbl9tYW5hZ2VyX3JlcXVlc3RfYmFzaWNfa2V5X2lucHV0IEAgMHhjMzcxM2EwICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgbG9ja3NjcmVlbl9tYW5hZ2VyX3JlcXVlc3RfYmFzaWNfa2V5X2lucHV0KHZvaWQpCgp7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// lockscreen_manager_request_basic_key_input @ 0xc3713a0  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void lockscreen_manager_request_basic_key_input(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

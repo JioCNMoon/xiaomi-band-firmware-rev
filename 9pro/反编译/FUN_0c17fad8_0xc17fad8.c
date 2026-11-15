@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMTdmYWQ4ICAodGh1bWIpCgp1aW50IEZVTl8wYzE3ZmFkOChieXRlICpwYXJhbV8xKQoKewogIHJldHVybiAodWludCkqcGFyYW1fMSB8ICh1aW50KXBhcmFtXzFbMl0gPDwgMHgxMCB8ICh1aW50KXBhcmFtXzFbMV0gPDwgODsKfQoKCg==
+//  @ 0xc17fad8  (thumb)
+
+uint FUN_0c17fad8(byte *param_1)
+
+{
+  return (uint)*param_1 | (uint)param_1[2] << 0x10 | (uint)param_1[1] << 8;
+}
+
+

@@ -1,1 +1,31 @@
-Ly8gcmVtaW5kZXJfc3RvcF92aWJyYXRvciBAIDB4YzA3NGFhMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcmVtaW5kZXJfc3RvcF92aWJyYXRvcihpbnQgcGFyYW1fMSkKCnsKICBieXRlIGJWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVWYXIzOwogIAogIGJWYXIxID0gKihieXRlICopKHBhcmFtXzEgKyAweDFjKTsKICAqKGJ5dGUgKikocGFyYW1fMSArIDB4MWMpID0gYlZhcjEgfCA4OwogIHVWYXIzID0gKCh1aW50KWJWYXIxIDw8IDB4MWMpID4+IDB4MWY7CiAgaWYgKChpbnQpKCh1aW50KWJWYXIxIDw8IDB4MWQpIDwgMCkgewogICAgaVZhcjIgPSBmdW5jXzB4MGMwNzQ5M2MocGFyYW1fMSwweDFjMDVjOWU5LDB4MWMwNWNhMGQpOwogICAgaWYgKCgqKGNvZGUgKiopKHBhcmFtXzEgKyAweDE0KSAhPSAoY29kZSAqKTB4MCkgJiYgKGlWYXIyID09IDApKSB7CiAgICAgICgqKihjb2RlICoqKShwYXJhbV8xICsgMHgxNCkpKHBhcmFtXzEsMCk7CiAgICAgICooYnl0ZSAqKShwYXJhbV8xICsgMHgxYykgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4MWMpICYgMHhmNyB8IChieXRlKSh1VmFyMyA8PCAzKTsKICAgICAgcmV0dXJuOwogICAgfQogIH0KICBlbHNlIHsKICAgIGlWYXIyID0gZnVuY18weDBjMDc0OTNjKHBhcmFtXzEsMHgxYzA1YzlkOSwweDFjMDVjOWY5KTsKICAgIGlmICgoKihjb2RlICoqKShwYXJhbV8xICsgMHgxNCkgIT0gKGNvZGUgKikweDApICYmIChpVmFyMiA9PSAwKSkgewogICAgICAoKiooY29kZSAqKikocGFyYW1fMSArIDB4MTQpKShwYXJhbV8xLDEpOwogICAgfQogIH0KICAqKGJ5dGUgKikocGFyYW1fMSArIDB4MWMpID0gKihieXRlICopKHBhcmFtXzEgKyAweDFjKSAmIDB4ZjcgfCAoYnl0ZSkodVZhcjMgPDwgMyk7CiAgcmV0dXJuOwp9CgoK
+// reminder_stop_vibrator @ 0xc074aa0  (FUN_0c3a2658)
+
+void reminder_stop_vibrator(int param_1)
+
+{
+  byte bVar1;
+  int iVar2;
+  uint uVar3;
+  
+  bVar1 = *(byte *)(param_1 + 0x1c);
+  *(byte *)(param_1 + 0x1c) = bVar1 | 8;
+  uVar3 = ((uint)bVar1 << 0x1c) >> 0x1f;
+  if ((int)((uint)bVar1 << 0x1d) < 0) {
+    iVar2 = func_0x0c07493c(param_1,0x1c05c9e9,0x1c05ca0d);
+    if ((*(code **)(param_1 + 0x14) != (code *)0x0) && (iVar2 == 0)) {
+      (**(code **)(param_1 + 0x14))(param_1,0);
+      *(byte *)(param_1 + 0x1c) = *(byte *)(param_1 + 0x1c) & 0xf7 | (byte)(uVar3 << 3);
+      return;
+    }
+  }
+  else {
+    iVar2 = func_0x0c07493c(param_1,0x1c05c9d9,0x1c05c9f9);
+    if ((*(code **)(param_1 + 0x14) != (code *)0x0) && (iVar2 == 0)) {
+      (**(code **)(param_1 + 0x14))(param_1,1);
+    }
+  }
+  *(byte *)(param_1 + 0x1c) = *(byte *)(param_1 + 0x1c) & 0xf7 | (byte)(uVar3 << 3);
+  return;
+}
+
+

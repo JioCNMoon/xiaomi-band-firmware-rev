@@ -1,1 +1,14 @@
-Ly8gYWxpcGF5X3BheV9jb2RlIEAgMHhjMzMzMGUyICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhbGlwYXlfcGF5X2NvZGUodm9pZCkKCnsKICB1aW50IGluX3IzOwogIHVzaG9ydCBhdVN0YWNrX2MgWzJdOwogIAogIGF1U3RhY2tfY1swXSA9ICh1c2hvcnQpKChpbl9yMyAmIDB4ZmYpIDw8IDgpIHwgKHVzaG9ydCkoaW5fcjMgPj4gOCkgJiAweGZmOwogIGZ1bmNfMHgwYzMyNDcwNChhdVN0YWNrX2MsMik7CiAgcmV0dXJuOwp9CgoK
+// alipay_pay_code @ 0xc3330e2  (FUN_0c3a2658)
+
+void alipay_pay_code(void)
+
+{
+  uint in_r3;
+  ushort auStack_c [2];
+  
+  auStack_c[0] = (ushort)((in_r3 & 0xff) << 8) | (ushort)(in_r3 >> 8) & 0xff;
+  func_0x0c324704(auStack_c,2);
+  return;
+}
+
+

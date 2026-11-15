@@ -1,1 +1,18 @@
-Ly8gbGNfd3hwYXlfZGVsZXRlIEAgMHhjMGZiNTIwICAodGh1bWIpCgppbnQgbGNfd3hwYXlfZGVsZXRlKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I1OwogIGludCBpVmFyMTsKICAKICBpZiAodW5hZmZfcjUgPT0gMCkgewogICAgaVZhcjEgPSAweDEyNDsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IHVuYWZmX3I1ICsgMHgxMDA7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// lc_wxpay_delete @ 0xc0fb520  (thumb)
+
+int lc_wxpay_delete(void)
+
+{
+  int unaff_r5;
+  int iVar1;
+  
+  if (unaff_r5 == 0) {
+    iVar1 = 0x124;
+  }
+  else {
+    iVar1 = unaff_r5 + 0x100;
+  }
+  return iVar1;
+}
+
+

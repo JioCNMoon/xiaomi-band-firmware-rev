@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDY0MDU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2NDA1NCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICB1bmRlZmluZWQxICpwdVZhcjI7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkMSAqKSpwYXJhbV8xOwogIGRvIHsKICAgIHB1VmFyMiA9IHB1VmFyMTsKICAgIHVWYXIzID0gU2VBcGlfV2lyZWRFbmFibGVfbG93ZXJfbGF5ZXIoKnB1VmFyMixwdVZhcjIgKyAxKTsKICAgIHB1VmFyMSA9ICh1bmRlZmluZWQxICopKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCk7CiAgfSB3aGlsZSAoKGludCl1VmFyMyAhPSAwKTsKICAqcGFyYW1fMSA9IHB1VmFyMjsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc064054  (thumb)
+
+void FUN_0c064054(undefined4 *param_1)
+
+{
+  undefined1 *puVar1;
+  undefined1 *puVar2;
+  undefined8 uVar3;
+  
+  puVar1 = (undefined1 *)*param_1;
+  do {
+    puVar2 = puVar1;
+    uVar3 = SeApi_WiredEnable_lower_layer(*puVar2,puVar2 + 1);
+    puVar1 = (undefined1 *)((ulonglong)uVar3 >> 0x20);
+  } while ((int)uVar3 != 0);
+  *param_1 = puVar2;
+  return;
+}
+
+

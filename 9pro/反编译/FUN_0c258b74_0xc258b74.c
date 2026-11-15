@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjU4Yjc0ICAodGh1bWIpCgpib29sIEZVTl8wYzI1OGI3NCh2b2lkKQoKewogIGNoYXIgY1ZhcjE7CiAgCiAgY1ZhcjEgPSBmdW5jXzB4MGMyNjA2YWMoMSk7CiAgcmV0dXJuIChieXRlKShjVmFyMSAtIDNVKSA8IDI7Cn0KCgo=
+//  @ 0xc258b74  (thumb)
+
+bool FUN_0c258b74(void)
+
+{
+  char cVar1;
+  
+  cVar1 = func_0x0c2606ac(1);
+  return (byte)(cVar1 - 3U) < 2;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gRlVOXzBjMDQ5OTBjIEAgMHhjMDQ5OTBjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwNDk5MGMoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGJ5dGUgKnBiVmFyMTsKICAKICBpZiAoKihzaG9ydCAqKShwYXJhbV8xICsgOCkgPT0gMHgxNSkgewogICAgcGJWYXIxID0gKGJ5dGUgKilmdW5jXzB4MGMwNDliZTQoKTsKICAgIGlmICgqcGJWYXIxIDwgcGFyYW1fMikgewogICAgICAqcGJWYXIxID0gKGJ5dGUpcGFyYW1fMjsKICAgICAgcmV0dXJuOwogICAgfQogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzA0Y2ZkNCgyLDB4MmNiMzQ4MjgsMHgxNDMsMHgyY2NlMDM1YywweDJjYjM0ODYwKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c04990c @ 0xc04990c  (FUN_0c3a2658)
+
+void FUN_0c04990c(int param_1,uint param_2)
+
+{
+  byte *pbVar1;
+  
+  if (*(short *)(param_1 + 8) == 0x15) {
+    pbVar1 = (byte *)func_0x0c049be4();
+    if (*pbVar1 < param_2) {
+      *pbVar1 = (byte)param_2;
+      return;
+    }
+  }
+  else {
+    func_0x0c04cfd4(2,0x2cb34828,0x143,0x2cce035c,0x2cb34860);
+  }
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gc3dpbV9yZWNvcmQgQCAweGMwOTBiNjAgICh0aHVtYikKCmludCBzd2ltX3JlY29yZCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzQzNDg4OCgpOwogIGlWYXIyID0gRlVOXzBjMDkwYjU0KGlWYXIxICsgMSk7CiAgaWYgKGlWYXIyICE9IDApIHsKICAgIGlWYXIyID0gZnVuY18weDBjNDM0OWYwKGlWYXIyLHBhcmFtXzEsaVZhcjEgKyAxKTsKICB9CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+// swim_record @ 0xc090b60  (thumb)
+
+int swim_record(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = func_0x0c434888();
+  iVar2 = FUN_0c090b54(iVar1 + 1);
+  if (iVar2 != 0) {
+    iVar2 = func_0x0c4349f0(iVar2,param_1,iVar1 + 1);
+  }
+  return iVar2;
+}
+
+

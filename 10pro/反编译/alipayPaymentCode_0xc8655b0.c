@@ -1,1 +1,59 @@
-Ly8gYWxpcGF5UGF5bWVudENvZGUgQCAweGM4NjU1YjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFsaXBheVBheW1lbnRDb2RlKGludCAqcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICBpbnQgKnBpVmFyNDsKICBpbnQgaVZhcjU7CiAgaW50IGlWYXI2OwogIGludCAqcGlTdGFja18xYzsKICBpbnQgaVN0YWNrXzE4OwogIGludCBpU3RhY2tfMTQ7CiAgCiAgaVN0YWNrXzE0ID0gcGFyYW1fMVs0XTsKICBpVmFyNiA9ICpwYXJhbV8xOwogIGlTdGFja18xOCA9IHBhcmFtXzFbM107CiAgcGFyYW1fMVs0XSA9IDB4M2Y4MDAwMDA7CiAgKnBhcmFtXzEgPSAwOwogIHVWYXIxID0gcGFyYW1fMVsxXTsKICBwaVZhcjQgPSAoaW50ICopcGFyYW1fMVsyXTsKICBwYXJhbV8xWzNdID0gMDsKICBwYXJhbV8xWzFdID0gMDsKICBwYXJhbV8xWzJdID0gMDsKICBwaVN0YWNrXzFjID0gcGlWYXI0OwogIGlmIChpU3RhY2tfMTggIT0gMCkgewogICAgdVZhcjIgPSBwaVZhcjRbMV07CiAgICBpZiAoKHVWYXIxICYgdVZhcjEgLSAxKSA9PSAwKSB7CiAgICAgIHVWYXIyID0gdVZhcjIgJiB1VmFyMSAtIDE7CiAgICB9CiAgICBlbHNlIGlmICh1VmFyMSA8PSB1VmFyMikgewogICAgICB1VmFyMiA9IHVWYXIyIC0gdVZhcjEgKiAodVZhcjIgLyB1VmFyMSk7CiAgICB9CiAgICAqKGludCAqKiopKGlWYXI2ICsgdVZhcjIgKiA0KSA9ICZwaVN0YWNrXzFjOwogICAgaWYgKHBhcmFtXzFbM10gIT0gMCkgewogICAgICB1VmFyMiA9IHBhcmFtXzFbMV07CiAgICAgIHVWYXIzID0gKih1aW50ICopKHBhcmFtXzFbMl0gKyA0KTsKICAgICAgaWYgKCh1VmFyMiAmIHVWYXIyIC0gMSkgPT0gMCkgewogICAgICAgIHVWYXIzID0gdVZhcjMgJiB1VmFyMiAtIDE7CiAgICAgIH0KICAgICAgZWxzZSBpZiAodVZhcjIgPD0gdVZhcjMpIHsKICAgICAgICB1VmFyMyA9IHVWYXIzIC0gdVZhcjIgKiAodVZhcjMgLyB1VmFyMik7CiAgICAgIH0KICAgICAgKihpbnQgKiopKCpwYXJhbV8xICsgdVZhcjMgKiA0KSA9IHBhcmFtXzEgKyAyOwogICAgfQogIH0KICB3aGlsZSAocGlWYXI0ICE9IChpbnQgKikweDApIHsKICAgIGlWYXI1ID0gKnBpVmFyNDsKICAgIGZ1bmNfMHgwYzY4ODg2NChwaVZhcjQsMHgxMCk7CiAgICBwaVZhcjQgPSAoaW50ICopaVZhcjU7CiAgfQogIGlmIChpVmFyNiAhPSAwKSB7CiAgICBmdW5jXzB4MGM2ODg4NjQoaVZhcjYsdVZhcjEgPDwgMik7CiAgfQogIHJldHVybjsKfQoKCg==
+// alipayPaymentCode @ 0xc8655b0  (FUN_0c3a2658)
+
+void alipayPaymentCode(int *param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  int *piVar4;
+  int iVar5;
+  int iVar6;
+  int *piStack_1c;
+  int iStack_18;
+  int iStack_14;
+  
+  iStack_14 = param_1[4];
+  iVar6 = *param_1;
+  iStack_18 = param_1[3];
+  param_1[4] = 0x3f800000;
+  *param_1 = 0;
+  uVar1 = param_1[1];
+  piVar4 = (int *)param_1[2];
+  param_1[3] = 0;
+  param_1[1] = 0;
+  param_1[2] = 0;
+  piStack_1c = piVar4;
+  if (iStack_18 != 0) {
+    uVar2 = piVar4[1];
+    if ((uVar1 & uVar1 - 1) == 0) {
+      uVar2 = uVar2 & uVar1 - 1;
+    }
+    else if (uVar1 <= uVar2) {
+      uVar2 = uVar2 - uVar1 * (uVar2 / uVar1);
+    }
+    *(int ***)(iVar6 + uVar2 * 4) = &piStack_1c;
+    if (param_1[3] != 0) {
+      uVar2 = param_1[1];
+      uVar3 = *(uint *)(param_1[2] + 4);
+      if ((uVar2 & uVar2 - 1) == 0) {
+        uVar3 = uVar3 & uVar2 - 1;
+      }
+      else if (uVar2 <= uVar3) {
+        uVar3 = uVar3 - uVar2 * (uVar3 / uVar2);
+      }
+      *(int **)(*param_1 + uVar3 * 4) = param_1 + 2;
+    }
+  }
+  while (piVar4 != (int *)0x0) {
+    iVar5 = *piVar4;
+    func_0x0c688864(piVar4,0x10);
+    piVar4 = (int *)iVar5;
+  }
+  if (iVar6 != 0) {
+    func_0x0c688864(iVar6,uVar1 << 2);
+  }
+  return;
+}
+
+

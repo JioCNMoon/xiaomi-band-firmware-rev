@@ -1,1 +1,13 @@
-Ly8gZG5kX21vZGVfbHZ4X2V2ZW50X2NiIEAgMHhjMTZmZDg4ICAodGh1bWIpCgp2b2lkIGRuZF9tb2RlX2x2eF9ldmVudF9jYih2b2lkKQoKewogIGNvZGUgKnBjVmFyMTsKICAKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBEb2VzIG5vdCByZXR1cm4gKi8KICBwY1ZhcjEgPSAoY29kZSAqKXNvZnR3YXJlX3VkZigweGEwLDB4YzE2ZmQ4Yyk7CiAgKCpwY1ZhcjEpKCk7Cn0KCgo=
+// dnd_mode_lvx_event_cb @ 0xc16fd88  (thumb)
+
+void dnd_mode_lvx_event_cb(void)
+
+{
+  code *pcVar1;
+  
+                    /* WARNING: Does not return */
+  pcVar1 = (code *)software_udf(0xa0,0xc16fd8c);
+  (*pcVar1)();
+}
+
+

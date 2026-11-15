@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMzgyY2Q4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4MmNkOChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxjb2RlICpwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjU7CiAgCiAgd2hpbGUoIHRydWUgKSB7CiAgICBwYXJhbV8xID0gKGludCAqKSgqcGFyYW1fNCkocGFyYW1fMSk7CiAgICBpVmFyMSA9ICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MzApKShwYXJhbV8xKTsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDMwKSkocGFyYW1fMSk7CiAgICBpZiAodW5hZmZfcjUgPT0gaVZhcjEpIGJyZWFrOwogICAgcGFyYW1fNCA9ICooY29kZSAqKikoKnBhcmFtXzEgKyAweDMwKTsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc382cd8  (thumb)
+
+undefined4 FUN_0c382cd8(int *param_1,undefined4 param_2,undefined4 param_3,code *param_4)
+
+{
+  int iVar1;
+  int unaff_r5;
+  
+  while( true ) {
+    param_1 = (int *)(*param_4)(param_1);
+    iVar1 = (**(code **)(*param_1 + 0x30))(param_1);
+    if (iVar1 == 0) {
+      return 0;
+    }
+    iVar1 = (**(code **)(*param_1 + 0x30))(param_1);
+    if (unaff_r5 == iVar1) break;
+    param_4 = *(code **)(*param_1 + 0x30);
+  }
+  return 1;
+}
+
+

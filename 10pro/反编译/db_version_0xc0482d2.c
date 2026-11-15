@@ -1,1 +1,10 @@
-Ly8gZGJfdmVyc2lvbiBAIDB4YzA0ODJkMiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGJfdmVyc2lvbih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDQ3NzkwKHBhcmFtXzEsMHgxNSk7CiAgcmV0dXJuOwp9CgoK
+// db_version @ 0xc0482d2  (FUN_0c3a2658)
+
+void db_version(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x15);
+  return;
+}
+
+

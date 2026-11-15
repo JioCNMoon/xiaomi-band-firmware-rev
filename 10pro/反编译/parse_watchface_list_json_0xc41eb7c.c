@@ -1,1 +1,14 @@
-Ly8gcGFyc2Vfd2F0Y2hmYWNlX2xpc3RfanNvbiBAIDB4YzQxZWI3YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcGFyc2Vfd2F0Y2hmYWNlX2xpc3RfanNvbih2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiOGU5NjAsMHgyY2I5MWMzNCwweDJjZDFkM2Y4KTsKICBmdW5jXzB4MGM0MjIwYTgoKTsKICBpZiAoaVJhbTIwMTBlN2Q4ICE9IDApIHsKICAgIGZ1bmNfMHgwYzliMmI2YyhpUmFtMjAxMGU3ZDgsMCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// parse_watchface_list_json @ 0xc41eb7c  (FUN_0c3a2658)
+
+void parse_watchface_list_json(void)
+
+{
+  func_0x0c130d20(4,0x2cb8e960,0x2cb91c34,0x2cd1d3f8);
+  func_0x0c4220a8();
+  if (iRam2010e7d8 != 0) {
+    func_0x0c9b2b6c(iRam2010e7d8,0);
+  }
+  return;
+}
+
+

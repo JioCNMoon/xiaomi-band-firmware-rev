@@ -1,1 +1,15 @@
-Ly8gY29uZmlybV9wYWdlIEAgMHhjMDE1NzVjICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMDE1NzY4OiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMwMTU3N2U6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAxNTc2YykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDE1NzgyKSAqLwoKdm9pZCBjb25maXJtX3BhZ2UodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogICgqKGNvZGUgKikmVU5LXzBjNDJmMGMxKShwYXJhbV8yLDAsMHhjNCxwYXJhbV80LHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+// confirm_page @ 0xc01575c  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c015768: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c01577e: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c01576c) */
+/* WARNING: Removing unreachable block (ram,0x0c015782) */
+
+void confirm_page(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  (*(code *)&UNK_0c42f0c1)(param_2,0,0xc4,param_4,param_4);
+  return;
+}
+
+

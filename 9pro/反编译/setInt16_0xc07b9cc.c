@@ -1,1 +1,15 @@
-Ly8gc2V0SW50MTYgQCAweGMwN2I5Y2MgICh0aHVtYikKCnZvaWQgc2V0SW50MTYodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgaWYgKHBhcmFtXzMgPCA5KSB7CiAgICBmdW5jXzB4MGM0OTE2ZDgocGFyYW1fMixwYXJhbV8zKTsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGM0OTE3MTgoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// setInt16 @ 0xc07b9cc  (thumb)
+
+void setInt16(undefined4 param_1,undefined4 param_2,uint param_3)
+
+{
+  if (param_3 < 9) {
+    func_0x0c4916d8(param_2,param_3);
+  }
+  else {
+    func_0x0c491718();
+  }
+  return;
+}
+
+

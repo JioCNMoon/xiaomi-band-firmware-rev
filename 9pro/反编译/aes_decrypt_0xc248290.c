@@ -1,1 +1,40 @@
-Ly8gYWVzX2RlY3J5cHQgQCAweGMyNDgyOTAgICh0aHVtYikKCnZvaWQgYWVzX2RlY3J5cHQoaW50IHBhcmFtXzEpCgp7CiAgY2hhciBjVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgY2hhciBpbl9zdGFja18wMDAwMDAxMDsKICB1bmRlZmluZWQgKmluX3N0YWNrXzAwMDAwMDE4OwogIHVuZGVmaW5lZCAqaW5fc3RhY2tfMDAwMDAwMmM7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweGMpID09IDApIHsKICAgIGNWYXIxID0gJ1wwJzsKICAgIGlmIChjUmFtMjAwY2M2YTQgPT0gJ1wwJykgewogICAgICBmdW5jXzB4MGMyZWEzNDAoJnN0YWNrMHgwMDAwMDAxMCw1KTsKICAgICAgaWYgKGluX3N0YWNrXzAwMDAwMDEwID09ICdcMCcpIHsKICAgICAgICBpZiAoaVJhbTIwMGNjNTE4ICE9IDApIHsKICAgICAgICAgIGZ1bmNfMHgwYzFjMjc4NCgpOwogICAgICAgICAgaVJhbTIwMGNjNTE4ID0gZnVuY18weDBjM2JlNmEwKHVSYW0yMDBjYzhlYyk7CiAgICAgICAgfQogICAgICAgIGZ1bmNfMHgwYzFiYmE0NCgqcHVSYW0yMDBjYzg4MCwxKTsKICAgICAgICBmdW5jXzB4MGMxYmJhNDQodVJhbTIwMGNjNTFjLDEpOwogICAgICAgIHVWYXIyID0gZnVuY18weDBjMWYxZDZjKGlSYW0yMDBjYzUxOCwweDIwMGE1ZDIwKTsKICAgICAgICBmdW5jXzB4MGM0MzQ5YzAoJnN0YWNrMHgwMDAwMDAxYywwLDB4MjQpOwogICAgICAgIGluX3N0YWNrXzAwMDAwMDE4ID0gJlVOS18wYzJjOTMzMTsKICAgICAgICBpbl9zdGFja18wMDAwMDAyYyA9ICZVTktfMGMyYzkzNmQ7CiAgICAgICAgdVZhcjMgPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzZhYzMxNik7CiAgICAgICAgZnVuY18weDBjMWY0ZjYwKHVWYXIyLDUsMCx1VmFyMyk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGNWYXIxID0gJ1x4MDEnOwogICAgfQogICAgY1JhbTIwMGNjNmE0ID0gY1ZhcjE7CiAgICBmdW5jXzB4MGM0MTdkNDQoMHgyYzZhMmY3OSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// aes_decrypt @ 0xc248290  (thumb)
+
+void aes_decrypt(int param_1)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  char in_stack_00000010;
+  undefined *in_stack_00000018;
+  undefined *in_stack_0000002c;
+  
+  if (*(int *)(param_1 + 0xc) == 0) {
+    cVar1 = '\0';
+    if (cRam200cc6a4 == '\0') {
+      func_0x0c2ea340(&stack0x00000010,5);
+      if (in_stack_00000010 == '\0') {
+        if (iRam200cc518 != 0) {
+          func_0x0c1c2784();
+          iRam200cc518 = func_0x0c3be6a0(uRam200cc8ec);
+        }
+        func_0x0c1bba44(*puRam200cc880,1);
+        func_0x0c1bba44(uRam200cc51c,1);
+        uVar2 = func_0x0c1f1d6c(iRam200cc518,0x200a5d20);
+        func_0x0c4349c0(&stack0x0000001c,0,0x24);
+        in_stack_00000018 = &UNK_0c2c9331;
+        in_stack_0000002c = &UNK_0c2c936d;
+        uVar3 = func_0x0c0645e0(0x2c6ac316);
+        func_0x0c1f4f60(uVar2,5,0,uVar3);
+        return;
+      }
+      cVar1 = '\x01';
+    }
+    cRam200cc6a4 = cVar1;
+    func_0x0c417d44(0x2c6a2f79);
+  }
+  return;
+}
+
+

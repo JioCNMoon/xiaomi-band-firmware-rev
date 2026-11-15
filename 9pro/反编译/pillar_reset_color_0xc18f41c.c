@@ -1,1 +1,11 @@
-Ly8gcGlsbGFyX3Jlc2V0X2NvbG9yIEAgMHhjMThmNDFjICAodGh1bWIpCgp2b2lkIHBpbGxhcl9yZXNldF9jb2xvcihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NjFlKSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMHgxNik7CiAgY2hlY2tfd21fcmVtaW5kZXIoKTsKICByZXR1cm47Cn0KCgo=
+// pillar_reset_color @ 0xc18f41c  (thumb)
+
+void pillar_reset_color(int param_1,int param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x61e) = *(undefined1 *)(param_2 + 0x16);
+  check_wm_reminder();
+  return;
+}
+
+

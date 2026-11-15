@@ -1,1 +1,17 @@
-Ly8gcmVtaW5kZXJfbGlmZV9kZXN0cm95IEAgMHhjNDIxZDg4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZW1pbmRlcl9saWZlX2Rlc3Ryb3kodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0YzgyMTAoKTsKICBpZiAoaVZhcjEgIT0gNykgewogICAgcmV0dXJuOwogIH0KICB1UmFtMjAxMGU3YzEgPSAxOwogIGZ1bmNfMHgwYzQyMWFmMCgpOwogIHJldHVybjsKfQoKCg==
+// reminder_life_destroy @ 0xc421d88  (FUN_0c3a2658)
+
+void reminder_life_destroy(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8210();
+  if (iVar1 != 7) {
+    return;
+  }
+  uRam2010e7c1 = 1;
+  func_0x0c421af0();
+  return;
+}
+
+

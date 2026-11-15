@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMGM4Y2Q2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBjOGNkNih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCBhdVN0YWNrXzE0IFsyXTsKICAKICAqcGFyYW1fMSA9IDA7CiAgcGFyYW1fMVsxXSA9IDc7CiAgcGFyYW1fMVsyXSA9IDB4MTA7CiAgdVZhcjEgPSBGVU5fMGMwYjYzOTYocGFyYW1fMVsweGRdLDQsMCwweDEwLDAsYXVTdGFja18xNCk7CiAgcGFyYW1fMVszXSA9IHVWYXIxOwogIHJldHVybiBhdVN0YWNrXzE0WzBdOwp9CgoK
+//  @ 0xc0c8cd6  (thumb)
+
+undefined4 FUN_0c0c8cd6(undefined4 *param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 auStack_14 [2];
+  
+  *param_1 = 0;
+  param_1[1] = 7;
+  param_1[2] = 0x10;
+  uVar1 = FUN_0c0b6396(param_1[0xd],4,0,0x10,0,auStack_14);
+  param_1[3] = uVar1;
+  return auStack_14[0];
+}
+
+

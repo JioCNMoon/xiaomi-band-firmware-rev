@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMTUyMzVjICAodGh1bWIpCgppbnQgRlVOXzBjMTUyMzVjKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICAgIHVuZGVmaW5lZDQgcGFyYW1fNSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBzd2l0Y2hfZXZlbnQocGFyYW1fMyxwYXJhbV80LHBhcmFtXzUpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBGVU5fMGMxNGQyYTgocGFyYW1fMSxwYXJhbV81KTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc15235c  (thumb)
+
+int FUN_0c15235c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                undefined4 param_5)
+
+{
+  int iVar1;
+  
+  iVar1 = switch_event(param_3,param_4,param_5);
+  if (iVar1 == 0) {
+    FUN_0c14d2a8(param_1,param_5);
+  }
+  return iVar1;
+}
+
+

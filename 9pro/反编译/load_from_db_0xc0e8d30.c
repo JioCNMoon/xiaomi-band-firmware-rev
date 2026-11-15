@@ -1,1 +1,10 @@
-Ly8gbG9hZF9mcm9tX2RiIEAgMHhjMGU4ZDMwICAodGh1bWIpCgp2b2lkIGxvYWRfZnJvbV9kYih1bmRlZmluZWQxIHBhcmFtXzEsdW5kZWZpbmVkMSAqcGFyYW1fMikKCnsKICAqcGFyYW1fMiA9IHBhcmFtXzE7CiAgcmV0dXJuOwp9CgoK
+// load_from_db @ 0xc0e8d30  (thumb)
+
+void load_from_db(undefined1 param_1,undefined1 *param_2)
+
+{
+  *param_2 = param_1;
+  return;
+}
+
+

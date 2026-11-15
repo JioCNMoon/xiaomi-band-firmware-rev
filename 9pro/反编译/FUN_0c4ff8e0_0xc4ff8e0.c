@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGZmOGUwICAodGh1bWIpCgpib29sIEZVTl8wYzRmZjhlMCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IEZVTl8wYzRmZjU5YygpOwogIHJldHVybiBpVmFyMSA9PSAwOwp9CgoK
+//  @ 0xc4ff8e0  (thumb)
+
+bool FUN_0c4ff8e0(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c4ff59c();
+  return iVar1 == 0;
+}
+
+

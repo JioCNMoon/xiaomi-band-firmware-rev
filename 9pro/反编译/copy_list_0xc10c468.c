@@ -1,1 +1,10 @@
-Ly8gY29weV9saXN0IEAgMHhjMTBjNDY4ICAodGh1bWIpCgp2b2lkIGNvcHlfbGlzdCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgbGlzdF9wcmVzc19sb25nX2NiKHBhcmFtXzEsMSk7CiAgcmV0dXJuOwp9CgoK
+// copy_list @ 0xc10c468  (thumb)
+
+void copy_list(undefined4 param_1)
+
+{
+  list_press_long_cb(param_1,1);
+  return;
+}
+
+

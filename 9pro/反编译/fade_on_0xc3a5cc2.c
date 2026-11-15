@@ -1,1 +1,22 @@
-Ly8gZmFkZV9vbiBAIDB4YzNhNWNjMiAgKHRodW1iKQoKdm9pZCBmYWRlX29uKGludCAqcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzI4IFsxNl07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgCiAgaVZhcjEgPSAqcGFyYW1fMTsKICB1U3RhY2tfMTggPSAwOwogIHdoaWxlICgqKGludCAqKShpVmFyMSArIDB4YykgIT0gMCkgewogICAgZnVuY18weDBjNDcyNTk2KGF1U3RhY2tfMjgsKihpbnQgKikoaVZhcjEgKyA4KSArIDgpOwogICAgRlVOXzBjM2E1Yzk4KGlWYXIxICsgNCk7CiAgICBmdW5jXzB4MGM0NzBlODQoYXVTdGFja18yOCk7CiAgfQogIGZ1bmNfMHgwYzQ3MjYzOChpVmFyMSArIDQpOwogIGZ1bmNfMHgwYzM3ZGU2OChhdVN0YWNrXzI4KTsKICByZXR1cm47Cn0KCgo=
+// fade_on @ 0xc3a5cc2  (thumb)
+
+void fade_on(int *param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_28 [16];
+  undefined4 uStack_18;
+  
+  iVar1 = *param_1;
+  uStack_18 = 0;
+  while (*(int *)(iVar1 + 0xc) != 0) {
+    func_0x0c472596(auStack_28,*(int *)(iVar1 + 8) + 8);
+    FUN_0c3a5c98(iVar1 + 4);
+    func_0x0c470e84(auStack_28);
+  }
+  func_0x0c472638(iVar1 + 4);
+  func_0x0c37de68(auStack_28);
+  return;
+}
+
+

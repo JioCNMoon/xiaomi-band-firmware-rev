@@ -1,1 +1,10 @@
-Ly8gTEVfUmVhZF9SZW1vdGVfRmVhdHVyZXNfQ29tcGxldGUgQCAweGMzODQ1MWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIExFX1JlYWRfUmVtb3RlX0ZlYXR1cmVzX0NvbXBsZXRlKGludCAqcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMzOGU2YTQoKGludClwYXJhbV8xICsgKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSk7CiAgcmV0dXJuOwp9CgoK
+// LE_Read_Remote_Features_Complete @ 0xc38451c  (FUN_0c3a2658)
+
+void LE_Read_Remote_Features_Complete(int *param_1)
+
+{
+  func_0x0c38e6a4((int)param_1 + *(int *)(*param_1 + -0xc));
+  return;
+}
+
+

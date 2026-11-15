@@ -1,1 +1,13 @@
-Ly8gRlVOXzBjMGM2NzY4IEAgMHhjMGM2NzY4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMwYzY3NjgodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBEMkQoMHgyY2QxYWI4YyxwYXJhbV8xLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBmdW5jXzB4MGMwNzY0YjQodVZhcjEsMCk7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// FUN_0c0c6768 @ 0xc0c6768  (FUN_0c3a2658)
+
+undefined4 FUN_0c0c6768(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = D2D(0x2cd1ab8c,param_1,param_3,param_4,param_4);
+  func_0x0c0764b4(uVar1,0);
+  return uVar1;
+}
+
+

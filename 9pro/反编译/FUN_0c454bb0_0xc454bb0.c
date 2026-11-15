@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjNDU0YmIwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQ1NGJiMChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICB1bmRlZmluZWQ0IHVWYXI1OwogIAogIGlWYXIxID0gRlVOXzBjNDU0YmEwKCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgNCkgPSAweGZmOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSA9IDA7CiAgICBpVmFyMSA9IGlSYW0yMDBiY2MwODsKICAgIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMwNzExNzAoOCk7CiAgICBpZiAocGlWYXIyICE9IChpbnQgKikweDApIHsKICAgICAgKnBpVmFyMiA9IHBhcmFtXzE7CiAgICAgIHBpVmFyMlsxXSA9IDA7CiAgICAgIGZ1bmNfMHgwYzQ3NjcwOCgqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweGMpKTsKICAgICAgaVZhcjQgPSAqKGludCAqKShpVmFyMSArIDgpOwogICAgICBpZiAoKihpbnQgKikoaVZhcjEgKyA4KSA9PSAwKSB7CiAgICAgICAgKihpbnQgKiopKGlWYXIxICsgOCkgPSBwaVZhcjI7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgZG8gewogICAgICAgICAgaVZhcjMgPSBpVmFyNDsKICAgICAgICAgIGlWYXI0ID0gKihpbnQgKikoaVZhcjMgKyA0KTsKICAgICAgICB9IHdoaWxlIChpVmFyNCAhPSAwKTsKICAgICAgICAqKGludCAqKikoaVZhcjMgKyA0KSA9IHBpVmFyMjsKICAgICAgfQogICAgfQogICAgZnVuY18weDBjNDgwMzc4KCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4YykpOwogICAgdVZhcjUgPSAwOwogIH0KICBlbHNlIHsKICAgIHVWYXI1ID0gMHhmZjsKICB9CiAgcmV0dXJuIHVWYXI1Owp9CgoK
+//  @ 0xc454bb0  (thumb)
+
+undefined4 FUN_0c454bb0(int param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 uVar5;
+  
+  iVar1 = FUN_0c454ba0();
+  if (iVar1 == 0) {
+    *(undefined2 *)(param_1 + 4) = 0xff;
+    *(undefined4 *)(param_1 + 8) = 0;
+    iVar1 = iRam200bcc08;
+    piVar2 = (int *)func_0x0c071170(8);
+    if (piVar2 != (int *)0x0) {
+      *piVar2 = param_1;
+      piVar2[1] = 0;
+      func_0x0c476708(*(undefined4 *)(iVar1 + 0xc));
+      iVar4 = *(int *)(iVar1 + 8);
+      if (*(int *)(iVar1 + 8) == 0) {
+        *(int **)(iVar1 + 8) = piVar2;
+      }
+      else {
+        do {
+          iVar3 = iVar4;
+          iVar4 = *(int *)(iVar3 + 4);
+        } while (iVar4 != 0);
+        *(int **)(iVar3 + 4) = piVar2;
+      }
+    }
+    func_0x0c480378(*(undefined4 *)(iVar1 + 0xc));
+    uVar5 = 0;
+  }
+  else {
+    uVar5 = 0xff;
+  }
+  return uVar5;
+}
+
+

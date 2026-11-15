@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMTgwNDMwICAodGh1bWIpCgppbnQgRlVOXzBjMTgwNDMwKGludCAqcGFyYW1fMSkKCnsKICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDNjKSkoKTsKICBmdW5jXzB4MGMwOTUwNTQocGFyYW1fMVsweDE2XSwwKTsKICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDQwKSkocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzFbMHgxN107Cn0KCgo=
+//  @ 0xc180430  (thumb)
+
+int FUN_0c180430(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x3c))();
+  func_0x0c095054(param_1[0x16],0);
+  (**(code **)(*param_1 + 0x40))(param_1);
+  return param_1[0x17];
+}
+
+

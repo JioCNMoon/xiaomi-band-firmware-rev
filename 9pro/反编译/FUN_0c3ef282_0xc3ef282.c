@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjM2VmMjgyICAodGh1bWIpCgppbnQgRlVOXzBjM2VmMjgyKGZsb2F0IHBhcmFtXzEsZmxvYXQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKE5BTihwYXJhbV8xKSB8fCBOQU4ocGFyYW1fMikpIHsKICAgIGlWYXIxID0gKHVpbnQpTkFOKHBhcmFtXzEpICogKGludClwYXJhbV8yICsgKHVpbnQpIU5BTihwYXJhbV8xKSAqIChpbnQpcGFyYW1fMTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzQ4ZDVjNCgpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc3ef282  (thumb)
+
+int FUN_0c3ef282(float param_1,float param_2)
+
+{
+  int iVar1;
+  
+  if (NAN(param_1) || NAN(param_2)) {
+    iVar1 = (uint)NAN(param_1) * (int)param_2 + (uint)!NAN(param_1) * (int)param_1;
+  }
+  else {
+    iVar1 = func_0x0c48d5c4();
+  }
+  return iVar1;
+}
+
+

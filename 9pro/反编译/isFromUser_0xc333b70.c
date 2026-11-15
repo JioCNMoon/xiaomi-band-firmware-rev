@@ -1,1 +1,17 @@
-Ly8gaXNGcm9tVXNlciBAIDB4YzMzM2I3MCAgKHRodW1iKQoKdW5kZWZpbmVkNCBpc0Zyb21Vc2VyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgCiAgaWYgKCh1bmFmZl9yNSA9PSA1KSAmJiAocGFyYW1fNCA8PCAweDFmIDwgMCkpIHsKICAgIEZVTl8wYzMzMGZmYygqKHVuZGVmaW5lZDQgKikqcHVSYW0yMDBkNTE0MCxwYXJhbV8yLDApOwogICAgKih1c2hvcnQgKikodW5hZmZfcjQgKyAweGMpID0gKih1c2hvcnQgKikodW5hZmZfcjQgKyAweGMpICYgMHhmZmZjOwogIH0KICAqKHVzaG9ydCAqKSh1bmFmZl9yNCArIDB4YykgPSAqKHVzaG9ydCAqKSh1bmFmZl9yNCArIDB4YykgJiAweGVmZmY7CiAgcmV0dXJuIDE7Cn0KCgo=
+// isFromUser @ 0xc333b70  (thumb)
+
+undefined4 isFromUser(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int unaff_r4;
+  int unaff_r5;
+  
+  if ((unaff_r5 == 5) && (param_4 << 0x1f < 0)) {
+    FUN_0c330ffc(*(undefined4 *)*puRam200d5140,param_2,0);
+    *(ushort *)(unaff_r4 + 0xc) = *(ushort *)(unaff_r4 + 0xc) & 0xfffc;
+  }
+  *(ushort *)(unaff_r4 + 0xc) = *(ushort *)(unaff_r4 + 0xc) & 0xefff;
+  return 1;
+}
+
+

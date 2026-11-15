@@ -1,1 +1,12 @@
-Ly8gYXBwX3dhdGNoZmFjZV9mb250X21hc3NfZGF0YV9oYW5kbGUgQCAweGMxOGQwZGMgICh0aHVtYikKCnZvaWQgYXBwX3dhdGNoZmFjZV9mb250X21hc3NfZGF0YV9oYW5kbGUoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKCooY2hhciAqKShwYXJhbV8yICsgMHg3MCkgPT0gJ1x4MDEnKSB7CiAgICB3aWRnZXRfMTJfZHJhd19kYWlseShwYXJhbV8xICsgMHgxOCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// app_watchface_font_mass_data_handle @ 0xc18d0dc  (thumb)
+
+void app_watchface_font_mass_data_handle(int param_1,int param_2)
+
+{
+  if (*(char *)(param_2 + 0x70) == '\x01') {
+    widget_12_draw_daily(param_1 + 0x18);
+  }
+  return;
+}
+
+

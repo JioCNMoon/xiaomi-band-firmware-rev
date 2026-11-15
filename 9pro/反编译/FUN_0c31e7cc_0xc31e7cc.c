@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMzFlN2NjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxZTdjYyh2b2lkKQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICB1bmRlZmluZWQ0IGluX3IzOwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIGludCB1bmFmZl9yODsKICAKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA4KSA9IGluX3IzOwogICoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNyArIDB4ZSkgPSAxOwogIHB1VmFyMSA9ICh1bmRlZmluZWQxICopZnVuY18weDBjMDcxMTcwKCk7CiAgKih1bmRlZmluZWQxICoqKSh1bmFmZl9yNyArIDB4MTQpID0gcHVWYXIxOwogICpwdVZhcjEgPSAyOwogICoodW5kZWZpbmVkMiAqKSgqKGludCAqKSh1bmFmZl9yNyArIDB4MTQpICsgMikgPSAwOwogICoodW5kZWZpbmVkMiAqKSgqKGludCAqKSh1bmFmZl9yNyArIDB4MTQpICsgNCkgPSAweGZmZmY7CiAgKih1bmRlZmluZWQyICopKHVuYWZmX3I3ICsgMHhjKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxMCkgPSAwOwogICoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNyArIDQpID0gMzAwOwogIEZVTl8wYzMxYTZiNCg0KTsKICBmdW5jXzB4MGMwNzA3OTAoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxNCkpOwogIGlmICh1bmFmZl9yNCAhPSAwKSB7CiAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICB9CiAgaWYgKCooaW50ICopKHVuYWZmX3I2ICsgNCkgIT0gMCkgewogICAgaWYgKCooaW50ICopKHVuYWZmX3I4ICsgNCkgIT0gMCkgewogICAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICAgIH0KICAgIGZ1bmNfMHgwYzA3MDc5MCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjYgKyA0KSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc31e7cc  (thumb)
+
+void FUN_0c31e7cc(void)
+
+{
+  undefined1 *puVar1;
+  undefined4 in_r3;
+  int unaff_r4;
+  int unaff_r6;
+  int unaff_r7;
+  int unaff_r8;
+  
+  *(undefined4 *)(unaff_r7 + 8) = in_r3;
+  *(undefined2 *)(unaff_r7 + 0xe) = 1;
+  puVar1 = (undefined1 *)func_0x0c071170();
+  *(undefined1 **)(unaff_r7 + 0x14) = puVar1;
+  *puVar1 = 2;
+  *(undefined2 *)(*(int *)(unaff_r7 + 0x14) + 2) = 0;
+  *(undefined2 *)(*(int *)(unaff_r7 + 0x14) + 4) = 0xffff;
+  *(undefined2 *)(unaff_r7 + 0xc) = 0;
+  *(undefined4 *)(unaff_r7 + 0x10) = 0;
+  *(undefined2 *)(unaff_r7 + 4) = 300;
+  FUN_0c31a6b4(4);
+  func_0x0c070790(*(undefined4 *)(unaff_r7 + 0x14));
+  if (unaff_r4 != 0) {
+    func_0x0c070790();
+  }
+  if (*(int *)(unaff_r6 + 4) != 0) {
+    if (*(int *)(unaff_r8 + 4) != 0) {
+      func_0x0c070790();
+    }
+    func_0x0c070790(*(undefined4 *)(unaff_r6 + 4));
+  }
+  return;
+}
+
+

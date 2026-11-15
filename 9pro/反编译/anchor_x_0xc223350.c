@@ -1,1 +1,9 @@
-Ly8gYW5jaG9yX3ggQCAweGMyMjMzNTAgICh0aHVtYikKCnZvaWQgYW5jaG9yX3godm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// anchor_x @ 0xc223350  (thumb)
+
+void anchor_x(void)
+
+{
+  return;
+}
+
+

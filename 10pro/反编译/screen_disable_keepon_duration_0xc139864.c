@@ -1,1 +1,42 @@
-Ly8gc2NyZWVuX2Rpc2FibGVfa2VlcG9uX2R1cmF0aW9uIEAgMHhjMTM5ODY0ICAoRlVOXzBjM2EyNjU4KQoKdWludCBzY3JlZW5fZGlzYWJsZV9rZWVwb25fZHVyYXRpb24oaW50IHBhcmFtXzEpCgp7CiAgY2hhciBjVmFyMTsKICBzaG9ydCBzVmFyMjsKICBieXRlIGJWYXIzOwogIHVpbnQgdVZhcjQ7CiAgCiAgY1ZhcjEgPSAqKGNoYXIgKikocGFyYW1fMSArIDEpOwogIGlmIChjVmFyMSA9PSAnXHgwMScpIHsKTEFCXzBjMTM5ODgwOgogICAgYlZhcjMgPSAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDQpICsgMHgzYyk7CiAgICBpZiAoYlZhcjMgPCAyKSB7CiAgICAgIHVWYXI0ID0gZnVuY18weDBjMTQwMmMwKCk7CiAgICAgIHJldHVybiB1VmFyNCAmIChpbnQpdVZhcjQgPj4gMHgxZjsKICAgIH0KICAgICooYnl0ZSAqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyAweDNjKSA9IGJWYXIzIC0gMTsKICB9CiAgZWxzZSB7CiAgICBpZiAoY1ZhcjEgPT0gJ1x4MDYnKSB7CiAgICAgIHNWYXIyID0gKihzaG9ydCAqKShwYXJhbV8xICsgMik7CiAgICAgIGlmICgoc1ZhcjIgPT0gMCkgfHwgKHNWYXIyID09IDYpKSBnb3RvIExBQl8wYzEzOTg4MDsKICAgICAgaWYgKHNWYXIyICE9IDB4MTEpIHsKICAgICAgICByZXR1cm4gMHhmZmZmZmZmNzsKICAgICAgfQogICAgfQogICAgZWxzZSBpZiAoY1ZhcjEgIT0gJ1x4MDInKSB7CiAgICAgIHJldHVybiAweGZmZmZmZmY3OwogICAgfQogICAgYlZhcjMgPSAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDQpICsgMHgzNik7CiAgICBpZiAoYlZhcjMgPCAyKSB7CiAgICAgIHVWYXI0ID0gZnVuY18weDBjMTQxNTM0KCk7CiAgICAgIHJldHVybiB1VmFyNCAmIChpbnQpdVZhcjQgPj4gMHgxZjsKICAgIH0KICAgICooYnl0ZSAqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyAweDM2KSA9IGJWYXIzIC0gMTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// screen_disable_keepon_duration @ 0xc139864  (FUN_0c3a2658)
+
+uint screen_disable_keepon_duration(int param_1)
+
+{
+  char cVar1;
+  short sVar2;
+  byte bVar3;
+  uint uVar4;
+  
+  cVar1 = *(char *)(param_1 + 1);
+  if (cVar1 == '\x01') {
+LAB_0c139880:
+    bVar3 = *(byte *)(*(int *)(param_1 + 4) + 0x3c);
+    if (bVar3 < 2) {
+      uVar4 = func_0x0c1402c0();
+      return uVar4 & (int)uVar4 >> 0x1f;
+    }
+    *(byte *)(*(int *)(param_1 + 4) + 0x3c) = bVar3 - 1;
+  }
+  else {
+    if (cVar1 == '\x06') {
+      sVar2 = *(short *)(param_1 + 2);
+      if ((sVar2 == 0) || (sVar2 == 6)) goto LAB_0c139880;
+      if (sVar2 != 0x11) {
+        return 0xfffffff7;
+      }
+    }
+    else if (cVar1 != '\x02') {
+      return 0xfffffff7;
+    }
+    bVar3 = *(byte *)(*(int *)(param_1 + 4) + 0x36);
+    if (bVar3 < 2) {
+      uVar4 = func_0x0c141534();
+      return uVar4 & (int)uVar4 >> 0x1f;
+    }
+    *(byte *)(*(int *)(param_1 + 4) + 0x36) = bVar3 - 1;
+  }
+  return 0;
+}
+
+

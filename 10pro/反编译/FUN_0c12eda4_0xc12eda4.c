@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMTJlZGE0IEAgMHhjMTJlZGE0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxMmVkYTQodm9pZCkKCnsKICBmdW5jXzB4MGMxMmRlY2MoKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c12eda4 @ 0xc12eda4  (FUN_0c3a2658)
+
+void FUN_0c12eda4(void)
+
+{
+  func_0x0c12decc();
+  return;
+}
+
+

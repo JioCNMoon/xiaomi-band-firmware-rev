@@ -1,1 +1,13 @@
-Ly8gYXVkaW9fZmxpbmdlciBAIDB4YzQ1YTE0NCAgKHRodW1iKQoKdm9pZCBhdWRpb19mbGluZ2VyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50ICpwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBGVU5fMGM0NTlkNDQoKTsKICBpZiAoKnBhcmFtXzMgPT0gMCkgewogICAgRlVOXzBjNDU5ZDQ0KHBhcmFtXzEscGFyYW1fMixwYXJhbV8zLDEscGFyYW1fNCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// audio_flinger @ 0xc45a144  (thumb)
+
+void audio_flinger(undefined4 param_1,undefined4 param_2,int *param_3,undefined4 param_4)
+
+{
+  FUN_0c459d44();
+  if (*param_3 == 0) {
+    FUN_0c459d44(param_1,param_2,param_3,1,param_4);
+  }
+  return;
+}
+
+

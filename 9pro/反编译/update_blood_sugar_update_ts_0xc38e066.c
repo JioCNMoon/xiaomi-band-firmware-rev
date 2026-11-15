@@ -1,1 +1,16 @@
-Ly8gdXBkYXRlX2Jsb29kX3N1Z2FyX3VwZGF0ZV90cyBAIDB4YzM4ZTA2NiAgKHRodW1iKQoKdm9pZCB1cGRhdGVfYmxvb2Rfc3VnYXJfdXBkYXRlX3RzKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IHVuYWZmX3I0OwogIAogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4YjQpID0gcGFyYW1fMTsKICAqKGludCAqKSh1bmFmZl9yNCArIDB4YjgpID0KICAgICAgIChpbnQpKHNob3J0KSgoKihzaG9ydCAqKShwYXJhbV8zICsgMHgxOCkgKyAxKSAtICooc2hvcnQgKikocGFyYW1fMyArIDB4MTQpKTsKICAqKGludCAqKSh1bmFmZl9yNCArIDB4YmMpID0KICAgICAgIChpbnQpKHNob3J0KSgoKihzaG9ydCAqKShwYXJhbV8zICsgMHgxYSkgKyAxKSAtICooc2hvcnQgKikocGFyYW1fMyArIDB4MTYpKTsKICByZXR1cm47Cn0KCgo=
+// update_blood_sugar_update_ts @ 0xc38e066  (thumb)
+
+void update_blood_sugar_update_ts(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int unaff_r4;
+  
+  *(undefined4 *)(unaff_r4 + 0xb4) = param_1;
+  *(int *)(unaff_r4 + 0xb8) =
+       (int)(short)((*(short *)(param_3 + 0x18) + 1) - *(short *)(param_3 + 0x14));
+  *(int *)(unaff_r4 + 0xbc) =
+       (int)(short)((*(short *)(param_3 + 0x1a) + 1) - *(short *)(param_3 + 0x16));
+  return;
+}
+
+

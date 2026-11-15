@@ -1,1 +1,17 @@
-Ly8gaHgzNjk1X3dyaXRlcmVncyBAIDB4YzAwYWU5ZSAgKHRodW1iKQoKYm9vbCBoeDM2OTVfd3JpdGVyZWdzKHVpbnQgcGFyYW1fMSkKCnsKICBib29sIGluX1pSOwogIGJvb2wgaW5fQ1k7CiAgCiAgaWYgKCFpbl9DWSB8fCBpbl9aUikgewogICAgZnVuY18weDBjMDBiMTRjKCk7CiAgICB1UmFtMjAwODJjNjggPSAxIDw8IChwYXJhbV8xICYgMHhmZikgfCB1UmFtMjAwODJjNjg7CiAgICBmdW5jXzB4MGMwMGIxNWEoKTsKICB9CiAgcmV0dXJuIGluX0NZICYmICFpbl9aUjsKfQoKCg==
+// hx3695_writeregs @ 0xc00ae9e  (thumb)
+
+bool hx3695_writeregs(uint param_1)
+
+{
+  bool in_ZR;
+  bool in_CY;
+  
+  if (!in_CY || in_ZR) {
+    func_0x0c00b14c();
+    uRam20082c68 = 1 << (param_1 & 0xff) | uRam20082c68;
+    func_0x0c00b15a();
+  }
+  return in_CY && !in_ZR;
+}
+
+

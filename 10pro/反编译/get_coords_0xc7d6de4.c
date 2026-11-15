@@ -1,1 +1,10 @@
-Ly8gZ2V0X2Nvb3JkcyBAIDB4YzdkNmRlNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X2Nvb3Jkcyh2b2lkKQoKewogIGZ1bmNfMHgwYzFiODAwMCgpOwogIHJldHVybjsKfQoKCg==
+// get_coords @ 0xc7d6de4  (FUN_0c3a2658)
+
+void get_coords(void)
+
+{
+  func_0x0c1b8000();
+  return;
+}
+
+

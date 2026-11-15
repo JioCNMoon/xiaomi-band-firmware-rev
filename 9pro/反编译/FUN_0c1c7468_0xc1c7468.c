@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMWM3NDY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFjNzQ2OCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCAqcGFyYW1fNCkKCnsKICAqcGFyYW1fNCA9IHBhcmFtXzMgKyAxOwogIHBhcmFtXzRbMV0gPSBwYXJhbV80WzFdICsgMzsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc1c7468  (thumb)
+
+undefined4 FUN_0c1c7468(undefined4 param_1,undefined4 param_2,int param_3,int *param_4)
+
+{
+  *param_4 = param_3 + 1;
+  param_4[1] = param_4[1] + 3;
+  return 0;
+}
+
+

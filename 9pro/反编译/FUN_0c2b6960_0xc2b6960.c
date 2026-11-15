@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMmI2OTYwICAodGh1bWIpCgp2b2lkIEZVTl8wYzJiNjk2MChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICBpbnQgaVZhcjM7CiAgCiAgaVZhcjMgPSAwOwogIHBpVmFyMSA9IChpbnQgKikweDIwMGNmNjVjOwogIHdoaWxlICgocGlWYXIyID0gcGlWYXIxLCBpVmFyMyA8ICooaW50ICopKHBhcmFtXzEgKyAweGMpICYmCiAgICAgICAgIChwaVZhcjIgPSBwaVZhcjEgKyAxLCAqKGludCAqKShwYXJhbV8xICsgNCkgIT0gKihpbnQgKikoKnBpVmFyMSArIDB4NjApKSkpIHsKICAgIGlWYXIzID0gaVZhcjMgKyAxOwogICAgcGlWYXIxID0gcGlWYXIyOwogIH0KICBzd2l0Y2goaVZhcjMpIHsKICBjYXNlIDA6CiAgICBwaVZhcjIgPSAoaW50ICopMHgyOwogICAgZ290byBjb2RlX3IweDBjMmI2OThlOwogIGNhc2UgMToKICAgIHVSYW0yMDBjOTMxNyA9IDB4NWE7CiAgICBicmVhazsKICBjYXNlIDI6CiAgICB1UmFtMjAwYzkzMTcgPSAweDU1OwogICAgYnJlYWs7CiAgY2FzZSAzOgogICAgdVJhbTIwMGM5MzE3ID0gMHg1MDsKICAgIGJyZWFrOwogIGRlZmF1bHQ6CiAgICBnb3RvIExBQl8wYzJiNjk5MDsKICB9CiAgcGlWYXIyID0gKGludCAqKTB4MTsKY29kZV9yMHgwYzJiNjk4ZToKICBpVmFyMyA9IDB4MjAwYzkzMTU7CiAgdVJhbTIwMGM5MzE2ID0gU1VCNDEocGlWYXIyLDApOwpMQUJfMGMyYjY5OTA6CiAgRlVOXzBjMmI2N2U0KDB4MjAwYzkzMTUsMSxwaVZhcjIsaVZhcjMscGFyYW1fNCk7CiAgZnVuY18weDBjM2I0NjZjKDB4ZTAwMDEsMCwxKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2b6960  (thumb)
+
+void FUN_0c2b6960(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+  
+  iVar3 = 0;
+  piVar1 = (int *)0x200cf65c;
+  while ((piVar2 = piVar1, iVar3 < *(int *)(param_1 + 0xc) &&
+         (piVar2 = piVar1 + 1, *(int *)(param_1 + 4) != *(int *)(*piVar1 + 0x60)))) {
+    iVar3 = iVar3 + 1;
+    piVar1 = piVar2;
+  }
+  switch(iVar3) {
+  case 0:
+    piVar2 = (int *)0x2;
+    goto code_r0x0c2b698e;
+  case 1:
+    uRam200c9317 = 0x5a;
+    break;
+  case 2:
+    uRam200c9317 = 0x55;
+    break;
+  case 3:
+    uRam200c9317 = 0x50;
+    break;
+  default:
+    goto LAB_0c2b6990;
+  }
+  piVar2 = (int *)0x1;
+code_r0x0c2b698e:
+  iVar3 = 0x200c9315;
+  uRam200c9316 = SUB41(piVar2,0);
+LAB_0c2b6990:
+  FUN_0c2b67e4(0x200c9315,1,piVar2,iVar3,param_4);
+  func_0x0c3b466c(0xe0001,0,1);
+  return;
+}
+
+

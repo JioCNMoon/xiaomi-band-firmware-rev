@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMWZmYzRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzFmZmM0YyhpbnQgcGFyYW1fMSkKCnsKICBpZiAoKCooYnl0ZSAqKShwYXJhbV8xICsgOCkgJiAweDdmKSA9PSA3KSB7CiAgICBib2FyZF9xbWM2MzA4X2luaXRpYWxpemUoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1ffc4c  (thumb)
+
+void FUN_0c1ffc4c(int param_1)
+
+{
+  if ((*(byte *)(param_1 + 8) & 0x7f) == 7) {
+    board_qmc6308_initialize();
+  }
+  return;
+}
+
+

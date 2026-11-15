@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMGJkYjdlICAodGh1bWIpCgp2b2lkIEZVTl8wYzBiZGI3ZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgKihpbnQgKikoKihpbnQgKikocGFyYW1fMiArIDB4YykgKyBwYXJhbV8zICogOCkgPQogICAgICAgcGFyYW1fNCArICooaW50ICopKCooaW50ICopKHBhcmFtXzIgKyAweGMpICsgcGFyYW1fMyAqIDgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0bdb7e  (thumb)
+
+void FUN_0c0bdb7e(undefined4 param_1,int param_2,int param_3,int param_4)
+
+{
+  *(int *)(*(int *)(param_2 + 0xc) + param_3 * 8) =
+       param_4 + *(int *)(*(int *)(param_2 + 0xc) + param_3 * 8);
+  return;
+}
+
+

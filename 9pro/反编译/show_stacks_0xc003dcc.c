@@ -1,1 +1,18 @@
-Ly8gc2hvd19zdGFja3MgQCAweGMwMDNkY2MgICh0aHVtYikKCnVuZGVmaW5lZDQgc2hvd19zdGFja3MoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDAyOWZjKCk7CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKiA0ICsgMHgyMDA4MTljYykgPDwgMHgxMyA8IDApIHsKICAgIEZVTl8wYzAwM2IwOChwYXJhbV8xLDEpOwogIH0KICBGVU5fMGMwMDJiMDQocGFyYW1fMSk7CiAgZnVuY18weDBjMDAzYWMwKHBhcmFtXzEpOwogIGlmICgoKihjaGFyICopKHBhcmFtXzEgKyAweDIwMDgxOWM2KSAhPSAnXDAnKSAmJiAoKihjaGFyICopKHBhcmFtXzEgKyAweDIwMDgxOWNhKSA9PSAnXDAnKSkgewogICAgZnVuY18weDBjMDAyZjE4KHBhcmFtXzEpOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+// show_stacks @ 0xc003dcc  (thumb)
+
+undefined4 show_stacks(int param_1)
+
+{
+  func_0x0c0029fc();
+  if (*(int *)(param_1 * 4 + 0x200819cc) << 0x13 < 0) {
+    FUN_0c003b08(param_1,1);
+  }
+  FUN_0c002b04(param_1);
+  func_0x0c003ac0(param_1);
+  if ((*(char *)(param_1 + 0x200819c6) != '\0') && (*(char *)(param_1 + 0x200819ca) == '\0')) {
+    func_0x0c002f18(param_1);
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMjM5OGU2IEAgMHhjMjM5OGU2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyMzk4ZTYoaW50ICpwYXJhbV8xKQoKewogICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MTQpKSgpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c2398e6 @ 0xc2398e6  (FUN_0c3a2658)
+
+void FUN_0c2398e6(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x14))();
+  return;
+}
+
+

@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjM2M2NTA0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjNjUwNChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICBib29sIGJWYXIzOwogIAogIGlWYXIxID0gKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4YykgKyAweDRjKTsKICBpZiAoKGlWYXIxICE9IDApICYmIChpVmFyMSA9PSAqKGludCAqKShwYXJhbV8xICsgNCkpKSB7CiAgICB1VmFyMiA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgOCk7CiAgICBiVmFyMyA9IHVWYXIyID09IDB4MjM7CiAgICBpZiAoYlZhcjMpIHsKICAgICAgdVZhcjIgPSAwOwogICAgfQogICAgaWYgKGJWYXIzKSB7CiAgICAgICoodWludCAqKSgqKGludCAqKShwYXJhbV8xICsgMHhjKSArIDB4NGMpID0gdVZhcjI7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3c6504  (thumb)
+
+void FUN_0c3c6504(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  bool bVar3;
+  
+  iVar1 = *(int *)(*(int *)(param_1 + 0xc) + 0x4c);
+  if ((iVar1 != 0) && (iVar1 == *(int *)(param_1 + 4))) {
+    uVar2 = (uint)*(byte *)(param_1 + 8);
+    bVar3 = uVar2 == 0x23;
+    if (bVar3) {
+      uVar2 = 0;
+    }
+    if (bVar3) {
+      *(uint *)(*(int *)(param_1 + 0xc) + 0x4c) = uVar2;
+    }
+  }
+  return;
+}
+
+

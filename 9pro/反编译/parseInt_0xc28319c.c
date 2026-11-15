@@ -1,1 +1,13 @@
-Ly8gcGFyc2VJbnQgQCAweGMyODMxOWMgICh0aHVtYikKCnVuZGVmaW5lZDggcGFyc2VJbnQodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIHVpbnQgdW5hZmZfcjY7CiAgCiAgcmV0dXJuIENPTkNBVDQ0KHVuYWZmX3I1IC0gKHVuYWZmX3I0ICsgLTYpLHVuYWZmX3I2ID4+IDB4MTApOwp9CgoK
+// parseInt @ 0xc28319c  (thumb)
+
+undefined8 parseInt(void)
+
+{
+  int unaff_r4;
+  int unaff_r5;
+  uint unaff_r6;
+  
+  return CONCAT44(unaff_r5 - (unaff_r4 + -6),unaff_r6 >> 0x10);
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gdGVzdF9zZXJ2ZXJfcGh5X3VwZGF0ZV9jYWxsYmFjayBAIDB4YzIxNDJlNCAgKHRodW1iKQoKdm9pZCB0ZXN0X3NlcnZlcl9waHlfdXBkYXRlX2NhbGxiYWNrKHZvaWQpCgp7CiAgaWYgKGNSYW0yMDBjYWFhMCAhPSAnXDAnKSB7CiAgICBoaWRfZGV2aWNlX3JlZ2lzdGVyX2RldmljZSgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// test_server_phy_update_callback @ 0xc2142e4  (thumb)
+
+void test_server_phy_update_callback(void)
+
+{
+  if (cRam200caaa0 != '\0') {
+    hid_device_register_device();
+  }
+  return;
+}
+
+

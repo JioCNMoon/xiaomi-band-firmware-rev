@@ -1,1 +1,16 @@
-Ly8gaGlkZF9kZXZpY2Vfc3RhdGVfY2hhbmdlZF9jYWxsYmFjayBAIDB4YzA1MWFkNCAgKHRodW1iKQoKdm9pZCBoaWRkX2RldmljZV9zdGF0ZV9jaGFuZ2VkX2NhbGxiYWNrKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gaVJhbTIwMGI0MWE4OwogIGlmIChpUmFtMjAwYjQxYTggPT0gMCkgewogICAgZnVuY18weDBjMDY0YjhhKDB4MmM1ZGMxYTEsMHg1YTkpOwogIH0KICAoKiooY29kZSAqKikoKihpbnQgKikoaVZhcjEgKyAweDI0KSArIDgpKSgqKHVuZGVmaW5lZDEgKikoKihpbnQgKikoaVZhcjEgKyAweDI0KSArIDEpLDApOwogIHJldHVybjsKfQoKCg==
+// hidd_device_state_changed_callback @ 0xc051ad4  (thumb)
+
+void hidd_device_state_changed_callback(void)
+
+{
+  int iVar1;
+  
+  iVar1 = iRam200b41a8;
+  if (iRam200b41a8 == 0) {
+    func_0x0c064b8a(0x2c5dc1a1,0x5a9);
+  }
+  (**(code **)(*(int *)(iVar1 + 0x24) + 8))(*(undefined1 *)(*(int *)(iVar1 + 0x24) + 1),0);
+  return;
+}
+
+

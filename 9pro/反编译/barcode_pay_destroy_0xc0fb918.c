@@ -1,1 +1,12 @@
-Ly8gYmFyY29kZV9wYXlfZGVzdHJveSBAIDB4YzBmYjkxOCAgKHRodW1iKQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIGJhcmNvZGVfcGF5X2Rlc3Ryb3kodm9pZCkKCnsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// barcode_pay_destroy @ 0xc0fb918  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void barcode_pay_destroy(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

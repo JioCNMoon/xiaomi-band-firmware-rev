@@ -1,1 +1,9 @@
-Ly8gTmZjX05mY0lEX1NFVF9DT05GSUcgQCAweGMxYjBhMDYgICh0aHVtYikKCnVuZGVmaW5lZDQgTmZjX05mY0lEX1NFVF9DT05GSUcodm9pZCkKCnsKICByZXR1cm4gNDsKfQoKCg==
+// Nfc_NfcID_SET_CONFIG @ 0xc1b0a06  (thumb)
+
+undefined4 Nfc_NfcID_SET_CONFIG(void)
+
+{
+  return 4;
+}
+
+

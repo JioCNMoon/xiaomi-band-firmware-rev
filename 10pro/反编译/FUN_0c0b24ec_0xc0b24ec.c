@@ -1,1 +1,51 @@
-Ly8gRlVOXzBjMGIyNGVjIEAgMHhjMGIyNGVjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwYjI0ZWMoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBmbG9hdCBmVmFyMjsKICBmbG9hdCBpbl9zMTQ7CiAgZmxvYXQgZlZhcjM7CiAgZmxvYXQgZlZhcjQ7CiAgCiAgZlZhcjQgPSAqKGZsb2F0ICopKHBhcmFtXzEgKyAweDQ0KTsKICBmVmFyMiA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4NDApOwogIGlmIChmVmFyMiAhPSBmVmFyNCAmJiBmVmFyMiA8IGZWYXI0ID09IChOQU4oZlZhcjIpIHx8IE5BTihmVmFyNCkpKSB7CiAgICBpbl9zMTQgPSAzNjAuMDsKICB9CiAgcGFyYW1fMiA9IHBhcmFtXzIgJiAzOwogIGZWYXIzID0gZlZhcjQ7CiAgaWYgKGZWYXIyICE9IGZWYXI0ICYmIGZWYXIyIDwgZlZhcjQgPT0gKE5BTihmVmFyMikgfHwgTkFOKGZWYXI0KSkpIHsKICAgIGZWYXIzID0gZlZhcjQgKyBpbl9zMTQ7CiAgfQogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4NDgpOwogICooYnl0ZSAqKShwYXJhbV8xICsgMHg1NCkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4NTQpICYgMHhmOSB8IChieXRlKShwYXJhbV8yIDw8IDEpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0OCkgPSAweGZmZmZmZmZmOwogIGlmIChwYXJhbV8yID09IDEpIHsKICAgIGZWYXIyID0gKGZWYXIyICsgZlZhcjMpICogMC41OwogICAgZnVuY18weDBjMGIxNjJjKGZWYXIyKTsKICAgIGZ1bmNfMHgwYzBiMTc3NChmVmFyMixwYXJhbV8xKTsKICB9CiAgZWxzZSBpZiAocGFyYW1fMiA9PSAyKSB7CiAgICBmdW5jXzB4MGMwYjE3NzQoZlZhcjQpOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzBiMTYyYygpOwogIH0KICBpZiAoaVZhcjEgIT0gKihpbnQgKikocGFyYW1fMSArIDB4NDgpKSB7CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4NTApIDw9IGlWYXIxKSB7CiAgICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4NTApOwogICAgfQogICAgaWYgKGlWYXIxIDwgKihpbnQgKikocGFyYW1fMSArIDB4NGMpKSB7CiAgICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4NGMpOwogICAgfQogICAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDQ4KSAhPSBpVmFyMSkgewogICAgICAqKGludCAqKShwYXJhbV8xICsgMHg0OCkgPSBpVmFyMTsKICAgICAgaTBGKHBhcmFtXzEpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// FUN_0c0b24ec @ 0xc0b24ec  (FUN_0c3a2658)
+
+void FUN_0c0b24ec(int param_1,uint param_2)
+
+{
+  int iVar1;
+  float fVar2;
+  float in_s14;
+  float fVar3;
+  float fVar4;
+  
+  fVar4 = *(float *)(param_1 + 0x44);
+  fVar2 = *(float *)(param_1 + 0x40);
+  if (fVar2 != fVar4 && fVar2 < fVar4 == (NAN(fVar2) || NAN(fVar4))) {
+    in_s14 = 360.0;
+  }
+  param_2 = param_2 & 3;
+  fVar3 = fVar4;
+  if (fVar2 != fVar4 && fVar2 < fVar4 == (NAN(fVar2) || NAN(fVar4))) {
+    fVar3 = fVar4 + in_s14;
+  }
+  iVar1 = *(int *)(param_1 + 0x48);
+  *(byte *)(param_1 + 0x54) = *(byte *)(param_1 + 0x54) & 0xf9 | (byte)(param_2 << 1);
+  *(undefined4 *)(param_1 + 0x48) = 0xffffffff;
+  if (param_2 == 1) {
+    fVar2 = (fVar2 + fVar3) * 0.5;
+    func_0x0c0b162c(fVar2);
+    func_0x0c0b1774(fVar2,param_1);
+  }
+  else if (param_2 == 2) {
+    func_0x0c0b1774(fVar4);
+  }
+  else {
+    func_0x0c0b162c();
+  }
+  if (iVar1 != *(int *)(param_1 + 0x48)) {
+    if (*(int *)(param_1 + 0x50) <= iVar1) {
+      iVar1 = *(int *)(param_1 + 0x50);
+    }
+    if (iVar1 < *(int *)(param_1 + 0x4c)) {
+      iVar1 = *(int *)(param_1 + 0x4c);
+    }
+    if (*(int *)(param_1 + 0x48) != iVar1) {
+      *(int *)(param_1 + 0x48) = iVar1;
+      i0F(param_1);
+    }
+  }
+  return;
+}
+
+

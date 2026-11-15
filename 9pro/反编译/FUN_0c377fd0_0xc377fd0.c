@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzc3ZmQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzM3N2ZkMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSB1cGRhdGVfbGFiZWwoKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgRlVOXzBjMzc3YmM4KHBhcmFtXzEscGFyYW1fMixwYXJhbV8zKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc377fd0  (thumb)
+
+void FUN_0c377fd0(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = update_label();
+  if (iVar1 == 0) {
+    FUN_0c377bc8(param_1,param_2,param_3);
+  }
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gc2NyZWVuX2xvY2tfc3RhdGVfbW9uaXRvcl9jYWxsYmFjayBAIDB4YzMxMzA4OCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBzY3JlZW5fbG9ja19zdGF0ZV9tb25pdG9yX2NhbGxiYWNrKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICAKICAqcGFyYW1fMSA9IHBhcmFtXzI7CiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGMxNzY5MjAoKTsKICBwYXJhbV8xWzFdID0gcHVWYXIxOwogIGlmIChwdVZhcjEgIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgIHB1VmFyMSA9IHBhcmFtXzE7CiAgfQogIHJldHVybiBwdVZhcjE7Cn0KCgo=
+// screen_lock_state_monitor_callback @ 0xc313088  (FUN_0c3a2658)
+
+undefined4 * screen_lock_state_monitor_callback(undefined4 *param_1,undefined4 param_2)
+
+{
+  undefined4 *puVar1;
+  
+  *param_1 = param_2;
+  puVar1 = (undefined4 *)func_0x0c176920();
+  param_1[1] = puVar1;
+  if (puVar1 != (undefined4 *)0x0) {
+    puVar1 = param_1;
+  }
+  return puVar1;
+}
+
+

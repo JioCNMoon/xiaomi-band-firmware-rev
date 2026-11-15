@@ -1,1 +1,10 @@
-Ly8gc3BvcnRzX2xpc3RfZGVzdG9yeV92aWV3IEAgMHhjMTcxYmRjICAodGh1bWIpCgp1bmRlZmluZWQ4IHNwb3J0c19saXN0X2Rlc3Rvcnlfdmlldyh2b2lkKQoKewogIGZ1bmNfMHgwYzE0YWQ4NCgpOwogIHJldHVybiAweDYwMDAwMDAwMDsKfQoKCg==
+// sports_list_destory_view @ 0xc171bdc  (thumb)
+
+undefined8 sports_list_destory_view(void)
+
+{
+  func_0x0c14ad84();
+  return 0x600000000;
+}
+
+

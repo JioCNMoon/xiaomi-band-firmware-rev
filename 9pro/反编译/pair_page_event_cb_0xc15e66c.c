@@ -1,1 +1,10 @@
-Ly8gcGFpcl9wYWdlX2V2ZW50X2NiIEAgMHhjMTVlNjZjICAodGh1bWIpCgp2b2lkIHBhaXJfcGFnZV9ldmVudF9jYih2b2lkKQoKewogIHNwb3J0c19zZW5kX3JlcG9ydF90b190digpOwogIHJldHVybjsKfQoKCg==
+// pair_page_event_cb @ 0xc15e66c  (thumb)
+
+void pair_page_event_cb(void)
+
+{
+  sports_send_report_to_tv();
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gZHJhd19pbmZvX2Rlc2NyaXB0aW9uIEAgMHhjNzQ2OTE0ICAoRlVOXzBjM2EyNjU4KQoKaW50IGRyYXdfaW5mb19kZXNjcmlwdGlvbihpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSAqcGFyYW1fMTsKICB3aGlsZSAoKGlWYXIyICE9IDAgJiYgKGlWYXIxID0gZnVuY18weDBjMTMwYjQ4KGlWYXIyLHBhcmFtXzIsMHgxMCksIGlWYXIxICE9IDApKSkgewogICAgaVZhcjIgPSAqKGludCAqKShpVmFyMiArIC04KTsKICB9CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+// draw_info_description @ 0xc746914  (FUN_0c3a2658)
+
+int draw_info_description(int *param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = *param_1;
+  while ((iVar2 != 0 && (iVar1 = func_0x0c130b48(iVar2,param_2,0x10), iVar1 != 0))) {
+    iVar2 = *(int *)(iVar2 + -8);
+  }
+  return iVar2;
+}
+
+

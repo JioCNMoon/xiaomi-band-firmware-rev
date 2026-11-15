@@ -1,1 +1,23 @@
-Ly8gbHZfZXZlbnRfY2JfYnRuX2NvbmZpcm0gQCAweGMxNzIwYzggICh0aHVtYikKCnVuZGVmaW5lZDggbHZfZXZlbnRfY2JfYnRuX2NvbmZpcm0odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgKmluX3N0YWNrXzAwMDAwMDA0OwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxNTI4NWUocGFyYW1fMSwmdVN0YWNrX2MsKmluX3N0YWNrXzAwMDAwMDA0LGluX3N0YWNrXzAwMDAwMDA0WzFdKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgaVZhcjEgPSBMWkNPVU5UKHVTdGFja19jKTsKICAgIHVWYXIyID0gMDsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IDA7CiAgICB1VmFyMiA9IDY7CiAgfQogIHJldHVybiBDT05DQVQ0NCh1VmFyMixpVmFyMSk7Cn0KCgo=
+// lv_event_cb_btn_confirm @ 0xc1720c8  (thumb)
+
+undefined8 lv_event_cb_btn_confirm(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 *in_stack_00000004;
+  undefined4 uStack_c;
+  
+  iVar1 = func_0x0c15285e(param_1,&uStack_c,*in_stack_00000004,in_stack_00000004[1]);
+  if (iVar1 == 0) {
+    iVar1 = LZCOUNT(uStack_c);
+    uVar2 = 0;
+  }
+  else {
+    iVar1 = 0;
+    uVar2 = 6;
+  }
+  return CONCAT44(uVar2,iVar1);
+}
+
+

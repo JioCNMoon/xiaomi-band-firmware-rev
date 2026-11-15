@@ -1,1 +1,30 @@
-Ly8gYWN0X3Jlc3VtZSBAIDB4YzFlM2VlMCAgKHRodW1iKQoKdm9pZCBhY3RfcmVzdW1lKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkMiBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyAweDNjKSA9IHBhcmFtXzQ7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDQ0KSA9IDE7CiAgKihieXRlICopKHBhcmFtXzIgKyAweDU0KSA9ICooYnl0ZSAqKShwYXJhbV8yICsgMHg1NCkgJiAweGZjIHwgMzsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MmMpID0gMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MzApID0gMDsKICAqKGJ5dGUgKikocGFyYW1fMiArIDB4NjApID0gKihieXRlICopKHBhcmFtXzIgKyAweDYwKSAmIDB4ZjE7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDM0KSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDM4KSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI0KSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI4KSA9IDA7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyAweDQwKSA9IDA7CiAgdVZhcjEgPSBGVU5fMGMxZGViYmMocGFyYW1fMik7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI0KSA9IHVWYXIxOwogIGZ1bmNfMHgwYzFiOTEzYSh1VmFyMSwweDIwNjQpOwogIHZpYnJhdGVfY3VzdG9tX3RpbWVyX2NiKCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgyNCksMHgyYzYyOTk2ZSk7CiAgZnVuY18weDBjMWMxMTU4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgyNCksJlVOS18wYzI2M2Y2MSwwLDApOwogIGZ1bmNfMHgwYzFiYmE0NChwYXJhbV8yLDB4NDAwKTsKICBzYXZlX2FwcF9pY29uX2ZpbGVfYmluKHBhcmFtXzIsMCk7CiAgRlVOXzBjMWRmMTAwKHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// act_resume @ 0xc1e3ee0  (thumb)
+
+void act_resume(undefined4 param_1,int param_2,undefined4 param_3,undefined2 param_4)
+
+{
+  undefined4 uVar1;
+  
+  *(undefined2 *)(param_2 + 0x3c) = param_4;
+  *(undefined4 *)(param_2 + 0x44) = 1;
+  *(byte *)(param_2 + 0x54) = *(byte *)(param_2 + 0x54) & 0xfc | 3;
+  *(undefined4 *)(param_2 + 0x2c) = 0;
+  *(undefined4 *)(param_2 + 0x30) = 0;
+  *(byte *)(param_2 + 0x60) = *(byte *)(param_2 + 0x60) & 0xf1;
+  *(undefined4 *)(param_2 + 0x34) = 0;
+  *(undefined4 *)(param_2 + 0x38) = 0;
+  *(undefined4 *)(param_2 + 0x24) = 0;
+  *(undefined4 *)(param_2 + 0x28) = 0;
+  *(undefined2 *)(param_2 + 0x40) = 0;
+  uVar1 = FUN_0c1debbc(param_2);
+  *(undefined4 *)(param_2 + 0x24) = uVar1;
+  func_0x0c1b913a(uVar1,0x2064);
+  vibrate_custom_timer_cb(*(undefined4 *)(param_2 + 0x24),0x2c62996e);
+  func_0x0c1c1158(*(undefined4 *)(param_2 + 0x24),&UNK_0c263f61,0,0);
+  func_0x0c1bba44(param_2,0x400);
+  save_app_icon_file_bin(param_2,0);
+  FUN_0c1df100(param_2);
+  return;
+}
+
+

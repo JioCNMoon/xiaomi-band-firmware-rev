@@ -1,1 +1,15 @@
-Ly8gc3BvcnRfY291cnNlX2RlYnVnIEAgMHhjNWFiZDljICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcG9ydF9jb3Vyc2VfZGVidWcodm9pZCkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMzQgWzRdOwogIHVuZGVmaW5lZDQgdVN0YWNrXzMwOwogIAogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrXzM0LDAsMHgyYyk7CiAgdVN0YWNrXzMwID0gMHg0MTAwMTQ7CiAgKCpwY1JhbTIwMGViNmUwKShhdVN0YWNrXzM0KTsKICByZXR1cm47Cn0KCgo=
+// sport_course_debug @ 0xc5abd9c  (FUN_0c3a2658)
+
+void sport_course_debug(void)
+
+{
+  undefined1 auStack_34 [4];
+  undefined4 uStack_30;
+  
+  func_0x0c4c8980(auStack_34,0,0x2c);
+  uStack_30 = 0x410014;
+  (*pcRam200eb6e0)(auStack_34);
+  return;
+}
+
+

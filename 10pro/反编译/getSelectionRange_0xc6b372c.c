@@ -1,1 +1,23 @@
-Ly8gZ2V0U2VsZWN0aW9uUmFuZ2UgQCAweGM2YjM3MmMgIChGVU5fMGMzYTI2NTgpCgpmbG9hdCBnZXRTZWxlY3Rpb25SYW5nZShmbG9hdCBwYXJhbV8xKQoKewogIGJvb2wgaW5fWlI7CiAgYm9vbCBpbl9DWTsKICBmbG9hdCBmVmFyMTsKICAKICBpZiAoIWluX0NZIHx8IGluX1pSKSB7CiAgICBmVmFyMSA9IDAuMDsKICB9CiAgZWxzZSBpZiAocGFyYW1fMSA8IDEyMC4wID09IE5BTihwYXJhbV8xKSkgewogICAgZlZhcjEgPSAzMDAuMDsKICB9CiAgZWxzZSB7CiAgICBmVmFyMSA9IChmbG9hdClmdW5jXzB4MGMzNmYxMWMoKHBhcmFtXzEgLSAxMjcuMjM3MjIpICogLTAuMDA3ODU5MzM1KTsKICAgIGZWYXIxID0gZlZhcjEgKiAtMTA0LjY0NjsKICB9CiAgcmV0dXJuIGZWYXIxOwp9CgoK
+// getSelectionRange @ 0xc6b372c  (FUN_0c3a2658)
+
+float getSelectionRange(float param_1)
+
+{
+  bool in_ZR;
+  bool in_CY;
+  float fVar1;
+  
+  if (!in_CY || in_ZR) {
+    fVar1 = 0.0;
+  }
+  else if (param_1 < 120.0 == NAN(param_1)) {
+    fVar1 = 300.0;
+  }
+  else {
+    fVar1 = (float)func_0x0c36f11c((param_1 - 127.23722) * -0.007859335);
+    fVar1 = fVar1 * -104.646;
+  }
+  return fVar1;
+}
+
+

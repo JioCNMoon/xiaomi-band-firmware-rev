@@ -1,1 +1,20 @@
-Ly8gcGFyc2luZ19wcm90b2J1ZiBAIDB4YzFlMTE4NCAgKHRodW1iKQoKdm9pZCBwYXJzaW5nX3Byb3RvYnVmKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDcwKTsKICBpZiAoKChib29sKSooY2hhciAqKShpVmFyMSArIDB4MWU1KSA9PQogICAgICAgKihzaG9ydCAqKSgqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgMHg2MCkgKyAweGMpICsgMikgPCAweGYwKSAmJgogICAgICgqKGNoYXIgKikoaVZhcjEgKyAweDFlNikgIT0gJ1wwJykpIHsKICAgIGZ1bmNfMHgwYzAzYzE0NihpUmFtMjAwYmZjNjggKyAweDFlOCk7CiAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyAweDFlNikgPSAwOwogIH0KICAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4YykgKyAweDEwKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweGMpICsgMHgxNCkgPSAwOwogIHJldHVybjsKfQoKCg==
+// parsing_protobuf @ 0xc1e1184  (thumb)
+
+void parsing_protobuf(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x70);
+  if (((bool)*(char *)(iVar1 + 0x1e5) ==
+       *(short *)(*(int *)(*(int *)(param_1 + 0x60) + 0xc) + 2) < 0xf0) &&
+     (*(char *)(iVar1 + 0x1e6) != '\0')) {
+    func_0x0c03c146(iRam200bfc68 + 0x1e8);
+    *(undefined1 *)(iVar1 + 0x1e6) = 0;
+  }
+  *(undefined4 *)(*(int *)(param_1 + 0xc) + 0x10) = 0;
+  *(undefined4 *)(*(int *)(param_1 + 0xc) + 0x14) = 0;
+  return;
+}
+
+

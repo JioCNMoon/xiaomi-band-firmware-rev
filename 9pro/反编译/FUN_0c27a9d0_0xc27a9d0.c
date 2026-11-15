@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMjdhOWQwICAodGh1bWIpCgppbnQgRlVOXzBjMjdhOWQwKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IDA7CiAgZG8gewogICAgaWYgKCooaW50ICopKGlSYW0yMDBjOGI0OCArIDQgKyBpVmFyMSAqIDB4MTApID09IHBhcmFtXzEpIHsKICAgICAgcmV0dXJuIGlWYXIxOwogICAgfQogICAgaVZhcjEgPSBpVmFyMSArIDE7CiAgfSB3aGlsZSAoaVZhcjEgIT0gMHg5ZSk7CiAgcmV0dXJuIC0xOwp9CgoK
+//  @ 0xc27a9d0  (thumb)
+
+int FUN_0c27a9d0(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = 0;
+  do {
+    if (*(int *)(iRam200c8b48 + 4 + iVar1 * 0x10) == param_1) {
+      return iVar1;
+    }
+    iVar1 = iVar1 + 1;
+  } while (iVar1 != 0x9e);
+  return -1;
+}
+
+

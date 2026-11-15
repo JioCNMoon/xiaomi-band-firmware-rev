@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMTg3OWFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzE4NzlhYyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICB1U3RhY2tfMTggPSBwYXJhbV8yOwogIHVTdGFja18xNCA9IHBhcmFtXzQ7CiAgKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDQpICsgMHgxOCkpKCooaW50ICoqKShwYXJhbV8xICsgNCkscGFyYW1fMSwmdVN0YWNrXzE4LHBhcmFtXzMsMSkKICA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1879ac  (thumb)
+
+void FUN_0c1879ac(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_18 = param_2;
+  uStack_14 = param_4;
+  (**(code **)(**(int **)(param_1 + 4) + 0x18))(*(int **)(param_1 + 4),param_1,&uStack_18,param_3,1)
+  ;
+  return;
+}
+
+

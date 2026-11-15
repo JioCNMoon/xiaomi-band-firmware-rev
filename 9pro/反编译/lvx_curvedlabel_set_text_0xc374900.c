@@ -1,1 +1,11 @@
-Ly8gbHZ4X2N1cnZlZGxhYmVsX3NldF90ZXh0IEAgMHhjMzc0OTAwICAodGh1bWIpCgp1bmRlZmluZWQ0IGx2eF9jdXJ2ZWRsYWJlbF9zZXRfdGV4dCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgbHZ4X3RpbGV2aWV3X2dvdG9fcHJldl9wYWdlKCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHhjKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// lvx_curvedlabel_set_text @ 0xc374900  (thumb)
+
+undefined4 lvx_curvedlabel_set_text(undefined4 param_1)
+
+{
+  lvx_tileview_goto_prev_page();
+  func_0x0c4908d4(param_1,0xc);
+  return param_1;
+}
+
+

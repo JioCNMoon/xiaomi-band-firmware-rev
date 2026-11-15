@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzdkYjE4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM3ZGIxOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdHVybl9vZmZfYW9kKCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsOCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc37db18  (thumb)
+
+undefined4 FUN_0c37db18(undefined4 param_1)
+
+{
+  turn_off_aod();
+  func_0x0c4908d4(param_1,8);
+  return param_1;
+}
+
+

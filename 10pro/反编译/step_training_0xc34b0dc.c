@@ -1,1 +1,25 @@
-Ly8gc3RlcF90cmFpbmluZyBAIDB4YzM0YjBkYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3RlcF90cmFpbmluZyh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCAqcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIGJ5dGUgYWJTdGFja18xNCBbNF07CiAgCiAgZnVuY18weDBjMzQ5Yjc4KHBhcmFtXzEsMHgyYixhYlN0YWNrXzE0LDEpOwogIHVWYXIxID0gKHVpbnQpYWJTdGFja18xNFswXTsKICAqcGFyYW1fMiA9ICh1VmFyMSA8PCAweDE5KSA+PiAweDFmIHwgKCh1VmFyMSA8PCAweDFjKSA+PiAweDFmKSA8PCA4IHwKICAgICAgICAgICAgICgodVZhcjEgPDwgMHgxZCkgPj4gMHgxZikgPDwgMHgxMCB8ICgodVZhcjEgPDwgMHgxZSkgPj4gMHgxZikgPDwgMHgxODsKICBmdW5jXzB4MGMzNDliNzgocGFyYW1fMSwweDJjLGFiU3RhY2tfMTQsMSk7CiAgdVZhcjEgPSAodWludClhYlN0YWNrXzE0WzBdOwogIHBhcmFtXzJbMV0gPSAodVZhcjEgPDwgMHgxYykgPj4gMHgxZiB8ICh1VmFyMSAmIDEpIDw8IDggfCAoKHVWYXIxIDw8IDB4MWUpID4+IDB4MWYpIDw8IDB4MTAgfAogICAgICAgICAgICAgICAoKHVWYXIxIDw8IDB4MWQpID4+IDB4MWYpIDw8IDB4MTg7CiAgcGFyYWxsZWxfYmFycyhwYXJhbV8xLDB4MmYsYWJTdGFja18xNCk7CiAgdVZhcjEgPSAodWludClhYlN0YWNrXzE0WzBdOwogIHBhcmFtXzJbMl0gPSAodWludCkoYWJTdGFja18xNFswXSA+PiA3KSB8ICgodVZhcjEgPDwgMHgxOSkgPj4gMHgxZikgPDwgOCB8CiAgICAgICAgICAgICAgICgodVZhcjEgPDwgMHgxYSkgPj4gMHgxZikgPDwgMHgxMCB8ICgodVZhcjEgPDwgMHgxYikgPj4gMHgxZikgPDwgMHgxODsKICAqKGJ5dGUgKikocGFyYW1fMiArIDMpID0gKGJ5dGUpKCh1VmFyMSA8PCAweDFjKSA+PiAweDFmKTsKICByZXR1cm47Cn0KCgo=
+// step_training @ 0xc34b0dc  (FUN_0c3a2658)
+
+void step_training(undefined4 param_1,uint *param_2)
+
+{
+  uint uVar1;
+  byte abStack_14 [4];
+  
+  func_0x0c349b78(param_1,0x2b,abStack_14,1);
+  uVar1 = (uint)abStack_14[0];
+  *param_2 = (uVar1 << 0x19) >> 0x1f | ((uVar1 << 0x1c) >> 0x1f) << 8 |
+             ((uVar1 << 0x1d) >> 0x1f) << 0x10 | ((uVar1 << 0x1e) >> 0x1f) << 0x18;
+  func_0x0c349b78(param_1,0x2c,abStack_14,1);
+  uVar1 = (uint)abStack_14[0];
+  param_2[1] = (uVar1 << 0x1c) >> 0x1f | (uVar1 & 1) << 8 | ((uVar1 << 0x1e) >> 0x1f) << 0x10 |
+               ((uVar1 << 0x1d) >> 0x1f) << 0x18;
+  parallel_bars(param_1,0x2f,abStack_14);
+  uVar1 = (uint)abStack_14[0];
+  param_2[2] = (uint)(abStack_14[0] >> 7) | ((uVar1 << 0x19) >> 0x1f) << 8 |
+               ((uVar1 << 0x1a) >> 0x1f) << 0x10 | ((uVar1 << 0x1b) >> 0x1f) << 0x18;
+  *(byte *)(param_2 + 3) = (byte)((uVar1 << 0x1c) >> 0x1f);
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gdHdvX2J0bl9jYiBAIDB4YzdkMzJhYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHdvX2J0bl9jYih2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCAqaW5fc3RhY2tfMDAwMDAwMDg7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGM3YmRlNjQoKTsKICAqaW5fc3RhY2tfMDAwMDAwMDggPSB1VmFyMTsKICByZXR1cm47Cn0KCgo=
+// two_btn_cb @ 0xc7d32ac  (FUN_0c3a2658)
+
+void two_btn_cb(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_stack_00000008;
+  
+  uVar1 = func_0x0c7bde64();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

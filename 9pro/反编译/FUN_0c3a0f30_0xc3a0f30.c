@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjM2EwZjMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNhMGYzMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMDY1YjE2KHBhcmFtXzIpOwogIGlmICgtMSA8IGlWYXIxKSB7CiAgICAqKihpbnQgKiopKHBhcmFtXzEgKyAweDI0NCkgPSBpVmFyMTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3a0f30  (thumb)
+
+void FUN_0c3a0f30(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c065b16(param_2);
+  if (-1 < iVar1) {
+    **(int **)(param_1 + 0x244) = iVar1;
+  }
+  return;
+}
+
+

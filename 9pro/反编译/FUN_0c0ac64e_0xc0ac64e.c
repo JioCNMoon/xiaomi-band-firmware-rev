@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMGFjNjRlICAodGh1bWIpCgp2b2lkIEZVTl8wYzBhYzY0ZShpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdWludCBwYXJhbV8zLHVuZGVmaW5lZDEgcGFyYW1fNCkKCnsKICBmb3IgKDsgcGFyYW1fMyA8IHBhcmFtXzI7IHBhcmFtXzMgPSBwYXJhbV8zICsgMSkgewogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyBwYXJhbV8zKSA9IHBhcmFtXzQ7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc0ac64e  (thumb)
+
+void FUN_0c0ac64e(int param_1,uint param_2,uint param_3,undefined1 param_4)
+
+{
+  for (; param_3 < param_2; param_3 = param_3 + 1) {
+    *(undefined1 *)(param_1 + param_3) = param_4;
+  }
+  return;
+}
+
+

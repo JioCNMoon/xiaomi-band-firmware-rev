@@ -1,1 +1,14 @@
-Ly8gc3Vic2NyaWJlQmFyb210ZXRlciBAIDB4YzMwZjBlOCAgKHRodW1iKQoKaW50IHN1YnNjcmliZUJhcm9tdGV0ZXIoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGZvciAoaVZhcjEgPSAqKGludCAqKSpwdVJhbTIwMGQ0ZTg0OyAoaVZhcjEgIT0gMCAmJiAoaVZhcjEgIT0gcGFyYW1fMSkpOwogICAgICBpVmFyMSA9ICooaW50ICopKGlWYXIxICsgLTgpKSB7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// subscribeBaromteter @ 0xc30f0e8  (thumb)
+
+int subscribeBaromteter(int param_1)
+
+{
+  int iVar1;
+  
+  for (iVar1 = *(int *)*puRam200d4e84; (iVar1 != 0 && (iVar1 != param_1));
+      iVar1 = *(int *)(iVar1 + -8)) {
+  }
+  return iVar1;
+}
+
+

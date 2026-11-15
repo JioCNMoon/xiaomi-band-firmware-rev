@@ -1,1 +1,13 @@
-Ly8gcmVhZF9jaGlwX2lkIEAgMHhjMDEzNjVjICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMwMTM2NjI6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAxMzY2NikgKi8KCnZvaWQgcmVhZF9jaGlwX2lkKGludCBwYXJhbV8xKQoKewogICgqKGNvZGUgKikweGM1MTk4MDkpKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg1NCkpOwogIHJldHVybjsKfQoKCg==
+// read_chip_id @ 0xc01365c  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c013662: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c013666) */
+
+void read_chip_id(int param_1)
+
+{
+  (*(code *)0xc519809)(*(undefined4 *)(param_1 + 0x54));
+  return;
+}
+
+

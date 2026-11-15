@@ -1,1 +1,9 @@
-Ly8gbmZjX25mY2lkX2RlbF9jYXJkX2NhbGxiYWNrIEAgMHhjMWI4ZTU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IG5mY19uZmNpZF9kZWxfY2FyZF9jYWxsYmFjayh2b2lkKQoKewogIHJldHVybiAweDJjNjdjN2YwOwp9CgoK
+// nfc_nfcid_del_card_callback @ 0xc1b8e54  (thumb)
+
+undefined4 nfc_nfcid_del_card_callback(void)
+
+{
+  return 0x2c67c7f0;
+}
+
+

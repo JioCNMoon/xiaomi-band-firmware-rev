@@ -1,1 +1,17 @@
-Ly8gYWN0aXZlX2FsaXBheV9wYWdlIEAgMHhjOGE4MjUwICAoRlVOXzBjM2EyNjU4KQoKaW50IGFjdGl2ZV9hbGlwYXlfcGFnZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICB1VmFyMiA9ICpwYXJhbV8yOwogIGlWYXIxID0gZnVuY18weDBjNjg5NjY0KDB4MjgwKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjOTM5Y2E0KGlWYXIxLHVWYXIyLDApOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// active_alipay_page @ 0xc8a8250  (FUN_0c3a2658)
+
+int active_alipay_page(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *param_2;
+  iVar1 = func_0x0c689664(0x280);
+  if (iVar1 != 0) {
+    func_0x0c939ca4(iVar1,uVar2,0);
+  }
+  return iVar1;
+}
+
+

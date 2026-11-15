@@ -1,1 +1,10 @@
-Ly8gYW9kX2FsYXJtX2NiIEAgMHhjMzdjODU0ICAodGh1bWIpCgp2b2lkIGFvZF9hbGFybV9jYihpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNzgzYmUocGFyYW1fMSArIDB4MjQ0KTsKICByZXR1cm47Cn0KCgo=
+// aod_alarm_cb @ 0xc37c854  (thumb)
+
+void aod_alarm_cb(int param_1)
+
+{
+  func_0x0c0783be(param_1 + 0x244);
+  return;
+}
+
+

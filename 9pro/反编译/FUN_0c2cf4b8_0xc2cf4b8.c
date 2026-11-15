@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMmNmNGI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJjZjRiOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzE4IFsxMl07CiAgCiAgZnVuY18weDBjMDZiNDcwKGF1U3RhY2tfMTgpOwogIHVSYW0yMDBkMDIyMCA9IGZ1bmNfMHgwYzA3MTJiNChhdVN0YWNrXzE4KTsKICBGVU5fMGMyY2Y0MTQocGFyYW1fMSwwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2cf4b8  (thumb)
+
+void FUN_0c2cf4b8(undefined4 param_1)
+
+{
+  undefined1 auStack_18 [12];
+  
+  func_0x0c06b470(auStack_18);
+  uRam200d0220 = func_0x0c0712b4(auStack_18);
+  FUN_0c2cf414(param_1,0);
+  return;
+}
+
+

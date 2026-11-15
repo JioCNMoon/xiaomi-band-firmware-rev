@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMjMxMTEwICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMyMzExMmEpICovCgp2b2lkIEZVTl8wYzIzMTExMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNzsKICB1bmRlZmluZWQ0IGluX2xyOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzEwOwogIHVpbnQgdVN0YWNrX2M7CiAgCiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgdW5hZmZfcjUgPSAweGEwOwogICAgcGFyYW1fNCA9IDB4NDkwYTRhMDk7CiAgICBpZiAodW5hZmZfcjYgIT0gMCkgZ290byBMQUJfMGMyMzExODg7CiAgfQogIGVsc2UgewogICAgcGFyYW1fMyA9IDB4ZmY0MGY3ZmY7CiAgfQogIHVTdGFja19jID0gKHVuYWZmX3I1ID4+IDB4MTApIDw8IDB4MTggfCAodW5hZmZfcjUgPj4gMHgxOCkgPDwgMHgxMCB8ICh1bmFmZl9yNSAmIDB4ZmYpIDw8IDggfAogICAgICAgICAgICAgdW5hZmZfcjUgPj4gOCAmIDB4ZmY7CiAgcmVnaXN0ZXIweDAwMDAwMDU0ID0gKEJBRFNQQUNFQkFTRSAqKSZ1U3RhY2tfMWM7CiAgdVN0YWNrXzFjID0gMHhjOwogIHVuYWZmX3I3ID0gMHgyZTsKICB1U3RhY2tfMTggPSBwYXJhbV8yOwogIHVTdGFja18xNCA9IHBhcmFtXzM7CiAgdVN0YWNrXzEwID0gcGFyYW1fNDsKTEFCXzBjMjMxMTg4OgogICoodW5kZWZpbmVkNCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIC00KSA9IGluX2xyOwogICoodW5kZWZpbmVkNCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIC04KSA9IHVuYWZmX3I3OwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2YTI3NDcsMHgyYzZhMmQxZCwweDJjNmE0NWY2KTsKICBmdW5jXzB4MGMzZGRlYWMoMHgyMzAwMDApOwogIGlWYXIxID0gZnVuY18weDBjMmU2YzQ4KCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzJlODE1MCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc231110  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c23112a) */
+
+void FUN_0c231110(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint unaff_r5;
+  int unaff_r6;
+  undefined4 unaff_r7;
+  undefined4 in_lr;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  uint uStack_c;
+  
+  if (param_1 == 0) {
+    unaff_r5 = 0xa0;
+    param_4 = 0x490a4a09;
+    if (unaff_r6 != 0) goto LAB_0c231188;
+  }
+  else {
+    param_3 = 0xff40f7ff;
+  }
+  uStack_c = (unaff_r5 >> 0x10) << 0x18 | (unaff_r5 >> 0x18) << 0x10 | (unaff_r5 & 0xff) << 8 |
+             unaff_r5 >> 8 & 0xff;
+  register0x00000054 = (BADSPACEBASE *)&uStack_1c;
+  uStack_1c = 0xc;
+  unaff_r7 = 0x2e;
+  uStack_18 = param_2;
+  uStack_14 = param_3;
+  uStack_10 = param_4;
+LAB_0c231188:
+  *(undefined4 *)((int)register0x00000054 + -4) = in_lr;
+  *(undefined4 *)((int)register0x00000054 + -8) = unaff_r7;
+  func_0x0c06b0e8(6,0x2c6a2747,0x2c6a2d1d,0x2c6a45f6);
+  func_0x0c3ddeac(0x230000);
+  iVar1 = func_0x0c2e6c48();
+  if (iVar1 != 0) {
+    func_0x0c2e8150();
+  }
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gc2V0dGluZ19zd2l0Y2hfY2IgQCAweGM1YzViMzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNldHRpbmdfc3dpdGNoX2NiKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgMHgyOCkgKyAweDEwKSkoKTsKICBmdW5jXzB4MGMxMzBkMjAoNywweDJjYmYxNjI4LHVWYXIxKTsKICAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgMHgyOCkgKyAweDE4KSkoKTsKICByZXR1cm47Cn0KCgo=
+// setting_switch_cb @ 0xc5c5b38  (FUN_0c3a2658)
+
+void setting_switch_cb(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = (**(code **)(**(int **)(param_1 + 0x28) + 0x10))();
+  func_0x0c130d20(7,0x2cbf1628,uVar1);
+  (**(code **)(**(int **)(param_1 + 0x28) + 0x18))();
+  return;
+}
+
+

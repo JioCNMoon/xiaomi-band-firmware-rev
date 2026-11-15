@@ -1,1 +1,17 @@
-Ly8gZHJhd19pbl90aXRsZWJhciBAIDB4YzhhODBiMCAgKEZVTl8wYzNhMjY1OCkKCmludCBkcmF3X2luX3RpdGxlYmFyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIHVWYXIyID0gKnBhcmFtXzI7CiAgaVZhcjEgPSBmdW5jXzB4MGM2ODk2NjQoMHgyNjgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGM5NGQ1ZGMoaVZhcjEsdVZhcjIsMCk7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// draw_in_titlebar @ 0xc8a80b0  (FUN_0c3a2658)
+
+int draw_in_titlebar(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *param_2;
+  iVar1 = func_0x0c689664(0x268);
+  if (iVar1 != 0) {
+    func_0x0c94d5dc(iVar1,uVar2,0);
+  }
+  return iVar1;
+}
+
+

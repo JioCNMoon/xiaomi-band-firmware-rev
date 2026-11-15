@@ -1,1 +1,29 @@
-Ly8gc2Vuc29yX2VjZyBAIDB4YzAyNjk3NCAgKHRodW1iKQoKdm9pZCBzZW5zb3JfZWNnKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGxvbmdsb25nIGxWYXIxOwogIGludCBpVmFyMjsKICBpbnQgKnBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgCiAgaWYgKDAgPCBwYXJhbV8yICsgLTEpIHsKICAgIGlWYXI0ID0gMDsKICAgIGlWYXIyID0gcGFyYW1fMyArIC0weDEwMDAwOwogICAgcGlWYXIzID0gKGludCAqKShwYXJhbV8xICsgLTQpOwogICAgZG8gewogICAgICBwaVZhcjMgPSBwaVZhcjMgKyAxOwogICAgICBpVmFyNCA9IGlWYXI0ICsgMTsKICAgICAgKnBpVmFyMyA9ICgodWludCkoKGxvbmdsb25nKXBhcmFtXzMgKiAobG9uZ2xvbmcpKnBpVmFyMykgPj4gMHgxMCkgKwogICAgICAgICAgICAgICAgKGludCkoKHVsb25nbG9uZykoKGxvbmdsb25nKXBhcmFtXzMgKiAobG9uZ2xvbmcpKnBpVmFyMykgPj4gMHgyMCkgKiAweDEwMDAwOwogICAgICBwYXJhbV8zID0gcGFyYW1fMyArICgocGFyYW1fMyAqIGlWYXIyID4+IDB4ZikgKyAxID4+IDEpOwogICAgfSB3aGlsZSAoaVZhcjQgIT0gcGFyYW1fMiArIC0xKTsKICB9CiAgbFZhcjEgPSAobG9uZ2xvbmcpcGFyYW1fMyAqIChsb25nbG9uZykqKGludCAqKShwYXJhbV8xICsgKHBhcmFtXzIgKyAweDNmZmZmZmZmKSAqIDQpOwogICoodWludCAqKShwYXJhbV8xICsgKHBhcmFtXzIgKyAweDNmZmZmZmZmKSAqIDQpID0KICAgICAgICgodWludClsVmFyMSA+PiAweDEwKSArIChpbnQpKCh1bG9uZ2xvbmcpbFZhcjEgPj4gMHgyMCkgKiAweDEwMDAwOwogIHJldHVybjsKfQoKCg==
+// sensor_ecg @ 0xc026974  (thumb)
+
+void sensor_ecg(int param_1,int param_2,int param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int *piVar3;
+  int iVar4;
+  
+  if (0 < param_2 + -1) {
+    iVar4 = 0;
+    iVar2 = param_3 + -0x10000;
+    piVar3 = (int *)(param_1 + -4);
+    do {
+      piVar3 = piVar3 + 1;
+      iVar4 = iVar4 + 1;
+      *piVar3 = ((uint)((longlong)param_3 * (longlong)*piVar3) >> 0x10) +
+                (int)((ulonglong)((longlong)param_3 * (longlong)*piVar3) >> 0x20) * 0x10000;
+      param_3 = param_3 + ((param_3 * iVar2 >> 0xf) + 1 >> 1);
+    } while (iVar4 != param_2 + -1);
+  }
+  lVar1 = (longlong)param_3 * (longlong)*(int *)(param_1 + (param_2 + 0x3fffffff) * 4);
+  *(uint *)(param_1 + (param_2 + 0x3fffffff) * 4) =
+       ((uint)lVar1 >> 0x10) + (int)((ulonglong)lVar1 >> 0x20) * 0x10000;
+  return;
+}
+
+

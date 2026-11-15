@@ -1,1 +1,35 @@
-Ly8gYWZ0ZXJfcmVtaW5kZXJfcmVtb3ZlIEAgMHhjMzk3OGE0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGFmdGVyX3JlbWluZGVyX3JlbW92ZShpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgKnB1VmFyMjsKICBpbnQgKnBpVmFyMzsKICB1bmRlZmluZWQ0ICpwdVZhcjQ7CiAgaW50IGlWYXI1OwogIAogIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopcGFyYW1fMVsweDkwXTsKICBwdVZhcjQgPSAodW5kZWZpbmVkNCAqKXBhcmFtXzFbMHg5MV07CiAgaWYgKHBhcmFtXzIgPT0gMCkgewogICAgZm9yICg7IHB1VmFyMiAhPSBwdVZhcjQ7IHB1VmFyMiA9IHB1VmFyMiArIDEpIHsKICAgICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxOCkpKHBhcmFtXzEsKnB1VmFyMik7CiAgICB9CiAgfQogIGVsc2UgewogICAgZm9yICg7IHB1VmFyMiAhPSBwdVZhcjQ7IHB1VmFyMiA9IHB1VmFyMiArIDEpIHsKICAgICAgcGlWYXIzID0gKGludCAqKSpwdVZhcjI7CiAgICAgICgqKihjb2RlICoqKSgqcGlWYXIzICsgMHhiYykpKHBpVmFyMywwLHBhcmFtXzMsKihjb2RlICoqKSgqcGlWYXIzICsgMHhiYykscGFyYW1fNCk7CiAgICAgIGlWYXI1ID0gcGlWYXIzWzVdOwogICAgICB1VmFyMSA9IGZ1bmNfMHgwYzM4ZTQ3YyhwYXJhbV8xKTsKICAgICAgZnVuY18weDBjMWMyODQwKGlWYXI1LHVWYXIxKTsKICAgICAgKCoqKGNvZGUgKiopKCpwaVZhcjMgKyAweDIwKSkocGlWYXIzLDEpOwogICAgfQogICAgcGFyYW1fMVsweDkxXSA9IHBhcmFtXzFbMHg5MF07CiAgfQogICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4NDQpKShwYXJhbV8xKTsKICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyA0KSkocGFyYW1fMSk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// after_reminder_remove @ 0xc3978a4  (thumb)
+
+undefined4 after_reminder_remove(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 *puVar2;
+  int *piVar3;
+  undefined4 *puVar4;
+  int iVar5;
+  
+  puVar2 = (undefined4 *)param_1[0x90];
+  puVar4 = (undefined4 *)param_1[0x91];
+  if (param_2 == 0) {
+    for (; puVar2 != puVar4; puVar2 = puVar2 + 1) {
+      (**(code **)(*param_1 + 0x18))(param_1,*puVar2);
+    }
+  }
+  else {
+    for (; puVar2 != puVar4; puVar2 = puVar2 + 1) {
+      piVar3 = (int *)*puVar2;
+      (**(code **)(*piVar3 + 0xbc))(piVar3,0,param_3,*(code **)(*piVar3 + 0xbc),param_4);
+      iVar5 = piVar3[5];
+      uVar1 = func_0x0c38e47c(param_1);
+      func_0x0c1c2840(iVar5,uVar1);
+      (**(code **)(*piVar3 + 0x20))(piVar3,1);
+    }
+    param_1[0x91] = param_1[0x90];
+  }
+  (**(code **)(*param_1 + 0x44))(param_1);
+  (**(code **)(*param_1 + 4))(param_1);
+  return 0;
+}
+
+

@@ -1,1 +1,47 @@
-Ly8gd2lkZ2V0X2dldF9vbmVfaG91cl9wcmVzc3VyZV9hdmdfdmFsdWUgQCAweGM5OTkyYTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdpZGdldF9nZXRfb25lX2hvdXJfcHJlc3N1cmVfYXZnX3ZhbHVlCiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBjaGFyIGNWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICBpbnQgaVZhcjQ7CiAgCiAgZnVuY18weDBjYTAwYzQwKHBhcmFtXzIgKyAweDVjLDAsMHg0ZDgscGFyYW1fNCxwYXJhbV80KTsKICBmdW5jXzB4MGNhMDA5YTgocGFyYW1fMiArIDB4ODgsMHgxOCk7CiAgZnVuY18weDBjYTAwOGEwKCk7CiAgdVZhcjIgPSBmdW5jXzB4MGNhMDAyYTAoKTsKICBmdW5jXzB4MGNhMDA4YTAoKTsKICB1VmFyMyA9IGZ1bmNfMHgwY2EwMDlhMCgpOwogIGZ1bmNfMHgwY2EwMDNiMChwYXJhbV8yLHVWYXIyLHVWYXIzKTsKICB1VmFyMiA9IGZ1bmNfMHgwY2EwMTM0OCgwKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4ZDQpID0gMHhmZmZmZmZmZjsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4ZDgpID0gMHhmZmZmZmZmZjsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4ZGMpID0gMHhmZmZmZmZmZjsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDB4ZDApID0gMHgxN2M7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweGZjKSA9IDB4ODA7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyAweDExNikgPSAweDgwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHhjYykgPSAweDY0MDAzMzsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDIwMCkgPSAweDU0MDAzMzsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4ODQpID0gdVZhcjI7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweGMyKSA9IDE7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweGU4KSA9IDE7CiAgZnVuY18weDBjYTAwOGEwKCk7CiAgaVZhcjQgPSBmdW5jXzB4MGNhMDA5YTAoKTsKICAqKGJ5dGUgKikocGFyYW1fMiArIDB4YjkpID0gKihieXRlICopKHBhcmFtXzIgKyAweGI5KSAmIDB4ZWY7CiAgY1ZhcjEgPSBjUmFtMjAxM2VhNzk7CiAgKihzaG9ydCAqKShwYXJhbV8yICsgMHgxMTgpID0gKHNob3J0KShpVmFyNCAvIDIpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHhlYykgPSA1OwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMHhmMCkgPSA1OwogICooYnl0ZSAqKShwYXJhbV8yICsgMHg1MjQpID0gKihieXRlICopKHBhcmFtXzIgKyAweDUyNCkgfCAyOwogIGlmIChjVmFyMSAhPSAnXDAnKSB7CiAgICByZXR1cm47CiAgfQogIGNSYW0yMDEzZWE3OSA9IDE7CiAgZnVuY18weDBjYTAwMGYwKDB4MjAxM2VhN2MpOwogIHJldHVybjsKfQoKCg==
+// widget_get_one_hour_pressure_avg_value @ 0xc9992a4  (FUN_0c3a2658)
+
+void widget_get_one_hour_pressure_avg_value
+               (undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  int iVar4;
+  
+  func_0x0ca00c40(param_2 + 0x5c,0,0x4d8,param_4,param_4);
+  func_0x0ca009a8(param_2 + 0x88,0x18);
+  func_0x0ca008a0();
+  uVar2 = func_0x0ca002a0();
+  func_0x0ca008a0();
+  uVar3 = func_0x0ca009a0();
+  func_0x0ca003b0(param_2,uVar2,uVar3);
+  uVar2 = func_0x0ca01348(0);
+  *(undefined4 *)(param_2 + 0xd4) = 0xffffffff;
+  *(undefined4 *)(param_2 + 0xd8) = 0xffffffff;
+  *(undefined4 *)(param_2 + 0xdc) = 0xffffffff;
+  *(undefined2 *)(param_2 + 0xd0) = 0x17c;
+  *(undefined4 *)(param_2 + 0xfc) = 0x80;
+  *(undefined2 *)(param_2 + 0x116) = 0x80;
+  *(undefined4 *)(param_2 + 0xcc) = 0x640033;
+  *(undefined4 *)(param_2 + 200) = 0x540033;
+  *(undefined4 *)(param_2 + 0x84) = uVar2;
+  *(undefined1 *)(param_2 + 0xc2) = 1;
+  *(undefined4 *)(param_2 + 0xe8) = 1;
+  func_0x0ca008a0();
+  iVar4 = func_0x0ca009a0();
+  *(byte *)(param_2 + 0xb9) = *(byte *)(param_2 + 0xb9) & 0xef;
+  cVar1 = cRam2013ea79;
+  *(short *)(param_2 + 0x118) = (short)(iVar4 / 2);
+  *(undefined4 *)(param_2 + 0xec) = 5;
+  *(undefined1 *)(param_2 + 0xf0) = 5;
+  *(byte *)(param_2 + 0x524) = *(byte *)(param_2 + 0x524) | 2;
+  if (cVar1 != '\0') {
+    return;
+  }
+  cRam2013ea79 = 1;
+  func_0x0ca000f0(0x2013ea7c);
+  return;
+}
+
+

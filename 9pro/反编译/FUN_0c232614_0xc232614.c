@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMjMyNjE0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMyMzI2MWEpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzIzMjYzYykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMjMyNjUwKSAqLwoKdm9pZCBGVU5fMGMyMzI2MTQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBGVU5fMGMyMzE4ZTgoMHhjLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc232614  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c23261a) */
+/* WARNING: Removing unreachable block (ram,0x0c23263c) */
+/* WARNING: Removing unreachable block (ram,0x0c232650) */
+
+void FUN_0c232614(undefined4 param_1,undefined4 param_2)
+
+{
+  FUN_0c2318e8(0xc,param_2);
+  return;
+}
+
+

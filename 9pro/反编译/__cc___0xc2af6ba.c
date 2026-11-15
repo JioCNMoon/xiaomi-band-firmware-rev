@@ -1,1 +1,10 @@
-Ly8gX19jY19fIEAgMHhjMmFmNmJhICAodGh1bWIpCgp2b2lkIF9fY2NfXyh2b2lkKQoKewogIEZVTl8wYzJhZjY1MCgwLDEpOwogIHJldHVybjsKfQoKCg==
+// __cc__ @ 0xc2af6ba  (thumb)
+
+void __cc__(void)
+
+{
+  FUN_0c2af650(0,1);
+  return;
+}
+
+

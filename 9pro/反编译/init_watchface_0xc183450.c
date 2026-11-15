@@ -1,1 +1,64 @@
-Ly8gaW5pdF93YXRjaGZhY2UgQCAweGMxODM0NTAgICh0aHVtYikKCmludCAqIGluaXRfd2F0Y2hmYWNlKGludCBwYXJhbV8xLGludCAqcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkMiB1VmFyMTsKICBpbnQgKnBpVmFyMjsKICB1bmRlZmluZWQ0ICpwdVZhcjM7CiAgaW50ICpwaVZhcjQ7CiAgaW50IGlWYXI1OwogIHVuZGVmaW5lZDQgdVZhcjY7CiAgaW50ICpwaVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIAogIHBpVmFyMiA9IChpbnQgKilGVU5fMGMxN2ZkOWMoMHg5MCk7CiAgaWYgKHBpVmFyMiAhPSAoaW50ICopMHgwKSB7CiAgICBmdW5jXzB4MGM0MzQ5YzAocGlWYXIyLDAsMHg5MCk7CiAgICAqcGlWYXIyID0gLTE7CiAgICBwaVZhcjJbM10gPSAxOwogICAgcGlWYXIyWzRdID0gLTE7CiAgICBmdW5jXzB4MGM0MzQ5YzAocGlWYXIyICsgOSwwLDB4NWMpOwogICAgcGlWYXIyWzB4MjFdID0gMDsKICAgIHBpVmFyMlsweDIyXSA9IDA7CiAgICBwaVZhcjJbMHgyMF0gPSAoaW50KShwaVZhcjIgKyAweDIxKTsKICB9CiAgaVZhcjUgPSBwYXJhbV8yWzFdOwogIHBpVmFyMlsxXSA9ICpwYXJhbV8yOwogIHBpVmFyMlsyXSA9IGlWYXI1OwogIHVWYXIxID0gKih1bmRlZmluZWQyICopKCpwYXJhbV8yICsgNCk7CiAgcGlWYXIyWzNdID0gcGFyYW1fMzsKICAqKHVuZGVmaW5lZDIgKikocGlWYXIyICsgNSkgPSB1VmFyMTsKICBwaVN0YWNrXzIwID0gcGlWYXIyOwogIGlWYXI1ID0gc3dpdGNoX3dhdGNoZmFjZV9kaWFsKCoodW5kZWZpbmVkMiAqKSgqcGFyYW1fMiArIDQpLDEpOwogIHBpVmFyMlsweDIzXSA9IHBhcmFtXzE7CiAgcGlWYXIyWzhdID0gaVZhcjU7CiAgaVZhcjUgPSBmdW5jXzB4MGMwODRiOWMoKnBhcmFtXzIscGFyYW1fMlsxXSk7CiAgKnBpVmFyMiA9IGlWYXI1OwogIGlmIChpVmFyNSA8IDApIHsKICAgIHVWYXI2ID0gKih1bmRlZmluZWQ0ICopKnBhcmFtXzI7CiAgICBwdVZhcjMgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzA2NDEyMCgpOwogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzY2NzczOSwweDJjNjY3NjcwLHVWYXI2LCpwdVZhcjMpOwogICAgRlVOXzBjMTdmZGFjKHBpVmFyMls4XSk7CiAgICBmdW5jXzB4MGM0NzRmNTgocGlWYXIyICsgMHgyMCk7CiAgICBGVU5fMGMxN2ZkYWMocGlWYXIyKTsKICAgIHBpU3RhY2tfMjAgPSAoaW50ICopMHgwOwogIH0KICBlbHNlIHsKICAgIGlmIChwYXJhbV8zICE9IDApIHsKICAgICAgZnVuY18weDBjMDgzNDEwKGlWYXI1LDEwMDAwMDAgLyBwYXJhbV8zKTsKICAgIH0KICAgIGZ1bmNfMHgwYzA5MjkwMCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NTgpLHBpVmFyMiArIDksKnBpVmFyMik7CiAgICBmdW5jXzB4MGMwOTMwYzAocGlWYXIyICsgOSwxLCZVTktfMGMyMDJjOGQpOwogICAgcGlWYXI0ID0gKGludCAqKWxvYWRlcl9nZXRfY3VyX3RoZW1lX2NvbG9yX2dyb3VwX3RhYmxlKHBhcmFtXzEgKyAweDI4LCZ1U3RhY2tfMWMsJnBpU3RhY2tfMjApOwogICAgaWYgKCpwaVZhcjQgPT0gMCkgewogICAgICBpVmFyNSA9IGZ1bmNfMHgwYzQ5MTZkOCgweDE0KTsKICAgICAgKihpbnQgKiopKGlWYXI1ICsgMHgxMCkgPSBwaVZhcjI7CiAgICAgIHRyaWFsX3Jlc3RvcmVfbGFzdF93ZihwYXJhbV8xICsgMHgyOCx1U3RhY2tfMWMscGlWYXI0LGlWYXI1KTsKICAgIH0KICAgIHBpU3RhY2tfMjBbOV0gPSAoaW50KXBpU3RhY2tfMjA7CiAgfQogIHJldHVybiBwaVN0YWNrXzIwOwp9CgoK
+// init_watchface @ 0xc183450  (thumb)
+
+int * init_watchface(int param_1,int *param_2,uint param_3)
+
+{
+  undefined2 uVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  int iVar5;
+  undefined4 uVar6;
+  int *piStack_20;
+  undefined4 uStack_1c;
+  
+  piVar2 = (int *)FUN_0c17fd9c(0x90);
+  if (piVar2 != (int *)0x0) {
+    func_0x0c4349c0(piVar2,0,0x90);
+    *piVar2 = -1;
+    piVar2[3] = 1;
+    piVar2[4] = -1;
+    func_0x0c4349c0(piVar2 + 9,0,0x5c);
+    piVar2[0x21] = 0;
+    piVar2[0x22] = 0;
+    piVar2[0x20] = (int)(piVar2 + 0x21);
+  }
+  iVar5 = param_2[1];
+  piVar2[1] = *param_2;
+  piVar2[2] = iVar5;
+  uVar1 = *(undefined2 *)(*param_2 + 4);
+  piVar2[3] = param_3;
+  *(undefined2 *)(piVar2 + 5) = uVar1;
+  piStack_20 = piVar2;
+  iVar5 = switch_watchface_dial(*(undefined2 *)(*param_2 + 4),1);
+  piVar2[0x23] = param_1;
+  piVar2[8] = iVar5;
+  iVar5 = func_0x0c084b9c(*param_2,param_2[1]);
+  *piVar2 = iVar5;
+  if (iVar5 < 0) {
+    uVar6 = *(undefined4 *)*param_2;
+    puVar3 = (undefined4 *)func_0x0c064120();
+    func_0x0c06b0e8(3,0x2c667739,0x2c667670,uVar6,*puVar3);
+    FUN_0c17fdac(piVar2[8]);
+    func_0x0c474f58(piVar2 + 0x20);
+    FUN_0c17fdac(piVar2);
+    piStack_20 = (int *)0x0;
+  }
+  else {
+    if (param_3 != 0) {
+      func_0x0c083410(iVar5,1000000 / param_3);
+    }
+    func_0x0c092900(*(undefined4 *)(param_1 + 0x58),piVar2 + 9,*piVar2);
+    func_0x0c0930c0(piVar2 + 9,1,&UNK_0c202c8d);
+    piVar4 = (int *)loader_get_cur_theme_color_group_table(param_1 + 0x28,&uStack_1c,&piStack_20);
+    if (*piVar4 == 0) {
+      iVar5 = func_0x0c4916d8(0x14);
+      *(int **)(iVar5 + 0x10) = piVar2;
+      trial_restore_last_wf(param_1 + 0x28,uStack_1c,piVar4,iVar5);
+    }
+    piStack_20[9] = (int)piStack_20;
+  }
+  return piStack_20;
+}
+
+

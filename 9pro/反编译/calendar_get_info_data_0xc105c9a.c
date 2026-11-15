@@ -1,1 +1,33 @@
-Ly8gY2FsZW5kYXJfZ2V0X2luZm9fZGF0YSBAIDB4YzEwNWM5YSAgKHRodW1iKQoKYnl0ZSBjYWxlbmRhcl9nZXRfaW5mb19kYXRhKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIGJ5dGUgYlZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgCiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKilGVU5fMGMwZmU5NTYocGFyYW1fMSxwYXJhbV8yLDB4MTgscGFyYW1fNCxwYXJhbV80KTsKICBiVmFyMiA9ICooYnl0ZSAqKShwdVZhcjEgKyAyKSAmIDB4ZjsKICBpZiAoKCooYnl0ZSAqKShwdVZhcjEgKyAyKSAmIDB4ZikgIT0gMCkgewogICAgdVZhcjQgPSBwdVZhcjFbMV07CiAgICBwdVZhcjMgPSAqKHVuZGVmaW5lZDQgKiopKHBhcmFtXzEgKyAweGMpOwogICAgKnB1VmFyMyA9ICpwdVZhcjE7CiAgICBwdVZhcjNbMV0gPSB1VmFyNDsKICAgICoodW5kZWZpbmVkMSAqKShwdVZhcjMgKyAyKSA9ICoodW5kZWZpbmVkMSAqKShwdVZhcjEgKyAyKTsKICAgIHVWYXI0ID0gcGFyYW1fMlsxXTsKICAgIHB1VmFyM1s0XSA9ICpwYXJhbV8yOwogICAgcHVWYXIzWzVdID0gdVZhcjQ7CiAgICAqKHVuZGVmaW5lZDEgKikocHVWYXIzICsgNikgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIDIpOwogICAgdVZhcjQgPSBwYXJhbV8zWzFdOwogICAgcHVWYXIzWzhdID0gKnBhcmFtXzM7CiAgICBwdVZhcjNbOV0gPSB1VmFyNDsKICAgIGJWYXIyID0gMTsKICAgICoodW5kZWZpbmVkMSAqKShwdVZhcjMgKyAxMCkgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMyArIDIpOwogICAgKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgMHhjKSA9IHB1VmFyMyArIDB4YzsKICB9CiAgcmV0dXJuIGJWYXIyOwp9CgoK
+// calendar_get_info_data @ 0xc105c9a  (thumb)
+
+byte calendar_get_info_data(int param_1,undefined4 *param_2,undefined4 *param_3,undefined4 param_4)
+
+{
+  undefined4 *puVar1;
+  byte bVar2;
+  undefined4 *puVar3;
+  undefined4 uVar4;
+  
+  puVar1 = (undefined4 *)FUN_0c0fe956(param_1,param_2,0x18,param_4,param_4);
+  bVar2 = *(byte *)(puVar1 + 2) & 0xf;
+  if ((*(byte *)(puVar1 + 2) & 0xf) != 0) {
+    uVar4 = puVar1[1];
+    puVar3 = *(undefined4 **)(param_1 + 0xc);
+    *puVar3 = *puVar1;
+    puVar3[1] = uVar4;
+    *(undefined1 *)(puVar3 + 2) = *(undefined1 *)(puVar1 + 2);
+    uVar4 = param_2[1];
+    puVar3[4] = *param_2;
+    puVar3[5] = uVar4;
+    *(undefined1 *)(puVar3 + 6) = *(undefined1 *)(param_2 + 2);
+    uVar4 = param_3[1];
+    puVar3[8] = *param_3;
+    puVar3[9] = uVar4;
+    bVar2 = 1;
+    *(undefined1 *)(puVar3 + 10) = *(undefined1 *)(param_3 + 2);
+    *(undefined4 **)(param_1 + 0xc) = puVar3 + 0xc;
+  }
+  return bVar2;
+}
+
+

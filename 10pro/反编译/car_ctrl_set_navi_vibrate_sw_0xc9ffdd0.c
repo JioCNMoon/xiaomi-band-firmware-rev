@@ -1,1 +1,10 @@
-Ly8gY2FyX2N0cmxfc2V0X25hdmlfdmlicmF0ZV9zdyBAIDB4YzlmZmRkMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY2FyX2N0cmxfc2V0X25hdmlfdmlicmF0ZV9zdyh2b2lkKQoKewogIG9uX25hdmlfZ3VpZGFuY2VfZGVzdHJveSgpOwogIHJldHVybjsKfQoKCg==
+// car_ctrl_set_navi_vibrate_sw @ 0xc9ffdd0  (FUN_0c3a2658)
+
+void car_ctrl_set_navi_vibrate_sw(void)
+
+{
+  on_navi_guidance_destroy();
+  return;
+}
+
+

@@ -1,1 +1,31 @@
-Ly8gIEAgMHhjMDAyMTI4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAwMjEyOChpbnQgcGFyYW1fMSkKCnsKICB1aW50ICpwdVZhcjE7CiAgYm9vbCBiVmFyMjsKICAKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICBwdVZhcjEgPSAodWludCAqKTB4N2ZmYTAwMDsKICB9CiAgZWxzZSB7CiAgICBpZiAocGFyYW1fMSAhPSAxKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgcHVWYXIxID0gKHVpbnQgKikweDdmZmMwMDA7CiAgfQogIGJWYXIyID0gKCpwdVZhcjEgJiAxKSA9PSAwOwogIGlmIChiVmFyMikgewogICAgcHVWYXIxWzFdID0gMTsKICB9CiAgaWYgKGJWYXIyKSB7CiAgICAqcHVWYXIxID0gMTsKICB9CiAgZWxzZSB7CiAgICBwdVZhcjFbMHhlXSA9IDE7CiAgfQogIHJldHVybiAwOwp9CgoK
+//  @ 0xc002128  (thumb)
+
+undefined4 FUN_0c002128(int param_1)
+
+{
+  uint *puVar1;
+  bool bVar2;
+  
+  if (param_1 == 0) {
+    puVar1 = (uint *)0x7ffa000;
+  }
+  else {
+    if (param_1 != 1) {
+      return 0;
+    }
+    puVar1 = (uint *)0x7ffc000;
+  }
+  bVar2 = (*puVar1 & 1) == 0;
+  if (bVar2) {
+    puVar1[1] = 1;
+  }
+  if (bVar2) {
+    *puVar1 = 1;
+  }
+  else {
+    puVar1[0xe] = 1;
+  }
+  return 0;
+}
+
+

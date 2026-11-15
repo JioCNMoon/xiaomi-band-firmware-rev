@@ -1,1 +1,30 @@
-Ly8gIEAgMHhjM2ExOWQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNhMTlkOChpbnQgcGFyYW1fMSkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIGludCAqdW5hZmZfcjc7CiAgZmxvYXQgdW5hZmZfczE2OwogIAogIHVuYWZmX3I3WzFdID0gcGFyYW1fMTsKICBpZiAoKCgoZmxvYXQpKGxvbmdsb25nKSp1bmFmZl9yNyAtIHVuYWZmX3MxNiA8PSAwLjApIHx8CiAgICAgICgoZmxvYXQpKGxvbmdsb25nKXVuYWZmX3I3WzFdICsgdW5hZmZfczE2IDw9IDAuMCkpIHx8CiAgICAgKCgqKGZsb2F0ICopKHVuYWZmX3I0ICsgMHgyZjApID09IDAuMCAmJiAoKihmbG9hdCAqKSh1bmFmZl9yNCArIDB4MmY0KSA9PSAwLjApKSkpIHsKICAgICooYnl0ZSAqKSh1bmFmZl9yNSArIDB4MTQpID0gKihieXRlICopKHVuYWZmX3I1ICsgMHgxNCkgfCAxOwogICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyZjApID0gMDsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MmY0KSA9IDA7CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDJmYykgPSAwOwogICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgzMDApID0gMDsKICAgIGZ1bmNfMHgwYzQxODA3OCgpOwogIH0KICBlbHNlIHsKICAgIEZVTl8wYzM5ZWM3NCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDI0MCksKGludCkoc2hvcnQpKGludCkqKGZsb2F0ICopKHVuYWZmX3I0ICsgMHgyZmMpLAogICAgICAgICAgICAgICAgIChpbnQpKHNob3J0KShpbnQpKihmbG9hdCAqKSh1bmFmZl9yNCArIDB4MzAwKSk7CiAgICBmdW5jXzB4MGMxYzBhZDQoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyNDApLDB4Yik7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3a19d8  (thumb)
+
+void FUN_0c3a19d8(int param_1)
+
+{
+  int unaff_r4;
+  int unaff_r5;
+  int *unaff_r7;
+  float unaff_s16;
+  
+  unaff_r7[1] = param_1;
+  if ((((float)(longlong)*unaff_r7 - unaff_s16 <= 0.0) ||
+      ((float)(longlong)unaff_r7[1] + unaff_s16 <= 0.0)) ||
+     ((*(float *)(unaff_r4 + 0x2f0) == 0.0 && (*(float *)(unaff_r4 + 0x2f4) == 0.0)))) {
+    *(byte *)(unaff_r5 + 0x14) = *(byte *)(unaff_r5 + 0x14) | 1;
+    *(undefined4 *)(unaff_r4 + 0x2f0) = 0;
+    *(undefined4 *)(unaff_r4 + 0x2f4) = 0;
+    *(undefined4 *)(unaff_r4 + 0x2fc) = 0;
+    *(undefined4 *)(unaff_r4 + 0x300) = 0;
+    func_0x0c418078();
+  }
+  else {
+    FUN_0c39ec74(*(undefined4 *)(unaff_r4 + 0x240),(int)(short)(int)*(float *)(unaff_r4 + 0x2fc),
+                 (int)(short)(int)*(float *)(unaff_r4 + 0x300));
+    func_0x0c1c0ad4(*(undefined4 *)(unaff_r4 + 0x240),0xb);
+  }
+  return;
+}
+
+

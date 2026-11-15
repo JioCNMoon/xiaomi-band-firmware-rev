@@ -1,1 +1,19 @@
-Ly8gc3RhdHNfbmZjX2RlbGV0ZV9jYXJkIEAgMHhjMWI4ZTk4ICAodGh1bWIpCgp2b2lkIHN0YXRzX25mY19kZWxldGVfY2FyZChpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChwYXJhbV8xICE9IChpbnQgKikweDApIHsKICAgIGlWYXIxID0gKnBhcmFtXzE7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDFjKSA9IDA7CiAgICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4NWMpID0gMDsKICAgIH0KICAgIHVSYW0yMDBiZjM5OCA9IDA7CiAgfQogIHJldHVybjsKfQoKCg==
+// stats_nfc_delete_card @ 0xc1b8e98  (thumb)
+
+void stats_nfc_delete_card(int *param_1)
+
+{
+  int iVar1;
+  
+  if (param_1 != (int *)0x0) {
+    iVar1 = *param_1;
+    if (iVar1 != 0) {
+      *(undefined4 *)(iVar1 + 0x1c) = 0;
+      *(undefined4 *)(iVar1 + 0x5c) = 0;
+    }
+    uRam200bf398 = 0;
+  }
+  return;
+}
+
+

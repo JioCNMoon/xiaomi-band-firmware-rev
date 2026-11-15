@@ -1,1 +1,10 @@
-Ly8gZGJfcmVzZXRfcmVjb3JkX2N1cnNvciBAIDB4YzA0ODRiYSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGJfcmVzZXRfcmVjb3JkX2N1cnNvcih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDQ3NzkwKHBhcmFtXzEsMHgzNCk7CiAgcmV0dXJuOwp9CgoK
+// db_reset_record_cursor @ 0xc0484ba  (FUN_0c3a2658)
+
+void db_reset_record_cursor(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x34);
+  return;
+}
+
+

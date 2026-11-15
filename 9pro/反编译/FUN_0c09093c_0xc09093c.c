@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMDkwOTNjICAodGh1bWIpCgppbnQgRlVOXzBjMDkwOTNjKHVpbnQgcGFyYW1fMSkKCnsKICBwYXJhbV8xID0gcGFyYW1fMSB8IHBhcmFtXzEgPj4gMTsKICBwYXJhbV8xID0gcGFyYW1fMSB8IHBhcmFtXzEgPj4gMjsKICBwYXJhbV8xID0gcGFyYW1fMSB8IHBhcmFtXzEgPj4gNDsKICBwYXJhbV8xID0gcGFyYW1fMSB8IHBhcmFtXzEgPj4gODsKICByZXR1cm4gKHBhcmFtXzEgfCBwYXJhbV8xID4+IDB4MTApICsgMTsKfQoKCg==
+//  @ 0xc09093c  (thumb)
+
+int FUN_0c09093c(uint param_1)
+
+{
+  param_1 = param_1 | param_1 >> 1;
+  param_1 = param_1 | param_1 >> 2;
+  param_1 = param_1 | param_1 >> 4;
+  param_1 = param_1 | param_1 >> 8;
+  return (param_1 | param_1 >> 0x10) + 1;
+}
+
+

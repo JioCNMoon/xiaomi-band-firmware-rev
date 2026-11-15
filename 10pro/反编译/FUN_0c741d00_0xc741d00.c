@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjNzQxZDAwIEAgMHhjNzQxZDAwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3NDFkMDAodW5kZWZpbmVkNCBwYXJhbV8xLHVpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNzNlNGQwKHBhcmFtXzEscGFyYW1fMiB8IHBhcmFtXzMgPDwgMHgxMCxwYXJhbV80KTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c741d00 @ 0xc741d00  (FUN_0c3a2658)
+
+void FUN_0c741d00(undefined4 param_1,uint param_2,int param_3,undefined4 param_4)
+
+{
+  func_0x0c73e4d0(param_1,param_2 | param_3 << 0x10,param_4);
+  return;
+}
+
+

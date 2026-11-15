@@ -1,1 +1,16 @@
-Ly8gcGFja2FnZUluZm8gQCAweGMzMjM3MTIgICh0aHVtYikKCnZvaWQgcGFja2FnZUluZm8oaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQxIHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMTg7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzE3IFsxMV07CiAgCiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA2KSA9IHBhcmFtXzQ7CiAgdVN0YWNrXzE4ID0gKHVuZGVmaW5lZDEpcGFyYW1fMjsKICBmdW5jXzB4MGM0MzQ5ZjAoYXVTdGFja18xNyxwYXJhbV8zLDYpOwogIEZVTl8wYzMyMzViNChwYXJhbV8yLDB4ODk3MjAzNSwmdVN0YWNrXzE4LDcsJlVOS18wYzM5ZmQyNSk7CiAgcmV0dXJuOwp9CgoK
+// packageInfo @ 0xc323712  (thumb)
+
+void packageInfo(int param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  undefined1 uStack_18;
+  undefined1 auStack_17 [11];
+  
+  *(undefined1 *)(param_1 + 6) = param_4;
+  uStack_18 = (undefined1)param_2;
+  func_0x0c4349f0(auStack_17,param_3,6);
+  FUN_0c3235b4(param_2,0x8972035,&uStack_18,7,&UNK_0c39fd25);
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gZGF0YV9hZGRfYXJjX2JhciBAIDB4YzM4ZTVkYyAgKHRodW1iKQoKdm9pZCBkYXRhX2FkZF9hcmNfYmFyKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICB1VmFyMiA9IGZ1bmNfMHgwYzNiNGJjOChwYXJhbV8yKTsKICB1VmFyMiA9IEZQVG9GaXhlZCh1VmFyMiwweDIwLDB4MjAsOCwwLDMpOwogIGlWYXIxID0gRlVOXzBjMzhlNWQwKHBhcmFtXzEsdVZhcjIpOwogIGlmIChpVmFyMSA8IDEpIHsKICAgIGlWYXIxID0gMTsKICB9CiAgZnVuY18weDBjNDM0ZjY4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCksKGludCkoc2hvcnQpaVZhcjEpOwogIHJldHVybjsKfQoKCg==
+// data_add_arc_bar @ 0xc38e5dc  (thumb)
+
+void data_add_arc_bar(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  uVar2 = func_0x0c3b4bc8(param_2);
+  uVar2 = FPToFixed(uVar2,0x20,0x20,8,0,3);
+  iVar1 = FUN_0c38e5d0(param_1,uVar2);
+  if (iVar1 < 1) {
+    iVar1 = 1;
+  }
+  func_0x0c434f68(*(undefined4 *)(param_1 + 0x14),(int)(short)iVar1);
+  return;
+}
+
+

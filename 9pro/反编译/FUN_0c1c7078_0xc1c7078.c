@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMWM3MDc4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFjNzA3OChpbnQgcGFyYW1fMSx1aW50ICpwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgCiAgdVZhcjEgPSAqKHVpbnQgKikocGFyYW1fMSArIDQpICYgMHgzZmZmZmZmZjsKICBpZiAodVZhcjEgPCAqcGFyYW1fMikgewogICAgKnBhcmFtXzIgPSB1VmFyMTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc1c7078  (thumb)
+
+undefined4 FUN_0c1c7078(int param_1,uint *param_2)
+
+{
+  uint uVar1;
+  
+  uVar1 = *(uint *)(param_1 + 4) & 0x3fffffff;
+  if (uVar1 < *param_2) {
+    *param_2 = uVar1;
+  }
+  return 0;
+}
+
+

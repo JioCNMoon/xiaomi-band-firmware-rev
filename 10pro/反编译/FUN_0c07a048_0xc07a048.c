@@ -1,1 +1,12 @@
-Ly8gRlVOXzBjMDdhMDQ4IEAgMHhjMDdhMDQ4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwN2EwNDgoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGx2eF9ub3RpZmljYXRpb25fdHJpZ2dlcl9jbGlja19hZ2dyZWdhdGlvbl9jYigpOwogICooYnl0ZSAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDMyKSA9CiAgICAgICAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgzMikgJiAweGYzIHwgKGJ5dGUpKChwYXJhbV8yICYgMykgPDwgMik7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c07a048 @ 0xc07a048  (FUN_0c3a2658)
+
+void FUN_0c07a048(int param_1,uint param_2)
+
+{
+  lvx_notification_trigger_click_aggregation_cb();
+  *(byte *)(*(int *)(param_1 + 8) + 0x32) =
+       *(byte *)(*(int *)(param_1 + 8) + 0x32) & 0xf3 | (byte)((param_2 & 3) << 2);
+  return;
+}
+
+

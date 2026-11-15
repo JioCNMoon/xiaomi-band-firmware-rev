@@ -1,1 +1,10 @@
-Ly8gZ2V0RGF0ZSBAIDB4YzdkM2U1NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0RGF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjN2M4ZjM4KHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// getDate @ 0xc7d3e54  (FUN_0c3a2658)
+
+void getDate(undefined4 param_1)
+
+{
+  func_0x0c7c8f38(param_1);
+  return;
+}
+
+

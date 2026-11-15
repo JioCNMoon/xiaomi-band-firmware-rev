@@ -1,1 +1,20 @@
-Ly8gdW5pbnN0YWxsX2RiX2RlbGV0ZSBAIDB4YzQyNjc0NCAgKHRodW1iKQoKdm9pZCB1bmluc3RhbGxfZGJfZGVsZXRlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMiA9IGlSYW0yMDBkNTE1MDsKICBmb3IgKGlWYXIxID0gaVJhbTIwMGQ1MTYwOyBpVmFyMSAhPSAwOyBpVmFyMSA9ICooaW50ICopKGlWYXIxICsgLTgpKSB7CiAgICBmdW5jXzB4MGMzMjNmMGMoaVZhcjEsMSk7CiAgICBmdW5jXzB4MGM0NWQ1MjQoKih1bmRlZmluZWQyICopKGlWYXIxICsgMHhjKSk7CiAgfQogIGZvciAoOyBpVmFyMiAhPSAwOyBpVmFyMiA9ICooaW50ICopKGlWYXIyICsgLTgpKSB7CiAgICBmdW5jXzB4MGMzMjNmYzAoaVZhcjIsMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// uninstall_db_delete @ 0xc426744  (thumb)
+
+void uninstall_db_delete(void)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = iRam200d5150;
+  for (iVar1 = iRam200d5160; iVar1 != 0; iVar1 = *(int *)(iVar1 + -8)) {
+    func_0x0c323f0c(iVar1,1);
+    func_0x0c45d524(*(undefined2 *)(iVar1 + 0xc));
+  }
+  for (; iVar2 != 0; iVar2 = *(int *)(iVar2 + -8)) {
+    func_0x0c323fc0(iVar2,1);
+  }
+  return;
+}
+
+

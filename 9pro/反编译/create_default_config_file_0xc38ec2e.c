@@ -1,1 +1,10 @@
-Ly8gY3JlYXRlX2RlZmF1bHRfY29uZmlnX2ZpbGUgQCAweGMzOGVjMmUgICh0aHVtYikKCnVuZGVmaW5lZDQgY3JlYXRlX2RlZmF1bHRfY29uZmlnX2ZpbGUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzE5ZmE4OCgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// create_default_config_file @ 0xc38ec2e  (thumb)
+
+undefined4 create_default_config_file(undefined4 param_1)
+
+{
+  func_0x0c19fa88();
+  return param_1;
+}
+
+

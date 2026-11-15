@@ -1,1 +1,16 @@
-Ly8gc3BvcnRzX3d4cGF5X3FyY29kZV9jcmVhdGUgQCAweGMwZmJkODYgICh0aHVtYikKCnZvaWQgc3BvcnRzX3d4cGF5X3FyY29kZV9jcmVhdGUKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDEgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICAKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjcgKyA4KSA9IHBhcmFtXzQ7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxMCkgPSB1bmFmZl9yNTsKICBmdW5jXzB4MGMxMDRhNTIocGFyYW1fMSxwYXJhbV8yLHVuYWZmX3I3ICsgOCk7CiAgcmV0dXJuOwp9CgoK
+// sports_wxpay_qrcode_create @ 0xc0fbd86  (thumb)
+
+void sports_wxpay_qrcode_create
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  undefined4 unaff_r5;
+  int unaff_r7;
+  
+  *(undefined1 *)(unaff_r7 + 8) = param_4;
+  *(undefined4 *)(unaff_r7 + 0x10) = unaff_r5;
+  func_0x0c104a52(param_1,param_2,unaff_r7 + 8);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gYmxlX3V0aWxfYnVmX2FjbF90eF9lbHRfZ2V0X3BhdGNoIEAgMHhjNzU3NGI2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBibGVfdXRpbF9idWZfYWNsX3R4X2VsdF9nZXRfcGF0Y2godW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzc1MjFhOCgmVU5LXzBjODEzZTBkLHBhcmFtXzEsNik7CiAgcmV0dXJuOwp9CgoK
+// ble_util_buf_acl_tx_elt_get_patch @ 0xc7574b6  (FUN_0c3a2658)
+
+void ble_util_buf_acl_tx_elt_get_patch(undefined4 param_1)
+
+{
+  func_0x0c7521a8(&UNK_0c813e0d,param_1,6);
+  return;
+}
+
+

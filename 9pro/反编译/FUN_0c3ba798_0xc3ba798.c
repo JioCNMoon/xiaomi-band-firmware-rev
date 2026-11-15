@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjM2JhNzk4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiYTc5OChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBjaGFyIGNWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICBpbnQgaVZhcjQ7CiAgaW50IHVuYWZmX3I0OwogIGludCBpVmFyNTsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjc7CiAgY2hhciBpbl9aUjsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIHVpbnQgdVN0YWNrMDAwMDAwMDQ7CiAgCiAgaWYgKGluX1pSICE9ICdcMCcpIHsKICAgIGluX1pSID0gdW5hZmZfcjQgPT0gcGFyYW1fMjsKICB9CiAgY1ZhcjEgPSAqKGNoYXIgKikocGFyYW1fMSArIDB4ODgpOwogIGlmICgoaW5fWlIgPT0gJ1wwJykgfHwgKGNWYXIxICE9ICdcMCcpKSB7CiAgICAqdW5hZmZfcjUgPSA1OwogICAgdW5hZmZfcjVbMV0gPSAwOwogICAgdVJhbTIwMGQ2YWM4ID0gMDsKICAgIHVSYW0yMDBkNmFjYyA9IDA7CiAgICB1VmFyMyA9ICoodWludCAqKSh1bmFmZl9yNyArIDB4MzApOwogICAgaVZhcjQgPSAqKGludCAqKSh1bmFmZl9yNyArIDB4MzQpOwogICAgaWYgKGNWYXIxICE9ICdcMCcpIHsKICAgICAgdVZhcjIgPSAqKHVpbnQgKikodW5hZmZfcjcgKyAweGMpOwogICAgICBpVmFyNSA9ICooaW50ICopKHVuYWZmX3I3ICsgOCk7CiAgICAgICoodWludCAqKShwYXJhbV8xICsgMHg3OCkgPSB1VmFyMiArIHVWYXIzOwogICAgICAqKHVpbnQgKikocGFyYW1fMSArIDB4N2MpID0gaVZhcjUgKyBpVmFyNCArICh1aW50KUNBUlJZNCh1VmFyMix1VmFyMyk7CiAgICB9CiAgICB1U3RhY2swMDAwMDAwNCA9ICh1aW50KSooYnl0ZSAqKSh1bmFmZl9yNyArIDB4MWYpOwogICAgdVN0YWNrMDAwMDAwMDAgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDIwKTsKICAgIHRpbWVIb3VySGlnaCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3ba798  (thumb)
+
+void FUN_0c3ba798(int param_1,int param_2)
+
+{
+  char cVar1;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+  int unaff_r4;
+  int iVar5;
+  undefined4 *unaff_r5;
+  int unaff_r7;
+  char in_ZR;
+  undefined4 uStack00000000;
+  uint uStack00000004;
+  
+  if (in_ZR != '\0') {
+    in_ZR = unaff_r4 == param_2;
+  }
+  cVar1 = *(char *)(param_1 + 0x88);
+  if ((in_ZR == '\0') || (cVar1 != '\0')) {
+    *unaff_r5 = 5;
+    unaff_r5[1] = 0;
+    uRam200d6ac8 = 0;
+    uRam200d6acc = 0;
+    uVar3 = *(uint *)(unaff_r7 + 0x30);
+    iVar4 = *(int *)(unaff_r7 + 0x34);
+    if (cVar1 != '\0') {
+      uVar2 = *(uint *)(unaff_r7 + 0xc);
+      iVar5 = *(int *)(unaff_r7 + 8);
+      *(uint *)(param_1 + 0x78) = uVar2 + uVar3;
+      *(uint *)(param_1 + 0x7c) = iVar5 + iVar4 + (uint)CARRY4(uVar2,uVar3);
+    }
+    uStack00000004 = (uint)*(byte *)(unaff_r7 + 0x1f);
+    uStack00000000 = *(undefined4 *)(unaff_r7 + 0x20);
+    timeHourHigh();
+  }
+  return;
+}
+
+

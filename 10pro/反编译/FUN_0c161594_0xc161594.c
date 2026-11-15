@@ -1,1 +1,50 @@
-Ly8gRlVOXzBjMTYxNTk0IEAgMHhjMTYxNTk0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMxNjE1OTQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGNoYXIgY1ZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICBib29sIGJWYXI1OwogIAogIGZ1bmNfMHgwYzRjOTIyOChwYXJhbV8xLDB4MTMscGFyYW1fMik7CiAgZnVuY18weDBjNGM4Nzg4KHBhcmFtXzEpOwogIEY4ZihwYXJhbV8xKTsKICBpVmFyMiA9IGZ1bmNfMHgwYzE2MTRjYyhwYXJhbV8xKTsKICB1VmFyMyA9IGlWYXIyID4+IDQ7CiAgaVZhcjIgPSAqKGludCAqKSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4MjAwZjc2YzIpICogNCArIDB4MmNjZDQxMzQpOwogIGNWYXIxID0gKihjaGFyICopKGlWYXIyICsgNSk7CiAgaWYgKGNWYXIxID09ICdceDAyJykgewogICAgdVZhcjMgPSB1VmFyMyAmIDc7CiAgICBpZiAodVZhcjMgPT0gMCkgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGJWYXI1ID0gdVZhcjMgPT0gNzsKICB9CiAgZWxzZSB7CiAgICBpZiAoY1ZhcjEgPT0gJ1x4MDMnKSB7CiAgICAgIHVWYXIzID0gdVZhcjMgJiA3OwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXIzID0gdVZhcjMgJiAzOwogICAgfQogICAgaWYgKHVWYXIzID09IDApIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBiVmFyNSA9IHVWYXIzID09IDI7CiAgfQogIGlmIChiVmFyNSkgewogICAgdVZhcjQgPSAweDEyOwogIH0KICBlbHNlIGlmICgqKGJ5dGUgKikoaVZhcjIgKyA2KSA8IHVWYXIzKSB7CiAgICB1VmFyNCA9IDB4MTE7CiAgfQogIGVsc2UgewogICAgdVZhcjQgPSAwOwogIH0KICByZXR1cm4gdVZhcjQ7Cn0KCgo=
+// FUN_0c161594 @ 0xc161594  (FUN_0c3a2658)
+
+undefined4 FUN_0c161594(int param_1,undefined4 param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  uint uVar3;
+  undefined4 uVar4;
+  bool bVar5;
+  
+  func_0x0c4c9228(param_1,0x13,param_2);
+  func_0x0c4c8788(param_1);
+  F8f(param_1);
+  iVar2 = func_0x0c1614cc(param_1);
+  uVar3 = iVar2 >> 4;
+  iVar2 = *(int *)((uint)*(byte *)(param_1 + 0x200f76c2) * 4 + 0x2ccd4134);
+  cVar1 = *(char *)(iVar2 + 5);
+  if (cVar1 == '\x02') {
+    uVar3 = uVar3 & 7;
+    if (uVar3 == 0) {
+      return 0;
+    }
+    bVar5 = uVar3 == 7;
+  }
+  else {
+    if (cVar1 == '\x03') {
+      uVar3 = uVar3 & 7;
+    }
+    else {
+      uVar3 = uVar3 & 3;
+    }
+    if (uVar3 == 0) {
+      return 0;
+    }
+    bVar5 = uVar3 == 2;
+  }
+  if (bVar5) {
+    uVar4 = 0x12;
+  }
+  else if (*(byte *)(iVar2 + 6) < uVar3) {
+    uVar4 = 0x11;
+  }
+  else {
+    uVar4 = 0;
+  }
+  return uVar4;
+}
+
+

@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjNGZiNDQ4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0ZmFiM2M6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFBvc3NpYmxlIFBJQyBjb25zdHJ1Y3Rpb24gYXQgMHgwYzRmYWI2ODogQ2hhbmdpbmcgY2FsbCB0byBicmFuY2ggKi8KLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjNGZhYjg4OiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0ZmFiNDApICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRmYWI1NikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGZhYjVjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0ZmFiNmMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRmYWI4YykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGZhYjk0KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0ZmFiODIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRmYWI2MikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGZhYjRjKSAqLwoKdm9pZCB0aHVua19GVU5fMGM0ZmFiMjgodm9pZCkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMzAgWzMyXTsKICAKICBpZiAoaVJhbTIwMGVmZDkwICE9IDApIHsKICAgICgqKGNvZGUgKikweDI3Njc0ZCkoYXVTdGFja18zMCwwLDB4MjApOwogICAgcmV0dXJuOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4fb448  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4fab3c: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c4fab68: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c4fab88: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4fab40) */
+/* WARNING: Removing unreachable block (ram,0x0c4fab56) */
+/* WARNING: Removing unreachable block (ram,0x0c4fab5c) */
+/* WARNING: Removing unreachable block (ram,0x0c4fab6c) */
+/* WARNING: Removing unreachable block (ram,0x0c4fab8c) */
+/* WARNING: Removing unreachable block (ram,0x0c4fab94) */
+/* WARNING: Removing unreachable block (ram,0x0c4fab82) */
+/* WARNING: Removing unreachable block (ram,0x0c4fab62) */
+/* WARNING: Removing unreachable block (ram,0x0c4fab4c) */
+
+void thunk_FUN_0c4fab28(void)
+
+{
+  undefined1 auStack_30 [32];
+  
+  if (iRam200efd90 != 0) {
+    (*(code *)0x27674d)(auStack_30,0,0x20);
+    return;
+  }
+  return;
+}
+
+

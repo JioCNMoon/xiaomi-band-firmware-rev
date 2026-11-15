@@ -1,1 +1,21 @@
-Ly8gRlVOXzBjNmNlMTNjIEAgMHhjNmNlMTNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM2Y2UxM2ModW5kZWZpbmVkNCAqcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpZiAoMCA8IHBhcmFtXzIpIHsKICAgIGlWYXIxID0gMDsKICAgIGRvIHsKICAgICAgdVZhcjIgPSBfZnVzaW9uX2x5cmFfc2VydmljZV9vbmxpbmUoKnBhcmFtXzEpOwogICAgICBpVmFyMSA9IGlWYXIxICsgMTsKICAgICAgKnBhcmFtXzEgPSB1VmFyMjsKICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogICAgfSB3aGlsZSAocGFyYW1fMiAhPSBpVmFyMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// FUN_0c6ce13c @ 0xc6ce13c  (FUN_0c3a2658)
+
+void FUN_0c6ce13c(undefined4 *param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (0 < param_2) {
+    iVar1 = 0;
+    do {
+      uVar2 = _fusion_lyra_service_online(*param_1);
+      iVar1 = iVar1 + 1;
+      *param_1 = uVar2;
+      param_1 = param_1 + 1;
+    } while (param_2 != iVar1);
+  }
+  return;
+}
+
+

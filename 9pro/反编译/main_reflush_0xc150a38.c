@@ -1,1 +1,20 @@
-Ly8gbWFpbl9yZWZsdXNoIEAgMHhjMTUwYTM4ICAodGh1bWIpCgp1bmRlZmluZWQ0IG1haW5fcmVmbHVzaChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweGUwKSArIC0xOwogICooaW50ICopKHBhcmFtXzEgKyAweGUwKSA9IGlWYXIyOwogIGlmIChpVmFyMiA8IDEpIHsKICAgIHVWYXIxID0gc2V0X3NldHRpbmdfc3dpdGNoX3RvX2t2KCk7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// main_reflush @ 0xc150a38  (thumb)
+
+undefined4 main_reflush(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_1 + 0xe0) + -1;
+  *(int *)(param_1 + 0xe0) = iVar2;
+  if (iVar2 < 1) {
+    uVar1 = set_setting_switch_to_kv();
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

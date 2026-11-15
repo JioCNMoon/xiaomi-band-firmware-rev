@@ -1,1 +1,16 @@
-Ly8gcmVtb3RlX3NlcnZpY2VfZGlzY19jcGwgQCAweGM0Yjc1NzAgICh0aHVtYikKCmludCByZW1vdGVfc2VydmljZV9kaXNjX2NwbChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBGVU5fMGM0Yjc1MmMoKTsKICBwYXJhbV8xID0gcGFyYW1fMSAtIGlWYXIxOwogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIHBhcmFtXzEgPSAxOwogIH0KICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// remote_service_disc_cpl @ 0xc4b7570  (thumb)
+
+int remote_service_disc_cpl(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c4b752c();
+  param_1 = param_1 - iVar1;
+  if (param_1 != 0) {
+    param_1 = 1;
+  }
+  return param_1;
+}
+
+

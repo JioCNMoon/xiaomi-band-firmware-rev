@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjNGI2NDljICAodGh1bWIpCgppbnQgRlVOXzBjNGI2NDljKGZsb2F0IHBhcmFtXzEsZmxvYXQgcGFyYW1fMikKCnsKICBib29sIGJWYXIxOwogIGZsb2F0IGZWYXIyOwogIAogIGZWYXIyID0gKGZsb2F0KUZQTWF4TnVtKDB4MzhkMWI3MTcscGFyYW1fMiAtIHBhcmFtXzEpOwogIGZWYXIyID0gKDI1NS4wIC8gZlZhcjIpICogKDAuMCAtIHBhcmFtXzEpOwogIGJWYXIxID0gZlZhcjIgPCAwLjAgPT0gTkFOKGZWYXIyKTsKICByZXR1cm4gKGludCkoZlZhcjIgKyAoZmxvYXQpKCh1aW50KShmVmFyMiAhPSAwLjAgJiYgYlZhcjEpICogMHgzZjAwMDAwMCArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICh1aW50KShmVmFyMiA9PSAwLjAgfHwgIWJWYXIxKSAqIC0weDQxMDAwMDAwKSk7Cn0KCgo=
+//  @ 0xc4b649c  (thumb)
+
+int FUN_0c4b649c(float param_1,float param_2)
+
+{
+  bool bVar1;
+  float fVar2;
+  
+  fVar2 = (float)FPMaxNum(0x38d1b717,param_2 - param_1);
+  fVar2 = (255.0 / fVar2) * (0.0 - param_1);
+  bVar1 = fVar2 < 0.0 == NAN(fVar2);
+  return (int)(fVar2 + (float)((uint)(fVar2 != 0.0 && bVar1) * 0x3f000000 +
+                              (uint)(fVar2 == 0.0 || !bVar1) * -0x41000000));
+}
+
+

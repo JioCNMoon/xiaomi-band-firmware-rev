@@ -1,1 +1,23 @@
-Ly8gRlVOXzBjN2MzYjM4IEAgMHhjN2MzYjM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3YzNiMzgoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweGI4KSA8IDEpIHsKICAgIGZ1bmNfMHgwYzEzOGZmOChwYXJhbV8xKTsKICAgIHJldHVybjsKICB9CiAgdVZhcjIgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4YTgpOwogIGlWYXIxID0gZnVuY18weDBjN2EyMGEwKHVWYXIyLCooaW50ICopKHBhcmFtXzEgKyAweGI4KSwweDJjYzkxNmQwKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgZnVuY18weDBjN2MzNDQwKDMsMHgyY2M4ZDUxOCwweDJjYzkxNmVjLDB4MjZmKTsKICB9CiAgZ2V0X3dlYXRoZXJfZGF0YV9ieV93Y24odVZhcjIsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGI4KSk7CiAgZnVuY18weDBjMTM4ZmY4KHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c7c3b38 @ 0xc7c3b38  (FUN_0c3a2658)
+
+void FUN_0c7c3b38(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (*(int *)(param_1 + 0xb8) < 1) {
+    func_0x0c138ff8(param_1);
+    return;
+  }
+  uVar2 = *(undefined4 *)(param_1 + 0xa8);
+  iVar1 = func_0x0c7a20a0(uVar2,*(int *)(param_1 + 0xb8),0x2cc916d0);
+  if (iVar1 == 0) {
+    func_0x0c7c3440(3,0x2cc8d518,0x2cc916ec,0x26f);
+  }
+  get_weather_data_by_wcn(uVar2,*(undefined4 *)(param_1 + 0xb8));
+  func_0x0c138ff8(param_1);
+  return;
+}
+
+

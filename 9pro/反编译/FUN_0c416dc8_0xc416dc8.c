@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjNDE2ZGM4ICAodGh1bWIpCgppbnQgRlVOXzBjNDE2ZGM4KGZsb2F0IHBhcmFtXzEsZmxvYXQgcGFyYW1fMixmbG9hdCBwYXJhbV8zKQoKewogIGlmIChwYXJhbV8yICE9IDAuNSAmJiBwYXJhbV8yIDwgMC41ID09IE5BTihwYXJhbV8yKSkgewogICAgcmV0dXJuIDE7CiAgfQogIGlmIChwYXJhbV8zID09IHBhcmFtXzEpIHsKICAgIHJldHVybiAodWludCkocGFyYW1fMyAhPSAwLjUgJiYgcGFyYW1fMyA8IDAuNSA9PSBOQU4ocGFyYW1fMykpIDw8IDE7CiAgfQogIHJldHVybiAwOwp9CgoK
+//  @ 0xc416dc8  (thumb)
+
+int FUN_0c416dc8(float param_1,float param_2,float param_3)
+
+{
+  if (param_2 != 0.5 && param_2 < 0.5 == NAN(param_2)) {
+    return 1;
+  }
+  if (param_3 == param_1) {
+    return (uint)(param_3 != 0.5 && param_3 < 0.5 == NAN(param_3)) << 1;
+  }
+  return 0;
+}
+
+

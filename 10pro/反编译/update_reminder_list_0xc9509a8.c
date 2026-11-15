@@ -1,1 +1,11 @@
-Ly8gdXBkYXRlX3JlbWluZGVyX2xpc3QgQCAweGM5NTA5YTggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHVwZGF0ZV9yZW1pbmRlcl9saXN0KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM5NTA5MTAoKTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDMzOCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// update_reminder_list @ 0xc9509a8  (FUN_0c3a2658)
+
+undefined4 update_reminder_list(undefined4 param_1)
+
+{
+  func_0x0c950910();
+  func_0x0c688864(param_1,0x338);
+  return param_1;
+}
+
+

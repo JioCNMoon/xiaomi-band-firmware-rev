@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMjNlNzE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIzZTcxOCh2b2lkKQoKewogIHVSYW0yMDBhNGU1NCA9ICpwdVJhbTIwMGNjMDQ4OwogIHVSYW0yMDBhNGU3MCA9IHB1UmFtMjAwY2MwNDhbMV07CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc23e718  (thumb)
+
+void FUN_0c23e718(void)
+
+{
+  uRam200a4e54 = *puRam200cc048;
+  uRam200a4e70 = puRam200cc048[1];
+  return;
+}
+
+

@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMGQxYjAwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBkMWIwMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQxIGF1U3RhY2tfMWYwIFsyNF07CiAgaW50IGlTdGFja18xZDg7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzE5MCBbMTI4XTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTEwIFsyNTZdOwogIAogIGZ1bmNfMHgwYzA2NzVjMChhdVN0YWNrXzE5MCxwYXJhbV8yLDB4ODApOwogIHVWYXIxID0gZnVuY18weDBjMDY2NmU4KGF1U3RhY2tfMTkwKTsKICBmdW5jXzB4MGMwNjgzNTAoYXVTdGFja18xMTAsMHgxMDAsMHgyYzYzYWRmYSxwYXJhbV8xLHVWYXIxKTsKICBwdVZhcjIgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzA2NDEyMCgpOwogIGZ1bmNfMHgwYzA2YjBlOCg0LDB4MmM2M2FlMGMsKnB1VmFyMixhdVN0YWNrXzExMCk7CiAgaVZhcjMgPSBmdW5jXzB4MGMwODRkYWMoYXVTdGFja18xMTApOwogIGlmIChpVmFyMyA9PSAwKSB7CiAgICBpVmFyMyA9IGZ1bmNfMHgwYzJmZmMzOChwYXJhbV8yLGF1U3RhY2tfMWYwKTsKICAgIGlmIChpVmFyMyA9PSAwKSB7CiAgICAgIGlmIChpU3RhY2tfMWQ4ID09IDApIHsKICAgICAgICByZXR1cm4gMDsKICAgICAgfQogICAgICBmdW5jXzB4MGM1MTRjNmMoaVN0YWNrXzFkOCk7CiAgICAgIHJldHVybiAxOwogICAgfQogIH0KICBlbHNlIHsKICAgIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICBmdW5jXzB4MGMwNmIwZTgoNCwweDJjNjNhZTE1LCpwdVZhcjIsaVZhcjMpOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc0d1b00  (thumb)
+
+undefined4 FUN_0c0d1b00(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  undefined1 auStack_1f0 [24];
+  int iStack_1d8;
+  undefined1 auStack_190 [128];
+  undefined1 auStack_110 [256];
+  
+  func_0x0c0675c0(auStack_190,param_2,0x80);
+  uVar1 = func_0x0c0666e8(auStack_190);
+  func_0x0c068350(auStack_110,0x100,0x2c63adfa,param_1,uVar1);
+  puVar2 = (undefined4 *)func_0x0c064120();
+  func_0x0c06b0e8(4,0x2c63ae0c,*puVar2,auStack_110);
+  iVar3 = func_0x0c084dac(auStack_110);
+  if (iVar3 == 0) {
+    iVar3 = func_0x0c2ffc38(param_2,auStack_1f0);
+    if (iVar3 == 0) {
+      if (iStack_1d8 == 0) {
+        return 0;
+      }
+      func_0x0c514c6c(iStack_1d8);
+      return 1;
+    }
+  }
+  else {
+    puVar2 = (undefined4 *)func_0x0c064120();
+    func_0x0c06b0e8(4,0x2c63ae15,*puVar2,iVar3);
+  }
+  return 0;
+}
+
+

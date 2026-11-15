@@ -1,1 +1,9 @@
-Ly8gdGlsZXZpZXdfY3JlYXRlX3BhZ2UgQCAweGMxMTRjM2EgICh0aHVtYikKCnZvaWQgdGlsZXZpZXdfY3JlYXRlX3BhZ2Uodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// tileview_create_page @ 0xc114c3a  (thumb)
+
+void tileview_create_page(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gb2Zmc2V0WSBAIDB4YzJlZjU3YSAgKEZVTl8wYzNhMjY1OCkKCmJ5dGUgb2Zmc2V0WSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgYnl0ZSBiVmFyMTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMmNjIFsxMl07CiAgYnl0ZSBiU3RhY2tfMmMwOwogIAogIGJWYXIxID0gZnVuY18weDBjMmVjNDdjKHBhcmFtXzEsYXVTdGFja18yY2MsMHgyMCk7CiAgYlN0YWNrXzJjMCA9IGJTdGFja18yYzAgfCBiVmFyMTsKICBpZiAoYlN0YWNrXzJjMCAhPSAwKSB7CiAgICBiU3RhY2tfMmMwID0gMTsKICB9CiAgcmV0dXJuIGJTdGFja18yYzA7Cn0KCgo=
+// offsetY @ 0xc2ef57a  (FUN_0c3a2658)
+
+byte offsetY(undefined4 param_1)
+
+{
+  byte bVar1;
+  undefined1 auStack_2cc [12];
+  byte bStack_2c0;
+  
+  bVar1 = func_0x0c2ec47c(param_1,auStack_2cc,0x20);
+  bStack_2c0 = bStack_2c0 | bVar1;
+  if (bStack_2c0 != 0) {
+    bStack_2c0 = 1;
+  }
+  return bStack_2c0;
+}
+
+

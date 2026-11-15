@@ -1,1 +1,37 @@
-Ly8gaGVhbHRoX2RiX3NhdmUgQCAweGM0MThjMGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGhlYWx0aF9kYl9zYXZlKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpZiAocGFyYW1fMiA9PSAyKSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzViZDhhYygpOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2I5MDFlYywweDJjYjhlODg0LDB4MmNkMWM4MzgpOwogICAgICByZXR1cm47CiAgICB9CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzZmMTliNCgpOwogICAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2I5MDIxYywweDJjYjhlODg0LDB4MmNkMWM4MzgsaVZhcjEpOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgdVZhcjIgPSBmdW5jXzB4MGM2ZjFhODQoKTsKICAgICAgZnVuY18weDBjOTgxNTg0KDB4MWUwMDAxLDAsMSk7CiAgICAgIHVvcmJfZGF0YV91cGRhdGVfY2IoMCk7CiAgICAgIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiOTAyMzgsMHgyY2I4ZTg4NCwweDJjZDFjODM4LHVWYXIyKTsKICAgIH0KICB9CiAgZWxzZSBpZiAoKHBhcmFtXzIgPT0gMHgxMikgJiYgKGlSYW0yMDEwZTU2YyAhPSAwKSkgewogICAgaWYgKGNSYW0yMDEwZTU2MSA9PSAnXDAnKSB7CiAgICAgIGhlYWx0aF9jb21tb25fY2hlY2tfb3ZlcmZsb3dfaW5pdCgpOwogICAgfQogICAgZWxzZSBpZiAoaVJhbTIwMTBlNTY0ICE9IDApIHsKICAgICAgZnVuY18weDBjNGM4ZGU4KCk7CiAgICAgIGlSYW0yMDEwZTU2NCA9IDA7CiAgICAgIGlSYW0yMDEwZTU2NCA9IGZ1bmNfMHgwYzQxYmZiYyhpUmFtMjAxMGU1NmMpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// health_db_save @ 0xc418c0c  (FUN_0c3a2658)
+
+void health_db_save(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (param_2 == 2) {
+    iVar1 = func_0x0c5bd8ac();
+    if (iVar1 == 0) {
+      func_0x0c130d20(4,0x2cb901ec,0x2cb8e884,0x2cd1c838);
+      return;
+    }
+    iVar1 = func_0x0c6f19b4();
+    func_0x0c130d20(4,0x2cb9021c,0x2cb8e884,0x2cd1c838,iVar1);
+    if (iVar1 != 0) {
+      uVar2 = func_0x0c6f1a84();
+      func_0x0c981584(0x1e0001,0,1);
+      uorb_data_update_cb(0);
+      func_0x0c130d20(4,0x2cb90238,0x2cb8e884,0x2cd1c838,uVar2);
+    }
+  }
+  else if ((param_2 == 0x12) && (iRam2010e56c != 0)) {
+    if (cRam2010e561 == '\0') {
+      health_common_check_overflow_init();
+    }
+    else if (iRam2010e564 != 0) {
+      func_0x0c4c8de8();
+      iRam2010e564 = 0;
+      iRam2010e564 = func_0x0c41bfbc(iRam2010e56c);
+    }
+  }
+  return;
+}
+
+

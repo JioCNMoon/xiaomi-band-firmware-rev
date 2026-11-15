@@ -1,1 +1,30 @@
-Ly8gRlVOXzBjMDczOTg2IEAgMHhjMDczOTg2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwNzM5ODYodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGJvb2wgaW5fWlI7CiAgYm9vbCBpbl9DWTsKICAKICBpZiAoaW5fQ1kgJiYgIWluX1pSKSB7CiAgICBjUmFtMjAwYzc5OGUgPSAnXHgwMic7CiAgfQogIGVsc2UgewogICAgY1JhbTIwMGM3OThlID0gJ1x4MDEnOwogICAgdVJhbTIwMGM3OThkID0gMTsKICAgIGZ1bmNfMHgwYzBjN2UzMCgpOwogICAgZnVuY18weDBjMDczOTc4KCk7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzBjN2MzMCgpOwogICAgZG8gewogICAgICBpZiAoY1JhbTIwMGM3OThlICE9ICdceDAxJykgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzBjN2MzMCgpOwogICAgfSB3aGlsZSAoKHVpbnQpKGlWYXIyIC0gaVZhcjEpIDwgMHg2NjYpOwogIH0KICByZXR1cm47Cn0KCgo=
+// FUN_0c073986 @ 0xc073986  (FUN_0c3a2658)
+
+void FUN_0c073986(void)
+
+{
+  int iVar1;
+  int iVar2;
+  bool in_ZR;
+  bool in_CY;
+  
+  if (in_CY && !in_ZR) {
+    cRam200c798e = '\x02';
+  }
+  else {
+    cRam200c798e = '\x01';
+    uRam200c798d = 1;
+    func_0x0c0c7e30();
+    func_0x0c073978();
+    iVar1 = func_0x0c0c7c30();
+    do {
+      if (cRam200c798e != '\x01') {
+        return;
+      }
+      iVar2 = func_0x0c0c7c30();
+    } while ((uint)(iVar2 - iVar1) < 0x666);
+  }
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gZHJhd19ub19jYWxlbmRhciBAIDB4YzEwNjIxNCAgKHRodW1iKQoKdW5kZWZpbmVkNCBkcmF3X25vX2NhbGVuZGFyKHZvaWQpCgp7CiAgcmV0dXJuIDA7Cn0KCgo=
+// draw_no_calendar @ 0xc106214  (thumb)
+
+undefined4 draw_no_calendar(void)
+
+{
+  return 0;
+}
+
+

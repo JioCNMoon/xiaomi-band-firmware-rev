@@ -1,1 +1,23 @@
-Ly8gX19hZGQgQCAweGMwNTdmOWEgICh0aHVtYikKCnZvaWQgX19hZGQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsYnl0ZSBwYXJhbV80KQoKewogIGNoYXIgY1ZhcjE7CiAgYnl0ZSBhYlN0YWNrXzE5IFs1XTsKICAKICBhYlN0YWNrXzE5WzBdID0gcGFyYW1fNDsKICBGVU5fMGMwNTdkODAocGFyYW1fMSwweDEwMDAyLDEsYWJTdGFja18xOSk7CiAgZnVuY18weDBjMDZlODJjKDEwKTsKICBjVmFyMSA9IC0xOwogIGRvIHsKICAgIGlmICgtMSA8IChpbnQpKCh1aW50KWFiU3RhY2tfMTlbMF0gPDwgMHgxZCkpIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgY1ZhcjEgPSBjVmFyMSArIC0xOwogICAgZnVuY18weDBjMDU2YmYyKHBhcmFtXzEsMHgxMDAwMiwxLGFiU3RhY2tfMTkpOwogIH0gd2hpbGUgKGNWYXIxICE9ICdcMCcpOwogIHJldHVybjsKfQoKCg==
+// __add @ 0xc057f9a  (thumb)
+
+void __add(undefined4 param_1,undefined4 param_2,undefined4 param_3,byte param_4)
+
+{
+  char cVar1;
+  byte abStack_19 [5];
+  
+  abStack_19[0] = param_4;
+  FUN_0c057d80(param_1,0x10002,1,abStack_19);
+  func_0x0c06e82c(10);
+  cVar1 = -1;
+  do {
+    if (-1 < (int)((uint)abStack_19[0] << 0x1d)) {
+      return;
+    }
+    cVar1 = cVar1 + -1;
+    func_0x0c056bf2(param_1,0x10002,1,abStack_19);
+  } while (cVar1 != '\0');
+  return;
+}
+
+

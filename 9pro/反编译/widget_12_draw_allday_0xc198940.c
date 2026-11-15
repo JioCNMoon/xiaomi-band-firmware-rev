@@ -1,1 +1,20 @@
-Ly8gd2lkZ2V0XzEyX2RyYXdfYWxsZGF5IEAgMHhjMTk4OTQwICAodGh1bWIpCgp2b2lkIHdpZGdldF8xMl9kcmF3X2FsbGRheShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIHVuZGVmaW5lZDQgKnB1VmFyMjsKICAKICBwdVZhcjIgPSAqKHVuZGVmaW5lZDQgKiopKHBhcmFtXzEgKyA0KTsKICBwdVZhcjEgPSBwdVZhcjIgKyBwYXJhbV8yOwogIGZvciAoOyBwdVZhcjIgIT0gcHVWYXIxOyBwdVZhcjIgPSBwdVZhcjIgKyAxKSB7CiAgICBpZiAocHVWYXIyICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICAgICpwdVZhcjIgPSBwYXJhbV8zOwogICAgfQogIH0KICAqKHVuZGVmaW5lZDQgKiopKHBhcmFtXzEgKyA0KSA9IHB1VmFyMjsKICByZXR1cm47Cn0KCgo=
+// widget_12_draw_allday @ 0xc198940  (thumb)
+
+void widget_12_draw_allday(int param_1,int param_2,undefined4 param_3)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  
+  puVar2 = *(undefined4 **)(param_1 + 4);
+  puVar1 = puVar2 + param_2;
+  for (; puVar2 != puVar1; puVar2 = puVar2 + 1) {
+    if (puVar2 != (undefined4 *)0x0) {
+      *puVar2 = param_3;
+    }
+  }
+  *(undefined4 **)(param_1 + 4) = puVar2;
+  return;
+}
+
+

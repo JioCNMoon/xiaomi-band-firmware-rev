@@ -1,1 +1,20 @@
-Ly8gc2V0X2NoYXJnZXJfY3VycmVudCBAIDB4YzdhMjcwMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBzZXRfY2hhcmdlcl9jdXJyZW50KHVuZGVmaW5lZDQgKnBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGlmIChwYXJhbV8yID09IChpbnQgKikweDApIHsKICAgIGZ1bmNfMHgwYzdhMTk3OCgzLDB4MmNjODg1ZTQsMHgyY2M4ODhlYywweDFiMSk7CiAgICAqcGFyYW1fMSA9IDA7CiAgICBwYXJhbV8xWzFdID0gMDsKICAgIHJldHVybiBwYXJhbV8xOwogIH0KICBpZiAoKihjb2RlICoqKSgqcGFyYW1fMiArIDgpID09IChjb2RlICopJlVOS18wYzg2MTk0OSkgewogICAgRlVOXzBjN2ExMGU4KHBhcmFtXzEscGFyYW1fMlsyXSk7CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8yICsgOCkpKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// set_charger_current @ 0xc7a2700  (FUN_0c3a2658)
+
+undefined4 * set_charger_current(undefined4 *param_1,int *param_2)
+
+{
+  if (param_2 == (int *)0x0) {
+    func_0x0c7a1978(3,0x2cc885e4,0x2cc888ec,0x1b1);
+    *param_1 = 0;
+    param_1[1] = 0;
+    return param_1;
+  }
+  if (*(code **)(*param_2 + 8) == (code *)&UNK_0c861949) {
+    FUN_0c7a10e8(param_1,param_2[2]);
+    return param_1;
+  }
+  (**(code **)(*param_2 + 8))();
+  return param_1;
+}
+
+

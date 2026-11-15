@@ -1,1 +1,10 @@
-Ly8gbGlzdF9idG4gQCAweGMxODdiYTggICh0aHVtYikKCnZvaWQgbGlzdF9idG4odm9pZCkKCnsKICBGVU5fMGMxODdhYWEoKTsKICByZXR1cm47Cn0KCgo=
+// list_btn @ 0xc187ba8  (thumb)
+
+void list_btn(void)
+
+{
+  FUN_0c187aaa();
+  return;
+}
+
+

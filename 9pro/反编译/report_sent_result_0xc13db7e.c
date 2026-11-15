@@ -1,1 +1,38 @@
-Ly8gcmVwb3J0X3NlbnRfcmVzdWx0IEAgMHhjMTNkYjdlICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxM2RjNzIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzEzZGM3YSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMTNkYzdjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxM2RjODApICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzEzZGM4NCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMTNkYzg4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxM2RjYzQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzEzZGM5MikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMTNkYzA4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxM2RjMTQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzEzZGMxNikgKi8KCnVuZGVmaW5lZDQgcmVwb3J0X3NlbnRfcmVzdWx0KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICBpbnQgaVZhcjI7CiAgaW50IHVuYWZmX3IxMTsKICAKICBGVU5fMGMxMzY2NWModW5hZmZfcjcgKyAweDEwLDB4MTAwLDB4MmM2NTc4YTMpOwogIGlWYXIxID0gRlVOXzBjMTM4NzE0KCk7CiAgaVZhcjIgPSAqKGludCAqKSh1bmFmZl9yMTEgKyAweDIwKTsKICBpZiAoaVZhcjIgIT0gMCkgewogICAgaWYgKChwYXJhbV8yICE9IHVuYWZmX3I1KSAmJiAoaVZhcjEgPT0gMCkpIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMxNDMzYzYoMHgyMDBiZDdmYywweDJjNjU3OGVmKTsKICAgIH0KICAgIGlWYXIyID0gMDsKICB9CiAgKihpbnQgKikodW5hZmZfcjcgKyA0KSA9IGlWYXIxOwogIGZ1bmNfMHgwYzA3MDc5MChpVmFyMik7CiAgcmV0dXJuICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpOwp9CgoK
+// report_sent_result @ 0xc13db7e  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c13dc72) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc7a) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc7c) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc80) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc84) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc88) */
+/* WARNING: Removing unreachable block (ram,0x0c13dcc4) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc92) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc08) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc14) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc16) */
+
+undefined4 report_sent_result(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int unaff_r5;
+  int unaff_r7;
+  int iVar2;
+  int unaff_r11;
+  
+  FUN_0c13665c(unaff_r7 + 0x10,0x100,0x2c6578a3);
+  iVar1 = FUN_0c138714();
+  iVar2 = *(int *)(unaff_r11 + 0x20);
+  if (iVar2 != 0) {
+    if ((param_2 != unaff_r5) && (iVar1 == 0)) {
+      iVar1 = func_0x0c1433c6(0x200bd7fc,0x2c6578ef);
+    }
+    iVar2 = 0;
+  }
+  *(int *)(unaff_r7 + 4) = iVar1;
+  func_0x0c070790(iVar2);
+  return *(undefined4 *)(unaff_r7 + 4);
+}
+
+

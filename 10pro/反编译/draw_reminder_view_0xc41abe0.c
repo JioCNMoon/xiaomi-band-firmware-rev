@@ -1,1 +1,16 @@
-Ly8gZHJhd19yZW1pbmRlcl92aWV3IEAgMHhjNDFhYmUwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkcmF3X3JlbWluZGVyX3ZpZXcodm9pZCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYjg1ZjQ4LDB4MmNiOGU4ODQsMHgyY2QxY2NkOCk7CiAgaWYgKGNSYW0yMDEwZTcxMiAhPSAnXDAnKSB7CiAgICBjUmFtMjAxMGU3MTEgPSAxOwogICAgcmV0dXJuOwogIH0KICBjUmFtMjAxMGU3MTEgPSBjUmFtMjAxMGU3MTI7CiAgY2hhbmdlX3N0YXR1c19idG5fY2IodVJhbTIwMTBlNzQ4KTsKICByZXR1cm47Cn0KCgo=
+// draw_reminder_view @ 0xc41abe0  (FUN_0c3a2658)
+
+void draw_reminder_view(void)
+
+{
+  func_0x0c130d20(4,0x2cb85f48,0x2cb8e884,0x2cd1ccd8);
+  if (cRam2010e712 != '\0') {
+    cRam2010e711 = 1;
+    return;
+  }
+  cRam2010e711 = cRam2010e712;
+  change_status_btn_cb(uRam2010e748);
+  return;
+}
+
+

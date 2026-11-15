@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjdlOTM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3ZTkzNChpbnQgcGFyYW1fMSkKCnsKICBpZiAoKCooYnl0ZSAqKShwYXJhbV8xICsgOCkgJiAweDdmKSA9PSA3KSB7CiAgICBGVU5fMGMyN2U4ZjAoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc27e934  (thumb)
+
+void FUN_0c27e934(int param_1)
+
+{
+  if ((*(byte *)(param_1 + 8) & 0x7f) == 7) {
+    FUN_0c27e8f0();
+  }
+  return;
+}
+
+

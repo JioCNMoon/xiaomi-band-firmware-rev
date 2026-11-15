@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTE5ODAyICAodGh1bWIpCgp2b2lkIEZVTl8wYzExOTgwMih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCB1bmFmZl9yNzsKICAKICBpZiAocGFyYW1fMyA9PSAyKSB7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fNCArIDB4MzgpID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzQgKyAweDQ4KTsKICB9CiAgbWVkaWFfZGF0YV93cml0ZV9tYW5hZ2VfZmlsZSgweGMsdW5hZmZfcjcgKyA0KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc119802  (thumb)
+
+void FUN_0c119802(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  int unaff_r7;
+  
+  if (param_3 == 2) {
+    *(undefined4 *)(param_4 + 0x38) = *(undefined4 *)(param_4 + 0x48);
+  }
+  media_data_write_manage_file(0xc,unaff_r7 + 4);
+  return;
+}
+
+

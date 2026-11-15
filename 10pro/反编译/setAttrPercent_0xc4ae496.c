@@ -1,1 +1,11 @@
-Ly8gc2V0QXR0clBlcmNlbnQgQCAweGM0YWU0OTYgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNldEF0dHJQZXJjZW50KHZvaWQpCgp7CiAgZnVuY18weDBjNGM4YTMwKCk7CiAgdVJhbTIwMTEzM2QwID0gMDsKICByZXR1cm47Cn0KCgo=
+// setAttrPercent @ 0xc4ae496  (FUN_0c3a2658)
+
+void setAttrPercent(void)
+
+{
+  func_0x0c4c8a30();
+  uRam201133d0 = 0;
+  return;
+}
+
+

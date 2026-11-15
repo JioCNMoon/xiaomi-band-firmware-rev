@@ -1,1 +1,38 @@
-Ly8gc2F2ZV90b19kYiBAIDB4YzEwNjBmMCAgKHRodW1iKQoKaW50IHNhdmVfdG9fZGIodW5kZWZpbmVkNCAqcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMyx1aW50ICpwYXJhbV80LHVpbnQgKnBhcmFtXzUpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCBhdVN0YWNrXzI0IFsyXTsKICAKICBpVmFyMiA9IGRyYXdfaW5mb190aW1lKHBhcmFtXzEscGFyYW1fMyxwYXJhbV80KTsKICBhdVN0YWNrXzI0WzBdID0gKnBhcmFtXzQ7CiAgaWYgKChpVmFyMiA9PSA3KSAmJgogICAgICgoKCooY2hhciAqKSpwYXJhbV8zID09ICdcMCcgfHwKICAgICAgIChpVmFyMyA9IGRyYXdfaW5mb190aW1lKHBhcmFtXzEscGFyYW1fMyxhdVN0YWNrXzI0KSwgaVZhcjMgPT0gMykpIHx8IChhdVN0YWNrXzI0WzBdID09IDApKSkpCiAgewogICAgb25fZGVzdHJveSgqcGFyYW1fMSwxLDB4MmM2NGJhOWIpOwogIH0KICBpZiAoKChpbnQpYXVTdGFja18yNFswXSA8IDIpIHx8IChpVmFyMiA9PSAzKSkgewogICAgdVZhcjQgPSAwOwogIH0KICBlbHNlIHsKICAgIGlmICgoaW50KXBhcmFtXzFbMl0gPCAoaW50KWF1U3RhY2tfMjRbMF0pIHsKICAgICAgYXVTdGFja18yNFswXSA9IHBhcmFtXzFbMl07CiAgICB9CiAgICB1VmFyMSA9IGF1U3RhY2tfMjRbMF07CiAgICB1VmFyNCA9IGF1U3RhY2tfMjRbMF0gLSAxOwogICAgaWYgKChhdVN0YWNrXzI0WzBdICYgdVZhcjQpICE9IDApIHsKICAgICAgb25fZGVzdHJveSgqcGFyYW1fMSwxLDB4MmM2NGJhYmUpOwogICAgfQogICAgdVZhcjQgPSB1VmFyMSAtIChwYXJhbV8yICYgdVZhcjQpICYgdVZhcjQ7CiAgfQogICpwYXJhbV81ID0gdVZhcjQ7CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+// save_to_db @ 0xc1060f0  (thumb)
+
+int save_to_db(undefined4 *param_1,uint param_2,undefined4 *param_3,uint *param_4,uint *param_5)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint auStack_24 [2];
+  
+  iVar2 = draw_info_time(param_1,param_3,param_4);
+  auStack_24[0] = *param_4;
+  if ((iVar2 == 7) &&
+     (((*(char *)*param_3 == '\0' ||
+       (iVar3 = draw_info_time(param_1,param_3,auStack_24), iVar3 == 3)) || (auStack_24[0] == 0))))
+  {
+    on_destroy(*param_1,1,0x2c64ba9b);
+  }
+  if (((int)auStack_24[0] < 2) || (iVar2 == 3)) {
+    uVar4 = 0;
+  }
+  else {
+    if ((int)param_1[2] < (int)auStack_24[0]) {
+      auStack_24[0] = param_1[2];
+    }
+    uVar1 = auStack_24[0];
+    uVar4 = auStack_24[0] - 1;
+    if ((auStack_24[0] & uVar4) != 0) {
+      on_destroy(*param_1,1,0x2c64babe);
+    }
+    uVar4 = uVar1 - (param_2 & uVar4) & uVar4;
+  }
+  *param_5 = uVar4;
+  return iVar2;
+}
+
+

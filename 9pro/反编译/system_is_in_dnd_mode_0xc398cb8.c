@@ -1,1 +1,12 @@
-Ly8gc3lzdGVtX2lzX2luX2RuZF9tb2RlIEAgMHhjMzk4Y2I4ICAodGh1bWIpCgppbnQgKiBzeXN0ZW1faXNfaW5fZG5kX21vZGUoaW50ICpwYXJhbV8xKQoKewogIGlmICgqcGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMwM2NjMjgoKTsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// system_is_in_dnd_mode @ 0xc398cb8  (thumb)
+
+int * system_is_in_dnd_mode(int *param_1)
+
+{
+  if (*param_1 != 0) {
+    func_0x0c03cc28();
+  }
+  return param_1;
+}
+
+

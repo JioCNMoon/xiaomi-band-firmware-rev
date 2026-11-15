@@ -1,1 +1,15 @@
-Ly8gb25fcmVtaW5kZXJfZGVzdHJveSBAIDB4YzE3NTljNCAgKHRodW1iKQoKaW50IG9uX3JlbWluZGVyX2Rlc3Ryb3kodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ4IHVTdGFja180MDsKICB1bmRlZmluZWQxIGF1U3RhY2tfMzQgWzM2XTsKICBpbnQgaVN0YWNrXzEwOwogIAogIHVTdGFja180MCA9IGZ1bmNfMHgwYzQ4Njk4NChwYXJhbV8xLHBhcmFtXzIsMTAwMCwwKTsKICBmdW5jXzB4MGMwNzEyZDQoJnVTdGFja180MCxhdVN0YWNrXzM0KTsKICByZXR1cm4gaVN0YWNrXzEwIC8gLTB4M2M7Cn0KCgo=
+// on_reminder_destroy @ 0xc1759c4  (thumb)
+
+int on_reminder_destroy(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined8 uStack_40;
+  undefined1 auStack_34 [36];
+  int iStack_10;
+  
+  uStack_40 = func_0x0c486984(param_1,param_2,1000,0);
+  func_0x0c0712d4(&uStack_40,auStack_34);
+  return iStack_10 / -0x3c;
+}
+
+

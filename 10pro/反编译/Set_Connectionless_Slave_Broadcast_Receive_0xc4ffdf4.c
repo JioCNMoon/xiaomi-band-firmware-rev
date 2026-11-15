@@ -1,1 +1,21 @@
-Ly8gU2V0X0Nvbm5lY3Rpb25sZXNzX1NsYXZlX0Jyb2FkY2FzdF9SZWNlaXZlIEAgMHhjNGZmZGY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBTZXRfQ29ubmVjdGlvbmxlc3NfU2xhdmVfQnJvYWRjYXN0X1JlY2VpdmUoaW50IHBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgCiAgaWYgKChwYXJhbV8xICE9IDkpICYmIChwYXJhbV8xICE9IDB4ZDApKSB7CiAgICByZXR1cm47CiAgfQogIHBpVmFyMSA9IChpbnQgKilmdW5jXzB4MGMxMzkwM2MoOCk7CiAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICAqcGlWYXIxID0gcGFyYW1fMTsKICAgICoodW5kZWZpbmVkMSAqKShwaVZhcjEgKyAxKSA9IDA7CiAgICBmdW5jXzB4MGM0YzMxZmMocGFyYW1fMSxwaVZhcjEsOCk7CiAgfQogIGZ1bmNfMHgwYzRjMmZlYyhwaVZhcjEpOwogIHJldHVybjsKfQoKCg==
+// Set_Connectionless_Slave_Broadcast_Receive @ 0xc4ffdf4  (FUN_0c3a2658)
+
+void Set_Connectionless_Slave_Broadcast_Receive(int param_1)
+
+{
+  int *piVar1;
+  
+  if ((param_1 != 9) && (param_1 != 0xd0)) {
+    return;
+  }
+  piVar1 = (int *)func_0x0c13903c(8);
+  if (piVar1 != (int *)0x0) {
+    *piVar1 = param_1;
+    *(undefined1 *)(piVar1 + 1) = 0;
+    func_0x0c4c31fc(param_1,piVar1,8);
+  }
+  func_0x0c4c2fec(piVar1);
+  return;
+}
+
+

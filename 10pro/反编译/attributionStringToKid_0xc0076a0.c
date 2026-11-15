@@ -1,1 +1,14 @@
-Ly8gYXR0cmlidXRpb25TdHJpbmdUb0tpZCBAIDB4YzAwNzZhMCAgKEZVTl8wYzNhMjY1OCkKCmludCBhdHRyaWJ1dGlvblN0cmluZ1RvS2lkKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKCpwY1JhbTIwMGUwZGE4KSgxLDB4MTQ4KTsKICBzdHlsZVN0cmluZ1RvS2lkKCk7CiAgKih1bmRlZmluZWQxICopKGlWYXIxICsgMHgxMzgpID0gMjsKICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// attributionStringToKid @ 0xc0076a0  (FUN_0c3a2658)
+
+int attributionStringToKid(void)
+
+{
+  int iVar1;
+  
+  iVar1 = (*pcRam200e0da8)(1,0x148);
+  styleStringToKid();
+  *(undefined1 *)(iVar1 + 0x138) = 2;
+  return iVar1;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMTE1MDQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzExNTA0MChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfYyBbNF07CiAgCiAgYXVTdGFja19jWzBdID0gKioodW5kZWZpbmVkMSAqKikocGFyYW1fMSArIDgpOwogIGdldF93YXRjaGZhY2Vfc2xvdF9hcHBfd2lkZ2V0X2luZGV4KDB4MTQsYXVTdGFja19jKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc115040  (thumb)
+
+void FUN_0c115040(int param_1)
+
+{
+  undefined1 auStack_c [4];
+  
+  auStack_c[0] = **(undefined1 **)(param_1 + 8);
+  get_watchface_slot_app_widget_index(0x14,auStack_c);
+  return;
+}
+
+

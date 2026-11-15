@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMTg3MjE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzE4NzIxNCh1aW50ICpwYXJhbV8xKQoKewogIHVpbnQgdVZhcjE7CiAgaW50IGlTdGFja18xMDsKICBpbnQgaVN0YWNrX2M7CiAgCiAgdVZhcjEgPSBjUmFtMjAwYmUyNjAgKiA5MDA7CiAgaVN0YWNrXzEwID0gKnBhcmFtXzEgKyB1VmFyMTsKICBpU3RhY2tfYyA9IHBhcmFtXzFbMV0gKyAoKGludCl1VmFyMSA+PiAweDFmKSArICh1aW50KUNBUlJZNCgqcGFyYW1fMSx1VmFyMSk7CiAgZnVuY18weDBjMDZlNzJjKCZpU3RhY2tfMTApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc187214  (thumb)
+
+void FUN_0c187214(uint *param_1)
+
+{
+  uint uVar1;
+  int iStack_10;
+  int iStack_c;
+  
+  uVar1 = cRam200be260 * 900;
+  iStack_10 = *param_1 + uVar1;
+  iStack_c = param_1[1] + ((int)uVar1 >> 0x1f) + (uint)CARRY4(*param_1,uVar1);
+  func_0x0c06e72c(&iStack_10);
+  return;
+}
+
+

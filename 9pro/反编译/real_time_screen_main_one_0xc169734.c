@@ -1,1 +1,39 @@
-Ly8gcmVhbF90aW1lX3NjcmVlbl9tYWluX29uZSBAIDB4YzE2OTczNCAgKHRodW1iKQoKdW5kZWZpbmVkNCByZWFsX3RpbWVfc2NyZWVuX21haW5fb25lKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgYm9vbCBiVmFyNDsKICB1aW50IGluX3N0YWNrXzAwMDAwMDEwOwogIGludCBpbl9zdGFja18wMDAwMDAxNDsKICAKICB1VmFyMiA9IDA7CiAgaVZhcjMgPSAwOwogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKChpbnQpKChpVmFyMyAtIGluX3N0YWNrXzAwMDAwMDE0KSAtICh1aW50KSh1VmFyMiA8IGluX3N0YWNrXzAwMDAwMDEwKSkgPCAwID09CiAgICAgICAgKFNCT1JST1c0KGlWYXIzLGluX3N0YWNrXzAwMDAwMDE0KSAhPQogICAgICAgIFNCT1JST1c0KGlWYXIzIC0gaW5fc3RhY2tfMDAwMDAwMTQsKHVpbnQpKHVWYXIyIDwgaW5fc3RhY2tfMDAwMDAwMTApKSkpIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBpVmFyMSA9IGhlYXJ0cmF0ZV9yZWNvcmQocGFyYW1fMSk7CiAgICBpZiAoaVZhcjEgPCAwKSBicmVhazsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIGlWYXIxID0gZnVuY18weDBjNDQxYzJjKHBhcmFtXzEpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXIxID0gb25fbGFuZ3VhZ2VfY2hhbmdlZChwYXJhbV8xKTsKICAgIH0KICAgIGlmIChpVmFyMSA8IDApIHsKICAgICAgcmV0dXJuIDB4ZmZmZmZmZmY7CiAgICB9CiAgICBiVmFyNCA9IDB4ZmZmZmZmZmUgPCB1VmFyMjsKICAgIHVWYXIyID0gdVZhcjIgKyAxOwogICAgaVZhcjMgPSBpVmFyMyArICh1aW50KWJWYXI0OwogIH0KICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+// real_time_screen_main_one @ 0xc169734  (thumb)
+
+undefined4 real_time_screen_main_one(undefined4 param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  bool bVar4;
+  uint in_stack_00000010;
+  int in_stack_00000014;
+  
+  uVar2 = 0;
+  iVar3 = 0;
+  while( true ) {
+    if ((int)((iVar3 - in_stack_00000014) - (uint)(uVar2 < in_stack_00000010)) < 0 ==
+        (SBORROW4(iVar3,in_stack_00000014) !=
+        SBORROW4(iVar3 - in_stack_00000014,(uint)(uVar2 < in_stack_00000010)))) {
+      return 0;
+    }
+    iVar1 = heartrate_record(param_1);
+    if (iVar1 < 0) break;
+    if (iVar1 == 0) {
+      iVar1 = func_0x0c441c2c(param_1);
+    }
+    else {
+      iVar1 = on_language_changed(param_1);
+    }
+    if (iVar1 < 0) {
+      return 0xffffffff;
+    }
+    bVar4 = 0xfffffffe < uVar2;
+    uVar2 = uVar2 + 1;
+    iVar3 = iVar3 + (uint)bVar4;
+  }
+  return 0xffffffff;
+}
+
+

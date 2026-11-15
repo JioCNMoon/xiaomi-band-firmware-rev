@@ -1,1 +1,15 @@
-Ly8gY29uc3Rfb2JqZWN0X3Rlc3Rfb25SZWdpc3RlciBAIDB4YzQyMzVhYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY29uc3Rfb2JqZWN0X3Rlc3Rfb25SZWdpc3Rlcih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVTdGFja18xMDsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja18xMCA9IHBhcmFtXzE7CiAgdVN0YWNrX2MgPSBwYXJhbV8yOwogIGZ1bmNfMHgwYzEzNDlhYygmdVN0YWNrXzEwLHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+// const_object_test_onRegister @ 0xc4235ac  (FUN_0c3a2658)
+
+void const_object_test_onRegister(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_10 = param_1;
+  uStack_c = param_2;
+  func_0x0c1349ac(&uStack_10,param_3);
+  return;
+}
+
+

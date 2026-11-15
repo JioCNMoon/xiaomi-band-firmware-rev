@@ -1,1 +1,12 @@
-Ly8gc2VuZF93ZWFyX3JlcXVlc3RfaG9saWRheV9tc2cgQCAweGM0MWIyOWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNlbmRfd2Vhcl9yZXF1ZXN0X2hvbGlkYXlfbXNnKHZvaWQpCgp7CiAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2I4NWY0OCwweDJjYjhlODg0LDB4MmNkMWNjMzApOwogIGZ1bmNfMHgwYzliMzIzYygweDJjYjhmMWVjLDB4MTApOwogIG9uX3JlY2VpdmVfV2VhclBhY2tldCgpOwogIHJldHVybjsKfQoKCg==
+// send_wear_request_holiday_msg @ 0xc41b29c  (FUN_0c3a2658)
+
+void send_wear_request_holiday_msg(void)
+
+{
+  func_0x0c130d20(4,0x2cb85f48,0x2cb8e884,0x2cd1cc30);
+  func_0x0c9b323c(0x2cb8f1ec,0x10);
+  on_receive_WearPacket();
+  return;
+}
+
+

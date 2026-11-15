@@ -1,1 +1,14 @@
-Ly8gbHZfdmdfbGl0ZV9zZXRfc2Npc3Nvcl9hcmVhIEAgMHhjN2QzMmY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdl92Z19saXRlX3NldF9zY2lzc29yX2FyZWEodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgKmluX3N0YWNrXzAwMDAwMDA4OwogIAogIHVWYXIxID0gZnVuY18weDBjN2JlODMwKCk7CiAgKmluX3N0YWNrXzAwMDAwMDA4ID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// lv_vg_lite_set_scissor_area @ 0xc7d32f4  (FUN_0c3a2658)
+
+void lv_vg_lite_set_scissor_area(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_stack_00000008;
+  
+  uVar1 = func_0x0c7be830();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

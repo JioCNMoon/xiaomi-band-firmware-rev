@@ -1,1 +1,28 @@
-Ly8gYWxpcGF5X25mY19ibGVfZGlzY29ubmVjdCBAIDB4YzA1NzMyOCAgKHRodW1iKQoKdWludCBhbGlwYXlfbmZjX2JsZV9kaXNjb25uZWN0KHVpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGZsb2F0IGZWYXI0OwogIAogIGlWYXIxID0gc2VuZF9jbWRfd2l0aF9zdGF0dXNfdG9fcmVtb3RlKHBhcmFtXzIpOwogIGlWYXIzID0gMHhmMzMzMzM7CiAgaWYgKCooY2hhciAqKShpVmFyMSAqIDB4YyArIDB4MjAwYjQ5ZDUpID09ICdcMCcpIHsKICAgIGlWYXIzID0gMHhlY2NjY2Q7CiAgfQogIGlmIChwYXJhbV8xIDwgMHhjKSB7CiAgICBmVmFyNCA9ICgoKGZsb2F0KShsb25nbG9uZykoaVZhcjMgKyAtMHg4MDAwMDApIC8gMS4zKSAqCiAgICAgICAgICAgIChmbG9hdCkqKHVzaG9ydCAqKShwYXJhbV8xICogMiArIDB4MmM1ZGVhNzgpKSAvCiAgICAgICAgICAgIChmbG9hdCkqKHVzaG9ydCAqKSgocGFyYW1fMSArIDEpICogMiArIDB4MmM1ZGVhNzgpOwogICAgdVZhcjIgPSAoKHVpbnQpKDAuMCA8IGZWYXI0KSAqIChpbnQpZlZhcjQgKyAweDgwMDAwMCkgKiAweDEwMCA+PiAweDEwOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMHhmZmZmOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// alipay_nfc_ble_disconnect @ 0xc057328  (thumb)
+
+uint alipay_nfc_ble_disconnect(uint param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  float fVar4;
+  
+  iVar1 = send_cmd_with_status_to_remote(param_2);
+  iVar3 = 0xf33333;
+  if (*(char *)(iVar1 * 0xc + 0x200b49d5) == '\0') {
+    iVar3 = 0xeccccd;
+  }
+  if (param_1 < 0xc) {
+    fVar4 = (((float)(longlong)(iVar3 + -0x800000) / 1.3) *
+            (float)*(ushort *)(param_1 * 2 + 0x2c5dea78)) /
+            (float)*(ushort *)((param_1 + 1) * 2 + 0x2c5dea78);
+    uVar2 = ((uint)(0.0 < fVar4) * (int)fVar4 + 0x800000) * 0x100 >> 0x10;
+  }
+  else {
+    uVar2 = 0xffff;
+  }
+  return uVar2;
+}
+
+

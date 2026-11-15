@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGRmYWFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzRkZmFhYyhpbnQgcGFyYW1fMSkKCnsKICBtaXdlYXJfc2FyX3BhcnNlX3NpbmdsZV9wYWNrZXRfYWNrKHBhcmFtXzEpOwogICoodWludCAqKShwYXJhbV8xICsgMHgxYykgPSAqKGludCAqKShwYXJhbV8xICsgMHgyMCkgPDwgMHgxZiB8ICoodWludCAqKShwYXJhbV8xICsgMHgxYyk7CiAgbWl3ZWFyX3Nhcl9wYXJzZV9zaW5nbGVfcGFja2V0X2FjayhwYXJhbV8xICsgMHgyMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4dfaac  (thumb)
+
+void FUN_0c4dfaac(int param_1)
+
+{
+  miwear_sar_parse_single_packet_ack(param_1);
+  *(uint *)(param_1 + 0x1c) = *(int *)(param_1 + 0x20) << 0x1f | *(uint *)(param_1 + 0x1c);
+  miwear_sar_parse_single_packet_ack(param_1 + 0x20);
+  return;
+}
+
+

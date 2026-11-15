@@ -1,1 +1,29 @@
-Ly8gIEAgMHhjMDFhYTkwICAodGh1bWIpCgpib29sIEZVTl8wYzAxYWE5MChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIAogIGlmIChwYXJhbV8xID09IDE2MDAwKSB7CiAgICByZXR1cm4gKGJvb2wpMzsKICB9CiAgaWYgKHBhcmFtXzEgPCAweDNlODEpIHsKICAgIGlmIChwYXJhbV8xID09IDgwMDApIHsKICAgICAgcmV0dXJuIChib29sKTY7CiAgICB9CiAgICBpZiAocGFyYW1fMSA9PSAxMjAwMCkgewogICAgICB1VmFyMSA9IDQ7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjEgPSAwOwogICAgfQogICAgcmV0dXJuIChib29sKXVWYXIxOwogIH0KICBpZiAocGFyYW1fMSA9PSAyNDAwMCkgewogICAgcmV0dXJuIChib29sKTI7CiAgfQogIHJldHVybiBwYXJhbV8xID09IDQ4MDAwOwp9CgoK
+//  @ 0xc01aa90  (thumb)
+
+bool FUN_0c01aa90(int param_1)
+
+{
+  undefined1 uVar1;
+  
+  if (param_1 == 16000) {
+    return (bool)3;
+  }
+  if (param_1 < 0x3e81) {
+    if (param_1 == 8000) {
+      return (bool)6;
+    }
+    if (param_1 == 12000) {
+      uVar1 = 4;
+    }
+    else {
+      uVar1 = 0;
+    }
+    return (bool)uVar1;
+  }
+  if (param_1 == 24000) {
+    return (bool)2;
+  }
+  return param_1 == 48000;
+}
+
+

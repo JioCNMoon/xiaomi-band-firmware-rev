@@ -1,1 +1,15 @@
-Ly8gc2V0X3JlYWx0aW1lX3R3X2hpZGRlbiBAIDB4Yzg5Y2ExOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgc2V0X3JlYWx0aW1lX3R3X2hpZGRlbihpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDEwKTsKICB1VmFyMiA9ICgqKGludCAqKShpVmFyMSArIDB4MTQpICsgKihpbnQgKikoaVZhcjEgKyAweDEwKSkgLSAxOwogIGZ1bmNfMHgwYzg5NDRmNCgqKGludCAqKSgqKGludCAqKShpVmFyMSArIDQpICsgKHVWYXIyIC8gMHgzOCkgKiA0KSArICh1VmFyMiAlIDB4MzgpICogMHg0OCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// set_realtime_tw_hidden @ 0xc89ca18  (FUN_0c3a2658)
+
+undefined4 set_realtime_tw_hidden(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  iVar1 = *(int *)(param_1 + 0x10);
+  uVar2 = (*(int *)(iVar1 + 0x14) + *(int *)(iVar1 + 0x10)) - 1;
+  func_0x0c8944f4(*(int *)(*(int *)(iVar1 + 4) + (uVar2 / 0x38) * 4) + (uVar2 % 0x38) * 0x48);
+  return 0;
+}
+
+

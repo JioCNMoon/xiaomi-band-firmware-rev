@@ -1,1 +1,24 @@
-Ly8gZ2VuZXJhdGVfZGlyIEAgMHhjOTgyZWUwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkMSAqIGdlbmVyYXRlX2Rpcih2b2lkKQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICAKICBpZiAocHVSYW0yMDEzZGY0MCAhPSAodW5kZWZpbmVkMSAqKTB4MCkgewogICAgcmV0dXJuIHB1UmFtMjAxM2RmNDA7CiAgfQogIHB1VmFyMSA9ICh1bmRlZmluZWQxICopZnVuY18weDBjYTAwYzkwKCk7CiAgaWYgKHB1VmFyMSAhPSAodW5kZWZpbmVkMSAqKTB4MCkgewogICAgcHVWYXIxWzB4MmNdID0gMTsKICAgICpwdVZhcjEgPSAxOwogICAgKih1bmRlZmluZWQ0ICopKHB1VmFyMSArIDQpID0gMDsKICAgIGZ1bmNfMHgwY2EwMDYzOCgpOwogICAgZnVuY18weDBjYTAwOTkwKCk7CiAgICAqKHVuZGVmaW5lZDQgKikocHVWYXIxICsgMHgyOCkgPSAwOwogIH0KICBwdVJhbTIwMTNkZjQwID0gcHVWYXIxOwogIHJldHVybiBwdVZhcjE7Cn0KCgo=
+// generate_dir @ 0xc982ee0  (FUN_0c3a2658)
+
+undefined1 * generate_dir(void)
+
+{
+  undefined1 *puVar1;
+  
+  if (puRam2013df40 != (undefined1 *)0x0) {
+    return puRam2013df40;
+  }
+  puVar1 = (undefined1 *)func_0x0ca00c90();
+  if (puVar1 != (undefined1 *)0x0) {
+    puVar1[0x2c] = 1;
+    *puVar1 = 1;
+    *(undefined4 *)(puVar1 + 4) = 0;
+    func_0x0ca00638();
+    func_0x0ca00990();
+    *(undefined4 *)(puVar1 + 0x28) = 0;
+  }
+  puRam2013df40 = puVar1;
+  return puVar1;
+}
+
+

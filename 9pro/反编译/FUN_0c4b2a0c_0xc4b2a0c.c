@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjNGIyYTBjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRiMmEwYyh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgCiAgaWYgKHBhcmFtXzIgIT0gMCkgewogICAgdVZhcjEgPSAwOwogICAgZG8gewogICAgICB1VmFyMSA9IHVWYXIxICsgNCAmIDB4ZmZmZjsKICAgIH0gd2hpbGUgKHVWYXIxIDwgcGFyYW1fMik7CiAgfQogIHJldHVybiAwOwp9CgoK
+//  @ 0xc4b2a0c  (thumb)
+
+undefined4 FUN_0c4b2a0c(undefined4 param_1,uint param_2)
+
+{
+  uint uVar1;
+  
+  if (param_2 != 0) {
+    uVar1 = 0;
+    do {
+      uVar1 = uVar1 + 4 & 0xffff;
+    } while (uVar1 < param_2);
+  }
+  return 0;
+}
+
+

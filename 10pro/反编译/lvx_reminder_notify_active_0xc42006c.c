@@ -1,1 +1,18 @@
-Ly8gbHZ4X3JlbWluZGVyX25vdGlmeV9hY3RpdmUgQCAweGM0MjAwNmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx2eF9yZW1pbmRlcl9ub3RpZnlfYWN0aXZlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjNGM4MjEwKCk7CiAgaWYgKGlWYXIxICE9IDcpIHsKICAgIHJldHVybjsKICB9CiAgY3JlYXRlX3Nsb3RfZ3JvdXBfY29uZmlnX29iaigpOwogIGx2eF9yZW1pbmRlcl9ub3RpZnlfcHJvY2VkdXJhbF90YXNrc19zdGFydF9zcGVjaWZpZWRfbGV2ZWwoKTsKICBmdW5jXzB4MGM0MjFkYTgodVJhbTIwMTBlODgwLHVSYW0yMDEwZTg4YywweDIwMGViNzA4LDApOwogIHJldHVybjsKfQoKCg==
+// lvx_reminder_notify_active @ 0xc42006c  (FUN_0c3a2658)
+
+void lvx_reminder_notify_active(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8210();
+  if (iVar1 != 7) {
+    return;
+  }
+  create_slot_group_config_obj();
+  lvx_reminder_notify_procedural_tasks_start_specified_level();
+  func_0x0c421da8(uRam2010e880,uRam2010e88c,0x200eb708,0);
+  return;
+}
+
+

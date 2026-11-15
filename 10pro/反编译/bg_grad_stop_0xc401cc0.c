@@ -1,1 +1,17 @@
-Ly8gYmdfZ3JhZF9zdG9wIEAgMHhjNDAxY2MwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiZ19ncmFkX3N0b3AoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsdWludCBwYXJhbV8zKQoKewogIGlmIChwYXJhbV8yICE9IDApIHsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgzOCkgPSAweGZmZmZmZmZmOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDNjKSA9IDB4ZmZmZmZmZmY7CiAgICAqKGludCAqKShwYXJhbV8xICsgMHgzNCkgPSBwYXJhbV8yOwogICAgKihieXRlICopKHBhcmFtXzEgKyAweDVkKSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHg1ZCkgJiAweGZiIHwgKGJ5dGUpKChwYXJhbV8zICYgMSkgPDwgMik7CiAgICBmdW5jXzB4MGM0YzdhYjgoKTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+// bg_grad_stop @ 0xc401cc0  (FUN_0c3a2658)
+
+void bg_grad_stop(int param_1,int param_2,uint param_3)
+
+{
+  if (param_2 != 0) {
+    *(undefined4 *)(param_1 + 0x38) = 0xffffffff;
+    *(undefined4 *)(param_1 + 0x3c) = 0xffffffff;
+    *(int *)(param_1 + 0x34) = param_2;
+    *(byte *)(param_1 + 0x5d) = *(byte *)(param_1 + 0x5d) & 0xfb | (byte)((param_3 & 1) << 2);
+    func_0x0c4c7ab8();
+    return;
+  }
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gbHZ4X3JlbWluZGVyX25vdGlmeV9wcm9jZWR1cmFsX3Rhc2tzX3N0YXJ0X3NwZWNpZmllZF9sZXZlbCBAIDB4YzM5NTliZSAgKHRodW1iKQoKdm9pZCBsdnhfcmVtaW5kZXJfbm90aWZ5X3Byb2NlZHVyYWxfdGFza3Nfc3RhcnRfc3BlY2lmaWVkX2xldmVsKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// lvx_reminder_notify_procedural_tasks_start_specified_level @ 0xc3959be  (thumb)
+
+void lvx_reminder_notify_procedural_tasks_start_specified_level(void)
+
+{
+  return;
+}
+
+

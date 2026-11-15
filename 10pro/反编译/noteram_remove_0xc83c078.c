@@ -1,1 +1,11 @@
-Ly8gbm90ZXJhbV9yZW1vdmUgQCAweGM4M2MwNzggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IG5vdGVyYW1fcmVtb3ZlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM4M2JlYzQoKTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDY4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// noteram_remove @ 0xc83c078  (FUN_0c3a2658)
+
+undefined4 noteram_remove(undefined4 param_1)
+
+{
+  func_0x0c83bec4();
+  func_0x0c688864(param_1,0x68);
+  return param_1;
+}
+
+

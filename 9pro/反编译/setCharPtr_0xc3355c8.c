@@ -1,1 +1,10 @@
-Ly8gc2V0Q2hhclB0ciBAIDB4YzMzNTVjOCAgKHRodW1iKQoKdm9pZCBzZXRDaGFyUHRyKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMzMTZiODgodVJhbTIwMGQ1MTQwLCZVTktfMGMzYjU4ZjEsJlVOS18wYzNiNThmMSxwYXJhbV8xLDEpOwogIHJldHVybjsKfQoKCg==
+// setCharPtr @ 0xc3355c8  (thumb)
+
+void setCharPtr(undefined4 param_1)
+
+{
+  func_0x0c316b88(uRam200d5140,&UNK_0c3b58f1,&UNK_0c3b58f1,param_1,1);
+  return;
+}
+
+

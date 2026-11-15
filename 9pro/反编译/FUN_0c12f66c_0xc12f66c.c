@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMTJmNjZjICAodGh1bWIpCgp1bmRlZmluZWQxCkZVTl8wYzEyZjY2YyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LHVuZGVmaW5lZDQgKnBhcmFtXzUpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQxIHVTdGFja18xMTsKICAKICB1VmFyMSA9IEZVTl8wYzEyZjVmNChwYXJhbV8xLCooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweGMpICsgMHgxMzQpID09IHBhcmFtXzIscGFyYW1fMyxwYXJhbV80LAogICAgICAgICAgICAgICAgICAgICAgICZ1U3RhY2tfMTEpOwogICpwYXJhbV81ID0gdVZhcjE7CiAgcmV0dXJuIHVTdGFja18xMTsKfQoKCg==
+//  @ 0xc12f66c  (thumb)
+
+undefined1
+FUN_0c12f66c(int param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 *param_5)
+
+{
+  undefined4 uVar1;
+  undefined1 uStack_11;
+  
+  uVar1 = FUN_0c12f5f4(param_1,*(int *)(*(int *)(param_1 + 0xc) + 0x134) == param_2,param_3,param_4,
+                       &uStack_11);
+  *param_5 = uVar1;
+  return uStack_11;
+}
+
+

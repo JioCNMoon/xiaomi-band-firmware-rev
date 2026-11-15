@@ -1,1 +1,10 @@
-Ly8gcGFyc2VUb1N0YXRlIEAgMHhjNWVlNWJhICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBwYXJzZVRvU3RhdGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgZnVuY18weDBjNWYyZmMwKDB4MjAwMDAwMCxwYXJhbV8zKTsKICByZXR1cm4gMTsKfQoKCg==
+// parseToState @ 0xc5ee5ba  (FUN_0c3a2658)
+
+undefined4 parseToState(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c5f2fc0(0x2000000,param_3);
+  return 1;
+}
+
+

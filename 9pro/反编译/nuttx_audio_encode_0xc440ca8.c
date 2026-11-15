@@ -1,1 +1,13 @@
-Ly8gbnV0dHhfYXVkaW9fZW5jb2RlIEAgMHhjNDQwY2E4ICAodGh1bWIpCgp2b2lkIG51dHR4X2F1ZGlvX2VuY29kZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgdVN0YWNrX2MgPSAwOwogIGZ1bmNfMHgwYzA4NGIyNChwYXJhbV8xLDAsJnVTdGFja19jLHBhcmFtXzIsMik7CiAgcmV0dXJuOwp9CgoK
+// nuttx_audio_encode @ 0xc440ca8  (thumb)
+
+void nuttx_audio_encode(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uStack_c;
+  
+  uStack_c = 0;
+  func_0x0c084b24(param_1,0,&uStack_c,param_2,2);
+  return;
+}
+
+

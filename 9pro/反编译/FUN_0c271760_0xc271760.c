@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjcxNzYwICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3MTc2MChpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc271760  (thumb)
+
+void FUN_0c271760(int param_1)
+
+{
+  if (param_1 != 0) {
+    func_0x0c070790();
+  }
+  return;
+}
+
+

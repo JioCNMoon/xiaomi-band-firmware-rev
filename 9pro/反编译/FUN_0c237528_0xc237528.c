@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMjM3NTI4ICAodGh1bWIpCgppbnQgRlVOXzBjMjM3NTI4KGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICBpbnQgaVZhcjU7CiAgaW50IGlWYXI2OwogIAogIGlmIChwYXJhbV8xIDwgaVJhbTIwMGNiOGVjKSB7CiAgICBpVmFyNCA9IDA7CiAgICBpVmFyNiA9ICooaW50ICopKGlSYW0yMDBjYjkzYyArIDQpOwogICAgaVZhcjIgPSBpUmFtMjAwY2I5M2M7CiAgICB3aGlsZSAoKGlWYXIzID0gaVZhcjYsIGlWYXIyICE9IDB4MjAwY2I5MzggJiYKICAgICAgICAgICAoaVZhcjYgPSAqKGludCAqKShpVmFyMiArIC0weGMpICsgaVZhcjQsIGlWYXI2IDw9IHBhcmFtXzEpKSkgewogICAgICBpVmFyNCA9IGlWYXI2OwogICAgICBpVmFyNiA9ICooaW50ICopKGlWYXIzICsgNCk7CiAgICAgIGlWYXIyID0gaVZhcjM7CiAgICB9CiAgICBpZiAoaVZhcjQgPD0gcGFyYW1fMSkgewogICAgICBpVmFyMyA9ICooaW50ICopKCooaW50ICopKGlWYXIyICsgLTQpICsgNCk7CiAgICAgIGlWYXI2ID0gKihpbnQgKikoaVZhcjIgKyAtNCk7CiAgICAgIGZvciAoaVZhcjUgPSAwOyAoaVZhcjEgPSBpVmFyMywgaVZhcjYgIT0gaVZhcjIgKyAtOCAmJiAoaVZhcjUgIT0gcGFyYW1fMSAtIGlWYXI0KSk7CiAgICAgICAgICBpVmFyNSA9IGlWYXI1ICsgMSkgewogICAgICAgIGlWYXIzID0gKihpbnQgKikoaVZhcjEgKyA0KTsKICAgICAgICBpVmFyNiA9IGlWYXIxOwogICAgICB9CiAgICAgIGlmICgqKGludCAqKShpVmFyMiArIC0weGMpICE9IGlWYXI1KSB7CiAgICAgICAgcmV0dXJuIGlWYXI2ICsgLTB4M2M7CiAgICAgIH0KICAgICAgcmV0dXJuIDA7CiAgICB9CiAgfQogIHJldHVybiAwOwp9CgoK
+//  @ 0xc237528  (thumb)
+
+int FUN_0c237528(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  
+  if (param_1 < iRam200cb8ec) {
+    iVar4 = 0;
+    iVar6 = *(int *)(iRam200cb93c + 4);
+    iVar2 = iRam200cb93c;
+    while ((iVar3 = iVar6, iVar2 != 0x200cb938 &&
+           (iVar6 = *(int *)(iVar2 + -0xc) + iVar4, iVar6 <= param_1))) {
+      iVar4 = iVar6;
+      iVar6 = *(int *)(iVar3 + 4);
+      iVar2 = iVar3;
+    }
+    if (iVar4 <= param_1) {
+      iVar3 = *(int *)(*(int *)(iVar2 + -4) + 4);
+      iVar6 = *(int *)(iVar2 + -4);
+      for (iVar5 = 0; (iVar1 = iVar3, iVar6 != iVar2 + -8 && (iVar5 != param_1 - iVar4));
+          iVar5 = iVar5 + 1) {
+        iVar3 = *(int *)(iVar1 + 4);
+        iVar6 = iVar1;
+      }
+      if (*(int *)(iVar2 + -0xc) != iVar5) {
+        return iVar6 + -0x3c;
+      }
+      return 0;
+    }
+  }
+  return 0;
+}
+
+

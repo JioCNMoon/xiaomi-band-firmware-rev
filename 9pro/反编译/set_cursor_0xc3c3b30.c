@@ -1,1 +1,9 @@
-Ly8gc2V0X2N1cnNvciBAIDB4YzNjM2IzMCAgKHRodW1iKQoKdm9pZCBzZXRfY3Vyc29yKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// set_cursor @ 0xc3c3b30  (thumb)
+
+void set_cursor(void)
+
+{
+  return;
+}
+
+

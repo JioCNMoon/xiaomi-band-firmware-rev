@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjNDI4NmM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQyODZjOCh1bmRlZmluZWQxICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkMSB1bmFmZl9yNTsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIAogICpwYXJhbV8xID0gdW5hZmZfcjU7CiAgcGFyYW1fMVsxXSA9IHVuYWZmX3I0OwogIHVTdGFjazAwMDAwMDAwID0gMHg3YzsKICBmdW5jXzB4MGMzMGZiYTgoMCwwLHBhcmFtXzEsMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4286c8  (thumb)
+
+void FUN_0c4286c8(undefined1 *param_1)
+
+{
+  undefined1 unaff_r4;
+  undefined1 unaff_r5;
+  undefined4 uStack00000000;
+  
+  *param_1 = unaff_r5;
+  param_1[1] = unaff_r4;
+  uStack00000000 = 0x7c;
+  func_0x0c30fba8(0,0,param_1,2);
+  return;
+}
+
+

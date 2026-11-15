@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMTExMDE4ICAodGh1bWIpCgp1aW50IEZVTl8wYzExMTAxOCh2b2lkKQoKewogIHVpbnQgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkMSAqdW5hZmZfcjU7CiAgCiAgaWYgKHVuYWZmX3I0ID09IDApIHsKICAgIHVSYW0yMDBiYmQxOCA9IDB4MWY7CiAgICB1bmFmZl9yNCA9IGZ1bmNfMHgwYzExNjc5MCgpOwogICAgaWYgKHVuYWZmX3I0ID09IDApIHsKICAgICAgRlVOXzBjMTEwMjEwKHVSYW0yMDBiYjdlOCwxMjAwMCk7CiAgICAgIHVuYWZmX3I0ID0gKHVpbnQpYlJhbTIwMGJiYzMwOwogICAgICBpZiAodW5hZmZfcjQgPT0gMCkgewogICAgICAgIHVSYW0yMDBiYmQxOCA9IDE7CiAgICAgICAgdW5hZmZfcjQgPSBmdW5jXzB4MGM0NGU0NDAoKTsKICAgICAgICBpZiAodW5hZmZfcjQgPT0gMCkgewogICAgICAgICAgRlVOXzBjMTEwMjEwKHVSYW0yMDBiYjdlYywxMjAwMCk7CiAgICAgICAgICBGVU5fMGMxMTBmZDgoMHgyMDBiYjdlYyk7CiAgICAgICAgICBGVU5fMGMxMTBmZDgoMHgyMDBiYjdlOCk7CiAgICAgICAgICBGVU5fMGMxMTBmZDgoMHgyMDBiYjdmMCk7CiAgICAgICAgICBGVU5fMGMxMTBmZDgoMHgyMDBiYjdmOCk7CiAgICAgICAgICBGVU5fMGMxMTBmZDgoMHgyMDBiYjdmYyk7CiAgICAgICAgICBmdW5jXzB4MGMxMWJiMzAoKTsKICAgICAgICAgICp1bmFmZl9yNSA9IDA7CiAgICAgICAgICB1UmFtMjAwYmJiZTYgPSAwOwogICAgICAgICAgdVJhbTIwMGJiYzMyID0gMDsKICAgICAgICAgIHVSYW0yMDBiYmMxNCA9IDA7CiAgICAgICAgfQogICAgICAgIGVsc2UgewogICAgICAgICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzY0ZDg4Nyx1bmFmZl9yNCk7CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgfQogIHJldHVybiB1bmFmZl9yNDsKfQoKCg==
+//  @ 0xc111018  (thumb)
+
+uint FUN_0c111018(void)
+
+{
+  uint unaff_r4;
+  undefined1 *unaff_r5;
+  
+  if (unaff_r4 == 0) {
+    uRam200bbd18 = 0x1f;
+    unaff_r4 = func_0x0c116790();
+    if (unaff_r4 == 0) {
+      FUN_0c110210(uRam200bb7e8,12000);
+      unaff_r4 = (uint)bRam200bbc30;
+      if (unaff_r4 == 0) {
+        uRam200bbd18 = 1;
+        unaff_r4 = func_0x0c44e440();
+        if (unaff_r4 == 0) {
+          FUN_0c110210(uRam200bb7ec,12000);
+          FUN_0c110fd8(0x200bb7ec);
+          FUN_0c110fd8(0x200bb7e8);
+          FUN_0c110fd8(0x200bb7f0);
+          FUN_0c110fd8(0x200bb7f8);
+          FUN_0c110fd8(0x200bb7fc);
+          func_0x0c11bb30();
+          *unaff_r5 = 0;
+          uRam200bbbe6 = 0;
+          uRam200bbc32 = 0;
+          uRam200bbc14 = 0;
+        }
+        else {
+          func_0x0c06b0e8(3,0x2c64d887,unaff_r4);
+        }
+      }
+    }
+  }
+  return unaff_r4;
+}
+
+

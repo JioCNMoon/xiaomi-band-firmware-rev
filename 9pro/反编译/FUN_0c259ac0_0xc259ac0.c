@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjU5YWMwICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMjU5YWMwKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkOCBpbl9kMjsKICB1bmRlZmluZWQ4IHVuYWZmX2QxMTsKICAKICBpZiAocGFyYW1fMyA9PSAwKSB7CiAgICBWZWN0b3JNdWx0aXBseVN1YnRyYWN0KGluX2QyLHVuYWZmX2QxMSw0LDApOwogICAgZnVuY18weDBjMWMxMTU4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMCkscGFyYW1fMiwweDIyLHBhcmFtXzQscGFyYW1fMSwwLHBhcmFtXzQpOwogICAgcmV0dXJuOwogIH0KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+//  @ 0xc259ac0  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c259ac0(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
+
+{
+  undefined8 in_d2;
+  undefined8 unaff_d11;
+  
+  if (param_3 == 0) {
+    VectorMultiplySubtract(in_d2,unaff_d11,4,0);
+    func_0x0c1c1158(*(undefined4 *)(param_1 + 0x10),param_2,0x22,param_4,param_1,0,param_4);
+    return;
+  }
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

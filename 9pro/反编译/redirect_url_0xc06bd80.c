@@ -1,1 +1,9 @@
-Ly8gcmVkaXJlY3RfdXJsIEAgMHhjMDZiZDgwICAodGh1bWIpCgpib29sIHJlZGlyZWN0X3VybChpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKiooY2hhciAqKikocGFyYW1fMSArIDB4YjApID09ICpwY1JhbTIwMDk2YWUwOwp9CgoK
+// redirect_url @ 0xc06bd80  (thumb)
+
+bool redirect_url(int param_1)
+
+{
+  return **(char **)(param_1 + 0xb0) == *pcRam20096ae0;
+}
+
+

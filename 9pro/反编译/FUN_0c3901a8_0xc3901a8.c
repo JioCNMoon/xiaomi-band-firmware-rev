@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzkwMWE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5MDFhOCh2b2lkKQoKewogIGludCB1bmFmZl9yNTsKICAKICBmdW5jXzB4MGM0MTg0YmMoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I1ICsgMHgyMmMpLCZVTktfMGM0NmNhMzUpOwogIHdhdGNoZmFjZV9yZWZyZXNoX2FzeW5jX3JlbmRlcigqKHVuZGVmaW5lZDQgKikodW5hZmZfcjUgKyAweDIyOCkpOwogICooaW50ICopKHVuYWZmX3I1ICsgMHhlNCkgPSB1bmFmZl9yNTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjUgKyAweGU4KSA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDQpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3901a8  (thumb)
+
+void FUN_0c3901a8(void)
+
+{
+  int unaff_r5;
+  
+  func_0x0c4184bc(*(undefined4 *)(unaff_r5 + 0x22c),&UNK_0c46ca35);
+  watchface_refresh_async_render(*(undefined4 *)(unaff_r5 + 0x228));
+  *(int *)(unaff_r5 + 0xe4) = unaff_r5;
+  *(undefined4 *)(unaff_r5 + 0xe8) = *(undefined4 *)(unaff_r5 + 4);
+  return;
+}
+
+

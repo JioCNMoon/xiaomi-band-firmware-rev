@@ -1,1 +1,10 @@
-Ly8gY2xpcF9jb3JuZXIgQCAweGM3ZGZmMjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNsaXBfY29ybmVyKHZvaWQpCgp7CiAgZnVuY18weDBjODU0NzVjKDEsMHgyY2M5NzU3MCwweDJjYzk3NTVjLDB4M2UpOwogIHJldHVybjsKfQoKCg==
+// clip_corner @ 0xc7dff24  (FUN_0c3a2658)
+
+void clip_corner(void)
+
+{
+  func_0x0c85475c(1,0x2cc97570,0x2cc9755c,0x3e);
+  return;
+}
+
+

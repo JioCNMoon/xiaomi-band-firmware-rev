@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMzI3ZmJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyN2ZiYyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDEgKnBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDQgdVN0YWNrXzJjOwogIGludCBpU3RhY2tfMjg7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMWU7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMWQ7CiAgCiAgaVZhcjEgPSBpUmFtMjAwZDUxNTA7CiAgaWYgKC0xIDwgKGludCkodVJhbTIwMGQ1MmQ0IDw8IDB4MWYpKSB7CiAgICB3aGlsZSAoaVZhcjEgIT0gMCkgewogICAgICBpVmFyMyA9ICooaW50ICopKGlWYXIxICsgLTgpOwogICAgICAqKHVpbnQgKikoaVZhcjEgKyAweDEwOCkgPSAqKHVpbnQgKikoaVZhcjEgKyAweDEwOCkgJiAweGZmZmZmZWZmOwogICAgICBGVU5fMGMzMjQ1YTgoaVZhcjEsMCk7CiAgICAgIGlWYXIxID0gaVZhcjM7CiAgICB9CiAgICB1U3RhY2tfMmMgPSAweDIwMDE7CiAgICB1U3RhY2tfMWUgPSAqcGFyYW1fMzsKICAgIHVTdGFja18xZCA9IDA7CiAgICBpU3RhY2tfMjggPSBpVmFyMTsKICAgIGlmIChpUmFtMjAwZDRlYWMgIT0gMCkgewogICAgICB1VmFyMiA9IEZVTl8wYzMyMjg1OCgwLDB4MTAwMDA1MDAsJnVTdGFja18yYywweDE0LCZVTktfMGMzOWYxODkpOwogICAgICBmdW5jXzB4MGMzMTZiODgoaVJhbTIwMGQ0ZWFjLCZVTktfMGMzYTBmMzEsJlVOS18wYzM5NzdiMSx1VmFyMiwxKTsKICAgIH0KICAgIHVSYW0yMDBkNTJkNCA9IHVSYW0yMDBkNTJkNCB8IDE7CiAgICBpZiAocGNSYW0yMDBkNTE4NCAhPSAoY29kZSAqKTB4MCkgewogICAgICAoKnBjUmFtMjAwZDUxODQpKDEpOwogICAgfQogIH0KICBmdW5jXzB4MGMwNzA3OTAocGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc327fbc  (thumb)
+
+void FUN_0c327fbc(undefined4 param_1,undefined4 param_2,undefined1 *param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 uStack_2c;
+  int iStack_28;
+  undefined1 uStack_1e;
+  undefined1 uStack_1d;
+  
+  iVar1 = iRam200d5150;
+  if (-1 < (int)(uRam200d52d4 << 0x1f)) {
+    while (iVar1 != 0) {
+      iVar3 = *(int *)(iVar1 + -8);
+      *(uint *)(iVar1 + 0x108) = *(uint *)(iVar1 + 0x108) & 0xfffffeff;
+      FUN_0c3245a8(iVar1,0);
+      iVar1 = iVar3;
+    }
+    uStack_2c = 0x2001;
+    uStack_1e = *param_3;
+    uStack_1d = 0;
+    iStack_28 = iVar1;
+    if (iRam200d4eac != 0) {
+      uVar2 = FUN_0c322858(0,0x10000500,&uStack_2c,0x14,&UNK_0c39f189);
+      func_0x0c316b88(iRam200d4eac,&UNK_0c3a0f31,&UNK_0c3977b1,uVar2,1);
+    }
+    uRam200d52d4 = uRam200d52d4 | 1;
+    if (pcRam200d5184 != (code *)0x0) {
+      (*pcRam200d5184)(1);
+    }
+  }
+  func_0x0c070790(param_3);
+  return;
+}
+
+

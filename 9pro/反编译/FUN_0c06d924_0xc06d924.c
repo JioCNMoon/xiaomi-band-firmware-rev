@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMDZkOTI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2ZDkyNCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzI0IFsyNF07CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0OTdkM2MoKTsKICB1VmFyMiA9IEZVTl8wYzA2ODM1MChhdVN0YWNrXzI0LDB4MTQsMHgyYzVlNTUyYiwKICAgICAgICAgICAgICAgICAgICAgICAoKHVpbnQpKChsb25nbG9uZylpVmFyMSAqIDEwMDAwMDApID4+IDB4ZSB8CiAgICAgICAgICAgICAgICAgICAgICAgKGludCkoKHVsb25nbG9uZykoKGxvbmdsb25nKWlWYXIxICogMTAwMDAwMCkgPj4gMHgyMCkgPDwgMHgxMikgLyAxMDAwLHBhcmFtXzEKICAgICAgICAgICAgICAgICAgICAgICk7CiAgZnVuY18weDBjNDM0Njg4KGF1U3RhY2tfMjQsdVZhcjIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc06d924  (thumb)
+
+void FUN_0c06d924(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined1 auStack_24 [24];
+  
+  iVar1 = func_0x0c497d3c();
+  uVar2 = FUN_0c068350(auStack_24,0x14,0x2c5e552b,
+                       ((uint)((longlong)iVar1 * 1000000) >> 0xe |
+                       (int)((ulonglong)((longlong)iVar1 * 1000000) >> 0x20) << 0x12) / 1000,param_1
+                      );
+  func_0x0c434688(auStack_24,uVar2);
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gRlVOXzBjN2ExM2VjIEAgMHhjN2ExM2VjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIEZVTl8wYzdhMTNlYyh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBmdW5jXzB4MGM3YjEzZjQoKnBhcmFtXzIscGFyYW1fMyxwYXJhbV80LCZ1U3RhY2tfMTgpOwogICpwYXJhbV8xID0gdVN0YWNrXzE4OwogIHBhcmFtXzFbMV0gPSB1U3RhY2tfMTQ7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// FUN_0c7a13ec @ 0xc7a13ec  (FUN_0c3a2658)
+
+undefined4 * FUN_0c7a13ec(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  func_0x0c7b13f4(*param_2,param_3,param_4,&uStack_18);
+  *param_1 = uStack_18;
+  param_1[1] = uStack_14;
+  return param_1;
+}
+
+

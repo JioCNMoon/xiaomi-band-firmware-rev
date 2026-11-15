@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMzA1YWIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMwNWFiMChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1aW50IHVWYXIzOwogIGludCBpVmFyNDsKICB1bmRlZmluZWQ0IHVTdGFja18yODsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICAKICBpZiAoKChwYXJhbV8xICE9IDApICYmIChwYXJhbV8yICE9IDApKSAmJiAoaVZhcjEgPSBwYXJhbV8xLCBwYXJhbV8zICE9IDApKSBnb3RvIExBQl8wYzMwNWFkMDsKICB1VmFyMiA9IDB4MTljOwogIHdoaWxlKCB0cnVlICkgewogICAgaVZhcjEgPSBmdW5jXzB4MGMwNjRiOGEoMHgyYzZmMGUwNCx1VmFyMiwwKTsKTEFCXzBjMzA1YWQwOgogICAgdVN0YWNrXzI4ID0gKih1bmRlZmluZWQ0ICopKGlWYXIxICsgOCk7CiAgICB1U3RhY2tfMjQgPSAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweGMpOwogICAgaWYgKCooaW50ICopKGlWYXIxICsgMHgxNCkgIT0gMCkgYnJlYWs7CiAgICB1VmFyMiA9IDB4MWEyOwogIH0KICBpVmFyNCA9ICooaW50ICopKGlWYXIxICsgMHgxNCkgKyA4OwogIHVWYXIyID0gRlVOXzBjMzA1NjI4KGlWYXI0LDB4NTAsMHgyYzZmMThhOCk7CiAgaVZhcjEgPSBGVU5fMGMyZmVmMzgoaVZhcjQsdVZhcjIscGFyYW1fMixwYXJhbV8zLCZ1U3RhY2tfMjgpOwogIHVWYXIyID0gRlVOXzBjMzA1NjI4KGlWYXI0LDB4NTAsMHgyYzZmMThiYyk7CiAgaVZhcjQgPSBGVU5fMGMyZmVmMzgoaVZhcjQsdVZhcjIscGFyYW1fMiArIGlWYXIxLHBhcmFtXzMgLSBpVmFyMSwmdVN0YWNrXzI4KTsKICB1VmFyMyA9ICoodWludCAqKShwYXJhbV8xICsgOCk7CiAgKih1aW50ICopKHBhcmFtXzEgKyA4KSA9IHVWYXIzICsgaVZhcjQgKyBpVmFyMTsKICAqKHVpbnQgKikocGFyYW1fMSArIDB4YykgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKSArICh1aW50KUNBUlJZNCh1VmFyMyxpVmFyNCArIGlWYXIxKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc305ab0  (thumb)
+
+void FUN_0c305ab0(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  int iVar4;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  
+  if (((param_1 != 0) && (param_2 != 0)) && (iVar1 = param_1, param_3 != 0)) goto LAB_0c305ad0;
+  uVar2 = 0x19c;
+  while( true ) {
+    iVar1 = func_0x0c064b8a(0x2c6f0e04,uVar2,0);
+LAB_0c305ad0:
+    uStack_28 = *(undefined4 *)(iVar1 + 8);
+    uStack_24 = *(undefined4 *)(iVar1 + 0xc);
+    if (*(int *)(iVar1 + 0x14) != 0) break;
+    uVar2 = 0x1a2;
+  }
+  iVar4 = *(int *)(iVar1 + 0x14) + 8;
+  uVar2 = FUN_0c305628(iVar4,0x50,0x2c6f18a8);
+  iVar1 = FUN_0c2fef38(iVar4,uVar2,param_2,param_3,&uStack_28);
+  uVar2 = FUN_0c305628(iVar4,0x50,0x2c6f18bc);
+  iVar4 = FUN_0c2fef38(iVar4,uVar2,param_2 + iVar1,param_3 - iVar1,&uStack_28);
+  uVar3 = *(uint *)(param_1 + 8);
+  *(uint *)(param_1 + 8) = uVar3 + iVar4 + iVar1;
+  *(uint *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + (uint)CARRY4(uVar3,iVar4 + iVar1);
+  return;
+}
+
+

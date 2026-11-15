@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMWU5MmYwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFlOTJmMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgKnBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIGludCBpU3RhY2tfNDA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfM2M7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzg7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzM0IFsxMl07CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzI4IFsxNl07CiAgdWludCB1U3RhY2tfMTg7CiAgdWludCB1U3RhY2tfMTQ7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxYzE3ODAocGFyYW1fMik7CiAgaWYgKChpVmFyMSA9PSAxKSAmJiAoaVZhcjEgPSBmdW5jXzB4MGMxZDk4YWMoYXVTdGFja18zNCxwYXJhbV8yLDIpLCBpVmFyMSA9PSAwKSkgewogICAgRlVOXzBjMWRiZDQ2KGF1U3RhY2tfMzQsYXVTdGFja18yOCwweDE4LCZpU3RhY2tfNDApOwogICAgZnVuY18weDBjNDc0NGM4KGF1U3RhY2tfMzQpOwogICAgaWYgKGlTdGFja180MCA9PSAweDE4KSB7CiAgICAgIHVTdGFja18zYyA9IHVSYW0yYzY4NTQzZDsKICAgICAgdVN0YWNrXzM4ID0gdVJhbTJjNjg1NDQxOwogICAgICBpVmFyMSA9IGZ1bmNfMHgwYzA2Njc0ZShhdVN0YWNrXzI4LCZ1U3RhY2tfM2MsOCxhdVN0YWNrXzM0KTsKICAgICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgICAqcGFyYW1fMyA9ICgodVN0YWNrXzE4ID4+IDggJiAweGZmZmZmZjAwKSArICh1U3RhY2tfMTggPj4gMHgxOCkgJiAweDdmZikgPDwgMTAgfCA1IHwKICAgICAgICAgICAgICAgICAgICgodVN0YWNrXzE0ID4+IDggJiAweGZmZmZmZjAwKSArICh1U3RhY2tfMTQgPj4gMHgxOCkpICogMHgyMDAwMDAgfAogICAgICAgICAgICAgICAgICAgKnBhcmFtXzMgJiAweDMwMDsKICAgICAgICByZXR1cm4gMTsKICAgICAgfQogICAgfQogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc1e92f0  (thumb)
+
+undefined4 FUN_0c1e92f0(undefined4 param_1,undefined4 param_2,uint *param_3)
+
+{
+  int iVar1;
+  int iStack_40;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  undefined1 auStack_34 [12];
+  undefined1 auStack_28 [16];
+  uint uStack_18;
+  uint uStack_14;
+  
+  iVar1 = func_0x0c1c1780(param_2);
+  if ((iVar1 == 1) && (iVar1 = func_0x0c1d98ac(auStack_34,param_2,2), iVar1 == 0)) {
+    FUN_0c1dbd46(auStack_34,auStack_28,0x18,&iStack_40);
+    func_0x0c4744c8(auStack_34);
+    if (iStack_40 == 0x18) {
+      uStack_3c = uRam2c68543d;
+      uStack_38 = uRam2c685441;
+      iVar1 = func_0x0c06674e(auStack_28,&uStack_3c,8,auStack_34);
+      if (iVar1 == 0) {
+        *param_3 = ((uStack_18 >> 8 & 0xffffff00) + (uStack_18 >> 0x18) & 0x7ff) << 10 | 5 |
+                   ((uStack_14 >> 8 & 0xffffff00) + (uStack_14 >> 0x18)) * 0x200000 |
+                   *param_3 & 0x300;
+        return 1;
+      }
+    }
+  }
+  return 0;
+}
+
+

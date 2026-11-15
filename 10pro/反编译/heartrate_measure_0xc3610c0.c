@@ -1,1 +1,10 @@
-Ly8gaGVhcnRyYXRlX21lYXN1cmUgQCAweGMzNjEwYzAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGhlYXJ0cmF0ZV9tZWFzdXJlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweGIwKTsKICByZXR1cm47Cn0KCgo=
+// heartrate_measure @ 0xc3610c0  (FUN_0c3a2658)
+
+void heartrate_measure(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0xb0);
+  return;
+}
+
+

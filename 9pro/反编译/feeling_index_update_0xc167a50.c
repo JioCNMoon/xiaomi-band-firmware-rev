@@ -1,1 +1,11 @@
-Ly8gZmVlbGluZ19pbmRleF91cGRhdGUgQCAweGMxNjdhNTAgICh0aHVtYikKCnVuZGVmaW5lZDggZmVlbGluZ19pbmRleF91cGRhdGUodm9pZCkKCnsKICBGVU5fMGMxNGRhMzQoKTsKICBvbl9zaWduYWwoKTsKICByZXR1cm4gMHg2MDAwMDAwMDA7Cn0KCgo=
+// feeling_index_update @ 0xc167a50  (thumb)
+
+undefined8 feeling_index_update(void)
+
+{
+  FUN_0c14da34();
+  on_signal();
+  return 0x600000000;
+}
+
+

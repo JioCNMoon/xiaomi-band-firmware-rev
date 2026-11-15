@@ -1,1 +1,13 @@
-Ly8gc3Bpbm5lclN0eWxlIEAgMHhjOWNjODA0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcGlubmVyU3R5bGUodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGNhMDBiODAoKTsKICAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyA0KSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// spinnerStyle @ 0xc9cc804  (FUN_0c3a2658)
+
+void spinnerStyle(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0ca00b80();
+  *(undefined1 *)(iVar1 + 4) = 0;
+  return;
+}
+
+

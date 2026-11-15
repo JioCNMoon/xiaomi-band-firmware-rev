@@ -1,1 +1,63 @@
-Ly8gY3VzdG9tX3RyYW5zbGF0ZSBAIDB4YzE0ZmQ4YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKgpjdXN0b21fdHJhbnNsYXRlKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50ICpwaVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIGNvZGUgKnBjVmFyMzsKICB1bmRlZmluZWQ0ICpwdVZhcjQ7CiAgaW50IGlWYXI1OwogIHVpbnQgdVZhcjY7CiAgCiAgcHVWYXI0ID0gKHVuZGVmaW5lZDQgKilwYXJhbV8xWzJdOwogIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopcGFyYW1fMVszXTsKICAqcGFyYW1fMSA9IDB4MmNjY2FhNTQ7CiAgaWYgKHB1VmFyMiAhPSBwdVZhcjQpIHsKICAgIHVWYXI2ID0gMDsKICAgIGRvIHsKICAgICAgd2hpbGUoIHRydWUgKSB7CiAgICAgICAgcGlWYXIxID0gKGludCAqKXB1VmFyNFt1VmFyNl07CiAgICAgICAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSBicmVhazsKTEFCXzBjMTRmZGE4OgogICAgICAgIHVWYXI2ID0gdVZhcjYgKyAxOwogICAgICAgIGlmICgodWludCkoKGludClwdVZhcjIgLSAoaW50KXB1VmFyNCA+PiAyKSA8PSB1VmFyNikgZ290byBMQUJfMGMxNGZkZWE7CiAgICAgIH0KICAgICAgaVZhcjUgPSBwaVZhcjFbMV07CiAgICAgIHBpVmFyMVsxXSA9IGlWYXI1ICsgLTE7CiAgICAgIGlmIChpVmFyNSAhPSAwKSB7CkxBQl8wYzE0ZmRhNDoKICAgICAgICBwdVZhcjQgPSAodW5kZWZpbmVkNCAqKXBhcmFtXzFbMl07CiAgICAgICAgcHVWYXIyID0gKHVuZGVmaW5lZDQgKilwYXJhbV8xWzNdOwogICAgICAgIGdvdG8gTEFCXzBjMTRmZGE4OwogICAgICB9CiAgICAgIHBjVmFyMyA9ICooY29kZSAqKikoKnBpVmFyMSArIDgpOwogICAgICBpZiAocGNWYXIzICE9IChjb2RlICopJlVOS18wYzIwZTk2NSkgewogICAgICAgICgqcGNWYXIzKSgpOwogICAgICAgIGdvdG8gTEFCXzBjMTRmZGE0OwogICAgICB9CiAgICAgICgqKihjb2RlICoqKSgqcGlWYXIxICsgNCkpKCk7CiAgICAgIHB1VmFyNCA9ICh1bmRlZmluZWQ0ICopcGFyYW1fMVsyXTsKICAgICAgcHVWYXIyID0gKHVuZGVmaW5lZDQgKilwYXJhbV8xWzNdOwogICAgICB1VmFyNiA9IHVWYXI2ICsgMTsKICAgIH0gd2hpbGUgKHVWYXI2IDwgKHVpbnQpKChpbnQpcHVWYXIyIC0gKGludClwdVZhcjQgPj4gMikpOwogIH0KTEFCXzBjMTRmZGVhOgogIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4MjYpIDw8IDB4MWYpIDwgMCkgewogICAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzFbMHgyOF0scGFyYW1fMVsweDI2XSAmIDB4ZmZmZmZmZmUsKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAweDI2KSA8PCAweDFmCiAgICAgICAgICAgICAgICAgICAgLHB1VmFyNCxwYXJhbV80KTsKICAgIHB1VmFyNCA9ICh1bmRlZmluZWQ0ICopcGFyYW1fMVsyXTsKICB9CiAgaWYgKHB1VmFyNCAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgcGFyYW1fMVszXSA9IHB1VmFyNDsKICAgIGlmIChwdVZhcjQgIT0gcGFyYW1fMSArIDYpIHsKICAgICAgZnVuY18weDBjNjg4ODY0KHB1VmFyNCxwYXJhbV8xWzRdIC0gKGludClwdVZhcjQscGFyYW1fMSArIDYscHVWYXI0LHBhcmFtXzQpOwogICAgfQogIH0KICAqcGFyYW1fMSA9IDB4MmNjY2E3MmM7CiAgZnVuY18weDBjMTVjYTQ4KHBhcmFtXzEpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// custom_translate @ 0xc14fd8c  (FUN_0c3a2658)
+
+undefined4 *
+custom_translate(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  undefined4 *puVar2;
+  code *pcVar3;
+  undefined4 *puVar4;
+  int iVar5;
+  uint uVar6;
+  
+  puVar4 = (undefined4 *)param_1[2];
+  puVar2 = (undefined4 *)param_1[3];
+  *param_1 = 0x2cccaa54;
+  if (puVar2 != puVar4) {
+    uVar6 = 0;
+    do {
+      while( true ) {
+        piVar1 = (int *)puVar4[uVar6];
+        if (piVar1 != (int *)0x0) break;
+LAB_0c14fda8:
+        uVar6 = uVar6 + 1;
+        if ((uint)((int)puVar2 - (int)puVar4 >> 2) <= uVar6) goto LAB_0c14fdea;
+      }
+      iVar5 = piVar1[1];
+      piVar1[1] = iVar5 + -1;
+      if (iVar5 != 0) {
+LAB_0c14fda4:
+        puVar4 = (undefined4 *)param_1[2];
+        puVar2 = (undefined4 *)param_1[3];
+        goto LAB_0c14fda8;
+      }
+      pcVar3 = *(code **)(*piVar1 + 8);
+      if (pcVar3 != (code *)&UNK_0c20e965) {
+        (*pcVar3)();
+        goto LAB_0c14fda4;
+      }
+      (**(code **)(*piVar1 + 4))();
+      puVar4 = (undefined4 *)param_1[2];
+      puVar2 = (undefined4 *)param_1[3];
+      uVar6 = uVar6 + 1;
+    } while (uVar6 < (uint)((int)puVar2 - (int)puVar4 >> 2));
+  }
+LAB_0c14fdea:
+  if ((int)((uint)*(byte *)(param_1 + 0x26) << 0x1f) < 0) {
+    func_0x0c688864(param_1[0x28],param_1[0x26] & 0xfffffffe,(uint)*(byte *)(param_1 + 0x26) << 0x1f
+                    ,puVar4,param_4);
+    puVar4 = (undefined4 *)param_1[2];
+  }
+  if (puVar4 != (undefined4 *)0x0) {
+    param_1[3] = puVar4;
+    if (puVar4 != param_1 + 6) {
+      func_0x0c688864(puVar4,param_1[4] - (int)puVar4,param_1 + 6,puVar4,param_4);
+    }
+  }
+  *param_1 = 0x2ccca72c;
+  func_0x0c15ca48(param_1);
+  return param_1;
+}
+
+

@@ -1,1 +1,33 @@
-Ly8gYW5hbHl6ZV92aWdvcl9ieV9wYXRoIEAgMHhjMDQzMGY2ICAodGh1bWIpCgp2b2lkIGFuYWx5emVfdmlnb3JfYnlfcGF0aChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgYm9vbCBiVmFyMTsKICBpbnQgaVZhcjI7CiAgYnl0ZSBiVmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIAogIGlWYXIyID0gcGFyYW1fMSArIDB4MjA7CiAgZG8gewogICAgYlZhcjMgPSAwOwogICAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogICAgaWYgKGJWYXIxKSB7CiAgICAgIHVWYXI0ID0gZ2V0QmFzZVByaW9yaXR5KCk7CiAgICAgIGJWYXIzID0gKGJ5dGUpdVZhcjQ7CiAgICB9CiAgICBiVmFyMSA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgICBpZiAoYlZhcjEpIHsKICAgICAgc2V0QmFzZVByaW9yaXR5KDB4ODApOwogICAgfQogICAgZnVuY18weDBjMmZhNThjKGlWYXIyLDEscGFyYW1fMik7CiAgICBiVmFyMSA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgICBpZiAoYlZhcjEpIHsKICAgICAgc2V0QmFzZVByaW9yaXR5KCh1aW50KWJWYXIzKTsKICAgIH0KICAgIGlWYXIyID0gaVZhcjIgKyA0OwogIH0gd2hpbGUgKGlWYXIyICE9IHBhcmFtXzEgKyAweDMwKTsKICByZXR1cm47Cn0KCgo=
+// analyze_vigor_by_path @ 0xc0430f6  (thumb)
+
+void analyze_vigor_by_path(int param_1,undefined4 param_2)
+
+{
+  bool bVar1;
+  int iVar2;
+  byte bVar3;
+  undefined4 uVar4;
+  
+  iVar2 = param_1 + 0x20;
+  do {
+    bVar3 = 0;
+    bVar1 = (bool)isCurrentModePrivileged();
+    if (bVar1) {
+      uVar4 = getBasePriority();
+      bVar3 = (byte)uVar4;
+    }
+    bVar1 = (bool)isCurrentModePrivileged();
+    if (bVar1) {
+      setBasePriority(0x80);
+    }
+    func_0x0c2fa58c(iVar2,1,param_2);
+    bVar1 = (bool)isCurrentModePrivileged();
+    if (bVar1) {
+      setBasePriority((uint)bVar3);
+    }
+    iVar2 = iVar2 + 4;
+  } while (iVar2 != param_1 + 0x30);
+  return;
+}
+
+

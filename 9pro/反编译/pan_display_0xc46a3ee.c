@@ -1,1 +1,11 @@
-Ly8gcGFuX2Rpc3BsYXkgQCAweGM0NmEzZWUgICh0aHVtYikKCnZvaWQgcGFuX2Rpc3BsYXkoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGZvciAoOyAocGFyYW1fMSAhPSAwICYmICgqKGJ5dGUgKikocGFyYW1fMSArIDYpICE9IHBhcmFtXzIpKTsgcGFyYW1fMSA9ICooaW50ICopKHBhcmFtXzEgKyAtOCkpIHsKICB9CiAgcmV0dXJuOwp9CgoK
+// pan_display @ 0xc46a3ee  (thumb)
+
+void pan_display(int param_1,uint param_2)
+
+{
+  for (; (param_1 != 0 && (*(byte *)(param_1 + 6) != param_2)); param_1 = *(int *)(param_1 + -8)) {
+  }
+  return;
+}
+
+

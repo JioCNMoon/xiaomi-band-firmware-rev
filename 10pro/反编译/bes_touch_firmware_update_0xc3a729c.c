@@ -1,1 +1,12 @@
-Ly8gYmVzX3RvdWNoX2Zpcm13YXJlX3VwZGF0ZSBAIDB4YzNhNzI5YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKYmVzX3RvdWNoX2Zpcm13YXJlX3VwZGF0ZQogICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDE1OCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// bes_touch_firmware_update @ 0xc3a729c  (FUN_0c3a2658)
+
+undefined4
+bes_touch_firmware_update
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x158,param_3,param_4,param_4);
+  return param_1;
+}
+
+

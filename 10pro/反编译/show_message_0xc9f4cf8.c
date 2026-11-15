@@ -1,1 +1,10 @@
-Ly8gc2hvd19tZXNzYWdlIEAgMHhjOWY0Y2Y4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzaG93X21lc3NhZ2Uodm9pZCkKCnsKICBmdW5jXzB4MGM5ZjcxYjgoKTsKICByZXR1cm47Cn0KCgo=
+// show_message @ 0xc9f4cf8  (FUN_0c3a2658)
+
+void show_message(void)
+
+{
+  func_0x0c9f71b8();
+  return;
+}
+
+

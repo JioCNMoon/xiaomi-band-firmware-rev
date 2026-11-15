@@ -1,1 +1,21 @@
-Ly8gc3RhdGljX2Nhc3QgQCAweGM2MjU4NTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHN0YXRpY19jYXN0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzIyMCBbOF07CiAgaW50IGlTdGFja18yMTg7CiAgCiAgZnVuY18weDBjNjBjNjE0KHBhcmFtXzEsYXVTdGFja18yMjApOwogIGRvIHsKICAgIHVWYXIxID0gZnVuY18weDBjNjBjNGI4KGF1U3RhY2tfMjIwLDB4MjAwKTsKICAgIGlWYXIyID0gZnVuY18weDBjMTJhZmQwKHVWYXIxLDEsMHgyMDAscGFyYW1fMik7CiAgICBpU3RhY2tfMjE4ID0gaVN0YWNrXzIxOCArIGlWYXIyOwogIH0gd2hpbGUgKGlWYXIyID09IDB4MjAwKTsKICBmdW5jXzB4MGM2MGM1NTAoYXVTdGFja18yMjApOwogIHJldHVybjsKfQoKCg==
+// static_cast @ 0xc625858  (FUN_0c3a2658)
+
+void static_cast(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined1 auStack_220 [8];
+  int iStack_218;
+  
+  func_0x0c60c614(param_1,auStack_220);
+  do {
+    uVar1 = func_0x0c60c4b8(auStack_220,0x200);
+    iVar2 = func_0x0c12afd0(uVar1,1,0x200,param_2);
+    iStack_218 = iStack_218 + iVar2;
+  } while (iVar2 == 0x200);
+  func_0x0c60c550(auStack_220);
+  return;
+}
+
+

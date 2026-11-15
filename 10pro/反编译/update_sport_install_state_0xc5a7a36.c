@@ -1,1 +1,21 @@
-Ly8gdXBkYXRlX3Nwb3J0X2luc3RhbGxfc3RhdGUgQCAweGM1YTdhMzYgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHVwZGF0ZV9zcG9ydF9pbnN0YWxsX3N0YXRlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgaVZhcjEgPSAoKiooY29kZSAqKikoaVJhbTIwMGViNjg4ICsgMHhjKSkoKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaVZhcjEgPSBmdW5jXzB4MGM0Yzg2ZTAoaVZhcjEsMCk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICB1VmFyMiA9IGZ1bmNfMHgwYzEyNWMzOCgweDJjYmU2MGY0KTsKICAgICAgZnVuY18weDBjNDBhOTUwKGlWYXIxLHVWYXIyKTsKICAgIH0KICAgIGZ1bmNfMHgwYzVhMjdlOCh1UmFtMjAxMWY5YTApOwogIH0KICByZXR1cm47Cn0KCgo=
+// update_sport_install_state @ 0xc5a7a36  (FUN_0c3a2658)
+
+void update_sport_install_state(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = (**(code **)(iRam200eb688 + 0xc))();
+  if (iVar1 != 0) {
+    iVar1 = func_0x0c4c86e0(iVar1,0);
+    if (iVar1 != 0) {
+      uVar2 = func_0x0c125c38(0x2cbe60f4);
+      func_0x0c40a950(iVar1,uVar2);
+    }
+    func_0x0c5a27e8(uRam2011f9a0);
+  }
+  return;
+}
+
+

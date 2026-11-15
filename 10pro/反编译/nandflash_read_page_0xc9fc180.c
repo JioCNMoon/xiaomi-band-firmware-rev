@@ -1,1 +1,22 @@
-Ly8gbmFuZGZsYXNoX3JlYWRfcGFnZSBAIDB4YzlmYzE4MCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKbmFuZGZsYXNoX3JlYWRfcGFnZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICAgICAgIHVuZGVmaW5lZDQgcGFyYW1fNSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzlmYjY5MCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NDQpKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSAweGZmZmZmZmZmOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gKCoqKGNvZGUgKiopKHBhcmFtXzEgKyAweDQ4KSkocGFyYW1fMSxpVmFyMSxwYXJhbV8zLCooY29kZSAqKikocGFyYW1fMSArIDB4NDgpLHBhcmFtXzUpOwogICAgZnVuY18weDBjMTM4ZmY4KGlWYXIxKTsKICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// nandflash_read_page @ 0xc9fc180  (FUN_0c3a2658)
+
+undefined4
+nandflash_read_page(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                   undefined4 param_5)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c9fb690(*(undefined4 *)(param_1 + 0x44));
+  if (iVar1 == 0) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    uVar2 = (**(code **)(param_1 + 0x48))(param_1,iVar1,param_3,*(code **)(param_1 + 0x48),param_5);
+    func_0x0c138ff8(iVar1);
+  }
+  return uVar2;
+}
+
+

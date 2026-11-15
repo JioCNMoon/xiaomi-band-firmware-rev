@@ -1,1 +1,10 @@
-Ly8gY2hlY2tfZmlsZV9oZWFkZXIgQCAweGMzOTY4OWUgICh0aHVtYikKCnZvaWQgY2hlY2tfZmlsZV9oZWFkZXIodm9pZCkKCnsKICBmdW5jXzB4MGMxZGNhMmEoKTsKICByZXR1cm47Cn0KCgo=
+// check_file_header @ 0xc39689e  (thumb)
+
+void check_file_header(void)
+
+{
+  func_0x0c1dca2a();
+  return;
+}
+
+

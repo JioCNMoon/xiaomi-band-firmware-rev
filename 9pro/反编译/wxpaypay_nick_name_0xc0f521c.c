@@ -1,1 +1,9 @@
-Ly8gd3hwYXlwYXlfbmlja19uYW1lIEAgMHhjMGY1MjFjICAodGh1bWIpCgp2b2lkIHd4cGF5cGF5X25pY2tfbmFtZSh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// wxpaypay_nick_name @ 0xc0f521c  (thumb)
+
+void wxpaypay_nick_name(void)
+
+{
+  return;
+}
+
+

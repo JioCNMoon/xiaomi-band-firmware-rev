@@ -1,1 +1,10 @@
-Ly8gY3JlYXRlX2xpdGVyYWxfZGlyIEAgMHhjOTdkYWYwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjcmVhdGVfbGl0ZXJhbF9kaXIodm9pZCkKCnsKICB0cnlfc2V0X2RlZmF1bHRfd2F0Y2hmYWNlKCk7CiAgcmV0dXJuOwp9CgoK
+// create_literal_dir @ 0xc97daf0  (FUN_0c3a2658)
+
+void create_literal_dir(void)
+
+{
+  try_set_default_watchface();
+  return;
+}
+
+

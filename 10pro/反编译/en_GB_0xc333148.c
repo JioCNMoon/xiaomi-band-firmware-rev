@@ -1,1 +1,10 @@
-Ly8gZW5fR0IgQCAweGMzMzMxNDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGVuX0dCKHZvaWQpCgp7CiAgZnVuY18weDBjMzI1YzU0KCk7CiAgcmV0dXJuOwp9CgoK
+// en_GB @ 0xc333148  (FUN_0c3a2658)
+
+void en_GB(void)
+
+{
+  func_0x0c325c54();
+  return;
+}
+
+

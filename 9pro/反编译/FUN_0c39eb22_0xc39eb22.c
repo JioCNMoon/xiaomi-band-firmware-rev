@@ -1,1 +1,32 @@
-Ly8gIEAgMHhjMzllYjIyICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5ZWIyMih1bmRlZmluZWQ0IHBhcmFtXzEsaW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIGludCBpVmFyMzsKICBpbnQgdW5hZmZfcjc7CiAgCiAgdVZhcjEgPSAoKiooY29kZSAqKikocGFyYW1fNCArIDB4MTApKSgpOwogIGZ1bmNfMHgwYzNiM2U2MCgodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpLHVWYXIxKTsKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHVuYWZmX3I0ICsgMHhkOCkgPDwgMHgxZikgPCAwKSB7CiAgICBmdW5jXzB4MGM0OTA4ZDQoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHhlMCksKih1aW50ICopKHVuYWZmX3I0ICsgMHhkOCkgJiAweGZmZmZmZmZlKTsKICB9CiAgdVZhcjEgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA4KTsKICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4Yyk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHhkOCkgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA0KTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweGRjKSA9IHVWYXIxOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4ZTApID0gdVZhcjI7CiAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKSh1bmFmZl9yNCArIDB4ZDgpIDw8IDB4MWYpIDwgMCkgewogICAgaVZhcjMgPSAqKGludCAqKSh1bmFmZl9yNCArIDB4ZTApOwogIH0KICBlbHNlIHsKICAgIGlWYXIzID0gdW5hZmZfcjQgKyAweGQ5OwogIH0KICAqcGFyYW1fMiA9IGlWYXIzOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc39eb22  (thumb)
+
+void FUN_0c39eb22(undefined4 param_1,int *param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int unaff_r4;
+  int iVar3;
+  int unaff_r7;
+  
+  uVar1 = (**(code **)(param_4 + 0x10))();
+  func_0x0c3b3e60((undefined4 *)(unaff_r7 + 4),uVar1);
+  if ((int)((uint)*(byte *)(unaff_r4 + 0xd8) << 0x1f) < 0) {
+    func_0x0c4908d4(*(undefined4 *)(unaff_r4 + 0xe0),*(uint *)(unaff_r4 + 0xd8) & 0xfffffffe);
+  }
+  uVar1 = *(undefined4 *)(unaff_r7 + 8);
+  uVar2 = *(undefined4 *)(unaff_r7 + 0xc);
+  *(undefined4 *)(unaff_r4 + 0xd8) = *(undefined4 *)(unaff_r7 + 4);
+  *(undefined4 *)(unaff_r4 + 0xdc) = uVar1;
+  *(undefined4 *)(unaff_r4 + 0xe0) = uVar2;
+  if ((int)((uint)*(byte *)(unaff_r4 + 0xd8) << 0x1f) < 0) {
+    iVar3 = *(int *)(unaff_r4 + 0xe0);
+  }
+  else {
+    iVar3 = unaff_r4 + 0xd9;
+  }
+  *param_2 = iVar3;
+  return;
+}
+
+

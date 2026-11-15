@@ -1,1 +1,38 @@
-Ly8gcmVmcmVzaERpc3BsYXlSYXRpbyBAIDB4YzNkZDYxMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcmVmcmVzaERpc3BsYXlSYXRpbyhpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMzNjBlNGMocGFyYW1fMSwweDJjY2YyZTJjLDB4MTksMCk7CiAgZnVuY18weDBjMzYwZTRjKHBhcmFtXzEsMHgyY2NmMmU0NCw1LDApOwogIGZ1bmNfMHgwYzM2MGU0YyhwYXJhbV8xLDB4MmNkNDY0YmMsMCk7CiAgZnVuY18weDBjMzYwZTRjKHBhcmFtXzEsMHgyY2NkYjkyMCwwKTsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjdmMzcwLDB4MmNiN2YzNjgsMik7CiAgaWYgKGlSYW0yMDEwYmNlNCA9PSAwKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjdmMzljLDB4MmNiN2YzNjgpOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzM2MGU0YyhpUmFtMjAxMGJjZTQsMHgyY2NmMmZjNCwweDE5LDApOwogIH0KICBmdW5jXzB4MGMxMzBkMjAoNywweDJjYjdmM2JjLDB4MmNiN2YzNjgsMik7CiAgaWYgKGlSYW0yMDEwYmNlNCA9PSAwKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjdmM2U4LDB4MmNiN2YzNjgpOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzM2MGU0YyhpUmFtMjAxMGJjZTQsMHgyY2NmMmZjNCw1LDMpOwogIH0KICBmdW5jXzB4MGMzZGQ0NDgocGFyYW1fMSwxKTsKICBpZiAoMCA8ICooaW50ICopKHBhcmFtXzEgKyAweDI0KSkgewogICAgZnVuY18weDBjMjI5NjUwKCk7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQpID0gMHhmZmZmZmZmZjsKICB9CiAgZnVuY18weDBjNGM4MTA4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyMCkpOwogIGZ1bmNfMHgwYzRjN2Q1MCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjApKTsKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4MjApICE9IDApIHsKICAgIGZ1bmNfMHgwYzRjODNjOCgpOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDIwKSA9IDA7CiAgfQogIHJldHVybjsKfQoKCg==
+// refreshDisplayRatio @ 0xc3dd610  (FUN_0c3a2658)
+
+void refreshDisplayRatio(int param_1)
+
+{
+  func_0x0c360e4c(param_1,0x2ccf2e2c,0x19,0);
+  func_0x0c360e4c(param_1,0x2ccf2e44,5,0);
+  func_0x0c360e4c(param_1,0x2cd464bc,0);
+  func_0x0c360e4c(param_1,0x2ccdb920,0);
+  func_0x0c130d20(6,0x2cb7f370,0x2cb7f368,2);
+  if (iRam2010bce4 == 0) {
+    func_0x0c130d20(3,0x2cb7f39c,0x2cb7f368);
+  }
+  else {
+    func_0x0c360e4c(iRam2010bce4,0x2ccf2fc4,0x19,0);
+  }
+  func_0x0c130d20(7,0x2cb7f3bc,0x2cb7f368,2);
+  if (iRam2010bce4 == 0) {
+    func_0x0c130d20(3,0x2cb7f3e8,0x2cb7f368);
+  }
+  else {
+    func_0x0c360e4c(iRam2010bce4,0x2ccf2fc4,5,3);
+  }
+  func_0x0c3dd448(param_1,1);
+  if (0 < *(int *)(param_1 + 0x24)) {
+    func_0x0c229650();
+    *(undefined4 *)(param_1 + 0x24) = 0xffffffff;
+  }
+  func_0x0c4c8108(*(undefined4 *)(param_1 + 0x20));
+  func_0x0c4c7d50(*(undefined4 *)(param_1 + 0x20));
+  if (*(int *)(param_1 + 0x20) != 0) {
+    func_0x0c4c83c8();
+    *(undefined4 *)(param_1 + 0x20) = 0;
+  }
+  return;
+}
+
+

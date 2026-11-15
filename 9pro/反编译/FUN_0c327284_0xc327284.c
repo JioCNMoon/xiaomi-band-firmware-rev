@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMzI3Mjg0ICAodGh1bWIpCgp1c2hvcnQgKiBGVU5fMGMzMjcyODQodWludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICB1c2hvcnQgKnB1VmFyMTsKICAKICBwdVZhcjEgPSAqKHVzaG9ydCAqKikoKnBpUmFtMjAwZDUxM2MgKyAweDQwKTsKICB3aGlsZSAoKHB1VmFyMSAhPSAodXNob3J0ICopMHgwICYmCiAgICAgICAgICgoKnB1VmFyMSAhPSBwYXJhbV8xIHx8ICgqKih1c2hvcnQgKiopKHB1VmFyMSArIDIpICE9IHBhcmFtXzIpKSkpKSB7CiAgICBwdVZhcjEgPSAqKHVzaG9ydCAqKikocHVWYXIxICsgLTIpOwogIH0KICByZXR1cm4gcHVWYXIxOwp9CgoK
+//  @ 0xc327284  (thumb)
+
+ushort * FUN_0c327284(uint param_1,uint param_2)
+
+{
+  ushort *puVar1;
+  
+  puVar1 = *(ushort **)(*piRam200d513c + 0x40);
+  while ((puVar1 != (ushort *)0x0 &&
+         ((*puVar1 != param_1 || (**(ushort **)(puVar1 + 2) != param_2))))) {
+    puVar1 = *(ushort **)(puVar1 + -2);
+  }
+  return puVar1;
+}
+
+

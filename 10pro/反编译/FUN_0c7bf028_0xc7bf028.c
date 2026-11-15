@@ -1,1 +1,15 @@
-Ly8gRlVOXzBjN2JmMDI4IEAgMHhjN2JmMDI4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3YmYwMjgodm9pZCkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrX2MgWzRdOwogIAogIHRvdWNoX2ZvbGRlcigpOwogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopaW5pdF9kYXRhYmFzZSgpOwogIGZ1bmNfMHgwYzIyNjM5OCgqcHVWYXIxLDB4ZmZmZmZmZmYsYXVTdGFja19jLDAsMCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c7bf028 @ 0xc7bf028  (FUN_0c3a2658)
+
+void FUN_0c7bf028(void)
+
+{
+  undefined4 *puVar1;
+  undefined1 auStack_c [4];
+  
+  touch_folder();
+  puVar1 = (undefined4 *)init_database();
+  func_0x0c226398(*puVar1,0xffffffff,auStack_c,0,0);
+  return;
+}
+
+

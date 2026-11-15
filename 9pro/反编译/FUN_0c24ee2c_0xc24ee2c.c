@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjRlZTJjICAodGh1bWIpCgppbnQgRlVOXzBjMjRlZTJjKHZvaWQpCgp7CiAgcmV0dXJuIGJSYW0yMDBjOWFiNCArIDE7Cn0KCgo=
+//  @ 0xc24ee2c  (thumb)
+
+int FUN_0c24ee2c(void)
+
+{
+  return bRam200c9ab4 + 1;
+}
+
+

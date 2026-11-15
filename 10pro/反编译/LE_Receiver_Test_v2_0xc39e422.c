@@ -1,1 +1,11 @@
-Ly8gTEVfUmVjZWl2ZXJfVGVzdF92MiBAIDB4YzM5ZTQyMiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgTEVfUmVjZWl2ZXJfVGVzdF92Mih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQKICAgICAgICAgICAgICAgICAgICAgICAgKQoKewogIEZVTl8wYzM2MGU0YyhwYXJhbV8xLDB4MmNkMTEzNDQscGFyYW1fNCk7CiAgcmV0dXJuOwp9CgoK
+// LE_Receiver_Test_v2 @ 0xc39e422  (FUN_0c3a2658)
+
+void LE_Receiver_Test_v2(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4
+                        )
+
+{
+  FUN_0c360e4c(param_1,0x2cd11344,param_4);
+  return;
+}
+
+

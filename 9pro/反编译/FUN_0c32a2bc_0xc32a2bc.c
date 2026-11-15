@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMzJhMmJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyYTJiYyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzEwIFs4XTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzMxNDQwNChhdVN0YWNrXzEwKTsKICAoKnBjUmFtMjAwZDUxZjApKGF1U3RhY2tfMTAsdVZhcjEpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc32a2bc  (thumb)
+
+void FUN_0c32a2bc(void)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_10 [8];
+  
+  uVar1 = func_0x0c314404(auStack_10);
+  (*pcRam200d51f0)(auStack_10,uVar1);
+  return;
+}
+
+

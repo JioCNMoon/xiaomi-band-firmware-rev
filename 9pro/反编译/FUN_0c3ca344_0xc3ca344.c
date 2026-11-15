@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjM2NhMzQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjYTM0NChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdXNob3J0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgYnl0ZSBiVmFyMTsKICB1aW50IHVuYWZmX3I0OwogIGJ5dGUgKnVuYWZmX3I1OwogIGludCAqdW5hZmZfcjY7CiAgY2hhciBjVmFyMjsKICB1bmRlZmluZWQ0ICpwdVZhcjM7CiAgCiAgZG8gewogICAgdW5hZmZfcjZbKHNob3J0KXBhcmFtXzNdID0gdW5hZmZfcjQ7CiAgICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICAgIGlmIChwYXJhbV80ID09IDApIHsKTEFCXzBjM2NhMzUwOgogICAgICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM3NGVkZmEsMHgyYzc0ZWEyYywweDJjNzUwYjdhKTsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgIH0KICAgIGVsc2UgewogICAgICAqKGJ5dGUgKikocGFyYW1fMSArIDB4MTgpID0gKihieXRlICopKHBhcmFtXzEgKyAweDE4KSAmIDB4YmYgfCAoYnl0ZSkoKHVuYWZmX3I0ICYgMSkgPDwgNik7CiAgICAgIEZVTl8wYzNjYTE0MCgpOwogICAgfQogICAgaWYgKChjaGFyKSp1bmFmZl9yNSA8ICdceDAxJykgZ290byBMQUJfMGMzY2EzNTA7CiAgICBiVmFyMSA9ICp1bmFmZl9yNSAtIDE7CiAgICBwYXJhbV8zID0gKHVzaG9ydCliVmFyMTsKICAgIHBhcmFtXzEgPSAqdW5hZmZfcjY7CiAgICBwYXJhbV80ID0gKGludCkoY2hhciliVmFyMTsKICAgICp1bmFmZl9yNSA9IGJWYXIxOwogICAgcHVWYXIzID0gKHVuZGVmaW5lZDQgKikweDIwMGQ2YjY4OwogICAgZm9yIChjVmFyMiA9ICdcMCc7IGNWYXIyIDwgcGFyYW1fNDsgY1ZhcjIgPSBjVmFyMiArICdceDAxJykgewogICAgICAqcHVWYXIzID0gcHVWYXIzWzFdOwogICAgICBwdVZhcjMgPSBwdVZhcjMgKyAxOwogICAgfQogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc3ca344  (thumb)
+
+void FUN_0c3ca344(int param_1,undefined4 param_2,ushort param_3,int param_4)
+
+{
+  byte bVar1;
+  uint unaff_r4;
+  byte *unaff_r5;
+  int *unaff_r6;
+  char cVar2;
+  undefined4 *puVar3;
+  
+  do {
+    unaff_r6[(short)param_3] = unaff_r4;
+    if (param_1 == 0) {
+      if (param_4 == 0) {
+LAB_0c3ca350:
+        func_0x0c06b0e8(6,0x2c74edfa,0x2c74ea2c,0x2c750b7a);
+        return;
+      }
+    }
+    else {
+      *(byte *)(param_1 + 0x18) = *(byte *)(param_1 + 0x18) & 0xbf | (byte)((unaff_r4 & 1) << 6);
+      FUN_0c3ca140();
+    }
+    if ((char)*unaff_r5 < '\x01') goto LAB_0c3ca350;
+    bVar1 = *unaff_r5 - 1;
+    param_3 = (ushort)bVar1;
+    param_1 = *unaff_r6;
+    param_4 = (int)(char)bVar1;
+    *unaff_r5 = bVar1;
+    puVar3 = (undefined4 *)0x200d6b68;
+    for (cVar2 = '\0'; cVar2 < param_4; cVar2 = cVar2 + '\x01') {
+      *puVar3 = puVar3[1];
+      puVar3 = puVar3 + 1;
+    }
+  } while( true );
+}
+
+

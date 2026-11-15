@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjMjI5YTdlIEAgMHhjMjI5YTdlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyMjlhN2UodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBwYXJhbV8xWzRdID0gJlVOS18wYzJlOTk4NTsKICBwYXJhbV8xWzVdID0gJlVOS18wYzJlOTk1MTsKICAqcGFyYW1fMSA9ICZVTktfMGMyZTk5YmQ7CiAgcGFyYW1fMVsxXSA9ICZVTktfMGMyZTk5NzE7CiAgcGFyYW1fMVsyXSA9ICZVTktfMGMyZTk5NWQ7CiAgcGFyYW1fMVszXSA9ICZVTktfMGMyZTk5YjE7CiAgcGFyYW1fMVs2XSA9ICZVTktfMGMyZTk5NDU7CiAgcGFyYW1fMVs3XSA9IHBhcmFtXzQ7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c229a7e @ 0xc229a7e  (FUN_0c3a2658)
+
+void FUN_0c229a7e(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  param_1[4] = &UNK_0c2e9985;
+  param_1[5] = &UNK_0c2e9951;
+  *param_1 = &UNK_0c2e99bd;
+  param_1[1] = &UNK_0c2e9971;
+  param_1[2] = &UNK_0c2e995d;
+  param_1[3] = &UNK_0c2e99b1;
+  param_1[6] = &UNK_0c2e9945;
+  param_1[7] = param_4;
+  return;
+}
+
+

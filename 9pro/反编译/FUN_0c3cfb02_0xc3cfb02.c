@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjM2NmYjAyICAodGh1bWIpCgppbnQgRlVOXzBjM2NmYjAyKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGJ5dGUgKnBiVmFyMjsKICBpbnQgaVN0YWNrX2M7CiAgCiAgaVN0YWNrX2MgPSAwOwogIHdoaWxlIChpVmFyMSA9IEZVTl8wYzNjZmFkNCgqKHVuZGVmaW5lZDEgKikqcGFyYW1fMSksIGlWYXIxICE9IDApIHsKICAgIHBiVmFyMiA9IChieXRlICopKnBhcmFtXzE7CiAgICAqcGFyYW1fMSA9IHBiVmFyMiArIDE7CiAgICBpU3RhY2tfYyA9ICh1aW50KSpwYlZhcjIgKyBpU3RhY2tfYyAqIDEwICsgLTB4MzA7CiAgfQogIHJldHVybiBpU3RhY2tfYzsKfQoKCg==
+//  @ 0xc3cfb02  (thumb)
+
+int FUN_0c3cfb02(undefined4 *param_1)
+
+{
+  int iVar1;
+  byte *pbVar2;
+  int iStack_c;
+  
+  iStack_c = 0;
+  while (iVar1 = FUN_0c3cfad4(*(undefined1 *)*param_1), iVar1 != 0) {
+    pbVar2 = (byte *)*param_1;
+    *param_1 = pbVar2 + 1;
+    iStack_c = (uint)*pbVar2 + iStack_c * 10 + -0x30;
+  }
+  return iStack_c;
+}
+
+

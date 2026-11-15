@@ -1,1 +1,17 @@
-Ly8gdXNlX2RlZmF1bHRfd2lkZ2V0X3NvcnQgQCAweGMxMTUxYTQgICh0aHVtYikKCnVuZGVmaW5lZDQgdXNlX2RlZmF1bHRfd2lkZ2V0X3NvcnQoYnl0ZSAqcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmICgqcGFyYW1fMSA8IDUpIHsKICAgIHVWYXIxID0gKCoqKGNvZGUgKiopKCh1aW50KSpwYXJhbV8xICogNCArIDB4MmM2NTAzZmMpKSgpOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// use_default_widget_sort @ 0xc1151a4  (thumb)
+
+undefined4 use_default_widget_sort(byte *param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (*param_1 < 5) {
+    uVar1 = (**(code **)((uint)*param_1 * 4 + 0x2c6503fc))();
+  }
+  else {
+    uVar1 = 1;
+  }
+  return uVar1;
+}
+
+

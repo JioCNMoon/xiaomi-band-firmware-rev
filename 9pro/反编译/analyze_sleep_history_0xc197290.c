@@ -1,1 +1,9 @@
-Ly8gYW5hbHl6ZV9zbGVlcF9oaXN0b3J5IEAgMHhjMTk3MjkwICAodGh1bWIpCgpib29sIGFuYWx5emVfc2xlZXBfaGlzdG9yeShpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgcmV0dXJuICooYnl0ZSAqKShwYXJhbV8xICsgMHhlKSA9PSBwYXJhbV8yIHx8IHBhcmFtXzIgPT0gMHgyYTsKfQoKCg==
+// analyze_sleep_history @ 0xc197290  (thumb)
+
+bool analyze_sleep_history(int param_1,uint param_2)
+
+{
+  return *(byte *)(param_1 + 0xe) == param_2 || param_2 == 0x2a;
+}
+
+

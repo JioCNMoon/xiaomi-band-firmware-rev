@@ -1,1 +1,11 @@
-Ly8gdGV4dF9zZWxlY3Rpb25fZW5kIEAgMHhjM2I0MTg0ICAodGh1bWIpCgp1bmRlZmluZWQ0IHRleHRfc2VsZWN0aW9uX2VuZCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdmlzaWJsZV9jbnQoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDRjKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// text_selection_end @ 0xc3b4184  (thumb)
+
+undefined4 text_selection_end(undefined4 param_1)
+
+{
+  visible_cnt();
+  func_0x0c4908d4(param_1,0x4c);
+  return param_1;
+}
+
+

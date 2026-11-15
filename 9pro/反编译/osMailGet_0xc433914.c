@@ -1,1 +1,9 @@
-Ly8gb3NNYWlsR2V0IEAgMHhjNDMzOTE0ICAodGh1bWIpCgp2b2lkIG9zTWFpbEdldCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// osMailGet @ 0xc433914  (thumb)
+
+void osMailGet(void)
+
+{
+  return;
+}
+
+

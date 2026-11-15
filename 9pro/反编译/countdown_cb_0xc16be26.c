@@ -1,1 +1,10 @@
-Ly8gY291bnRkb3duX2NiIEAgMHhjMTZiZTI2ICAodGh1bWIpCgp2b2lkIGNvdW50ZG93bl9jYih2b2lkKQoKewogIHNwb3J0X3JlY29yZF9saXN0X2RhdGFfcmVsZWFzZSgpOwogIHJldHVybjsKfQoKCg==
+// countdown_cb @ 0xc16be26  (thumb)
+
+void countdown_cb(void)
+
+{
+  sport_record_list_data_release();
+  return;
+}
+
+

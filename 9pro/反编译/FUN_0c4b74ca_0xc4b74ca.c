@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjNGI3NGNhICAodGh1bWIpCgp1bmRlZmluZWQyIEZVTl8wYzRiNzRjYShpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyA0KTsKfQoKCg==
+//  @ 0xc4b74ca  (thumb)
+
+undefined2 FUN_0c4b74ca(int param_1)
+
+{
+  return *(undefined2 *)(param_1 + 4);
+}
+
+

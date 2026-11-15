@@ -1,1 +1,35 @@
-Ly8gZ2V0X2hyIEAgMHhjMzBhYjY4ICAodGh1bWIpCgp2b2lkIGdldF9ocihpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgaW50IGlWYXI0OwogIHVuZGVmaW5lZDEgYXVTdGFja182MCBbNzZdOwogIAogIGlmICgoKHBhcmFtXzEgIT0gMCkgJiYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMSkgPDwgMHgxZikgPCAwKSkgJiYKICAgICAoMCA8ICooaW50ICopKHBhcmFtXzEgKyAweDI4KSkpIHsKICAgIGlWYXI0ID0gKihpbnQgKikocGFyYW1fMSArIDgpOwogICAgaVZhcjEgPSBGVU5fMGMzMDdiM2EoaVZhcjQpOwogICAgaVZhcjIgPSBGVU5fMGMzMDdjMTgoaVZhcjQsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI4KSxpVmFyMSxhdVN0YWNrXzYwKTsKICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgIGlmICgqKGludCAqKShpVmFyNCArIDB4ZjApICE9IDApIHsKICAgICAgICBGVU5fMGMzMGFhNTQoaVZhcjEpOwogICAgICB9CiAgICAgICooYnl0ZSAqKShwYXJhbV8xICsgMSkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDEpICYgMHhmZTsKICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDM0KSA9ICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MTBjKTsKICAgICAgdVZhcjMgPSBGVU5fMGMzMDZlZWUocGFyYW1fMSxpVmFyMSk7CiAgICAgIEZVTl8wYzMwOGNhNCh1VmFyMyxpVmFyMSArIDEwKTsKICAgICAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDc4KSA9PSAyKSB7CiAgICAgICAgdVZhcjMgPSBGVU5fMGMzMDhjMDgoaVZhcjEgKyAzMDApOwogICAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg4MCkgPSB1VmFyMzsKICAgICAgfQogICAgfQogICAgRlVOXzBjMzA3YjhhKGlWYXI0LGlWYXIxKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// get_hr @ 0xc30ab68  (thumb)
+
+void get_hr(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  undefined1 auStack_60 [76];
+  
+  if (((param_1 != 0) && ((int)((uint)*(byte *)(param_1 + 1) << 0x1f) < 0)) &&
+     (0 < *(int *)(param_1 + 0x28))) {
+    iVar4 = *(int *)(param_1 + 8);
+    iVar1 = FUN_0c307b3a(iVar4);
+    iVar2 = FUN_0c307c18(iVar4,*(undefined4 *)(param_1 + 0x28),iVar1,auStack_60);
+    if (iVar2 != 0) {
+      if (*(int *)(iVar4 + 0xf0) != 0) {
+        FUN_0c30aa54(iVar1);
+      }
+      *(byte *)(param_1 + 1) = *(byte *)(param_1 + 1) & 0xfe;
+      *(undefined4 *)(param_1 + 0x34) = *(undefined4 *)(iVar1 + 0x10c);
+      uVar3 = FUN_0c306eee(param_1,iVar1);
+      FUN_0c308ca4(uVar3,iVar1 + 10);
+      if (*(int *)(param_1 + 0x78) == 2) {
+        uVar3 = FUN_0c308c08(iVar1 + 300);
+        *(undefined4 *)(param_1 + 0x80) = uVar3;
+      }
+    }
+    FUN_0c307b8a(iVar4,iVar1);
+  }
+  return;
+}
+
+

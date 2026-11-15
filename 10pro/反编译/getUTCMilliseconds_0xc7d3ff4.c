@@ -1,1 +1,14 @@
-Ly8gZ2V0VVRDTWlsbGlzZWNvbmRzIEAgMHhjN2QzZmY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnZXRVVENNaWxsaXNlY29uZHModm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgKmluX3N0YWNrXzAwMDAwMDA4OwogIAogIHVWYXIxID0gRlVOX3VucmVzb2x2ZWQoKTsKICAqaW5fc3RhY2tfMDAwMDAwMDggPSB1VmFyMTsKICByZXR1cm47Cn0KCgo=
+// getUTCMilliseconds @ 0xc7d3ff4  (FUN_0c3a2658)
+
+void getUTCMilliseconds(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_stack_00000008;
+  
+  uVar1 = FUN_unresolved();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

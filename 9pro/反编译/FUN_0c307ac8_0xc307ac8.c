@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMzA3YWM4ICAodGh1bWIpCgppbnQgRlVOXzBjMzA3YWM4KGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGlmICgocGFyYW1fMiA8ICooaW50ICopKHBhcmFtXzEgKyAweGY0KSkgfHwgKCooaW50ICopKHBhcmFtXzEgKyAweGY4KSA8IHBhcmFtXzIpKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmYyNTM3LHBhcmFtXzIpOwogICAgRlVOXzBjMzAyNDFjKDB4MmM2ZjI1NzAsMHgxZSk7CiAgfQogIHJldHVybiAqKGludCAqKShwYXJhbV8xICsgMHgxM2MpICsgKHBhcmFtXzIgLSAqKGludCAqKShwYXJhbV8xICsgMHhmNCkpICogODsKfQoKCg==
+//  @ 0xc307ac8  (thumb)
+
+int FUN_0c307ac8(int param_1,int param_2)
+
+{
+  if ((param_2 < *(int *)(param_1 + 0xf4)) || (*(int *)(param_1 + 0xf8) < param_2)) {
+    func_0x0c06b0e8(6,0x2c6f2537,param_2);
+    FUN_0c30241c(0x2c6f2570,0x1e);
+  }
+  return *(int *)(param_1 + 0x13c) + (param_2 - *(int *)(param_1 + 0xf4)) * 8;
+}
+
+

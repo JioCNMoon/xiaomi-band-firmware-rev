@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMGUwODA2ICAodGh1bWIpCgp1aW50IEZVTl8wYzBlMDgwNihpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgCiAgaWYgKCpwYXJhbV8yID09ICpwYXJhbV8xKSB7CiAgICB1VmFyMSA9ICh1aW50KShpbnQpKGNoYXIpcGFyYW1fMVs1XSA+PiAweDFmOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMDsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc0e0806  (thumb)
+
+uint FUN_0c0e0806(int *param_1,int *param_2)
+
+{
+  uint uVar1;
+  
+  if (*param_2 == *param_1) {
+    uVar1 = (uint)(int)(char)param_1[5] >> 0x1f;
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

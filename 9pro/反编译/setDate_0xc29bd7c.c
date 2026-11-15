@@ -1,1 +1,18 @@
-Ly8gc2V0RGF0ZSBAIDB4YzI5YmQ3YyAgKHRodW1iKQoKdWludCBzZXREYXRlKHVpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKChpUmFtMjAwYjk2ODQgPT0gMCkgfHwgKDkgPCAodXNob3J0KSgqKHNob3J0ICopKGlSYW0yMDBiOTY4NCArIDB4YTBjKSAtIDFVKSkpIHsKICAgIHBhcmFtXzEgPSAwOwogIH0KICBlbHNlIGlmIChwYXJhbV8xICE9IDApIHsKICAgIGlWYXIxID0gc2V0VVRDSG91cnMoaVJhbTIwMGI5Njg0ICsgMHhhMGUscGFyYW1fMSArIDB4YTMpOwogICAgcGFyYW1fMSA9ICh1aW50KShpVmFyMSA9PSAwKTsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// setDate @ 0xc29bd7c  (thumb)
+
+uint setDate(uint param_1)
+
+{
+  int iVar1;
+  
+  if ((iRam200b9684 == 0) || (9 < (ushort)(*(short *)(iRam200b9684 + 0xa0c) - 1U))) {
+    param_1 = 0;
+  }
+  else if (param_1 != 0) {
+    iVar1 = setUTCHours(iRam200b9684 + 0xa0e,param_1 + 0xa3);
+    param_1 = (uint)(iVar1 == 0);
+  }
+  return param_1;
+}
+
+

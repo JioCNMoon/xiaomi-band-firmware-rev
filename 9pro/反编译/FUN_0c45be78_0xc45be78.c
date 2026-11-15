@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjNDViZTc4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ1YmU3OCh1bmRlZmluZWQ0IHBhcmFtXzEsZmxvYXQgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMTQ7CiAgCiAgdVN0YWNrXzE4ID0gMDsKICB1U3RhY2tfMTQgPSAwOwogIGZ1bmNfMHgwYzA1NjdkYyhwYXJhbV8xLDB4MjIsJnVTdGFja18xOCwyKTsKICAqcGFyYW1fMiA9IChmbG9hdCkobG9uZ2xvbmcpKGludCkoc2hvcnQpdVN0YWNrXzE4ICogMC4wMDE5NTMxMjUgKyAyMy4wOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc45be78  (thumb)
+
+void FUN_0c45be78(undefined4 param_1,float *param_2)
+
+{
+  undefined4 uStack_18;
+  undefined2 uStack_14;
+  
+  uStack_18 = 0;
+  uStack_14 = 0;
+  func_0x0c0567dc(param_1,0x22,&uStack_18,2);
+  *param_2 = (float)(longlong)(int)(short)uStack_18 * 0.001953125 + 23.0;
+  return;
+}
+
+

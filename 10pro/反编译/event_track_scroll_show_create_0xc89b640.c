@@ -1,1 +1,34 @@
-Ly8gZXZlbnRfdHJhY2tfc2Nyb2xsX3Nob3dfY3JlYXRlIEAgMHhjODliNjQwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNApldmVudF90cmFja19zY3JvbGxfc2hvd19jcmVhdGUKICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsaW50IHBhcmFtXzUpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgYWlTdGFja18zOCBbNF07CiAgaW50ICpwaVN0YWNrXzI4OwogIAogIGlWYXIxID0gKihpbnQgKikocGFyYW1fNSArIDgpOwogIGlWYXIyID0gKihpbnQgKikocGFyYW1fNSArIDB4MTApOwogIHBpU3RhY2tfMjggPSAoaW50ICopMHgwOwogIHBpU3RhY2tfMjggPSAoaW50ICopZnVuY18weDBjNjg5NjY0KDB4MjApOwogIGlmIChwaVN0YWNrXzI4ICE9IChpbnQgKikweDApIHsKICAgICoodWxvbmdsb25nICopKHBpU3RhY2tfMjggKyA0KSA9IENPTkNBVDQ0KHBhcmFtXzIscGFyYW1fMSk7CiAgICAqKHVsb25nbG9uZyAqKShwaVN0YWNrXzI4ICsgNikgPSBDT05DQVQ0NChwYXJhbV80LHBhcmFtXzMpOwogICAgcGlTdGFja18yOFsyXSA9IGlWYXIyOwogICAgKnBpU3RhY2tfMjggPSAweDJjZGIyODNjOwogIH0KICBmdW5jXzB4MGM4OGUzNzQoaVZhcjEgKyAweDRjLGFpU3RhY2tfMzgpOwogIGlmIChwaVN0YWNrXzI4ICE9IGFpU3RhY2tfMzgpIHsKICAgIGlmIChwaVN0YWNrXzI4ICE9IChpbnQgKikweDApIHsKICAgICAgKCoqKGNvZGUgKiopKCpwaVN0YWNrXzI4ICsgMHgxNCkpKCk7CiAgICB9CiAgICByZXR1cm4gMDsKICB9CiAgKCoqKGNvZGUgKiopKGFpU3RhY2tfMzhbMF0gKyAweDEwKSkoKTsKICByZXR1cm4gMDsKfQoKCg==
+// event_track_scroll_show_create @ 0xc89b640  (FUN_0c3a2658)
+
+undefined4
+event_track_scroll_show_create
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5)
+
+{
+  int iVar1;
+  int iVar2;
+  int aiStack_38 [4];
+  int *piStack_28;
+  
+  iVar1 = *(int *)(param_5 + 8);
+  iVar2 = *(int *)(param_5 + 0x10);
+  piStack_28 = (int *)0x0;
+  piStack_28 = (int *)func_0x0c689664(0x20);
+  if (piStack_28 != (int *)0x0) {
+    *(ulonglong *)(piStack_28 + 4) = CONCAT44(param_2,param_1);
+    *(ulonglong *)(piStack_28 + 6) = CONCAT44(param_4,param_3);
+    piStack_28[2] = iVar2;
+    *piStack_28 = 0x2cdb283c;
+  }
+  func_0x0c88e374(iVar1 + 0x4c,aiStack_38);
+  if (piStack_28 != aiStack_38) {
+    if (piStack_28 != (int *)0x0) {
+      (**(code **)(*piStack_28 + 0x14))();
+    }
+    return 0;
+  }
+  (**(code **)(aiStack_38[0] + 0x10))();
+  return 0;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gb25fcmVzdW1lIEAgMHhjMThmZjRhICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX3Jlc3VtZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMThmZWRjKCk7CiAgRlVOXzBjMTdmZGFjKHBhcmFtXzEpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// on_resume @ 0xc18ff4a  (thumb)
+
+undefined4 on_resume(undefined4 param_1)
+
+{
+  func_0x0c18fedc();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

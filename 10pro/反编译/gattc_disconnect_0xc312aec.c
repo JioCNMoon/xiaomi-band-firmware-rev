@@ -1,1 +1,22 @@
-Ly8gZ2F0dGNfZGlzY29ubmVjdCBAIDB4YzMxMmFlYyAgKEZVTl8wYzNhMjY1OCkKCmludCBnYXR0Y19kaXNjb25uZWN0KGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzMxMWU4OCgpOwogIGlmIChwYXJhbV8xID09IDApIHsKICAgIHBpVmFyMiA9IChpbnQgKikweDA7CiAgfQogIGVsc2UgewogICAgcGlWYXIyID0gKihpbnQgKiopKGlWYXIxICsgNCk7CiAgICB3aGlsZSAoKHBpVmFyMiAhPSAoaW50ICopMHgwICYmIChpVmFyMSA9IGZ1bmNfMHgwYzRjOTUxOChwaVZhcjJbNV0scGFyYW1fMSksIGlWYXIxICE9IDApKSkgewogICAgICBwaVZhcjIgPSAoaW50ICopKnBpVmFyMjsKICAgIH0KICB9CiAgcmV0dXJuIChpbnQpcGlWYXIyOwp9CgoK
+// gattc_disconnect @ 0xc312aec  (FUN_0c3a2658)
+
+int gattc_disconnect(int param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = func_0x0c311e88();
+  if (param_1 == 0) {
+    piVar2 = (int *)0x0;
+  }
+  else {
+    piVar2 = *(int **)(iVar1 + 4);
+    while ((piVar2 != (int *)0x0 && (iVar1 = func_0x0c4c9518(piVar2[5],param_1), iVar1 != 0))) {
+      piVar2 = (int *)*piVar2;
+    }
+  }
+  return (int)piVar2;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gbmZjX2Nqc29uX2dldF9jYXJkaW5mb19ieV9zZXJpYWwgQCAweGMxYWJiODAgICh0aHVtYikKCnZvaWQgbmZjX2Nqc29uX2dldF9jYXJkaW5mb19ieV9zZXJpYWwodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCB1bmFmZl9yMTA7CiAgCiAgaWYgKCooY2hhciAqKSh1bmFmZl9yMTAgKyA4KSA9PSAnXHgwMScpIHsKICAgIG9uX2Rlc3Ryb3lfZmFpbHVyZShwYXJhbV8xLCoodW5kZWZpbmVkMiAqKSh1bmFmZl9yMTAgKyAxMCkpOwogICAgRlVOXzBjMWE2Yjg4KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// nfc_cjson_get_cardinfo_by_serial @ 0xc1abb80  (thumb)
+
+void nfc_cjson_get_cardinfo_by_serial(undefined4 param_1)
+
+{
+  int unaff_r10;
+  
+  if (*(char *)(unaff_r10 + 8) == '\x01') {
+    on_destroy_failure(param_1,*(undefined2 *)(unaff_r10 + 10));
+    FUN_0c1a6b88();
+  }
+  return;
+}
+
+

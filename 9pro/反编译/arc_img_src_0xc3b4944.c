@@ -1,1 +1,13 @@
-Ly8gYXJjX2ltZ19zcmMgQCAweGMzYjQ5NDQgICh0aHVtYikKCnZvaWQgYXJjX2ltZ19zcmModW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBiZ19ncmFkX3N0b3AocGFyYW1fMixwYXJhbV8zLHBhcmFtXzEscGFyYW1fNCxwYXJhbV80KTsKICBmdW5jXzB4MGMxYzExNTgocGFyYW1fMSwmVU5LXzBjNDM1Y2RkLDB4MjMsdVZhcjEpOwogIHJldHVybjsKfQoKCg==
+// arc_img_src @ 0xc3b4944  (thumb)
+
+void arc_img_src(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = bg_grad_stop(param_2,param_3,param_1,param_4,param_4);
+  func_0x0c1c1158(param_1,&UNK_0c435cdd,0x23,uVar1);
+  return;
+}
+
+

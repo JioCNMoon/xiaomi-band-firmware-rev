@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMTI0YmQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzEyNGJkOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIHVTdGFja18xYyA9IHBhcmFtXzE7CiAgdVN0YWNrXzE4ID0gcGFyYW1fNDsKICB1U3RhY2tfMTQgPSBwYXJhbV80OwogIHdoaWxlIChpVmFyMSA9IGZ1bmNfMHgwYzEyYzU5NigmdVN0YWNrXzFjKSwgaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjMTJkMzIwKCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4YykpOwogIH0KICBmdW5jXzB4MGMxMmQzMjAocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc124bd8  (thumb)
+
+void FUN_0c124bd8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_1c = param_1;
+  uStack_18 = param_4;
+  uStack_14 = param_4;
+  while (iVar1 = func_0x0c12c596(&uStack_1c), iVar1 != 0) {
+    func_0x0c12d320(*(undefined4 *)(iVar1 + 0xc));
+  }
+  func_0x0c12d320(param_1);
+  return;
+}
+
+

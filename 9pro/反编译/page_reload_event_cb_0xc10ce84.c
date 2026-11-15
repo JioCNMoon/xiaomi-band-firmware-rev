@@ -1,1 +1,9 @@
-Ly8gcGFnZV9yZWxvYWRfZXZlbnRfY2IgQCAweGMxMGNlODQgICh0aHVtYikKCmJvb2wgcGFnZV9yZWxvYWRfZXZlbnRfY2IodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICByZXR1cm4gcGFyYW1fNCA9PSAwICYmIHBhcmFtXzMgPT0gMDsKfQoKCg==
+// page_reload_event_cb @ 0xc10ce84  (thumb)
+
+bool page_reload_event_cb(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  return param_4 == 0 && param_3 == 0;
+}
+
+

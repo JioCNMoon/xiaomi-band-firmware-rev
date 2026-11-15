@@ -1,1 +1,12 @@
-Ly8gc2VsZWN0ZWRDb2xvciBAIDB4YzNlYmE4NCAgKEZVTl8wYzNhMjY1OCkKCmJvb2wgc2VsZWN0ZWRDb2xvcih1bmRlZmluZWQ0IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGNoYXIgY1ZhcjE7CiAgCiAgY1ZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzIgKyAweDEwKSkocGFyYW1fMik7CiAgcmV0dXJuIChieXRlKShjVmFyMSAtIDJVKSA8IDk7Cn0KCgo=
+// selectedColor @ 0xc3eba84  (FUN_0c3a2658)
+
+bool selectedColor(undefined4 param_1,int *param_2)
+
+{
+  char cVar1;
+  
+  cVar1 = (**(code **)(*param_2 + 0x10))(param_2);
+  return (byte)(cVar1 - 2U) < 9;
+}
+
+

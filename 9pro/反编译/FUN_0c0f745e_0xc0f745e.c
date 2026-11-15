@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMGY3NDVlICAodGh1bWIpCgppbnQgRlVOXzBjMGY3NDVlKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgZG8gewogICAgaWYgKHBhcmFtXzIgPCAxKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaVZhcjEgPSBGVU5fMGMwZjc0NDgocGFyYW1fMSxwYXJhbV8yICsgLTEpOwogICAgcGFyYW1fMiA9IHBhcmFtXzIgKyAtMTsKICB9IHdoaWxlICgqKGNoYXIgKikoaVZhcjEgKyA5KSA9PSAnXHgwMycpOwogIHJldHVybiAqKGJ5dGUgKikoaVZhcjEgKyAxMCkgKyAxOwp9CgoK
+//  @ 0xc0f745e  (thumb)
+
+int FUN_0c0f745e(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  
+  do {
+    if (param_2 < 1) {
+      return 0;
+    }
+    iVar1 = FUN_0c0f7448(param_1,param_2 + -1);
+    param_2 = param_2 + -1;
+  } while (*(char *)(iVar1 + 9) == '\x03');
+  return *(byte *)(iVar1 + 10) + 1;
+}
+
+

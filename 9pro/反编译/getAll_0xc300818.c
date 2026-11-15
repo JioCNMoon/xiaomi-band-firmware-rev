@@ -1,1 +1,16 @@
-Ly8gZ2V0QWxsIEAgMHhjMzAwODE4ICAodGh1bWIpCgp1bmRlZmluZWQ0IGdldEFsbCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGV4dHJhb3V0X3IxOwogIAogIGlmIChwYXJhbV8yID09IDApIHsKICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjNmYwZDZjLDB4MzY3LDApOwogICAgcGFyYW1fMiA9IGV4dHJhb3V0X3IxOwogIH0KICBmdW5jXzB4MGMwNzA3OTAocGFyYW1fMik7CiAgcmV0dXJuIDA7Cn0KCgo=
+// getAll @ 0xc300818  (thumb)
+
+undefined4 getAll(undefined4 param_1,int param_2)
+
+{
+  int extraout_r1;
+  
+  if (param_2 == 0) {
+    func_0x0c064b8a(0x2c6f0d6c,0x367,0);
+    param_2 = extraout_r1;
+  }
+  func_0x0c070790(param_2);
+  return 0;
+}
+
+

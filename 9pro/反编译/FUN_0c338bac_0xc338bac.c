@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMzM4YmFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzOGJhYyhieXRlICpwYXJhbV8xLGludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBieXRlICpwYlZhcjE7CiAgYnl0ZSAqcGJWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCB1VmFyNDsKICAKICBwYlZhcjIgPSBwYXJhbV8xICsgcGFyYW1fMjsKICBkbyB7CiAgICBwYlZhcjEgPSBwYXJhbV8xICsgMTsKICAgIHVWYXI0ID0gKCpwYXJhbV8xIF4gcGFyYW1fMykgJiAweGZmIF4gKCgqcGFyYW1fMSBeIHBhcmFtXzMpICYgMHhmKSA8PCA0OwogICAgdVZhcjMgPSB1VmFyNCA8PCAzIF4gdVZhcjQgPDwgOCBeIHBhcmFtXzMgPj4gODsKICAgIHBhcmFtXzMgPSB1VmFyMyBeIHVWYXI0ID4+IDQ7CiAgICBwYXJhbV8xID0gcGJWYXIxOwogIH0gd2hpbGUgKHBiVmFyMiAhPSBwYlZhcjEpOwogICpwYlZhcjIgPSAoYnl0ZSlwYXJhbV8zOwogIHBiVmFyMlsxXSA9IChieXRlKSh1VmFyMyA+PiA4KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc338bac  (thumb)
+
+void FUN_0c338bac(byte *param_1,int param_2,uint param_3)
+
+{
+  byte *pbVar1;
+  byte *pbVar2;
+  uint uVar3;
+  uint uVar4;
+  
+  pbVar2 = param_1 + param_2;
+  do {
+    pbVar1 = param_1 + 1;
+    uVar4 = (*param_1 ^ param_3) & 0xff ^ ((*param_1 ^ param_3) & 0xf) << 4;
+    uVar3 = uVar4 << 3 ^ uVar4 << 8 ^ param_3 >> 8;
+    param_3 = uVar3 ^ uVar4 >> 4;
+    param_1 = pbVar1;
+  } while (pbVar2 != pbVar1);
+  *pbVar2 = (byte)param_3;
+  pbVar2[1] = (byte)(uVar3 >> 8);
+  return;
+}
+
+

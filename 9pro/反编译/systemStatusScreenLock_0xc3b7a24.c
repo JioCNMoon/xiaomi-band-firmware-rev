@@ -1,1 +1,17 @@
-Ly8gc3lzdGVtU3RhdHVzU2NyZWVuTG9jayBAIDB4YzNiN2EyNCAgKHRodW1iKQoKaW50IHN5c3RlbVN0YXR1c1NjcmVlbkxvY2sodm9pZCkKCnsKICBpbnQgYWlTdGFja18xOCBbMl07CiAgaW50IGlTdGFja18xMDsKICAKICBmdW5jXzB4MGM0MzQ5YzAoYWlTdGFja18xOCwwLDB4MTApOwogIGZ1bmNfMHgwYzAzYjA5NCgxLGFpU3RhY2tfMTgpOwogIGlmICg0OTk5OTk5OTkgPCBpU3RhY2tfMTApIHsKICAgIGFpU3RhY2tfMThbMF0gPSBhaVN0YWNrXzE4WzBdICsgMTsKICB9CiAgcmV0dXJuIGFpU3RhY2tfMThbMF07Cn0KCgo=
+// systemStatusScreenLock @ 0xc3b7a24  (thumb)
+
+int systemStatusScreenLock(void)
+
+{
+  int aiStack_18 [2];
+  int iStack_10;
+  
+  func_0x0c4349c0(aiStack_18,0,0x10);
+  func_0x0c03b094(1,aiStack_18);
+  if (499999999 < iStack_10) {
+    aiStack_18[0] = aiStack_18[0] + 1;
+  }
+  return aiStack_18[0];
+}
+
+

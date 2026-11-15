@@ -1,1 +1,20 @@
-Ly8gY3JlYXRlX3dvcmxkY2xvY2tfbGlzdCBAIDB4YzE4YzgwNCAgKHRodW1iKQoKdW5kZWZpbmVkOCBjcmVhdGVfd29ybGRjbG9ja19saXN0KHZvaWQpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVN0YWNrXzE4OwogIGludCBpU3RhY2tfMTQ7CiAgaW50IGlTdGFja18xMDsKICAKICBmdW5jXzB4MGM0MzQ5YzAoJnVTdGFja18xOCwwLDB4MTApOwogIGZ1bmNfMHgwYzAzYjA5NCgwLCZ1U3RhY2tfMTgpOwogIHVWYXIxID0gKHVpbnQpKCh1bG9uZ2xvbmcpdVN0YWNrXzE4ICogMTAwMDAwMCk7CiAgdVZhcjIgPSBpU3RhY2tfMTAgLyAxMDAwOwogIHJldHVybiBDT05DQVQ0NChpU3RhY2tfMTQgKiAxMDAwMDAwICsgKGludCkoKHVsb25nbG9uZyl1U3RhY2tfMTggKiAxMDAwMDAwID4+IDB4MjApICsKICAgICAgICAgICAgICAgICAgKChpbnQpdVZhcjIgPj4gMHgxZikgKyAodWludClDQVJSWTQodVZhcjEsdVZhcjIpLHVWYXIxICsgdVZhcjIpOwp9CgoK
+// create_worldclock_list @ 0xc18c804  (thumb)
+
+undefined8 create_worldclock_list(void)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uStack_18;
+  int iStack_14;
+  int iStack_10;
+  
+  func_0x0c4349c0(&uStack_18,0,0x10);
+  func_0x0c03b094(0,&uStack_18);
+  uVar1 = (uint)((ulonglong)uStack_18 * 1000000);
+  uVar2 = iStack_10 / 1000;
+  return CONCAT44(iStack_14 * 1000000 + (int)((ulonglong)uStack_18 * 1000000 >> 0x20) +
+                  ((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar1,uVar2),uVar1 + uVar2);
+}
+
+

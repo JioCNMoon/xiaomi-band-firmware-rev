@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMjYwZGJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2MGRiYyh2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICAKICB1VmFyMiA9IDA7CiAgZG8gewogICAgdVZhcjEgPSB1VmFyMiAmIDB4ZmY7CiAgICB1VmFyMiA9IHVWYXIyICsgMTsKICAgIEZVTl91bnJlc29sdmVkKHVWYXIxLDApOwogIH0gd2hpbGUgKHVWYXIyICE9IDUpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc260dbc  (thumb)
+
+void FUN_0c260dbc(void)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  uVar2 = 0;
+  do {
+    uVar1 = uVar2 & 0xff;
+    uVar2 = uVar2 + 1;
+    FUN_unresolved(uVar1,0);
+  } while (uVar2 != 5);
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gbWl3ZWFyX3Nhcl9yY3ZyX2NvbXBsZXRlIEAgMHhjNGRmMDJjICAodGh1bWIpCgp2b2lkIG1pd2Vhcl9zYXJfcmN2cl9jb21wbGV0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja180OCBbNzJdOwogIAogIEZVTl8wYzRkZWM0YyhhdVN0YWNrXzQ4LHBhcmFtXzIpOwogIEZVTl8wYzRkZWQ4YyhwYXJhbV8xLGF1U3RhY2tfNDgpOwogIHJldHVybjsKfQoKCg==
+// miwear_sar_rcvr_complete @ 0xc4df02c  (thumb)
+
+void miwear_sar_rcvr_complete(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined1 auStack_48 [72];
+  
+  FUN_0c4dec4c(auStack_48,param_2);
+  FUN_0c4ded8c(param_1,auStack_48);
+  return;
+}
+
+

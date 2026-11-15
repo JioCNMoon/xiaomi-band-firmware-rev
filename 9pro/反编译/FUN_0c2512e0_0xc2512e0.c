@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjUxMmUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzI1MTJlMCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQxIGF1U3RhY2tfNjggWzhdOwogIHVuZGVmaW5lZDEgdVN0YWNrXzYwOwogIGNoYXIgY1N0YWNrXzFmOwogIAogIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzY4LDAsMHg2MCk7CiAgYXVTdGFja182OFswXSA9IDU7CiAgdVN0YWNrXzYwID0gMHgxOTsKICBpVmFyMSA9IGZ1bmNfMHgwYzQxZDk1YygweDJjNmFjZmFmLDApOwogIGNTdGFja18xZiA9IChpVmFyMSA9PSAxKSAqICdceDAyJzsKICBmdW5jXzB4MGMyZjQwZmMoYXVTdGFja182OCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2512e0  (thumb)
+
+void FUN_0c2512e0(void)
+
+{
+  int iVar1;
+  undefined1 auStack_68 [8];
+  undefined1 uStack_60;
+  char cStack_1f;
+  
+  func_0x0c4349c0(auStack_68,0,0x60);
+  auStack_68[0] = 5;
+  uStack_60 = 0x19;
+  iVar1 = func_0x0c41d95c(0x2c6acfaf,0);
+  cStack_1f = (iVar1 == 1) * '\x02';
+  func_0x0c2f40fc(auStack_68);
+  return;
+}
+
+

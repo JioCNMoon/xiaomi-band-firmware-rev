@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMGE2NGIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzBhNjRiMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogICgqcGNSYW0yMDBhMDFhOCkocGFyYW1fMSwwLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0a64b0  (thumb)
+
+void FUN_0c0a64b0(undefined4 param_1,undefined4 param_2)
+
+{
+  (*pcRam200a01a8)(param_1,0,param_2);
+  return;
+}
+
+

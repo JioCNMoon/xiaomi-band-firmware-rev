@@ -1,1 +1,24 @@
-Ly8ganVtcF9hcHAgQCAweGMwMjU1MzQgIChGVU5fMGMzYTI2NTgpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMwMjU1Mzg6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFBvc3NpYmxlIFBJQyBjb25zdHJ1Y3Rpb24gYXQgMHgwYzAyNTU0ZTogQ2hhbmdpbmcgY2FsbCB0byBicmFuY2ggKi8KLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMDI1NTY0OiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjU1NTIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNTUzYykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI1NTQyKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjU1NjgpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNTU3YSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI1NTcyKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjUzOTQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNTNhOCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI1MzlhKSAqLwoKdm9pZCBqdW1wX2FwcCh2b2lkKQoKewogIGRvIHsKICB9IHdoaWxlIChpUmFtNDAxNjA0MDQgPDwgMHgxZiA8IDApOwogIHJldHVybjsKfQoKCg==
+// jump_app @ 0xc025534  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c025538: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c02554e: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c025564: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c025552) */
+/* WARNING: Removing unreachable block (ram,0x0c02553c) */
+/* WARNING: Removing unreachable block (ram,0x0c025542) */
+/* WARNING: Removing unreachable block (ram,0x0c025568) */
+/* WARNING: Removing unreachable block (ram,0x0c02557a) */
+/* WARNING: Removing unreachable block (ram,0x0c025572) */
+/* WARNING: Removing unreachable block (ram,0x0c025394) */
+/* WARNING: Removing unreachable block (ram,0x0c0253a8) */
+/* WARNING: Removing unreachable block (ram,0x0c02539a) */
+
+void jump_app(void)
+
+{
+  do {
+  } while (iRam40160404 << 0x1f < 0);
+  return;
+}
+
+

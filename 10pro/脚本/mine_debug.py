@@ -1,1 +1,159 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKQkVTL051dHRYIOiwg+ivleS/oeaBr+WMuuaMluaOmOWZqAoK5bey6KeC5a+f5Yiw55qE6KeE5b6LOgogIC0gMHhBNjJCRUMg6LW35piv5aSn6YePICLnrKblj7flkI0gLyDmupDmlofku7bot6/lvoQiIOa3t+WQiOeahOWtl+espuS4suWMugogIC0g5ZCM5LiA5rqQ5paH5Lu255qE5aSa5Liq56ym5Y+35ZCN6L+e57ut5Ye6546wICjpk77mjqXpobrluo8pCiAgLSDlrZjlnKggIi4uLy4uL251dHR4L2FyY2gvYXJtL3NyYy9hcm12OC1tL2FybV9idXNfZmF1bHQuYyIg562JIF9fRklMRV9fIOi3r+W+hAoK55uu5qCHOiDmiornrKblj7flkI0gLT4g55yf5a6e5Ye95pWw5Zyw5Z2AIOWFs+iBlOi1t+adpS4K5YGH6K6+OiBCRVMg6ZO+5o6l5Zmo5L+d55WZ5LqGIC5zeW10YWIg55qE5ZCN5a2X6KGoLCDkvYblnLDlnYDmlbDnu4Tooqsgc3RyaXAuCiAgICAgIOS9hiBfX0ZJTEVfXy9fX0xJTkVfXyDosIPor5Xkv6Hmga/pgJrluLjkuI7lnLDlnYDmiJDlr7nlrZjmlL4gKERXQVJGIOihjOihqCkuCgrnrZbnlaU6CiAgMSkg5a6M5pW05oq95Y+W56ym5Y+35ZCNICsg5rqQ5paH5Lu26Lev5b6ELCDlu7rnq4sgKOa6kOaWh+S7tiAtPiBb56ym5Y+35ZCNXSkg5YiG57uECiAgMikg5omr5o+P5omA5pyJ5Yy65Z+fLCDlr7vmib4gdTMyIOWAvOiQveWcqCBbMHgwQzAwMDAwMCwgMHgwRDMwMDAwMCkg55qE6KGoCiAgICAgKOWNsyDmjIfpkojooaggLyB2dGFibGUgLyDnu5PmnoTkvZPkuK3nmoTlh73mlbDmjIfpkogpCiAgMykg5a+75om+IERXQVJGLWlzaCDooYzooag6ICjlnLDlnYAsIOaWh+S7tue0ouW8lSwg6KGM5Y+3KSDkuInlhYPnu4QKIiIiCmltcG9ydCBzdHJ1Y3QsIHJlLCBqc29uLCBvcywgc3lzLCBjb2xsZWN0aW9ucwoKQVAgPSAweDBDMDAwMDAwCkZMQVNIX0hJID0gMHgwRDMwMDAwMAoKCmRlZiBsb2FkKHNyYyk6CiAgICBkYXRhID0gb3BlbihzcmMsICdyYicpLnJlYWQoKQogICAgcmV0dXJuIGRhdGEsIGxlbihkYXRhKQoKCmRlZiBzY2FuX3N0cmluZ3MoZGF0YSk6CiAgICAiIiLov5Tlm54gKG9mZnNldCwgdGV4dCkg5YiX6KGoLCDlkKsgQyDlrZfnrKbkuLIiIiIKICAgIG91dCA9IFtdCiAgICBpLCBOID0gMCwgbGVuKGRhdGEpCiAgICB3aGlsZSBpIDwgTjoKICAgICAgICBpZiAweDIwIDw9IGRhdGFbaV0gPCAweDdmOgogICAgICAgICAgICBqID0gaQogICAgICAgICAgICB3aGlsZSBqIDwgTiBhbmQgMHgyMCA8PSBkYXRhW2pdIDwgMHg3ZjoKICAgICAgICAgICAgICAgIGogKz0gMQogICAgICAgICAgICBpZiBqIDwgTiBhbmQgZGF0YVtqXSA9PSAwOgogICAgICAgICAgICAgICAgb3V0LmFwcGVuZCgoaSwgZGF0YVtpOmpdLmRlY29kZSgnYXNjaWknLCAnaWdub3JlJykpKQogICAgICAgICAgICAgICAgaSA9IGogKyAxCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBpID0gaiArIDEKICAgICAgICBlbHNlOgogICAgICAgICAgICBpICs9IDEKICAgIHJldHVybiBvdXQKCgpkZWYgbWFpbigpOgogICAgc3JjID0gc3lzLmFyZ3ZbMV0gaWYgbGVuKHN5cy5hcmd2KSA+IDEgZWxzZSAndmVsYV9hcC5iaW4nCiAgICBvdXRkaXIgPSBzeXMuYXJndlsyXSBpZiBsZW4oc3lzLmFyZ3YpID4gMiBlbHNlICdhbmFseXNpcycKICAgIG9zLm1ha2VkaXJzKG91dGRpciwgZXhpc3Rfb2s9VHJ1ZSkKICAgIGRhdGEsIE4gPSBsb2FkKHNyYykKICAgIHN0cmluZ3MgPSBzY2FuX3N0cmluZ3MoZGF0YSkKICAgIHByaW50KGYnWypdIEMg5a2X56ym5LiyIHtsZW4oc3RyaW5ncyl9JykKCiAgICAjIC0tLS0gMSkg5YiG57G7OiDnrKblj7flkI0gdnMg5paH5Lu26Lev5b6EIHZzIOWFtuS7liAtLS0tCiAgICByZV9zeW0gPSByZS5jb21waWxlKHInXlthLXpfXVthLXowLTlfXSokJykKICAgIHJlX2ZpbGUgPSByZS5jb21waWxlKHInXlsuL11bXlxzXSpcLihjfGh8Y2N8Y3BwfFMpJCcpCiAgICBzeW1zLCBmaWxlcywgb3RoZXJzID0gW10sIFtdLCBbXQogICAgZm9yIG9mZiwgcyBpbiBzdHJpbmdzOgogICAgICAgIGlmIHJlX2ZpbGUubWF0Y2gocyk6CiAgICAgICAgICAgIGZpbGVzLmFwcGVuZCgob2ZmLCBzKSkKICAgICAgICBlbGlmIHJlX3N5bS5tYXRjaChzKSBhbmQgbGVuKHMpID49IDM6CiAgICAgICAgICAgIHN5bXMuYXBwZW5kKChvZmYsIHMpKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIG90aGVycy5hcHBlbmQoKG9mZiwgcykpCiAgICBwcmludChmJ1sqXSDnrKblj7flkI0ge2xlbihzeW1zKX0sIOaWh+S7tui3r+W+hCB7bGVuKGZpbGVzKX0sIOWFtuS7liB7bGVuKG90aGVycyl9JykKCiAgICB3aXRoIG9wZW4ob3MucGF0aC5qb2luKG91dGRpciwgJzI1X3NvdXJjZV9maWxlcy50c3YnKSwgJ3cnKSBhcyBmOgogICAgICAgIGYud3JpdGUoJ2ZsYXNoX29mZnNldFx0cGF0aFxuJykKICAgICAgICBmb3IgbywgcyBpbiBmaWxlczoKICAgICAgICAgICAgZi53cml0ZShmJzB4e286MDhYfVx0e3N9XG4nKQogICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbihvdXRkaXIsICcyNl9hbGxfc3ltYm9scy50c3YnKSwgJ3cnKSBhcyBmOgogICAgICAgIGYud3JpdGUoJ2ZsYXNoX29mZnNldFx0bmFtZVxuJykKICAgICAgICBmb3IgbywgcyBpbiBzeW1zOgogICAgICAgICAgICBmLndyaXRlKGYnMHh7bzowOFh9XHR7c31cbicpCiAgICBwcmludChmJ1sqXSAtPiAyNV9zb3VyY2VfZmlsZXMudHN2IC8gMjZfYWxsX3N5bWJvbHMudHN2JykKCiAgICAjIC0tLS0gMikg5om+5Ye95pWw5oyH6ZKI6KGoOiDov57nu60gdTMyIOiQveWcqCBmbGFzaCDku6PnoIHljLogLS0tLQogICAgIyDku6PnoIHljLo6IOS7jiBib290IGhlYWRlciDlkI7nmoQgMHgxMCDliLAgMHhBMDAwMDAg5bem5Y+zICjlrZfnrKbkuLLljLrotbfngrkpCiAgICBDT0RFX0xPLCBDT0RFX0hJID0gMHgwQzAwMDAxMCwgMHgwQzAwMDAwMCArIDB4QTAwMDAwCiAgICBwcmludChmJ1sqXSDmiavmj4/lh73mlbDmjIfpkojooaggKHUzMiBpbiAweHtDT0RFX0xPOjA4WH0uLjB4e0NPREVfSEk6MDhYfSkgLi4uJykKICAgICMg57uf6K6h5q+PIDRLQiDnqpflj6Pph4zmnInlpJrlsJHov57nu60gMysg5Liq6L+Z5qC355qE5oyH6ZKICiAgICBydW5zID0gW10KICAgIGkgPSAwCiAgICB3aGlsZSBpIDwgTiAtIDQ6CiAgICAgICAgdiA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBkYXRhLCBpKVswXQogICAgICAgIGlmIENPREVfTE8gPD0gdiA8IENPREVfSEk6CiAgICAgICAgICAgIGogPSBpCiAgICAgICAgICAgIGNudCA9IDAKICAgICAgICAgICAgd2hpbGUgaiA8IE4gLSA0OgogICAgICAgICAgICAgICAgdnYgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgailbMF0KICAgICAgICAgICAgICAgIGlmIENPREVfTE8gPD0gdnYgPCBDT0RFX0hJOgogICAgICAgICAgICAgICAgICAgIGNudCArPSAxOyBqICs9IDQKICAgICAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgaWYgY250ID49IDM6CiAgICAgICAgICAgICAgICBydW5zLmFwcGVuZCgoaSwgY250KSkKICAgICAgICAgICAgaSA9IG1heChqLCBpICsgNCkKICAgICAgICBlbHNlOgogICAgICAgICAgICBpICs9IDQKICAgIHRvdCA9IHN1bShjIGZvciBfLCBjIGluIHJ1bnMpCiAgICBwcmludChmJ1sqXSDmjIfpkojooajmrrUge2xlbihydW5zKX0g5LiqLCDlhbEge3RvdH0g5Liq5oyH6ZKIJykKICAgIHJ1bnMuc29ydChrZXk9bGFtYmRhIHg6IC14WzFdKQogICAgZm9yIG8sIGMgaW4gcnVuc1s6MTVdOgogICAgICAgIHByaW50KGYnICAgIDB4e286MDhYfToge2N9IOS4quaMh+mSiCcpCgogICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbihvdXRkaXIsICcyN19mdW5jdGlvbl9wb2ludGVyX3RhYmxlcy50c3YnKSwgJ3cnKSBhcyBmOgogICAgICAgIGYud3JpdGUoJ3RhYmxlX29mZnNldFx0Y291bnRcbicpCiAgICAgICAgZm9yIG8sIGMgaW4gcnVuczoKICAgICAgICAgICAgZi53cml0ZShmJzB4e286MDhYfVx0e2N9XG4nKQogICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbihvdXRkaXIsICcyN19mcF90YWJsZXMuanNvbicpLCAndycpIGFzIGY6CiAgICAgICAganNvbi5kdW1wKFt7J29mZic6IG8sICdjb3VudCc6IGMsCiAgICAgICAgICAgICAgICAgICAgJ3B0cnMnOiBsaXN0KHN0cnVjdC51bnBhY2tfZnJvbSgnPCVkSScgJSBjLCBkYXRhLCBvKSl9CiAgICAgICAgICAgICAgICAgICBmb3IgbywgYyBpbiBydW5zXSwgZikKCiAgICAjIC0tLS0gMykg56ym5Y+35ZCNIC0+IOmCu+i/keaMh+mSiOihqDog5om+IuWQjeWtl+WQjue0p+i3n+aMh+mSiOihqCLnmoTmqKHlvI8gLS0tLQogICAgIyBCRVMg55qEIC5zeW10YWIg5bi46KeB5biD5bGAOiBbbmFtZV9vZmZdW3ZhbHVlXSDlr7kKICAgIHByaW50KCdcblsqXSDmo4DpqowgLnN5bXRhYiDluIPlsYA6IFt1MzIgbmFtZV9mbGFzaF1bdTMyIHZhbHVlX2ZsYXNoXSAuLi4nKQogICAgbmFtZV9zZXQgPSB7byBmb3IgbywgXyBpbiBzeW1zfQogICAgbWF0Y2hlZCA9IFtdCiAgICBmb3IgbywgYyBpbiBydW5zOgogICAgICAgICMg5Zyo6KGo5YmN5ZCOIDI1NiDlrZfoioLmib7lkI3lrZfmjIfpkogKICAgICAgICBmb3IgcHJvYmUgaW4gcmFuZ2UobWF4KDAsIG8gLSAyNTYpLCBtaW4oTiAtIDQsIG8gKyBjICogNCArIDI1NiksIDQpOgogICAgICAgICAgICB2ID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIGRhdGEsIHByb2JlKVswXQogICAgICAgICAgICBpZiB2IGluIG5hbWVfc2V0OgogICAgICAgICAgICAgICAgbWF0Y2hlZC5hcHBlbmQoKHByb2JlLCB2KSkKICAgIHByaW50KGYnWypdIOaMh+mSiOihqOmZhOi/keWPkeeOsOWQjeWtl+aMh+mSiCB7bGVuKG1hdGNoZWQpfSDkuKonKQogICAgZm9yIHAsIG52IGluIG1hdGNoZWRbOjEwXToKICAgICAgICBwcmludChmJyAgICAweHtwOjA4WH0gLT4gbmFtZUAweHtudjowOFh9JykKCiAgICAjIC0tLS0gNCkg5YWo5bGA5omr5o+POiBbbmFtZV9wdHJdW3ZhbHVlXSDphY3lr7kgKOS4jemZkOi/nue7rSkgLS0tLQogICAgcHJpbnQoJ1xuWypdIOWFqOWxgOaJq+aPjyBuYW1lL3ZhbHVlIOmFjeWvuSAobmFtZV9wdHIg5Zyo56ym5Y+35Yy6LCB2YWx1ZSDlnKjku6PnoIHljLopIC4uLicpCiAgICBwYWlycyA9IFtdCiAgICBmb3Igb2ZmIGluIHJhbmdlKDB4MTAsIE4gLSA4LCA0KToKICAgICAgICBhLCBiID0gc3RydWN0LnVucGFja19mcm9tKCc8SUknLCBkYXRhLCBvZmYpCiAgICAgICAgaWYgYSBpbiBuYW1lX3NldCBhbmQgKENPREVfTE8gPD0gYiA8IENPREVfSEkpOgogICAgICAgICAgICBwYWlycy5hcHBlbmQoKG9mZiwgYSwgYikpCiAgICBwcmludChmJ1sqXSDphY3lr7nmlbAge2xlbihwYWlycyl9JykKICAgIGlmIHBhaXJzOgogICAgICAgIGZvciBvLCBhLCBiIGluIHBhaXJzWzoyMF06CiAgICAgICAgICAgIHByaW50KGYnICAgIDB4e286MDhYfTogbmFtZSAweHthOjA4WH09IntfbmFtZV9hdChzeW1zLGEpfSIgLT4gdmFsdWUgMHh7YjowOFh9JykKICAgIHdpdGggb3Blbihvcy5wYXRoLmpvaW4ob3V0ZGlyLCAnMjhfc3ltdmFsX3BhaXJzLnRzdicpLCAndycpIGFzIGY6CiAgICAgICAgZi53cml0ZSgncGFpcl9vZmZzZXRcdG5hbWVfb2Zmc2V0XHRuYW1lXHR2YWx1ZVxuJykKICAgICAgICBmb3IgbywgYSwgYiBpbiBwYWlyczoKICAgICAgICAgICAgZi53cml0ZShmJzB4e286MDhYfVx0MHh7YTowOFh9XHR7X25hbWVfYXQoc3ltcyxhKX1cdDB4e2I6MDhYfVxuJykKCgpkZWYgX25hbWVfYXQoc3ltcywgb2ZmKToKICAgIGZvciBvLCBzIGluIHN5bXM6CiAgICAgICAgaWYgbyA9PSBvZmY6CiAgICAgICAgICAgIHJldHVybiBzCiAgICByZXR1cm4gJz8nCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""
+BES/NuttX 调试信息区挖掘器
+
+已观察到的规律:
+  - 0xA62BEC 起是大量 "符号名 / 源文件路径" 混合的字符串区
+  - 同一源文件的多个符号名连续出现 (链接顺序)
+  - 存在 "../../nuttx/arch/arm/src/armv8-m/arm_bus_fault.c" 等 __FILE__ 路径
+
+目标: 把符号名 -> 真实函数地址 关联起来.
+假设: BES 链接器保留了 .symtab 的名字表, 但地址数组被 strip.
+      但 __FILE__/__LINE__ 调试信息通常与地址成对存放 (DWARF 行表).
+
+策略:
+  1) 完整抽取符号名 + 源文件路径, 建立 (源文件 -> [符号名]) 分组
+  2) 扫描所有区域, 寻找 u32 值落在 [0x0C000000, 0x0D300000) 的表
+     (即 指针表 / vtable / 结构体中的函数指针)
+  3) 寻找 DWARF-ish 行表: (地址, 文件索引, 行号) 三元组
+"""
+import struct, re, json, os, sys, collections
+
+AP = 0x0C000000
+FLASH_HI = 0x0D300000
+
+
+def load(src):
+    data = open(src, 'rb').read()
+    return data, len(data)
+
+
+def scan_strings(data):
+    """返回 (offset, text) 列表, 含 C 字符串"""
+    out = []
+    i, N = 0, len(data)
+    while i < N:
+        if 0x20 <= data[i] < 0x7f:
+            j = i
+            while j < N and 0x20 <= data[j] < 0x7f:
+                j += 1
+            if j < N and data[j] == 0:
+                out.append((i, data[i:j].decode('ascii', 'ignore')))
+                i = j + 1
+                continue
+            i = j + 1
+        else:
+            i += 1
+    return out
+
+
+def main():
+    src = sys.argv[1] if len(sys.argv) > 1 else 'vela_ap.bin'
+    outdir = sys.argv[2] if len(sys.argv) > 2 else 'analysis'
+    os.makedirs(outdir, exist_ok=True)
+    data, N = load(src)
+    strings = scan_strings(data)
+    print(f'[*] C 字符串 {len(strings)}')
+
+    # ---- 1) 分类: 符号名 vs 文件路径 vs 其他 ----
+    re_sym = re.compile(r'^[a-z_][a-z0-9_]*$')
+    re_file = re.compile(r'^[./][^\s]*\.(c|h|cc|cpp|S)$')
+    syms, files, others = [], [], []
+    for off, s in strings:
+        if re_file.match(s):
+            files.append((off, s))
+        elif re_sym.match(s) and len(s) >= 3:
+            syms.append((off, s))
+        else:
+            others.append((off, s))
+    print(f'[*] 符号名 {len(syms)}, 文件路径 {len(files)}, 其他 {len(others)}')
+
+    with open(os.path.join(outdir, '25_source_files.tsv'), 'w') as f:
+        f.write('flash_offset\tpath\n')
+        for o, s in files:
+            f.write(f'0x{o:08X}\t{s}\n')
+    with open(os.path.join(outdir, '26_all_symbols.tsv'), 'w') as f:
+        f.write('flash_offset\tname\n')
+        for o, s in syms:
+            f.write(f'0x{o:08X}\t{s}\n')
+    print(f'[*] -> 25_source_files.tsv / 26_all_symbols.tsv')
+
+    # ---- 2) 找函数指针表: 连续 u32 落在 flash 代码区 ----
+    # 代码区: 从 boot header 后的 0x10 到 0xA00000 左右 (字符串区起点)
+    CODE_LO, CODE_HI = 0x0C000010, 0x0C000000 + 0xA00000
+    print(f'[*] 扫描函数指针表 (u32 in 0x{CODE_LO:08X}..0x{CODE_HI:08X}) ...')
+    # 统计每 4KB 窗口里有多少连续 3+ 个这样的指针
+    runs = []
+    i = 0
+    while i < N - 4:
+        v = struct.unpack_from('<I', data, i)[0]
+        if CODE_LO <= v < CODE_HI:
+            j = i
+            cnt = 0
+            while j < N - 4:
+                vv = struct.unpack_from('<I', data, j)[0]
+                if CODE_LO <= vv < CODE_HI:
+                    cnt += 1; j += 4
+                else:
+                    break
+            if cnt >= 3:
+                runs.append((i, cnt))
+            i = max(j, i + 4)
+        else:
+            i += 4
+    tot = sum(c for _, c in runs)
+    print(f'[*] 指针表段 {len(runs)} 个, 共 {tot} 个指针')
+    runs.sort(key=lambda x: -x[1])
+    for o, c in runs[:15]:
+        print(f'    0x{o:08X}: {c} 个指针')
+
+    with open(os.path.join(outdir, '27_function_pointer_tables.tsv'), 'w') as f:
+        f.write('table_offset\tcount\n')
+        for o, c in runs:
+            f.write(f'0x{o:08X}\t{c}\n')
+    with open(os.path.join(outdir, '27_fp_tables.json'), 'w') as f:
+        json.dump([{'off': o, 'count': c,
+                    'ptrs': list(struct.unpack_from('<%dI' % c, data, o))}
+                   for o, c in runs], f)
+
+    # ---- 3) 符号名 -> 邻近指针表: 找"名字后紧跟指针表"的模式 ----
+    # BES 的 .symtab 常见布局: [name_off][value] 对
+    print('\n[*] 检验 .symtab 布局: [u32 name_flash][u32 value_flash] ...')
+    name_set = {o for o, _ in syms}
+    matched = []
+    for o, c in runs:
+        # 在表前后 256 字节找名字指针
+        for probe in range(max(0, o - 256), min(N - 4, o + c * 4 + 256), 4):
+            v = struct.unpack_from('<I', data, probe)[0]
+            if v in name_set:
+                matched.append((probe, v))
+    print(f'[*] 指针表附近发现名字指针 {len(matched)} 个')
+    for p, nv in matched[:10]:
+        print(f'    0x{p:08X} -> name@0x{nv:08X}')
+
+    # ---- 4) 全局扫描: [name_ptr][value] 配对 (不限连续) ----
+    print('\n[*] 全局扫描 name/value 配对 (name_ptr 在符号区, value 在代码区) ...')
+    pairs = []
+    for off in range(0x10, N - 8, 4):
+        a, b = struct.unpack_from('<II', data, off)
+        if a in name_set and (CODE_LO <= b < CODE_HI):
+            pairs.append((off, a, b))
+    print(f'[*] 配对数 {len(pairs)}')
+    if pairs:
+        for o, a, b in pairs[:20]:
+            print(f'    0x{o:08X}: name 0x{a:08X}="{_name_at(syms,a)}" -> value 0x{b:08X}')
+    with open(os.path.join(outdir, '28_symval_pairs.tsv'), 'w') as f:
+        f.write('pair_offset\tname_offset\tname\tvalue\n')
+        for o, a, b in pairs:
+            f.write(f'0x{o:08X}\t0x{a:08X}\t{_name_at(syms,a)}\t0x{b:08X}\n')
+
+
+def _name_at(syms, off):
+    for o, s in syms:
+        if o == off:
+            return s
+    return '?'
+
+
+if __name__ == '__main__':
+    main()

@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjNGNhNzFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzRjYTcxYyhpbnQgKnBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgKnBpVmFyMjsKICBpbnQgKnBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgCiAgdVZhcjEgPSBGVU5fMGM0Y2ExYzgoMHgyYzdiMTNlYyk7CiAgaWYgKDMgPCB1VmFyMSkgewogICAgZnVuY18weDBjMGVjMzE4KDB4MmM3YjE0MWMpOwogIH0KICBpZiAoKHBhcmFtXzEgIT0gKGludCAqKTB4MCkgJiYgKHBpVmFyMyA9IChpbnQgKilwYXJhbV8xWzEwXSwgcGlWYXIzICE9IChpbnQgKikweDApKSB7CiAgICBpZiAoKnBhcmFtXzEgIT0gMCkgewogICAgICBmdW5jXzB4MGMwZWMzNTQoKTsKICAgICAgcGlWYXIzID0gKGludCAqKXBhcmFtXzFbMTBdOwogICAgfQogICAgd2hpbGUgKHBpVmFyMiA9IChpbnQgKilwaVZhcjNbMV0sIHBpVmFyMiAhPSBwaVZhcjMpIHsKICAgICAgaWYgKHBpVmFyMiA9PSAoaW50ICopMHgwKSB7CiAgICAgICAgZG8gewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IERvIG5vdGhpbmcgYmxvY2sgd2l0aCBpbmZpbml0ZSBsb29wICovCiAgICAgICAgfSB3aGlsZSggdHJ1ZSApOwogICAgICB9CiAgICAgIGlWYXI0ID0gKnBpVmFyMjsKICAgICAgKihpbnQgKilwaVZhcjJbMV0gPSBpVmFyNDsKICAgICAgKihpbnQgKikoaVZhcjQgKyA0KSA9IHBpVmFyMlsxXTsKICAgICAgKnBpVmFyMiA9IDA7CiAgICAgIHBpVmFyMlsxXSA9IDA7CiAgICAgIGZ1bmNfMHgwYzBlMGFhMCgpOwogICAgICBwaVZhcjMgPSAoaW50ICopcGFyYW1fMVsxMF07CiAgICB9CiAgICBpZiAoKnBhcmFtXzEgIT0gMCkgewogICAgICBpZiAoKnBhcmFtXzEgPT0gMCkgewogICAgICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2NDJmYmQsMHgyYzY0MDEwOSwweDJjNjQ1OWNkKTsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBmdW5jXzB4MGMwM2NjMjgoKTsKICAgICAgfQogICAgICByZXR1cm47CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc4ca71c  (thumb)
+
+void FUN_0c4ca71c(int *param_1)
+
+{
+  uint uVar1;
+  int *piVar2;
+  int *piVar3;
+  int iVar4;
+  
+  uVar1 = FUN_0c4ca1c8(0x2c7b13ec);
+  if (3 < uVar1) {
+    func_0x0c0ec318(0x2c7b141c);
+  }
+  if ((param_1 != (int *)0x0) && (piVar3 = (int *)param_1[10], piVar3 != (int *)0x0)) {
+    if (*param_1 != 0) {
+      func_0x0c0ec354();
+      piVar3 = (int *)param_1[10];
+    }
+    while (piVar2 = (int *)piVar3[1], piVar2 != piVar3) {
+      if (piVar2 == (int *)0x0) {
+        do {
+                    /* WARNING: Do nothing block with infinite loop */
+        } while( true );
+      }
+      iVar4 = *piVar2;
+      *(int *)piVar2[1] = iVar4;
+      *(int *)(iVar4 + 4) = piVar2[1];
+      *piVar2 = 0;
+      piVar2[1] = 0;
+      func_0x0c0e0aa0();
+      piVar3 = (int *)param_1[10];
+    }
+    if (*param_1 != 0) {
+      if (*param_1 == 0) {
+        func_0x0c06b0e8(3,0x2c642fbd,0x2c640109,0x2c6459cd);
+      }
+      else {
+        func_0x0c03cc28();
+      }
+      return;
+    }
+  }
+  return;
+}
+
+

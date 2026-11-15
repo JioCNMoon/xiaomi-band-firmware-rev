@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMDJhZWY0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAyYWVmNCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzAzNGJkNChwYXJhbV8xLDAsMHgxMGE4KTsKICBwYXJhbV8xWzB4MjUyXSA9IDE7CiAgKnBhcmFtXzEgPSAweDEwMDAwOwogIHNlbnNvcl9tYWdfdW5jYWwocGFyYW1fMSk7CiAgZnVuY18weDBjMDJhZjIwKHBhcmFtXzEpOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc02aef4  (thumb)
+
+undefined4 FUN_0c02aef4(undefined4 *param_1)
+
+{
+  func_0x0c034bd4(param_1,0,0x10a8);
+  param_1[0x252] = 1;
+  *param_1 = 0x10000;
+  sensor_mag_uncal(param_1);
+  func_0x0c02af20(param_1);
+  return 0;
+}
+
+

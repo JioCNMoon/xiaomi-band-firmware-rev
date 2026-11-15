@@ -1,1 +1,17 @@
-Ly8gTEVfUmVhZF9Mb2NhbF9SZXNvbHZhYmxlX0FkZHJlc3MgQCAweGMzOWQ5YzAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIExFX1JlYWRfTG9jYWxfUmVzb2x2YWJsZV9BZGRyZXNzKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18yOCBbMzJdOwogIAogIGZ1bmNfMHgwYzMxYWRiMCgweDJjYjczNmY0LGF1U3RhY2tfMjgsMHgyY2IzZjgwYyk7CiAgaVZhcjEgPSBmdW5jXzB4MGMxMmJjZDgoYXVTdGFja18yOCk7CiAgaWYgKGlWYXIxID09IDEpIHsKICAgIHVSYW0yMDEwYjJiYyA9IDE7CiAgfQogIHJldHVybjsKfQoKCg==
+// LE_Read_Local_Resolvable_Address @ 0xc39d9c0  (FUN_0c3a2658)
+
+void LE_Read_Local_Resolvable_Address(void)
+
+{
+  int iVar1;
+  undefined1 auStack_28 [32];
+  
+  func_0x0c31adb0(0x2cb736f4,auStack_28,0x2cb3f80c);
+  iVar1 = func_0x0c12bcd8(auStack_28);
+  if (iVar1 == 1) {
+    uRam2010b2bc = 1;
+  }
+  return;
+}
+
+

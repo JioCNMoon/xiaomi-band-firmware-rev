@@ -1,1 +1,10 @@
-Ly8gaW5zX3RleHQgQCAweGM3ZDZmYzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGluc190ZXh0KHZvaWQpCgp7CiAgZnVuY18weDBjMWI4YzU4KCk7CiAgcmV0dXJuOwp9CgoK
+// ins_text @ 0xc7d6fc8  (FUN_0c3a2658)
+
+void ins_text(void)
+
+{
+  func_0x0c1b8c58();
+  return;
+}
+
+

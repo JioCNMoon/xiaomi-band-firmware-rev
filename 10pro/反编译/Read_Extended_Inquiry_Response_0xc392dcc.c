@@ -1,1 +1,19 @@
-Ly8gUmVhZF9FeHRlbmRlZF9JbnF1aXJ5X1Jlc3BvbnNlIEAgMHhjMzkyZGNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBSZWFkX0V4dGVuZGVkX0lucXVpcnlfUmVzcG9uc2UoaW50ICpwYXJhbV8xKQoKewogIGNoYXIgY1ZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gKihpbnQgKikoKnBhcmFtXzEgKyAtMHgyMCk7CiAgY1ZhcjEgPSAqKGNoYXIgKikoKGludClwYXJhbV8xICsgaVZhcjIgKyAweDVjOCk7CiAgaWYgKCgoY1ZhcjEgIT0gJ1x4MDEnKSAmJiAoY1ZhcjEgIT0gJ1x4MDInKSkgJiYgKGNWYXIxID09ICdcMCcpKSB7CiAgICBXcml0ZV9Wb2ljZV9TZXR0aW5nKCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzM4ZjAzNCgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqKGludCAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMikgKyAtMHhjKSArIGlWYXIyKTsKICByZXR1cm47Cn0KCgo=
+// Read_Extended_Inquiry_Response @ 0xc392dcc  (FUN_0c3a2658)
+
+void Read_Extended_Inquiry_Response(int *param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(*param_1 + -0x20);
+  cVar1 = *(char *)((int)param_1 + iVar2 + 0x5c8);
+  if (((cVar1 != '\x01') && (cVar1 != '\x02')) && (cVar1 == '\0')) {
+    Write_Voice_Setting();
+    return;
+  }
+  func_0x0c38f034((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar2) + -0xc) + iVar2);
+  return;
+}
+
+

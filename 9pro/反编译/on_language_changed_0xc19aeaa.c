@@ -1,1 +1,31 @@
-Ly8gb25fbGFuZ3VhZ2VfY2hhbmdlZCBAIDB4YzE5YWVhYSAgKHRodW1iKQoKdm9pZCBvbl9sYW5ndWFnZV9jaGFuZ2VkKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsCiAgICAgICAgICAgICAgICAgICAgICAgIHVuZGVmaW5lZDEgcGFyYW1fNSx1bmRlZmluZWQ0IHBhcmFtXzYsaW50IHBhcmFtXzcsdW5kZWZpbmVkNCBwYXJhbV84LAogICAgICAgICAgICAgICAgICAgICAgICB1bmRlZmluZWQ0IHBhcmFtXzkpCgp7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDIgdW5hZmZfcjY7CiAgdW5kZWZpbmVkMSBpbl9zdGFja18wMDAwMDA2MDsKICAKICAqKHNob3J0ICopKHVuYWZmX3I0ICogMikgPSAoc2hvcnQpdW5hZmZfcjU7CiAgKih1bmRlZmluZWQyICopKCZzdGFjazB4MDAwMDAyZjAgKyB1bmFmZl9yNCkgPSB1bmFmZl9yNjsKICAqKHNob3J0ICopKHBhcmFtXzMgKyB1bmFmZl9yNSkgPSAoc2hvcnQpdW5hZmZfcjU7CiAgdVJhbTIwMGExYWI0ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDQ0KTsKICB1UmFtMjAwYTFhYjggPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NDgpOwogIHVWYXIxID0gKih1bmRlZmluZWQ0ICopKGlSYW0yMDBiZTYyNCArIDB4MTApOwogIGlSYW0yMDBhMWFiMCA9IGlSYW0yMDBhMWFiMCArIDE7CiAgZnVuY18weDBjNDM0OWMwKCZwYXJhbV81LDAsMHg2OCk7CiAgcGFyYW1fNSA9IDg7CiAgaW5fc3RhY2tfMDAwMDAwNjAgPSAweDE4OwogIHBhcmFtXzcgPSBpUmFtMjAwYTFhYjA7CiAgcGFyYW1fOCA9IHVSYW0yMDBhMWFiNDsKICBwYXJhbV85ID0gdVJhbTIwMGExYWI4OwogIEZVTl8wYzE4N2FhYSgweDJjNjczMDA0LHVWYXIxLCZwYXJhbV81KTsKICByZXR1cm47Cn0KCgo=
+// on_language_changed @ 0xc19aeaa  (thumb)
+
+void on_language_changed(int param_1,undefined4 param_2,int param_3,undefined4 param_4,
+                        undefined1 param_5,undefined4 param_6,int param_7,undefined4 param_8,
+                        undefined4 param_9)
+
+{
+  int unaff_r4;
+  int unaff_r5;
+  undefined4 uVar1;
+  undefined2 unaff_r6;
+  undefined1 in_stack_00000060;
+  
+  *(short *)(unaff_r4 * 2) = (short)unaff_r5;
+  *(undefined2 *)(&stack0x000002f0 + unaff_r4) = unaff_r6;
+  *(short *)(param_3 + unaff_r5) = (short)unaff_r5;
+  uRam200a1ab4 = *(undefined4 *)(param_1 + 0x44);
+  uRam200a1ab8 = *(undefined4 *)(param_1 + 0x48);
+  uVar1 = *(undefined4 *)(iRam200be624 + 0x10);
+  iRam200a1ab0 = iRam200a1ab0 + 1;
+  func_0x0c4349c0(&param_5,0,0x68);
+  param_5 = 8;
+  in_stack_00000060 = 0x18;
+  param_7 = iRam200a1ab0;
+  param_8 = uRam200a1ab4;
+  param_9 = uRam200a1ab8;
+  FUN_0c187aaa(0x2c673004,uVar1,&param_5);
+  return;
+}
+
+

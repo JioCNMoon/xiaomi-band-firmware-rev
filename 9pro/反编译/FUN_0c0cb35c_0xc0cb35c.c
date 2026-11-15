@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMGNiMzVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzBjYjM1YyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgKnBhcmFtXzMpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQ4IHVWYXI0OwogIAogIGlmIChwYXJhbV8yIDwgKihpbnQgKikocGFyYW1fMSArIDB4NmMpKSB7CiAgICBwYXJhbV8yID0gKihpbnQgKikocGFyYW1fMSArIDB4NmMpICsgLTE7CiAgfQogIHdoaWxlICgocGlWYXIxID0gKGludCAqKSpwYXJhbV8zLCBwaVZhcjEgIT0gKGludCAqKTB4MCAmJiAoKnBpVmFyMSA8PSBwYXJhbV8yKSkpIHsKICAgIGlmICgqcGlWYXIxID09IHBhcmFtXzIpIGdvdG8gTEFCXzBjMGNiM2E0OwogICAgcGFyYW1fMyA9IHBpVmFyMSArIDM7CiAgfQogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4OGMpOwogIGlmICgqKGludCAqKShwYXJhbV8xICsgMHg4OCkgPD0gaVZhcjIpIHsKICAgIHVWYXI0ID0gZnVuY18weDBjNDg0NGM2KHBhcmFtXzEsMSk7CiAgICBwYXJhbV8yID0gKGludCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKTsKICAgIHBhcmFtXzEgPSAoaW50KXVWYXI0OwogIH0KICBpVmFyMyA9ICooaW50ICopKHBhcmFtXzEgKyAweDg0KTsKICAqKGludCAqKShwYXJhbV8xICsgMHg4YykgPSBpVmFyMiArIDE7CiAgKihpbnQgKikoaVZhcjMgKyBpVmFyMiAqIDB4MTApID0gcGFyYW1fMjsKICBwaVZhcjEgPSAoaW50ICopKGlWYXIzICsgaVZhcjIgKiAweDEwKTsKICBwaVZhcjFbMV0gPSAwOwogIHBpVmFyMVsyXSA9IDA7CiAgcGlWYXIxWzNdID0gKnBhcmFtXzM7CiAgKnBhcmFtXzMgPSAoaW50KXBpVmFyMTsKTEFCXzBjMGNiM2E0OgogICooaW50ICoqKShwYXJhbV8xICsgMHg3YykgPSBwaVZhcjE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0cb35c  (thumb)
+
+void FUN_0c0cb35c(int param_1,int param_2,int *param_3)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  undefined8 uVar4;
+  
+  if (param_2 < *(int *)(param_1 + 0x6c)) {
+    param_2 = *(int *)(param_1 + 0x6c) + -1;
+  }
+  while ((piVar1 = (int *)*param_3, piVar1 != (int *)0x0 && (*piVar1 <= param_2))) {
+    if (*piVar1 == param_2) goto LAB_0c0cb3a4;
+    param_3 = piVar1 + 3;
+  }
+  iVar2 = *(int *)(param_1 + 0x8c);
+  if (*(int *)(param_1 + 0x88) <= iVar2) {
+    uVar4 = func_0x0c4844c6(param_1,1);
+    param_2 = (int)((ulonglong)uVar4 >> 0x20);
+    param_1 = (int)uVar4;
+  }
+  iVar3 = *(int *)(param_1 + 0x84);
+  *(int *)(param_1 + 0x8c) = iVar2 + 1;
+  *(int *)(iVar3 + iVar2 * 0x10) = param_2;
+  piVar1 = (int *)(iVar3 + iVar2 * 0x10);
+  piVar1[1] = 0;
+  piVar1[2] = 0;
+  piVar1[3] = *param_3;
+  *param_3 = (int)piVar1;
+LAB_0c0cb3a4:
+  *(int **)(param_1 + 0x7c) = piVar1;
+  return;
+}
+
+

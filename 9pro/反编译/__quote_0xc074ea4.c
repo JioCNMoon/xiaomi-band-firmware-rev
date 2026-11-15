@@ -1,1 +1,9 @@
-Ly8gX19xdW90ZSBAIDB4YzA3NGVhNCAgKHRodW1iKQoKdm9pZCBfX3F1b3RlKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// __quote @ 0xc074ea4  (thumb)
+
+void __quote(void)
+
+{
+  return;
+}
+
+

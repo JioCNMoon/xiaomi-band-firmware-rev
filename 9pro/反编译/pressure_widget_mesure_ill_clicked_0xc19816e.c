@@ -1,1 +1,10 @@
-Ly8gcHJlc3N1cmVfd2lkZ2V0X21lc3VyZV9pbGxfY2xpY2tlZCBAIDB4YzE5ODE2ZSAgKHRodW1iKQoKdW5kZWZpbmVkNCBwcmVzc3VyZV93aWRnZXRfbWVzdXJlX2lsbF9jbGlja2VkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGMxN2ZkYWMoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// pressure_widget_mesure_ill_clicked @ 0xc19816e  (thumb)
+
+undefined4 pressure_widget_mesure_ill_clicked(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

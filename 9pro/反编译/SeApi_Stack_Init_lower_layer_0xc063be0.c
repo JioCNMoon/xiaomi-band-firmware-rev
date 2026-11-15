@@ -1,1 +1,28 @@
-Ly8gU2VBcGlfU3RhY2tfSW5pdF9sb3dlcl9sYXllciBAIDB4YzA2M2JlMCAgKHRodW1iKQoKYnl0ZSAqIFNlQXBpX1N0YWNrX0luaXRfbG93ZXJfbGF5ZXIoYnl0ZSAqcGFyYW1fMSxpbnQgKnBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgdVZhcjEgPSAodWludCkqcGFyYW1fMTsKICBpZiAodVZhcjEgLSAweDMwIDwgMTApIHsKICAgIGlWYXIyID0gMDsKICAgIGRvIHsKICAgICAgaVZhcjIgPSBpVmFyMiAqIDEwICsgKHVWYXIxIC0gMHgzMCk7CiAgICAgIGlmIChwYXJhbV80IDwgaVZhcjIpIHsKICAgICAgICByZXR1cm4gKGJ5dGUgKikweDA7CiAgICAgIH0KICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogICAgICB1VmFyMSA9ICh1aW50KSpwYXJhbV8xOwogICAgfSB3aGlsZSAodVZhcjEgLSAweDMwIDwgMTApOwogICAgaWYgKHBhcmFtXzMgPD0gaVZhcjIpIHsKICAgICAgKnBhcmFtXzIgPSBpVmFyMjsKICAgICAgcmV0dXJuIHBhcmFtXzE7CiAgICB9CiAgfQogIHJldHVybiAoYnl0ZSAqKTB4MDsKfQoKCg==
+// SeApi_Stack_Init_lower_layer @ 0xc063be0  (thumb)
+
+byte * SeApi_Stack_Init_lower_layer(byte *param_1,int *param_2,int param_3,int param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  
+  uVar1 = (uint)*param_1;
+  if (uVar1 - 0x30 < 10) {
+    iVar2 = 0;
+    do {
+      iVar2 = iVar2 * 10 + (uVar1 - 0x30);
+      if (param_4 < iVar2) {
+        return (byte *)0x0;
+      }
+      param_1 = param_1 + 1;
+      uVar1 = (uint)*param_1;
+    } while (uVar1 - 0x30 < 10);
+    if (param_3 <= iVar2) {
+      *param_2 = iVar2;
+      return param_1;
+    }
+  }
+  return (byte *)0x0;
+}
+
+

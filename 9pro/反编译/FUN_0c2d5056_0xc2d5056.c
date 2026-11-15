@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMmQ1MDU2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJkNTA1NihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDEgcGFyYW1fNCkKCnsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDgpID0gcGFyYW1fNDsKICBmdW5jXzB4MGMzY2E3YjQoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2d5056  (thumb)
+
+void FUN_0c2d5056(int param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  *(undefined1 *)(param_1 + 8) = param_4;
+  func_0x0c3ca7b4();
+  return;
+}
+
+

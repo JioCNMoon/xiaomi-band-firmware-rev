@@ -1,1 +1,10 @@
-Ly8gdXRmOF9kZWNvZGUgQCAweGMwNDg4OTIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHV0ZjhfZGVjb2RlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwxMDApOwogIHJldHVybjsKfQoKCg==
+// utf8_decode @ 0xc048892  (FUN_0c3a2658)
+
+void utf8_decode(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,100);
+  return;
+}
+
+

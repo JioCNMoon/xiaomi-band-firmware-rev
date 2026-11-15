@@ -1,1 +1,17 @@
-Ly8gaGFuZGxlX3Nwb3J0X3Jlc3BvbnNlIEAgMHhjMTYwOTQ4ICAodGh1bWIpCgp2b2lkIGhhbmRsZV9zcG9ydF9yZXNwb25zZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgMHg0MCkgKyAweGE0KTsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgRlVOXzBjMTU4NGJlKHBhcmFtXzEsNixwYXJhbV8zLGlWYXIxLHBhcmFtXzQpOwogICAgRlVOXzBjMTU4NGJlKHBhcmFtXzEsMHg1OSk7CiAgICB1cGRhdGVfcm93X2Zyb21fbGlzdChwYXJhbV8xLCoodW5kZWZpbmVkMiAqKSgqKGludCAqKShwYXJhbV8xICsgMHg0MCkgKyAweGE0KSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// handle_sport_response @ 0xc160948  (thumb)
+
+void handle_sport_response(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(*(int *)(param_1 + 0x40) + 0xa4);
+  if (-1 < iVar1) {
+    FUN_0c1584be(param_1,6,param_3,iVar1,param_4);
+    FUN_0c1584be(param_1,0x59);
+    update_row_from_list(param_1,*(undefined2 *)(*(int *)(param_1 + 0x40) + 0xa4));
+  }
+  return;
+}
+
+

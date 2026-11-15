@@ -1,1 +1,23 @@
-Ly8gdXBkYXRlX2x2X3Jvb3RfcG9zIEAgMHhjMzdiYmJhICAodGh1bWIpCgp1aW50IHVwZGF0ZV9sdl9yb290X3BvcyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICAKICBpZiAocGFyYW1fMiA8PCAweDE4IDwgMCkgewogICAgdVZhcjEgPSAwOwogIH0KICBlbHNlIGlmICgoKih1aW50ICopKCooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyA0KSArIDgpICsgcGFyYW1fMiAqIDQpICYgcGFyYW1fMykgPT0gMCkgewogICAgdVZhcjEgPSAwOwogICAgaWYgKHBhcmFtXzIgPT0gMHg1ZikgewogICAgICB1VmFyMSA9IChwYXJhbV8zIDw8IDB4MTUpID4+IDB4MWY7CiAgICB9CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAxOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// update_lv_root_pos @ 0xc37bbba  (thumb)
+
+uint update_lv_root_pos(int param_1,int param_2,uint param_3)
+
+{
+  uint uVar1;
+  
+  if (param_2 << 0x18 < 0) {
+    uVar1 = 0;
+  }
+  else if ((*(uint *)(*(int *)(*(int *)(param_1 + 4) + 8) + param_2 * 4) & param_3) == 0) {
+    uVar1 = 0;
+    if (param_2 == 0x5f) {
+      uVar1 = (param_3 << 0x15) >> 0x1f;
+    }
+  }
+  else {
+    uVar1 = 1;
+  }
+  return uVar1;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gRW5jcnlwdGlvbl9DaGFuZ2VfdjIgQCAweGMzOGNjNjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIEVuY3J5cHRpb25fQ2hhbmdlX3YyKGludCAqcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAqKGludCAqKSgqcGFyYW1fMSArIC0weDQ0KTsKICBmdW5jXzB4MGMzOGU2YTQoKGludClwYXJhbV8xICsgKihpbnQgKikoKihpbnQgKikoKGludClwYXJhbV8xICsgaVZhcjEpICsgLTB4YykgKyBpVmFyMSk7CiAgKih1bmRlZmluZWQ0ICopKChpbnQpcGFyYW1fMSArIGlWYXIxICsgMHgxMSkgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4NzgpOwogICoodW5kZWZpbmVkNCAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMSArIDB4MTdjKSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHg3MCk7CiAgcmV0dXJuOwp9CgoK
+// Encryption_Change_v2 @ 0xc38cc64  (FUN_0c3a2658)
+
+void Encryption_Change_v2(int *param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(*param_1 + -0x44);
+  func_0x0c38e6a4((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar1) + -0xc) + iVar1);
+  *(undefined4 *)((int)param_1 + iVar1 + 0x11) = *(undefined4 *)(param_2 + 0x78);
+  *(undefined4 *)((int)param_1 + iVar1 + 0x17c) = *(undefined4 *)(param_2 + 0x70);
+  return;
+}
+
+

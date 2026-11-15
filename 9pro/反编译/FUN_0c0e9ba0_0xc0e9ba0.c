@@ -1,1 +1,32 @@
-Ly8gIEAgMHhjMGU5YmEwICAodGh1bWIpCgp2b2lkIEZVTl8wYzBlOWJhMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdWludCB1U3RhY2tfNjA7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzVjIFs2NF07CiAgCiAgdVZhcjIgPSBwYXJhbV8yOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NDFlNGQsMHgyYzc0MzljNSwweDJjNjQ2MDc3LHBhcmFtXzEscGFyYW1fMik7CiAgdVN0YWNrXzYwID0gKHVpbnQpKCooYnl0ZSAqKShwYXJhbV8xICogMHgyZjggKyAweDIwMGJhNzdkKSA+PiA0KTsKICBpZiAodVN0YWNrXzYwID09IDApIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NDFlYmEsMHgyYzc0MzljNSwweDJjNjQ2MDc3LHBhcmFtXzIsdVZhcjIpOwogICAgZnVuY18weDBjNDM0OWMwKGF1U3RhY2tfNWMsMCwweDNjKTsKICAgIGlWYXIxID0gZnVuY18weDBjNDUzNjE0KCZ1U3RhY2tfNjAsMHg0MCxwYXJhbV8xLHBhcmFtXzIpOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGM0NTRlMWModVJhbTIwMGJiMGJjLDEsMHhiLCZ1U3RhY2tfNjAsaVZhcjEsMHhmZmZmZmZmZik7CiAgICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzY0MWVlYywweDJjNzQzOWM1LDB4MmM2NDYzOGYscGFyYW1fMSAqIDB4MmY4ICsgMHgyMDBiYTc5OCk7CiAgICAgIH0KICAgIH0KICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjQxZTg5LDB4MmM3NDM5YzUsMHgyYzY0NjA3NyxwYXJhbV8yLHVWYXIyKTsKICAgIGludGVyY29ubmVjdF9zdWJzY3JpYmVfaW5pdChwYXJhbV8xLHBhcmFtXzIpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc0e9ba0  (thumb)
+
+void FUN_0c0e9ba0(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint uStack_60;
+  undefined1 auStack_5c [64];
+  
+  uVar2 = param_2;
+  func_0x0c06b0e8(6,0x2c641e4d,0x2c7439c5,0x2c646077,param_1,param_2);
+  uStack_60 = (uint)(*(byte *)(param_1 * 0x2f8 + 0x200ba77d) >> 4);
+  if (uStack_60 == 0) {
+    func_0x0c06b0e8(6,0x2c641eba,0x2c7439c5,0x2c646077,param_2,uVar2);
+    func_0x0c4349c0(auStack_5c,0,0x3c);
+    iVar1 = func_0x0c453614(&uStack_60,0x40,param_1,param_2);
+    if (iVar1 != 0) {
+      iVar1 = func_0x0c454e1c(uRam200bb0bc,1,0xb,&uStack_60,iVar1,0xffffffff);
+      if (iVar1 != 0) {
+        func_0x0c06b0e8(3,0x2c641eec,0x2c7439c5,0x2c64638f,param_1 * 0x2f8 + 0x200ba798);
+      }
+    }
+  }
+  else {
+    func_0x0c06b0e8(6,0x2c641e89,0x2c7439c5,0x2c646077,param_2,uVar2);
+    interconnect_subscribe_init(param_1,param_2);
+  }
+  return;
+}
+
+

@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjNGFiNjAwICAodGh1bWIpCgp2b2lkIEZVTl8wYzRhYjYwMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgYm9vbCBpbl9aUjsKICBib29sIGluX0NZOwogIAogIGlmICghaW5fQ1kgfHwgaW5fWlIpIGdvdG8gTEFCXzBjNGFiNjI4OwogIGlmICgweDFmIDwgcGFyYW1fMSAtIDB4MjBVKSB7CiAgICBpZiAoMHgxZiA8IHBhcmFtXzEgLSAweDQwVSkgewogICAgICBmdW5jXzB4MGM0MzQ2MzAoMHgxMiwweDJjN2FiYTE0LDB4MmM3YWJiZjAscGFyYW1fNCxwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgICAgIHVWYXIyID0gMHg4YTsKICAgICAgdVZhcjMgPSAweDJjNmFmMzcyOwogICAgICBpVmFyMSA9IHBhcmFtXzQ7CiAgICAgIHdoaWxlKCB0cnVlICkgewogICAgICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjN2FiYjUwLHVWYXIyLHVWYXIzKTsKICAgICAgICBwYXJhbV80ID0gaVZhcjE7CkxBQl8wYzRhYjYyODoKICAgICAgICBpVmFyMSA9IDA7CkxBQl8wYzRhYjYyYToKICAgICAgICBpZiAoKihpbnQgKikoaVZhcjEgKiA0ICsgMHgyYzdhYmMzNCkgIT0gMCkgYnJlYWs7CiAgICAgICAgZnVuY18weDBjNDM0NjMwKDB4MTMsMHgyYzdhYmEyOSwweDJjN2FiYmYwLGlWYXIxLHBhcmFtXzQscGFyYW1fMixwYXJhbV8zKTsKICAgICAgICB1VmFyMiA9IDB4ODU7CiAgICAgICAgdVZhcjMgPSAweDJjN2FiYTRhOwogICAgICB9CiAgICAgIHJldHVybjsKICAgIH0KICAgIGlWYXIxID0gMjsKICAgIGdvdG8gTEFCXzBjNGFiNjJhOwogIH0KICBpVmFyMSA9IDE7CiAgZ290byBMQUJfMGM0YWI2MmE7Cn0KCgo=
+//  @ 0xc4ab600  (thumb)
+
+void FUN_0c4ab600(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  bool in_ZR;
+  bool in_CY;
+  
+  if (!in_CY || in_ZR) goto LAB_0c4ab628;
+  if (0x1f < param_1 - 0x20U) {
+    if (0x1f < param_1 - 0x40U) {
+      func_0x0c434630(0x12,0x2c7aba14,0x2c7abbf0,param_4,param_1,param_2,param_3);
+      uVar2 = 0x8a;
+      uVar3 = 0x2c6af372;
+      iVar1 = param_4;
+      while( true ) {
+        func_0x0c064b8a(0x2c7abb50,uVar2,uVar3);
+        param_4 = iVar1;
+LAB_0c4ab628:
+        iVar1 = 0;
+LAB_0c4ab62a:
+        if (*(int *)(iVar1 * 4 + 0x2c7abc34) != 0) break;
+        func_0x0c434630(0x13,0x2c7aba29,0x2c7abbf0,iVar1,param_4,param_2,param_3);
+        uVar2 = 0x85;
+        uVar3 = 0x2c7aba4a;
+      }
+      return;
+    }
+    iVar1 = 2;
+    goto LAB_0c4ab62a;
+  }
+  iVar1 = 1;
+  goto LAB_0c4ab62a;
+}
+
+

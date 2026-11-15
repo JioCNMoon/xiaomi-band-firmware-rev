@@ -1,1 +1,12 @@
-Ly8gYW5hbHl6ZV9zdHJlc3NfaGlzdG9yeV8zMGRheXMgQCAweGMxNGY3OGMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogYW5hbHl6ZV9zdHJlc3NfaGlzdG9yeV8zMGRheXModW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNjY2E3MmM7CiAgZnVuY18weDBjMTVjYTQ4KCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// analyze_stress_history_30days @ 0xc14f78c  (FUN_0c3a2658)
+
+undefined4 * analyze_stress_history_30days(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca72c;
+  func_0x0c15ca48();
+  func_0x0c688864(param_1,8);
+  return param_1;
+}
+
+

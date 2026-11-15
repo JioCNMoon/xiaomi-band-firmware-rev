@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMjMwOGQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzIzMDhkMCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICAKICBpZiAodW5hZmZfcjUgPT0gMCkgewogICAgdVZhcjEgPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzZhMThhMSk7CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDEwKSA9IHVWYXIxOwogICAgdVZhcjEgPSAweDJjNmExOGFlOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gZnVuY18weDBjMDY0NWUwKDB4MmM2YTIxMWYpOwogICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxMCkgPSB1VmFyMTsKICAgIHVWYXIxID0gMHgyYzZhMThiODsKICB9CiAgdVZhcjEgPSBmdW5jXzB4MGMwNjQ1ZTAodVZhcjEpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4MTQpID0gdVZhcjE7CiAgdVZhcjEgPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzZhMjEzOSk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHhjKSA9IHVWYXIxOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4MWMpID0gMHgyYzZhMTg4MDsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDIwKSA9IDB4MmM2YTIxNGI7CiAgKihpbnQgKikodW5hZmZfcjcgKyAweDU0KSA9IHVuYWZmX3I1OwogICoodW5kZWZpbmVkICoqKSh1bmFmZl9yNyArIDB4NDgpID0gJlVOS18wYzJhZWFiZDsKICAqKHVuZGVmaW5lZCAqKikodW5hZmZfcjcgKyAweDRjKSA9ICZVTktfMGMyYjAyZTk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgzOCkgPSAwOwogIGZ1bmNfMHgwYzQ3MWYyOCgpOwogIEZVTl8wYzIyZTljYygpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2308d0  (thumb)
+
+void FUN_0c2308d0(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r5;
+  int unaff_r7;
+  
+  if (unaff_r5 == 0) {
+    uVar1 = func_0x0c0645e0(0x2c6a18a1);
+    *(undefined4 *)(unaff_r7 + 0x10) = uVar1;
+    uVar1 = 0x2c6a18ae;
+  }
+  else {
+    uVar1 = func_0x0c0645e0(0x2c6a211f);
+    *(undefined4 *)(unaff_r7 + 0x10) = uVar1;
+    uVar1 = 0x2c6a18b8;
+  }
+  uVar1 = func_0x0c0645e0(uVar1);
+  *(undefined4 *)(unaff_r7 + 0x14) = uVar1;
+  uVar1 = func_0x0c0645e0(0x2c6a2139);
+  *(undefined4 *)(unaff_r7 + 0xc) = uVar1;
+  *(undefined4 *)(unaff_r7 + 0x1c) = 0x2c6a1880;
+  *(undefined4 *)(unaff_r7 + 0x20) = 0x2c6a214b;
+  *(int *)(unaff_r7 + 0x54) = unaff_r5;
+  *(undefined **)(unaff_r7 + 0x48) = &UNK_0c2aeabd;
+  *(undefined **)(unaff_r7 + 0x4c) = &UNK_0c2b02e9;
+  *(undefined4 *)(unaff_r7 + 0x38) = 0;
+  func_0x0c471f28();
+  FUN_0c22e9cc();
+  return;
+}
+
+

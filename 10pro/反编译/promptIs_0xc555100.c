@@ -1,1 +1,18 @@
-Ly8gcHJvbXB0SXMgQCAweGM1NTUxMDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHByb21wdElzKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgdW5hZmZfcjc7CiAgCiAgdVJhbTAwMDAwMDY1ID0gMHgxMTsKICB1UmFtMDAwMDAwMTkgPSAweGU3ZDRmZjYzOwogIHVSYW0wMDAwMDAxMSA9IHBhcmFtXzM7CiAgdVJhbTAwMDAwMDE1ID0gcGFyYW1fNDsKICBpUmFtMDAwMDAwMWQgPSB1bmFmZl9yNzsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDU0KSA9IDB4MjE7CiAgKCooY29kZSAqKTB4MjEpKDB4MjEsMHhmMDAwNDYzOCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fMyxwYXJhbV80KTsKICByZXR1cm47Cn0KCgo=
+// promptIs @ 0xc555100  (FUN_0c3a2658)
+
+void promptIs(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int unaff_r7;
+  
+  uRam00000065 = 0x11;
+  uRam00000019 = 0xe7d4ff63;
+  uRam00000011 = param_3;
+  uRam00000015 = param_4;
+  iRam0000001d = unaff_r7;
+  *(undefined4 *)(unaff_r7 + 0x54) = 0x21;
+  (*(code *)0x21)(0x21,0xf0004638,param_3,param_4,param_3,param_4);
+  return;
+}
+
+

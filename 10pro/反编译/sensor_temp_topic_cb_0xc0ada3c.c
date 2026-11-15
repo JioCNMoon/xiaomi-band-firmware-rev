@@ -1,1 +1,10 @@
-Ly8gc2Vuc29yX3RlbXBfdG9waWNfY2IgQCAweGMwYWRhM2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNlbnNvcl90ZW1wX3RvcGljX2NiKHZvaWQpCgp7CiAgZnVuY18weDBjMGM3NzY4KCk7CiAgcmV0dXJuOwp9CgoK
+// sensor_temp_topic_cb @ 0xc0ada3c  (FUN_0c3a2658)
+
+void sensor_temp_topic_cb(void)
+
+{
+  func_0x0c0c7768();
+  return;
+}
+
+

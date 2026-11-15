@@ -1,1 +1,12 @@
-Ly8gcmVwb3J0X3NjcmVlbl9vbl9jb3VudF9wb3dlcl9ldmVudCBAIDB4YzM3ZTcyMCAgKHRodW1iKQoKdm9pZCByZXBvcnRfc2NyZWVuX29uX2NvdW50X3Bvd2VyX2V2ZW50KHZvaWQpCgp7CiAgaW50IHVuYWZmX3I3OwogIAogIGZ1bmNfMHgwYzA3NjFkOCh1bmFmZl9yNyArIDQpOwogIHJldHVybjsKfQoKCg==
+// report_screen_on_count_power_event @ 0xc37e720  (thumb)
+
+void report_screen_on_count_power_event(void)
+
+{
+  int unaff_r7;
+  
+  func_0x0c0761d8(unaff_r7 + 4);
+  return;
+}
+
+

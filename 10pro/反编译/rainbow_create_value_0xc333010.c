@@ -1,1 +1,10 @@
-Ly8gcmFpbmJvd19jcmVhdGVfdmFsdWUgQCAweGMzMzMwMTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHJhaW5ib3dfY3JlYXRlX3ZhbHVlKHZvaWQpCgp7CiAgZnVuY18weDBjMzI0MzdjKCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// rainbow_create_value @ 0xc333010  (FUN_0c3a2658)
+
+undefined4 rainbow_create_value(void)
+
+{
+  func_0x0c32437c();
+  return 1;
+}
+
+

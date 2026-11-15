@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMjdhZDMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3YWQzMCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgKnVuYWZmX3I0OwogIHVuZGVmaW5lZDggKnVuYWZmX3I3OwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkOCB1VmFyNDsKICAKICBmdW5jXzB4MGMwNmIwZTgoKTsKICBmdW5jXzB4MGMyZmRiYTQoKTsKICB1VmFyNCA9IGZ1bmNfMHgwYzA2YjQ3MCgwKTsKICAqKHVuZGVmaW5lZDQgKil1bmFmZl9yNyA9IDA7CiAgKih1bmRlZmluZWQ0ICopKChpbnQpdW5hZmZfcjcgKyA0KSA9IDA7CiAgRlVOX3VucmVzb2x2ZWQoMHgyYzZiZDQyYyk7CiAgaVZhcjMgPSAqdW5hZmZfcjQ7CiAgaVZhcjIgPSAqKGludCAqKSgoaW50KXVuYWZmX3I3ICsgNCk7CiAgaVZhcjEgPSBGVU5fMGMyNzkyNmMoKGludCl1VmFyNCwoaW50KSgodWxvbmdsb25nKXVWYXI0ID4+IDB4MjApKTsKICBpZiAoaVZhcjMgPT0gMCAmJiBpVmFyMiA9PSAwKSB7CiAgICBpVmFyMiA9IDA7CiAgfQogIGVsc2UgewogICAgaVZhcjIgPSBGVU5fMGMyNzkyNmMoaVZhcjMsaVZhcjIpOwogIH0KICBpZiAoaVZhcjIgIT0gaVZhcjEpIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2YmQ0NDEsMHgyYzZiZjMxYSwweDJjNmJmZDU0KTsKICAgIGZ1bmNfMHgwYzQyZTkwNCgweDFkLDAsMSx1bmFmZl9yNyArIDB4Yyk7CiAgICB1VmFyNCA9IGZ1bmNfMHgwYzA2YjQ3MCgwKTsKICAgICp1bmFmZl9yNyA9IHVWYXI0OwogICAgZnVuY18weDBjMjYzYjY4KDB4MmM2YmQ0MmMpOwogIH0KICB1bmFmZl9yNFsyXSA9IDA7CiAgdW5hZmZfcjRbM10gPSAwOwogICoodW5kZWZpbmVkMSAqKXVuYWZmX3I0ID0gMDsKICBmdW5jXzB4MGMyNjBiM2MoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc27ad30  (thumb)
+
+void FUN_0c27ad30(void)
+
+{
+  int iVar1;
+  int *unaff_r4;
+  undefined8 *unaff_r7;
+  int iVar2;
+  int iVar3;
+  undefined8 uVar4;
+  
+  func_0x0c06b0e8();
+  func_0x0c2fdba4();
+  uVar4 = func_0x0c06b470(0);
+  *(undefined4 *)unaff_r7 = 0;
+  *(undefined4 *)((int)unaff_r7 + 4) = 0;
+  FUN_unresolved(0x2c6bd42c);
+  iVar3 = *unaff_r4;
+  iVar2 = *(int *)((int)unaff_r7 + 4);
+  iVar1 = FUN_0c27926c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20));
+  if (iVar3 == 0 && iVar2 == 0) {
+    iVar2 = 0;
+  }
+  else {
+    iVar2 = FUN_0c27926c(iVar3,iVar2);
+  }
+  if (iVar2 != iVar1) {
+    func_0x0c06b0e8(6,0x2c6bd441,0x2c6bf31a,0x2c6bfd54);
+    func_0x0c42e904(0x1d,0,1,unaff_r7 + 0xc);
+    uVar4 = func_0x0c06b470(0);
+    *unaff_r7 = uVar4;
+    func_0x0c263b68(0x2c6bd42c);
+  }
+  unaff_r4[2] = 0;
+  unaff_r4[3] = 0;
+  *(undefined1 *)unaff_r4 = 0;
+  func_0x0c260b3c();
+  return;
+}
+
+

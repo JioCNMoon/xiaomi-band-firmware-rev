@@ -1,1 +1,15 @@
-Ly8gTEVfQWRkX0RldmljZV9Ub19XaGl0ZV9MaXN0IEAgMHhjMzljNzdjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIExFX0FkZF9EZXZpY2VfVG9fV2hpdGVfTGlzdCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2QxMmRjMDsKICBwYXJhbV8xWzddID0gMHgyY2QxMTQ2NDsKICBpZiAoMCA8IChpbnQpcGFyYW1fMVs4XSkgewogICAgZnVuY18weDBjMzY2ZjFjKHBhcmFtXzEgKyA3KTsKICB9CiAgZ19tbmZjX2hhc2htYXBfaWQocGFyYW1fMSArIDcpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// LE_Add_Device_To_White_List @ 0xc39c77c  (FUN_0c3a2658)
+
+undefined4 * LE_Add_Device_To_White_List(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd12dc0;
+  param_1[7] = 0x2cd11464;
+  if (0 < (int)param_1[8]) {
+    func_0x0c366f1c(param_1 + 7);
+  }
+  g_mnfc_hashmap_id(param_1 + 7);
+  return param_1;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMmIxOWY4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMmIxOWY4KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IHVuYWZmX3I0OwogIGNvZGUgKnVuYWZmX3I1OwogIAogICgqdW5hZmZfcjUpKCk7CiAgKih1aW50ICopKHBhcmFtXzMgKiAyKSA9ICh1aW50KSooYnl0ZSAqKSh1bmFmZl9yNCArIDB4Yik7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+//  @ 0xc2b19f8  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c2b19f8(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int unaff_r4;
+  code *unaff_r5;
+  
+  (*unaff_r5)();
+  *(uint *)(param_3 * 2) = (uint)*(byte *)(unaff_r4 + 0xb);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

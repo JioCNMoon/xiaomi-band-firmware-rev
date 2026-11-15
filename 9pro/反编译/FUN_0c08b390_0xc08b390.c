@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMDhiMzkwICAodGh1bWIpCgp2b2lkIEZVTl8wYzA4YjM5MCh1bmRlZmluZWQxICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHBhcmFtXzFbN10gPSAoY2hhcilwYXJhbV8zOwogIHBhcmFtXzFbNl0gPSAoY2hhcikoKHVpbnQpcGFyYW1fMyA+PiA4KTsKICBwYXJhbV8xWzRdID0gKGNoYXIpKCh1aW50KXBhcmFtXzMgPj4gMHgxOCk7CiAgcGFyYW1fMVszXSA9IChjaGFyKXBhcmFtXzQ7CiAgcGFyYW1fMVsyXSA9IChjaGFyKSgodWludClwYXJhbV80ID4+IDgpOwogIHBhcmFtXzFbNV0gPSAoY2hhcikoKHVpbnQpcGFyYW1fMyA+PiAweDEwKTsKICBwYXJhbV8xWzFdID0gKGNoYXIpKCh1aW50KXBhcmFtXzQgPj4gMHgxMCk7CiAgKnBhcmFtXzEgPSAoY2hhcikoKHVpbnQpcGFyYW1fNCA+PiAweDE4KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc08b390  (thumb)
+
+void FUN_0c08b390(undefined1 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  param_1[7] = (char)param_3;
+  param_1[6] = (char)((uint)param_3 >> 8);
+  param_1[4] = (char)((uint)param_3 >> 0x18);
+  param_1[3] = (char)param_4;
+  param_1[2] = (char)((uint)param_4 >> 8);
+  param_1[5] = (char)((uint)param_3 >> 0x10);
+  param_1[1] = (char)((uint)param_4 >> 0x10);
+  *param_1 = (char)((uint)param_4 >> 0x18);
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gZW1pdEVsZW1lbnQgQCAweGM1NDRmMTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGVtaXRFbGVtZW50KHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNTQzNDQ4KCk7CiAgKnB1VmFyMSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// emitElement @ 0xc544f10  (FUN_0c3a2658)
+
+void emitElement(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c543448();
+  *puVar1 = 0;
+  return;
+}
+
+

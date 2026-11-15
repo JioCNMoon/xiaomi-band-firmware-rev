@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMWQ4MmU4ICAodGh1bWIpCgppbnQgRlVOXzBjMWQ4MmU4KGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIAogIHVWYXIxID0gRlVOXzBjMWQ4Mjg2KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgzMCksMCwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MmMpLDAsMHg0MDApOwogIGlWYXIyID0gRlVOXzBjMWQ4MWEwKHVWYXIxLDAsMHgzMiwxMDAsMHg0MDApOwogIHJldHVybiAqKGludCAqKShwYXJhbV8xICsgMHgyMCkgKwogICAgICAgICAoKCooaW50ICopKHBhcmFtXzEgKyAweDI4KSAtICooaW50ICopKHBhcmFtXzEgKyAweDIwKSkgKiBpVmFyMiA+PiAxMCk7Cn0KCgo=
+//  @ 0xc1d82e8  (thumb)
+
+int FUN_0c1d82e8(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  uVar1 = FUN_0c1d8286(*(undefined4 *)(param_1 + 0x30),0,*(undefined4 *)(param_1 + 0x2c),0,0x400);
+  iVar2 = FUN_0c1d81a0(uVar1,0,0x32,100,0x400);
+  return *(int *)(param_1 + 0x20) +
+         ((*(int *)(param_1 + 0x28) - *(int *)(param_1 + 0x20)) * iVar2 >> 10);
+}
+
+

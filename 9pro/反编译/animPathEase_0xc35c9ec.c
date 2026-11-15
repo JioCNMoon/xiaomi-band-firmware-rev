@@ -1,1 +1,20 @@
-Ly8gYW5pbVBhdGhFYXNlIEAgMHhjMzVjOWVjICAodGh1bWIpCgp2b2lkIGFuaW1QYXRoRWFzZSh2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fcjM7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjg7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwMDsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDEwOwogIAogICp1bmFmZl9yOCA9IGluX3IzOwogIHVTdGFjazAwMDAwMDEwID0gNzsKICB1U3RhY2swMDAwMDAwMCA9IDB4MmM3MDljYTI7CiAgRlVOXzBjMzVjNjM0KCk7CiAgdVN0YWNrMDAwMDAwMDAgPSAweDJjNzBlZTI4OwogIGZ1bmNfMHgwYzE3MDMzMCgpOwogIHJldHVybjsKfQoKCg==
+// animPathEase @ 0xc35c9ec  (thumb)
+
+void animPathEase(void)
+
+{
+  undefined4 in_r3;
+  undefined4 *unaff_r8;
+  undefined4 uStack00000000;
+  undefined4 uStack00000010;
+  
+  *unaff_r8 = in_r3;
+  uStack00000010 = 7;
+  uStack00000000 = 0x2c709ca2;
+  FUN_0c35c634();
+  uStack00000000 = 0x2c70ee28;
+  func_0x0c170330();
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gdXBkYXRlX3dhdGNoZmFjZV93aWRnZXQgQCAweGMxOGZkYTAgICh0aHVtYikKCnVuZGVmaW5lZDQgdXBkYXRlX3dhdGNoZmFjZV93aWRnZXQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHdhdGNoZmFjZV9kYXRhX3N3aXRjaCgpOwogIEZVTl8wYzE3ZmRhYyhwYXJhbV8xKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// update_watchface_widget @ 0xc18fda0  (thumb)
+
+undefined4 update_watchface_widget(undefined4 param_1)
+
+{
+  watchface_data_switch();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

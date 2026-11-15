@@ -1,1 +1,45 @@
-Ly8gRlVOXzBjMWFiYTI4IEAgMHhjMWFiYTI4ICAoRlVOXzBjM2EyNjU4KQoKYm9vbCBGVU5fMGMxYWJhMjgoaW50ICpwYXJhbV8xKQoKewogIGludCAqcGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkOCB1U3RhY2tfNTA7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzQ0IFs0OF07CiAgCiAgdVN0YWNrXzUwID0gZnVuY18weDBjMTMxNjY0KDApOwogIHBpVmFyMSA9IChpbnQgKilGVU5fMGMxOTk3MDgoJnVTdGFja181MCxhdVN0YWNrXzQ0KTsKICBpZiAocGlWYXIxICE9IChpbnQgKikweDApIHsKICAgIGlWYXIzID0gcGlWYXIxWzJdOwogICAgaWYgKHBpVmFyMVs1XSArIDB4NzZjIDw9ICpwYXJhbV8xKSB7CiAgICAgIGlmIChwaVZhcjFbNV0gKyAweDc2YyA9PSAqcGFyYW1fMSkgewogICAgICAgIGlmIChwYXJhbV8xWzFdIDwgcGlWYXIxWzRdICsgMSkgewogICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgfQogICAgICAgIGlmIChwaVZhcjFbNF0gKyAxID09IHBhcmFtXzFbMV0pIHsKICAgICAgICAgIGlmIChwYXJhbV8xWzJdIDwgcGlWYXIxWzNdKSB7CiAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgICAgfQogICAgICAgICAgaWYgKHBpVmFyMVszXSA9PSBwYXJhbV8xWzJdKSB7CiAgICAgICAgICAgIGlWYXIyID0gcGFyYW1fMVszXTsKICAgICAgICAgICAgaWYgKGlWYXIzICE9IGlWYXIyICYmIGlWYXIyIDw9IGlWYXIzKSB7CiAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKChpVmFyMyA9PSBpVmFyMikgJiYgKHBhcmFtXzFbNF0gPCBwaVZhcjFbMV0pKSB7CiAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKChpVmFyMyA9PSBpVmFyMikgJiYgKHBpVmFyMVsxXSA9PSBwYXJhbV8xWzRdKSkgewogICAgICAgICAgICAgIHJldHVybiBwYXJhbV8xWzVdIDwgKnBpVmFyMTsKICAgICAgICAgICAgfQogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgfQogIHJldHVybiB0cnVlOwp9CgoK
+// FUN_0c1aba28 @ 0xc1aba28  (FUN_0c3a2658)
+
+bool FUN_0c1aba28(int *param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  undefined8 uStack_50;
+  undefined1 auStack_44 [48];
+  
+  uStack_50 = func_0x0c131664(0);
+  piVar1 = (int *)FUN_0c199708(&uStack_50,auStack_44);
+  if (piVar1 != (int *)0x0) {
+    iVar3 = piVar1[2];
+    if (piVar1[5] + 0x76c <= *param_1) {
+      if (piVar1[5] + 0x76c == *param_1) {
+        if (param_1[1] < piVar1[4] + 1) {
+          return true;
+        }
+        if (piVar1[4] + 1 == param_1[1]) {
+          if (param_1[2] < piVar1[3]) {
+            return true;
+          }
+          if (piVar1[3] == param_1[2]) {
+            iVar2 = param_1[3];
+            if (iVar3 != iVar2 && iVar2 <= iVar3) {
+              return true;
+            }
+            if ((iVar3 == iVar2) && (param_1[4] < piVar1[1])) {
+              return true;
+            }
+            if ((iVar3 == iVar2) && (piVar1[1] == param_1[4])) {
+              return param_1[5] < *piVar1;
+            }
+          }
+        }
+      }
+      return false;
+    }
+  }
+  return true;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gbW9kZXJuX2RhbmNpbmcgQCAweGMwZGE1NzIgICh0aHVtYikKCnVuZGVmaW5lZDEgbW9kZXJuX2RhbmNpbmcoaW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQxICpwdVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIAogIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopcGFyYW1fMVs2XTsKICBpZiAoKHB1VmFyM1sxXSA9PSAwKSAmJiAoaVZhcjEgPSAoKihjb2RlICopcHVWYXIzWzNdKSgpLCBpVmFyMSA9PSAwKSkgewogICAgKih1bmRlZmluZWQ0ICopKCpwYXJhbV8xICsgMHgxNCkgPSAweDE4OwogICAgKCoqKGNvZGUgKiopKnBhcmFtXzEpKHBhcmFtXzEpOwogIH0KICBwdVZhcjNbMV0gPSBwdVZhcjNbMV0gKyAtMTsKICBwdVZhcjIgPSAodW5kZWZpbmVkMSAqKSpwdVZhcjM7CiAgKnB1VmFyMyA9IHB1VmFyMiArIDE7CiAgcmV0dXJuICpwdVZhcjI7Cn0KCgo=
+// modern_dancing @ 0xc0da572  (thumb)
+
+undefined1 modern_dancing(int *param_1)
+
+{
+  int iVar1;
+  undefined1 *puVar2;
+  undefined4 *puVar3;
+  
+  puVar3 = (undefined4 *)param_1[6];
+  if ((puVar3[1] == 0) && (iVar1 = (*(code *)puVar3[3])(), iVar1 == 0)) {
+    *(undefined4 *)(*param_1 + 0x14) = 0x18;
+    (**(code **)*param_1)(param_1);
+  }
+  puVar3[1] = puVar3[1] + -1;
+  puVar2 = (undefined1 *)*puVar3;
+  *puVar3 = puVar2 + 1;
+  return *puVar2;
+}
+
+

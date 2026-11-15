@@ -1,1 +1,14 @@
-Ly8gY2FyX2N0cmxfb25fc2V0dGluZ192aWJyYXRpb25fc3dpdGNoX2NoYW5nZSBAIDB4YzdkMzI4NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY2FyX2N0cmxfb25fc2V0dGluZ192aWJyYXRpb25fc3dpdGNoX2NoYW5nZSh2b2lkKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgdW5kZWZpbmVkMSAqaW5fc3RhY2tfMDAwMDAwMDg7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGM3YmUyNzQoKTsKICAqaW5fc3RhY2tfMDAwMDAwMDggPSB1VmFyMTsKICByZXR1cm47Cn0KCgo=
+// car_ctrl_on_setting_vibration_switch_change @ 0xc7d3284  (FUN_0c3a2658)
+
+void car_ctrl_on_setting_vibration_switch_change(void)
+
+{
+  undefined1 uVar1;
+  undefined1 *in_stack_00000008;
+  
+  uVar1 = func_0x0c7be274();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

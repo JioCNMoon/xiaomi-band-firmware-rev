@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjM2ZjMjdlICAodGh1bWIpCgppbnQgRlVOXzBjM2ZjMjdlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsZmxvYXQgKnBhcmFtXzMsZmxvYXQgKnBhcmFtXzQsaW50IHBhcmFtXzUsCiAgICAgICAgICAgICAgICBieXRlICpwYXJhbV82KQoKewogIHVpbnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIGJ5dGUgYlZhcjM7CiAgZmxvYXQgZlZhcjQ7CiAgZmxvYXQgZlZhcjU7CiAgCiAgaWYgKCgoKHBhcmFtXzMgPT0gKGZsb2F0ICopMHgwKSB8fCAocGFyYW1fNCA9PSAoZmxvYXQgKikweDApKSB8fCAocGFyYW1fNSA9PSAwKSkgfHwKICAgICAocGFyYW1fNiA9PSAoYnl0ZSAqKTB4MCkpIHsKICAgIGlWYXIyID0gMTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9ICh1aW50KSpwYXJhbV82OwogICAgYlZhcjMgPSAwOwogICAgd2hpbGUoIHRydWUgKSB7CiAgICAgIGlmICgoaW50KSh1VmFyMSAtIDEpIDw9IChpbnQpKHVpbnQpYlZhcjMpIGJyZWFrOwogICAgICBpVmFyMiA9IGJWYXIzICsgMTsKICAgICAgKihmbG9hdCAqKShwYXJhbV81ICsgaVZhcjIgKiA0ICsgLTQpID0gcGFyYW1fM1tpVmFyMl07CiAgICAgIGJWYXIzID0gYlZhcjMgKyAxOwogICAgfQogICAgZlZhcjUgPSAqcGFyYW1fNDsKICAgIGZvciAoaVZhcjIgPSB1VmFyMSA8PCAyOyAqKGZsb2F0ICopKHBhcmFtXzUgKyAodVZhcjEgKyAweDNmZmZmZmZmKSAqIDQpID0gZlZhcjUsIGlWYXIyICE9IDA7CiAgICAgICAgaVZhcjIgPSBpVmFyMiArIC00KSB7CiAgICAgIGZWYXI0ID0gKnBhcmFtXzM7CiAgICAgIHBhcmFtXzMgPSBwYXJhbV8zICsgMTsKICAgICAgZlZhcjUgPSBmVmFyNSArIC0qKGZsb2F0ICopKCooaW50ICopKHBhcmFtXzYgKyA0KSArIGlWYXIyKSAqIGZWYXI0OwogICAgfQogIH0KICByZXR1cm4gaVZhcjI7Cn0KCgo=
+//  @ 0xc3fc27e  (thumb)
+
+int FUN_0c3fc27e(undefined4 param_1,undefined4 param_2,float *param_3,float *param_4,int param_5,
+                byte *param_6)
+
+{
+  uint uVar1;
+  int iVar2;
+  byte bVar3;
+  float fVar4;
+  float fVar5;
+  
+  if ((((param_3 == (float *)0x0) || (param_4 == (float *)0x0)) || (param_5 == 0)) ||
+     (param_6 == (byte *)0x0)) {
+    iVar2 = 1;
+  }
+  else {
+    uVar1 = (uint)*param_6;
+    bVar3 = 0;
+    while( true ) {
+      if ((int)(uVar1 - 1) <= (int)(uint)bVar3) break;
+      iVar2 = bVar3 + 1;
+      *(float *)(param_5 + iVar2 * 4 + -4) = param_3[iVar2];
+      bVar3 = bVar3 + 1;
+    }
+    fVar5 = *param_4;
+    for (iVar2 = uVar1 << 2; *(float *)(param_5 + (uVar1 + 0x3fffffff) * 4) = fVar5, iVar2 != 0;
+        iVar2 = iVar2 + -4) {
+      fVar4 = *param_3;
+      param_3 = param_3 + 1;
+      fVar5 = fVar5 + -*(float *)(*(int *)(param_6 + 4) + iVar2) * fVar4;
+    }
+  }
+  return iVar2;
+}
+
+

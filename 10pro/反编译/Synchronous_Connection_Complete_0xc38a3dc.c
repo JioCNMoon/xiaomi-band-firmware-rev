@@ -1,1 +1,14 @@
-Ly8gU3luY2hyb25vdXNfQ29ubmVjdGlvbl9Db21wbGV0ZSBAIDB4YzM4YTNkYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgU3luY2hyb25vdXNfQ29ubmVjdGlvbl9Db21wbGV0ZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8yICsgMHg3NCkgLSAqKGludCAqKShwYXJhbV8xICsgMHg3ZTQpOwogICooaW50ICopKHBhcmFtXzEgKyAweDdlMCkgPSBpVmFyMTsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjc1YzM0LDB4MmNiNzFiNTAsaVZhcjEsKihpbnQgKikocGFyYW1fMSArIDB4N2U0KSk7CiAgcmV0dXJuOwp9CgoK
+// Synchronous_Connection_Complete @ 0xc38a3dc  (FUN_0c3a2658)
+
+void Synchronous_Connection_Complete(int param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_2 + 0x74) - *(int *)(param_1 + 0x7e4);
+  *(int *)(param_1 + 0x7e0) = iVar1;
+  func_0x0c130d20(6,0x2cb75c34,0x2cb71b50,iVar1,*(int *)(param_1 + 0x7e4));
+  return;
+}
+
+

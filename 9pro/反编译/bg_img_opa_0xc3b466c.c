@@ -1,1 +1,10 @@
-Ly8gYmdfaW1nX29wYSBAIDB4YzNiNDY2YyAgKHRodW1iKQoKdm9pZCBiZ19pbWdfb3BhKHZvaWQpCgp7CiAgYmdfaW1nX3NyYygpOwogIHJldHVybjsKfQoKCg==
+// bg_img_opa @ 0xc3b466c  (thumb)
+
+void bg_img_opa(void)
+
+{
+  bg_img_src();
+  return;
+}
+
+

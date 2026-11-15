@@ -1,1 +1,10 @@
-Ly8gYWxhcm1fZGFpbHlfbGlnaHRfc2xlZXBfaGFuZGxlciBAIDB4YzEzNDU0YyAgKHRodW1iKQoKdm9pZCBhbGFybV9kYWlseV9saWdodF9zbGVlcF9oYW5kbGVyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIG9uX2Rlc3Ryb3kocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+// alarm_daily_light_sleep_handler @ 0xc13454c  (thumb)
+
+void alarm_daily_light_sleep_handler(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  on_destroy(param_1,param_2,param_3);
+  return;
+}
+
+

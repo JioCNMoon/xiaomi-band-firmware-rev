@@ -1,1 +1,9 @@
-Ly8gd3hwYXlfcmVwb3J0X2Rpc2Nvbm5lY3RfZXZlbnQgQCAweGMwNDJlNGMgICh0aHVtYikKCnVuZGVmaW5lZDQgd3hwYXlfcmVwb3J0X2Rpc2Nvbm5lY3RfZXZlbnQodm9pZCkKCnsKICByZXR1cm4gMDsKfQoKCg==
+// wxpay_report_disconnect_event @ 0xc042e4c  (thumb)
+
+undefined4 wxpay_report_disconnect_event(void)
+
+{
+  return 0;
+}
+
+

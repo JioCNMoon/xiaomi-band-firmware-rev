@@ -1,1 +1,10 @@
-Ly8gYmljeWNsZV9tb3RvIEAgMHhjMmVhOGM0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiaWN5Y2xlX21vdG8odm9pZCkKCnsKICBmdW5jXzB4MGMyZjU5OTAoKTsKICByZXR1cm47Cn0KCgo=
+// bicycle_moto @ 0xc2ea8c4  (FUN_0c3a2658)
+
+void bicycle_moto(void)
+
+{
+  func_0x0c2f5990();
+  return;
+}
+
+

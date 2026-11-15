@@ -1,1 +1,13 @@
-Ly8gbHZ4X2luZGljYXRvcl9zZXRfb3B0aW9ucyBAIDB4YzM3ZjNlMiAgKHRodW1iKQoKdm9pZCBsdnhfaW5kaWNhdG9yX3NldF9vcHRpb25zKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjMDY1YjE2KHBhcmFtXzIpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNDQpID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// lvx_indicator_set_options @ 0xc37f3e2  (thumb)
+
+void lvx_indicator_set_options(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c065b16(param_2);
+  *(undefined4 *)(param_1 + 0x244) = uVar1;
+  return;
+}
+
+

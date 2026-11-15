@@ -1,1 +1,9 @@
-Ly8gZ2V0TW9udGggQCAweGMyOWE2NmEgICh0aHVtYikKCnZvaWQgZ2V0TW9udGgodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// getMonth @ 0xc29a66a  (thumb)
+
+void getMonth(void)
+
+{
+  return;
+}
+
+

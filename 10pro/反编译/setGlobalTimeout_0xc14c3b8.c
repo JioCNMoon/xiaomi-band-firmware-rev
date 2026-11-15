@@ -1,1 +1,16 @@
-Ly8gc2V0R2xvYmFsVGltZW91dCBAIDB4YzE0YzNiOCAgKEZVTl8wYzNhMjY1OCkKCmludCBzZXRHbG9iYWxUaW1lb3V0KGludCAqcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpOwogICoodW5kZWZpbmVkNCAqKSgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpKSA9IDB4MmNjY2EzYzg7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgNCkgPSAweDJjY2NhMzZjOwogIGZ1bmNfMHgwYzE0YmNkYygodW5kZWZpbmVkNCAqKShpVmFyMSArIDQpKTsKICBmdW5jXzB4MGM2ODg4NjQoaVZhcjEsMHg1NCk7CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// setGlobalTimeout @ 0xc14c3b8  (FUN_0c3a2658)
+
+int setGlobalTimeout(int *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = (int)param_1 + *(int *)(*param_1 + -0xc);
+  *(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc)) = 0x2ccca3c8;
+  *(undefined4 *)(iVar1 + 4) = 0x2ccca36c;
+  func_0x0c14bcdc((undefined4 *)(iVar1 + 4));
+  func_0x0c688864(iVar1,0x54);
+  return iVar1;
+}
+
+

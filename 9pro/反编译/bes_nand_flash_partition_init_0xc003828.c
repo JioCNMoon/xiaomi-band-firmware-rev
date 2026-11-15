@@ -1,1 +1,20 @@
-Ly8gYmVzX25hbmRfZmxhc2hfcGFydGl0aW9uX2luaXQgQCAweGMwMDM4MjggICh0aHVtYikKCnZvaWQgYmVzX25hbmRfZmxhc2hfcGFydGl0aW9uX2luaXQoaW50IHBhcmFtXzEpCgp7CiAgY2hhciBjVmFyMTsKICAKICBjVmFyMSA9ICooY2hhciAqKShwYXJhbV8xICogMHgxOCArIDB4MjAwODE5NTgpOwogIGlmIChjVmFyMSA9PSAnXDAnKSB7CiAgICBGVU5fMGMwMDM3ZGMoKTsKICB9CiAgZWxzZSB7CiAgICBGVU5fMGMwMDJlMDAoKTsKICAgIGZ1bmNfMHgwYzAwNDhmYShwYXJhbV8xKTsKICB9CiAgY1JhbTIwMDgxOTg4ID0gY1ZhcjE7CiAgcmV0dXJuOwp9CgoK
+// bes_nand_flash_partition_init @ 0xc003828  (thumb)
+
+void bes_nand_flash_partition_init(int param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = *(char *)(param_1 * 0x18 + 0x20081958);
+  if (cVar1 == '\0') {
+    FUN_0c0037dc();
+  }
+  else {
+    FUN_0c002e00();
+    func_0x0c0048fa(param_1);
+  }
+  cRam20081988 = cVar1;
+  return;
+}
+
+

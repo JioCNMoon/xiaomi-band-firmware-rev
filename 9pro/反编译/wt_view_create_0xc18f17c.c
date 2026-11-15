@@ -1,1 +1,13 @@
-Ly8gd3Rfdmlld19jcmVhdGUgQCAweGMxOGYxN2MgICh0aHVtYikKCnVuZGVmaW5lZDQgd3Rfdmlld19jcmVhdGUoaW50ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDggdVZhcjE7CiAgCiAgdVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDQwKSkoKTsKICBGVU5fMGMxOGFhYTQocGFyYW1fMSArIDB4YiwoaW50KSgodWxvbmdsb25nKXVWYXIxID4+IDB4MjApLChzaG9ydClwYXJhbV8xWzB4MjRdLDAsMCk7CiAgcmV0dXJuIChpbnQpdVZhcjE7Cn0KCgo=
+// wt_view_create @ 0xc18f17c  (thumb)
+
+undefined4 wt_view_create(int *param_1)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = (**(code **)(*param_1 + 0x40))();
+  FUN_0c18aaa4(param_1 + 0xb,(int)((ulonglong)uVar1 >> 0x20),(short)param_1[0x24],0,0);
+  return (int)uVar1;
+}
+
+

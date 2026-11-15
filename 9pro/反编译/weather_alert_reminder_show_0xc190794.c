@@ -1,1 +1,21 @@
-Ly8gd2VhdGhlcl9hbGVydF9yZW1pbmRlcl9zaG93IEAgMHhjMTkwNzk0ICAodGh1bWIpCgp2b2lkIHdlYXRoZXJfYWxlcnRfcmVtaW5kZXJfc2hvdyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDViNCkgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NTU0KTsKICBpVmFyMSA9IG9uX3NpZ25hbChwYXJhbV8xICsgNCxwYXJhbV8xICsgMHg1YjAsOCk7CiAgaWYgKGlWYXIxICE9IDgpIHsKICAgIHVWYXIzID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDU0MCk7CiAgICBwdVZhcjIgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzA2NDEyMCgpOwogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzY3MzFiYiwweDJjNjcwZTM1LHVWYXIzLCpwdVZhcjIpOwogIH0KICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NWIwKSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// weather_alert_reminder_show @ 0xc190794  (thumb)
+
+void weather_alert_reminder_show(int param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 uVar3;
+  
+  *(undefined4 *)(param_1 + 0x5b4) = *(undefined4 *)(param_1 + 0x554);
+  iVar1 = on_signal(param_1 + 4,param_1 + 0x5b0,8);
+  if (iVar1 != 8) {
+    uVar3 = *(undefined4 *)(param_1 + 0x540);
+    puVar2 = (undefined4 *)func_0x0c064120();
+    func_0x0c06b0e8(3,0x2c6731bb,0x2c670e35,uVar3,*puVar2);
+  }
+  *(undefined4 *)(param_1 + 0x5b0) = 0;
+  return;
+}
+
+

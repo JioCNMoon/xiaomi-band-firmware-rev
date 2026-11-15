@@ -1,1 +1,10 @@
-Ly8gaGVhcnRyYXRlX21lYXN1cmVfcmVtaW5kZXJfY2IgQCAweGMxYTA5YzggICh0aHVtYikKCnZvaWQgaGVhcnRyYXRlX21lYXN1cmVfcmVtaW5kZXJfY2Iodm9pZCkKCnsKICBmdW5jXzB4MGMwNmIwZTgoKTsKICByZXR1cm47Cn0KCgo=
+// heartrate_measure_reminder_cb @ 0xc1a09c8  (thumb)
+
+void heartrate_measure_reminder_cb(void)
+
+{
+  func_0x0c06b0e8();
+  return;
+}
+
+

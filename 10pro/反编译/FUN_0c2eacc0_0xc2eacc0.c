@@ -1,1 +1,13 @@
-Ly8gRlVOXzBjMmVhY2MwIEAgMHhjMmVhY2MwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyZWFjYzAodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzJmZGQ4OCg5KTsKICAoKiooY29kZSAqKikoaVZhcjEgKyAweDQ0KSkocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c2eacc0 @ 0xc2eacc0  (FUN_0c3a2658)
+
+void FUN_0c2eacc0(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c2fdd88(9);
+  (**(code **)(iVar1 + 0x44))(param_1);
+  return;
+}
+
+

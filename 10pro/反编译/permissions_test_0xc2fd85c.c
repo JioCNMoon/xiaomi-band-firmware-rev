@@ -1,1 +1,10 @@
-Ly8gcGVybWlzc2lvbnNfdGVzdCBAIDB4YzJmZDg1YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcGVybWlzc2lvbnNfdGVzdCh2b2lkKQoKewogIGZ1bmNfMHgwYzc1ZTAzNCgpOwogIHJldHVybjsKfQoKCg==
+// permissions_test @ 0xc2fd85c  (FUN_0c3a2658)
+
+void permissions_test(void)
+
+{
+  func_0x0c75e034();
+  return;
+}
+
+

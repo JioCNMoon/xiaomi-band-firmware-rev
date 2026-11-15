@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjNGFkYTJjICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0YWRhM2M6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFBvc3NpYmxlIFBJQyBjb25zdHJ1Y3Rpb24gYXQgMHgwYzRhZGE0ZTogQ2hhbmdpbmcgY2FsbCB0byBicmFuY2ggKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGFkYTQwKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YWRhNTIpICovCgp2b2lkIEZVTl8wYzRhZGEyYyh2b2lkKQoKewogIGZ1bmNfMHgwYzQzNGM2MCgweDViKTsKICBmdW5jXzB4MGM0MzQ3YjAoMSk7CiAgKCooY29kZSAqKTB4Mjc4ZWI1KSgweDViKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4ada2c  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4ada3c: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c4ada4e: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4ada40) */
+/* WARNING: Removing unreachable block (ram,0x0c4ada52) */
+
+void FUN_0c4ada2c(void)
+
+{
+  func_0x0c434c60(0x5b);
+  func_0x0c4347b0(1);
+  (*(code *)0x278eb5)(0x5b);
+  return;
+}
+
+

@@ -1,1 +1,47 @@
-Ly8gZ3JvdXBfc2VnbWVudF9pbml0X2J5X3R5cGUgQCAweGMxNWViMjggICh0aHVtYikKCnVuZGVmaW5lZDggZ3JvdXBfc2VnbWVudF9pbml0X2J5X3R5cGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCAqcGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgaW50IGlWYXI1OwogIGludCBpbl9zdGFja18wMDAwMDAwODsKICB1bmRlZmluZWQ0ICppbl9zdGFja18wMDAwMDAwYzsKICAKICBpVmFyNSA9ICooaW50ICopKHBhcmFtXzMgKyAweDI4KTsKICBpVmFyMiA9ICoodXNob3J0ICopKHBhcmFtXzMgKyA2KSAtIDB4MmU7CiAgaWYgKGluX3N0YWNrXzAwMDAwMDA4IDwgMSkgewogICAgcGlWYXIzID0gKGludCAqKTB4MDsKICAgIHVWYXI0ID0gMzsKICB9CiAgZWxzZSB7CiAgICBwaVZhcjMgPSAoaW50ICopKmluX3N0YWNrXzAwMDAwMDBjOwogICAgdVZhcjQgPSBpbl9zdGFja18wMDAwMDAwY1sxXTsKICB9CiAgKihpbnQgKikoaVZhcjUgKyAweDNjKSA9IGlWYXIyOwogIGlmIChpVmFyMiA9PSAwKSB7CiAgICBpVmFyMiA9IDA7CiAgICBpZiAoMHhmZmZmZmZmNCA8IHVWYXI0KSB7CiAgICAgIGlWYXIyID0gKnBpVmFyMzsKICAgIH0KICAgIGlWYXIxID0gKihpbnQgKikoaVZhcjUgKyAweDZjKTsKICAgIGlmICgweGZmZmZmZmY0IDwgdVZhcjQpIHsKICAgICAgKnBpVmFyMyA9IGlWYXIyICsgMTsKICAgIH0KICAgICooaW50ICoqKShpVmFyMSArIC04KSA9IHBpVmFyMzsKICAgICoodWludCAqKShpVmFyMSArIC00KSA9IHVWYXI0OwogIH0KICBlbHNlIHsKICAgIGlmICgweGZmZmZmZmY0IDwgdVZhcjQpIHsKICAgICAgKnBpVmFyMyA9ICpwaVZhcjMgKyAxOwogICAgfQogICAgRlVOXzBjMTRjMTg0KCk7CiAgfQogIHJlYWx0aW1lX2RhdGFfZ2V0X3NyYyhwYXJhbV8xLGlWYXI1KTsKICByZXR1cm4gMHgzMDAwMDAwMDA7Cn0KCgo=
+// group_segment_init_by_type @ 0xc15eb28  (thumb)
+
+undefined8 group_segment_init_by_type(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+  uint uVar4;
+  int iVar5;
+  int in_stack_00000008;
+  undefined4 *in_stack_0000000c;
+  
+  iVar5 = *(int *)(param_3 + 0x28);
+  iVar2 = *(ushort *)(param_3 + 6) - 0x2e;
+  if (in_stack_00000008 < 1) {
+    piVar3 = (int *)0x0;
+    uVar4 = 3;
+  }
+  else {
+    piVar3 = (int *)*in_stack_0000000c;
+    uVar4 = in_stack_0000000c[1];
+  }
+  *(int *)(iVar5 + 0x3c) = iVar2;
+  if (iVar2 == 0) {
+    iVar2 = 0;
+    if (0xfffffff4 < uVar4) {
+      iVar2 = *piVar3;
+    }
+    iVar1 = *(int *)(iVar5 + 0x6c);
+    if (0xfffffff4 < uVar4) {
+      *piVar3 = iVar2 + 1;
+    }
+    *(int **)(iVar1 + -8) = piVar3;
+    *(uint *)(iVar1 + -4) = uVar4;
+  }
+  else {
+    if (0xfffffff4 < uVar4) {
+      *piVar3 = *piVar3 + 1;
+    }
+    FUN_0c14c184();
+  }
+  realtime_data_get_src(param_1,iVar5);
+  return 0x300000000;
+}
+
+

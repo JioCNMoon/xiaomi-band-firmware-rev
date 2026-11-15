@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMDZkYjQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2ZGI0OChpbnQgcGFyYW1fMSkKCnsKICBpUmFtMjAwYjc5MzggPSBpUmFtMjAwYjc5MzggKyAxOwogICooaW50ICopKHBhcmFtXzEgKyA0KSA9IGlSYW0yMDBiNzkzODsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc06db48  (thumb)
+
+void FUN_0c06db48(int param_1)
+
+{
+  iRam200b7938 = iRam200b7938 + 1;
+  *(int *)(param_1 + 4) = iRam200b7938;
+  return;
+}
+
+

@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMmUxNGI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlMTRiNCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBieXRlIGV4dHJhb3V0X3IxOwogIHVuZGVmaW5lZDQgdW5hZmZfcjU7CiAgdWludCB1bmFmZl9yNjsKICB1aW50IHVuYWZmX3I3OwogIAogIGlmICgqKHNob3J0ICopKHBhcmFtXzIgKyAweDJjKSA9PSAwKSB7CiAgICBmdW5jXzB4MGMwOTMwODgoMHgyMDBkMDczYyxwYXJhbV8yID4+IDcscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQsMCk7CiAgICBpZiAoaVJhbTIwMGQwYjQwICE9IDApIHsKICAgICAgZnVuY18weDBjMWQ4Njk4KCk7CiAgICAgIGlSYW0yMDBkMGI0MCA9IDA7CiAgICB9CiAgICB1UmFtMjAwZDA3YmMgPSAwOwogICAgdVJhbTIwMGQwYjAwID0gMDsKICAgIHVSYW0yMDBkMGIzYSA9IDA7CiAgICB1UmFtMjAwZDBiM2IgPSAwOwogICAgdVJhbTIwMGQwYjNjID0gMDsKICAgIHVSYW0yMDBkMGI0NCA9IDA7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmU2MmY1LDB4MmM2ZTY4NTEsMHgyYzZlODE5ZSk7CiAgICByZXR1cm47CiAgfQogICoodW5kZWZpbmVkNCAqKSgodW5hZmZfcjYgPj4gMHgxMCkgKyAweDJjKSA9IHVuYWZmX3I1OwogICooc2hvcnQgKikoKHVuYWZmX3I3ID4+IDB4YykgKyAweGMpID0gKHNob3J0KSh1bmFmZl9yNiA+PiAweDEwKTsKICBGVU5fMGMyZGQ2ZjAoMSk7CiAgKihieXRlICopKGlSYW0yMDBkMDdiMCArIDB4MTQpID0gKihieXRlICopKGlSYW0yMDBkMDdiMCArIDB4MTQpIHwgZXh0cmFvdXRfcjE7CiAgRlVOXzBjMmRkNmNhKCk7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZlNjMxYiwweDJjNmU2ODUxLDB4MmM2ZTgzYTcpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2e14b4  (thumb)
+
+void FUN_0c2e14b4(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  byte extraout_r1;
+  undefined4 unaff_r5;
+  uint unaff_r6;
+  uint unaff_r7;
+  
+  if (*(short *)(param_2 + 0x2c) == 0) {
+    func_0x0c093088(0x200d073c,param_2 >> 7,param_3,param_4,param_4,0);
+    if (iRam200d0b40 != 0) {
+      func_0x0c1d8698();
+      iRam200d0b40 = 0;
+    }
+    uRam200d07bc = 0;
+    uRam200d0b00 = 0;
+    uRam200d0b3a = 0;
+    uRam200d0b3b = 0;
+    uRam200d0b3c = 0;
+    uRam200d0b44 = 0;
+    func_0x0c06b0e8(6,0x2c6e62f5,0x2c6e6851,0x2c6e819e);
+    return;
+  }
+  *(undefined4 *)((unaff_r6 >> 0x10) + 0x2c) = unaff_r5;
+  *(short *)((unaff_r7 >> 0xc) + 0xc) = (short)(unaff_r6 >> 0x10);
+  FUN_0c2dd6f0(1);
+  *(byte *)(iRam200d07b0 + 0x14) = *(byte *)(iRam200d07b0 + 0x14) | extraout_r1;
+  FUN_0c2dd6ca();
+  func_0x0c06b0e8(6,0x2c6e631b,0x2c6e6851,0x2c6e83a7);
+  return;
+}
+
+

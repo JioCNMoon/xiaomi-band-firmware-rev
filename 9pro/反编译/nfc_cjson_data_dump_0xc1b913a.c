@@ -1,1 +1,22 @@
-Ly8gbmZjX2Nqc29uX2RhdGFfZHVtcCBAIDB4YzFiOTEzYSAgKHRodW1iKQoKdm9pZCBuZmNfY2pzb25fZGF0YV9kdW1wKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlTdGFja18xNDsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzQ1OTc4MihwYXJhbV8xLDEsJmlTdGFja18xNCk7CiAgaWYgKGlWYXIxID09IDEpIHsKICAgIGlmIChpU3RhY2tfMTQgPT0gcGFyYW1fMikgewogICAgICByZXR1cm47CiAgICB9CiAgfQogIGVsc2UgaWYgKGlWYXIxICE9IDApIHsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMWMyZWNhKHBhcmFtXzEscGFyYW1fMiwwKTsKICByZXR1cm47Cn0KCgo=
+// nfc_cjson_data_dump @ 0xc1b913a  (thumb)
+
+void nfc_cjson_data_dump(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int iStack_14;
+  
+  iVar1 = func_0x0c459782(param_1,1,&iStack_14);
+  if (iVar1 == 1) {
+    if (iStack_14 == param_2) {
+      return;
+    }
+  }
+  else if (iVar1 != 0) {
+    return;
+  }
+  func_0x0c1c2eca(param_1,param_2,0);
+  return;
+}
+
+

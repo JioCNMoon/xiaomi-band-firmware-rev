@@ -1,1 +1,11 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTUyZjU0ICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZSh2b2lkKQoKewogIEZVTl8wYzE0YzBkMCgpOwogIEZVTl8wYzE0YzBkMCgpOwogIHJldHVybjsKfQoKCg==
+// on_create @ 0xc152f54  (thumb)
+
+void on_create(void)
+
+{
+  FUN_0c14c0d0();
+  FUN_0c14c0d0();
+  return;
+}
+
+

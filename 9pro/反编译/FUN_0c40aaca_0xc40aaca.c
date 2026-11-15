@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjNDBhYWNhICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwYWFjYShpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIAogIGZ1bmNfMHgwYzNmMGFiMCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjUwKSk7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDIxKSA9IDA7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDI0KSA9IDA7CiAgZnVuY18weDBjNDM0OWMwKHBhcmFtXzEgKyAweDVjLDAsMHhhMCk7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDMwKSA9IDA7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDJlKSA9IDA7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDI1KSA9IDA7CiAgZnVuY18weDBjNDM0OWMwKHBhcmFtXzEgKyAweDI2LDAsNSk7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDJjKSA9IDB4ZmMxODsKICBGVU5fMGM0MGFhYTAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDIxOCkpOwogIEZVTl8wYzQwYWFhMCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjFjKSk7CiAgcHVWYXIxID0gKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgMHgyMjApOwogICpwdVZhcjEgPSAwOwogICoodW5kZWZpbmVkMiAqKShwdVZhcjEgKyAxKSA9IDA7CiAgKih1bmRlZmluZWQxICopKChpbnQpcHVWYXIxICsgMTApID0gMDsKICB1VmFyMiA9ICh1aW50KSgqKHVzaG9ydCAqKSgoaW50KXB1VmFyMSArIDYpID4+IDMpOwogIHVWYXIzID0gMDsKICBpZiAoKCoodXNob3J0ICopKChpbnQpcHVWYXIxICsgNikgJiA3KSAhPSAwKSB7CiAgICB1VmFyMiA9IHVWYXIyICsgMTsKICB9CiAgZm9yICg7ICh1VmFyMyAmIDB4ZmZmZikgPCB1VmFyMjsgdVZhcjMgPSB1VmFyMyArIDEpIHsKICAgICoodW5kZWZpbmVkMSAqKShwdVZhcjFbM10gKyB1VmFyMykgPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc40aaca  (thumb)
+
+void FUN_0c40aaca(int param_1)
+
+{
+  undefined4 *puVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  func_0x0c3f0ab0(*(undefined4 *)(param_1 + 0x250));
+  *(undefined1 *)(param_1 + 0x21) = 0;
+  *(undefined1 *)(param_1 + 0x24) = 0;
+  func_0x0c4349c0(param_1 + 0x5c,0,0xa0);
+  *(undefined2 *)(param_1 + 0x30) = 0;
+  *(undefined2 *)(param_1 + 0x2e) = 0;
+  *(undefined1 *)(param_1 + 0x25) = 0;
+  func_0x0c4349c0(param_1 + 0x26,0,5);
+  *(undefined2 *)(param_1 + 0x2c) = 0xfc18;
+  FUN_0c40aaa0(*(undefined4 *)(param_1 + 0x218));
+  FUN_0c40aaa0(*(undefined4 *)(param_1 + 0x21c));
+  puVar1 = *(undefined4 **)(param_1 + 0x220);
+  *puVar1 = 0;
+  *(undefined2 *)(puVar1 + 1) = 0;
+  *(undefined1 *)((int)puVar1 + 10) = 0;
+  uVar2 = (uint)(*(ushort *)((int)puVar1 + 6) >> 3);
+  uVar3 = 0;
+  if ((*(ushort *)((int)puVar1 + 6) & 7) != 0) {
+    uVar2 = uVar2 + 1;
+  }
+  for (; (uVar3 & 0xffff) < uVar2; uVar3 = uVar3 + 1) {
+    *(undefined1 *)(puVar1[3] + uVar3) = 0;
+  }
+  return;
+}
+
+

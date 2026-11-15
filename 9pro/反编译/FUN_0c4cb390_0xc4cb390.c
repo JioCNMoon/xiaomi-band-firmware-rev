@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjNGNiMzkwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRjYjM5MCh1aW50IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlWYXIyID0gKihpbnQgKikoaVJhbTIwMGFlZjQ0ICsgNCk7CiAgaVZhcjEgPSBpUmFtMjAwYWVmNDQ7CiAgaWYgKGlSYW0yMDBhZWY0NCAhPSAweDIwMGFlZjQwKSB7CiAgICBkbyB7CiAgICAgIGlWYXIzID0gaVZhcjI7CiAgICAgIGlWYXIyID0gKihpbnQgKikoaVZhcjEgKyAweGMpOwogICAgICBpZiAoKih1c2hvcnQgKikoaVZhcjIgKyA2KSA9PSBwYXJhbV8xKSB7CiAgICAgICAgaWYgKHBhcmFtXzIgPT0gKGludCAqKTB4MCkgewogICAgICAgICAgcmV0dXJuIDB4ZmZmZmZmZmY7CiAgICAgICAgfQogICAgICAgIGlmICgqKGNoYXIgKikoaVZhcjIgKyAweDQ3KSA9PSAnXDAnKSB7CiAgICAgICAgICByZXR1cm4gMHhmZmZmZmZmZjsKICAgICAgICB9CiAgICAgICAgaVZhcjEgPSAwOwogICAgICAgIGZvciAoaVZhcjMgPSAqKGludCAqKSgqKGludCAqKShpVmFyMiArIDB4MjQpICsgNCk7ICooaW50ICopKGlWYXIyICsgMHgyNCkgIT0gaVZhcjM7CiAgICAgICAgICAgIGlWYXIzID0gKihpbnQgKikoaVZhcjMgKyA0KSkgewogICAgICAgICAgaVZhcjEgPSBpVmFyMSArIDE7CiAgICAgICAgfQogICAgICAgICpwYXJhbV8yID0gaVZhcjE7CiAgICAgICAgcmV0dXJuIDA7CiAgICAgIH0KICAgICAgaVZhcjIgPSAqKGludCAqKShpVmFyMyArIDQpOwogICAgICBpVmFyMSA9IGlWYXIzOwogICAgfSB3aGlsZSAoaVZhcjMgIT0gMHgyMDBhZWY0MCk7CiAgfQogIHJldHVybiAweGZmZmZmZmZmOwp9CgoK
+//  @ 0xc4cb390  (thumb)
+
+undefined4 FUN_0c4cb390(uint param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar2 = *(int *)(iRam200aef44 + 4);
+  iVar1 = iRam200aef44;
+  if (iRam200aef44 != 0x200aef40) {
+    do {
+      iVar3 = iVar2;
+      iVar2 = *(int *)(iVar1 + 0xc);
+      if (*(ushort *)(iVar2 + 6) == param_1) {
+        if (param_2 == (int *)0x0) {
+          return 0xffffffff;
+        }
+        if (*(char *)(iVar2 + 0x47) == '\0') {
+          return 0xffffffff;
+        }
+        iVar1 = 0;
+        for (iVar3 = *(int *)(*(int *)(iVar2 + 0x24) + 4); *(int *)(iVar2 + 0x24) != iVar3;
+            iVar3 = *(int *)(iVar3 + 4)) {
+          iVar1 = iVar1 + 1;
+        }
+        *param_2 = iVar1;
+        return 0;
+      }
+      iVar2 = *(int *)(iVar3 + 4);
+      iVar1 = iVar3;
+    } while (iVar3 != 0x200aef40);
+  }
+  return 0xffffffff;
+}
+
+

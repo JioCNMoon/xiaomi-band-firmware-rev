@@ -1,1 +1,12 @@
-Ly8gZ2V0X2ZhY3RvcnlfdGVzdF9kYXRhIEAgMHhjOTJmYjE0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIGdldF9mYWN0b3J5X3Rlc3RfZGF0YSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2RiNTRmNDsKICBuZmNfbmZjaWRfY2FwYWJpbGl0eV9zZXRfY2FsbGJhY2soKTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDI3OCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// get_factory_test_data @ 0xc92fb14  (FUN_0c3a2658)
+
+undefined4 * get_factory_test_data(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cdb54f4;
+  nfc_nfcid_capability_set_callback();
+  func_0x0c688864(param_1,0x278);
+  return param_1;
+}
+
+

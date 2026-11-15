@@ -1,1 +1,10 @@
-Ly8gZGVhbF9qc29uX3BhcnNlX3dhdGNoZmFjZV9jb25maWcgQCAweGM0MWVhY2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRlYWxfanNvbl9wYXJzZV93YXRjaGZhY2VfY29uZmlnKHZvaWQpCgp7CiAgZnVuY18weDBjMTI1YzM4KDB4MmNiOTFjZDgpOwogIHJldHVybjsKfQoKCg==
+// deal_json_parse_watchface_config @ 0xc41eacc  (FUN_0c3a2658)
+
+void deal_json_parse_watchface_config(void)
+
+{
+  func_0x0c125c38(0x2cb91cd8);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gY3ViaWNPdXQgQCAweGMyMjQzNDAgICh0aHVtYikKCnZvaWQgY3ViaWNPdXQodm9pZCkKCnsKICBmdW5jXzB4MGMwNmIwZTgoNik7CiAgcmV0dXJuOwp9CgoK
+// cubicOut @ 0xc224340  (thumb)
+
+void cubicOut(void)
+
+{
+  func_0x0c06b0e8(6);
+  return;
+}
+
+

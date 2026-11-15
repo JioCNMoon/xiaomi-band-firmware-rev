@@ -1,1 +1,16 @@
-Ly8gbWVkaWFfcGxheWVyX2J0X2V2ZW50X2NiIEAgMHhjMTFjNjQ0ICAodGh1bWIpCgpib29sIG1lZGlhX3BsYXllcl9idF9ldmVudF9jYgogICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IEZVTl8wYzExN2U0NCh1UmFtMjAwYmQwYmMscGFyYW1fMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGp1ZGdlX3RvcF9oaWRlX2ljb24oMHgyMDBiY2VmNCwweDZiLDEwMCk7CiAgfQogIHJldHVybiBpVmFyMSA9PSAwOwp9CgoK
+// media_player_bt_event_cb @ 0xc11c644  (thumb)
+
+bool media_player_bt_event_cb
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c117e44(uRam200bd0bc,param_1,param_3,param_4,param_4);
+  if (iVar1 == 0) {
+    judge_top_hide_icon(0x200bcef4,0x6b,100);
+  }
+  return iVar1 == 0;
+}
+
+

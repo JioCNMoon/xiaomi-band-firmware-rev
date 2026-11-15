@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjM2YwYTE2ICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMzZjBhMWM6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNmMGEyMCkgKi8KCnZvaWQgRlVOXzBjM2YwYTE2KGludCBwYXJhbV8xKQoKewogICgqcGNSYW0yMDBhMDhmNCkoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3f0a16  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c3f0a1c: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c3f0a20) */
+
+void FUN_0c3f0a16(int param_1)
+
+{
+  (*pcRam200a08f4)(*(undefined4 *)(param_1 + 4));
+  return;
+}
+
+

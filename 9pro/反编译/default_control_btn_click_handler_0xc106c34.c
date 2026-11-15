@@ -1,1 +1,10 @@
-Ly8gZGVmYXVsdF9jb250cm9sX2J0bl9jbGlja19oYW5kbGVyIEAgMHhjMTA2YzM0ICAodGh1bWIpCgp2b2lkIGRlZmF1bHRfY29udHJvbF9idG5fY2xpY2tfaGFuZGxlcih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMTA2YjQ4KHBhcmFtXzEsMCwweDJjNjRhZTUzKTsKICByZXR1cm47Cn0KCgo=
+// default_control_btn_click_handler @ 0xc106c34  (thumb)
+
+void default_control_btn_click_handler(undefined4 param_1)
+
+{
+  FUN_0c106b48(param_1,0,0x2c64ae53);
+  return;
+}
+
+

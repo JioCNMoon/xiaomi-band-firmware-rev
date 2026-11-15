@@ -1,1 +1,10 @@
-Ly8gZ2F0dGNfZGlzY292ZXJ5X3N0YXJ0IEAgMHhjMzEyOTA4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnYXR0Y19kaXNjb3Zlcnlfc3RhcnQodm9pZCkKCnsKICBmdW5jXzB4MGMzMTM5N2MoMSk7CiAgcmV0dXJuOwp9CgoK
+// gattc_discovery_start @ 0xc312908  (FUN_0c3a2658)
+
+void gattc_discovery_start(void)
+
+{
+  func_0x0c31397c(1);
+  return;
+}
+
+

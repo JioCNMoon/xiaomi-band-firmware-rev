@@ -1,1 +1,18 @@
-Ly8gYW5pbV90YXJnZXRfZGVsZXRlIEAgMHhjOWIyZDY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhbmltX3RhcmdldF9kZWxldGUoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNjYWRkZTAsMHgyY2NhZDNiNCwweDJjZGJiY2E4LCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCkscGFyYW1fMSwKICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKiA0ICsgMHgyY2RiYmY0OCkpOwogIGlmICgqKGJ5dGUgKikocGFyYW1fMSArIDB4MTIpICE9IHBhcmFtXzIpIHsKICAgICooY2hhciAqKShwYXJhbV8xICsgMHgxMikgPSAoY2hhcilwYXJhbV8yOwogICAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHgxZCkgIT0gJ1wwJykgewogICAgICBmdW5jXzB4MGM5YjFhOTgoKTsKICAgICAgcmV0dXJuOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// anim_target_delete @ 0xc9b2d64  (FUN_0c3a2658)
+
+void anim_target_delete(int param_1,uint param_2)
+
+{
+  func_0x0c130d20(6,0x2ccadde0,0x2ccad3b4,0x2cdbbca8,*(undefined4 *)(param_1 + 8),param_1,
+                  *(undefined4 *)(param_2 * 4 + 0x2cdbbf48));
+  if (*(byte *)(param_1 + 0x12) != param_2) {
+    *(char *)(param_1 + 0x12) = (char)param_2;
+    if (*(char *)(param_1 + 0x1d) != '\0') {
+      func_0x0c9b1a98();
+      return;
+    }
+  }
+  return;
+}
+
+

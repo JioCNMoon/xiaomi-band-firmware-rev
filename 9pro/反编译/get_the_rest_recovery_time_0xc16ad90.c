@@ -1,1 +1,21 @@
-Ly8gZ2V0X3RoZV9yZXN0X3JlY292ZXJ5X3RpbWUgQCAweGMxNmFkOTAgICh0aHVtYikKCnZvaWQgZ2V0X3RoZV9yZXN0X3JlY292ZXJ5X3RpbWUKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50ICpwYXJhbV8zLHVpbnQgcGFyYW1fNCxpbnQgKnBhcmFtXzUsCiAgICAgICAgICAgICAgIHVpbnQgcGFyYW1fNikKCnsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxOwogIAogIGlmICgweGZmZmZmZmY0IDwgcGFyYW1fNikgewogICAgKnBhcmFtXzUgPSAqcGFyYW1fNSArIDE7CiAgfQogIG9uX3NpZ25hbCgpOwogIGlmICgweGZmZmZmZmY0IDwgcGFyYW1fNCkgewogICAgKnBhcmFtXzMgPSAqcGFyYW1fMyArIDE7CiAgfQogIG9uX3NpZ25hbChwYXJhbV8xLGV4dHJhb3V0X3IxLHBhcmFtXzUscGFyYW1fNiwweDNlKTsKICByZXR1cm47Cn0KCgo=
+// get_the_rest_recovery_time @ 0xc16ad90  (thumb)
+
+void get_the_rest_recovery_time
+               (undefined4 param_1,undefined4 param_2,int *param_3,uint param_4,int *param_5,
+               uint param_6)
+
+{
+  undefined4 extraout_r1;
+  
+  if (0xfffffff4 < param_6) {
+    *param_5 = *param_5 + 1;
+  }
+  on_signal();
+  if (0xfffffff4 < param_4) {
+    *param_3 = *param_3 + 1;
+  }
+  on_signal(param_1,extraout_r1,param_5,param_6,0x3e);
+  return;
+}
+
+

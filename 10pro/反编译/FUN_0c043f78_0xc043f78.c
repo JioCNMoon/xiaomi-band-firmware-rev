@@ -1,1 +1,46 @@
-Ly8gRlVOXzBjMDQzZjc4IEAgMHhjMDQzZjc4ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMDQzZmMwOiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwoKdm9pZCBGVU5fMGMwNDNmNzgoaW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlmIChwYXJhbV8xWzRdICE9IC0weDU0NDUwZmYzKSB7CiAgICByZXR1cm47CiAgfQogIHBhcmFtXzFbNF0gPSAwOwogIGlWYXIyID0gaVJhbTIwMGY5OTY0OwogIGlWYXIxID0gaVJhbTIwMGY5OTY0ICsgKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyA1KSAqIDB4YzsKICBpVmFyMyA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgNSkgKiAweGMgKyAweDIwOwogICooaW50ICopKGlWYXIxICsgMHgxYykgPSAqKGludCAqKShpVmFyMSArIDB4MWMpICsgcGFyYW1fMVszXTsKICBpVmFyMSA9ICpwYXJhbV8xOwogIGlmICgoaVZhcjEgPT0gaVZhcjIgKyBpVmFyMykgfHwgKCooaW50ICopKGlWYXIxICsgMHgxMCkgIT0gMCkpIHsKICAgIGlWYXIyID0gcGFyYW1fMVsxXTsKICAgIGlmIChpVmFyMiA9PSBpUmFtMjAwZjk5NjQgKyBpVmFyMykgewogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoKihpbnQgKikoaVZhcjIgKyAweDEwKSAhPSAwKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgICooaW50ICopKGlWYXIyICsgMHhjKSA9ICooaW50ICopKGlWYXIyICsgMHhjKSArIHBhcmFtXzFbM107CiAgICBpZiAoKHVpbnQpcGFyYW1fMVsyXSA8ICoodWludCAqKShpVmFyMiArIDgpKSB7CiAgICAgICooaW50ICopKGlWYXIyICsgOCkgPSBwYXJhbV8xWzJdOwogICAgfQogICAgZnVuY18weDBjMDQzZDc0KHBhcmFtXzEpOwogIH0KICBlbHNlIHsKICAgIHBhcmFtXzFbM10gPSBwYXJhbV8xWzNdICsgKihpbnQgKikoaVZhcjEgKyAweGMpOwogICAgaWYgKCoodWludCAqKShpVmFyMSArIDgpIDwgKHVpbnQpcGFyYW1fMVsyXSkgewogICAgICBwYXJhbV8xWzJdID0gKih1aW50ICopKGlWYXIxICsgOCk7CiAgICB9CiAgICBmdW5jXzB4MGMwNDNkNzQoKTsKICB9CiAgKCooY29kZSAqKSZVTktfMGMyMjRiM2QpKCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c043f78 @ 0xc043f78  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c043fc0: Changing call to branch */
+
+void FUN_0c043f78(int *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  if (param_1[4] != -0x54450ff3) {
+    return;
+  }
+  param_1[4] = 0;
+  iVar2 = iRam200f9964;
+  iVar1 = iRam200f9964 + (uint)*(byte *)(param_1 + 5) * 0xc;
+  iVar3 = (uint)*(byte *)(param_1 + 5) * 0xc + 0x20;
+  *(int *)(iVar1 + 0x1c) = *(int *)(iVar1 + 0x1c) + param_1[3];
+  iVar1 = *param_1;
+  if ((iVar1 == iVar2 + iVar3) || (*(int *)(iVar1 + 0x10) != 0)) {
+    iVar2 = param_1[1];
+    if (iVar2 == iRam200f9964 + iVar3) {
+      return;
+    }
+    if (*(int *)(iVar2 + 0x10) != 0) {
+      return;
+    }
+    *(int *)(iVar2 + 0xc) = *(int *)(iVar2 + 0xc) + param_1[3];
+    if ((uint)param_1[2] < *(uint *)(iVar2 + 8)) {
+      *(int *)(iVar2 + 8) = param_1[2];
+    }
+    func_0x0c043d74(param_1);
+  }
+  else {
+    param_1[3] = param_1[3] + *(int *)(iVar1 + 0xc);
+    if (*(uint *)(iVar1 + 8) < (uint)param_1[2]) {
+      param_1[2] = *(uint *)(iVar1 + 8);
+    }
+    func_0x0c043d74();
+  }
+  (*(code *)&UNK_0c224b3d)();
+  return;
+}
+
+

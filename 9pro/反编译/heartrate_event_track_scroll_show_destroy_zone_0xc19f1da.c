@@ -1,1 +1,9 @@
-Ly8gaGVhcnRyYXRlX2V2ZW50X3RyYWNrX3Njcm9sbF9zaG93X2Rlc3Ryb3lfem9uZSBAIDB4YzE5ZjFkYSAgKHRodW1iKQoKdm9pZCBoZWFydHJhdGVfZXZlbnRfdHJhY2tfc2Nyb2xsX3Nob3dfZGVzdHJveV96b25lKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// heartrate_event_track_scroll_show_destroy_zone @ 0xc19f1da  (thumb)
+
+void heartrate_event_track_scroll_show_destroy_zone(void)
+
+{
+  return;
+}
+
+

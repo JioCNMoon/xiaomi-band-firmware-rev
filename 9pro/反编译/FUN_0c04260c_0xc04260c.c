@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMDQyNjBjICAodGh1bWIpCgp2b2lkIEZVTl8wYzA0MjYwYyh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGJvb2wgYlZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIHVuZGVmaW5lZDQgKnB1VmFyMzsKICBieXRlIGJWYXI0OwogIGludCBhaVN0YWNrXzE0IFsyXTsKICB1bmRlZmluZWQ0IHVWYXI1OwogIAogIGJWYXI0ID0gMDsKICBiVmFyMSA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgaWYgKGJWYXIxKSB7CiAgICB1VmFyNSA9IGdldEJhc2VQcmlvcml0eSgpOwogICAgYlZhcjQgPSAoYnl0ZSl1VmFyNTsKICB9CiAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMSkgewogICAgc2V0QmFzZVByaW9yaXR5KDB4ODApOwogIH0KICAqcGFyYW1fMSA9IDA7CiAgcHVWYXIyID0gcHVSYW0yMDBhZmI0YzsKICBwYXJhbV8xWzFdID0gcHVSYW0yMDBhZmI1MDsKICBwdVZhcjMgPSBwYXJhbV8xOwogIGlmIChwdVZhcjIgIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICpwdVJhbTIwMGFmYjUwID0gcGFyYW1fMTsKICAgIHB1VmFyMyA9IHB1UmFtMjAwYWZiNGM7CiAgfQogIHB1UmFtMjAwYWZiNGMgPSBwdVZhcjM7CiAgcHVSYW0yMDBhZmI1MCA9IHBhcmFtXzE7CiAgZnVuY18weDBjMDY0YTE2KDB4MjAwYWZiNTQsYWlTdGFja18xNCk7CiAgaWYgKGFpU3RhY2tfMTRbMF0gPCAwKSB7CiAgICBGVU5fMGMwM2NhZjgoMHgyMDBhZmI1NCk7CiAgfQogIGJWYXIxID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICBpZiAoYlZhcjEpIHsKICAgIHNldEJhc2VQcmlvcml0eSgodWludCliVmFyNCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc04260c  (thumb)
+
+void FUN_0c04260c(undefined4 *param_1)
+
+{
+  bool bVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  byte bVar4;
+  int aiStack_14 [2];
+  undefined4 uVar5;
+  
+  bVar4 = 0;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    uVar5 = getBasePriority();
+    bVar4 = (byte)uVar5;
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority(0x80);
+  }
+  *param_1 = 0;
+  puVar2 = puRam200afb4c;
+  param_1[1] = puRam200afb50;
+  puVar3 = param_1;
+  if (puVar2 != (undefined4 *)0x0) {
+    *puRam200afb50 = param_1;
+    puVar3 = puRam200afb4c;
+  }
+  puRam200afb4c = puVar3;
+  puRam200afb50 = param_1;
+  func_0x0c064a16(0x200afb54,aiStack_14);
+  if (aiStack_14[0] < 0) {
+    FUN_0c03caf8(0x200afb54);
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)bVar4);
+  }
+  return;
+}
+
+

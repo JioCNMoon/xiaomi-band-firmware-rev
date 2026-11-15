@@ -1,1 +1,15 @@
-Ly8gX2dldF9saXRlcmFsX2luX2JpbmFyeSBAIDB4YzM5NTZlOCAgKHRodW1iKQoKdW5kZWZpbmVkNCBfZ2V0X2xpdGVyYWxfaW5fYmluYXJ5KGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDQpOwogIHVWYXIxID0gKCoqKGNvZGUgKiopKCoqKGludCAqKikoaVZhcjIgKyAweDI0MCkgKyAweDMwKSkoKTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjIgKyAweDI1MCkgPSB1VmFyMTsKICByZXR1cm4gMDsKfQoKCg==
+// _get_literal_in_binary @ 0xc3956e8  (thumb)
+
+undefined4 _get_literal_in_binary(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_1 + 4);
+  uVar1 = (**(code **)(**(int **)(iVar2 + 0x240) + 0x30))();
+  *(undefined4 *)(iVar2 + 0x250) = uVar1;
+  return 0;
+}
+
+

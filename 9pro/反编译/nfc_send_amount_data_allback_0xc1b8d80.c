@@ -1,1 +1,19 @@
-Ly8gbmZjX3NlbmRfYW1vdW50X2RhdGFfYWxsYmFjayBAIDB4YzFiOGQ4MCAgKHRodW1iKQoKdW5kZWZpbmVkNCBuZmNfc2VuZF9hbW91bnRfZGF0YV9hbGxiYWNrKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdWludCB1VmFyMjsKICAKICB1VmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweDljKSAtIDEwOwogIGlmICh1VmFyMiA8IDB4MTcpIHsKICAgIHVWYXIxID0gKih1bmRlZmluZWQ0ICopKHVWYXIyICogNCArIDB4MmM2N2NmYjgpOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMDsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// nfc_send_amount_data_allback @ 0xc1b8d80  (thumb)
+
+undefined4 nfc_send_amount_data_allback(int param_1)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  
+  uVar2 = *(int *)(param_1 + 0x9c) - 10;
+  if (uVar2 < 0x17) {
+    uVar1 = *(undefined4 *)(uVar2 * 4 + 0x2c67cfb8);
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

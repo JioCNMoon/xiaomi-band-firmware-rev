@@ -1,1 +1,10 @@
-Ly8gb25fc2lnbmFsIEAgMHhjMTlmM2RlICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX3NpZ25hbCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMTdmZGFjKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// on_signal @ 0xc19f3de  (thumb)
+
+undefined4 on_signal(undefined4 param_1)
+
+{
+  func_0x0c17fdac();
+  return param_1;
+}
+
+

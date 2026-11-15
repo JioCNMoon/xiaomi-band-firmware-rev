@@ -1,1 +1,24 @@
-Ly8gdGltZXJfZG9uZV9zY3JlZW5fcmVsZWFzZSBAIDB4YzEwOTc1NiAgKHRodW1iKQoKdW5kZWZpbmVkNCB0aW1lcl9kb25lX3NjcmVlbl9yZWxlYXNlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICAKICB1VmFyMSA9IG5ld19kcmF3X2RldGFpbF90aW1lKHBhcmFtXzEsMiwxLDApOwogIGlWYXIyID0gRlVOXzBjMGZmZWE0KHBhcmFtXzEsMSk7CiAgaWYgKGlWYXIyID09IDcpIHsKICAgIGlWYXIyID0gRlVOXzBjMTA5NzBjKHBhcmFtXzEsMSx1VmFyMSk7CiAgICBpZiAoaVZhcjIgIT0gLTEpIHsKICAgICAgb25fc2lnbmFsKHBhcmFtXzEsMSk7CiAgICAgIHJldHVybiAyOwogICAgfQogIH0KICBlbHNlIHsKICAgIEZVTl8wYzEwNmVhOChwYXJhbV8xKTsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+// timer_done_screen_release @ 0xc109756  (thumb)
+
+undefined4 timer_done_screen_release(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  uVar1 = new_draw_detail_time(param_1,2,1,0);
+  iVar2 = FUN_0c0ffea4(param_1,1);
+  if (iVar2 == 7) {
+    iVar2 = FUN_0c10970c(param_1,1,uVar1);
+    if (iVar2 != -1) {
+      on_signal(param_1,1);
+      return 2;
+    }
+  }
+  else {
+    FUN_0c106ea8(param_1);
+  }
+  return 1;
+}
+
+

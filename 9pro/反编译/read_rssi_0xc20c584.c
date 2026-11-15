@@ -1,1 +1,50 @@
-Ly8gcmVhZF9yc3NpIEAgMHhjMjBjNTg0ICAodGh1bWIpCgp2b2lkIHJlYWRfcnNzaSh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIHVpbnQgdVZhcjM7CiAgdWludCAqdW5hZmZfcjc7CiAgaW50IHVuYWZmX3I4OwogIHVpbnQgdVZhcjQ7CiAgCiAgZnVuY18weDBjMDY4MzUwKCk7CiAgaVZhcjEgPSBmdW5jXzB4MGM0MzQ4ODgodW5hZmZfcjcgKyAweDM2KTsKICBpVmFyMiA9IGZ1bmNfMHgwYzQzNDg4OCh1bmFmZl9yNyArIDB4MzYpOwogIGZ1bmNfMHgwYzA2ODM1MCgoaW50KXVuYWZmX3I3ICsgaVZhcjEgKyAweGQ4LDB4NDAgLSBpVmFyMiwweDJjNjk1OWJlLHVuYWZmX3I3ICsgMHgyYSk7CiAgaWYgKCooY2hhciAqKSh1bmFmZl9yNCArIDB4MTQpID09ICdcMCcpIHsKICAgIGZ1bmNfMHgwYzAzYjA5NCgwLHVuYWZmX3I3ICsgMik7CiAgICB1VmFyNCA9IHVuYWZmX3I3WzJdOwogICAgdVZhcjMgPSB1bmFmZl9yN1szXTsKICAgICp1bmFmZl9yNyA9IHVWYXI0OwogICAgdW5hZmZfcjdbMV0gPSB1VmFyMzsKICAgIGZ1bmNfMHgwYzA3MTJkNCgpOwogICAgKnVuYWZmX3I3ID0gKih1aW50ICopKHVuYWZmX3I0ICsgMHhjKTsKICAgIHVuYWZmX3I3WzFdID0gMDsKICAgIGZ1bmNfMHgwYzA3MTJkNCgpOwogICAgKnVuYWZmX3I3ID0gKih1aW50ICopKHVuYWZmX3I0ICsgMHgxMCk7CiAgICB1bmFmZl9yN1sxXSA9IDA7CiAgICBmdW5jXzB4MGMwNzEyZDQoKTsKICAgIGlmICgoKCgoKHVuYWZmX3I3WzB4MjJdID09IHVuYWZmX3I3WzB4MmRdKSAmJiAodW5hZmZfcjdbMHgyM10gPT0gdW5hZmZfcjdbMHgyZV0pKSAmJgogICAgICAgICAgKHVuYWZmX3I3WzB4MjRdID09IHVuYWZmX3I3WzB4MmZdKSkgfHwKICAgICAgICAgKChpbnQpKHVpbnQpKCoodWludCAqKSh1bmFmZl9yNCArIDB4YykgPCB1VmFyNCkgPD0gKGludCktdVZhcjMpKSB8fAogICAgICAgICgoKCh1bmFmZl9yN1sweDJkXSA9PSB1bmFmZl9yN1sweDE3XSAmJiAodW5hZmZfcjdbMHgxOF0gPT0gdW5hZmZfcjdbMHgyZV0pKSAmJgogICAgICAgICAgKHVuYWZmX3I3WzB4MTldID09IHVuYWZmX3I3WzB4MmZdKSkgfHwKICAgICAgICAgKChpbnQpKHVpbnQpKHVWYXI0IDwgKih1aW50ICopKHVuYWZmX3I0ICsgMHgxMCkpIDw9IChpbnQpdVZhcjMpKSkpICYmCiAgICAgICAoKChpbnQpKHVpbnQpKHVWYXI0IDwgKih1aW50ICopKHVuYWZmX3I0ICsgMHhjKSkgPD0gKGludCl1VmFyMyAmJiAodW5hZmZfcjggIT0gMCkpKSkgewogICAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjk1NjIxLDB4MmM2OTkwMmMsMHgyYzY5Njc3OSk7CiAgICAgIGdvdG8gTEFCXzBjMjBjM2RhOwogICAgfQogIH0KICBmdW5jXzB4MGMxYzMwM2EoKTsKTEFCXzBjMjBjM2RhOgogIHZpYnJhdGVfY3VzdG9tX3RpbWVyX2NiKCk7CiAgZ2V0X2Nvbm5lY3Rfc3RhdGUoKTsKICBmdW5jXzB4MGMxYmFmZTIoKTsKICByZXR1cm47Cn0KCgo=
+// read_rssi @ 0xc20c584  (thumb)
+
+void read_rssi(void)
+
+{
+  int iVar1;
+  int iVar2;
+  int unaff_r4;
+  uint uVar3;
+  uint *unaff_r7;
+  int unaff_r8;
+  uint uVar4;
+  
+  func_0x0c068350();
+  iVar1 = func_0x0c434888(unaff_r7 + 0x36);
+  iVar2 = func_0x0c434888(unaff_r7 + 0x36);
+  func_0x0c068350((int)unaff_r7 + iVar1 + 0xd8,0x40 - iVar2,0x2c6959be,unaff_r7 + 0x2a);
+  if (*(char *)(unaff_r4 + 0x14) == '\0') {
+    func_0x0c03b094(0,unaff_r7 + 2);
+    uVar4 = unaff_r7[2];
+    uVar3 = unaff_r7[3];
+    *unaff_r7 = uVar4;
+    unaff_r7[1] = uVar3;
+    func_0x0c0712d4();
+    *unaff_r7 = *(uint *)(unaff_r4 + 0xc);
+    unaff_r7[1] = 0;
+    func_0x0c0712d4();
+    *unaff_r7 = *(uint *)(unaff_r4 + 0x10);
+    unaff_r7[1] = 0;
+    func_0x0c0712d4();
+    if ((((((unaff_r7[0x22] == unaff_r7[0x2d]) && (unaff_r7[0x23] == unaff_r7[0x2e])) &&
+          (unaff_r7[0x24] == unaff_r7[0x2f])) ||
+         ((int)(uint)(*(uint *)(unaff_r4 + 0xc) < uVar4) <= (int)-uVar3)) ||
+        ((((unaff_r7[0x2d] == unaff_r7[0x17] && (unaff_r7[0x18] == unaff_r7[0x2e])) &&
+          (unaff_r7[0x19] == unaff_r7[0x2f])) ||
+         ((int)(uint)(uVar4 < *(uint *)(unaff_r4 + 0x10)) <= (int)uVar3)))) &&
+       (((int)(uint)(uVar4 < *(uint *)(unaff_r4 + 0xc)) <= (int)uVar3 && (unaff_r8 != 0)))) {
+      func_0x0c06b0e8(3,0x2c695621,0x2c69902c,0x2c696779);
+      goto LAB_0c20c3da;
+    }
+  }
+  func_0x0c1c303a();
+LAB_0c20c3da:
+  vibrate_custom_timer_cb();
+  get_connect_state();
+  func_0x0c1bafe2();
+  return;
+}
+
+

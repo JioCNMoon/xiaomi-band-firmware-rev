@@ -1,1 +1,23 @@
-Ly8gcmVuZGVyX2xpc3QgQCAweGMxYzFjOTggICh0aHVtYikKCnZvaWQgcmVuZGVyX2xpc3QoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBjb2RlICpwY1ZhcjI7CiAgCiAgaVZhcjEgPSAqcGFyYW1fMTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgcGNWYXIyID0gKihjb2RlICoqKShpVmFyMSArIDB4Yyk7CiAgICBpZiAocGNWYXIyICE9IChjb2RlICopMHgwKSB7CiAgICAgICgqcGNWYXIyKShpVmFyMSxwYXJhbV8xLHBhcmFtXzMscGNWYXIyLHBhcmFtXzQpOwogICAgfQogICAgaWYgKChjaGFyKXBhcmFtXzFbNF0gPT0gJ1x4MDEnKSB7CiAgICAgIGZ1bmNfMHgwYzFkODQ5OChwYXJhbV8xWzFdKTsKICAgICAgcGFyYW1fMVsxXSA9IDA7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// render_list @ 0xc1c1c98  (thumb)
+
+void render_list(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  code *pcVar2;
+  
+  iVar1 = *param_1;
+  if (iVar1 != 0) {
+    pcVar2 = *(code **)(iVar1 + 0xc);
+    if (pcVar2 != (code *)0x0) {
+      (*pcVar2)(iVar1,param_1,param_3,pcVar2,param_4);
+    }
+    if ((char)param_1[4] == '\x01') {
+      func_0x0c1d8498(param_1[1]);
+      param_1[1] = 0;
+    }
+  }
+  return;
+}
+
+

@@ -1,1 +1,32 @@
-Ly8gY2FuX3JlcG9ydF9wb3dlcl9jb25zdW1lIEAgMHhjNWVlNzA4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBjYW5fcmVwb3J0X3Bvd2VyX2NvbnN1bWUoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmIwMTQpOwogICAgcmV0dXJuIDA7CiAgfQogIGlWYXIxID0gZnVuY18weDBjNGNkMDZjKCk7CiAgaWYgKGlWYXIxID09IC0xKSB7CiAgICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYjI2OCk7CiAgfQogIGVsc2UgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZiMDRjKTsKICB9CiAgZWxzZSB7CiAgICBpZiAoaVZhcjEgPT0gMSkgewogICAgICB1VmFyMiA9IDB4MmNiZmRkNzg7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjIgPSAweDJjYmZiMDc4OwogICAgfQogICAgZnVuY18weDBjNWVkMjljKHVWYXIyKTsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+// can_report_power_consume @ 0xc5ee708  (FUN_0c3a2658)
+
+undefined4 can_report_power_consume(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (param_1 == 0) {
+    func_0x0c5ed29c(0x2cbfb014);
+    return 0;
+  }
+  iVar1 = func_0x0c4cd06c();
+  if (iVar1 == -1) {
+    func_0x0c5ed29c(0x2cbfb268);
+  }
+  else if (iVar1 == 0) {
+    func_0x0c5ed29c(0x2cbfb04c);
+  }
+  else {
+    if (iVar1 == 1) {
+      uVar2 = 0x2cbfdd78;
+    }
+    else {
+      uVar2 = 0x2cbfb078;
+    }
+    func_0x0c5ed29c(uVar2);
+  }
+  return 1;
+}
+
+

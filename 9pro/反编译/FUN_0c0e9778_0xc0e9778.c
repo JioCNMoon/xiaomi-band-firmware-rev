@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMGU5Nzc4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBlOTc3OCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmIChwYXJhbV8zID09IDB4MTApIHsKICAgIHVWYXIxID0gYXBwX3N5c3RlbV9kYXRhX2luaXQocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzQpOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gODsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc0e9778  (thumb)
+
+undefined4 FUN_0c0e9778(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  if (param_3 == 0x10) {
+    uVar1 = app_system_data_init(param_1,param_2,param_4);
+  }
+  else {
+    uVar1 = 8;
+  }
+  return uVar1;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gc2VuZF9idG1zZ190b19zZXJ2ZXJfYnlfaWRfd2l0aF9jb25uX2hkbCBAIDB4YzM2ZjA4YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2VuZF9idG1zZ190b19zZXJ2ZXJfYnlfaWRfd2l0aF9jb25uX2hkbCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzEzOTA5MCgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEyNDE4MCgweDJjYjcxOTQ0LDB4NDAsMCk7CiAgZnVuY18weDBjNGM4ZGIwKCk7CiAgcmV0dXJuOwp9CgoK
+// send_btmsg_to_server_by_id_with_conn_hdl @ 0xc36f08c  (FUN_0c3a2658)
+
+void send_btmsg_to_server_by_id_with_conn_hdl(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c139090();
+  if (iVar1 != 0) {
+    return;
+  }
+  func_0x0c124180(0x2cb71944,0x40,0);
+  func_0x0c4c8db0();
+  return;
+}
+
+

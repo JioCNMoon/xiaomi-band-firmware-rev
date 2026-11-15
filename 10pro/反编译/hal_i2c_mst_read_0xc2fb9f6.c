@@ -1,1 +1,14 @@
-Ly8gaGFsX2kyY19tc3RfcmVhZCBAIDB4YzJmYjlmNiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgaGFsX2kyY19tc3RfcmVhZCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzIgIT0gMSkgewogICAgZnVuY18weDBjNzU3ZDEwKCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzc1NzQyMCgpOwogIHJldHVybjsKfQoKCg==
+// hal_i2c_mst_read @ 0xc2fb9f6  (FUN_0c3a2658)
+
+void hal_i2c_mst_read(undefined4 param_1,int param_2)
+
+{
+  if (param_2 != 1) {
+    func_0x0c757d10();
+    return;
+  }
+  func_0x0c757420();
+  return;
+}
+
+

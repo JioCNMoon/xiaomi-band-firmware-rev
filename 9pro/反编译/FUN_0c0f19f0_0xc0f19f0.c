@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMGYxOWYwICAodGh1bWIpCgppbnQgRlVOXzBjMGYxOWYwKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IGlWYXIyOwogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjc7CiAgaW50IHVuYWZmX3I4OwogIGludCB1bmFmZl9yOTsKICBpbnQgdW5hZmZfcjEwOwogIGludCB1bmFmZl9yMTE7CiAgCiAgZG8gewogICAgaVZhcjIgPSBwYXJhbV80ICogdW5hZmZfcjUgKyB1bmFmZl9yNDsKICAgICp1bmFmZl9yNyA9IHBhcmFtXzI7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzA2Njc0ZShpVmFyMiArIDEscGFyYW1fMiwweDEwKTsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIHJldHVybiBpVmFyMjsKICAgIH0KICAgIHBhcmFtXzQgPSAweDQ0OwogICAgcGFyYW1fMiA9ICp1bmFmZl9yNzsKICAgIHVuYWZmX3I1ID0gdW5hZmZfcjUgKyAxOwogICAgd2hpbGUgKChpbnQpdW5hZmZfcjdbMV0gPD0gdW5hZmZfcjUpIHsKICAgICAgdW5hZmZfcjggPSB1bmFmZl9yOCArIDE7CiAgICAgIGlmICh1bmFmZl9yMTEgPD0gdW5hZmZfcjgpIHsKICAgICAgICByZXR1cm4gMDsKICAgICAgfQogICAgICB1bmFmZl9yNiA9IHVuYWZmX3IxMCAqIHVuYWZmX3I4ICsgKihpbnQgKikodW5hZmZfcjkgKyAweDVjKTsKICAgICAgdW5hZmZfcjdbMV0gPSAodWludCkqKGJ5dGUgKikodW5hZmZfcjYgKyAweDEwKTsKICAgICAgdW5hZmZfcjUgPSAwOwogICAgfQogICAgdW5hZmZfcjQgPSAqKGludCAqKSh1bmFmZl9yNiArIDB4MTQpOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc0f19f0  (thumb)
+
+int FUN_0c0f19f0(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  int unaff_r4;
+  int iVar2;
+  int unaff_r5;
+  int unaff_r6;
+  undefined4 *unaff_r7;
+  int unaff_r8;
+  int unaff_r9;
+  int unaff_r10;
+  int unaff_r11;
+  
+  do {
+    iVar2 = param_4 * unaff_r5 + unaff_r4;
+    *unaff_r7 = param_2;
+    iVar1 = func_0x0c06674e(iVar2 + 1,param_2,0x10);
+    if (iVar1 == 0) {
+      return iVar2;
+    }
+    param_4 = 0x44;
+    param_2 = *unaff_r7;
+    unaff_r5 = unaff_r5 + 1;
+    while ((int)unaff_r7[1] <= unaff_r5) {
+      unaff_r8 = unaff_r8 + 1;
+      if (unaff_r11 <= unaff_r8) {
+        return 0;
+      }
+      unaff_r6 = unaff_r10 * unaff_r8 + *(int *)(unaff_r9 + 0x5c);
+      unaff_r7[1] = (uint)*(byte *)(unaff_r6 + 0x10);
+      unaff_r5 = 0;
+    }
+    unaff_r4 = *(int *)(unaff_r6 + 0x14);
+  } while( true );
+}
+
+

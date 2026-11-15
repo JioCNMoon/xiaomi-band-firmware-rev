@@ -1,1 +1,10 @@
-Ly8gcXVhcnRpY0luIEAgMHhjOWI0NmRlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBxdWFydGljSW4odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGFuaW1fb25fZnJhbWUocGFyYW1fMSwwKTsKICByZXR1cm47Cn0KCgo=
+// quarticIn @ 0xc9b46de  (FUN_0c3a2658)
+
+void quarticIn(undefined4 param_1)
+
+{
+  anim_on_frame(param_1,0);
+  return;
+}
+
+

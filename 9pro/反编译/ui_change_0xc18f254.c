@@ -1,1 +1,14 @@
-Ly8gdWlfY2hhbmdlIEAgMHhjMThmMjU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IHVpX2NoYW5nZShpbnQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICAKICB1VmFyMSA9ICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4YykpKCk7CiAgRlVOXzBjMThhYWE0KChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDJjLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCksCiAgICAgICAgICAgICAgICoodW5kZWZpbmVkMiAqKSgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHg5MCksMCwwKTsKICByZXR1cm4gKGludCl1VmFyMTsKfQoKCg==
+// ui_change @ 0xc18f254  (thumb)
+
+undefined4 ui_change(int *param_1)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = (**(code **)(*param_1 + 0xc))();
+  FUN_0c18aaa4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x2c,(int)((ulonglong)uVar1 >> 0x20),
+               *(undefined2 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x90),0,0);
+  return (int)uVar1;
+}
+
+

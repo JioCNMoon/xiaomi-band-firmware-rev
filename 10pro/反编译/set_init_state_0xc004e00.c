@@ -1,1 +1,15 @@
-Ly8gc2V0X2luaXRfc3RhdGUgQCAweGMwMDRlMDAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQxIHNldF9pbml0X3N0YXRlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgdW5kZWZpbmVkNCB1U3RhY2tfODsKICAKICB1U3RhY2tfYyA9IHBhcmFtXzI7CiAgdVN0YWNrXzggPSBwYXJhbV8zOwogIGZ1bmNfMHgwYzAwNGRhMChwYXJhbV8xLDUsKGludCkmdVN0YWNrX2MgKyAzLDEscGFyYW1fMSk7CiAgcmV0dXJuIHVTdGFja19jLl8zXzFfOwp9CgoK
+// set_init_state @ 0xc004e00  (FUN_0c3a2658)
+
+undefined1 set_init_state(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uStack_c;
+  undefined4 uStack_8;
+  
+  uStack_c = param_2;
+  uStack_8 = param_3;
+  func_0x0c004da0(param_1,5,(int)&uStack_c + 3,1,param_1);
+  return uStack_c._3_1_;
+}
+
+

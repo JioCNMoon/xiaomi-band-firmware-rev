@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjNDAyYmYyICAodGh1bWIpCgp1aW50IEZVTl8wYzQwMmJmMih2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1aW50IHVuYWZmX3I0OwogIHVpbnQgdW5hZmZfcjU7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICAKICB1VmFyMiA9IGZ1bmNfMHgwYzQ4NjAyOCgpOwogIHVWYXIzID0gZnVuY18weDBjNDhkNDQ0KHVWYXIyKTsKICBiVmFyMSA9IGZ1bmNfMHgwYzQ4NjY4OCgoaW50KXVWYXIzLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCkpOwogIGlmICh1bmFmZl9yNCA8IGJWYXIxKSB7CiAgICB1bmFmZl9yNSA9ICh1bmFmZl9yNCArIDEgKyB1bmFmZl9yNSkgLSAodWludCliVmFyMSAmIDB4ZmY7CiAgfQogIGlmICh1bmFmZl9yNCA8IHVuYWZmX3I1KSB7CiAgICB1bmFmZl9yNCA9IHVuYWZmX3I1OwogIH0KICByZXR1cm4gdW5hZmZfcjQ7Cn0KCgo=
+//  @ 0xc402bf2  (thumb)
+
+uint FUN_0c402bf2(void)
+
+{
+  byte bVar1;
+  undefined4 uVar2;
+  uint unaff_r4;
+  uint unaff_r5;
+  undefined8 uVar3;
+  
+  uVar2 = func_0x0c486028();
+  uVar3 = func_0x0c48d444(uVar2);
+  bVar1 = func_0x0c486688((int)uVar3,(int)((ulonglong)uVar3 >> 0x20));
+  if (unaff_r4 < bVar1) {
+    unaff_r5 = (unaff_r4 + 1 + unaff_r5) - (uint)bVar1 & 0xff;
+  }
+  if (unaff_r4 < unaff_r5) {
+    unaff_r4 = unaff_r5;
+  }
+  return unaff_r4;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gU3dpdGNoX1JvbGUgQCAweGMzOGVhYzAgIChGVU5fMGMzYTI2NTgpCgppbnQgU3dpdGNoX1JvbGUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzY4OTY2NCgweDdkOCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzM4YjdmOChpVmFyMSxwYXJhbV8xKTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// Switch_Role @ 0xc38eac0  (FUN_0c3a2658)
+
+int Switch_Role(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c689664(0x7d8);
+  if (iVar1 != 0) {
+    func_0x0c38b7f8(iVar1,param_1);
+  }
+  return iVar1;
+}
+
+

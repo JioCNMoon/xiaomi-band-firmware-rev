@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjE3NjYwICAodGh1bWIpCgppbnQgRlVOXzBjMjE3NjYwKHNob3J0IHBhcmFtXzEpCgp7CiAgcmV0dXJuIChpbnQpcGFyYW1fMTsKfQoKCg==
+//  @ 0xc217660  (thumb)
+
+int FUN_0c217660(short param_1)
+
+{
+  return (int)param_1;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gRlVOXzBjMTQ0ZGE0IEAgMHhjMTQ0ZGE0ICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzE0NGRhNCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzE0NWQ3OCgpOwogIGlmIChpVmFyMSA8IDApIHsKICAgIGlWYXIxID0gLWlWYXIxOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// FUN_0c144da4 @ 0xc144da4  (FUN_0c3a2658)
+
+int FUN_0c144da4(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c145d78();
+  if (iVar1 < 0) {
+    iVar1 = -iVar1;
+  }
+  return iVar1;
+}
+
+

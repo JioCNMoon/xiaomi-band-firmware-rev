@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMzQzZmNjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM0M2ZjYyh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ4IHVWYXIyOwogIAogIHVWYXIyID0gKCoqKGNvZGUgKiopKGlSYW0yMDBkNTYwNCArIDgpKSh1UmFtMjAwZDU1ZmMpOwogIGlmICgoKGludCl1VmFyMiAhPSAwKSAmJgogICAgIChpVmFyMSA9IEZVTl8wYzM0MTNkMCg3LChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCksKGludCl1VmFyMiksIGlWYXIxICE9IDApKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNywweDJjNmZmYzkzKTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc343fcc  (thumb)
+
+undefined4 FUN_0c343fcc(void)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  uVar2 = (**(code **)(iRam200d5604 + 8))(uRam200d55fc);
+  if (((int)uVar2 != 0) &&
+     (iVar1 = FUN_0c3413d0(7,(int)((ulonglong)uVar2 >> 0x20),(int)uVar2), iVar1 != 0)) {
+    func_0x0c06b0e8(7,0x2c6ffc93);
+  }
+  return 0;
+}
+
+

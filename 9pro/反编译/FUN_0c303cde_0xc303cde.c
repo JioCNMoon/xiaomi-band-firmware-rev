@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzAzY2RlICAodGh1bWIpCgp2b2lkIEZVTl8wYzMwM2NkZShpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlTdGFja18xMDsKICB1aW50IHVTdGFja19jOwogIAogIGlTdGFja18xMCA9ICpwYXJhbV8xICsgMHgxNTsKICB1U3RhY2tfYyA9ICh1aW50KSooYnl0ZSAqKSgqcGFyYW1fMSArIDB4MTQpOwogIEZVTl8wYzMwM2NhNCgmaVN0YWNrXzEwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc303cde  (thumb)
+
+void FUN_0c303cde(int *param_1)
+
+{
+  int iStack_10;
+  uint uStack_c;
+  
+  iStack_10 = *param_1 + 0x15;
+  uStack_c = (uint)*(byte *)(*param_1 + 0x14);
+  FUN_0c303ca4(&iStack_10);
+  return;
+}
+
+

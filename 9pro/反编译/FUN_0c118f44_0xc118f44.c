@@ -1,1 +1,52 @@
-Ly8gIEAgMHhjMTE4ZjQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzExOGY0NCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdXNob3J0IHVWYXIxOwogIGludCBpVmFyMjsKICAKICBzd2l0Y2gocGFyYW1fMSkgewogIGNhc2UgMjoKICAgIGlmICgqKGNoYXIgKikocGFyYW1fMiArIDIpICE9ICdcMCcpIHsKICAgICAgaWYgKChpbnQpKCh1aW50KXVSYW0yMDBiYmU5NiA8PCAweDFhKSA8IDApIHsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgaWYgKCooY2hhciAqKShwYXJhbV8yICsgMHgyNSkgIT0gJ1x4MDInKSB7CiAgICAgICAgdVJhbTIwMGJiZTk4ID0gMzsKICAgICAgfQogICAgICBGVU5fMGMxMTU0OTQocGFyYW1fMik7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGJyZWFrOwogIGRlZmF1bHQ6CiAgICBnb3RvIExBQl8wYzExOGY4ZTsKICBjYXNlIDU6CiAgICB1UmFtMjAwYmJlOTggPSA0OwogICAgaVZhcjIgPSBsYXVuY2hlcl9yZXNldF9vcmRlcl9saXN0KHBhcmFtXzIpOwogICAgaWYgKGlWYXIyICE9IDMpIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgYnJlYWs7CiAgY2FzZSA2OgogICAgdVZhcjEgPSB1UmFtMjAwYmJlOTYgJiAweDIwOwogICAgaWYgKCh1UmFtMjAwYmJlOTYgJiAweDIwKSAhPSAwKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIHVSYW0yMDBiYmU5NiA9IHVSYW0yMDBiYmU5NiB8IDB4MjA7CiAgICBnb3RvIGNvZGVfcjB4MGMxMThmNmM7CiAgY2FzZSA3OgogICAgdVJhbTIwMGJiZTk2ID0gdVJhbTIwMGJiZTk2ICYgMHhmZmRmOwogICAgbWVkaWFfZGF0YV91cGRhdGVfcHJvY2Vzcyg3KTsKICAgIGZ1bmNfMHgwYzQ0ZTM4MCgpOwogICAgRlVOXzBjMTE4YjIwKCk7CiAgICBnb3RvIExBQl8wYzExOGY4ZTsKICB9CiAgdVZhcjEgPSAwOwpjb2RlX3IweDBjMTE4ZjZjOgogIGZ1bmNfMHgwYzQ3NjIxNCh1VmFyMSk7CkxBQl8wYzExOGY4ZToKICByZXR1cm47Cn0KCgo=
+//  @ 0xc118f44  (thumb)
+
+void FUN_0c118f44(undefined4 param_1,int param_2)
+
+{
+  ushort uVar1;
+  int iVar2;
+  
+  switch(param_1) {
+  case 2:
+    if (*(char *)(param_2 + 2) != '\0') {
+      if ((int)((uint)uRam200bbe96 << 0x1a) < 0) {
+        return;
+      }
+      if (*(char *)(param_2 + 0x25) != '\x02') {
+        uRam200bbe98 = 3;
+      }
+      FUN_0c115494(param_2);
+      return;
+    }
+    break;
+  default:
+    goto LAB_0c118f8e;
+  case 5:
+    uRam200bbe98 = 4;
+    iVar2 = launcher_reset_order_list(param_2);
+    if (iVar2 != 3) {
+      return;
+    }
+    break;
+  case 6:
+    uVar1 = uRam200bbe96 & 0x20;
+    if ((uRam200bbe96 & 0x20) != 0) {
+      return;
+    }
+    uRam200bbe96 = uRam200bbe96 | 0x20;
+    goto code_r0x0c118f6c;
+  case 7:
+    uRam200bbe96 = uRam200bbe96 & 0xffdf;
+    media_data_update_process(7);
+    func_0x0c44e380();
+    FUN_0c118b20();
+    goto LAB_0c118f8e;
+  }
+  uVar1 = 0;
+code_r0x0c118f6c:
+  func_0x0c476214(uVar1);
+LAB_0c118f8e:
+  return;
+}
+
+

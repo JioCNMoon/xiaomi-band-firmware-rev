@@ -1,1 +1,10 @@
-Ly8gZGF0YV9hZGRfYXJjX2JhciBAIDB4Yzc4MWY2NCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgZGF0YV9hZGRfYXJjX2Jhcih2b2lkKQoKewogIGZ1bmNfMHgwYzEyYTgxMCgweDJjYzg0NjJjLDB4MmNkYTBhZWMpOwogIHJldHVybiAwOwp9CgoK
+// data_add_arc_bar @ 0xc781f64  (FUN_0c3a2658)
+
+undefined4 data_add_arc_bar(void)
+
+{
+  func_0x0c12a810(0x2cc8462c,0x2cda0aec);
+  return 0;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZW5kX3ggQCAweGM3YTExODAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGVuZF94KHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgZnVuY18weDBjMWI4ODQ4KCpwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// end_x @ 0xc7a1180  (FUN_0c3a2658)
+
+void end_x(undefined4 *param_1)
+
+{
+  func_0x0c1b8848(*param_1);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZmxleGliaWxpdHlfdHJhaW5pbmcgQCAweGMyZWE5NWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGZsZXhpYmlsaXR5X3RyYWluaW5nKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzJmNWUxOChwYXJhbV8yLHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+// flexibility_training @ 0xc2ea95c  (FUN_0c3a2658)
+
+void flexibility_training(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c2f5e18(param_2,param_3);
+  return;
+}
+
+

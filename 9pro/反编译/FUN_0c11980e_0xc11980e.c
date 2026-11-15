@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMTE5ODBlICAodGh1bWIpCgp2b2lkIHRodW5rX0ZVTl8wYzExOTg3Yyh2b2lkKQoKewogIG1lZGlhX2RhdGFfd3JpdGVfbWFuYWdlX2ZpbGUoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc11980e  (thumb)
+
+void thunk_FUN_0c11987c(void)
+
+{
+  media_data_write_manage_file();
+  return;
+}
+
+

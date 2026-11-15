@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfbWFpbl9vbl9wYXVzZSBAIDB4Yzk0NWU1OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWVkaWFfbWFpbl9vbl9wYXVzZSh2b2lkKQoKewogIGZ1bmNfMHgwYzhjOWQ0YygpOwogIHJldHVybjsKfQoKCg==
+// media_main_on_pause @ 0xc945e58  (FUN_0c3a2658)
+
+void media_main_on_pause(void)
+
+{
+  func_0x0c8c9d4c();
+  return;
+}
+
+

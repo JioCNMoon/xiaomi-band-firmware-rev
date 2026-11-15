@@ -1,1 +1,13 @@
-Ly8gbmZjX2Nqc29uX3BhcnNlX2ZpbGUgQCAweGMzZjUwYWMgICh0aHVtYikKCnVuZGVmaW5lZDQgbmZjX2Nqc29uX3BhcnNlX2ZpbGUodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIAogIHVTdGFjazAwMDAwMDAwID0gMHgyYzc1YzUzYzsKICBmdW5jXzB4MGMxOGIzZTAoMiwweDJjNzVjNTNjLDB4MmM3NWM1MTgsMHg0OSk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// nfc_cjson_parse_file @ 0xc3f50ac  (thumb)
+
+undefined4 nfc_cjson_parse_file(void)
+
+{
+  undefined4 uStack00000000;
+  
+  uStack00000000 = 0x2c75c53c;
+  func_0x0c18b3e0(2,0x2c75c53c,0x2c75c518,0x49);
+  return 0;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDZmMDgyICAodGh1bWIpCgp1bmRlZmluZWQ0ICogRlVOXzBjMDZmMDgyKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgZnVuY18weDBjNDc3ZTQ4KCpwYXJhbV8xKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc06f082  (thumb)
+
+undefined4 * FUN_0c06f082(undefined4 *param_1)
+
+{
+  func_0x0c477e48(*param_1);
+  return param_1;
+}
+
+

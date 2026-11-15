@@ -1,1 +1,17 @@
-Ly8gbW9ua2V5X2Rldl9kZWxldGUgQCAweGMwNDUzZmMgICh0aHVtYikKCnZvaWQgbW9ua2V5X2Rldl9kZWxldGUodm9pZCkKCnsKICBieXRlIGFiU3RhY2tfYyBbNF07CiAgCiAgYWJTdGFja19jWzBdID0gMDsKICBtb25rZXlfY3JlYXRlKDB4MjAsYWJTdGFja19jLDEpOwogIGFiU3RhY2tfY1swXSA9IGFiU3RhY2tfY1swXSAmIDB4ZmI7CiAgZnVuY18weDBjNDdkNWU4KDB4MjApOwogIGFiU3RhY2tfY1swXSA9IGFiU3RhY2tfY1swXSB8IDQ7CiAgZnVuY18weDBjNDdkNWU4KDB4MjApOwogIHJldHVybjsKfQoKCg==
+// monkey_dev_delete @ 0xc0453fc  (thumb)
+
+void monkey_dev_delete(void)
+
+{
+  byte abStack_c [4];
+  
+  abStack_c[0] = 0;
+  monkey_create(0x20,abStack_c,1);
+  abStack_c[0] = abStack_c[0] & 0xfb;
+  func_0x0c47d5e8(0x20);
+  abStack_c[0] = abStack_c[0] | 4;
+  func_0x0c47d5e8(0x20);
+  return;
+}
+
+

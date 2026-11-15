@@ -1,1 +1,13 @@
-Ly8gZGV2aWNlX2Nsb3NlX3dyaXN0IEAgMHhjMWJhNTg0ICAodGh1bWIpCgp2b2lkIGRldmljZV9jbG9zZV93cmlzdCh1bmRlZmluZWQyICpwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQyIHBhcmFtXzQpCgp7CiAgKnBhcmFtXzEgPSBwYXJhbV80OwogIHBhcmFtXzFbMV0gPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDIpOwogIHBhcmFtXzFbMl0gPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDQpOwogIHBhcmFtXzFbM10gPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDYpOwogIHJldHVybjsKfQoKCg==
+// device_close_wrist @ 0xc1ba584  (thumb)
+
+void device_close_wrist(undefined2 *param_1,int param_2,undefined4 param_3,undefined2 param_4)
+
+{
+  *param_1 = param_4;
+  param_1[1] = *(undefined2 *)(param_2 + 2);
+  param_1[2] = *(undefined2 *)(param_2 + 4);
+  param_1[3] = *(undefined2 *)(param_2 + 6);
+  return;
+}
+
+

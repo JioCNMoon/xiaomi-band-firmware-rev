@@ -1,1 +1,36 @@
-Ly8gbHZ4X29wdGlvbl9saXN0X2FkZF9pdGVtIEAgMHhjMTg0YjgwICAodGh1bWIpCgp2b2lkIGx2eF9vcHRpb25fbGlzdF9hZGRfaXRlbShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwNjRlYTgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSwweDJjNjVjMTY0KTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgZnVuY18weDBjMDZiMGU4KDQsMHgyYzY2NzgwNiwweDJjNjY3NTc4LCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkpOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzQ0OWM5OCgqKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgOCksKCoodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDgpKVsxXSxpVmFyMSk7CiAgICB3YXRjaGZhY2VfdHJpYWxfc3RhcnQoMiwqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgOCksaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDMsKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4YyksaVZhcjEpOwogICAgc2xpZGV1cF9oYW5kbGVyX2NiKCoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDEwKSw0LGlWYXIxKTsKICAgIHNsaWRldXBfaGFuZGxlcl9jYigqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgxNCksNSxpVmFyMSk7CiAgICBzbGlkZXVwX2hhbmRsZXJfY2IoKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MTgpLDYsaVZhcjEpOwogICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KDcsKih1bmRlZmluZWQyICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MWMpLGlWYXIxKTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydCg4LCoodW5kZWZpbmVkMiAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDFlKSxpVmFyMSk7CiAgICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyA4KTsKICAgIHdhdGNoZmFjZV90cmlhbF9zdGFydAogICAgICAgICAgICAgICg5LCh1aW50KSooYnl0ZSAqKShpVmFyMiArIDB4MjApIHwKICAgICAgICAgICAgICAgICAodWludCkqKGJ5dGUgKikoaVZhcjIgKyAweDIxKSA8PCA4IHwgKHVpbnQpKihieXRlICopKGlWYXIyICsgMHgyMikgPDwgMHgxMCxpVmFyMSk7CiAgICB3YXRjaGZhY2VfdHJpYWxfc3RhcnQoMTAsKih1bmRlZmluZWQxICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MjMpLGlWYXIxKTsKICAgIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDgpOwogICAgdVZhcjMgPSBmdW5jXzB4MGM0ODYwMjgoKih1bmRlZmluZWQ0ICopKGlWYXIyICsgMHgxNCkpOwogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY2Nzg0OSwweDJjNjY3NTc4LCoodW5kZWZpbmVkNCAqKShpVmFyMiArIDgpLHVWYXIzKTsKICAgIGZ1bmNfMHgwYzA2YTFlMChpVmFyMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// lvx_option_list_add_item @ 0xc184b80  (thumb)
+
+void lvx_option_list_add_item(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined8 uVar3;
+  
+  iVar1 = func_0x0c064ea8(*(undefined4 *)(param_1 + 4),0x2c65c164);
+  if (iVar1 == 0) {
+    func_0x0c06b0e8(4,0x2c667806,0x2c667578,*(undefined4 *)(param_1 + 4));
+  }
+  else {
+    func_0x0c449c98(**(undefined4 **)(param_1 + 8),(*(undefined4 **)(param_1 + 8))[1],iVar1);
+    watchface_trial_start(2,*(undefined4 *)(*(int *)(param_1 + 8) + 8),iVar1);
+    watchface_trial_start(3,*(undefined4 *)(*(int *)(param_1 + 8) + 0xc),iVar1);
+    slideup_handler_cb(*(undefined4 *)(*(int *)(param_1 + 8) + 0x10),4,iVar1);
+    slideup_handler_cb(*(undefined4 *)(*(int *)(param_1 + 8) + 0x14),5,iVar1);
+    slideup_handler_cb(*(undefined4 *)(*(int *)(param_1 + 8) + 0x18),6,iVar1);
+    watchface_trial_start(7,*(undefined2 *)(*(int *)(param_1 + 8) + 0x1c),iVar1);
+    watchface_trial_start(8,*(undefined2 *)(*(int *)(param_1 + 8) + 0x1e),iVar1);
+    iVar2 = *(int *)(param_1 + 8);
+    watchface_trial_start
+              (9,(uint)*(byte *)(iVar2 + 0x20) |
+                 (uint)*(byte *)(iVar2 + 0x21) << 8 | (uint)*(byte *)(iVar2 + 0x22) << 0x10,iVar1);
+    watchface_trial_start(10,*(undefined1 *)(*(int *)(param_1 + 8) + 0x23),iVar1);
+    iVar2 = *(int *)(param_1 + 8);
+    uVar3 = func_0x0c486028(*(undefined4 *)(iVar2 + 0x14));
+    func_0x0c06b0e8(6,0x2c667849,0x2c667578,*(undefined4 *)(iVar2 + 8),uVar3);
+    func_0x0c06a1e0(iVar1);
+  }
+  return;
+}
+
+

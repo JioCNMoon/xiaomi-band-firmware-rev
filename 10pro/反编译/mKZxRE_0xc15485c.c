@@ -1,1 +1,11 @@
-Ly8gbUtaeFJFIEAgMHhjMTU0ODVjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtS1p4UkUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LAogICAgICAgICAgIHVuZGVmaW5lZDQgcGFyYW1fNSx1bmRlZmluZWQ0IHBhcmFtXzYpCgp7CiAgZnVuY18weDBjMTU0MzMwKHBhcmFtXzIscGFyYW1fMyxwYXJhbV80LHBhcmFtXzUscGFyYW1fNik7CiAgcmV0dXJuOwp9CgoK
+// mKZxRE @ 0xc15485c  (FUN_0c3a2658)
+
+void mKZxRE(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+           undefined4 param_5,undefined4 param_6)
+
+{
+  func_0x0c154330(param_2,param_3,param_4,param_5,param_6);
+  return;
+}
+
+

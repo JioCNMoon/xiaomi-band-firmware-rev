@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMDY3NWU2ICAodGh1bWIpCgppbnQgRlVOXzBjMDY3NWU2KGNoYXIgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgY2hhciAqcGNWYXIxOwogIGNoYXIgKnBjVmFyMjsKICAKICBwY1ZhcjEgPSBwYXJhbV8xOwogIGRvIHsKICAgIHBjVmFyMiA9IHBjVmFyMTsKICAgIGlmIChwY1ZhcjIgPT0gcGFyYW1fMSArIHBhcmFtXzIpIGJyZWFrOwogICAgcGNWYXIxID0gcGNWYXIyICsgMTsKICB9IHdoaWxlICgqcGNWYXIyICE9ICdcMCcpOwogIHJldHVybiAoaW50KXBjVmFyMiAtIChpbnQpcGFyYW1fMTsKfQoKCg==
+//  @ 0xc0675e6  (thumb)
+
+int FUN_0c0675e6(char *param_1,int param_2)
+
+{
+  char *pcVar1;
+  char *pcVar2;
+  
+  pcVar1 = param_1;
+  do {
+    pcVar2 = pcVar1;
+    if (pcVar2 == param_1 + param_2) break;
+    pcVar1 = pcVar2 + 1;
+  } while (*pcVar2 != '\0');
+  return (int)pcVar2 - (int)param_1;
+}
+
+

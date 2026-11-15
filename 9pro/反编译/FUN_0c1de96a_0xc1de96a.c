@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMWRlOTZhICAodGh1bWIpCgpib29sIEZVTl8wYzFkZTk2YShpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKHNob3J0KSgoKihzaG9ydCAqKShwYXJhbV8xICsgMHgxYSkgKyAxKSAtICooc2hvcnQgKikocGFyYW1fMSArIDB4MTYpKSA8PQogICAgICAgICAoc2hvcnQpKCgqKHNob3J0ICopKHBhcmFtXzEgKyAweDE4KSArIDEpIC0gKihzaG9ydCAqKShwYXJhbV8xICsgMHgxNCkpOwp9CgoK
+//  @ 0xc1de96a  (thumb)
+
+bool FUN_0c1de96a(int param_1)
+
+{
+  return (short)((*(short *)(param_1 + 0x1a) + 1) - *(short *)(param_1 + 0x16)) <=
+         (short)((*(short *)(param_1 + 0x18) + 1) - *(short *)(param_1 + 0x14));
+}
+
+

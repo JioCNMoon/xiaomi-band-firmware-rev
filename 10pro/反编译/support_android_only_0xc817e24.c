@@ -1,1 +1,10 @@
-Ly8gc3VwcG9ydF9hbmRyb2lkX29ubHkgQCAweGM4MTdlMjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHN1cHBvcnRfYW5kcm9pZF9vbmx5KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSw4KTsKICByZXR1cm47Cn0KCgo=
+// support_android_only @ 0xc817e24  (FUN_0c3a2658)
+
+void support_android_only(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

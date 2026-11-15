@@ -1,1 +1,14 @@
-Ly8gYWxpcGF5X25mY19nYXBfYWR2X3N0YXJ0IEAgMHhjMDU3NTAwICAodGh1bWIpCgp2b2lkIGFsaXBheV9uZmNfZ2FwX2Fkdl9zdGFydCh2b2lkKQoKewogIHVpbnQgaW5fcjM7CiAgCiAgaWYgKChpbl9yMyA9PSAwKSB8fCAoKGluX3IzICYgMSkgIT0gMCkpIHsKICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjNWRkMTJjLDB4MTEwLDApOwogIH0KICByZXR1cm47Cn0KCgo=
+// alipay_nfc_gap_adv_start @ 0xc057500  (thumb)
+
+void alipay_nfc_gap_adv_start(void)
+
+{
+  uint in_r3;
+  
+  if ((in_r3 == 0) || ((in_r3 & 1) != 0)) {
+    func_0x0c064b8a(0x2c5dd12c,0x110,0);
+  }
+  return;
+}
+
+

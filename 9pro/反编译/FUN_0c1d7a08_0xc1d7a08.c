@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMWQ3YTA4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFkN2EwOChpbnQgcGFyYW1fMSxzaG9ydCBwYXJhbV8yLHNob3J0IHBhcmFtXzMsc2hvcnQgcGFyYW1fNCkKCnsKICAqKHNob3J0ICopKHBhcmFtXzEgKyAyKSA9ICooc2hvcnQgKikocGFyYW1fMSArIDIpIC0gcGFyYW1fMzsKICAqKHNob3J0ICopKHBhcmFtXzEgKyA0KSA9IHBhcmFtXzIgKyBwYXJhbV80OwogICooc2hvcnQgKikocGFyYW1fMSArIDYpID0gcGFyYW1fMyArICooc2hvcnQgKikocGFyYW1fMSArIDYpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc1d7a08  (thumb)
+
+void FUN_0c1d7a08(int param_1,short param_2,short param_3,short param_4)
+
+{
+  *(short *)(param_1 + 2) = *(short *)(param_1 + 2) - param_3;
+  *(short *)(param_1 + 4) = param_2 + param_4;
+  *(short *)(param_1 + 6) = param_3 + *(short *)(param_1 + 6);
+  return;
+}
+
+

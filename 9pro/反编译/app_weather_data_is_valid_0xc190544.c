@@ -1,1 +1,11 @@
-Ly8gYXBwX3dlYXRoZXJfZGF0YV9pc192YWxpZCBAIDB4YzE5MDU0NCAgKHRodW1iKQoKdm9pZCBhcHBfd2VhdGhlcl9kYXRhX2lzX3ZhbGlkKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA5OTk2ZShwYXJhbV8xICsgMHgxOCk7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY3MzEwMSwweDJjNjcwZTM1LDB4MmM2NzMwZjgpOwogIHJldHVybjsKfQoKCg==
+// app_weather_data_is_valid @ 0xc190544  (thumb)
+
+void app_weather_data_is_valid(int param_1)
+
+{
+  func_0x0c09996e(param_1 + 0x18);
+  func_0x0c06b0e8(6,0x2c673101,0x2c670e35,0x2c6730f8);
+  return;
+}
+
+

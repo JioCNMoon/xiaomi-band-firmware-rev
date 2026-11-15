@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMmU3ZjY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlN2Y2NCh1bmRlZmluZWQ0IHBhcmFtXzEsYnl0ZSAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgY2hhciAqdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICB1bmRlZmluZWQ4IHVWYXIxOwogIHVpbnQgdVN0YWNrMDAwMDAwMDA7CiAgdWludCB1U3RhY2swMDAwMDAwNDsKICAKICAqcGFyYW1fMiA9IChieXRlKSgodWludCkocGFyYW1fNCA8PCAweDFjKSA+PiAweDFjKTsKICB1U3RhY2swMDAwMDAwNCA9ICh1aW50KWJSYW0yMDBjOTMyZTsKICB1U3RhY2swMDAwMDAwMCA9ICooYnl0ZSAqKSh1bmFmZl9yNSArIDQpICYgMHhmOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2ZTkzNmIsMHgyYzZlOTJhMCwweDJjNmViZGNjKTsKICBpZiAoKnVuYWZmX3I0ID09ICdceDAxJykgewogICAgdVN0YWNrMDAwMDAwMDAgPSAweDJjNjhlYzU5OwogICAgaWYgKCgqKGJ5dGUgKikodW5hZmZfcjUgKyA0KSAmIDB4MTApID09IDApIHsKICAgICAgdVN0YWNrMDAwMDAwMDAgPSAweDJjNmFmMzcyOwogICAgfQogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZlOTM4YiwweDJjNmU5MmEwLDB4MmM2ZWJkY2MpOwogIH0KICBpZiAoKGNSYW0yMDBkMTY0NCA9PSAnXHgwMicpICYmICgqdW5hZmZfcjQgPT0gJ1x4MDEnKSkgewogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZlOTNhMywweDJjNmU5MmEwLDB4MmM2ZWJkY2MpOwogICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgNCkgPSA0OwogICAgdVZhcjEgPSBmdW5jXzB4MGMwNmI0NzAoMCk7CiAgICB1U3RhY2swMDAwMDAwNCA9IHVuYWZmX3I3ICsgNDsKICAgIHVTdGFjazAwMDAwMDAwID0gMDsKICAgIGZ1bmNfMHgwYzNlMjNjNCgweGYsMCwoaW50KXVWYXIxLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCkpOwogIH0KICBjUmFtMjAwZDE2NDQgPSAqdW5hZmZfcjQ7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2e7f64  (thumb)
+
+void FUN_0c2e7f64(undefined4 param_1,byte *param_2,undefined4 param_3,int param_4)
+
+{
+  char *unaff_r4;
+  int unaff_r5;
+  int unaff_r7;
+  undefined8 uVar1;
+  uint uStack00000000;
+  uint uStack00000004;
+  
+  *param_2 = (byte)((uint)(param_4 << 0x1c) >> 0x1c);
+  uStack00000004 = (uint)bRam200c932e;
+  uStack00000000 = *(byte *)(unaff_r5 + 4) & 0xf;
+  func_0x0c06b0e8(6,0x2c6e936b,0x2c6e92a0,0x2c6ebdcc);
+  if (*unaff_r4 == '\x01') {
+    uStack00000000 = 0x2c68ec59;
+    if ((*(byte *)(unaff_r5 + 4) & 0x10) == 0) {
+      uStack00000000 = 0x2c6af372;
+    }
+    func_0x0c06b0e8(6,0x2c6e938b,0x2c6e92a0,0x2c6ebdcc);
+  }
+  if ((cRam200d1644 == '\x02') && (*unaff_r4 == '\x01')) {
+    func_0x0c06b0e8(6,0x2c6e93a3,0x2c6e92a0,0x2c6ebdcc);
+    *(undefined4 *)(unaff_r7 + 4) = 4;
+    uVar1 = func_0x0c06b470(0);
+    uStack00000004 = unaff_r7 + 4;
+    uStack00000000 = 0;
+    func_0x0c3e23c4(0xf,0,(int)uVar1,(int)((ulonglong)uVar1 >> 0x20));
+  }
+  cRam200d1644 = *unaff_r4;
+  return;
+}
+
+

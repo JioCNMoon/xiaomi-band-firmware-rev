@@ -1,1 +1,12 @@
-Ly8gZ2V0X3ZpYnJhdG9yX3Rlc3QgQCAweGMxZTBmNmUgICh0aHVtYikKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBnZXRfdmlicmF0b3JfdGVzdCh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// get_vibrator_test @ 0xc1e0f6e  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void get_vibrator_test(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

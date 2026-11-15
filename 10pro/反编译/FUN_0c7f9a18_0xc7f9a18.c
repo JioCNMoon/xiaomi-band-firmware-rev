@@ -1,1 +1,15 @@
-Ly8gRlVOXzBjN2Y5YTE4IEAgMHhjN2Y5YTE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3ZjlhMTgoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGlmICgxIDwgKGJ5dGUpKChjaGFyKXBhcmFtXzFbMHhjXSAtIDFVKSkgewogICAgcmV0dXJuOwogIH0KICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4YykgPSAzOwogICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4YykpKHBhcmFtXzEsMSwwLCooY29kZSAqKikoKnBhcmFtXzEgKyAweGMpLHBhcmFtXzQpOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhjKSA9IDQ7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c7f9a18 @ 0xc7f9a18  (FUN_0c3a2658)
+
+void FUN_0c7f9a18(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (1 < (byte)((char)param_1[0xc] - 1U)) {
+    return;
+  }
+  *(undefined1 *)(param_1 + 0xc) = 3;
+  (**(code **)(*param_1 + 0xc))(param_1,1,0,*(code **)(*param_1 + 0xc),param_4);
+  *(undefined1 *)(param_1 + 0xc) = 4;
+  return;
+}
+
+

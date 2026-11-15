@@ -1,1 +1,10 @@
-Ly8gZGlzdHVyYl90aW1lX2NyZWF0ZSBAIDB4YzBhNmFmYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGlzdHVyYl90aW1lX2NyZWF0ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzBhNjhhNCh1UmFtMjAxMDMyOWMsMCk7CiAgcmV0dXJuOwp9CgoK
+// disturb_time_create @ 0xc0a6afc  (FUN_0c3a2658)
+
+void disturb_time_create(void)
+
+{
+  func_0x0c0a68a4(uRam2010329c,0);
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gdW5zdWJzY3JpYmVfdW9yYiBAIDB4YzE4ZWUyZSAgKHRodW1iKQoKdm9pZCB1bnN1YnNjcmliZV91b3JiKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyMCkgPSBwYXJhbV80OwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNCkgPSAwOwogICooaW50ICopKHBhcmFtXzEgKyAweDI4KSA9IHBhcmFtXzE7CiAgcmV0dXJuOwp9CgoK
+// unsubscribe_uorb @ 0xc18ee2e  (thumb)
+
+void unsubscribe_uorb(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)(param_1 + 0x20) = param_4;
+  *(undefined4 *)(param_1 + 0x24) = 0;
+  *(int *)(param_1 + 0x28) = param_1;
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gbWVzc2FnZV9idG5fY2IgQCAweGM5ZjQ2YzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1lc3NhZ2VfYnRuX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM5ZWMwYjgocGFyYW1fMSwweDJjZGJhMzVjLDB4MmNjYmM0ODQsMHgyY2RjMjFiMCwxKTsKICBmdW5jXzB4MGM2MDkwYmMocGFyYW1fMSwweGZmZmZmZmZlKTsKICBmdW5jXzB4MGM2MGEwZTgocGFyYW1fMSwweGZmZjBiOWQ4LDB4MmNjYjljOTQpOwogIGZ1bmNfMHgwYzYwYTBlOChwYXJhbV8xLDB4ZmZmZmZmZmYsMHgyY2MwNTQ2Yyk7CiAgZnVuY18weDBjNjA5ZWI0KHBhcmFtXzEsMHhjYWI0NTRkLDApOwogIGZ1bmNfMHgwYzYwYTZkOChwYXJhbV8xLDB4ZmZmZmZmZmUsMHgyY2NiYzQ5MCk7CiAgZnVuY18weDBjNjA5MGJjKHBhcmFtXzEsMHhmZmZmZmZmZCk7CiAgcmV0dXJuOwp9CgoK
+// message_btn_cb @ 0xc9f46c8  (FUN_0c3a2658)
+
+void message_btn_cb(undefined4 param_1)
+
+{
+  func_0x0c9ec0b8(param_1,0x2cdba35c,0x2ccbc484,0x2cdc21b0,1);
+  func_0x0c6090bc(param_1,0xfffffffe);
+  func_0x0c60a0e8(param_1,0xfff0b9d8,0x2ccb9c94);
+  func_0x0c60a0e8(param_1,0xffffffff,0x2cc0546c);
+  func_0x0c609eb4(param_1,0xcab454d,0);
+  func_0x0c60a6d8(param_1,0xfffffffe,0x2ccbc490);
+  func_0x0c6090bc(param_1,0xfffffffd);
+  return;
+}
+
+

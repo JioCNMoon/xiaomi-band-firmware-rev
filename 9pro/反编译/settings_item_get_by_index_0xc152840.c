@@ -1,1 +1,12 @@
-Ly8gc2V0dGluZ3NfaXRlbV9nZXRfYnlfaW5kZXggQCAweGMxNTI4NDAgICh0aHVtYikKCnVuZGVmaW5lZDQgc2V0dGluZ3NfaXRlbV9nZXRfYnlfaW5kZXgoaW50IHBhcmFtXzEpCgp7CiAgaW50ICp1bmFmZl9yNDsKICAKICAqdW5hZmZfcjQgPSAtcGFyYW1fMTsKICByZXR1cm4gMDsKfQoKCg==
+// settings_item_get_by_index @ 0xc152840  (thumb)
+
+undefined4 settings_item_get_by_index(int param_1)
+
+{
+  int *unaff_r4;
+  
+  *unaff_r4 = -param_1;
+  return 0;
+}
+
+

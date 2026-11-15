@@ -1,1 +1,15 @@
-Ly8gY2hlY2tfZGV2aWNlX2Nvbm5lY3RhYmxlIEAgMHhjMWMwNDdlICAodGh1bWIpCgp2b2lkIGNoZWNrX2RldmljZV9jb25uZWN0YWJsZSh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpZiAocGFyYW1fMVsxXSAhPSAwKSB7CiAgICBjaGVja19kZXZpY2VfY29ubmVjdGFibGUoKTsKICB9CiAgaWYgKChjb2RlICopKnBhcmFtXzEgIT0gKGNvZGUgKikweDApIHsKICAgICgqKGNvZGUgKikqcGFyYW1fMSkocGFyYW1fMSxwYXJhbV8yKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// check_device_connectable @ 0xc1c047e  (thumb)
+
+void check_device_connectable(undefined4 *param_1,undefined4 param_2)
+
+{
+  if (param_1[1] != 0) {
+    check_device_connectable();
+  }
+  if ((code *)*param_1 != (code *)0x0) {
+    (*(code *)*param_1)(param_1,param_2);
+  }
+  return;
+}
+
+

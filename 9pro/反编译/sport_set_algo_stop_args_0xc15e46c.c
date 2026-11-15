@@ -1,1 +1,10 @@
-Ly8gc3BvcnRfc2V0X2FsZ29fc3RvcF9hcmdzIEAgMHhjMTVlNDZjICAodGh1bWIpCgp2b2lkIHNwb3J0X3NldF9hbGdvX3N0b3BfYXJncyh2b2lkKQoKewogIHNwb3J0c19wYWdlX21vbnRpb25fcmVjb3JkaW5nKCk7CiAgcmV0dXJuOwp9CgoK
+// sport_set_algo_stop_args @ 0xc15e46c  (thumb)
+
+void sport_set_algo_stop_args(void)
+
+{
+  sports_page_montion_recording();
+  return;
+}
+
+

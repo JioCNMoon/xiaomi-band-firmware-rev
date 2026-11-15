@@ -1,1 +1,14 @@
-Ly8gdW5zdWJzY3JpYmVBY2NlbGVyb21ldGVyIEAgMHhjMzBkZmU4ICAodGh1bWIpCgp2b2lkIHVuc3Vic2NyaWJlQWNjZWxlcm9tZXRlcihzaG9ydCAqcGFyYW1fMSxzaG9ydCAqcGFyYW1fMikKCnsKICB3aGlsZSAoKHBhcmFtXzEgIT0gKHNob3J0ICopMHgwICYmCiAgICAgICAgICgoKCpwYXJhbV8xICE9ICpwYXJhbV8yIHx8ICgoY2hhcilwYXJhbV8xWzJdICE9IChjaGFyKXBhcmFtXzJbMl0pKSB8fAogICAgICAgICAgKChpbnQpKCh1aW50KSh1c2hvcnQpKHBhcmFtXzFbMV0gXiBwYXJhbV8yWzFdKSA8PCAweDFhKSA8IDApKSkpKSB7CiAgICBwYXJhbV8xID0gKihzaG9ydCAqKikocGFyYW1fMSArIC00KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// unsubscribeAccelerometer @ 0xc30dfe8  (thumb)
+
+void unsubscribeAccelerometer(short *param_1,short *param_2)
+
+{
+  while ((param_1 != (short *)0x0 &&
+         (((*param_1 != *param_2 || ((char)param_1[2] != (char)param_2[2])) ||
+          ((int)((uint)(ushort)(param_1[1] ^ param_2[1]) << 0x1a) < 0))))) {
+    param_1 = *(short **)(param_1 + -4);
+  }
+  return;
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMTc4MGFlICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzE3ODBhZSh1aW50IHBhcmFtXzEsdWludCAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIAogIHVWYXIyID0gKnBhcmFtXzI7CiAgdVZhcjMgPSBwYXJhbV8yWzFdICYgMHg3ZmZmZmZmZjsKICBpZiAodVZhcjMgPCAweDdmZjAwMDAwIHx8IDB4N2ZmMDAwMDAgLSB1VmFyMyA8ICh1aW50KSh1VmFyMiA8PSBwYXJhbV8xKSkgewogICAgaVZhcjEgPSBwYXJhbV8yWzFdICsgMHg4MDA3ZmZmNDsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IC0weGM7CiAgICB1VmFyMiA9IHBhcmFtXzE7CiAgfQogIHJldHVybiBDT05DQVQ0NChpVmFyMSx1VmFyMik7Cn0KCgo=
+//  @ 0xc1780ae  (thumb)
+
+undefined8 FUN_0c1780ae(uint param_1,uint *param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar2 = *param_2;
+  uVar3 = param_2[1] & 0x7fffffff;
+  if (uVar3 < 0x7ff00000 || 0x7ff00000 - uVar3 < (uint)(uVar2 <= param_1)) {
+    iVar1 = param_2[1] + 0x8007fff4;
+  }
+  else {
+    iVar1 = -0xc;
+    uVar2 = param_1;
+  }
+  return CONCAT44(iVar1,uVar2);
+}
+
+

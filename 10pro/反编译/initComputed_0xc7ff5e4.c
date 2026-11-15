@@ -1,1 +1,10 @@
-Ly8gaW5pdENvbXB1dGVkIEAgMHhjN2ZmNWU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpbml0Q29tcHV0ZWQoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjN2ZjZDg4KHBhcmFtXzEgKyAweDEwKTsKICByZXR1cm47Cn0KCgo=
+// initComputed @ 0xc7ff5e4  (FUN_0c3a2658)
+
+void initComputed(int param_1)
+
+{
+  func_0x0c7fcd88(param_1 + 0x10);
+  return;
+}
+
+

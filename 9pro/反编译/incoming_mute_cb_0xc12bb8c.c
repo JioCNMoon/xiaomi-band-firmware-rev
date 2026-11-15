@@ -1,1 +1,10 @@
-Ly8gaW5jb21pbmdfbXV0ZV9jYiBAIDB4YzEyYmI4YyAgKHRodW1iKQoKdm9pZCBpbmNvbWluZ19tdXRlX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGMwYTg2NzIocGFyYW1fNCxwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// incoming_mute_cb @ 0xc12bb8c  (thumb)
+
+void incoming_mute_cb(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c0a8672(param_4,param_1);
+  return;
+}
+
+

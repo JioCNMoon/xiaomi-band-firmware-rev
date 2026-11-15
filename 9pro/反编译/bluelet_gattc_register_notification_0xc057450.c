@@ -1,1 +1,21 @@
-Ly8gYmx1ZWxldF9nYXR0Y19yZWdpc3Rlcl9ub3RpZmljYXRpb24gQCAweGMwNTc0NTAgICh0aHVtYikKCnVuZGVmaW5lZDQgYmx1ZWxldF9nYXR0Y19yZWdpc3Rlcl9ub3RpZmljYXRpb24odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgY2hhciBhY1N0YWNrXzExIFs1XTsKICAKICBmdW5jXzB4MGMwNTZiZjIocGFyYW1fMSwweDEwMDc1LDEsYWNTdGFja18xMSk7CiAgZnVuY18weDBjMDZlODJjKDEwMDAwKTsKICBmdW5jXzB4MGMwNTZiZjIocGFyYW1fMSwweDEwMDc1LDEsYWNTdGFja18xMSk7CiAgaWYgKGFjU3RhY2tfMTFbMF0gPT0gJ2AnKSB7CiAgICB1VmFyMSA9IDA7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAweGZmZmZmZmVkOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// bluelet_gattc_register_notification @ 0xc057450  (thumb)
+
+undefined4 bluelet_gattc_register_notification(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  char acStack_11 [5];
+  
+  func_0x0c056bf2(param_1,0x10075,1,acStack_11);
+  func_0x0c06e82c(10000);
+  func_0x0c056bf2(param_1,0x10075,1,acStack_11);
+  if (acStack_11[0] == '`') {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 0xffffffed;
+  }
+  return uVar1;
+}
+
+

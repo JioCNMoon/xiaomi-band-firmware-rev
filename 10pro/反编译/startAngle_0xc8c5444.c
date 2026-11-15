@@ -1,1 +1,22 @@
-Ly8gc3RhcnRBbmdsZSBAIDB4YzhjNTQ0NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3RhcnRBbmdsZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgyOCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgICooaW50ICopKHBhcmFtXzEgKyAweDJjKSA9IGlWYXIxOwogICAgZnVuY18weDBjNjg4ODY0KGlWYXIxLCooaW50ICopKHBhcmFtXzEgKyAweDMwKSAtIGlWYXIxLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICB9CiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgxYyk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgICooaW50ICopKHBhcmFtXzEgKyAweDIwKSA9IGlWYXIxOwogICAgZnVuY18weDBjNjg4ODY0KGlWYXIxLCooaW50ICopKHBhcmFtXzEgKyAweDI0KSAtIGlWYXIxKTsKICB9CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgzOCk7CiAgcmV0dXJuOwp9CgoK
+// startAngle @ 0xc8c5444  (FUN_0c3a2658)
+
+void startAngle(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x28);
+  if (iVar1 != 0) {
+    *(int *)(param_1 + 0x2c) = iVar1;
+    func_0x0c688864(iVar1,*(int *)(param_1 + 0x30) - iVar1,param_3,param_4,param_4);
+  }
+  iVar1 = *(int *)(param_1 + 0x1c);
+  if (iVar1 != 0) {
+    *(int *)(param_1 + 0x20) = iVar1;
+    func_0x0c688864(iVar1,*(int *)(param_1 + 0x24) - iVar1);
+  }
+  func_0x0c688864(param_1,0x38);
+  return;
+}
+
+

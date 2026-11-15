@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjNGJmMmE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiZjJhOChpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBwYXJhbV8xID0gMTsKICB9CiAgaVJhbTIwMGFlZTA0ID0gcGFyYW1fMTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4bf2a8  (thumb)
+
+void FUN_0c4bf2a8(int param_1)
+
+{
+  if (param_1 != 0) {
+    param_1 = 1;
+  }
+  iRam200aee04 = param_1;
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gYXJyYXlfbnVsbF93cmFwX3NldF9ib29rcyBAIDB4YzU2ODA1MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYXJyYXlfbnVsbF93cmFwX3NldF9ib29rcyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzU2ODI4OCgweDJjYmQ5NjA4LCZVTktfMGM2MjdmYTkscGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// array_null_wrap_set_books @ 0xc568050  (FUN_0c3a2658)
+
+void array_null_wrap_set_books(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c568288(0x2cbd9608,&UNK_0c627fa9,param_1,param_2);
+  return;
+}
+
+

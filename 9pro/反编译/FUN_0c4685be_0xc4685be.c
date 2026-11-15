@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjNDY4NWJlICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2ODViZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHNob3J0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVzaG9ydCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdXNob3J0IHVWYXIzOwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgYm9vbCBiVmFyNDsKICB1aW50IHVWYXI1OwogIGZsb2F0IHVuYWZmX3MxNjsKICAKICB1VmFyNSA9IEZQVG9GaXhlZCh1bmFmZl9zMTYgLyA5LjgsMHgyMCwweDIwLDB4MTEsMCwzKTsKICAqKHNob3J0ICopKHVuYWZmX3I1ICsgKHVpbnQpKih1c2hvcnQgKikodW5hZmZfcjQgKyAweDEyKSAqIDEwICsgNCkgPSAoc2hvcnQpcGFyYW1fNDsKICB1VmFyMyA9IHBhcmFtXzMgKyAoc2hvcnQpKCh1aW50KXBhcmFtXzQgPj4gMHgxMCkgKiAweDEwOwogIGlWYXIyID0gKGludCl1VmFyNSA+PiAweDFmOwogIGlmICgoaW50KSgoaVZhcjIgKyAxKSAtICh1aW50KSh1VmFyNSA8IDB4ZmZmMDAwMDApKSA8IDAgIT0KICAgICAgKFNCT1JST1c0KGlWYXIyLC0xKSAhPSBTQk9SUk9XNChpVmFyMiArIDEsKHVpbnQpKHVWYXI1IDwgMHhmZmYwMDAwMCkpKSkgewogICAgaVZhcjIgPSAtMTsKICAgIHVWYXI1ID0gMHhmZmYwMDAwMDsKICB9CiAgaWYgKChpbnQpKHVpbnQpKHVWYXI1IDwgMHgxMDAwMDApIDw9IGlWYXIyKSB7CiAgICB1VmFyNSA9IDB4ZmZmZmY7CiAgfQogIGJWYXI0ID0gKGludCl1VmFyNSA8IDA7CiAgaWYgKGJWYXI0KSB7CiAgICB1VmFyNSA9IC11VmFyNTsKICB9CiAgKihzaG9ydCAqKSh1bmFmZl9yNSArICh1aW50KSoodXNob3J0ICopKHVuYWZmX3I0ICsgMHgxMikgKiAxMCArIDYpID0gKHNob3J0KXVWYXI1OwogIHVWYXIxID0gKih1c2hvcnQgKikodW5hZmZfcjQgKyAweDEyKTsKICBpZiAoYlZhcjQpIHsKICAgIHVWYXIzID0gdVZhcjMgXiAweDgwMDA7CiAgfQogICoodXNob3J0ICopKHVuYWZmX3I0ICsgMHgxMikgPSB1VmFyMSArIDE7CiAgKih1c2hvcnQgKikodW5hZmZfcjUgKyAodWludCl1VmFyMSAqIDEwICsgOCkgPSB1VmFyMyArIChzaG9ydCkoKChpbnQpdVZhcjUgPj4gMHgxMCkgPDwgOCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4685be  (thumb)
+
+void FUN_0c4685be(undefined4 param_1,undefined4 param_2,short param_3,undefined4 param_4)
+
+{
+  ushort uVar1;
+  int iVar2;
+  ushort uVar3;
+  int unaff_r4;
+  int unaff_r5;
+  bool bVar4;
+  uint uVar5;
+  float unaff_s16;
+  
+  uVar5 = FPToFixed(unaff_s16 / 9.8,0x20,0x20,0x11,0,3);
+  *(short *)(unaff_r5 + (uint)*(ushort *)(unaff_r4 + 0x12) * 10 + 4) = (short)param_4;
+  uVar3 = param_3 + (short)((uint)param_4 >> 0x10) * 0x10;
+  iVar2 = (int)uVar5 >> 0x1f;
+  if ((int)((iVar2 + 1) - (uint)(uVar5 < 0xfff00000)) < 0 !=
+      (SBORROW4(iVar2,-1) != SBORROW4(iVar2 + 1,(uint)(uVar5 < 0xfff00000)))) {
+    iVar2 = -1;
+    uVar5 = 0xfff00000;
+  }
+  if ((int)(uint)(uVar5 < 0x100000) <= iVar2) {
+    uVar5 = 0xfffff;
+  }
+  bVar4 = (int)uVar5 < 0;
+  if (bVar4) {
+    uVar5 = -uVar5;
+  }
+  *(short *)(unaff_r5 + (uint)*(ushort *)(unaff_r4 + 0x12) * 10 + 6) = (short)uVar5;
+  uVar1 = *(ushort *)(unaff_r4 + 0x12);
+  if (bVar4) {
+    uVar3 = uVar3 ^ 0x8000;
+  }
+  *(ushort *)(unaff_r4 + 0x12) = uVar1 + 1;
+  *(ushort *)(unaff_r5 + (uint)uVar1 * 10 + 8) = uVar3 + (short)(((int)uVar5 >> 0x10) << 8);
+  return;
+}
+
+

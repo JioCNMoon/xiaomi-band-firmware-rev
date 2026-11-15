@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMmNhNDNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJjYTQzYyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGlmIChwYXJhbV8yID09IDApIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2M2IxZGUsMHgyYzY1MjZiNCwweDJjNmRjZWEyLDB4MmM3NWQyMmEpOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZGExZDMpOwogICAgZnVuY18weDBjMWY1NTAwKHBhcmFtXzIsdVZhcjEsMCwwLDApOwogICAgdVZhcjEgPSBmdW5jXzB4MGMxZGViYTAocGFyYW1fMik7CiAgICBmdW5jXzB4MGMxZTE3ZDgodVZhcjEsMHgyYzZkYjQ3Yyk7CiAgICBmdW5jXzB4MGMxYmFmZTIodVZhcjEsMiwwLDB4NzcpOwogICAgdVZhcjEgPSBmdW5jXzB4MGMxZGViYmMocGFyYW1fMik7CiAgICBmdW5jXzB4MGMxYmFmNTgodVZhcjEsMHgxMzAsMHg1NCk7CiAgICBmdW5jXzB4MGM0MmEyZjQodVZhcjEpOwogICAgdVZhcjIgPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzZkYjNkMSk7CiAgICBmdW5jXzB4MGMxZTNlMDgodVZhcjEsdVZhcjIpOwogICAgZnVuY18weDBjMWMzMDhhKHVWYXIxLDIsMCk7CiAgICBmdW5jXzB4MGMxZTQ0ZDgodVZhcjEsMCk7CiAgICBmdW5jXzB4MGMxYmFmZTIodVZhcjEsMiwwLDB4MTRkKTsKICB9CiAgdVJhbTIwMGQwMDM4ID0gZnVuY18weDBjM2NiYzEwKDB4MmM2ZGI0YWEpOwogIGZ1bmNfMHgwYzNjY2Q5NCh1UmFtMjAwZDAwMzgsMHg4MCk7CiAgZnVuY18weDBjM2NjZDA0KHVSYW0yMDBkMDAzOCwyKTsKICBmdW5jXzB4MGMzY2M5ZmModVJhbTIwMGQwMDM4LDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2ca43c  (thumb)
+
+void FUN_0c2ca43c(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  if (param_2 == 0) {
+    func_0x0c06b0e8(3,0x2c63b1de,0x2c6526b4,0x2c6dcea2,0x2c75d22a);
+  }
+  else {
+    uVar1 = func_0x0c0645e0(0x2c6da1d3);
+    func_0x0c1f5500(param_2,uVar1,0,0,0);
+    uVar1 = func_0x0c1deba0(param_2);
+    func_0x0c1e17d8(uVar1,0x2c6db47c);
+    func_0x0c1bafe2(uVar1,2,0,0x77);
+    uVar1 = func_0x0c1debbc(param_2);
+    func_0x0c1baf58(uVar1,0x130,0x54);
+    func_0x0c42a2f4(uVar1);
+    uVar2 = func_0x0c0645e0(0x2c6db3d1);
+    func_0x0c1e3e08(uVar1,uVar2);
+    func_0x0c1c308a(uVar1,2,0);
+    func_0x0c1e44d8(uVar1,0);
+    func_0x0c1bafe2(uVar1,2,0,0x14d);
+  }
+  uRam200d0038 = func_0x0c3cbc10(0x2c6db4aa);
+  func_0x0c3ccd94(uRam200d0038,0x80);
+  func_0x0c3ccd04(uRam200d0038,2);
+  func_0x0c3cc9fc(uRam200d0038,0);
+  return;
+}
+
+

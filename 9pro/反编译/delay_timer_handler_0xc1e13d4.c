@@ -1,1 +1,11 @@
-Ly8gZGVsYXlfdGltZXJfaGFuZGxlciBAIDB4YzFlMTNkNCAgKHRodW1iKQoKdm9pZCBkZWxheV90aW1lcl9oYW5kbGVyKHZvaWQpCgp7CiAgZnVuY18weDBjMDNjYzk0KGlSYW0yMDBiZmM2OCArIDB4MWU4KTsKICBmdW5jXzB4MGMwM2NjOTQoaVJhbTIwMGJmYzY4ICsgNTAwKTsKICByZXR1cm47Cn0KCgo=
+// delay_timer_handler @ 0xc1e13d4  (thumb)
+
+void delay_timer_handler(void)
+
+{
+  func_0x0c03cc94(iRam200bfc68 + 0x1e8);
+  func_0x0c03cc94(iRam200bfc68 + 500);
+  return;
+}
+
+

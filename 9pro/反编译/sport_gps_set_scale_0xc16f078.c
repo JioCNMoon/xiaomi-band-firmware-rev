@@ -1,1 +1,25 @@
-Ly8gc3BvcnRfZ3BzX3NldF9zY2FsZSBAIDB4YzE2ZjA3OCAgKHRodW1iKQoKdW5kZWZpbmVkOCBzcG9ydF9ncHNfc2V0X3NjYWxlKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I3OwogIGludCB1bmFmZl9yODsKICB1aW50IHVuYWZmX3I5OwogIGludCBpVmFyMTsKICAKICAqKHVpbnQgKikodW5hZmZfcjcgKyAweDEwKSA9IHVuYWZmX3I5OwogIGlWYXIxID0gdW5hZmZfcjkgKiAweDE4ICsgdW5hZmZfcjg7CiAgZm9yICg7IHVuYWZmX3I5IDwgKih1aW50ICopKHVuYWZmX3I3ICsgMHgxMCk7IHVuYWZmX3I5ID0gdW5hZmZfcjkgKyAxKSB7CiAgICBGVU5fMGMxNGMwZDAoKTsKICAgIGlmICgqKGludCAqKShpVmFyMSArIDgpICE9IDApIHsKICAgICAgRlVOXzBjMTRjMGQwKCk7CiAgICB9CiAgICBpVmFyMSA9IGlWYXIxICsgMHgxODsKICB9CiAgRlVOXzBjMTRhZDg0KCk7CiAgRlVOXzBjMTRjMGQwKCk7CiAgcmV0dXJuIDB4NjAwMDAwMDAwOwp9CgoK
+// sport_gps_set_scale @ 0xc16f078  (thumb)
+
+undefined8 sport_gps_set_scale(void)
+
+{
+  int unaff_r7;
+  int unaff_r8;
+  uint unaff_r9;
+  int iVar1;
+  
+  *(uint *)(unaff_r7 + 0x10) = unaff_r9;
+  iVar1 = unaff_r9 * 0x18 + unaff_r8;
+  for (; unaff_r9 < *(uint *)(unaff_r7 + 0x10); unaff_r9 = unaff_r9 + 1) {
+    FUN_0c14c0d0();
+    if (*(int *)(iVar1 + 8) != 0) {
+      FUN_0c14c0d0();
+    }
+    iVar1 = iVar1 + 0x18;
+  }
+  FUN_0c14ad84();
+  FUN_0c14c0d0();
+  return 0x600000000;
+}
+
+

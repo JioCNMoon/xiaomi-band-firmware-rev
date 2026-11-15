@@ -1,1 +1,12 @@
-Ly8gZXZlbnRfdHJhY2sgQCAweGMzMzJmMTggIChGVU5fMGMzYTI2NTgpCgp1aW50IGV2ZW50X3RyYWNrKHZvaWQpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzMyNDcwNCgpOwogIHJldHVybiB+dVZhcjEgPj4gMHgxZjsKfQoKCg==
+// event_track @ 0xc332f18  (FUN_0c3a2658)
+
+uint event_track(void)
+
+{
+  uint uVar1;
+  
+  uVar1 = func_0x0c324704();
+  return ~uVar1 >> 0x1f;
+}
+
+

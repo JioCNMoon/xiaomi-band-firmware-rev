@@ -1,1 +1,10 @@
-Ly8gYXBwX3N0b3Bfc3BvcnQgQCAweGM1YTc1MWEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFwcF9zdG9wX3Nwb3J0KHZvaWQpCgp7CiAgZnVuY18weDBjNWE3MDU0KCk7CiAgcmV0dXJuOwp9CgoK
+// app_stop_sport @ 0xc5a751a  (FUN_0c3a2658)
+
+void app_stop_sport(void)
+
+{
+  func_0x0c5a7054();
+  return;
+}
+
+

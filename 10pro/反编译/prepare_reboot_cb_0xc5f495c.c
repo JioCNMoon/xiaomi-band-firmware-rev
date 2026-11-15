@@ -1,1 +1,14 @@
-Ly8gcHJlcGFyZV9yZWJvb3RfY2IgQCAweGM1ZjQ5NWMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHByZXBhcmVfcmVib290X2NiKHZvaWQpCgp7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzcwIFszMl07CiAgdW5kZWZpbmVkNCB1U3RhY2tfNTA7CiAgCiAgZnVuY18weDBjMTExZTljKDB4MjAxMjRkZmMsYXVTdGFja183MCk7CiAgZnVuY18weDBjNWVkMjljKDB4MmNiZmU3MzAsdVN0YWNrXzUwKTsKICByZXR1cm4gMTsKfQoKCg==
+// prepare_reboot_cb @ 0xc5f495c  (FUN_0c3a2658)
+
+undefined4 prepare_reboot_cb(void)
+
+{
+  undefined1 auStack_70 [32];
+  undefined4 uStack_50;
+  
+  func_0x0c111e9c(0x20124dfc,auStack_70);
+  func_0x0c5ed29c(0x2cbfe730,uStack_50);
+  return 1;
+}
+
+

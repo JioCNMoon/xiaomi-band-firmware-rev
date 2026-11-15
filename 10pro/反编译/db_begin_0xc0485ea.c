@@ -1,1 +1,10 @@
-Ly8gZGJfYmVnaW4gQCAweGMwNDg1ZWEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRiX2JlZ2luKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDNlKTsKICByZXR1cm47Cn0KCgo=
+// db_begin @ 0xc0485ea  (FUN_0c3a2658)
+
+void db_begin(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x3e);
+  return;
+}
+
+

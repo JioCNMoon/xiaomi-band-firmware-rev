@@ -1,1 +1,10 @@
-Ly8gY2hlY2tfaXNfZHVwbGljYXRlIEAgMHhjOWVlNmVjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjaGVja19pc19kdXBsaWNhdGUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHNpbGVudF9vdGFfY29uZGl0aW9uX2NoZWNrKHBhcmFtXzEsMHgxYzA2Nzc2MSk7CiAgcmV0dXJuOwp9CgoK
+// check_is_duplicate @ 0xc9ee6ec  (FUN_0c3a2658)
+
+void check_is_duplicate(undefined4 param_1)
+
+{
+  silent_ota_condition_check(param_1,0x1c067761);
+  return;
+}
+
+

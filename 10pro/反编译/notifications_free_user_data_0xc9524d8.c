@@ -1,1 +1,10 @@
-Ly8gbm90aWZpY2F0aW9uc19mcmVlX3VzZXJfZGF0YSBAIDB4Yzk1MjRkOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbm90aWZpY2F0aW9uc19mcmVlX3VzZXJfZGF0YShpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM5NTI0MWMoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDFjKSk7CiAgcmV0dXJuOwp9CgoK
+// notifications_free_user_data @ 0xc9524d8  (FUN_0c3a2658)
+
+void notifications_free_user_data(int param_1)
+
+{
+  func_0x0c95241c(*(undefined4 *)(param_1 + 0x1c));
+  return;
+}
+
+

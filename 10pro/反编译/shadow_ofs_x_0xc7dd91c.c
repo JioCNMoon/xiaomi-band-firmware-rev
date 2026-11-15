@@ -1,1 +1,10 @@
-Ly8gc2hhZG93X29mc194IEAgMHhjN2RkOTFjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBzaGFkb3dfb2ZzX3goaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjN2RlOTcwKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCksMCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// shadow_ofs_x @ 0xc7dd91c  (FUN_0c3a2658)
+
+undefined4 shadow_ofs_x(int param_1)
+
+{
+  func_0x0c7de970(*(undefined4 *)(param_1 + 4),0);
+  return 0;
+}
+
+

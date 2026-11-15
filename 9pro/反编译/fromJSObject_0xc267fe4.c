@@ -1,1 +1,25 @@
-Ly8gZnJvbUpTT2JqZWN0IEAgMHhjMjY3ZmU0ICAodGh1bWIpCgp2b2lkIGZyb21KU09iamVjdCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIGJvb2wgYlZhcjM7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxYzA5OGMoMHgyYzZiOTg0OCk7CiAgaWYgKGlWYXIxID09IDEpIHsKICAgIHVWYXIyID0gKihieXRlICopKHBhcmFtXzIgKyA4KSAmIDB4N2Y7CiAgICBiVmFyMyA9IHVWYXIyID09IDEwOwogICAgaWYgKGJWYXIzKSB7CiAgICAgIHVWYXIyID0gKih1aW50ICopKHBhcmFtXzIgKyA0KTsKICAgICAgcGFyYW1fMyA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgxMCk7CiAgICB9CiAgICBpZiAoYlZhcjMpIHsKICAgICAgKih1bmRlZmluZWQ0ICopKHVWYXIyICsgMHgyZDApID0gcGFyYW1fMzsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// fromJSObject @ 0xc267fe4  (thumb)
+
+void fromJSObject(undefined4 param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  bool bVar3;
+  
+  iVar1 = func_0x0c1c098c(0x2c6b9848);
+  if (iVar1 == 1) {
+    uVar2 = *(byte *)(param_2 + 8) & 0x7f;
+    bVar3 = uVar2 == 10;
+    if (bVar3) {
+      uVar2 = *(uint *)(param_2 + 4);
+      param_3 = *(undefined4 *)(param_2 + 0x10);
+    }
+    if (bVar3) {
+      *(undefined4 *)(uVar2 + 0x2d0) = param_3;
+    }
+  }
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gc3BvcnRfbGFwX2ltZ19zaG93IEAgMHhjOGE1ODc4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcG9ydF9sYXBfaW1nX3Nob3coaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzhhNDRjYygpOwogIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4ZDApIDw8IDB4MWYpIDwgMCkgewogICAgcGFyYW1fMSA9ICooaW50ICopKHBhcmFtXzEgKyAweGQ4KTsKICB9CiAgZWxzZSB7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDB4ZDE7CiAgfQogICpwYXJhbV8yID0gcGFyYW1fMTsKICByZXR1cm47Cn0KCgo=
+// sport_lap_img_show @ 0xc8a5878  (FUN_0c3a2658)
+
+void sport_lap_img_show(int param_1,int *param_2)
+
+{
+  func_0x0c8a44cc();
+  if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
+    param_1 = *(int *)(param_1 + 0xd8);
+  }
+  else {
+    param_1 = param_1 + 0xd1;
+  }
+  *param_2 = param_1;
+  return;
+}
+
+

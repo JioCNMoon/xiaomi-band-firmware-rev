@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMTc3ZjhlICAodGh1bWIpCgppbnQgRlVOXzBjMTc3ZjhlKGJ5dGUgKnBhcmFtXzEsYnl0ZSAqcGFyYW1fMikKCnsKICByZXR1cm4gKHVpbnQpKnBhcmFtXzEgLSAodWludCkqcGFyYW1fMjsKfQoKCg==
+//  @ 0xc177f8e  (thumb)
+
+int FUN_0c177f8e(byte *param_1,byte *param_2)
+
+{
+  return (uint)*param_1 - (uint)*param_2;
+}
+
+

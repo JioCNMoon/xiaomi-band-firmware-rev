@@ -1,1 +1,10 @@
-Ly8gcGFyc2VJbnQgQCAweGM3ZDQyMzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBhcnNlSW50KHZvaWQpCgp7CiAgRlVOX3VucmVzb2x2ZWQoKTsKICByZXR1cm47Cn0KCgo=
+// parseInt @ 0xc7d4234  (FUN_0c3a2658)
+
+void parseInt(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

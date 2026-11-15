@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMGM3NTFlICAodGh1bWIpCgp2b2lkIEZVTl8wYzBjNzUxZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICAqcGFyYW1fMiA9IHBhcmFtXzE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0c751e  (thumb)
+
+void FUN_0c0c751e(undefined4 param_1,undefined4 *param_2)
+
+{
+  *param_2 = param_1;
+  return;
+}
+
+

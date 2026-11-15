@@ -1,1 +1,11 @@
-Ly8gdmlld19jcmVhdGVfcmVjb3JkX2luX2FwcCBAIDB4YzE5YjMxNCAgKHRodW1iKQoKdW5kZWZpbmVkNCB2aWV3X2NyZWF0ZV9yZWNvcmRfaW5fYXBwKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBsdnhfZXZlbnRfY2JfdXBkYXRlX2RhdGEoKTsKICBGVU5fMGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// view_create_record_in_app @ 0xc19b314  (thumb)
+
+undefined4 view_create_record_in_app(undefined4 param_1)
+
+{
+  lvx_event_cb_update_data();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

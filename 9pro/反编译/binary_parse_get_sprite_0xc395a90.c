@@ -1,1 +1,10 @@
-Ly8gYmluYXJ5X3BhcnNlX2dldF9zcHJpdGUgQCAweGMzOTVhOTAgICh0aHVtYikKCnZvaWQgYmluYXJ5X3BhcnNlX2dldF9zcHJpdGUodm9pZCkKCnsKICBmdW5jXzB4MGMzODVkY2MoKTsKICByZXR1cm47Cn0KCgo=
+// binary_parse_get_sprite @ 0xc395a90  (thumb)
+
+void binary_parse_get_sprite(void)
+
+{
+  func_0x0c385dcc();
+  return;
+}
+
+

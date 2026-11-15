@@ -1,1 +1,10 @@
-Ly8gd29tZW5oZWFsdGhfZXZlbnRfdHJhY2tfcGFnZV9leGl0IEAgMHhjNDE2MTg4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3b21lbmhlYWx0aF9ldmVudF90cmFja19wYWdlX2V4aXQodm9pZCkKCnsKICBmdW5jXzB4MGMxMzE2NjQoMCk7CiAgcmV0dXJuOwp9CgoK
+// womenhealth_event_track_page_exit @ 0xc416188  (FUN_0c3a2658)
+
+void womenhealth_event_track_page_exit(void)
+
+{
+  func_0x0c131664(0);
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gY2xlYXJfZXNpbV90YWcgQCAweGMzNDNhYTYgIChGVU5fMGMzYTI2NTgpCgp1aW50IGNsZWFyX2VzaW1fdGFnKHZvaWQpCgp7CiAgdWludCB1VmFyMTsKICBieXRlIGluX3IzOwogIGJ5dGUgYWJTdGFja18xMSBbNV07CiAgCiAgYWJTdGFja18xMVswXSA9IGluX3IzOwogIHVWYXIxID0gZnVuY18weDBjMzQzMDE4KDB4NDAsYWJTdGFja18xMSk7CiAgaWYgKC0xIDwgKGludCl1VmFyMSkgewogICAgcmV0dXJuICgodWludClhYlN0YWNrXzExWzBdIDw8IDB4MWIpID4+IDB4MWY7CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNmFmODgsdVZhcjEpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// clear_esim_tag @ 0xc343aa6  (FUN_0c3a2658)
+
+uint clear_esim_tag(void)
+
+{
+  uint uVar1;
+  byte in_r3;
+  byte abStack_11 [5];
+  
+  abStack_11[0] = in_r3;
+  uVar1 = func_0x0c343018(0x40,abStack_11);
+  if (-1 < (int)uVar1) {
+    return ((uint)abStack_11[0] << 0x1b) >> 0x1f;
+  }
+  func_0x0c130d20(3,0x2cb6af88,uVar1);
+  return uVar1;
+}
+
+

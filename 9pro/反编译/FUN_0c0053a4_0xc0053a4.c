@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMDA1M2E0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwNTNhNCh2b2lkKQoKewogIHVSYW00MDAwMDEwNCA9IDB4MWYwMDsKICBpZiAoaVJhbTQwMDAwMTAwIDw8IDB4MTQgPCAwKSB7CiAgICAoKihjb2RlICopJlVOS18wYzA4MWM2MSkoMCw0KTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0053a4  (thumb)
+
+void FUN_0c0053a4(void)
+
+{
+  uRam40000104 = 0x1f00;
+  if (iRam40000100 << 0x14 < 0) {
+    (*(code *)&UNK_0c081c61)(0,4);
+    return;
+  }
+  return;
+}
+
+

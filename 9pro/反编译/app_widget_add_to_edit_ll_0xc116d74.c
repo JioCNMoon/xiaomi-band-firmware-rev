@@ -1,1 +1,17 @@
-Ly8gYXBwX3dpZGdldF9hZGRfdG9fZWRpdF9sbCBAIDB4YzExNmQ3NCAgKHRodW1iKQoKdm9pZCBhcHBfd2lkZ2V0X2FkZF90b19lZGl0X2xsKHZvaWQpCgp7CiAgdWludCBpbl9yMzsKICB1bmRlZmluZWQ0IHVuYWZmX3I0OwogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKGluX3IzICsgMHg1OCk7CiAgKih1bmRlZmluZWQyICopKGlWYXIxICsgNCkgPSAweDIxMTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweGMpID0gdW5hZmZfcjQ7CiAgdXBkYXRlX29yZGVyX2luZm9fbGlzdF9jYihpVmFyMSArIDQsaW5fcjMgPj4gMHgxMCk7CiAgcmV0dXJuOwp9CgoK
+// app_widget_add_to_edit_ll @ 0xc116d74  (thumb)
+
+void app_widget_add_to_edit_ll(void)
+
+{
+  uint in_r3;
+  undefined4 unaff_r4;
+  int iVar1;
+  
+  iVar1 = *(int *)(in_r3 + 0x58);
+  *(undefined2 *)(iVar1 + 4) = 0x211;
+  *(undefined4 *)(iVar1 + 0xc) = unaff_r4;
+  update_order_info_list_cb(iVar1 + 4,in_r3 >> 0x10);
+  return;
+}
+
+

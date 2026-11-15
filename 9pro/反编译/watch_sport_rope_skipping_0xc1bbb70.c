@@ -1,1 +1,18 @@
-Ly8gd2F0Y2hfc3BvcnRfcm9wZV9za2lwcGluZyBAIDB4YzFiYmI3MCAgKHRodW1iKQoKdm9pZCB3YXRjaF9zcG9ydF9yb3BlX3NraXBwaW5nKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHNob3J0ICpwc1ZhcjE7CiAgCiAgcHNWYXIxID0gKHNob3J0ICopRlVOXzBjMWJhNTgwKHBhcmFtXzIscGFyYW1fMSArIDB4MTQscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIGlmICgqKGludCAqKShwYXJhbV8xICsgOCkgIT0gMCkgewogICAgKnBzVmFyMSA9ICpwc1ZhcjEgLSAqKHNob3J0ICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MTQpOwogICAgcHNWYXIxWzJdID0gKihzaG9ydCAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDE0KSArIHBzVmFyMVsyXTsKICAgIHBzVmFyMVsxXSA9IHBzVmFyMVsxXSAtICooc2hvcnQgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgxNCk7CiAgICBwc1ZhcjFbM10gPSAqKHNob3J0ICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MTQpICsgcHNWYXIxWzNdOwogIH0KICByZXR1cm47Cn0KCgo=
+// watch_sport_rope_skipping @ 0xc1bbb70  (thumb)
+
+void watch_sport_rope_skipping(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  short *psVar1;
+  
+  psVar1 = (short *)FUN_0c1ba580(param_2,param_1 + 0x14,param_3,param_4,param_4);
+  if (*(int *)(param_1 + 8) != 0) {
+    *psVar1 = *psVar1 - *(short *)(*(int *)(param_1 + 8) + 0x14);
+    psVar1[2] = *(short *)(*(int *)(param_1 + 8) + 0x14) + psVar1[2];
+    psVar1[1] = psVar1[1] - *(short *)(*(int *)(param_1 + 8) + 0x14);
+    psVar1[3] = *(short *)(*(int *)(param_1 + 8) + 0x14) + psVar1[3];
+  }
+  return;
+}
+
+

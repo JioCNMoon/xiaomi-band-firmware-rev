@@ -1,1 +1,11 @@
-Ly8gZ2V0X2VkZ2VfY2IgQCAweGM3ZWYzNzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldF9lZGdlX2NiKGludCBwYXJhbV8xKQoKewogICgqKihjb2RlICoqKSgqKihpbnQgKiopKHBhcmFtXzEgKyAweDE4OCkgKyAweDJjKSkoKTsKICBnZXRfZ2VzdHVyZV9kaXIocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// get_edge_cb @ 0xc7ef374  (FUN_0c3a2658)
+
+void get_edge_cb(int param_1)
+
+{
+  (**(code **)(**(int **)(param_1 + 0x188) + 0x2c))();
+  get_gesture_dir(param_1);
+  return;
+}
+
+

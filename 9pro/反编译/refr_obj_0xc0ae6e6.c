@@ -1,1 +1,12 @@
-Ly8gcmVmcl9vYmogQCAweGMwYWU2ZTYgICh0aHVtYikKCmludCAqIHJlZnJfb2JqKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCAqcGFyYW1fNCkKCnsKICBpZiAoKHBhcmFtXzQgIT0gKGludCAqKTB4MCkgJiYgKHBhcmFtXzQgPSAoaW50ICopKnBhcmFtXzQsIHBhcmFtXzQgIT0gKGludCAqKTB4MCkpIHsKICAgIHBhcmFtXzQgPSAoaW50ICopKCooY29kZSAqKXBhcmFtXzRbM10pKHBhcmFtXzIpOwogIH0KICByZXR1cm4gcGFyYW1fNDsKfQoKCg==
+// refr_obj @ 0xc0ae6e6  (thumb)
+
+int * refr_obj(undefined4 param_1,undefined4 param_2,undefined4 param_3,int *param_4)
+
+{
+  if ((param_4 != (int *)0x0) && (param_4 = (int *)*param_4, param_4 != (int *)0x0)) {
+    param_4 = (int *)(*(code *)param_4[3])(param_2);
+  }
+  return param_4;
+}
+
+

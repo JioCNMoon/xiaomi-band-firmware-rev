@@ -1,1 +1,21 @@
-Ly8gbG9hZF9idWlsdGluX3Jlc291cmNlIEAgMHhjMzk4NWI0ICAodGh1bWIpCgp2b2lkIGxvYWRfYnVpbHRpbl9yZXNvdXJjZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgYnl0ZSBiU3RhY2tfMTE7CiAgCiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHgyNDEpICE9ICdcMCcpIHsKICAgIGJTdGFja18xMSA9ICooYnl0ZSAqKShwYXJhbV8yICsgOCkgJiAweDdmOwogICAgaVZhcjEgPSBmdW5jXzB4MGMzODYyNzgocGFyYW1fMSwweDIwMGQ1ZjA0LCZiU3RhY2tfMTEscGFyYW1fMik7CiAgICBpZiAoKGlWYXIxID09IDApICYmIChiU3RhY2tfMTEgLSA5IDwgMykpIHsKICAgICAgKihieXRlICopKHBhcmFtXzIgKyAweDE4KSA9ICooYnl0ZSAqKShwYXJhbV8yICsgMHgxOCkgfCA0OwogICAgICByZXR1cm47CiAgICB9CiAgfQogIGZ1bmNfMHgwYzM4ZGZkMChwYXJhbV8xLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// load_builtin_resource @ 0xc3985b4  (thumb)
+
+void load_builtin_resource(int param_1,int param_2)
+
+{
+  int iVar1;
+  byte bStack_11;
+  
+  if (*(char *)(param_1 + 0x241) != '\0') {
+    bStack_11 = *(byte *)(param_2 + 8) & 0x7f;
+    iVar1 = func_0x0c386278(param_1,0x200d5f04,&bStack_11,param_2);
+    if ((iVar1 == 0) && (bStack_11 - 9 < 3)) {
+      *(byte *)(param_2 + 0x18) = *(byte *)(param_2 + 0x18) | 4;
+      return;
+    }
+  }
+  func_0x0c38dfd0(param_1,param_2);
+  return;
+}
+
+

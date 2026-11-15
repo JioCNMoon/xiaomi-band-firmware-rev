@@ -1,1 +1,15 @@
-Ly8gYmFyY29kZV9hdXRvX3JlZnJlc2hfdGltZXJfY2IgQCAweGMwZWY5NGEgICh0aHVtYikKCnVuZGVmaW5lZDQgYmFyY29kZV9hdXRvX3JlZnJlc2hfdGltZXJfY2IodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDEgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBGVU5fMGMwZWY4ZjQoKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgKih1bmRlZmluZWQxICopKCooaW50ICopKGlWYXIxICsgMHgyYykgKyAweDNjKSA9IHBhcmFtXzI7CiAgfQogIHJldHVybiAweGZmZmZmZmZmOwp9CgoK
+// barcode_auto_refresh_timer_cb @ 0xc0ef94a  (thumb)
+
+undefined4 barcode_auto_refresh_timer_cb(undefined4 param_1,undefined1 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c0ef8f4();
+  if (iVar1 != 0) {
+    *(undefined1 *)(*(int *)(iVar1 + 0x2c) + 0x3c) = param_2;
+  }
+  return 0xffffffff;
+}
+
+

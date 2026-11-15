@@ -1,1 +1,32 @@
-Ly8gT3B0aW9uYWxTd2l0Y2hlcl90b19ib29sIEAgMHhjMTU3MDU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IE9wdGlvbmFsU3dpdGNoZXJfdG9fYm9vbCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICB1aW50IGF1U3RhY2tfMWMgWzJdOwogIAogIGlWYXIzID0gKihpbnQgKikocGFyYW1fMyArIDB4MTgpOwogIGF1U3RhY2tfMWNbMF0gPSAqKHVpbnQgKikoaVZhcjMgKyAoKih1aW50ICopKGlWYXIzICsgMHgyMCkgJiAweDMyKSAqIC00ICsgLTQpOwogIHdoaWxlIChhdVN0YWNrXzFjWzBdICE9IDApIHsKICAgIGlWYXIyID0gYXVTdGFja18xY1swXSArIDB4MWZmZmZmZmY7CiAgICBhdVN0YWNrXzFjWzBdID0gaVZhcjMgKyAweDM4ICsgaVZhcjIgKiA4OwogICAgaWYgKCooaW50ICopKGF1U3RhY2tfMWNbMF0gKyA0KSA9PSAweDMyKSBicmVhazsKICAgIGF1U3RhY2tfMWNbMF0gPSAqKHVpbnQgKikoaVZhcjMgKyAweDM4ICsgaVZhcjIgKiA4KSAmIDB4M2ZmZmZmZjsKICB9CiAgaWYgKChhdVN0YWNrXzFjWzBdID09IDApIHx8CiAgICAgKGlWYXIzID0gZ29fdG9fYWx3YXlzb25fbWludXRlX2NvbmZpcm1fZWNiCiAgICAgICAgICAgICAgICAgICAgICAgIChwYXJhbV8xLHBhcmFtXzMsYXVTdGFja18xYywqKGJ5dGUgKikoYXVTdGFja18xY1swXSArIDMpID4+IDIgJiAweDNjKSwKICAgICBpVmFyMyA9PSAwKSkgewogICAgdVZhcjEgPSAwOwogICAgKihieXRlICopKHBhcmFtXzMgKyA1KSA9ICooYnl0ZSAqKShwYXJhbV8zICsgNSkgJiAweGZlOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMHhmZmZmZmZmZjsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// OptionalSwitcher_to_bool @ 0xc157054  (thumb)
+
+undefined4 OptionalSwitcher_to_bool(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  uint auStack_1c [2];
+  
+  iVar3 = *(int *)(param_3 + 0x18);
+  auStack_1c[0] = *(uint *)(iVar3 + (*(uint *)(iVar3 + 0x20) & 0x32) * -4 + -4);
+  while (auStack_1c[0] != 0) {
+    iVar2 = auStack_1c[0] + 0x1fffffff;
+    auStack_1c[0] = iVar3 + 0x38 + iVar2 * 8;
+    if (*(int *)(auStack_1c[0] + 4) == 0x32) break;
+    auStack_1c[0] = *(uint *)(iVar3 + 0x38 + iVar2 * 8) & 0x3ffffff;
+  }
+  if ((auStack_1c[0] == 0) ||
+     (iVar3 = go_to_alwayson_minute_confirm_ecb
+                        (param_1,param_3,auStack_1c,*(byte *)(auStack_1c[0] + 3) >> 2 & 0x3c),
+     iVar3 == 0)) {
+    uVar1 = 0;
+    *(byte *)(param_3 + 5) = *(byte *)(param_3 + 5) & 0xfe;
+  }
+  else {
+    uVar1 = 0xffffffff;
+  }
+  return uVar1;
+}
+
+

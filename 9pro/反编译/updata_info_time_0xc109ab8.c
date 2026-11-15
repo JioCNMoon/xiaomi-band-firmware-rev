@@ -1,1 +1,17 @@
-Ly8gdXBkYXRhX2luZm9fdGltZSBAIDB4YzEwOWFiOCAgKHRodW1iKQoKdW5kZWZpbmVkNCB1cGRhdGFfaW5mb190aW1lKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgZm9yICg7IDAgPCB1bmFmZl9yNDsgdW5hZmZfcjQgPSB1bmFmZl9yNCArIC0xKSB7CiAgICBzZXRfaG9saWRheXNfaW5mb19jYigpOwogIH0KICB1VmFyMSA9IEZVTl8wYzEwNzU0MCgpOwogIGNvbnRyb2xfYnRuX2NsaWNrX2hhbmRsZXIodVZhcjEsMSwweDJjNmQzZjUwKTsKICByZXR1cm4gMTsKfQoKCg==
+// updata_info_time @ 0xc109ab8  (thumb)
+
+undefined4 updata_info_time(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  
+  for (; 0 < unaff_r4; unaff_r4 = unaff_r4 + -1) {
+    set_holidays_info_cb();
+  }
+  uVar1 = FUN_0c107540();
+  control_btn_click_handler(uVar1,1,0x2c6d3f50);
+  return 1;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDhkMDA0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA4ZDAwNChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAqKGludCAqKSoqKGludCAqKikocGFyYW1fMSArIDB4MTApOwogIGlmICgoaVZhcjEgIT0gMCkgJiYgKCgoaW50ICopKiooaW50ICoqKShwYXJhbV8xICsgMHgxMCkpWzZdICE9IDApKSB7CiAgICAoKiooY29kZSAqKikoaVZhcjEgKyAweDEwKSkoKTsKICB9CiAgKihpbnQgKikocGFyYW1fMSArIDB4MTgpID0gKihpbnQgKikocGFyYW1fMSArIDB4MTgpICsgMTsKICBpVmFyMSA9ICooaW50ICopKiooaW50ICoqKShwYXJhbV8xICsgMHgxMCk7CiAgaWYgKChpVmFyMSAhPSAwKSAmJiAoKChpbnQgKikqKihpbnQgKiopKHBhcmFtXzEgKyAweDEwKSlbNl0gIT0gMCkpIHsKICAgICgqKihjb2RlICoqKShpVmFyMSArIDB4MTgpKSgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc08d004  (thumb)
+
+void FUN_0c08d004(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)**(int **)(param_1 + 0x10);
+  if ((iVar1 != 0) && (((int *)**(int **)(param_1 + 0x10))[6] != 0)) {
+    (**(code **)(iVar1 + 0x10))();
+  }
+  *(int *)(param_1 + 0x18) = *(int *)(param_1 + 0x18) + 1;
+  iVar1 = *(int *)**(int **)(param_1 + 0x10);
+  if ((iVar1 != 0) && (((int *)**(int **)(param_1 + 0x10))[6] != 0)) {
+    (**(code **)(iVar1 + 0x18))();
+  }
+  return;
+}
+
+

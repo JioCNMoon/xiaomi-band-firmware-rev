@@ -1,1 +1,9 @@
-Ly8gYWN0aXZpdHltYW5hZ2VyX2FjdGl2ZV9ieV9sYXllciBAIDB4YzM3ZDRhNCAgKHRodW1iKQoKdm9pZCBhY3Rpdml0eW1hbmFnZXJfYWN0aXZlX2J5X2xheWVyKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// activitymanager_active_by_layer @ 0xc37d4a4  (thumb)
+
+void activitymanager_active_by_layer(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gc3RhcnRzV2l0aCBAIDB4YzI4ZWEzYyAgKHRodW1iKQoKdm9pZCBzdGFydHNXaXRoKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCBpbl9yMzsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIAogIHVTdGFjazAwMDAwMDAwID0gaW5fcjM7CiAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzYzYjFkZSwweDJjNjlkODJlLDB4MmM2YzVkNTcpOwogIHJldHVybjsKfQoKCg==
+// startsWith @ 0xc28ea3c  (thumb)
+
+void startsWith(void)
+
+{
+  undefined4 in_r3;
+  undefined4 uStack00000000;
+  
+  uStack00000000 = in_r3;
+  func_0x0c06b0e8(3,0x2c63b1de,0x2c69d82e,0x2c6c5d57);
+  return;
+}
+
+

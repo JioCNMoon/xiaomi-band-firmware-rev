@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMzU0ODIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1NDgyMCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHVpbnQgdVZhcjE7CiAgYnl0ZSAqcGJTdGFja18xYzsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0ICpwdVN0YWNrXzE0OwogIAogIHBiU3RhY2tfMWMgPSAoYnl0ZSAqKSpwYXJhbV8xOwogIHVTdGFja18xOCA9IHBhcmFtXzFbMV07CiAgcHVTdGFja18xNCA9IHBhcmFtXzE7CiAgd2hpbGUgKCh1VmFyMSA9ICpwYlN0YWNrXzFjIC0gOSAmIDB4ZmYsIHVWYXIxIDwgMHgxOCAmJiAoLTEgPCAoLTB4ODAwMDE0ID4+IHVWYXIxKSA8PCAweDFmKSkpIHsKICAgIGZ1bmNfMHgwYzQ2OWM0OCgmcGJTdGFja18xYyk7CiAgfQogIGZ1bmNfMHgwYzQ2OWMzYSgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc354820  (thumb)
+
+void FUN_0c354820(undefined4 *param_1)
+
+{
+  uint uVar1;
+  byte *pbStack_1c;
+  undefined4 uStack_18;
+  undefined4 *puStack_14;
+  
+  pbStack_1c = (byte *)*param_1;
+  uStack_18 = param_1[1];
+  puStack_14 = param_1;
+  while ((uVar1 = *pbStack_1c - 9 & 0xff, uVar1 < 0x18 && (-1 < (-0x800014 >> uVar1) << 0x1f))) {
+    func_0x0c469c48(&pbStack_1c);
+  }
+  func_0x0c469c3a();
+  return;
+}
+
+

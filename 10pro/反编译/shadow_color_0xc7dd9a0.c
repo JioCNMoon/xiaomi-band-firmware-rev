@@ -1,1 +1,10 @@
-Ly8gc2hhZG93X2NvbG9yIEAgMHhjN2RkOWEwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBzaGFkb3dfY29sb3IoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjN2RlOTcwKCoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyA4KSk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// shadow_color @ 0xc7dd9a0  (FUN_0c3a2658)
+
+undefined4 shadow_color(int param_1)
+
+{
+  func_0x0c7de970(*(undefined4 *)(*(int *)(param_1 + 4) + 8));
+  return 0;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjlhNjcwICAodGh1bWIpCgp1aW50IEZVTl8wYzI5YTY3MCh2b2lkKQoKewogIHJldHVybiAoKHVpbnQpdVJhbTIwMGE5ZmIwIDw8IDB4MWUpID4+IDB4MWY7Cn0KCgo=
+//  @ 0xc29a670  (thumb)
+
+uint FUN_0c29a670(void)
+
+{
+  return ((uint)uRam200a9fb0 << 0x1e) >> 0x1f;
+}
+
+

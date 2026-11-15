@@ -1,1 +1,51 @@
-Ly8gbGNfZ2F0dF9jb25uZWN0aW9uX3N0YXRlX2NoYW5nZV9oYW5kbGUgQCAweGM4YmQ2YTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxjX2dhdHRfY29ubmVjdGlvbl9zdGF0ZV9jaGFuZ2VfaGFuZGxlCiAgICAgICAgICAgICAgIChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgaW50IGlWYXI1OwogIGludCBpVmFyNjsKICAKICBpVmFyNiA9ICooaW50ICopKHBhcmFtXzEgKyAweGMpOwogIGlWYXIyID0gKihpbnQgKikoaVZhcjYgKyAweDI3MCk7CiAgaVZhcjQgPSAqKGludCAqKShpVmFyNiArIDB4Mjc0KTsKICBmdW5jXzB4MGM4YmQzYzgoaVZhcjYsKih1bmRlZmluZWQ0ICopKGlWYXI2ICsgMHgyNjgpLGlWYXIyLGlWYXI0LHBhcmFtXzQpOwogIGlWYXIxID0gKihpbnQgKikoaVZhcjYgKyAweDI2OCk7CiAgaVZhcjMgPSAqKGludCAqKShpVmFyNiArIDB4MjZjKTsKICBpVmFyNSA9IGlWYXIxICsgMTsKICBpVmFyMiA9IChpVmFyNCAtIGlWYXIyID4+IDIpICogLTB4NDkyNDkyNDk7CiAgKihpbnQgKikoaVZhcjYgKyAweDI2OCkgPSBpVmFyNTsKICBpZiAoaVZhcjMgPT0gMSkgewogICAgaWYgKGlWYXIyIC0gaVZhcjEgPT0gMCB8fCBpVmFyMiA8IGlWYXIxKSB7CiAgICAgICoodW5kZWZpbmVkNCAqKShpVmFyNiArIDB4MjY4KSA9IDA7CiAgICAgICoodW5kZWZpbmVkNCAqKShpVmFyNiArIDB4MjZjKSA9IDA7CiAgICAgIGZ1bmNfMHgwYzRjN2JhOCgqKHVuZGVmaW5lZDQgKikoaVZhcjYgKyAweDI2MCkpOwogICAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjYgKyAweDI2NCkgPSAyOwogICAgICBpZiAoKihjaGFyICopKGlWYXI2ICsgMHgyODgpID09ICdcMCcpIHsKICAgICAgICBmdW5jXzB4MGM4YmQzYzgoaVZhcjYpOwogICAgICB9CiAgICAgIGVsc2UgaWYgKCooY2hhciAqKShpVmFyNiArIDB4Mjg4KSA9PSAnXHgwMScpIHsKICAgICAgICBpVmFyMSA9ICooaW50ICopKGlWYXI2ICsgMHgyNzQpIC0gKihpbnQgKikoaVZhcjYgKyAweDI3MCk7CiAgICAgICAgaWYgKDAgPCBpVmFyMSkgewogICAgICAgICAgaVZhcjEgPSBpVmFyMSA+PiAyOwogICAgICAgICAgZnVuY18weDBjOGJkM2M4KGlWYXI2LGlWYXIxICogLTB4NDkyNDkyNDkgKyAtMSwqKGludCAqKShpVmFyNiArIDB4MjcwKSxpVmFyMSxwYXJhbV80KTsKICAgICAgICB9CiAgICAgIH0KICAgICAgZnVuY18weDBjOGJkNWU4KGlWYXI2KTsKICAgICAgcmV0dXJuOwogICAgfQogIH0KICBlbHNlIGlmICgoaVZhcjIgLSBpVmFyNSA9PSAwIHx8IGlWYXIyIDwgaVZhcjUpICYmICgqKHVuZGVmaW5lZDQgKikoaVZhcjYgKyAweDI2OCkgPSAwLCAwIDwgaVZhcjMpKQogIHsKICAgICooaW50ICopKGlWYXI2ICsgMHgyNmMpID0gaVZhcjMgKyAtMTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+// lc_gatt_connection_state_change_handle @ 0xc8bd6a4  (FUN_0c3a2658)
+
+void lc_gatt_connection_state_change_handle
+               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  
+  iVar6 = *(int *)(param_1 + 0xc);
+  iVar2 = *(int *)(iVar6 + 0x270);
+  iVar4 = *(int *)(iVar6 + 0x274);
+  func_0x0c8bd3c8(iVar6,*(undefined4 *)(iVar6 + 0x268),iVar2,iVar4,param_4);
+  iVar1 = *(int *)(iVar6 + 0x268);
+  iVar3 = *(int *)(iVar6 + 0x26c);
+  iVar5 = iVar1 + 1;
+  iVar2 = (iVar4 - iVar2 >> 2) * -0x49249249;
+  *(int *)(iVar6 + 0x268) = iVar5;
+  if (iVar3 == 1) {
+    if (iVar2 - iVar1 == 0 || iVar2 < iVar1) {
+      *(undefined4 *)(iVar6 + 0x268) = 0;
+      *(undefined4 *)(iVar6 + 0x26c) = 0;
+      func_0x0c4c7ba8(*(undefined4 *)(iVar6 + 0x260));
+      *(undefined1 *)(iVar6 + 0x264) = 2;
+      if (*(char *)(iVar6 + 0x288) == '\0') {
+        func_0x0c8bd3c8(iVar6);
+      }
+      else if (*(char *)(iVar6 + 0x288) == '\x01') {
+        iVar1 = *(int *)(iVar6 + 0x274) - *(int *)(iVar6 + 0x270);
+        if (0 < iVar1) {
+          iVar1 = iVar1 >> 2;
+          func_0x0c8bd3c8(iVar6,iVar1 * -0x49249249 + -1,*(int *)(iVar6 + 0x270),iVar1,param_4);
+        }
+      }
+      func_0x0c8bd5e8(iVar6);
+      return;
+    }
+  }
+  else if ((iVar2 - iVar5 == 0 || iVar2 < iVar5) && (*(undefined4 *)(iVar6 + 0x268) = 0, 0 < iVar3))
+  {
+    *(int *)(iVar6 + 0x26c) = iVar3 + -1;
+    return;
+  }
+  return;
+}
+
+

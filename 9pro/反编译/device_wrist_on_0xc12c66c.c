@@ -1,1 +1,19 @@
-Ly8gZGV2aWNlX3dyaXN0X29uIEAgMHhjMTJjNjZjICAodGh1bWIpCgp2b2lkIGRldmljZV93cmlzdF9vbih2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICgqcGNSYW0yMDBhMTljOCkoMHgxOCwxKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHhjKSA9IDA7CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDEwKSA9IDA7CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyA0KSA9IDA7CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyA4KSA9IDA7CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDE0KSA9IDg7CiAgfQogIHJldHVybjsKfQoKCg==
+// device_wrist_on @ 0xc12c66c  (thumb)
+
+void device_wrist_on(void)
+
+{
+  int iVar1;
+  
+  iVar1 = (*pcRam200a19c8)(0x18,1);
+  if (iVar1 != 0) {
+    *(undefined4 *)(iVar1 + 0xc) = 0;
+    *(undefined4 *)(iVar1 + 0x10) = 0;
+    *(undefined4 *)(iVar1 + 4) = 0;
+    *(undefined4 *)(iVar1 + 8) = 0;
+    *(undefined4 *)(iVar1 + 0x14) = 8;
+  }
+  return;
+}
+
+

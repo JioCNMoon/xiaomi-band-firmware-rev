@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMGQ1NjcwICAodGh1bWIpCgp2b2lkIEZVTl8wYzBkNTY3MChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBieXRlIGJWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgYnl0ZSAqcGJWYXI0OwogIGludCBpVmFyNTsKICBjaGFyICpwY1ZhcjY7CiAgaW50IGlWYXI3OwogIGNoYXIgKnBjVmFyODsKICAKICBpVmFyMiA9ICooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDFjYykgKyAweDE4KTsKICBpVmFyMyA9ICooaW50ICopKHBhcmFtXzEgKyAweDcwKTsKICBmb3IgKGlWYXI1ID0gMDsgaVZhcjUgPCBwYXJhbV80OyBpVmFyNSA9IGlWYXI1ICsgMSkgewogICAgcGNWYXI2ID0gKihjaGFyICoqKShwYXJhbV8zICsgaVZhcjUgKiA0KTsKICAgIHBjVmFyOCA9IHBjVmFyNiArIGlWYXIzOwogICAgcGJWYXI0ID0gKihieXRlICoqKShwYXJhbV8yICsgaVZhcjUgKiA0KTsKICAgIGZvciAoOyBwY1ZhcjYgIT0gcGNWYXI4OyBwY1ZhcjYgPSBwY1ZhcjYgKyAxKSB7CiAgICAgIGJWYXIxID0gcGJWYXI0WzJdOwogICAgICBpVmFyNyA9ICooaW50ICopKGlWYXIyICsgKHVpbnQpKCpwYlZhcjQgPj4gMykgKiA0KSArICh1aW50KShwYlZhcjRbMV0gPj4gMikgKiAweDQwOwogICAgICBpZiAoKihzaG9ydCAqKShpVmFyNyArICh1aW50KShiVmFyMSA+PiAzKSAqIDIpID09IDApIHsKICAgICAgICBGVU5fMGMwZDUzMzQocGFyYW1fMSwodWludCkoKnBiVmFyNCA+PiAzKSxwYlZhcjRbMV0gPj4gMik7CiAgICAgIH0KICAgICAgKnBjVmFyNiA9IChjaGFyKSoodW5kZWZpbmVkMiAqKShpVmFyNyArICh1aW50KShiVmFyMSA+PiAzKSAqIDIpICsgLTE7CiAgICAgIHBiVmFyNCA9IHBiVmFyNCArIDM7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc0d5670  (thumb)
+
+void FUN_0c0d5670(int param_1,int param_2,int param_3,int param_4)
+
+{
+  byte bVar1;
+  int iVar2;
+  int iVar3;
+  byte *pbVar4;
+  int iVar5;
+  char *pcVar6;
+  int iVar7;
+  char *pcVar8;
+  
+  iVar2 = *(int *)(*(int *)(param_1 + 0x1cc) + 0x18);
+  iVar3 = *(int *)(param_1 + 0x70);
+  for (iVar5 = 0; iVar5 < param_4; iVar5 = iVar5 + 1) {
+    pcVar6 = *(char **)(param_3 + iVar5 * 4);
+    pcVar8 = pcVar6 + iVar3;
+    pbVar4 = *(byte **)(param_2 + iVar5 * 4);
+    for (; pcVar6 != pcVar8; pcVar6 = pcVar6 + 1) {
+      bVar1 = pbVar4[2];
+      iVar7 = *(int *)(iVar2 + (uint)(*pbVar4 >> 3) * 4) + (uint)(pbVar4[1] >> 2) * 0x40;
+      if (*(short *)(iVar7 + (uint)(bVar1 >> 3) * 2) == 0) {
+        FUN_0c0d5334(param_1,(uint)(*pbVar4 >> 3),pbVar4[1] >> 2);
+      }
+      *pcVar6 = (char)*(undefined2 *)(iVar7 + (uint)(bVar1 >> 3) * 2) + -1;
+      pbVar4 = pbVar4 + 3;
+    }
+  }
+  return;
+}
+
+

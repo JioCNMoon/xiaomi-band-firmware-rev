@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjI0ZjAwICAodGh1bWIpCgp2b2lkIEZVTl8wYzIyNGYwMCh2b2lkKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18zNCBbNF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgdW5kZWZpbmVkICpwdVN0YWNrXzIwOwogIHVuZGVmaW5lZCAqcHVTdGFja18xNDsKICAKICBmdW5jXzB4MGM0MzQ5YzAoYXVTdGFja18zNCwwLDB4MmMpOwogIHB1U3RhY2tfMjAgPSAmVU5LXzBjNDNiMTM5OwogIHB1U3RhY2tfMTQgPSAmVU5LXzBjNDNiMWRkOwogIHVTdGFja18zMCA9IDB4MTAwMDM7CiAgZnVuY18weDBjM2NkNmE4KGF1U3RhY2tfMzQpOwogIEZVTl8wYzIyNGU1NCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc224f00  (thumb)
+
+void FUN_0c224f00(void)
+
+{
+  undefined1 auStack_34 [4];
+  undefined4 uStack_30;
+  undefined *puStack_20;
+  undefined *puStack_14;
+  
+  func_0x0c4349c0(auStack_34,0,0x2c);
+  puStack_20 = &UNK_0c43b139;
+  puStack_14 = &UNK_0c43b1dd;
+  uStack_30 = 0x10003;
+  func_0x0c3cd6a8(auStack_34);
+  FUN_0c224e54();
+  return;
+}
+
+

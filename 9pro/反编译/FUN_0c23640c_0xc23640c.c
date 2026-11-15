@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjM2NDBjICAodGh1bWIpCgpib29sIEZVTl8wYzIzNjQwYyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgcmV0dXJuICooc2hvcnQgKikocGFyYW1fMyArIDB4MTQpICsgLTEgPT0gcGFyYW1fMjsKfQoKCg==
+//  @ 0xc23640c  (thumb)
+
+bool FUN_0c23640c(undefined4 param_1,int param_2,int param_3)
+
+{
+  return *(short *)(param_3 + 0x14) + -1 == param_2;
+}
+
+

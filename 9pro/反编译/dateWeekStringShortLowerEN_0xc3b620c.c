@@ -1,1 +1,11 @@
-Ly8gZGF0ZVdlZWtTdHJpbmdTaG9ydExvd2VyRU4gQCAweGMzYjYyMGMgICh0aHVtYikKCnZvaWQgZGF0ZVdlZWtTdHJpbmdTaG9ydExvd2VyRU4odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM3NGIyM2IsMHgyYzZjMjk5YSwweDJjNzRjNzc0LHBhcmFtXzEpOwogIGRhdGVXZWVrU3RyaW5nRnVsbFBhc2NhbEVOKHBhcmFtXzEsMHgyMDBhZGEyOCk7CiAgcmV0dXJuOwp9CgoK
+// dateWeekStringShortLowerEN @ 0xc3b620c  (thumb)
+
+void dateWeekStringShortLowerEN(undefined4 param_1)
+
+{
+  func_0x0c06b0e8(6,0x2c74b23b,0x2c6c299a,0x2c74c774,param_1);
+  dateWeekStringFullPascalEN(param_1,0x200ada28);
+  return;
+}
+
+

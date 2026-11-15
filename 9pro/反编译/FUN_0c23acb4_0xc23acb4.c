@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMjNhY2I0ICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzIzYWNiNCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICBpbnQgaVN0YWNrXzMwOwogIGludCBpU3RhY2tfMmM7CiAgaW50IGlTdGFja18yODsKICB1bmRlZmluZWQgKnB1U3RhY2tfMjQ7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMjA7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwNzExNzAoMHgzOCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2YTYxNjAsMHgyYzY5MjNiMywweDJjNmE4NDQ5KTsKICAgIHVWYXIzID0gMDsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMxYmE3NDAoaVZhcjEscGFyYW1fMSwweDM4KTsKICAgIGlTdGFja18yYyA9IHBhcmFtXzIgPj4gMHgxZjsKICAgIHVTdGFja18yMCA9IDA7CiAgICBwdVN0YWNrXzI0ID0gJlVOS18wYzJiYjUyZDsKICAgIGlTdGFja18zMCA9IHBhcmFtXzI7CiAgICBpU3RhY2tfMjggPSBpVmFyMTsKICAgIHVWYXIzID0gZnVuY18weDBjM2I1OWVjKCZpU3RhY2tfMzApOwogICAgdVZhcjIgPSAodWludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKTsKICAgIGlmICh1VmFyMiA9PSAwICYmICg1IDwgKHVpbnQpdVZhcjMpIDw9IHVWYXIyKSB7CiAgICAgIGZ1bmNfMHgwYzFkODQ5OChpVmFyMSk7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2YTYxODgsMHgyYzZhNTE4MywweDJjNmE4NDQ5LHBhcmFtXzIpOwogICAgfQogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZhNjFjZiwweDJjNmE1MTgzLDB4MmM2YTg0NDksdVZhcjMpOwogIH0KICByZXR1cm4gdVZhcjM7Cn0KCgo=
+//  @ 0xc23acb4  (thumb)
+
+undefined8 FUN_0c23acb4(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined8 uVar3;
+  int iStack_30;
+  int iStack_2c;
+  int iStack_28;
+  undefined *puStack_24;
+  undefined1 uStack_20;
+  
+  iVar1 = func_0x0c071170(0x38);
+  if (iVar1 == 0) {
+    func_0x0c06b0e8(3,0x2c6a6160,0x2c6923b3,0x2c6a8449);
+    uVar3 = 0;
+  }
+  else {
+    func_0x0c1ba740(iVar1,param_1,0x38);
+    iStack_2c = param_2 >> 0x1f;
+    uStack_20 = 0;
+    puStack_24 = &UNK_0c2bb52d;
+    iStack_30 = param_2;
+    iStack_28 = iVar1;
+    uVar3 = func_0x0c3b59ec(&iStack_30);
+    uVar2 = (uint)((ulonglong)uVar3 >> 0x20);
+    if (uVar2 == 0 && (5 < (uint)uVar3) <= uVar2) {
+      func_0x0c1d8498(iVar1);
+      func_0x0c06b0e8(6,0x2c6a6188,0x2c6a5183,0x2c6a8449,param_2);
+    }
+    func_0x0c06b0e8(6,0x2c6a61cf,0x2c6a5183,0x2c6a8449,uVar3);
+  }
+  return uVar3;
+}
+
+

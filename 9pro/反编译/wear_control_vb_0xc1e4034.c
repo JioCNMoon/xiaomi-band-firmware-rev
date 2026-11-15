@@ -1,1 +1,34 @@
-Ly8gd2Vhcl9jb250cm9sX3ZiIEAgMHhjMWU0MDM0ICAodGh1bWIpCgp2b2lkIHdlYXJfY29udHJvbF92YihpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgaWYgKCgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4NjApIDw8IDB4MWQpID4+IDB4MWYgIT0gcGFyYW1fMikgewogICAgKihieXRlICopKHBhcmFtXzEgKyAweDYwKSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHg2MCkgJiAweGZiIHwgKGJ5dGUpKChwYXJhbV8yICYgMSkgPDwgMik7CiAgICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICAgIGRhX0RLKCk7CiAgICAgIHZpYnJhdGVfY3VzdG9tX3RpbWVyX2NiKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNCksKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJjKSk7CiAgICAgIGZ1bmNfMHgwYzFkODQ5OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MmMpKTsKICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJjKSA9IDA7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjIgPSAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MjQpICsgMHgyNCk7CiAgICAgIGlWYXIxID0gZnVuY18weDBjNDM0ODg4KHVWYXIyKTsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMxZDc4ZTgoaVZhcjEgKyAxKTsKICAgICAgKihpbnQgKikocGFyYW1fMSArIDB4MmMpID0gaVZhcjE7CiAgICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGZ1bmNfMHgwYzA2NjliNChpVmFyMSx1VmFyMik7CiAgICAgIGdldF9kb3dua2V5X2FwcGlkKHBhcmFtXzEpOwogICAgICBkYV9ESyhwYXJhbV8xKTsKICAgIH0KICAgIHdkdF9jYihwYXJhbV8xKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// wear_control_vb @ 0xc1e4034  (thumb)
+
+void wear_control_vb(int param_1,uint param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (((uint)*(byte *)(param_1 + 0x60) << 0x1d) >> 0x1f != param_2) {
+    *(byte *)(param_1 + 0x60) = *(byte *)(param_1 + 0x60) & 0xfb | (byte)((param_2 & 1) << 2);
+    if (param_2 == 0) {
+      da_DK();
+      vibrate_custom_timer_cb(*(undefined4 *)(param_1 + 0x24),*(undefined4 *)(param_1 + 0x2c));
+      func_0x0c1d8498(*(undefined4 *)(param_1 + 0x2c));
+      *(undefined4 *)(param_1 + 0x2c) = 0;
+    }
+    else {
+      uVar2 = *(undefined4 *)(*(int *)(param_1 + 0x24) + 0x24);
+      iVar1 = func_0x0c434888(uVar2);
+      iVar1 = func_0x0c1d78e8(iVar1 + 1);
+      *(int *)(param_1 + 0x2c) = iVar1;
+      if (iVar1 == 0) {
+        return;
+      }
+      func_0x0c0669b4(iVar1,uVar2);
+      get_downkey_appid(param_1);
+      da_DK(param_1);
+    }
+    wdt_cb(param_1);
+  }
+  return;
+}
+
+

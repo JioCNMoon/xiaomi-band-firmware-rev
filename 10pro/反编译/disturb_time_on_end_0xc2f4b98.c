@@ -1,1 +1,14 @@
-Ly8gZGlzdHVyYl90aW1lX29uX2VuZCBAIDB4YzJmNGI5OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGlzdHVyYl90aW1lX29uX2VuZCh1bmRlZmluZWQxIHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQxICopZnVuY18weDBjMTM5MDNjKDEpOwogICpwdVZhcjEgPSBwYXJhbV8xOwogIGZ1bmNfMHgwYzJmMmEwMCgmVU5LXzBjM2IzM2E5KTsKICByZXR1cm47Cn0KCgo=
+// disturb_time_on_end @ 0xc2f4b98  (FUN_0c3a2658)
+
+void disturb_time_on_end(undefined1 param_1)
+
+{
+  undefined1 *puVar1;
+  
+  puVar1 = (undefined1 *)func_0x0c13903c(1);
+  *puVar1 = param_1;
+  func_0x0c2f2a00(&UNK_0c3b33a9);
+  return;
+}
+
+

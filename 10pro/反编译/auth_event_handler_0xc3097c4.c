@@ -1,1 +1,18 @@
-Ly8gYXV0aF9ldmVudF9oYW5kbGVyIEAgMHhjMzA5N2M0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIGF1dGhfZXZlbnRfaGFuZGxlcih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2QwMDcxMDsKICBpZiAoKGludCAqKXBhcmFtXzFbMl0gIT0gKGludCAqKTB4MCkgewogICAgKCoqKGNvZGUgKiopKCooaW50ICopcGFyYW1fMVsyXSArIDQpKSgpOwogIH0KICAqcGFyYW1fMSA9IDB4MmNkMDA2OTQ7CiAgaWYgKChpbnQgKilwYXJhbV8xWzFdICE9IChpbnQgKikweDApIHsKICAgICgqKihjb2RlICoqKSgqKGludCAqKXBhcmFtXzFbMV0gKyA0KSkoKTsKICB9CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// auth_event_handler @ 0xc3097c4  (FUN_0c3a2658)
+
+undefined4 * auth_event_handler(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd00710;
+  if ((int *)param_1[2] != (int *)0x0) {
+    (**(code **)(*(int *)param_1[2] + 4))();
+  }
+  *param_1 = 0x2cd00694;
+  if ((int *)param_1[1] != (int *)0x0) {
+    (**(code **)(*(int *)param_1[1] + 4))();
+  }
+  func_0x0c688864(param_1,0x24);
+  return param_1;
+}
+
+

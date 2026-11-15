@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjNDFlNjFjICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0MWU2MWMoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjY7CiAgaW50ICp1bmFmZl9yNzsKICBpbnQgdW5hZmZfcjg7CiAgZmxvYXQgZlZhcjU7CiAgCiAgaVZhcjMgPSAqKGludCAqKShwYXJhbV8xICsgMHgxZmMpOwogIGlWYXI0ID0gKihpbnQgKikocGFyYW1fMSArIDB4MjAwKTsKICB3aGlsZSAoKGlWYXI0IC0gaVZhcjMgPj4gMiAhPSB1bmFmZl9yNiAmJiAoaVZhcjEgPSBmdW5jXzB4MGMzZjQwN2EoKSwgKihpbnQgKikoaVZhcjEgKyA1MDApID09IDApKQogICAgICAgICkgewogICAgKnVuYWZmX3I3ID0gaVZhcjEgKyAweDE4OwogICAgdW5hZmZfcjdbMV0gPSAweDEwOwogICAgaVZhcjIgPSBmdW5jXzB4MGMzZWZkYzAoKTsKICAgIGlmIChpVmFyMiAhPSAyKSB7CiAgICAgIGlWYXIyID0gZnVuY18weDBjM2YwMTBjKCk7CiAgICAgIGlmICgoaVZhcjIgPT0gNSkgfHwgKChpbnQpKCh1aW50KSooYnl0ZSAqKShpVmFyMSArIDQpIDw8IDB4MWUpIDwgMCkpIGdvdG8gTEFCXzBjNDFlNjQ2OwogICAgICBpZiAodW5hZmZfcjggPT0gMCkgewogICAgICAgIHVuYWZmX3I4ID0gaVZhcjE7CiAgICAgIH0KICAgIH0KICAgIHVuYWZmX3I2ID0gdW5hZmZfcjYgKyAxOwogIH0KICBpVmFyMSA9IHVuYWZmX3I4OwogIGlmICh1bmFmZl9yOCA9PSAwKSB7CiAgICBmVmFyNSA9ICooZmxvYXQgKikodW5hZmZfcjQgKyAweDFkYyk7CiAgfQogIGVsc2UgewpMQUJfMGM0MWU2NDY6CiAgICBmVmFyNSA9IChmbG9hdClGVU5fMGM0MWU1Y2MoaVZhcjEpOwogICAgZlZhcjUgPSBmVmFyNSArICooZmxvYXQgKikoaVZhcjEgKyAweGRjKTsKICB9CiAgcmV0dXJuIGZWYXI1Owp9CgoK
+//  @ 0xc41e61c  (thumb)
+
+float FUN_0c41e61c(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int unaff_r4;
+  int unaff_r6;
+  int *unaff_r7;
+  int unaff_r8;
+  float fVar5;
+  
+  iVar3 = *(int *)(param_1 + 0x1fc);
+  iVar4 = *(int *)(param_1 + 0x200);
+  while ((iVar4 - iVar3 >> 2 != unaff_r6 && (iVar1 = func_0x0c3f407a(), *(int *)(iVar1 + 500) == 0))
+        ) {
+    *unaff_r7 = iVar1 + 0x18;
+    unaff_r7[1] = 0x10;
+    iVar2 = func_0x0c3efdc0();
+    if (iVar2 != 2) {
+      iVar2 = func_0x0c3f010c();
+      if ((iVar2 == 5) || ((int)((uint)*(byte *)(iVar1 + 4) << 0x1e) < 0)) goto LAB_0c41e646;
+      if (unaff_r8 == 0) {
+        unaff_r8 = iVar1;
+      }
+    }
+    unaff_r6 = unaff_r6 + 1;
+  }
+  iVar1 = unaff_r8;
+  if (unaff_r8 == 0) {
+    fVar5 = *(float *)(unaff_r4 + 0x1dc);
+  }
+  else {
+LAB_0c41e646:
+    fVar5 = (float)FUN_0c41e5cc(iVar1);
+    fVar5 = fVar5 + *(float *)(iVar1 + 0xdc);
+  }
+  return fVar5;
+}
+
+

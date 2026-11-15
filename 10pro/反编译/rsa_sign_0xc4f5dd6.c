@@ -1,1 +1,18 @@
-Ly8gcnNhX3NpZ24gQCAweGM0ZjVkZDYgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJzYV9zaWduKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfNGIwIFs0XTsKICB1bmRlZmluZWQ0IHVTdGFja180YWM7CiAgdW5kZWZpbmVkMSB1U3RhY2tfNGE4OwogIAogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiYjg1YzgsMHgyY2I5NjM1MCwweDJjZDJiNzg4KTsKICBmdW5jXzB4MGM0Yzg5ODAoYXVTdGFja180YjAsMCwweDRhMCk7CiAgdVN0YWNrXzRhOCA9IDU7CiAgdVN0YWNrXzRhYyA9IHBhcmFtXzE7CiAgZnVuY18weDBjOWE4ZmM4KGF1U3RhY2tfNGIwKTsKICByZXR1cm47Cn0KCgo=
+// rsa_sign @ 0xc4f5dd6  (FUN_0c3a2658)
+
+void rsa_sign(undefined4 param_1)
+
+{
+  undefined1 auStack_4b0 [4];
+  undefined4 uStack_4ac;
+  undefined1 uStack_4a8;
+  
+  func_0x0c130d20(6,0x2cbb85c8,0x2cb96350,0x2cd2b788);
+  func_0x0c4c8980(auStack_4b0,0,0x4a0);
+  uStack_4a8 = 5;
+  uStack_4ac = param_1;
+  func_0x0c9a8fc8(auStack_4b0);
+  return;
+}
+
+

@@ -1,1 +1,46 @@
-Ly8gcmVzdF90b3RhbF9sYWJlbCBAIDB4YzJkNDdmYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgcmVzdF90b3RhbF9sYWJlbChpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgYm9vbCBiVmFyMzsKICAKICBpZiAocGFyYW1fMiA9PSAoaW50ICopMHgwKSB7CiAgICByZXR1cm4gMDsKICB9CiAgdVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzIgKyA0KSkocGFyYW1fMik7CiAgaWYgKCgqcGFyYW1fMSA9PSAwKSB8fCAocGFyYW1fMVs2XSA9PSAwKSkgewogICAgaWYgKHBhcmFtXzFbM10gPT0gMCkgewogICAgICByZXR1cm4gdVZhcjE7CiAgICB9CiAgfQogIGVsc2UgewogICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxMCkpKCk7CiAgICBpZiAocGFyYW1fMVszXSA9PSAwKSBnb3RvIExBQl8wYzJkNDg1NjsKICB9CiAgcGlWYXIyID0gKGludCAqKXBhcmFtXzFbMl07CiAgYlZhcjMgPSBwaVZhcjIgPT0gcGFyYW1fMiArIC0yOwogIGlmIChiVmFyMykgewogICAgcGlWYXIyID0gKGludCAqKXBhcmFtXzJbLTJdOwogIH0KICBpZiAoYlZhcjMpIHsKICAgIHBhcmFtXzFbMl0gPSAoaW50KXBpVmFyMjsKICB9CiAgaWYgKChpbnQgKilwYXJhbV8yWy0xXSAhPSAoaW50ICopMHgwKSB7CiAgICAqKGludCAqKXBhcmFtXzJbLTFdID0gcGFyYW1fMlstMl07CiAgfQogIGlmIChwYXJhbV8yWy0yXSAhPSAwKSB7CiAgICAqKGludCAqKShwYXJhbV8yWy0yXSArIDQpID0gcGFyYW1fMlstMV07CiAgfQogIHBhcmFtXzFbM10gPSBwYXJhbV8xWzNdICsgLTE7CiAgKCoqKGNvZGUgKiopKHBhcmFtXzFbMV0gKyA4KSkoKTsKTEFCXzBjMmQ0ODU2OgogIGlmICgoKnBhcmFtXzEgIT0gMCkgJiYgKHBhcmFtXzFbNl0gIT0gMCkpIHsKICAgICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MTgpKSgpOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// rest_total_label @ 0xc2d47fc  (FUN_0c3a2658)
+
+undefined4 rest_total_label(int *param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  bool bVar3;
+  
+  if (param_2 == (int *)0x0) {
+    return 0;
+  }
+  uVar1 = (**(code **)(*param_2 + 4))(param_2);
+  if ((*param_1 == 0) || (param_1[6] == 0)) {
+    if (param_1[3] == 0) {
+      return uVar1;
+    }
+  }
+  else {
+    (**(code **)(*param_1 + 0x10))();
+    if (param_1[3] == 0) goto LAB_0c2d4856;
+  }
+  piVar2 = (int *)param_1[2];
+  bVar3 = piVar2 == param_2 + -2;
+  if (bVar3) {
+    piVar2 = (int *)param_2[-2];
+  }
+  if (bVar3) {
+    param_1[2] = (int)piVar2;
+  }
+  if ((int *)param_2[-1] != (int *)0x0) {
+    *(int *)param_2[-1] = param_2[-2];
+  }
+  if (param_2[-2] != 0) {
+    *(int *)(param_2[-2] + 4) = param_2[-1];
+  }
+  param_1[3] = param_1[3] + -1;
+  (**(code **)(param_1[1] + 8))();
+LAB_0c2d4856:
+  if ((*param_1 != 0) && (param_1[6] != 0)) {
+    (**(code **)(*param_1 + 0x18))();
+  }
+  return uVar1;
+}
+
+

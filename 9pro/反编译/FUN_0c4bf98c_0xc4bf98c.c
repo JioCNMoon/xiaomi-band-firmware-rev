@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjNGJmOThjICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiZjk4Yyh1aW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9IDEgPDwgKHBhcmFtXzEgJiAweGZmKTsKICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICB1UmFtMjAwZWRkYWMgPSB1UmFtMjAwZWRkYWMgJiB+dVZhcjE7CiAgfQogIGVsc2UgewogICAgdVJhbTIwMGVkZGFjID0gdVJhbTIwMGVkZGFjIHwgdVZhcjE7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc4bf98c  (thumb)
+
+void FUN_0c4bf98c(uint param_1,int param_2)
+
+{
+  uint uVar1;
+  
+  uVar1 = 1 << (param_1 & 0xff);
+  if (param_2 == 0) {
+    uRam200eddac = uRam200eddac & ~uVar1;
+  }
+  else {
+    uRam200eddac = uRam200eddac | uVar1;
+  }
+  return;
+}
+
+

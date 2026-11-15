@@ -1,1 +1,9 @@
-Ly8gZG90c19zYW1wbGUgQCAweGMwNDJjZjYgICh0aHVtYikKCnVuZGVmaW5lZDQgZG90c19zYW1wbGUodm9pZCkKCnsKICByZXR1cm4gMDsKfQoKCg==
+// dots_sample @ 0xc042cf6  (thumb)
+
+undefined4 dots_sample(void)
+
+{
+  return 0;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gY3JlYXRlX3Nwb3J0X2NvdXJzZV9ndWlkZV92aWV3IEAgMHhjOGE3ZWE4ICAoRlVOXzBjM2EyNjU4KQoKaW50IGNyZWF0ZV9zcG9ydF9jb3Vyc2VfZ3VpZGVfdmlldyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICB1VmFyMiA9ICpwYXJhbV8yOwogIGlWYXIxID0gZnVuY18weDBjNjg5NjY0KDB4MjYwKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjOTZiMjRjKGlWYXIxLHVWYXIyLDApOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// create_sport_course_guide_view @ 0xc8a7ea8  (FUN_0c3a2658)
+
+int create_sport_course_guide_view(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *param_2;
+  iVar1 = func_0x0c689664(0x260);
+  if (iVar1 != 0) {
+    func_0x0c96b24c(iVar1,uVar2,0);
+  }
+  return iVar1;
+}
+
+

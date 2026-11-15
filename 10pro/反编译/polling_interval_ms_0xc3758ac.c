@@ -1,1 +1,58 @@
-Ly8gcG9sbGluZ19pbnRlcnZhbF9tcyBAIDB4YzM3NThhYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcG9sbGluZ19pbnRlcnZhbF9tcyhpbnQgcGFyYW1fMSkKCnsKICB1aW50ICpwdVZhcjE7CiAgdWludCAqcHVWYXIyOwogIGludCBpVmFyMzsKICB1aW50ICpwdVZhcjQ7CiAgdWludCAqcHVWYXI1OwogIGludCBpVmFyNjsKICB1aW50ICpwdVN0YWNrXzFjOwogIHVpbnQgKnB1U3RhY2tfMTg7CiAgaW50IGlTdGFja18xNDsKICAKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjcyYmVjLDB4MmNiNzI1YWMpOwogIHB1U3RhY2tfMWMgPSAodWludCAqKTB4MDsKICBwdVN0YWNrXzE4ID0gKHVpbnQgKikweDA7CiAgaVN0YWNrXzE0ID0gMDsKICBmdW5jXzB4MGMzNzU1ZmMocGFyYW1fMSArIDB4MWZjLCZwdVN0YWNrXzFjKTsKICBpZiAocHVTdGFja18xYyAhPSBwdVN0YWNrXzE4KSB7CiAgICBmdW5jXzB4MGMzNzA5NGMocGFyYW1fMSwmcHVTdGFja18xYyk7CiAgfQogIGlWYXI2ID0gcGFyYW1fMSArIDB4MmQwOwogICooY2hhciAqKShwYXJhbV8xICsgMHgzMmQpID0gKihjaGFyICopKHBhcmFtXzEgKyAweDMyZCkgKyAqKGNoYXIgKikocGFyYW1fMSArIDB4MzIyKTsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4MzIyKSA9IDB4MTAwOwogIGlWYXIzID0gZnVuY18weDBjMzc1MmY4KGlWYXI2KTsKICBpZiAoLTEgPCBpVmFyMykgewogICAgZnVuY18weDBjMzczOGU0KGlWYXI2KTsKICAgIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiNzJiNDgsMHgyY2I3MjVhYyxwYXJhbV8xICsgMHgyZDgpOwogICAgaWYgKC0xIDwgKihpbnQgKikocGFyYW1fMSArIDB4MmQ0KSkgewogICAgICBmdW5jXzB4MGMwZjllNDgoKTsKICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJkNCkgPSAweGZmZmZmZmZmOwogICAgfQogIH0KICBmdW5jXzB4MGMzNzNkMmMoaVZhcjYpOwogIHB1VmFyMiA9IHB1U3RhY2tfMWM7CiAgcHVWYXI0ID0gcHVTdGFja18xODsKICBwdVZhcjUgPSBwdVN0YWNrXzE4OwogIGlmIChwdVN0YWNrXzFjICE9ICh1aW50ICopMHgwKSB7CiAgICB3aGlsZSAocHVWYXIyICE9IHB1VmFyNCkgewogICAgICB3aGlsZSAocHVWYXIxID0gcHVWYXI0ICsgLTMsIC0xIDwgKGludCkoKHVpbnQpKGJ5dGUpKnB1VmFyMSA8PCAweDFmKSkgewogICAgICAgIHB1VmFyNSA9IHB1U3RhY2tfMWM7CiAgICAgICAgcHVWYXI0ID0gcHVWYXIxOwogICAgICAgIGlmIChwdVZhcjIgPT0gcHVWYXIxKSBnb3RvIExBQl8wYzM3NTk0YTsKICAgICAgfQogICAgICBmdW5jXzB4MGM2ODg4NjQocHVWYXI0Wy0xXSwqcHVWYXIxICYgMHhmZmZmZmZmZSk7CiAgICAgIHB1VmFyNCA9IHB1VmFyMTsKICAgICAgcHVWYXI1ID0gcHVTdGFja18xYzsKICAgIH0KTEFCXzBjMzc1OTRhOgogICAgcHVTdGFja18xOCA9IHB1VmFyMjsKICAgIGZ1bmNfMHgwYzY4ODg2NChwdVZhcjUsaVN0YWNrXzE0IC0gKGludClwdVZhcjUpOwogIH0KICByZXR1cm47Cn0KCgo=
+// polling_interval_ms @ 0xc3758ac  (FUN_0c3a2658)
+
+void polling_interval_ms(int param_1)
+
+{
+  uint *puVar1;
+  uint *puVar2;
+  int iVar3;
+  uint *puVar4;
+  uint *puVar5;
+  int iVar6;
+  uint *puStack_1c;
+  uint *puStack_18;
+  int iStack_14;
+  
+  func_0x0c130d20(6,0x2cb72bec,0x2cb725ac);
+  puStack_1c = (uint *)0x0;
+  puStack_18 = (uint *)0x0;
+  iStack_14 = 0;
+  func_0x0c3755fc(param_1 + 0x1fc,&puStack_1c);
+  if (puStack_1c != puStack_18) {
+    func_0x0c37094c(param_1,&puStack_1c);
+  }
+  iVar6 = param_1 + 0x2d0;
+  *(char *)(param_1 + 0x32d) = *(char *)(param_1 + 0x32d) + *(char *)(param_1 + 0x322);
+  *(undefined2 *)(param_1 + 0x322) = 0x100;
+  iVar3 = func_0x0c3752f8(iVar6);
+  if (-1 < iVar3) {
+    func_0x0c3738e4(iVar6);
+    func_0x0c130d20(6,0x2cb72b48,0x2cb725ac,param_1 + 0x2d8);
+    if (-1 < *(int *)(param_1 + 0x2d4)) {
+      func_0x0c0f9e48();
+      *(undefined4 *)(param_1 + 0x2d4) = 0xffffffff;
+    }
+  }
+  func_0x0c373d2c(iVar6);
+  puVar2 = puStack_1c;
+  puVar4 = puStack_18;
+  puVar5 = puStack_18;
+  if (puStack_1c != (uint *)0x0) {
+    while (puVar2 != puVar4) {
+      while (puVar1 = puVar4 + -3, -1 < (int)((uint)(byte)*puVar1 << 0x1f)) {
+        puVar5 = puStack_1c;
+        puVar4 = puVar1;
+        if (puVar2 == puVar1) goto LAB_0c37594a;
+      }
+      func_0x0c688864(puVar4[-1],*puVar1 & 0xfffffffe);
+      puVar4 = puVar1;
+      puVar5 = puStack_1c;
+    }
+LAB_0c37594a:
+    puStack_18 = puVar2;
+    func_0x0c688864(puVar5,iStack_14 - (int)puVar5);
+  }
+  return;
+}
+
+

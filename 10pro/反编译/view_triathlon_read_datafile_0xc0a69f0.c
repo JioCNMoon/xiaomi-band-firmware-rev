@@ -1,1 +1,10 @@
-Ly8gdmlld190cmlhdGhsb25fcmVhZF9kYXRhZmlsZSBAIDB4YzBhNjlmMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdmlld190cmlhdGhsb25fcmVhZF9kYXRhZmlsZShpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwYWRhZTQocGFyYW1fMSAtICooaW50ICopKHBhcmFtXzEgKyA4KSk7CiAgcmV0dXJuOwp9CgoK
+// view_triathlon_read_datafile @ 0xc0a69f0  (FUN_0c3a2658)
+
+void view_triathlon_read_datafile(int param_1)
+
+{
+  func_0x0c0adae4(param_1 - *(int *)(param_1 + 8));
+  return;
+}
+
+

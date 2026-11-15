@@ -1,1 +1,15 @@
-Ly8gY3JlYXRlX21haW5fdGlsZXZpZSBAIDB4YzE4YjNhMCAgKHRodW1iKQoKdm9pZCBjcmVhdGVfbWFpbl90aWxldmllKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gc3dpdGNoX3dhdGNoZmFjZV9kaWFsKCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjNjcxY2VkLDB4MzQsMCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// create_main_tilevie @ 0xc18b3a0  (thumb)
+
+void create_main_tilevie(void)
+
+{
+  int iVar1;
+  
+  iVar1 = switch_watchface_dial();
+  if (iVar1 == 0) {
+    func_0x0c064b8a(0x2c671ced,0x34,0);
+  }
+  return;
+}
+
+

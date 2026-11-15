@@ -1,1 +1,10 @@
-Ly8gdHJhbnNmb3JtX3Bpdm90X3ggQCAweGMzYjQzMTQgICh0aHVtYikKCnZvaWQgdHJhbnNmb3JtX3Bpdm90X3godm9pZCkKCnsKICB0cmFuc2xhdGVfeCgpOwogIHJldHVybjsKfQoKCg==
+// transform_pivot_x @ 0xc3b4314  (thumb)
+
+void transform_pivot_x(void)
+
+{
+  translate_x();
+  return;
+}
+
+

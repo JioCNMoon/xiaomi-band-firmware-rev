@@ -1,1 +1,10 @@
-Ly8gdGltZV9pc19maW5lIEAgMHhjMTJjNTQwICAodGh1bWIpCgp2b2lkIHRpbWVfaXNfZmluZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgb25fcmVtaW5kZXJfY3JlYXRlKHBhcmFtXzEsKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyA0KSk7CiAgcmV0dXJuOwp9CgoK
+// time_is_fine @ 0xc12c540  (thumb)
+
+void time_is_fine(undefined4 param_1,int param_2)
+
+{
+  on_reminder_create(param_1,*(undefined4 *)(param_2 + 4));
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZ2V0SW50OCBAIDB4YzdkMzY3YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0SW50OCh2b2lkKQoKewogIGxmc19mc19wYXJlbnQoKTsKICByZXR1cm47Cn0KCgo=
+// getInt8 @ 0xc7d367c  (FUN_0c3a2658)
+
+void getInt8(void)
+
+{
+  lfs_fs_parent();
+  return;
+}
+
+

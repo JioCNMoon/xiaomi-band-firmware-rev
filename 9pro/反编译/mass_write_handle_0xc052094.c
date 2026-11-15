@@ -1,1 +1,15 @@
-Ly8gbWFzc193cml0ZV9oYW5kbGUgQCAweGMwNTIwOTQgICh0aHVtYikKCnZvaWQgbWFzc193cml0ZV9oYW5kbGUodW5kZWZpbmVkMiBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDIgdVN0YWNrX2M7CiAgdW5kZWZpbmVkMiB1U3RhY2tfYTsKICAKICB1U3RhY2tfYSA9IDE7CiAgdVN0YWNrX2MgPSBwYXJhbV8xOwogIGJpbmRfbmV3X3Bob25lX3N0YWdlXzEoMHg2MDQsMCwmdVN0YWNrX2MpOwogIHJldHVybjsKfQoKCg==
+// mass_write_handle @ 0xc052094  (thumb)
+
+void mass_write_handle(undefined2 param_1)
+
+{
+  undefined2 uStack_c;
+  undefined2 uStack_a;
+  
+  uStack_a = 1;
+  uStack_c = param_1;
+  bind_new_phone_stage_1(0x604,0,&uStack_c);
+  return;
+}
+
+

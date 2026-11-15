@@ -1,1 +1,10 @@
-Ly8gZ2F0dHNfY29ubmVjdGlvbl9zdGF0ZV9jaGFuZ2UgQCAweGMzMTMzMDYgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGdhdHRzX2Nvbm5lY3Rpb25fc3RhdGVfY2hhbmdlKHZvaWQpCgp7CiAgZnVuY18weDBjMTM4ZmY4KCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// gatts_connection_state_change @ 0xc313306  (FUN_0c3a2658)
+
+undefined4 gatts_connection_state_change(void)
+
+{
+  func_0x0c138ff8();
+  return 0;
+}
+
+

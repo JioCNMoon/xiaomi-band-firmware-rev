@@ -1,1 +1,13 @@
-Ly8gc2NyZWVuX3Nlc3Npb25fc2V0X2RpbW1lcl90aW1lb3V0IEAgMHhjMzdjZmVhICAodGh1bWIpCgp2b2lkIHNjcmVlbl9zZXNzaW9uX3NldF9kaW1tZXJfdGltZW91dChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzNiM2RiNChwYXJhbV8yKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MjRhKSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// screen_session_set_dimmer_timeout @ 0xc37cfea  (thumb)
+
+void screen_session_set_dimmer_timeout(int param_1,undefined4 param_2)
+
+{
+  undefined1 uVar1;
+  
+  uVar1 = func_0x0c3b3db4(param_2);
+  *(undefined1 *)(param_1 + 0x24a) = uVar1;
+  return;
+}
+
+

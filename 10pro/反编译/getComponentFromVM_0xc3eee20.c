@@ -1,1 +1,20 @@
-Ly8gZ2V0Q29tcG9uZW50RnJvbVZNIEAgMHhjM2VlZTIwICAoRlVOXzBjM2EyNjU4KQoKaW50IGdldENvbXBvbmVudEZyb21WTShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIxID0gaVJhbTIwMTBiZTM0OwogIGlWYXIyID0gcGFyYW1fMTsKICBpZiAoKHBhcmFtXzEgPT0gMCkgJiYgKGlWYXIyID0gaVJhbTIwMTBiZTM0LCBpUmFtMjAxMGJlMzQgIT0gMCkpIHsKICAgIHBhZ2VUcmFuc2Zvcm1PcmlnaW4oaVJhbTIwMTBiZTM0KTsKICAgIGZ1bmNfMHgwYzY4ODg2NChpVmFyMSw4KTsKICAgIGlWYXIyID0gcGFyYW1fMTsKICB9CiAgaVJhbTIwMTBiZTM0ID0gaVZhcjI7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// getComponentFromVM @ 0xc3eee20  (FUN_0c3a2658)
+
+int getComponentFromVM(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = iRam2010be34;
+  iVar2 = param_1;
+  if ((param_1 == 0) && (iVar2 = iRam2010be34, iRam2010be34 != 0)) {
+    pageTransformOrigin(iRam2010be34);
+    func_0x0c688864(iVar1,8);
+    iVar2 = param_1;
+  }
+  iRam2010be34 = iVar2;
+  return param_1;
+}
+
+

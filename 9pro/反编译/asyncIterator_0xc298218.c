@@ -1,1 +1,16 @@
-Ly8gYXN5bmNJdGVyYXRvciBAIDB4YzI5ODIxOCAgKHRodW1iKQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIGFzeW5jSXRlcmF0b3Iodm9pZCkKCnsKICBpbnQgdW5hZmZfcjY7CiAgdW5kZWZpbmVkMiB1bmFmZl9yNzsKICAKICAqKHVuZGVmaW5lZDIgKikoKih1c2hvcnQgKikodW5hZmZfcjYgKyAweGUpICsgMikgPSB1bmFmZl9yNzsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// asyncIterator @ 0xc298218  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void asyncIterator(void)
+
+{
+  int unaff_r6;
+  undefined2 unaff_r7;
+  
+  *(undefined2 *)(*(ushort *)(unaff_r6 + 0xe) + 2) = unaff_r7;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

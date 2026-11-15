@@ -1,1 +1,22 @@
-Ly8gZ2V0VGltZXpvbmVPZmZzZXQgQCAweGMwNzgwYjQgICh0aHVtYikKCnZvaWQgZ2V0VGltZXpvbmVPZmZzZXQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICBpbnQgKnBpVmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIAogIHBpVmFyMiA9IChpbnQgKilGVU5fMGMwNzM1ZWMocGFyYW1fMiwweDIwMGI4NWVjLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICAqKGludCAqKikocGFyYW1fMSArIDB4MjQpID0gcGlWYXIyOwogIHVWYXIzID0gKCoqKGNvZGUgKiopKCpwaVZhcjIgKyAweDE4KSkoKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MmMpID0gdVZhcjM7CiAgdVZhcjEgPSAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgMHgyNCkgKyAweDFjKSkoKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MzUpID0gdVZhcjE7CiAgaWYgKDggPCAqKGludCAqKShwYXJhbV8xICsgMHgyYykpIHsKICAgIEZVTl8wYzA2NGI4MCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// getTimezoneOffset @ 0xc0780b4  (thumb)
+
+void getTimezoneOffset(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 uVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  
+  piVar2 = (int *)FUN_0c0735ec(param_2,0x200b85ec,param_3,param_4,param_4);
+  *(int **)(param_1 + 0x24) = piVar2;
+  uVar3 = (**(code **)(*piVar2 + 0x18))();
+  *(undefined4 *)(param_1 + 0x2c) = uVar3;
+  uVar1 = (**(code **)(**(int **)(param_1 + 0x24) + 0x1c))();
+  *(undefined1 *)(param_1 + 0x35) = uVar1;
+  if (8 < *(int *)(param_1 + 0x2c)) {
+    FUN_0c064b80();
+  }
+  return;
+}
+
+

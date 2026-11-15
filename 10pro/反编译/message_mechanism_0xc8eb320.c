@@ -1,1 +1,10 @@
-Ly8gbWVzc2FnZV9tZWNoYW5pc20gQCAweGM4ZWIzMjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1lc3NhZ2VfbWVjaGFuaXNtKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzJlMjBkOCgoZmxvYXQpKGxvbmdsb25nKXBhcmFtXzEsKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyA4KSwzKTsKICByZXR1cm47Cn0KCgo=
+// message_mechanism @ 0xc8eb320  (FUN_0c3a2658)
+
+void message_mechanism(int param_1,int param_2)
+
+{
+  func_0x0c2e20d8((float)(longlong)param_1,*(undefined4 *)(param_2 + 8),3);
+  return;
+}
+
+

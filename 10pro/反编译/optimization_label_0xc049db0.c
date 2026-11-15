@@ -1,1 +1,43 @@
-Ly8gb3B0aW1pemF0aW9uX2xhYmVsIEAgMHhjMDQ5ZGIwICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMDQ5ZGVhOiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwNDlkZWUpICovCgp1aW50IG9wdGltaXphdGlvbl9sYWJlbCh1aW50IHBhcmFtXzEsdXNob3J0ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDggdW5hZmZfZDE1OwogIHVuZGVmaW5lZDggaW5fZDE5OwogIAogIGlmIChwYXJhbV8xID09IDApIHsKICAgIHVWYXIyID0gKHVpbnQpcGFyYW1fMiBeIDB4MmMwMDAwMDA7CiAgfQogIGVsc2UgewogICAgaWYgKHBhcmFtXzEgIT0gMSkgewogICAgICBmdW5jXzB4MGMwMjZjZDAoMHgxMiwweDIwMGMzMjhiLDB4MjAwYzMyN2MscGFyYW1fMSxwYXJhbV80KTsKICAgICAgZnVuY18weDBjMDRjZWQ0KDB4MjAwYzMyN2MsMHhiYiwweDIwMGMzMjY0KTsKICAgICAgdVZhcjIgPSBwYXJhbV8xOwogICAgICBnb3RvIExBQl8wYzA0OWRlNDsKICAgIH0KICAgIHVWYXIyID0gKHVpbnQpcGFyYW1fMiBeIDB4MzQwMDAwMDA7CiAgfQogIGlmICgweGZmZmZmZiA8IHVWYXIyKSB7CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CkxBQl8wYzA0OWRlNDoKICB1VmFyMSA9IDA7CiAgVmVjdG9yU3ViKHVuYWZmX2QxNSxpbl9kMTksMik7CiAgaWYgKChpbnQpKHVWYXIyIDw8IDB4MWQpIDwgMCkgewogICAgZnVuY18weDBjMDIzZWRjKDB4MzEyZCwmc3RhY2sweGZmZmZmZmY2KTsKICAgIHVWYXIxID0gZnVuY18weDBjMDIzZjhjKDB4MzEyZCk7CiAgfQogIGlmICgoaW50KSgodWludCkqcGFyYW1fMiA8PCAweDFjKSA8IDApIHsKICAgIGZ1bmNfMHgwYzAyM2VkYygweDMxMzUsJnN0YWNrMHhmZmZmZmZmNik7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzAyM2Y4YygweDMxMzUpOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// optimization_label @ 0xc049db0  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c049dea: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c049dee) */
+
+uint optimization_label(uint param_1,ushort *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined8 unaff_d15;
+  undefined8 in_d19;
+  
+  if (param_1 == 0) {
+    uVar2 = (uint)param_2 ^ 0x2c000000;
+  }
+  else {
+    if (param_1 != 1) {
+      func_0x0c026cd0(0x12,0x200c328b,0x200c327c,param_1,param_4);
+      func_0x0c04ced4(0x200c327c,0xbb,0x200c3264);
+      uVar2 = param_1;
+      goto LAB_0c049de4;
+    }
+    uVar2 = (uint)param_2 ^ 0x34000000;
+  }
+  if (0xffffff < uVar2) {
+    return param_1;
+  }
+LAB_0c049de4:
+  uVar1 = 0;
+  VectorSub(unaff_d15,in_d19,2);
+  if ((int)(uVar2 << 0x1d) < 0) {
+    func_0x0c023edc(0x312d,&stack0xfffffff6);
+    uVar1 = func_0x0c023f8c(0x312d);
+  }
+  if ((int)((uint)*param_2 << 0x1c) < 0) {
+    func_0x0c023edc(0x3135,&stack0xfffffff6);
+    uVar1 = func_0x0c023f8c(0x3135);
+  }
+  return uVar1;
+}
+
+

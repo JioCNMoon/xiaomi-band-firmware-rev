@@ -1,1 +1,10 @@
-Ly8gd2lkZ2V0X2Vtb2ppX2VuYWJsZSBAIDB4YzE5ODA0OCAgKHRodW1iKQoKdW5kZWZpbmVkNCB3aWRnZXRfZW1vamlfZW5hYmxlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGMxN2ZkYWMoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// widget_emoji_enable @ 0xc198048  (thumb)
+
+undefined4 widget_emoji_enable(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

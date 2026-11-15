@@ -1,1 +1,51 @@
-Ly8gIEAgMHhjMDM4NzI4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnVuZGVmaW5lZDggRlVOXzBjMDM4NzI4KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgKnBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdWludCB1VmFyNDsKICB1bmRlZmluZWQ0ICpwdVZhcjU7CiAgaW50IGlWYXI2OwogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQxIHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICB1aW50IHVWYXI3OwogIHVuZGVmaW5lZDQgaW5fY3IwOwogIAogIHVWYXI3ID0gKHVpbnQpKih1c2hvcnQgKikodW5hZmZfcjQgKyB1bmFmZl9yNyk7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzQgKyAweDFjKSA9IHVuYWZmX3I1OwogIGlWYXIzID0gKnBhcmFtXzI7CiAgdVZhcjQgPSBwYXJhbV8yWzFdOwogIGlWYXI2ID0gdVZhcjcgPDwgMTsKICAqKGludCAqKSh1VmFyNyArIDB4YykgPSBpVmFyNjsKICBzb2Z0d2FyZV9ia3B0KDB4YWQpOwogIGlmICh1VmFyNyAhPSAwKSB7CiAgICBpVmFyNiA9IHVWYXI3IDw8IDI7CiAgfQogIGlmICgodVZhcjQgJiAweDQwMDAwMDAwKSAhPSAwKSB7CiAgICBjb3Byb2Nlc3Nvcl9zdG9yZSgxLGluX2NyMCxpUmFtMDAwMDAwODkgKyAweDE2NCk7CiAgICAqKGludCAqKShpUmFtMDAwMDAwODUgKyAweDU0KSA9IChpUmFtMDAwMDAwODkgPj4gMHgxYikgPDwgMTA7CiAgICByZXR1cm4gQ09OQ0FUNDQoMHg0YjkxZWUxOSxwYXJhbV8xKTsKICB9CiAgKihjaGFyICopKGlWYXI2ICsgKHVWYXI3ICsgMHg1OSkgKiAyKSA9IChjaGFyKWlWYXI2OwogIHB1VmFyNSA9ICoodW5kZWZpbmVkNCAqKikodVZhcjQgKiA0ICsgMHhjKTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjMgKiAyICsgMHgzOCkgPSAweGI7CiAgdVZhcjIgPSB1UmFtMjAwMDAwMTA7CiAgdVZhcjEgPSB1UmFtMjAwMDAwMDQ7CiAgKnB1VmFyNSA9IDB4ODA0MTgwNDI7CiAgcHVWYXI1WzFdID0gdVZhcjE7CiAgcHVWYXI1WzJdID0gMHhhZDsKICBwdVZhcjVbM10gPSBwdVZhcjU7CiAgcHVWYXI1WzRdID0gMHgxMjZmZDsKICBwdVZhcjVbNV0gPSB1VmFyMjsKICAqcHVWYXI1ID0gMHhhZDsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+//  @ 0xc038728  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+undefined8 FUN_0c038728(undefined4 param_1,int *param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  uint uVar4;
+  undefined4 *puVar5;
+  int iVar6;
+  int unaff_r4;
+  undefined1 unaff_r5;
+  int unaff_r7;
+  uint uVar7;
+  undefined4 in_cr0;
+  
+  uVar7 = (uint)*(ushort *)(unaff_r4 + unaff_r7);
+  *(undefined1 *)(param_4 + 0x1c) = unaff_r5;
+  iVar3 = *param_2;
+  uVar4 = param_2[1];
+  iVar6 = uVar7 << 1;
+  *(int *)(uVar7 + 0xc) = iVar6;
+  software_bkpt(0xad);
+  if (uVar7 != 0) {
+    iVar6 = uVar7 << 2;
+  }
+  if ((uVar4 & 0x40000000) != 0) {
+    coprocessor_store(1,in_cr0,iRam00000089 + 0x164);
+    *(int *)(iRam00000085 + 0x54) = (iRam00000089 >> 0x1b) << 10;
+    return CONCAT44(0x4b91ee19,param_1);
+  }
+  *(char *)(iVar6 + (uVar7 + 0x59) * 2) = (char)iVar6;
+  puVar5 = *(undefined4 **)(uVar4 * 4 + 0xc);
+  *(undefined4 *)(iVar3 * 2 + 0x38) = 0xb;
+  uVar2 = uRam20000010;
+  uVar1 = uRam20000004;
+  *puVar5 = 0x80418042;
+  puVar5[1] = uVar1;
+  puVar5[2] = 0xad;
+  puVar5[3] = puVar5;
+  puVar5[4] = 0x126fd;
+  puVar5[5] = uVar2;
+  *puVar5 = 0xad;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

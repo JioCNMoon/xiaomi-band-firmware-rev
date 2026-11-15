@@ -1,1 +1,12 @@
-Ly8gd2F0Y2hfdGVtcCBAIDB4YzFiYTdhZSAgKHRodW1iKQoKaW50IHdhdGNoX3RlbXAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBzaG9ydCBzVmFyMTsKICAKICBzVmFyMSA9IGZ1bmNfMHgwYzFjNDI3YyhwYXJhbV8xLHBhcmFtXzIsMHg1MCk7CiAgcmV0dXJuIChpbnQpc1ZhcjE7Cn0KCgo=
+// watch_temp @ 0xc1ba7ae  (thumb)
+
+int watch_temp(undefined4 param_1,undefined4 param_2)
+
+{
+  short sVar1;
+  
+  sVar1 = func_0x0c1c427c(param_1,param_2,0x50);
+  return (int)sVar1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gaGVhcnRyZXNfYnRuX2NhbmNlbCBAIDB4YzE2OTNiNiAgKHRodW1iKQoKdm9pZCBoZWFydHJlc19idG5fY2FuY2VsKHZvaWQpCgp7CiAgc3BvcnRfc2V0X2FsZ29fc3RvcF9hcmdzKCk7CiAgcmV0dXJuOwp9CgoK
+// heartres_btn_cancel @ 0xc1693b6  (thumb)
+
+void heartres_btn_cancel(void)
+
+{
+  sport_set_algo_stop_args();
+  return;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gRlVOXzBjN2M3YTc4IEAgMHhjN2M3YTc4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3YzdhNzgodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBmdW5jXzB4MGM3Yzc5OGMoMSwweDJjYzhjYjk4LDB4MmNjOTI1ZTQsMHg0MSwweDJjYzkyNWE4LDB4MmNjOTI1ZTQpOwogIGlWYXIxID0gZnVuY18weDBjMTM5MDNjKDB4OTApOwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4ODgpID0gMHhmZmZmZmZmZjsKICAqKGludCAqKWlWYXIxID0gaVZhcjE7CiAgZW5hYmxlX2NoYXJnZXJfaGl6KHBhcmFtXzIpOwogIHVWYXIyID0gZ2V0X2FkYXB0ZXJfdHlwZV9ieV9jaGFyZ2VyKCk7CiAgZnVuY18weDBjMjIzOTk0KHVWYXIyLGlWYXIxKTsKICBmdW5jXzB4MGM3YTFlNjgocGFyYW1fMixpVmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c7c7a78 @ 0xc7c7a78  (FUN_0c3a2658)
+
+void FUN_0c7c7a78(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  func_0x0c7c798c(1,0x2cc8cb98,0x2cc925e4,0x41,0x2cc925a8,0x2cc925e4);
+  iVar1 = func_0x0c13903c(0x90);
+  *(undefined4 *)(iVar1 + 0x88) = 0xffffffff;
+  *(int *)iVar1 = iVar1;
+  enable_charger_hiz(param_2);
+  uVar2 = get_adapter_type_by_charger();
+  func_0x0c223994(uVar2,iVar1);
+  func_0x0c7a1e68(param_2,iVar1);
+  return;
+}
+
+

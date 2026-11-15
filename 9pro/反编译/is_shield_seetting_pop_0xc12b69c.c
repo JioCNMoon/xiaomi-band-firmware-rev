@@ -1,1 +1,17 @@
-Ly8gaXNfc2hpZWxkX3NlZXR0aW5nX3BvcCBAIDB4YzEyYjY5YyAgKHRodW1iKQoKdW5kZWZpbmVkNCBpc19zaGllbGRfc2VldHRpbmdfcG9wKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmICgqKGludCAqKShwYXJhbV8yICsgNCkgPT0gMCkgewogICAgdVZhcjEgPSAwOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMHgxNzsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// is_shield_seetting_pop @ 0xc12b69c  (thumb)
+
+undefined4 is_shield_seetting_pop(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (*(int *)(param_2 + 4) == 0) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 0x17;
+  }
+  return uVar1;
+}
+
+

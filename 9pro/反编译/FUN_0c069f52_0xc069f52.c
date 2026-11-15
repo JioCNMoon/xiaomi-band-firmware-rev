@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMDY5ZjUyICAodGh1bWIpCgp1aW50IEZVTl8wYzA2OWY1MihpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICBieXRlIGJTdGFja18xMTsKICAKICBGVU5fMGMwNjllNDAocGFyYW1fMSArIDQpOwogIGlWYXIxID0gQ1VSTF9TU0xWRVJTSU9OX1NTTHYzKCZiU3RhY2tfMTEsMSxwYXJhbV8xKTsKICBpZiAoaVZhcjEgPCAxKSB7CiAgICB1VmFyMiA9IDB4ZmZmZmZmZmY7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAodWludCliU3RhY2tfMTE7CiAgfQogIEZVTl8wYzA2OWVkNChwYXJhbV8xICsgNCk7CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+//  @ 0xc069f52  (thumb)
+
+uint FUN_0c069f52(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  byte bStack_11;
+  
+  FUN_0c069e40(param_1 + 4);
+  iVar1 = CURL_SSLVERSION_SSLv3(&bStack_11,1,param_1);
+  if (iVar1 < 1) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    uVar2 = (uint)bStack_11;
+  }
+  FUN_0c069ed4(param_1 + 4);
+  return uVar2;
+}
+
+

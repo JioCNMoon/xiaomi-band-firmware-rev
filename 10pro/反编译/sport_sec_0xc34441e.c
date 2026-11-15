@@ -1,1 +1,19 @@
-Ly8gc3BvcnRfc2VjIEAgMHhjMzQ0NDFlICAoRlVOXzBjM2EyNjU4KQoKdWludCBzcG9ydF9zZWModm9pZCkKCnsKICB1aW50IHVWYXIxOwogIGJ5dGUgaW5fcjM7CiAgYnl0ZSBhYlN0YWNrXzExIFs1XTsKICAKICBhYlN0YWNrXzExWzBdID0gaW5fcjM7CiAgdVZhcjEgPSBmdW5jXzB4MGMzNDNkMGMoMHgxZSxhYlN0YWNrXzExKTsKICBpZiAoLTEgPCAoaW50KXVWYXIxKSB7CiAgICByZXR1cm4gYWJTdGFja18xMVswXSAmIDB4ZmZmZmZmMDE7CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNmI4NWMsdVZhcjEpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// sport_sec @ 0xc34441e  (FUN_0c3a2658)
+
+uint sport_sec(void)
+
+{
+  uint uVar1;
+  byte in_r3;
+  byte abStack_11 [5];
+  
+  abStack_11[0] = in_r3;
+  uVar1 = func_0x0c343d0c(0x1e,abStack_11);
+  if (-1 < (int)uVar1) {
+    return abStack_11[0] & 0xffffff01;
+  }
+  func_0x0c130d20(3,0x2cb6b85c,uVar1);
+  return uVar1;
+}
+
+

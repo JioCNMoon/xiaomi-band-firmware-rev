@@ -1,1 +1,10 @@
-Ly8gYWxhcm1pbmdfb3BlcmF0aW9uX2NiIEAgMHhjMTMzMWUyICAodGh1bWIpCgp2b2lkIGFsYXJtaW5nX29wZXJhdGlvbl9jYih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBhbGFybV9tc2dib3hfc2hvdyhwYXJhbV8xLHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+// alarming_operation_cb @ 0xc1331e2  (thumb)
+
+void alarming_operation_cb(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  alarm_msgbox_show(param_1,param_3);
+  return;
+}
+
+

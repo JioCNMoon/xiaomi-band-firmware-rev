@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjNDY5YzE0ICAodGh1bWIpCgp1bmRlZmluZWQxIEZVTl8wYzQ2OWMxNCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkMSAqKSpwYXJhbV8xOwogICpwYXJhbV8xID0gcHVWYXIxICsgMTsKICByZXR1cm4gKnB1VmFyMTsKfQoKCg==
+//  @ 0xc469c14  (thumb)
+
+undefined1 FUN_0c469c14(undefined4 *param_1)
+
+{
+  undefined1 *puVar1;
+  
+  puVar1 = (undefined1 *)*param_1;
+  *param_1 = puVar1 + 1;
+  return *puVar1;
+}
+
+

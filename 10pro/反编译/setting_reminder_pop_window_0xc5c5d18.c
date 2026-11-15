@@ -1,1 +1,12 @@
-Ly8gc2V0dGluZ19yZW1pbmRlcl9wb3Bfd2luZG93IEAgMHhjNWM1ZDE4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNApzZXR0aW5nX3JlbWluZGVyX3BvcF93aW5kb3cKICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxOCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// setting_reminder_pop_window @ 0xc5c5d18  (FUN_0c3a2658)
+
+undefined4
+setting_reminder_pop_window
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x18,param_3,param_4,param_4);
+  return param_1;
+}
+
+

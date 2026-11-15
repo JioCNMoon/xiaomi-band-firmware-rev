@@ -1,1 +1,28 @@
-Ly8gc3BvcnRfZG90X2RhdGFfZ2V0IEAgMHhjMDA1NDRjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBzcG9ydF9kb3RfZGF0YV9nZXQoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICB1VmFyMSA9IDB4ZmZmZmZmZmY7CiAgfQogIGVsc2UgewogICAgaWYgKHBhcmFtXzIgIT0gMSkgewogICAgICBpZiAocGFyYW1fMiA9PSAyKSB7CiAgICAgICAgcGFyYW1fMiA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgyMDBiMTA2NikgKyAzOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHBhcmFtXzIgPSA0OwogICAgICB9CiAgICB9CiAgICBtaXVpX2xvZ28ocGFyYW1fMSxwYXJhbV8yKTsKICAgIGZ1bmNfMHgwYzAwNDdiOChwYXJhbV8xLDB4ZmZmZmZmZmYpOwogICAgZnVuY18weDBjMDI5MWYwKDIpOwogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// sport_dot_data_get @ 0xc00544c  (FUN_0c3a2658)
+
+undefined4 sport_dot_data_get(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (param_2 == 0) {
+    uVar1 = 0xffffffff;
+  }
+  else {
+    if (param_2 != 1) {
+      if (param_2 == 2) {
+        param_2 = *(byte *)(param_1 + 0x200b1066) + 3;
+      }
+      else {
+        param_2 = 4;
+      }
+    }
+    miui_logo(param_1,param_2);
+    func_0x0c0047b8(param_1,0xffffffff);
+    func_0x0c0291f0(2);
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

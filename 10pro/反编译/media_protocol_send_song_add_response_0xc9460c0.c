@@ -1,1 +1,18 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfc2VuZF9zb25nX2FkZF9yZXNwb25zZSBAIDB4Yzk0NjBjMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWVkaWFfcHJvdG9jb2xfc2VuZF9zb25nX2FkZF9yZXNwb25zZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMyB1VmFyMTsKICB1bmRlZmluZWQxIGV4dHJhb3V0X3ZhcjsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGZ1bmNfMHgwYzk3MDRkOChwYXJhbV8yKTsKICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNzApOwogIHVWYXIxID0gZnVuY18weDBjOTcxODc4KCk7CiAgZnVuY18weDBjYTAwMGEwKHVWYXIyLHVWYXIxLDB4MzAwMDApOwogIGZ1bmNfMHgwY2EwMGY5MCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjcwKSxleHRyYW91dF92YXIsMHgzMDAwMCk7CiAgcmV0dXJuOwp9CgoK
+// media_protocol_send_song_add_response @ 0xc9460c0  (FUN_0c3a2658)
+
+void media_protocol_send_song_add_response(int param_1,undefined4 param_2)
+
+{
+  undefined3 uVar1;
+  undefined1 extraout_var;
+  undefined4 uVar2;
+  
+  func_0x0c9704d8(param_2);
+  uVar2 = *(undefined4 *)(param_1 + 0x270);
+  uVar1 = func_0x0c971878();
+  func_0x0ca000a0(uVar2,uVar1,0x30000);
+  func_0x0ca00f90(*(undefined4 *)(param_1 + 0x270),extraout_var,0x30000);
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gZ3VpX3NldF9kZXNpZ25fcmVzb2x1dGlvbiBAIDB4YzM2MzJlYyAgKHRodW1iKQoKdm9pZCBndWlfc2V0X2Rlc2lnbl9yZXNvbHV0aW9uKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// gui_set_design_resolution @ 0xc3632ec  (thumb)
+
+void gui_set_design_resolution(void)
+
+{
+  return;
+}
+
+

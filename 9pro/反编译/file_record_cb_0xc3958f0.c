@@ -1,1 +1,21 @@
-Ly8gZmlsZV9yZWNvcmRfY2IgQCAweGMzOTU4ZjAgICh0aHVtYikKCnZvaWQgZmlsZV9yZWNvcmRfY2IodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNDsKICAKICB1VmFyMSA9IHBhcmFtXzFbMV07CiAgdVZhcjIgPSBwYXJhbV8xWzJdOwogIHVWYXIzID0gcGFyYW1fMVszXTsKICAqdW5hZmZfcjQgPSAqcGFyYW1fMTsKICB1bmFmZl9yNFsxXSA9IHVWYXIxOwogIHVuYWZmX3I0WzJdID0gdVZhcjI7CiAgdW5hZmZfcjRbM10gPSB1VmFyMzsKICByZXR1cm47Cn0KCgo=
+// file_record_cb @ 0xc3958f0  (thumb)
+
+void file_record_cb(undefined4 *param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 *unaff_r4;
+  
+  uVar1 = param_1[1];
+  uVar2 = param_1[2];
+  uVar3 = param_1[3];
+  *unaff_r4 = *param_1;
+  unaff_r4[1] = uVar1;
+  unaff_r4[2] = uVar2;
+  unaff_r4[3] = uVar3;
+  return;
+}
+
+

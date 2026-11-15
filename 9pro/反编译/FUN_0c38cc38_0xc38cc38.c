@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMzhjYzM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4Y2MzOChmbG9hdCBwYXJhbV8xLGludCAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGZsb2F0IGZWYXI0OwogIHVuZGVmaW5lZDEgYXVTdGFja18yNCBbNF07CiAgZmxvYXQgZlN0YWNrXzIwOwogIAogIHVWYXIxID0gZnVuY18weDBjNDM0ODg4KHBhcmFtXzMpOwogIGZ1bmNfMHgwYzA3ODFhOChhdVN0YWNrXzI0LHBhcmFtXzMsdVZhcjEpOwogIGlWYXIyID0gZnVuY18weDBjM2E5NWI4KGF1U3RhY2tfMjQpOwogIGZ1bmNfMHgwYzA3NjFkOChhdVN0YWNrXzI0KTsKICBpVmFyMyA9ICgqKihjb2RlICoqKSgqcGFyYW1fMiArIDB4NjgpKShwYXJhbV8yLHBhcmFtXzMsYXVTdGFja18yNCk7CiAgaWYgKGlWYXIzICE9IDApIGdvdG8gTEFCXzBjMzhjY2EwOwogIGlmIChpVmFyMiA9PSAweDdlKSB7CiAgICBmVmFyNCA9IDEwLjA7CkxBQl8wYzM4Y2NkMjoKICAgIGlmICgoaW50KSgodWludCkoQUJTKChmU3RhY2tfMjAgLSBwYXJhbV8xKSAqIGZWYXI0ICsgLTEuMCkgPCAxZS0wNikgPDwgMHgxZikgPCAwKSB7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBpZiAoaVZhcjIgPCAweDdmKSB7CiAgICAgIGlmIChpVmFyMiA9PSAweDZhKSB7CiAgICAgICAgZlZhcjQgPSAyNTUuMDsKICAgICAgICBnb3RvIExBQl8wYzM4Y2NkMjsKICAgICAgfQogICAgfQogICAgZWxzZSBpZiAoaVZhcjIgLSAweDgxVSA8IDMpIHsKICAgICAgZlZhcjQgPSAyNTYuMDsKICAgICAgZ290byBMQUJfMGMzOGNjZDI7CiAgICB9CiAgICBpZiAoKGludClmU3RhY2tfMjAgPT0gKGludClwYXJhbV8xKSB7CiAgICAgIHJldHVybjsKICAgIH0KICB9CkxBQl8wYzM4Y2NhMDoKICB1VmFyMSA9IGZ1bmNfMHgwYzQ4NjAyOCgpOwogICgqKihjb2RlICoqKSgqcGFyYW1fMiArIDB4NTgpKSh1VmFyMSxwYXJhbV8yLGlWYXIyKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc38cc38  (thumb)
+
+void FUN_0c38cc38(float param_1,int *param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  float fVar4;
+  undefined1 auStack_24 [4];
+  float fStack_20;
+  
+  uVar1 = func_0x0c434888(param_3);
+  func_0x0c0781a8(auStack_24,param_3,uVar1);
+  iVar2 = func_0x0c3a95b8(auStack_24);
+  func_0x0c0761d8(auStack_24);
+  iVar3 = (**(code **)(*param_2 + 0x68))(param_2,param_3,auStack_24);
+  if (iVar3 != 0) goto LAB_0c38cca0;
+  if (iVar2 == 0x7e) {
+    fVar4 = 10.0;
+LAB_0c38ccd2:
+    if ((int)((uint)(ABS((fStack_20 - param_1) * fVar4 + -1.0) < 1e-06) << 0x1f) < 0) {
+      return;
+    }
+  }
+  else {
+    if (iVar2 < 0x7f) {
+      if (iVar2 == 0x6a) {
+        fVar4 = 255.0;
+        goto LAB_0c38ccd2;
+      }
+    }
+    else if (iVar2 - 0x81U < 3) {
+      fVar4 = 256.0;
+      goto LAB_0c38ccd2;
+    }
+    if ((int)fStack_20 == (int)param_1) {
+      return;
+    }
+  }
+LAB_0c38cca0:
+  uVar1 = func_0x0c486028();
+  (**(code **)(*param_2 + 0x58))(uVar1,param_2,iVar2);
+  return;
+}
+
+

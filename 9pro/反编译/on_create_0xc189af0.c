@@ -1,1 +1,11 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTg5YWYwICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZShpbnQgcGFyYW1fMSkKCnsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NTMpID0gMTsKICBlZGl0X2ltYWdlX21hc3NfZGF0YSgpOwogIHJldHVybjsKfQoKCg==
+// on_create @ 0xc189af0  (thumb)
+
+void on_create(int param_1)
+
+{
+  *(undefined1 *)(param_1 + 0x53) = 1;
+  edit_image_mass_data();
+  return;
+}
+
+

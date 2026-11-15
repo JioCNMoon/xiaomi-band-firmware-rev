@@ -1,1 +1,30 @@
-Ly8gIEAgMHhjMmY0YWE0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMmY0YWE0KHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IGluX2NyMTsKICB1bmRlZmluZWQ0IGluX2NyMjsKICB1bmRlZmluZWQ0IGluX2NyMTQ7CiAgdW5kZWZpbmVkNCBpbl9jcjE1OwogIHVuZGVmaW5lZDEgaW5fcTEgWzE2XTsKICB1bmRlZmluZWQ4IGluX2Q0OwogIHVuZGVmaW5lZDEgaW5fcTYgWzE2XTsKICB1bmRlZmluZWQ0IHVuYWZmX3MyODsKICB1bmRlZmluZWQxIGF1VmFyMiBbMTZdOwogIHVuZGVmaW5lZDEgaW5fcTE1IFsxNl07CiAgCiAgY29wcm9jZXNzb3JfZnVuY3Rpb24oMHhjLDYsMyxpbl9jcjIsaW5fY3IxLGluX2NyMTQpOwogIHVWYXIxID0gVmVjdG9yR2V0RWxlbWVudChpbl9kNCwzLDIsMCk7CiAgYXVWYXIyID0gVmVjdG9yRG91YmxlTXVsdGlwbHlMb25nKGluX3E2LHVWYXIxLDIsMCk7CiAgU2F0UShhdVZhcjIsMiwwKTsKICBjb3Byb2Nlc3Nvcl9mdW5jdGlvbigweGMsMHhjLDMsaW5fY3IyLGluX2NyMTUsaW5fY3IxNCk7CiAgU0hBMUhhc2hVcGRhdGVNYWpvcml0eShpbl9xMSx1bmFmZl9zMjgsaW5fcTE1KTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+//  @ 0xc2f4aa4  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c2f4aa4(void)
+
+{
+  undefined4 uVar1;
+  undefined4 in_cr1;
+  undefined4 in_cr2;
+  undefined4 in_cr14;
+  undefined4 in_cr15;
+  undefined1 in_q1 [16];
+  undefined8 in_d4;
+  undefined1 in_q6 [16];
+  undefined4 unaff_s28;
+  undefined1 auVar2 [16];
+  undefined1 in_q15 [16];
+  
+  coprocessor_function(0xc,6,3,in_cr2,in_cr1,in_cr14);
+  uVar1 = VectorGetElement(in_d4,3,2,0);
+  auVar2 = VectorDoubleMultiplyLong(in_q6,uVar1,2,0);
+  SatQ(auVar2,2,0);
+  coprocessor_function(0xc,0xc,3,in_cr2,in_cr15,in_cr14);
+  SHA1HashUpdateMajority(in_q1,unaff_s28,in_q15);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

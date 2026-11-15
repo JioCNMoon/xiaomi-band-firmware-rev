@@ -1,1 +1,23 @@
-Ly8gcmVhZF9yc3NpIEAgMHhjMTYxMGE2ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCByZWFkX3Jzc2kodWludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICB1bmRlZmluZWQ0IHVTdGFja18xMDsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja19jID0gMDsKICB1U3RhY2tfMTQgPSAweDcwMTsKICBpZiAocGFyYW1fMSA8IDgpIHsKICAgIHVTdGFja18xMCA9IHBhcmFtXzI7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzE3MDY3NChwYXJhbV8xLCZ1U3RhY2tfMTQscGFyYW1fMywweDcwMSxwYXJhbV8xKTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDB4ZmZmZmZmZmY7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// read_rssi @ 0xc1610a6  (FUN_0c3a2658)
+
+undefined4 read_rssi(uint param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_c = 0;
+  uStack_14 = 0x701;
+  if (param_1 < 8) {
+    uStack_10 = param_2;
+    uVar1 = func_0x0c170674(param_1,&uStack_14,param_3,0x701,param_1);
+  }
+  else {
+    uVar1 = 0xffffffff;
+  }
+  return uVar1;
+}
+
+

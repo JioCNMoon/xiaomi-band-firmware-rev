@@ -1,1 +1,10 @@
-Ly8gcGFyc2VGbG9hdCBAIDB4YzdkNDI0YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcGFyc2VGbG9hdCh2b2lkKQoKewogIEZVTl91bnJlc29sdmVkKCk7CiAgcmV0dXJuOwp9CgoK
+// parseFloat @ 0xc7d424c  (FUN_0c3a2658)
+
+void parseFloat(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

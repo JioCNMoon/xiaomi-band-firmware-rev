@@ -1,1 +1,17 @@
-Ly8gbWVkaWFfc2Vzc2lvbl9hc3luY19zZW5kIEAgMHhjNDI3ZWI4ICAodGh1bWIpCgp1bmRlZmluZWQ0Cm1lZGlhX3Nlc3Npb25fYXN5bmNfc2VuZCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICAKICB1U3RhY2tfYyA9IDA7CiAgaWYgKChwYXJhbV80ICE9IDMpICYmIChpVmFyMSA9IGZ1bmNfMHgwYzM1Y2EzNihwYXJhbV8xLCZ1U3RhY2tfYyksIGlWYXIxID09IDApKSB7CiAgICB1U3RhY2tfYyA9IDA7CiAgfQogIHJldHVybiB1U3RhY2tfYzsKfQoKCg==
+// media_session_async_send @ 0xc427eb8  (thumb)
+
+undefined4
+media_session_async_send(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  undefined4 uStack_c;
+  
+  uStack_c = 0;
+  if ((param_4 != 3) && (iVar1 = func_0x0c35ca36(param_1,&uStack_c), iVar1 == 0)) {
+    uStack_c = 0;
+  }
+  return uStack_c;
+}
+
+

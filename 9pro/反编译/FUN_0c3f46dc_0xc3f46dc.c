@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjM2Y0NmRjICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzZjQ2ZGMoaW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICBmbG9hdCBmVmFyNTsKICAKICBpZiAocGFyYW1fMSA9PSAoaW50ICopMHgwKSB7CiAgICBmVmFyNSA9IDAuMDsKICAgIGZ1bmNfMHgwYzE4YjNlMCg0LDB4MmM3NWM0MjAsMHgyYzc1YzNmYywweDQ1LDB4MmM3NWM0MjAsMHgyYzc1YzQ0OCwweGIwLDB4MmM3NWM0YTQpOwogIH0KICBlbHNlIHsKICAgIGlWYXI0ID0gcGFyYW1fMVsxXTsKICAgIGZWYXI1ID0gMC4wOwogICAgaWYgKDAgPCBpVmFyNCkgewogICAgICBpVmFyMiA9IDA7CiAgICAgIGRvIHsKICAgICAgICB3aGlsZSAoKCpwYXJhbV8xID09IDAgfHwgKGlWYXIzID0gcGFyYW1fMVsyXSwgaVZhcjMgPD0gaVZhcjIpKSkgewogICAgICAgICAgZnVuY18weDBjMThiM2UwKDQsMHgyYzc1YzQyMCwweDJjNzVjM2ZjLDB4NDUsMHgyYzc1YzQyMCwweDJjNzVjNDQ4LDB4N2UsMHgyYzc1YzRjNCk7CiAgICAgICAgICBpVmFyNCA9IHBhcmFtXzFbMV07CiAgICAgICAgICBpVmFyMiA9IGlWYXIyICsgMTsKICAgICAgICAgIGZWYXI1ID0gZlZhcjUgKyAwLjA7CiAgICAgICAgICBpZiAoaVZhcjQgPD0gaVZhcjIpIHsKICAgICAgICAgICAgcmV0dXJuIGZWYXI1OwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpVmFyMSA9IHBhcmFtXzFbM10gKyBpVmFyMjsKICAgICAgICBpVmFyMiA9IGlWYXIyICsgMTsKICAgICAgICBmVmFyNSA9IGZWYXI1ICsgKihmbG9hdCAqKSgqcGFyYW1fMSArIChpVmFyMSAtIGlWYXIzICogKGlWYXIxIC8gaVZhcjMpKSAqIDQpOwogICAgICB9IHdoaWxlIChpVmFyMiA8IGlWYXI0KTsKICAgIH0KICB9CiAgcmV0dXJuIGZWYXI1Owp9CgoK
+//  @ 0xc3f46dc  (thumb)
+
+float FUN_0c3f46dc(int *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  float fVar5;
+  
+  if (param_1 == (int *)0x0) {
+    fVar5 = 0.0;
+    func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0xb0,0x2c75c4a4);
+  }
+  else {
+    iVar4 = param_1[1];
+    fVar5 = 0.0;
+    if (0 < iVar4) {
+      iVar2 = 0;
+      do {
+        while ((*param_1 == 0 || (iVar3 = param_1[2], iVar3 <= iVar2))) {
+          func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
+          iVar4 = param_1[1];
+          iVar2 = iVar2 + 1;
+          fVar5 = fVar5 + 0.0;
+          if (iVar4 <= iVar2) {
+            return fVar5;
+          }
+        }
+        iVar1 = param_1[3] + iVar2;
+        iVar2 = iVar2 + 1;
+        fVar5 = fVar5 + *(float *)(*param_1 + (iVar1 - iVar3 * (iVar1 / iVar3)) * 4);
+      } while (iVar2 < iVar4);
+    }
+  }
+  return fVar5;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjODNiYWQwIEAgMHhjODNiYWQwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM4M2JhZDAoaW50ICpwYXJhbV8xKQoKewogICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDQpKSgpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c83bad0 @ 0xc83bad0  (FUN_0c3a2658)
+
+void FUN_0c83bad0(int *param_1)
+
+{
+  (**(code **)(*param_1 + 4))();
+  return;
+}
+
+

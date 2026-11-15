@@ -1,1 +1,14 @@
-Ly8gd3hjb2RlcGF5X3ByaW50ZiBAIDB4YzZmZTM5ZSAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgd3hjb2RlcGF5X3ByaW50ZihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjNmZjYjFjKCoqKHVuZGVmaW5lZDQgKiopKHBhcmFtXzEgKyA4KSxwYXJhbV80LCoodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDgpLAogICAgICAgICAgICAgICAgICAgICAgICAgIHBhcmFtXzQscGFyYW1fNCxwYXJhbV8yLHBhcmFtXzMpOwogIGZ1bmNfMHgwYzZmZTM5NihwYXJhbV8xLHBhcmFtXzEsdVZhcjEpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// wxcodepay_printf @ 0xc6fe39e  (FUN_0c3a2658)
+
+undefined4 wxcodepay_printf(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c6fcb1c(**(undefined4 **)(param_1 + 8),param_4,*(undefined4 **)(param_1 + 8),
+                          param_4,param_4,param_2,param_3);
+  func_0x0c6fe396(param_1,param_1,uVar1);
+  return uVar1;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMTk4NDI0ICAodGh1bWIpCgp1bmRlZmluZWQ0ICogRlVOXzBjMTk4NDI0KHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjNjc1ZTQwOwogIGRyYXdfZWRpdF9pdGVtKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc198424  (thumb)
+
+undefined4 * FUN_0c198424(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c675e40;
+  draw_edit_item();
+  return param_1;
+}
+
+

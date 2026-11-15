@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMzI3OWFhICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMyNzlhYShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGJ5dGUgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDEgKnB1VmFyMjsKICBpbnQgKnBpVmFyMzsKICAKICBpZiAocGFyYW1fMSA9PSAweDQxKSB7CiAgICBpZiAocGNSYW0yMDBkNTFiOCA9PSAoY29kZSAqKTB4MCkgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIHB1VmFyMiA9ICh1bmRlZmluZWQxICopZnVuY18weDBjMDcxMTcwKHBhcmFtXzQgKyAyKTsKICAgICpwdVZhcjIgPSAweGZmOwogICAgcHVWYXIyWzFdID0gcGFyYW1fNDsKICAgIGZ1bmNfMHgwYzQzNDlmMChwdVZhcjIgKyAyLHBhcmFtXzMsKHVpbnQpcGFyYW1fNCk7CiAgICAoKnBjUmFtMjAwZDUxYjgpKHB1VmFyMik7CiAgICBmdW5jXzB4MGMwNzA3OTAocHVWYXIyKTsKICB9CiAgZWxzZSBpZiAocGFyYW1fMSA9PSAweDdmKSB7CiAgICBpZiAocGNSYW0yMDBkNTFiOCA9PSAoY29kZSAqKTB4MCkgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgICgqcGNSYW0yMDBkNTFiOCkocGFyYW1fMyk7CiAgfQogIGVsc2UgewogICAgZm9yIChwaVZhcjMgPSAoaW50ICopMHgyMDBhZDAyODsgKnBpVmFyMyAhPSAtMTsgcGlWYXIzID0gcGlWYXIzICsgMikgewogICAgICBpZiAocGFyYW1fMSA9PSAqcGlWYXIzKSB7CiAgICAgICAgaWYgKChjb2RlICopcGlWYXIzWzFdID09IChjb2RlICopMHgwKSB7CiAgICAgICAgICByZXR1cm4gMDsKICAgICAgICB9CiAgICAgICAgdVZhcjEgPSAoKihjb2RlICopcGlWYXIzWzFdKShwYXJhbV8zKTsKICAgICAgICByZXR1cm4gdVZhcjE7CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc3279aa  (thumb)
+
+undefined4 FUN_0c3279aa(int param_1,undefined4 param_2,undefined4 param_3,byte param_4)
+
+{
+  undefined4 uVar1;
+  undefined1 *puVar2;
+  int *piVar3;
+  
+  if (param_1 == 0x41) {
+    if (pcRam200d51b8 == (code *)0x0) {
+      return 0;
+    }
+    puVar2 = (undefined1 *)func_0x0c071170(param_4 + 2);
+    *puVar2 = 0xff;
+    puVar2[1] = param_4;
+    func_0x0c4349f0(puVar2 + 2,param_3,(uint)param_4);
+    (*pcRam200d51b8)(puVar2);
+    func_0x0c070790(puVar2);
+  }
+  else if (param_1 == 0x7f) {
+    if (pcRam200d51b8 == (code *)0x0) {
+      return 0;
+    }
+    (*pcRam200d51b8)(param_3);
+  }
+  else {
+    for (piVar3 = (int *)0x200ad028; *piVar3 != -1; piVar3 = piVar3 + 2) {
+      if (param_1 == *piVar3) {
+        if ((code *)piVar3[1] == (code *)0x0) {
+          return 0;
+        }
+        uVar1 = (*(code *)piVar3[1])(param_3);
+        return uVar1;
+      }
+    }
+  }
+  return 0;
+}
+
+

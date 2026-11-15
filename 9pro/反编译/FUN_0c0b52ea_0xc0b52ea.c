@@ -1,1 +1,53 @@
-Ly8gIEAgMHhjMGI1MmVhICAodGh1bWIpCgp1aW50IEZVTl8wYzBiNTJlYShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgY2hhciBpbl9ORzsKICBjaGFyIGluX09WOwogIHVpbnQgdVN0YWNrXzIwOwogIGludCBpU3RhY2tfMWM7CiAgCiAgaWYgKGluX05HID09IGluX09WKSB7CiAgICBpVmFyMiA9IDE7CiAgfQogIGVsc2UgewogICAgaVZhcjIgPSAtMTsKICAgIHBhcmFtXzEgPSAtcGFyYW1fMTsKICB9CiAgaWYgKHBhcmFtXzIgPCAwKSB7CiAgICBpVmFyMiA9IC1pVmFyMjsKICAgIHBhcmFtXzIgPSAtcGFyYW1fMjsKICB9CiAgaWYgKChpbnQpcGFyYW1fMyA8IDApIHsKICAgIHBhcmFtXzMgPSAtcGFyYW1fMzsKICAgIGlWYXIyID0gLWlWYXIyOwogIH0KICBpZiAocGFyYW1fMyA9PSAwKSB7CiAgICBwYXJhbV8zID0gMHg3ZmZmZmZmZjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IHBhcmFtXzMgPj4gMTsKICAgIGlmICgweDFmYjY2IC0gKHBhcmFtXzMgPj4gMHgxMSkgPCAodWludCkocGFyYW1fMSArIHBhcmFtXzIpKSB7CiAgICAgIEZVTl8wYzBiNTI2YyhwYXJhbV8xLHBhcmFtXzIsJnVTdGFja18yMCk7CiAgICAgIGlTdGFja18xYyA9IGlTdGFja18xYyArICh1aW50KUNBUlJZNCh1VmFyMSx1U3RhY2tfMjApOwogICAgICBpZiAoaVN0YWNrXzFjID09IDApIHsKICAgICAgICBwYXJhbV8zID0gKHVWYXIxICsgdVN0YWNrXzIwKSAvIHBhcmFtXzM7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgcGFyYW1fMyA9IEZVTl8wYzBiNTI5ZShpU3RhY2tfMWMsdVZhcjEgKyB1U3RhY2tfMjAscGFyYW1fMyk7CiAgICAgIH0KICAgIH0KICAgIGVsc2UgewogICAgICBwYXJhbV8zID0gKHBhcmFtXzIgKiBwYXJhbV8xICsgdVZhcjEpIC8gcGFyYW1fMzsKICAgIH0KICB9CiAgaWYgKGlWYXIyID09IC0xKSB7CiAgICBwYXJhbV8zID0gLXBhcmFtXzM7CiAgfQogIHJldHVybiBwYXJhbV8zOwp9CgoK
+//  @ 0xc0b52ea  (thumb)
+
+uint FUN_0c0b52ea(int param_1,int param_2,uint param_3)
+
+{
+  uint uVar1;
+  int iVar2;
+  char in_NG;
+  char in_OV;
+  uint uStack_20;
+  int iStack_1c;
+  
+  if (in_NG == in_OV) {
+    iVar2 = 1;
+  }
+  else {
+    iVar2 = -1;
+    param_1 = -param_1;
+  }
+  if (param_2 < 0) {
+    iVar2 = -iVar2;
+    param_2 = -param_2;
+  }
+  if ((int)param_3 < 0) {
+    param_3 = -param_3;
+    iVar2 = -iVar2;
+  }
+  if (param_3 == 0) {
+    param_3 = 0x7fffffff;
+  }
+  else {
+    uVar1 = param_3 >> 1;
+    if (0x1fb66 - (param_3 >> 0x11) < (uint)(param_1 + param_2)) {
+      FUN_0c0b526c(param_1,param_2,&uStack_20);
+      iStack_1c = iStack_1c + (uint)CARRY4(uVar1,uStack_20);
+      if (iStack_1c == 0) {
+        param_3 = (uVar1 + uStack_20) / param_3;
+      }
+      else {
+        param_3 = FUN_0c0b529e(iStack_1c,uVar1 + uStack_20,param_3);
+      }
+    }
+    else {
+      param_3 = (param_2 * param_1 + uVar1) / param_3;
+    }
+  }
+  if (iVar2 == -1) {
+    param_3 = -param_3;
+  }
+  return param_3;
+}
+
+

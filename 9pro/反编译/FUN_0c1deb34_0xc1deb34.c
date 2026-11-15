@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMWRlYjM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFkZWIzNChpbnQgcGFyYW1fMSx1bmRlZmluZWQyIHBhcmFtXzIpCgp7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDRlKSA9IHBhcmFtXzI7CiAgZnVuY18weDBjMWJiMzhhKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1deb34  (thumb)
+
+void FUN_0c1deb34(int param_1,undefined2 param_2)
+
+{
+  *(undefined2 *)(param_1 + 0x4e) = param_2;
+  func_0x0c1bb38a();
+  return;
+}
+
+

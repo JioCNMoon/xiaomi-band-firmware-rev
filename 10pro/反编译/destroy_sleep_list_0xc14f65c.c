@@ -1,1 +1,11 @@
-Ly8gZGVzdHJveV9zbGVlcF9saXN0IEAgMHhjMTRmNjVjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIGRlc3Ryb3lfc2xlZXBfbGlzdCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2NjYTcyYzsKICBmdW5jXzB4MGMxNWNhNDgoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// destroy_sleep_list @ 0xc14f65c  (FUN_0c3a2658)
+
+undefined4 * destroy_sleep_list(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca72c;
+  func_0x0c15ca48();
+  return param_1;
+}
+
+

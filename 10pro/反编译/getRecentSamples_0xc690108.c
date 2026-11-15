@@ -1,1 +1,67 @@
-Ly8gZ2V0UmVjZW50U2FtcGxlcyBAIDB4YzY5MDEwOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgZ2V0UmVjZW50U2FtcGxlcyh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgdVZhcjMgPSAqcGFyYW1fMjsKICAqcGFyYW1fMSA9IHVWYXIzOwogIHVWYXIxID0gcGFyYW1fMlsxXTsKICBwYXJhbV8xWzFdID0gdVZhcjE7CiAgdVZhcjIgPSBwYXJhbV8yWzJdOwogIHBhcmFtXzFbMHgxNF0gPSB1VmFyMzsKICBwYXJhbV8xWzB4MTVdID0gdVZhcjE7CiAgcGFyYW1fMVsyXSA9IHVWYXIyOwogIHBhcmFtXzFbMHgxNl0gPSB1VmFyMjsKICB1VmFyMyA9IHBhcmFtXzJbMHhiXTsKICBwYXJhbV8xWzZdID0gdVZhcjM7CiAgdVZhcjEgPSBwYXJhbV8yWzB4Y107CiAgcGFyYW1fMVs3XSA9IHVWYXIxOwogIHVWYXIyID0gcGFyYW1fMlsweGRdOwogIHBhcmFtXzFbMHgyNmFdID0gdVZhcjM7CiAgcGFyYW1fMVs4XSA9IHVWYXIyOwogIHBhcmFtXzFbMHgyNmJdID0gdVZhcjE7CiAgcGFyYW1fMVsweDI2Y10gPSB1VmFyMjsKICB1VmFyMyA9IHBhcmFtXzJbM107CiAgcGFyYW1fMVszXSA9IHVWYXIzOwogIHVWYXIxID0gcGFyYW1fMls0XTsKICBwYXJhbV8xWzRdID0gdVZhcjE7CiAgdVZhcjIgPSBwYXJhbV8yWzVdOwogIHBhcmFtXzFbMHgxY10gPSB1VmFyMzsKICBwYXJhbV8xWzB4MWRdID0gdVZhcjE7CiAgcGFyYW1fMVs1XSA9IHVWYXIyOwogIHBhcmFtXzFbMHgxZV0gPSB1VmFyMjsKICB1VmFyMyA9IHBhcmFtXzJbNl07CiAgcGFyYW1fMVs5XSA9IHVWYXIzOwogIHVWYXIxID0gcGFyYW1fMls3XTsKICBwYXJhbV8xWzEwXSA9IHVWYXIxOwogIHVWYXIyID0gcGFyYW1fMls4XTsKICBwYXJhbV8xWzB4MmJdID0gdVZhcjM7CiAgcGFyYW1fMVsweDJjXSA9IHVWYXIxOwogIHBhcmFtXzFbMHhiXSA9IHVWYXIyOwogIHBhcmFtXzFbMHgyZF0gPSB1VmFyMjsKICB1VmFyMyA9IHBhcmFtXzJbMHhlXTsKICBwYXJhbV8xWzB4ZV0gPSB1VmFyMzsKICB1VmFyMiA9IHBhcmFtXzJbMHhmXTsKICBwYXJhbV8xWzB4Zl0gPSB1VmFyMjsKICB1VmFyMSA9IHBhcmFtXzJbMHgxMF07CiAgcGFyYW1fMVsweDEwXSA9IHVWYXIxOwogIHBhcmFtXzFbMHg0MDBdID0gdVZhcjM7CiAgcGFyYW1fMVsweDQwMV0gPSB1VmFyMjsKICBwYXJhbV8xWzB4NDAyXSA9IHVWYXIxOwogIHVWYXIzID0gcGFyYW1fMlsweDExXTsKICBwYXJhbV8xWzB4MTFdID0gdVZhcjM7CiAgdVZhcjEgPSBwYXJhbV8yWzB4MTJdOwogIHBhcmFtXzFbMHgxMl0gPSB1VmFyMTsKICB1VmFyMiA9IHBhcmFtXzJbMHgxM107CiAgcGFyYW1fMVsweDEzXSA9IHVWYXIyOwogIHBhcmFtXzFbMHgxNWJkXSA9IHVWYXIzOwogIHBhcmFtXzFbMHgxNWJlXSA9IHVWYXIxOwogIHBhcmFtXzFbMHgxNWJmXSA9IHVWYXIyOwogIHJldHVybiAwOwp9CgoK
+// getRecentSamples @ 0xc690108  (FUN_0c3a2658)
+
+undefined4 getRecentSamples(undefined4 *param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  uVar3 = *param_2;
+  *param_1 = uVar3;
+  uVar1 = param_2[1];
+  param_1[1] = uVar1;
+  uVar2 = param_2[2];
+  param_1[0x14] = uVar3;
+  param_1[0x15] = uVar1;
+  param_1[2] = uVar2;
+  param_1[0x16] = uVar2;
+  uVar3 = param_2[0xb];
+  param_1[6] = uVar3;
+  uVar1 = param_2[0xc];
+  param_1[7] = uVar1;
+  uVar2 = param_2[0xd];
+  param_1[0x26a] = uVar3;
+  param_1[8] = uVar2;
+  param_1[0x26b] = uVar1;
+  param_1[0x26c] = uVar2;
+  uVar3 = param_2[3];
+  param_1[3] = uVar3;
+  uVar1 = param_2[4];
+  param_1[4] = uVar1;
+  uVar2 = param_2[5];
+  param_1[0x1c] = uVar3;
+  param_1[0x1d] = uVar1;
+  param_1[5] = uVar2;
+  param_1[0x1e] = uVar2;
+  uVar3 = param_2[6];
+  param_1[9] = uVar3;
+  uVar1 = param_2[7];
+  param_1[10] = uVar1;
+  uVar2 = param_2[8];
+  param_1[0x2b] = uVar3;
+  param_1[0x2c] = uVar1;
+  param_1[0xb] = uVar2;
+  param_1[0x2d] = uVar2;
+  uVar3 = param_2[0xe];
+  param_1[0xe] = uVar3;
+  uVar2 = param_2[0xf];
+  param_1[0xf] = uVar2;
+  uVar1 = param_2[0x10];
+  param_1[0x10] = uVar1;
+  param_1[0x400] = uVar3;
+  param_1[0x401] = uVar2;
+  param_1[0x402] = uVar1;
+  uVar3 = param_2[0x11];
+  param_1[0x11] = uVar3;
+  uVar1 = param_2[0x12];
+  param_1[0x12] = uVar1;
+  uVar2 = param_2[0x13];
+  param_1[0x13] = uVar2;
+  param_1[0x15bd] = uVar3;
+  param_1[0x15be] = uVar1;
+  param_1[0x15bf] = uVar2;
+  return 0;
+}
+
+

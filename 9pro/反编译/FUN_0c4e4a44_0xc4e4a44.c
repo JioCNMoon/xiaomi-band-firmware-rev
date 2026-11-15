@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGU0YTQ0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRlNGE0NCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMxZmY4NmUoKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc4e4a44  (thumb)
+
+undefined4 FUN_0c4e4a44(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c1ff86e();
+  return uVar1;
+}
+
+

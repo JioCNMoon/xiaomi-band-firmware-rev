@@ -1,1 +1,10 @@
-Ly8gc2V0X3N0eWxlIEAgMHhjN2Q2YTk0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzZXRfc3R5bGUodm9pZCkKCnsKICBmdW5jXzB4MGMyMTAyYzQoKTsKICByZXR1cm47Cn0KCgo=
+// set_style @ 0xc7d6a94  (FUN_0c3a2658)
+
+void set_style(void)
+
+{
+  func_0x0c2102c4();
+  return;
+}
+
+

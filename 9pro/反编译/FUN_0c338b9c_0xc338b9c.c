@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMzM4YjljICAodGh1bWIpCgppbnQgRlVOXzBjMzM4YjljKGludCAqcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgcmV0dXJuICpwYXJhbV8xIC0gKnBhcmFtXzI7Cn0KCgo=
+//  @ 0xc338b9c  (thumb)
+
+int FUN_0c338b9c(int *param_1,int *param_2)
+
+{
+  return *param_1 - *param_2;
+}
+
+

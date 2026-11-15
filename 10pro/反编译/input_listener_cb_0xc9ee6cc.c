@@ -1,1 +1,10 @@
-Ly8gaW5wdXRfbGlzdGVuZXJfY2IgQCAweGM5ZWU2Y2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGlucHV0X2xpc3RlbmVyX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBzaWxlbnRfb3RhX2NvbmRpdGlvbl9jaGVjayhwYXJhbV8xLDB4MWMwNmJjOTEpOwogIHJldHVybjsKfQoKCg==
+// input_listener_cb @ 0xc9ee6cc  (FUN_0c3a2658)
+
+void input_listener_cb(undefined4 param_1)
+
+{
+  silent_ota_condition_check(param_1,0x1c06bc91);
+  return;
+}
+
+

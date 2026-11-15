@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMGY3NTA4ICAodGh1bWIpCgp1aW50IEZVTl8wYzBmNzUwOChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdWludCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBwYXJhbV8zID0gcGFyYW1fMyBeIHBhcmFtXzI7CiAgZm9yICg7IHBhcmFtXzQgPD0gcGFyYW1fMjsgcGFyYW1fMiA9IHBhcmFtXzIgLSBwYXJhbV80KSB7CiAgICBwYXJhbV8zID0gcGFyYW1fMyBeIChwYXJhbV8zID4+IDIpICsgcGFyYW1fMyAqIDB4MjAgKyAodWludCkqKGJ5dGUgKikocGFyYW1fMSArIC0xICsgcGFyYW1fMik7CiAgfQogIHJldHVybiBwYXJhbV8zOwp9CgoK
+//  @ 0xc0f7508  (thumb)
+
+uint FUN_0c0f7508(int param_1,uint param_2,uint param_3,uint param_4)
+
+{
+  param_3 = param_3 ^ param_2;
+  for (; param_4 <= param_2; param_2 = param_2 - param_4) {
+    param_3 = param_3 ^ (param_3 >> 2) + param_3 * 0x20 + (uint)*(byte *)(param_1 + -1 + param_2);
+  }
+  return param_3;
+}
+
+

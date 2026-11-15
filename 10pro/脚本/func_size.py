@@ -1,1 +1,80 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIK6K6h566X5q+P5Liq55uu5qCH5Ye95pWw55qE57K+56Gu5a2X6IqC6IyD5Zu0ICjlnLDlnYAsIOWQjeWtlywgc2l6ZSksIOS+myBHaGlkcmEg5bu65Ye95pWw5L2TLgoK5Ye95pWw6L6555WM5Yik5a6aOgogIDEuIOS7juWFpeWPo+mhuuW6j+WPjeaxh+e8lgogIDIuIOmBh+WIsCBwb3Agey4uLHBjfSAvIGJ4IGxyIC0+IOWHveaVsOe7k+adnyAo5ZCr6K+l5oyH5LukKQogIDMuIOmBh+WIsOaXoOadoeS7tui3s+i9rCAoYi9iLncpIC0+IOe7k+adn+S6jui3s+i9rOaMh+S7pCArIDQKICA0LiDmnIDlpJogMHg4MDAg5a2X6IqCCiIiIgppbXBvcnQgc3RydWN0LCBqc29uLCBzeXMsIG9zLCBjb2xsZWN0aW9ucwoKQkFTRSA9IDB4MEMwMDAwMDAKRlcgPSBzeXMuYXJndlsxXSBpZiBsZW4oc3lzLmFyZ3YpID4gMSBlbHNlICd2ZWxhX2FwLmJpbicKT1VUID0gc3lzLmFyZ3ZbMl0gaWYgbGVuKHN5cy5hcmd2KSA+IDIgZWxzZSAnYW5hbHlzaXMnClRTViA9IHN5cy5hcmd2WzNdIGlmIGxlbihzeXMuYXJndikgPiAzIGVsc2Ugb3MucGF0aC5qb2luKE9VVCwgJ3RhcmdldHMudHN2JykKCmRhdGEgPSBvcGVuKEZXLCAncmInKS5yZWFkKCkKTiA9IGxlbihkYXRhKQpJTUcgPSBtaW4oTiwgMHhEMzAwMDApCgppbXBvcnQgY2Fwc3RvbmUKbWQgPSBjYXBzdG9uZS5DcyhjYXBzdG9uZS5DU19BUkNIX0FSTSwgY2Fwc3RvbmUuQ1NfTU9ERV9USFVNQikKCiMg5omA5pyJIHByb2xvZ3VlLCDnlKjkuo7ovrnnlYzmlLblsL4KcHJvID0gc2V0KCkKZm9yIG9mZiBpbiByYW5nZSgweDEwLCBJTUcgLSAyLCAyKToKICAgIGh3ID0gc3RydWN0LnVucGFja19mcm9tKCc8SCcsIGRhdGEsIG9mZilbMF0KICAgIGlmIChodyAmIDB4RkYwMCkgPT0gMHhCNTAwOgogICAgICAgIHByby5hZGQoQkFTRSArIG9mZikKCmRlZiBmdW5jX3NpemUoYWRkcik6CiAgICBvZmYgPSBhZGRyIC0gQkFTRQogICAgaWYgb2ZmIDwgMCBvciBvZmYgPj0gSU1HOiByZXR1cm4gMAogICAgY3VyID0gb2ZmOyBuID0gMDsgbGFzdCA9IG9mZgogICAgd2hpbGUgbiA8IDB4ODAwIGFuZCBjdXIgKyAyIDw9IElNRzoKICAgICAgICBodyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEgnLCBkYXRhLCBjdXIpWzBdCiAgICAgICAgbG4gPSA0IGlmIChodyAmIDB4RjgwMCkgaW4gKDB4RTgwMCwgMHhGMDAwLCAweEY4MDApIGVsc2UgMgogICAgICAgIHRyeToKICAgICAgICAgICAgbHN0ID0gbGlzdChtZC5kaXNhc20oZGF0YVtjdXI6Y3VyK2xuXSwgQkFTRSArIGN1cikpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgYnJlYWsKICAgICAgICBpZiBub3QgbHN0OiBicmVhawogICAgICAgIGlucyA9IGxzdFswXQogICAgICAgIGN1ciArPSBsbjsgbiArPSAxOyBsYXN0ID0gY3VyCiAgICAgICAgaWYgaW5zLm1uZW1vbmljID09ICdwb3AnIGFuZCAncGMnIGluIGlucy5vcF9zdHI6CiAgICAgICAgICAgIHJldHVybiBsYXN0IC0gb2ZmCiAgICAgICAgaWYgaW5zLm1uZW1vbmljID09ICdieCcgYW5kICdscicgaW4gaW5zLm9wX3N0cjoKICAgICAgICAgICAgcmV0dXJuIGxhc3QgLSBvZmYKICAgICAgICBpZiBpbnMubW5lbW9uaWMgaW4gKCdiJywgJ2IudycpOgogICAgICAgICAgICAjIOaXoOadoeS7tui3s+i9rCAtPiDlh73mlbDnu5PmnZ8gKOS9huWPr+iDveacieWkmuWHuuWPoywg5Y+W5Yiw5LiL5LiA5LiqIHByb2xvZ3VlKQogICAgICAgICAgICBueHQgPSBCQVNFICsgY3VyCiAgICAgICAgICAgIHJldHVybiBsYXN0IC0gb2ZmCiAgICAgICAgIyDpgYfliLDkuIvkuIDkuKogcHJvbG9ndWUg5LiU5bey5omn6KGMID49NCDmnaEgLT4g6K+05piO5rKh5om+5Yiw5Ye65Y+jLCDmiKrmlq0KICAgICAgICBpZiBuID49IDQgYW5kIChCQVNFICsgY3VyKSBpbiBwcm86CiAgICAgICAgICAgIHJldHVybiBsYXN0IC0gb2ZmCiAgICByZXR1cm4gbGFzdCAtIG9mZgoKcm93cyA9IFtdCmZvciBsaW5lIGluIG9wZW4oVFNWKToKICAgIGxpbmUgPSBsaW5lLnJzdHJpcCgnXG4nKQogICAgaWYgbm90IGxpbmUgb3IgbGluZS5zdGFydHN3aXRoKCcjJyk6IGNvbnRpbnVlCiAgICBwID0gbGluZS5zcGxpdCgnXHQnKQogICAgaWYgbGVuKHApIDwgMjogY29udGludWUKICAgIHRyeToKICAgICAgICBhID0gaW50KHBbMF0sIDE2KQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICBjb250aW51ZQogICAgc3ogPSBmdW5jX3NpemUoYSkKICAgIHJvd3MuYXBwZW5kKChhLCBwWzFdLCBzeikpCgp3aXRoIG9wZW4ob3MucGF0aC5qb2luKE9VVCwgJ3RhcmdldHMyLnRzdicpLCAndycpIGFzIGY6CiAgICBmLndyaXRlKCcjIGFkZHJcdG5hbWVcdHNpemVcbicpCiAgICBmb3IgYSwgbiwgcyBpbiByb3dzOgogICAgICAgIGYud3JpdGUoJzB4JTA4WFx0JXNcdDB4JVhcbicgJSAoYSwgbiwgcykpCgpwcmludCgnWytdICVkIGZ1bmN0aW9ucycgJSBsZW4ocm93cykpCmZvciBhLCBuLCBzIGluIHJvd3M6CiAgICBwcmludCgnICAgMHglMDhYICAlLTM2cyBzaXplPTB4JVggKCVkKScgJSAoYSwgbiwgcywgcykpCg==
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+计算每个目标函数的精确字节范围 (地址, 名字, size), 供 Ghidra 建函数体.
+
+函数边界判定:
+  1. 从入口顺序反汇编
+  2. 遇到 pop {..,pc} / bx lr -> 函数结束 (含该指令)
+  3. 遇到无条件跳转 (b/b.w) -> 结束于跳转指令 + 4
+  4. 最多 0x800 字节
+"""
+import struct, json, sys, os, collections
+
+BASE = 0x0C000000
+FW = sys.argv[1] if len(sys.argv) > 1 else 'vela_ap.bin'
+OUT = sys.argv[2] if len(sys.argv) > 2 else 'analysis'
+TSV = sys.argv[3] if len(sys.argv) > 3 else os.path.join(OUT, 'targets.tsv')
+
+data = open(FW, 'rb').read()
+N = len(data)
+IMG = min(N, 0xD30000)
+
+import capstone
+md = capstone.Cs(capstone.CS_ARCH_ARM, capstone.CS_MODE_THUMB)
+
+# 所有 prologue, 用于边界收尾
+pro = set()
+for off in range(0x10, IMG - 2, 2):
+    hw = struct.unpack_from('<H', data, off)[0]
+    if (hw & 0xFF00) == 0xB500:
+        pro.add(BASE + off)
+
+def func_size(addr):
+    off = addr - BASE
+    if off < 0 or off >= IMG: return 0
+    cur = off; n = 0; last = off
+    while n < 0x800 and cur + 2 <= IMG:
+        hw = struct.unpack_from('<H', data, cur)[0]
+        ln = 4 if (hw & 0xF800) in (0xE800, 0xF000, 0xF800) else 2
+        try:
+            lst = list(md.disasm(data[cur:cur+ln], BASE + cur))
+        except Exception:
+            break
+        if not lst: break
+        ins = lst[0]
+        cur += ln; n += 1; last = cur
+        if ins.mnemonic == 'pop' and 'pc' in ins.op_str:
+            return last - off
+        if ins.mnemonic == 'bx' and 'lr' in ins.op_str:
+            return last - off
+        if ins.mnemonic in ('b', 'b.w'):
+            # 无条件跳转 -> 函数结束 (但可能有多出口, 取到下一个 prologue)
+            nxt = BASE + cur
+            return last - off
+        # 遇到下一个 prologue 且已执行 >=4 条 -> 说明没找到出口, 截断
+        if n >= 4 and (BASE + cur) in pro:
+            return last - off
+    return last - off
+
+rows = []
+for line in open(TSV):
+    line = line.rstrip('\n')
+    if not line or line.startswith('#'): continue
+    p = line.split('\t')
+    if len(p) < 2: continue
+    try:
+        a = int(p[0], 16)
+    except Exception:
+        continue
+    sz = func_size(a)
+    rows.append((a, p[1], sz))
+
+with open(os.path.join(OUT, 'targets2.tsv'), 'w') as f:
+    f.write('# addr\tname\tsize\n')
+    for a, n, s in rows:
+        f.write('0x%08X\t%s\t0x%X\n' % (a, n, s))
+
+print('[+] %d functions' % len(rows))
+for a, n, s in rows:
+    print('   0x%08X  %-36s size=0x%X (%d)' % (a, n, s, s))

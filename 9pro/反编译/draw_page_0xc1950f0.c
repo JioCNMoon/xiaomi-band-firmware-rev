@@ -1,1 +1,18 @@
-Ly8gZHJhd19wYWdlIEAgMHhjMTk1MGYwICAodGh1bWIpCgp2b2lkIGRyYXdfcGFnZSh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICAKICBpZiAoKihpbnQgKikodW5hZmZfcjQgKyAweDYxMykgPT0gMCkgewogICAgcGlsbGFyX3JlZnJlc2goKTsKICB9CiAgaWYgKCooc2hvcnQgKikodW5hZmZfcjQgKyAweDYxOSkgPT0gMCkgewogICAgcGlsbGFyX3JlZnJlc2goKTsKICB9CiAgYWxhcm1fY2IoKTsKICByZXR1cm47Cn0KCgo=
+// draw_page @ 0xc1950f0  (thumb)
+
+void draw_page(void)
+
+{
+  int unaff_r4;
+  
+  if (*(int *)(unaff_r4 + 0x613) == 0) {
+    pillar_refresh();
+  }
+  if (*(short *)(unaff_r4 + 0x619) == 0) {
+    pillar_refresh();
+  }
+  alarm_cb();
+  return;
+}
+
+

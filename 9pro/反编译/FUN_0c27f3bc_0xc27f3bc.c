@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMjdmM2JjICAodGh1bWIpCgpsb25nbG9uZyBGVU5fMGMyN2YzYmModm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdWludCBpbl9yMzsKICB1aW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNzsKICBsb25nbG9uZyBsVmFyMjsKICAKICBpVmFyMSA9ICooaW50ICopKHVuYWZmX3I3ICsgNCk7CiAgbFZhcjIgPSBmdW5jXzB4MGM0ODZhMjQoKihpbnQgKikodW5hZmZfcjcgKyA4KSwqKGludCAqKSh1bmFmZl9yNyArIDgpID4+IDB4MWYsMTAwMDAwMCwwKTsKICByZXR1cm4gbFZhcjIgKyBDT05DQVQ0NChpbl9yMyAqIGlWYXIxICsgKGludCkoKHVsb25nbG9uZyl1bmFmZl9yNCAqICh1bG9uZ2xvbmcpaW5fcjMgPj4gMHgyMCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgKGludCkoKHVsb25nbG9uZyl1bmFmZl9yNCAqICh1bG9uZ2xvbmcpaW5fcjMpKTsKfQoKCg==
+//  @ 0xc27f3bc  (thumb)
+
+longlong FUN_0c27f3bc(void)
+
+{
+  int iVar1;
+  uint in_r3;
+  uint unaff_r4;
+  int unaff_r7;
+  longlong lVar2;
+  
+  iVar1 = *(int *)(unaff_r7 + 4);
+  lVar2 = func_0x0c486a24(*(int *)(unaff_r7 + 8),*(int *)(unaff_r7 + 8) >> 0x1f,1000000,0);
+  return lVar2 + CONCAT44(in_r3 * iVar1 + (int)((ulonglong)unaff_r4 * (ulonglong)in_r3 >> 0x20),
+                          (int)((ulonglong)unaff_r4 * (ulonglong)in_r3));
+}
+
+

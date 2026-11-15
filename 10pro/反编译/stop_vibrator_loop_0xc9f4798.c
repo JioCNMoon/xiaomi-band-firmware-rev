@@ -1,1 +1,13 @@
-Ly8gc3RvcF92aWJyYXRvcl9sb29wIEAgMHhjOWY0Nzk4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzdG9wX3ZpYnJhdG9yX2xvb3AodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBpc190ZW1wX2xpc3RfYWRkX21zZyhwYXJhbV8yLDB4ZmZmZmZmZmYscGFyYW1fMyxwYXJhbV8yLHBhcmFtXzQpOwogIGZ1bmNfMHgwYzk5ZmY0OChwYXJhbV8xLHVWYXIxKTsKICByZXR1cm47Cn0KCgo=
+// stop_vibrator_loop @ 0xc9f4798  (FUN_0c3a2658)
+
+void stop_vibrator_loop(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = is_temp_list_add_msg(param_2,0xffffffff,param_3,param_2,param_4);
+  func_0x0c99ff48(param_1,uVar1);
+  return;
+}
+
+

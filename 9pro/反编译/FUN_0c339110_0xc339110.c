@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMzM5MTEwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzOTExMCh2b2lkKQoKewogIGludCAqaW5fcjM7CiAgCiAgaWYgKCppbl9yMyAhPSAwKSB7CiAgICAoKiooY29kZSAqKikoKmluX3IzICsgNCkpKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc339110  (thumb)
+
+void FUN_0c339110(void)
+
+{
+  int *in_r3;
+  
+  if (*in_r3 != 0) {
+    (**(code **)(*in_r3 + 4))();
+  }
+  return;
+}
+
+

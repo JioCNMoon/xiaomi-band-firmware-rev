@@ -1,1 +1,19 @@
-Ly8gTEVfUmVhZF9SRl9QYXRoX0NvbXBlbnNhdGlvbiBAIDB4YzNhMTU1NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgTEVfUmVhZF9SRl9QYXRoX0NvbXBlbnNhdGlvbih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8xICsgMHg5OSkgPSAwOwogIGlmICgoKGludCAqKXBhcmFtXzFbMHgxZV0gIT0gKGludCAqKTB4MCkgJiYKICAgICAoaVZhcjEgPSAoKiooY29kZSAqKikoKihpbnQgKilwYXJhbV8xWzB4MWVdICsgOCkpKCksIGlWYXIxICE9IDApKSB7CiAgICBmdW5jXzB4MGMyMjk3YTAoKnBhcmFtXzEscGFyYW1fMSArIDB4NDgsdVJhbTJjZDQ2NTA4KTsKICAgICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweDk5KSA9IDE7CiAgICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjc4OWRjLDB4MmNiNzgzMDgsMHgyY2I3ODcxNCwqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NDgpKTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+// LE_Read_RF_Path_Compensation @ 0xc3a1554  (FUN_0c3a2658)
+
+void LE_Read_RF_Path_Compensation(undefined4 *param_1)
+
+{
+  int iVar1;
+  
+  *(undefined1 *)((int)param_1 + 0x99) = 0;
+  if (((int *)param_1[0x1e] != (int *)0x0) &&
+     (iVar1 = (**(code **)(*(int *)param_1[0x1e] + 8))(), iVar1 != 0)) {
+    func_0x0c2297a0(*param_1,param_1 + 0x48,uRam2cd46508);
+    *(undefined1 *)((int)param_1 + 0x99) = 1;
+    func_0x0c130d20(6,0x2cb789dc,0x2cb78308,0x2cb78714,*(undefined1 *)(param_1 + 0x48));
+    return;
+  }
+  return;
+}
+
+

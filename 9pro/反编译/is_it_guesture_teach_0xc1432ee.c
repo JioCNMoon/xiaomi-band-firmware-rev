@@ -1,1 +1,17 @@
-Ly8gaXNfaXRfZ3Vlc3R1cmVfdGVhY2ggQCAweGMxNDMyZWUgICh0aHVtYikKCnZvaWQgaXNfaXRfZ3Vlc3R1cmVfdGVhY2goaW50IHBhcmFtXzEpCgp7CiAgaW50IGlTdGFja18xODsKICBpbnQgaVN0YWNrXzE0OwogIGludCBpU3RhY2tfMTA7CiAgCiAgaVN0YWNrXzE4ID0gcGFyYW1fMSAvIDEwMDA7CiAgaVN0YWNrXzEwID0gKHBhcmFtXzEgJSAxMDAwKSAqIDEwMDA7CiAgaVN0YWNrXzE0ID0gaVN0YWNrXzE4ID4+IDB4MWY7CiAgZnVuY18weDBjMmZmODM0KDAsMCwwLDAsJmlTdGFja18xOCk7CiAgcmV0dXJuOwp9CgoK
+// is_it_guesture_teach @ 0xc1432ee  (thumb)
+
+void is_it_guesture_teach(int param_1)
+
+{
+  int iStack_18;
+  int iStack_14;
+  int iStack_10;
+  
+  iStack_18 = param_1 / 1000;
+  iStack_10 = (param_1 % 1000) * 1000;
+  iStack_14 = iStack_18 >> 0x1f;
+  func_0x0c2ff834(0,0,0,0,&iStack_18);
+  return;
+}
+
+

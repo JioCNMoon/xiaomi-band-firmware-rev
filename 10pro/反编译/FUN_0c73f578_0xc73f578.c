@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjNzNmNTc4IEAgMHhjNzNmNTc4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3M2Y1NzgodW5kZWZpbmVkMiAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzczYjFiNChwYXJhbV8yKTsKICBpZiAodVZhcjEgIT0gMCkgewogICAgdVZhcjEgPSAodWludCkqKHVzaG9ydCAqKSgqKGludCAqKSh1VmFyMSArIDQpICsgMHgyNCk7CiAgfQogICpwYXJhbV8xID0gKHNob3J0KXVWYXIxOwogIHJldHVybjsKfQoKCg==
+// FUN_0c73f578 @ 0xc73f578  (FUN_0c3a2658)
+
+void FUN_0c73f578(undefined2 *param_1,undefined4 param_2)
+
+{
+  uint uVar1;
+  
+  uVar1 = func_0x0c73b1b4(param_2);
+  if (uVar1 != 0) {
+    uVar1 = (uint)*(ushort *)(*(int *)(uVar1 + 4) + 0x24);
+  }
+  *param_1 = (short)uVar1;
+  return;
+}
+
+

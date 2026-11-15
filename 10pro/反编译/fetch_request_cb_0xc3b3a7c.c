@@ -1,1 +1,14 @@
-Ly8gZmV0Y2hfcmVxdWVzdF9jYiBAIDB4YzNiM2E3YyAgKEZVTl8wYzNhMjY1OCkKCmludCBmZXRjaF9yZXF1ZXN0X2NiKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzEzMTY2NCgwKTsKICBpVmFyMiA9IGZ1bmNfMHgwYzM2ZjZmYygpOwogIHJldHVybiBpVmFyMSAtIGlWYXIyOwp9CgoK
+// fetch_request_cb @ 0xc3b3a7c  (FUN_0c3a2658)
+
+int fetch_request_cb(void)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = func_0x0c131664(0);
+  iVar2 = func_0x0c36f6fc();
+  return iVar1 - iVar2;
+}
+
+

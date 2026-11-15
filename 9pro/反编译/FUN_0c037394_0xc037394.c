@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjMDM3Mzk0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMDM3Mzk0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgKnVuYWZmX3I1OwogIHVuZGVmaW5lZDQgdW5hZmZfcjY7CiAgY29kZSAqVU5SRUNPVkVSRURfSlVNUFRBQkxFOwogIGNoYXIgaW5fT1Y7CiAgCiAgKnVuYWZmX3I1ID0gcGFyYW1fMTsKICB1bmFmZl9yNVsxXSA9IHBhcmFtXzI7CiAgdW5hZmZfcjVbMl0gPSBwYXJhbV8zOwogIHVuYWZmX3I1WzNdID0gdW5hZmZfcjU7CiAgdW5hZmZfcjVbNF0gPSB1bmFmZl9yNjsKICBpZiAoaW5fT1YgIT0gJ1wwJykgewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICAgIGhhbHRfYmFkZGF0YSgpOwogIH0KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBDb3VsZCBub3QgcmVjb3ZlciBqdW1wdGFibGUgYXQgMHgwYzAzN2Q1Yy4gVG9vIG1hbnkgYnJhbmNoZXMgKi8KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBUcmVhdGluZyBpbmRpcmVjdCBqdW1wIGFzIGNhbGwgKi8KICAoKlVOUkVDT1ZFUkVEX0pVTVBUQUJMRSkoMHhhNiwweDE4MywweGI5LDB4YWQscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc037394  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c037394(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 *unaff_r5;
+  undefined4 unaff_r6;
+  code *UNRECOVERED_JUMPTABLE;
+  char in_OV;
+  
+  *unaff_r5 = param_1;
+  unaff_r5[1] = param_2;
+  unaff_r5[2] = param_3;
+  unaff_r5[3] = unaff_r5;
+  unaff_r5[4] = unaff_r6;
+  if (in_OV != '\0') {
+                    /* WARNING: Bad instruction - Truncating control flow here */
+    halt_baddata();
+  }
+                    /* WARNING: Could not recover jumptable at 0x0c037d5c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)(0xa6,0x183,0xb9,0xad,param_3);
+  return;
+}
+
+

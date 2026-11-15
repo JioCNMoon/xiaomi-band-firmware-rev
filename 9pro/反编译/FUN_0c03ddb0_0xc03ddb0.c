@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMDNkZGIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzAzZGRiMCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdWludCB1VmFyMjsKICAKICB1VmFyMSA9IHVSYW0yMDBiMTFjODsKICB1VmFyMiA9IHVSYW0yMDBiMTFjMDsKICB1UmFtMjAwYjExYzAgPSB1UmFtMjAwYjExYzQ7CiAgdVZhcjIgPSB1VmFyMiBeIHVWYXIyIDw8IDB4YjsKICB1UmFtMjAwYjExYzggPSB1UmFtMjAwYjExY2M7CiAgdVJhbTIwMGIxMWM0ID0gdVZhcjE7CiAgdVJhbTIwMGIxMWNjID0gdVJhbTIwMGIxMWNjIF4gdVJhbTIwMGIxMWNjID4+IDB4MTMgXiB1VmFyMiBeIHVWYXIyID4+IDg7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc03ddb0  (thumb)
+
+void FUN_0c03ddb0(void)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  
+  uVar1 = uRam200b11c8;
+  uVar2 = uRam200b11c0;
+  uRam200b11c0 = uRam200b11c4;
+  uVar2 = uVar2 ^ uVar2 << 0xb;
+  uRam200b11c8 = uRam200b11cc;
+  uRam200b11c4 = uVar1;
+  uRam200b11cc = uRam200b11cc ^ uRam200b11cc >> 0x13 ^ uVar2 ^ uVar2 >> 8;
+  return;
+}
+
+

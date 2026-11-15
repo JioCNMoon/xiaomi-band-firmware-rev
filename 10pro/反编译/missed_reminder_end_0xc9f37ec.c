@@ -1,1 +1,11 @@
-Ly8gbWlzc2VkX3JlbWluZGVyX2VuZCBAIDB4YzlmMzdlYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbWlzc2VkX3JlbWluZGVyX2VuZCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaXNfdGVtcF9saXN0X2FkZF9tc2cocGFyYW1fMSwxKTsKICBuZmNfY29udGludWVfcmZfb25fb3Jfb2ZmKCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// missed_reminder_end @ 0xc9f37ec  (FUN_0c3a2658)
+
+undefined4 missed_reminder_end(undefined4 param_1)
+
+{
+  is_temp_list_add_msg(param_1,1);
+  nfc_continue_rf_on_or_off();
+  return 0;
+}
+
+

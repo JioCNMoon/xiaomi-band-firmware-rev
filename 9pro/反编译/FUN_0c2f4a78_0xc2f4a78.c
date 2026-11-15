@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMmY0YTc4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMmY0YTc4KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yMTE7CiAgdW5kZWZpbmVkNCBpbl9jcjE7CiAgdW5kZWZpbmVkNCBpbl9jcjI7CiAgdW5kZWZpbmVkNCBpbl9jcjQ7CiAgdW5kZWZpbmVkNCBpbl9jcjc7CiAgdW5kZWZpbmVkNCBpbl9jcjE0OwogIHVuZGVmaW5lZDQgaW5fY3IxNTsKICB1bmRlZmluZWQxIGluX3ExIFsxNl07CiAgdW5kZWZpbmVkOCBpbl9kNDsKICB1bmRlZmluZWQxIGluX3E2IFsxNl07CiAgdW5kZWZpbmVkNCB1bmFmZl9zMjg7CiAgdW5kZWZpbmVkMSBhdVZhcjIgWzE2XTsKICB1bmRlZmluZWQxIGluX3ExNSBbMTZdOwogIAogIGNvcHJvY2Vzc29yX2xvYWQoMHhjLGluX2NyMixwYXJhbV8yICsgLTB4MWI4KTsKICBjb3Byb2Nlc3Nvcl9sb2FkbG9uZygweGMsaW5fY3IyLHBhcmFtXzQgKyAtMHgxYjgpOwogIGNvcHJvY2Vzc29yX2xvYWRsb25nKDB4Yyxpbl9jcjIscGFyYW1fMiArIC0weDM3MCk7CiAgY29wcm9jZXNzb3Jfc3RvcmUoMHhjLGluX2NyMix1bmFmZl9yMTEgKyAweDFiOCk7CiAgY29wcm9jZXNzb3Jfc3RvcmUoMHhjLGluX2NyMix1bmFmZl9yNSArIDB4MWI4KTsKICBjb3Byb2Nlc3Nvcl9zdG9yZWxvbmcoMHhjLGluX2NyMix1bmFmZl9yNCArIDB4MWI4KTsKICBjb3Byb2Nlc3Nvcl9zdG9yZWxvbmcoMHhjLGluX2NyMix1bmFmZl9yNCArIDB4MWI4KTsKICBjb3Byb2Nlc3Nvcl9mdW5jdGlvbigweGMsMCwzLGluX2NyMixpbl9jcjE1LGluX2NyMTQpOwogIGNvcHJvY2Vzc29yX2Z1bmN0aW9uMigweGMsOCwzLGluX2NyMixpbl9jcjQsaW5fY3IxNCk7CiAgY29wcm9jZXNzb3JfZnVuY3Rpb24oMHhjLDAsMyxpbl9jcjIsaW5fY3IyLGluX2NyMTQpOwogIGNvcHJvY2Vzc29yX2Z1bmN0aW9uMigweGMsMSwzLGluX2NyMixpbl9jcjcsaW5fY3IxNCk7CiAgY29wcm9jZXNzb3JfZnVuY3Rpb24oMHhjLDYsMyxpbl9jcjIsaW5fY3IxLGluX2NyMTQpOwogIHVWYXIxID0gVmVjdG9yR2V0RWxlbWVudChpbl9kNCwzLDIsMCk7CiAgYXVWYXIyID0gVmVjdG9yRG91YmxlTXVsdGlwbHlMb25nKGluX3E2LHVWYXIxLDIsMCk7CiAgU2F0UShhdVZhcjIsMiwwKTsKICBjb3Byb2Nlc3Nvcl9mdW5jdGlvbigweGMsMHhjLDMsaW5fY3IyLGluX2NyMTUsaW5fY3IxNCk7CiAgU0hBMUhhc2hVcGRhdGVNYWpvcml0eShpbl9xMSx1bmFmZl9zMjgsaW5fcTE1KTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+//  @ 0xc2f4a78  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c2f4a78(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r11;
+  undefined4 in_cr1;
+  undefined4 in_cr2;
+  undefined4 in_cr4;
+  undefined4 in_cr7;
+  undefined4 in_cr14;
+  undefined4 in_cr15;
+  undefined1 in_q1 [16];
+  undefined8 in_d4;
+  undefined1 in_q6 [16];
+  undefined4 unaff_s28;
+  undefined1 auVar2 [16];
+  undefined1 in_q15 [16];
+  
+  coprocessor_load(0xc,in_cr2,param_2 + -0x1b8);
+  coprocessor_loadlong(0xc,in_cr2,param_4 + -0x1b8);
+  coprocessor_loadlong(0xc,in_cr2,param_2 + -0x370);
+  coprocessor_store(0xc,in_cr2,unaff_r11 + 0x1b8);
+  coprocessor_store(0xc,in_cr2,unaff_r5 + 0x1b8);
+  coprocessor_storelong(0xc,in_cr2,unaff_r4 + 0x1b8);
+  coprocessor_storelong(0xc,in_cr2,unaff_r4 + 0x1b8);
+  coprocessor_function(0xc,0,3,in_cr2,in_cr15,in_cr14);
+  coprocessor_function2(0xc,8,3,in_cr2,in_cr4,in_cr14);
+  coprocessor_function(0xc,0,3,in_cr2,in_cr2,in_cr14);
+  coprocessor_function2(0xc,1,3,in_cr2,in_cr7,in_cr14);
+  coprocessor_function(0xc,6,3,in_cr2,in_cr1,in_cr14);
+  uVar1 = VectorGetElement(in_d4,3,2,0);
+  auVar2 = VectorDoubleMultiplyLong(in_q6,uVar1,2,0);
+  SatQ(auVar2,2,0);
+  coprocessor_function(0xc,0xc,3,in_cr2,in_cr15,in_cr14);
+  SHA1HashUpdateMajority(in_q1,unaff_s28,in_q15);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

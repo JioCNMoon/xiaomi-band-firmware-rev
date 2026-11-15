@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMjMwN2Y2ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMjMwN2Y2KHZvaWQpCgp7CiAgaW50IHVuYWZmX3I2OwogIAogICooaW50ICopKHVuYWZmX3I2ICsgMHgyMCkgPSB1bmFmZl9yNjsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+//  @ 0xc2307f6  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c2307f6(void)
+
+{
+  int unaff_r6;
+  
+  *(int *)(unaff_r6 + 0x20) = unaff_r6;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

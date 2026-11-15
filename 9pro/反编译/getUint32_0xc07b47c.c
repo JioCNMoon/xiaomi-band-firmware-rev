@@ -1,1 +1,12 @@
-Ly8gZ2V0VWludDMyIEAgMHhjMDdiNDdjICAodGh1bWIpCgp1bmRlZmluZWQ0ICogZ2V0VWludDMyKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjNWU3OTg4OwogIHBhcmFtXzFbMl0gPSAweDJjNWU3OTljOwogIEZVTl8wYzA3YjQ0YyhwYXJhbV8xICsgMik7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// getUint32 @ 0xc07b47c  (thumb)
+
+undefined4 * getUint32(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c5e7988;
+  param_1[2] = 0x2c5e799c;
+  FUN_0c07b44c(param_1 + 2);
+  return param_1;
+}
+
+

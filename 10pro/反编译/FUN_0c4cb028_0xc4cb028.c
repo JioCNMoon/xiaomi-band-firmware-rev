@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjNGNiMDI4IEAgMHhjNGNiMDI4ICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzRjYjAyOCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICAKICBpZiAocGFyYW1fMiAhPSAwKSB7CiAgICBnZXRPd25Qcm9wZXJ0eURlc2NyaXB0b3JzKHBhcmFtXzIpOwogICAgcmV0dXJuIHBhcmFtXzI7CiAgfQogIGlWYXIxID0gZnVuY18weDBjOWE3MjYwKHBhcmFtXzEscGFyYW1fMywwLDAsMCk7CiAgRlVOXzBjNDBhOWE0KGlWYXIxLDB4ZmZmZmZmKTsKICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// FUN_0c4cb028 @ 0xc4cb028  (FUN_0c3a2658)
+
+int FUN_0c4cb028(undefined4 param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  if (param_2 != 0) {
+    getOwnPropertyDescriptors(param_2);
+    return param_2;
+  }
+  iVar1 = func_0x0c9a7260(param_1,param_3,0,0,0);
+  FUN_0c40a9a4(iVar1,0xffffff);
+  return iVar1;
+}
+
+

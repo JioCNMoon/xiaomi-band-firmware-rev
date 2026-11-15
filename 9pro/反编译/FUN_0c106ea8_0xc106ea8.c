@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMTA2ZWE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwNmVhOChpbnQgcGFyYW1fMSkKCnsKICAqKHVuZGVmaW5lZDEgKikoKihpbnQgKikocGFyYW1fMSArIDB4YykgKyA4KSA9IDA7CiAgKihpbnQgKikocGFyYW1fMSArIDB4YykgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKSArIDB4MTA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc106ea8  (thumb)
+
+void FUN_0c106ea8(int param_1)
+
+{
+  *(undefined1 *)(*(int *)(param_1 + 0xc) + 8) = 0;
+  *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 0x10;
+  return;
+}
+
+

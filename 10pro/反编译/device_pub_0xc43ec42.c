@@ -1,1 +1,14 @@
-Ly8gZGV2aWNlX3B1YiBAIDB4YzQzZWM0MiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGV2aWNlX3B1Yih2b2lkKQoKewogIGZ1bmNfMHgwYzQwMzNmYygweDI2MDAwMCk7CiAgaWYgKGNSYW0yMDEwZmQ5ZCA9PSAnXDAnKSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzQ0MDU0MCgpOwogIHJldHVybjsKfQoKCg==
+// device_pub @ 0xc43ec42  (FUN_0c3a2658)
+
+void device_pub(void)
+
+{
+  func_0x0c4033fc(0x260000);
+  if (cRam2010fd9d == '\0') {
+    return;
+  }
+  func_0x0c440540();
+  return;
+}
+
+

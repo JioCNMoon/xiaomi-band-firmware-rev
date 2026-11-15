@@ -1,1 +1,38 @@
-Ly8gdXBkYXRhX2luZm9fdGltZSBAIDB4YzEwNWRhNCAgKHRodW1iKQoKYnl0ZSAqIHVwZGF0YV9pbmZvX3RpbWUoaW50IHBhcmFtXzEsY2hhciAqcGFyYW1fMix1aW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGJ5dGUgKnBiVmFyMTsKICBieXRlICpwYlZhcjI7CiAgCiAgcGJWYXIyID0gKGJ5dGUgKikocGFyYW1fMiArIDEpOwogIGlmICgqcGFyYW1fMiA9PSAnJScpIHsKICAgIGlmICgqKGJ5dGUgKiopKHBhcmFtXzEgKyA4KSA9PSBwYlZhcjIpIHsKICAgICAgRlVOXzBjMTAwOTY4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhjKSwweDJjNjRiOWM0LHBhcmFtXzMsKihieXRlICoqKShwYXJhbV8xICsgOCkscGFyYW1fNAogICAgICAgICAgICAgICAgICApOwogICAgfQogICAgcGJWYXIyID0gKGJ5dGUgKikocGFyYW1fMiArIDIpOwogIH0KICBlbHNlIGlmICgqcGFyYW1fMiA9PSAnWycpIHsKICAgIGlmIChwYXJhbV8yWzFdID09ICdeJykgewogICAgICBwYlZhcjIgPSAoYnl0ZSAqKShwYXJhbV8yICsgMik7CiAgICB9CiAgICBkbyB7CiAgICAgIGlmICgqKGJ5dGUgKiopKHBhcmFtXzEgKyA4KSA9PSBwYlZhcjIpIHsKICAgICAgICBGVU5fMGMxMDA5NjgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGMpLDB4MmM2NGI5ZTcscGFyYW1fMywqKGJ5dGUgKiopKHBhcmFtXzEgKyA4KSwKICAgICAgICAgICAgICAgICAgICAgcGFyYW1fNCk7CiAgICAgIH0KICAgICAgcGJWYXIxID0gcGJWYXIyICsgMTsKICAgICAgaWYgKCgqcGJWYXIyID09IDB4MjUpICYmIChwYlZhcjEgPCAqKGJ5dGUgKiopKHBhcmFtXzEgKyA4KSkpIHsKICAgICAgICBwYlZhcjEgPSBwYlZhcjIgKyAyOwogICAgICB9CiAgICAgIHBhcmFtXzMgPSAodWludCkqcGJWYXIxOwogICAgICBwYlZhcjIgPSBwYlZhcjE7CiAgICB9IHdoaWxlIChwYXJhbV8zICE9IDB4NWQpOwogICAgcGJWYXIyID0gcGJWYXIxICsgMTsKICB9CiAgcmV0dXJuIHBiVmFyMjsKfQoKCg==
+// updata_info_time @ 0xc105da4  (thumb)
+
+byte * updata_info_time(int param_1,char *param_2,uint param_3,undefined4 param_4)
+
+{
+  byte *pbVar1;
+  byte *pbVar2;
+  
+  pbVar2 = (byte *)(param_2 + 1);
+  if (*param_2 == '%') {
+    if (*(byte **)(param_1 + 8) == pbVar2) {
+      FUN_0c100968(*(undefined4 *)(param_1 + 0xc),0x2c64b9c4,param_3,*(byte **)(param_1 + 8),param_4
+                  );
+    }
+    pbVar2 = (byte *)(param_2 + 2);
+  }
+  else if (*param_2 == '[') {
+    if (param_2[1] == '^') {
+      pbVar2 = (byte *)(param_2 + 2);
+    }
+    do {
+      if (*(byte **)(param_1 + 8) == pbVar2) {
+        FUN_0c100968(*(undefined4 *)(param_1 + 0xc),0x2c64b9e7,param_3,*(byte **)(param_1 + 8),
+                     param_4);
+      }
+      pbVar1 = pbVar2 + 1;
+      if ((*pbVar2 == 0x25) && (pbVar1 < *(byte **)(param_1 + 8))) {
+        pbVar1 = pbVar2 + 2;
+      }
+      param_3 = (uint)*pbVar1;
+      pbVar2 = pbVar1;
+    } while (param_3 != 0x5d);
+    pbVar2 = pbVar1 + 1;
+  }
+  return pbVar2;
+}
+
+

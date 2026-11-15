@@ -1,1 +1,21 @@
-Ly8gdG9tYXRvdGltZXJfcmVhZF9kYXRhIEAgMHhjNTIwMzIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0b21hdG90aW1lcl9yZWFkX2RhdGEodm9pZCkKCnsKICB1bmRlZmluZWQ0IGluX3IzOwogIAogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiYzY5NGMsMHgyY2JjNWZlOCwweDJjZDJkYjRjLGluX3IzKTsKICB0b21hdG90aW1lcl93cml0ZV9kYXRhKDEpOwogIGlmIChpUmFtMjAxMThjYjAgPT0gMCkgewogICAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JjNjk3MCwweDJjYmM1ZmU4LDB4MmNkMmRhMzAsaW5fcjMpOwogIH0KICBmdW5jXzB4MGM5ZTUxMDgoaVJhbTIwMTE4Y2IwKTsKICBpUmFtMjAxMThjYjAgPSAwOwogIGZ1bmNfMHgwYzIyMzlkYygweDIwMTE4YTkwKTsKICBmdW5jXzB4MGMyMjM5ZGMoMHgyMDExOGMyOCk7CiAgZnVuY18weDBjMjIzOWRjKDB4MjAxMThhMDApOwogIHJldHVybjsKfQoKCg==
+// tomatotimer_read_data @ 0xc520320  (FUN_0c3a2658)
+
+void tomatotimer_read_data(void)
+
+{
+  undefined4 in_r3;
+  
+  func_0x0c130d20(6,0x2cbc694c,0x2cbc5fe8,0x2cd2db4c,in_r3);
+  tomatotimer_write_data(1);
+  if (iRam20118cb0 == 0) {
+    func_0x0c130d20(6,0x2cbc6970,0x2cbc5fe8,0x2cd2da30,in_r3);
+  }
+  func_0x0c9e5108(iRam20118cb0);
+  iRam20118cb0 = 0;
+  func_0x0c2239dc(0x20118a90);
+  func_0x0c2239dc(0x20118c28);
+  func_0x0c2239dc(0x20118a00);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gaXNfZW5kIEAgMHhjMmZkNzg4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpc19lbmQodm9pZCkKCnsKICBmdW5jXzB4MGMzMDIzNDQoKTsKICByZXR1cm47Cn0KCgo=
+// is_end @ 0xc2fd788  (FUN_0c3a2658)
+
+void is_end(void)
+
+{
+  func_0x0c302344();
+  return;
+}
+
+

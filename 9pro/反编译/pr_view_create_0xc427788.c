@@ -1,1 +1,9 @@
-Ly8gcHJfdmlld19jcmVhdGUgQCAweGM0Mjc3ODggICh0aHVtYikKCnZvaWQgcHJfdmlld19jcmVhdGUodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// pr_view_create @ 0xc427788  (thumb)
+
+void pr_view_create(void)
+
+{
+  return;
+}
+
+

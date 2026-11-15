@@ -1,1 +1,51 @@
-Ly8gZGVhbF9qc29uX3dyaXRlX3dhdGNoZmFjZV9saXN0IEAgMHhjNDI5MjA4ICAodGh1bWIpCgp2b2lkIGRlYWxfanNvbl93cml0ZV93YXRjaGZhY2VfbGlzdCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHVpbnQgKnB1VmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgKnB1VmFyNDsKICB1aW50IHVWYXI1OwogIHVuZGVmaW5lZDQgdVZhcjY7CiAgdWludCB1U3RhY2tfMjg7CiAgdWludCBhdVN0YWNrXzI0IFs0XTsKICAKICBhdVN0YWNrXzI0WzBdID0gMDsKICBhdVN0YWNrXzI0WzFdID0gMDsKICBhdVN0YWNrXzI0WzJdID0gMDsKICBpZiAoaVJhbTIwMGNmOGU0ICE9IDApIHsKICAgIGF1U3RhY2tfMjRbMF0gPSAqKHVuZGVmaW5lZDQgKikoaVJhbTIwMGNmOGU0ICsgMHgxOCk7CiAgICAqcGFyYW1fMSA9IDE7CiAgfQogIGlmIChpUmFtMjAwY2Y4ZWMgIT0gMCkgewogICAgYXVTdGFja18yNFsxXSA9ICoodW5kZWZpbmVkNCAqKShpUmFtMjAwY2Y4ZWMgKyAweDE4KTsKICAgIHBhcmFtXzFbMV0gPSAyOwogIH0KICBpZiAoaVJhbTIwMGNmOGQ0ICE9IDApIHsKICAgIGF1U3RhY2tfMjRbMl0gPSAqKHVuZGVmaW5lZDQgKikoaVJhbTIwMGNmOGQ0ICsgMHgxOCk7CiAgICBwYXJhbV8xWzJdID0gMzsKICB9CiAgaVZhcjMgPSAwOwogIHB1VmFyMSA9ICZ1U3RhY2tfMjg7CiAgZG8gewogICAgcHVWYXI0ID0gcHVWYXIxICsgMTsKICAgIGZvciAoaVZhcjIgPSBpVmFyMzsgaVZhcjIgPCAzIC0gaVZhcjM7IGlWYXIyID0gaVZhcjIgKyAxKSB7CiAgICAgIHVWYXI1ID0gKnB1VmFyNDsKICAgICAgaWYgKHVWYXI1IDwgcHVWYXIxWzJdKSB7CiAgICAgICAgKnB1VmFyNCA9IHB1VmFyMVsyXTsKICAgICAgICBwdVZhcjFbMl0gPSB1VmFyNTsKICAgICAgICB1VmFyNiA9ICpwYXJhbV8xOwogICAgICAgICpwYXJhbV8xID0gcGFyYW1fMVsxXTsKICAgICAgICBwYXJhbV8xWzFdID0gdVZhcjY7CiAgICAgIH0KICAgIH0KICAgIGlWYXIzID0gaVZhcjMgKyAxOwogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogICAgcHVWYXIxID0gcHVWYXI0OwogIH0gd2hpbGUgKGlWYXIzICE9IDMpOwogIHJldHVybjsKfQoKCg==
+// deal_json_write_watchface_list @ 0xc429208  (thumb)
+
+void deal_json_write_watchface_list(undefined4 *param_1)
+
+{
+  uint *puVar1;
+  int iVar2;
+  int iVar3;
+  uint *puVar4;
+  uint uVar5;
+  undefined4 uVar6;
+  uint uStack_28;
+  uint auStack_24 [4];
+  
+  auStack_24[0] = 0;
+  auStack_24[1] = 0;
+  auStack_24[2] = 0;
+  if (iRam200cf8e4 != 0) {
+    auStack_24[0] = *(undefined4 *)(iRam200cf8e4 + 0x18);
+    *param_1 = 1;
+  }
+  if (iRam200cf8ec != 0) {
+    auStack_24[1] = *(undefined4 *)(iRam200cf8ec + 0x18);
+    param_1[1] = 2;
+  }
+  if (iRam200cf8d4 != 0) {
+    auStack_24[2] = *(undefined4 *)(iRam200cf8d4 + 0x18);
+    param_1[2] = 3;
+  }
+  iVar3 = 0;
+  puVar1 = &uStack_28;
+  do {
+    puVar4 = puVar1 + 1;
+    for (iVar2 = iVar3; iVar2 < 3 - iVar3; iVar2 = iVar2 + 1) {
+      uVar5 = *puVar4;
+      if (uVar5 < puVar1[2]) {
+        *puVar4 = puVar1[2];
+        puVar1[2] = uVar5;
+        uVar6 = *param_1;
+        *param_1 = param_1[1];
+        param_1[1] = uVar6;
+      }
+    }
+    iVar3 = iVar3 + 1;
+    param_1 = param_1 + 1;
+    puVar1 = puVar4;
+  } while (iVar3 != 3);
+  return;
+}
+
+

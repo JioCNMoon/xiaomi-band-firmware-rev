@@ -1,1 +1,13 @@
-Ly8gbmZjX3RpbWVvdXRfdGltZXJfY2IgQCAweGMwZWY4MGMgICh0aHVtYikKCnZvaWQgbmZjX3RpbWVvdXRfdGltZXJfY2IoaW50IHBhcmFtXzEpCgp7CiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHg1YSkgIT0gJ1wwJykgewogICAgZnVuY18weDBjNGE3ZjU0KCoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHg1OCkpOwogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDVhKSA9IDA7CiAgfQogIHJldHVybjsKfQoKCg==
+// nfc_timeout_timer_cb @ 0xc0ef80c  (thumb)
+
+void nfc_timeout_timer_cb(int param_1)
+
+{
+  if (*(char *)(param_1 + 0x5a) != '\0') {
+    func_0x0c4a7f54(*(undefined1 *)(param_1 + 0x58));
+    *(undefined1 *)(param_1 + 0x5a) = 0;
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gYXN5bmNfYXBwbHlfcG1fb3BlcmF0aW9uIEAgMHhjMTM5MGU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhc3luY19hcHBseV9wbV9vcGVyYXRpb24odm9pZCkKCnsKICBzZW5zb3JfY2IodVJhbTIwMGY0YzI4KTsKICByZXR1cm47Cn0KCgo=
+// async_apply_pm_operation @ 0xc1390e4  (FUN_0c3a2658)
+
+void async_apply_pm_operation(void)
+
+{
+  sensor_cb(uRam200f4c28);
+  return;
+}
+
+

@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMjdhYWFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3YWFhYyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBjaGFyIGluX1pSOwogIAogIHdoaWxlIChpbl9aUiA9PSAnXDAnKSB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzA2NDVlMCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyA0KSk7CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyA4KSA9IHVWYXIxOwogICAgdVZhcjEgPSBmdW5jXzB4MGMwNjQ1ZTAoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHhjKSk7CiAgICB1bmFmZl9yNSA9IHVuYWZmX3I1ICsgNTsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MTApID0gdVZhcjE7CiAgICB1bmFmZl9yNCA9IHVuYWZmX3I0ICsgMHgxNDsKICAgIGluX1pSID0gdW5hZmZfcjUgPT0gMHgzMjsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc27aaac  (thumb)
+
+void FUN_0c27aaac(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  int unaff_r5;
+  char in_ZR;
+  
+  while (in_ZR == '\0') {
+    uVar1 = func_0x0c0645e0(*(undefined4 *)(unaff_r4 + 4));
+    *(undefined4 *)(unaff_r4 + 8) = uVar1;
+    uVar1 = func_0x0c0645e0(*(undefined4 *)(unaff_r4 + 0xc));
+    unaff_r5 = unaff_r5 + 5;
+    *(undefined4 *)(unaff_r4 + 0x10) = uVar1;
+    unaff_r4 = unaff_r4 + 0x14;
+    in_ZR = unaff_r5 == 0x32;
+  }
+  return;
+}
+
+

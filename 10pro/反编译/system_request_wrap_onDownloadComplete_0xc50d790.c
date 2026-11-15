@@ -1,1 +1,17 @@
-Ly8gc3lzdGVtX3JlcXVlc3Rfd3JhcF9vbkRvd25sb2FkQ29tcGxldGUgQCAweGM1MGQ3OTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHN5c3RlbV9yZXF1ZXN0X3dyYXBfb25Eb3dubG9hZENvbXBsZXRlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgZnVuY18weDBjNGM4Y2U4KCk7CiAgdVZhcjEgPSBmdW5jXzB4MGM0Yzk1NzgoKTsKICB1VmFyMiA9IGZ1bmNfMHgwYzRjODMxMChwYXJhbV8xKTsKICBmdW5jXzB4MGM0YzkxYjAodVZhcjEsMik7CiAgZnVuY18weDBjNTBkNGRjKHVWYXIyKTsKICByZXR1cm47Cn0KCgo=
+// system_request_wrap_onDownloadComplete @ 0xc50d790  (FUN_0c3a2658)
+
+void system_request_wrap_onDownloadComplete(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  func_0x0c4c8ce8();
+  uVar1 = func_0x0c4c9578();
+  uVar2 = func_0x0c4c8310(param_1);
+  func_0x0c4c91b0(uVar1,2);
+  func_0x0c50d4dc(uVar2);
+  return;
+}
+
+

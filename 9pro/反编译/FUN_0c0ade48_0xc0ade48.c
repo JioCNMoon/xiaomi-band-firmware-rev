@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMGFkZTQ4ICAodGh1bWIpCgppbnQgRlVOXzBjMGFkZTQ4KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIAogIGlmICgqKGludCAqKShwYXJhbV8xICsgMHhlMCkgLSAxVSA8IDIpIHsKICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHhlMCkgPT0gMSkgewogICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ZTApID0gMjsKICAgICAgaVZhcjEgPSBsdl9kcmF3X2ltZygpOwogICAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICAgIHJldHVybiBpVmFyMTsKICAgICAgfQogICAgfQogICAgdVZhcjIgPSAqKHVpbnQgKikocGFyYW1fMSArIDB4ZDgpOwogICAgKih1aW50ICopKHBhcmFtXzEgKyAweGQ4KSA9IHVWYXIyICsgcGFyYW1fMjsKICAgICoodWludCAqKShwYXJhbV8xICsgMHhkYykgPSAqKGludCAqKShwYXJhbV8xICsgMHhkYykgKyAodWludClDQVJSWTQodVZhcjIscGFyYW1fMik7CiAgICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweGU0KSA9PSAnXDAnKSB7CiAgICAgIGlWYXIxID0gRlVOXzBjMGE3YmIwKHBhcmFtXzEscGFyYW1fMixwYXJhbV8zLHBhcmFtXzQpOwogICAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICAgIGlWYXIxID0gQWxnb0h4U3BPMihwYXJhbV8xICsgMHg4NCxwYXJhbV80LHBhcmFtXzIpOwogICAgICB9CiAgICB9CiAgICBlbHNlIHsKICAgICAgaVZhcjEgPSBBbGdvSHhTcE8yKHBhcmFtXzEgKyAweDg0LHBhcmFtXzMscGFyYW1fMik7CiAgICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgICAgaVZhcjEgPSBGVU5fMGMwYTdiYjAocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMscGFyYW1fNCk7CiAgICAgIH0KICAgIH0KICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IC0weDU0OwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc0ade48  (thumb)
+
+int FUN_0c0ade48(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  if (*(int *)(param_1 + 0xe0) - 1U < 2) {
+    if (*(int *)(param_1 + 0xe0) == 1) {
+      *(undefined4 *)(param_1 + 0xe0) = 2;
+      iVar1 = lv_draw_img();
+      if (iVar1 != 0) {
+        return iVar1;
+      }
+    }
+    uVar2 = *(uint *)(param_1 + 0xd8);
+    *(uint *)(param_1 + 0xd8) = uVar2 + param_2;
+    *(uint *)(param_1 + 0xdc) = *(int *)(param_1 + 0xdc) + (uint)CARRY4(uVar2,param_2);
+    if (*(char *)(param_1 + 0xe4) == '\0') {
+      iVar1 = FUN_0c0a7bb0(param_1,param_2,param_3,param_4);
+      if (iVar1 == 0) {
+        iVar1 = AlgoHxSpO2(param_1 + 0x84,param_4,param_2);
+      }
+    }
+    else {
+      iVar1 = AlgoHxSpO2(param_1 + 0x84,param_3,param_2);
+      if (iVar1 == 0) {
+        iVar1 = FUN_0c0a7bb0(param_1,param_2,param_3,param_4);
+      }
+    }
+  }
+  else {
+    iVar1 = -0x54;
+  }
+  return iVar1;
+}
+
+

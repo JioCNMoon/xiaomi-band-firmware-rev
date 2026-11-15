@@ -1,1 +1,10 @@
-Ly8gYXBwX3dhdGNoZmFjZV9wYXVzZSBAIDB4YzE4MTFlMCAgKHRodW1iKQoKdm9pZCBhcHBfd2F0Y2hmYWNlX3BhdXNlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjNDM0OWYwKHBhcmFtXzEsMHgyYzY2NzUyZSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// app_watchface_pause @ 0xc1811e0  (thumb)
+
+void app_watchface_pause(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c4349f0(param_1,0x2c66752e,param_2);
+  return;
+}
+
+

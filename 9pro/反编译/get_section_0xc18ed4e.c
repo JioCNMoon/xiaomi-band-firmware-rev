@@ -1,1 +1,14 @@
-Ly8gZ2V0X3NlY3Rpb24gQCAweGMxOGVkNGUgICh0aHVtYikKCnZvaWQgZ2V0X3NlY3Rpb24oaW50IHBhcmFtXzEsdWludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweGI0KSArIDE7CiAgKihieXRlICopKGlWYXIxICsgKHBhcmFtXzIgPj4gMykpID0KICAgICAgICooYnl0ZSAqKShpVmFyMSArIChwYXJhbV8yID4+IDMpKSAmIH4oYnl0ZSkocGFyYW1fMyA8PCAoNyAtIChwYXJhbV8yICYgNykgJiAweGZmKSk7CiAgcmV0dXJuOwp9CgoK
+// get_section @ 0xc18ed4e  (thumb)
+
+void get_section(int param_1,uint param_2,int param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0xb4) + 1;
+  *(byte *)(iVar1 + (param_2 >> 3)) =
+       *(byte *)(iVar1 + (param_2 >> 3)) & ~(byte)(param_3 << (7 - (param_2 & 7) & 0xff));
+  return;
+}
+
+

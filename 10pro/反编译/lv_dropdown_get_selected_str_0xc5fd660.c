@@ -1,1 +1,13 @@
-Ly8gbHZfZHJvcGRvd25fZ2V0X3NlbGVjdGVkX3N0ciBAIDB4YzVmZDY2MCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbHZfZHJvcGRvd25fZ2V0X3NlbGVjdGVkX3N0cihpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMxMzhmZjgoKTsKICAgIHJldHVybiAwOwogIH0KICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+// lv_dropdown_get_selected_str @ 0xc5fd660  (FUN_0c3a2658)
+
+undefined4 lv_dropdown_get_selected_str(int param_1)
+
+{
+  if (param_1 != 0) {
+    func_0x0c138ff8();
+    return 0;
+  }
+  return 0xffffffff;
+}
+
+

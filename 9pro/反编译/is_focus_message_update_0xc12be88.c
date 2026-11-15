@@ -1,1 +1,14 @@
-Ly8gaXNfZm9jdXNfbWVzc2FnZV91cGRhdGUgQCAweGMxMmJlODggICh0aHVtYikKCnZvaWQgaXNfZm9jdXNfbWVzc2FnZV91cGRhdGUoaW50IHBhcmFtXzEpCgp7CiAgaWYgKChwYXJhbV8xICE9IDApICYmICgqKGludCAqKShwYXJhbV8xICsgNCkgIT0gMCkpIHsKICAgICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyAweDIwKSA9IDA7CiAgICBpc19jb250aW51b3VzX2ZvY3VzX21lc3NhZ2UoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSk7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// is_focus_message_update @ 0xc12be88  (thumb)
+
+void is_focus_message_update(int param_1)
+
+{
+  if ((param_1 != 0) && (*(int *)(param_1 + 4) != 0)) {
+    *(undefined4 *)(*(int *)(param_1 + 4) + 0x20) = 0;
+    is_continuous_focus_message(*(undefined4 *)(param_1 + 4));
+    *(undefined4 *)(param_1 + 4) = 0;
+  }
+  return;
+}
+
+

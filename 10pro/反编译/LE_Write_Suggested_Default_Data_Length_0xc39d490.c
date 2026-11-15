@@ -1,1 +1,10 @@
-Ly8gTEVfV3JpdGVfU3VnZ2VzdGVkX0RlZmF1bHRfRGF0YV9MZW5ndGggQCAweGMzOWQ0OTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIExFX1dyaXRlX1N1Z2dlc3RlZF9EZWZhdWx0X0RhdGFfTGVuZ3RoKGludCAqcGFyYW1fMSkKCnsKICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyA4KSkoKTsKICByZXR1cm47Cn0KCgo=
+// LE_Write_Suggested_Default_Data_Length @ 0xc39d490  (FUN_0c3a2658)
+
+void LE_Write_Suggested_Default_Data_Length(int *param_1)
+
+{
+  (**(code **)(*param_1 + 8))();
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMTE3NjM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzExNzYzOCh2b2lkKQoKewogIGlmICgoY1JhbTIwMGExOTY0ID09ICdcMCcpIHx8ICgoY1JhbTIwMGJiZTk4ID09ICdcMCcgJiYgKC0xIDwgKGludCkoKHVpbnQpdVJhbTIwMGJiZTk2IDw8IDB4MWQpKSkpCiAgICAgKSB7CiAgICBsYXVuY2hlcl9wYWdlX3JlbW92ZV9pY29uKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc117638  (thumb)
+
+void FUN_0c117638(void)
+
+{
+  if ((cRam200a1964 == '\0') || ((cRam200bbe98 == '\0' && (-1 < (int)((uint)uRam200bbe96 << 0x1d))))
+     ) {
+    launcher_page_remove_icon();
+  }
+  return;
+}
+
+

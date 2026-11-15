@@ -1,1 +1,12 @@
-Ly8gZ2V0TW9udGggQCAweGM3ZDNkNDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldE1vbnRoKHZvaWQpCgp7CiAgaW50IGluX3N0YWNrXzAwMDAwMDAwOwogIAogIGZ1bmNfMHgwYzdjOTE1NCgqKih1bmRlZmluZWQ0ICoqKShpbl9zdGFja18wMDAwMDAwMCArIDQpKTsKICByZXR1cm47Cn0KCgo=
+// getMonth @ 0xc7d3d48  (FUN_0c3a2658)
+
+void getMonth(void)
+
+{
+  int in_stack_00000000;
+  
+  func_0x0c7c9154(**(undefined4 **)(in_stack_00000000 + 4));
+  return;
+}
+
+

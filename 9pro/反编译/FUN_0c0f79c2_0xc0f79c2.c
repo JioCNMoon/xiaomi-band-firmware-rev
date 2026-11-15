@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMGY3OWMyICAodGh1bWIpCgp1aW50IEZVTl8wYzBmNzljMihpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIAogIHVWYXIxID0gKih1aW50ICopKHBhcmFtXzEgKyA4KTsKICBpZiAoKCooY2hhciAqKShwYXJhbV8xICsgNSkgPCAnXDAnKSAmJiAoKHVWYXIxIC0gMSAmIHVWYXIxKSAhPSAwKSkgewogICAgdVZhcjEgPSB1VmFyMSB8IHVWYXIxID4+IDE7CiAgICB1VmFyMSA9IHVWYXIxIHwgdVZhcjEgPj4gMjsKICAgIHVWYXIxID0gdVZhcjEgfCB1VmFyMSA+PiA0OwogICAgdVZhcjEgPSB1VmFyMSB8IHVWYXIxID4+IDg7CiAgICB1VmFyMSA9ICh1VmFyMSB8IHVWYXIxID4+IDB4MTApICsgMTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc0f79c2  (thumb)
+
+uint FUN_0c0f79c2(int param_1)
+
+{
+  uint uVar1;
+  
+  uVar1 = *(uint *)(param_1 + 8);
+  if ((*(char *)(param_1 + 5) < '\0') && ((uVar1 - 1 & uVar1) != 0)) {
+    uVar1 = uVar1 | uVar1 >> 1;
+    uVar1 = uVar1 | uVar1 >> 2;
+    uVar1 = uVar1 | uVar1 >> 4;
+    uVar1 = uVar1 | uVar1 >> 8;
+    uVar1 = (uVar1 | uVar1 >> 0x10) + 1;
+  }
+  return uVar1;
+}
+
+

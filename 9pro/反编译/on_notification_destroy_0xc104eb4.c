@@ -1,1 +1,10 @@
-Ly8gb25fbm90aWZpY2F0aW9uX2Rlc3Ryb3kgQCAweGMxMDRlYjQgICh0aHVtYikKCnZvaWQgb25fbm90aWZpY2F0aW9uX2Rlc3Ryb3kodm9pZCkKCnsKICBvbl9jcmVhdGUoKTsKICByZXR1cm47Cn0KCgo=
+// on_notification_destroy @ 0xc104eb4  (thumb)
+
+void on_notification_destroy(void)
+
+{
+  on_create();
+  return;
+}
+
+

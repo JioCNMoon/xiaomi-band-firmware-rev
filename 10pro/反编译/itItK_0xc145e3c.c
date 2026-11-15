@@ -1,1 +1,12 @@
-Ly8gaXRJdEsgQCAweGMxNDVlM2MgIChGVU5fMGMzYTI2NTgpCgppbnQgaXRJdEsodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxNDVhZDAoaVJhbTIwMGIyNGQ0LCoodW5kZWZpbmVkMSAqKShpUmFtMjAwYjI0ZDQgKyAweDMwKSk7CiAgcmV0dXJuIGlWYXIxID4+IDB4MWY7Cn0KCgo=
+// itItK @ 0xc145e3c  (FUN_0c3a2658)
+
+int itItK(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c145ad0(iRam200b24d4,*(undefined1 *)(iRam200b24d4 + 0x30));
+  return iVar1 >> 0x1f;
+}
+
+

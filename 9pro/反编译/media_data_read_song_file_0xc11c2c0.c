@@ -1,1 +1,15 @@
-Ly8gbWVkaWFfZGF0YV9yZWFkX3NvbmdfZmlsZSBAIDB4YzExYzJjMCAgKHRodW1iKQoKYm9vbCBtZWRpYV9kYXRhX3JlYWRfc29uZ19maWxlKHVpbnQgcGFyYW1fMSkKCnsKICBiUmFtMjAwYmNmNGYgPSAoYnl0ZSkoKHBhcmFtXzEgPDwgMHgxMSkgPj4gMHgxOCk7CiAgaWYgKCh1aW50KWJSYW0yMDBiY2Y0ZCAhPSAocGFyYW1fMSA8PCAweDExKSA+PiAweDE4KSB7CiAgICB1cGRhdGFfbm90aWZpY2F0aW9uX3JlcGx5X3Ntc19jYigpOwogICAgYlJhbTIwMGJjZjRkID0gYlJhbTIwMGJjZjRmOwogIH0KICByZXR1cm4gKCooYnl0ZSAqKSgoKHBhcmFtXzEgPDwgMHgxOSkgPj4gMHgxYykgKyAweDIwMGJjZjU2KSAmCiAgICAgICAgICooYnl0ZSAqKSgocGFyYW1fMSAmIDcpICsgMHgyYzY1M2QwZSkpICE9IDA7Cn0KCgo=
+// media_data_read_song_file @ 0xc11c2c0  (thumb)
+
+bool media_data_read_song_file(uint param_1)
+
+{
+  bRam200bcf4f = (byte)((param_1 << 0x11) >> 0x18);
+  if ((uint)bRam200bcf4d != (param_1 << 0x11) >> 0x18) {
+    updata_notification_reply_sms_cb();
+    bRam200bcf4d = bRam200bcf4f;
+  }
+  return (*(byte *)(((param_1 << 0x19) >> 0x1c) + 0x200bcf56) &
+         *(byte *)((param_1 & 7) + 0x2c653d0e)) != 0;
+}
+
+

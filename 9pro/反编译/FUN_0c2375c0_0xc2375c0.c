@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMjM3NWMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzIzNzVjMChpbnQgcGFyYW1fMSkKCnsKICB1UmFtMjAwY2I2ODggPSBwYXJhbV8xID09IDA7CiAgKCpwY1JhbTIwMGExZTBjKSgweDMxLCEoYm9vbCl1UmFtMjAwY2I2ODgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2375c0  (thumb)
+
+void FUN_0c2375c0(int param_1)
+
+{
+  uRam200cb688 = param_1 == 0;
+  (*pcRam200a1e0c)(0x31,!(bool)uRam200cb688);
+  return;
+}
+
+

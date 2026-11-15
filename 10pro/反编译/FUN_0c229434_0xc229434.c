@@ -1,1 +1,14 @@
-Ly8gRlVOXzBjMjI5NDM0IEAgMHhjMjI5NDM0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyMjk0MzQodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBzc2goKnBhcmFtXzEpOwogIHNzaChwYXJhbV8xWzFdKTsKICBzc2gocGFyYW1fMVs4XSk7CiAgZnVuY18weDBjMjJhOTI4KHBhcmFtXzFbMl0pOwogIHNzaChwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c229434 @ 0xc229434  (FUN_0c3a2658)
+
+void FUN_0c229434(undefined4 *param_1)
+
+{
+  ssh(*param_1);
+  ssh(param_1[1]);
+  ssh(param_1[8]);
+  func_0x0c22a928(param_1[2]);
+  ssh(param_1);
+  return;
+}
+
+

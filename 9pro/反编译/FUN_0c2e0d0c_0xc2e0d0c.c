@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMmUwZDBjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlMGQwYyh2b2lkKQoKewogIGludCAqaW5fcjM7CiAgCiAgKihieXRlICopKCppbl9yMyArIDB4MTQpID0gKihieXRlICopKCppbl9yMyArIDB4MTQpIHwgMTsKICBGVU5fMGMyZGQ2ZjAoMHgxMSwwKTsKICBGVU5fMGMyZGQ2Y2EoMTApOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2ZTYwM2UsMHgyYzZlNjg1MSwweDJjNmU4MTVhKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2e0d0c  (thumb)
+
+void FUN_0c2e0d0c(void)
+
+{
+  int *in_r3;
+  
+  *(byte *)(*in_r3 + 0x14) = *(byte *)(*in_r3 + 0x14) | 1;
+  FUN_0c2dd6f0(0x11,0);
+  FUN_0c2dd6ca(10);
+  func_0x0c06b0e8(6,0x2c6e603e,0x2c6e6851,0x2c6e815a);
+  return;
+}
+
+

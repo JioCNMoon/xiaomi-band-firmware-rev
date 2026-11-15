@@ -1,1 +1,10 @@
-Ly8gZ2V0X3N1bl9tIEAgMHhjMThmNGU2ICAodGh1bWIpCgp2b2lkIGdldF9zdW5fbSh2b2lkKQoKewogIGZ1bmNfMHgwYzQ0YzMxYygpOwogIHJldHVybjsKfQoKCg==
+// get_sun_m @ 0xc18f4e6  (thumb)
+
+void get_sun_m(void)
+
+{
+  func_0x0c44c31c();
+  return;
+}
+
+

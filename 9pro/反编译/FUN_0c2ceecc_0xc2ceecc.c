@@ -1,1 +1,32 @@
-Ly8gIEAgMHhjMmNlZWNjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzJjZWVjYyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgc2hvcnQgKnVuYWZmX3I0OwogIHNob3J0ICp1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgCiAgaWYgKCgoKChwYXJhbV8zID09ICooYnl0ZSAqKSh1bmFmZl9yNSArIDEpKSAmJiAoKnVuYWZmX3I0ID09ICp1bmFmZl9yNSkpICYmCiAgICAgICAoKihjaGFyICopKChpbnQpdW5hZmZfcjQgKyA3KSA9PSAqKGNoYXIgKikoKGludCl1bmFmZl9yNSArIDcpKSkgJiYKICAgICAgKCgqKGNoYXIgKikoKGludCl1bmFmZl9yNCArIDUpID09ICooY2hhciAqKSgoaW50KXVuYWZmX3I1ICsgNSkgJiYKICAgICAgICgoY2hhcil1bmFmZl9yNFsyXSA9PSAoY2hhcil1bmFmZl9yNVsyXSkpKSkgJiYgKHVuYWZmX3I0WzB4MTRdID09IHVuYWZmX3I1WzB4MTRdKSkgewogICAgZm9yICg7IHVuYWZmX3I2IDwgKGludCkodWludCkodXNob3J0KXVuYWZmX3I0WzB4MTRdOyB1bmFmZl9yNiA9IHVuYWZmX3I2ICsgMSkgewogICAgICBpVmFyMiA9ICooaW50ICopKHVuYWZmX3I0ICsgMHgxNikgKyB1bmFmZl9yNiAqIDB4YzsKICAgICAgaVZhcjMgPSAqKGludCAqKSh1bmFmZl9yNSArIDB4MTYpICsgdW5hZmZfcjYgKiAweGM7CiAgICAgIGlmICgoKCooY2hhciAqKShpVmFyMiArIDEpICE9ICooY2hhciAqKShpVmFyMyArIDEpKSB8fCAoKihpbnQgKikoaVZhcjIgKyA0KSA9PSAwKSkgfHwKICAgICAgICAgKCgqKGludCAqKShpVmFyMyArIDQpID09IDAgfHwgKGlWYXIyID0gZnVuY18weDBjNDM0Yzc4KCksIGlWYXIyICE9IDApKSkpIGdvdG8gTEFCXzBjMmNlZTZhOwogICAgfQogICAgdVZhcjEgPSAwOwogIH0KICBlbHNlIHsKTEFCXzBjMmNlZTZhOgogICAgdVZhcjEgPSAxOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc2ceecc  (thumb)
+
+undefined4 FUN_0c2ceecc(undefined4 param_1,undefined4 param_2,uint param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  short *unaff_r4;
+  short *unaff_r5;
+  int unaff_r6;
+  
+  if (((((param_3 == *(byte *)(unaff_r5 + 1)) && (*unaff_r4 == *unaff_r5)) &&
+       (*(char *)((int)unaff_r4 + 7) == *(char *)((int)unaff_r5 + 7))) &&
+      ((*(char *)((int)unaff_r4 + 5) == *(char *)((int)unaff_r5 + 5) &&
+       ((char)unaff_r4[2] == (char)unaff_r5[2])))) && (unaff_r4[0x14] == unaff_r5[0x14])) {
+    for (; unaff_r6 < (int)(uint)(ushort)unaff_r4[0x14]; unaff_r6 = unaff_r6 + 1) {
+      iVar2 = *(int *)(unaff_r4 + 0x16) + unaff_r6 * 0xc;
+      iVar3 = *(int *)(unaff_r5 + 0x16) + unaff_r6 * 0xc;
+      if (((*(char *)(iVar2 + 1) != *(char *)(iVar3 + 1)) || (*(int *)(iVar2 + 4) == 0)) ||
+         ((*(int *)(iVar3 + 4) == 0 || (iVar2 = func_0x0c434c78(), iVar2 != 0)))) goto LAB_0c2cee6a;
+    }
+    uVar1 = 0;
+  }
+  else {
+LAB_0c2cee6a:
+    uVar1 = 1;
+  }
+  return uVar1;
+}
+
+

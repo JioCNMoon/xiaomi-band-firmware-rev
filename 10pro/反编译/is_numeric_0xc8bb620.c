@@ -1,1 +1,10 @@
-Ly8gaXNfbnVtZXJpYyBAIDB4YzhiYjYyMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgaXNfbnVtZXJpYyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyMCk7CiAgcmV0dXJuOwp9CgoK
+// is_numeric @ 0xc8bb620  (FUN_0c3a2658)
+
+void is_numeric(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x20);
+  return;
+}
+
+

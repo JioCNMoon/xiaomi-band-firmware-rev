@@ -1,1 +1,25 @@
-Ly8gc2V0X2NsaWNrZWRfZGF5IEAgMHhjMTA1NjcyICAodGh1bWIpCgp2b2lkIHNldF9jbGlja2VkX2RheSh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGJ5dGUgYlZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBieXRlIGFiU3RhY2tfMTggWzRdOwogIGJ5dGUgYlN0YWNrXzE0OwogIAogIGlWYXIyID0gNDsKICBkbyB7CiAgICBpVmFyMyA9IGlWYXIyOwogICAgYlZhcjEgPSAoYnl0ZSlwYXJhbV8yOwogICAgcGFyYW1fMiA9IHBhcmFtXzIgPj4gNzsKICAgIGFiU3RhY2tfMThbaVZhcjNdID0gYlZhcjEgJiAweDdmOwogICAgaVZhcjIgPSBpVmFyMyArIC0xOwogIH0gd2hpbGUgKHBhcmFtXzIgIT0gMCk7CiAgYlN0YWNrXzE0ID0gYlN0YWNrXzE0IHwgMHg4MDsKICByZW1pbmRlcl9yZWdpc3Rlcl9kZWxheShwYXJhbV8xLGFiU3RhY2tfMTggKyBpVmFyMyw1IC0gaVZhcjMpOwogIHJldHVybjsKfQoKCg==
+// set_clicked_day @ 0xc105672  (thumb)
+
+void set_clicked_day(undefined4 param_1,uint param_2)
+
+{
+  byte bVar1;
+  int iVar2;
+  int iVar3;
+  byte abStack_18 [4];
+  byte bStack_14;
+  
+  iVar2 = 4;
+  do {
+    iVar3 = iVar2;
+    bVar1 = (byte)param_2;
+    param_2 = param_2 >> 7;
+    abStack_18[iVar3] = bVar1 & 0x7f;
+    iVar2 = iVar3 + -1;
+  } while (param_2 != 0);
+  bStack_14 = bStack_14 | 0x80;
+  reminder_register_delay(param_1,abStack_18 + iVar3,5 - iVar3);
+  return;
+}
+
+

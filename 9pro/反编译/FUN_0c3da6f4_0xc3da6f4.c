@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjM2RhNmY0ICAodGh1bWIpCgp1aW50IEZVTl8wYzNkYTZmNCh1aW50IHBhcmFtXzEpCgp7CiAgcmV0dXJuIHBhcmFtXzEgJiAweDdmZmZmZjsKfQoKCg==
+//  @ 0xc3da6f4  (thumb)
+
+uint FUN_0c3da6f4(uint param_1)
+
+{
+  return param_1 & 0x7fffff;
+}
+
+

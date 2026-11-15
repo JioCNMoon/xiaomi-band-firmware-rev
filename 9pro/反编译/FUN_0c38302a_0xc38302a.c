@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMzgzMDJhICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4MzAyYSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50ICpwYXJhbV8yLGludCBwYXJhbV8zLGludCAqcGFyYW1fNCkKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50ICp1bmFmZl9yNDsKICBpbnQgKnVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICBpbnQgdW5hZmZfcjc7CiAgY2hhciBpbl9aUjsKICAKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmIChpbl9aUiAhPSAnXDAnKSB7CiAgICAgIHJldHVybiAyOwogICAgfQogICAgcGFyYW1fNCA9IChpbnQgKilwYXJhbV80WzFdOwogICAgaWYgKHBhcmFtXzQgPT0gcGFyYW1fMikgYnJlYWs7CiAgICBpbl9aUiA9IHBhcmFtXzRbMl0gPT0gdW5hZmZfcjY7CiAgfQogIGZvciAoOyAocGFyYW1fMiAhPSB1bmFmZl9yNSAmJiAodW5hZmZfcjVbMl0gIT0gcGFyYW1fMykpOyB1bmFmZl9yNSA9IChpbnQgKil1bmFmZl9yNVsxXSkgewogIH0KICAqKGludCAqKSh1bmFmZl9yNyArIDQpID0gcGFyYW1fMzsKICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjNDkxNmQ4KDB4Yyk7CiAgcGlWYXIxWzJdID0gdW5hZmZfcjY7CiAgKihpbnQgKiopKCp1bmFmZl9yNSArIDQpID0gcGlWYXIxOwogICpwaVZhcjEgPSAqdW5hZmZfcjU7CiAgKnVuYWZmX3I1ID0gKGludClwaVZhcjE7CiAgaVZhcjIgPSB1bmFmZl9yNFsweDEwXTsKICBwaVZhcjFbMV0gPSAoaW50KXVuYWZmX3I1OwogIHVuYWZmX3I0WzB4MTBdID0gaVZhcjIgKyAxOwogICooaW50ICoqKSh1bmFmZl9yNiArIDB4MzQpID0gdW5hZmZfcjQ7CiAgKCoqKGNvZGUgKiopKCp1bmFmZl9yNCArIDB4MTMwKSkoKTsKICAoKiooY29kZSAqKikoKnVuYWZmX3I0ICsgMHgxMzgpKSgpOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc38302a  (thumb)
+
+undefined4 FUN_0c38302a(undefined4 param_1,int *param_2,int param_3,int *param_4)
+
+{
+  int *piVar1;
+  int iVar2;
+  int *unaff_r4;
+  int *unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  char in_ZR;
+  
+  while( true ) {
+    if (in_ZR != '\0') {
+      return 2;
+    }
+    param_4 = (int *)param_4[1];
+    if (param_4 == param_2) break;
+    in_ZR = param_4[2] == unaff_r6;
+  }
+  for (; (param_2 != unaff_r5 && (unaff_r5[2] != param_3)); unaff_r5 = (int *)unaff_r5[1]) {
+  }
+  *(int *)(unaff_r7 + 4) = param_3;
+  piVar1 = (int *)func_0x0c4916d8(0xc);
+  piVar1[2] = unaff_r6;
+  *(int **)(*unaff_r5 + 4) = piVar1;
+  *piVar1 = *unaff_r5;
+  *unaff_r5 = (int)piVar1;
+  iVar2 = unaff_r4[0x10];
+  piVar1[1] = (int)unaff_r5;
+  unaff_r4[0x10] = iVar2 + 1;
+  *(int **)(unaff_r6 + 0x34) = unaff_r4;
+  (**(code **)(*unaff_r4 + 0x130))();
+  (**(code **)(*unaff_r4 + 0x138))();
+  return 0;
+}
+
+

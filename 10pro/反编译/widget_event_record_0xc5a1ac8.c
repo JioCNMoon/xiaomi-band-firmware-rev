@@ -1,1 +1,10 @@
-Ly8gd2lkZ2V0X2V2ZW50X3JlY29yZCBAIDB4YzVhMWFjOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDEgd2lkZ2V0X2V2ZW50X3JlY29yZCh2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiZTU3ZjgsMHgyY2I4ZDQ3NCwweDJjZDNkYzMwLHVSYW0yMDExZjhkOCk7CiAgcmV0dXJuIHVSYW0yMDExZjhkODsKfQoKCg==
+// widget_event_record @ 0xc5a1ac8  (FUN_0c3a2658)
+
+undefined1 widget_event_record(void)
+
+{
+  func_0x0c130d20(6,0x2cbe57f8,0x2cb8d474,0x2cd3dc30,uRam2011f8d8);
+  return uRam2011f8d8;
+}
+
+

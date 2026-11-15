@@ -1,1 +1,18 @@
-Ly8gYWxnb19hY2sgQCAweGM1ZWRiMWMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGFsZ29fYWNrKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzE4MDM5OCgweDJjYmZhZDI4KTsKICB1VmFyMiA9IDB4MmNjMDc0MGM7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHVWYXIyID0gMHgyY2IzZjRlMDsKICB9CiAgZnVuY18weDBjNWVkMjljKDB4MmNiZmFkNjQsdVZhcjIscGFyYW1fMSwweDJjYjNmNGUwLHBhcmFtXzQpOwogIHJldHVybiAxOwp9CgoK
+// algo_ack @ 0xc5edb1c  (FUN_0c3a2658)
+
+undefined4 algo_ack(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c180398(0x2cbfad28);
+  uVar2 = 0x2cc0740c;
+  if (iVar1 == 0) {
+    uVar2 = 0x2cb3f4e0;
+  }
+  func_0x0c5ed29c(0x2cbfad64,uVar2,param_1,0x2cb3f4e0,param_4);
+  return 1;
+}
+
+

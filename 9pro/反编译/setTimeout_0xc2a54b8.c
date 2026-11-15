@@ -1,1 +1,28 @@
-Ly8gc2V0VGltZW91dCBAIDB4YzJhNTRiOCAgKHRodW1iKQoKdm9pZCBzZXRUaW1lb3V0KGludCAqcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKCgqcGFyYW1fMSA9PSAweDQwMDAxKSAmJiAoaVJhbTIwMGNmMTljICE9IDApKSB7CiAgICBpVmFyMSA9IHBhcmFtXzFbMl07CiAgICBmdW5jXzB4MGMxYzJjZjIodVJhbTIwMGNmMWE0KTsKICAgIEZVTl8wYzJhMzEyYygpOwogICAgaWYgKGlWYXIxID09IDEpIHsKICAgICAgRlVOXzBjMmE1MDJjKCk7CiAgICB9CiAgICBlbHNlIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIEZVTl8wYzJhNDAwMCgpOwogICAgfQogICAgZWxzZSBpZiAoaVZhcjEgPT0gMikgewogICAgICBGVU5fMGMyYTRkNzQoKTsKICAgIH0KICAgIGVsc2UgaWYgKGlWYXIxID09IDMpIHsKICAgICAgRlVOXzBjMmEzZWEwKCk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// setTimeout @ 0xc2a54b8  (thumb)
+
+void setTimeout(int *param_1)
+
+{
+  int iVar1;
+  
+  if ((*param_1 == 0x40001) && (iRam200cf19c != 0)) {
+    iVar1 = param_1[2];
+    func_0x0c1c2cf2(uRam200cf1a4);
+    FUN_0c2a312c();
+    if (iVar1 == 1) {
+      FUN_0c2a502c();
+    }
+    else if (iVar1 == 0) {
+      FUN_0c2a4000();
+    }
+    else if (iVar1 == 2) {
+      FUN_0c2a4d74();
+    }
+    else if (iVar1 == 3) {
+      FUN_0c2a3ea0();
+    }
+  }
+  return;
+}
+
+

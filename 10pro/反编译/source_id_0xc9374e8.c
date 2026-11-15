@@ -1,1 +1,13 @@
-Ly8gc291cmNlX2lkIEAgMHhjOTM3NGU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzb3VyY2VfaWQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGM5NmZiZWMocGFyYW1fMik7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI2NCkgPSB1VmFyMTsKICByZXR1cm47Cn0KCgo=
+// source_id @ 0xc9374e8  (FUN_0c3a2658)
+
+void source_id(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c96fbec(param_2);
+  *(undefined4 *)(param_1 + 0x264) = uVar1;
+  return;
+}
+
+

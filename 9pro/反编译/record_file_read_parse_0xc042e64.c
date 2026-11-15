@@ -1,1 +1,9 @@
-Ly8gcmVjb3JkX2ZpbGVfcmVhZF9wYXJzZSBAIDB4YzA0MmU2NCAgKHRodW1iKQoKdm9pZCByZWNvcmRfZmlsZV9yZWFkX3BhcnNlKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// record_file_read_parse @ 0xc042e64  (thumb)
+
+void record_file_read_parse(void)
+
+{
+  return;
+}
+
+

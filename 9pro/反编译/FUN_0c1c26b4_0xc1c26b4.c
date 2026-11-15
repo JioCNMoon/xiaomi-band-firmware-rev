@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMWMyNmI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjMjZiNCh1bmRlZmluZWQ0IHBhcmFtXzEsc2hvcnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgCiAgZnVuY18weDBjMWQ4NzEwKHBhcmFtXzEsJlVOS18wYzI0MGI2Zik7CiAgc1ZhcjEgPSBGVU5fMGMxYmJjYzgocGFyYW1fMSk7CiAgRlVOXzBjMWMyNWQ4KHBhcmFtXzEsKGludCkoc2hvcnQpKHNWYXIxIC0gcGFyYW1fMiksMCxwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc1c26b4  (thumb)
+
+void FUN_0c1c26b4(undefined4 param_1,short param_2,undefined4 param_3)
+
+{
+  short sVar1;
+  
+  func_0x0c1d8710(param_1,&UNK_0c240b6f);
+  sVar1 = FUN_0c1bbcc8(param_1);
+  FUN_0c1c25d8(param_1,(int)(short)(sVar1 - param_2),0,param_3);
+  return;
+}
+
+

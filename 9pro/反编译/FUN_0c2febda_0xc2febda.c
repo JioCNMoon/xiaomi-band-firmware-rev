@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMmZlYmRhICAodGh1bWIpCgp2b2lkIEZVTl8wYzJmZWJkYShpbnQgcGFyYW1fMSkKCnsKICBGVU5fMGMyZjhkZTAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2febda  (thumb)
+
+void FUN_0c2febda(int param_1)
+
+{
+  FUN_0c2f8de0(*(undefined4 *)(param_1 + 0x14));
+  return;
+}
+
+

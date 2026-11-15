@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzk4NjI4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM5ODYyOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgcGFyc2VyX3N0cmluZ190cmFuc2xhdGlvbigpOwogIGZ1bmNfMHgwYzQ5MDhkNChwYXJhbV8xLDB4MjUwKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc398628  (thumb)
+
+undefined4 FUN_0c398628(undefined4 param_1)
+
+{
+  parser_string_translation();
+  func_0x0c4908d4(param_1,0x250);
+  return param_1;
+}
+
+

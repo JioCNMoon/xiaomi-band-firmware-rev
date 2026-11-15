@@ -1,1 +1,17 @@
-Ly8gYnRfbG93ZXJwb3dlcl9leGl0IEAgMHhjMDUzOTljICAodGh1bWIpCgp2b2lkIGJ0X2xvd2VycG93ZXJfZXhpdCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICAKICBpVmFyMSA9IEZVTl8wYzAzYzE2YygweDIwMDk3OTYwKTsKICBpZiAoaVZhcjEgPCAwKSB7CiAgICBwaVZhcjIgPSAoaW50ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICAqcGlWYXIyID0gLWlWYXIxOwogIH0KICByZXR1cm47Cn0KCgo=
+// bt_lowerpower_exit @ 0xc05399c  (thumb)
+
+void bt_lowerpower_exit(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = FUN_0c03c16c(0x20097960);
+  if (iVar1 < 0) {
+    piVar2 = (int *)func_0x0c064120();
+    *piVar2 = -iVar1;
+  }
+  return;
+}
+
+

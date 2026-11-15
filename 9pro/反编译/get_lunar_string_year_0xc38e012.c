@@ -1,1 +1,10 @@
-Ly8gZ2V0X2x1bmFyX3N0cmluZ195ZWFyIEAgMHhjMzhlMDEyICAodGh1bWIpCgp2b2lkIGdldF9sdW5hcl9zdHJpbmdfeWVhcih2b2lkKQoKewogIEZVTl8wYzM4ZGZkMCgpOwogIHJldHVybjsKfQoKCg==
+// get_lunar_string_year @ 0xc38e012  (thumb)
+
+void get_lunar_string_year(void)
+
+{
+  FUN_0c38dfd0();
+  return;
+}
+
+

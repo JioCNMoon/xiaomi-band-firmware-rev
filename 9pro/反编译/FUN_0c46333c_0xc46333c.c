@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjNDYzMzNjICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjNDYzMzNjKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I3OwogIAogICooc2hvcnQgKikocGFyYW1fNCArIDcpID0gKHNob3J0KXBhcmFtXzQgKyA1OwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICogMHg4MDAwMCArIDYpID0gMDsKICB1UmFtZmZmZmZmNjcgPSAweGZmNWQ7CiAgKihzaG9ydCAqKSgqKGludCAqKSh1bmFmZl9yNyArIDB4MjMpICsgMHhlKSA9IChzaG9ydCkqKGludCAqKSh1bmFmZl9yNyArIDB4MjMpOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc46333c  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c46333c(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  int unaff_r7;
+  
+  *(short *)(param_4 + 7) = (short)param_4 + 5;
+  *(undefined2 *)(param_2 * 0x80000 + 6) = 0;
+  uRamffffff67 = 0xff5d;
+  *(short *)(*(int *)(unaff_r7 + 0x23) + 0xe) = (short)*(int *)(unaff_r7 + 0x23);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

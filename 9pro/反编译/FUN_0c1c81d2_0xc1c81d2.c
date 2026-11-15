@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMWM4MWQyICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjODFkMih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW9yYl93cmlzdF90aWx0X2hhbmRsZXIocGFyYW1fMiArIDB4M2MpOwogIGlmICgqKGludCAqKShwYXJhbV8yICsgMHg0NCkgIT0gMCkgewogICAgZnVuY18weDBjMWQ4NDk4KCk7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4NDQpID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1c81d2  (thumb)
+
+void FUN_0c1c81d2(undefined4 param_1,int param_2)
+
+{
+  uorb_wrist_tilt_handler(param_2 + 0x3c);
+  if (*(int *)(param_2 + 0x44) != 0) {
+    func_0x0c1d8498();
+    *(undefined4 *)(param_2 + 0x44) = 0;
+  }
+  return;
+}
+
+

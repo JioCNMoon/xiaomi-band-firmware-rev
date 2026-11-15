@@ -1,1 +1,22 @@
-Ly8gY2xlYW5fY2FsZW5kYXJfbGlzdCBAIDB4YzEwNGU3NCAgKHRodW1iKQoKdm9pZCBjbGVhbl9jYWxlbmRhcl9saXN0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjk7CiAgCiAgaVZhcjEgPSBGVU5fMGMwZmY1MmEocGFyYW1fNCk7CiAgaWYgKCgoaVZhcjEgIT0gMCkgJiYgKCooaW50ICopKHBhcmFtXzQgKyAweDEwKSA9PSAqKGludCAqKShwYXJhbV80ICsgMHgxNCkpKSAmJgogICAgIChpVmFyMSA9IHVwZGF0ZV9sYWJlbF90aW1lKCksIGlWYXIxICE9IDApKSB7CiAgICBvbl9jcmVhdGUoKTsKICAgIHJldHVybjsKICB9CiAgaWYgKHVuYWZmX3I5ICE9IDApIHsKICAgIEZVTl8wYzBmZmIwNihwYXJhbV8zLHBhcmFtXzQpOwogIH0KICBkcmF3X2RldGFpbF9wYWdlKCk7CiAgcmV0dXJuOwp9CgoK
+// clean_calendar_list @ 0xc104e74  (thumb)
+
+void clean_calendar_list(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  int unaff_r9;
+  
+  iVar1 = FUN_0c0ff52a(param_4);
+  if (((iVar1 != 0) && (*(int *)(param_4 + 0x10) == *(int *)(param_4 + 0x14))) &&
+     (iVar1 = update_label_time(), iVar1 != 0)) {
+    on_create();
+    return;
+  }
+  if (unaff_r9 != 0) {
+    FUN_0c0ffb06(param_3,param_4);
+  }
+  draw_detail_page();
+  return;
+}
+
+

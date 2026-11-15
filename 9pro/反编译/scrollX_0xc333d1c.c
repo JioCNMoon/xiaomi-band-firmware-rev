@@ -1,1 +1,10 @@
-Ly8gc2Nyb2xsWCBAIDB4YzMzM2QxYyAgKHRodW1iKQoKdm9pZCBzY3JvbGxYKHZvaWQpCgp7CiAgRlVOXzBjMzMzYzc4KCk7CiAgcmV0dXJuOwp9CgoK
+// scrollX @ 0xc333d1c  (thumb)
+
+void scrollX(void)
+
+{
+  FUN_0c333c78();
+  return;
+}
+
+

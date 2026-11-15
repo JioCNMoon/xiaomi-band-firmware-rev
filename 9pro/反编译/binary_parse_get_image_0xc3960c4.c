@@ -1,1 +1,11 @@
-Ly8gYmluYXJ5X3BhcnNlX2dldF9pbWFnZSBAIDB4YzM5NjBjNCAgKHRodW1iKQoKdW5kZWZpbmVkNCBiaW5hcnlfcGFyc2VfZ2V0X2ltYWdlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGMzOTYwYTgoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDE0KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// binary_parse_get_image @ 0xc3960c4  (thumb)
+
+undefined4 binary_parse_get_image(undefined4 param_1)
+
+{
+  FUN_0c3960a8();
+  func_0x0c4908d4(param_1,0x14);
+  return param_1;
+}
+
+

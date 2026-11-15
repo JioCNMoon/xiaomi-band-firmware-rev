@@ -1,1 +1,22 @@
-Ly8gbG9jYWxfYmluZF9mc21fdGltZW91dF9oYW5kbGVyIEAgMHhjNGM2ZjkwICAodGh1bWIpCgp1bmRlZmluZWQ0ICogbG9jYWxfYmluZF9mc21fdGltZW91dF9oYW5kbGVyKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIHVuZGVmaW5lZDIgKnB1VmFyMjsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzBlMGE4Yyg0KTsKICBpZiAocHVWYXIxICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICBwdVZhcjIgPSAodW5kZWZpbmVkMiAqKWZ1bmNfMHgwYzBlMGE4YygweDgyKTsKICAgIGlmIChwdVZhcjIgPT0gKHVuZGVmaW5lZDIgKikweDApIHsKICAgICAgZnVuY18weDBjMGUwYWEwKHB1VmFyMSk7CiAgICAgIHJldHVybiAodW5kZWZpbmVkNCAqKTB4MDsKICAgIH0KICAgICpwdVZhcjIgPSAweDgwOwogICAgKnB1VmFyMSA9IHB1VmFyMjsKICB9CiAgcmV0dXJuIHB1VmFyMTsKfQoKCg==
+// local_bind_fsm_timeout_handler @ 0xc4c6f90  (thumb)
+
+undefined4 * local_bind_fsm_timeout_handler(void)
+
+{
+  undefined4 *puVar1;
+  undefined2 *puVar2;
+  
+  puVar1 = (undefined4 *)func_0x0c0e0a8c(4);
+  if (puVar1 != (undefined4 *)0x0) {
+    puVar2 = (undefined2 *)func_0x0c0e0a8c(0x82);
+    if (puVar2 == (undefined2 *)0x0) {
+      func_0x0c0e0aa0(puVar1);
+      return (undefined4 *)0x0;
+    }
+    *puVar2 = 0x80;
+    *puVar1 = puVar2;
+  }
+  return puVar1;
+}
+
+

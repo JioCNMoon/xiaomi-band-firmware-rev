@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjNGQ3NWVjICAodGh1bWIpCgppbnQgKiBGVU5fMGM0ZDc1ZWMoaW50ICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGNvZGUgKnBjVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCAqcGlWYXI0OwogIAogIGZ1bmNfMHgwYzBlYzM1NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4NGMpKTsKICBwaVZhcjQgPSAqKGludCAqKikocGFyYW1fMiArIDB4NTQpOwogIGlmIChwaVZhcjQgIT0gKGludCAqKShwYXJhbV8yICsgMHg1MCkpIHsKICAgIGlWYXIzID0gKnBpVmFyNDsKICAgICooaW50ICopcGlWYXI0WzFdID0gaVZhcjM7CiAgICAqKGludCAqKShpVmFyMyArIDQpID0gcGlWYXI0WzFdOwogICAgcGlWYXI0WzFdID0gMDsKICAgICpwaVZhcjQgPSAwOwogICAgZnVuY18weDBjMGVjMzdjKCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHg0YykpOwogICAgaVZhcjMgPSBwaVZhcjRbM107CiAgICBpVmFyMiA9IHBpVmFyNFs0XTsKICAgICpwYXJhbV8xID0gcGlWYXI0WzJdOwogICAgcGFyYW1fMVsxXSA9IGlWYXIzOwogICAgcGFyYW1fMVsyXSA9IGlWYXIyOwogICAgZnVuY18weDBjMGUwYWEwKHBpVmFyNCk7CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CiAgZnVuY18weDBjMGVjMzdjKCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHg0YykpOwogIGlWYXIyID0gaVJhbTAwMDAwMDEwOwogIGlWYXIzID0gaVJhbTAwMDAwMDBjOwogICpwYXJhbV8xID0gaVJhbTAwMDAwMDA4OwogIHBhcmFtXzFbMV0gPSBpVmFyMzsKICBwYXJhbV8xWzJdID0gaVZhcjI7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogRG9lcyBub3QgcmV0dXJuICovCiAgcGNWYXIxID0gKGNvZGUgKilzb2Z0d2FyZV91ZGYoMHhmZiwweGM0ZDc2M2UpOwogICgqcGNWYXIxKSgpOwp9CgoK
+//  @ 0xc4d75ec  (thumb)
+
+int * FUN_0c4d75ec(int *param_1,int param_2)
+
+{
+  code *pcVar1;
+  int iVar2;
+  int iVar3;
+  int *piVar4;
+  
+  func_0x0c0ec354(*(undefined4 *)(param_2 + 0x4c));
+  piVar4 = *(int **)(param_2 + 0x54);
+  if (piVar4 != (int *)(param_2 + 0x50)) {
+    iVar3 = *piVar4;
+    *(int *)piVar4[1] = iVar3;
+    *(int *)(iVar3 + 4) = piVar4[1];
+    piVar4[1] = 0;
+    *piVar4 = 0;
+    func_0x0c0ec37c(*(undefined4 *)(param_2 + 0x4c));
+    iVar3 = piVar4[3];
+    iVar2 = piVar4[4];
+    *param_1 = piVar4[2];
+    param_1[1] = iVar3;
+    param_1[2] = iVar2;
+    func_0x0c0e0aa0(piVar4);
+    return param_1;
+  }
+  func_0x0c0ec37c(*(undefined4 *)(param_2 + 0x4c));
+  iVar2 = iRam00000010;
+  iVar3 = iRam0000000c;
+  *param_1 = iRam00000008;
+  param_1[1] = iVar3;
+  param_1[2] = iVar2;
+                    /* WARNING: Does not return */
+  pcVar1 = (code *)software_udf(0xff,0xc4d763e);
+  (*pcVar1)();
+}
+
+

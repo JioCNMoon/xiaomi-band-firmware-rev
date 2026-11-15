@@ -1,1 +1,12 @@
-Ly8gYXJyYXlfbnVsbF9pbXBsIEAgMHhjNTY2OTk4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhcnJheV9udWxsX2ltcGwodm9pZCkKCnsKICBmdW5jXzB4MGM0Yzc5ZTAoKTsKICBmdW5jXzB4MGM0YzhjZDAoKTsKICBmdW5jXzB4MGM0YzgzNDAoKTsKICByZXR1cm47Cn0KCgo=
+// array_null_impl @ 0xc566998  (FUN_0c3a2658)
+
+void array_null_impl(void)
+
+{
+  func_0x0c4c79e0();
+  func_0x0c4c8cd0();
+  func_0x0c4c8340();
+  return;
+}
+
+

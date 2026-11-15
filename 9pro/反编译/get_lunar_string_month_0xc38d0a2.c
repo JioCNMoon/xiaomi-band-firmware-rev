@@ -1,1 +1,15 @@
-Ly8gZ2V0X2x1bmFyX3N0cmluZ19tb250aCBAIDB4YzM4ZDBhMiAgKHRodW1iKQoKdm9pZCBnZXRfbHVuYXJfc3RyaW5nX21vbnRoKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDB4MjQ4KSArIDB4MTQpKSgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBGVU5fMGMzODYwN2MocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMpOwogIH0KICByZXR1cm47Cn0KCgo=
+// get_lunar_string_month @ 0xc38d0a2  (thumb)
+
+void get_lunar_string_month(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = (**(code **)(**(int **)(param_1 + 0x248) + 0x14))();
+  if (iVar1 != 0) {
+    FUN_0c38607c(param_1,param_2,param_3);
+  }
+  return;
+}
+
+

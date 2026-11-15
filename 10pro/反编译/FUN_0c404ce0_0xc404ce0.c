@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjNDA0Y2UwIEAgMHhjNDA0Y2UwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM0MDRjZTAodm9pZCkKCnsKICBzZW5zb3JfbGluZWFyX2FjY2VsX3VuY2FsKCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c404ce0 @ 0xc404ce0  (FUN_0c3a2658)
+
+void FUN_0c404ce0(void)
+
+{
+  sensor_linear_accel_uncal();
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gYXBwZW5kX3NhbWVfc2xlZXBfdG9fbGlzdCBAIDB4YzA0NDQ5NCAgKHRodW1iKQoKdW5kZWZpbmVkNCBhcHBlbmRfc2FtZV9zbGVlcF90b19saXN0KGludCBwYXJhbV8xKQoKewogIGlmICgocGFyYW1fMSA9PSAwKSB8fCAoKihpbnQgKikocGFyYW1fMSArIDB4MTApID09IDApKSB7CiAgICBmdW5jXzB4MGMwNjRiOGEoMHgyYzVkYTk5MywweDhkLDApOwogIH0KICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+// append_same_sleep_to_list @ 0xc044494  (thumb)
+
+undefined4 append_same_sleep_to_list(int param_1)
+
+{
+  if ((param_1 == 0) || (*(int *)(param_1 + 0x10) == 0)) {
+    func_0x0c064b8a(0x2c5da993,0x8d,0);
+  }
+  return 0xffffffff;
+}
+
+

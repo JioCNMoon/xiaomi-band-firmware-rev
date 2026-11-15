@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjM2M2YTFlICAodGh1bWIpCgppbnQgKiBGVU5fMGMzYzZhMWUoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGludCAqcGlWYXIxOwogIAogIHBpVmFyMSA9ICooaW50ICoqKShwYXJhbV8xICsgMHgxMCk7CiAgd2hpbGUgKChwaVZhcjEgIT0gKGludCAqKTB4MCAmJiAoKih1c2hvcnQgKikoKnBpVmFyMSArIDB4MTQpICE9IHBhcmFtXzIpKSkgewogICAgcGlWYXIxID0gKihpbnQgKiopKChpbnQpcGlWYXIxICsgKihpbnQgKikocGFyYW1fMSArIDB4YykgKyA0KTsKICB9CiAgcmV0dXJuIHBpVmFyMTsKfQoKCg==
+//  @ 0xc3c6a1e  (thumb)
+
+int * FUN_0c3c6a1e(int param_1,uint param_2)
+
+{
+  int *piVar1;
+  
+  piVar1 = *(int **)(param_1 + 0x10);
+  while ((piVar1 != (int *)0x0 && (*(ushort *)(*piVar1 + 0x14) != param_2))) {
+    piVar1 = *(int **)((int)piVar1 + *(int *)(param_1 + 0xc) + 4);
+  }
+  return piVar1;
+}
+
+

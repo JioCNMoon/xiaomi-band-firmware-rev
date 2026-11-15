@@ -1,1 +1,10 @@
-Ly8gc3lzdGVtX2V4Y2hhbmdlX29uRGVzdHJveSBAIDB4YzU2ODA2YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3lzdGVtX2V4Y2hhbmdlX29uRGVzdHJveSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzU2ODMxMCgweDJjYmQ5NjA4LCZVTktfMGM2MjdmNzEscGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// system_exchange_onDestroy @ 0xc56806c  (FUN_0c3a2658)
+
+void system_exchange_onDestroy(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c568310(0x2cbd9608,&UNK_0c627f71,param_1,param_2);
+  return;
+}
+
+

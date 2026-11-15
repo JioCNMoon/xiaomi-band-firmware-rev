@@ -1,1 +1,21 @@
-Ly8gaXZPZmZzZXQgQCAweGMyZmM4OWEgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGl2T2Zmc2V0KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IGluX3IzOwogIAogIGlWYXIxID0gZnVuY18weDBjNzU5MTI4KCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHJldHVybiAwOwogIH0KICBpVmFyMiA9IGZ1bmNfMHgwYzMwNDJhNCgzKTsKICBpZiAoaVZhcjIgIT0gMCkgewogICAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I1NTlkNCwweDJjY2ZmOGE0LGlWYXIxLGluX3IzKTsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+// ivOffset @ 0xc2fc89a  (FUN_0c3a2658)
+
+undefined4 ivOffset(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 in_r3;
+  
+  iVar1 = func_0x0c759128();
+  if (iVar1 == 0) {
+    return 0;
+  }
+  iVar2 = func_0x0c3042a4(3);
+  if (iVar2 != 0) {
+    func_0x0c130d20(3,0x2cb559d4,0x2ccff8a4,iVar1,in_r3);
+  }
+  return 1;
+}
+
+

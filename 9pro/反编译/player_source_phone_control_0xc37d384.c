@@ -1,1 +1,10 @@
-Ly8gcGxheWVyX3NvdXJjZV9waG9uZV9jb250cm9sIEAgMHhjMzdkMzg0ICAodGh1bWIpCgp2b2lkIHBsYXllcl9zb3VyY2VfcGhvbmVfY29udHJvbChpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM0NzI2NWMocGFyYW1fMSArIDgpOwogIHJldHVybjsKfQoKCg==
+// player_source_phone_control @ 0xc37d384  (thumb)
+
+void player_source_phone_control(int param_1)
+
+{
+  func_0x0c47265c(param_1 + 8);
+  return;
+}
+
+

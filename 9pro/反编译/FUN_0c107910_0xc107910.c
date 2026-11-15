@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjMTA3OTEwICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwNzkxMCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMTsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDA0OwogIHVuZGVmaW5lZDggKmluX3N0YWNrXzAwMDAwMDBjOwogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAwMTA7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAxNDsKICAKICB1U3RhY2swMDAwMDAwNCA9IGluX3N0YWNrXzAwMDAwMDE0OwogIHVWYXIyID0gZnVuY18weDBjMDZiNDcwKDAsaW5fc3RhY2tfMDAwMDAwMGMsaW5fc3RhY2tfMDAwMDAwMTApOwogICoodW5kZWZpbmVkNCAqKShpbl9zdGFja18wMDAwMDAwYyArIDEpID0gMHhmZjsKICAqKHVuZGVmaW5lZDQgKikoKGludClpbl9zdGFja18wMDAwMDAwYyArIDB4YykgPSAwOwogICoodW5kZWZpbmVkNCAqKSgoaW50KWluX3N0YWNrXzAwMDAwMDBjICsgMHgxNCkgPSAwOwogIGlWYXIxID0gMHgxMDsKICAqaW5fc3RhY2tfMDAwMDAwMGMgPSB1VmFyMjsKICAqKHVuZGVmaW5lZDQgKikoaW5fc3RhY2tfMDAwMDAwMGMgKyAzKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKChpbnQpaW5fc3RhY2tfMDAwMDAwMGMgKyAweDFjKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKGluX3N0YWNrXzAwMDAwMDBjICsgMikgPSBwYXJhbV8xOwogIGRvIHsKICAgIEZVTl8wYzEwNThmNihpbl9zdGFja18wMDAwMDAwYyk7CiAgICBpVmFyMSA9IGlWYXIxICsgLTE7CiAgfSB3aGlsZSAoaVZhcjEgIT0gMCk7CiAgdVZhcjIgPSBGVU5fMGMxMDc1NDAocGFyYW1fMSxleHRyYW91dF9yMSwoaW50KXVWYXIyLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCkpOwogIEZVTl8wYzEwNzU0MCgoaW50KXVWYXIyLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCkscGFyYW1fMSwwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc107910  (thumb)
+
+void FUN_0c107910(undefined4 param_1)
+
+{
+  undefined4 extraout_r1;
+  int iVar1;
+  undefined8 uVar2;
+  undefined4 uStack00000004;
+  undefined8 *in_stack_0000000c;
+  undefined4 in_stack_00000010;
+  undefined4 in_stack_00000014;
+  
+  uStack00000004 = in_stack_00000014;
+  uVar2 = func_0x0c06b470(0,in_stack_0000000c,in_stack_00000010);
+  *(undefined4 *)(in_stack_0000000c + 1) = 0xff;
+  *(undefined4 *)((int)in_stack_0000000c + 0xc) = 0;
+  *(undefined4 *)((int)in_stack_0000000c + 0x14) = 0;
+  iVar1 = 0x10;
+  *in_stack_0000000c = uVar2;
+  *(undefined4 *)(in_stack_0000000c + 3) = 0;
+  *(undefined4 *)((int)in_stack_0000000c + 0x1c) = 0;
+  *(undefined4 *)(in_stack_0000000c + 2) = param_1;
+  do {
+    FUN_0c1058f6(in_stack_0000000c);
+    iVar1 = iVar1 + -1;
+  } while (iVar1 != 0);
+  uVar2 = FUN_0c107540(param_1,extraout_r1,(int)uVar2,(int)((ulonglong)uVar2 >> 0x20));
+  FUN_0c107540((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),param_1,0);
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzA2ZTcyICAodGh1bWIpCgp1aW50IEZVTl8wYzMwNmU3Mih1aW50IHBhcmFtXzEsYnl0ZSAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIHdoaWxlKCB0cnVlICkgewogICAgcGFyYW1fMiA9IHBhcmFtXzIgKyAxOwogICAgaWYgKCgqcGFyYW1fMiA9PSAwKSB8fCAocGFyYW1fNCA9PSAweDdmKSkgYnJlYWs7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIChpbnQpKHNob3J0KSgqcGFyYW1fMiAmIDB4MWYpICogKGludCkoc2hvcnQpcGFyYW1fNCAmIDB4ZmZmZjsKICAgIHBhcmFtXzQgPSBwYXJhbV80ICsgMSAmIDB4ZmZmZjsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc306e72  (thumb)
+
+uint FUN_0c306e72(uint param_1,byte *param_2,undefined4 param_3,uint param_4)
+
+{
+  while( true ) {
+    param_2 = param_2 + 1;
+    if ((*param_2 == 0) || (param_4 == 0x7f)) break;
+    param_1 = param_1 + (int)(short)(*param_2 & 0x1f) * (int)(short)param_4 & 0xffff;
+    param_4 = param_4 + 1 & 0xffff;
+  }
+  return param_1;
+}
+
+

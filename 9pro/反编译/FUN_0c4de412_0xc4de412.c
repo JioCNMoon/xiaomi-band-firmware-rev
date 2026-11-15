@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjNGRlNDEyICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRkZTQxMih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc4de412  (thumb)
+
+undefined4 FUN_0c4de412(undefined4 param_1)
+
+{
+  return param_1;
+}
+
+

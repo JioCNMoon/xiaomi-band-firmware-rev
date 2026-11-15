@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjN2NlODI4IEAgMHhjN2NlODI4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3Y2U4MjgodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgdG91Y2hfZm9sZGVyKHBhcmFtXzIpOwogIGlWYXIxID0gaW5pdF9kYXRhYmFzZSgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGM3ZDI4NzQoaVZhcjEscGFyYW1fMik7CiAgfQogIHJldHVybjsKfQoKCg==
+// FUN_0c7ce828 @ 0xc7ce828  (FUN_0c3a2658)
+
+void FUN_0c7ce828(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  touch_folder(param_2);
+  iVar1 = init_database();
+  if (iVar1 != 0) {
+    func_0x0c7d2874(iVar1,param_2);
+  }
+  return;
+}
+
+

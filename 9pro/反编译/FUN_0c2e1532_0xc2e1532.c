@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMmUxNTMyICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlMTUzMih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGJ5dGUgZXh0cmFvdXRfcjE7CiAgCiAgRlVOXzBjMmRkNmYwKHBhcmFtXzIpOwogICooYnl0ZSAqKShpUmFtMjAwZDA3YjAgKyAweDE0KSA9ICooYnl0ZSAqKShpUmFtMjAwZDA3YjAgKyAweDE0KSB8IGV4dHJhb3V0X3IxOwogIEZVTl8wYzJkZDZjYSgpOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2ZTYzMWIsMHgyYzZlNjg1MSwweDJjNmU4M2E3KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2e1532  (thumb)
+
+void FUN_0c2e1532(undefined4 param_1,undefined4 param_2)
+
+{
+  byte extraout_r1;
+  
+  FUN_0c2dd6f0(param_2);
+  *(byte *)(iRam200d07b0 + 0x14) = *(byte *)(iRam200d07b0 + 0x14) | extraout_r1;
+  FUN_0c2dd6ca();
+  func_0x0c06b0e8(6,0x2c6e631b,0x2c6e6851,0x2c6e83a7);
+  return;
+}
+
+

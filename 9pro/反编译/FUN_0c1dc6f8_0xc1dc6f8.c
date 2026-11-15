@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMWRjNmY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFkYzZmOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgc2hvcnQgc1N0YWNrXzFlOwogIHVuZGVmaW5lZDEgYXVTdGFja18xYyBbNF07CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzE4IFsxMl07CiAgCiAgZnVuY18weDBjMWQ4ZDE4KHBhcmFtXzEsYXVTdGFja18xYywmc1N0YWNrXzFlKTsKICBqYV9KUChwYXJhbV8xLGF1U3RhY2tfMWMsKGludClzU3RhY2tfMWUsYXVTdGFja18xOCk7CiAgZnVuY18weDBjMWJiMzRlKHBhcmFtXzEsYXVTdGFja18xOCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1dc6f8  (thumb)
+
+void FUN_0c1dc6f8(undefined4 param_1)
+
+{
+  short sStack_1e;
+  undefined1 auStack_1c [4];
+  undefined1 auStack_18 [12];
+  
+  func_0x0c1d8d18(param_1,auStack_1c,&sStack_1e);
+  ja_JP(param_1,auStack_1c,(int)sStack_1e,auStack_18);
+  func_0x0c1bb34e(param_1,auStack_18);
+  return;
+}
+
+

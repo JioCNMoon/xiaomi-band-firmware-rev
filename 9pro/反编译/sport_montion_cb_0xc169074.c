@@ -1,1 +1,45 @@
-Ly8gc3BvcnRfbW9udGlvbl9jYiBAIDB4YzE2OTA3NCAgKHRodW1iKQoKdW5kZWZpbmVkOCBzcG9ydF9tb250aW9uX2NiKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50ICp1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICB1aW50IHVuYWZmX3I5OwogIAogIHdoaWxlKCB0cnVlICkgewogICAgaVZhcjEgPSBGVU5fMGMxNGQ3YTAoKTsKICAgIGlmIChpVmFyMSA8IDApIGJyZWFrOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgaWYgKCgqKHVpbnQgKikodW5hZmZfcjcgKyAweDEwKSAmIDIpID09IDApIHsKICAgICAgICB1VmFyMiA9IDB4NDEwMDsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICB1VmFyMiA9IDB4NDMwMDsKICAgICAgfQogICAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA0KSA9IHVWYXIyOwogICAgICBvbl9sYW5ndWFnZV9jaGFuZ2VkKCk7CiAgICB9CiAgICBkbyB7CiAgICAgIGlWYXIxID0gb25fY3JlYXRlKCk7CiAgICAgIGlmIChpVmFyMSA8IDApIGdvdG8gTEFCXzBjMTY5MGE0OwogICAgICB1bmFmZl9yOSA9IHVuYWZmX3I5ICsgMTsKICAgICAgaWYgKCoodWludCAqKSh1bmFmZl9yNyArIDgpIDw9IHVuYWZmX3I5KSB7CiAgICAgICAgRlVOXzBjMTRiY2EwKCk7CiAgICAgICAgKnVuYWZmX3I0ID0gKnVuYWZmX3I0ICsgMTsKICAgICAgICBnb3RvIExBQl8wYzE2OGZmNjsKICAgICAgfQogICAgfSB3aGlsZSAoKihpbnQgKikodW5hZmZfcjcgKyAweDY4KSA9PSAwKTsKICB9CkxBQl8wYzE2OTBhNDoKICBGVU5fMGMxNGJjYTAoKTsKICB1bmFmZl9yNCA9IChpbnQgKikweDA7CiAgdW5hZmZfcjUgPSA2OwpMQUJfMGMxNjhmZjY6CiAgcmV0dXJuIENPTkNBVDQ0KHVuYWZmX3I1LHVuYWZmX3I0KTsKfQoKCg==
+// sport_montion_cb @ 0xc169074  (thumb)
+
+undefined8 sport_montion_cb(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int *unaff_r4;
+  undefined4 unaff_r5;
+  int unaff_r7;
+  uint unaff_r9;
+  
+  while( true ) {
+    iVar1 = FUN_0c14d7a0();
+    if (iVar1 < 0) break;
+    if (iVar1 != 0) {
+      if ((*(uint *)(unaff_r7 + 0x10) & 2) == 0) {
+        uVar2 = 0x4100;
+      }
+      else {
+        uVar2 = 0x4300;
+      }
+      *(undefined4 *)(unaff_r7 + 4) = uVar2;
+      on_language_changed();
+    }
+    do {
+      iVar1 = on_create();
+      if (iVar1 < 0) goto LAB_0c1690a4;
+      unaff_r9 = unaff_r9 + 1;
+      if (*(uint *)(unaff_r7 + 8) <= unaff_r9) {
+        FUN_0c14bca0();
+        *unaff_r4 = *unaff_r4 + 1;
+        goto LAB_0c168ff6;
+      }
+    } while (*(int *)(unaff_r7 + 0x68) == 0);
+  }
+LAB_0c1690a4:
+  FUN_0c14bca0();
+  unaff_r4 = (int *)0x0;
+  unaff_r5 = 6;
+LAB_0c168ff6:
+  return CONCAT44(unaff_r5,unaff_r4);
+}
+
+

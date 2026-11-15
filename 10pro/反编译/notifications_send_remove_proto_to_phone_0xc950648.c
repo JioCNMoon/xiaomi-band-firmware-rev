@@ -1,1 +1,12 @@
-Ly8gbm90aWZpY2F0aW9uc19zZW5kX3JlbW92ZV9wcm90b190b19waG9uZSBAIDB4Yzk1MDY0OCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKbm90aWZpY2F0aW9uc19zZW5kX3JlbW92ZV9wcm90b190b19waG9uZQogICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDEwLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// notifications_send_remove_proto_to_phone @ 0xc950648  (FUN_0c3a2658)
+
+undefined4
+notifications_send_remove_proto_to_phone
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x10,param_3,param_4,param_4);
+  return param_1;
+}
+
+

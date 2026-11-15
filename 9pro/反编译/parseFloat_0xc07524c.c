@@ -1,1 +1,11 @@
-Ly8gcGFyc2VGbG9hdCBAIDB4YzA3NTI0YyAgKHRodW1iKQoKdm9pZCBwYXJzZUZsb2F0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSA9IHBhcmFtXzI7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSA9IHBhcmFtXzM7CiAgcmV0dXJuOwp9CgoK
+// parseFloat @ 0xc07524c  (thumb)
+
+void parseFloat(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  *(undefined4 *)(param_1 + 4) = param_2;
+  *(undefined4 *)(param_1 + 8) = param_3;
+  return;
+}
+
+

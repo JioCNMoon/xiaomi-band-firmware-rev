@@ -1,1 +1,33 @@
-Ly8gYnRfc3RhcnRfb3JnYW5pemVfd29yayBAIDB4YzQyZmIzYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYnRfc3RhcnRfb3JnYW5pemVfd29yayhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKHBhcmFtXzIgKyAxICE9ICh1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDFkNCkpIHsKICAgIHVWYXIxID0gcGFyYW1fMlsxXTsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxZDQpID0gKnBhcmFtXzI7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MWQ4KSA9IHVWYXIxOwogICAgdVZhcjEgPSBwYXJhbV8yWzNdOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDFkYykgPSBwYXJhbV8yWzJdOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDFlMCkgPSB1VmFyMTsKICAgIHVWYXIxID0gcGFyYW1fMls1XTsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxZTQpID0gcGFyYW1fMls0XTsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxZTgpID0gdVZhcjE7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MWVjKSA9IHBhcmFtXzJbNl07CiAgICBmdW5jXzB4MGM0YzdhYjgoKTsKICAgIHJldHVybjsKICB9CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDFkNCkgPSAqcGFyYW1fMjsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MWQ4KSA9IHBhcmFtXzJbMV07CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDFkYykgPSBwYXJhbV8yWzJdOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxZTApID0gcGFyYW1fMlszXTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MWU0KSA9IHBhcmFtXzJbNF07CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDFlOCkgPSBwYXJhbV8yWzVdOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxZWMpID0gcGFyYW1fMls2XTsKICBmdW5jXzB4MGM0YzdhYjgoKTsKICByZXR1cm47Cn0KCgo=
+// bt_start_organize_work @ 0xc42fb3c  (FUN_0c3a2658)
+
+void bt_start_organize_work(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (param_2 + 1 != (undefined4 *)(param_1 + 0x1d4)) {
+    uVar1 = param_2[1];
+    *(undefined4 *)(param_1 + 0x1d4) = *param_2;
+    *(undefined4 *)(param_1 + 0x1d8) = uVar1;
+    uVar1 = param_2[3];
+    *(undefined4 *)(param_1 + 0x1dc) = param_2[2];
+    *(undefined4 *)(param_1 + 0x1e0) = uVar1;
+    uVar1 = param_2[5];
+    *(undefined4 *)(param_1 + 0x1e4) = param_2[4];
+    *(undefined4 *)(param_1 + 0x1e8) = uVar1;
+    *(undefined4 *)(param_1 + 0x1ec) = param_2[6];
+    func_0x0c4c7ab8();
+    return;
+  }
+  *(undefined4 *)(param_1 + 0x1d4) = *param_2;
+  *(undefined4 *)(param_1 + 0x1d8) = param_2[1];
+  *(undefined4 *)(param_1 + 0x1dc) = param_2[2];
+  *(undefined4 *)(param_1 + 0x1e0) = param_2[3];
+  *(undefined4 *)(param_1 + 0x1e4) = param_2[4];
+  *(undefined4 *)(param_1 + 0x1e8) = param_2[5];
+  *(undefined4 *)(param_1 + 0x1ec) = param_2[6];
+  func_0x0c4c7ab8();
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjNDI4OWU4ICAodGh1bWIpCgppbnQgRlVOXzBjNDI4OWU4KGNoYXIgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGNoYXIgKnBjU3RhY2tfYzsKICAKICBwY1N0YWNrX2MgPSBwYXJhbV8xOwogIGlWYXIxID0gZnVuY18weDBjMzA3Nzg4KHBhcmFtXzEsJnBjU3RhY2tfYyk7CiAgaWYgKCgoaVZhcjEgIT0gMCkgJiYgKHBjU3RhY2tfYyAhPSAoY2hhciAqKTB4MCkpICYmICgqcGNTdGFja19jICE9ICdcMCcpKSB7CiAgICBpVmFyMSA9IDA7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc4289e8  (thumb)
+
+int FUN_0c4289e8(char *param_1)
+
+{
+  int iVar1;
+  char *pcStack_c;
+  
+  pcStack_c = param_1;
+  iVar1 = func_0x0c307788(param_1,&pcStack_c);
+  if (((iVar1 != 0) && (pcStack_c != (char *)0x0)) && (*pcStack_c != '\0')) {
+    iVar1 = 0;
+  }
+  return iVar1;
+}
+
+

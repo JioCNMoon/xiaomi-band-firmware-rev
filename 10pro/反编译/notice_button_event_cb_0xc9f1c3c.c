@@ -1,1 +1,13 @@
-Ly8gbm90aWNlX2J1dHRvbl9ldmVudF9jYiBAIDB4YzlmMWMzYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbm90aWNlX2J1dHRvbl9ldmVudF9jYih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNzhiY2U4KHBhcmFtXzEsMHgyY2NiYjA1MCwweGNhYjE4MDksMHhjYWIxYTU1LCZVTktfMGM4NGJmYTUpOwogIGZ1bmNfMHgwYzc4YmNlOChwYXJhbV8xLDB4MmNjYmIwNWMsMHhjYWIxODM1LDB4Y2FiMWEzMSwmVU5LXzBjODRiZmE1KTsKICBmdW5jXzB4MGM3OGJjZTgocGFyYW1fMSwweDJjY2JiMDY4LDB4Y2FiMTdlNSwweGNhYjE4NjEsJlVOS18wYzg0YmYzMSk7CiAgZnVuY18weDBjNzhiY2U4KHBhcmFtXzEsMHgyY2NiYjA3YywweGNhYjE3ZjUsMHhjYWIxYTc5LCZVTktfMGM4NGJmYTUpOwogIHJldHVybjsKfQoKCg==
+// notice_button_event_cb @ 0xc9f1c3c  (FUN_0c3a2658)
+
+void notice_button_event_cb(undefined4 param_1)
+
+{
+  func_0x0c78bce8(param_1,0x2ccbb050,0xcab1809,0xcab1a55,&UNK_0c84bfa5);
+  func_0x0c78bce8(param_1,0x2ccbb05c,0xcab1835,0xcab1a31,&UNK_0c84bfa5);
+  func_0x0c78bce8(param_1,0x2ccbb068,0xcab17e5,0xcab1861,&UNK_0c84bf31);
+  func_0x0c78bce8(param_1,0x2ccbb07c,0xcab17f5,0xcab1a79,&UNK_0c84bfa5);
+  return;
+}
+
+

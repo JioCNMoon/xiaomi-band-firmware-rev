@@ -1,1 +1,17 @@
-Ly8gcGFyc2Vfd2F0Y2hmYWNlX2NvbmZpZ19qc29uIEAgMHhjOTg0MmIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBwYXJzZV93YXRjaGZhY2VfY29uZmlnX2pzb24odm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgZnVuY18weDBjMTYyNWM4KCk7CiAgaVZhcjEgPSBmdW5jXzB4MGNhMDBiNDAoKTsKICBmdW5jXzB4MGNhMDA3ZTgoaVZhcjEsMHhjYTQzZWExKTsKICBmdW5jXzB4MGNhMDBmMjAoaVZhcjEsMHhjYTQ0MGUxKTsKICBmdW5jXzB4MGNhMDBjMjAoaVZhcjEsMHhjYTQzY2QxKTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDE0KSA9IDB4MmNjYWE2Mjg7CiAgcmV0dXJuOwp9CgoK
+// parse_watchface_config_json @ 0xc9842b0  (FUN_0c3a2658)
+
+void parse_watchface_config_json(void)
+
+{
+  int iVar1;
+  
+  func_0x0c1625c8();
+  iVar1 = func_0x0ca00b40();
+  func_0x0ca007e8(iVar1,0xca43ea1);
+  func_0x0ca00f20(iVar1,0xca440e1);
+  func_0x0ca00c20(iVar1,0xca43cd1);
+  *(undefined4 *)(iVar1 + 0x14) = 0x2ccaa628;
+  return;
+}
+
+

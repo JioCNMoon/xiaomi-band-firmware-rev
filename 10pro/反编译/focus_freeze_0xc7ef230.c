@@ -1,1 +1,15 @@
-Ly8gZm9jdXNfZnJlZXplIEAgMHhjN2VmMjMwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBmb2N1c19mcmVlemUoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpZiAocGFyYW1fMiAhPSAwKSB7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MzApID0gNDsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjODU0NzVjKDMsMHgyY2M5ODY2YywweDJjYzk4NjU0LDB4MmQscGFyYW1fNCk7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDMwKSA9IDQ7CiAgcmV0dXJuOwp9CgoK
+// focus_freeze @ 0xc7ef230  (FUN_0c3a2658)
+
+void focus_freeze(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_2 != 0) {
+    *(undefined1 *)(param_1 + 0x30) = 4;
+    return;
+  }
+  func_0x0c85475c(3,0x2cc9866c,0x2cc98654,0x2d,param_4);
+  *(undefined1 *)(param_1 + 0x30) = 4;
+  return;
+}
+
+

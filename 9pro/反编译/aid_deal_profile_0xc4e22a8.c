@@ -1,1 +1,17 @@
-Ly8gYWlkX2RlYWxfcHJvZmlsZSBAIDB4YzRlMjJhOCAgKHRodW1iKQoKdm9pZCBhaWRfZGVhbF9wcm9maWxlKGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIHVuZGVmaW5lZDQgdVN0YWNrXzQ7CiAgCiAgZm9yICh1U3RhY2tfNCA9IDA7IHVTdGFja180IDwgcGFyYW1fMiA+PiAxOyB1U3RhY2tfNCA9IHVTdGFja180ICsgMSkgewogICAgdVZhcjEgPSAqKHVuZGVmaW5lZDEgKikodVN0YWNrXzQgKyBwYXJhbV8xKTsKICAgICoodW5kZWZpbmVkMSAqKSh1U3RhY2tfNCArIHBhcmFtXzEpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAocGFyYW1fMiAtIHVTdGFja180KSArIC0xKTsKICAgICoodW5kZWZpbmVkMSAqKSgocGFyYW1fMiAtIHVTdGFja180KSArIC0xICsgcGFyYW1fMSkgPSB1VmFyMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// aid_deal_profile @ 0xc4e22a8  (thumb)
+
+void aid_deal_profile(int param_1,uint param_2)
+
+{
+  undefined1 uVar1;
+  undefined4 uStack_4;
+  
+  for (uStack_4 = 0; uStack_4 < param_2 >> 1; uStack_4 = uStack_4 + 1) {
+    uVar1 = *(undefined1 *)(uStack_4 + param_1);
+    *(undefined1 *)(uStack_4 + param_1) = *(undefined1 *)(param_1 + (param_2 - uStack_4) + -1);
+    *(undefined1 *)((param_2 - uStack_4) + -1 + param_1) = uVar1;
+  }
+  return;
+}
+
+

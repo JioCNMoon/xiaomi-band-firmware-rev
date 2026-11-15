@@ -1,1 +1,10 @@
-Ly8gc2V0VGltZSBAIDB4YzdkNDAzMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2V0VGltZSh2b2lkKQoKewogIEZVTl91bnJlc29sdmVkKCk7CiAgcmV0dXJuOwp9CgoK
+// setTime @ 0xc7d4030  (FUN_0c3a2658)
+
+void setTime(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gY2FuY2VsX2J0bl9jYiBAIDB4YzdhMzA3OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY2FuY2VsX2J0bl9jYih2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGNmOCgzLDB4MmNjODgyMDgpOwogIHJldHVybjsKfQoKCg==
+// cancel_btn_cb @ 0xc7a3078  (FUN_0c3a2658)
+
+void cancel_btn_cb(void)
+
+{
+  func_0x0c130cf8(3,0x2cc88208);
+  return;
+}
+
+

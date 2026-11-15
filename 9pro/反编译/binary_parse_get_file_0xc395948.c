@@ -1,1 +1,9 @@
-Ly8gYmluYXJ5X3BhcnNlX2dldF9maWxlIEAgMHhjMzk1OTQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IGJpbmFyeV9wYXJzZV9nZXRfZmlsZSh2b2lkKQoKewogIHJldHVybiAweDJlOwp9CgoK
+// binary_parse_get_file @ 0xc395948  (thumb)
+
+undefined4 binary_parse_get_file(void)
+
+{
+  return 0x2e;
+}
+
+

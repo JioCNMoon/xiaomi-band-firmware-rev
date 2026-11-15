@@ -1,1 +1,14 @@
-Ly8gZ2V0X2FwcCBAIDB4YzAwMjE5MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X2FwcCh2b2lkKQoKewogIEZVTl8wYzAwMWExYygpOwogIHVSYW00MDA4NDAwOCA9IDB4ODI7CiAgZnVuY18weDBjMDAyMmEwKCk7CiAgdVJhbTQwMDAzMDA4ID0gMHg4MjsKICAoKihjb2RlICopMHgyOWQxOGYpKCk7CiAgcmV0dXJuOwp9CgoK
+// get_app @ 0xc002190  (FUN_0c3a2658)
+
+void get_app(void)
+
+{
+  FUN_0c001a1c();
+  uRam40084008 = 0x82;
+  func_0x0c0022a0();
+  uRam40003008 = 0x82;
+  (*(code *)0x29d18f)();
+  return;
+}
+
+

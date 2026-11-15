@@ -1,1 +1,17 @@
-Ly8gb25fc2lnbmFsIEAgMHhjMTU2MTUwICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX3NpZ25hbCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICB1bmRlZmluZWQ0IGluX3N0YWNrXzAwMDAwMDAwOwogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAwMDg7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwYzsKICAKICB1VmFyMSA9IG9uX2NyZWF0ZSgpOwogIEZVTl8wYzE0YzBkMChwYXJhbV8xLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCksaW5fc3RhY2tfMDAwMDAwMDgsaW5fc3RhY2tfMDAwMDAwMGMsCiAgICAgICAgICAgICAgIGluX3N0YWNrXzAwMDAwMDAwKTsKICByZXR1cm4gKGludCl1VmFyMTsKfQoKCg==
+// on_signal @ 0xc156150  (thumb)
+
+undefined4 on_signal(undefined4 param_1)
+
+{
+  undefined8 uVar1;
+  undefined4 in_stack_00000000;
+  undefined4 in_stack_00000008;
+  undefined4 in_stack_0000000c;
+  
+  uVar1 = on_create();
+  FUN_0c14c0d0(param_1,(int)((ulonglong)uVar1 >> 0x20),in_stack_00000008,in_stack_0000000c,
+               in_stack_00000000);
+  return (int)uVar1;
+}
+
+

@@ -1,1 +1,33 @@
-Ly8gTG9vcGJhY2tfQ29tbWFuZCBAIDB4YzM4OTU4MCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBMb29wYmFja19Db21tYW5kKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzM4ZmQ4YyhwYXJhbV8xICsgMHhkNCwweDJjYjc1YjkwLHBhcmFtXzIpOwogIHBhcmFtXzFbNl0gPSAwOwogICpwYXJhbV8xID0gMHgyY2QxMWU0NDsKICBwYXJhbV8xWzB4ZDRdID0gMHgyY2QxMWVkNDsKICBwYXJhbV8xWzJdID0gMDsKICBwYXJhbV8xWzNdID0gMDsKICBwYXJhbV8xWzRdID0gMDsKICBwYXJhbV8xWzVdID0gMDsKICBwYXJhbV8xWzFdID0gMDsKICAqKHVuZGVmaW5lZDQgKikoKGludClwYXJhbV8xICsgMHgxYikgPSAwOwogICoodW5kZWZpbmVkNCAqKSgoaW50KXBhcmFtXzEgKyAweDFmKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKChpbnQpcGFyYW1fMSArIDB4MjMpID0gMDsKICAqKHVuZGVmaW5lZDQgKikoKGludClwYXJhbV8xICsgMHgyNykgPSAwOwogICoodW5kZWZpbmVkNCAqKSgoaW50KXBhcmFtXzEgKyAweDJiKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKChpbnQpcGFyYW1fMSArIDB4MmYpID0gMDsKICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8xICsgMHgzMykgPSAwOwogIGZ1bmNfMHgwYzRjODk4MChwYXJhbV8xICsgMHhkLDAsMHhmZSk7CiAgZnVuY18weDBjNGM4OTgwKChpbnQpcGFyYW1fMSArIDB4MTMyLDAsMHgxMDMpOwogIGZ1bmNfMHgwYzRjODk4MCgoaW50KXBhcmFtXzEgKyAweDIzNSwwLDB4MTA2KTsKICBwYXJhbV8xWzB4Y2ZdID0gMDsKICBwYXJhbV8xWzB4ZDBdID0gMDsKICBwYXJhbV8xWzB4ZDFdID0gMDsKICBwYXJhbV8xWzB4ZDJdID0gMDsKICBmdW5jXzB4MGMzODhlY2MocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// Loopback_Command @ 0xc389580  (FUN_0c3a2658)
+
+undefined4 * Loopback_Command(undefined4 *param_1,undefined4 param_2)
+
+{
+  func_0x0c38fd8c(param_1 + 0xd4,0x2cb75b90,param_2);
+  param_1[6] = 0;
+  *param_1 = 0x2cd11e44;
+  param_1[0xd4] = 0x2cd11ed4;
+  param_1[2] = 0;
+  param_1[3] = 0;
+  param_1[4] = 0;
+  param_1[5] = 0;
+  param_1[1] = 0;
+  *(undefined4 *)((int)param_1 + 0x1b) = 0;
+  *(undefined4 *)((int)param_1 + 0x1f) = 0;
+  *(undefined4 *)((int)param_1 + 0x23) = 0;
+  *(undefined4 *)((int)param_1 + 0x27) = 0;
+  *(undefined4 *)((int)param_1 + 0x2b) = 0;
+  *(undefined4 *)((int)param_1 + 0x2f) = 0;
+  *(undefined1 *)((int)param_1 + 0x33) = 0;
+  func_0x0c4c8980(param_1 + 0xd,0,0xfe);
+  func_0x0c4c8980((int)param_1 + 0x132,0,0x103);
+  func_0x0c4c8980((int)param_1 + 0x235,0,0x106);
+  param_1[0xcf] = 0;
+  param_1[0xd0] = 0;
+  param_1[0xd1] = 0;
+  param_1[0xd2] = 0;
+  func_0x0c388ecc(param_1);
+  return param_1;
+}
+
+

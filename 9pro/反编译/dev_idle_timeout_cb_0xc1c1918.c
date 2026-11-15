@@ -1,1 +1,9 @@
-Ly8gZGV2X2lkbGVfdGltZW91dF9jYiBAIDB4YzFjMTkxOCAgKHRodW1iKQoKdm9pZCBkZXZfaWRsZV90aW1lb3V0X2NiKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// dev_idle_timeout_cb @ 0xc1c1918  (thumb)
+
+void dev_idle_timeout_cb(void)
+
+{
+  return;
+}
+
+

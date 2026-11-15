@@ -1,1 +1,16 @@
-Ly8gbmZjX3NuMTAwIEAgMHhjNDk3MzE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBuZmNfc24xMDAodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0YzgyMTAoKTsKICBpZiAoaVZhcjEgIT0gNykgewogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGM0OTcyNGMoKTsKICByZXR1cm47Cn0KCgo=
+// nfc_sn100 @ 0xc497318  (FUN_0c3a2658)
+
+void nfc_sn100(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8210();
+  if (iVar1 != 7) {
+    return;
+  }
+  func_0x0c49724c();
+  return;
+}
+
+

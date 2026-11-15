@@ -1,1 +1,10 @@
-Ly8gYWRkX3N0eWxlIEAgMHhjN2Q2YzJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhZGRfc3R5bGUodm9pZCkKCnsKICBmdW5jXzB4MGMxYjgwZjQoKTsKICByZXR1cm47Cn0KCgo=
+// add_style @ 0xc7d6c2c  (FUN_0c3a2658)
+
+void add_style(void)
+
+{
+  func_0x0c1b80f4();
+  return;
+}
+
+

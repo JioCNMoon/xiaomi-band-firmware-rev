@@ -1,1 +1,13 @@
-Ly8gc3BvcnRfY29udHJvbF9pbWdfc2hvdyBAIDB4YzhhNDQ1OCAgKEZVTl8wYzNhMjY1OCkKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBzcG9ydF9jb250cm9sX2ltZ19zaG93KHZvaWQpCgp7CiAgZnVuY18weDBjMTI0MTgwKDB4MmNjOGVhZGMsMHg0MzcsMCk7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBGVU5fMGMxMjRmZDggZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// sport_control_img_show @ 0xc8a4458  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void sport_control_img_show(void)
+
+{
+  func_0x0c124180(0x2cc8eadc,0x437,0);
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

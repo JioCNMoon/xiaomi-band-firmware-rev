@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMDcwODk4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA3MDg5OChpbnQgcGFyYW1fMSxjb2RlICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1aW50ICpwdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdWludCAqcHVWYXI0OwogIHVpbnQgdW5hZmZfcjk7CiAgdWludCAqcHVWYXI1OwogIAogIGlWYXIyID0gRlVOX3VucmVzb2x2ZWQoKTsKICBpZiAoaVZhcjIgPCAwKSB7CiAgICByZXR1cm47CiAgfQogIHB1VmFyMSA9ICoodWludCAqKikocGFyYW1fMSArIDB4MTQpOwogIHB1VmFyNSA9ICh1aW50ICopMHgwOwogIGRvIHsKICAgIHB1VmFyNCA9IHB1VmFyMTsKICAgIGlmIChwdVZhcjQgPCAqKHVpbnQgKiopKHBhcmFtXzEgKyAweDE4KSkgewogICAgICB1bmFmZl9yOSA9IHB1VmFyNFsxXSAmIDB4ZmZmZmZmZmM7CiAgICAgICgqcGFyYW1fMikocHVWYXI0LHBhcmFtXzMpOwogICAgICBpZiAoKChpbnQpKHB1VmFyNFsxXSA8PCAweDFlKSA8IDApICYmICgocHVWYXI1WzFdICYgMHhmZmZmZmZmYykgIT0gKnB1VmFyNCkpIHsKICAgICAgICB1VmFyMyA9IDB4NTk7CiAgICAgICAgZ290byBMQUJfMGMwNzA4ZTQ7CiAgICAgIH0KICAgIH0KICAgIGVsc2UgewogICAgICBpZiAocHVWYXI0ID09ICoodWludCAqKikocGFyYW1fMSArIDB4MTgpKSB7CiAgICAgICAgRlVOXzBjMDcwNTg0KHBhcmFtXzEpOwogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICB1VmFyMyA9IDB4NjA7CkxBQl8wYzA3MDhlNDoKICAgICAgRlVOXzBjMDY0YjhhKDB4MmM1ZTViZDMsdVZhcjMsMCk7CiAgICB9CiAgICBwdVZhcjEgPSAodWludCAqKSgoaW50KXB1VmFyNCArIHVuYWZmX3I5KTsKICAgIHB1VmFyNSA9IHB1VmFyNDsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc070898  (thumb)
+
+void FUN_0c070898(int param_1,code *param_2,undefined4 param_3)
+
+{
+  uint *puVar1;
+  int iVar2;
+  undefined4 uVar3;
+  uint *puVar4;
+  uint unaff_r9;
+  uint *puVar5;
+  
+  iVar2 = FUN_unresolved();
+  if (iVar2 < 0) {
+    return;
+  }
+  puVar1 = *(uint **)(param_1 + 0x14);
+  puVar5 = (uint *)0x0;
+  do {
+    puVar4 = puVar1;
+    if (puVar4 < *(uint **)(param_1 + 0x18)) {
+      unaff_r9 = puVar4[1] & 0xfffffffc;
+      (*param_2)(puVar4,param_3);
+      if (((int)(puVar4[1] << 0x1e) < 0) && ((puVar5[1] & 0xfffffffc) != *puVar4)) {
+        uVar3 = 0x59;
+        goto LAB_0c0708e4;
+      }
+    }
+    else {
+      if (puVar4 == *(uint **)(param_1 + 0x18)) {
+        FUN_0c070584(param_1);
+        return;
+      }
+      uVar3 = 0x60;
+LAB_0c0708e4:
+      FUN_0c064b8a(0x2c5e5bd3,uVar3,0);
+    }
+    puVar1 = (uint *)((int)puVar4 + unaff_r9);
+    puVar5 = puVar4;
+  } while( true );
+}
+
+

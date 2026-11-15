@@ -1,1 +1,20 @@
-Ly8gU2V0X01pbl9FbmNyeXB0aW9uX0tleV9TaXplIEAgMHhjMzk3MzcwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBTZXRfTWluX0VuY3J5cHRpb25fS2V5X1NpemUoaW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBpVmFyMSA9ICpwYXJhbV8xOwogIHVTdGFja18xOCA9IDA7CiAgdVN0YWNrXzE0ID0gMDsKICBmdW5jXzB4MGMxMjQ1ZDQoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxYjApLCZ1U3RhY2tfMTgpOwogIGlmICgqKGludCAqKShpVmFyMSArIDB4M2MpICE9ICooaW50ICopKGlWYXIxICsgMHg0MCkpIHsKICAgIGZ1bmNfMHgwYzM5NzI0YyhpVmFyMSxpVmFyMSArIDB4M2MsaVZhcjEgKyAweDU0KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// Set_Min_Encryption_Key_Size @ 0xc397370  (FUN_0c3a2658)
+
+void Set_Min_Encryption_Key_Size(int *param_1)
+
+{
+  int iVar1;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  iVar1 = *param_1;
+  uStack_18 = 0;
+  uStack_14 = 0;
+  func_0x0c1245d4(*(undefined4 *)(iVar1 + 0x1b0),&uStack_18);
+  if (*(int *)(iVar1 + 0x3c) != *(int *)(iVar1 + 0x40)) {
+    func_0x0c39724c(iVar1,iVar1 + 0x3c,iVar1 + 0x54);
+  }
+  return;
+}
+
+

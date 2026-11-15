@@ -1,1 +1,10 @@
-Ly8gZGJfY3VycmVudF9yZWNvcmRfaWQgQCAweGMwNDg0YTIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRiX2N1cnJlbnRfcmVjb3JkX2lkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDMwKTsKICByZXR1cm47Cn0KCgo=
+// db_current_record_id @ 0xc0484a2  (FUN_0c3a2658)
+
+void db_current_record_id(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x30);
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gYnJpZ2h0bmVzc19zdGFydF9hZ2MgQCAweGMzN2MxYzAgICh0aHVtYikKCnZvaWQgYnJpZ2h0bmVzc19zdGFydF9hZ2MoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gMHgyYzY4N2I2MjsKICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDI0MCkgIT0gJ1x4MDInKSB7CiAgICB1VmFyMSA9IDB4MmM3MGJhMDY7CiAgfQogICpwYXJhbV8yID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// brightness_start_agc @ 0xc37c1c0  (thumb)
+
+void brightness_start_agc(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = 0x2c687b62;
+  if (*(char *)(param_1 + 0x240) != '\x02') {
+    uVar1 = 0x2c70ba06;
+  }
+  *param_2 = uVar1;
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gZ2V0X2F1ZGRldmljZV9ieV9kZXZpY2V0eXBlIEAgMHhjNDQwNDZjICAodGh1bWIpCgp2b2lkIGdldF9hdWRkZXZpY2VfYnlfZGV2aWNldHlwZQogICAgICAgICAgICAgICAoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICAKICBpZiAoKnBhcmFtXzEgPT0gMCkgewogICAgcGFyYW1fMVsxXSA9IDB4MTQ7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzE4MTFjNCgweDE0LDB4MTgscGFyYW1fMywwLHBhcmFtXzQpOwogICAgKnBhcmFtXzEgPSBpVmFyMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// get_auddevice_by_devicetype @ 0xc44046c  (thumb)
+
+void get_auddevice_by_devicetype
+               (int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  if (*param_1 == 0) {
+    param_1[1] = 0x14;
+    iVar1 = func_0x0c1811c4(0x14,0x18,param_3,0,param_4);
+    *param_1 = iVar1;
+  }
+  return;
+}
+
+

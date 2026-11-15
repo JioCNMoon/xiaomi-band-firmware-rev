@@ -1,1 +1,10 @@
-Ly8gc3RhcnRBbmltIEAgMHhjNGU0Yjg4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzdGFydEFuaW0odm9pZCkKCnsKICBmdW5jXzB4MGM0ZTQ5M2MoKTsKICByZXR1cm47Cn0KCgo=
+// startAnim @ 0xc4e4b88  (FUN_0c3a2658)
+
+void startAnim(void)
+
+{
+  func_0x0c4e493c();
+  return;
+}
+
+

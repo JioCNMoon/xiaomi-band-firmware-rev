@@ -1,1 +1,10 @@
-Ly8gZ2F0dHNfbm90aWZ5X3NlbnRfY2FsbGJhY2sgQCAweGMzMTM1NzAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdhdHRzX25vdGlmeV9zZW50X2NhbGxiYWNrKHZvaWQpCgp7CiAgZnVuY18weDBjMzFhZDY0KCk7CiAgcmV0dXJuOwp9CgoK
+// gatts_notify_sent_callback @ 0xc313570  (FUN_0c3a2658)
+
+void gatts_notify_sent_callback(void)
+
+{
+  func_0x0c31ad64();
+  return;
+}
+
+

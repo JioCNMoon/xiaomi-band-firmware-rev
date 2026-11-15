@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDBkZTMwICAodGh1bWIpCgp2b2lkIHRodW5rX0ZVTl8wYzAwZGUxOCh2b2lkKQoKewogIHVSYW00MDA4NTAxOCA9IDB4Y2FmZTAwMDA7CiAgdVJhbTQwMDg1MDAwID0gMHhjYWZlMDAwMTsKICB1UmFtNDAwODUwMTAgPSAweGNhZmUwMDAxOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc00de30  (thumb)
+
+void thunk_FUN_0c00de18(void)
+
+{
+  uRam40085018 = 0xcafe0000;
+  uRam40085000 = 0xcafe0001;
+  uRam40085010 = 0xcafe0001;
+  return;
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gcmVjdl9kaXNwYXRjaCBAIDB4YzMyNTcyMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcmVjdl9kaXNwYXRjaChpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGFjU3RhY2tfMTQgWzhdOwogIAogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIGlSYW0yMDEwNTY1YyA9IGlSYW0yMDEwNTY1YyArIDE7CiAgICBhY1N0YWNrXzE0WzBdID0gaVJhbTIwMTA1NjVjID09IDE7CiAgICBmdW5jXzB4MGMxMzBkMjAoMSwweDJjYjYwYjY0LDB4MmNiN2FmMDApOwogICAgRlVOX3VucmVzb2x2ZWQoYWNTdGFja18xNCk7CiAgICByZXR1cm47CiAgfQogIGlSYW0yMDEwNTY1YyA9IGlSYW0yMDEwNTY1YyArIC0xOwogIGFjU3RhY2tfMTRbMF0gPSAoaVJhbTIwMTA1NjVjID09IDApIDw8IDE7CiAgZnVuY18weDBjMTMwZDIwKDEsMHgyY2I2MGI4YywweDJjYjdhZjAwKTsKICBGVU5fdW5yZXNvbHZlZChhY1N0YWNrXzE0KTsKICByZXR1cm47Cn0KCgo=
+// recv_dispatch @ 0xc325720  (FUN_0c3a2658)
+
+void recv_dispatch(int param_1)
+
+{
+  char acStack_14 [8];
+  
+  if (param_1 != 0) {
+    iRam2010565c = iRam2010565c + 1;
+    acStack_14[0] = iRam2010565c == 1;
+    func_0x0c130d20(1,0x2cb60b64,0x2cb7af00);
+    FUN_unresolved(acStack_14);
+    return;
+  }
+  iRam2010565c = iRam2010565c + -1;
+  acStack_14[0] = (iRam2010565c == 0) << 1;
+  func_0x0c130d20(1,0x2cb60b8c,0x2cb7af00);
+  FUN_unresolved(acStack_14);
+  return;
+}
+
+

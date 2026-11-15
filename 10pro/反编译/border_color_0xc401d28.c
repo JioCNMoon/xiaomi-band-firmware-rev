@@ -1,1 +1,16 @@
-Ly8gYm9yZGVyX2NvbG9yIEAgMHhjNDAxZDI4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBib3JkZXJfY29sb3IoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsCiAgICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV81LHVuZGVmaW5lZDQgcGFyYW1fNikKCnsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NDkpID0gcGFyYW1fMjsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NGQpID0gcGFyYW1fMzsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NTkpID0gcGFyYW1fNjsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NTEpID0gcGFyYW1fNDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NTUpID0gcGFyYW1fNTsKICBmdW5jXzB4MGM0YzdhYjgocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// border_color @ 0xc401d28  (FUN_0c3a2658)
+
+void border_color(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5,undefined4 param_6)
+
+{
+  *(undefined4 *)(param_1 + 0x49) = param_2;
+  *(undefined4 *)(param_1 + 0x4d) = param_3;
+  *(undefined4 *)(param_1 + 0x59) = param_6;
+  *(undefined4 *)(param_1 + 0x51) = param_4;
+  *(undefined4 *)(param_1 + 0x55) = param_5;
+  func_0x0c4c7ab8(param_1);
+  return;
+}
+
+

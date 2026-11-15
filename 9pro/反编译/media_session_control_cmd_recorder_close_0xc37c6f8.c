@@ -1,1 +1,11 @@
-Ly8gbWVkaWFfc2Vzc2lvbl9jb250cm9sX2NtZF9yZWNvcmRlcl9jbG9zZSBAIDB4YzM3YzZmOCAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIG1lZGlhX3Nlc3Npb25fY29udHJvbF9jbWRfcmVjb3JkZXJfY2xvc2UodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmM3NDMxZjg7CiAgRlVOXzBjMzc0ODAwKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// media_session_control_cmd_recorder_close @ 0xc37c6f8  (thumb)
+
+undefined4 * media_session_control_cmd_recorder_close(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c7431f8;
+  FUN_0c374800();
+  return param_1;
+}
+
+

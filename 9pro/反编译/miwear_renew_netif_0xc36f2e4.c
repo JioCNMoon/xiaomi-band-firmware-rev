@@ -1,1 +1,20 @@
-Ly8gbWl3ZWFyX3JlbmV3X25ldGlmIEAgMHhjMzZmMmU0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgbWl3ZWFyX3JlbmV3X25ldGlmKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgdW5hZmZfcjU7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjc7CiAgCiAgKnVuYWZmX3I3ID0gcGFyYW1fMjsKICB1bmFmZl9yN1sxXSA9IHBhcmFtXzQ7CiAgdW5hZmZfcjdbMl0gPSB1bmFmZl9yNDsKICB1bmFmZl9yN1szXSA9IHVuYWZmX3I1OwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// miwear_renew_netif @ 0xc36f2e4  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void miwear_renew_netif(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 unaff_r4;
+  undefined4 unaff_r5;
+  undefined4 *unaff_r7;
+  
+  *unaff_r7 = param_2;
+  unaff_r7[1] = param_4;
+  unaff_r7[2] = unaff_r4;
+  unaff_r7[3] = unaff_r5;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

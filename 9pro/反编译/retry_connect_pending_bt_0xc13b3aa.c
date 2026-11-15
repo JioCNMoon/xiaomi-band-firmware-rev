@@ -1,1 +1,9 @@
-Ly8gcmV0cnlfY29ubmVjdF9wZW5kaW5nX2J0IEAgMHhjMTNiM2FhICAodGh1bWIpCgp2b2lkIHJldHJ5X2Nvbm5lY3RfcGVuZGluZ19idCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// retry_connect_pending_bt @ 0xc13b3aa  (thumb)
+
+void retry_connect_pending_bt(void)
+
+{
+  return;
+}
+
+

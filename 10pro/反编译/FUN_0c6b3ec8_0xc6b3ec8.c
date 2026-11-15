@@ -1,1 +1,42 @@
-Ly8gRlVOXzBjNmIzZWM4IEAgMHhjNmIzZWM4ICAoRlVOXzBjM2EyNjU4KQoKZmxvYXQgRlVOXzBjNmIzZWM4KGJ5dGUgKnBhcmFtXzEsZmxvYXQgKnBhcmFtXzIsdWludCBwYXJhbV8zKQoKewogIGJ5dGUgKnBiVmFyMTsKICBieXRlICpwYlZhcjI7CiAgZmxvYXQgKnBmVmFyMzsKICBmbG9hdCBmVmFyNDsKICBmbG9hdCBmVmFyNTsKICBmbG9hdCBpbl9zMTQ7CiAgZmxvYXQgZlZhcjY7CiAgZmxvYXQgZlZhcjc7CiAgZmxvYXQgZlZhcjg7CiAgZmxvYXQgZlZhcjk7CiAgCiAgcGJWYXIyID0gcGFyYW1fMSArIHBhcmFtXzM7CiAgcGZWYXIzID0gcGFyYW1fMjsKICBmVmFyNCA9IGluX3MxNDsKICBmb3IgKHBiVmFyMSA9IHBhcmFtXzE7IHBiVmFyMSAhPSBwYlZhcjI7IHBiVmFyMSA9IHBiVmFyMSArIDEpIHsKICAgIGluX3MxNCA9IGluX3MxNCArIChmbG9hdCkqcGJWYXIxOwogICAgZlZhcjcgPSAqcGZWYXIzOwogICAgcGZWYXIzID0gcGZWYXIzICsgMTsKICAgIGZWYXI0ID0gZlZhcjQgKyBmVmFyNzsKICB9CiAgZlZhcjYgPSAwLjA7CiAgZlZhcjcgPSBmVmFyNjsKICBmVmFyOSA9IGZWYXI2OwogIGZvciAoOyBwYXJhbV8xICE9IHBiVmFyMjsgcGFyYW1fMSA9IHBhcmFtXzEgKyAxKSB7CiAgICBmVmFyNSA9ICpwYXJhbV8yOwogICAgcGFyYW1fMiA9IHBhcmFtXzIgKyAxOwogICAgZlZhcjUgPSBmVmFyNSAtIGZWYXI0IC8gKGZsb2F0KXBhcmFtXzM7CiAgICBmVmFyOCA9IChmbG9hdCkqcGFyYW1fMSAtIGluX3MxNCAvIChmbG9hdClwYXJhbV8zOwogICAgZlZhcjcgPSBmVmFyNyArIGZWYXI1ICogZlZhcjU7CiAgICBmVmFyOSA9IGZWYXI5ICsgZlZhcjggKiBmVmFyNTsKICAgIGZWYXI2ID0gZlZhcjYgKyBmVmFyOCAqIGZWYXI4OwogIH0KICBmVmFyNCA9IChmbG9hdClmdW5jXzB4MGMzNmYwZDgoZlZhcjYgKiBmVmFyNyk7CiAgcmV0dXJuIGZWYXI5IC8gZlZhcjQ7Cn0KCgo=
+// FUN_0c6b3ec8 @ 0xc6b3ec8  (FUN_0c3a2658)
+
+float FUN_0c6b3ec8(byte *param_1,float *param_2,uint param_3)
+
+{
+  byte *pbVar1;
+  byte *pbVar2;
+  float *pfVar3;
+  float fVar4;
+  float fVar5;
+  float in_s14;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  
+  pbVar2 = param_1 + param_3;
+  pfVar3 = param_2;
+  fVar4 = in_s14;
+  for (pbVar1 = param_1; pbVar1 != pbVar2; pbVar1 = pbVar1 + 1) {
+    in_s14 = in_s14 + (float)*pbVar1;
+    fVar7 = *pfVar3;
+    pfVar3 = pfVar3 + 1;
+    fVar4 = fVar4 + fVar7;
+  }
+  fVar6 = 0.0;
+  fVar7 = fVar6;
+  fVar9 = fVar6;
+  for (; param_1 != pbVar2; param_1 = param_1 + 1) {
+    fVar5 = *param_2;
+    param_2 = param_2 + 1;
+    fVar5 = fVar5 - fVar4 / (float)param_3;
+    fVar8 = (float)*param_1 - in_s14 / (float)param_3;
+    fVar7 = fVar7 + fVar5 * fVar5;
+    fVar9 = fVar9 + fVar8 * fVar5;
+    fVar6 = fVar6 + fVar8 * fVar8;
+  }
+  fVar4 = (float)func_0x0c36f0d8(fVar6 * fVar7);
+  return fVar9 / fVar4;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19kZWxldGVfYWxsX3BvcnRyYWl0X2FsYnVtIEAgMHhjOTdhNzU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3YXRjaGZhY2VfY29uZmlnX2RlbGV0ZV9hbGxfcG9ydHJhaXRfYWxidW0odm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwMDsKICB1bmRlZmluZWQ0IGluX3N0YWNrXzAwMDAwMDA0OwogIAogIGlWYXIxID0gZnVuY18weDBjMTMwODNjKGluX3N0YWNrXzAwMDAwMDAwLDB4MmNjYTAzMTQpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGM5N2E2MmMoMSwweDJjY2E4N2YwLDB4MmNjYTg3YTQsMHgzMixpbl9zdGFja18wMDAwMDAwMCxpbl9zdGFja18wMDAwMDAwNCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzk3YTYwOCgzLDB4MmNjYTg3YmMsMHgyY2NhODdhNCwweDJlKTsKICByZXR1cm47Cn0KCgo=
+// watchface_config_delete_all_portrait_album @ 0xc97a758  (FUN_0c3a2658)
+
+void watchface_config_delete_all_portrait_album(void)
+
+{
+  int iVar1;
+  undefined4 in_stack_00000000;
+  undefined4 in_stack_00000004;
+  
+  iVar1 = func_0x0c13083c(in_stack_00000000,0x2cca0314);
+  if (iVar1 != 0) {
+    func_0x0c97a62c(1,0x2cca87f0,0x2cca87a4,0x32,in_stack_00000000,in_stack_00000004);
+    return;
+  }
+  func_0x0c97a608(3,0x2cca87bc,0x2cca87a4,0x2e);
+  return;
+}
+
+

@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjNDY2MWE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2NjFhNChpbnQgcGFyYW1fMSkKCnsKICB1aW50IGluX3MxNDsKICBmbG9hdCBmVmFyMTsKICB1aW50IGluX3MxNTsKICBmbG9hdCBmVmFyMjsKICAKICBmVmFyMSA9IChmbG9hdClpbl9zMTQ7CiAgZlZhcjIgPSAoZmxvYXQpaW5fczE1OwogIGlmICgtMSA8IChpbnQpKCh1aW50KShmVmFyMiA8IGZWYXIxICogMC41NykgPDwgMHgxZikpIHsKICAgIGlmICgoaW50KSgodWludCkoZlZhcjIgPCBmVmFyMSAqIDAuNjQpIDw8IDB4MWYpIDwgMCkgewogICAgICAqKGZsb2F0ICopKHBhcmFtXzEgKyAweDE4KSA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4MTgpICsgMS4wOwogICAgICAqKGZsb2F0ICopKHBhcmFtXzEgKyAweGUwKSA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4ZTApICsgMC4wODMzMzMzMzY7CiAgICAgICooZmxvYXQgKikocGFyYW1fMSArIDB4ZTQpID0gKihmbG9hdCAqKShwYXJhbV8xICsgMHhlNCkgKyAwLjA4MzMzMzMzNjsKICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKC0xIDwgKGludCkoKHVpbnQpKGZWYXIyIDwgZlZhcjEgKiAwLjc3KSA8PCAweDFmKSkgewogICAgICAqKGZsb2F0ICopKHBhcmFtXzEgKyAweDUwKSA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4NTApICsgMS4wOwogICAgICAqKGZsb2F0ICopKHBhcmFtXzEgKyAweGUwKSA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4ZTApICsgMS4wOwogICAgICAqKGZsb2F0ICopKHBhcmFtXzEgKyAweGVjKSA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4ZWMpICsgMS4wOwogICAgICByZXR1cm47CiAgICB9CiAgICAqKGZsb2F0ICopKHBhcmFtXzEgKyAweDM0KSA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4MzQpICsgMS4wOwogICAgKihmbG9hdCAqKShwYXJhbV8xICsgMHhlMCkgPSAqKGZsb2F0ICopKHBhcmFtXzEgKyAweGUwKSArIDAuNTsKICAgICooZmxvYXQgKikocGFyYW1fMSArIDB4ZTgpID0gKihmbG9hdCAqKShwYXJhbV8xICsgMHhlOCkgKyAwLjU7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc4661a4  (thumb)
+
+void FUN_0c4661a4(int param_1)
+
+{
+  uint in_s14;
+  float fVar1;
+  uint in_s15;
+  float fVar2;
+  
+  fVar1 = (float)in_s14;
+  fVar2 = (float)in_s15;
+  if (-1 < (int)((uint)(fVar2 < fVar1 * 0.57) << 0x1f)) {
+    if ((int)((uint)(fVar2 < fVar1 * 0.64) << 0x1f) < 0) {
+      *(float *)(param_1 + 0x18) = *(float *)(param_1 + 0x18) + 1.0;
+      *(float *)(param_1 + 0xe0) = *(float *)(param_1 + 0xe0) + 0.083333336;
+      *(float *)(param_1 + 0xe4) = *(float *)(param_1 + 0xe4) + 0.083333336;
+      return;
+    }
+    if (-1 < (int)((uint)(fVar2 < fVar1 * 0.77) << 0x1f)) {
+      *(float *)(param_1 + 0x50) = *(float *)(param_1 + 0x50) + 1.0;
+      *(float *)(param_1 + 0xe0) = *(float *)(param_1 + 0xe0) + 1.0;
+      *(float *)(param_1 + 0xec) = *(float *)(param_1 + 0xec) + 1.0;
+      return;
+    }
+    *(float *)(param_1 + 0x34) = *(float *)(param_1 + 0x34) + 1.0;
+    *(float *)(param_1 + 0xe0) = *(float *)(param_1 + 0xe0) + 0.5;
+    *(float *)(param_1 + 0xe8) = *(float *)(param_1 + 0xe8) + 0.5;
+  }
+  return;
+}
+
+

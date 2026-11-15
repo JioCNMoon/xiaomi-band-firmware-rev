@@ -1,1 +1,10 @@
-Ly8gd2lkZ2V0X2Vtb2ppX2Rpc2FibGUgQCAweGM5OWM2ZjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdpZGdldF9lbW9qaV9kaXNhYmxlKHZvaWQpCgp7CiAgZnVuY18weDBjOWE3MjYwKCk7CiAgcmV0dXJuOwp9CgoK
+// widget_emoji_disable @ 0xc99c6f4  (FUN_0c3a2658)
+
+void widget_emoji_disable(void)
+
+{
+  func_0x0c9a7260();
+  return;
+}
+
+

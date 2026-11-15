@@ -1,1 +1,43 @@
-Ly8gRlVOXzBjMmU5M2EwIEAgMHhjMmU5M2EwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyZTkzYTAoY2hhciAqcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIGNoYXIgY1ZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgCiAgY1ZhcjEgPSAqcGFyYW1fMTsKICBpZiAoY1ZhcjEgPT0gJ1x4MDQnKSB7CiAgICBwYXJhbV8yWzNdID0gMHgxMDAwOwogICAgcGFyYW1fMls0XSA9IDA7CiAgICBwYXJhbV8yWzFdID0gMHg1ZjliMzRmYjsKICAgIHBhcmFtXzJbMl0gPSAweDgwMDAwMDgwOwogICAgKnBhcmFtXzIgPSAweDEwOwogICAgcGFyYW1fMls0XSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCk7CiAgICByZXR1cm47CiAgfQogIGlmIChjVmFyMSAhPSAnXHgxMCcpIHsKICAgIGlmIChjVmFyMSA9PSAnXHgwMicpIHsKICAgICAgcGFyYW1fMlszXSA9IDB4MTAwMDsKICAgICAgcGFyYW1fMls0XSA9IDA7CiAgICAgIHBhcmFtXzJbMV0gPSAweDVmOWIzNGZiOwogICAgICBwYXJhbV8yWzJdID0gMHg4MDAwMDA4MDsKICAgICAgKnBhcmFtXzIgPSAweDEwOwogICAgICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDQpID0gKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyA0KTsKICAgIH0KICAgIHJldHVybjsKICB9CiAgdVZhcjIgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpOwogIHVWYXIzID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KTsKICB1VmFyNCA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhjKTsKICAqcGFyYW1fMiA9ICoodW5kZWZpbmVkNCAqKXBhcmFtXzE7CiAgcGFyYW1fMlsxXSA9IHVWYXIyOwogIHBhcmFtXzJbMl0gPSB1VmFyMzsKICBwYXJhbV8yWzNdID0gdVZhcjQ7CiAgcGFyYW1fMls0XSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c2e93a0 @ 0xc2e93a0  (FUN_0c3a2658)
+
+void FUN_0c2e93a0(char *param_1,undefined4 *param_2)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  
+  cVar1 = *param_1;
+  if (cVar1 == '\x04') {
+    param_2[3] = 0x1000;
+    param_2[4] = 0;
+    param_2[1] = 0x5f9b34fb;
+    param_2[2] = 0x80000080;
+    *param_2 = 0x10;
+    param_2[4] = *(undefined4 *)(param_1 + 4);
+    return;
+  }
+  if (cVar1 != '\x10') {
+    if (cVar1 == '\x02') {
+      param_2[3] = 0x1000;
+      param_2[4] = 0;
+      param_2[1] = 0x5f9b34fb;
+      param_2[2] = 0x80000080;
+      *param_2 = 0x10;
+      *(undefined2 *)(param_2 + 4) = *(undefined2 *)(param_1 + 4);
+    }
+    return;
+  }
+  uVar2 = *(undefined4 *)(param_1 + 4);
+  uVar3 = *(undefined4 *)(param_1 + 8);
+  uVar4 = *(undefined4 *)(param_1 + 0xc);
+  *param_2 = *(undefined4 *)param_1;
+  param_2[1] = uVar2;
+  param_2[2] = uVar3;
+  param_2[3] = uVar4;
+  param_2[4] = *(undefined4 *)(param_1 + 0x10);
+  return;
+}
+
+

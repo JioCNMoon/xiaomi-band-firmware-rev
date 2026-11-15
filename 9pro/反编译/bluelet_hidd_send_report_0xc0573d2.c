@@ -1,1 +1,15 @@
-Ly8gYmx1ZWxldF9oaWRkX3NlbmRfcmVwb3J0IEAgMHhjMDU3M2QyICAodGh1bWIpCgp2b2lkIGJsdWVsZXRfaGlkZF9zZW5kX3JlcG9ydCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDEgcGFyYW1fMykKCnsKICBpZiAoKCgoY1JhbTIwMGIwOTJjID09ICdcJycpICYmIChjUmFtMjAwYjA5MmQgPT0gJ1x4MDInKSkgJiYgKGJSYW0yMDBiMDkyZSAtIDB4MjAgPCAyKSkgJiYKICAgICAoaVJhbTIwMGIzNzQ4ID09IDB4NWEpKSB7CiAgICBpUmFtMjAwYjM3NDggPSA5OTsKICB9CiAgdVJhbTIwMGIzNzRjID0gcGFyYW1fMzsKICBsZV9zY2FuX3N0YXJ0ZWRfY2FsbGJhY2soMHgyMDBiMDk2MCxpUmFtMjAwYjM3NDgpOwogIHJldHVybjsKfQoKCg==
+// bluelet_hidd_send_report @ 0xc0573d2  (thumb)
+
+void bluelet_hidd_send_report(undefined4 param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  if ((((cRam200b092c == '\'') && (cRam200b092d == '\x02')) && (bRam200b092e - 0x20 < 2)) &&
+     (iRam200b3748 == 0x5a)) {
+    iRam200b3748 = 99;
+  }
+  uRam200b374c = param_3;
+  le_scan_started_callback(0x200b0960,iRam200b3748);
+  return;
+}
+
+

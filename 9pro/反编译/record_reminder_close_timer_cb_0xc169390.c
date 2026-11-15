@@ -1,1 +1,14 @@
-Ly8gcmVjb3JkX3JlbWluZGVyX2Nsb3NlX3RpbWVyX2NiIEAgMHhjMTY5MzkwICAodGh1bWIpCgp1bmRlZmluZWQ4IHJlY29yZF9yZW1pbmRlcl9jbG9zZV90aW1lcl9jYih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0ICppbl9zdGFja18wMDAwMDAwNDsKICAKICBpVmFyMSA9IEZVTl8wYzE1MmNlMChwYXJhbV8xLHBhcmFtXzIsKmluX3N0YWNrXzAwMDAwMDA0LGluX3N0YWNrXzAwMDAwMDA0WzFdLGluX3N0YWNrXzAwMDAwMDA0WzJdLAogICAgICAgICAgICAgICAgICAgICAgIGluX3N0YWNrXzAwMDAwMDA0WzNdKTsKICByZXR1cm4gQ09OQ0FUNDQoMSwodWludCkoaVZhcjEgIT0gMCkpOwp9CgoK
+// record_reminder_close_timer_cb @ 0xc169390  (thumb)
+
+undefined8 record_reminder_close_timer_cb(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 *in_stack_00000004;
+  
+  iVar1 = FUN_0c152ce0(param_1,param_2,*in_stack_00000004,in_stack_00000004[1],in_stack_00000004[2],
+                       in_stack_00000004[3]);
+  return CONCAT44(1,(uint)(iVar1 != 0));
+}
+
+

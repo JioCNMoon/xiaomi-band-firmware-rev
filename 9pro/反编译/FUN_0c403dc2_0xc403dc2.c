@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjNDAzZGMyICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQwM2RjMihmbG9hdCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdW5hZmZfcjY7CiAgZmxvYXQgZlZhcjE7CiAgCiAgZlZhcjEgPSAoZmxvYXQpZnVuY18weDBjM2Y0NGJjKCk7CiAgaWYgKChpbnQpKCh1aW50KShwYXJhbV8xIC0gZlZhcjEgPCAtMC4yKSA8PCAweDFmKSA8IDApIHsKICAgIHVuYWZmX3I2ID0gMTsKICB9CiAgcmV0dXJuIHVuYWZmX3I2Owp9CgoK
+//  @ 0xc403dc2  (thumb)
+
+undefined4 FUN_0c403dc2(float param_1)
+
+{
+  undefined4 unaff_r6;
+  float fVar1;
+  
+  fVar1 = (float)func_0x0c3f44bc();
+  if ((int)((uint)(param_1 - fVar1 < -0.2) << 0x1f) < 0) {
+    unaff_r6 = 1;
+  }
+  return unaff_r6;
+}
+
+

@@ -1,1 +1,37 @@
-Ly8gRlVOXzBjN2M5MmM4IEAgMHhjN2M5MmM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3YzkyYzgodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaW5fc3RhY2tfMDAwMDAwMDA7CiAgCiAgZnVuY18weDBjN2M4ZGYwKDEsMHgyY2M5MzFlYywweDJjYzkzMWQwLDB4OTEsMHgyY2M5MmVkYyxpbl9zdGFja18wMDAwMDAwMCk7CiAgaWYgKGluX3N0YWNrXzAwMDAwMDAwICE9IDApIHsKICAgIGZ1bmNfMHgwYzdjOGRmMCgxLDB4MmNjOTMyMGMsMHgyY2M5MzFkMCwweDkzLDB4MmNjOTJlZGMsKih1bmRlZmluZWQ0ICopKGluX3N0YWNrXzAwMDAwMDAwICsgOCksCiAgICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQ0ICopKGluX3N0YWNrXzAwMDAwMDAwICsgMHhjKSk7CiAgICBpZiAoKihpbnQgKikoaW5fc3RhY2tfMDAwMDAwMDAgKyA4KSA9PSAwKSB7CiAgICAgIGlWYXIxID0gKihpbnQgKikoaW5fc3RhY2tfMDAwMDAwMDAgKyAweGMpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXIxID0gZnVuY18weDBjN2EyMGEwKHBhcmFtXzEsKihpbnQgKikoaW5fc3RhY2tfMDAwMDAwMDAgKyA4KSwweDJjYzkzMjNjLDIwMCk7CiAgICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgICAgZ2V0X3dhdGNoZmFjZV9yZXNvdXJjZSgzLDB4MmNjOTMyNGMsMHgyY2M5MzFkMCwweDk2KTsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgZ2V0X3dlYXRoZXJfZGF0YV9ieV93Y24ocGFyYW1fMSwqKHVuZGVmaW5lZDQgKikoaW5fc3RhY2tfMDAwMDAwMDAgKyA4KSk7CiAgICAgIGlWYXIxID0gKihpbnQgKikoaW5fc3RhY2tfMDAwMDAwMDAgKyAweGMpOwogICAgfQogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGM3YTIwYTAocGFyYW1fMSk7CiAgICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgICAgZ2V0X3dlYXRoZXJfZGF0YV9ieV93Y24ocGFyYW1fMSwqKHVuZGVmaW5lZDQgKikoaW5fc3RhY2tfMDAwMDAwMDAgKyAweGMpKTsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgZ2V0X3dhdGNoZmFjZV9yZXNvdXJjZSgzLDB4MmNjOTMyNzQsMHgyY2M5MzFkMCwweDlkKTsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c7c92c8 @ 0xc7c92c8  (FUN_0c3a2658)
+
+void FUN_0c7c92c8(undefined4 param_1)
+
+{
+  int iVar1;
+  int in_stack_00000000;
+  
+  func_0x0c7c8df0(1,0x2cc931ec,0x2cc931d0,0x91,0x2cc92edc,in_stack_00000000);
+  if (in_stack_00000000 != 0) {
+    func_0x0c7c8df0(1,0x2cc9320c,0x2cc931d0,0x93,0x2cc92edc,*(undefined4 *)(in_stack_00000000 + 8),
+                    *(undefined4 *)(in_stack_00000000 + 0xc));
+    if (*(int *)(in_stack_00000000 + 8) == 0) {
+      iVar1 = *(int *)(in_stack_00000000 + 0xc);
+    }
+    else {
+      iVar1 = func_0x0c7a20a0(param_1,*(int *)(in_stack_00000000 + 8),0x2cc9323c,200);
+      if (iVar1 == 0) {
+        get_watchface_resource(3,0x2cc9324c,0x2cc931d0,0x96);
+        return;
+      }
+      get_weather_data_by_wcn(param_1,*(undefined4 *)(in_stack_00000000 + 8));
+      iVar1 = *(int *)(in_stack_00000000 + 0xc);
+    }
+    if (iVar1 != 0) {
+      iVar1 = func_0x0c7a20a0(param_1);
+      if (iVar1 != 0) {
+        get_weather_data_by_wcn(param_1,*(undefined4 *)(in_stack_00000000 + 0xc));
+        return;
+      }
+      get_watchface_resource(3,0x2cc93274,0x2cc931d0,0x9d);
+    }
+  }
+  return;
+}
+
+

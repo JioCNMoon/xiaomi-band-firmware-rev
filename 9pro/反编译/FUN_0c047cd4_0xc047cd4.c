@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMDQ3Y2Q0ICAodGh1bWIpCgppbnQgRlVOXzBjMDQ3Y2Q0KGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgaW50IGlWYXI0OwogIGludCAqdW5hZmZfcjQ7CiAgCiAgaWYgKCgqKGludCAqKShwYXJhbV8xICsgMHgxMCkgIT0gMCkgJiYKICAgICAodW5hZmZfcjQgPSAqKGludCAqKikoKihpbnQgKikocGFyYW1fMSArIDB4MTApICsgMHgxYyksIHVuYWZmX3I0ICE9IChpbnQgKikweDApKQogIGdvdG8gTEFCXzBjMDQ3Y2YyOwogIHVWYXIzID0gMHgxY2E7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBmdW5jXzB4MGMwNjRiOGEoMHgyYzVkYWQ1NCx1VmFyMywwKTsKTEFCXzBjMDQ3Y2YyOgogICAgaWYgKGlSYW0yMDBhZmIxNCA9PSAwKSBicmVhazsKICAgIHVWYXIzID0gMHgxZDE7CiAgfQogIGlWYXIyID0gZnVuY18weDBjMDY5ZGZjKHVuYWZmX3I0ICsgMik7CiAgaWYgKC0xIDwgaVZhcjIpIHsKICAgIGlWYXIyID0gMDsKICAgIHdoaWxlICgocGFyYW1fMyAhPSBpVmFyMiAmJiAoKnVuYWZmX3I0ICE9IHVuYWZmX3I0WzFdKSkpIHsKICAgICAgdVZhcjEgPSAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjRbN10gKyB1bmFmZl9yNFsxXSk7CiAgICAgICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNFs3XSArIHVuYWZmX3I0WzFdKSA9IDA7CiAgICAgIGlWYXI0ID0gdW5hZmZfcjRbMV07CiAgICAgIHVuYWZmX3I0WzFdID0gaVZhcjQgKyAxVTsKICAgICAgaWYgKCh1aW50KXVuYWZmX3I0WzZdIDw9IGlWYXI0ICsgMVUpIHsKICAgICAgICB1bmFmZl9yNFsxXSA9IDA7CiAgICAgIH0KICAgICAgKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyBpVmFyMikgPSB1VmFyMTsKICAgICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgICB9CiAgICBmdW5jXzB4MGMwNjllOGModW5hZmZfcjQgKyAyKTsKICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgIGFuYWx5emVfdmlnb3JfYnlfcGF0aCh1bmFmZl9yNCw0KTsKICAgIH0KICB9CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+//  @ 0xc047cd4  (thumb)
+
+int FUN_0c047cd4(int param_1,int param_2,int param_3)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  int *unaff_r4;
+  
+  if ((*(int *)(param_1 + 0x10) != 0) &&
+     (unaff_r4 = *(int **)(*(int *)(param_1 + 0x10) + 0x1c), unaff_r4 != (int *)0x0))
+  goto LAB_0c047cf2;
+  uVar3 = 0x1ca;
+  while( true ) {
+    func_0x0c064b8a(0x2c5dad54,uVar3,0);
+LAB_0c047cf2:
+    if (iRam200afb14 == 0) break;
+    uVar3 = 0x1d1;
+  }
+  iVar2 = func_0x0c069dfc(unaff_r4 + 2);
+  if (-1 < iVar2) {
+    iVar2 = 0;
+    while ((param_3 != iVar2 && (*unaff_r4 != unaff_r4[1]))) {
+      uVar1 = *(undefined1 *)(unaff_r4[7] + unaff_r4[1]);
+      *(undefined1 *)(unaff_r4[7] + unaff_r4[1]) = 0;
+      iVar4 = unaff_r4[1];
+      unaff_r4[1] = iVar4 + 1U;
+      if ((uint)unaff_r4[6] <= iVar4 + 1U) {
+        unaff_r4[1] = 0;
+      }
+      *(undefined1 *)(param_2 + iVar2) = uVar1;
+      iVar2 = iVar2 + 1;
+    }
+    func_0x0c069e8c(unaff_r4 + 2);
+    if (iVar2 != 0) {
+      analyze_vigor_by_path(unaff_r4,4);
+    }
+  }
+  return iVar2;
+}
+
+

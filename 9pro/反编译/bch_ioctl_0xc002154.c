@@ -1,1 +1,9 @@
-Ly8gYmNoX2lvY3RsIEAgMHhjMDAyMTU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGJjaF9pb2N0bCh2b2lkKQoKewogIHJldHVybiAwOwp9CgoK
+// bch_ioctl @ 0xc002154  (thumb)
+
+undefined4 bch_ioctl(void)
+
+{
+  return 0;
+}
+
+

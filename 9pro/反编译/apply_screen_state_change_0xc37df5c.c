@@ -1,1 +1,18 @@
-Ly8gYXBwbHlfc2NyZWVuX3N0YXRlX2NoYW5nZSBAIDB4YzM3ZGY1YyAgKHRodW1iKQoKaW50ICogYXBwbHlfc2NyZWVuX3N0YXRlX2NoYW5nZQogICAgICAgICAgICAgICAgKGludCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgZnVuY18weDBjNDIyYzcwKHBhcmFtXzFbMl0pOwogIGlWYXIxID0gKnBhcmFtXzE7CiAgKnBhcmFtXzEgPSAwOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGM0OTA4ZDQoaVZhcjEscGFyYW1fMVsxXSA8PCAyLHBhcmFtXzMsMCxwYXJhbV80KTsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// apply_screen_state_change @ 0xc37df5c  (thumb)
+
+int * apply_screen_state_change
+                (int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  func_0x0c422c70(param_1[2]);
+  iVar1 = *param_1;
+  *param_1 = 0;
+  if (iVar1 != 0) {
+    func_0x0c4908d4(iVar1,param_1[1] << 2,param_3,0,param_4);
+  }
+  return param_1;
+}
+
+

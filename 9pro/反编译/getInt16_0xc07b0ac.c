@@ -1,1 +1,11 @@
-Ly8gZ2V0SW50MTYgQCAweGMwN2IwYWMgICh0aHVtYikKCnVuZGVmaW5lZDQgKiBnZXRJbnQxNih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyYzVlNzhjNDsKICBnZXRVaW50OCgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// getInt16 @ 0xc07b0ac  (thumb)
+
+undefined4 * getInt16(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c5e78c4;
+  getUint8();
+  return param_1;
+}
+
+

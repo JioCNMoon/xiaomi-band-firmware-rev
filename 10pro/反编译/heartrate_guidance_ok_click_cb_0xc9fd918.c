@@ -1,1 +1,22 @@
-Ly8gaGVhcnRyYXRlX2d1aWRhbmNlX29rX2NsaWNrX2NiIEAgMHhjOWZkOTE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBoZWFydHJhdGVfZ3VpZGFuY2Vfb2tfY2xpY2tfY2IodW5kZWZpbmVkNCAqcGFyYW1fMSxieXRlICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIAogIHVWYXIzID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDEwKTsKICB1VmFyMSA9IHBhcmFtXzFbMV07CiAgdVZhcjIgPSBwYXJhbV8xWzJdOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgxNCkgPSAqcGFyYW1fMTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MTgpID0gdVZhcjE7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDFjKSA9IHVWYXIyOwogIGZ1bmNfMHgwYzlmZGU0NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4YykpOwogIGZ1bmNfMHgwYzIyODY4NCh1VmFyMywqKHVuZGVmaW5lZDQgKikoKHVpbnQpKnBhcmFtXzIgKiA0ICsgMHgyY2RjMzE1YyksKnBhcmFtXzEsMHhjYWJkOTU5LHBhcmFtXzIpCiAgOwogIHJldHVybjsKfQoKCg==
+// heartrate_guidance_ok_click_cb @ 0xc9fd918  (FUN_0c3a2658)
+
+void heartrate_guidance_ok_click_cb(undefined4 *param_1,byte *param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  uVar3 = *(undefined4 *)(param_2 + 0x10);
+  uVar1 = param_1[1];
+  uVar2 = param_1[2];
+  *(undefined4 *)(param_2 + 0x14) = *param_1;
+  *(undefined4 *)(param_2 + 0x18) = uVar1;
+  *(undefined4 *)(param_2 + 0x1c) = uVar2;
+  func_0x0c9fde44(*(undefined4 *)(param_2 + 0xc));
+  func_0x0c228684(uVar3,*(undefined4 *)((uint)*param_2 * 4 + 0x2cdc315c),*param_1,0xcabd959,param_2)
+  ;
+  return;
+}
+
+

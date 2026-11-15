@@ -1,1 +1,21 @@
-Ly8gaW5jb21pbmdfY2FuY2VsX3ZpYnJhdG9yIEAgMHhjOWY0MTU4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBpbmNvbWluZ19jYW5jZWxfdmlicmF0b3IodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzllZTM3NChwYXJhbV8xLHBhcmFtXzIsMHgyY2RjMjExMCw0KTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgcmV0dXJuIDA7CiAgfQogIGlWYXIxID0gZnVuY18weDBjOWVkYTg4KHBhcmFtXzEscGFyYW1fMik7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIHVWYXIyID0gZnVuY18weDBjNjA5YTQ4KHBhcmFtXzEsMHhmZmZmZmZmZSwwKTsKICAgIGZ1bmNfMHgwYzEyYTgxMCgweDJjY2JjMzU4LHVWYXIyKTsKICB9CiAgcmV0dXJuIDB4ZmZmZmZmZmY7Cn0KCgo=
+// incoming_cancel_vibrator @ 0xc9f4158  (FUN_0c3a2658)
+
+undefined4 incoming_cancel_vibrator(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c9ee374(param_1,param_2,0x2cdc2110,4);
+  if (iVar1 == 0) {
+    return 0;
+  }
+  iVar1 = func_0x0c9eda88(param_1,param_2);
+  if (iVar1 != 0) {
+    uVar2 = func_0x0c609a48(param_1,0xfffffffe,0);
+    func_0x0c12a810(0x2ccbc358,uVar2);
+  }
+  return 0xffffffff;
+}
+
+

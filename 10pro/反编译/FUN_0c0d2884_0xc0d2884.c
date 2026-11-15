@@ -1,1 +1,30 @@
-Ly8gRlVOXzBjMGQyODg0IEAgMHhjMGQyODg0ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMGQyOGQ4OiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwZDI4ZGMpICovCgpmbG9hdCBGVU5fMGMwZDI4ODQoZmxvYXQgcGFyYW1fMSxmbG9hdCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgZmxvYXQgZlZhcjM7CiAgY2hhciBpbl9zdGFja18wMDAwMDAyMDsKICAKICBpVmFyMiA9IChpbnQpaW5fc3RhY2tfMDAwMDAwMjA7CiAgaVZhcjEgPSBpVmFyMjsKICBpZiAoaVZhcjIgPT0gNCkgewogICAgaVZhcjEgPSAwOwogIH0KICBmVmFyMyA9IC1wYXJhbV8yICsKICAgICAgICAgICgqKGZsb2F0ICopKCZzdGFjazB4MDAwMDAwMDggKyBpVmFyMiAqIDQpICsgKihmbG9hdCAqKSgmc3RhY2sweDAwMDAwMDBjICsgaVZhcjEgKiA0KSkgKgogICAgICAgICAgMC41OwogIGZWYXIzID0gZlZhcjMgKiBmVmFyMyArIChwYXJhbV8xIC0gcGFyYW1fMSkgKiAocGFyYW1fMSAtIHBhcmFtXzEpOwogIGlmICgtMSA8IChpbnQpKCh1aW50KShmVmFyMyA8IDAuMCkgPDwgMHgxZikpIHsKICAgIHJldHVybiBTUVJUKGZWYXIzKTsKICB9CiAgZlZhcjMgPSAoZmxvYXQpZnVuY18weDBjNjdmY2VjKCk7CiAgcmV0dXJuIGZWYXIzOwp9CgoK
+// FUN_0c0d2884 @ 0xc0d2884  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c0d28d8: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c0d28dc) */
+
+float FUN_0c0d2884(float param_1,float param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  float fVar3;
+  char in_stack_00000020;
+  
+  iVar2 = (int)in_stack_00000020;
+  iVar1 = iVar2;
+  if (iVar2 == 4) {
+    iVar1 = 0;
+  }
+  fVar3 = -param_2 +
+          (*(float *)(&stack0x00000008 + iVar2 * 4) + *(float *)(&stack0x0000000c + iVar1 * 4)) *
+          0.5;
+  fVar3 = fVar3 * fVar3 + (param_1 - param_1) * (param_1 - param_1);
+  if (-1 < (int)((uint)(fVar3 < 0.0) << 0x1f)) {
+    return SQRT(fVar3);
+  }
+  fVar3 = (float)func_0x0c67fcec();
+  return fVar3;
+}
+
+

@@ -1,1 +1,40 @@
-Ly8gaG1hY1NIQTM4NCBAIDB4YzNmODRmNCAgKHRodW1iKQoKdm9pZCBobWFjU0hBMzg0KHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgaW5fbHI7CiAgCiAgaWYgKHBhcmFtXzEgPT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgIGZ1bmNfMHgwYzE4YjNlMCg0LDB4MmM3NWM3Y2MsMHgyYzc1YzlkOSwweDQ1LDB4MmM3NWM3Y2MscGFyYW1fMik7CiAgICByZXR1cm47CiAgfQogICpwYXJhbV8xID0gMDsKICBwYXJhbV8xWzFdID0gMHhmZmZmZmZmZjsKICBwYXJhbV8xWzRdID0gMDsKICBwYXJhbV8xWzVdID0gMDsKICBwYXJhbV8xWzB4ZV0gPSAwOwogIHBhcmFtXzFbMHhmXSA9IDA7CiAgcGFyYW1fMVsyXSA9IDA7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAzKSA9IDA7CiAgcGFyYW1fMVs2XSA9IDA7CiAgcGFyYW1fMVs3XSA9IDA7CiAgcGFyYW1fMVsweGNdID0gMDsKICBwYXJhbV8xWzB4ZF0gPSAwOwogIEZVTl8wYzNmNDNkYyhwYXJhbV8xWzhdKTsKICBGVU5fMGMzZjQzZGMocGFyYW1fMVs5XSk7CiAgRlVOXzBjM2Y0M2RjKHBhcmFtXzFbMTBdKTsKICBpVmFyMSA9IHBhcmFtXzFbMHhiXTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHhjKSA9IDA7CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyA0KSA9IDA7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzE4YjNlMCg0LDB4MmM3NWM0MjAsMHgyYzc1YzNmYywweDQ1LDB4MmM3NWM0MjAsMHgyYzc1YzQ0OCwweDViLDB4MmM3NWM0YTQsdW5hZmZfcjQsaW5fbHIpCiAgOwogIHJldHVybjsKfQoKCg==
+// hmacSHA384 @ 0xc3f84f4  (thumb)
+
+void hmacSHA384(undefined4 *param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 unaff_r4;
+  undefined4 in_lr;
+  
+  if (param_1 == (undefined4 *)0x0) {
+    func_0x0c18b3e0(4,0x2c75c7cc,0x2c75c9d9,0x45,0x2c75c7cc,param_2);
+    return;
+  }
+  *param_1 = 0;
+  param_1[1] = 0xffffffff;
+  param_1[4] = 0;
+  param_1[5] = 0;
+  param_1[0xe] = 0;
+  param_1[0xf] = 0;
+  param_1[2] = 0;
+  *(undefined1 *)(param_1 + 3) = 0;
+  param_1[6] = 0;
+  param_1[7] = 0;
+  param_1[0xc] = 0;
+  param_1[0xd] = 0;
+  FUN_0c3f43dc(param_1[8]);
+  FUN_0c3f43dc(param_1[9]);
+  FUN_0c3f43dc(param_1[10]);
+  iVar1 = param_1[0xb];
+  if (iVar1 != 0) {
+    *(undefined4 *)(iVar1 + 0xc) = 0;
+    *(undefined4 *)(iVar1 + 4) = 0;
+    return;
+  }
+  func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x5b,0x2c75c4a4,unaff_r4,in_lr)
+  ;
+  return;
+}
+
+

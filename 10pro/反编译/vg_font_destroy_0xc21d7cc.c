@@ -1,1 +1,37 @@
-Ly8gdmdfZm9udF9kZXN0cm95IEAgMHhjMjFkN2NjICAoRlVOXzBjM2EyNjU4KQoKaW50IHZnX2ZvbnRfZGVzdHJveShpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIAogIHVTdGFja18yOCA9IDE7CiAgdVN0YWNrXzI0ID0gMDsKICB1U3RhY2tfMjAgPSAweGZmZmZmZmZmOwogIHVTdGFja18xYyA9IDA7CiAgaWYgKChwYXJhbV8yIDwgKih1aW50ICopKHBhcmFtXzEgKyAweDNjKSkgJiYKICAgICAoKihpbnQgKikocGFyYW1fMSArIDB4MzgpICsgcGFyYW1fMiAqIDggIT0gKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MzgpICsgcGFyYW1fMiAqIDgpKSkgewpMQUJfMGMyMWQ3ZmE6CiAgICBpVmFyMSA9IDA7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSBmdW5jXzB4MGMxMGY2ODAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI0KSwxLHBhcmFtXzIsJnVTdGFja18yOCk7CiAgICBpZiAoKGlWYXIxICE9IDApICYmIChwaVZhcjIgPSAoaW50ICopZnVuY18weDBjMTI0NWJjKCksICpwaVZhcjIgIT0gMHgxMSkpIGdvdG8gTEFCXzBjMjFkODM2OwogICAgZG8gewogICAgICBpVmFyMSA9IGZ1bmNfMHgwYzEwZjY4MCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQpLDIscGFyYW1fMiwmdVN0YWNrXzI4KTsKICAgICAgaWYgKGlWYXIxID09IDApIGdvdG8gTEFCXzBjMjFkN2ZhOwogICAgICBmdW5jXzB4MGMxMjQxODAoMHgyY2IzZGRiYywweDJmNSwwKTsKTEFCXzBjMjFkODM2OgogICAgICBwaVZhcjIgPSAoaW50ICopZnVuY18weDBjMTI0NWJjKCk7CiAgICB9IHdoaWxlICgqcGlWYXIyID09IDApOwogICAgaVZhcjEgPSAtKnBpVmFyMjsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// vg_font_destroy @ 0xc21d7cc  (FUN_0c3a2658)
+
+int vg_font_destroy(int param_1,uint param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  uStack_28 = 1;
+  uStack_24 = 0;
+  uStack_20 = 0xffffffff;
+  uStack_1c = 0;
+  if ((param_2 < *(uint *)(param_1 + 0x3c)) &&
+     (*(int *)(param_1 + 0x38) + param_2 * 8 != *(int *)(*(int *)(param_1 + 0x38) + param_2 * 8))) {
+LAB_0c21d7fa:
+    iVar1 = 0;
+  }
+  else {
+    iVar1 = func_0x0c10f680(*(undefined4 *)(param_1 + 0x24),1,param_2,&uStack_28);
+    if ((iVar1 != 0) && (piVar2 = (int *)func_0x0c1245bc(), *piVar2 != 0x11)) goto LAB_0c21d836;
+    do {
+      iVar1 = func_0x0c10f680(*(undefined4 *)(param_1 + 0x24),2,param_2,&uStack_28);
+      if (iVar1 == 0) goto LAB_0c21d7fa;
+      func_0x0c124180(0x2cb3ddbc,0x2f5,0);
+LAB_0c21d836:
+      piVar2 = (int *)func_0x0c1245bc();
+    } while (*piVar2 == 0);
+    iVar1 = -*piVar2;
+  }
+  return iVar1;
+}
+
+

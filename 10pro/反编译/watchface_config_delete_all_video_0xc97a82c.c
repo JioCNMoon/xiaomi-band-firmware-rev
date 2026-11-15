@@ -1,1 +1,10 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19kZWxldGVfYWxsX3ZpZGVvIEAgMHhjOTdhODJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3YXRjaGZhY2VfY29uZmlnX2RlbGV0ZV9hbGxfdmlkZW8odm9pZCkKCnsKICBkZWxldGVfdmlkZW9fc25hcHNob3QoKTsKICByZXR1cm47Cn0KCgo=
+// watchface_config_delete_all_video @ 0xc97a82c  (FUN_0c3a2658)
+
+void watchface_config_delete_all_video(void)
+
+{
+  delete_video_snapshot();
+  return;
+}
+
+

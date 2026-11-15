@@ -1,1 +1,10 @@
-Ly8gcmVuZGVyX2F1dG9fc3BvcnRfZGV0ZWN0X3ZpZXcgQCAweGMxNmJhNmMgICh0aHVtYikKCnVuZGVmaW5lZDggcmVuZGVyX2F1dG9fc3BvcnRfZGV0ZWN0X3ZpZXcodm9pZCkKCnsKICBGVU5fMGMxNGMwZDAoKTsKICByZXR1cm4gMHg2MDAwMDAwMDA7Cn0KCgo=
+// render_auto_sport_detect_view @ 0xc16ba6c  (thumb)
+
+undefined8 render_auto_sport_detect_view(void)
+
+{
+  FUN_0c14c0d0();
+  return 0x600000000;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjNDI3NWE2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQyNzVhNih2b2lkKQoKewogIGludCBpbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgaW50ICp1bmFmZl9yNjsKICAKICB1bmFmZl9yNlsxXSA9IHVuYWZmX3I0OwogICooc2hvcnQgKikodW5hZmZfcjQgKyAweDE4KSA9IChzaG9ydClpbl9yMzsKICAqdW5hZmZfcjYgPSBpbl9yMyArIDE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4275a6  (thumb)
+
+void FUN_0c4275a6(void)
+
+{
+  int in_r3;
+  int unaff_r4;
+  int *unaff_r6;
+  
+  unaff_r6[1] = unaff_r4;
+  *(short *)(unaff_r4 + 0x18) = (short)in_r3;
+  *unaff_r6 = in_r3 + 1;
+  return;
+}
+
+

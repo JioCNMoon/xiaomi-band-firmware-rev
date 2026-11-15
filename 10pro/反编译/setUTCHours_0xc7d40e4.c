@@ -1,1 +1,10 @@
-Ly8gc2V0VVRDSG91cnMgQCAweGM3ZDQwZTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNldFVUQ0hvdXJzKHZvaWQpCgp7CiAgZnVuY18weDBjN2NhY2Y4KCk7CiAgcmV0dXJuOwp9CgoK
+// setUTCHours @ 0xc7d40e4  (FUN_0c3a2658)
+
+void setUTCHours(void)
+
+{
+  func_0x0c7cacf8();
+  return;
+}
+
+

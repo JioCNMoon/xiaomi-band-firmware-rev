@@ -1,1 +1,16 @@
-Ly8gbHZfZGlzcCBAIDB4YzM5ZGE5YyAgKHRodW1iKQoKdm9pZCBsdl9kaXNwKGludCBwYXJhbV8xLGludCAqcGFyYW1fMikKCnsKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAweDI5NCkgPDwgMHgxZikgPCAwKSB7CiAgICBwYXJhbV8xID0gKihpbnQgKikocGFyYW1fMSArIDB4MjljKTsKICB9CiAgZWxzZSB7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDB4Mjk1OwogIH0KICAqcGFyYW1fMiA9IHBhcmFtXzE7CiAgcmV0dXJuOwp9CgoK
+// lv_disp @ 0xc39da9c  (thumb)
+
+void lv_disp(int param_1,int *param_2)
+
+{
+  if ((int)((uint)*(byte *)(param_1 + 0x294) << 0x1f) < 0) {
+    param_1 = *(int *)(param_1 + 0x29c);
+  }
+  else {
+    param_1 = param_1 + 0x295;
+  }
+  *param_2 = param_1;
+  return;
+}
+
+

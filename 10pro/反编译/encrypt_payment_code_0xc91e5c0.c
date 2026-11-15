@@ -1,1 +1,34 @@
-Ly8gZW5jcnlwdF9wYXltZW50X2NvZGUgQCAweGM5MWU1YzAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGVuY3J5cHRfcGF5bWVudF9jb2RlKGludCBwYXJhbV8xLGludCAqcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIAogIGlmICgqKGludCAqKShwYXJhbV8xICsgMHgyNzApID09IDApIHsKICAgIGZ1bmNfMHgwYzhjNmMwMCgpOwogICAgcmV0dXJuOwogIH0KICB1U3RhY2tfMjQgPSBmdW5jXzB4MGNhMDBlMDgoKihpbnQgKikocGFyYW1fMSArIDB4MjcwKSwwLDIpOwogIHVWYXIxID0gbW9uaXRvcl9zdGFydChwYXJhbV8xLHVTdGFja18yNCwwKTsKICBmdW5jXzB4MGM5NzE3ZTAoJnVTdGFja18yNCx1VmFyMSk7CiAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHhkMCkgPDwgMHgxZikgPCAwKSB7CiAgICBmdW5jXzB4MGM2ODg4NjQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGQ4KSwqKHVpbnQgKikocGFyYW1fMSArIDB4ZDApICYgMHhmZmZmZmZmZSk7CiAgfQogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhkMCkgPSB1U3RhY2tfMjQ7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGQ0KSA9IHVTdGFja18yMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ZDgpID0gdVN0YWNrXzFjOwogIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4ZDApIDw8IDB4MWYpIDwgMCkgewogICAgcGFyYW1fMSA9ICooaW50ICopKHBhcmFtXzEgKyAweGQ4KTsKICB9CiAgZWxzZSB7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDB4ZDE7CiAgfQogICpwYXJhbV8yID0gcGFyYW1fMTsKICByZXR1cm47Cn0KCgo=
+// encrypt_payment_code @ 0xc91e5c0  (FUN_0c3a2658)
+
+void encrypt_payment_code(int param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  if (*(int *)(param_1 + 0x270) == 0) {
+    func_0x0c8c6c00();
+    return;
+  }
+  uStack_24 = func_0x0ca00e08(*(int *)(param_1 + 0x270),0,2);
+  uVar1 = monitor_start(param_1,uStack_24,0);
+  func_0x0c9717e0(&uStack_24,uVar1);
+  if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
+    func_0x0c688864(*(undefined4 *)(param_1 + 0xd8),*(uint *)(param_1 + 0xd0) & 0xfffffffe);
+  }
+  *(undefined4 *)(param_1 + 0xd0) = uStack_24;
+  *(undefined4 *)(param_1 + 0xd4) = uStack_20;
+  *(undefined4 *)(param_1 + 0xd8) = uStack_1c;
+  if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
+    param_1 = *(int *)(param_1 + 0xd8);
+  }
+  else {
+    param_1 = param_1 + 0xd1;
+  }
+  *param_2 = param_1;
+  return;
+}
+
+

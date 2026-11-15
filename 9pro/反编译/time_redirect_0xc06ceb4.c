@@ -1,1 +1,9 @@
-Ly8gdGltZV9yZWRpcmVjdCBAIDB4YzA2Y2ViNCAgKHRodW1iKQoKdm9pZCB0aW1lX3JlZGlyZWN0KHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// time_redirect @ 0xc06ceb4  (thumb)
+
+void time_redirect(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc2xlZXBfbW9kZV9yZW1pbmRlcl9sdnhfZXZlbnRfY2IgQCAweGMxODA3NjQgICh0aHVtYikKCnZvaWQgc2xlZXBfbW9kZV9yZW1pbmRlcl9sdnhfZXZlbnRfY2IoaW50IHBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyAweDEwKSkoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGMpLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCksMCk7CiAgcmV0dXJuOwp9CgoK
+// sleep_mode_reminder_lvx_event_cb @ 0xc180764  (thumb)
+
+void sleep_mode_reminder_lvx_event_cb(int param_1)
+
+{
+  (**(code **)(param_1 + 0x10))(*(undefined4 *)(param_1 + 0xc),*(undefined4 *)(param_1 + 8),0);
+  return;
+}
+
+

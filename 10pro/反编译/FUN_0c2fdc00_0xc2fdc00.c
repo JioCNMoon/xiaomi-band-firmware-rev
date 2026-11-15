@@ -1,1 +1,21 @@
-Ly8gRlVOXzBjMmZkYzAwIEAgMHhjMmZkYzAwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMyZmRjMDAodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgY29kZSAqcGNWYXIyOwogIGludCBpVmFyMzsKICAKICBpVmFyMyA9IDA7CiAgZG8gewogICAgaVZhcjEgPSAqKGludCAqKShpVmFyMyAqIDggKyAweDIwMTA0NjNjKTsKICAgIGlmICgoaVZhcjEgIT0gMCkgJiYgKHBjVmFyMiA9ICooY29kZSAqKikoaVZhcjEgKyAweDIwKSwgcGNWYXIyICE9IChjb2RlICopMHgwKSkgewogICAgICAoKnBjVmFyMikoKTsKICAgIH0KICAgIGlWYXIzID0gaVZhcjMgKyAxOwogIH0gd2hpbGUgKGlWYXIzICE9IDB4MTQpOwogIHJldHVybiAwOwp9CgoK
+// FUN_0c2fdc00 @ 0xc2fdc00  (FUN_0c3a2658)
+
+undefined4 FUN_0c2fdc00(void)
+
+{
+  int iVar1;
+  code *pcVar2;
+  int iVar3;
+  
+  iVar3 = 0;
+  do {
+    iVar1 = *(int *)(iVar3 * 8 + 0x2010463c);
+    if ((iVar1 != 0) && (pcVar2 = *(code **)(iVar1 + 0x20), pcVar2 != (code *)0x0)) {
+      (*pcVar2)();
+    }
+    iVar3 = iVar3 + 1;
+  } while (iVar3 != 0x14);
+  return 0;
+}
+
+

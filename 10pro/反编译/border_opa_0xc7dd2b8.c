@@ -1,1 +1,22 @@
-Ly8gYm9yZGVyX29wYSBAIDB4YzdkZDJiOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBib3JkZXJfb3BhKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGM2ODk2NjQoMHgxMCk7CiAgaWYgKHB1VmFyMSAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgKnB1VmFyMSA9IDB4MmNkYTZhZjA7CiAgICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCk7CiAgICB1VmFyMyA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhjKTsKICAgIHB1VmFyMVsxXSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCk7CiAgICBwdVZhcjFbMl0gPSB1VmFyMjsKICAgIHB1VmFyMVszXSA9IHVWYXIzOwogIH0KICByZXR1cm4gcHVWYXIxOwp9CgoK
+// border_opa @ 0xc7dd2b8  (FUN_0c3a2658)
+
+undefined4 * border_opa(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  puVar1 = (undefined4 *)func_0x0c689664(0x10);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = 0x2cda6af0;
+    uVar2 = *(undefined4 *)(param_1 + 8);
+    uVar3 = *(undefined4 *)(param_1 + 0xc);
+    puVar1[1] = *(undefined4 *)(param_1 + 4);
+    puVar1[2] = uVar2;
+    puVar1[3] = uVar3;
+  }
+  return puVar1;
+}
+
+

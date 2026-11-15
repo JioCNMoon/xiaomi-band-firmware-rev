@@ -1,1 +1,23 @@
-Ly8gcGlsbGFyX3Jlc2V0X2NvbG9yIEAgMHhjNWY3NDU0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBwaWxsYXJfcmVzZXRfY29sb3Iodm9pZCkKCnsKICB1aW50IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjMTJiY2Q4KCk7CiAgaWYgKHVWYXIxIDwgNSkgewogICAgaWYgKC0xIDwgKihpbnQgKikodVZhcjEgKiA0ICsgMHgyMDBkZTcyYykpIHsKICAgICAgZnVuY18weDBjMjI5NjUwKCk7CiAgICAgICoodW5kZWZpbmVkNCAqKSh1VmFyMSAqIDQgKyAweDIwMGRlNzJjKSA9IDB4ZmZmZmZmZmY7CiAgICAgIHJldHVybiAxOwogICAgfQogICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmZkMjgsdVZhcjEpOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZmY2QwLHVWYXIxKTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// pillar_reset_color @ 0xc5f7454  (FUN_0c3a2658)
+
+undefined4 pillar_reset_color(void)
+
+{
+  uint uVar1;
+  
+  uVar1 = func_0x0c12bcd8();
+  if (uVar1 < 5) {
+    if (-1 < *(int *)(uVar1 * 4 + 0x200de72c)) {
+      func_0x0c229650();
+      *(undefined4 *)(uVar1 * 4 + 0x200de72c) = 0xffffffff;
+      return 1;
+    }
+    func_0x0c5ed29c(0x2cbffd28,uVar1);
+  }
+  else {
+    func_0x0c5ed29c(0x2cbffcd0,uVar1);
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMGM3MWEyICAodGh1bWIpCgpzaG9ydCBGVU5fMGMwYzcxYTIoaW50IHBhcmFtXzEsdWludCAqcGFyYW1fMikKCnsKICBzaG9ydCBzVmFyMTsKICB1aW50IHVWYXIyOwogIGludCBpVmFyMzsKICB1aW50IHVWYXI0OwogIHVuZGVmaW5lZDEgKnB1VmFyNTsKICB1aW50IHVWYXI2OwogIAogIGlWYXIzID0gKihpbnQgKikocGFyYW1fMSArIDB4MTApOwogIHVWYXIyID0gKih1aW50ICopKGlWYXIzICsgMHhjKTsKICB1VmFyNiA9ICoodWludCAqKShpVmFyMyArIDB4MTApOwogIHVWYXIyID0gdVZhcjIgPDwgMHgxOCB8ICh1VmFyMiA+PiA4ICYgMHhmZikgPDwgMHgxMCB8ICh1VmFyMiA+PiAweDEwICYgMHhmZikgPDwgOCB8IHVWYXIyID4+IDB4MTg7CiAgaWYgKCpwYXJhbV8yID09IDB4ZmZmZmZmZmYpIHsKICAgIHNWYXIxID0gMDsKICB9CiAgZWxzZSB7CiAgICB1VmFyNCA9ICpwYXJhbV8yICsgMTsKICAgIGlmICh1VmFyNCA8IHVWYXIyKSB7CiAgICAgIHVWYXI0ID0gdVZhcjI7CiAgICB9CiAgICBwdVZhcjUgPSAodW5kZWZpbmVkMSAqKShpVmFyMyArIDB4MTQgKyAodVZhcjQgLSB1VmFyMikgKiAyKTsKICAgIGZvciAoOyB1VmFyNCAtIHVWYXIyIDwKICAgICAgICAgICAodVZhcjYgPDwgMHgxOCB8ICh1VmFyNiA+PiA4ICYgMHhmZikgPDwgMHgxMCB8ICh1VmFyNiA+PiAweDEwICYgMHhmZikgPDwgOCB8CiAgICAgICAgICAgdVZhcjYgPj4gMHgxOCk7IHVWYXI0ID0gdVZhcjQgKyAxKSB7CiAgICAgIHNWYXIxID0gQ09OQ0FUMTEoKnB1VmFyNSxwdVZhcjVbMV0pOwogICAgICBpZiAoc1ZhcjEgIT0gMCkgZ290byBMQUJfMGMwYzcxZDA7CiAgICAgIGlmICh1VmFyNCA9PSAweGZmZmZmZmZmKSB7CiAgICAgICAgcmV0dXJuIDA7CiAgICAgIH0KICAgICAgcHVWYXI1ID0gcHVWYXI1ICsgMjsKICAgIH0KICAgIHNWYXIxID0gMDsKTEFCXzBjMGM3MWQwOgogICAgKnBhcmFtXzIgPSB1VmFyNDsKICB9CiAgcmV0dXJuIHNWYXIxOwp9CgoK
+//  @ 0xc0c71a2  (thumb)
+
+short FUN_0c0c71a2(int param_1,uint *param_2)
+
+{
+  short sVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  undefined1 *puVar5;
+  uint uVar6;
+  
+  iVar3 = *(int *)(param_1 + 0x10);
+  uVar2 = *(uint *)(iVar3 + 0xc);
+  uVar6 = *(uint *)(iVar3 + 0x10);
+  uVar2 = uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 | uVar2 >> 0x18;
+  if (*param_2 == 0xffffffff) {
+    sVar1 = 0;
+  }
+  else {
+    uVar4 = *param_2 + 1;
+    if (uVar4 < uVar2) {
+      uVar4 = uVar2;
+    }
+    puVar5 = (undefined1 *)(iVar3 + 0x14 + (uVar4 - uVar2) * 2);
+    for (; uVar4 - uVar2 <
+           (uVar6 << 0x18 | (uVar6 >> 8 & 0xff) << 0x10 | (uVar6 >> 0x10 & 0xff) << 8 |
+           uVar6 >> 0x18); uVar4 = uVar4 + 1) {
+      sVar1 = CONCAT11(*puVar5,puVar5[1]);
+      if (sVar1 != 0) goto LAB_0c0c71d0;
+      if (uVar4 == 0xffffffff) {
+        return 0;
+      }
+      puVar5 = puVar5 + 2;
+    }
+    sVar1 = 0;
+LAB_0c0c71d0:
+    *param_2 = uVar4;
+  }
+  return sVar1;
+}
+
+

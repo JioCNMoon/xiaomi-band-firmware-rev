@@ -1,1 +1,17 @@
-Ly8gY3JlYXRlX3VzZXJfZGlyIEAgMHhjOTdkYjFlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjcmVhdGVfdXNlcl9kaXIoYnl0ZSBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgdWludCBhdVN0YWNrXzIwIFszXTsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBhdVN0YWNrXzIwWzBdID0gcGFyYW1fMyAmIDB4ZmY7CiAgYXVTdGFja18yMFsyXSA9ICh1aW50KXBhcmFtXzE7CiAgYXVTdGFja18yMFsxXSA9IDA7CiAgdVN0YWNrXzE0ID0gMDsKICB0cnlfc2V0X2RlZmF1bHRfd2F0Y2hmYWNlKHBhcmFtXzMsOSxwYXJhbV8zLGF1U3RhY2tfMjApOwogIHJldHVybjsKfQoKCg==
+// create_user_dir @ 0xc97db1e  (FUN_0c3a2658)
+
+void create_user_dir(byte param_1,undefined4 param_2,uint param_3)
+
+{
+  uint auStack_20 [3];
+  undefined4 uStack_14;
+  
+  auStack_20[0] = param_3 & 0xff;
+  auStack_20[2] = (uint)param_1;
+  auStack_20[1] = 0;
+  uStack_14 = 0;
+  try_set_default_watchface(param_3,9,param_3,auStack_20);
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMDk3NDQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5NzQ0OCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IDQ7CiAgZG8gewogICAgaVZhcjEgPSBpVmFyMSArIC0xOwogIH0gd2hpbGUgKGlWYXIxICE9IDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc097448  (thumb)
+
+void FUN_0c097448(void)
+
+{
+  int iVar1;
+  
+  iVar1 = 4;
+  do {
+    iVar1 = iVar1 + -1;
+  } while (iVar1 != 0);
+  return;
+}
+
+

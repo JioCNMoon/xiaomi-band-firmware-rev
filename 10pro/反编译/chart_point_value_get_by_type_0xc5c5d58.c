@@ -1,1 +1,18 @@
-Ly8gY2hhcnRfcG9pbnRfdmFsdWVfZ2V0X2J5X3R5cGUgQCAweGM1YzVkNTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNoYXJ0X3BvaW50X3ZhbHVlX2dldF9ieV90eXBlKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweGMpOwogIGlmIChpUmFtMjAxMjEwZmMgIT0gMCkgewogICAgZnVuY18weDBjOWIyYWNjKGlSYW0yMDEyMTBmYyk7CiAgICBpUmFtMjAxMjEwZmMgPSAwOwogIH0KICAoKiooY29kZSAqKikoKiooaW50ICoqKShpVmFyMSArIDgpICsgMHgxNCkpKCk7CiAgKih1bmRlZmluZWQxICopKGlWYXIxICsgMHgzMCkgPSAwOwogIHJldHVybjsKfQoKCg==
+// chart_point_value_get_by_type @ 0xc5c5d58  (FUN_0c3a2658)
+
+void chart_point_value_get_by_type(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0xc);
+  if (iRam201210fc != 0) {
+    func_0x0c9b2acc(iRam201210fc);
+    iRam201210fc = 0;
+  }
+  (**(code **)(**(int **)(iVar1 + 8) + 0x14))();
+  *(undefined1 *)(iVar1 + 0x30) = 0;
+  return;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfcGFyc2VfcmVtb3ZlX2xpc3QgQCAweGM5NDYzYzggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogbWVkaWFfcHJvdG9jb2xfcGFyc2VfcmVtb3ZlX2xpc3QodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM4Y2I5MjQoKTsKICBwYXJhbV8xWzB4OTddID0gMDsKICBwYXJhbV8xWzB4OThdID0gMTAwOwogIHBhcmFtXzFbMHg5OV0gPSAxOwogIHBhcmFtXzFbMHg5YV0gPSAwOwogIHBhcmFtXzFbMHg5Yl0gPSAwOwogIHBhcmFtXzFbMHg5Y10gPSAwOwogICpwYXJhbV8xID0gMHgyY2RiNjAzYzsKICBwYXJhbV8xWzB4OWRdID0gMDsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// media_protocol_parse_remove_list @ 0xc9463c8  (FUN_0c3a2658)
+
+undefined4 * media_protocol_parse_remove_list(undefined4 *param_1)
+
+{
+  func_0x0c8cb924();
+  param_1[0x97] = 0;
+  param_1[0x98] = 100;
+  param_1[0x99] = 1;
+  param_1[0x9a] = 0;
+  param_1[0x9b] = 0;
+  param_1[0x9c] = 0;
+  *param_1 = 0x2cdb603c;
+  param_1[0x9d] = 0;
+  return param_1;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTA4Mzg4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwODM4OCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMTA1NTFjKHBhcmFtXzEsMSwweDJjNjRiOWExLHBhcmFtXzQscGFyYW1fNCk7CiAgKih1bmRlZmluZWQgKiopKGlWYXIxICsgNCkgPSAmVU5LXzBjMTg4Mzg5OwogIEZVTl8wYzEwNmVhOChwYXJhbV8xLDB4MmM2NGJlMGUpOwogIHVwZGF0ZV9iYXJfY29sb3IoKTsKICByZXR1cm4gMjsKfQoKCg==
+//  @ 0xc108388  (thumb)
+
+undefined4 FUN_0c108388(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c10551c(param_1,1,0x2c64b9a1,param_4,param_4);
+  *(undefined **)(iVar1 + 4) = &UNK_0c188389;
+  FUN_0c106ea8(param_1,0x2c64be0e);
+  update_bar_color();
+  return 2;
+}
+
+

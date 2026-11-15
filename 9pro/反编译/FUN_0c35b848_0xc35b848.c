@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzViODQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzM1Yjg0OCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZsZXhXcmFwKCpwYXJhbV8xLDQscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4NmUpOwogIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4NzUpOwogIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4NmMpOwogIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4NmMpOwogIHJldHVybiAxOwp9CgoK
+//  @ 0xc35b848  (thumb)
+
+undefined4
+FUN_0c35b848(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  flexWrap(*param_1,4,param_3,param_4,param_4);
+  anim_cancel(*param_1,0x6e);
+  anim_cancel(*param_1,0x75);
+  anim_cancel(*param_1,0x6c);
+  anim_cancel(*param_1,0x6c);
+  return 1;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gbWl3ZWFyX2ZiX2RyYXdfcHJlcGFyZSBAIDB4YzFmNjVhYyAgKHRodW1iKQoKdm9pZCBtaXdlYXJfZmJfZHJhd19wcmVwYXJlKHZvaWQpCgp7CiAgZnVuY18weDBjMWMyY2YyKHVSYW0yMDBjOTE4MCk7CiAgZGVhbF9qc29uX3JlYWRfd2F0Y2hmYWNlX2xpc3QodVJhbTIwMGM5MTgwKTsKICBGVU5fMGMxZjVkMjAodVJhbTIwMGM5MTgwKTsKICByZXR1cm47Cn0KCgo=
+// miwear_fb_draw_prepare @ 0xc1f65ac  (thumb)
+
+void miwear_fb_draw_prepare(void)
+
+{
+  func_0x0c1c2cf2(uRam200c9180);
+  deal_json_read_watchface_list(uRam200c9180);
+  FUN_0c1f5d20(uRam200c9180);
+  return;
+}
+
+

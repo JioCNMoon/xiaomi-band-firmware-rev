@@ -1,1 +1,19 @@
-Ly8gU2V0dXBfU3luY2hyb25vdXNfQ29ubmVjdGlvbiBAIDB4YzM4ZTJlYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgU2V0dXBfU3luY2hyb25vdXNfQ29ubmVjdGlvbihpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ4IHVWYXIyOwogIAogIEZVTl8wYzM2NmJkNCgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHg0Yyk7CiAgaVZhcjEgPSAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xOwogIHVWYXIyID0gZnVuY18weDBjMTEwNTI0KCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4NTApLGlWYXIxLDAsMCwyKTsKICAqKHVuZGVmaW5lZDggKikocGFyYW1fMSArIDB4MmEpID0gdVZhcjI7CiAgUmVhZF9DbG9ja19PZmZzZXQocGFyYW1fMSk7CiAgRlVOXzBjMzY2YmQ0KChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDRjKTsKICBmdW5jXzB4MGMzOGYwZjQoKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIChpbnQpcGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// Setup_Synchronous_Connection @ 0xc38e2ec  (FUN_0c3a2658)
+
+void Setup_Synchronous_Connection(int *param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  FUN_0c366bd4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x4c);
+  iVar1 = *(int *)(*param_1 + -0xc) + (int)param_1;
+  uVar2 = func_0x0c110524(*(undefined4 *)(iVar1 + 0x50),iVar1,0,0,2);
+  *(undefined8 *)(param_1 + 0x2a) = uVar2;
+  Read_Clock_Offset(param_1);
+  FUN_0c366bd4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x4c);
+  func_0x0c38f0f4(*(int *)(*param_1 + -0xc) + (int)param_1,param_2);
+  return;
+}
+
+

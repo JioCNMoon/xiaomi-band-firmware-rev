@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjNGM3MzQ0ICAodGh1bWIpCgppbnQgRlVOXzBjNGM3MzQ0KGludCBwYXJhbV8xKQoKewogIHJldHVybiAoaW50KSooY2hhciAqKShwYXJhbV8xICsgMHg3YSk7Cn0KCgo=
+//  @ 0xc4c7344  (thumb)
+
+int FUN_0c4c7344(int param_1)
+
+{
+  return (int)*(char *)(param_1 + 0x7a);
+}
+
+

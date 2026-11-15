@@ -1,1 +1,15 @@
-Ly8gZm9udF9tYW5hZ2VyX2NyZWF0ZSBAIDB4YzBiZTAzYyAgKHRodW1iKQoKdm9pZCBmb250X21hbmFnZXJfY3JlYXRlKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCB1bmFmZl9yNTsKICAKICBpZiAodW5hZmZfcjUgIT0gMCkgewogICAgKihieXRlICopKCooaW50ICopKHBhcmFtXzEgKyAweDg0KSArIHBhcmFtXzIpID0KICAgICAgICAgKihieXRlICopKCooaW50ICopKHBhcmFtXzEgKyAweDg0KSArIHBhcmFtXzIpIHwgMHgxMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// font_manager_create @ 0xc0be03c  (thumb)
+
+void font_manager_create(int param_1,int param_2)
+
+{
+  int unaff_r5;
+  
+  if (unaff_r5 != 0) {
+    *(byte *)(*(int *)(param_1 + 0x84) + param_2) =
+         *(byte *)(*(int *)(param_1 + 0x84) + param_2) | 0x10;
+  }
+  return;
+}
+
+

@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMjcwZWVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3MGVlYyh1bmRlZmluZWQxICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaWYgKChwYXJhbV8yICE9IDApICYmIChpVmFyMiA9ICooaW50ICopKHBhcmFtXzIgKyA4KSwgaVZhcjIgIT0gMCkpIHsKICAgIHB1VmFyMSA9IHBhcmFtXzEgKyAweDRjOwogICAgc3dpdGNoKCpwYXJhbV8xKSB7CiAgICBjYXNlIDQ6CiAgICAgIEZVTl8wYzI3MGM5YShpVmFyMiArIDB4NGQwLHB1VmFyMSk7CiAgICAgIGJyZWFrOwogICAgY2FzZSA1OgogICAgICBmdW5jXzB4MGMyN2MyNjAocHVWYXIxLCoodW5kZWZpbmVkMSAqKShpVmFyMiArIDB4MTk4KSk7CiAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg1OCkgPSAyOwogICAgICAqKGludCAqKShwYXJhbV8xICsgMHg1MCkgPSBpVmFyMiArIDB4MTk4OwogICAgICAqKGludCAqKShwYXJhbV8xICsgMHg1NCkgPSBpVmFyMiArIDB4MTlhOwogICAgICBmdW5jXzB4MGMyN2MyMzgocHVWYXIxLCoodW5kZWZpbmVkNCAqKShpVmFyMiArIDB4MjY0KSk7CiAgICAgIHBhcmFtXzFbMHg0ZV0gPSAzOwogICAgICBicmVhazsKICAgIGNhc2UgNjoKICAgICAgRlVOXzBjMjcwYzcwKGlWYXIyLHB1VmFyMSk7CiAgICAgIGJyZWFrOwogICAgY2FzZSA3OgogICAgY2FzZSA4OgogICAgICBGVU5fMGMyNzBkNzAoaVZhcjIgKyAweDQwMCxwdVZhcjEpOwogICAgICBicmVhazsKICAgIGNhc2UgOToKICAgICAgRlVOXzBjMjcwZDcwKGlWYXIyICsgMHg1NDAscHVWYXIxKTsKICAgICAgYnJlYWs7CiAgICBjYXNlIDEwOgogICAgICBGVU5fMGMyNzBkNzAoaVZhcjIgKyAweDYxMCxwdVZhcjEpOwogICAgICBicmVhazsKICAgIGNhc2UgMHhiOgogICAgICBGVU5fMGMyNzBkNzAoaVZhcjIgKyAweDZlMCxwdVZhcjEpOwogICAgICBicmVhazsKICAgIGNhc2UgMHhjOgogICAgICBGVU5fMGMyNzBjNzAoaVZhcjIgKyAweDI2OCxwdVZhcjEpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc270eec  (thumb)
+
+void FUN_0c270eec(undefined1 *param_1,int param_2)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  
+  if ((param_2 != 0) && (iVar2 = *(int *)(param_2 + 8), iVar2 != 0)) {
+    puVar1 = param_1 + 0x4c;
+    switch(*param_1) {
+    case 4:
+      FUN_0c270c9a(iVar2 + 0x4d0,puVar1);
+      break;
+    case 5:
+      func_0x0c27c260(puVar1,*(undefined1 *)(iVar2 + 0x198));
+      *(undefined4 *)(param_1 + 0x58) = 2;
+      *(int *)(param_1 + 0x50) = iVar2 + 0x198;
+      *(int *)(param_1 + 0x54) = iVar2 + 0x19a;
+      func_0x0c27c238(puVar1,*(undefined4 *)(iVar2 + 0x264));
+      param_1[0x4e] = 3;
+      break;
+    case 6:
+      FUN_0c270c70(iVar2,puVar1);
+      break;
+    case 7:
+    case 8:
+      FUN_0c270d70(iVar2 + 0x400,puVar1);
+      break;
+    case 9:
+      FUN_0c270d70(iVar2 + 0x540,puVar1);
+      break;
+    case 10:
+      FUN_0c270d70(iVar2 + 0x610,puVar1);
+      break;
+    case 0xb:
+      FUN_0c270d70(iVar2 + 0x6e0,puVar1);
+      break;
+    case 0xc:
+      FUN_0c270c70(iVar2 + 0x268,puVar1);
+    }
+  }
+  return;
+}
+
+

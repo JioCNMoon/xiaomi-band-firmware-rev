@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMDNkODFlICAodGh1bWIpCgppbnQgRlVOXzBjMDNkODFlKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIAogIGlmICgocGFyYW1fMSA9PSAwKSB8fCAocGFyYW1fMiA9PSAwKSkgewogICAgaVZhcjEgPSBkYWlseV9tZWFzdXJlKCk7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSBGVU5fMGMwM2Q1YzQocGFyYW1fMSwwLHBhcmFtXzIscGFyYW1fNCxwYXJhbV80KTsKICAgIGlmIChpVmFyMSA8IDApIHsKICAgICAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzA2NDEyMCgpOwogICAgICAqcGlWYXIyID0gLWlWYXIxOwogICAgICBpVmFyMSA9IC0xOwogICAgfQogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc03d81e  (thumb)
+
+int FUN_0c03d81e(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  if ((param_1 == 0) || (param_2 == 0)) {
+    iVar1 = daily_measure();
+  }
+  else {
+    iVar1 = FUN_0c03d5c4(param_1,0,param_2,param_4,param_4);
+    if (iVar1 < 0) {
+      piVar2 = (int *)func_0x0c064120();
+      *piVar2 = -iVar1;
+      iVar1 = -1;
+    }
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gcHJpbnRfc3RyZXNzX2RldGFpbF9pdGVtIEAgMHhjMTRmN2RjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBwcmludF9zdHJlc3NfZGV0YWlsX2l0ZW0oaW50ICpwYXJhbV8xKQoKewogICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MjQpKSgpOwogIHJldHVybjsKfQoKCg==
+// print_stress_detail_item @ 0xc14f7dc  (FUN_0c3a2658)
+
+void print_stress_detail_item(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x24))();
+  return;
+}
+
+

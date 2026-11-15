@@ -1,1 +1,19 @@
-Ly8gcmVuZGVyX211c2ljX2NvbnRyb2wgQCAweGM5NGM1ZjggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICoKcmVuZGVyX211c2ljX2NvbnRyb2wodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBwYXJhbV8xWzB4OTddOwogICpwYXJhbV8xID0gMHgyY2RiNjM4ODsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgcGFyYW1fMVsweDk4XSA9IGlWYXIxOwogICAgZnVuY18weDBjNjg4ODY0KGlWYXIxLHBhcmFtXzFbMHg5OV0gLSBpVmFyMSxwYXJhbV8zLDB4MmNkYjYzODgscGFyYW1fNCk7CiAgfQogIG5mY19uZmNpZF9jYXBhYmlsaXR5X3NldF9jYWxsYmFjayhwYXJhbV8xKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// render_music_control @ 0xc94c5f8  (FUN_0c3a2658)
+
+undefined4 *
+render_music_control(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = param_1[0x97];
+  *param_1 = 0x2cdb6388;
+  if (iVar1 != 0) {
+    param_1[0x98] = iVar1;
+    func_0x0c688864(iVar1,param_1[0x99] - iVar1,param_3,0x2cdb6388,param_4);
+  }
+  nfc_nfcid_capability_set_callback(param_1);
+  return param_1;
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gYmx1ZWxldF9nZXRfYm9uZGVkX2RldmljZSBAIDB4YzA1NjU1YyAgKHRodW1iKQoKdm9pZCBibHVlbGV0X2dldF9ib25kZWRfZGV2aWNlKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18xOSBbNV07CiAgCiAgdVZhcjEgPSBwYXJhbV8xIC0gMHgxMTYwOwogIGlmICgoKHVWYXIxICYgMHhmZmZmKSA8IDB4MTcpICYmICgoaW50KSgoMHg1NTU1NTVVID4+ICh1VmFyMSAmIDB4ZmYpKSA8PCAweDFmKSA8IDApKSB7CiAgICBhdVN0YWNrXzE5WzBdID0gKHVuZGVmaW5lZDEpcGFyYW1fMjsKICAgIGZ1bmNfMHgwYzQ3ODllNCgodVZhcjEgJiAweGZmZmUpICsgMHgyMDBiNTU2NCxhdVN0YWNrXzE5LDEpOwogICAgYXVTdGFja18xOVswXSA9ICh1bmRlZmluZWQxKSgodWludClwYXJhbV8yID4+IDgpOwogICAgZnVuY18weDBjNDc4OWU0KCgodVZhcjEgJiAweGZmZmUpICsgMSAmIDB4ZmZmZikgKyAweDIwMGI1NTY0LGF1U3RhY2tfMTksMSk7CiAgICB1UmFtMjAwYjU1NjQgPSAweDMzOwogICAgdVJhbTIwMGI1NTY4ID0gMHgxMDsKICAgIHVSYW0yMDBiNTU2OSA9IDB4MjA7CiAgfQogIHJldHVybjsKfQoKCg==
+// bluelet_get_bonded_device @ 0xc05655c  (thumb)
+
+void bluelet_get_bonded_device(int param_1,undefined4 param_2)
+
+{
+  uint uVar1;
+  undefined1 auStack_19 [5];
+  
+  uVar1 = param_1 - 0x1160;
+  if (((uVar1 & 0xffff) < 0x17) && ((int)((0x555555U >> (uVar1 & 0xff)) << 0x1f) < 0)) {
+    auStack_19[0] = (undefined1)param_2;
+    func_0x0c4789e4((uVar1 & 0xfffe) + 0x200b5564,auStack_19,1);
+    auStack_19[0] = (undefined1)((uint)param_2 >> 8);
+    func_0x0c4789e4(((uVar1 & 0xfffe) + 1 & 0xffff) + 0x200b5564,auStack_19,1);
+    uRam200b5564 = 0x33;
+    uRam200b5568 = 0x10;
+    uRam200b5569 = 0x20;
+  }
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gbWl1aV9sb2dvIEAgMHhjMDA0M2VjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtaXVpX2xvZ28odm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICAKICB1VmFyMiA9IGZ1bmNfMHgwYzAwNDI1MCgpOwogIGlWYXIxID0gKihpbnQgKikoKGludCl1VmFyMiAqIDQgKyAweDIwMDlkOGYwKTsKICAqKHVpbnQgKikoaVZhcjEgKyAweDE0KSA9CiAgICAgICAqKHVpbnQgKikoaVZhcjEgKyAweDE0KSAmIDB4ZmZmZjBmZmYgfCAoKHVpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCkgJiAweGYpIDw8IDB4YzsKICByZXR1cm47Cn0KCgo=
+// miui_logo @ 0xc0043ec  (FUN_0c3a2658)
+
+void miui_logo(void)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  uVar2 = func_0x0c004250();
+  iVar1 = *(int *)((int)uVar2 * 4 + 0x2009d8f0);
+  *(uint *)(iVar1 + 0x14) =
+       *(uint *)(iVar1 + 0x14) & 0xffff0fff | ((uint)((ulonglong)uVar2 >> 0x20) & 0xf) << 0xc;
+  return;
+}
+
+

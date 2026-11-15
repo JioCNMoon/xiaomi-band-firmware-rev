@@ -1,1 +1,11 @@
-Ly8gbGF0aW5fZGFuY2UgQCAweGMwZDllODYgICh0aHVtYikKCnZvaWQgbGF0aW5fZGFuY2UoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fNCArIDB4NWMpID0gcGFyYW1fMzsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fNCArIDB4NjApID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDc0KTsKICByZXR1cm47Cn0KCgo=
+// latin_dance @ 0xc0d9e86  (thumb)
+
+void latin_dance(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  *(undefined4 *)(param_4 + 0x5c) = param_3;
+  *(undefined4 *)(param_4 + 0x60) = *(undefined4 *)(param_1 + 0x74);
+  return;
+}
+
+

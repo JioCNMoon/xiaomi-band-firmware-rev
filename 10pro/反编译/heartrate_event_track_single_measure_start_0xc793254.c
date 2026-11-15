@@ -1,1 +1,42 @@
-Ly8gaGVhcnRyYXRlX2V2ZW50X3RyYWNrX3NpbmdsZV9tZWFzdXJlX3N0YXJ0IEAgMHhjNzkzMjU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBoZWFydHJhdGVfZXZlbnRfdHJhY2tfc2luZ2xlX21lYXN1cmVfc3RhcnQoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgY2hhciAqcGNWYXIxOwogIGNoYXIgKnBjVmFyMjsKICAKICBwY1ZhcjIgPSAqKGNoYXIgKiopKHBhcmFtXzEgKyAweDMwKTsKICBwY1ZhcjEgPSAqKGNoYXIgKiopKHBhcmFtXzEgKyAweDM0KTsKICBpZiAocGNWYXIyICE9IHBjVmFyMSkgewogICAgaWYgKHBhcmFtXzIgPT0gMCkgewogICAgICBkbyB7CiAgICAgICAgaWYgKCpwY1ZhcjIgPT0gJ1x4MDEnKSB7CiAgICAgICAgICAoKiooY29kZSAqKikocGNWYXIyICsgNCkpKCoodW5kZWZpbmVkNCAqKShwY1ZhcjIgKyA4KSk7CiAgICAgICAgICBwY1ZhcjEgPSAqKGNoYXIgKiopKHBhcmFtXzEgKyAweDM0KTsKICAgICAgICB9CiAgICAgICAgZWxzZSBpZiAoKnBjVmFyMiA9PSAnXHgwNCcpIHsKICAgICAgICAgICgqKihjb2RlICoqKShwY1ZhcjIgKyA0KSkoKih1bmRlZmluZWQ0ICopKHBjVmFyMiArIDgpKTsKICAgICAgICAgIHBjVmFyMSA9ICooY2hhciAqKikocGFyYW1fMSArIDB4MzQpOwogICAgICAgIH0KICAgICAgICBwY1ZhcjIgPSBwY1ZhcjIgKyAweGM7CiAgICAgIH0gd2hpbGUgKHBjVmFyMSAhPSBwY1ZhcjIpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGRvIHsKICAgICAgICB3aGlsZSAoKnBjVmFyMiA9PSAnXHgwNScpIHsKICAgICAgICAgICgqKihjb2RlICoqKShwY1ZhcjIgKyA0KSkoKih1bmRlZmluZWQ0ICopKHBjVmFyMiArIDgpKTsKICAgICAgICAgIHBjVmFyMSA9ICooY2hhciAqKikocGFyYW1fMSArIDB4MzQpOwogICAgICAgICAgcGNWYXIyID0gcGNWYXIyICsgMHhjOwogICAgICAgICAgaWYgKHBjVmFyMSA9PSBwY1ZhcjIpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBwY1ZhcjIgPSBwY1ZhcjIgKyAweGM7CiAgICAgIH0gd2hpbGUgKHBjVmFyMSAhPSBwY1ZhcjIpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// heartrate_event_track_single_measure_start @ 0xc793254  (FUN_0c3a2658)
+
+void heartrate_event_track_single_measure_start(int param_1,int param_2)
+
+{
+  char *pcVar1;
+  char *pcVar2;
+  
+  pcVar2 = *(char **)(param_1 + 0x30);
+  pcVar1 = *(char **)(param_1 + 0x34);
+  if (pcVar2 != pcVar1) {
+    if (param_2 == 0) {
+      do {
+        if (*pcVar2 == '\x01') {
+          (**(code **)(pcVar2 + 4))(*(undefined4 *)(pcVar2 + 8));
+          pcVar1 = *(char **)(param_1 + 0x34);
+        }
+        else if (*pcVar2 == '\x04') {
+          (**(code **)(pcVar2 + 4))(*(undefined4 *)(pcVar2 + 8));
+          pcVar1 = *(char **)(param_1 + 0x34);
+        }
+        pcVar2 = pcVar2 + 0xc;
+      } while (pcVar1 != pcVar2);
+    }
+    else {
+      do {
+        while (*pcVar2 == '\x05') {
+          (**(code **)(pcVar2 + 4))(*(undefined4 *)(pcVar2 + 8));
+          pcVar1 = *(char **)(param_1 + 0x34);
+          pcVar2 = pcVar2 + 0xc;
+          if (pcVar1 == pcVar2) {
+            return;
+          }
+        }
+        pcVar2 = pcVar2 + 0xc;
+      } while (pcVar1 != pcVar2);
+    }
+  }
+  return;
+}
+
+

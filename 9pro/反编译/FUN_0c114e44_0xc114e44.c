@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMTE0ZTQ0ICAodGh1bWIpCgpzaG9ydCBGVU5fMGMxMTRlNDQodm9pZCkKCnsKICBzaG9ydCBzVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIHNWYXIxID0gKHVzaG9ydCliUmFtMjAwYmMxOTUgKyBzUmFtMjAwYmMxOTY7CiAgaVZhcjMgPSAoYlJhbTIwMGJjMWVmIC0gMSkgKiAweDNjICsgMHgyMDBiYzBhYzsKICBmb3IgKGlWYXIyID0gMDsgaVZhcjIgPCAoaW50KSh1aW50KWJSYW0yMDBiYzFlZjsgaVZhcjIgPSBpVmFyMiArIDEpIHsKICAgIGlmICgqKGNoYXIgKikoaVZhcjMgKyAweDE5KSA9PSAnXDAnKSB7CiAgICAgIHNWYXIxID0gKHVzaG9ydCkqKGJ5dGUgKikoaVZhcjMgKyAweDM1KSArIHNWYXIxICsgKihzaG9ydCAqKShpVmFyMyArIDB4MzYpOwogICAgfQogICAgaVZhcjMgPSBpVmFyMyArIC0weDNjOwogIH0KICByZXR1cm4gc1ZhcjE7Cn0KCgo=
+//  @ 0xc114e44  (thumb)
+
+short FUN_0c114e44(void)
+
+{
+  short sVar1;
+  int iVar2;
+  int iVar3;
+  
+  sVar1 = (ushort)bRam200bc195 + sRam200bc196;
+  iVar3 = (bRam200bc1ef - 1) * 0x3c + 0x200bc0ac;
+  for (iVar2 = 0; iVar2 < (int)(uint)bRam200bc1ef; iVar2 = iVar2 + 1) {
+    if (*(char *)(iVar3 + 0x19) == '\0') {
+      sVar1 = (ushort)*(byte *)(iVar3 + 0x35) + sVar1 + *(short *)(iVar3 + 0x36);
+    }
+    iVar3 = iVar3 + -0x3c;
+  }
+  return sVar1;
+}
+
+

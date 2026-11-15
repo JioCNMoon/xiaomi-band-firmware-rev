@@ -1,1 +1,16 @@
-Ly8gZ2F0dGNfd3JpdGVfcmVxdWVzdCBAIDB4YzIxMjEwYyAgKHRodW1iKQoKdm9pZCBnYXR0Y193cml0ZV9yZXF1ZXN0KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgdW5hZmZfcjU7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjY7CiAgCiAgZnVuY18weDBjMDZiMGU4KHBhcmFtXzEsMHgyYzY5ODIyYywweDJjNjk4MWJlLDB4MmM2OTk1NGMpOwogICp1bmFmZl9yNiA9IHVuYWZmX3I1OwogIHVuYWZmX3I2WzFdID0gdW5hZmZfcjQ7CiAgcmV0dXJuOwp9CgoK
+// gattc_write_request @ 0xc21210c  (thumb)
+
+void gattc_write_request(undefined4 param_1)
+
+{
+  undefined4 unaff_r4;
+  undefined4 unaff_r5;
+  undefined4 *unaff_r6;
+  
+  func_0x0c06b0e8(param_1,0x2c69822c,0x2c6981be,0x2c69954c);
+  *unaff_r6 = unaff_r5;
+  unaff_r6[1] = unaff_r4;
+  return;
+}
+
+

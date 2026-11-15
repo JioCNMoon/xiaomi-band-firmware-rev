@@ -1,1 +1,9 @@
-Ly8gcGxhaW5BZGQgQCAweGMzMDBhZDQgICh0aHVtYikKCnZvaWQgcGxhaW5BZGQodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// plainAdd @ 0xc300ad4  (thumb)
+
+void plainAdd(void)
+
+{
+  return;
+}
+
+

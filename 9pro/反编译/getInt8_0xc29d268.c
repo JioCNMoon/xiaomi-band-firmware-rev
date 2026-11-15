@@ -1,1 +1,14 @@
-Ly8gZ2V0SW50OCBAIDB4YzI5ZDI2OCAgKHRodW1iKQoKdm9pZCBnZXRJbnQ4KHZvaWQpCgp7CiAgZnVuY18weDBjMDZiMGU4KDQsMHgyYzZjY2RlNSwweDJjNmNjZGQ4LDB4MmM2Y2Y0MGUpOwogIHVSYW0yMDBjZWY4MCA9IDA7CiAgdVJhbTIwMGNlZjhjID0gMDsKICB1UmFtMjAwY2VlODAgPSAwOwogIHVSYW0yMDBjZjAwNCA9IDA7CiAgcmV0dXJuOwp9CgoK
+// getInt8 @ 0xc29d268  (thumb)
+
+void getInt8(void)
+
+{
+  func_0x0c06b0e8(4,0x2c6ccde5,0x2c6ccdd8,0x2c6cf40e);
+  uRam200cef80 = 0;
+  uRam200cef8c = 0;
+  uRam200cee80 = 0;
+  uRam200cf004 = 0;
+  return;
+}
+
+

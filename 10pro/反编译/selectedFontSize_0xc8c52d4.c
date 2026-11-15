@@ -1,1 +1,10 @@
-Ly8gc2VsZWN0ZWRGb250U2l6ZSBAIDB4YzhjNTJkNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2VsZWN0ZWRGb250U2l6ZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyOCk7CiAgcmV0dXJuOwp9CgoK
+// selectedFontSize @ 0xc8c52d4  (FUN_0c3a2658)
+
+void selectedFontSize(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x28);
+  return;
+}
+
+

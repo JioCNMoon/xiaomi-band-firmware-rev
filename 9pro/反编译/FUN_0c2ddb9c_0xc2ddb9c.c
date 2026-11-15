@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMmRkYjljICAodGh1bWIpCgp2b2lkIEZVTl8wYzJkZGI5YyhjaGFyIHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgY2hhciBjU3RhY2tfMTQ7CiAgdW5kZWZpbmVkMyB1U3RhY2tfMTM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICAKICBfY1N0YWNrXzE0ID0gQ09OQ0FUMzEoKGludDMpKCh1aW50KXBhcmFtXzQgPj4gOCksJ1x4MDUnIC0gcGFyYW1fMSk7CiAgdVN0YWNrXzEwID0gcGFyYW1fNDsKICB1U3RhY2tfYyA9IHBhcmFtXzQ7CiAgZnVuY18weDBjM2RkYzY4KCZjU3RhY2tfMTQpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2ddb9c  (thumb)
+
+void FUN_0c2ddb9c(char param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  char cStack_14;
+  undefined3 uStack_13;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  _cStack_14 = CONCAT31((int3)((uint)param_4 >> 8),'\x05' - param_1);
+  uStack_10 = param_4;
+  uStack_c = param_4;
+  func_0x0c3ddc68(&cStack_14);
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gc3BvcnRzX3N0YXRzX3JlbWluZGVyIEAgMHhjNWFkNjhjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcG9ydHNfc3RhdHNfcmVtaW5kZXIoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18zYyBbNF07CiAgdW5kZWZpbmVkMiB1U3RhY2tfMzg7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMzY7CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKTsKICBmdW5jXzB4MGM0Yzg5ODAoYXVTdGFja18zYywwLDB4MmMpOwogIHVTdGFja18zOCA9ICoodW5kZWZpbmVkMiAqKShpVmFyMSArIDB4MTQpOwogIHVTdGFja18zNiA9IDB4NDE7CiAgKCpwY1JhbTIwMGViNmU0KShhdVN0YWNrXzNjKTsKICByZXR1cm47Cn0KCgo=
+// sports_stats_reminder @ 0xc5ad68c  (FUN_0c3a2658)
+
+void sports_stats_reminder(int param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_3c [4];
+  undefined2 uStack_38;
+  undefined2 uStack_36;
+  
+  iVar1 = *(int *)(param_1 + 0xc);
+  func_0x0c4c8980(auStack_3c,0,0x2c);
+  uStack_38 = *(undefined2 *)(iVar1 + 0x14);
+  uStack_36 = 0x41;
+  (*pcRam200eb6e4)(auStack_3c);
+  return;
+}
+
+

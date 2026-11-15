@@ -1,1 +1,10 @@
-Ly8gYm91bmNlSW4gQCAweGM5YjMwMjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJvdW5jZUluKHZvaWQpCgp7CiAgZnVuY18weDBjOWFmZTA4KCk7CiAgcmV0dXJuOwp9CgoK
+// bounceIn @ 0xc9b3020  (FUN_0c3a2658)
+
+void bounceIn(void)
+
+{
+  func_0x0c9afe08();
+  return;
+}
+
+

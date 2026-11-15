@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMWY2YzE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFmNmMxNCh2b2lkKQoKewogIHZpYnJhdGVfY3VzdG9tX3RpbWVyX2NiKCk7CiAgRlVOXzBjMWY2YjJjKCk7CiAgZnVuY18weDBjMWJiMzhhKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1f6c14  (thumb)
+
+void FUN_0c1f6c14(void)
+
+{
+  vibrate_custom_timer_cb();
+  FUN_0c1f6b2c();
+  func_0x0c1bb38a();
+  return;
+}
+
+

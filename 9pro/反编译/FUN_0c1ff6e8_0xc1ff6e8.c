@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMWZmNmU4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFmZjZlOChpbnQgKnBhcmFtXzEpCgp7CiAgaWYgKCpwYXJhbV8xID09IDB4MjUwMDAyKSB7CiAgICBmdW5jXzB4MGM0ZmIwZTAoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1ff6e8  (thumb)
+
+void FUN_0c1ff6e8(int *param_1)
+
+{
+  if (*param_1 == 0x250002) {
+    func_0x0c4fb0e0();
+  }
+  return;
+}
+
+

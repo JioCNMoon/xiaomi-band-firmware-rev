@@ -1,1 +1,17 @@
-Ly8gY2xvc2VfZG5kX2NiIEAgMHhjMTNiNDQ0ICAodGh1bWIpCgp2b2lkIGNsb3NlX2RuZF9jYihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQxICpwdVZhcjE7CiAgCiAgcHVWYXIxID0gKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIC0xKTsKICBkbyB7CiAgICBwdVZhcjEgPSBwdVZhcjEgKyAxOwogICAgRlVOXzBjMTM2NjVjKHBhcmFtXzIsMywweDJjNjhlM2YwLCpwdVZhcjEpOwogICAgcGFyYW1fMiA9IHBhcmFtXzIgKyAyOwogIH0gd2hpbGUgKHB1VmFyMSAhPSAodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhmKSk7CiAgcmV0dXJuOwp9CgoK
+// close_dnd_cb @ 0xc13b444  (thumb)
+
+void close_dnd_cb(int param_1,int param_2)
+
+{
+  undefined1 *puVar1;
+  
+  puVar1 = (undefined1 *)(param_1 + -1);
+  do {
+    puVar1 = puVar1 + 1;
+    FUN_0c13665c(param_2,3,0x2c68e3f0,*puVar1);
+    param_2 = param_2 + 2;
+  } while (puVar1 != (undefined1 *)(param_1 + 0xf));
+  return;
+}
+
+

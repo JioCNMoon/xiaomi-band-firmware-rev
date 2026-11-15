@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMzVkM2FjICAodGh1bWIpCgpib29sIEZVTl8wYzM1ZDNhYyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18xMzggWzMwMF07CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0NTUwNTgoMCxhdVN0YWNrXzEzOCxwYXJhbV8xKTsKICBmdW5jXzB4MGMwOTk4NmMoYXVTdGFja18xMzgpOwogIHJldHVybiBpVmFyMSA9PSAwOwp9CgoK
+//  @ 0xc35d3ac  (thumb)
+
+bool FUN_0c35d3ac(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_138 [300];
+  
+  iVar1 = func_0x0c455058(0,auStack_138,param_1);
+  func_0x0c09986c(auStack_138);
+  return iVar1 == 0;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNDE4NjA4ICAodGh1bWIpCgppbnQgRlVOXzBjNDE4NjA4KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBzaG9ydCBzVmFyMTsKICAKICBzVmFyMSA9IGZ1bmNfMHgwYzFjNDI3YyhwYXJhbV8xLDAsMHgxMCk7CiAgcmV0dXJuIChpbnQpc1ZhcjE7Cn0KCgo=
+//  @ 0xc418608  (thumb)
+
+int FUN_0c418608(undefined4 param_1)
+
+{
+  short sVar1;
+  
+  sVar1 = func_0x0c1c427c(param_1,0,0x10);
+  return (int)sVar1;
+}
+
+

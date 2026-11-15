@@ -1,1 +1,11 @@
-Ly8gZ2V0X25leHRfZmVzdF9kYXRlIEAgMHhjMTA1YmMwICAodGh1bWIpCgp2b2lkIGdldF9uZXh0X2Zlc3RfZGF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBzZXRfaG9saWRheXNfaW5mb19jYihwYXJhbV8xLDEscGFyYW1fMiwwKTsKICBzZXRfaG9saWRheXNfaW5mb19jYihwYXJhbV8xLDEscGFyYW1fMywwKTsKICByZXR1cm47Cn0KCgo=
+// get_next_fest_date @ 0xc105bc0  (thumb)
+
+void get_next_fest_date(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  set_holidays_info_cb(param_1,1,param_2,0);
+  set_holidays_info_cb(param_1,1,param_3,0);
+  return;
+}
+
+

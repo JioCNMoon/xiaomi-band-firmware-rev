@@ -1,1 +1,12 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTA4ODA4ICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkMSBwYXJhbV8zLHVuZGVmaW5lZDQgKnBhcmFtXzQpCgp7CiAgKnBhcmFtXzQgPSBwYXJhbV8yOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV80ICsgMikgPSBwYXJhbV8zOwogICooaW50ICopKHBhcmFtXzEgKyAweGMpID0gKihpbnQgKikocGFyYW1fMSArIDB4YykgKyAweDEwOwogIHJldHVybjsKfQoKCg==
+// on_create @ 0xc108808  (thumb)
+
+void on_create(int param_1,undefined4 param_2,undefined1 param_3,undefined4 *param_4)
+
+{
+  *param_4 = param_2;
+  *(undefined1 *)(param_4 + 2) = param_3;
+  *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 0x10;
+  return;
+}
+
+

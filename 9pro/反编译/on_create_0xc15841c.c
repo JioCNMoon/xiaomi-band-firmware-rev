@@ -1,1 +1,13 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTU4NDFjICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZShpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja19jID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDM4KTsKICBGVU5fMGMxNTgyOWMoJnVTdGFja19jKTsKICByZXR1cm47Cn0KCgo=
+// on_create @ 0xc15841c  (thumb)
+
+void on_create(int param_1)
+
+{
+  undefined4 uStack_c;
+  
+  uStack_c = *(undefined4 *)(param_1 + 0x38);
+  FUN_0c15829c(&uStack_c);
+  return;
+}
+
+

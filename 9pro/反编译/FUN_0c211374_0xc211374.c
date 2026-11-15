@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjExMzc0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxMTM3NCh2b2lkKQoKewogIGZ1bmNfMHgwYzFlNDQ1MCgpOwogIGZ1bmNfMHgwYzQ3M2Y5OCgpOwogIGZ1bmNfMHgwYzFmMDAwOCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc211374  (thumb)
+
+void FUN_0c211374(void)
+
+{
+  func_0x0c1e4450();
+  func_0x0c473f98();
+  func_0x0c1f0008();
+  return;
+}
+
+

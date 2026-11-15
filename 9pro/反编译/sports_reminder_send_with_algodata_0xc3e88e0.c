@@ -1,1 +1,19 @@
-Ly8gc3BvcnRzX3JlbWluZGVyX3NlbmRfd2l0aF9hbGdvZGF0YSBAIDB4YzNlODhlMCAgKHRodW1iKQoKdW5kZWZpbmVkNApzcG9ydHNfcmVtaW5kZXJfc2VuZF93aXRoX2FsZ29kYXRhCiAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHNob3J0IHNWYXIxOwogIHNob3J0IHNWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgdVZhcjMgPSBGVU5fMGMzZTc3MjAocGFyYW1fMSwxLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBzVmFyMSA9IEZVTl8wYzNlODJiNChwYXJhbV8xLDIpOwogIHNWYXIyID0gRlVOXzBjM2U4MmI0KHBhcmFtXzEsMyk7CiAgZnVuY18weDBjMWMwYjIwKHVWYXIzLChpbnQpc1ZhcjEsKGludClzVmFyMik7CiAgcmV0dXJuIDA7Cn0KCgo=
+// sports_reminder_send_with_algodata @ 0xc3e88e0  (thumb)
+
+undefined4
+sports_reminder_send_with_algodata
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  short sVar1;
+  short sVar2;
+  undefined4 uVar3;
+  
+  uVar3 = FUN_0c3e7720(param_1,1,param_3,param_4,param_4);
+  sVar1 = FUN_0c3e82b4(param_1,2);
+  sVar2 = FUN_0c3e82b4(param_1,3);
+  func_0x0c1c0b20(uVar3,(int)sVar1,(int)sVar2);
+  return 0;
+}
+
+

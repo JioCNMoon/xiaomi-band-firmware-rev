@@ -1,1 +1,19 @@
-Ly8gZHJhd19ub19vcGVuZWQgQCAweGMxMDMwNTYgICh0aHVtYikKCnZvaWQgZHJhd19ub19vcGVuZWQodm9pZCkKCnsKICB1aW50ICp1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjk7CiAgCiAgRlVOXzBjMGZlZDUwKCk7CiAgaWYgKCooaW50ICopKHVuYWZmX3I5ICsgMHgxNCkgIT0gMCkgewogICAgRlVOXzBjMGZkYjNjKCk7CiAgfQogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCBlbXVsYXRlIGFkZHJlc3MgY2FsY3VsYXRpb24gYXQgMHgwYzEwMzA5MiAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICgqKihjb2RlICoqKSgoKnVuYWZmX3I1ICYgMHg3ZikgKiA0ICsgMHgyYzY0YjcxYykpKCk7CiAgcmV0dXJuOwp9CgoK
+// draw_no_opened @ 0xc103056  (thumb)
+
+void draw_no_opened(void)
+
+{
+  uint *unaff_r5;
+  int unaff_r9;
+  
+  FUN_0c0fed50();
+  if (*(int *)(unaff_r9 + 0x14) != 0) {
+    FUN_0c0fdb3c();
+  }
+                    /* WARNING: Could not emulate address calculation at 0x0c103092 */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)((*unaff_r5 & 0x7f) * 4 + 0x2c64b71c))();
+  return;
+}
+
+

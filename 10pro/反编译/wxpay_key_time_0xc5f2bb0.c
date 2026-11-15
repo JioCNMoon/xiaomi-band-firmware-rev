@@ -1,1 +1,18 @@
-Ly8gd3hwYXlfa2V5X3RpbWUgQCAweGM1ZjJiYjAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHd4cGF5X2tleV90aW1lKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgZnVuY18weDBjNWVkMjljKDB4MmNiZmQ3OWMpOwogIGlWYXIxID0gZnVuY18weDBjMTJiY2Q4KHBhcmFtXzEpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBpVmFyMSA9IDE7CiAgfQogIHVSYW0yMDEyNGEyMCA9ICh1bmRlZmluZWQxKWlWYXIxOwogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZkZDc4KTsKICByZXR1cm4gMTsKfQoKCg==
+// wxpay_key_time @ 0xc5f2bb0  (FUN_0c3a2658)
+
+undefined4 wxpay_key_time(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  func_0x0c5ed29c(0x2cbfd79c);
+  iVar1 = func_0x0c12bcd8(param_1);
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  uRam20124a20 = (undefined1)iVar1;
+  func_0x0c5ed29c(0x2cbfdd78);
+  return 1;
+}
+
+

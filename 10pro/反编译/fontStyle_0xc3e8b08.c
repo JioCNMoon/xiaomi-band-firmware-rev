@@ -1,1 +1,14 @@
-Ly8gZm9udFN0eWxlIEAgMHhjM2U4YjA4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBmb250U3R5bGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaWYgKChwYXJhbV8yID09ICh1bmRlZmluZWQ0ICopMHgyY2QxMTJlNCkgJiYgKHBhcmFtXzMgPT0gMSkpIHsKICAgIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiN2YxNGMsMHgyY2I4MDg3OCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiODA4ZTAsMHgyY2I4MDg3OCwqcGFyYW1fMixwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// fontStyle @ 0xc3e8b08  (FUN_0c3a2658)
+
+void fontStyle(undefined4 param_1,undefined4 *param_2,int param_3)
+
+{
+  if ((param_2 == (undefined4 *)0x2cd112e4) && (param_3 == 1)) {
+    func_0x0c130d20(6,0x2cb7f14c,0x2cb80878);
+    return;
+  }
+  func_0x0c130d20(3,0x2cb808e0,0x2cb80878,*param_2,param_3);
+  return;
+}
+
+

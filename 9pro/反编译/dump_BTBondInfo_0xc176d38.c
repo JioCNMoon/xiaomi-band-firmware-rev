@@ -1,1 +1,12 @@
-Ly8gZHVtcF9CVEJvbmRJbmZvIEAgMHhjMTc2ZDM4ICAodGh1bWIpCgp1bmRlZmluZWQ0IGR1bXBfQlRCb25kSW5mbyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMxNWU0NmMoKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// dump_BTBondInfo @ 0xc176d38  (thumb)
+
+undefined4 dump_BTBondInfo(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c15e46c();
+  return uVar1;
+}
+
+

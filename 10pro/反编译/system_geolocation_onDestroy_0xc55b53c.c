@@ -1,1 +1,15 @@
-Ly8gc3lzdGVtX2dlb2xvY2F0aW9uX29uRGVzdHJveSBAIDB4YzU1YjUzYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3lzdGVtX2dlb2xvY2F0aW9uX29uRGVzdHJveSh2b2lkKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18zNCBbNF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgCiAgZnVuY18weDBjNGM4OTgwKGF1U3RhY2tfMzQsMCwweDJjKTsKICB1U3RhY2tfMzAgPSAweDI5MDAwNTsKICAoKnBjUmFtMjAwZWI2ZTApKGF1U3RhY2tfMzQpOwogIHJldHVybjsKfQoKCg==
+// system_geolocation_onDestroy @ 0xc55b53c  (FUN_0c3a2658)
+
+void system_geolocation_onDestroy(void)
+
+{
+  undefined1 auStack_34 [4];
+  undefined4 uStack_30;
+  
+  func_0x0c4c8980(auStack_34,0,0x2c);
+  uStack_30 = 0x290005;
+  (*pcRam200eb6e0)(auStack_34);
+  return;
+}
+
+

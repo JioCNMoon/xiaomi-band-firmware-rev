@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjNDE2ZTE4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQxNmUxOCh1bmRlZmluZWQ0IHBhcmFtXzEsZmxvYXQgcGFyYW1fMixmbG9hdCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKHBhcmFtXzIgIT0gcGFyYW1fMykgewogICAgcmV0dXJuIDI7CiAgfQogIGlmIChwYXJhbV8yID09IDMuNSB8fCBwYXJhbV8yIDwgMy41ICE9IE5BTihwYXJhbV8yKSkgewogICAgdVZhcjEgPSAyOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc416e18  (thumb)
+
+undefined4 FUN_0c416e18(undefined4 param_1,float param_2,float param_3)
+
+{
+  undefined4 uVar1;
+  
+  if (param_2 != param_3) {
+    return 2;
+  }
+  if (param_2 == 3.5 || param_2 < 3.5 != NAN(param_2)) {
+    uVar1 = 2;
+  }
+  else {
+    uVar1 = 1;
+  }
+  return uVar1;
+}
+
+

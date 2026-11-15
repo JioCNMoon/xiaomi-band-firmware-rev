@@ -1,1 +1,10 @@
-Ly8gdG9VcHBlckNhc2UgQCAweGMyOTJjMjQgICh0aHVtYikKCnZvaWQgdG9VcHBlckNhc2Uodm9pZCkKCnsKICBGVU5fMGMyOTJiZTAoKTsKICByZXR1cm47Cn0KCgo=
+// toUpperCase @ 0xc292c24  (thumb)
+
+void toUpperCase(void)
+
+{
+  FUN_0c292be0();
+  return;
+}
+
+

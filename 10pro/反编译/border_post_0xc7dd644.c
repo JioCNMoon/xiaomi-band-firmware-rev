@@ -1,1 +1,19 @@
-Ly8gYm9yZGVyX3Bvc3QgQCAweGM3ZGQ2NDQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJvcmRlcl9wb3N0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHhjKSA8PCAweDFmOwogIGlmICgtMSA8IGlWYXIxKSB7CiAgICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDFjLHBhcmFtXzMsaVZhcjEscGFyYW1fNCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzY4ODg2NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpLCoodWludCAqKShwYXJhbV8xICsgMHhjKSAmIDB4ZmZmZmZmZmUscGFyYW1fMywKICAgICAgICAgICAgICAgICAgaVZhcjEscGFyYW1fNCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxYyk7CiAgcmV0dXJuOwp9CgoK
+// border_post @ 0xc7dd644  (FUN_0c3a2658)
+
+void border_post(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = (uint)*(byte *)(param_1 + 0xc) << 0x1f;
+  if (-1 < iVar1) {
+    func_0x0c688864(param_1,0x1c,param_3,iVar1,param_4);
+    return;
+  }
+  func_0x0c688864(*(undefined4 *)(param_1 + 0x14),*(uint *)(param_1 + 0xc) & 0xfffffffe,param_3,
+                  iVar1,param_4);
+  func_0x0c688864(param_1,0x1c);
+  return;
+}
+
+

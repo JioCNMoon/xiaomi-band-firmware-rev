@@ -1,1 +1,19 @@
-Ly8gc2V0TG9jYWxQYXRoTm9GYWxsYmFjayBAIDB4YzVlZGE0NCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgc2V0TG9jYWxQYXRoTm9GYWxsYmFjayh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMjggWzMyXTsKICAKICBmdW5jXzB4MGM0Yzg5ODAoYXVTdGFja18yOCwwLDB4MjApOwogIGlWYXIxID0gZnVuY18weDBjMzFhZGIwKDB4MmNiODdmNzAsYXVTdGFja18yOCwwKTsKICBpZiAoMCA8IGlWYXIxKSB7CiAgICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYWM2MCxhdVN0YWNrXzI4KTsKICAgIHJldHVybiAxOwogIH0KICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYWM1MCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// setLocalPathNoFallback @ 0xc5eda44  (FUN_0c3a2658)
+
+undefined4 setLocalPathNoFallback(void)
+
+{
+  int iVar1;
+  undefined1 auStack_28 [32];
+  
+  func_0x0c4c8980(auStack_28,0,0x20);
+  iVar1 = func_0x0c31adb0(0x2cb87f70,auStack_28,0);
+  if (0 < iVar1) {
+    func_0x0c5ed29c(0x2cbfac60,auStack_28);
+    return 1;
+  }
+  func_0x0c5ed29c(0x2cbfac50);
+  return 1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gdFRmZGZkaWlmZmNmY2ZfIEAgMHhjMGFkYTljICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0VGZkZmRpaWZmY2ZjZl8odm9pZCkKCnsKICBmdW5jXzB4MGMwYzgwNTAoKTsKICByZXR1cm47Cn0KCgo=
+// tTfdfdiiffcfcf_ @ 0xc0ada9c  (FUN_0c3a2658)
+
+void tTfdfdiiffcfcf_(void)
+
+{
+  func_0x0c0c8050();
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gd2FrZWxvY2tfY3JlYXRlIEAgMHhjMzdjMTVjICAodGh1bWIpCgp1bmRlZmluZWQ0IHdha2Vsb2NrX2NyZWF0ZSh2b2lkKQoKewogIHJldHVybiAweDQxOwp9CgoK
+// wakelock_create @ 0xc37c15c  (thumb)
+
+undefined4 wakelock_create(void)
+
+{
+  return 0x41;
+}
+
+

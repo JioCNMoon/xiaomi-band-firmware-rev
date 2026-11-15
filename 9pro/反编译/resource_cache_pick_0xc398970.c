@@ -1,1 +1,11 @@
-Ly8gcmVzb3VyY2VfY2FjaGVfcGljayBAIDB4YzM5ODk3MCAgKHRodW1iKQoKdW5kZWZpbmVkNCByZXNvdXJjZV9jYWNoZV9waWNrKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGMzOTg5NTgoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDIwKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// resource_cache_pick @ 0xc398970  (thumb)
+
+undefined4 resource_cache_pick(undefined4 param_1)
+
+{
+  FUN_0c398958();
+  func_0x0c4908d4(param_1,0x20);
+  return param_1;
+}
+
+

@@ -1,1 +1,30 @@
-Ly8gcmVtb3RlX3BvcnQgQCAweGMwNmJlYTYgICh0aHVtYikKCnZvaWQgcmVtb3RlX3BvcnQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGJ5dGUgYlZhcjE7CiAgCiAgKihjaGFyICopKHBhcmFtXzEgKyA0KSA9IChjaGFyKXBhcmFtXzI7CiAgc3dpdGNoKHBhcmFtXzIpIHsKICBjYXNlIDA6CiAgICBiVmFyMSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgyNCkgJiAweGZjOwogICAgYnJlYWs7CiAgY2FzZSAxOgogICAgYlZhcjEgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4MjQpICYgMHhmYyB8IDE7CiAgICBicmVhazsKICBjYXNlIDI6CiAgICBiVmFyMSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgyNCkgJiAweGZjIHwgMjsKICAgIGJyZWFrOwogIGNhc2UgMzoKICAgIGJWYXIxID0gKihieXRlICopKHBhcmFtXzEgKyAweDI0KSAmIDB4ZmMgfCAzOwogICAgYnJlYWs7CiAgZGVmYXVsdDoKICAgIGdvdG8gTEFCXzBjMDZiZWM0OwogIH0KICAqKGJ5dGUgKikocGFyYW1fMSArIDB4MjQpID0gYlZhcjE7CkxBQl8wYzA2YmVjNDoKICByZXR1cm47Cn0KCgo=
+// remote_port @ 0xc06bea6  (thumb)
+
+void remote_port(int param_1,undefined4 param_2)
+
+{
+  byte bVar1;
+  
+  *(char *)(param_1 + 4) = (char)param_2;
+  switch(param_2) {
+  case 0:
+    bVar1 = *(byte *)(param_1 + 0x24) & 0xfc;
+    break;
+  case 1:
+    bVar1 = *(byte *)(param_1 + 0x24) & 0xfc | 1;
+    break;
+  case 2:
+    bVar1 = *(byte *)(param_1 + 0x24) & 0xfc | 2;
+    break;
+  case 3:
+    bVar1 = *(byte *)(param_1 + 0x24) & 0xfc | 3;
+    break;
+  default:
+    goto LAB_0c06bec4;
+  }
+  *(byte *)(param_1 + 0x24) = bVar1;
+LAB_0c06bec4:
+  return;
+}
+
+

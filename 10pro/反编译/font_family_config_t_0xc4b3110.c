@@ -1,1 +1,13 @@
-Ly8gZm9udF9mYW1pbHlfY29uZmlnX3QgQCAweGM0YjMxMTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGZvbnRfZmFtaWx5X2NvbmZpZ190KHZvaWQpCgp7CiAgaWYgKGlSYW0yMDExMzZiOCAhPSAwKSB7CiAgICBmdW5jXzB4MGM0YzhhMzAoKTsKICAgIGZ1bmNfMHgwYzRiMmY3NChpUmFtMjAxMTM2YjgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// font_family_config_t @ 0xc4b3110  (FUN_0c3a2658)
+
+void font_family_config_t(void)
+
+{
+  if (iRam201136b8 != 0) {
+    func_0x0c4c8a30();
+    func_0x0c4b2f74(iRam201136b8);
+  }
+  return;
+}
+
+

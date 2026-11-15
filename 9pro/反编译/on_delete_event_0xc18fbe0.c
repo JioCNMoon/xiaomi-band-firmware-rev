@@ -1,1 +1,11 @@
-Ly8gb25fZGVsZXRlX2V2ZW50IEAgMHhjMThmYmUwICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX2RlbGV0ZV9ldmVudCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgb25fZGVsZXRlX2V2ZW50KCk7CiAgRlVOXzBjMTdmZGFjKHBhcmFtXzEpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// on_delete_event @ 0xc18fbe0  (thumb)
+
+undefined4 on_delete_event(undefined4 param_1)
+
+{
+  on_delete_event();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gc2V0X2RlZl9zZXR0aW5ncyBAIDB4YzE5NGNhYyAgKHRodW1iKQoKdm9pZCBzZXRfZGVmX3NldHRpbmdzKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// set_def_settings @ 0xc194cac  (thumb)
+
+void set_def_settings(void)
+
+{
+  return;
+}
+
+

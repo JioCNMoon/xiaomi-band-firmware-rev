@@ -1,1 +1,21 @@
-Ly8gZ2V0X2FsZXJ0X2NpdHlfaWRfaW5mbyBAIDB4YzdhMjIwYyAgKEZVTl8wYzNhMjY1OCkKCmJvb2wgZ2V0X2FsZXJ0X2NpdHlfaWRfaW5mbyhpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChwYXJhbV8xID09IChpbnQgKikweDApIHsKICAgIGZ1bmNfMHgwYzdhMTk3OCgzLDB4MmNjODg1ZTQsMHgyY2M4ODc1NCwweDEyNCxwYXJhbV80KTsKICB9CiAgZWxzZSB7CiAgICBpZiAoLTEgPCAqKGNoYXIgKikoKGludClwYXJhbV8xICsgMHgxMykpIHsKICAgICAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDE4KSkoKTsKICAgICAgcmV0dXJuIGlWYXIxID09IDA7CiAgICB9CiAgICBmdW5jXzB4MGM3YTE5NzgoMywweDJjYzg4NjhjLDB4MmNjODg3NTQsMHgxMjQscGFyYW1fNCk7CiAgfQogIHJldHVybiBmYWxzZTsKfQoKCg==
+// get_alert_city_id_info @ 0xc7a220c  (FUN_0c3a2658)
+
+bool get_alert_city_id_info(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  if (param_1 == (int *)0x0) {
+    func_0x0c7a1978(3,0x2cc885e4,0x2cc88754,0x124,param_4);
+  }
+  else {
+    if (-1 < *(char *)((int)param_1 + 0x13)) {
+      iVar1 = (**(code **)(*param_1 + 0x18))();
+      return iVar1 == 0;
+    }
+    func_0x0c7a1978(3,0x2cc8868c,0x2cc88754,0x124,param_4);
+  }
+  return false;
+}
+
+

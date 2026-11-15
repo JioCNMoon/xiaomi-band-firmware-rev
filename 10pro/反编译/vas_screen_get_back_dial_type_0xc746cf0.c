@@ -1,1 +1,38 @@
-Ly8gdmFzX3NjcmVlbl9nZXRfYmFja19kaWFsX3R5cGUgQCAweGM3NDZjZjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHZhc19zY3JlZW5fZ2V0X2JhY2tfZGlhbF90eXBlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMiA9ICooaW50ICopKnB1UmFtMjAxM2MwMzg7CiAgaWYgKCooc2hvcnQgKikocGFyYW1fMyArIDYpID09IDApIHsKICAgIGlmIChpVmFyMiA9PSAwKSBnb3RvIExBQl8wYzc0NmQxODsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IGlWYXIyOwogICAgaWYgKGlWYXIyID09IDApIGdvdG8gTEFCXzBjNzQ2ZDE4OwogICAgZG8gewogICAgICBpZiAoKihzaG9ydCAqKShpVmFyMSArIDB4MWMpID09ICooc2hvcnQgKikocGFyYW1fMyArIDYpKSB7CiAgICAgICAgdG9kb2xpc3RfcmVtaW5kZXJfc3RhcnQoKTsKICAgICAgICBnb3RvIExBQl8wYzc0NmQxODsKICAgICAgfQogICAgICBpVmFyMSA9ICooaW50ICopKGlWYXIxICsgLTgpOwogICAgfSB3aGlsZSAoaVZhcjEgIT0gMCk7CiAgfQogIHdoaWxlICgoaVZhcjEgPSBmdW5jXzB4MGMxMzBiNDgocGFyYW1fMyxpVmFyMiArIDB4MjQsNiksIGlWYXIxICE9IDAgfHwKICAgICAgICAgKCooaW50ICopKGlWYXIyICsgMHgxNCkgPT0gMCkpKSB7CiAgICBpVmFyMiA9ICooaW50ICopKGlWYXIyICsgLTgpOwogICAgaWYgKGlWYXIyID09IDApIHsKICAgICAgZnVuY18weDBjNzgwYzYwKHBhcmFtXzMpOwogICAgICByZXR1cm47CiAgICB9CiAgfQogIHRvZG9saXN0X3JlbWluZGVyX3N0YXJ0KGlWYXIyKTsKTEFCXzBjNzQ2ZDE4OgogIGZ1bmNfMHgwYzc4MGM2MChwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// vas_screen_get_back_dial_type @ 0xc746cf0  (FUN_0c3a2658)
+
+void vas_screen_get_back_dial_type(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)*puRam2013c038;
+  if (*(short *)(param_3 + 6) == 0) {
+    if (iVar2 == 0) goto LAB_0c746d18;
+  }
+  else {
+    iVar1 = iVar2;
+    if (iVar2 == 0) goto LAB_0c746d18;
+    do {
+      if (*(short *)(iVar1 + 0x1c) == *(short *)(param_3 + 6)) {
+        todolist_reminder_start();
+        goto LAB_0c746d18;
+      }
+      iVar1 = *(int *)(iVar1 + -8);
+    } while (iVar1 != 0);
+  }
+  while ((iVar1 = func_0x0c130b48(param_3,iVar2 + 0x24,6), iVar1 != 0 ||
+         (*(int *)(iVar2 + 0x14) == 0))) {
+    iVar2 = *(int *)(iVar2 + -8);
+    if (iVar2 == 0) {
+      func_0x0c780c60(param_3);
+      return;
+    }
+  }
+  todolist_reminder_start(iVar2);
+LAB_0c746d18:
+  func_0x0c780c60(param_3);
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gU2VBcGlfT3Blbl9UYWlfdXBwZXJfbGF5ZXIgQCAweGMxYjhlMzQgICh0aHVtYikKCnZvaWQgU2VBcGlfT3Blbl9UYWlfdXBwZXJfbGF5ZXIodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// SeApi_Open_Tai_upper_layer @ 0xc1b8e34  (thumb)
+
+void SeApi_Open_Tai_upper_layer(void)
+
+{
+  return;
+}
+
+

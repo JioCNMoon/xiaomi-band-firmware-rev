@@ -1,1 +1,29 @@
-Ly8gbHZfdXZfc3RhcnQgQCAweGMwYmU3NzggICh0aHVtYikKCmludCBsdl91dl9zdGFydChieXRlICpwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICBieXRlICpwYlZhcjM7CiAgdWludCB1VmFyNDsKICAKICBpVmFyMSA9IDA7CiAgdVZhcjIgPSBwYXJhbV8yICYgMHhmZmZmZmZmYzsKICBwYlZhcjMgPSBwYXJhbV8xOwogIHdoaWxlICgodWludCkoKGludClwYlZhcjMgLSAoaW50KXBhcmFtXzEpIDwgdVZhcjIpIHsKICAgIGlWYXIxID0gaVZhcjEgKyAoKHVpbnQpcGJWYXIzWzFdIDw8IDB4MTAgfCAodWludCkqcGJWYXIzIDw8IDB4MTggfCAodWludClwYlZhcjNbM10gfAogICAgICAgICAgICAgICAgICAgICh1aW50KXBiVmFyM1syXSA8PCA4KTsKICAgIHBiVmFyMyA9IHBiVmFyMyArIDQ7CiAgfQogIGlmIChwYXJhbV8yICE9IHVWYXIyKSB7CiAgICB1VmFyNCA9IDA7CiAgICBmb3IgKDsgdVZhcjIgPCBwYXJhbV8yOyB1VmFyMiA9IHVWYXIyICsgMSkgewogICAgICB1VmFyNCA9IHVWYXI0IHwgKHVpbnQpcGFyYW1fMVt1VmFyMl0gPDwgKCh+dVZhcjIgJiAzKSA8PCAzKTsKICAgIH0KICAgIGlWYXIxID0gaVZhcjEgKyB1VmFyNDsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// lv_uv_start @ 0xc0be778  (thumb)
+
+int lv_uv_start(byte *param_1,uint param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  byte *pbVar3;
+  uint uVar4;
+  
+  iVar1 = 0;
+  uVar2 = param_2 & 0xfffffffc;
+  pbVar3 = param_1;
+  while ((uint)((int)pbVar3 - (int)param_1) < uVar2) {
+    iVar1 = iVar1 + ((uint)pbVar3[1] << 0x10 | (uint)*pbVar3 << 0x18 | (uint)pbVar3[3] |
+                    (uint)pbVar3[2] << 8);
+    pbVar3 = pbVar3 + 4;
+  }
+  if (param_2 != uVar2) {
+    uVar4 = 0;
+    for (; uVar2 < param_2; uVar2 = uVar2 + 1) {
+      uVar4 = uVar4 | (uint)param_1[uVar2] << ((~uVar2 & 3) << 3);
+    }
+    iVar1 = iVar1 + uVar4;
+  }
+  return iVar1;
+}
+
+

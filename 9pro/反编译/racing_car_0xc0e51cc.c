@@ -1,1 +1,15 @@
-Ly8gcmFjaW5nX2NhciBAIDB4YzBlNTFjYyAgKHRodW1iKQoKdm9pZCByYWNpbmdfY2FyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgY29kZSAqdW5hZmZfcjk7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwMDsKICAKICB1U3RhY2swMDAwMDAwMCA9IHBhcmFtXzI7CiAgKCp1bmFmZl9yOSkoKTsKICBmdW5jXzB4MGMwNzA3OTAoKTsKICByZXR1cm47Cn0KCgo=
+// racing_car @ 0xc0e51cc  (thumb)
+
+void racing_car(undefined4 param_1,undefined4 param_2)
+
+{
+  code *unaff_r9;
+  undefined4 uStack00000000;
+  
+  uStack00000000 = param_2;
+  (*unaff_r9)();
+  func_0x0c070790();
+  return;
+}
+
+

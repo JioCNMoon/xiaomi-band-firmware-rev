@@ -1,1 +1,48 @@
-Ly8gdXBfZHVtcF9yZWdpc3RlciBAIDB4YzAwMWFiYyAgKHRodW1iKQoKdW5kZWZpbmVkNCB1cF9kdW1wX3JlZ2lzdGVyKHVpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1aW50IHVWYXIzOwogIHVuZGVmaW5lZDggdVZhcjQ7CiAgCiAgaWYgKHBhcmFtXzEgPCAzKSB7CiAgICB1VmFyNCA9IGZ1bmNfMHgwYzAwMjI2OChwYXJhbV8xLHBhcmFtXzEpOwogICAgaVZhcjEgPSAoaW50KSgodWxvbmdsb25nKXVWYXI0ID4+IDB4MjApOwogICAgaWYgKChpbnQpdVZhcjQgPT0gMCkgewogICAgICBpZiAoaVZhcjEgPT0gMSkgewogICAgICAgIHVWYXIzID0gMHgxMDAwOwogICAgICB9CiAgICAgIGVsc2UgaWYgKGlWYXIxID09IDIpIHsKICAgICAgICB1VmFyMyA9IDB4MzAwMDsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICB1VmFyMyA9IDA7CiAgICAgIH0KICAgICAgaWYgKChpbnQpKHVWYXIzIDw8IDB4MTMpIDwgMCkgewogICAgICAgIHVSYW00MDAwMDA1NCA9IHVSYW00MDAwMDA1NCAmIDB4ZmZmZmZkZmY7CiAgICAgICAgdVJhbTQwMDAwMDE4ID0gdVJhbTQwMDAwMDE4ICYgMHhmMGZmZmY4YzsKICAgICAgICB1UmFtNDAwODAwMTggPSB1UmFtNDAwODAwMTggfCAweDEwMDA7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgdVJhbTQwMDgwMDE4ID0gdVJhbTQwMDgwMDE4ICYgMHhmZmZmZWZmZjsKICAgICAgfQogICAgICB1UmFtNDAwODAwMTggPSB1UmFtNDAwODAwMTggJiAweGZmYzAzZmZmIHwgMHg0YzgwMDAwOwogICAgICB1UmFtNDAwMDAwOGMgPSB1VmFyMyB8IDB4MjA7CiAgICAgIGZ1bmNfMHgwYzAwMjFmOCgyKTsKICAgICAgdVZhcjIgPSAwOwogICAgICB1UmFtNDAwMDAwOGMgPSB1VmFyMyB8IDB4NzIwOwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXIyID0gMHhmZmZmZmZmZjsKICAgIH0KICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDE7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// up_dump_register @ 0xc001abc  (thumb)
+
+undefined4 up_dump_register(uint param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  
+  if (param_1 < 3) {
+    uVar4 = func_0x0c002268(param_1,param_1);
+    iVar1 = (int)((ulonglong)uVar4 >> 0x20);
+    if ((int)uVar4 == 0) {
+      if (iVar1 == 1) {
+        uVar3 = 0x1000;
+      }
+      else if (iVar1 == 2) {
+        uVar3 = 0x3000;
+      }
+      else {
+        uVar3 = 0;
+      }
+      if ((int)(uVar3 << 0x13) < 0) {
+        uRam40000054 = uRam40000054 & 0xfffffdff;
+        uRam40000018 = uRam40000018 & 0xf0ffff8c;
+        uRam40080018 = uRam40080018 | 0x1000;
+      }
+      else {
+        uRam40080018 = uRam40080018 & 0xffffefff;
+      }
+      uRam40080018 = uRam40080018 & 0xffc03fff | 0x4c80000;
+      uRam4000008c = uVar3 | 0x20;
+      func_0x0c0021f8(2);
+      uVar2 = 0;
+      uRam4000008c = uVar3 | 0x720;
+    }
+    else {
+      uVar2 = 0xffffffff;
+    }
+  }
+  else {
+    uVar2 = 1;
+  }
+  return uVar2;
+}
+
+

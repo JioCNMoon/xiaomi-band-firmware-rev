@@ -1,1 +1,10 @@
-Ly8gYW5jaG9yX3ggQCAweGM5YjU1MGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFuY2hvcl94KHZvaWQpCgp7CiAgZnVuY18weDBjOWI2MDYwKCk7CiAgcmV0dXJuOwp9CgoK
+// anchor_x @ 0xc9b550c  (FUN_0c3a2658)
+
+void anchor_x(void)
+
+{
+  func_0x0c9b6060();
+  return;
+}
+
+

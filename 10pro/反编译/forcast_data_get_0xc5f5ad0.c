@@ -1,1 +1,13 @@
-Ly8gZm9yY2FzdF9kYXRhX2dldCBAIDB4YzVmNWFkMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgZm9yY2FzdF9kYXRhX2dldCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMzMWMxYjgoKTsKICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmZDVhYyx1VmFyMSk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// forcast_data_get @ 0xc5f5ad0  (FUN_0c3a2658)
+
+undefined4 forcast_data_get(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c31c1b8();
+  func_0x0c5ed29c(0x2cbfd5ac,uVar1);
+  return 1;
+}
+
+

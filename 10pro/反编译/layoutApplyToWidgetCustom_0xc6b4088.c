@@ -1,1 +1,16 @@
-Ly8gbGF5b3V0QXBwbHlUb1dpZGdldEN1c3RvbSBAIDB4YzZiNDA4OCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBsYXlvdXRBcHBseVRvV2lkZ2V0Q3VzdG9tKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMzZmMDU0KDB4MmMpOwogIGlmIChwdVZhcjEgIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICpwdVZhcjEgPSAwOwogICAgZnVuY18weDBjMzZmMGMwKHB1VmFyMSwwLDB4MmMpOwogIH0KICByZXR1cm4gcHVWYXIxOwp9CgoK
+// layoutApplyToWidgetCustom @ 0xc6b4088  (FUN_0c3a2658)
+
+undefined4 * layoutApplyToWidgetCustom(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c36f054(0x2c);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = 0;
+    func_0x0c36f0c0(puVar1,0,0x2c);
+  }
+  return puVar1;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gcXVpY2thcHBfaW5zdGFsbF9sb2NhbGx5IEAgMHhjMTNjNmU4ICAodGh1bWIpCgp2b2lkIHF1aWNrYXBwX2luc3RhbGxfbG9jYWxseSh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaWYgKHBhcmFtXzMgIT0gMCkgewogICAgKihjaGFyICopKnBhcmFtXzEgPSAoY2hhcilwYXJhbV80OwogIH0KICBwYXJhbV8xWzFdID0gcGFyYW1fNDsKICByZXR1cm47Cn0KCgo=
+// quickapp_install_locally @ 0xc13c6e8  (thumb)
+
+void quickapp_install_locally(undefined4 *param_1,undefined4 param_2,int param_3,undefined4 param_4)
+
+{
+  if (param_3 != 0) {
+    *(char *)*param_1 = (char)param_4;
+  }
+  param_1[1] = param_4;
+  return;
+}
+
+

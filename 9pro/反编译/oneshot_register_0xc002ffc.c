@@ -1,1 +1,18 @@
-Ly8gb25lc2hvdF9yZWdpc3RlciBAIDB4YzAwMmZmYyAgKHRodW1iKQoKLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA0NGRlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDQ0ZGEpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwNDRkYykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA0NGZlKSAqLwoKdW5kZWZpbmVkNCBvbmVzaG90X3JlZ2lzdGVyKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGMwMDJiODgocGFyYW1fMSw4KTsKICBGVU5fMGMwMDJiYzAocGFyYW1fMSw0KTsKICBmdW5jXzB4MGMwMDJmZDAocGFyYW1fMSwweGZmZmZmZmZmKTsKICBmdW5jXzB4MGMwMGI0ZTQoMik7CiAgcmV0dXJuIDA7Cn0KCgo=
+// oneshot_register @ 0xc002ffc  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c0044de) */
+/* WARNING: Removing unreachable block (ram,0x0c0044da) */
+/* WARNING: Removing unreachable block (ram,0x0c0044dc) */
+/* WARNING: Removing unreachable block (ram,0x0c0044fe) */
+
+undefined4 oneshot_register(undefined4 param_1)
+
+{
+  FUN_0c002b88(param_1,8);
+  FUN_0c002bc0(param_1,4);
+  func_0x0c002fd0(param_1,0xffffffff);
+  func_0x0c00b4e4(2);
+  return 0;
+}
+
+

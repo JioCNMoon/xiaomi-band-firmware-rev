@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjNDRjYzVjICAodGh1bWIpCgppbnQgRlVOXzBjNDRjYzVjKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCxjaGFyIHBhcmFtXzUsCiAgICAgICAgICAgICAgICB1bmRlZmluZWQyIHBhcmFtXzYpCgp7CiAgdW5kZWZpbmVkMSAqcHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGJvb2wgYlZhcjU7CiAgCiAgaWYgKCooY2hhciAqKShwYXJhbV8yICsgcGFyYW1fNCkgPT0gJzwnKSB7CiAgICBmdW5jXzB4MGMxODBkYTAocGFyYW1fMSxwYXJhbV81KTsKICAgIGZ1bmNfMHgwYzE0YWJkNihwYXJhbV8xLHBhcmFtXzYpOwogICAgcGFyYW1fNCA9IHBhcmFtXzQgKyAxOwogIH0KICBpVmFyNCA9ICooaW50ICopKHBhcmFtXzMgKyA0KTsKICBpVmFyMyA9IGlWYXI0ICsgLTU7CiAgcHVWYXIxID0gKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIGlWYXIzKTsKICBpZiAoKihjaGFyICopKHBhcmFtXzIgKyBpVmFyMykgIT0gLTB4NGMpIHsKICAgIGlWYXIzID0gMDsKICAgIHB1VmFyMSA9ICh1bmRlZmluZWQxICopZnVuY18weDBjMDY0YjhhKDB4MmM2NWRlYTAsMHg3NTNhKTsKICB9CiAgaVZhcjIgPSBpVmFyNCArIDI7CiAgYlZhcjUgPSAqKGNoYXIgKikocGFyYW1fMiArIGlWYXI0KSA9PSAnXHgxNic7CiAgaWYgKGJWYXI1KSB7CiAgICBpVmFyMyA9IGlWYXI0ICsgLTQ7CiAgICBpVmFyNCA9IDB4MTE7CiAgfQogIGlmIChiVmFyNSkgewogICAgKnB1VmFyMSA9IChjaGFyKWlWYXI0OwogIH0KICAqKGNoYXIgKikocGFyYW1fMiArIGlWYXIzKSA9IHBhcmFtXzUgKyAnXHgwMSc7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyBpVmFyMyArIDEpID0gcGFyYW1fNjsKICBmb3IgKGlWYXIzID0gaVZhcjMgKyAzOyBpVmFyMyA8IGlWYXIyOyBpVmFyMyA9IGlWYXIzICsgMSkgewogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyBpVmFyMykgPSAweGIxOwogIH0KICByZXR1cm4gcGFyYW1fNDsKfQoKCg==
+//  @ 0xc44cc5c  (thumb)
+
+int FUN_0c44cc5c(undefined4 param_1,int param_2,int param_3,int param_4,char param_5,
+                undefined2 param_6)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  bool bVar5;
+  
+  if (*(char *)(param_2 + param_4) == '<') {
+    func_0x0c180da0(param_1,param_5);
+    func_0x0c14abd6(param_1,param_6);
+    param_4 = param_4 + 1;
+  }
+  iVar4 = *(int *)(param_3 + 4);
+  iVar3 = iVar4 + -5;
+  puVar1 = (undefined1 *)(param_2 + iVar3);
+  if (*(char *)(param_2 + iVar3) != -0x4c) {
+    iVar3 = 0;
+    puVar1 = (undefined1 *)func_0x0c064b8a(0x2c65dea0,0x753a);
+  }
+  iVar2 = iVar4 + 2;
+  bVar5 = *(char *)(param_2 + iVar4) == '\x16';
+  if (bVar5) {
+    iVar3 = iVar4 + -4;
+    iVar4 = 0x11;
+  }
+  if (bVar5) {
+    *puVar1 = (char)iVar4;
+  }
+  *(char *)(param_2 + iVar3) = param_5 + '\x01';
+  *(undefined2 *)(param_2 + iVar3 + 1) = param_6;
+  for (iVar3 = iVar3 + 3; iVar3 < iVar2; iVar3 = iVar3 + 1) {
+    *(undefined1 *)(param_2 + iVar3) = 0xb1;
+  }
+  return param_4;
+}
+
+

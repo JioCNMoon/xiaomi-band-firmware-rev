@@ -1,1 +1,21 @@
-Ly8gY2lyY2x1bGFySW5PdXQgQCAweGM5YjMyM2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNpcmNsdWxhckluT3V0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmICgwIDwgaVJhbTIwMTNmNTI0KSB7CiAgICBmdW5jXzB4MGM5YjE5ODQocGFyYW1fMSwxKTsKICAgIHJldHVybjsKICB9CiAgaVZhcjEgPSBmdW5jXzB4MGM5YWVjZDgoKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgZnVuY18weDBjOWIxN2I4KHBhcmFtXzEscGFyYW1fMik7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNjYWRlNmMsMHgyY2NhZDNiNCwweDJjZGJiYmFjLHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// circlularInOut @ 0xc9b323c  (FUN_0c3a2658)
+
+void circlularInOut(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  if (0 < iRam2013f524) {
+    func_0x0c9b1984(param_1,1);
+    return;
+  }
+  iVar1 = func_0x0c9aecd8();
+  if (iVar1 == 0) {
+    func_0x0c9b17b8(param_1,param_2);
+    return;
+  }
+  func_0x0c130d20(4,0x2ccade6c,0x2ccad3b4,0x2cdbbbac,param_1);
+  return;
+}
+
+

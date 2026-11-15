@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMmY3NmMwICAodGh1bWIpCgp1aW50IEZVTl8wYzJmNzZjMChieXRlICpwYXJhbV8xKQoKewogIHVpbnQgdVZhcjE7CiAgCiAgdVZhcjEgPSBGVU5fMGMyZjYzMzYoMCxwYXJhbV8xLCgqcGFyYW1fMSAmIDB4ZikgPDwgMik7CiAgaWYgKHVWYXIxID09IDApIHsKICAgIHVWYXIxID0gMHhmZmZmOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gKHVWYXIxICYgMHhmZikgPDwgOCB8IHVWYXIxID4+IDggJiAweGZmOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc2f76c0  (thumb)
+
+uint FUN_0c2f76c0(byte *param_1)
+
+{
+  uint uVar1;
+  
+  uVar1 = FUN_0c2f6336(0,param_1,(*param_1 & 0xf) << 2);
+  if (uVar1 == 0) {
+    uVar1 = 0xffff;
+  }
+  else {
+    uVar1 = (uVar1 & 0xff) << 8 | uVar1 >> 8 & 0xff;
+  }
+  return uVar1;
+}
+
+

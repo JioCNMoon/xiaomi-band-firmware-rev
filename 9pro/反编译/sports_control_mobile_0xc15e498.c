@@ -1,1 +1,21 @@
-Ly8gc3BvcnRzX2NvbnRyb2xfbW9iaWxlIEAgMHhjMTVlNDk4ICAodGh1bWIpCgp1bmRlZmluZWQ4CnNwb3J0c19jb250cm9sX21vYmlsZQogICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgIHVuZGVmaW5lZDQgcGFyYW1fNSx1bmRlZmluZWQ0IHBhcmFtXzYsdW5kZWZpbmVkNCBwYXJhbV83LHVuZGVmaW5lZDQgcGFyYW1fOCkKCnsKICB1bmRlZmluZWQ4IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICB1VmFyMiA9IDA7CiAgdVZhcjMgPSAzOwogIHVWYXIxID0gc3BvcnRzX3BhZ2VfbW9udGlvbl9yZWNvcmRpbmcoKTsKICBGVU5fMGMxNGMwZDAocGFyYW1fMSwoaW50KSgodWxvbmdsb25nKXVWYXIxID4+IDB4MjApLHBhcmFtXzMscGFyYW1fNCxwYXJhbV81LHBhcmFtXzYsdVZhcjIsdVZhcjMsCiAgICAgICAgICAgICAgIHBhcmFtXzcscGFyYW1fOCxwYXJhbV8yKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// sports_control_mobile @ 0xc15e498  (thumb)
+
+undefined8
+sports_control_mobile
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+          undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8)
+
+{
+  undefined8 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  uVar2 = 0;
+  uVar3 = 3;
+  uVar1 = sports_page_montion_recording();
+  FUN_0c14c0d0(param_1,(int)((ulonglong)uVar1 >> 0x20),param_3,param_4,param_5,param_6,uVar2,uVar3,
+               param_7,param_8,param_2);
+  return uVar1;
+}
+
+

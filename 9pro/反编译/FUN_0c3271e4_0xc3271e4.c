@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMzI3MWU0ICAodGh1bWIpCgppbnQgRlVOXzBjMzI3MWU0KHVpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgZm9yIChpVmFyMSA9ICooaW50ICopKCpwaVJhbTIwMGQ1MTNjICsgMHgyMCk7IChpVmFyMSAhPSAwICYmICgqKHVzaG9ydCAqKShpVmFyMSArIDYpICE9IHBhcmFtXzEpKTsKICAgICAgaVZhcjEgPSAqKGludCAqKShpVmFyMSArIC00KSkgewogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc3271e4  (thumb)
+
+int FUN_0c3271e4(uint param_1)
+
+{
+  int iVar1;
+  
+  for (iVar1 = *(int *)(*piRam200d513c + 0x20); (iVar1 != 0 && (*(ushort *)(iVar1 + 6) != param_1));
+      iVar1 = *(int *)(iVar1 + -4)) {
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMDhlOWEwICAodGh1bWIpCgppbnQgRlVOXzBjMDhlOWEwKHVuZGVmaW5lZDQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgYnl0ZSAqcGJWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18xMTAgWzI2MF07CiAgCiAgZnVuY18weDBjMDY2OWI0KGF1U3RhY2tfMTEwLHBhcmFtXzEpOwogIHBiVmFyMSA9IChieXRlICopZnVuY18weDBjMDY2NjljKGF1U3RhY2tfMTEwKTsKICByZXR1cm4gKHVpbnQpKnBiVmFyMSAtIHBhcmFtXzIgKiAoKnBiVmFyMSAvIHBhcmFtXzIpOwp9CgoK
+//  @ 0xc08e9a0  (thumb)
+
+int FUN_0c08e9a0(undefined4 param_1,uint param_2)
+
+{
+  byte *pbVar1;
+  undefined1 auStack_110 [260];
+  
+  func_0x0c0669b4(auStack_110,param_1);
+  pbVar1 = (byte *)func_0x0c06669c(auStack_110);
+  return (uint)*pbVar1 - param_2 * (*pbVar1 / param_2);
+}
+
+

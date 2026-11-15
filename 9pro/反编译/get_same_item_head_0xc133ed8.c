@@ -1,1 +1,24 @@
-Ly8gZ2V0X3NhbWVfaXRlbV9oZWFkIEAgMHhjMTMzZWQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IGdldF9zYW1lX2l0ZW1faGVhZCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIGJ5dGUgKnBiVmFyMjsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzIgKyA4KTsKICAqKGludCAqKShwYXJhbV8yICsgMHhjKSA9IGlWYXIxOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBwYlZhcjIgPSAoYnl0ZSAqKShpVmFyMSArIC0xKTsKICAgIGRvIHsKICAgICAgcGJWYXIyID0gcGJWYXIyICsgMTsKICAgICAgaWYgKCpwYlZhcjIgPT0gMCkgewogICAgICAgIHJldHVybiAwOwogICAgICB9CiAgICB9IHdoaWxlICgtMSA8IChpbnQpKCh1aW50KSpwYlZhcjIgPDwgMHgxOCkpOwogICAgb25fY3JlYXRlKHBhcmFtXzEsMHgyYzY1NjkzZSk7CiAgfQogIHJldHVybiAwOwp9CgoK
+// get_same_item_head @ 0xc133ed8  (thumb)
+
+undefined4 get_same_item_head(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  byte *pbVar2;
+  
+  iVar1 = *(int *)(param_2 + 8);
+  *(int *)(param_2 + 0xc) = iVar1;
+  if (iVar1 != 0) {
+    pbVar2 = (byte *)(iVar1 + -1);
+    do {
+      pbVar2 = pbVar2 + 1;
+      if (*pbVar2 == 0) {
+        return 0;
+      }
+    } while (-1 < (int)((uint)*pbVar2 << 0x18));
+    on_create(param_1,0x2c65693e);
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMTdjYWQ0ICAodGh1bWIpCgp1bmRlZmluZWQ0IHRodW5rX0ZVTl8wYzE3Y2FjYSh2b2lkKQoKewogIGludCB1bmFmZl9yNzsKICAKICByZXR1cm4gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgyMCk7Cn0KCgo=
+//  @ 0xc17cad4  (thumb)
+
+undefined4 thunk_FUN_0c17caca(void)
+
+{
+  int unaff_r7;
+  
+  return *(undefined4 *)(unaff_r7 + 0x20);
+}
+
+

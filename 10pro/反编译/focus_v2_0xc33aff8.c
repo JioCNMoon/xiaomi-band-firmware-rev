@@ -1,1 +1,12 @@
-Ly8gZm9jdXNfdjIgQCAweGMzM2FmZjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGZvY3VzX3YyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgIHVuZGVmaW5lZDIgcGFyYW1fNSkKCnsKICBmdW5jXzB4MGMzM2FlOWMoKTsKICBmdW5jXzB4MGMzM2FmNTAocGFyYW1fMSxwYXJhbV80LHBhcmFtXzUpOwogIHJldHVybjsKfQoKCg==
+// focus_v2 @ 0xc33aff8  (FUN_0c3a2658)
+
+void focus_v2(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+             undefined2 param_5)
+
+{
+  func_0x0c33ae9c();
+  func_0x0c33af50(param_1,param_4,param_5);
+  return;
+}
+
+

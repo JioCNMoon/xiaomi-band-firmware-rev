@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjN2ExMDI4IEAgMHhjN2ExMDI4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3YTEwMjgoaW50IHBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyAweDYwKSkoKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c7a1028 @ 0xc7a1028  (FUN_0c3a2658)
+
+void FUN_0c7a1028(int param_1)
+
+{
+  (**(code **)(param_1 + 0x60))();
+  return;
+}
+
+

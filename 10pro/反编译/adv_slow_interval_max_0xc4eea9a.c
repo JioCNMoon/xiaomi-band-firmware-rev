@@ -1,1 +1,10 @@
-Ly8gYWR2X3Nsb3dfaW50ZXJ2YWxfbWF4IEAgMHhjNGVlYTlhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhZHZfc2xvd19pbnRlcnZhbF9tYXgodm9pZCkKCnsKICBmdW5jXzB4MGMxMzhmZjgoKTsKICByZXR1cm47Cn0KCgo=
+// adv_slow_interval_max @ 0xc4eea9a  (FUN_0c3a2658)
+
+void adv_slow_interval_max(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

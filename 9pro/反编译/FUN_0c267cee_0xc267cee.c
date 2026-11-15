@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMjY3Y2VlICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2N2NlZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1UmFtMjAwY2Q4ZTggPSBwYXJhbV8zOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc267cee  (thumb)
+
+void FUN_0c267cee(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  uRam200cd8e8 = param_3;
+  return;
+}
+
+

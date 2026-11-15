@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjNDFkYTMwICAodGh1bWIpCgppbnQgRlVOXzBjNDFkYTMwKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCB1bmFmZl9yNTsKICBpbnQgKnVuYWZmX3I3OwogIAogIGlWYXIxID0gKnVuYWZmX3I3OwogIGlmICgodW5hZmZfcjdbMV0gPCAoaW50KSh1aW50KShpVmFyMSA9PSAwKSkgfHwKICAgICAoKHVuYWZmX3I1ICE9IDAgJiYgKCooY2hhciAqKSh1bmFmZl9yNSArIGlWYXIxICsgLTEpICE9ICdcMCcpKSkpIHsKICAgIGlWYXIxID0gLTB4MTY7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc41da30  (thumb)
+
+int FUN_0c41da30(void)
+
+{
+  int iVar1;
+  int unaff_r5;
+  int *unaff_r7;
+  
+  iVar1 = *unaff_r7;
+  if ((unaff_r7[1] < (int)(uint)(iVar1 == 0)) ||
+     ((unaff_r5 != 0 && (*(char *)(unaff_r5 + iVar1 + -1) != '\0')))) {
+    iVar1 = -0x16;
+  }
+  return iVar1;
+}
+
+

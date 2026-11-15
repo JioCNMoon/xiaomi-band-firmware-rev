@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMWJhZjU4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiYWY1OCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBuZmNfY2pzb25fZGF0YV9kdW1wKCk7CiAgbmZjX25mY2lkX2NvbW1hbmRfYmF0Y2gocGFyYW1fMSxwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc1baf58  (thumb)
+
+void FUN_0c1baf58(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  nfc_cjson_data_dump();
+  nfc_nfcid_command_batch(param_1,param_3);
+  return;
+}
+
+

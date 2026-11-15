@@ -1,1 +1,46 @@
-Ly8gZ2V0X3N3aXRjaF9zdGF0ZSBAIDB4YzFlNDM5NCAgKHRodW1iKQoKdm9pZCBnZXRfc3dpdGNoX3N0YXRlKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCBhaVN0YWNrXzFjIFsyXTsKICAKICBkYV9ESygpOwogIGlmICgoKihpbnQgKikocGFyYW1fMSArIDB4MzQpID09IDApICYmICgqKGludCAqKShwYXJhbV8xICsgMHgzOCkgPT0gMCkpIHsKICAgIHZpYnJhdGVfY3VzdG9tX3RpbWVyX2NiKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNCkscGFyYW1fMik7CiAgICBzYXZlX2FwcF9pY29uX2ZpbGVfYmluKHBhcmFtXzEsMHg3ZmZmKTsKICB9CiAgZWxzZSB7CiAgICB2aWJyYXRlX2N1c3RvbV90aW1lcl9jYigqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQpLDB4MmM2Mjk5NmUpOwogICAgc2F2ZV9hcHBfaWNvbl9maWxlX2JpbihwYXJhbV8xLDB4N2ZmZik7CiAgICBpZiAoKCooYnl0ZSAqKShwYXJhbV8xICsgMHg2MCkgJiA0KSAhPSAwKSB7CiAgICAgICoqKHVuZGVmaW5lZDEgKiopKHBhcmFtXzEgKyAweDJjKSA9IDA7CiAgICB9CiAgICBhaVN0YWNrXzFjWzBdID0gMDsKICAgIHdoaWxlICgqKGNoYXIgKikocGFyYW1fMiArIGFpU3RhY2tfMWNbMF0pICE9ICdcMCcpIHsKICAgICAgZnVuY18weDBjMWQ3MWRjKHBhcmFtXzIsYWlTdGFja18xYyk7CiAgICAgIHVWYXIyID0gZnVuY18weDBjMWQ3MTVjKCk7CiAgICAgIGFkZF9vYmpfZXZlbnQocGFyYW1fMSx1VmFyMik7CiAgICB9CiAgfQogIGlmICgoKihpbnQgKikocGFyYW1fMSArIDB4MjgpICE9IDApICYmICgqKihjaGFyICoqKSgqKGludCAqKShwYXJhbV8xICsgMHgyNCkgKyAweDI0KSA9PSAnXDAnKSkgewogICAgZnVuY18weDBjMWJiMzhhKHBhcmFtXzEpOwogIH0KICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAweDYwKSA8PCAweDFkKSA8IDApIHsKICAgIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJjKTsKICAgIGlWYXIxID0gZnVuY18weDBjNDM0ODg4KHBhcmFtXzIpOwogICAgaVZhcjEgPSBmdW5jXzB4MGMxZDk5OGModVZhcjIsaVZhcjEgKyAxKTsKICAgICooaW50ICopKHBhcmFtXzEgKyAweDJjKSA9IGlWYXIxOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgZnVuY18weDBjMDY2OWI0KGlWYXIxLHBhcmFtXzIpOwogICAgZ2V0X3RpbWVfc3RhdGUocGFyYW1fMSk7CiAgfQogIGZ1bmNfMHgwYzFjMGFkNChwYXJhbV8xLDB4MWQsMCk7CiAgcmV0dXJuOwp9CgoK
+// get_switch_state @ 0xc1e4394  (thumb)
+
+void get_switch_state(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int aiStack_1c [2];
+  
+  da_DK();
+  if ((*(int *)(param_1 + 0x34) == 0) && (*(int *)(param_1 + 0x38) == 0)) {
+    vibrate_custom_timer_cb(*(undefined4 *)(param_1 + 0x24),param_2);
+    save_app_icon_file_bin(param_1,0x7fff);
+  }
+  else {
+    vibrate_custom_timer_cb(*(undefined4 *)(param_1 + 0x24),0x2c62996e);
+    save_app_icon_file_bin(param_1,0x7fff);
+    if ((*(byte *)(param_1 + 0x60) & 4) != 0) {
+      **(undefined1 **)(param_1 + 0x2c) = 0;
+    }
+    aiStack_1c[0] = 0;
+    while (*(char *)(param_2 + aiStack_1c[0]) != '\0') {
+      func_0x0c1d71dc(param_2,aiStack_1c);
+      uVar2 = func_0x0c1d715c();
+      add_obj_event(param_1,uVar2);
+    }
+  }
+  if ((*(int *)(param_1 + 0x28) != 0) && (**(char **)(*(int *)(param_1 + 0x24) + 0x24) == '\0')) {
+    func_0x0c1bb38a(param_1);
+  }
+  if ((int)((uint)*(byte *)(param_1 + 0x60) << 0x1d) < 0) {
+    uVar2 = *(undefined4 *)(param_1 + 0x2c);
+    iVar1 = func_0x0c434888(param_2);
+    iVar1 = func_0x0c1d998c(uVar2,iVar1 + 1);
+    *(int *)(param_1 + 0x2c) = iVar1;
+    if (iVar1 == 0) {
+      return;
+    }
+    func_0x0c0669b4(iVar1,param_2);
+    get_time_state(param_1);
+  }
+  func_0x0c1c0ad4(param_1,0x1d,0);
+  return;
+}
+
+

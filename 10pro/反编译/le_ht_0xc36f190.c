@@ -1,1 +1,10 @@
-Ly8gbGVfaHQgQCAweGMzNmYxOTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxlX2h0KHZvaWQpCgp7CiAgZnVuY18weDBjNjg0Nzk0KCk7CiAgcmV0dXJuOwp9CgoK
+// le_ht @ 0xc36f190  (FUN_0c3a2658)
+
+void le_ht(void)
+
+{
+  func_0x0c684794();
+  return;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gZ2V0X3ZpdGFsaXR5X21vbml0b3JfY2IgQCAweGMxOWZjMjQgICh0aHVtYikKCnVuZGVmaW5lZDQgZ2V0X3ZpdGFsaXR5X21vbml0b3JfY2IoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIHVWYXIyID0gZnVuY18weDBjNDQxMDcwKDB4MmM2M2M1ODApOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCkgPSB1VmFyMjsKICB0b3BpY192aXRhbGl0eV9kYWlseV9yZW1pbmRfaGFuZGxlcihwYXJhbV8xKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTgpID0gMDsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTApID0gMTsKICB1VmFyMiA9IGZ1bmNfMHgwYzE4MTM0NCgpOwogIHVWYXIxID0gZnVuY18weDBjMTgxMzVjKHVWYXIyLDcpOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgxOSkgPSB1VmFyMTsKICByZXR1cm4gMDsKfQoKCg==
+// get_vitality_monitor_cb @ 0xc19fc24  (thumb)
+
+undefined4 get_vitality_monitor_cb(int param_1)
+
+{
+  undefined1 uVar1;
+  undefined4 uVar2;
+  
+  uVar2 = func_0x0c441070(0x2c63c580);
+  *(undefined4 *)(param_1 + 8) = uVar2;
+  topic_vitality_daily_remind_handler(param_1);
+  *(undefined1 *)(param_1 + 0x18) = 0;
+  *(undefined1 *)(param_1 + 0x10) = 1;
+  uVar2 = func_0x0c181344();
+  uVar1 = func_0x0c18135c(uVar2,7);
+  *(undefined1 *)(param_1 + 0x19) = uVar1;
+  return 0;
+}
+
+

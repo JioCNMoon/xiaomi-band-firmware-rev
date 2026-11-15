@@ -1,1 +1,10 @@
-Ly8gYXJnX3RvX3RhcmdldCBAIDB4YzNiMjNiZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYXJnX3RvX3RhcmdldCh2b2lkKQoKewogIGZ1bmNfMHgwYzM2MTAyNCgpOwogIHJldHVybjsKfQoKCg==
+// arg_to_target @ 0xc3b23be  (FUN_0c3a2658)
+
+void arg_to_target(void)
+
+{
+  func_0x0c361024();
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gY3VzdG9tX3JvdGF0ZSBAIDB4YzE0ZmUzYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgY3VzdG9tX3JvdGF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgY3VzdG9tX3RyYW5zbGF0ZSgpOwogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4YTgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// custom_rotate @ 0xc14fe3c  (FUN_0c3a2658)
+
+undefined4 custom_rotate(undefined4 param_1)
+
+{
+  custom_translate();
+  func_0x0c688864(param_1,0xa8);
+  return param_1;
+}
+
+

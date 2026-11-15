@@ -1,1 +1,14 @@
-Ly8gY2hpbGRyZW5fcmVwb3MgQCAweGM3ZDMxYTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNoaWxkcmVuX3JlcG9zKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0ICppbl9zdGFja18wMDAwMDAwODsKICAKICB1VmFyMSA9IEZVTl8wYzdiOTEyYygpOwogICppbl9zdGFja18wMDAwMDAwOCA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// children_repos @ 0xc7d31a8  (FUN_0c3a2658)
+
+void children_repos(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_stack_00000008;
+  
+  uVar1 = FUN_0c7b912c();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

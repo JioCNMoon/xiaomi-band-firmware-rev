@@ -1,1 +1,11 @@
-Ly8gX2dldF9saXRlcmFsX2luX2JpbmFyeSBAIDB4Yzc4MjRlMiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgX2dldF9saXRlcmFsX2luX2JpbmFyeSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMjIzOWRjKCk7CiAgZnVuY18weDBjMjFiODc0KHBhcmFtXzEsJlVOS18wYzg0MjE5MSk7CiAgcmV0dXJuOwp9CgoK
+// _get_literal_in_binary @ 0xc7824e2  (FUN_0c3a2658)
+
+void _get_literal_in_binary(undefined4 param_1)
+
+{
+  func_0x0c2239dc();
+  func_0x0c21b874(param_1,&UNK_0c842191);
+  return;
+}
+
+

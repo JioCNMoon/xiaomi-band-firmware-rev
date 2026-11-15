@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjg0ZjRjICAodGh1bWIpCgp2b2lkIHRodW5rX0ZVTl8wYzI4NGQzOCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+//  @ 0xc284f4c  (thumb)
+
+void thunk_FUN_0c284d38(void)
+
+{
+  return;
+}
+
+

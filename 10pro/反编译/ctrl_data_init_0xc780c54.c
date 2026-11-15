@@ -1,1 +1,10 @@
-Ly8gY3RybF9kYXRhX2luaXQgQCAweGM3ODBjNTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGN0cmxfZGF0YV9pbml0KHZvaWQpCgp7CiAgZnVuY18weDBjMTM5MDNjKCk7CiAgcmV0dXJuOwp9CgoK
+// ctrl_data_init @ 0xc780c54  (FUN_0c3a2658)
+
+void ctrl_data_init(void)
+
+{
+  func_0x0c13903c();
+  return;
+}
+
+

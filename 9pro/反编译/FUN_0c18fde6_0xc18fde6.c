@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMThmZGU2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzE4ZmRlNih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgYmlnX2xvZ29fdGltZXJfY2IoKTsKICBGVU5fMGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc18fde6  (thumb)
+
+undefined4 FUN_0c18fde6(undefined4 param_1)
+
+{
+  big_logo_timer_cb();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

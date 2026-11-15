@@ -1,1 +1,13 @@
-Ly8gdXBkYXRlX3N0YXR1c19iYXIgQCAweGM3ODBlNzggIChGVU5fMGMzYTI2NTgpCgppbnQgdXBkYXRlX3N0YXR1c19iYXIodm9pZCkKCnsKICBpbnQgYWlTdGFja18xOCBbMl07CiAgaW50IGlTdGFja18xMDsKICAKICBmdW5jXzB4MGMxNDFmZTAoMSxhaVN0YWNrXzE4KTsKICByZXR1cm4gYWlTdGFja18xOFswXSAqIDEwMDAgKyBpU3RhY2tfMTAgLyAxMDAwMDAwOwp9CgoK
+// update_status_bar @ 0xc780e78  (FUN_0c3a2658)
+
+int update_status_bar(void)
+
+{
+  int aiStack_18 [2];
+  int iStack_10;
+  
+  func_0x0c141fe0(1,aiStack_18);
+  return aiStack_18[0] * 1000 + iStack_10 / 1000000;
+}
+
+

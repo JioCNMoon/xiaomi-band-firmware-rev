@@ -1,1 +1,18 @@
-Ly8gdGV4dEFsaWduIEAgMHhjMzRmNDE0ICAodGh1bWIpCgp2b2lkIHRleHRBbGlnbih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgKnBpVmFyMTsKICB1bmRlZmluZWQ4IHVWYXIyOwogIAogIHVWYXIyID0gQ09OQ0FUNDQocGFyYW1fMixwYXJhbV8xKTsKICBpZiAoKihzaG9ydCAqKShwYXJhbV8yICsgMHhlKSAhPSAzKSB7CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNzA3MWJmLDB4NDNjLDAscGFyYW1fNCxwYXJhbV80KTsKICB9CiAgcGlWYXIxID0gKGludCAqKSgodWxvbmdsb25nKXVWYXIyID4+IDB4MjApOwogICooaW50ICopdVZhcjIgPSBwaVZhcjFbMl0gKyAqcGlWYXIxICogMHgyMDsKICByZXR1cm47Cn0KCgo=
+// textAlign @ 0xc34f414  (thumb)
+
+void textAlign(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  undefined8 uVar2;
+  
+  uVar2 = CONCAT44(param_2,param_1);
+  if (*(short *)(param_2 + 0xe) != 3) {
+    uVar2 = func_0x0c064b8a(0x2c7071bf,0x43c,0,param_4,param_4);
+  }
+  piVar1 = (int *)((ulonglong)uVar2 >> 0x20);
+  *(int *)uVar2 = piVar1[2] + *piVar1 * 0x20;
+  return;
+}
+
+

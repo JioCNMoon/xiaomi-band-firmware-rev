@@ -1,1 +1,26 @@
-Ly8gIEAgMHhjM2ZjZDI0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2ZjZDA2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZmNkMGMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNmY2QwZSkgKi8KCnZvaWQgRlVOXzBjM2ZjZDI0KHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDIgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNjsKICAKICAqcGFyYW1fMSA9IHBhcmFtXzI7CiAgcGFyYW1fMVsxXSA9IHBhcmFtXzQ7CiAgcGFyYW1fMVsyXSA9IHVuYWZmX3I2OwogIHBhcmFtXzFbM10gPSAmVU5LXzBjM2ZjZTQxOwogIHVSYW0wYzNmY2U1ZCA9IHBhcmFtXzI7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogUmVhZC1vbmx5IGFkZHJlc3MgKHJhbSwweDBjM2ZjZTVkKSBpcyB3cml0dGVuICovCiAgKih1bmRlZmluZWQyICopKHBhcmFtXzMgKiAyKSA9IHVuYWZmX3I0OwogICooaW50ICopKHBhcmFtXzQgKyAweDEwKSA9IHBhcmFtXzM7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+//  @ 0xc3fcd24  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Removing unreachable block (ram,0x0c3fcd06) */
+/* WARNING: Removing unreachable block (ram,0x0c3fcd0c) */
+/* WARNING: Removing unreachable block (ram,0x0c3fcd0e) */
+
+void FUN_0c3fcd24(undefined4 *param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  undefined2 unaff_r4;
+  undefined4 unaff_r6;
+  
+  *param_1 = param_2;
+  param_1[1] = param_4;
+  param_1[2] = unaff_r6;
+  param_1[3] = &UNK_0c3fce41;
+  uRam0c3fce5d = param_2;
+                    /* WARNING: Read-only address (ram,0x0c3fce5d) is written */
+  *(undefined2 *)(param_3 * 2) = unaff_r4;
+  *(int *)(param_4 + 0x10) = param_3;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

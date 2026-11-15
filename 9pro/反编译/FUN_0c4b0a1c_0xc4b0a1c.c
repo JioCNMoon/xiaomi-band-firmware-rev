@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjNGIwYTFjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRiMGExYyhpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKiAweGMgKyAweDJjN2FkM2MwKSArIDB4MzgpOwp9CgoK
+//  @ 0xc4b0a1c  (thumb)
+
+undefined4 FUN_0c4b0a1c(int param_1)
+
+{
+  return *(undefined4 *)(*(int *)(param_1 * 0xc + 0x2c7ad3c0) + 0x38);
+}
+
+

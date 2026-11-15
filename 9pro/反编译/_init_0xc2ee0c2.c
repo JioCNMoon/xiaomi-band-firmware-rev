@@ -1,1 +1,10 @@
-Ly8gX2luaXQgQCAweGMyZWUwYzIgICh0aHVtYikKCnZvaWQgX2luaXQoaW50IHBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDQpICsgMHgxYykpKCk7CiAgcmV0dXJuOwp9CgoK
+// _init @ 0xc2ee0c2  (thumb)
+
+void _init(int param_1)
+
+{
+  (**(code **)(**(int **)(param_1 + 4) + 0x1c))();
+  return;
+}
+
+

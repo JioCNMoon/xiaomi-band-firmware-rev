@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjVmNmQwICAodGh1bWIpCgpib29sIEZVTl8wYzI1ZjZkMChieXRlICpwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICByZXR1cm4gKnBhcmFtXzEgPT0gcGFyYW1fMjsKfQoKCg==
+//  @ 0xc25f6d0  (thumb)
+
+bool FUN_0c25f6d0(byte *param_1,uint param_2)
+
+{
+  return *param_1 == param_2;
+}
+
+

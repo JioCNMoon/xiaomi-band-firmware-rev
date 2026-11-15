@@ -1,1 +1,11 @@
-Ly8gaXNfaW5fY2l0eWxpc3RfYnlfd2NuIEAgMHhjMThmZDMwICAodGh1bWIpCgp1bmRlZmluZWQ0ICogaXNfaW5fY2l0eWxpc3RfYnlfd2NuKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjNjc0YWI4OwogIEZVTl8wYzE4ZmI4NCgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// is_in_citylist_by_wcn @ 0xc18fd30  (thumb)
+
+undefined4 * is_in_citylist_by_wcn(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c674ab8;
+  FUN_0c18fb84();
+  return param_1;
+}
+
+

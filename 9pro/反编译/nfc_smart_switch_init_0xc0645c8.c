@@ -1,1 +1,17 @@
-Ly8gbmZjX3NtYXJ0X3N3aXRjaF9pbml0IEAgMHhjMDY0NWM4ICAodGh1bWIpCgp1bmRlZmluZWQ0IG5mY19zbWFydF9zd2l0Y2hfaW5pdCh1bmRlZmluZWQxICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICAKICBkbyB7CiAgICB1VmFyMSA9ICpwYXJhbV8xOwogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogICAgdVZhcjIgPSBTZUFwaV9XaXJlZEVuYWJsZV9sb3dlcl9sYXllcih1VmFyMSk7CiAgfSB3aGlsZSAoKGludCl1VmFyMiAhPSAwKTsKICByZXR1cm4gKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKTsKfQoKCg==
+// nfc_smart_switch_init @ 0xc0645c8  (thumb)
+
+undefined4 nfc_smart_switch_init(undefined1 *param_1)
+
+{
+  undefined1 uVar1;
+  undefined8 uVar2;
+  
+  do {
+    uVar1 = *param_1;
+    param_1 = param_1 + 1;
+    uVar2 = SeApi_WiredEnable_lower_layer(uVar1);
+  } while ((int)uVar2 != 0);
+  return (int)((ulonglong)uVar2 >> 0x20);
+}
+
+

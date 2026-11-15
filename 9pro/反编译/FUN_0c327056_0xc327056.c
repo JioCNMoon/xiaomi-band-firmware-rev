@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzI3MDU2ICAodGh1bWIpCgpjaGFyIEZVTl8wYzMyNzA1NihpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIAogIGNWYXIxID0gKihjaGFyICopKHBhcmFtXzEgKyAweDE0KTsKICBpZiAoY1ZhcjEgIT0gJ1x4MDInKSB7CiAgICBjVmFyMSA9ICdceDAzJzsKICB9CiAgcmV0dXJuIGNWYXIxOwp9CgoK
+//  @ 0xc327056  (thumb)
+
+char FUN_0c327056(int param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = *(char *)(param_1 + 0x14);
+  if (cVar1 != '\x02') {
+    cVar1 = '\x03';
+  }
+  return cVar1;
+}
+
+

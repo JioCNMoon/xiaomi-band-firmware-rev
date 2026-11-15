@@ -1,1 +1,10 @@
-Ly8gbWl3ZWFyX2dldF9ibHVldG9vdGhfbmFtZSBAIDB4YzA0MzJiOCAgKHRodW1iKQoKdm9pZCBtaXdlYXJfZ2V0X2JsdWV0b290aF9uYW1lKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA2OWU0MChwYXJhbV8xICsgMHg0Yyk7CiAgcmV0dXJuOwp9CgoK
+// miwear_get_bluetooth_name @ 0xc0432b8  (thumb)
+
+void miwear_get_bluetooth_name(int param_1)
+
+{
+  func_0x0c069e40(param_1 + 0x4c);
+  return;
+}
+
+

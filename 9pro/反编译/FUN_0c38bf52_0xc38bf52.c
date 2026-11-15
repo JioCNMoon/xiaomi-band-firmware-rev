@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzhiZjUyICAodGh1bWIpCgppbnQgRlVOXzBjMzhiZjUyKGludCAqcGFyYW1fMSxieXRlIHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHhjYykpKCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGlmICgoKihieXRlICopKChpbnQpcGFyYW1fMSArIDB4MjBkKSAmIHBhcmFtXzIpID09IDApIHsKICAgICAgaVZhcjEgPSAwOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXIxID0gMTsKICAgIH0KICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc38bf52  (thumb)
+
+int FUN_0c38bf52(int *param_1,byte param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = (**(code **)(*param_1 + 0xcc))();
+  if (iVar1 != 0) {
+    if ((*(byte *)((int)param_1 + 0x20d) & param_2) == 0) {
+      iVar1 = 0;
+    }
+    else {
+      iVar1 = 1;
+    }
+  }
+  return iVar1;
+}
+
+

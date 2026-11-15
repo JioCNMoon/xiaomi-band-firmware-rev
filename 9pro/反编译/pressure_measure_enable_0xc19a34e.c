@@ -1,1 +1,20 @@
-Ly8gcHJlc3N1cmVfbWVhc3VyZV9lbmFibGUgQCAweGMxOWEzNGUgICh0aHVtYikKCnZvaWQgcHJlc3N1cmVfbWVhc3VyZV9lbmFibGUoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgKnB1VmFyMjsKICAKICBGVU5fMGMxODc5NWMocGFyYW1fMSwweDJjNjczMDQ0LHBhcmFtXzQscGFyYW1fNCxwYXJhbV80KTsKICBpUmFtMjAwYmU2MjQgPSBwYXJhbV8xOwogIGlWYXIxID0gZnVuY18weDBjNDQxMDcwKDB4MmM2NzMwMDQpOwogICooaW50ICopKHBhcmFtXzEgKyAweDEwKSA9IGlWYXIxOwogIGlmIChpVmFyMSA8IDApIHsKICAgIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjc1MWY3LDB4MmM2NzRkM2YsKnB1VmFyMik7CiAgfQogIHJldHVybjsKfQoKCg==
+// pressure_measure_enable @ 0xc19a34e  (thumb)
+
+void pressure_measure_enable(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  
+  FUN_0c18795c(param_1,0x2c673044,param_4,param_4,param_4);
+  iRam200be624 = param_1;
+  iVar1 = func_0x0c441070(0x2c673004);
+  *(int *)(param_1 + 0x10) = iVar1;
+  if (iVar1 < 0) {
+    puVar2 = (undefined4 *)func_0x0c064120();
+    func_0x0c06b0e8(6,0x2c6751f7,0x2c674d3f,*puVar2);
+  }
+  return;
+}
+
+

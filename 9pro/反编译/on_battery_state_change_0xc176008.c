@@ -1,1 +1,14 @@
-Ly8gb25fYmF0dGVyeV9zdGF0ZV9jaGFuZ2UgQCAweGMxNzYwMDggICh0aHVtYikKCnZvaWQgb25fYmF0dGVyeV9zdGF0ZV9jaGFuZ2UodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0ICppbl9zdGFja18wMDAwMDAwNDsKICAKICB0ZW1wX2NoYXJnaW5nX3N0b3BfcmVtaW5kZXIKICAgICAgICAgICAgKHBhcmFtXzEscGFyYW1fMiwqaW5fc3RhY2tfMDAwMDAwMDQsaW5fc3RhY2tfMDAwMDAwMDRbMV0saW5fc3RhY2tfMDAwMDAwMDRbMl0sCiAgICAgICAgICAgICBpbl9zdGFja18wMDAwMDAwNFszXSxpbl9zdGFja18wMDAwMDAwNFs0XSxpbl9zdGFja18wMDAwMDAwNFs1XSk7CiAgcmV0dXJuOwp9CgoK
+// on_battery_state_change @ 0xc176008  (thumb)
+
+void on_battery_state_change(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 *in_stack_00000004;
+  
+  temp_charging_stop_reminder
+            (param_1,param_2,*in_stack_00000004,in_stack_00000004[1],in_stack_00000004[2],
+             in_stack_00000004[3],in_stack_00000004[4],in_stack_00000004[5]);
+  return;
+}
+
+

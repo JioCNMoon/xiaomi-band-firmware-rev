@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjNGZhYTgwICAodGh1bWIpCgp1aW50IEZVTl8wYzRmYWE4MCh1aW50IHBhcmFtXzEpCgp7CiAgcmV0dXJuIChwYXJhbV8xICYgMHhmZikgPDwgOCB8IHBhcmFtXzEgPj4gOCAmIDB4ZmY7Cn0KCgo=
+//  @ 0xc4faa80  (thumb)
+
+uint FUN_0c4faa80(uint param_1)
+
+{
+  return (param_1 & 0xff) << 8 | param_1 >> 8 & 0xff;
+}
+
+

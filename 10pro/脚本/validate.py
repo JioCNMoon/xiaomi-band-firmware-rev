@@ -1,1 +1,123 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIK55SoIGNhcHN0b25lIOWPjeaxh+e8lumqjOivgeespuWPt+ihqDog5q+P5Liq5YCZ6YCJ5Zyw5Z2A5aSE5b+F6aG75piv5ZCI5rOV5Ye95pWw5bqP6KiALgoK6L+Z5Liq6aqM6K+B5LiN5L6d6LWW5Lu75L2V5YW25LuW5ZCv5Y+R5byPLCDmmK/mnIDnoaznmoTor4Hmja46CiAgLSDoi6UgYWRkciDlpITmmK8gcHVzaCB7Li4uLGxyfSDluo/oqIAgLT4g6auY5Y+v5L+hCiAgLSDoi6UgYWRkciDlpITmmK/mjIfku6TovrnnlYzkuJTog73ov57nu63op6PnoIEgLT4g5Lit5Y+v5L+hCiAgLSDoi6Xop6PnoIHlpLHotKUgLT4g6ZSZ6K+v5pig5bCECgrlkIzml7bovpPlh7ogIuWHveaVsOWkp+WwjyIgKOWIsOS4i+S4gOS4quW6j+iogOeahOi3neemuyksIOS+v+S6juWBmuWHveaVsOe6p+WvvOWHui4KIiIiCmltcG9ydCBzdHJ1Y3QsIGpzb24sIHN5cywgb3MsIGNvbGxlY3Rpb25zCgpCQVNFID0gMHgwQzAwMDAwMAoKZGVmIG1haW4oKToKICAgIGZ3ID0gc3lzLmFyZ3ZbMV0gaWYgbGVuKHN5cy5hcmd2KSA+IDEgZWxzZSAndmVsYV9hcC5iaW4nCiAgICBvdXRkaXIgPSBzeXMuYXJndlsyXSBpZiBsZW4oc3lzLmFyZ3YpID4gMiBlbHNlICdhbmFseXNpcycKICAgIHRyeToKICAgICAgICBpbXBvcnQgY2Fwc3RvbmUKICAgIGV4Y2VwdCBJbXBvcnRFcnJvcjoKICAgICAgICBvcy5zeXN0ZW0oJ3BpcCBpbnN0YWxsIC0tbm8tY2FjaGUtZGlyIGNhcHN0b25lIC1xJykKICAgICAgICBpbXBvcnQgY2Fwc3RvbmUKCiAgICBkYXRhID0gb3BlbihmdywgJ3JiJykucmVhZCgpCiAgICBtZCA9IGNhcHN0b25lLkNzKGNhcHN0b25lLkNTX0FSQ0hfQVJNLCBjYXBzdG9uZS5DU19NT0RFX1RIVU1CKQogICAgbWQuZGV0YWlsID0gRmFsc2UKCiAgICAjIOaJgOaciSBwdXNoIOW6j+iogOS9jee9riAo5L2c5Li6IuWHveaVsOi1t+eCuSLlj4LogIMpCiAgICBwcm8gPSBzZXQoKQogICAgZm9yIG9mZiBpbiByYW5nZSgweDEwLCBtaW4obGVuKGRhdGEpLCAweEQzMDAwMCkgLSAyLCAyKToKICAgICAgICBodyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEgnLCBkYXRhLCBvZmYpWzBdCiAgICAgICAgaWYgKGh3ICYgMHhGRjAwKSA9PSAweEI1MDA6CiAgICAgICAgICAgIHByby5hZGQoQkFTRSArIG9mZikKICAgIHByb2xpc3QgPSBzb3J0ZWQocHJvKQogICAgcHJpbnQoJ1sqXSBwcm9sb2d1ZSBzaXRlczogJWQnICUgbGVuKHByb2xpc3QpKQoKICAgIGltcG9ydCBiaXNlY3QKCiAgICBmaWxlcyA9IHN5cy5hcmd2WzM6XSBvciBbb3MucGF0aC5qb2luKG91dGRpciwgJzQxX3N5bXRhYl9jbGVhbi5qc29uJyldCiAgICBtZXJnZWQgPSB7fQogICAgZm9yIGZwIGluIGZpbGVzOgogICAgICAgIGlmIG5vdCBvcy5wYXRoLmV4aXN0cyhmcCk6IGNvbnRpbnVlCiAgICAgICAgZCA9IGpzb24ubG9hZChvcGVuKGZwKSkKICAgICAgICBmb3IgaywgdiBpbiBkLml0ZW1zKCk6CiAgICAgICAgICAgIG1lcmdlZFtpbnQoayldID0gdgogICAgcHJpbnQoJ1sqXSBjYW5kaWRhdGUgc3ltYm9sczogJWQgKGZyb20gJWQgZmlsZXMpJyAlIChsZW4obWVyZ2VkKSwgbGVuKGZpbGVzKSkpCgogICAgcmVzID0ge30KICAgIHN0YXRzID0gY29sbGVjdGlvbnMuQ291bnRlcigpCiAgICBmb3IgYWRkciwgbmFtZSBpbiBzb3J0ZWQobWVyZ2VkLml0ZW1zKCkpOgogICAgICAgIG9mZiA9IGFkZHIgLSBCQVNFCiAgICAgICAgaWYgb2ZmIDwgMCBvciBvZmYgKyA4ID4gbGVuKGRhdGEpOgogICAgICAgICAgICBzdGF0c1snb29iJ10gKz0gMTsgY29udGludWUKICAgICAgICBodyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEgnLCBkYXRhLCBvZmYpWzBdCiAgICAgICAgaWYgKGh3ICYgMHhGRjAwKSA9PSAweEI1MDA6CiAgICAgICAgICAgIHJlc1thZGRyXSA9IChuYW1lLCAncHJvbG9ndWUnLCAzKQogICAgICAgICAgICBzdGF0c1sncHJvbG9ndWUnXSArPSAxCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgIyDlsJ3or5Xop6PnoIEKICAgICAgICB0cnk6CiAgICAgICAgICAgIGluc25zID0gbGlzdChtZC5kaXNhc20oZGF0YVtvZmY6b2ZmKzE2XSwgYWRkcikpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgaW5zbnMgPSBbXQogICAgICAgIGlmIGxlbihpbnNucykgPj0gMjoKICAgICAgICAgICAgcmVzW2FkZHJdID0gKG5hbWUsICdkZWNvZGFibGUnLCAyKQogICAgICAgICAgICBzdGF0c1snZGVjb2RhYmxlJ10gKz0gMQogICAgICAgIGVsaWYgbGVuKGluc25zKSA9PSAxOgogICAgICAgICAgICByZXNbYWRkcl0gPSAobmFtZSwgJ3dlYWsnLCAxKQogICAgICAgICAgICBzdGF0c1snd2VhayddICs9IDEKICAgICAgICBlbHNlOgogICAgICAgICAgICBzdGF0c1snYmFkJ10gKz0gMQoKICAgIHByaW50KCdbKl0gdmFsaWRhdGlvbiBzdGF0czogJXMnICUgZGljdChzdGF0cykpCiAgICBwcmludCgnWypdIGtlcHQ6ICVkJyAlIGxlbihyZXMpKQoKICAgICMg562J57qn5YiG5biDCiAgICBsdiA9IGNvbGxlY3Rpb25zLkNvdW50ZXIodlsxXSBmb3IgdiBpbiByZXMudmFsdWVzKCkpCiAgICBwcmludCgnWypdIGxldmVsczogJXMnICUgZGljdChsdikpCgogICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbihvdXRkaXIsICc2MF92YWxpZGF0ZWQudHN2JyksICd3JykgYXMgZjoKICAgICAgICBmLndyaXRlKCdmbGFzaF9hZGRyXHRuYW1lXHRsZXZlbFx0ZnVuY19zaXplXG4nKQogICAgICAgIGZvciBhZGRyIGluIHNvcnRlZChyZXMpOgogICAgICAgICAgICBuYW1lLCBsdmwsIF8gPSByZXNbYWRkcl0KICAgICAgICAgICAgIyDlh73mlbDlpKflsI86IOWIsOS4i+S4gOS4quW6j+iogOeahOi3neemuwogICAgICAgICAgICBpID0gYmlzZWN0LmJpc2VjdF9yaWdodChwcm9saXN0LCBhZGRyKQogICAgICAgICAgICBueHQgPSBwcm9saXN0W2ldIGlmIGkgPCBsZW4ocHJvbGlzdCkgZWxzZSBhZGRyICsgMHg0MDAKICAgICAgICAgICAgc2l6ZSA9IG54dCAtIGFkZHIKICAgICAgICAgICAgZi53cml0ZSgnMHglMDhYXHQlc1x0JXNcdDB4JVhcbicgJSAoYWRkciwgbmFtZSwgbHZsLCBzaXplKSkKICAgIGpzb24uZHVtcCh7c3RyKGEpOiB7J25hbWUnOiB2WzBdLCAnbGV2ZWwnOiB2WzFdfSBmb3IgYSwgdiBpbiByZXMuaXRlbXMoKX0sCiAgICAgICAgICAgICAgb3Blbihvcy5wYXRoLmpvaW4ob3V0ZGlyLCAnNjBfdmFsaWRhdGVkLmpzb24nKSwgJ3cnKSwgaW5kZW50PTEpCgogICAgIyDlj6rkv53nlZkgcHJvbG9ndWUg57qn5Yir55qE5L2c5Li6ICLlj6/kv6HnrKblj7fooagiCiAgICBzdHJvbmcgPSB7YTogdlswXSBmb3IgYSwgdiBpbiByZXMuaXRlbXMoKSBpZiB2WzFdID09ICdwcm9sb2d1ZSd9CiAgICBwcmludCgnWypdIHN0cm9uZyAocHJvbG9ndWUtdmVyaWZpZWQpOiAlZCcgJSBsZW4oc3Ryb25nKSkKICAgIHdpdGggb3Blbihvcy5wYXRoLmpvaW4ob3V0ZGlyLCAnNjFfc3Ryb25nLnRzdicpLCAndycpIGFzIGY6CiAgICAgICAgZi53cml0ZSgnZmxhc2hfYWRkclx0bmFtZVxuJykKICAgICAgICBmb3IgYSBpbiBzb3J0ZWQoc3Ryb25nKToKICAgICAgICAgICAgZi53cml0ZSgnMHglMDhYXHQlc1xuJyAlIChhLCBzdHJvbmdbYV0pKQogICAganNvbi5kdW1wKHtzdHIoYSk6IHN0cm9uZ1thXSBmb3IgYSBpbiBzb3J0ZWQoc3Ryb25nKX0sCiAgICAgICAgICAgICAgb3Blbihvcy5wYXRoLmpvaW4ob3V0ZGlyLCAnNjFfc3Ryb25nLmpzb24nKSwgJ3cnKSwgaW5kZW50PTEpCgogICAgVEFSR0VUUyA9IFsnYXBwX2xpc3RfY3JlYXRlJywnYXBwX3dpZGdldF9saXN0X2NyZWF0ZScsJ2FwcF9jb250cm9sX3BhZ2VfY3JlYXRlJywKICAgICAgICAnbm90aWZpY2F0aW9uc19tYWluX2xpc3QnLCd0aWxldmlld19zbmFwX21haW5fb25fY3JlYXRlJywnaW5zbW9kJywnbHNtb2QnLAogICAgICAgICduc2hfbWFpbicsJ2FwcF9mbGFzaF9yZWdpc3Rlcl9tb2R1bGUnLCdsdWFvcGVuX21pd2VhcicsJ2x1YW9wZW5fYWN0aXZpdHknLAogICAgICAgICdsdWFvcGVuX2RhdGFtYW4nLCdsdWFvcGVuX25hdmlnYXRvcicsJ2x1YW9wZW5fc2NyZWVuJywnbHVhb3Blbl90b3BpYycsCiAgICAgICAgJ2x1YW9wZW5fdmlicmF0b3InLCdtaXdlYXJfbHVhX3J1bicsJ2J0X3NhbF9nYXR0X3NlcnZlcl9hZGRfZWxlbWVudHMnLAogICAgICAgICdidF9zYWxfaGlkX2RldmljZV9zZW5kX3JlcG9ydCcsJ2EyZHBfc3RhdGUnLCdtaXdlYXJfYmx1ZXRvb3RoX2FwX2luaXQnLAogICAgICAgICdhcHBfd2lkZ2V0X2NyZWF0ZScsJ3F1aWNrYXBwX3VuaW5zdGFsbCcsJ3Jwa19pbnN0YWxsX3Jlc3VsdF9jYWxsYmFjaycsCiAgICAgICAgJ2hhbF9ub3JmbGFzaF9nZXRfc2l6ZScsJ19ub3JmbGFzaF9vcGVuJ10KICAgIHJldiA9IHt9CiAgICBmb3IgYSwgdiBpbiByZXMuaXRlbXMoKToKICAgICAgICByZXYuc2V0ZGVmYXVsdCh2WzBdLCBbXSkuYXBwZW5kKChhLCB2WzFdKSkKICAgIHByaW50KCdcblsqXSB0YXJnZXQgY2hlY2s6JykKICAgIGZvciB0IGluIFRBUkdFVFM6CiAgICAgICAgaWYgdCBpbiByZXY6CiAgICAgICAgICAgIHByaW50KCcgICAlLTM0cyAlcycgJSAodCwgWycweCUwOFgoJXMpJyAlIHggZm9yIHggaW4gcmV2W3RdWzoyXV0pKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHByaW50KCcgICAlLTM0cyBNSVNTJyAlIHQpCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+用 capstone 反汇编验证符号表: 每个候选地址处必须是合法函数序言.
+
+这个验证不依赖任何其他启发式, 是最硬的证据:
+  - 若 addr 处是 push {...,lr} 序言 -> 高可信
+  - 若 addr 处是指令边界且能连续解码 -> 中可信
+  - 若解码失败 -> 错误映射
+
+同时输出 "函数大小" (到下一个序言的距离), 便于做函数级导出.
+"""
+import struct, json, sys, os, collections
+
+BASE = 0x0C000000
+
+def main():
+    fw = sys.argv[1] if len(sys.argv) > 1 else 'vela_ap.bin'
+    outdir = sys.argv[2] if len(sys.argv) > 2 else 'analysis'
+    try:
+        import capstone
+    except ImportError:
+        os.system('pip install --no-cache-dir capstone -q')
+        import capstone
+
+    data = open(fw, 'rb').read()
+    md = capstone.Cs(capstone.CS_ARCH_ARM, capstone.CS_MODE_THUMB)
+    md.detail = False
+
+    # 所有 push 序言位置 (作为"函数起点"参考)
+    pro = set()
+    for off in range(0x10, min(len(data), 0xD30000) - 2, 2):
+        hw = struct.unpack_from('<H', data, off)[0]
+        if (hw & 0xFF00) == 0xB500:
+            pro.add(BASE + off)
+    prolist = sorted(pro)
+    print('[*] prologue sites: %d' % len(prolist))
+
+    import bisect
+
+    files = sys.argv[3:] or [os.path.join(outdir, '41_symtab_clean.json')]
+    merged = {}
+    for fp in files:
+        if not os.path.exists(fp): continue
+        d = json.load(open(fp))
+        for k, v in d.items():
+            merged[int(k)] = v
+    print('[*] candidate symbols: %d (from %d files)' % (len(merged), len(files)))
+
+    res = {}
+    stats = collections.Counter()
+    for addr, name in sorted(merged.items()):
+        off = addr - BASE
+        if off < 0 or off + 8 > len(data):
+            stats['oob'] += 1; continue
+        hw = struct.unpack_from('<H', data, off)[0]
+        if (hw & 0xFF00) == 0xB500:
+            res[addr] = (name, 'prologue', 3)
+            stats['prologue'] += 1
+            continue
+        # 尝试解码
+        try:
+            insns = list(md.disasm(data[off:off+16], addr))
+        except Exception:
+            insns = []
+        if len(insns) >= 2:
+            res[addr] = (name, 'decodable', 2)
+            stats['decodable'] += 1
+        elif len(insns) == 1:
+            res[addr] = (name, 'weak', 1)
+            stats['weak'] += 1
+        else:
+            stats['bad'] += 1
+
+    print('[*] validation stats: %s' % dict(stats))
+    print('[*] kept: %d' % len(res))
+
+    # 等级分布
+    lv = collections.Counter(v[1] for v in res.values())
+    print('[*] levels: %s' % dict(lv))
+
+    with open(os.path.join(outdir, '60_validated.tsv'), 'w') as f:
+        f.write('flash_addr\tname\tlevel\tfunc_size\n')
+        for addr in sorted(res):
+            name, lvl, _ = res[addr]
+            # 函数大小: 到下一个序言的距离
+            i = bisect.bisect_right(prolist, addr)
+            nxt = prolist[i] if i < len(prolist) else addr + 0x400
+            size = nxt - addr
+            f.write('0x%08X\t%s\t%s\t0x%X\n' % (addr, name, lvl, size))
+    json.dump({str(a): {'name': v[0], 'level': v[1]} for a, v in res.items()},
+              open(os.path.join(outdir, '60_validated.json'), 'w'), indent=1)
+
+    # 只保留 prologue 级别的作为 "可信符号表"
+    strong = {a: v[0] for a, v in res.items() if v[1] == 'prologue'}
+    print('[*] strong (prologue-verified): %d' % len(strong))
+    with open(os.path.join(outdir, '61_strong.tsv'), 'w') as f:
+        f.write('flash_addr\tname\n')
+        for a in sorted(strong):
+            f.write('0x%08X\t%s\n' % (a, strong[a]))
+    json.dump({str(a): strong[a] for a in sorted(strong)},
+              open(os.path.join(outdir, '61_strong.json'), 'w'), indent=1)
+
+    TARGETS = ['app_list_create','app_widget_list_create','app_control_page_create',
+        'notifications_main_list','tileview_snap_main_on_create','insmod','lsmod',
+        'nsh_main','app_flash_register_module','luaopen_miwear','luaopen_activity',
+        'luaopen_dataman','luaopen_navigator','luaopen_screen','luaopen_topic',
+        'luaopen_vibrator','miwear_lua_run','bt_sal_gatt_server_add_elements',
+        'bt_sal_hid_device_send_report','a2dp_state','miwear_bluetooth_ap_init',
+        'app_widget_create','quickapp_uninstall','rpk_install_result_callback',
+        'hal_norflash_get_size','_norflash_open']
+    rev = {}
+    for a, v in res.items():
+        rev.setdefault(v[0], []).append((a, v[1]))
+    print('\n[*] target check:')
+    for t in TARGETS:
+        if t in rev:
+            print('   %-34s %s' % (t, ['0x%08X(%s)' % x for x in rev[t][:2]]))
+        else:
+            print('   %-34s MISS' % t)
+
+if __name__ == '__main__':
+    main()

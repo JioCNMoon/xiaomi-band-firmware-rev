@@ -1,1 +1,25 @@
-Ly8gdXBkYXRlX211c2ljX3N0YXRlIEAgMHhjMTBlNDcwICAodGh1bWIpCgp1bmRlZmluZWQ0IHVwZGF0ZV9tdXNpY19zdGF0ZSh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKCh1UmFtMjAwYmNkM2EgJiAweGYwKSA9PSAweGQwKSB7CiAgICB1VmFyMSA9IDA7CiAgfQogIGVsc2UgaWYgKHVSYW0yMDBiY2QzYSA9PSAxKSB7CiAgICBpZiAoc1JhbTIwMGJiYjYwID09IDB4MTApIHsKICAgICAgdVZhcjEgPSAwOwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXIxID0gNTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDU7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// update_music_state @ 0xc10e470  (thumb)
+
+undefined4 update_music_state(void)
+
+{
+  undefined4 uVar1;
+  
+  if ((uRam200bcd3a & 0xf0) == 0xd0) {
+    uVar1 = 0;
+  }
+  else if (uRam200bcd3a == 1) {
+    if (sRam200bbb60 == 0x10) {
+      uVar1 = 0;
+    }
+    else {
+      uVar1 = 5;
+    }
+  }
+  else {
+    uVar1 = 5;
+  }
+  return uVar1;
+}
+
+

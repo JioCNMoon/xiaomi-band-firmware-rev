@@ -1,1 +1,10 @@
-Ly8gYm9yZGVyQm90dG9tQ29sb3IgQCAweGMzNGNhZTggICh0aHVtYikKCnZvaWQgYm9yZGVyQm90dG9tQ29sb3Iodm9pZCkKCnsKICBmdW5jXzB4MGMzNWJhZjgoKTsKICByZXR1cm47Cn0KCgo=
+// borderBottomColor @ 0xc34cae8  (thumb)
+
+void borderBottomColor(void)
+
+{
+  func_0x0c35baf8();
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMDllYzIwICAodGh1bWIpCgppbnQgRlVOXzBjMDllYzIwKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMGE3YmIwKCk7CiAgaWYgKGlWYXIxID09IC0weDUxKSB7CiAgICBpVmFyMSA9IC0weDYxMDA7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc09ec20  (thumb)
+
+int FUN_0c09ec20(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c0a7bb0();
+  if (iVar1 == -0x51) {
+    iVar1 = -0x6100;
+  }
+  return iVar1;
+}
+
+

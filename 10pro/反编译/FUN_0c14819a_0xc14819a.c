@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMTQ4MTlhIEAgMHhjMTQ4MTlhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxNDgxOWEodm9pZCkKCnsKICBzc2goKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c14819a @ 0xc14819a  (FUN_0c3a2658)
+
+void FUN_0c14819a(void)
+
+{
+  ssh();
+  return;
+}
+
+

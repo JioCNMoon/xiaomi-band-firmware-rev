@@ -1,1 +1,15 @@
-Ly8gU2VBcGlfV2lyZWRUcmFuc2NlaXZlX2xvd2VyX2xheWVyIEAgMHhjMmYxNmMwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBTZUFwaV9XaXJlZFRyYW5zY2VpdmVfbG93ZXJfbGF5ZXIKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMmNjIFs2MF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjkwOwogIAogIHVTdGFja18yOTAgPSBwYXJhbV80OwogIGZ1bmNfMHgwYzJlYzQ3YyhwYXJhbV8xLGF1U3RhY2tfMmNjLDB4ZGIpOwogIHJldHVybjsKfQoKCg==
+// SeApi_WiredTransceive_lower_layer @ 0xc2f16c0  (FUN_0c3a2658)
+
+void SeApi_WiredTransceive_lower_layer
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 auStack_2cc [60];
+  undefined4 uStack_290;
+  
+  uStack_290 = param_4;
+  func_0x0c2ec47c(param_1,auStack_2cc,0xdb);
+  return;
+}
+
+

@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjNGI3NTJjICAodGh1bWIpCgp1aW50IEZVTl8wYzRiNzUyYyh1aW50IHBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICBieXRlIGJWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCBhdVN0YWNrXzE4IFs0XTsKICAKICBhdVN0YWNrXzE4WzJdID0gdVJhbTJjN2FlODQ4OwogIGF1U3RhY2tfMThbMV0gPSB1UmFtMmM3YWU4NDQ7CiAgYXVTdGFja18xOFswXSA9IHVSYW0yYzdhZTg0MDsKICB1VmFyMyA9IChwYXJhbV8xIDw8IDgpID4+IDkgXiBhdVN0YWNrXzE4WyhwYXJhbV8xIDw8IDB4MWQpID4+IDB4MWVdOwogIGJWYXIyID0gMDsKICB3aGlsZSggdHJ1ZSApIHsKICAgIHVWYXIxID0gKHVpbnQpYlZhcjI7CiAgICBiVmFyMiA9IGJWYXIyICsgMTsKICAgIGlmICh1VmFyMyA9PSAwKSBicmVhazsKICAgIHVWYXIzID0gdVZhcjMgJiB1VmFyMyAtIDE7CiAgfQogIHJldHVybiB1VmFyMSAmIDEgfCBwYXJhbV8xICYgMHhmZmZmZmZmZTsKfQoKCg==
+//  @ 0xc4b752c  (thumb)
+
+uint FUN_0c4b752c(uint param_1)
+
+{
+  uint uVar1;
+  byte bVar2;
+  uint uVar3;
+  uint auStack_18 [4];
+  
+  auStack_18[2] = uRam2c7ae848;
+  auStack_18[1] = uRam2c7ae844;
+  auStack_18[0] = uRam2c7ae840;
+  uVar3 = (param_1 << 8) >> 9 ^ auStack_18[(param_1 << 0x1d) >> 0x1e];
+  bVar2 = 0;
+  while( true ) {
+    uVar1 = (uint)bVar2;
+    bVar2 = bVar2 + 1;
+    if (uVar3 == 0) break;
+    uVar3 = uVar3 & uVar3 - 1;
+  }
+  return uVar1 & 1 | param_1 & 0xfffffffe;
+}
+
+

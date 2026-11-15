@@ -1,1 +1,10 @@
-Ly8gZHJhd19lZmZpY2llbmN5IEAgMHhjNWM1YTZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkcmF3X2VmZmljaWVuY3kodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICAoKiooY29kZSAqKikoaVJhbTIwMTIxMTAwICsgNCkpKHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// draw_efficiency @ 0xc5c5a6c  (FUN_0c3a2658)
+
+void draw_efficiency(undefined4 param_1,undefined4 param_2)
+
+{
+  (**(code **)(iRam20121100 + 4))(param_2);
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gdXBkYXRlX2NoaWxkX3JlbWluZF9zdGF0dXMgQCAweGMxYjhkZjAgICh0aHVtYikKCnVuZGVmaW5lZDQgdXBkYXRlX2NoaWxkX3JlbWluZF9zdGF0dXModm9pZCkKCnsKICByZXR1cm4gMHgyYzY3ZDhhNDsKfQoKCg==
+// update_child_remind_status @ 0xc1b8df0  (thumb)
+
+undefined4 update_child_remind_status(void)
+
+{
+  return 0x2c67d8a4;
+}
+
+

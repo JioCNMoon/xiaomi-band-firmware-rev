@@ -1,1 +1,18 @@
-Ly8gc3RlcF9kZXRlY3RvciBAIDB4YzMwNjA0NCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgc3RlcF9kZXRlY3Rvcih2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IDA7CiAgZG8gewogICAgaWYgKCooaW50ICopKGlWYXIxICogNCArIDB4MjAxMDRkODApICE9IDApIHsKICAgICAgZnVuY18weDBjMmYwMzg0KCk7CiAgICB9CiAgICBpVmFyMSA9IGlWYXIxICsgNDsKICB9IHdoaWxlIChpVmFyMSAhPSAweDIwKTsKICByZXR1cm4gMDsKfQoKCg==
+// step_detector @ 0xc306044  (FUN_0c3a2658)
+
+undefined4 step_detector(void)
+
+{
+  int iVar1;
+  
+  iVar1 = 0;
+  do {
+    if (*(int *)(iVar1 * 4 + 0x20104d80) != 0) {
+      func_0x0c2f0384();
+    }
+    iVar1 = iVar1 + 4;
+  } while (iVar1 != 0x20);
+  return 0;
+}
+
+

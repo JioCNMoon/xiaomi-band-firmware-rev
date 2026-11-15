@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMGNkOWRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzBjZDlkYyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgxYjgpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhkOCkgPSBwYXJhbV80OwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg5MCkgPSBwYXJhbV80OwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxYTApID0gcGFyYW1fNDsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweGMpID0gcGFyYW1fNDsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDEwKSA9IHBhcmFtXzQ7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxOCkgPSBwYXJhbV80OwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4YTQpID0gcGFyYW1fNDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0cd9dc  (thumb)
+
+void FUN_0c0cd9dc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x1b8);
+  *(undefined4 *)(param_1 + 0xd8) = param_4;
+  *(undefined4 *)(param_1 + 0x90) = param_4;
+  *(undefined4 *)(param_1 + 0x1a0) = param_4;
+  *(undefined4 *)(iVar1 + 0xc) = param_4;
+  *(undefined4 *)(iVar1 + 0x10) = param_4;
+  *(undefined4 *)(iVar1 + 0x18) = param_4;
+  *(undefined4 *)(iVar1 + 0xa4) = param_4;
+  return;
+}
+
+

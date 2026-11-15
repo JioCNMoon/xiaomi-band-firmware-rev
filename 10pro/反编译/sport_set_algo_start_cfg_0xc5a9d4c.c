@@ -1,1 +1,14 @@
-Ly8gc3BvcnRfc2V0X2FsZ29fc3RhcnRfY2ZnIEAgMHhjNWE5ZDRjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcG9ydF9zZXRfYWxnb19zdGFydF9jZmcoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JlMWI3YywweDJjYmUyNGI4LDB4MmNkM2UyMjAscGFyYW1fNCk7CiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgdVJhbTIwMTFmYTFjID0gMDsKICAgIHNwb3J0X3NldF9hbGdvX3RhcmdldChwYXJhbV8xKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// sport_set_algo_start_cfg @ 0xc5a9d4c  (FUN_0c3a2658)
+
+void sport_set_algo_start_cfg(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c130d20(6,0x2cbe1b7c,0x2cbe24b8,0x2cd3e220,param_4);
+  if (param_1 != 0) {
+    uRam2011fa1c = 0;
+    sport_set_algo_target(param_1);
+  }
+  return;
+}
+
+

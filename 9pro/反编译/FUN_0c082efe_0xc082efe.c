@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMDgyZWZlICAodGh1bWIpCgppbnQgRlVOXzBjMDgyZWZlKHVpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICB1aW50IHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICBpbnQgaVZhcjY7CiAgCiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgaVZhcjIgPSAwOwogICAgd2hpbGUgKHVWYXIxID0gcGFyYW1fMSwgMSA8IHVWYXIxKSB7CiAgICAgIGlWYXIzID0gaVZhcjIgKyAodVZhcjEgPj4gMSk7CiAgICAgIGlWYXI0ID0gKihpbnQgKikocGFyYW1fMiArIGlWYXIzICogOCk7CiAgICAgIGlWYXI1ID0gcGFyYW1fMiArIGlWYXIzICogODsKICAgICAgcGFyYW1fMSA9IHVWYXIxID4+IDE7CiAgICAgIGlmIChpVmFyNCA8PSBwYXJhbV8zKSB7CiAgICAgICAgaVZhcjYgPSAqKGludCAqKShpVmFyNSArIDQpOwogICAgICAgIGlmIChwYXJhbV8zIDwgKCooaW50ICopKGlWYXI1ICsgMHhjKSAtIGlWYXI2KSArIGlWYXI0KSB7CiAgICAgICAgICByZXR1cm4gKHBhcmFtXzMgLSBpVmFyNCkgKyBpVmFyNjsKICAgICAgICB9CiAgICAgICAgcGFyYW1fMSA9ICh1VmFyMSArIGlWYXIyKSAtIChpVmFyMyArIDEpOwogICAgICAgIGlWYXIyID0gaVZhcjMgKyAxOwogICAgICB9CiAgICB9CiAgICBpZiAodVZhcjEgIT0gMCkgewogICAgICBpVmFyMyA9IHBhcmFtXzIgKyBpVmFyMiAqIDg7CiAgICAgIGlWYXIyID0gKihpbnQgKikocGFyYW1fMiArIGlWYXIyICogOCk7CiAgICAgIGlWYXI0ID0gKihpbnQgKikoaVZhcjMgKyA0KTsKICAgICAgaWYgKChpVmFyMiA8PSBwYXJhbV8zKSAmJiAocGFyYW1fMyA8ICgqKGludCAqKShpVmFyMyArIDB4YykgLSBpVmFyNCkgKyBpVmFyMikpIHsKICAgICAgICByZXR1cm4gKHBhcmFtXzMgLSBpVmFyMikgKyBpVmFyNDsKICAgICAgfQogICAgfQogIH0KICByZXR1cm4gLTE7Cn0KCgo=
+//  @ 0xc082efe  (thumb)
+
+int FUN_0c082efe(uint param_1,int param_2,int param_3)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  
+  if (param_1 != 0) {
+    iVar2 = 0;
+    while (uVar1 = param_1, 1 < uVar1) {
+      iVar3 = iVar2 + (uVar1 >> 1);
+      iVar4 = *(int *)(param_2 + iVar3 * 8);
+      iVar5 = param_2 + iVar3 * 8;
+      param_1 = uVar1 >> 1;
+      if (iVar4 <= param_3) {
+        iVar6 = *(int *)(iVar5 + 4);
+        if (param_3 < (*(int *)(iVar5 + 0xc) - iVar6) + iVar4) {
+          return (param_3 - iVar4) + iVar6;
+        }
+        param_1 = (uVar1 + iVar2) - (iVar3 + 1);
+        iVar2 = iVar3 + 1;
+      }
+    }
+    if (uVar1 != 0) {
+      iVar3 = param_2 + iVar2 * 8;
+      iVar2 = *(int *)(param_2 + iVar2 * 8);
+      iVar4 = *(int *)(iVar3 + 4);
+      if ((iVar2 <= param_3) && (param_3 < (*(int *)(iVar3 + 0xc) - iVar4) + iVar2)) {
+        return (param_3 - iVar2) + iVar4;
+      }
+    }
+  }
+  return -1;
+}
+
+

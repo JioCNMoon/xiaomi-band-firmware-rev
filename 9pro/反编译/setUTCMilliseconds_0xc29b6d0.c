@@ -1,1 +1,19 @@
-Ly8gc2V0VVRDTWlsbGlzZWNvbmRzIEAgMHhjMjliNmQwICAodGh1bWIpCgppbnQgc2V0VVRDTWlsbGlzZWNvbmRzKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ4IHVWYXIzOwogIAogIGlWYXIxID0gRlVOXzBjMjliNmI4KHBhcmFtXzEscGFyYW1fMixwYXJhbV8xKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSBmdW5jXzB4MGM0ODYwMjgoKChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fMSAqIDkuMCkgLyA1LjAgKyAzMi4wKTsKICAgIHVWYXIzID0gZnVuY18weDBjNDhkNDQ0KHVWYXIyKTsKICAgIHBhcmFtXzEgPSBmdW5jXzB4MGM0ODY2MzgoKGludCl1VmFyMywoaW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApKTsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// setUTCMilliseconds @ 0xc29b6d0  (thumb)
+
+int setUTCMilliseconds(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined8 uVar3;
+  
+  iVar1 = FUN_0c29b6b8(param_1,param_2,param_1);
+  if (iVar1 == 0) {
+    uVar2 = func_0x0c486028(((float)(longlong)param_1 * 9.0) / 5.0 + 32.0);
+    uVar3 = func_0x0c48d444(uVar2);
+    param_1 = func_0x0c486638((int)uVar3,(int)((ulonglong)uVar3 >> 0x20));
+  }
+  return param_1;
+}
+
+

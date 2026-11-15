@@ -1,1 +1,19 @@
-Ly8gdXBkYXRlX2NvbmZpZ19maWxlIEAgMHhjOTdkYWMyICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB1cGRhdGVfY29uZmlnX2ZpbGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgCiAgdVN0YWNrXzFjID0gMDsKICB1U3RhY2tfMjAgPSA0OwogIHVTdGFja18xNCA9IDA7CiAgdVN0YWNrXzE4ID0gcGFyYW1fMTsKICB0cnlfc2V0X2RlZmF1bHRfd2F0Y2hmYWNlKHBhcmFtXzMsNixwYXJhbV8zLCZ1U3RhY2tfMjApOwogIHJldHVybjsKfQoKCg==
+// update_config_file @ 0xc97dac2  (FUN_0c3a2658)
+
+void update_config_file(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_1c = 0;
+  uStack_20 = 4;
+  uStack_14 = 0;
+  uStack_18 = param_1;
+  try_set_default_watchface(param_3,6,param_3,&uStack_20);
+  return;
+}
+
+

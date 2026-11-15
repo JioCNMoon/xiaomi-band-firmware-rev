@@ -1,1 +1,26 @@
-Ly8gIEAgMHhjMDMxYjcwICAodGh1bWIpCgpsb25nbG9uZyBGVU5fMGMwMzFiNzAoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgbG9uZ2xvbmcgbFZhcjE7CiAgc2hvcnQgKnBzVmFyMjsKICBzaG9ydCAqcHNWYXIzOwogIHNob3J0ICpwc1ZhcjQ7CiAgCiAgaWYgKDAgPCBwYXJhbV8zKSB7CiAgICBsVmFyMSA9IDA7CiAgICBwc1ZhcjMgPSAoc2hvcnQgKikocGFyYW1fMSArIC0yKTsKICAgIHBzVmFyMiA9IChzaG9ydCAqKShwYXJhbV8yICsgLTIpOwogICAgcHNWYXI0ID0gcHNWYXIzICsgcGFyYW1fMzsKICAgIGRvIHsKICAgICAgcHNWYXIzID0gcHNWYXIzICsgMTsKICAgICAgcHNWYXIyID0gcHNWYXIyICsgMTsKICAgICAgbFZhcjEgPSAoaW50KSpwc1ZhcjMgKiAoaW50KSpwc1ZhcjIgKyBsVmFyMTsKICAgIH0gd2hpbGUgKHBzVmFyNCAhPSBwc1ZhcjMpOwogICAgcmV0dXJuIGxWYXIxOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc031b70  (thumb)
+
+longlong FUN_0c031b70(int param_1,int param_2,int param_3)
+
+{
+  longlong lVar1;
+  short *psVar2;
+  short *psVar3;
+  short *psVar4;
+  
+  if (0 < param_3) {
+    lVar1 = 0;
+    psVar3 = (short *)(param_1 + -2);
+    psVar2 = (short *)(param_2 + -2);
+    psVar4 = psVar3 + param_3;
+    do {
+      psVar3 = psVar3 + 1;
+      psVar2 = psVar2 + 1;
+      lVar1 = (int)*psVar3 * (int)*psVar2 + lVar1;
+    } while (psVar4 != psVar3);
+    return lVar1;
+  }
+  return 0;
+}
+
+

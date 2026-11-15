@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMTE0ZmE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzExNGZhNCh2b2lkKQoKewogIGlmIChwY1JhbTIwMGJjMWU4ICE9IChjb2RlICopMHgwKSB7CiAgICAoKnBjUmFtMjAwYmMxZTgpKDEpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc114fa4  (thumb)
+
+void FUN_0c114fa4(void)
+
+{
+  if (pcRam200bc1e8 != (code *)0x0) {
+    (*pcRam200bc1e8)(1);
+  }
+  return;
+}
+
+

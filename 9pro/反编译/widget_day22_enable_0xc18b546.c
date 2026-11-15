@@ -1,1 +1,13 @@
-Ly8gd2lkZ2V0X2RheTIyX2VuYWJsZSBAIDB4YzE4YjU0NiAgKHRodW1iKQoKdW5kZWZpbmVkOCB3aWRnZXRfZGF5MjJfZW5hYmxlKHZvaWQpCgp7CiAgdW5kZWZpbmVkOCBhdVN0YWNrXzE4IFsyXTsKICAKICBmdW5jXzB4MGM0MzQ5YzAoYXVTdGFja18xOCwwLDB4MTApOwogIGZ1bmNfMHgwYzAzYjA5NCgwLGF1U3RhY2tfMTgpOwogIHJldHVybiBhdVN0YWNrXzE4WzBdOwp9CgoK
+// widget_day22_enable @ 0xc18b546  (thumb)
+
+undefined8 widget_day22_enable(void)
+
+{
+  undefined8 auStack_18 [2];
+  
+  func_0x0c4349c0(auStack_18,0,0x10);
+  func_0x0c03b094(0,auStack_18);
+  return auStack_18[0];
+}
+
+

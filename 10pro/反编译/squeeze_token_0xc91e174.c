@@ -1,1 +1,20 @@
-Ly8gc3F1ZWV6ZV90b2tlbiBAIDB4YzkxZTE3NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3F1ZWV6ZV90b2tlbihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjOTZmYmVjKHBhcmFtXzIpOwogIGlmIChpVmFyMSA8IC0weDE2OCkgewogICAgaVZhcjEgPSAtMHgxNjg7CiAgfQogIGlmICgweDE2NyA8IGlWYXIxKSB7CiAgICBpVmFyMSA9IDB4MTY4OwogIH0KICAqKGJ5dGUgKikocGFyYW1fMSArIDB4Mjc2KSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgyNzYpIHwgODsKICAqKHNob3J0ICopKHBhcmFtXzEgKyAweDI1YykgPSAoc2hvcnQpaVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// squeeze_token @ 0xc91e174  (FUN_0c3a2658)
+
+void squeeze_token(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c96fbec(param_2);
+  if (iVar1 < -0x168) {
+    iVar1 = -0x168;
+  }
+  if (0x167 < iVar1) {
+    iVar1 = 0x168;
+  }
+  *(byte *)(param_1 + 0x276) = *(byte *)(param_1 + 0x276) | 8;
+  *(short *)(param_1 + 0x25c) = (short)iVar1;
+  return;
+}
+
+

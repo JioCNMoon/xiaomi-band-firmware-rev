@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjMzMzNTMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzMzUzMChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpZiAoLTEgPCAoaW50KSgodWludCkqKHVzaG9ydCAqKShwYXJhbV8xICsgMHhjKSA8PCAweDE3KSkgewogICAgKih1c2hvcnQgKikocGFyYW1fMSArIDB4YykgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHhjKSB8IDB4MTAwOwogICAgRlVOXzBjMzMxODU4KDQscGFyYW1fMSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpLDEpOwogIH0KICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4ZSkgPSA1OwogICooYnl0ZSAqKShwYXJhbV8xICsgMHgxOCkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4MTgpICYgMHg3ZjsKICBGVU5fMGMzMzE4NTgoMixwYXJhbV8xLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCksMCk7CiAgcHVWYXIxID0gcHVSYW0yMDBkNTE0MDsKICBpZiAoKGludCkoKHVpbnQpKih1c2hvcnQgKikocGFyYW1fMSArIDB4YykgPDwgMHgxMykgPCAwKSB7CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzQyNjRkOCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpKTsKICAgIGZ1bmNfMHgwYzMwZWYwOChwdVZhcjEsJlVOS18wYzNiM2MwOSwmVU5LXzBjM2IzYzA5LHVWYXIyLDB4Yyk7CiAgfQogIGlmICgoaW50KSgodWludCkqKHVzaG9ydCAqKShwYXJhbV8xICsgMHhjKSA8PCAweDFmKSA8IDApIHsKICAgIEZVTl8wYzMzMGZmYygqKHVuZGVmaW5lZDQgKikqcHVSYW0yMDBkNTE0MCwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpLDApOwogICAgKih1c2hvcnQgKikocGFyYW1fMSArIDB4YykgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHhjKSAmIDB4ZmZmYzsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc333530  (thumb)
+
+void FUN_0c333530(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  
+  if (-1 < (int)((uint)*(ushort *)(param_1 + 0xc) << 0x17)) {
+    *(ushort *)(param_1 + 0xc) = *(ushort *)(param_1 + 0xc) | 0x100;
+    FUN_0c331858(4,param_1,*(undefined4 *)(param_1 + 8),1);
+  }
+  *(undefined2 *)(param_1 + 0xe) = 5;
+  *(byte *)(param_1 + 0x18) = *(byte *)(param_1 + 0x18) & 0x7f;
+  FUN_0c331858(2,param_1,*(undefined4 *)(param_1 + 8),0);
+  puVar1 = puRam200d5140;
+  if ((int)((uint)*(ushort *)(param_1 + 0xc) << 0x13) < 0) {
+    uVar2 = func_0x0c4264d8(*(undefined4 *)(param_1 + 8));
+    func_0x0c30ef08(puVar1,&UNK_0c3b3c09,&UNK_0c3b3c09,uVar2,0xc);
+  }
+  if ((int)((uint)*(ushort *)(param_1 + 0xc) << 0x1f) < 0) {
+    FUN_0c330ffc(*(undefined4 *)*puRam200d5140,*(undefined4 *)(param_1 + 8),0);
+    *(ushort *)(param_1 + 0xc) = *(ushort *)(param_1 + 0xc) & 0xfffc;
+  }
+  return;
+}
+
+

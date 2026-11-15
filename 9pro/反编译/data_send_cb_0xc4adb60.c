@@ -1,1 +1,10 @@
-Ly8gZGF0YV9zZW5kX2NiIEAgMHhjNGFkYjYwICAodGh1bWIpCgp2b2lkIGRhdGFfc2VuZF9jYih2b2lkKQoKewogICgqKGNvZGUgKikweDI3OWMwOSkoKTsKICByZXR1cm47Cn0KCgo=
+// data_send_cb @ 0xc4adb60  (thumb)
+
+void data_send_cb(void)
+
+{
+  (*(code *)0x279c09)();
+  return;
+}
+
+

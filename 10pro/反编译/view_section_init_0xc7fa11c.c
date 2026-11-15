@@ -1,1 +1,13 @@
-Ly8gdmlld19zZWN0aW9uX2luaXQgQCAweGM3ZmExMWMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogdmlld19zZWN0aW9uX2luaXQodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkYTczY2M7CiAgcGFyYW1fMVsyXSA9IDB4MmNkYTc0MWM7CiAgZ2V0X29ial9jb3VudCgpOwogIGdldF9mb2N1c2VkKHBhcmFtXzEpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// view_section_init @ 0xc7fa11c  (FUN_0c3a2658)
+
+undefined4 * view_section_init(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda73cc;
+  param_1[2] = 0x2cda741c;
+  get_obj_count();
+  get_focused(param_1);
+  return param_1;
+}
+
+

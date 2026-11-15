@@ -1,1 +1,16 @@
-Ly8gbGVmdF9iYWNrc3BhY2UgQCAweGMyZmJkNzIgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGxlZnRfYmFja3NwYWNlKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBpUmFtMjAwYzllYjAgPSBhcUgoKTsKICBpZiAoLTEgPCBpUmFtMjAwYzllYjApIHsKICAgIHVWYXIxID0gc3BvcnRfcGxheV9ub3RpY2UoKTsKICAgIHJldHVybiB1VmFyMTsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+// left_backspace @ 0xc2fbd72  (FUN_0c3a2658)
+
+undefined4 left_backspace(void)
+
+{
+  undefined4 uVar1;
+  
+  iRam200c9eb0 = aqH();
+  if (-1 < iRam200c9eb0) {
+    uVar1 = sport_play_notice();
+    return uVar1;
+  }
+  return 1;
+}
+
+

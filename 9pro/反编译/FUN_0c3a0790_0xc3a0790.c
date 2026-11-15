@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjM2EwNzkwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNhMDc5MCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCBpbl9zMTU7CiAgCiAgZnVuY18weDBjNDhlZTk4KCgoZmxvYXQpKGxvbmdsb25nKWluX3MxNSAvIChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fMykgKiAoZmxvYXQpKGxvbmdsb25nKXBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3a0790  (thumb)
+
+void FUN_0c3a0790(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  int in_s15;
+  
+  func_0x0c48ee98(((float)(longlong)in_s15 / (float)(longlong)param_3) * (float)(longlong)param_4);
+  return;
+}
+
+

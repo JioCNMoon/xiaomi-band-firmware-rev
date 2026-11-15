@@ -1,1 +1,16 @@
-Ly8gc2hvd19wYWlyX2hlbHAgQCAweGMxNTViZDQgICh0aHVtYikKCnVuZGVmaW5lZDQgc2hvd19wYWlyX2hlbHAodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgaW5fcjM7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwMDsKICAKICB1U3RhY2swMDAwMDAwMCA9IGluX3IzOwogIHVWYXIxID0gb25fY3JlYXRlKCk7CiAgRlVOXzBjMTRjMGQwKCk7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// show_pair_help @ 0xc155bd4  (thumb)
+
+undefined4 show_pair_help(void)
+
+{
+  undefined4 uVar1;
+  undefined4 in_r3;
+  undefined4 uStack00000000;
+  
+  uStack00000000 = in_r3;
+  uVar1 = on_create();
+  FUN_0c14c0d0();
+  return uVar1;
+}
+
+

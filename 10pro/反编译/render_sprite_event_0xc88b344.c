@@ -1,1 +1,11 @@
-Ly8gcmVuZGVyX3Nwcml0ZV9ldmVudCBAIDB4Yzg4YjM0NCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKcmVuZGVyX3Nwcml0ZV9ldmVudCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyOCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// render_sprite_event @ 0xc88b344  (FUN_0c3a2658)
+
+undefined4
+render_sprite_event(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x28,param_3,param_4,param_4);
+  return param_1;
+}
+
+

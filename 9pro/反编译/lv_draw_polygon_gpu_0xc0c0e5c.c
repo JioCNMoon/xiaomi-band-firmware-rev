@@ -1,1 +1,12 @@
-Ly8gbHZfZHJhd19wb2x5Z29uX2dwdSBAIDB4YzBjMGU1YyAgKHRodW1iKQoKdW5kZWZpbmVkNCBsdl9kcmF3X3BvbHlnb25fZ3B1KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyZDApID0gcGFyYW1fMTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// lv_draw_polygon_gpu @ 0xc0c0e5c  (thumb)
+
+undefined4 lv_draw_polygon_gpu(undefined4 param_1)
+
+{
+  int unaff_r4;
+  
+  *(undefined4 *)(unaff_r4 + 0x2d0) = param_1;
+  return param_1;
+}
+
+

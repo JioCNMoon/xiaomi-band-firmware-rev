@@ -1,1 +1,13 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfc2VuZF9zb25nbGlzdF9yZXNwb25zZSBAIDB4Yzk0NjEzMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWVkaWFfcHJvdG9jb2xfc2VuZF9zb25nbGlzdF9yZXNwb25zZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzk2ZmJlYyhwYXJhbV8yKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjVjKSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// media_protocol_send_songlist_response @ 0xc946130  (FUN_0c3a2658)
+
+void media_protocol_send_songlist_response(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c96fbec(param_2);
+  *(undefined4 *)(param_1 + 0x25c) = uVar1;
+  return;
+}
+
+

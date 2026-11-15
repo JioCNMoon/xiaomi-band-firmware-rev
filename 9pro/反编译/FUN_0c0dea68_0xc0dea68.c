@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMGRlYTY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBkZWE2OChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAoKihjb2RlICopKioodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDQpKShwYXJhbV8xLDAsMHgxMTgpOwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MTE0KSA9IDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0dea68  (thumb)
+
+void FUN_0c0dea68(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)**(undefined4 **)(param_1 + 4))(param_1,0,0x118);
+  *(undefined4 *)(iVar1 + 0x114) = 0;
+  return;
+}
+
+

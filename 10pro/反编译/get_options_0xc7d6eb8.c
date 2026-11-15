@@ -1,1 +1,10 @@
-Ly8gZ2V0X29wdGlvbnMgQCAweGM3ZDZlYjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldF9vcHRpb25zKHZvaWQpCgp7CiAgZnVuY18weDBjMWQ4MzRjKCk7CiAgcmV0dXJuOwp9CgoK
+// get_options @ 0xc7d6eb8  (FUN_0c3a2658)
+
+void get_options(void)
+
+{
+  func_0x0c1d834c();
+  return;
+}
+
+

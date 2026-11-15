@@ -1,1 +1,22 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTA1OWE4ICAodGh1bWIpCgppbnQgb25fY3JlYXRlKHVuZGVmaW5lZDQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgYnl0ZSAqcGJWYXIxOwogIAogIGlmICgqKGJ5dGUgKikqcGFyYW1fMSAtIDB4MzAgPCAxMCkgewogICAgcGFyYW1fMiA9IDA7CiAgICBkbyB7CiAgICAgIHBiVmFyMSA9IChieXRlICopKnBhcmFtXzE7CiAgICAgICpwYXJhbV8xID0gcGJWYXIxICsgMTsKICAgICAgcGFyYW1fMiA9IHBhcmFtXzIgKiAxMCArICgqcGJWYXIxIC0gMHgzMCk7CiAgICAgIGlmICg5IDwgcGJWYXIxWzFdIC0gMHgzMCkgewogICAgICAgIHJldHVybiBwYXJhbV8yOwogICAgICB9CiAgICB9IHdoaWxlIChwYXJhbV8yIDwgMHhjY2NjY2NjKTsKICB9CiAgcmV0dXJuIHBhcmFtXzI7Cn0KCgo=
+// on_create @ 0xc1059a8  (thumb)
+
+int on_create(undefined4 *param_1,int param_2)
+
+{
+  byte *pbVar1;
+  
+  if (*(byte *)*param_1 - 0x30 < 10) {
+    param_2 = 0;
+    do {
+      pbVar1 = (byte *)*param_1;
+      *param_1 = pbVar1 + 1;
+      param_2 = param_2 * 10 + (*pbVar1 - 0x30);
+      if (9 < pbVar1[1] - 0x30) {
+        return param_2;
+      }
+    } while (param_2 < 0xccccccc);
+  }
+  return param_2;
+}
+
+

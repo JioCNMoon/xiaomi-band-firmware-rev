@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDQyZjllICAodGh1bWIpCgp1aW50IEZVTl8wYzA0MmY5ZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCx1aW50IHBhcmFtXzUsCiAgICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV82KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdWludCB1VmFyMjsKICBjaGFyIGluX0NZOwogIAogIHVWYXIxID0gZnVuY18weDBjMDZlYzE4KHBhcmFtXzMpOwogIHVWYXIyID0gZnVuY18weDBjMDcyYTQwKHVWYXIxLHBhcmFtXzYscGFyYW1fNSA8PCAqKHNieXRlICopKHBhcmFtXzEgKyAweDIxKSk7CiAgdVZhcjIgPSB1VmFyMiAmIChpbnQpdVZhcjIgPj4gMHgyMDsKICBpZiAoaW5fQ1kgPT0gJ1wwJykgewogICAgdVZhcjIgPSBwYXJhbV81OwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+//  @ 0xc042f9e  (thumb)
+
+uint FUN_0c042f9e(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,uint param_5,
+                 undefined4 param_6)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  char in_CY;
+  
+  uVar1 = func_0x0c06ec18(param_3);
+  uVar2 = func_0x0c072a40(uVar1,param_6,param_5 << *(sbyte *)(param_1 + 0x21));
+  uVar2 = uVar2 & (int)uVar2 >> 0x20;
+  if (in_CY == '\0') {
+    uVar2 = param_5;
+  }
+  return uVar2;
+}
+
+

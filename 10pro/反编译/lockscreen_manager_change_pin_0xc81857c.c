@@ -1,1 +1,21 @@
-Ly8gbG9ja3NjcmVlbl9tYW5hZ2VyX2NoYW5nZV9waW4gQCAweGM4MTg1N2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxvY2tzY3JlZW5fbWFuYWdlcl9jaGFuZ2VfcGluKGludCBwYXJhbV8xLGJ5dGUgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjODU5ZWI4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMGMpKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgaWYgKChpbnQpKCh1aW50KSpwYXJhbV8yIDw8IDB4MWYpIDwgMCkgewogICAgICBwYXJhbV8yID0gKihieXRlICoqKShwYXJhbV8yICsgOCk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgcGFyYW1fMiA9IHBhcmFtXzIgKyAxOwogICAgfQogICAgZnVuY18weDBjN2EyNGE4KCoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgMTAwKSArIDB4YTQpLHBhcmFtXzIpOwogIH0KICByZXR1cm47Cn0KCgo=
+// lockscreen_manager_change_pin @ 0xc81857c  (FUN_0c3a2658)
+
+void lockscreen_manager_change_pin(int param_1,byte *param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c859eb8(*(undefined4 *)(param_1 + 0x10c));
+  if (iVar1 == 0) {
+    if ((int)((uint)*param_2 << 0x1f) < 0) {
+      param_2 = *(byte **)(param_2 + 8);
+    }
+    else {
+      param_2 = param_2 + 1;
+    }
+    func_0x0c7a24a8(*(undefined4 *)(*(int *)(param_1 + 100) + 0xa4),param_2);
+  }
+  return;
+}
+
+

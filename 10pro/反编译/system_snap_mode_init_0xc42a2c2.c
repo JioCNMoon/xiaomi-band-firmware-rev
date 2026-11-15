@@ -1,1 +1,38 @@
-Ly8gc3lzdGVtX3NuYXBfbW9kZV9pbml0IEAgMHhjNDJhMmMyICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzeXN0ZW1fc25hcF9tb2RlX2luaXQodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgYnl0ZSBiVmFyMjsKICAKICBpZiAoaVJhbTIwMTBlZDZjID09IDApIHsKICAgIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiOTNiMDgsMHgyY2I5NDA2YywweDJjZDFkZTU4KTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjOWQ5YTk0KDB4MWIwMDAwKTsKICBmdW5jXzB4MGM5ZDliNDgoMHgxYjAwMDApOwogIGlWYXIxID0gaVJhbTIwMTBlZDZjOwogIGJWYXIyID0gKihjaGFyICopKGlSYW0yMDEwZWQ2YyArIDB4MzApICsgMTsKICAqKGludCAqKShpUmFtMjAxMGVkNmMgKyAweDE4KSA9ICooaW50ICopKGlSYW0yMDEwZWQ2YyArIDB4MTgpICsgLTEwOwogICooYnl0ZSAqKShpVmFyMSArIDB4MzApID0gYlZhcjI7CiAgaWYgKGJWYXIyIDwgMykgewogICAgZG5kX3J1bGVfZnJvbV9qc29uKCk7CiAgICBpZiAodVJhbTIwMGNmNjk0ICE9IDAgfHwgdVJhbTIwMGNmNjk0IDwgKDUgPCB1UmFtMjAwY2Y2OTApKSB7CiAgICAgIGZ1bmNfMHgwYzk4MGE3MCgpOwogICAgICB1UmFtMjAwY2Y2OTAgPSA1OwogICAgICB1UmFtMjAwY2Y2OTQgPSAwOwogICAgfQogICAgaWYgKCooY2hhciAqKShpUmFtMjAxMGVkNmMgKyAweDMwKSAhPSAnXHgwMicpIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgZG5kX3J1bGVfc2xlZXBfaW5pdCgpOwogICAgcmV0dXJuOwogIH0KICBkbmRfcnVsZV9jb25kaXRpb25fdG9fanNvbigpOwogIGZ1bmNfMHgwYzlkYWJiYyh1UmFtMjAxMGVkNzAsdVJhbTIwMTBlZDc0LHVSYW0yMDEwZWQ3OCk7CiAgZnVuY18weDBjOWQ5ODYwKDB4MTQwMDAwKTsKICByZXR1cm47Cn0KCgo=
+// system_snap_mode_init @ 0xc42a2c2  (FUN_0c3a2658)
+
+void system_snap_mode_init(void)
+
+{
+  int iVar1;
+  byte bVar2;
+  
+  if (iRam2010ed6c == 0) {
+    func_0x0c130d20(3,0x2cb93b08,0x2cb9406c,0x2cd1de58);
+    return;
+  }
+  func_0x0c9d9a94(0x1b0000);
+  func_0x0c9d9b48(0x1b0000);
+  iVar1 = iRam2010ed6c;
+  bVar2 = *(char *)(iRam2010ed6c + 0x30) + 1;
+  *(int *)(iRam2010ed6c + 0x18) = *(int *)(iRam2010ed6c + 0x18) + -10;
+  *(byte *)(iVar1 + 0x30) = bVar2;
+  if (bVar2 < 3) {
+    dnd_rule_from_json();
+    if (uRam200cf694 != 0 || uRam200cf694 < (5 < uRam200cf690)) {
+      func_0x0c980a70();
+      uRam200cf690 = 5;
+      uRam200cf694 = 0;
+    }
+    if (*(char *)(iRam2010ed6c + 0x30) != '\x02') {
+      return;
+    }
+    dnd_rule_sleep_init();
+    return;
+  }
+  dnd_rule_condition_to_json();
+  func_0x0c9dabbc(uRam2010ed70,uRam2010ed74,uRam2010ed78);
+  func_0x0c9d9860(0x140000);
+  return;
+}
+
+

@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMmY2NTg0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzJmNjU4NChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICBpbnQgKnBpVmFyMzsKICBpbnQgKnBpVmFyNDsKICB1bmRlZmluZWQ4IHVWYXI1OwogIAogIHBpVmFyMiA9IChpbnQgKikweDIwMGIzNzYwOwogIGlWYXIxID0gMDsKICBwaVZhcjMgPSAoaW50ICopMHgyMDBiMzc2MDsKICBkbyB7CiAgICBpZiAoKChwaVZhcjJbNl0gPT0gcGFyYW1fMSkgJiYgKCpwaVZhcjIgIT0gMCkpICYmICgqcGlWYXIyID09IHBhcmFtXzIpKSB7CiAgICAgIHBpVmFyNCA9IChpbnQgKikoaVZhcjEgKiAweDIwICsgMHgyMDBiMzc2MCk7CiAgICAgIGJyZWFrOwogICAgfQogICAgcGlWYXI0ID0gcGlWYXIzOwogICAgaWYgKCgoKnBpVmFyMyAhPSAwKSAmJiAocGlWYXI0ID0gcGlWYXIyLCAqcGlWYXIyICE9IDApKSAmJgogICAgICAgKHBpVmFyNCA9IHBpVmFyMywgMCA8IHBpVmFyM1s0XSAtIHBpVmFyMls0XSkpIHsKICAgICAgcGlWYXI0ID0gcGlWYXIyOwogICAgfQogICAgaVZhcjEgPSBpVmFyMSArIDE7CiAgICBwaVZhcjIgPSBwaVZhcjIgKyA4OwogICAgcGlWYXIzID0gcGlWYXI0OwogIH0gd2hpbGUgKGlWYXIxICE9IDB4MTApOwogICpwaVZhcjQgPSBwYXJhbV8yOwogIGZ1bmNfMHgwYzQzNDlmMChwaVZhcjQgKyAxLHBhcmFtXzMsNixwaVZhcjIscGFyYW1fNCk7CiAgcGlWYXI0WzZdID0gcGFyYW1fMTsKICB1VmFyNSA9IGZ1bmNfMHgwYzAzYTkwYSgpOwogICoodW5kZWZpbmVkOCAqKShwaVZhcjQgKyA0KSA9IHVWYXI1OwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc2f6584  (thumb)
+
+undefined4 FUN_0c2f6584(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int *piVar2;
+  int *piVar3;
+  int *piVar4;
+  undefined8 uVar5;
+  
+  piVar2 = (int *)0x200b3760;
+  iVar1 = 0;
+  piVar3 = (int *)0x200b3760;
+  do {
+    if (((piVar2[6] == param_1) && (*piVar2 != 0)) && (*piVar2 == param_2)) {
+      piVar4 = (int *)(iVar1 * 0x20 + 0x200b3760);
+      break;
+    }
+    piVar4 = piVar3;
+    if (((*piVar3 != 0) && (piVar4 = piVar2, *piVar2 != 0)) &&
+       (piVar4 = piVar3, 0 < piVar3[4] - piVar2[4])) {
+      piVar4 = piVar2;
+    }
+    iVar1 = iVar1 + 1;
+    piVar2 = piVar2 + 8;
+    piVar3 = piVar4;
+  } while (iVar1 != 0x10);
+  *piVar4 = param_2;
+  func_0x0c4349f0(piVar4 + 1,param_3,6,piVar2,param_4);
+  piVar4[6] = param_1;
+  uVar5 = func_0x0c03a90a();
+  *(undefined8 *)(piVar4 + 4) = uVar5;
+  return 0;
+}
+
+

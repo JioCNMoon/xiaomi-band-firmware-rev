@@ -1,1 +1,16 @@
-Ly8gaGVhcnRyYXRlX25vdGlmeV9icG0gQCAweGMwNTIwOTYgICh0aHVtYikKCnZvaWQgaGVhcnRyYXRlX25vdGlmeV9icG0KICAgICAgICAgICAgICAgKHVuZGVmaW5lZDIgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDIgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQyIHVTdGFja19jOwogIHVuZGVmaW5lZDIgdVN0YWNrX2E7CiAgCiAgdVN0YWNrX2MgPSBwYXJhbV8xOwogIHVTdGFja19hID0gcGFyYW1fNDsKICBiaW5kX25ld19waG9uZV9zdGFnZV8xKDB4NjA0LDAsJnVTdGFja19jKTsKICByZXR1cm47Cn0KCgo=
+// heartrate_notify_bpm @ 0xc052096  (thumb)
+
+void heartrate_notify_bpm
+               (undefined2 param_1,undefined4 param_2,undefined4 param_3,undefined2 param_4)
+
+{
+  undefined2 uStack_c;
+  undefined2 uStack_a;
+  
+  uStack_c = param_1;
+  uStack_a = param_4;
+  bind_new_phone_stage_1(0x604,0,&uStack_c);
+  return;
+}
+
+

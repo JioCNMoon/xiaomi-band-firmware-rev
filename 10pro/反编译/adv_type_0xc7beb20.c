@@ -1,1 +1,10 @@
-Ly8gYWR2X3R5cGUgQCAweGM3YmViMjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFkdl90eXBlKHZvaWQpCgp7CiAgZnVuY18weDBjN2JmNWE0KCk7CiAgcmV0dXJuOwp9CgoK
+// adv_type @ 0xc7beb20  (FUN_0c3a2658)
+
+void adv_type(void)
+
+{
+  func_0x0c7bf5a4();
+  return;
+}
+
+

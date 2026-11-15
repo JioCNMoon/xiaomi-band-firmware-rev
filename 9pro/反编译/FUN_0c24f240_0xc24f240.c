@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMjRmMjQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzI0ZjI0MCh2b2lkKQoKewogIHVSYW0yMDBjZDMxMCA9IGZ1bmNfMHgwYzA2NDVlMCgweDJjNmFkZjExKTsKICB1UmFtMjAwY2NmMjQgPSAweDIwMGNkMzEwOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc24f240  (thumb)
+
+void FUN_0c24f240(void)
+
+{
+  uRam200cd310 = func_0x0c0645e0(0x2c6adf11);
+  uRam200ccf24 = 0x200cd310;
+  return;
+}
+
+

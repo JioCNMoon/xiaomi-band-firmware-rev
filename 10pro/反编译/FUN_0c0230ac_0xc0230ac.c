@@ -1,1 +1,38 @@
-Ly8gRlVOXzBjMDIzMGFjIEAgMHhjMDIzMGFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwMjMwYWModWludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVpbnQgdVZhcjE7CiAgCiAgaWYgKHBhcmFtXzEgPT0gMHgxOCkgewogICAgdVJhbTQwMDAwMTU4ID0gdVJhbTQwMDAwMTU4ICYgMHhmZmZmZmYxZiB8IDB4MTA7CiAgfQogIGVsc2UgaWYgKHBhcmFtXzEgPT0gMHgzMCkgewogICAgdVJhbTQwMDAwMTU4ID0gdVJhbTQwMDAwMTU4ICYgMHhmZmZmZmY2ZiB8IDB4NjA7CiAgfQogIGVsc2UgaWYgKHBhcmFtXzEgPT0gMHg2MCkgewogICAgdVJhbTQwMDAwMTU4ID0gdVJhbTQwMDAwMTU4ICYgMHhmZmZmZmY0ZiB8IDB4NDA7CiAgfQogIGVsc2UgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgZnVuY18weDBjMDI5M2Y0KDAsMyk7CiAgICB1VmFyMSA9IChwYXJhbV8xICsgMTk5KSAvIHBhcmFtXzEgJiAweGZmOwogICAgaWYgKHVWYXIxIDwgMikgewogICAgICB1UmFtNDAwMDAxNTggPSB1UmFtNDAwMDAxNTggJiAweGZmZmZmZjhlIHwgMHgxODA7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjEgPSB1VmFyMSAtIDIgJiAweGZmOwogICAgICBpZiAoMiA8IHVWYXIxKSB7CiAgICAgICAgdVZhcjEgPSAzOwogICAgICB9CiAgICAgIHVSYW00MDAwMDE1OCA9IHVSYW00MDAwMDE1OCAmIDB4ZmZmZmY4OGYgfCB1VmFyMSA8PCA5IHwgMHg4MTsKICAgIH0KICB9CiAgaWYgKCh1UmFtNDAwMDAxNTggJiAweDgwKSAhPSAwKSB7CiAgICByZXR1cm47CiAgfQogICgqKGNvZGUgKikmVU5LXzBjMGMxZTY1KSgwLDMscGFyYW1fMyxwYXJhbV80KTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c0230ac @ 0xc0230ac  (FUN_0c3a2658)
+
+void FUN_0c0230ac(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  
+  if (param_1 == 0x18) {
+    uRam40000158 = uRam40000158 & 0xffffff1f | 0x10;
+  }
+  else if (param_1 == 0x30) {
+    uRam40000158 = uRam40000158 & 0xffffff6f | 0x60;
+  }
+  else if (param_1 == 0x60) {
+    uRam40000158 = uRam40000158 & 0xffffff4f | 0x40;
+  }
+  else if (param_1 != 0) {
+    func_0x0c0293f4(0,3);
+    uVar1 = (param_1 + 199) / param_1 & 0xff;
+    if (uVar1 < 2) {
+      uRam40000158 = uRam40000158 & 0xffffff8e | 0x180;
+    }
+    else {
+      uVar1 = uVar1 - 2 & 0xff;
+      if (2 < uVar1) {
+        uVar1 = 3;
+      }
+      uRam40000158 = uRam40000158 & 0xfffff88f | uVar1 << 9 | 0x81;
+    }
+  }
+  if ((uRam40000158 & 0x80) != 0) {
+    return;
+  }
+  (*(code *)&UNK_0c0c1e65)(0,3,param_3,param_4);
+  return;
+}
+
+

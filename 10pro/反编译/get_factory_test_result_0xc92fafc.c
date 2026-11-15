@@ -1,1 +1,11 @@
-Ly8gZ2V0X2ZhY3RvcnlfdGVzdF9yZXN1bHQgQCAweGM5MmZhZmMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogZ2V0X2ZhY3RvcnlfdGVzdF9yZXN1bHQodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkYjU0ZjQ7CiAgbmZjX25mY2lkX2NhcGFiaWxpdHlfc2V0X2NhbGxiYWNrKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// get_factory_test_result @ 0xc92fafc  (FUN_0c3a2658)
+
+undefined4 * get_factory_test_result(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cdb54f4;
+  nfc_nfcid_capability_set_callback();
+  return param_1;
+}
+
+

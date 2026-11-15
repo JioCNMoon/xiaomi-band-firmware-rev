@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjM2JkMmY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiZDJmOCh2b2lkKQoKewogIGNvZGUgKnBjVmFyMTsKICAKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBEb2VzIG5vdCByZXR1cm4gKi8KICBwY1ZhcjEgPSAoY29kZSAqKXNvZnR3YXJlX3VkZigweGZmLDB4YzNiZDJmYyk7CiAgKCpwY1ZhcjEpKCk7Cn0KCgo=
+//  @ 0xc3bd2f8  (thumb)
+
+void FUN_0c3bd2f8(void)
+
+{
+  code *pcVar1;
+  
+                    /* WARNING: Does not return */
+  pcVar1 = (code *)software_udf(0xff,0xc3bd2fc);
+  (*pcVar1)();
+}
+
+

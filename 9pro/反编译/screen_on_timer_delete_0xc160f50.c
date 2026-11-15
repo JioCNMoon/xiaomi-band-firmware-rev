@@ -1,1 +1,18 @@
-Ly8gc2NyZWVuX29uX3RpbWVyX2RlbGV0ZSBAIDB4YzE2MGY1MCAgKHRodW1iKQoKdm9pZCBzY3JlZW5fb25fdGltZXJfZGVsZXRlKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKUZVTl8wYzE0ZGE2OChwYXJhbV8xLDB4YyxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgaWYgKHB1VmFyMSAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgcHVWYXIxWzFdID0gcGFyYW1fMzsKICAgIHB1VmFyMVsyXSA9IHBhcmFtXzQ7CiAgICAqcHVWYXIxID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDEwKTsKICAgICoodW5kZWZpbmVkNCAqKikocGFyYW1fMiArIDB4MTApID0gcHVWYXIxOwogIH0KICByZXR1cm47Cn0KCgo=
+// screen_on_timer_delete @ 0xc160f50  (thumb)
+
+void screen_on_timer_delete(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)FUN_0c14da68(param_1,0xc,param_3,param_4,param_4);
+  if (puVar1 != (undefined4 *)0x0) {
+    puVar1[1] = param_3;
+    puVar1[2] = param_4;
+    *puVar1 = *(undefined4 *)(param_2 + 0x10);
+    *(undefined4 **)(param_2 + 0x10) = puVar1;
+  }
+  return;
+}
+
+

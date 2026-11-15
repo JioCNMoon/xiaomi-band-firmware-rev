@@ -1,1 +1,11 @@
-Ly8gY2hhcmdlX3Rlc3QgQCAweGMxYzc0MmMgICh0aHVtYikKCnVuZGVmaW5lZDQgY2hhcmdlX3Rlc3QodW5kZWZpbmVkNCBwYXJhbV8xLGludCAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgKnBhcmFtXzIgPSBwYXJhbV80ICsgMTsKICBwYXJhbV8yWzFdID0gcGFyYW1fMlsxXSArIDE7CiAgcmV0dXJuIDA7Cn0KCgo=
+// charge_test @ 0xc1c742c  (thumb)
+
+undefined4 charge_test(undefined4 param_1,int *param_2,undefined4 param_3,int param_4)
+
+{
+  *param_2 = param_4 + 1;
+  param_2[1] = param_2[1] + 1;
+  return 0;
+}
+
+

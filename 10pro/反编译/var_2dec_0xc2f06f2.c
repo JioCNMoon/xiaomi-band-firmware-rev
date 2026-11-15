@@ -1,1 +1,21 @@
-Ly8gdmFyXzJkZWMgQCAweGMyZjA2ZjIgIChGVU5fMGMzYTI2NTgpCgpjaGFyIHZhcl8yZGVjKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgY2hhciBjVmFyMTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMmQ0IFsxMl07CiAgY2hhciBjU3RhY2tfMmM4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI5ODsKICB1bmRlZmluZWQ0IHVTdGFja18yOTQ7CiAgCiAgdVN0YWNrXzI5OCA9IHBhcmFtXzFbMl07CiAgdVN0YWNrXzI5NCA9IDA7CiAgY1ZhcjEgPSBmdW5jXzB4MGMyZWM0N2MoKnBhcmFtXzEsYXVTdGFja18yZDQsMHg4Mik7CiAgaWYgKGNWYXIxID09ICdcMCcpIHsKICAgIGNWYXIxID0gY1N0YWNrXzJjODsKICB9CiAgcmV0dXJuIGNWYXIxOwp9CgoK
+// var_2dec @ 0xc2f06f2  (FUN_0c3a2658)
+
+char var_2dec(undefined4 *param_1)
+
+{
+  char cVar1;
+  undefined1 auStack_2d4 [12];
+  char cStack_2c8;
+  undefined4 uStack_298;
+  undefined4 uStack_294;
+  
+  uStack_298 = param_1[2];
+  uStack_294 = 0;
+  cVar1 = func_0x0c2ec47c(*param_1,auStack_2d4,0x82);
+  if (cVar1 == '\0') {
+    cVar1 = cStack_2c8;
+  }
+  return cVar1;
+}
+
+

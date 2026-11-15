@@ -1,1 +1,37 @@
-Ly8gcmVhZF9zcG9ydF9yZWNvcmRfaW5kZXhfaGVhZCBAIDB4YzQzMWY5MCAgKHRodW1iKQoKdm9pZCByZWFkX3Nwb3J0X3JlY29yZF9pbmRleF9oZWFkKHZvaWQpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIGludCBpbl9yMzsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIGJvb2wgaW5fWlI7CiAgYm9vbCBpbl9DWTsKICAKICBpZiAoIWluX0NZIHx8IGluX1pSKSB7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQ291bGQgbm90IHJlY292ZXIganVtcHRhYmxlIGF0IDB4MGM0MzFmOTIuIFRvbyBtYW55IGJyYW5jaGVzICovCiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVHJlYXRpbmcgaW5kaXJlY3QganVtcCBhcyBjYWxsICovCiAgICAoKihjb2RlICopKCh1aW50KSooYnl0ZSAqKShpbl9yMyArIDB4YzQzMWY5NikgKiAyICsgMHhjNDMxZjk2KSkoKTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMWUxN2Q4KCk7CiAgdVZhcjIgPSBmdW5jXzB4MGMxZGViYmMoKTsKICBmdW5jXzB4MGMyZWVlMTQodVZhcjIsMHgyMDBjZWI2MCwweGNjLDApOwogIHNWYXIxID0gKihzaG9ydCAqKSh1bmFmZl9yNiArIDQpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDgpID0gMDsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweGMpID0gMDsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDEwKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxNCkgPSAwOwogIHVWYXIzID0gZnVuY18weDBjMjliNmQwKChpbnQpc1ZhcjEpOwogIGZ1bmNfMHgwYzA2ODM1MCh1bmFmZl9yNyArIDgsMHhmLDB4MmM2YzFlNTUsdVZhcjMpOwogIGZ1bmNfMHgwYzFlM2UwOCh1VmFyMix1bmFmZl9yNyArIDgpOwogIGZ1bmNfMHgwYzFjMzA4YSh1VmFyMiwyLDApOwogIGZ1bmNfMHgwYzFiYzhiOCh1VmFyMik7CiAgcmV0dXJuOwp9CgoK
+// read_sport_record_index_head @ 0xc431f90  (thumb)
+
+void read_sport_record_index_head(void)
+
+{
+  short sVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  int in_r3;
+  int unaff_r6;
+  int unaff_r7;
+  bool in_ZR;
+  bool in_CY;
+  
+  if (!in_CY || in_ZR) {
+                    /* WARNING: Could not recover jumptable at 0x0c431f92. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*(code *)((uint)*(byte *)(in_r3 + 0xc431f96) * 2 + 0xc431f96))();
+    return;
+  }
+  func_0x0c1e17d8();
+  uVar2 = func_0x0c1debbc();
+  func_0x0c2eee14(uVar2,0x200ceb60,0xcc,0);
+  sVar1 = *(short *)(unaff_r6 + 4);
+  *(undefined4 *)(unaff_r7 + 8) = 0;
+  *(undefined4 *)(unaff_r7 + 0xc) = 0;
+  *(undefined4 *)(unaff_r7 + 0x10) = 0;
+  *(undefined4 *)(unaff_r7 + 0x14) = 0;
+  uVar3 = func_0x0c29b6d0((int)sVar1);
+  func_0x0c068350(unaff_r7 + 8,0xf,0x2c6c1e55,uVar3);
+  func_0x0c1e3e08(uVar2,unaff_r7 + 8);
+  func_0x0c1c308a(uVar2,2,0);
+  func_0x0c1bc8b8(uVar2);
+  return;
+}
+
+

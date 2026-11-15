@@ -1,1 +1,14 @@
-Ly8gYmVzX25hbmRfbG9jayBAIDB4YzUxMjU5YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKYmVzX25hbmRfbG9jayh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzRjOTFmOCgweDJjZDJjYWQwLHBhcmFtXzEscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIGZ1bmNfMHgwYzRjN2Q0MCh1VmFyMSwwKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// bes_nand_lock @ 0xc51259c  (FUN_0c3a2658)
+
+undefined4
+bes_nand_lock(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c4c91f8(0x2cd2cad0,param_1,param_3,param_4,param_4);
+  func_0x0c4c7d40(uVar1,0);
+  return uVar1;
+}
+
+

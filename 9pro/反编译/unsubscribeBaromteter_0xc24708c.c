@@ -1,1 +1,13 @@
-Ly8gdW5zdWJzY3JpYmVCYXJvbXRldGVyIEAgMHhjMjQ3MDhjICAodGh1bWIpCgp2b2lkIHVuc3Vic2NyaWJlQmFyb210ZXRlcih2b2lkKQoKewogIHVSYW0yMDBjYzk5MCA9IGZ1bmNfMHgwYzA2NDVlMCgweDJjNmFjMDVjKTsKICB1UmFtMjAwY2M5YzQgPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzZhYzA3Mik7CiAgdVJhbTIwMGNjOWM4ID0gZnVuY18weDBjMDY0NWUwKDB4MmM2YWMwODcpOwogIHVSYW0yMDBjYzk4YyA9IGZ1bmNfMHgwYzA2NDVlMCgweDJjNmE4YmRkKTsKICByZXR1cm47Cn0KCgo=
+// unsubscribeBaromteter @ 0xc24708c  (thumb)
+
+void unsubscribeBaromteter(void)
+
+{
+  uRam200cc990 = func_0x0c0645e0(0x2c6ac05c);
+  uRam200cc9c4 = func_0x0c0645e0(0x2c6ac072);
+  uRam200cc9c8 = func_0x0c0645e0(0x2c6ac087);
+  uRam200cc98c = func_0x0c0645e0(0x2c6a8bdd);
+  return;
+}
+
+

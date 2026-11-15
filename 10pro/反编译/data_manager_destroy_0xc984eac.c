@@ -1,1 +1,11 @@
-Ly8gZGF0YV9tYW5hZ2VyX2Rlc3Ryb3kgQCAweGM5ODRlYWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRhdGFfbWFuYWdlcl9kZXN0cm95KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjY2FhOTc0LDB4MmNjYWE2MzQsMHgyY2RiOTk0NCxwYXJhbV8xKTsKICBmdW5jXzB4MGM5ODRkYmMocGFyYW1fMSwweDIwMGViNDhjKTsKICByZXR1cm47Cn0KCgo=
+// data_manager_destroy @ 0xc984eac  (FUN_0c3a2658)
+
+void data_manager_destroy(undefined4 param_1)
+
+{
+  func_0x0c130d20(6,0x2ccaa974,0x2ccaa634,0x2cdb9944,param_1);
+  func_0x0c984dbc(param_1,0x200eb48c);
+  return;
+}
+
+

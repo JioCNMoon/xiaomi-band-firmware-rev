@@ -1,1 +1,10 @@
-Ly8gc2Nyb2xsX3RvIEAgMHhjN2Q2YjFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzY3JvbGxfdG8odm9pZCkKCnsKICBmdW5jXzB4MGMxZjA0NGMoKTsKICByZXR1cm47Cn0KCgo=
+// scroll_to @ 0xc7d6b1c  (FUN_0c3a2658)
+
+void scroll_to(void)
+
+{
+  func_0x0c1f044c();
+  return;
+}
+
+

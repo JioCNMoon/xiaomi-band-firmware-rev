@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMWU0ZmI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFlNGZiNChpbnQgcGFyYW1fMSkKCnsKICBzaG9ydCBzVmFyMTsKICB1c2hvcnQgdVZhcjI7CiAgc2hvcnQgc1ZhcjM7CiAgaW50IGlWYXI0OwogIHVuZGVmaW5lZDQgdVZhcjU7CiAgdWludCB1VmFyNjsKICB1aW50IHVWYXI3OwogIAogIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4MmEpIDw8IDB4MWYpIDwgMCkgewogICAgdVZhcjYgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgyNCkgLyA3OwogICAgdVZhcjIgPSAoc2hvcnQpdVZhcjYgKyAoc2hvcnQpKHVWYXI2IDw8IDEpOwogICAgdVZhcjcgPSAoKHVpbnQpKih1c2hvcnQgKikocGFyYW1fMSArIDB4MjYpIC0gdVZhcjYgKiAoKih1c2hvcnQgKikocGFyYW1fMSArIDB4MjYpIC8gdVZhcjYpKSArCiAgICAgICAgICAgICh1aW50KXVWYXIyOwogICAgc1ZhcjEgPSAoc2hvcnQpdVZhcjc7CiAgICAqKHNob3J0ICopKHBhcmFtXzEgKyAweDI2KSA9IHNWYXIxOwogICAgKih1c2hvcnQgKikocGFyYW1fMSArIDB4MjgpID0gKHNWYXIxIC0gKHNob3J0KXVWYXI2ICogKHNob3J0KSgodVZhcjcgJiAweGZmZmYpIC8gdVZhcjYpKSArIHVWYXIyCiAgICA7CiAgICBpVmFyNCA9IGZ1bmNfMHgwYzFiYTdmNihwYXJhbV8xLDApOwogICAgc1ZhcjMgPSBmdW5jXzB4MGMxYmE4MTAocGFyYW1fMSwwKTsKICAgIHNWYXIxID0gKihzaG9ydCAqKShpVmFyNCArIDgpOwogICAgaVZhcjQgPSBmdW5jXzB4MGMxYmIwMjQocGFyYW1fMSk7CiAgICB1VmFyNSA9IGZ1bmNfMHgwYzFkMWViMChwYXJhbV8xKTsKICAgIGZ1bmNfMHgwYzFiOTBmZSh1VmFyNSwoaW50KShzaG9ydCkoKChzaG9ydCkoaVZhcjQgLyAyKSAtIHNWYXIxIC8gMikgLQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICooc2hvcnQgKikocGFyYW1fMSArIDB4MjYpICogKHNWYXIxICsgc1ZhcjMpKSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc1e4fb4  (thumb)
+
+void FUN_0c1e4fb4(int param_1)
+
+{
+  short sVar1;
+  ushort uVar2;
+  short sVar3;
+  int iVar4;
+  undefined4 uVar5;
+  uint uVar6;
+  uint uVar7;
+  
+  if ((int)((uint)*(byte *)(param_1 + 0x2a) << 0x1f) < 0) {
+    uVar6 = *(ushort *)(param_1 + 0x24) / 7;
+    uVar2 = (short)uVar6 + (short)(uVar6 << 1);
+    uVar7 = ((uint)*(ushort *)(param_1 + 0x26) - uVar6 * (*(ushort *)(param_1 + 0x26) / uVar6)) +
+            (uint)uVar2;
+    sVar1 = (short)uVar7;
+    *(short *)(param_1 + 0x26) = sVar1;
+    *(ushort *)(param_1 + 0x28) = (sVar1 - (short)uVar6 * (short)((uVar7 & 0xffff) / uVar6)) + uVar2
+    ;
+    iVar4 = func_0x0c1ba7f6(param_1,0);
+    sVar3 = func_0x0c1ba810(param_1,0);
+    sVar1 = *(short *)(iVar4 + 8);
+    iVar4 = func_0x0c1bb024(param_1);
+    uVar5 = func_0x0c1d1eb0(param_1);
+    func_0x0c1b90fe(uVar5,(int)(short)(((short)(iVar4 / 2) - sVar1 / 2) -
+                                      *(short *)(param_1 + 0x26) * (sVar1 + sVar3)));
+  }
+  return;
+}
+
+

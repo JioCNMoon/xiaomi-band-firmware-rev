@@ -1,1 +1,18 @@
-Ly8gcmVuZGVyZXJfc2V0X3dpZGdldCBAIDB4YzM4ZTVhNiAgKHRodW1iKQoKdm9pZCByZW5kZXJlcl9zZXRfd2lkZ2V0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkMSBwYXJhbV80KQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCBhdVN0YWNrXzFjIFsyXTsKICAKICBhdVN0YWNrXzFjWzBdID0gcGFyYW1fMjsKICBwdVZhcjEgPSAodW5kZWZpbmVkMSAqKXJlbmRlcmVyX3JlZnJlc2hfYXN5bmNfcmVuZGVyKHBhcmFtXzEgKyAweDIxMCxhdVN0YWNrXzFjKTsKICAqcHVWYXIxID0gcGFyYW1fNDsKICBpVmFyMiA9IHJlbmRlcmVyX3JlZnJlc2hfYXN5bmNfcmVuZGVyKHBhcmFtXzEgKyAweDIxMCxhdVN0YWNrXzFjKTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjIgKyA0KSA9IHBhcmFtXzM7CiAgcmV0dXJuOwp9CgoK
+// renderer_set_widget @ 0xc38e5a6  (thumb)
+
+void renderer_set_widget(int param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  undefined4 auStack_1c [2];
+  
+  auStack_1c[0] = param_2;
+  puVar1 = (undefined1 *)renderer_refresh_async_render(param_1 + 0x210,auStack_1c);
+  *puVar1 = param_4;
+  iVar2 = renderer_refresh_async_render(param_1 + 0x210,auStack_1c);
+  *(undefined4 *)(iVar2 + 4) = param_3;
+  return;
+}
+
+

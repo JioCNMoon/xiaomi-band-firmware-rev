@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjNDBjMDY2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwYzA2Nih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICB1bmRlZmluZWQ0ICp1bmFmZl9yOTsKICBpbnQgdW5hZmZfcjExOwogIGZsb2F0IGZWYXIxOwogIHVuZGVmaW5lZDEgaW5fc3RhY2tfMDAwMDAwMGM7CiAgCiAgZlZhcjEgPSAoZmxvYXQpZnVuY18weDBjM2Y0NGJjKCoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNiArIDB4MmUpLHBhcmFtXzIscGFyYW1fMyArIDB4YzQwYzA2ZSk7CiAgaWYgKGZWYXIxIDwgNDAuMCAhPSBOQU4oZlZhcjEpKSB7CiAgICB1bmFmZl9yOVstMl0gPSB1bmFmZl9yNTsKICAgIHVuYWZmX3I5Wy0xXSA9IHVuYWZmX3I2OwogICAgZnVuY18weDBjMThiM2UwKDIsMHgyYzc1ZTU4MiwweDJjNzYzZTRjLDB4NDkpOwogIH0KICAqdW5hZmZfcjkgPSAwOwogIHVuYWZmX3I5WzFdID0gMDsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDliMCkgPSB1bmFmZl9yNTsKICAqKGludCAqKSh1bmFmZl9yMTEgKyA0KSA9IHVuYWZmX3I2OwogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDQpID0gMTsKICBpZiAoKihpbnQgKikodW5hZmZfcjQgKyAweGMpICE9IDApIHsKICAgIGZ1bmNfMHgwYzQ2NjBmMCgpOwogIH0KICBpZiAoKCooY2hhciAqKSh1bmFmZl9yNCArIDYpICE9ICdcMCcpICYmICgqKGNoYXIgKikodW5hZmZfcjQgKyA3KSA9PSAnXDAnKSkgewogICAgZnVuY18weDBjNDYxYzIwKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4YyksOSk7CiAgfQogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDB4OWQwKSA9IGluX3N0YWNrXzAwMDAwMDBjOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc40c066  (thumb)
+
+void FUN_0c40c066(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int unaff_r4;
+  undefined4 unaff_r5;
+  int unaff_r6;
+  undefined4 *unaff_r9;
+  int unaff_r11;
+  float fVar1;
+  undefined1 in_stack_0000000c;
+  
+  fVar1 = (float)func_0x0c3f44bc(*(undefined2 *)(unaff_r6 + 0x2e),param_2,param_3 + 0xc40c06e);
+  if (fVar1 < 40.0 != NAN(fVar1)) {
+    unaff_r9[-2] = unaff_r5;
+    unaff_r9[-1] = unaff_r6;
+    func_0x0c18b3e0(2,0x2c75e582,0x2c763e4c,0x49);
+  }
+  *unaff_r9 = 0;
+  unaff_r9[1] = 0;
+  *(undefined4 *)(unaff_r4 + 0x9b0) = unaff_r5;
+  *(int *)(unaff_r11 + 4) = unaff_r6;
+  *(undefined1 *)(unaff_r4 + 4) = 1;
+  if (*(int *)(unaff_r4 + 0xc) != 0) {
+    func_0x0c4660f0();
+  }
+  if ((*(char *)(unaff_r4 + 6) != '\0') && (*(char *)(unaff_r4 + 7) == '\0')) {
+    func_0x0c461c20(*(undefined4 *)(unaff_r4 + 0xc),9);
+  }
+  *(undefined1 *)(unaff_r4 + 0x9d0) = in_stack_0000000c;
+  return;
+}
+
+

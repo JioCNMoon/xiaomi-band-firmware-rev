@@ -1,1 +1,15 @@
-Ly8gc3lzdGVtX3NlbnNvcl9vbkNyZWF0ZSBAIDB4YzE4YWZlNiAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgc3lzdGVtX3NlbnNvcl9vbkNyZWF0ZSh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzE4YTAwYygpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICByZXR1cm4gMDsKICB9CiAgcmV0dXJuIDB4ZmZmZjlmMDA7Cn0KCgo=
+// system_sensor_onCreate @ 0xc18afe6  (FUN_0c3a2658)
+
+undefined4 system_sensor_onCreate(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c18a00c();
+  if (iVar1 == 0) {
+    return 0;
+  }
+  return 0xffff9f00;
+}
+
+

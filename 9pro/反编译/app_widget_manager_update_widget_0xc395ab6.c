@@ -1,1 +1,10 @@
-Ly8gYXBwX3dpZGdldF9tYW5hZ2VyX3VwZGF0ZV93aWRnZXQgQCAweGMzOTVhYjYgICh0aHVtYikKCnZvaWQgYXBwX3dpZGdldF9tYW5hZ2VyX3VwZGF0ZV93aWRnZXQodm9pZCkKCnsKICBmdW5jXzB4MGMzOGRmZDAoKTsKICByZXR1cm47Cn0KCgo=
+// app_widget_manager_update_widget @ 0xc395ab6  (thumb)
+
+void app_widget_manager_update_widget(void)
+
+{
+  func_0x0c38dfd0();
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gd2F0Y2hmYWNlX3NldF9mYWtlX3RpbWUgQCAweGMzOGRjOGUgICh0aHVtYikKCmludCB3YXRjaGZhY2Vfc2V0X2Zha2VfdGltZShpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxODc1MTgocGFyYW1fMSArIDB4MjApOwogIGZ1bmNfMHgwYzE4NzUxOChwYXJhbV8xICsgMHgxNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// watchface_set_fake_time @ 0xc38dc8e  (thumb)
+
+int watchface_set_fake_time(int param_1)
+
+{
+  func_0x0c187518(param_1 + 0x20);
+  func_0x0c187518(param_1 + 0x14);
+  return param_1;
+}
+
+

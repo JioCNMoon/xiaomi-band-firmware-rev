@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMWQ3OWY2ICAodGh1bWIpCgppbnQgRlVOXzBjMWQ3OWY2KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICByZXR1cm4gcGFyYW1fMyAqIHBhcmFtXzEgKyBwYXJhbV8xOwp9CgoK
+//  @ 0xc1d79f6  (thumb)
+
+int FUN_0c1d79f6(int param_1,undefined4 param_2,int param_3)
+
+{
+  return param_3 * param_1 + param_1;
+}
+
+

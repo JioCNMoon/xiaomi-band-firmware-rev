@@ -1,1 +1,31 @@
-Ly8gIEAgMHhjMGJkZmQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBiZGZkOChpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQsY2hhciBwYXJhbV81KQoKewogIGludCBpVmFyMTsKICAKICBpZiAoKihzaG9ydCAqKSgoaW50KXBhcmFtXzEgKyAweDEyZSkgIT0gMCkgewogICAgaWYgKCgqKGludCAqKSgqKGludCAqKSgqcGFyYW1fMSArIDB4NjApICsgMHg0MCkgIT0gMHgyOCkgfHwKICAgICAgICgqKGNoYXIgKikoKGludClwYXJhbV8xICsgMHgyNjcpID09ICdcMCcpKSB7CiAgICAgICooaW50ICopKHBhcmFtXzFbMHgxZl0gKyBwYXJhbV8yICogOCkgPSBwYXJhbV8zICsgKihpbnQgKikocGFyYW1fMVsweDFmXSArIHBhcmFtXzIgKiA4KTsKICAgIH0KICAgIGlmIChwYXJhbV81ICE9ICdcMCcpIHsKICAgICAgKihieXRlICopKHBhcmFtXzFbMHgyMV0gKyBwYXJhbV8yKSA9ICooYnl0ZSAqKShwYXJhbV8xWzB4MjFdICsgcGFyYW1fMikgfCA4OwogICAgfQogIH0KICBpZiAoKHNob3J0KXBhcmFtXzFbMHg0Y10gIT0gMCkgewogICAgaWYgKCgoKCooaW50ICopKCooaW50ICopKCpwYXJhbV8xICsgMHg2MCkgKyAweDQwKSAhPSAweDI4KSB8fAogICAgICAgICAoKihjaGFyICopKChpbnQpcGFyYW1fMSArIDB4MjY3KSA9PSAnXDAnKSkgfHwgKChjaGFyKXBhcmFtXzFbMHg5YV0gPT0gJ1wwJykpIHx8CiAgICAgICAoKihjaGFyICopKChpbnQpcGFyYW1fMSArIDB4MjY5KSA9PSAnXDAnKSkgewogICAgICBpVmFyMSA9IHBhcmFtXzFbMHgxZl0gKyBwYXJhbV8yICogODsKICAgICAgKihpbnQgKikoaVZhcjEgKyA0KSA9IHBhcmFtXzQgKyAqKGludCAqKShpVmFyMSArIDQpOwogICAgfQogICAgaWYgKHBhcmFtXzUgIT0gJ1wwJykgewogICAgICAqKGJ5dGUgKikocGFyYW1fMVsweDIxXSArIHBhcmFtXzIpID0gKihieXRlICopKHBhcmFtXzFbMHgyMV0gKyBwYXJhbV8yKSB8IDB4MTA7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc0bdfd8  (thumb)
+
+void FUN_0c0bdfd8(int *param_1,int param_2,int param_3,int param_4,char param_5)
+
+{
+  int iVar1;
+  
+  if (*(short *)((int)param_1 + 0x12e) != 0) {
+    if ((*(int *)(*(int *)(*param_1 + 0x60) + 0x40) != 0x28) ||
+       (*(char *)((int)param_1 + 0x267) == '\0')) {
+      *(int *)(param_1[0x1f] + param_2 * 8) = param_3 + *(int *)(param_1[0x1f] + param_2 * 8);
+    }
+    if (param_5 != '\0') {
+      *(byte *)(param_1[0x21] + param_2) = *(byte *)(param_1[0x21] + param_2) | 8;
+    }
+  }
+  if ((short)param_1[0x4c] != 0) {
+    if ((((*(int *)(*(int *)(*param_1 + 0x60) + 0x40) != 0x28) ||
+         (*(char *)((int)param_1 + 0x267) == '\0')) || ((char)param_1[0x9a] == '\0')) ||
+       (*(char *)((int)param_1 + 0x269) == '\0')) {
+      iVar1 = param_1[0x1f] + param_2 * 8;
+      *(int *)(iVar1 + 4) = param_4 + *(int *)(iVar1 + 4);
+    }
+    if (param_5 != '\0') {
+      *(byte *)(param_1[0x21] + param_2) = *(byte *)(param_1[0x21] + param_2) | 0x10;
+    }
+  }
+  return;
+}
+
+

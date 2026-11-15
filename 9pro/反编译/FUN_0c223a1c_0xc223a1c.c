@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMjIzYTFjICAodGh1bWIpCgpieXRlIEZVTl8wYzIyM2ExYyh2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgCiAgaWYgKCgoaVJhbTIwMGNiMTA0ICE9IDApIHx8IChiVmFyMSA9IGJSYW0yMDBjYjEwOSwgYlJhbTIwMGNiMTA5ICE9IDApKSAmJgogICAgIChiVmFyMSA9IGJSYW0yMDBjYjEwOSArIDEsIDB4YiA8IGJWYXIxKSkgewogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzY5Y2Y4ZCwweDJjNjljZjgwLDB4MmM2OWU0ZDQpOwogICAgYlZhcjEgPSAweGI7CiAgfQogIHJldHVybiBiVmFyMTsKfQoKCg==
+//  @ 0xc223a1c  (thumb)
+
+byte FUN_0c223a1c(void)
+
+{
+  byte bVar1;
+  
+  if (((iRam200cb104 != 0) || (bVar1 = bRam200cb109, bRam200cb109 != 0)) &&
+     (bVar1 = bRam200cb109 + 1, 0xb < bVar1)) {
+    func_0x0c06b0e8(3,0x2c69cf8d,0x2c69cf80,0x2c69e4d4);
+    bVar1 = 0xb;
+  }
+  return bVar1;
+}
+
+

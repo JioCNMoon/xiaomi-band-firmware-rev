@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDA1OWZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwNTlmYyh2b2lkKQoKewogIGJhdHRlcnlfZ2F1Z2VfcmVnaXN0ZXIodVJhbTIwMDgxOWU0KTsKICB1UmFtNDAwMDAwMTAgPSAweDIwMDAwMDsKICB1UmFtNDAwMDAwNDggPSAweDEwMDAwMDAwOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0059fc  (thumb)
+
+void FUN_0c0059fc(void)
+
+{
+  battery_gauge_register(uRam200819e4);
+  uRam40000010 = 0x200000;
+  uRam40000048 = 0x10000000;
+  return;
+}
+
+

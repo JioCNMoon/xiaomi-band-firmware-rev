@@ -1,1 +1,9 @@
-Ly8gaW5pdF9yZWZyZXNoX29iaiBAIDB4YzBlN2EwZSAgKHRodW1iKQoKYm9vbCBpbml0X3JlZnJlc2hfb2JqKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHJldHVybiBwYXJhbV8yID09ICooaW50ICopKHBhcmFtXzEgKyAweDYwKTsKfQoKCg==
+// init_refresh_obj @ 0xc0e7a0e  (thumb)
+
+bool init_refresh_obj(int param_1,int param_2)
+
+{
+  return param_2 == *(int *)(param_1 + 0x60);
+}
+
+

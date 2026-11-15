@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjM2IxZmM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiMWZjOChpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzIgPT0gMHg4NCkgewogICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHhjKSkocGFyYW1fMSwwKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3b1fc8  (thumb)
+
+void FUN_0c3b1fc8(int *param_1,int param_2)
+
+{
+  if (param_2 == 0x84) {
+    (**(code **)(*param_1 + 0xc))(param_1,0);
+  }
+  return;
+}
+
+

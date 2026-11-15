@@ -1,1 +1,20 @@
-Ly8gZGV2X3N0YXRlX2NoYW5nZWRfY2IgQCAweGMxYmYwMDAgICh0aHVtYikKCnZvaWQgZGV2X3N0YXRlX2NoYW5nZWRfY2IoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHNob3J0IHNWYXIxOwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjY7CiAgCiAgKnBhcmFtXzEgPSB1bmFmZl9yNDsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjYgKyAweDI0KSA9IHBhcmFtXzQ7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxNCkgPSAwOwogIHNWYXIxID0gZnVuY18weDBjMWQ3OGZjKDApOwogICooc2hvcnQgKikodW5hZmZfcjQgKyAweDE4KSA9IHNWYXIxICsgLTE7CiAgc1ZhcjEgPSBmdW5jXzB4MGMxZDc5MjAoMCk7CiAgKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4MWEpID0gc1ZhcjEgKyAtMTsKICByZXR1cm47Cn0KCgo=
+// dev_state_changed_cb @ 0xc1bf000  (thumb)
+
+void dev_state_changed_cb(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  short sVar1;
+  int unaff_r4;
+  int unaff_r6;
+  
+  *param_1 = unaff_r4;
+  *(undefined4 *)(unaff_r6 + 0x24) = param_4;
+  *(undefined4 *)(unaff_r4 + 0x14) = 0;
+  sVar1 = func_0x0c1d78fc(0);
+  *(short *)(unaff_r4 + 0x18) = sVar1 + -1;
+  sVar1 = func_0x0c1d7920(0);
+  *(short *)(unaff_r4 + 0x1a) = sVar1 + -1;
+  return;
+}
+
+

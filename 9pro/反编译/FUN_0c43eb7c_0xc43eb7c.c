@@ -1,1 +1,62 @@
-Ly8gIEAgMHhjNDNlYjdjICAodGh1bWIpCgp1bmRlZmluZWQxIEZVTl8wYzQzZWI3Yyh1aW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICAKICBpZiAocGFyYW1fMSA9PSBwYXJhbV80KSB7CiAgICB1VmFyMSA9IDc7CiAgfQogIGVsc2UgaWYgKHBhcmFtXzEgPCBwYXJhbV80IHx8IHBhcmFtXzEgPT0gcGFyYW1fNCkgewogICAgaWYgKHBhcmFtXzEgPT0gMTAwKSB7CiAgICAgIHVWYXIxID0gNDsKICAgIH0KICAgIGVsc2UgaWYgKHBhcmFtXzEgPCAweDY1KSB7CiAgICAgIGlmIChwYXJhbV8xID09IDB4MzIpIHsKICAgICAgICB1VmFyMSA9IDI7CiAgICAgIH0KICAgICAgZWxzZSBpZiAocGFyYW1fMSA9PSAweDRiKSB7CiAgICAgICAgdVZhcjEgPSAzOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHVWYXIxID0gcGFyYW1fMSA9PSAweDE5OwogICAgICB9CiAgICB9CiAgICBlbHNlIGlmIChwYXJhbV8xID09IDB4ZmEpIHsKICAgICAgdVZhcjEgPSA1OwogICAgfQogICAgZWxzZSBpZiAocGFyYW1fMSA9PSA1MDApIHsKICAgICAgdVZhcjEgPSA2OwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXIxID0gMDsKICAgIH0KICB9CiAgZWxzZSBpZiAocGFyYW1fMSA9PSAweDVkYykgewogICAgdVZhcjEgPSAxMDsKICB9CiAgZWxzZSBpZiAocGFyYW1fMSA8IDB4NWRkKSB7CiAgICBpZiAocGFyYW1fMSA9PSAxMDAwKSB7CiAgICAgIHVWYXIxID0gODsKICAgIH0KICAgIGVsc2UgaWYgKHBhcmFtXzEgPT0gMHg0ZTIpIHsKICAgICAgdVZhcjEgPSA5OwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXIxID0gMDsKICAgIH0KICB9CiAgZWxzZSBpZiAocGFyYW1fMSA9PSAweDZkNikgewogICAgdVZhcjEgPSAweGI7CiAgfQogIGVsc2UgaWYgKHBhcmFtXzEgPT0gMjAwMCkgewogICAgdVZhcjEgPSAweGM7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc43eb7c  (thumb)
+
+undefined1 FUN_0c43eb7c(uint param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  undefined1 uVar1;
+  
+  if (param_1 == param_4) {
+    uVar1 = 7;
+  }
+  else if (param_1 < param_4 || param_1 == param_4) {
+    if (param_1 == 100) {
+      uVar1 = 4;
+    }
+    else if (param_1 < 0x65) {
+      if (param_1 == 0x32) {
+        uVar1 = 2;
+      }
+      else if (param_1 == 0x4b) {
+        uVar1 = 3;
+      }
+      else {
+        uVar1 = param_1 == 0x19;
+      }
+    }
+    else if (param_1 == 0xfa) {
+      uVar1 = 5;
+    }
+    else if (param_1 == 500) {
+      uVar1 = 6;
+    }
+    else {
+      uVar1 = 0;
+    }
+  }
+  else if (param_1 == 0x5dc) {
+    uVar1 = 10;
+  }
+  else if (param_1 < 0x5dd) {
+    if (param_1 == 1000) {
+      uVar1 = 8;
+    }
+    else if (param_1 == 0x4e2) {
+      uVar1 = 9;
+    }
+    else {
+      uVar1 = 0;
+    }
+  }
+  else if (param_1 == 0x6d6) {
+    uVar1 = 0xb;
+  }
+  else if (param_1 == 2000) {
+    uVar1 = 0xc;
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

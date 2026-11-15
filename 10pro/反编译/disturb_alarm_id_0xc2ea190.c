@@ -1,1 +1,11 @@
-Ly8gZGlzdHVyYl9hbGFybV9pZCBAIDB4YzJlYTE5MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGlzdHVyYl9hbGFybV9pZCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICgqKGNvZGUgKikqcGFyYW1fMSkocGFyYW1fMVsxXSk7CiAgRlVOXzBjMjFjZWQwKHBhcmFtXzEgKyAyKTsKICByZXR1cm47Cn0KCgo=
+// disturb_alarm_id @ 0xc2ea190  (FUN_0c3a2658)
+
+void disturb_alarm_id(undefined4 *param_1)
+
+{
+  (*(code *)*param_1)(param_1[1]);
+  FUN_0c21ced0(param_1 + 2);
+  return;
+}
+
+

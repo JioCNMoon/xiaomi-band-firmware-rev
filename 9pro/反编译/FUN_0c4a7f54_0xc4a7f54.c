@@ -1,1 +1,31 @@
-Ly8gIEAgMHhjNGE3ZjU0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0YTdmNWU6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFBvc3NpYmxlIFBJQyBjb25zdHJ1Y3Rpb24gYXQgMHgwYzRhN2Y3MjogQ2hhbmdpbmcgY2FsbCB0byBicmFuY2ggKi8KLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjNGE3ZjhjOiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0YTdmYTY6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhN2Y5MCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGE3Zjk2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YTdmNzYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhN2Y2MikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGE3ZjZlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YTdmYWEpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhN2ZiMikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGE3ZmQwKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YTdmODApICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhN2Y4NikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGE3ZmQ4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YTdmZWMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhN2ZmOCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGE4MDE2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YTgwMjIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhODAyYSkgKi8KCnZvaWQgRlVOXzBjNGE3ZjU0KHZvaWQpCgp7CiAgKCooY29kZSAqKTB4MjdmNmM1KSgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc4a7f54  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4a7f5e: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c4a7f72: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c4a7f8c: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c4a7fa6: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4a7f90) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7f96) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7f76) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7f62) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7f6e) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7faa) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7fb2) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7fd0) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7f80) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7f86) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7fd8) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7fec) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7ff8) */
+/* WARNING: Removing unreachable block (ram,0x0c4a8016) */
+/* WARNING: Removing unreachable block (ram,0x0c4a8022) */
+/* WARNING: Removing unreachable block (ram,0x0c4a802a) */
+
+void FUN_0c4a7f54(void)
+
+{
+  (*(code *)0x27f6c5)();
+  return;
+}
+
+

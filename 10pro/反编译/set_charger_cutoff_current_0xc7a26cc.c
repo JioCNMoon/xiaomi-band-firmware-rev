@@ -1,1 +1,17 @@
-Ly8gc2V0X2NoYXJnZXJfY3V0b2ZmX2N1cnJlbnQgQCAweGM3YTI2Y2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNldF9jaGFyZ2VyX2N1dG9mZl9jdXJyZW50KGludCAqcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSA9PSAoaW50ICopMHgwKSB7CiAgICBmdW5jXzB4MGM3YTE5NzgoMywweDJjYzg4N2UwLDB4MmNjODg4ZGMsMHgxYTkpOwogICAgcmV0dXJuOwogIH0KICBpZiAoKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MTgpID09IChjb2RlICopJlVOS18wYzg2MTkyZCkgewogICAgcmV0dXJuOwogIH0KICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDE4KSkoKTsKICByZXR1cm47Cn0KCgo=
+// set_charger_cutoff_current @ 0xc7a26cc  (FUN_0c3a2658)
+
+void set_charger_cutoff_current(int *param_1)
+
+{
+  if (param_1 == (int *)0x0) {
+    func_0x0c7a1978(3,0x2cc887e0,0x2cc888dc,0x1a9);
+    return;
+  }
+  if (*(code **)(*param_1 + 0x18) == (code *)&UNK_0c86192d) {
+    return;
+  }
+  (**(code **)(*param_1 + 0x18))();
+  return;
+}
+
+

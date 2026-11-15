@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMzU4MDJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1ODAyYyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGluX3N0YWNrXzAwMDAwMDAwOwogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAwMDQ7CiAgCiAgaWYgKGluX3N0YWNrXzAwMDAwMDAwIDwgMSkgewogICAgZnVuY18weDBjMTRkYTBlKHBhcmFtXzEsMHgyYzcwOWJlZSk7CiAgfQogIGVsc2UgewogICAgc2V0Q2hhcnRIZWFkUG9pbnRTdHlsZShwYXJhbV8xLGluX3N0YWNrXzAwMDAwMDA0KTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc35802c  (thumb)
+
+void FUN_0c35802c(undefined4 param_1)
+
+{
+  int in_stack_00000000;
+  undefined4 in_stack_00000004;
+  
+  if (in_stack_00000000 < 1) {
+    func_0x0c14da0e(param_1,0x2c709bee);
+  }
+  else {
+    setChartHeadPointStyle(param_1,in_stack_00000004);
+  }
+  return;
+}
+
+

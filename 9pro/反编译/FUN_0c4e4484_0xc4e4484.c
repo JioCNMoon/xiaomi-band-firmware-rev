@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGU0NDg0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRlNDQ4NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdVJhbTIwMGVmNmE4ID0gcGFyYW1fMTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4e4484  (thumb)
+
+void FUN_0c4e4484(undefined4 param_1)
+
+{
+  uRam200ef6a8 = param_1;
+  return;
+}
+
+

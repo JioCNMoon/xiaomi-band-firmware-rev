@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMmI0MGI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJiNDBiOChpbnQgcGFyYW1fMSkKCnsKICB1UmFtMjAwY2Y2YzggPSAodWludCkqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTgpICsgNCk7CiAgZnVuY18weDBjM2RjZWFjKDB4MjAwYWIwMjgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2b40b8  (thumb)
+
+void FUN_0c2b40b8(int param_1)
+
+{
+  uRam200cf6c8 = (uint)*(byte *)(*(int *)(param_1 + 0x18) + 4);
+  func_0x0c3dceac(0x200ab028);
+  return;
+}
+
+

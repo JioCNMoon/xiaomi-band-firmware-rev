@@ -1,1 +1,12 @@
-Ly8gYXBwZW5kQ2hpbGQgQCAweGMyMWNkZTAgIChGVU5fMGMzYTI2NTgpCgppbnQgYXBwZW5kQ2hpbGQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzEyOWI3MChwYXJhbV8xLDApOwogIHJldHVybiAtaVZhcjE7Cn0KCgo=
+// appendChild @ 0xc21cde0  (FUN_0c3a2658)
+
+int appendChild(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c129b70(param_1,0);
+  return -iVar1;
+}
+
+

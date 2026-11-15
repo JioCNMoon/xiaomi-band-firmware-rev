@@ -1,1 +1,19 @@
-Ly8gdG9FeHBvbmVudGlhbCBAIDB4YzI4N2IwNCAgKHRodW1iKQoKdm9pZCB0b0V4cG9uZW50aWFsKGludCBwYXJhbV8xKQoKewogIGlmIChwYXJhbV8xID09IDApIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2YzI1Y2YpOwogICAgRlVOXzBjMjdlYjBjKCk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZjMjVhMik7CiAgfQogIGZ1bmNfMHgwYzA5OTk2ZSgweDIwMGNlMDcwKTsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmMyNjMwLDB4MmM2YzBjMzMsMHgyYzZjM2E1NCk7CiAgdVJhbTIwMGNlMTVjID0gMTsKICByZXR1cm47Cn0KCgo=
+// toExponential @ 0xc287b04  (thumb)
+
+void toExponential(int param_1)
+
+{
+  if (param_1 == 0) {
+    func_0x0c06b0e8(6,0x2c6c25cf);
+    FUN_0c27eb0c();
+  }
+  else {
+    func_0x0c06b0e8(6,0x2c6c25a2);
+  }
+  func_0x0c09996e(0x200ce070);
+  func_0x0c06b0e8(6,0x2c6c2630,0x2c6c0c33,0x2c6c3a54);
+  uRam200ce15c = 1;
+  return;
+}
+
+

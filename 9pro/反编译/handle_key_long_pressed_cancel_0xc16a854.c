@@ -1,1 +1,22 @@
-Ly8gaGFuZGxlX2tleV9sb25nX3ByZXNzZWRfY2FuY2VsIEAgMHhjMTZhODU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGhhbmRsZV9rZXlfbG9uZ19wcmVzc2VkX2NhbmNlbCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMiAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQyIGF1U3RhY2tfOCBbNF07CiAgCiAgaVZhcjEgPSB2aWRlb2dyYXBoeV9idF9zdGF0ZShwYXJhbV8xLGF1U3RhY2tfOCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHVWYXIyID0gMDsKICB9CiAgZWxzZSB7CiAgICBhdVN0YWNrXzhbMF0gPSAwOwogICAgdVZhcjIgPSAweGZmZmZmZmZmOwogIH0KICAqcGFyYW1fMiA9IGF1U3RhY2tfOFswXTsKICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// handle_key_long_pressed_cancel @ 0xc16a854  (thumb)
+
+undefined4 handle_key_long_pressed_cancel(undefined4 param_1,undefined2 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined2 auStack_8 [4];
+  
+  iVar1 = videography_bt_state(param_1,auStack_8);
+  if (iVar1 == 0) {
+    uVar2 = 0;
+  }
+  else {
+    auStack_8[0] = 0;
+    uVar2 = 0xffffffff;
+  }
+  *param_2 = auStack_8[0];
+  return uVar2;
+}
+
+

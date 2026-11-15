@@ -1,1 +1,45 @@
-Ly8gc2V0dGluZ19yZW1pbmRlcl9lbmVyZ3lfc2V0X2RlZiBAIDB4YzE2NThmNCAgKHRodW1iKQoKdW5kZWZpbmVkOCBzZXR0aW5nX3JlbWluZGVyX2VuZXJneV9zZXRfZGVmKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBleHRyYW91dF9yMTsKICBpbnQgdW5hZmZfcjQ7CiAgaW50ICp1bmFmZl9yNTsKICB1bmRlZmluZWQ4ICp1bmFmZl9yNzsKICB1bmRlZmluZWQ4IHVWYXIyOwogIAogIGlWYXIxID0gc3BvcnRzX2NvbnRyb2xfYWJhbmRvbl9kZXZpY2UoKTsKICBpZiAoaVZhcjEgPCAwKSB7CiAgICBGVU5fMGMxNGFkZDAoKTsKTEFCXzBjMTY1ODk2OgogICAgdW5hZmZfcjUgPSAoaW50ICopMHgwOwogIH0KICBlbHNlIHsKICAgICp1bmFmZl9yNSA9ICp1bmFmZl9yNSArIDE7CiAgICBmdW5jXzB4MGMxNmExOGMoKTsKICAgIGlmIChleHRyYW91dF9yMSA9PSA2KSBnb3RvIExBQl8wYzE2NTg5NjsKICAgIEZVTl8wYzE0YzBkMCgpOwogIH0KICBGVU5fMGMxNGMxMmMoKTsKICBpZiAodW5hZmZfcjUgIT0gKGludCAqKTB4MCkgewogICAgdVZhcjIgPSBzcG9ydF93YWl0aW5nX2dwc19yZXF1ZXN0X3N0YXJ0KCk7CiAgICAqdW5hZmZfcjcgPSB1VmFyMjsKICAgIGlmICgoaW50KSgodWxvbmdsb25nKXVWYXIyID4+IDB4MjApICE9IDYpIHsKICAgICAgc3BvcnRfc2V0X2FsZ29fc3RvcF9hcmdzKCk7CiAgICAgIEZVTl8wYzE0YzBkMCgpOwogICAgICBnb3RvIExBQl8wYzE2NThkYTsKICAgIH0KICB9CiAgdVZhcjIgPSBmdW5jXzB4MGM0NzUxZjQoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxOCkpOwogIHVuYWZmX3I3WzFdID0gdVZhcjI7CiAgc3BvcnRfc2V0X2FsZ29fc3RvcF9hcmdzKCk7CiAgRlVOXzBjMTRjMGQwKCk7CkxBQl8wYzE2NThkYToKICBGVU5fMGMxNGMwZDAoKTsKICBGVU5fMGMxNGMxMmMoKTsKICByZXR1cm4gMHgzMDAwMDAwMDA7Cn0KCgo=
+// setting_reminder_energy_set_def @ 0xc1658f4  (thumb)
+
+undefined8 setting_reminder_energy_set_def(void)
+
+{
+  int iVar1;
+  int extraout_r1;
+  int unaff_r4;
+  int *unaff_r5;
+  undefined8 *unaff_r7;
+  undefined8 uVar2;
+  
+  iVar1 = sports_control_abandon_device();
+  if (iVar1 < 0) {
+    FUN_0c14add0();
+LAB_0c165896:
+    unaff_r5 = (int *)0x0;
+  }
+  else {
+    *unaff_r5 = *unaff_r5 + 1;
+    func_0x0c16a18c();
+    if (extraout_r1 == 6) goto LAB_0c165896;
+    FUN_0c14c0d0();
+  }
+  FUN_0c14c12c();
+  if (unaff_r5 != (int *)0x0) {
+    uVar2 = sport_waiting_gps_request_start();
+    *unaff_r7 = uVar2;
+    if ((int)((ulonglong)uVar2 >> 0x20) != 6) {
+      sport_set_algo_stop_args();
+      FUN_0c14c0d0();
+      goto LAB_0c1658da;
+    }
+  }
+  uVar2 = func_0x0c4751f4(*(undefined4 *)(unaff_r4 + 0x18));
+  unaff_r7[1] = uVar2;
+  sport_set_algo_stop_args();
+  FUN_0c14c0d0();
+LAB_0c1658da:
+  FUN_0c14c0d0();
+  FUN_0c14c12c();
+  return 0x300000000;
+}
+
+

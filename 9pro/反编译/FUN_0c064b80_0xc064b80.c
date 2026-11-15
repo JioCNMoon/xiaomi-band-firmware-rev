@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMDY0YjgwICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMwNjRiYTY6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCgp2b2lkIEZVTl8wYzA2NGI4MCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVuYWZmX3I0OwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0ICpwdVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICB1bmRlZmluZWQ0IHVWYXI1OwogIHVuZGVmaW5lZDggdVZhcjY7CiAgCiAgcHVWYXIzID0gKHVuZGVmaW5lZDQgKikmc3RhY2sweGZmZmZmZmY4OwogIHVWYXI0ID0gMHhjMDY0YjhiOwogIHVWYXI2ID0gZnVuY18weDBjMDNmYjU0KDEpOwogIHdoaWxlKCB0cnVlICkgewogICAgcHVWYXIzWy0xXSA9IHVWYXI0OwogICAgcHVWYXIzWy0yXSA9IHB1VmFyMzsKICAgIHVWYXI0ID0gMDsKICAgIGZ1bmNfMHgwYzAzZTY5NCgoaW50KXVWYXI2LChpbnQpKCh1bG9uZ2xvbmcpdVZhcjYgPj4gMHgyMCkpOwogICAgdVZhcjUgPSAweGMwNjRiOTk7CiAgICBpVmFyMSA9IEZVTl8wYzA2NGI4MCgpOwogICAgcHVWYXIzWy0zXSA9IHVWYXI1OwogICAgcHVWYXIzWy00XSA9IHB1VmFyMyArIC0yOwogICAgcHVWYXIzWy01XSA9IHVuYWZmX3I0OwogICAgcHVWYXIzID0gcHVWYXIzICsgLTY7CiAgICAqcHVWYXIzID0gdVZhcjQ7CiAgICBpZiAoaVZhcjEgIT0gMCkgYnJlYWs7CiAgICB1VmFyNiA9IDB4MmMyYzVlM2ZlNDsKICAgIHVWYXI0ID0gMHhjMDY0YmFiOwogICAgdW5hZmZfcjQgPSAwOwogIH0KICBkbyB7CiAgICBpVmFyMiA9ICooaW50ICopKGlWYXIxICsgMHgxYyk7CiAgICBmdW5jXzB4MGMwNzA3OTAoaVZhcjEpOwogICAgaVZhcjEgPSBpVmFyMjsKICB9IHdoaWxlIChpVmFyMiAhPSAwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc064b80  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c064ba6: Changing call to branch */
+
+void FUN_0c064b80(void)
+
+{
+  int iVar1;
+  undefined4 unaff_r4;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined8 uVar6;
+  
+  puVar3 = (undefined4 *)&stack0xfffffff8;
+  uVar4 = 0xc064b8b;
+  uVar6 = func_0x0c03fb54(1);
+  while( true ) {
+    puVar3[-1] = uVar4;
+    puVar3[-2] = puVar3;
+    uVar4 = 0;
+    func_0x0c03e694((int)uVar6,(int)((ulonglong)uVar6 >> 0x20));
+    uVar5 = 0xc064b99;
+    iVar1 = FUN_0c064b80();
+    puVar3[-3] = uVar5;
+    puVar3[-4] = puVar3 + -2;
+    puVar3[-5] = unaff_r4;
+    puVar3 = puVar3 + -6;
+    *puVar3 = uVar4;
+    if (iVar1 != 0) break;
+    uVar6 = 0x2c2c5e3fe4;
+    uVar4 = 0xc064bab;
+    unaff_r4 = 0;
+  }
+  do {
+    iVar2 = *(int *)(iVar1 + 0x1c);
+    func_0x0c070790(iVar1);
+    iVar1 = iVar2;
+  } while (iVar2 != 0);
+  return;
+}
+
+

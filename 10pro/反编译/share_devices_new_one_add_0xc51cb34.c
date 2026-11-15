@@ -1,1 +1,16 @@
-Ly8gc2hhcmVfZGV2aWNlc19uZXdfb25lX2FkZCBAIDB4YzUxY2IzNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2hhcmVfZGV2aWNlc19uZXdfb25lX2FkZCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzRjODIxMCgpOwogIGlmIChpVmFyMSAhPSA3KSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzlkOTg2MCgweDIyMDAwOCk7CiAgcmV0dXJuOwp9CgoK
+// share_devices_new_one_add @ 0xc51cb34  (FUN_0c3a2658)
+
+void share_devices_new_one_add(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8210();
+  if (iVar1 != 7) {
+    return;
+  }
+  func_0x0c9d9860(0x220008);
+  return;
+}
+
+

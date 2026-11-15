@@ -1,1 +1,11 @@
-Ly8gaHJfYWxnb19ocl9kaXNhYmxlIEAgMHhjNzhiZjFhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBocl9hbGdvX2hyX2Rpc2FibGUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzc4ZmE3YygpOwogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4OTgpOwogIHJldHVybjsKfQoKCg==
+// hr_algo_hr_disable @ 0xc78bf1a  (FUN_0c3a2658)
+
+void hr_algo_hr_disable(undefined4 param_1)
+
+{
+  func_0x0c78fa7c();
+  func_0x0c688864(param_1,0x98);
+  return;
+}
+
+

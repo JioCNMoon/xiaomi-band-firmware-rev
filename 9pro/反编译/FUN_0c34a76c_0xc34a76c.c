@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzRhNzZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM0YTc2YyhpbnQgKnBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxYykpKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc34a76c  (thumb)
+
+void FUN_0c34a76c(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x1c))();
+  return;
+}
+
+

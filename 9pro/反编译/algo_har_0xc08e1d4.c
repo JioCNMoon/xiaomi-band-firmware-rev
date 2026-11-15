@@ -1,1 +1,11 @@
-Ly8gYWxnb19oYXIgQCAweGMwOGUxZDQgICh0aHVtYikKCnZvaWQgYWxnb19oYXIodm9pZCkKCnsKICB1UmFtMjAwOTgxYTAgPSA0OwogIGZ1bmNfMHgwYzA2YjU2ZSgweDIwMDk4MTg4KTsKICByZXR1cm47Cn0KCgo=
+// algo_har @ 0xc08e1d4  (thumb)
+
+void algo_har(void)
+
+{
+  uRam200981a0 = 4;
+  func_0x0c06b56e(0x20098188);
+  return;
+}
+
+

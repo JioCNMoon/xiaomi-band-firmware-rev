@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMjVmNzYwICAodGh1bWIpCgp1aW50IEZVTl8wYzI1Zjc2MCh2b2lkKQoKewogIGludCBpbl9yMzsKICAKICByZXR1cm4gKHVpbnQpKGluX3IzIDw8IDB4MWQpID4+IDB4MWY7Cn0KCgo=
+//  @ 0xc25f760  (thumb)
+
+uint FUN_0c25f760(void)
+
+{
+  int in_r3;
+  
+  return (uint)(in_r3 << 0x1d) >> 0x1f;
+}
+
+

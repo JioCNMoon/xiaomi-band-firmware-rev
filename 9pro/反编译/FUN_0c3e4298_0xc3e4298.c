@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjM2U0Mjk4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNlNDI5OCh1bmRlZmluZWQxIHBhcmFtXzEsdW5kZWZpbmVkMSAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogICpwYXJhbV8yID0gcGFyYW1fMTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDQpID0gcGFyYW1fNDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3e4298  (thumb)
+
+void FUN_0c3e4298(undefined1 param_1,undefined1 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *param_2 = param_1;
+  *(undefined4 *)(param_2 + 4) = param_4;
+  return;
+}
+
+

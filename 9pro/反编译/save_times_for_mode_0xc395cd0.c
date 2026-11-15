@@ -1,1 +1,11 @@
-Ly8gc2F2ZV90aW1lc19mb3JfbW9kZSBAIDB4YzM5NWNkMCAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIHNhdmVfdGltZXNfZm9yX21vZGUodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmM3NDVhZjA7CiAgZnVuY18weDBjMzhhMWY0KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// save_times_for_mode @ 0xc395cd0  (thumb)
+
+undefined4 * save_times_for_mode(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c745af0;
+  func_0x0c38a1f4();
+  return param_1;
+}
+
+

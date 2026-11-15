@@ -1,1 +1,68 @@
-Ly8gdGFyZ2V0X3NlbGVjdF9jYiBAIDB4YzE2MjQ3OCAgKHRodW1iKQoKdW5kZWZpbmVkNCB0YXJnZXRfc2VsZWN0X2NiKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I2OwogIAogIGRhdGFfY2IoKTsKICBGVU5fMGMxNTg0YmUoKTsKICBkYXRhX2NiKCk7CiAgbWFpbl9saXN0X2l0ZW1fY2xpY2tfY2IoKTsKICBGVU5fMGMxNTg0YmUoKTsKICBjcmVhdGVfcHdkX3NldF9yb3dfdG9fbGlzdCgpOwogIEZVTl8wYzE1ODRiZSgpOwogIGRhdGFfY2IoKTsKICBpZiAodW5hZmZfcjYgPT0gMykgewogICAgRlVOXzBjMTU4NGJlKCk7CiAgfQogIEZVTl8wYzE1ODRiZSgpOwogIHNldHRpbmdfcGFnZV9pdGVtX3N0YXRlKCk7CiAgZGF0YV9jYigpOwogIGlmICh1bmFmZl9yNiA9PSAzKSB7CiAgICBGVU5fMGMxNTg0YmUoKTsKICB9CiAgRlVOXzBjMTU4NGJlKCk7CiAgRlVOXzBjMTU4NGJlKCk7CiAgcmVwZWF0X2VuZF90Y19hbGFybV9jYWxsYmFjaygpOwogIGRhdGFfY2IoKTsKICBGVU5fMGMxNTg0YmUoKTsKICByZXBlYXRfZW5kX3RjX2FsYXJtX2NhbGxiYWNrKCk7CiAgbWFpbl9saXN0X2l0ZW1fY2xpY2tfY2IoKTsKICBGVU5fMGMxNTg0YmUoKTsKICBGVU5fMGMxNTg0YmUoKTsKICBGVU5fMGMxNTg0YmUoKTsKICBydW5fY291cnNlX2dldF9zb3J0X3Jlc3VsdCgpOwogIG1haW5fbGlzdF9pdGVtX2NsaWNrX2NiKCk7CiAgRlVOXzBjMTU4NGJlKCk7CiAgc2V0dGluZ19wYWdlX2l0ZW1fc3RhdGUoKTsKICBkYXRhX2NiKCk7CiAgaWYgKHVuYWZmX3I2ID09IDMpIHsKICAgIEZVTl8wYzE1ODRiZSgpOwogIH0KICBGVU5fMGMxNTg0YmUoKTsKICBGVU5fMGMxNTg0YmUoKTsKICByZXBlYXRfZW5kX3RjX2FsYXJtX2NhbGxiYWNrKCk7CiAgZGF0YV9jYigpOwogIGRhdGFfY2IoKTsKICBtYWluX2xpc3RfaXRlbV9jbGlja19jYigpOwogIEZVTl8wYzE1ODRiZSgpOwogIHNldHRpbmdfcGFnZV9pdGVtX3N0YXRlKCk7CiAgZGF0YV9jYigpOwogIGlmICh1bmFmZl9yNiA9PSAzKSB7CiAgICBGVU5fMGMxNTg0YmUoKTsKICB9CiAgbWFpbl9saXN0X2l0ZW1fY2xpY2tfY2IoKTsKICBGVU5fMGMxNTg0YmUoKTsKICByZXBlYXRfZW5kX3RjX2FsYXJtX2NhbGxiYWNrKCk7CiAgc2V0dGluZ19wYWdlX2l0ZW1fc3RhdGUoKTsKICBtYWluX2xpc3RfaXRlbV9jbGlja19jYigpOwogIEZVTl8wYzE1ODRiZSgpOwogIHJlcGVhdF9lbmRfdGNfYWxhcm1fY2FsbGJhY2soKTsKICBGVU5fMGMxNTg0YmUoKTsKICBGVU5fMGMxNTg0YmUoKTsKICBGVU5fMGMxNTg0YmUoKTsKICByZXR1cm4gMDsKfQoKCg==
+// target_select_cb @ 0xc162478  (thumb)
+
+undefined4 target_select_cb(void)
+
+{
+  int unaff_r6;
+  
+  data_cb();
+  FUN_0c1584be();
+  data_cb();
+  main_list_item_click_cb();
+  FUN_0c1584be();
+  create_pwd_set_row_to_list();
+  FUN_0c1584be();
+  data_cb();
+  if (unaff_r6 == 3) {
+    FUN_0c1584be();
+  }
+  FUN_0c1584be();
+  setting_page_item_state();
+  data_cb();
+  if (unaff_r6 == 3) {
+    FUN_0c1584be();
+  }
+  FUN_0c1584be();
+  FUN_0c1584be();
+  repeat_end_tc_alarm_callback();
+  data_cb();
+  FUN_0c1584be();
+  repeat_end_tc_alarm_callback();
+  main_list_item_click_cb();
+  FUN_0c1584be();
+  FUN_0c1584be();
+  FUN_0c1584be();
+  run_course_get_sort_result();
+  main_list_item_click_cb();
+  FUN_0c1584be();
+  setting_page_item_state();
+  data_cb();
+  if (unaff_r6 == 3) {
+    FUN_0c1584be();
+  }
+  FUN_0c1584be();
+  FUN_0c1584be();
+  repeat_end_tc_alarm_callback();
+  data_cb();
+  data_cb();
+  main_list_item_click_cb();
+  FUN_0c1584be();
+  setting_page_item_state();
+  data_cb();
+  if (unaff_r6 == 3) {
+    FUN_0c1584be();
+  }
+  main_list_item_click_cb();
+  FUN_0c1584be();
+  repeat_end_tc_alarm_callback();
+  setting_page_item_state();
+  main_list_item_click_cb();
+  FUN_0c1584be();
+  repeat_end_tc_alarm_callback();
+  FUN_0c1584be();
+  FUN_0c1584be();
+  FUN_0c1584be();
+  return 0;
+}
+
+

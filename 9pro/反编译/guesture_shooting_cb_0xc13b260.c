@@ -1,1 +1,16 @@
-Ly8gZ3Vlc3R1cmVfc2hvb3RpbmdfY2IgQCAweGMxM2IyNjAgICh0aHVtYikKCnZvaWQgZ3Vlc3R1cmVfc2hvb3RpbmdfY2IoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4Yyk7CiAgaWYgKCooaW50ICopKGlWYXIxICsgMHgyYWMpICE9IDApIHsKICAgICgqcGNSYW0yMDBhMTljYykoKTsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MmFjKSA9IDA7CiAgfQogIHJldHVybjsKfQoKCg==
+// guesture_shooting_cb @ 0xc13b260  (thumb)
+
+void guesture_shooting_cb(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0xc);
+  if (*(int *)(iVar1 + 0x2ac) != 0) {
+    (*pcRam200a19cc)();
+    *(undefined4 *)(iVar1 + 0x2ac) = 0;
+  }
+  return;
+}
+
+

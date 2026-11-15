@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMzQ0YjhjICAodGh1bWIpCgppbnQgRlVOXzBjMzQ0YjhjKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDggdVZhcjI7CiAgCiAgdVZhcjIgPSBmdW5jXzB4MGMzMjQwNmMoKTsKICBpVmFyMSA9IChpbnQpdVZhcjI7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGlWYXIxID0gRlVOXzBjMzQxM2QwKDMsKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKSxpVmFyMSk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNzAwMzhiKTsKICAgIH0KICAgIGlWYXIxID0gLTE7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc344b8c  (thumb)
+
+int FUN_0c344b8c(void)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  uVar2 = func_0x0c32406c();
+  iVar1 = (int)uVar2;
+  if (iVar1 != 0) {
+    iVar1 = FUN_0c3413d0(3,(int)((ulonglong)uVar2 >> 0x20),iVar1);
+    if (iVar1 != 0) {
+      func_0x0c06b0e8(3,0x2c70038b);
+    }
+    iVar1 = -1;
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gY29udmVydF9kYXlzX2luZm9fdG9fc3RhdHVzIEAgMHhjMTNhY2YyICAoRlVOXzBjM2EyNjU4KQoKdWludCBjb252ZXJ0X2RheXNfaW5mb190b19zdGF0dXMKICAgICAgICAgICAgICAgKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICB1bmRlZmluZWQ0IGF1U3RhY2tfMTQgWzJdOwogIAogIGF1U3RhY2tfMTRbMF0gPSBwYXJhbV80OwogIHVWYXIxID0gZnVuY18weDBjMTBmZjg4KHBhcmFtXzEgKyAweDMwLDB4MzBhLGF1U3RhY2tfMTQpOwogIHVWYXIyID0gZnVuY18weDBjMTBmZjg4KHBhcmFtXzEgKyAweDUwLDB4MzBhLGF1U3RhY2tfMTQpOwogIHJldHVybiB1VmFyMiB8IHVWYXIxOwp9CgoK
+// convert_days_info_to_status @ 0xc13acf2  (FUN_0c3a2658)
+
+uint convert_days_info_to_status
+               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined4 auStack_14 [2];
+  
+  auStack_14[0] = param_4;
+  uVar1 = func_0x0c10ff88(param_1 + 0x30,0x30a,auStack_14);
+  uVar2 = func_0x0c10ff88(param_1 + 0x50,0x30a,auStack_14);
+  return uVar2 | uVar1;
+}
+
+

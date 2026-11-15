@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjM2VmNDNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNlZjQzYyhpbnQgcGFyYW1fMSkKCnsKICB1aW50ICpwdVN0YWNrXzEwOwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgKihieXRlICopKHBhcmFtXzEgKyA0KSA9ICooYnl0ZSAqKShwYXJhbV8xICsgNCkgfCAweDgwOwogIHB1U3RhY2tfMTAgPSAodWludCAqKShwYXJhbV8xICsgMHgxOCk7CiAgKnB1U3RhY2tfMTAgPSAqKHVpbnQgKikocGFyYW1fMSArIDB4MTgpICYgMHhmZmZmZmZmMyB8IDg7CiAgdVN0YWNrX2MgPSA3OwogIGZ1bmNfMHgwYzQ2ODZiNigmcHVTdGFja18xMCw0KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3ef43c  (thumb)
+
+void FUN_0c3ef43c(int param_1)
+
+{
+  uint *puStack_10;
+  undefined4 uStack_c;
+  
+  *(byte *)(param_1 + 4) = *(byte *)(param_1 + 4) | 0x80;
+  puStack_10 = (uint *)(param_1 + 0x18);
+  *puStack_10 = *(uint *)(param_1 + 0x18) & 0xfffffff3 | 8;
+  uStack_c = 7;
+  func_0x0c4686b6(&puStack_10,4);
+  return;
+}
+
+

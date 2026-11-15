@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjNDY2NTc4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2NjU3OChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgdW5hZmZfcjU7CiAgZmxvYXQgZlZhcjQ7CiAgZmxvYXQgZlZhcjU7CiAgCiAgZlZhcjUgPSAqKGZsb2F0ICopKHVuYWZmX3I1ICsgMHgxYjQpOwogIGlWYXIzID0gcGFyYW1fMyAqIHBhcmFtXzIgKyBwYXJhbV8xOwogIGZWYXI0ID0gLWZWYXI1OwogIGlWYXIyID0gKihpbnQgKikodW5hZmZfcjUgKyAweDFiYyk7CiAgaWYgKChpbnQpKCh1aW50KShmVmFyNCA8ICooZmxvYXQgKikoaVZhcjMgKyAweDM0YykpIDw8IDB4MWYpIDwgMCkgewogICAgKihmbG9hdCAqKShpVmFyMyArIDB4MzRjKSA9IGZWYXI0OwogIH0KICAqKGZsb2F0ICopKGlWYXIzICsgMHgzNDQpID0gZlZhcjQ7CiAgZlZhcjUgPSBmVmFyNSArICooZmxvYXQgKikocGFyYW1fMyAqIHBhcmFtXzIgKyBwYXJhbV8xICsgMHgzNDApOwogIGlmIChmVmFyNSA9PSAwLjAgfHwgZlZhcjUgPCAwLjAgIT0gTkFOKGZWYXI1KSkgewogICAgZlZhcjUgPSAtZlZhcjU7CiAgfQogIHBhcmFtXzEgPSBwYXJhbV8yICogMHgyOCArIHBhcmFtXzE7CiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgzNTApOwogICooaW50ICopKGlWYXIzICsgMHgzM2MpID0gaVZhcjI7CiAgKihmbG9hdCAqKShwYXJhbV8xICsgMHgzNWMpID0gZlZhcjU7CiAgKihmbG9hdCAqKShwYXJhbV8xICsgMHgzNTgpID0KICAgICAgIChmbG9hdCkodWludCkoaVZhcjIgLSBpVmFyMSkgLyAoZmxvYXQpKHVpbnQpKGlWYXIyIC0gKihpbnQgKikocGFyYW1fMSArIDB4MzM4KSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc466578  (thumb)
+
+void FUN_0c466578(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int unaff_r5;
+  float fVar4;
+  float fVar5;
+  
+  fVar5 = *(float *)(unaff_r5 + 0x1b4);
+  iVar3 = param_3 * param_2 + param_1;
+  fVar4 = -fVar5;
+  iVar2 = *(int *)(unaff_r5 + 0x1bc);
+  if ((int)((uint)(fVar4 < *(float *)(iVar3 + 0x34c)) << 0x1f) < 0) {
+    *(float *)(iVar3 + 0x34c) = fVar4;
+  }
+  *(float *)(iVar3 + 0x344) = fVar4;
+  fVar5 = fVar5 + *(float *)(param_3 * param_2 + param_1 + 0x340);
+  if (fVar5 == 0.0 || fVar5 < 0.0 != NAN(fVar5)) {
+    fVar5 = -fVar5;
+  }
+  param_1 = param_2 * 0x28 + param_1;
+  iVar1 = *(int *)(param_1 + 0x350);
+  *(int *)(iVar3 + 0x33c) = iVar2;
+  *(float *)(param_1 + 0x35c) = fVar5;
+  *(float *)(param_1 + 0x358) =
+       (float)(uint)(iVar2 - iVar1) / (float)(uint)(iVar2 - *(int *)(param_1 + 0x338));
+  return;
+}
+
+

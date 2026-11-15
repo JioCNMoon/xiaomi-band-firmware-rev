@@ -1,1 +1,16 @@
-Ly8gbHZfY2FjaGVfZW50cnlfcmVsZWFzZV9kYXRhIEAgMHhjMTI2OTE0ICAoRlVOXzBjM2EyNjU4KQoKYm9vbCBsdl9jYWNoZV9lbnRyeV9yZWxlYXNlX2RhdGEodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVN0YWNrX2M7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxMmEyZTgocGFyYW1fMSwmaVN0YWNrX2MpOwogIGlmIChpVmFyMSA8IDApIHsKICAgIHJldHVybiBmYWxzZTsKICB9CiAgcmV0dXJuIGlTdGFja19jIDwgMTsKfQoKCg==
+// lv_cache_entry_release_data @ 0xc126914  (FUN_0c3a2658)
+
+bool lv_cache_entry_release_data(undefined4 param_1)
+
+{
+  int iVar1;
+  int iStack_c;
+  
+  iVar1 = func_0x0c12a2e8(param_1,&iStack_c);
+  if (iVar1 < 0) {
+    return false;
+  }
+  return iStack_c < 1;
+}
+
+

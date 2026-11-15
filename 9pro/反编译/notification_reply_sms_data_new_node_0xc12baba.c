@@ -1,1 +1,10 @@
-Ly8gbm90aWZpY2F0aW9uX3JlcGx5X3Ntc19kYXRhX25ld19ub2RlIEAgMHhjMTJiYWJhICAodGh1bWIpCgp2b2lkIG5vdGlmaWNhdGlvbl9yZXBseV9zbXNfZGF0YV9uZXdfbm9kZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgb25fcmVtaW5kZXJfZGVzdHJveShwYXJhbV8xLHBhcmFtXzIgKyAweDEwLHBhcmFtXzIgKyA4LDApOwogIHJldHVybjsKfQoKCg==
+// notification_reply_sms_data_new_node @ 0xc12baba  (thumb)
+
+void notification_reply_sms_data_new_node(undefined4 param_1,int param_2)
+
+{
+  on_reminder_destroy(param_1,param_2 + 0x10,param_2 + 8,0);
+  return;
+}
+
+

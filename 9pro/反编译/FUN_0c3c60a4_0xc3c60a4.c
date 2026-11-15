@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjM2M2MGE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjNjBhNCh2b2lkKQoKewogIHNldF9mbGV4X2dyb3coKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3c60a4  (thumb)
+
+void FUN_0c3c60a4(void)
+
+{
+  set_flex_grow();
+  return;
+}
+
+

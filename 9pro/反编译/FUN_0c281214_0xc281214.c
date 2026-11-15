@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMjgxMjE0ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMyODEyMTQodm9pZCkKCnsKICBmbG9hdCBmVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGZ1bmNfMHgwYzA2OWRmYygweDIwMGE5Yzk4KTsKICBmdW5jXzB4MGMwNjJjMzgoNyk7CiAgaVZhcjIgPSBmdW5jXzB4MGMwNjJjYmMoNSk7CiAgaWYgKGlWYXIyIDwgMCkgewogICAgZnVuY18weDBjMDZiMGU4KDEsMHgyYzVlMjkxMyk7CiAgfQogIGlWYXIzID0gZnVuY18weDBjMDYyY2JjKDIpOwogIGlmIChpVmFyMyA8IDApIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCgxLDB4MmM1ZTI4ZTkpOwogIH0KICBmdW5jXzB4MGMwNjJjODAoNyk7CiAgZlJhbTIwMGI1YmI0ID0gKGZsb2F0KWZ1bmNfMHgwYzA1Yzg1NChpVmFyMik7CiAgZlJhbTIwMGI1YmI0ID0gZlJhbTIwMGI1YmI0IC0gMS4wOwogIGZSYW0yMDBiNWJiMCA9IChmbG9hdClmdW5jXzB4MGMwNWM4NTQoaVZhcjMpOwogIGlmICgyNC4wIDwgZlJhbTIwMGI1YmIwKSB7CiAgICBpZiAoKChmUmFtMjAwYjViYjAgIT0gMzAuMCAmJiBmUmFtMjAwYjViYjAgPCAzMC4wID09IE5BTihmUmFtMjAwYjViYjApKSAmJgogICAgICAgIChmUmFtMjAwYjViYjAgPD0gNDQuMCkpIHx8CiAgICAgICAoZlJhbTIwMGI1YmIwICE9IDQ0LjAgJiYgZlJhbTIwMGI1YmIwIDwgNDQuMCA9PSBOQU4oZlJhbTIwMGI1YmIwKSkpIHsKICAgICAgZlJhbTIwMGI1YmIwID0gZlJhbTIwMGI1YmIwIC0gMC41OwogICAgfQogIH0KICBlbHNlIHsKICAgIGZSYW0yMDBiNWJiMCA9IGZSYW0yMDBiNWJiMCArIDAuNTsKICB9CiAgZnVuY18weDBjMDY5ZThjKDB4MjAwYTljOTgpOwogIGZWYXIxID0gZlJhbTIwMGI1YmIwOwogIGZSYW0yMDBjZGY0YyA9IGZSYW0yMDBiNWJiNDsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmJmNjQ4LDB4MmM2N2NmMzcsMHgyYzZjMDQzYiwoaW50KWZSYW0yMDBiNWJiMCk7CiAgZlJhbTIwMGNkZjQ4ID0gZlZhcjE7CiAgZlJhbTIwMGNkY2Q4ID0gZlJhbTIwMGNkZjRjOwogIGZ1bmNfMHgwYzA4MzQ1YygweDJjNjdkODljLHVSYW0yMDBjZGY1NCk7CiAgcmV0dXJuIGZWYXIxOwp9CgoK
+//  @ 0xc281214  (thumb)
+
+float FUN_0c281214(void)
+
+{
+  float fVar1;
+  int iVar2;
+  int iVar3;
+  
+  func_0x0c069dfc(0x200a9c98);
+  func_0x0c062c38(7);
+  iVar2 = func_0x0c062cbc(5);
+  if (iVar2 < 0) {
+    func_0x0c06b0e8(1,0x2c5e2913);
+  }
+  iVar3 = func_0x0c062cbc(2);
+  if (iVar3 < 0) {
+    func_0x0c06b0e8(1,0x2c5e28e9);
+  }
+  func_0x0c062c80(7);
+  fRam200b5bb4 = (float)func_0x0c05c854(iVar2);
+  fRam200b5bb4 = fRam200b5bb4 - 1.0;
+  fRam200b5bb0 = (float)func_0x0c05c854(iVar3);
+  if (24.0 < fRam200b5bb0) {
+    if (((fRam200b5bb0 != 30.0 && fRam200b5bb0 < 30.0 == NAN(fRam200b5bb0)) &&
+        (fRam200b5bb0 <= 44.0)) ||
+       (fRam200b5bb0 != 44.0 && fRam200b5bb0 < 44.0 == NAN(fRam200b5bb0))) {
+      fRam200b5bb0 = fRam200b5bb0 - 0.5;
+    }
+  }
+  else {
+    fRam200b5bb0 = fRam200b5bb0 + 0.5;
+  }
+  func_0x0c069e8c(0x200a9c98);
+  fVar1 = fRam200b5bb0;
+  fRam200cdf4c = fRam200b5bb4;
+  func_0x0c06b0e8(6,0x2c6bf648,0x2c67cf37,0x2c6c043b,(int)fRam200b5bb0);
+  fRam200cdf48 = fVar1;
+  fRam200cdcd8 = fRam200cdf4c;
+  func_0x0c08345c(0x2c67d89c,uRam200cdf54);
+  return fVar1;
+}
+
+

@@ -1,1 +1,38 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzEzZGJhMiAgKHRodW1iKQoKLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMTNkYzcyKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxM2RjN2EpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzEzZGM3YykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMTNkYzgwKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxM2RjODQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzEzZGM4OCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMTNkY2M0KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxM2RjOTIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzEzZGMwOCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMTNkYzE0KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxM2RjMTYpICovCgp1bmRlZmluZWQ0IG9uX2Rlc3Ryb3kodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjc7CiAgaW50IGlWYXIyOwogIGludCB1bmFmZl9yMTE7CiAgCiAgaVZhcjEgPSBGVU5fMGMxMzg3MTQoKTsKICBpVmFyMiA9ICooaW50ICopKHVuYWZmX3IxMSArIDB4MjApOwogIGlmIChpVmFyMiAhPSAwKSB7CiAgICBpZiAoKHVuYWZmX3I0ICE9IHVuYWZmX3I1KSAmJiAoaVZhcjEgPT0gMCkpIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMxNDMzYzYoMHgyMDBiZDdmYywweDJjNjU3OGVmKTsKICAgIH0KICAgIGlWYXIyID0gMDsKICB9CiAgKihpbnQgKikodW5hZmZfcjcgKyA0KSA9IGlWYXIxOwogIGZ1bmNfMHgwYzA3MDc5MChpVmFyMik7CiAgcmV0dXJuICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpOwp9CgoK
+// on_destroy @ 0xc13dba2  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c13dc72) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc7a) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc7c) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc80) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc84) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc88) */
+/* WARNING: Removing unreachable block (ram,0x0c13dcc4) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc92) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc08) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc14) */
+/* WARNING: Removing unreachable block (ram,0x0c13dc16) */
+
+undefined4 on_destroy(void)
+
+{
+  int iVar1;
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r7;
+  int iVar2;
+  int unaff_r11;
+  
+  iVar1 = FUN_0c138714();
+  iVar2 = *(int *)(unaff_r11 + 0x20);
+  if (iVar2 != 0) {
+    if ((unaff_r4 != unaff_r5) && (iVar1 == 0)) {
+      iVar1 = func_0x0c1433c6(0x200bd7fc,0x2c6578ef);
+    }
+    iVar2 = 0;
+  }
+  *(int *)(unaff_r7 + 4) = iVar1;
+  func_0x0c070790(iVar2);
+  return *(undefined4 *)(unaff_r7 + 4);
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gZnVzaW9uX2NlbnRlcl9yZWxlYXNlX2RldGFpbCBAIDB4YzY3ZjdiNiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZnVzaW9uX2NlbnRlcl9yZWxlYXNlX2RldGFpbAogICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzQ0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzQwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzNjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzM4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzM0OwogIAogIHVTdGFja180NCA9IDA7CiAgdVN0YWNrXzQwID0gcGFyYW1fMTsKICB1U3RhY2tfM2MgPSBwYXJhbV8yOwogIHVTdGFja18zOCA9IHBhcmFtXzM7CiAgdVN0YWNrXzM0ID0gcGFyYW1fNDsKICBmdW5jXzB4MGM2N2VmYTAocGFyYW1fMSwmdVN0YWNrXzQ0LHBhcmFtXzMsMCxwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// fusion_center_release_detail @ 0xc67f7b6  (FUN_0c3a2658)
+
+void fusion_center_release_detail
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  
+  uStack_44 = 0;
+  uStack_40 = param_1;
+  uStack_3c = param_2;
+  uStack_38 = param_3;
+  uStack_34 = param_4;
+  func_0x0c67efa0(param_1,&uStack_44,param_3,0,param_3);
+  return;
+}
+
+

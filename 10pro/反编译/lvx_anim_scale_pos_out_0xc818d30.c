@@ -1,1 +1,22 @@
-Ly8gbHZ4X2FuaW1fc2NhbGVfcG9zX291dCBAIDB4YzgxOGQzMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBsdnhfYW5pbV9zY2FsZV9wb3Nfb3V0KHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgCiAgcGlWYXIxID0gKGludCAqKXBhcmFtXzFbOF07CiAgKnBhcmFtXzEgPSAweDJjZGE3ZWY4OwogIGlmIChwaVZhcjEgIT0gcGFyYW1fMSArIDQpIHsKICAgIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgICAoKiooY29kZSAqKikoKnBpVmFyMSArIDB4MTQpKSgpOwogICAgfQogICAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyOCk7CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CiAgKCoqKGNvZGUgKiopKCpwaVZhcjEgKyAweDEwKSkoKTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDI4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// lvx_anim_scale_pos_out @ 0xc818d30  (FUN_0c3a2658)
+
+undefined4 * lvx_anim_scale_pos_out(undefined4 *param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)param_1[8];
+  *param_1 = 0x2cda7ef8;
+  if (piVar1 != param_1 + 4) {
+    if (piVar1 != (int *)0x0) {
+      (**(code **)(*piVar1 + 0x14))();
+    }
+    func_0x0c688864(param_1,0x28);
+    return param_1;
+  }
+  (**(code **)(*piVar1 + 0x10))();
+  func_0x0c688864(param_1,0x28);
+  return param_1;
+}
+
+

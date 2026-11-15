@@ -1,1 +1,13 @@
-Ly8gZGVjb19pbnN0YWxsX2NvdW50IEAgMHhjMzRmMTc0ICAoRlVOXzBjM2EyNjU4KQoKdWludCBkZWNvX2luc3RhbGxfY291bnQodm9pZCkKCnsKICB1aW50IHVWYXIxOwogIAogIHVWYXIxID0gRlVOXzBjMzRlYmIwKDB4NTA4KTsKICBmdW5jXzB4MGMzNGViNjQoMHg1MDgsdVZhcjEpOwogIHJldHVybiB1VmFyMSAmIDB4N2ZmZjsKfQoKCg==
+// deco_install_count @ 0xc34f174  (FUN_0c3a2658)
+
+uint deco_install_count(void)
+
+{
+  uint uVar1;
+  
+  uVar1 = FUN_0c34ebb0(0x508);
+  func_0x0c34eb64(0x508,uVar1);
+  return uVar1 & 0x7fff;
+}
+
+

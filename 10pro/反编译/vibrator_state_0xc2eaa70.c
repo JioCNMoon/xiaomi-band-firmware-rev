@@ -1,1 +1,11 @@
-Ly8gdmlicmF0b3Jfc3RhdGUgQCAweGMyZWFhNzAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHZpYnJhdG9yX3N0YXRlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICAgICAgIHVuZGVmaW5lZDQgcGFyYW1fNSkKCnsKICBmdW5jXzB4MGMyZjZkMDgocGFyYW1fMixwYXJhbV8zLHBhcmFtXzQscGFyYW1fNSk7CiAgcmV0dXJuOwp9CgoK
+// vibrator_state @ 0xc2eaa70  (FUN_0c3a2658)
+
+void vibrator_state(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                   undefined4 param_5)
+
+{
+  func_0x0c2f6d08(param_2,param_3,param_4,param_5);
+  return;
+}
+
+

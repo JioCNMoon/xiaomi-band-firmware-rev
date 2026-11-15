@@ -1,1 +1,17 @@
-Ly8gYnVpbGRTZWxlY3RvciBAIDB4YzViMTgxMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgYnVpbGRTZWxlY3Rvcih2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGlWYXIxID0gZnVuY18weDBjMTM1Nzg0KDB4MmNiZWMwNjAsMCk7CiAgaWYgKGlWYXIxICE9IC0xKSB7CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzEyYWJlMCgweDJjYmVjMDYwKTsKICAgIHJldHVybiB1VmFyMjsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// buildSelector @ 0xc5b1810  (FUN_0c3a2658)
+
+undefined4 buildSelector(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c135784(0x2cbec060,0);
+  if (iVar1 != -1) {
+    uVar2 = func_0x0c12abe0(0x2cbec060);
+    return uVar2;
+  }
+  return 0;
+}
+
+

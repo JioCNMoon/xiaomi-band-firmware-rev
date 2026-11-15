@@ -1,1 +1,17 @@
-Ly8gZGF0YV9pdGVtX2NmZyBAIDB4YzM4YzFlMCAgKHRodW1iKQoKdW5kZWZpbmVkNCBkYXRhX2l0ZW1fY2ZnKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMDA7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwNDsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDA4OwogIAogIHVTdGFjazAwMDAwMDA4ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGMpOwogIHVTdGFjazAwMDAwMDAwID0gcGFyYW1fMzsKICB1U3RhY2swMDAwMDAwNCA9IHBhcmFtXzQ7CiAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyA4KSkoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSwmc3RhY2sweDAwMDAwMDAwKTsKICByZXR1cm4gMDsKfQoKCg==
+// data_item_cfg @ 0xc38c1e0  (thumb)
+
+undefined4 data_item_cfg(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack00000000;
+  undefined4 uStack00000004;
+  undefined4 uStack00000008;
+  
+  uStack00000008 = *(undefined4 *)(param_1 + 0xc);
+  uStack00000000 = param_3;
+  uStack00000004 = param_4;
+  (**(code **)(param_1 + 8))(*(undefined4 *)(param_1 + 4),&stack0x00000000);
+  return 0;
+}
+
+

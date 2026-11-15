@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjMzRlZGZjIEAgMHhjMzRlZGZjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMzNGVkZmModm9pZCkKCnsKICBmdW5jXzB4MGMzNGViMWMoMHhjMyk7CiAgZnJlZV9zcGFycmluZyg1MDApOwogIGlmICgqKGNoYXIgKikoYlJhbTIwMTA3MTI1ICsgMHgyMDEwNzEyYykgIT0gJ1x4MDEnKSB7CiAgICByZXR1cm4gMDsKICB9CiAgZnVuY18weDBjMzRlYjY0KDB4ODgsKih1bmRlZmluZWQyICopKCh1aW50KWJSYW0yMDEwNzEyNSAqIDIgKyAweDIwMTA3MTMwKSk7CiAgKih1bmRlZmluZWQxICopKGJSYW0yMDEwNzEyNSArIDB4MjAxMDcxMmMpID0gMDsKICByZXR1cm4gMDsKfQoKCg==
+// FUN_0c34edfc @ 0xc34edfc  (FUN_0c3a2658)
+
+undefined4 FUN_0c34edfc(void)
+
+{
+  func_0x0c34eb1c(0xc3);
+  free_sparring(500);
+  if (*(char *)(bRam20107125 + 0x2010712c) != '\x01') {
+    return 0;
+  }
+  func_0x0c34eb64(0x88,*(undefined2 *)((uint)bRam20107125 * 2 + 0x20107130));
+  *(undefined1 *)(bRam20107125 + 0x2010712c) = 0;
+  return 0;
+}
+
+

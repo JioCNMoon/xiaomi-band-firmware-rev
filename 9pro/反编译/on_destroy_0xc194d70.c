@@ -1,1 +1,20 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzE5NGQ3MCAgKHRodW1iKQoKdm9pZCBvbl9kZXN0cm95KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIAogIGlWYXIxID0gcGFyYW1fMTsKICBpZiAoMHhlIDwgKih1c2hvcnQgKikocGFyYW1fMSArIDB4ODApKSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNjczNzcxLDB4YjQsMCxwYXJhbV80LHBhcmFtXzQpOwogIH0KICB1VmFyMiA9IG9uX3NpZ25hbChpVmFyMSArIDQsaVZhcjEgKyAweDgyKTsKICBpZiAoKih1c2hvcnQgKikocGFyYW1fMSArIDB4ODApICE9IHVWYXIyKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjczODM1LDB4MmM2NzBlMzUsMHgyYzY3NGQ1OSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// on_destroy @ 0xc194d70  (thumb)
+
+void on_destroy(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  iVar1 = param_1;
+  if (0xe < *(ushort *)(param_1 + 0x80)) {
+    iVar1 = func_0x0c064b8a(0x2c673771,0xb4,0,param_4,param_4);
+  }
+  uVar2 = on_signal(iVar1 + 4,iVar1 + 0x82);
+  if (*(ushort *)(param_1 + 0x80) != uVar2) {
+    func_0x0c06b0e8(3,0x2c673835,0x2c670e35,0x2c674d59);
+  }
+  return;
+}
+
+

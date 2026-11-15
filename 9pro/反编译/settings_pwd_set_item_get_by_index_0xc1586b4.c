@@ -1,1 +1,25 @@
-Ly8gc2V0dGluZ3NfcHdkX3NldF9pdGVtX2dldF9ieV9pbmRleCBAIDB4YzE1ODZiNCAgKHRodW1iKQoKdW5kZWZpbmVkNCBzZXR0aW5nc19wd2Rfc2V0X2l0ZW1fZ2V0X2J5X2luZGV4KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgaWYgKHBhcmFtXzJbMl0gPT0gMCkgewogICAgaWYgKCgqcGFyYW1fMiA9PSAwKSAmJiAoaVZhcjEgPSByZWZyZXNoX3VpKCksIGlWYXIxICE9IDApKSB7CiAgICAgIHVWYXIyID0gMHhmZmZmZmZmZjsKICAgIH0KICAgIGVsc2UgewogICAgICAqKHVuZGVmaW5lZDEgKikoKihpbnQgKikoKnBhcmFtXzIgKyAweDEwMCkgKyBwYXJhbV8yWzNdKSA9IDEwOwogICAgICBwYXJhbV8yWzJdID0gMTsKICAgICAgdVZhcjIgPSAwOwogICAgfQogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMDsKICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// settings_pwd_set_item_get_by_index @ 0xc1586b4  (thumb)
+
+undefined4 settings_pwd_set_item_get_by_index(undefined4 param_1,int *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (param_2[2] == 0) {
+    if ((*param_2 == 0) && (iVar1 = refresh_ui(), iVar1 != 0)) {
+      uVar2 = 0xffffffff;
+    }
+    else {
+      *(undefined1 *)(*(int *)(*param_2 + 0x100) + param_2[3]) = 10;
+      param_2[2] = 1;
+      uVar2 = 0;
+    }
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

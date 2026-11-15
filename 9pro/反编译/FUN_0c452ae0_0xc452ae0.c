@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjNDUyYWUwICAodGh1bWIpCgp1aW50IEZVTl8wYzQ1MmFlMChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgaW50IGlTdGFja18yNDsKICAKICB1VmFyMiA9IHBhcmFtXzI7CiAgZm9yICh1VmFyNCA9IHBhcmFtXzI7IDMgPCB1VmFyNDsgdVZhcjQgPSB1VmFyNCAtIDQpIHsKICAgIGZ1bmNfMHgwYzQzNDlmMCgmaVN0YWNrXzI0LChwYXJhbV8xICsgcGFyYW1fMikgLSB1VmFyNCk7CiAgICB1VmFyMiA9IHVWYXIyICogMHg1YmQxZTk5NSBeCiAgICAgICAgICAgIChpU3RhY2tfMjQgKiAweDViZDFlOTk1IF4gKHVpbnQpKGlTdGFja18yNCAqIDB4NWJkMWU5OTUpID4+IDB4MTgpICogMHg1YmQxZTk5NTsKICB9CiAgaVZhcjMgPSBwYXJhbV8yIC0gKHBhcmFtXzIgJiAweGZmZmZmZmZjKTsKICBpVmFyMSA9IHBhcmFtXzEgKyAocGFyYW1fMiAmIDB4ZmZmZmZmZmMpOwogIGlmIChpVmFyMyA9PSAyKSB7CkxBQl8wYzQ1MmI1ODoKICAgIHVWYXIyID0gdVZhcjIgXiAodWludCkqKGJ5dGUgKikoaVZhcjEgKyAxKSA8PCA4OwogIH0KICBlbHNlIHsKICAgIGlmIChpVmFyMyA9PSAzKSB7CiAgICAgIHVWYXIyID0gdVZhcjIgXiAodWludCkqKGJ5dGUgKikoaVZhcjEgKyAyKSA8PCAweDEwOwogICAgICBnb3RvIExBQl8wYzQ1MmI1ODsKICAgIH0KICAgIGlmIChpVmFyMyAhPSAxKSBnb3RvIExBQl8wYzQ1MmIyMjsKICB9CiAgdVZhcjIgPSAoKihieXRlICopKHBhcmFtXzEgKyAocGFyYW1fMiAmIDB4ZmZmZmZmZmMpKSBeIHVWYXIyKSAqIDB4NWJkMWU5OTU7CkxBQl8wYzQ1MmIyMjoKICB1VmFyMiA9ICh1VmFyMiBeIHVWYXIyID4+IDB4ZCkgKiAweDViZDFlOTk1OwogIHJldHVybiB1VmFyMiBeIHVWYXIyID4+IDB4ZjsKfQoKCg==
+//  @ 0xc452ae0  (thumb)
+
+uint FUN_0c452ae0(int param_1,uint param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  int iStack_24;
+  
+  uVar2 = param_2;
+  for (uVar4 = param_2; 3 < uVar4; uVar4 = uVar4 - 4) {
+    func_0x0c4349f0(&iStack_24,(param_1 + param_2) - uVar4);
+    uVar2 = uVar2 * 0x5bd1e995 ^
+            (iStack_24 * 0x5bd1e995 ^ (uint)(iStack_24 * 0x5bd1e995) >> 0x18) * 0x5bd1e995;
+  }
+  iVar3 = param_2 - (param_2 & 0xfffffffc);
+  iVar1 = param_1 + (param_2 & 0xfffffffc);
+  if (iVar3 == 2) {
+LAB_0c452b58:
+    uVar2 = uVar2 ^ (uint)*(byte *)(iVar1 + 1) << 8;
+  }
+  else {
+    if (iVar3 == 3) {
+      uVar2 = uVar2 ^ (uint)*(byte *)(iVar1 + 2) << 0x10;
+      goto LAB_0c452b58;
+    }
+    if (iVar3 != 1) goto LAB_0c452b22;
+  }
+  uVar2 = (*(byte *)(param_1 + (param_2 & 0xfffffffc)) ^ uVar2) * 0x5bd1e995;
+LAB_0c452b22:
+  uVar2 = (uVar2 ^ uVar2 >> 0xd) * 0x5bd1e995;
+  return uVar2 ^ uVar2 >> 0xf;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gY3JlYXRlX3ByZXNzdXJlX3NjcmVlbiBAIDB4YzE5ODkwNCAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIGNyZWF0ZV9wcmVzc3VyZV9zY3JlZW4odW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmM2NzQzNzQ7CiAgRlVOXzBjMThmYjg0KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// create_pressure_screen @ 0xc198904  (thumb)
+
+undefined4 * create_pressure_screen(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c674374;
+  FUN_0c18fb84();
+  return param_1;
+}
+
+

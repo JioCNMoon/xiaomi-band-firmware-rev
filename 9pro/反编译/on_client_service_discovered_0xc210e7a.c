@@ -1,1 +1,9 @@
-Ly8gb25fY2xpZW50X3NlcnZpY2VfZGlzY292ZXJlZCBAIDB4YzIxMGU3YSAgKHRodW1iKQoKdm9pZCBvbl9jbGllbnRfc2VydmljZV9kaXNjb3ZlcmVkKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// on_client_service_discovered @ 0xc210e7a  (thumb)
+
+void on_client_service_discovered(void)
+
+{
+  return;
+}
+
+

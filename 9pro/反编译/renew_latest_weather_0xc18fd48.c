@@ -1,1 +1,11 @@
-Ly8gcmVuZXdfbGF0ZXN0X3dlYXRoZXIgQCAweGMxOGZkNDggICh0aHVtYikKCnVuZGVmaW5lZDQgcmVuZXdfbGF0ZXN0X3dlYXRoZXIodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGlzX2luX2NpdHlsaXN0X2J5X3djbigpOwogIEZVTl8wYzE3ZmRhYyhwYXJhbV8xKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// renew_latest_weather @ 0xc18fd48  (thumb)
+
+undefined4 renew_latest_weather(undefined4 param_1)
+
+{
+  is_in_citylist_by_wcn();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

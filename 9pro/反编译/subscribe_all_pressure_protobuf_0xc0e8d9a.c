@@ -1,1 +1,12 @@
-Ly8gc3Vic2NyaWJlX2FsbF9wcmVzc3VyZV9wcm90b2J1ZiBAIDB4YzBlOGQ5YSAgKHRodW1iKQoKdm9pZCBzdWJzY3JpYmVfYWxsX3ByZXNzdXJlX3Byb3RvYnVmCiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjMDgzN2NlKHBhcmFtXzIscGFyYW1fMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgZnVuY18weDBjMDcwNzkwKHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// subscribe_all_pressure_protobuf @ 0xc0e8d9a  (thumb)
+
+void subscribe_all_pressure_protobuf
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c0837ce(param_2,param_1,param_3,param_4,param_4);
+  func_0x0c070790(param_1);
+  return;
+}
+
+

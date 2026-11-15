@@ -1,1 +1,10 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19kZWxldGVfYWxsX2FsYnVtX2ltYWdlIEAgMHhjOTdhNzJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3YXRjaGZhY2VfY29uZmlnX2RlbGV0ZV9hbGxfYWxidW1faW1hZ2Uodm9pZCkKCnsKICBmdW5jXzB4MGM5N2E2MmMoMSwweDJjYzhjYjk4LDB4MmNjYTg3OGMsMHgyNSwweDJjY2E4NzIwLDB4MmNjYTg3OGMpOwogIHJldHVybjsKfQoKCg==
+// watchface_config_delete_all_album_image @ 0xc97a72c  (FUN_0c3a2658)
+
+void watchface_config_delete_all_album_image(void)
+
+{
+  func_0x0c97a62c(1,0x2cc8cb98,0x2cca878c,0x25,0x2cca8720,0x2cca878c);
+  return;
+}
+
+

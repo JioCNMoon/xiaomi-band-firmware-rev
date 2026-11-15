@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMmVmZjg0ICAodGh1bWIpCgpib29sIEZVTl8wYzJlZmY4NCh2b2lkKQoKewogIGNoYXIgYWNTdGFja18xOCBbMTJdOwogIAogIEZVTl8wYzJlYTM0MChhY1N0YWNrXzE4LDIpOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2ZWRiNDQsYWNTdGFja18xOFswXSk7CiAgcmV0dXJuIGFjU3RhY2tfMThbMF0gPT0gJ1x4MDInOwp9CgoK
+//  @ 0xc2eff84  (thumb)
+
+bool FUN_0c2eff84(void)
+
+{
+  char acStack_18 [12];
+  
+  FUN_0c2ea340(acStack_18,2);
+  func_0x0c06b0e8(6,0x2c6edb44,acStack_18[0]);
+  return acStack_18[0] == '\x02';
+}
+
+

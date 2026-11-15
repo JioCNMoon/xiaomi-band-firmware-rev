@@ -1,1 +1,22 @@
-Ly8gbHZ4X2FuaW1fYWRkX2V4ZWNfZnVuYyBAIDB4YzgxODkyYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBsdnhfYW5pbV9hZGRfZXhlY19mdW5jKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgCiAgcGlWYXIxID0gKGludCAqKXBhcmFtXzFbNl07CiAgKnBhcmFtXzEgPSAweDJjZGE3ZWIwOwogIGlmIChwaVZhcjEgIT0gcGFyYW1fMSArIDIpIHsKICAgIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgICAoKiooY29kZSAqKikoKnBpVmFyMSArIDB4MTQpKSgpOwogICAgfQogICAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyMCk7CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CiAgKCoqKGNvZGUgKiopKCpwaVZhcjEgKyAweDEwKSkoKTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDIwKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// lvx_anim_add_exec_func @ 0xc81892c  (FUN_0c3a2658)
+
+undefined4 * lvx_anim_add_exec_func(undefined4 *param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)param_1[6];
+  *param_1 = 0x2cda7eb0;
+  if (piVar1 != param_1 + 2) {
+    if (piVar1 != (int *)0x0) {
+      (**(code **)(*piVar1 + 0x14))();
+    }
+    func_0x0c688864(param_1,0x20);
+    return param_1;
+  }
+  (**(code **)(*piVar1 + 0x10))();
+  func_0x0c688864(param_1,0x20);
+  return param_1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gd2d0MTJfZGFya19yZWZyZXNoX2NhbGxiYWNrIEAgMHhjOTUwMjFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3Z3QxMl9kYXJrX3JlZnJlc2hfY2FsbGJhY2sodm9pZCkKCnsKICBmdW5jXzB4MGM4Yzc5NjQoKTsKICByZXR1cm47Cn0KCgo=
+// wgt12_dark_refresh_callback @ 0xc95021c  (FUN_0c3a2658)
+
+void wgt12_dark_refresh_callback(void)
+
+{
+  func_0x0c8c7964();
+  return;
+}
+
+

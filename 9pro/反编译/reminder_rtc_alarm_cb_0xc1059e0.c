@@ -1,1 +1,21 @@
-Ly8gcmVtaW5kZXJfcnRjX2FsYXJtX2NiIEAgMHhjMTA1OWUwICAodGh1bWIpCgp2b2lkIHJlbWluZGVyX3J0Y19hbGFybV9jYihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKHBhcmFtXzQgPT0gMSkgewogICAgZm9yIChpVmFyMSA9IDA7IHBhcmFtXzMgIT0gaVZhcjE7IGlWYXIxID0gaVZhcjEgKyAxKSB7CiAgICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgaVZhcjEpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyBpVmFyMSk7CiAgICB9CiAgfQogIGVsc2UgewogICAgZm9yIChpVmFyMSA9IDA7IHBhcmFtXzMgIT0gaVZhcjE7IGlWYXIxID0gaVZhcjEgKyAxKSB7CiAgICAgICoodW5kZWZpbmVkMSAqKSgocGFyYW1fMSArIHBhcmFtXzMgKyAtMSkgLSBpVmFyMSkgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIGlWYXIxKTsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// reminder_rtc_alarm_cb @ 0xc1059e0  (thumb)
+
+void reminder_rtc_alarm_cb(int param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  
+  if (param_4 == 1) {
+    for (iVar1 = 0; param_3 != iVar1; iVar1 = iVar1 + 1) {
+      *(undefined1 *)(param_1 + iVar1) = *(undefined1 *)(param_2 + iVar1);
+    }
+  }
+  else {
+    for (iVar1 = 0; param_3 != iVar1; iVar1 = iVar1 + 1) {
+      *(undefined1 *)((param_1 + param_3 + -1) - iVar1) = *(undefined1 *)(param_2 + iVar1);
+    }
+  }
+  return;
+}
+
+

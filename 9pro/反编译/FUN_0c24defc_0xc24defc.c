@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjRkZWZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI0ZGVmYyhpbnQgKnBhcmFtXzEpCgp7CiAgaWYgKCpwYXJhbV8xID09IDB4MTYwMDBhKSB7CiAgICBGVU5fMGMyNGRlMWMoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc24defc  (thumb)
+
+void FUN_0c24defc(int *param_1)
+
+{
+  if (*param_1 == 0x16000a) {
+    FUN_0c24de1c();
+  }
+  return;
+}
+
+

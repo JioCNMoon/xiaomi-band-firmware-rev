@@ -1,1 +1,13 @@
-Ly8gc2V0dGluZ19wYWdlX2l0ZW1fc3RhdGUgQCAweGMxNTQ0YTggICh0aHVtYikKCnZvaWQgc2V0dGluZ19wYWdlX2l0ZW1fc3RhdGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1aW50IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I0OwogIAogICooaW50ICopKHVuYWZmX3I0ICsgLTB4MTApID0gcGFyYW1fNCA8PCAocGFyYW1fMyAmIDB4ZmYpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIC0weGMpID0gMDsKICByZXR1cm47Cn0KCgo=
+// setting_page_item_state @ 0xc1544a8  (thumb)
+
+void setting_page_item_state(undefined4 param_1,undefined4 param_2,uint param_3,int param_4)
+
+{
+  int unaff_r4;
+  
+  *(int *)(unaff_r4 + -0x10) = param_4 << (param_3 & 0xff);
+  *(undefined4 *)(unaff_r4 + -0xc) = 0;
+  return;
+}
+
+

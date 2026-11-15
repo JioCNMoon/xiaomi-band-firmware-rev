@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMjYwNzVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2MDc1YyhpbnQgcGFyYW1fMSkKCnsKICBieXRlIGJWYXIxOwogIHVuZGVmaW5lZDEgdVZhcjI7CiAgdW5kZWZpbmVkMSB1VmFyMzsKICBpbnQgaVZhcjQ7CiAgdW5kZWZpbmVkNCB1VmFyNTsKICBjaGFyICpwY1ZhcjY7CiAgdW5kZWZpbmVkOCB1VmFyNzsKICB1bmRlZmluZWQ0IHVTdGFja18zNDsKICAKICBwY1ZhcjYgPSAqKGNoYXIgKiopKHBhcmFtXzEgKyAweDE4KTsKICBpZiAoKnBjVmFyNiAhPSAnXDAnKSB7CiAgICByZXR1cm47CiAgfQogIGJWYXIxID0gcGNWYXI2WzRdOwogIGlmICgoYlZhcjEgJiAyKSA9PSAwKSB7CiAgICBpZiAoYlJhbTIwMGNkODQ4ICE9ICdceDAxJykgZ290byBMQUJfMGMyNjA3ZTA7CiAgICBpVmFyNCA9IEZVTl8wYzI2MDY3NCgpOwogICAgaWYgKGlWYXI0ICE9IDApIHsKICAgICAgZnVuY18weDBjNDJlOTA0KDB4MjgsYlZhcjEgJiAyLDEpOwogICAgICB1VmFyMiA9IEZVTl8wYzI2MDZhYygyKTsKICAgICAgdVZhcjcgPSBGVU5fMGMyNjA2YWMoMyk7CiAgICAgIHVWYXI1ID0gRlVOXzBjMjYwNmFjKDB4Yyk7CiAgICAgIHVWYXIzID0gRlVOXzBjMjYwNmFjKDEpOwogICAgICBGVU5fMGMyNWRmYzQodVZhcjUsKGludCkoKHVsb25nbG9uZyl1VmFyNyA+PiAweDIwKSx1VmFyMix1U3RhY2tfMzQsdVZhcjcsdVZhcjMpOwogICAgfQogIH0KICBlbHNlIGlmIChiUmFtMjAwY2Q4NDggIT0gJ1wwJykgZ290byBMQUJfMGMyNjA3ZTA7CiAgZnVuY18weDBjMjY5NGI4KCk7CiAgZnVuY18weDBjM2I0NjZjKDB4ZjAwMTksMCk7CkxBQl8wYzI2MDdlMDoKICBiUmFtMjAwY2Q4NDggPSAoYnl0ZSkoKCh1aW50KShieXRlKXBjVmFyNls0XSA8PCAweDFlKSA+PiAweDFmKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc26075c  (thumb)
+
+void FUN_0c26075c(int param_1)
+
+{
+  byte bVar1;
+  undefined1 uVar2;
+  undefined1 uVar3;
+  int iVar4;
+  undefined4 uVar5;
+  char *pcVar6;
+  undefined8 uVar7;
+  undefined4 uStack_34;
+  
+  pcVar6 = *(char **)(param_1 + 0x18);
+  if (*pcVar6 != '\0') {
+    return;
+  }
+  bVar1 = pcVar6[4];
+  if ((bVar1 & 2) == 0) {
+    if (bRam200cd848 != '\x01') goto LAB_0c2607e0;
+    iVar4 = FUN_0c260674();
+    if (iVar4 != 0) {
+      func_0x0c42e904(0x28,bVar1 & 2,1);
+      uVar2 = FUN_0c2606ac(2);
+      uVar7 = FUN_0c2606ac(3);
+      uVar5 = FUN_0c2606ac(0xc);
+      uVar3 = FUN_0c2606ac(1);
+      FUN_0c25dfc4(uVar5,(int)((ulonglong)uVar7 >> 0x20),uVar2,uStack_34,uVar7,uVar3);
+    }
+  }
+  else if (bRam200cd848 != '\0') goto LAB_0c2607e0;
+  func_0x0c2694b8();
+  func_0x0c3b466c(0xf0019,0);
+LAB_0c2607e0:
+  bRam200cd848 = (byte)(((uint)(byte)pcVar6[4] << 0x1e) >> 0x1f);
+  return;
+}
+
+

@@ -1,1 +1,39 @@
-Ly8gRlVOXzBjMjkwMWJhIEAgMHhjMjkwMWJhICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzI5MDFiYSh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLHVpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCAqcHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgCiAgdVZhcjEgPSBwYXJhbV8zIDw8IDB4MTggfCAocGFyYW1fMyA+PiA4ICYgMHhmZikgPDwgMHgxMCB8IChwYXJhbV8zID4+IDB4MTAgJiAweGZmKSA8PCA4IHwKICAgICAgICAgIHBhcmFtXzMgPj4gMHgxODsKICBwdVZhcjMgPSAodWludCAqKShwYXJhbV80ICsgMHgyMDEwKTsKICB3aGlsZSggdHJ1ZSApIHsKICAgIHVWYXIyID0gKnB1VmFyMzsKICAgIHVWYXI0ID0gcHVWYXIzWzFdOwogICAgdVZhcjIgPSB1VmFyMiA8PCAweDE4IHwgKHVWYXIyID4+IDggJiAweGZmKSA8PCAweDEwIHwgKHVWYXIyID4+IDB4MTAgJiAweGZmKSA8PCA4IHwKICAgICAgICAgICAgdVZhcjIgPj4gMHgxODsKICAgIGlmIChwYXJhbV8yIDwgdVZhcjIpIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBpZiAocGFyYW1fMiA8PQogICAgICAgICh1VmFyNCA8PCAweDE4IHwgKHVWYXI0ID4+IDggJiAweGZmKSA8PCAweDEwIHwgKHVWYXI0ID4+IDB4MTAgJiAweGZmKSA8PCA4IHwgdVZhcjQgPj4gMHgxOCkpCiAgICBicmVhazsKICAgIHVWYXIxID0gdVZhcjEgLSAxOwogICAgcHVWYXIzID0gcHVWYXIzICsgMzsKICAgIGlmICh1VmFyMSA9PSAwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogIH0KICB1VmFyMSA9IHB1VmFyM1syXTsKICB1VmFyMSA9IHVWYXIxIDw8IDB4MTggfCAodVZhcjEgPj4gOCAmIDB4ZmYpIDw8IDB4MTAgfCAodVZhcjEgPj4gMHgxMCAmIDB4ZmYpIDw8IDggfCB1VmFyMSA+PiAweDE4OwogIGlmICgodVZhcjIgLSBwYXJhbV8yKSAtIDEgPCB1VmFyMSkgewogICAgcmV0dXJuIDA7CiAgfQogIHJldHVybiB1VmFyMSArIChwYXJhbV8yIC0gdVZhcjIpOwp9CgoK
+// FUN_0c2901ba @ 0xc2901ba  (FUN_0c3a2658)
+
+int FUN_0c2901ba(undefined4 param_1,uint param_2,uint param_3,int param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint *puVar3;
+  uint uVar4;
+  
+  uVar1 = param_3 << 0x18 | (param_3 >> 8 & 0xff) << 0x10 | (param_3 >> 0x10 & 0xff) << 8 |
+          param_3 >> 0x18;
+  puVar3 = (uint *)(param_4 + 0x2010);
+  while( true ) {
+    uVar2 = *puVar3;
+    uVar4 = puVar3[1];
+    uVar2 = uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 |
+            uVar2 >> 0x18;
+    if (param_2 < uVar2) {
+      return 0;
+    }
+    if (param_2 <=
+        (uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 | uVar4 >> 0x18))
+    break;
+    uVar1 = uVar1 - 1;
+    puVar3 = puVar3 + 3;
+    if (uVar1 == 0) {
+      return 0;
+    }
+  }
+  uVar1 = puVar3[2];
+  uVar1 = uVar1 << 0x18 | (uVar1 >> 8 & 0xff) << 0x10 | (uVar1 >> 0x10 & 0xff) << 8 | uVar1 >> 0x18;
+  if ((uVar2 - param_2) - 1 < uVar1) {
+    return 0;
+  }
+  return uVar1 + (param_2 - uVar2);
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMTRkZDk4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzE0ZGQ5OChpbnQgcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICAKICBwaVZhcjEgPSAqKGludCAqKikocGFyYW1fMSArIDB4MmMpOwogICpwaVZhcjEgPSAqcGlWYXIxICsgMTsKICBGVU5fMGMxNGRiYmEocGFyYW1fMSxwaVZhcjEsMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc14dd98  (thumb)
+
+void FUN_0c14dd98(int param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = *(int **)(param_1 + 0x2c);
+  *piVar1 = *piVar1 + 1;
+  FUN_0c14dbba(param_1,piVar1,2);
+  return;
+}
+
+

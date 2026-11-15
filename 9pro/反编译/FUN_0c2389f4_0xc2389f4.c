@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMjM4OWY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIzODlmNChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBieXRlIGJWYXI0OwogIGJvb2wgYlZhcjU7CiAgCiAgaVZhcjIgPSAwOwogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDEwKSA8PSBpVmFyMikgewogICAgICBpVmFyMiA9IHBhcmFtXzIgKiAweDFjICsgcGFyYW1fMTsKICAgICAgYlZhcjQgPSAqKGJ5dGUgKikoaVZhcjIgKyAweDFjKSBeIDE7CiAgICAgICooYnl0ZSAqKShpVmFyMiArIDB4MWMpID0gYlZhcjQ7CiAgICAgIGlWYXIyID0gZnVuY18weDBjMDZiMGU4KDYsMHgyYzZhNTY0YiwweDJjNmE1MTgzLDB4MmM2YTgxY2MscGFyYW1fMixiVmFyNCk7CiAgICAgIGlmIChiVmFyNCAhPSAwKSB7CiAgICAgICAgaVZhcjMgPSAwOwogICAgICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4MTApOwogICAgICAgIHdoaWxlIChpVmFyMyA8IGlWYXIxKSB7CiAgICAgICAgICBiVmFyNSA9IHBhcmFtXzIgIT0gaVZhcjM7CiAgICAgICAgICBpZiAoYlZhcjUpIHsKICAgICAgICAgICAgaVZhcjIgPSBpVmFyMyAqIDB4MWM7CiAgICAgICAgICB9CiAgICAgICAgICBpVmFyMyA9IGlWYXIzICsgMTsKICAgICAgICAgIGlmIChiVmFyNSkgewogICAgICAgICAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MWMgKyBpVmFyMikgPSAwOwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoKHBhcmFtXzIgPT0gaVZhcjIpICYmICgqKGNoYXIgKikocGFyYW1fMSArIDB4MWMgKyBwYXJhbV8yICogMHgxYykgIT0gJ1wwJykpIGJyZWFrOwogICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgfQogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2YTU2MzcsMHgyYzZhNTE4MywweDJjNmE4NGI3LHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2389f4  (thumb)
+
+void FUN_0c2389f4(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  byte bVar4;
+  bool bVar5;
+  
+  iVar2 = 0;
+  while( true ) {
+    if (*(int *)(param_1 + 0x10) <= iVar2) {
+      iVar2 = param_2 * 0x1c + param_1;
+      bVar4 = *(byte *)(iVar2 + 0x1c) ^ 1;
+      *(byte *)(iVar2 + 0x1c) = bVar4;
+      iVar2 = func_0x0c06b0e8(6,0x2c6a564b,0x2c6a5183,0x2c6a81cc,param_2,bVar4);
+      if (bVar4 != 0) {
+        iVar3 = 0;
+        iVar1 = *(int *)(param_1 + 0x10);
+        while (iVar3 < iVar1) {
+          bVar5 = param_2 != iVar3;
+          if (bVar5) {
+            iVar2 = iVar3 * 0x1c;
+          }
+          iVar3 = iVar3 + 1;
+          if (bVar5) {
+            *(undefined1 *)(param_1 + 0x1c + iVar2) = 0;
+          }
+        }
+      }
+      return;
+    }
+    if ((param_2 == iVar2) && (*(char *)(param_1 + 0x1c + param_2 * 0x1c) != '\0')) break;
+    iVar2 = iVar2 + 1;
+  }
+  func_0x0c06b0e8(6,0x2c6a5637,0x2c6a5183,0x2c6a84b7,param_2);
+  return;
+}
+
+

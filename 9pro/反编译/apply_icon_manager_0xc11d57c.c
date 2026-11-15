@@ -1,1 +1,28 @@
-Ly8gYXBwbHlfaWNvbl9tYW5hZ2VyIEAgMHhjMTFkNTdjICAodGh1bWIpCgp1bmRlZmluZWQ0IGFwcGx5X2ljb25fbWFuYWdlcih2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgYlZhcjEgPSBiUmFtMjAwYmNmMmUgJiAxOwogIGlmICgoYlJhbTIwMGJjZjJlICYgMSkgPT0gMCkgewogICAgaVZhcjIgPSBsdnhfaW5wdXRtYW5hZ2VyX3RyaWdnZXJfZG93bmtleV9zaG9ydGNsaWNrKHVSYW0yMDBiY2VmMik7CiAgfQogIGVsc2UgewogICAgaVZhcjIgPSBtZWRpYV93Z3RfMTJfZGFya19yZWZyZXNoKDB4ZTEwMyk7CiAgfQogIGlmIChpVmFyMiA9PSAwKSB7CiAgICB1VmFyMyA9IDM7CiAgfQogIGVsc2UgewogICAgdVZhcjMgPSAwOwogICAgdVJhbTIwMGJjZWYwID0gMjsKICAgIGJSYW0yMDBiY2VmMSA9IGJWYXIxOwogIH0KICByZXR1cm4gdVZhcjM7Cn0KCgo=
+// apply_icon_manager @ 0xc11d57c  (thumb)
+
+undefined4 apply_icon_manager(void)
+
+{
+  byte bVar1;
+  int iVar2;
+  undefined4 uVar3;
+  
+  bVar1 = bRam200bcf2e & 1;
+  if ((bRam200bcf2e & 1) == 0) {
+    iVar2 = lvx_inputmanager_trigger_downkey_shortclick(uRam200bcef2);
+  }
+  else {
+    iVar2 = media_wgt_12_dark_refresh(0xe103);
+  }
+  if (iVar2 == 0) {
+    uVar3 = 3;
+  }
+  else {
+    uVar3 = 0;
+    uRam200bcef0 = 2;
+    bRam200bcef1 = bVar1;
+  }
+  return uVar3;
+}
+
+

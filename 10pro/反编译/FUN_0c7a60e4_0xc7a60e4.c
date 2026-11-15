@@ -1,1 +1,42 @@
-Ly8gRlVOXzBjN2E2MGU0IEAgMHhjN2E2MGU0ICAoRlVOXzBjM2EyNjU4KQoKaW50ICogRlVOXzBjN2E2MGU0KGludCBwYXJhbV8xKQoKewogIGludCAqcGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjNjg5NjY0KDB4MTgpOwogICAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICAgIHBpVmFyMVsxXSA9IDA7CiAgICAgIHBpVmFyMVsyXSA9IDA7CiAgICAgIHBpVmFyMVszXSA9IDA7CiAgICAgICpwaVZhcjEgPSAoaW50KShwaVZhcjEgKyAxKTsKICAgICAgcGlWYXIxWzRdID0gMDsKICAgICAgcGlWYXIxWzVdID0gMDsKICAgIH0KICAgIGZ1bmNfMHgwYzdhZTc2NChwaVZhcjEsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGMpKTsKICAgIGlmICgoKihjaGFyICopKHBhcmFtXzEgKyA4KSA9PSAnXDAnKSAmJgogICAgICAgKHBpVmFyMSA9IChpbnQgKilmdW5jXzB4MGM3YTcwMGMocGlWYXIxLHBhcmFtXzEpLCBwaVZhcjEgIT0gKGludCAqKTB4MCkpIHsKICAgICAgaWYgKCgqKGNvZGUgKiopKCpwaVZhcjEgKyAweDE0KSA9PSAoY29kZSAqKSZVTktfMGM4NjUzOGQpIHx8CiAgICAgICAgIChpVmFyMiA9ICgqKihjb2RlICoqKSgqcGlWYXIxICsgMHgxNCkpKCksIGlWYXIyICE9IDApKSB7CiAgICAgICAgaWYgKHBpVmFyMVsyXSA9PSAwKSB7CiAgICAgICAgICByZXR1cm4gcGlWYXIxOwogICAgICAgIH0KICAgICAgICBmdW5jXzB4MGM3YTBmNDQocGlWYXIxWzJdLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkpOwogICAgICAgIHJldHVybiBwaVZhcjE7CiAgICAgIH0KICAgICAgaWYgKCooY29kZSAqKikoKnBpVmFyMSArIDQpID09IChjb2RlICopJlVOS18wYzg2NjBjZCkgewogICAgICAgIGZ1bmNfMHgwYzdhNWViNCgpOwogICAgICAgIGZ1bmNfMHgwYzY4ODg2NChwaVZhcjEsMHg4OCk7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgKCoqKGNvZGUgKiopKCpwaVZhcjEgKyA0KSkocGlWYXIxKTsKICAgICAgfQogICAgfQogIH0KICByZXR1cm4gKGludCAqKTB4MDsKfQoKCg==
+// FUN_0c7a60e4 @ 0xc7a60e4  (FUN_0c3a2658)
+
+int * FUN_0c7a60e4(int param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  if (param_1 != 0) {
+    piVar1 = (int *)func_0x0c689664(0x18);
+    if (piVar1 != (int *)0x0) {
+      piVar1[1] = 0;
+      piVar1[2] = 0;
+      piVar1[3] = 0;
+      *piVar1 = (int)(piVar1 + 1);
+      piVar1[4] = 0;
+      piVar1[5] = 0;
+    }
+    func_0x0c7ae764(piVar1,*(undefined4 *)(param_1 + 0xc));
+    if ((*(char *)(param_1 + 8) == '\0') &&
+       (piVar1 = (int *)func_0x0c7a700c(piVar1,param_1), piVar1 != (int *)0x0)) {
+      if ((*(code **)(*piVar1 + 0x14) == (code *)&UNK_0c86538d) ||
+         (iVar2 = (**(code **)(*piVar1 + 0x14))(), iVar2 != 0)) {
+        if (piVar1[2] == 0) {
+          return piVar1;
+        }
+        func_0x0c7a0f44(piVar1[2],*(undefined4 *)(param_1 + 4));
+        return piVar1;
+      }
+      if (*(code **)(*piVar1 + 4) == (code *)&UNK_0c8660cd) {
+        func_0x0c7a5eb4();
+        func_0x0c688864(piVar1,0x88);
+      }
+      else {
+        (**(code **)(*piVar1 + 4))(piVar1);
+      }
+    }
+  }
+  return (int *)0x0;
+}
+
+

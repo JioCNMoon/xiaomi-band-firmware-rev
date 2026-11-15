@@ -1,1 +1,45 @@
-Ly8gbmZjX2FsaXBheV9iaW5kX2NiIEAgMHhjMWI4OTA4ICAodGh1bWIpCgp2b2lkIG5mY19hbGlwYXlfYmluZF9jYihpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICBpbnQgaVZhcjU7CiAgCiAgaVZhcjIgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDE4KSkoKTsKICBpZiAoaVZhcjIgIT0gMCkgewogICAgaVZhcjUgPSBwYXJhbV8xWzVdOwogICAgdVZhcjMgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDE4KSkocGFyYW1fMSk7CiAgICBpVmFyMiA9IHBhcmFtXzFbMV07CiAgICB1VmFyNCA9ICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MTQpKShwYXJhbV8xKTsKICAgIGZ1bmNfMHgwYzE4Nzk4OChpVmFyNSx1VmFyMyxpVmFyMix1VmFyNCk7CiAgfQogIHBpVmFyMSA9IHBpUmFtMjAwYmVmYjA7CiAgaWYgKCooY2hhciAqKShwYXJhbV8xWzVdICsgMHgxNTApID09ICdceDAyJykgewogICAgaWYgKHBpUmFtMjAwYmVmYjAgIT0gKGludCAqKTB4MCkgewogICAgICBpVmFyMiA9ICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MWMpKShwYXJhbV8xKTsKICAgICAgaWYgKDB4ZmQgPCAoaVZhcjIgLSAxVSAmIDB4ZmYpKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGlmICgqcGlWYXIxID09IDApIHsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgZnVuY18weDBjM2Y1MDg0KCpwaVZhcjEsaVZhcjIpOwogICAgICByZXR1cm47CiAgICB9CiAgfQogIGVsc2UgaWYgKCgqKGNoYXIgKikocGFyYW1fMVs1XSArIDB4MTUwKSA9PSAnXHgwMycpICYmIChwYXJhbV8xWzB4MjZdICE9IDApKSB7CiAgICBmdW5jXzB4MGMxN2ZkYWMoKTsKICAgIHJldHVybjsKICB9CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHg0OCkpKHBhcmFtXzEpOwogIGlmIChwYXJhbV8yICE9IDApIHsKICAgIG5mY19yZWFkY2FyZF9zdWNjZXNzKHBhcmFtXzFbNV0scGFyYW1fMSArIDYpOwogIH0KICByZXR1cm47Cn0KCgo=
+// nfc_alipay_bind_cb @ 0xc1b8908  (thumb)
+
+void nfc_alipay_bind_cb(int *param_1,int param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  int iVar5;
+  
+  iVar2 = (**(code **)(*param_1 + 0x18))();
+  if (iVar2 != 0) {
+    iVar5 = param_1[5];
+    uVar3 = (**(code **)(*param_1 + 0x18))(param_1);
+    iVar2 = param_1[1];
+    uVar4 = (**(code **)(*param_1 + 0x14))(param_1);
+    func_0x0c187988(iVar5,uVar3,iVar2,uVar4);
+  }
+  piVar1 = piRam200befb0;
+  if (*(char *)(param_1[5] + 0x150) == '\x02') {
+    if (piRam200befb0 != (int *)0x0) {
+      iVar2 = (**(code **)(*param_1 + 0x1c))(param_1);
+      if (0xfd < (iVar2 - 1U & 0xff)) {
+        return;
+      }
+      if (*piVar1 == 0) {
+        return;
+      }
+      func_0x0c3f5084(*piVar1,iVar2);
+      return;
+    }
+  }
+  else if ((*(char *)(param_1[5] + 0x150) == '\x03') && (param_1[0x26] != 0)) {
+    func_0x0c17fdac();
+    return;
+  }
+  (**(code **)(*param_1 + 0x48))(param_1);
+  if (param_2 != 0) {
+    nfc_readcard_success(param_1[5],param_1 + 6);
+  }
+  return;
+}
+
+

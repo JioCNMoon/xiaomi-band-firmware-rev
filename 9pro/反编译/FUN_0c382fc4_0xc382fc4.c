@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMzgyZmM0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4MmZjNChpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCAqcGlWYXIzOwogIAogIHBpVmFyMyA9IChpbnQgKilwYXJhbV8xWzB4Zl07CiAgcGlWYXIxID0gcGlWYXIzOwogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKHBpVmFyMSA9PSBwYXJhbV8xICsgMHhlKSB7CiAgICAgIGZvciAoOyAocGFyYW1fMSArIDB4ZSAhPSBwaVZhcjMgJiYgKHBpVmFyM1syXSAhPSBwYXJhbV8zKSk7IHBpVmFyMyA9IChpbnQgKilwaVZhcjNbMV0pIHsKICAgICAgfQogICAgICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjNDkxNmQ4KDB4Yyk7CiAgICAgIHBpVmFyMVsyXSA9IHBhcmFtXzI7CiAgICAgICooaW50ICoqKSgqcGlWYXIzICsgNCkgPSBwaVZhcjE7CiAgICAgICpwaVZhcjEgPSAqcGlWYXIzOwogICAgICAqcGlWYXIzID0gKGludClwaVZhcjE7CiAgICAgIGlWYXIyID0gcGFyYW1fMVsweDEwXTsKICAgICAgcGlWYXIxWzFdID0gKGludClwaVZhcjM7CiAgICAgIHBhcmFtXzFbMHgxMF0gPSBpVmFyMiArIDE7CiAgICAgICooaW50ICoqKShwYXJhbV8yICsgMHgzNCkgPSBwYXJhbV8xOwogICAgICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDEzMCkpKHBhcmFtXzEscGFyYW1fMixwYXJhbV8zKTsKICAgICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxMzgpKShwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaWYgKHBpVmFyMVsyXSA9PSBwYXJhbV8yKSBicmVhazsKICAgIHBpVmFyMSA9IChpbnQgKilwaVZhcjFbMV07CiAgfQogIHJldHVybiAyOwp9CgoK
+//  @ 0xc382fc4  (thumb)
+
+undefined4 FUN_0c382fc4(int *param_1,int param_2,int param_3)
+
+{
+  int *piVar1;
+  int iVar2;
+  int *piVar3;
+  
+  piVar3 = (int *)param_1[0xf];
+  piVar1 = piVar3;
+  while( true ) {
+    if (piVar1 == param_1 + 0xe) {
+      for (; (param_1 + 0xe != piVar3 && (piVar3[2] != param_3)); piVar3 = (int *)piVar3[1]) {
+      }
+      piVar1 = (int *)func_0x0c4916d8(0xc);
+      piVar1[2] = param_2;
+      *(int **)(*piVar3 + 4) = piVar1;
+      *piVar1 = *piVar3;
+      *piVar3 = (int)piVar1;
+      iVar2 = param_1[0x10];
+      piVar1[1] = (int)piVar3;
+      param_1[0x10] = iVar2 + 1;
+      *(int **)(param_2 + 0x34) = param_1;
+      (**(code **)(*param_1 + 0x130))(param_1,param_2,param_3);
+      (**(code **)(*param_1 + 0x138))(param_1,param_2,param_3);
+      return 0;
+    }
+    if (piVar1[2] == param_2) break;
+    piVar1 = (int *)piVar1[1];
+  }
+  return 2;
+}
+
+

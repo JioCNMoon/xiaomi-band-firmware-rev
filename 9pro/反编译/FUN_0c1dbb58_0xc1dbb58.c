@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMWRiYjU4ICAodGh1bWIpCgppbnQgKiBGVU5fMGMxZGJiNTgodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1VmFyMzsKICAKICBpZiAocGFyYW1fMVsxXSAhPSAwKSB7CiAgICBmdW5jXzB4MGMxZDg3MTAoKnBhcmFtXzEpOwogIH0KICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjMWQ3ZTAwKDB4MjAwYmYyYjApOwogIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgZnVuY18weDBjMWJhNzQwKHBpVmFyMSxwYXJhbV8xLDB4NGMpOwogICAgdVZhcjMgPSAodWludCliUmFtMjAwYmZiYmQ7CiAgICBpZiAoKHVuZGVmaW5lZDQgKikqcGFyYW1fMSA9PSBwYXJhbV8xKSB7CiAgICAgICpwaVZhcjEgPSAoaW50KXBpVmFyMTsKICAgIH0KICAgICooYnl0ZSAqKShwaVZhcjEgKyAweDEyKSA9ICooYnl0ZSAqKShwaVZhcjEgKyAweDEyKSAmIDB4ZmQgfCAoYnl0ZSkoKHVWYXIzICYgMSkgPDwgMSk7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzBlMTBiOCgpOwogICAgcGlWYXIxWzB4MTFdID0gaVZhcjI7CiAgICAqKGJ5dGUgKikocGlWYXIxICsgMHgxMikgPSAqKGJ5dGUgKikocGlWYXIxICsgMHgxMikgJiAweGY3OwogICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKSgoaW50KXBpVmFyMSArIDB4NDIpIDw8IDB4MWYpIDwgMCkgewogICAgICBpZiAoKGNvZGUgKilwaVZhcjFbNV0gIT0gKGNvZGUgKikweDApIHsKICAgICAgICBpVmFyMiA9ICgqKGNvZGUgKilwaVZhcjFbNV0pKHBpVmFyMSk7CiAgICAgICAgcGlWYXIxWzhdID0gcGlWYXIxWzhdICsgaVZhcjI7CiAgICAgICAgcGlWYXIxWzEwXSA9IHBpVmFyMVsxMF0gKyBpVmFyMjsKICAgICAgfQogICAgICBpZiAoKChjb2RlICopcGlWYXIxWzFdICE9IChjb2RlICopMHgwKSAmJiAoKnBpVmFyMSAhPSAwKSkgewogICAgICAgICgqKGNvZGUgKilwaVZhcjFbMV0pKCpwaVZhcjEscGlWYXIxWzhdKTsKICAgICAgfQogICAgfQogICAgZnVuY18weDBjMWQ4NmQ4KCk7CiAgfQogIHJldHVybiBwaVZhcjE7Cn0KCgo=
+//  @ 0xc1dbb58  (thumb)
+
+int * FUN_0c1dbb58(undefined4 *param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  uint uVar3;
+  
+  if (param_1[1] != 0) {
+    func_0x0c1d8710(*param_1);
+  }
+  piVar1 = (int *)func_0x0c1d7e00(0x200bf2b0);
+  if (piVar1 != (int *)0x0) {
+    func_0x0c1ba740(piVar1,param_1,0x4c);
+    uVar3 = (uint)bRam200bfbbd;
+    if ((undefined4 *)*param_1 == param_1) {
+      *piVar1 = (int)piVar1;
+    }
+    *(byte *)(piVar1 + 0x12) = *(byte *)(piVar1 + 0x12) & 0xfd | (byte)((uVar3 & 1) << 1);
+    iVar2 = func_0x0c0e10b8();
+    piVar1[0x11] = iVar2;
+    *(byte *)(piVar1 + 0x12) = *(byte *)(piVar1 + 0x12) & 0xf7;
+    if ((int)((uint)*(byte *)((int)piVar1 + 0x42) << 0x1f) < 0) {
+      if ((code *)piVar1[5] != (code *)0x0) {
+        iVar2 = (*(code *)piVar1[5])(piVar1);
+        piVar1[8] = piVar1[8] + iVar2;
+        piVar1[10] = piVar1[10] + iVar2;
+      }
+      if (((code *)piVar1[1] != (code *)0x0) && (*piVar1 != 0)) {
+        (*(code *)piVar1[1])(*piVar1,piVar1[8]);
+      }
+    }
+    func_0x0c1d86d8();
+  }
+  return piVar1;
+}
+
+

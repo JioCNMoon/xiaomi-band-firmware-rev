@@ -1,1 +1,11 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMThmYzJhICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX2NyZWF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMThmYmY0KCk7CiAgRlVOXzBjMTdmZGFjKHBhcmFtXzEpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// on_create @ 0xc18fc2a  (thumb)
+
+undefined4 on_create(undefined4 param_1)
+
+{
+  FUN_0c18fbf4();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

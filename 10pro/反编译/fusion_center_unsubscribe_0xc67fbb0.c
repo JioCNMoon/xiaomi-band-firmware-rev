@@ -1,1 +1,12 @@
-Ly8gZnVzaW9uX2NlbnRlcl91bnN1YnNjcmliZSBAIDB4YzY3ZmJiMCAgKEZVTl8wYzNhMjY1OCkKCmludCBmdXNpb25fY2VudGVyX3Vuc3Vic2NyaWJlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjNjdmODc0KCk7CiAgcmV0dXJuICooaW50ICopKGlWYXIxICsgMHg0YykgKyAodWludCkqKGJ5dGUgKikoKihpbnQgKikoaVZhcjEgKyAweDRjKSArIDcpICogNCArIDg7Cn0KCgo=
+// fusion_center_unsubscribe @ 0xc67fbb0  (FUN_0c3a2658)
+
+int fusion_center_unsubscribe(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c67f874();
+  return *(int *)(iVar1 + 0x4c) + (uint)*(byte *)(*(int *)(iVar1 + 0x4c) + 7) * 4 + 8;
+}
+
+

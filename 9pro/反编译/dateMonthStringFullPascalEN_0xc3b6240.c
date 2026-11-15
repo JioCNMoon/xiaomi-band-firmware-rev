@@ -1,1 +1,11 @@
-Ly8gZGF0ZU1vbnRoU3RyaW5nRnVsbFBhc2NhbEVOIEAgMHhjM2I2MjQwICAodGh1bWIpCgp2b2lkIGRhdGVNb250aFN0cmluZ0Z1bGxQYXNjYWxFTih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzc0YjI2NiwweDJjNmMyOTlhLDB4MmM3NGM3MTUscGFyYW1fMSk7CiAgZGF0ZVdlZWtTdHJpbmdTaG9ydFBhc2NhbEVOKHBhcmFtXzEsMHgyMDBhZGEyOCk7CiAgcmV0dXJuOwp9CgoK
+// dateMonthStringFullPascalEN @ 0xc3b6240  (thumb)
+
+void dateMonthStringFullPascalEN(undefined4 param_1)
+
+{
+  func_0x0c06b0e8(6,0x2c74b266,0x2c6c299a,0x2c74c715,param_1);
+  dateWeekStringShortPascalEN(param_1,0x200ada28);
+  return;
+}
+
+

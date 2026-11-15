@@ -1,1 +1,15 @@
-Ly8gcmVmcmVzaF9wYXlfbmZjX3BhZ2VfZm9yX2xhbmd1YWdlIEAgMHhjMGVjMzNjICAodGh1bWIpCgppbnQgcmVmcmVzaF9wYXlfbmZjX3BhZ2VfZm9yX2xhbmd1YWdlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMDcxMTcwKDB4MTgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMwM2FiNDAoaVZhcjEsMCk7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// refresh_pay_nfc_page_for_language @ 0xc0ec33c  (thumb)
+
+int refresh_pay_nfc_page_for_language(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c071170(0x18);
+  if (iVar1 != 0) {
+    func_0x0c03ab40(iVar1,0);
+  }
+  return iVar1;
+}
+
+

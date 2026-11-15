@@ -1,1 +1,11 @@
-Ly8gb25fcmVzdW1lX3dyYXBwZWQgQCAweGMzN2Q5YzAgICh0aHVtYikKCnVuZGVmaW5lZDQgb25fcmVzdW1lX3dyYXBwZWQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIEZVTl8wYzM3ZDlhOCgpOwogIGZ1bmNfMHgwYzQ5MDhkNChwYXJhbV8xLDgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// on_resume_wrapped @ 0xc37d9c0  (thumb)
+
+undefined4 on_resume_wrapped(undefined4 param_1)
+
+{
+  FUN_0c37d9a8();
+  func_0x0c4908d4(param_1,8);
+  return param_1;
+}
+
+

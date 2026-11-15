@@ -1,1 +1,40 @@
-Ly8gYWZfZ2V0X3N0cmVhbV9yb2xlIEAgMHhjNDViN2ZhICAodGh1bWIpCgp2b2lkIGFmX2dldF9zdHJlYW1fcm9sZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCB1VmFyNDsKICBib29sIGJWYXI1OwogIAogIHVWYXIzID0gcGFyYW1fNDsKICBkbyB7CiAgICBpZiAoKDB4ZiA+PiAodVZhcjMgJiAweGZmKSkgPDwgMHgxZiA8IDApIHsKICAgICAgaVZhcjIgPSAweDIwMGI0YjQ1OwogICAgICBpVmFyMSA9IDA7CiAgICAgIGRvIHsKICAgICAgICBpZiAoKihjaGFyICopKGlWYXIyICsgMHgxNCkgIT0gJ1wwJykgewogICAgICAgICAgdVZhcjQgPSAodWludCkqKGJ5dGUgKikoaVZhcjIgKyAweDE1KTsKICAgICAgICAgIGJWYXI1ID0gdVZhcjQgPT0gcGFyYW1fMSAqIDQgKyB1VmFyMzsKICAgICAgICAgIGlmIChiVmFyNSkgewogICAgICAgICAgICB1VmFyNCA9IGlWYXIxICogMHgxNyArIDB4MjAwYjRiNDU7CiAgICAgICAgICB9CiAgICAgICAgICBpZiAoYlZhcjUpIHsKICAgICAgICAgICAgKihjaGFyICopKHVWYXI0ICsgMHhjKSA9IChjaGFyKXBhcmFtXzQ7CiAgICAgICAgICB9CiAgICAgICAgICBpZiAoYlZhcjUpIHsKICAgICAgICAgICAgKihjaGFyICopKHVWYXI0ICsgMHhkKSA9IChjaGFyKXBhcmFtXzQ7CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlWYXIxID0gaVZhcjEgKyAxOwogICAgICAgIGlWYXIyID0gaVZhcjIgKyAweDE3OwogICAgICB9IHdoaWxlIChpVmFyMSAhPSAweDIwKTsKICAgIH0KICAgIHVWYXIzID0gdVZhcjMgKyAxOwogIH0gd2hpbGUgKHVWYXIzICE9IDQpOwogIHJldHVybjsKfQoKCg==
+// af_get_stream_role @ 0xc45b7fa  (thumb)
+
+void af_get_stream_role(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  bool bVar5;
+  
+  uVar3 = param_4;
+  do {
+    if ((0xf >> (uVar3 & 0xff)) << 0x1f < 0) {
+      iVar2 = 0x200b4b45;
+      iVar1 = 0;
+      do {
+        if (*(char *)(iVar2 + 0x14) != '\0') {
+          uVar4 = (uint)*(byte *)(iVar2 + 0x15);
+          bVar5 = uVar4 == param_1 * 4 + uVar3;
+          if (bVar5) {
+            uVar4 = iVar1 * 0x17 + 0x200b4b45;
+          }
+          if (bVar5) {
+            *(char *)(uVar4 + 0xc) = (char)param_4;
+          }
+          if (bVar5) {
+            *(char *)(uVar4 + 0xd) = (char)param_4;
+          }
+        }
+        iVar1 = iVar1 + 1;
+        iVar2 = iVar2 + 0x17;
+      } while (iVar1 != 0x20);
+    }
+    uVar3 = uVar3 + 1;
+  } while (uVar3 != 4);
+  return;
+}
+
+

@@ -1,1 +1,35 @@
-Ly8gZmluaXNoX3BhZ2UgQCAweGMzN2RjNmUgICh0aHVtYikKCnVuZGVmaW5lZDQgZmluaXNoX3BhZ2UoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4MTQpID09IDApIHsKICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHgzNCkgPT0gMCkgewogICAgICB1VmFyMSA9IGZ1bmNfMHgwYzM4ZTQ3YygpOwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXIxID0gKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweDM0KSArIDB4MTQpOwogICAgfQogICAgdVZhcjEgPSBmdW5jXzB4MGMxYmYwOWModVZhcjEpOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSA9IHVWYXIxOwogICAgRlVOXzBjMzdkYjQwKCk7CiAgICBmdW5jXzB4MGMxYmJhNDQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSwweDQwMDApOwogICAgZnVuY18weDBjMWJhZjU4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCksMTAwKTsKICAgIHVWYXIxID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI1NCk7CiAgICBmdW5jXzB4MGMxYzJmM2EoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSx1VmFyMSwwKTsKICAgIHVWYXIxID0gZnVuY18weDBjMWM5NzM4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCksMTAwLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNTApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdVZhcjEpOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA2MDApID0gdVZhcjE7CiAgICBmdW5jXzB4MGMxYmJhNDQodVZhcjEsMHg0MDAwKTsKICAgIHJlbW92ZV9hcHBfZnJvbV9saXN0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNjAwKSk7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzM4MmQzOChwYXJhbV8xKTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDM7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// finish_page @ 0xc37dc6e  (thumb)
+
+undefined4 finish_page(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (*(int *)(param_1 + 0x14) == 0) {
+    if (*(int *)(param_1 + 0x34) == 0) {
+      uVar1 = func_0x0c38e47c();
+    }
+    else {
+      uVar1 = *(undefined4 *)(*(int *)(param_1 + 0x34) + 0x14);
+    }
+    uVar1 = func_0x0c1bf09c(uVar1);
+    *(undefined4 *)(param_1 + 0x14) = uVar1;
+    FUN_0c37db40();
+    func_0x0c1bba44(*(undefined4 *)(param_1 + 0x14),0x4000);
+    func_0x0c1baf58(*(undefined4 *)(param_1 + 0x14),100);
+    uVar1 = *(undefined4 *)(param_1 + 0x254);
+    func_0x0c1c2f3a(*(undefined4 *)(param_1 + 0x14),uVar1,0);
+    uVar1 = func_0x0c1c9738(*(undefined4 *)(param_1 + 0x14),100,*(undefined4 *)(param_1 + 0x250),
+                            uVar1);
+    *(undefined4 *)(param_1 + 600) = uVar1;
+    func_0x0c1bba44(uVar1,0x4000);
+    remove_app_from_list(*(undefined4 *)(param_1 + 600));
+    uVar1 = func_0x0c382d38(param_1);
+  }
+  else {
+    uVar1 = 3;
+  }
+  return uVar1;
+}
+
+

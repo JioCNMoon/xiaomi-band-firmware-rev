@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDY4NzNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2ODczYyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzJmZTFiNChwYXJhbV8xLDB4MTAxLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc06873c  (thumb)
+
+void FUN_0c06873c(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c2fe1b4(param_1,0x101,param_2);
+  return;
+}
+
+

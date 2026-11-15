@@ -1,1 +1,47 @@
-Ly8gRlVOXzBjMDNmYWVjIEAgMHhjMDNmYWVjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwM2ZhZWMoZmxvYXQgKnBhcmFtXzEsZmxvYXQgKnBhcmFtXzIpCgp7CiAgZmxvYXQgKnBmVmFyMTsKICBmbG9hdCAqcGZWYXIyOwogIGZsb2F0ICpwZlZhcjM7CiAgZmxvYXQgKnBmVmFyNTsKICBmbG9hdCAqcGZWYXI2OwogIGZsb2F0IGZWYXI3OwogIGZsb2F0IGZWYXI4OwogIGZsb2F0IGZWYXI5OwogIGZsb2F0IGFmU3RhY2tfNDggWzEzXTsKICBmbG9hdCAqcGZWYXI0OwogIAogIHBmVmFyNSA9IGFmU3RhY2tfNDg7CiAgcGZWYXIyID0gYWZTdGFja180ODsKICBwZlZhcjEgPSBwYXJhbV8xOwogIGRvIHsKICAgIGZWYXI3ID0gKnBmVmFyMTsKICAgIGZWYXI4ID0gcGZWYXIxWzFdOwogICAgZlZhcjkgPSBwZlZhcjFbMl07CiAgICBwZlZhcjMgPSBwYXJhbV8yOwogICAgcGZWYXI2ID0gcGZWYXI1OwogICAgZG8gewogICAgICBwZlZhcjQgPSBwZlZhcjMgKyAxOwogICAgICAqcGZWYXI2ID0gZlZhcjggKiBwZlZhcjNbM10gKyBmVmFyNyAqICpwZlZhcjMgKyBmVmFyOSAqIHBmVmFyM1s2XTsKICAgICAgcGZWYXI2ID0gcGZWYXI2ICsgMTsKICAgICAgcGZWYXIzID0gcGZWYXI0OwogICAgfSB3aGlsZSAocGFyYW1fMiArIDMgIT0gcGZWYXI0KTsKICAgIHBmVmFyMSA9IHBmVmFyMSArIDM7CiAgICBwZlZhcjUgPSBwZlZhcjUgKyAzOwogIH0gd2hpbGUgKHBmVmFyMSAhPSBwYXJhbV8xICsgOSk7CiAgZG8gewogICAgZlZhcjcgPSAqcGZWYXIyOwogICAgZlZhcjggPSBwZlZhcjJbMV07CiAgICBwZlZhcjIgPSBwZlZhcjIgKyAyOwogICAgKnBhcmFtXzEgPSBmVmFyNzsKICAgIHBhcmFtXzFbMV0gPSBmVmFyODsKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMjsKICB9IHdoaWxlIChwZlZhcjIgIT0gYWZTdGFja180OCArIDgpOwogICpwYXJhbV8xID0gKnBmVmFyMjsKICByZXR1cm47Cn0KCgo=
+// FUN_0c03faec @ 0xc03faec  (FUN_0c3a2658)
+
+void FUN_0c03faec(float *param_1,float *param_2)
+
+{
+  float *pfVar1;
+  float *pfVar2;
+  float *pfVar3;
+  float *pfVar5;
+  float *pfVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  float afStack_48 [13];
+  float *pfVar4;
+  
+  pfVar5 = afStack_48;
+  pfVar2 = afStack_48;
+  pfVar1 = param_1;
+  do {
+    fVar7 = *pfVar1;
+    fVar8 = pfVar1[1];
+    fVar9 = pfVar1[2];
+    pfVar3 = param_2;
+    pfVar6 = pfVar5;
+    do {
+      pfVar4 = pfVar3 + 1;
+      *pfVar6 = fVar8 * pfVar3[3] + fVar7 * *pfVar3 + fVar9 * pfVar3[6];
+      pfVar6 = pfVar6 + 1;
+      pfVar3 = pfVar4;
+    } while (param_2 + 3 != pfVar4);
+    pfVar1 = pfVar1 + 3;
+    pfVar5 = pfVar5 + 3;
+  } while (pfVar1 != param_1 + 9);
+  do {
+    fVar7 = *pfVar2;
+    fVar8 = pfVar2[1];
+    pfVar2 = pfVar2 + 2;
+    *param_1 = fVar7;
+    param_1[1] = fVar8;
+    param_1 = param_1 + 2;
+  } while (pfVar2 != afStack_48 + 8);
+  *param_1 = *pfVar2;
+  return;
+}
+
+

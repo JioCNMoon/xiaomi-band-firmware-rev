@@ -1,1 +1,25 @@
-Ly8gYmF0dGVyeV9jaGFyZ2VyX3JlZ2lzdGVyIEAgMHhjMDA1ZjE4ICAodGh1bWIpCgp1aW50IGJhdHRlcnlfY2hhcmdlcl9yZWdpc3Rlcih2b2lkKQoKewogIGJvb2wgYlZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgCiAgdVZhcjIgPSBmdW5jXzB4MGMwMGIxNGMoKTsKICBkbyB7CiAgICBpVmFyMyA9IGZ1bmNfMHgwYzAwYjZkYygwKTsKICB9IHdoaWxlIChpVmFyMyA9PSAwKTsKICB1UmFtNDAwODYwMTAgPSB1UmFtNDAwODYwMTAgJiAweGZmZmZmMDBmIHwgMHg0NDA7CiAgdVJhbTQwMDg2MDJjID0gdVJhbTQwMDg2MDJjICYgMHhmOWZmZmZmZjsKICB1UmFtNDAwODYwMzAgPSB1UmFtNDAwODYwMzAgJiAweGY5ZmZmZmZmOwogIGZ1bmNfMHgwYzAwYjZmMCgwKTsKICBiVmFyMSA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgaWYgKGJWYXIxKSB7CiAgICBzZXRCYXNlUHJpb3JpdHkodVZhcjIgJiAweGZmKTsKICB9CiAgcmV0dXJuIHVWYXIyICYgMHhmZjsKfQoKCg==
+// battery_charger_register @ 0xc005f18  (thumb)
+
+uint battery_charger_register(void)
+
+{
+  bool bVar1;
+  uint uVar2;
+  int iVar3;
+  
+  uVar2 = func_0x0c00b14c();
+  do {
+    iVar3 = func_0x0c00b6dc(0);
+  } while (iVar3 == 0);
+  uRam40086010 = uRam40086010 & 0xfffff00f | 0x440;
+  uRam4008602c = uRam4008602c & 0xf9ffffff;
+  uRam40086030 = uRam40086030 & 0xf9ffffff;
+  func_0x0c00b6f0(0);
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority(uVar2 & 0xff);
+  }
+  return uVar2 & 0xff;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjNjM1NjU0IEAgMHhjNjM1NjU0ICAoRlVOXzBjM2EyNjU4KQoKdWludCBGVU5fMGM2MzU2NTQoaW50IHBhcmFtXzEpCgp7CiAgaW50IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgaW5fY3IyOwogIAogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIGNvcHJvY2Vzc29yX3N0b3JlbG9uZygwLGluX2NyMix1bmFmZl9yNCArIC0weDM0KTsKICAgIHJldHVybiB+dVJhbTIwMGRlZGM0ID4+IDB4MWY7CiAgfQogIHJldHVybiAwOwp9CgoK
+// FUN_0c635654 @ 0xc635654  (FUN_0c3a2658)
+
+uint FUN_0c635654(int param_1)
+
+{
+  int unaff_r4;
+  undefined4 in_cr2;
+  
+  if (param_1 != 0) {
+    coprocessor_storelong(0,in_cr2,unaff_r4 + -0x34);
+    return ~uRam200dedc4 >> 0x1f;
+  }
+  return 0;
+}
+
+

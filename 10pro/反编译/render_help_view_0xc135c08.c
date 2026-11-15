@@ -1,1 +1,12 @@
-Ly8gcmVuZGVyX2hlbHBfdmlldyBAIDB4YzEzNWMwOCAgKEZVTl8wYzNhMjY1OCkKCmludCByZW5kZXJfaGVscF92aWV3KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gcmVuZGVyX2RldmljZXNfaW5mb192aWV3KCk7CiAgcmV0dXJuIGlWYXIxICsgMHhjOwp9CgoK
+// render_help_view @ 0xc135c08  (FUN_0c3a2658)
+
+int render_help_view(void)
+
+{
+  int iVar1;
+  
+  iVar1 = render_devices_info_view();
+  return iVar1 + 0xc;
+}
+
+

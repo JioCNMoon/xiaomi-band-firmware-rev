@@ -1,1 +1,36 @@
-Ly8gb25fc2lnbmFsIEAgMHhjMThkYTY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX3NpZ25hbChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWNjOwogIHVuZGVmaW5lZDEgYXVTdGFja18xYzggWzYwXTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMThjIFszODBdOwogIAogIHVTdGFja18xY2MgPSAwOwogIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzFjOCwwLDB4M2MpOwogIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzE4YywwLDB4MTdjKTsKICBmdW5jXzB4MGM0NGY1NzgoJnVTdGFja18xY2MpOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NzI3MTAsMHgyYzY3MTFkYywmdVN0YWNrXzFjYyk7CiAgaVZhcjEgPSBmdW5jXzB4MGMwZTRhODQoJnVTdGFja18xY2MsYXVTdGFja18xOGMsMCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzE4YywwLDB4MTdjKTsKICB9CiAgaVZhcjEgPSBjaGFyX2Jhcl9zdHlsZV9zZXQocGFyYW1fMSArIDB4MjAsJnVTdGFja18xY2MsNiwweDFiNik7CiAgaWYgKGlWYXIxIDwgMCkgewogICAgcHVWYXIyID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGMwNjQxMjAoKTsKICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2NzE4NDEsMHgyYzY3MTFkYywqcHVWYXIyKTsKICAgIHVWYXIzID0gMHhmZmZmZmZmZjsKICB9CiAgZWxzZSB7CiAgICBGVU5fMGMxODhiNDQocGFyYW1fMSk7CiAgICBmdW5jXzB4MGM0MzQ5ZjAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDQ0KSxhdVN0YWNrXzE4YywweDE3Yyk7CiAgICB1VmFyMyA9IDA7CiAgfQogIHJldHVybiB1VmFyMzsKfQoKCg==
+// on_signal @ 0xc18da68  (thumb)
+
+undefined4 on_signal(int param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 uVar3;
+  undefined4 uStack_1cc;
+  undefined1 auStack_1c8 [60];
+  undefined1 auStack_18c [380];
+  
+  uStack_1cc = 0;
+  func_0x0c4349c0(auStack_1c8,0,0x3c);
+  func_0x0c4349c0(auStack_18c,0,0x17c);
+  func_0x0c44f578(&uStack_1cc);
+  func_0x0c06b0e8(6,0x2c672710,0x2c6711dc,&uStack_1cc);
+  iVar1 = func_0x0c0e4a84(&uStack_1cc,auStack_18c,0);
+  if (iVar1 != 0) {
+    func_0x0c4349c0(auStack_18c,0,0x17c);
+  }
+  iVar1 = char_bar_style_set(param_1 + 0x20,&uStack_1cc,6,0x1b6);
+  if (iVar1 < 0) {
+    puVar2 = (undefined4 *)func_0x0c064120();
+    func_0x0c06b0e8(3,0x2c671841,0x2c6711dc,*puVar2);
+    uVar3 = 0xffffffff;
+  }
+  else {
+    FUN_0c188b44(param_1);
+    func_0x0c4349f0(*(undefined4 *)(param_1 + 0x44),auStack_18c,0x17c);
+    uVar3 = 0;
+  }
+  return uVar3;
+}
+
+

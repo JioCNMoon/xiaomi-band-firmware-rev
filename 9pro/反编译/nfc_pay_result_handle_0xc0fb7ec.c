@@ -1,1 +1,27 @@
-Ly8gbmZjX3BheV9yZXN1bHRfaGFuZGxlIEAgMHhjMGZiN2VjICAodGh1bWIpCgp1bmRlZmluZWQ0IG5mY19wYXlfcmVzdWx0X2hhbmRsZSh2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaW5fcjM7CiAgYnl0ZSAqcGJWYXIzOwogIHVpbnQgKnVuYWZmX3I0OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I4OwogIAogIGlmIChpbl9yMyA9PSAwKSB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzEwYWE2OCh1bmFmZl9yNFsweGVdKTsKICB9CiAgZWxzZSB7CiAgICBwYlZhcjMgPSAqKGJ5dGUgKiopKHVuYWZmX3I0WzB4ZV0gKyA0KTsKICAgICooYnl0ZSAqKikodW5hZmZfcjRbMHhlXSArIDQpID0gcGJWYXIzICsgMTsKICAgIHVWYXIxID0gKHVpbnQpKnBiVmFyMzsKICB9CiAgKnVuYWZmX3I0ID0gdVZhcjE7CiAgdVZhcjIgPSBibGVfbm90aWZ5X2RhdGFfaGFuZGxlKCk7CiAgKnVuYWZmX3I4ID0gdVZhcjI7CiAgcmV0dXJuIDB4MTI1Owp9CgoK
+// nfc_pay_result_handle @ 0xc0fb7ec  (thumb)
+
+undefined4 nfc_pay_result_handle(void)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  int in_r3;
+  byte *pbVar3;
+  uint *unaff_r4;
+  undefined4 *unaff_r8;
+  
+  if (in_r3 == 0) {
+    uVar1 = func_0x0c10aa68(unaff_r4[0xe]);
+  }
+  else {
+    pbVar3 = *(byte **)(unaff_r4[0xe] + 4);
+    *(byte **)(unaff_r4[0xe] + 4) = pbVar3 + 1;
+    uVar1 = (uint)*pbVar3;
+  }
+  *unaff_r4 = uVar1;
+  uVar2 = ble_notify_data_handle();
+  *unaff_r8 = uVar2;
+  return 0x125;
+}
+
+

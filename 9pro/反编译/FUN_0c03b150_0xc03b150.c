@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMDNiMTUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzAzYjE1MCh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCAqcGFyYW1fMix1bmRlZmluZWQ0ICpwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgYm9vbCBiVmFyNDsKICBpbnQgaVN0YWNrXzM4OwogIGludCBpU3RhY2tfMzQ7CiAgaW50IGlTdGFja18zMDsKICB1aW50IHVTdGFja18yODsKICBpbnQgaVN0YWNrXzI0OwogIGludCBpU3RhY2tfMjA7CiAgCiAgaVZhcjEgPSBGVU5fMGMwM2IwOTQocGFyYW1fMSwmdVN0YWNrXzI4KTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSAqcGFyYW1fMjsKICAgIHVWYXIzID0gcGFyYW1fMlsxXTsKICAgIGlmICgoKGludCkoKHVWYXIzIC0gaVN0YWNrXzI0KSAtICh1aW50KSh1VmFyMiA8IHVTdGFja18yOCkpIDwgMCA9PQogICAgICAgICAoU0JPUlJPVzQodVZhcjMsaVN0YWNrXzI0KSAhPSBTQk9SUk9XNCh1VmFyMyAtIGlTdGFja18yNCwodWludCkodVZhcjIgPCB1U3RhY2tfMjgpKSkpICYmCiAgICAgICAoKGlTdGFja18zMCA9IHBhcmFtXzJbMl0gLSBpU3RhY2tfMjAsCiAgICAgICAgKGludCkoKGlTdGFja18yNCAtIHVWYXIzKSAtICh1aW50KSh1U3RhY2tfMjggPCB1VmFyMikpIDwgMCAhPQogICAgICAgIChTQk9SUk9XNChpU3RhY2tfMjQsdVZhcjMpICE9IFNCT1JST1c0KGlTdGFja18yNCAtIHVWYXIzLCh1aW50KSh1U3RhY2tfMjggPCB1VmFyMikpKSB8fAogICAgICAgICgtMSA8IGlTdGFja18zMCkpKSkgewogICAgICBpU3RhY2tfMzggPSB1VmFyMiAtIHVTdGFja18yODsKICAgICAgaVN0YWNrXzM0ID0gKHVWYXIzIC0gaVN0YWNrXzI0KSAtICh1aW50KSh1VmFyMiA8IHVTdGFja18yOCk7CiAgICAgIGlmIChpU3RhY2tfMzAgPCAwKSB7CiAgICAgICAgYlZhcjQgPSBpU3RhY2tfMzggIT0gMDsKICAgICAgICBpU3RhY2tfMzggPSBpU3RhY2tfMzggKyAtMTsKICAgICAgICBpU3RhY2tfMzQgPSBpU3RhY2tfMzQgKyAtMSArICh1aW50KWJWYXI0OwogICAgICAgIGlTdGFja18zMCA9IGlTdGFja18zMCArIDEwMDAwMDAwMDA7CiAgICAgIH0KICAgICAgZnVuY18weDBjMDY0OGQwKCZpU3RhY2tfMzgscGFyYW1fMyk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgKnBhcmFtXzMgPSAweGZmZmZmZmZmOwogICAgICBwYXJhbV8zWzFdID0gMHhmZmZmZmZmZjsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc03b150  (thumb)
+
+void FUN_0c03b150(undefined4 param_1,uint *param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  bool bVar4;
+  int iStack_38;
+  int iStack_34;
+  int iStack_30;
+  uint uStack_28;
+  int iStack_24;
+  int iStack_20;
+  
+  iVar1 = FUN_0c03b094(param_1,&uStack_28);
+  if (iVar1 == 0) {
+    uVar2 = *param_2;
+    uVar3 = param_2[1];
+    if (((int)((uVar3 - iStack_24) - (uint)(uVar2 < uStack_28)) < 0 ==
+         (SBORROW4(uVar3,iStack_24) != SBORROW4(uVar3 - iStack_24,(uint)(uVar2 < uStack_28)))) &&
+       ((iStack_30 = param_2[2] - iStack_20,
+        (int)((iStack_24 - uVar3) - (uint)(uStack_28 < uVar2)) < 0 !=
+        (SBORROW4(iStack_24,uVar3) != SBORROW4(iStack_24 - uVar3,(uint)(uStack_28 < uVar2))) ||
+        (-1 < iStack_30)))) {
+      iStack_38 = uVar2 - uStack_28;
+      iStack_34 = (uVar3 - iStack_24) - (uint)(uVar2 < uStack_28);
+      if (iStack_30 < 0) {
+        bVar4 = iStack_38 != 0;
+        iStack_38 = iStack_38 + -1;
+        iStack_34 = iStack_34 + -1 + (uint)bVar4;
+        iStack_30 = iStack_30 + 1000000000;
+      }
+      func_0x0c0648d0(&iStack_38,param_3);
+    }
+    else {
+      *param_3 = 0xffffffff;
+      param_3[1] = 0xffffffff;
+    }
+  }
+  return;
+}
+
+

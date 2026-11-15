@@ -1,1 +1,10 @@
-Ly8gY2lyY2x1bGFySW4gQCAweGM5YjMxZWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNpcmNsdWxhckluKHZvaWQpCgp7CiAgZnVuY18weDBjOWFmN2M0KCk7CiAgcmV0dXJuOwp9CgoK
+// circlularIn @ 0xc9b31ec  (FUN_0c3a2658)
+
+void circlularIn(void)
+
+{
+  func_0x0c9af7c4();
+  return;
+}
+
+

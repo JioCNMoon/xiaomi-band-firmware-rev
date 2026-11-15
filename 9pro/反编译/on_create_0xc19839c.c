@@ -1,1 +1,69 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTk4MzljICAodGh1bWIpCgpieXRlIG9uX2NyZWF0ZShpbnQgKnBhcmFtXzEsYnl0ZSAqcGFyYW1fMikKCnsKICBieXRlIGJWYXIxOwogIGJ5dGUgYlZhcjI7CiAgYnl0ZSAqcGJWYXIzOwogIGludCBpVmFyNDsKICBieXRlICpwYlZhcjU7CiAgdWludCB1VmFyNjsKICBieXRlICpwYlZhcjc7CiAgdWludCB1VmFyODsKICBieXRlICpwYlZhcjk7CiAgYnl0ZSAqcGJWYXIxMDsKICAKICBwYlZhcjEwID0gKGJ5dGUgKilwYXJhbV8xWzFdOwogIHBiVmFyOSA9IChieXRlICopKCpwYXJhbV8xICsgMSk7CiAgZG8gewogICAgaWYgKHBiVmFyMTAgPT0gcGJWYXI5ICsgLTEpIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBiVmFyMiA9IHBiVmFyOVstMV07CiAgICBiVmFyMSA9ICpwYXJhbV8yOwogICAgaWYgKChiVmFyMiAmIDEpID09IDApIHsKICAgICAgdVZhcjYgPSAodWludCkoYlZhcjIgPj4gMSk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjYgPSAqKHVpbnQgKikocGJWYXI5ICsgMyk7CiAgICB9CiAgICBpZiAoKGJWYXIxICYgMSkgPT0gMCkgewogICAgICB1VmFyOCA9ICh1aW50KShiVmFyMSA+PiAxKTsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyOCA9ICoodWludCAqKShwYXJhbV8yICsgNCk7CiAgICB9CiAgICBpZiAodVZhcjggPT0gdVZhcjYpIHsKICAgICAgcGJWYXIzID0gcGJWYXI5OwogICAgICBpZiAoKGJWYXIyICYgMSkgIT0gMCkgewogICAgICAgIHBiVmFyMyA9ICooYnl0ZSAqKikocGJWYXI5ICsgNyk7CiAgICAgIH0KICAgICAgcGJWYXI1ID0gcGFyYW1fMiArIDE7CiAgICAgIGlmICgoYlZhcjEgJiAxKSAhPSAwKSB7CiAgICAgICAgcGJWYXI1ID0gKihieXRlICoqKShwYXJhbV8yICsgOCk7CiAgICAgIH0KICAgICAgaWYgKChiVmFyMiAmIDEpID09IDApIHsKICAgICAgICBwYlZhcjUgPSBwYlZhcjUgKyAtMTsKICAgICAgICBwYlZhcjcgPSBwYlZhcjMgKyB1VmFyNjsKICAgICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICAgIGlmIChwYlZhcjMgPT0gcGJWYXI3KSB7CiAgICAgICAgICAgIHJldHVybiAxOwogICAgICAgICAgfQogICAgICAgICAgcGJWYXI1ID0gcGJWYXI1ICsgMTsKICAgICAgICAgIGlmICgqcGJWYXIzICE9ICpwYlZhcjUpIGJyZWFrOwogICAgICAgICAgcGJWYXIzID0gcGJWYXIzICsgMTsKICAgICAgICB9CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgaVZhcjQgPSBmdW5jXzB4MGMwNmVlMDIoKTsKICAgICAgICBpZiAoaVZhcjQgPT0gMCkgewogICAgICAgICAgcmV0dXJuIGJWYXIyICYgMTsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICAgIHBiVmFyOSA9IHBiVmFyOSArIDB4YzsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+// on_create @ 0xc19839c  (thumb)
+
+byte on_create(int *param_1,byte *param_2)
+
+{
+  byte bVar1;
+  byte bVar2;
+  byte *pbVar3;
+  int iVar4;
+  byte *pbVar5;
+  uint uVar6;
+  byte *pbVar7;
+  uint uVar8;
+  byte *pbVar9;
+  byte *pbVar10;
+  
+  pbVar10 = (byte *)param_1[1];
+  pbVar9 = (byte *)(*param_1 + 1);
+  do {
+    if (pbVar10 == pbVar9 + -1) {
+      return 0;
+    }
+    bVar2 = pbVar9[-1];
+    bVar1 = *param_2;
+    if ((bVar2 & 1) == 0) {
+      uVar6 = (uint)(bVar2 >> 1);
+    }
+    else {
+      uVar6 = *(uint *)(pbVar9 + 3);
+    }
+    if ((bVar1 & 1) == 0) {
+      uVar8 = (uint)(bVar1 >> 1);
+    }
+    else {
+      uVar8 = *(uint *)(param_2 + 4);
+    }
+    if (uVar8 == uVar6) {
+      pbVar3 = pbVar9;
+      if ((bVar2 & 1) != 0) {
+        pbVar3 = *(byte **)(pbVar9 + 7);
+      }
+      pbVar5 = param_2 + 1;
+      if ((bVar1 & 1) != 0) {
+        pbVar5 = *(byte **)(param_2 + 8);
+      }
+      if ((bVar2 & 1) == 0) {
+        pbVar5 = pbVar5 + -1;
+        pbVar7 = pbVar3 + uVar6;
+        while( true ) {
+          if (pbVar3 == pbVar7) {
+            return 1;
+          }
+          pbVar5 = pbVar5 + 1;
+          if (*pbVar3 != *pbVar5) break;
+          pbVar3 = pbVar3 + 1;
+        }
+      }
+      else {
+        iVar4 = func_0x0c06ee02();
+        if (iVar4 == 0) {
+          return bVar2 & 1;
+        }
+      }
+    }
+    pbVar9 = pbVar9 + 0xc;
+  } while( true );
+}
+
+

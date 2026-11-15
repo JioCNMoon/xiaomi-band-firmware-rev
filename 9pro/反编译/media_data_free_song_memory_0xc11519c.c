@@ -1,1 +1,9 @@
-Ly8gbWVkaWFfZGF0YV9mcmVlX3NvbmdfbWVtb3J5IEAgMHhjMTE1MTljICAodGh1bWIpCgp1bmRlZmluZWQ0IG1lZGlhX2RhdGFfZnJlZV9zb25nX21lbW9yeSh2b2lkKQoKewogIHJldHVybiAxOwp9CgoK
+// media_data_free_song_memory @ 0xc11519c  (thumb)
+
+undefined4 media_data_free_song_memory(void)
+
+{
+  return 1;
+}
+
+

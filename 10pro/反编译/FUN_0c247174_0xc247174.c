@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMjQ3MTc0IEAgMHhjMjQ3MTc0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyNDcxNzQodm9pZCkKCnsKICAoKnBjUmFtMjAwYzlhZTApKDEsMHgyOCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c247174 @ 0xc247174  (FUN_0c3a2658)
+
+void FUN_0c247174(void)
+
+{
+  (*pcRam200c9ae0)(1,0x28);
+  return;
+}
+
+

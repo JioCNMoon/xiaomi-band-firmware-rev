@@ -1,1 +1,70 @@
-aW1wb3J0IGdoaWRyYS5hcHAuc2NyaXB0LkdoaWRyYVNjcmlwdDsKaW1wb3J0IGdoaWRyYS5hcHAuZGVjb21waWxlci4qOwppbXBvcnQgZ2hpZHJhLnByb2dyYW0ubW9kZWwuYWRkcmVzcy4qOwppbXBvcnQgZ2hpZHJhLnByb2dyYW0ubW9kZWwubGlzdGluZy4qOwppbXBvcnQgZ2hpZHJhLnByb2dyYW0ubW9kZWwubGFuZy5SZWdpc3RlcjsKaW1wb3J0IGdoaWRyYS5hcHAuY21kLmRpc2Fzc2VtYmxlLkRpc2Fzc2VtYmxlQ29tbWFuZDsKaW1wb3J0IGdoaWRyYS5wcm9ncmFtLm1vZGVsLnN5bWJvbC5Tb3VyY2VUeXBlOwppbXBvcnQgamF2YS5pby4qOwppbXBvcnQgamF2YS5tYXRoLkJpZ0ludGVnZXI7CmltcG9ydCBqYXZhLnV0aWwuKjsKaW1wb3J0IGphdmEudXRpbC5yZWdleC4qOwoKcHVibGljIGNsYXNzIERlY29tcCBleHRlbmRzIEdoaWRyYVNjcmlwdCB7CiAgICBwdWJsaWMgdm9pZCBydW4oKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBTdHJpbmdbXSBhcmdzID0gZ2V0U2NyaXB0QXJncygpOwogICAgICAgIFN0cmluZyBqZiA9IGFyZ3NbMF0sIG91dERpciA9IGFyZ3NbMV07CiAgICAgICAgU3RyaW5nIGpzID0gbmV3IFN0cmluZyhqYXZhLm5pby5maWxlLkZpbGVzLnJlYWRBbGxCeXRlcyhuZXcgRmlsZShqZikudG9QYXRoKCkpLCAiVVRGLTgiKTsKICAgICAgICBQYXR0ZXJuIHAgPSBQYXR0ZXJuLmNvbXBpbGUoIlwiKFswLTlBLUZhLWZdezh9KVwiXFxzKjpcXHMqXFx7XFxzKlwibmFtZVwiXFxzKjpcXHMqXCIoW15cIl0qKVwiXFxzKixcXHMqXCJpbnNuc1wiXFxzKjpcXHMqXFxbKC4qPylcXF0iLCBQYXR0ZXJuLkRPVEFMTCk7CiAgICAgICAgTWF0Y2hlciBtID0gcC5tYXRjaGVyKGpzKTsKICAgICAgICBMaW5rZWRIYXNoTWFwPExvbmcsU3RyaW5nW10+IG1hcCA9IG5ldyBMaW5rZWRIYXNoTWFwPD4oKTsKICAgICAgICB3aGlsZSAobS5maW5kKCkpIHsKICAgICAgICAgICAgbG9uZyBhID0gTG9uZy5wYXJzZUxvbmcobS5ncm91cCgxKSwxNik7CiAgICAgICAgICAgIExpc3Q8U3RyaW5nPiBpbCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgICAgICBNYXRjaGVyIG0yID0gUGF0dGVybi5jb21waWxlKCIoWzAtOUEtRmEtZl17NiwxMH0pIikubWF0Y2hlcihtLmdyb3VwKDMpKTsKICAgICAgICAgICAgd2hpbGUgKG0yLmZpbmQoKSkgaWwuYWRkKG0yLmdyb3VwKDEpKTsKICAgICAgICAgICAgbWFwLnB1dChhLCBuZXcgU3RyaW5nW117bS5ncm91cCgyKSwgU3RyaW5nLmpvaW4oIiwiLCBpbCl9KTsKICAgICAgICB9CiAgICAgICAgcHJpbnRsbigiWytdIGJvZGllczogIiArIG1hcC5zaXplKCkpOwogICAgICAgIFJlZ2lzdGVyIHRtID0gY3VycmVudFByb2dyYW0uZ2V0UmVnaXN0ZXIoIlRNb2RlIik7CiAgICAgICAgQWRkcmVzc1NldCBhbGwgPSBuZXcgQWRkcmVzc1NldCgpOwogICAgICAgIGZvciAoTG9uZyBhIDogbWFwLmtleVNldCgpKSBhbGwuYWRkKHRvQWRkcihhKSk7CiAgICAgICAgaWYgKGFsbC5nZXROdW1BZGRyZXNzZXMoKT4wKQogICAgICAgICAgICBjdXJyZW50UHJvZ3JhbS5nZXRQcm9ncmFtQ29udGV4dCgpLnNldFZhbHVlKHRtLCBhbGwuZ2V0TWluQWRkcmVzcygpLCBhbGwuZ2V0TWF4QWRkcmVzcygpLCBCaWdJbnRlZ2VyLk9ORSk7CiAgICAgICAgRGVjb21wSW50ZXJmYWNlIGRpID0gbmV3IERlY29tcEludGVyZmFjZSgpOwogICAgICAgIERlY29tcGlsZU9wdGlvbnMgb3B0ID0gbmV3IERlY29tcGlsZU9wdGlvbnMoKTsgb3B0LmdyYWJGcm9tUHJvZ3JhbShjdXJyZW50UHJvZ3JhbSk7CiAgICAgICAgZGkuc2V0T3B0aW9ucyhvcHQpOyBkaS5vcGVuUHJvZ3JhbShjdXJyZW50UHJvZ3JhbSk7CiAgICAgICAgbmV3IEZpbGUob3V0RGlyICsgIi9kZWNvbXBpbGVkIikubWtkaXJzKCk7CiAgICAgICAgUHJpbnRXcml0ZXIgY3N2ID0gbmV3IFByaW50V3JpdGVyKG5ldyBGaWxlV3JpdGVyKG91dERpciArICIvZnVuY3Rpb25zLmNzdiIpKTsKICAgICAgICBjc3YucHJpbnRsbigiYWRkcixuYW1lLHNpZ25hdHVyZSxzaXplX2J5dGVzLGZpbGUiKTsKICAgICAgICBpbnQgb2s9MCwgZmFpbD0wOwogICAgICAgIGZvciAoTWFwLkVudHJ5PExvbmcsU3RyaW5nW10+IGUgOiBtYXAuZW50cnlTZXQoKSkgewogICAgICAgICAgICBsb25nIGEgPSBlLmdldEtleSgpOyBTdHJpbmcgbm0gPSBlLmdldFZhbHVlKClbMF07CiAgICAgICAgICAgIFN0cmluZ1tdIGlsID0gZS5nZXRWYWx1ZSgpWzFdLmlzRW1wdHkoKT8gbmV3IFN0cmluZ1swXSA6IGUuZ2V0VmFsdWUoKVsxXS5zcGxpdCgiLCIpOwogICAgICAgICAgICBpZiAoaWwubGVuZ3RoPT0wKSB7IGZhaWwrKzsgY29udGludWU7IH0KICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIEFkZHJlc3NTZXQgYXMgPSBuZXcgQWRkcmVzc1NldCgpOwogICAgICAgICAgICAgICAgZm9yIChTdHJpbmcgcyA6IGlsKSBhcy5hZGQodG9BZGRyKExvbmcucGFyc2VMb25nKHMsMTYpKSk7CiAgICAgICAgICAgICAgICBuZXcgRGlzYXNzZW1ibGVDb21tYW5kKGFzLCBudWxsLCB0cnVlKS5hcHBseVRvKGN1cnJlbnRQcm9ncmFtLCBtb25pdG9yKTsKICAgICAgICAgICAgICAgIEFkZHJlc3Mgc3QgPSB0b0FkZHIoYSk7CiAgICAgICAgICAgICAgICBGdW5jdGlvbiBmID0gZ2V0RnVuY3Rpb25BdChzdCk7CiAgICAgICAgICAgICAgICBpZiAoZj09bnVsbCkgZiA9IGNyZWF0ZUZ1bmN0aW9uKHN0LCBudWxsKTsKICAgICAgICAgICAgICAgIGlmIChmPT1udWxsKSB7IGZhaWwrKzsgY29udGludWU7IH0KICAgICAgICAgICAgICAgIGlmIChubSE9bnVsbCAmJiBubS5sZW5ndGgoKT4wKSB7IHRyeSB7IGYuc2V0TmFtZShubSwgU291cmNlVHlwZS5VU0VSX0RFRklORUQpOyB9IGNhdGNoIChFeGNlcHRpb24gZXgpIHt9IH0KICAgICAgICAgICAgICAgIERlY29tcGlsZVJlc3VsdHMgcmVzID0gZGkuZGVjb21waWxlRnVuY3Rpb24oZiwgOTAsIG1vbml0b3IpOwogICAgICAgICAgICAgICAgYm9vbGVhbiBnb29kID0gcmVzIT1udWxsICYmIHJlcy5kZWNvbXBpbGVDb21wbGV0ZWQoKTsKICAgICAgICAgICAgICAgIFN0cmluZyBjb2RlID0gZ29vZCA/IHJlcy5nZXREZWNvbXBpbGVkRnVuY3Rpb24oKS5nZXRDKCkgOiAiLy8gRkFJTEVEIjsKICAgICAgICAgICAgICAgIGlmIChnb29kKSBvaysrOyBlbHNlIGZhaWwrKzsKICAgICAgICAgICAgICAgIFN0cmluZyBzYWZlID0gbm0ucmVwbGFjZUFsbCgiW15BLVphLXowLTlfXSIsIl8iKTsKICAgICAgICAgICAgICAgIFN0cmluZyBmbiA9IFN0cmluZy5mb3JtYXQoIiVzXzB4JXguYyIsIHNhZmUuaXNFbXB0eSgpPyJGVU4iOnNhZmUsIGEpOwogICAgICAgICAgICAgICAgUHJpbnRXcml0ZXIgdyA9IG5ldyBQcmludFdyaXRlcihuZXcgRmlsZVdyaXRlcihvdXREaXIgKyAiL2RlY29tcGlsZWQvIiArIGZuKSk7CiAgICAgICAgICAgICAgICB3LnByaW50bG4oIi8vICIgKyBubSArICIgQCAweCIgKyBMb25nLnRvSGV4U3RyaW5nKGEpICsgIiAgKHRodW1iKSIpOwogICAgICAgICAgICAgICAgdy5wcmludGxuKGNvZGUpOyB3LmNsb3NlKCk7CiAgICAgICAgICAgICAgICBTdHJpbmcgc2lnPSIiOyB0cnkgeyBzaWc9Zi5nZXRQcm90b3R5cGVTdHJpbmcoZmFsc2UsZmFsc2UpOyB9IGNhdGNoKEV4Y2VwdGlvbiBleCl7fQogICAgICAgICAgICAgICAgY3N2LnByaW50bG4oU3RyaW5nLmZvcm1hdCgiMHglMDhYLCVzLFwiJXNcIiwlZCwlcyIsIGEsIG5tLCBzaWcucmVwbGFjZSgiXCIiLCInIiksIGYuZ2V0Qm9keSgpLmdldE51bUFkZHJlc3NlcygpLCBmbikpOwogICAgICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgdCkgeyBmYWlsKys7IH0KICAgICAgICB9CiAgICAgICAgY3N2LmNsb3NlKCk7IGRpLmRpc3Bvc2UoKTsKICAgICAgICBwcmludGxuKCJbK10gZGVjb21waWxlZCBvaz0iICsgb2sgKyAiIGZhaWw9IiArIGZhaWwpOwogICAgfQp9Cg==
+import ghidra.app.script.GhidraScript;
+import ghidra.app.decompiler.*;
+import ghidra.program.model.address.*;
+import ghidra.program.model.listing.*;
+import ghidra.program.model.lang.Register;
+import ghidra.app.cmd.disassemble.DisassembleCommand;
+import ghidra.program.model.symbol.SourceType;
+import java.io.*;
+import java.math.BigInteger;
+import java.util.*;
+import java.util.regex.*;
+
+public class Decomp extends GhidraScript {
+    public void run() throws Exception {
+        String[] args = getScriptArgs();
+        String jf = args[0], outDir = args[1];
+        String js = new String(java.nio.file.Files.readAllBytes(new File(jf).toPath()), "UTF-8");
+        Pattern p = Pattern.compile("\"([0-9A-Fa-f]{8})\"\\s*:\\s*\\{\\s*\"name\"\\s*:\\s*\"([^\"]*)\"\\s*,\\s*\"insns\"\\s*:\\s*\\[(.*?)\\]", Pattern.DOTALL);
+        Matcher m = p.matcher(js);
+        LinkedHashMap<Long,String[]> map = new LinkedHashMap<>();
+        while (m.find()) {
+            long a = Long.parseLong(m.group(1),16);
+            List<String> il = new ArrayList<>();
+            Matcher m2 = Pattern.compile("([0-9A-Fa-f]{6,10})").matcher(m.group(3));
+            while (m2.find()) il.add(m2.group(1));
+            map.put(a, new String[]{m.group(2), String.join(",", il)});
+        }
+        println("[+] bodies: " + map.size());
+        Register tm = currentProgram.getRegister("TMode");
+        AddressSet all = new AddressSet();
+        for (Long a : map.keySet()) all.add(toAddr(a));
+        if (all.getNumAddresses()>0)
+            currentProgram.getProgramContext().setValue(tm, all.getMinAddress(), all.getMaxAddress(), BigInteger.ONE);
+        DecompInterface di = new DecompInterface();
+        DecompileOptions opt = new DecompileOptions(); opt.grabFromProgram(currentProgram);
+        di.setOptions(opt); di.openProgram(currentProgram);
+        new File(outDir + "/decompiled").mkdirs();
+        PrintWriter csv = new PrintWriter(new FileWriter(outDir + "/functions.csv"));
+        csv.println("addr,name,signature,size_bytes,file");
+        int ok=0, fail=0;
+        for (Map.Entry<Long,String[]> e : map.entrySet()) {
+            long a = e.getKey(); String nm = e.getValue()[0];
+            String[] il = e.getValue()[1].isEmpty()? new String[0] : e.getValue()[1].split(",");
+            if (il.length==0) { fail++; continue; }
+            try {
+                AddressSet as = new AddressSet();
+                for (String s : il) as.add(toAddr(Long.parseLong(s,16)));
+                new DisassembleCommand(as, null, true).applyTo(currentProgram, monitor);
+                Address st = toAddr(a);
+                Function f = getFunctionAt(st);
+                if (f==null) f = createFunction(st, null);
+                if (f==null) { fail++; continue; }
+                if (nm!=null && nm.length()>0) { try { f.setName(nm, SourceType.USER_DEFINED); } catch (Exception ex) {} }
+                DecompileResults res = di.decompileFunction(f, 90, monitor);
+                boolean good = res!=null && res.decompileCompleted();
+                String code = good ? res.getDecompiledFunction().getC() : "// FAILED";
+                if (good) ok++; else fail++;
+                String safe = nm.replaceAll("[^A-Za-z0-9_]","_");
+                String fn = String.format("%s_0x%x.c", safe.isEmpty()?"FUN":safe, a);
+                PrintWriter w = new PrintWriter(new FileWriter(outDir + "/decompiled/" + fn));
+                w.println("// " + nm + " @ 0x" + Long.toHexString(a) + "  (thumb)");
+                w.println(code); w.close();
+                String sig=""; try { sig=f.getPrototypeString(false,false); } catch(Exception ex){}
+                csv.println(String.format("0x%08X,%s,\"%s\",%d,%s", a, nm, sig.replace("\"","'"), f.getBody().getNumAddresses(), fn));
+            } catch (Throwable t) { fail++; }
+        }
+        csv.close(); di.dispose();
+        println("[+] decompiled ok=" + ok + " fail=" + fail);
+    }
+}

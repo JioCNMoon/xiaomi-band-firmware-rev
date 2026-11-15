@@ -1,1 +1,15 @@
-Ly8gZmlsZUxpc3QgQCAweGMyZmYxOWEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGZpbGVMaXN0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkMSBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBib29sX3ZhbCg3LHBhcmFtXzQsMCk7CiAgKih1bmRlZmluZWQxICopKGlWYXIxICsgOCkgPSBwYXJhbV8zOwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4YykgPSBwYXJhbV8yOwogIGZ1bmNfMHgwYzJmMmEwMCgmVU5LXzBjM2JlYmU5KTsKICByZXR1cm47Cn0KCgo=
+// fileList @ 0xc2ff19a  (FUN_0c3a2658)
+
+void fileList(undefined4 param_1,undefined4 param_2,undefined1 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = bool_val(7,param_4,0);
+  *(undefined1 *)(iVar1 + 8) = param_3;
+  *(undefined4 *)(iVar1 + 0xc) = param_2;
+  func_0x0c2f2a00(&UNK_0c3bebe9);
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gZ2V0X2hlYWRlcl9zaXplIEAgMHhjMzk3OTA0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGdldF9oZWFkZXJfc2l6ZSh2b2lkKQoKewogIGludCAqdW5hZmZfcjQ7CiAgCiAgKCoqKGNvZGUgKiopKCp1bmFmZl9yNCArIDQpKSgpOwogIHJldHVybiAwOwp9CgoK
+// get_header_size @ 0xc397904  (thumb)
+
+undefined4 get_header_size(void)
+
+{
+  int *unaff_r4;
+  
+  (**(code **)(*unaff_r4 + 4))();
+  return 0;
+}
+
+

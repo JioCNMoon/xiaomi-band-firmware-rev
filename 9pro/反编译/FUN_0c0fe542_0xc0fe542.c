@@ -1,1 +1,61 @@
-Ly8gIEAgMHhjMGZlNTQyICAodGh1bWIpCgovKiBXQVJOSU5HOiBIZXJpdGFnZSBBRlRFUiBkZWFkIHJlbW92YWwuIEV4YW1wbGUgbG9jYXRpb246IHMxIDogMHgwYzBmZTU4ZSAqLwovKiBXQVJOSU5HOiBSZXN0YXJ0ZWQgdG8gZGVsYXkgZGVhZGNvZGUgZWxpbWluYXRpb24gZm9yIHNwYWNlOiByZWdpc3RlciAqLwoKdW5kZWZpbmVkOApGVU5fMGMwZmU1NDIodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQsdW5kZWZpbmVkNCBwYXJhbV81CiAgICAgICAgICAgICkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDggaW5fZDA7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICAKICBzd2l0Y2gocGFyYW1fMikgewogIGNhc2UgMDoKICAgIHVWYXIyID0gZnVuY18weDBjNDg1ZDZjKCk7CiAgICBwYXJhbV80ID0gKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKTsKICAgIHBhcmFtXzMgPSAodW5kZWZpbmVkNCl1VmFyMjsKICAgIGJyZWFrOwogIGNhc2UgMToKICAgIHVWYXIyID0gZnVuY18weDBjNDg1ZDY4KCk7CiAgICBwYXJhbV80ID0gKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKTsKICAgIHBhcmFtXzMgPSAodW5kZWZpbmVkNCl1VmFyMjsKICAgIGJyZWFrOwogIGNhc2UgMjoKICAgIHVWYXIyID0gZnVuY18weDBjNDg2MGQ4KCk7CiAgICBwYXJhbV80ID0gKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKTsKICAgIHBhcmFtXzMgPSAodW5kZWZpbmVkNCl1VmFyMjsKICAgIGJyZWFrOwogIGNhc2UgMzoKICAgIHVWYXIyID0gZnVuY18weDBjNDRlYjc4KCk7CiAgICBwYXJhbV80ID0gKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKTsKICAgIHBhcmFtXzMgPSAodW5kZWZpbmVkNCl1VmFyMjsKICAgIGJyZWFrOwogIGNhc2UgNDoKICAgIHVWYXIyID0gZnVuY18weDBjNDhmMmY4KHBhcmFtXzMsKGludCkoKHVsb25nbG9uZylpbl9kMCA+PiAweDIwKSxwYXJhbV81KTsKICAgIGdvdG8gY29kZV9yMHgwYzBmZTU5MjsKICBjYXNlIDU6CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzQ4NjMyYygpOwogICAgcGFyYW1fNCA9IChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCk7CiAgICBwYXJhbV8zID0gKHVuZGVmaW5lZDQpdVZhcjI7CiAgICBicmVhazsKICBjYXNlIDY6CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzQ4NjMyYygpOwogICAgdVZhcjIgPSBmdW5jXzB4MGM0OGNkMTAodVZhcjEpOwpjb2RlX3IweDBjMGZlNTkyOgogICAgcGFyYW1fNCA9IChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCk7CiAgICBwYXJhbV8zID0gKHVuZGVmaW5lZDQpdVZhcjI7CiAgICBicmVhazsKICBkZWZhdWx0OgogICAgcGFyYW1fMyA9IDA7CiAgICBwYXJhbV80ID0gMDsKICAgIGJyZWFrOwogIGNhc2UgMHhjOgogICAgcGFyYW1fNCA9IHBhcmFtXzQgKyAtMHg4MDAwMDAwMDsKICB9CiAgcmV0dXJuIENPTkNBVDQ0KHBhcmFtXzQscGFyYW1fMyk7Cn0KCgo=
+//  @ 0xc0fe542  (thumb)
+
+/* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c0fe58e */
+/* WARNING: Restarted to delay deadcode elimination for space: register */
+
+undefined8
+FUN_0c0fe542(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,undefined4 param_5
+            )
+
+{
+  undefined4 uVar1;
+  undefined8 in_d0;
+  undefined8 uVar2;
+  
+  switch(param_2) {
+  case 0:
+    uVar2 = func_0x0c485d6c();
+    param_4 = (int)((ulonglong)uVar2 >> 0x20);
+    param_3 = (undefined4)uVar2;
+    break;
+  case 1:
+    uVar2 = func_0x0c485d68();
+    param_4 = (int)((ulonglong)uVar2 >> 0x20);
+    param_3 = (undefined4)uVar2;
+    break;
+  case 2:
+    uVar2 = func_0x0c4860d8();
+    param_4 = (int)((ulonglong)uVar2 >> 0x20);
+    param_3 = (undefined4)uVar2;
+    break;
+  case 3:
+    uVar2 = func_0x0c44eb78();
+    param_4 = (int)((ulonglong)uVar2 >> 0x20);
+    param_3 = (undefined4)uVar2;
+    break;
+  case 4:
+    uVar2 = func_0x0c48f2f8(param_3,(int)((ulonglong)in_d0 >> 0x20),param_5);
+    goto code_r0x0c0fe592;
+  case 5:
+    uVar2 = func_0x0c48632c();
+    param_4 = (int)((ulonglong)uVar2 >> 0x20);
+    param_3 = (undefined4)uVar2;
+    break;
+  case 6:
+    uVar1 = func_0x0c48632c();
+    uVar2 = func_0x0c48cd10(uVar1);
+code_r0x0c0fe592:
+    param_4 = (int)((ulonglong)uVar2 >> 0x20);
+    param_3 = (undefined4)uVar2;
+    break;
+  default:
+    param_3 = 0;
+    param_4 = 0;
+    break;
+  case 0xc:
+    param_4 = param_4 + -0x80000000;
+  }
+  return CONCAT44(param_4,param_3);
+}
+
+

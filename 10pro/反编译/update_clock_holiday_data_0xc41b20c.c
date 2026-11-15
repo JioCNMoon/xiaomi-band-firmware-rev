@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlX2Nsb2NrX2hvbGlkYXlfZGF0YSBAIDB4YzQxYjIwYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdXBkYXRlX2Nsb2NrX2hvbGlkYXlfZGF0YSh2b2lkKQoKewogIEZVTl8wYzQxYjE2YygpOwogIHJldHVybjsKfQoKCg==
+// update_clock_holiday_data @ 0xc41b20c  (FUN_0c3a2658)
+
+void update_clock_holiday_data(void)
+
+{
+  FUN_0c41b16c();
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMjE2YWU4ICAodGh1bWIpCgppbnQgRlVOXzBjMjE2YWU4KHZvaWQpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9IHVSYW0yMDBjYWUzYzsKICBpZiAodVJhbTIwMGNhZTNjICE9IDApIHsKICAgIHVWYXIxID0gKHVpbnQpKih1c2hvcnQgKikodVJhbTIwMGNhZTNjICsgOCk7CiAgfQogIHJldHVybiAoaW50KShzaG9ydCl1VmFyMTsKfQoKCg==
+//  @ 0xc216ae8  (thumb)
+
+int FUN_0c216ae8(void)
+
+{
+  uint uVar1;
+  
+  uVar1 = uRam200cae3c;
+  if (uRam200cae3c != 0) {
+    uVar1 = (uint)*(ushort *)(uRam200cae3c + 8);
+  }
+  return (int)(short)uVar1;
+}
+
+

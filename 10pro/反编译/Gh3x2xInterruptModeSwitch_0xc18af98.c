@@ -1,1 +1,10 @@
-Ly8gR2gzeDJ4SW50ZXJydXB0TW9kZVN3aXRjaCBAIDB4YzE4YWY5OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgR2gzeDJ4SW50ZXJydXB0TW9kZVN3aXRjaCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBmdW5jXzB4MGMxOTVmMjAocGFyYW1fMSwyLHBhcmFtXzIscGFyYW1fMywxKTsKICByZXR1cm47Cn0KCgo=
+// Gh3x2xInterruptModeSwitch @ 0xc18af98  (FUN_0c3a2658)
+
+void Gh3x2xInterruptModeSwitch(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c195f20(param_1,2,param_2,param_3,1);
+  return;
+}
+
+

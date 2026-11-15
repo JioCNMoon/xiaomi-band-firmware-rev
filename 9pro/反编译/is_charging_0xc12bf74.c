@@ -1,1 +1,20 @@
-Ly8gaXNfY2hhcmdpbmcgQCAweGMxMmJmNzQgICh0aHVtYikKCnZvaWQgaXNfY2hhcmdpbmcoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIGlzX2ZvY3VzX21lc3NhZ2VfdXBkYXRlKCk7CiAgICB3aGlsZSAoaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgOCksIGlWYXIxICE9IDApIHsKICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSA9ICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDgpOwogICAgICBvdGFfbWFzc19kYXRhX3BhZ2VfaGFuZGxlKGlWYXIxKTsKICAgICAgKCpwY1JhbTIwMGExOWNjKShpVmFyMSk7CiAgICB9CiAgICAoKnBjUmFtMjAwYTE5Y2MpKHBhcmFtXzEpOwogIH0KICByZXR1cm47Cn0KCgo=
+// is_charging @ 0xc12bf74  (thumb)
+
+void is_charging(int param_1)
+
+{
+  int iVar1;
+  
+  if (param_1 != 0) {
+    is_focus_message_update();
+    while (iVar1 = *(int *)(param_1 + 8), iVar1 != 0) {
+      *(undefined4 *)(param_1 + 8) = *(undefined4 *)(iVar1 + 8);
+      ota_mass_data_page_handle(iVar1);
+      (*pcRam200a19cc)(iVar1);
+    }
+    (*pcRam200a19cc)(param_1);
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gYWN0aXZlX3d4cGF5X3BhZ2UgQCAweGM4YTgyYWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFjdGl2ZV93eHBheV9wYWdlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSw4KTsKICByZXR1cm47Cn0KCgo=
+// active_wxpay_page @ 0xc8a82ac  (FUN_0c3a2658)
+
+void active_wxpay_page(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

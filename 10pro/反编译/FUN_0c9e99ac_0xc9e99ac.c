@@ -1,1 +1,41 @@
-Ly8gRlVOXzBjOWU5OWFjIEAgMHhjOWU5OWFjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGM5ZTk5YWModW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjE7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICB1bmRlZmluZWQxIGF1U3RhY2tfMWMgWzRdOwogIHVuZGVmaW5lZDIgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDIgdVN0YWNrXzE2OwogIAogIHVWYXIxID0gRlVOXzBjOWU4OTZjKCk7CiAgaVZhcjIgPSBmdW5jXzB4MGM2MDkzYTgocGFyYW1fMSwyKTsKICBpZiAoaVZhcjIgPCAxKSB7CiAgICBpVmFyMiA9IGZ1bmNfMHgwY2EwMDVlMCh1VmFyMSk7CiAgfQogIGVsc2UgewogICAgaVZhcjIgPSBmdW5jXzB4MGM2MDk2MDgocGFyYW1fMSwyKTsKICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgIGlWYXIyID0gZnVuY18weDBjNjA5NTk4KCk7CiAgICAgIGlmIChpVmFyMiA9PSAwKSBnb3RvIExBQl8wYzllOTlmMjsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGM2MDlhNDgocGFyYW1fMSwyLDApOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXIyID0gZnVuY18weDBjNjA5YmQ4KHBhcmFtXzEsMik7CiAgICB9CiAgfQogIGlmICgoaVZhcjIgIT0gMCkgJiYgKHVWYXIzID0gZnVuY18weDBjYTAwNDIwKGlWYXIyLGF1U3RhY2tfMWMpLCAoaW50KXVWYXIzID09IDEpKSB7CiAgICBmdW5jXzB4MGM2MDlkYmMocGFyYW1fMSwoaW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApLHVTdGFja18xOCwwKTsKICAgIGZ1bmNfMHgwYzYwOWRiYyhwYXJhbV8xLGV4dHJhb3V0X3IxLHVTdGFja18xNiwwKTsKICAgIHJldHVybiAyOwogIH0KTEFCXzBjOWU5OWYyOgogIGZ1bmNfMHgwYzYwOWQ4OChwYXJhbV8xKTsKICBmdW5jXzB4MGM2MDlkODgocGFyYW1fMSk7CiAgcmV0dXJuIDI7Cn0KCgo=
+// FUN_0c9e99ac @ 0xc9e99ac  (FUN_0c3a2658)
+
+undefined4 FUN_0c9e99ac(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 extraout_r1;
+  undefined8 uVar3;
+  undefined1 auStack_1c [4];
+  undefined2 uStack_18;
+  undefined2 uStack_16;
+  
+  uVar1 = FUN_0c9e896c();
+  iVar2 = func_0x0c6093a8(param_1,2);
+  if (iVar2 < 1) {
+    iVar2 = func_0x0ca005e0(uVar1);
+  }
+  else {
+    iVar2 = func_0x0c609608(param_1,2);
+    if (iVar2 == 0) {
+      iVar2 = func_0x0c609598();
+      if (iVar2 == 0) goto LAB_0c9e99f2;
+      iVar2 = func_0x0c609a48(param_1,2,0);
+    }
+    else {
+      iVar2 = func_0x0c609bd8(param_1,2);
+    }
+  }
+  if ((iVar2 != 0) && (uVar3 = func_0x0ca00420(iVar2,auStack_1c), (int)uVar3 == 1)) {
+    func_0x0c609dbc(param_1,(int)((ulonglong)uVar3 >> 0x20),uStack_18,0);
+    func_0x0c609dbc(param_1,extraout_r1,uStack_16,0);
+    return 2;
+  }
+LAB_0c9e99f2:
+  func_0x0c609d88(param_1);
+  func_0x0c609d88(param_1);
+  return 2;
+}
+
+

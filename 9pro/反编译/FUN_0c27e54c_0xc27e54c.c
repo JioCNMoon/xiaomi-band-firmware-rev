@@ -1,1 +1,52 @@
-Ly8gIEAgMHhjMjdlNTRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3ZTU0YyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICB1VmFyMiA9IDB4MmM2YWU1OGE7CiAgfQogIGVsc2UgaWYgKCooaW50ICopKHBhcmFtXzEgKyA4KSA9PSAwKSB7CiAgICB1VmFyMiA9IDB4MmM2YmU3MWM7CiAgfQogIGVsc2UgewogICAgdVN0YWNrXzFjID0gMDsKICAgIHVTdGFja18xOCA9IDA7CiAgICB1U3RhY2tfMTQgPSAwOwogICAgZnVuY18weDBjM2RiYmQwKCZ1U3RhY2tfMWMpOwogICAgaWYgKCooY2hhciAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAzKSA9PSAnXDAnKSB7CiAgICAgIGlmICgqKGNoYXIgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMSkgPT0gJ1wwJykgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBpVmFyMSA9IGZ1bmNfMHgwYzNjODkxMCgpOwogICAgICBpZiAoaVZhcjEgIT0gMikgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBmdW5jXzB4MGMyZWYwNzgoKTsKICAgICAgaWYgKGNSYW0yMDBjYWE1OCAhPSAnXDAnKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGlWYXIxID0gZnVuY18weDBjM2RkYWQ4KCk7CiAgICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgICAgdVZhcjIgPSAweDJjNmJlNzU3OwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHVWYXIyID0gMHgyYzZiZTc0MjsKICAgICAgfQogICAgICB1VmFyMiA9IGZ1bmNfMHgwYzA2NDVlMCh1VmFyMik7CiAgICAgIGZ1bmNfMHgwYzJlZjA2NCh1VmFyMiwzMDAwKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgdVZhcjIgPSAweDJjNmJlNzZkOwogIH0KICBmdW5jXzB4MGMwNmIwZTgoMyx1VmFyMiwweDJjNmJlNzBmLDB4MmM2YmZlZjMpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc27e54c  (thumb)
+
+void FUN_0c27e54c(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  if (param_1 == 0) {
+    uVar2 = 0x2c6ae58a;
+  }
+  else if (*(int *)(param_1 + 8) == 0) {
+    uVar2 = 0x2c6be71c;
+  }
+  else {
+    uStack_1c = 0;
+    uStack_18 = 0;
+    uStack_14 = 0;
+    func_0x0c3dbbd0(&uStack_1c);
+    if (*(char *)(*(int *)(param_1 + 8) + 3) == '\0') {
+      if (*(char *)(*(int *)(param_1 + 8) + 1) == '\0') {
+        return;
+      }
+      iVar1 = func_0x0c3c8910();
+      if (iVar1 != 2) {
+        return;
+      }
+      func_0x0c2ef078();
+      if (cRam200caa58 != '\0') {
+        return;
+      }
+      iVar1 = func_0x0c3ddad8();
+      if (iVar1 == 0) {
+        uVar2 = 0x2c6be757;
+      }
+      else {
+        uVar2 = 0x2c6be742;
+      }
+      uVar2 = func_0x0c0645e0(uVar2);
+      func_0x0c2ef064(uVar2,3000);
+      return;
+    }
+    uVar2 = 0x2c6be76d;
+  }
+  func_0x0c06b0e8(3,uVar2,0x2c6be70f,0x2c6bfef3);
+  return;
+}
+
+

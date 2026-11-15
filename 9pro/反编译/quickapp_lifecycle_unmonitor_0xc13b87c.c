@@ -1,1 +1,42 @@
-Ly8gcXVpY2thcHBfbGlmZWN5Y2xlX3VubW9uaXRvciBAIDB4YzEzYjg3YyAgKHRodW1iKQoKdW5kZWZpbmVkNApxdWlja2FwcF9saWZlY3ljbGVfdW5tb25pdG9yKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQyIHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIGludCBpVmFyNDsKICB1bmRlZmluZWQyIGF1U3RhY2tfMmMgWzRdOwogIAogIGlWYXI0ID0gMDsKICBhdVN0YWNrXzJjWzBdID0gcGFyYW1fNDsKICBkbyB7CiAgICBpZiAocGFyYW1fMyA9PSAwKSB7CiAgICAgIGlmIChpVmFyNCAhPSAwKSB7CiAgICAgICAgcmV0dXJuIDA7CiAgICAgIH0KICAgICAgaVZhcjEgPSBGVU5fMGMxMzcwOTQoMHgyYzcwYWI4NixwYXJhbV8xLHBhcmFtXzIpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlmIChpVmFyNCA9PSAyKSB7CiAgICAgICAgcmV0dXJuIDA7CiAgICAgIH0KICAgICAgaVZhcjEgPSBGVU5fMGMxMzcwOTQoMHgyYzY1NzRmMixwYXJhbV8xLCoodW5kZWZpbmVkMSAqKSgoaW50KWF1U3RhY2tfMmMgKyBpVmFyNCkscGFyYW1fMiArIDEpOwogICAgfQogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGMyZmUzMGMoaVZhcjEsMSk7CiAgICAgIGlmICgtMSA8IGlWYXIyKSB7CiAgICAgICAgdVZhcjMgPSBmdW5jXzB4MGMwNjc1NmMoaVZhcjEpOwogICAgICAgIGZ1bmNfMHgwYzJmZGJhNChpVmFyMik7CiAgICAgICAgZnVuY18weDBjMTIzNWU4KGlWYXIxKTsKICAgICAgICByZXR1cm4gdVZhcjM7CiAgICAgIH0KICAgICAgZnVuY18weDBjMTIzNWU4KGlWYXIxKTsKICAgIH0KICAgIGlWYXI0ID0gaVZhcjQgKyAxOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+// quickapp_lifecycle_unmonitor @ 0xc13b87c  (thumb)
+
+undefined4
+quickapp_lifecycle_unmonitor(undefined4 param_1,int param_2,int param_3,undefined2 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  undefined2 auStack_2c [4];
+  
+  iVar4 = 0;
+  auStack_2c[0] = param_4;
+  do {
+    if (param_3 == 0) {
+      if (iVar4 != 0) {
+        return 0;
+      }
+      iVar1 = FUN_0c137094(0x2c70ab86,param_1,param_2);
+    }
+    else {
+      if (iVar4 == 2) {
+        return 0;
+      }
+      iVar1 = FUN_0c137094(0x2c6574f2,param_1,*(undefined1 *)((int)auStack_2c + iVar4),param_2 + 1);
+    }
+    if (iVar1 != 0) {
+      iVar2 = func_0x0c2fe30c(iVar1,1);
+      if (-1 < iVar2) {
+        uVar3 = func_0x0c06756c(iVar1);
+        func_0x0c2fdba4(iVar2);
+        func_0x0c1235e8(iVar1);
+        return uVar3;
+      }
+      func_0x0c1235e8(iVar1);
+    }
+    iVar4 = iVar4 + 1;
+  } while( true );
+}
+
+

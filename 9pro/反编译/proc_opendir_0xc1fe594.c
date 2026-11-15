@@ -1,1 +1,23 @@
-Ly8gcHJvY19vcGVuZGlyIEAgMHhjMWZlNTk0ICAodGh1bWIpCgp2b2lkIHByb2Nfb3BlbmRpcihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9ICh1aW50KWJSYW0yMDBjOWI2MjsKICBmdW5jXzB4MGMwNmIwZTgoNCwweDJjNjkwMzE2LDB4MmM2OGE4YjIsMHgyYzY5MTEzMCx1VmFyMSk7CiAgaWYgKGJSYW0yMDBjOWI2MiAhPSAwKSB7CiAgICBiUmFtMjAwYzliNjIgPSAwOwogIH0KICBpZiAoKChwYXJhbV8zICE9IDApICYmIChjUmFtMjAwYzllNmEgIT0gJ1wwJykpICYmIChpUmFtMjAwYzliNDggIT0gMCkpIHsKICAgIEZVTl8wYzFmZTQwNCgpOwogICAgY1JhbTIwMGM5ZTZhID0gJ1wwJzsKICB9CiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzY4ZjIzMiwweDJjNjhhOGIyLDB4MmM2OTExMzAsdVZhcjEpOwogIH0KICByZXR1cm47Cn0KCgo=
+// proc_opendir @ 0xc1fe594  (thumb)
+
+void proc_opendir(int param_1,undefined4 param_2,int param_3)
+
+{
+  uint uVar1;
+  
+  uVar1 = (uint)bRam200c9b62;
+  func_0x0c06b0e8(4,0x2c690316,0x2c68a8b2,0x2c691130,uVar1);
+  if (bRam200c9b62 != 0) {
+    bRam200c9b62 = 0;
+  }
+  if (((param_3 != 0) && (cRam200c9e6a != '\0')) && (iRam200c9b48 != 0)) {
+    FUN_0c1fe404();
+    cRam200c9e6a = '\0';
+  }
+  if (param_1 == 0) {
+    func_0x0c06b0e8(3,0x2c68f232,0x2c68a8b2,0x2c691130,uVar1);
+  }
+  return;
+}
+
+

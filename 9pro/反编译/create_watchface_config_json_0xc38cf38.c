@@ -1,1 +1,11 @@
-Ly8gY3JlYXRlX3dhdGNoZmFjZV9jb25maWdfanNvbiBAIDB4YzM4Y2YzOCAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIGNyZWF0ZV93YXRjaGZhY2VfY29uZmlnX2pzb24odW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmM3NDQzM2M7CiAgRlVOXzBjMzhhMWY0KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// create_watchface_config_json @ 0xc38cf38  (thumb)
+
+undefined4 * create_watchface_config_json(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c74433c;
+  FUN_0c38a1f4();
+  return param_1;
+}
+
+

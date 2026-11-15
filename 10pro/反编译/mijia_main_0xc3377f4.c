@@ -1,1 +1,40 @@
-Ly8gbWlqaWFfbWFpbiBAIDB4YzMzNzdmNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbWlqaWFfbWFpbih2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQyIHVTdGFja18xYzsKICB1bmRlZmluZWQyIHVTdGFja18xYTsKICBpbnQgaVN0YWNrXzE4OwogIHVuZGVmaW5lZDIgdVN0YWNrXzE0OwogIAogIGZ1bmNfMHgwYzEzNWQwYygxNzAwMCk7CiAgX3VTdGFja18xYyA9IENPTkNBVDIyKHVTdGFja18xYSwweDFkZCk7CiAgaVZhcjEgPSBmdW5jXzB4MGMzMzU4YmModVJhbTIwMTA2OGE0LCZ1U3RhY2tfMWMsMik7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzEzNWQwYyg2NDAwMCk7CiAgICB1U3RhY2tfMTQgPSAwOwogICAgdVN0YWNrXzFhID0gMDsKICAgIHVTdGFja18xYyA9IDB4YzAwMzsKICAgIGlTdGFja18xOCA9IGlWYXIxOwogICAgaVZhcjEgPSBmdW5jXzB4MGMzMzU4YmModVJhbTIwMTA2OGE0LCZ1U3RhY2tfMWMpOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I2M2RhYyk7CiAgICAgIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNjRhZjQsMHgyY2QwNWY2MCk7CiAgICAgIHJldHVybiAweGZmZmZmZmZmOwogICAgfQogICAgZnVuY18weDBjMTM1ZDBjKDEyMDAwKTsKICAgIF91U3RhY2tfMWMgPSBDT05DQVQyMih1U3RhY2tfMWEsMHgxZDApOwogICAgaVZhcjEgPSBmdW5jXzB4MGMzMzU4YmModVJhbTIwMTA2OGE0LCZ1U3RhY2tfMWMsMik7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICBmdW5jXzB4MGMxMzVkMGMoMTgwMDApOwogICAgICByZXR1cm4gMDsKICAgIH0KICB9CiAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I2M2Q4OCk7CiAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I2NGFjOCk7CiAgcmV0dXJuIDB4ZmZmZmZmZmY7Cn0KCgo=
+// mijia_main @ 0xc3377f4  (FUN_0c3a2658)
+
+undefined4 mijia_main(void)
+
+{
+  int iVar1;
+  undefined2 uStack_1c;
+  undefined2 uStack_1a;
+  int iStack_18;
+  undefined2 uStack_14;
+  
+  func_0x0c135d0c(17000);
+  _uStack_1c = CONCAT22(uStack_1a,0x1dd);
+  iVar1 = func_0x0c3358bc(uRam201068a4,&uStack_1c,2);
+  if (iVar1 == 0) {
+    func_0x0c135d0c(64000);
+    uStack_14 = 0;
+    uStack_1a = 0;
+    uStack_1c = 0xc003;
+    iStack_18 = iVar1;
+    iVar1 = func_0x0c3358bc(uRam201068a4,&uStack_1c);
+    if (iVar1 != 0) {
+      func_0x0c130d20(3,0x2cb63dac);
+      func_0x0c130d20(3,0x2cb64af4,0x2cd05f60);
+      return 0xffffffff;
+    }
+    func_0x0c135d0c(12000);
+    _uStack_1c = CONCAT22(uStack_1a,0x1d0);
+    iVar1 = func_0x0c3358bc(uRam201068a4,&uStack_1c,2);
+    if (iVar1 == 0) {
+      func_0x0c135d0c(18000);
+      return 0;
+    }
+  }
+  func_0x0c130d20(3,0x2cb63d88);
+  func_0x0c130d20(3,0x2cb64ac8);
+  return 0xffffffff;
+}
+
+

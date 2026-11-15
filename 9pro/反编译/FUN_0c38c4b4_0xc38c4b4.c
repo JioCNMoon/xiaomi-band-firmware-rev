@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzhjNGI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4YzRiNCh2b2lkKQoKewogIHBvc190YWJsZV9pbmRleCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc38c4b4  (thumb)
+
+void FUN_0c38c4b4(void)
+
+{
+  pos_table_index();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gYWN0aXZlX3N0YXRlIEAgMHhjMmVhYWIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhY3RpdmVfc3RhdGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgZnVuY18weDBjMmYxNzE0KHBhcmFtXzIscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// active_state @ 0xc2eaab0  (FUN_0c3a2658)
+
+void active_state(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c2f1714(param_2,param_3);
+  return;
+}
+
+

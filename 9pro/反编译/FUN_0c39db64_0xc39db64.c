@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMzlkYjY0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM5ZGI2NCh2b2lkKQoKewogIGNvZGUgKmluX3IzOwogIGludCAqdW5hZmZfcjQ7CiAgCiAgKCppbl9yMykoKTsKICAoKiooY29kZSAqKikoKnVuYWZmX3I0ICsgMHgyMCkpKCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc39db64  (thumb)
+
+undefined4 FUN_0c39db64(void)
+
+{
+  code *in_r3;
+  int *unaff_r4;
+  
+  (*in_r3)();
+  (**(code **)(*unaff_r4 + 0x20))();
+  return 0;
+}
+
+

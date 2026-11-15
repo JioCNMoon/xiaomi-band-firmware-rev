@@ -1,1 +1,9 @@
-Ly8gdW5zdWJzY3JpYmVfZG5kX21vZGVfY2hhbmdlIEAgMHhjMTgxMWQ0ICAodGh1bWIpCgp1bmRlZmluZWQ0IHVuc3Vic2NyaWJlX2RuZF9tb2RlX2NoYW5nZSh2b2lkKQoKewogIHJldHVybiAweDJjNjY3OWYwOwp9CgoK
+// unsubscribe_dnd_mode_change @ 0xc1811d4  (thumb)
+
+undefined4 unsubscribe_dnd_mode_change(void)
+
+{
+  return 0x2c6679f0;
+}
+
+

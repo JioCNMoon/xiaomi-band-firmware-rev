@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjM2M4YTQwICAodGh1bWIpCgppbnQgKiBGVU5fMGMzYzhhNDAodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICBpbnQgKnBpVmFyNTsKICBpbnQgaVZhcjY7CiAgCiAgcGlWYXI1ID0gKGludCAqKWZ1bmNfMHgwYzA3MTEwYygxLDB4MjQpOwogIGlmIChwaVZhcjUgIT0gKGludCAqKTB4MCkgewogICAgaVZhcjYgPSBmdW5jXzB4MGMwNzExMGMoMSwweDQwKTsKICAgICpwaVZhcjUgPSBpVmFyNjsKICAgIGlmIChpVmFyNiA9PSAwKSB7CiAgICAgIGZ1bmNfMHgwYzA3MDc5MChwaVZhcjUpOwogICAgICBwaVZhcjUgPSAoaW50ICopMHgwOwogICAgfQogICAgZWxzZSB7CiAgICAgIGZ1bmNfMHgwYzA5YmMzYyhwYXJhbV8xLGlWYXI2LCZVTktfMGM0NGViZWQpOwogICAgICAqKGludCAqKikqcGlWYXI1ID0gcGlWYXI1OwogICAgICBwaVZhcjVbMV0gPSAoaW50KShwaVZhcjUgKyAxKTsKICAgICAgcGlWYXI1WzJdID0gKGludCkocGlWYXI1ICsgMSk7CiAgICAgIGlWYXI0ID0gaVJhbTJjNzUwNzM4OwogICAgICBpVmFyMyA9IGlSYW0yYzc1MDczNDsKICAgICAgaVZhcjIgPSBpUmFtMmM3NTA3MzA7CiAgICAgIGlWYXIxID0gaVJhbTJjNzUwNzJjOwogICAgICBpVmFyNiA9IGlSYW0yYzc1MDcyODsKICAgICAgcGlWYXI1WzNdID0gaVJhbTJjNzUwNzI0OwogICAgICBwaVZhcjVbNF0gPSBpVmFyNjsKICAgICAgcGlWYXI1WzVdID0gaVZhcjE7CiAgICAgIHBpVmFyNVs2XSA9IGlWYXIyOwogICAgICBwaVZhcjVbN10gPSBpVmFyMzsKICAgICAgcGlWYXI1WzhdID0gaVZhcjQ7CiAgICB9CiAgfQogIHJldHVybiBwaVZhcjU7Cn0KCgo=
+//  @ 0xc3c8a40  (thumb)
+
+int * FUN_0c3c8a40(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int *piVar5;
+  int iVar6;
+  
+  piVar5 = (int *)func_0x0c07110c(1,0x24);
+  if (piVar5 != (int *)0x0) {
+    iVar6 = func_0x0c07110c(1,0x40);
+    *piVar5 = iVar6;
+    if (iVar6 == 0) {
+      func_0x0c070790(piVar5);
+      piVar5 = (int *)0x0;
+    }
+    else {
+      func_0x0c09bc3c(param_1,iVar6,&UNK_0c44ebed);
+      *(int **)*piVar5 = piVar5;
+      piVar5[1] = (int)(piVar5 + 1);
+      piVar5[2] = (int)(piVar5 + 1);
+      iVar4 = iRam2c750738;
+      iVar3 = iRam2c750734;
+      iVar2 = iRam2c750730;
+      iVar1 = iRam2c75072c;
+      iVar6 = iRam2c750728;
+      piVar5[3] = iRam2c750724;
+      piVar5[4] = iVar6;
+      piVar5[5] = iVar1;
+      piVar5[6] = iVar2;
+      piVar5[7] = iVar3;
+      piVar5[8] = iVar4;
+    }
+  }
+  return piVar5;
+}
+
+

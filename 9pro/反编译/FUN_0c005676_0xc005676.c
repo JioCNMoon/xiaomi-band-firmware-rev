@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMDA1Njc2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwNTY3Nih1aW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICBjaGFyIGluX1pSOwogIAogIGlmIChpbl9aUiA9PSAnXDAnKSB7CiAgICBpZiAocGFyYW1fMSA9PSAweDMwKSB7CiAgICAgIHVSYW00MDAwMDE1OCA9IHVSYW00MDAwMDE1OCAmIDB4ZmZmZmZmNmYgfCAweDYwOwogICAgfQogICAgZWxzZSBpZiAocGFyYW1fMSA9PSAweDYwKSB7CiAgICAgIHVSYW00MDAwMDE1OCA9IHVSYW00MDAwMDE1OCAmIDB4ZmZmZmZmNGYgfCAweDQwOwogICAgfQogICAgZWxzZSBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICAgIHVWYXIxID0gKHBhcmFtXzEgKyAxOTkpIC8gcGFyYW1fMSAmIDB4ZmY7CiAgICAgIGZ1bmNfMHgwYzAwYjdiYygwLDMpOwogICAgICBpZiAodVZhcjEgPCAyKSB7CiAgICAgICAgdVJhbTQwMDAwMTU4ID0gdVJhbTQwMDAwMTU4ICYgMHhmZmZmZmY4ZSB8IDB4MTgwOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHVWYXIxID0gdVZhcjEgLSAyICYgMHhmZjsKICAgICAgICBpZiAoMiA8IHVWYXIxKSB7CiAgICAgICAgICB1VmFyMSA9IDM7CiAgICAgICAgfQogICAgICAgIHVSYW00MDAwMDE1OCA9IHVSYW00MDAwMDE1OCAmIDB4ZmZmZmY4OGYgfCB1VmFyMSA8PCA5IHwgMHg4MTsKICAgICAgfQogICAgfQogIH0KICBlbHNlIHsKICAgIHVSYW00MDAwMDE1OCA9IHVSYW00MDAwMDE1OCAmIDB4ZmZmZmZmMWYgfCAweDEwOwogIH0KICBpZiAoKHVSYW00MDAwMDE1OCAmIDB4ODApICE9IDApIHsKICAgIHJldHVybjsKICB9CiAgKCooY29kZSAqKSZVTktfMGMwODFjNjEpKDAsMyxwYXJhbV8zLHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc005676  (thumb)
+
+void FUN_0c005676(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+    if (param_1 == 0x30) {
+      uRam40000158 = uRam40000158 & 0xffffff6f | 0x60;
+    }
+    else if (param_1 == 0x60) {
+      uRam40000158 = uRam40000158 & 0xffffff4f | 0x40;
+    }
+    else if (param_1 != 0) {
+      uVar1 = (param_1 + 199) / param_1 & 0xff;
+      func_0x0c00b7bc(0,3);
+      if (uVar1 < 2) {
+        uRam40000158 = uRam40000158 & 0xffffff8e | 0x180;
+      }
+      else {
+        uVar1 = uVar1 - 2 & 0xff;
+        if (2 < uVar1) {
+          uVar1 = 3;
+        }
+        uRam40000158 = uRam40000158 & 0xfffff88f | uVar1 << 9 | 0x81;
+      }
+    }
+  }
+  else {
+    uRam40000158 = uRam40000158 & 0xffffff1f | 0x10;
+  }
+  if ((uRam40000158 & 0x80) != 0) {
+    return;
+  }
+  (*(code *)&UNK_0c081c61)(0,3,param_3,param_4);
+  return;
+}
+
+

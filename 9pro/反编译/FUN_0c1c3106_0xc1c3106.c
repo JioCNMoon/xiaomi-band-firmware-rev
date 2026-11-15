@@ -1,1 +1,32 @@
-Ly8gIEAgMHhjMWMzMTA2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFjMzEwNih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgdW5hZmZfcjQ7CiAgdWludCB1bmFmZl9yNTsKICB1bmRlZmluZWQ0ICpwdVZhcjM7CiAgCiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHhjKSA9IHBhcmFtXzE7CiAgdVZhcjIgPSAodWludCkocGFyYW1fMyA8PCAweDE3KSA+PiAweDFhOwogIHdoaWxlKCB0cnVlICkgewogICAgdVZhcjIgPSB1VmFyMiAtIDE7CiAgICBpZiAodVZhcjIgPT0gMCkgYnJlYWs7CiAgICBwdVZhcjMgPSAodW5kZWZpbmVkNCAqKSgqKGludCAqKSh1bmFmZl9yNCArIDB4YykgKyB1VmFyMiAqIDgpOwogICAgKnB1VmFyMyA9IHB1VmFyM1stMl07CiAgICBwdVZhcjNbMV0gPSBwdVZhcjNbLTFdOwogIH0KICBmdW5jXzB4MGMwNjY3NDAoKihpbnQgKikodW5hZmZfcjQgKyAweGMpLDgpOwogIHB1VmFyMyA9ICoodW5kZWZpbmVkNCAqKikodW5hZmZfcjQgKyAweGMpOwogIHVWYXIxID0gZnVuY18weDBjMDcxMTcwKDgpOwogICpwdVZhcjMgPSB1VmFyMTsKICBmdW5jXzB4MGMxZDkyMGMoKioodW5kZWZpbmVkNCAqKikodW5hZmZfcjQgKyAweGMpKTsKICAqKGJ5dGUgKikoKihpbnQgKikodW5hZmZfcjQgKyAweGMpICsgNykgPSAqKGJ5dGUgKikoKihpbnQgKikodW5hZmZfcjQgKyAweGMpICsgNykgfCAyOwogICoodWludCAqKSgqKGludCAqKSh1bmFmZl9yNCArIDB4YykgKyA0KSA9CiAgICAgICAqKHVpbnQgKikoKihpbnQgKikodW5hZmZfcjQgKyAweGMpICsgNCkgJiAweGZmMDAwMDAwIHwgdW5hZmZfcjUgJiAweGZmZmZmZjsKICByZXR1cm4gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHhjKTsKfQoKCg==
+//  @ 0xc1c3106  (thumb)
+
+undefined4 FUN_0c1c3106(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  int unaff_r4;
+  uint unaff_r5;
+  undefined4 *puVar3;
+  
+  *(undefined4 *)(unaff_r4 + 0xc) = param_1;
+  uVar2 = (uint)(param_3 << 0x17) >> 0x1a;
+  while( true ) {
+    uVar2 = uVar2 - 1;
+    if (uVar2 == 0) break;
+    puVar3 = (undefined4 *)(*(int *)(unaff_r4 + 0xc) + uVar2 * 8);
+    *puVar3 = puVar3[-2];
+    puVar3[1] = puVar3[-1];
+  }
+  func_0x0c066740(*(int *)(unaff_r4 + 0xc),8);
+  puVar3 = *(undefined4 **)(unaff_r4 + 0xc);
+  uVar1 = func_0x0c071170(8);
+  *puVar3 = uVar1;
+  func_0x0c1d920c(**(undefined4 **)(unaff_r4 + 0xc));
+  *(byte *)(*(int *)(unaff_r4 + 0xc) + 7) = *(byte *)(*(int *)(unaff_r4 + 0xc) + 7) | 2;
+  *(uint *)(*(int *)(unaff_r4 + 0xc) + 4) =
+       *(uint *)(*(int *)(unaff_r4 + 0xc) + 4) & 0xff000000 | unaff_r5 & 0xffffff;
+  return *(undefined4 *)(unaff_r4 + 0xc);
+}
+
+

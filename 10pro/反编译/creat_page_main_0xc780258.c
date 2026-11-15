@@ -1,1 +1,16 @@
-Ly8gY3JlYXRfcGFnZV9tYWluIEAgMHhjNzgwMjU4ICAoRlVOXzBjM2EyNjU4KQoKaW50IGNyZWF0X3BhZ2VfbWFpbih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMiA9ICooaW50ICopKnB1UmFtMjAxM2M0OGM7CiAgd2hpbGUgKChpVmFyMiAhPSAwICYmIChpVmFyMSA9IGZ1bmNfMHgwYzEzMGI0OChpVmFyMiArIDB4MTYscGFyYW1fMSw2KSwgaVZhcjEgIT0gMCkpKSB7CiAgICBpVmFyMiA9ICooaW50ICopKGlWYXIyICsgLTgpOwogIH0KICByZXR1cm4gaVZhcjI7Cn0KCgo=
+// creat_page_main @ 0xc780258  (FUN_0c3a2658)
+
+int creat_page_main(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)*puRam2013c48c;
+  while ((iVar2 != 0 && (iVar1 = func_0x0c130b48(iVar2 + 0x16,param_1,6), iVar1 != 0))) {
+    iVar2 = *(int *)(iVar2 + -8);
+  }
+  return iVar2;
+}
+
+

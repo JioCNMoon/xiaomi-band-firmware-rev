@@ -1,1 +1,16 @@
-Ly8gcmVzdG9yZV9mYWN0b3J5IEAgMHhjMzQzYWUwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZXN0b3JlX2ZhY3Rvcnkodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMzNDMxMTAoMHg0MCwweGVmLDEpOwogIGlmICgtMSA8IGlWYXIxKSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNmFmYzQpOwogIHJldHVybjsKfQoKCg==
+// restore_factory @ 0xc343ae0  (FUN_0c3a2658)
+
+void restore_factory(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c343110(0x40,0xef,1);
+  if (-1 < iVar1) {
+    return;
+  }
+  func_0x0c130d20(3,0x2cb6afc4);
+  return;
+}
+
+

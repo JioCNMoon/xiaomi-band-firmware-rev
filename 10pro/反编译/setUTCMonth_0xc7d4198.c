@@ -1,1 +1,10 @@
-Ly8gc2V0VVRDTW9udGggQCAweGM3ZDQxOTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNldFVUQ01vbnRoKHZvaWQpCgp7CiAgc3RhdGVfY2hhbmdlZF9jYig0LDB4MmNkYTYwMTQpOwogIHJldHVybjsKfQoKCg==
+// setUTCMonth @ 0xc7d4198  (FUN_0c3a2658)
+
+void setUTCMonth(void)
+
+{
+  state_changed_cb(4,0x2cda6014);
+  return;
+}
+
+

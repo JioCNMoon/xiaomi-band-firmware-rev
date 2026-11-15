@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjM2M5OGMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjOThjMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQyIHBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yMTA7CiAgCiAgKih1bmRlZmluZWQyICopKHVuYWZmX3IxMCArIDgpID0gcGFyYW1fNDsKICBoZWFsdGhTbGVlcFF1YWxpdHkocGFyYW1fMSwqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyA4KSk7CiAgYmdfaW1nX29wYSgweDE5LCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDgpLDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3c98c0  (thumb)
+
+void FUN_0c3c98c0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined2 param_4)
+
+{
+  int unaff_r4;
+  int unaff_r10;
+  
+  *(undefined2 *)(unaff_r10 + 8) = param_4;
+  healthSleepQuality(param_1,*(undefined4 *)(unaff_r4 + 8));
+  bg_img_opa(0x19,*(undefined4 *)(unaff_r4 + 8),0);
+  return;
+}
+
+

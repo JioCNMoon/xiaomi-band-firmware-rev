@@ -1,1 +1,10 @@
-Ly8gc2h1dHRpbmdfdGltZXJfY2IgQCAweGM1ZWU1ZjYgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNodXR0aW5nX3RpbWVyX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzVmMmZjMCgweDQwMDAwMDAwLHBhcmFtXzMpOwogIHJldHVybiAxOwp9CgoK
+// shutting_timer_cb @ 0xc5ee5f6  (FUN_0c3a2658)
+
+undefined4 shutting_timer_cb(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c5f2fc0(0x40000000,param_3);
+  return 1;
+}
+
+

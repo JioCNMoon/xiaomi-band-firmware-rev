@@ -1,1 +1,10 @@
-Ly8gbHVhX21vZHVsZV9taXdlYXJfY2xvc2UgQCAweGM0MjY3MGMgICh0aHVtYikKCnVuZGVmaW5lZDQgbHVhX21vZHVsZV9taXdlYXJfY2xvc2Uodm9pZCkKCnsKICBmdW5jXzB4MGMzMTZiODgoKTsKICByZXR1cm4gMDsKfQoKCg==
+// lua_module_miwear_close @ 0xc42670c  (thumb)
+
+undefined4 lua_module_miwear_close(void)
+
+{
+  func_0x0c316b88();
+  return 0;
+}
+
+

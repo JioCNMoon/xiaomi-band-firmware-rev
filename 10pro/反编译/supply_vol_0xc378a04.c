@@ -1,1 +1,12 @@
-Ly8gc3VwcGx5X3ZvbCBAIDB4YzM3OGEwNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBzdXBwbHlfdm9sKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjZDExN2I4OwogIGZ1bmNfMHgwYzM3MTljOCgpOwogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4YWIwKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// supply_vol @ 0xc378a04  (FUN_0c3a2658)
+
+undefined4 * supply_vol(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd117b8;
+  func_0x0c3719c8();
+  func_0x0c688864(param_1,0xab0);
+  return param_1;
+}
+
+

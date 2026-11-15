@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlU3R5bGVzIEAgMHhjOWM2OTdjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCB1cGRhdGVTdHlsZXModm9pZCkKCnsKICBmdW5jXzB4MGM5YzY3NTgoKTsKICByZXR1cm4gMDsKfQoKCg==
+// updateStyles @ 0xc9c697c  (FUN_0c3a2658)
+
+undefined4 updateStyles(void)
+
+{
+  func_0x0c9c6758();
+  return 0;
+}
+
+

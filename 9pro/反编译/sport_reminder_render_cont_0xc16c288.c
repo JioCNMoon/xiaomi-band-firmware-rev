@@ -1,1 +1,9 @@
-Ly8gc3BvcnRfcmVtaW5kZXJfcmVuZGVyX2NvbnQgQCAweGMxNmMyODggICh0aHVtYikKCnZvaWQgc3BvcnRfcmVtaW5kZXJfcmVuZGVyX2NvbnQodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// sport_reminder_render_cont @ 0xc16c288  (thumb)
+
+void sport_reminder_render_cont(void)
+
+{
+  return;
+}
+
+

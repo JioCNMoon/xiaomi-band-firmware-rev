@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjNDQxMGRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ0MTBkYyh2b2lkKQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSAwOwogIHVSYW0yMDBiZGM4NCA9IDA7CiAgdVJhbTIwMGJkYzg1ID0gMDsKICBwdVZhcjEgPSAodW5kZWZpbmVkMSAqKTB4MjAwYmRjODY7CiAgZG8gewogICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgICBwdVZhcjEgPSBwdVZhcjEgKyAxOwogICAgKnB1VmFyMSA9IDB4ZmY7CiAgfSB3aGlsZSAoaVZhcjIgIT0gMHgyMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4410dc  (thumb)
+
+void FUN_0c4410dc(void)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  
+  iVar2 = 0;
+  uRam200bdc84 = 0;
+  uRam200bdc85 = 0;
+  puVar1 = (undefined1 *)0x200bdc86;
+  do {
+    iVar2 = iVar2 + 1;
+    puVar1 = puVar1 + 1;
+    *puVar1 = 0xff;
+  } while (iVar2 != 0x20);
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gc3Vic2NyaWJlX2FsbF92aXRhbGl0eV9wcm90b2J1ZiBAIDB4YzBlYTE0MiAgKHRodW1iKQoKdm9pZCBzdWJzY3JpYmVfYWxsX3ZpdGFsaXR5X3Byb3RvYnVmKHZvaWQpCgp7CiAgdW5kZWZpbmVkMSBpbl9yMzsKICB1bmRlZmluZWQxIHVTdGFja185OwogIAogIHVTdGFja185ID0gaW5fcjM7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY0MjE5NiwweDJjNzQzOWM1LDB4MmM2NDY1MWQpOwogIGZ1bmNfMHgwYzQzNDljMCgweDIwMGJhNDljLDAsMHgzNCk7CiAgZnVuY18weDBjNDdjZjg4KDApOwogIEZVTl8wYzBlYTBjYygwLCZ1U3RhY2tfOSk7CiAgcmV0dXJuOwp9CgoK
+// subscribe_all_vitality_protobuf @ 0xc0ea142  (thumb)
+
+void subscribe_all_vitality_protobuf(void)
+
+{
+  undefined1 in_r3;
+  undefined1 uStack_9;
+  
+  uStack_9 = in_r3;
+  func_0x0c06b0e8(6,0x2c642196,0x2c7439c5,0x2c64651d);
+  func_0x0c4349c0(0x200ba49c,0,0x34);
+  func_0x0c47cf88(0);
+  FUN_0c0ea0cc(0,&uStack_9);
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gcGFkU3RhcnQgQCAweGMwNzRkN2EgICh0aHVtYikKCnVuZGVmaW5lZDQgcGFkU3RhcnQodm9pZCkKCnsKICByZXR1cm4gMjsKfQoKCg==
+// padStart @ 0xc074d7a  (thumb)
+
+undefined4 padStart(void)
+
+{
+  return 2;
+}
+
+

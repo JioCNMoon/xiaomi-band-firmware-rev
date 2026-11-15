@@ -1,1 +1,10 @@
-Ly8gZGJfY29weXJpZ2h0IEAgMHhjMmVhNmU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkYl9jb3B5cmlnaHQodm9pZCkKCnsKICBmdW5jXzB4MGMyZjUzNDAoMCk7CiAgcmV0dXJuOwp9CgoK
+// db_copyright @ 0xc2ea6e4  (FUN_0c3a2658)
+
+void db_copyright(void)
+
+{
+  func_0x0c2f5340(0);
+  return;
+}
+
+

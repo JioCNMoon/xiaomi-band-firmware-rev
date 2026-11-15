@@ -1,1 +1,11 @@
-Ly8gY2hlY2tfaXNfbG9jYXRpb25fYnlfd2NuIEAgMHhjMThmY2MwICAodGh1bWIpCgp1bmRlZmluZWQ0IGNoZWNrX2lzX2xvY2F0aW9uX2J5X3djbih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgY21wX3N0cmluZ19taW4oKTsKICBGVU5fMGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// check_is_location_by_wcn @ 0xc18fcc0  (thumb)
+
+undefined4 check_is_location_by_wcn(undefined4 param_1)
+
+{
+  cmp_string_min();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

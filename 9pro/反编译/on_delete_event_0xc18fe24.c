@@ -1,1 +1,11 @@
-Ly8gb25fZGVsZXRlX2V2ZW50IEAgMHhjMThmZTI0ICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX2RlbGV0ZV9ldmVudCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdHZfd2VhdGhlcl9jcmVhdGUoKTsKICBGVU5fMGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// on_delete_event @ 0xc18fe24  (thumb)
+
+undefined4 on_delete_event(undefined4 param_1)
+
+{
+  tv_weather_create();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

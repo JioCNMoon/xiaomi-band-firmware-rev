@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjM2Y0MDYwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNmNDA2MChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgdWludCBleHRyYW91dF9yMTsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgxZmMpOwogIGlmICgodWludCkoKihpbnQgKikocGFyYW1fMSArIDB4MjAwKSAtIGlWYXIxID4+IDIpIDw9IHBhcmFtXzIpIHsKICAgIGZ1bmNfMHgwYzA2NGI4MCgpOwogICAgcGFyYW1fMiA9IGV4dHJhb3V0X3IxOwogIH0KICByZXR1cm4gKih1bmRlZmluZWQ0ICopKGlWYXIxICsgcGFyYW1fMiAqIDQpOwp9CgoK
+//  @ 0xc3f4060  (thumb)
+
+undefined4 FUN_0c3f4060(int param_1,uint param_2)
+
+{
+  uint extraout_r1;
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x1fc);
+  if ((uint)(*(int *)(param_1 + 0x200) - iVar1 >> 2) <= param_2) {
+    func_0x0c064b80();
+    param_2 = extraout_r1;
+  }
+  return *(undefined4 *)(iVar1 + param_2 * 4);
+}
+
+

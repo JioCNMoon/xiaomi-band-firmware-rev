@@ -1,1 +1,16 @@
-Ly8gbWFyZ2luVG9wIEAgMHhjOWQ1MzYwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBtYXJnaW5Ub3AodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmIChwYXJhbV8xICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICB1VmFyMSA9IGJvcmRlcldpZHRoKCpwYXJhbV8xKTsKICAgIHJldHVybiB1VmFyMTsKICB9CiAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2NiNDU4OCwweDJjYjg5OTFjLDB4MmNkYmVkYjAscGFyYW1fNCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// marginTop @ 0xc9d5360  (FUN_0c3a2658)
+
+undefined4 marginTop(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 != (undefined4 *)0x0) {
+    uVar1 = borderWidth(*param_1);
+    return uVar1;
+  }
+  func_0x0c130d20(3,0x2ccb4588,0x2cb8991c,0x2cdbedb0,param_4);
+  return 0;
+}
+
+

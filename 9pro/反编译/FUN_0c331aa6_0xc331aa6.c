@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzMxYWE2ICAodGh1bWIpCgppbnQgRlVOXzBjMzMxYWE2KHVuZGVmaW5lZDEgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1c2hvcnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gZnVuY18weDBjMzBlYWMwKHBhcmFtXzIsMHhjLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICB1VmFyMSA9ICoodXNob3J0ICopKGlWYXIyICsgMik7CiAgKih1bmRlZmluZWQxICopKGlWYXIyICsgNCArICh1aW50KXVWYXIxKSA9IHBhcmFtXzE7CiAgcmV0dXJuICh1aW50KXVWYXIxICsgaVZhcjIgKyA0Owp9CgoK
+//  @ 0xc331aa6  (thumb)
+
+int FUN_0c331aa6(undefined1 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  ushort uVar1;
+  int iVar2;
+  
+  iVar2 = func_0x0c30eac0(param_2,0xc,param_3,param_4,param_4);
+  uVar1 = *(ushort *)(iVar2 + 2);
+  *(undefined1 *)(iVar2 + 4 + (uint)uVar1) = param_1;
+  return (uint)uVar1 + iVar2 + 4;
+}
+
+

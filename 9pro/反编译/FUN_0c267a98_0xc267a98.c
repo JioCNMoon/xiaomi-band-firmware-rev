@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMjY3YTk4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2N2E5OCh2b2lkKQoKewogIHVuZGVmaW5lZDQgKmluX3IzOwogIHVuZGVmaW5lZDQgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjg7CiAgCiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I4ICsgMHgzOCkgPSB1bmFmZl9yNDsKICAqaW5fcjMgPSB1bmFmZl9yNTsKICBGVU5fMGMyNjc4ODQoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc267a98  (thumb)
+
+void FUN_0c267a98(void)
+
+{
+  undefined4 *in_r3;
+  undefined4 unaff_r4;
+  undefined4 unaff_r5;
+  int unaff_r8;
+  
+  *(undefined4 *)(unaff_r8 + 0x38) = unaff_r4;
+  *in_r3 = unaff_r5;
+  FUN_0c267884();
+  return;
+}
+
+

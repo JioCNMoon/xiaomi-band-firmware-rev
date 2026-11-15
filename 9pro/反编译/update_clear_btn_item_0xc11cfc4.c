@@ -1,1 +1,12 @@
-Ly8gdXBkYXRlX2NsZWFyX2J0bl9pdGVtIEAgMHhjMTFjZmM0ICAodGh1bWIpCgp2b2lkIHVwZGF0ZV9jbGVhcl9idG5faXRlbShpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBkcmF3X2ZvY3VzdjJfdGlja2V0X21lc3NhZ2VfcGFnZSgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// update_clear_btn_item @ 0xc11cfc4  (thumb)
+
+void update_clear_btn_item(int param_1)
+
+{
+  if (param_1 != 0) {
+    draw_focusv2_ticket_message_page();
+  }
+  return;
+}
+
+

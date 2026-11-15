@@ -1,1 +1,43 @@
-Ly8gdXZfdG9waWNfYmF0dGVyeV9zdGF0ZV9jYiBAIDB4YzQxYzM4MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdXZfdG9waWNfYmF0dGVyeV9zdGF0ZV9jYih2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzNjIFs0XTsKICB1bmRlZmluZWQ0IHVTdGFja18zODsKICB1bmRlZmluZWQ0IHVTdGFja18zMDsKICAKICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYjkxMmY4LDB4MmNiOGU4ODQsMHgyY2QxZDA0OCk7CiAgaWYgKGlSYW0yMDEwZTc3NCAhPSAwKSB7CiAgICBmdW5jXzB4MGM0YzhhMzAoKTsKICAgIGlmIChpUmFtMjAxMGU3NmMgIT0gMCkgewogICAgICBmdW5jXzB4MGM0YzhjMDgoKTsKICAgICAgaVJhbTIwMTBlNzZjID0gMDsKICAgIH0KICAgIGlmIChpUmFtMjAxMGU3OWMgIT0gMCkgewogICAgICBmdW5jXzB4MGM0YzhjMDgoKTsKICAgICAgaVJhbTIwMTBlNzljID0gMDsKICAgIH0KICAgIGlmIChpUmFtMjAxMGU3N2MgIT0gMCkgewogICAgICBmdW5jXzB4MGM0YzhjMDgoKTsKICAgICAgaVJhbTIwMTBlNzdjID0gMDsKICAgIH0KICAgIHVWYXIxID0gKHVpbnQpYlJhbTIwMTBlNzMxOwogICAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2I5MDM2NCwweDJjYjhlODg0LDB4MmNkMWQwNDgsdVZhcjEpOwogICAgaWYgKGJSYW0yMDEwZTczMSAhPSAwKSB7CiAgICAgIGZ1bmNfMHgwYzY3NTIyMCgpOwogICAgICBiUmFtMjAxMGU3MzEgPSAwOwogICAgfQogICAgZnVuY18weDBjNGM4OTgwKGF1U3RhY2tfM2MsMCwweDJjKTsKICAgIHVTdGFja18zOCA9IDB4MWUwMDAyOwogICAgdVN0YWNrXzMwID0gMHgyMDBlYjcwODsKICAgICgqcGNSYW0yMDBlYjZlMCkoYXVTdGFja18zYyk7CiAgICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYjkxMzM4LDB4MmNiOGU4ODQsMHgyY2QxZDA0OCx1VmFyMSk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiOTEzMWMsMHgyY2I4ZTg4NCwweDJjZDFkMDQ4KTsKICByZXR1cm47Cn0KCgo=
+// uv_topic_battery_state_cb @ 0xc41c380  (FUN_0c3a2658)
+
+void uv_topic_battery_state_cb(void)
+
+{
+  uint uVar1;
+  undefined1 auStack_3c [4];
+  undefined4 uStack_38;
+  undefined4 uStack_30;
+  
+  func_0x0c130d20(4,0x2cb912f8,0x2cb8e884,0x2cd1d048);
+  if (iRam2010e774 != 0) {
+    func_0x0c4c8a30();
+    if (iRam2010e76c != 0) {
+      func_0x0c4c8c08();
+      iRam2010e76c = 0;
+    }
+    if (iRam2010e79c != 0) {
+      func_0x0c4c8c08();
+      iRam2010e79c = 0;
+    }
+    if (iRam2010e77c != 0) {
+      func_0x0c4c8c08();
+      iRam2010e77c = 0;
+    }
+    uVar1 = (uint)bRam2010e731;
+    func_0x0c130d20(4,0x2cb90364,0x2cb8e884,0x2cd1d048,uVar1);
+    if (bRam2010e731 != 0) {
+      func_0x0c675220();
+      bRam2010e731 = 0;
+    }
+    func_0x0c4c8980(auStack_3c,0,0x2c);
+    uStack_38 = 0x1e0002;
+    uStack_30 = 0x200eb708;
+    (*pcRam200eb6e0)(auStack_3c);
+    func_0x0c130d20(4,0x2cb91338,0x2cb8e884,0x2cd1d048,uVar1);
+    return;
+  }
+  func_0x0c130d20(3,0x2cb9131c,0x2cb8e884,0x2cd1d048);
+  return;
+}
+
+

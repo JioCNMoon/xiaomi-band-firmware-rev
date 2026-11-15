@@ -1,1 +1,44 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfbWFzc19kYXRhX2hhbmRsZSBAIDB4YzFlMzFmMiAgKHRodW1iKQoKdm9pZCBtZWRpYV9wcm90b2NvbF9tYXNzX2RhdGFfaGFuZGxlKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgdWludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgCiAgcGFyYW1fMyA9IHBhcmFtXzMgKyAtMTsKICBpZiAocGFyYW1fMyA8IHBhcmFtXzIpIHsKICAgIGlmIChwYXJhbV8zID09IC0xKSB7CiAgICAgIGlmIChwYXJhbV80ID09IDApIHsKICAgICAgICBwYXJhbV8zID0gMDsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBwYXJhbV8zID0gcGFyYW1fMiArIC0xOwogICAgICAgIHBhcmFtXzQgPSBwYXJhbV80IC0gMTsKICAgICAgfQogICAgfQogIH0KICBlbHNlIGlmICgoaW50KXBhcmFtXzQgPCB1bmFmZl9yNiArIC0xKSB7CiAgICBwYXJhbV8zID0gMDsKICAgIHBhcmFtXzQgPSBwYXJhbV80ICsgMTsKICB9CiAgZWxzZSB7CiAgICBwYXJhbV8zID0gcGFyYW1fMiArIC0xOwogIH0KICBpZiAoKGludClwYXJhbV80IDwgdW5hZmZfcjYpIHsKICAgIHBhcmFtXzQgPSBwYXJhbV80ICYgfigoaW50KXBhcmFtXzQgPj4gMHgxZik7CiAgfQogIGVsc2UgewogICAgcGFyYW1fNCA9IHVuYWZmX3I2IC0gMTsKICB9CiAgaWYgKChwYXJhbV8xICE9IHBhcmFtXzMpIHx8ICh1bmFmZl9yNSAhPSBwYXJhbV80KSkgewogICAgKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4MzQpID0gKHNob3J0KXBhcmFtXzM7CiAgICAqKHNob3J0ICopKHVuYWZmX3I0ICsgMHgzNikgPSAoc2hvcnQpcGFyYW1fNDsKICAgIGZ1bmNfMHgwYzFiYjM4YSgpOwogICAgZnVuY18weDBjMWMwYWQ0KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// media_protocol_mass_data_handle @ 0xc1e31f2  (thumb)
+
+void media_protocol_mass_data_handle(int param_1,int param_2,int param_3,uint param_4)
+
+{
+  int unaff_r4;
+  uint unaff_r5;
+  int unaff_r6;
+  
+  param_3 = param_3 + -1;
+  if (param_3 < param_2) {
+    if (param_3 == -1) {
+      if (param_4 == 0) {
+        param_3 = 0;
+      }
+      else {
+        param_3 = param_2 + -1;
+        param_4 = param_4 - 1;
+      }
+    }
+  }
+  else if ((int)param_4 < unaff_r6 + -1) {
+    param_3 = 0;
+    param_4 = param_4 + 1;
+  }
+  else {
+    param_3 = param_2 + -1;
+  }
+  if ((int)param_4 < unaff_r6) {
+    param_4 = param_4 & ~((int)param_4 >> 0x1f);
+  }
+  else {
+    param_4 = unaff_r6 - 1;
+  }
+  if ((param_1 != param_3) || (unaff_r5 != param_4)) {
+    *(short *)(unaff_r4 + 0x34) = (short)param_3;
+    *(short *)(unaff_r4 + 0x36) = (short)param_4;
+    func_0x0c1bb38a();
+    func_0x0c1c0ad4();
+  }
+  return;
+}
+
+

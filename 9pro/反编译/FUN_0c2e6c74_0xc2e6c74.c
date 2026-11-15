@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMmU2Yzc0ICAodGh1bWIpCgpib29sIEZVTl8wYzJlNmM3NCh2b2lkKQoKewogIHJldHVybiBjUmFtMjAwYzkwMDggPT0gJ1x0JyB8fCBjUmFtMjAwYzkwMDggPT0gJ1x4MTEnOwp9CgoK
+//  @ 0xc2e6c74  (thumb)
+
+bool FUN_0c2e6c74(void)
+
+{
+  return cRam200c9008 == '\t' || cRam200c9008 == '\x11';
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9mcmVlX2RhdGEgQCAweGM0MjI3OGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx2eF9ub3RpZmljYXRpb25fZnJlZV9kYXRhKHZvaWQpCgp7CiAgZnVuY18weDBjMTM5MDNjKCk7CiAgcmV0dXJuOwp9CgoK
+// lvx_notification_free_data @ 0xc42278c  (FUN_0c3a2658)
+
+void lvx_notification_free_data(void)
+
+{
+  func_0x0c13903c();
+  return;
+}
+
+

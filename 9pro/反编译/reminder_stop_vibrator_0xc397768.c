@@ -1,1 +1,13 @@
-Ly8gcmVtaW5kZXJfc3RvcF92aWJyYXRvciBAIDB4YzM5Nzc2OCAgKHRodW1iKQoKdm9pZCByZW1pbmRlcl9zdG9wX3ZpYnJhdG9yKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNjsKICAKICAqdW5hZmZfcjYgPSBwYXJhbV8xOwogIGZ1bmNfMHgwYzA3NjFkOCgpOwogIHJldHVybjsKfQoKCg==
+// reminder_stop_vibrator @ 0xc397768  (thumb)
+
+void reminder_stop_vibrator(undefined4 param_1)
+
+{
+  undefined4 *unaff_r6;
+  
+  *unaff_r6 = param_1;
+  func_0x0c0761d8();
+  return;
+}
+
+

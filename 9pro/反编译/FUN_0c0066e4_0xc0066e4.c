@@ -1,1 +1,51 @@
-Ly8gIEAgMHhjMDA2NmU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwNjZlNChpbnQgcGFyYW1fMSkKCnsKICBieXRlIGJWYXIxOwogIGNoYXIgY1ZhcjI7CiAgY2hhciBjVmFyMzsKICBpbnQgaVZhcjQ7CiAgaW50IGlWYXI1OwogIAogIGZ1bmNfMHgwYzAwYjE0YygpOwogIGNWYXIyID0gKihjaGFyICopKHBhcmFtXzEgKyAweDIwMDgyZDQwKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MjAwODJkNDApID0gMHhmZjsKICBjVmFyMyA9ICooY2hhciAqKShwYXJhbV8xICsgMHgyMDA4MmQzYyk7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDIwMDgyZDNjKSA9IDB4ZmY7CiAgaVZhcjUgPSAqKGludCAqKShwYXJhbV8xICogNCArIDB4MjAwODJkMmMpOwogIGZ1bmNfMHgwYzAwYjE1YSgpOwogIGlmIChjVmFyMiA9PSAtMSkgewogICAgaWYgKGNWYXIzID09IC0xKSB7CiAgICAgIHJldHVybjsKICAgIH0KTEFCXzBjMDA2NzBjOgogICAgZnVuY18weDBjMDBiNzFjKGNWYXIzKTsKICAgIGZ1bmNfMHgwYzAwYjc1YyhjVmFyMyk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMDBiNzFjKGNWYXIyKTsKICAgIGZ1bmNfMHgwYzAwYjc1YyhjVmFyMik7CiAgICBpZiAoY1ZhcjMgIT0gLTEpIGdvdG8gTEFCXzBjMDA2NzBjOwogIH0KICBpZiAocGFyYW1fMSA9PSAxKSB7CiAgICBpVmFyNCA9IDB4MjAwODI5ZjQ7CiAgICBiVmFyMSA9IGJSYW0yMDA4MjlmMDsKICB9CiAgZWxzZSB7CiAgICBpZiAocGFyYW1fMSAhPSAyKSBnb3RvIExBQl8wYzAwNjczMDsKICAgIGlWYXI0ID0gMHgyMDA4MmE1YzsKICAgIGJWYXIxID0gYlJhbTIwMDgyYTU4OwogIH0KICBGVU5fMGMwMDY1YjAocGFyYW1fMSwodWludCliVmFyMSAqIDB4MTQgKyBpVmFyNCwwKTsKTEFCXzBjMDA2NzMwOgogIGlmIChpVmFyNSA9PSAwKSB7CiAgICByZXR1cm47CiAgfQogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyMDA4MmQxOCkgPSAwOwogIERhdGFNZW1vcnlCYXJyaWVyKDB4MWYpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0066e4  (thumb)
+
+void FUN_0c0066e4(int param_1)
+
+{
+  byte bVar1;
+  char cVar2;
+  char cVar3;
+  int iVar4;
+  int iVar5;
+  
+  func_0x0c00b14c();
+  cVar2 = *(char *)(param_1 + 0x20082d40);
+  *(undefined1 *)(param_1 + 0x20082d40) = 0xff;
+  cVar3 = *(char *)(param_1 + 0x20082d3c);
+  *(undefined1 *)(param_1 + 0x20082d3c) = 0xff;
+  iVar5 = *(int *)(param_1 * 4 + 0x20082d2c);
+  func_0x0c00b15a();
+  if (cVar2 == -1) {
+    if (cVar3 == -1) {
+      return;
+    }
+LAB_0c00670c:
+    func_0x0c00b71c(cVar3);
+    func_0x0c00b75c(cVar3);
+  }
+  else {
+    func_0x0c00b71c(cVar2);
+    func_0x0c00b75c(cVar2);
+    if (cVar3 != -1) goto LAB_0c00670c;
+  }
+  if (param_1 == 1) {
+    iVar4 = 0x200829f4;
+    bVar1 = bRam200829f0;
+  }
+  else {
+    if (param_1 != 2) goto LAB_0c006730;
+    iVar4 = 0x20082a5c;
+    bVar1 = bRam20082a58;
+  }
+  FUN_0c0065b0(param_1,(uint)bVar1 * 0x14 + iVar4,0);
+LAB_0c006730:
+  if (iVar5 == 0) {
+    return;
+  }
+  *(undefined1 *)(param_1 + 0x20082d18) = 0;
+  DataMemoryBarrier(0x1f);
+  return;
+}
+
+

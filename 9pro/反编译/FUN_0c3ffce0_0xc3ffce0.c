@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjM2ZmY2UwICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzZmZjZTAoZmxvYXQgcGFyYW1fMSxmbG9hdCBwYXJhbV8yLGludCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBmbG9hdCBmVmFyMTsKICBmbG9hdCBmVmFyMjsKICAKICBpZiAocGFyYW1fMyA9PSAxKSB7CiAgICBmVmFyMiA9IHBhcmFtXzIgKiAwLjAyNSArIC0yLjI2ICsgcGFyYW1fMSAqIDAuMDE7CiAgICBmVmFyMSA9IDAuMDE4OwogIH0KICBlbHNlIHsKICAgIGZWYXIyID0gcGFyYW1fMiAqIDAuMDM0ICsgLTMuNzYgKyBwYXJhbV8xICogMC4wMjI7CiAgICBmVmFyMSA9IDAuMDI4OwogIH0KICByZXR1cm4gKChmVmFyMiArIC0oZmxvYXQpcGFyYW1fNCAqIGZWYXIxKSAqIDEwMDAuMCkgLyBwYXJhbV8xOwp9CgoK
+//  @ 0xc3ffce0  (thumb)
+
+float FUN_0c3ffce0(float param_1,float param_2,int param_3,uint param_4)
+
+{
+  float fVar1;
+  float fVar2;
+  
+  if (param_3 == 1) {
+    fVar2 = param_2 * 0.025 + -2.26 + param_1 * 0.01;
+    fVar1 = 0.018;
+  }
+  else {
+    fVar2 = param_2 * 0.034 + -3.76 + param_1 * 0.022;
+    fVar1 = 0.028;
+  }
+  return ((fVar2 + -(float)param_4 * fVar1) * 1000.0) / param_1;
+}
+
+

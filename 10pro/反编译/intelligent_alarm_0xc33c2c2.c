@@ -1,1 +1,10 @@
-Ly8gaW50ZWxsaWdlbnRfYWxhcm0gQCAweGMzM2MyYzIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGludGVsbGlnZW50X2FsYXJtKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGMzM2Q0NmMocGFyYW1fMSwzLDIsKHBhcmFtXzQgJiAweDdmKSA8PCAxKTsKICByZXR1cm47Cn0KCgo=
+// intelligent_alarm @ 0xc33c2c2  (FUN_0c3a2658)
+
+void intelligent_alarm(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  func_0x0c33d46c(param_1,3,2,(param_4 & 0x7f) << 1);
+  return;
+}
+
+

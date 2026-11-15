@@ -1,1 +1,14 @@
-Ly8gYXJjX3JpZ2h0IEAgMHhjMzNiZmE0ICAoRlVOXzBjM2EyNjU4KQoKdWludCBhcmNfcmlnaHQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGJ5dGUgaW5fcjEyOwogIGJ5dGUgYlN0YWNrXzk7CiAgCiAgYlN0YWNrXzkgPSBpbl9yMTI7CiAgZnVuY18weDBjMzNkM2M4KHBhcmFtXzEsOSwxLCZiU3RhY2tfOSk7CiAgcmV0dXJuICgodWludCliU3RhY2tfOSA8PCAweDFlKSA+PiAweDFmOwp9CgoK
+// arc_right @ 0xc33bfa4  (FUN_0c3a2658)
+
+uint arc_right(undefined4 param_1)
+
+{
+  byte in_r12;
+  byte bStack_9;
+  
+  bStack_9 = in_r12;
+  func_0x0c33d3c8(param_1,9,1,&bStack_9);
+  return ((uint)bStack_9 << 0x1e) >> 0x1f;
+}
+
+

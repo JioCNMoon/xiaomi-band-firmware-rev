@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNDAzZGI4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQwM2RiOCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVuYWZmX3I2OwogIGZsb2F0IGZWYXIxOwogIGZsb2F0IGZWYXIyOwogIAogIGZWYXIxID0gKGZsb2F0KWZ1bmNfMHgwYzNmNDRiYygqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAxMDApKTsKICBmVmFyMiA9IChmbG9hdClmdW5jXzB4MGMzZjQ0YmMoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMTAwKSwyKTsKICBpZiAoKGludCkoKHVpbnQpKGZWYXIxIC0gZlZhcjIgPCAtMC4yKSA8PCAweDFmKSA8IDApIHsKICAgIHVuYWZmX3I2ID0gMTsKICB9CiAgcmV0dXJuIHVuYWZmX3I2Owp9CgoK
+//  @ 0xc403db8  (thumb)
+
+undefined4 FUN_0c403db8(void)
+
+{
+  int unaff_r4;
+  undefined4 unaff_r6;
+  float fVar1;
+  float fVar2;
+  
+  fVar1 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 100));
+  fVar2 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 100),2);
+  if ((int)((uint)(fVar1 - fVar2 < -0.2) << 0x1f) < 0) {
+    unaff_r6 = 1;
+  }
+  return unaff_r6;
+}
+
+

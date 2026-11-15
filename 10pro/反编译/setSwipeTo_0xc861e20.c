@@ -1,1 +1,11 @@
-Ly8gc2V0U3dpcGVUbyBAIDB4Yzg2MWUyMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2V0U3dpcGVUbyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjN2EwNzk4KCk7CiAgZnVuY18weDBjNGM3ZjMwKHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// setSwipeTo @ 0xc861e20  (FUN_0c3a2658)
+
+void setSwipeTo(undefined4 param_1)
+
+{
+  func_0x0c7a0798();
+  func_0x0c4c7f30(param_1);
+  return;
+}
+
+

@@ -1,1 +1,53 @@
-Ly8gIEAgMHhjNGZhMmQ4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjNGZhMmQ4KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCB1bmFmZl9yNzsKICBpbnQgdW5hZmZfcjg7CiAgdWludCBpbl9yMTI7CiAgdW5kZWZpbmVkNCBpbl9wYzsKICBjaGFyIGluX05HOwogIHVuZGVmaW5lZDEgaW5fQ1k7CiAgY2hhciBpbl9PVjsKICB1bmRlZmluZWQ4IHVWYXIyOwogIHVuZGVmaW5lZDggaW5fZDE5OwogIHVuZGVmaW5lZDggaW5fZDI1OwogIAogIGlmIChpUmFtMjAwZWZkN2MgPT0gMCkgewpMQUJfMGMyMDE3Mzg6CiAgICBpZiAoaW5fTkcgPT0gaW5fT1YpIHsKICAgICAgc29mdHdhcmVfaW50ZXJydXB0KDB4MmIwYzQpOwogICAgfQogICAgaWYgKChib29sKWluX0NZICYmIGluX3IxMiArICEoYm9vbClpbl9DWSAhPSAweDNmKSB7CiAgICAgIHVWYXIyID0gVmVjdG9yQWRkKGluX2QxOSxpbl9kMjUsOCwwKTsKICAgICAgU2F0USh1VmFyMiw4LDApOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICAgICAgaGFsdF9iYWRkYXRhKCk7CiAgICB9CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjggKyAtMHgxMDcpID0gaW5fcGM7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQ291bGQgbm90IHJlY292ZXIganVtcHRhYmxlIGF0IDB4MGMyMDE3NGUuIFRvbyBtYW55IGJyYW5jaGVzICovCiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVHJlYXRpbmcgaW5kaXJlY3QganVtcCBhcyBjYWxsICovCiAgICAoKihjb2RlICopKGluX3IxMiAmIHVuYWZmX3I3IDw8IDIpKSgpOwogICAgcmV0dXJuOwogIH0KICBpZiAoKGlSYW0yMDBlZmJlYyA9PSAwKSB8fCAoaVJhbTIwMGVmYzcwID09IDApKSB7CiAgICBpUmFtMjAwZWZiZWMgPSAweDdmOwogICAgaVJhbTIwMGVmYzcwID0gMHg3ZjsKICAgIGluX0NZID0gMDsKICAgIGluX09WID0gJ1wwJzsKICAgIGluX05HID0gJ1wwJzsKICAgIGlWYXIxID0gZnVuY18weDBjMjAxZjU0KDB4MjAwZWZiZjAsMHgyMDBlZmM3MCwweDIwMGVmYjZjKTsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIGlSYW0yMDBlZmJlYyA9IDA7CiAgICAgIGlSYW0yMDBlZmM3MCA9IDA7CiAgICAgIGdvdG8gTEFCXzBjMjAxNzM4OwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4fa2d8  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c4fa2d8(void)
+
+{
+  int iVar1;
+  int unaff_r7;
+  int unaff_r8;
+  uint in_r12;
+  undefined4 in_pc;
+  char in_NG;
+  undefined1 in_CY;
+  char in_OV;
+  undefined8 uVar2;
+  undefined8 in_d19;
+  undefined8 in_d25;
+  
+  if (iRam200efd7c == 0) {
+LAB_0c201738:
+    if (in_NG == in_OV) {
+      software_interrupt(0x2b0c4);
+    }
+    if ((bool)in_CY && in_r12 + !(bool)in_CY != 0x3f) {
+      uVar2 = VectorAdd(in_d19,in_d25,8,0);
+      SatQ(uVar2,8,0);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+      halt_baddata();
+    }
+    *(undefined4 *)(unaff_r8 + -0x107) = in_pc;
+                    /* WARNING: Could not recover jumptable at 0x0c20174e. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*(code *)(in_r12 & unaff_r7 << 2))();
+    return;
+  }
+  if ((iRam200efbec == 0) || (iRam200efc70 == 0)) {
+    iRam200efbec = 0x7f;
+    iRam200efc70 = 0x7f;
+    in_CY = 0;
+    in_OV = '\0';
+    in_NG = '\0';
+    iVar1 = func_0x0c201f54(0x200efbf0,0x200efc70,0x200efb6c);
+    if (iVar1 == 0) {
+      iRam200efbec = 0;
+      iRam200efc70 = 0;
+      goto LAB_0c201738;
+    }
+  }
+  return;
+}
+
+

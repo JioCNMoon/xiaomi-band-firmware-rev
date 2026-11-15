@@ -1,1 +1,10 @@
-Ly8gYWN0aXZpdHlfZ29hbF9kYXRlX2V2ZW50YnVzX2NiIEAgMHhjMzkwNDY0ICAodGh1bWIpCgp2b2lkIGFjdGl2aXR5X2dvYWxfZGF0ZV9ldmVudGJ1c19jYihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBkYXRhX21hbmFnZXJfc2V0X2Zha2VfdGltZShwYXJhbV8xICsgMHgyMjQscGFyYW1fMiArIDB4MjI0KTsKICByZXR1cm47Cn0KCgo=
+// activity_goal_date_eventbus_cb @ 0xc390464  (thumb)
+
+void activity_goal_date_eventbus_cb(int param_1,int param_2)
+
+{
+  data_manager_set_fake_time(param_1 + 0x224,param_2 + 0x224);
+  return;
+}
+
+

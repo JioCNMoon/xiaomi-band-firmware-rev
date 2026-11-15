@@ -1,1 +1,15 @@
-Ly8gb25fbGFuZ3VhZ2VfY2hhbmdlZCBAIDB4YzE1MjFlZSAgKHRodW1iKQoKdm9pZCBvbl9sYW5ndWFnZV9jaGFuZ2VkKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxOwogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjFfMDA7CiAgCiAgRlVOXzBjMTRjMGQwKHBhcmFtXzEscGFyYW1fMiwqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MTApLCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgxNCkpOwogIEZVTl8wYzE0YzBkMChwYXJhbV8xLGV4dHJhb3V0X3IxLCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgxOCksKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDFjKSk7CiAgRlVOXzBjMTRjMGQwKHBhcmFtXzEsZXh0cmFvdXRfcjFfMDAsKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyA4KSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4YykpOwogIHJldHVybjsKfQoKCg==
+// on_language_changed @ 0xc1521ee  (thumb)
+
+void on_language_changed(undefined4 param_1,int param_2)
+
+{
+  undefined4 extraout_r1;
+  undefined4 extraout_r1_00;
+  
+  FUN_0c14c0d0(param_1,param_2,*(undefined4 *)(param_2 + 0x10),*(undefined4 *)(param_2 + 0x14));
+  FUN_0c14c0d0(param_1,extraout_r1,*(undefined4 *)(param_2 + 0x18),*(undefined4 *)(param_2 + 0x1c));
+  FUN_0c14c0d0(param_1,extraout_r1_00,*(undefined4 *)(param_2 + 8),*(undefined4 *)(param_2 + 0xc));
+  return;
+}
+
+

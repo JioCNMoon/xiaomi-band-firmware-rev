@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMjA3MDljICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwNzA5Yyh2b2lkKQoKewogIGludCB1bmFmZl9yNzsKICAKICAqKGludCAqKSh1bmFmZl9yNyArIDB4MTApID0gdW5hZmZfcjc7CiAgZnVuY18weDBjM2NhN2I0KCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc20709c  (thumb)
+
+void FUN_0c20709c(void)
+
+{
+  int unaff_r7;
+  
+  *(int *)(unaff_r7 + 0x10) = unaff_r7;
+  func_0x0c3ca7b4();
+  return;
+}
+
+

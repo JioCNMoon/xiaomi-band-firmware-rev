@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjM2IyYmRhICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiMmJkYShpbnQgcGFyYW1fMSkKCnsKICBpZiAoKihjb2RlICoqKShwYXJhbV8xICsgMHgxOCkgIT0gKGNvZGUgKikweDApIHsKICAgICgqKihjb2RlICoqKShwYXJhbV8xICsgMHgxOCkpKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3b2bda  (thumb)
+
+void FUN_0c3b2bda(int param_1)
+
+{
+  if (*(code **)(param_1 + 0x18) != (code *)0x0) {
+    (**(code **)(param_1 + 0x18))();
+  }
+  return;
+}
+
+

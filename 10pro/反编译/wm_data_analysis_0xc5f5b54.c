@@ -1,1 +1,13 @@
-Ly8gd21fZGF0YV9hbmFseXNpcyBAIDB4YzVmNWI1NCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgd21fZGF0YV9hbmFseXNpcyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMzMWM3NDAoKTsKICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmZjVmOCx1VmFyMSk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// wm_data_analysis @ 0xc5f5b54  (FUN_0c3a2658)
+
+undefined4 wm_data_analysis(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c31c740();
+  func_0x0c5ed29c(0x2cbff5f8,uVar1);
+  return 1;
+}
+
+

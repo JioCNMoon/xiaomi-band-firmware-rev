@@ -1,1 +1,11 @@
-Ly8gdHJ5X3NldF9kZWZhdWx0X3dhdGNoZmFjZSBAIDB4YzM4ZWI2MCAgKHRodW1iKQoKdm9pZCB0cnlfc2V0X2RlZmF1bHRfd2F0Y2hmYWNlCiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0ICpwYXJhbV80KQoKewogICpwYXJhbV80ID0gcGFyYW1fMzsKICByZXR1cm47Cn0KCgo=
+// try_set_default_watchface @ 0xc38eb60  (thumb)
+
+void try_set_default_watchface
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
+
+{
+  *param_4 = param_3;
+  return;
+}
+
+

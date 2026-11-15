@@ -1,1 +1,15 @@
-Ly8gZ2F0dF9tc2dfZGlzcGF0Y2ggQCAweGM4YmI4MjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdhdHRfbXNnX2Rpc3BhdGNoKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4MjY0KSAhPSAnXHgwMScpIHsKICAgIGZ1bmNfMHgwYzkwODliNCgxLDB4MmNjYTZlZmMsMHgyY2NhNmVkYywqKGNoYXIgKikocGFyYW1fMSArIDB4MjY0KSxwYXJhbV80KTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjNGM4MmMwKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNjApKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MjY0KSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// gatt_msg_dispatch @ 0xc8bb824  (FUN_0c3a2658)
+
+void gatt_msg_dispatch(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (*(char *)(param_1 + 0x264) != '\x01') {
+    func_0x0c9089b4(1,0x2cca6efc,0x2cca6edc,*(char *)(param_1 + 0x264),param_4);
+    return;
+  }
+  func_0x0c4c82c0(*(undefined4 *)(param_1 + 0x260));
+  *(undefined1 *)(param_1 + 0x264) = 0;
+  return;
+}
+
+

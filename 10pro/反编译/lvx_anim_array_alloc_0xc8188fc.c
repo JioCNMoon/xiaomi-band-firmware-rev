@@ -1,1 +1,20 @@
-Ly8gbHZ4X2FuaW1fYXJyYXlfYWxsb2MgQCAweGM4MTg4ZmMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogbHZ4X2FuaW1fYXJyYXlfYWxsb2ModW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICAKICBwaVZhcjEgPSAoaW50ICopcGFyYW1fMVs2XTsKICAqcGFyYW1fMSA9IDB4MmNkYTdlYjA7CiAgaWYgKHBpVmFyMSAhPSBwYXJhbV8xICsgMikgewogICAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICAgICgqKihjb2RlICoqKSgqcGlWYXIxICsgMHgxNCkpKCk7CiAgICB9CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CiAgKCoqKGNvZGUgKiopKCpwaVZhcjEgKyAweDEwKSkoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// lvx_anim_array_alloc @ 0xc8188fc  (FUN_0c3a2658)
+
+undefined4 * lvx_anim_array_alloc(undefined4 *param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)param_1[6];
+  *param_1 = 0x2cda7eb0;
+  if (piVar1 != param_1 + 2) {
+    if (piVar1 != (int *)0x0) {
+      (**(code **)(*piVar1 + 0x14))();
+    }
+    return param_1;
+  }
+  (**(code **)(*piVar1 + 0x10))();
+  return param_1;
+}
+
+

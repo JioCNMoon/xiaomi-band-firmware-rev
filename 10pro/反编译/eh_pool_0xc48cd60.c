@@ -1,1 +1,10 @@
-Ly8gZWhfcG9vbCBAIDB4YzQ4Y2Q2MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZWhfcG9vbCh2b2lkKQoKewogIGZ1bmNfMHgwYzRmYjJiNCgpOwogIHJldHVybjsKfQoKCg==
+// eh_pool @ 0xc48cd60  (FUN_0c3a2658)
+
+void eh_pool(void)
+
+{
+  func_0x0c4fb2b4();
+  return;
+}
+
+

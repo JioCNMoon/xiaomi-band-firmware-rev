@@ -1,1 +1,11 @@
-Ly8gd2F0Y2hmYWNlX3JlZnJlc2ggQCAweGMzOGRjYTggICh0aHVtYikKCnVuZGVmaW5lZDQgKiB3YXRjaGZhY2VfcmVmcmVzaCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyYzc0NDkzYzsKICB3YXRjaGZhY2Vfc2V0X2Zha2VfdGltZShwYXJhbV8xICsgMik7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// watchface_refresh @ 0xc38dca8  (thumb)
+
+undefined4 * watchface_refresh(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c74493c;
+  watchface_set_fake_time(param_1 + 2);
+  return param_1;
+}
+
+

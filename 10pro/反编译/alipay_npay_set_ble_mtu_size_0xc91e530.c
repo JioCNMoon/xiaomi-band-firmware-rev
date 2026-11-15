@@ -1,1 +1,10 @@
-Ly8gYWxpcGF5X25wYXlfc2V0X2JsZV9tdHVfc2l6ZSBAIDB4YzkxZTUzMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYWxpcGF5X25wYXlfc2V0X2JsZV9tdHVfc2l6ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzhkMGZmYygpOwogIHJldHVybjsKfQoKCg==
+// alipay_npay_set_ble_mtu_size @ 0xc91e530  (FUN_0c3a2658)
+
+void alipay_npay_set_ble_mtu_size(void)
+
+{
+  func_0x0c8d0ffc();
+  return;
+}
+
+

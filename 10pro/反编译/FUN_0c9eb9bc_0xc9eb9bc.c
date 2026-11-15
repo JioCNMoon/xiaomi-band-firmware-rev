@@ -1,1 +1,34 @@
-Ly8gRlVOXzBjOWViOWJjIEAgMHhjOWViOWJjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGM5ZWI5YmModW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGNvZGUgKnBjVmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICAKICBwdVZhcjIgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzYwYzE2MChwYXJhbV8xLDEsMHgyY2NiOTVmYyxwYXJhbV80LHBhcmFtXzQpOwogIGlmICgqKGNoYXIgKikoKGludClwdVZhcjIgKyA1KSAhPSAnXDAnKSB7CiAgICBmdW5jXzB4MGM2MGI4NjQocGFyYW1fMSwweDJjY2I5NzMwKTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBEb2VzIG5vdCByZXR1cm4gKi8KICAgIHBjVmFyMSA9IChjb2RlICopc29mdHdhcmVfdWRmKDB4ZmYsMHhjOWViYTFlKTsKICAgICgqcGNWYXIxKSgpOwogIH0KICBpVmFyMyA9IGZ1bmNfMHgwY2EwMTI4MCgqcHVWYXIyKTsKICBpZiAoaVZhcjMgIT0gMCkgewogICAgZnVuY18weDBjNjA5ZjVjKHBhcmFtXzEsaVZhcjMpOwogICAgZnVuY18weDBjNjBhMmE4KHBhcmFtXzEsMHhmZmYwYjlkOCk7CiAgICBpVmFyNCA9IGZ1bmNfMHgwYzYwOTNhOChwYXJhbV8xLDB4ZmZmZmZmZmYpOwogICAgaWYgKDAgPCBpVmFyNCkgewogICAgICByZXR1cm4gMTsKICAgIH0KICAgIGlWYXIzID0gRlVOXzBjOWViODIwKHBhcmFtXzEsaVZhcjMpOwogICAgKih1bmRlZmluZWQxICopKGlWYXIzICsgNCkgPSAwOwogICAgcmV0dXJuIDE7CiAgfQogIGZ1bmNfMHgwYzYwOWQ4OChwYXJhbV8xKTsKICByZXR1cm4gMTsKfQoKCg==
+// FUN_0c9eb9bc @ 0xc9eb9bc  (FUN_0c3a2658)
+
+undefined4 FUN_0c9eb9bc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  code *pcVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  int iVar4;
+  
+  puVar2 = (undefined4 *)func_0x0c60c160(param_1,1,0x2ccb95fc,param_4,param_4);
+  if (*(char *)((int)puVar2 + 5) != '\0') {
+    func_0x0c60b864(param_1,0x2ccb9730);
+                    /* WARNING: Does not return */
+    pcVar1 = (code *)software_udf(0xff,0xc9eba1e);
+    (*pcVar1)();
+  }
+  iVar3 = func_0x0ca01280(*puVar2);
+  if (iVar3 != 0) {
+    func_0x0c609f5c(param_1,iVar3);
+    func_0x0c60a2a8(param_1,0xfff0b9d8);
+    iVar4 = func_0x0c6093a8(param_1,0xffffffff);
+    if (0 < iVar4) {
+      return 1;
+    }
+    iVar3 = FUN_0c9eb820(param_1,iVar3);
+    *(undefined1 *)(iVar3 + 4) = 0;
+    return 1;
+  }
+  func_0x0c609d88(param_1);
+  return 1;
+}
+
+

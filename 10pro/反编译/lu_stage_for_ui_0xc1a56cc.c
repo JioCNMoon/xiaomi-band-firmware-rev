@@ -1,1 +1,10 @@
-Ly8gbHVfc3RhZ2VfZm9yX3VpIEAgMHhjMWE1NmNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdV9zdGFnZV9mb3JfdWkoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMTk0YTc4KCooaW50ICopKHBhcmFtXzEgKyAweDQwKSArIDB4MjZjKTsKICByZXR1cm47Cn0KCgo=
+// lu_stage_for_ui @ 0xc1a56cc  (FUN_0c3a2658)
+
+void lu_stage_for_ui(int param_1)
+
+{
+  func_0x0c194a78(*(int *)(param_1 + 0x40) + 0x26c);
+  return;
+}
+
+

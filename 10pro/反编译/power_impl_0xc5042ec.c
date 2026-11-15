@@ -1,1 +1,13 @@
-Ly8gcG93ZXJfaW1wbCBAIDB4YzUwNDJlYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcG93ZXJfaW1wbCh2b2lkKQoKewogIGlmIChpUmFtMjAxMTc1NjQgIT0gMCkgewogICAgZnVuY18weDBjNGM3YWE4KCk7CiAgICBpUmFtMjAxMTc1NjQgPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+// power_impl @ 0xc5042ec  (FUN_0c3a2658)
+
+void power_impl(void)
+
+{
+  if (iRam20117564 != 0) {
+    func_0x0c4c7aa8();
+    iRam20117564 = 0;
+  }
+  return;
+}
+
+

@@ -1,1 +1,24 @@
-Ly8gc3lzdGVtX3NlbnNvcl93cmFwX3N1YnNjcmliZUFjY2VsZXJvbWV0ZXIgQCAweGM1MDhjNDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHN5c3RlbV9zZW5zb3Jfd3JhcF9zdWJzY3JpYmVBY2NlbGVyb21ldGVyCiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCBhdVN0YWNrXzU4IFsyXTsKICB1bmRlZmluZWQxIHVTdGFja181MDsKICB1bmRlZmluZWQxIHVTdGFja180MDsKICB1bmRlZmluZWQxIGF1U3RhY2tfMzQgWzRdOwogIHVuZGVmaW5lZDQgdVN0YWNrXzMwOwogIHVuZGVmaW5lZDEgKnB1U3RhY2tfMjg7CiAgCiAgdVN0YWNrXzUwID0gKHVuZGVmaW5lZDEpcGFyYW1fMjsKICBhdVN0YWNrXzU4WzBdID0gcGFyYW1fNDsKICB1U3RhY2tfNDAgPSB1U3RhY2tfNTA7CiAgZnVuY18weDBjNGM4OTgwKGF1U3RhY2tfMzQscGFyYW1fMiwweDJjKTsKICB1U3RhY2tfMzAgPSAweGYwMDA2OwogIHB1U3RhY2tfMjggPSAodW5kZWZpbmVkMSAqKWF1U3RhY2tfNTg7CiAgKCpwY1JhbTIwMGViNmU0KShhdVN0YWNrXzM0KTsKICByZXR1cm47Cn0KCgo=
+// system_sensor_wrap_subscribeAccelerometer @ 0xc508c40  (FUN_0c3a2658)
+
+void system_sensor_wrap_subscribeAccelerometer
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 auStack_58 [2];
+  undefined1 uStack_50;
+  undefined1 uStack_40;
+  undefined1 auStack_34 [4];
+  undefined4 uStack_30;
+  undefined1 *puStack_28;
+  
+  uStack_50 = (undefined1)param_2;
+  auStack_58[0] = param_4;
+  uStack_40 = uStack_50;
+  func_0x0c4c8980(auStack_34,param_2,0x2c);
+  uStack_30 = 0xf0006;
+  puStack_28 = (undefined1 *)auStack_58;
+  (*pcRam200eb6e4)(auStack_34);
+  return;
+}
+
+

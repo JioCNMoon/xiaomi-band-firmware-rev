@@ -1,1 +1,60 @@
-Ly8gb3V0bGluZV9jcmVhdGUgQCAweGMwYjEwMGUgICh0aHVtYikKCmludCBvdXRsaW5lX2NyZWF0ZSh1aW50ICpwYXJhbV8xLHVpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyx1aW50IHBhcmFtXzQsdW5kZWZpbmVkNCBwYXJhbV81LAogICAgICAgICAgICAgICAgICB1bmRlZmluZWQ0IHBhcmFtXzYpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICB1aW50IHVWYXI2OwogIHVpbnQgdVZhcjc7CiAgdWludCB1VmFyODsKICB1aW50IHVWYXI5OwogIHVpbnQgdVZhcjEwOwogIGJvb2wgYlZhcjExOwogIGludCBpU3RhY2tfMzQ7CiAgCiAgaVZhcjEgPSBsdl9vYmpfZGVsKHBhcmFtXzMscGFyYW1fNCk7CiAgdVZhcjggPSBpVmFyMSArIDc7CiAgaWYgKHVWYXI4IDwgMHgyOCkgewogICAgaVN0YWNrXzM0ID0gMHhmYTsKICB9CiAgZWxzZSB7CiAgICBpU3RhY2tfMzQgPSAweDFlOwogIH0KICB3aGlsZSggdHJ1ZSApIHsKICAgIGlWYXIyID0gbHZfZHJhd19zd19sZXR0ZXIocGFyYW1fMSxwYXJhbV80LHVWYXI4ID4+IDMscGFyYW1fNSxwYXJhbV82KTsKICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgIHJldHVybiBpVmFyMjsKICAgIH0KICAgIEZVTl8wYzBhZTMzZShwYXJhbV8xLHBhcmFtXzQsKHVWYXI4ICYgMHhmZmZmZmZmOCkgLSBpVmFyMSk7CiAgICBpU3RhY2tfMzQgPSBpU3RhY2tfMzQgKyAtMTsKICAgIGlmIChpU3RhY2tfMzQgPT0gMCkgYnJlYWs7CiAgICB1VmFyNyA9ICpwYXJhbV8xIC0gcGFyYW1fMjsKICAgIHVWYXI2ID0gMDsKICAgIGZvciAodVZhcjMgPSAxOyB1VmFyMyA8IHBhcmFtXzQ7IHVWYXIzID0gdVZhcjMgKyAxKSB7CiAgICAgIHVWYXI2ID0gdVZhcjYgfCBwYXJhbV8xW3VWYXIzXTsKICAgIH0KICAgIHVWYXI0ID0gMDsKICAgIHVWYXI1ID0gMDsKICAgIHVWYXIzID0gcGFyYW1fNDsKICAgIHdoaWxlIChiVmFyMTEgPSB1VmFyMyAhPSAwLCB1VmFyMyA9IHVWYXIzIC0gMSwgYlZhcjExKSB7CiAgICAgIHVWYXIxMCA9ICoodWludCAqKShwYXJhbV8zICsgdVZhcjMgKiA0KTsKICAgICAgdVZhcjkgPSBwYXJhbV8xW3VWYXIzXTsKICAgICAgdVZhcjQgPSB1VmFyNCB8ICgodVZhcjkgXiB1VmFyMTAgLSB1VmFyOSkgJiAodVZhcjEwIF4gdVZhcjkpIF4gdVZhcjEwIC0gdVZhcjkpID4+IDB4MWY7CiAgICAgIHVWYXI5ID0gKHVWYXIxMCBeIHVWYXI5IC0gdVZhcjEwKSAmICh1VmFyMTAgXiB1VmFyOSkgXiB1VmFyOSAtIHVWYXIxMDsKICAgICAgdVZhcjUgPSB1VmFyNSB8IDEgLSB1VmFyNCAmIHVWYXI5ID4+IDB4MWY7CiAgICAgIHVWYXI0ID0gdVZhcjQgfCB1VmFyOSA+PiAweDFmOwogICAgfQogICAgaWYgKCgoaW50KSh+KChwYXJhbV8yIF4gKnBhcmFtXzEpICYgKHBhcmFtXzIgXiB1VmFyNykgXiB1VmFyNykgfCAtdVZhcjYgfCB1VmFyNikgPCAwKSAmJgogICAgICAgKHVWYXI1ICE9IDApKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogIH0KICByZXR1cm4gLTB4ZTsKfQoKCg==
+// outline_create @ 0xc0b100e  (thumb)
+
+int outline_create(uint *param_1,uint param_2,int param_3,uint param_4,undefined4 param_5,
+                  undefined4 param_6)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  uint uVar10;
+  bool bVar11;
+  int iStack_34;
+  
+  iVar1 = lv_obj_del(param_3,param_4);
+  uVar8 = iVar1 + 7;
+  if (uVar8 < 0x28) {
+    iStack_34 = 0xfa;
+  }
+  else {
+    iStack_34 = 0x1e;
+  }
+  while( true ) {
+    iVar2 = lv_draw_sw_letter(param_1,param_4,uVar8 >> 3,param_5,param_6);
+    if (iVar2 != 0) {
+      return iVar2;
+    }
+    FUN_0c0ae33e(param_1,param_4,(uVar8 & 0xfffffff8) - iVar1);
+    iStack_34 = iStack_34 + -1;
+    if (iStack_34 == 0) break;
+    uVar7 = *param_1 - param_2;
+    uVar6 = 0;
+    for (uVar3 = 1; uVar3 < param_4; uVar3 = uVar3 + 1) {
+      uVar6 = uVar6 | param_1[uVar3];
+    }
+    uVar4 = 0;
+    uVar5 = 0;
+    uVar3 = param_4;
+    while (bVar11 = uVar3 != 0, uVar3 = uVar3 - 1, bVar11) {
+      uVar10 = *(uint *)(param_3 + uVar3 * 4);
+      uVar9 = param_1[uVar3];
+      uVar4 = uVar4 | ((uVar9 ^ uVar10 - uVar9) & (uVar10 ^ uVar9) ^ uVar10 - uVar9) >> 0x1f;
+      uVar9 = (uVar10 ^ uVar9 - uVar10) & (uVar10 ^ uVar9) ^ uVar9 - uVar10;
+      uVar5 = uVar5 | 1 - uVar4 & uVar9 >> 0x1f;
+      uVar4 = uVar4 | uVar9 >> 0x1f;
+    }
+    if (((int)(~((param_2 ^ *param_1) & (param_2 ^ uVar7) ^ uVar7) | -uVar6 | uVar6) < 0) &&
+       (uVar5 != 0)) {
+      return 0;
+    }
+  }
+  return -0xe;
+}
+
+

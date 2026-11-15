@@ -1,1 +1,54 @@
-Ly8gd2VhdGhlckN1cnJlbnRUZW1wZXJhdHVyZSBAIDB4YzNiNzNkMCAgKHRodW1iKQoKdW5kZWZpbmVkNAp3ZWF0aGVyQ3VycmVudFRlbXBlcmF0dXJlKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNjsKICB1bmRlZmluZWQ0IHVuYWZmX3I3OwogIGludCBpU3RhY2tfNTQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNTA7CiAgaW50IGlTdGFja180YzsKICAKICAqdW5hZmZfcjQgPSBwYXJhbV8xOwogIHVuYWZmX3I0WzFdID0gcGFyYW1fMjsKICB1bmFmZl9yNFsyXSA9IHBhcmFtXzQ7CiAgdW5hZmZfcjRbM10gPSB1bmFmZl9yNDsKICB1bmFmZl9yNFs0XSA9IHVuYWZmX3I2OwogIHVuYWZmX3I0WzVdID0gdW5hZmZfcjc7CiAgdVN0YWNrXzUwID0gMDsKICBpU3RhY2tfNGMgPSAwOwogIGlTdGFja181NCA9IDA7CiAgaWYgKHBhcmFtXzIgPT0gMCkgewogICAgaVZhcjEgPSAwOwogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gd2VhdGhlckN1cnJlbnRTdW5SaXNlSG91cigpOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzc0YjVkNywweDJjNzRiNTc1LDB4MmM3NGM1MDQpOwogICAgfQogICAgZWxzZSB7CiAgICAgIGZ1bmNfMHgwYzA2YjU2ZSgpOwogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzA4M2IxMCgmaVN0YWNrXzU0LHBhcmFtXzEsMSk7CiAgICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgICAgaVZhcjIgPSBmdW5jXzB4MGMwOGE0ZjgoaVN0YWNrXzU0LHBhcmFtXzIsMHhmZmZmZmZmZiwwLCZ1U3RhY2tfNTApOwogICAgICAgIGlmICgoaVZhcjIgPT0gMCkgJiYgKDAgPCBpU3RhY2tfNGMpKSB7CiAgICAgICAgICB1U3RhY2tfNTAgPSAwOwogICAgICAgICAgaVN0YWNrXzRjID0gMDsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9CiAgaWYgKGlTdGFja181NCAhPSAwKSB7CiAgICBmdW5jXzB4MGMwODQwZDQoKTsKICB9CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzAzY2MyOChpVmFyMSk7CiAgfQogIHJldHVybiB1U3RhY2tfNTA7Cn0KCgo=
+// weatherCurrentTemperature @ 0xc3b73d0  (thumb)
+
+undefined4
+weatherCurrentTemperature(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 *unaff_r4;
+  undefined4 unaff_r6;
+  undefined4 unaff_r7;
+  int iStack_54;
+  undefined4 uStack_50;
+  int iStack_4c;
+  
+  *unaff_r4 = param_1;
+  unaff_r4[1] = param_2;
+  unaff_r4[2] = param_4;
+  unaff_r4[3] = unaff_r4;
+  unaff_r4[4] = unaff_r6;
+  unaff_r4[5] = unaff_r7;
+  uStack_50 = 0;
+  iStack_4c = 0;
+  iStack_54 = 0;
+  if (param_2 == 0) {
+    iVar1 = 0;
+  }
+  else {
+    iVar1 = weatherCurrentSunRiseHour();
+    if (iVar1 == 0) {
+      func_0x0c06b0e8(3,0x2c74b5d7,0x2c74b575,0x2c74c504);
+    }
+    else {
+      func_0x0c06b56e();
+      iVar2 = func_0x0c083b10(&iStack_54,param_1,1);
+      if (iVar2 == 0) {
+        iVar2 = func_0x0c08a4f8(iStack_54,param_2,0xffffffff,0,&uStack_50);
+        if ((iVar2 == 0) && (0 < iStack_4c)) {
+          uStack_50 = 0;
+          iStack_4c = 0;
+        }
+      }
+    }
+  }
+  if (iStack_54 != 0) {
+    func_0x0c0840d4();
+  }
+  if (iVar1 != 0) {
+    func_0x0c03cc28(iVar1);
+  }
+  return uStack_50;
+}
+
+

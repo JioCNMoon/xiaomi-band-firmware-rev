@@ -1,1 +1,9 @@
-Ly8gZGJfY2FsZW5kYXJzX3JlYWQgQCAweGMwZTdhMzggICh0aHVtYikKCnZvaWQgZGJfY2FsZW5kYXJzX3JlYWQodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// db_calendars_read @ 0xc0e7a38  (thumb)
+
+void db_calendars_read(void)
+
+{
+  return;
+}
+
+

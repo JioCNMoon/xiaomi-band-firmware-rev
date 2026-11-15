@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlX2xvd19wb3dlcl9jdHJsX2NiIEAgMHhjMTk4MGUyICAodGh1bWIpCgp1bmRlZmluZWQ0IHVwZGF0ZV9sb3dfcG93ZXJfY3RybF9jYih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMTdmZGFjKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// update_low_power_ctrl_cb @ 0xc1980e2  (thumb)
+
+undefined4 update_low_power_ctrl_cb(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

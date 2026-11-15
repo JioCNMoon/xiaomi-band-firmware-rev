@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMWNmZDUwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFjZmQ1MCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IEZVTl8wYzFiZWY5MCgweDJjNjgzNGQwLHBhcmFtXzEscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHBhZ19tYWluX2FuaW1fc3RhdGVfY2hhbmdlZF9jYigpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc1cfd50  (thumb)
+
+undefined4 FUN_0c1cfd50(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c1bef90(0x2c6834d0,param_1,param_3,param_4,param_4);
+  pag_main_anim_state_changed_cb();
+  return uVar1;
+}
+
+

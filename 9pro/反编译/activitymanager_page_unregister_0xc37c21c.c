@@ -1,1 +1,17 @@
-Ly8gYWN0aXZpdHltYW5hZ2VyX3BhZ2VfdW5yZWdpc3RlciBAIDB4YzM3YzIxYyAgKHRodW1iKQoKdm9pZCBhY3Rpdml0eW1hbmFnZXJfcGFnZV91bnJlZ2lzdGVyKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBpZiAocGFyYW1fMiAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgKnBhcmFtXzIgPSAweDJjNzQzMjU4OwogICAgdVZhcjEgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpOwogICAgcGFyYW1fMlsxXSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCk7CiAgICBwYXJhbV8yWzJdID0gdVZhcjE7CiAgfQogIHJldHVybjsKfQoKCg==
+// activitymanager_page_unregister @ 0xc37c21c  (thumb)
+
+void activitymanager_page_unregister(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (param_2 != (undefined4 *)0x0) {
+    *param_2 = 0x2c743258;
+    uVar1 = *(undefined4 *)(param_1 + 8);
+    param_2[1] = *(undefined4 *)(param_1 + 4);
+    param_2[2] = uVar1;
+  }
+  return;
+}
+
+

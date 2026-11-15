@@ -1,1 +1,40 @@
-Ly8gd2lkZ2V0X2VuYWJsZSBAIDB4YzBlYzRiNCAgKHRodW1iKQoKdW5kZWZpbmVkNCB3aWRnZXRfZW5hYmxlKGludCBwYXJhbV8xLGNvZGUgKnBhcmFtXzIpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCAqcGlWYXI0OwogIAogIGlmICgocGFyYW1fMSAhPSAweDNmM2YzZjNmKSAmJgogICAgIChmdW5jXzB4MGMwOWQ2MDAodVJhbTIwMGJhNGQ4LDB4MjAwYmFjNjAscGFyYW1fMSwwKSwgcGFyYW1fMiAhPSAoY29kZSAqKTB4MCkpIHsKICAgICgqcGFyYW1fMikoMCk7CiAgfQogIGZ1bmNfMHgwYzA2YjU2ZSgweDIwMGEwOTVjKTsKICBwaVZhcjEgPSAoaW50ICopcGlSYW0yMDBhMDkzY1sxXTsKICBwaVZhcjQgPSBwaVJhbTIwMGEwOTNjOwogIGRvIHsKICAgIHBpVmFyMiA9IHBpVmFyMTsKICAgIGlmIChwaVZhcjQgPT0gKGludCAqKTB4MjAwYTA5MzgpIHsKTEFCXzBjMGVjNTBhOgogICAgICBmdW5jXzB4MGMwM2NjMjgoMHgyMDBhMDk1Yyk7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaWYgKHBhcmFtXzEgPT0gcGlWYXI0WzNdKSB7CiAgICAgIGlWYXIzID0gKnBpVmFyNDsKICAgICAgKihpbnQgKilwaVZhcjRbMV0gPSBpVmFyMzsKICAgICAgKihpbnQgKikoaVZhcjMgKyA0KSA9IHBpVmFyNFsxXTsKICAgICAgcGlWYXI0WzFdID0gMDsKICAgICAgKnBpVmFyNCA9IDA7CiAgICAgIGV2ZW50X3RyYWNrX2FwcF9ldmVudF9zdG9wKHBpVmFyNCArIDIpOwogICAgICBmdW5jXzB4MGMwNzA3OTAocGlWYXI0KTsKICAgICAgZ290byBMQUJfMGMwZWM1MGE7CiAgICB9CiAgICBwaVZhcjEgPSAoaW50ICopcGlWYXIyWzFdOwogICAgcGlWYXI0ID0gcGlWYXIyOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+// widget_enable @ 0xc0ec4b4  (thumb)
+
+undefined4 widget_enable(int param_1,code *param_2)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+  int *piVar4;
+  
+  if ((param_1 != 0x3f3f3f3f) &&
+     (func_0x0c09d600(uRam200ba4d8,0x200bac60,param_1,0), param_2 != (code *)0x0)) {
+    (*param_2)(0);
+  }
+  func_0x0c06b56e(0x200a095c);
+  piVar1 = (int *)piRam200a093c[1];
+  piVar4 = piRam200a093c;
+  do {
+    piVar2 = piVar1;
+    if (piVar4 == (int *)0x200a0938) {
+LAB_0c0ec50a:
+      func_0x0c03cc28(0x200a095c);
+      return 0;
+    }
+    if (param_1 == piVar4[3]) {
+      iVar3 = *piVar4;
+      *(int *)piVar4[1] = iVar3;
+      *(int *)(iVar3 + 4) = piVar4[1];
+      piVar4[1] = 0;
+      *piVar4 = 0;
+      event_track_app_event_stop(piVar4 + 2);
+      func_0x0c070790(piVar4);
+      goto LAB_0c0ec50a;
+    }
+    piVar1 = (int *)piVar2[1];
+    piVar4 = piVar2;
+  } while( true );
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gbm90aWZpY2F0aW9uc19yZXBseV9hcHBseV9pY29uX2VyciBAIDB4Yzk1MDY3YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbm90aWZpY2F0aW9uc19yZXBseV9hcHBseV9pY29uX2VycihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzk3MDRkOChwYXJhbV8yKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4Mjk4KSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// notifications_reply_apply_icon_err @ 0xc95067c  (FUN_0c3a2658)
+
+void notifications_reply_apply_icon_err(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c9704d8(param_2);
+  *(undefined4 *)(param_1 + 0x298) = uVar1;
+  return;
+}
+
+

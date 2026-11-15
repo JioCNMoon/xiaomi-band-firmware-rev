@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMWQ3ZTkwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFkN2U5MCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHJldHVybiBwYXJhbV8yOwp9CgoK
+//  @ 0xc1d7e90  (thumb)
+
+undefined4 FUN_0c1d7e90(undefined4 param_1,undefined4 param_2)
+
+{
+  return param_2;
+}
+
+

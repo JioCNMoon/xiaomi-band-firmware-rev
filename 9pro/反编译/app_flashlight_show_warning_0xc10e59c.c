@@ -1,1 +1,10 @@
-Ly8gYXBwX2ZsYXNobGlnaHRfc2hvd193YXJuaW5nIEAgMHhjMTBlNTljICAodGh1bWIpCgp2b2lkIGFwcF9mbGFzaGxpZ2h0X3Nob3dfd2FybmluZyh2b2lkKQoKewogIGZ1bmNfMHgwYzQ4MDM3OCh1UmFtMjAwYmJjMzgpOwogIHJldHVybjsKfQoKCg==
+// app_flashlight_show_warning @ 0xc10e59c  (thumb)
+
+void app_flashlight_show_warning(void)
+
+{
+  func_0x0c480378(uRam200bbc38);
+  return;
+}
+
+

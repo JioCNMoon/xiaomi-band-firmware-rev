@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjNDFmMzFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQxZjMxYyh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgY29kZSAqdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I3OwogIHVpbnQgdW5hZmZfcjk7CiAgdWludCB1bmFmZl9yMTA7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ4IHVWYXIzOwogIHVuZGVmaW5lZDggdW5hZmZfZDg7CiAgdWxvbmdsb25nIHVuYWZmX2Q5OwogIGZsb2F0IHVuYWZmX3MyMDsKICAKICB1VmFyMyA9ICgqdW5hZmZfcjUpKCk7CiAgKih1bmRlZmluZWQ4ICopKHVuYWZmX3I3ICsgMHg4OCkgPSB1VmFyMzsKICBpZiAoKHVuYWZmX3IxMCAmIDB4ZmQpID09IDApIHsKICAgIHVuYWZmX3MyMCA9IChmbG9hdCkodW5hZmZfZDkgPj4gMHgyMCkgKyAoZmxvYXQpdVZhcjM7CiAgfQogIGlWYXIxID0gKihpbnQgKikodW5hZmZfcjcgKyAweDI0MCk7CiAgKihpbnQgKikoaVZhcjEgKyAweDE0KSA9ICooaW50ICopKCooaW50ICopKHVuYWZmX3I3ICsgMHgyNDApICsgMHgxNCkgKyAxOwogIGlWYXIxID0gaVZhcjEgKyAqKGludCAqKSh1bmFmZl9yNyArIDB4MjRjKSAqIDQ7CiAgKihpbnQgKikoaVZhcjEgKyAweDE4KSA9ICooaW50ICopKGlWYXIxICsgMHgxOCkgKyAxOwogIHVWYXIyID0gZnVuY18weDBjM2YwMjhjKHVuYWZmX3MyMCk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxZDgpID0gdVZhcjI7CiAgaWYgKCh1bmFmZl9yOSAmIDB4ZmQpID09IDApIHsKICAgIHVuYWZmX2Q5ID0gKHVsb25nbG9uZykKICAgICAgICAgICAgICAgKHVpbnQpKChmbG9hdCkoKHVsb25nbG9uZyl1bmFmZl9kOCA+PiAweDIwKSArIChmbG9hdCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSk7CiAgfQogIHVWYXIyID0gZnVuY18weDBjM2YwMjhjKChpbnQpdW5hZmZfZDkpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MWRjKSA9IHVWYXIyOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc41f31c  (thumb)
+
+void FUN_0c41f31c(void)
+
+{
+  int iVar1;
+  int unaff_r4;
+  code *unaff_r5;
+  int unaff_r7;
+  uint unaff_r9;
+  uint unaff_r10;
+  undefined4 uVar2;
+  undefined8 uVar3;
+  undefined8 unaff_d8;
+  ulonglong unaff_d9;
+  float unaff_s20;
+  
+  uVar3 = (*unaff_r5)();
+  *(undefined8 *)(unaff_r7 + 0x88) = uVar3;
+  if ((unaff_r10 & 0xfd) == 0) {
+    unaff_s20 = (float)(unaff_d9 >> 0x20) + (float)uVar3;
+  }
+  iVar1 = *(int *)(unaff_r7 + 0x240);
+  *(int *)(iVar1 + 0x14) = *(int *)(*(int *)(unaff_r7 + 0x240) + 0x14) + 1;
+  iVar1 = iVar1 + *(int *)(unaff_r7 + 0x24c) * 4;
+  *(int *)(iVar1 + 0x18) = *(int *)(iVar1 + 0x18) + 1;
+  uVar2 = func_0x0c3f028c(unaff_s20);
+  *(undefined4 *)(unaff_r4 + 0x1d8) = uVar2;
+  if ((unaff_r9 & 0xfd) == 0) {
+    unaff_d9 = (ulonglong)
+               (uint)((float)((ulonglong)unaff_d8 >> 0x20) + (float)((ulonglong)uVar3 >> 0x20));
+  }
+  uVar2 = func_0x0c3f028c((int)unaff_d9);
+  *(undefined4 *)(unaff_r4 + 0x1dc) = uVar2;
+  return;
+}
+
+

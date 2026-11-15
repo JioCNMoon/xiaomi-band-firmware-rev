@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjNDU0YTcwICAodGh1bWIpCgpjaGFyICogRlVOXzBjNDU0YTcwKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIGludCBpVmFyMzsKICBjb2RlICpwY1ZhcjQ7CiAgY2hhciAqcGNWYXI1OwogIHVuZGVmaW5lZDEgYXVTdGFja18xOSBbNV07CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwNjQxMzgoMHgyYzc3ZDFjMCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgICgqKihjb2RlICoqKShwYXJhbV8xICsgMHgxNCkpKHBhcmFtXzEsMHgyYzc3ZDFjYSxwYXJhbV8yLDB4MmM1ZTg0YzQpOwogICAgcGNWYXI0ID0gKihjb2RlICoqKShwYXJhbV8xICsgMHgxNCk7CiAgICBwdVZhcjIgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzA2NDEyMCgpOwogICAgKCpwY1ZhcjQpKHBhcmFtXzEsMHgyYzVlYTJjNSxwYXJhbV8yLDB4MmM1ZTg1NzgsKnB1VmFyMik7CiAgICBwY1ZhcjUgPSAoY2hhciAqKTB4ZmZmZmZmZmY7CiAgfQogIGVsc2UgewogICAgZG8gewogICAgICBkbyB7CiAgICAgICAgcGNWYXI1ID0gKGNoYXIgKilmdW5jXzB4MGMwNjQxOTgoaVZhcjEpOwogICAgICAgIGlmIChwY1ZhcjUgPT0gKGNoYXIgKikweDApIGdvdG8gTEFCXzBjNDU0YWRlOwogICAgICB9IHdoaWxlICgqcGNWYXI1ICE9ICdcYicpOwogICAgICBpVmFyMyA9IGZ1bmNfMHgwYzA4Mzk1YyhwY1ZhcjUgKyAxLGF1U3RhY2tfMTkpOwogICAgfSB3aGlsZSAoKGlWYXIzIDwgMCkgfHwKICAgICAgICAgICAgKHBjVmFyNSA9IChjaGFyICopZnVuY18weDBjMDdmMjMwKHBhcmFtXzEscGNWYXI1ICsgMSksIHBjVmFyNSA9PSAoY2hhciAqKTB4MCkpOwpMQUJfMGM0NTRhZGU6CiAgICBmdW5jXzB4MGMwNjQxNzAoaVZhcjEpOwogIH0KICByZXR1cm4gcGNWYXI1Owp9CgoK
+//  @ 0xc454a70  (thumb)
+
+char * FUN_0c454a70(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  code *pcVar4;
+  char *pcVar5;
+  undefined1 auStack_19 [5];
+  
+  iVar1 = func_0x0c064138(0x2c77d1c0);
+  if (iVar1 == 0) {
+    (**(code **)(param_1 + 0x14))(param_1,0x2c77d1ca,param_2,0x2c5e84c4);
+    pcVar4 = *(code **)(param_1 + 0x14);
+    puVar2 = (undefined4 *)func_0x0c064120();
+    (*pcVar4)(param_1,0x2c5ea2c5,param_2,0x2c5e8578,*puVar2);
+    pcVar5 = (char *)0xffffffff;
+  }
+  else {
+    do {
+      do {
+        pcVar5 = (char *)func_0x0c064198(iVar1);
+        if (pcVar5 == (char *)0x0) goto LAB_0c454ade;
+      } while (*pcVar5 != '\b');
+      iVar3 = func_0x0c08395c(pcVar5 + 1,auStack_19);
+    } while ((iVar3 < 0) ||
+            (pcVar5 = (char *)func_0x0c07f230(param_1,pcVar5 + 1), pcVar5 == (char *)0x0));
+LAB_0c454ade:
+    func_0x0c064170(iVar1);
+  }
+  return pcVar5;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMDZmYWY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2ZmFmNChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1U3RhY2tfMTg7CiAgdWludCAqYXB1U3RhY2tfMTQgWzJdOwogIAogIGlWYXIxID0gRlVOXzBjMDZmYTY4KHBhcmFtXzEsYXB1U3RhY2tfMTQsJnVTdGFja18xOCwwKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgZnVuY18weDBjNDk4NmJjKHBhcmFtXzEgLSAweDEwVSAmIDB4ZmZmZik7CiAgICBGVU5fMGMwNmU5OWMocGFyYW1fMSk7CiAgICAqYXB1U3RhY2tfMTRbMF0gPSAqYXB1U3RhY2tfMTRbMF0gfCB1U3RhY2tfMTg7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc06faf4  (thumb)
+
+void FUN_0c06faf4(int param_1)
+
+{
+  int iVar1;
+  uint uStack_18;
+  uint *apuStack_14 [2];
+  
+  iVar1 = FUN_0c06fa68(param_1,apuStack_14,&uStack_18,0);
+  if (iVar1 == 0) {
+    func_0x0c4986bc(param_1 - 0x10U & 0xffff);
+    FUN_0c06e99c(param_1);
+    *apuStack_14[0] = *apuStack_14[0] | uStack_18;
+  }
+  return;
+}
+
+

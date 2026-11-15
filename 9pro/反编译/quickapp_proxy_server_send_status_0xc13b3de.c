@@ -1,1 +1,9 @@
-Ly8gcXVpY2thcHBfcHJveHlfc2VydmVyX3NlbmRfc3RhdHVzIEAgMHhjMTNiM2RlICAodGh1bWIpCgp1bmRlZmluZWQ0IHF1aWNrYXBwX3Byb3h5X3NlcnZlcl9zZW5kX3N0YXR1cyh2b2lkKQoKewogIHJldHVybiA0Owp9CgoK
+// quickapp_proxy_server_send_status @ 0xc13b3de  (thumb)
+
+undefined4 quickapp_proxy_server_send_status(void)
+
+{
+  return 4;
+}
+
+

@@ -1,1 +1,49 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfc2VuZF9zb25nX2dldF9yZXNwb25zZSBAIDB4YzExZWJiYSAgKHRodW1iKQoKdm9pZCBtZWRpYV9wcm90b2NvbF9zZW5kX3NvbmdfZ2V0X3Jlc3BvbnNlKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1c2hvcnQgdVZhcjE7CiAgdXNob3J0IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCB1VmFyNDsKICBjb2RlICpwY1ZhcjU7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjc7CiAgaW50IHVuYWZmX3I4OwogIAogIGlmIChwYXJhbV8zID09IDcpIHsKICAgIHVWYXIzID0gcGFyYW1fNCA8PCA0OwogICAgKihpbnQgKikodW5hZmZfcjUgKyAweDcwKSA9ICooaW50ICopKHVuYWZmX3I1ICsgMHg3MCkgKyBwYXJhbV8xOwogICAgdVZhcjEgPSAodXNob3J0KXVWYXIzICYgMHhmZjsKICAgICooc2hvcnQgKikodW5hZmZfcjQgKyA0KSA9ICooc2hvcnQgKikodW5hZmZfcjQgKyA0KSArIDB4YzsKICAgIHVWYXIyID0gKihzaG9ydCAqKSh1bmFmZl9yNCArIDIpIC0gMHhjOwogICAgKihjaGFyICopKHVuYWZmX3I3ICsgMHgxOCkgPSAoY2hhcil1bmFmZl9yODsKICAgICoodXNob3J0ICopKHVuYWZmX3I0ICsgMikgPSB1VmFyMjsKICAgIGlmICgodVZhcjMgJiAweGYwKSA8PSAodWludCl1VmFyMikgewogICAgICBpZiAoKChpbnQpKCh1aW50KSooYnl0ZSAqKSh1bmFmZl9yNSArIDB4OWYpIDw8IDB4MWYpIDwgMCkgJiYKICAgICAgICAgKHVWYXI0ID0gKih1aW50ICopKHVuYWZmX3I1ICsgMHg1YykgJiAweGYsIHVWYXI0ICE9IDApKSB7CiAgICAgICAgdVZhcjEgPSAodXNob3J0KShieXRlKSgoY2hhcil1VmFyNCArIC0weDEwICsgKGNoYXIpdVZhcjMpOwogICAgICB9CiAgICAgICoodXNob3J0ICopKHVuYWZmX3I0ICsgMikgPSB1VmFyMTsKICAgICAgcGNWYXI1ID0gKihjb2RlICoqKSh1bmFmZl9yNSArIDB4MWM0KTsKICAgICAgKihpbnQgKikodW5hZmZfcjcgKyAweDFjKSA9IHVuYWZmX3I0OwogICAgICAoKnBjVmFyNSkoMHg2Mix1bmFmZl9yNyArIDB4MTgpOwogICAgICBpZiAoKC0xIDwgKGludCkoKHVpbnQpKihieXRlICopKHVuYWZmX3I1ICsgMHg5ZikgPDwgMHgxZikpICYmCiAgICAgICAgICh1bmFmZl9yOCA9IGZ1bmNfMHgwYzQ0ZTBkMCgpLCB1bmFmZl9yOCA9PSAwKSkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBnb3RvIExBQl8wYzExZWJhNDsKICAgIH0KICB9CiAgRlVOXzBjMTBlNjIwKCk7CiAgdW5hZmZfcjggPSAzOwpMQUJfMGMxMWViYTQ6CiAgKih1bmRlZmluZWQxICopKHVuYWZmX3I1ICsgMHgxNCkgPSAxOwogICooY2hhciAqKSh1bmFmZl9yNyArIDB4MjApID0gKGNoYXIpdW5hZmZfcjg7CiAgKCoqKGNvZGUgKiopKHVuYWZmX3I1ICsgMHgxYzQpKSgweDYwLHVuYWZmX3I3ICsgMHgyMCk7CiAgcmV0dXJuOwp9CgoK
+// media_protocol_send_song_get_response @ 0xc11ebba  (thumb)
+
+void media_protocol_send_song_get_response(int param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  ushort uVar1;
+  ushort uVar2;
+  uint uVar3;
+  uint uVar4;
+  code *pcVar5;
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r7;
+  int unaff_r8;
+  
+  if (param_3 == 7) {
+    uVar3 = param_4 << 4;
+    *(int *)(unaff_r5 + 0x70) = *(int *)(unaff_r5 + 0x70) + param_1;
+    uVar1 = (ushort)uVar3 & 0xff;
+    *(short *)(unaff_r4 + 4) = *(short *)(unaff_r4 + 4) + 0xc;
+    uVar2 = *(short *)(unaff_r4 + 2) - 0xc;
+    *(char *)(unaff_r7 + 0x18) = (char)unaff_r8;
+    *(ushort *)(unaff_r4 + 2) = uVar2;
+    if ((uVar3 & 0xf0) <= (uint)uVar2) {
+      if (((int)((uint)*(byte *)(unaff_r5 + 0x9f) << 0x1f) < 0) &&
+         (uVar4 = *(uint *)(unaff_r5 + 0x5c) & 0xf, uVar4 != 0)) {
+        uVar1 = (ushort)(byte)((char)uVar4 + -0x10 + (char)uVar3);
+      }
+      *(ushort *)(unaff_r4 + 2) = uVar1;
+      pcVar5 = *(code **)(unaff_r5 + 0x1c4);
+      *(int *)(unaff_r7 + 0x1c) = unaff_r4;
+      (*pcVar5)(0x62,unaff_r7 + 0x18);
+      if ((-1 < (int)((uint)*(byte *)(unaff_r5 + 0x9f) << 0x1f)) &&
+         (unaff_r8 = func_0x0c44e0d0(), unaff_r8 == 0)) {
+        return;
+      }
+      goto LAB_0c11eba4;
+    }
+  }
+  FUN_0c10e620();
+  unaff_r8 = 3;
+LAB_0c11eba4:
+  *(undefined1 *)(unaff_r5 + 0x14) = 1;
+  *(char *)(unaff_r7 + 0x20) = (char)unaff_r8;
+  (**(code **)(unaff_r5 + 0x1c4))(0x60,unaff_r7 + 0x20);
+  return;
+}
+
+

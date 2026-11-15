@@ -1,1 +1,10 @@
-Ly8gcGFnZV9yZXN0b3JlX3N5c3RlbV9zZXR0aW5ncyBAIDB4YzM0M2IwZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcGFnZV9yZXN0b3JlX3N5c3RlbV9zZXR0aW5ncyh2b2lkKQoKewogIEZVTl8wYzM0MzM1YygpOwogIHJldHVybjsKfQoKCg==
+// page_restore_system_settings @ 0xc343b0e  (FUN_0c3a2658)
+
+void page_restore_system_settings(void)
+
+{
+  FUN_0c34335c();
+  return;
+}
+
+

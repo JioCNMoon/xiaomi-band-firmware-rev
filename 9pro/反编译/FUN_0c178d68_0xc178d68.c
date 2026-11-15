@@ -1,1 +1,101 @@
-Ly8gIEAgMHhjMTc4ZDY4ICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzE3OGQ2OCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIGludCBpVmFyMzsKICB1aW50IHVWYXI0OwogIGludCBpVmFyNTsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxOwogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjFfMDA7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMV8wMTsKICB1bmRlZmluZWQ0IHVWYXI2OwogIHVpbnQgdVZhcjc7CiAgaW50IGlWYXI4OwogIGludCBpVmFyOTsKICB1bmRlZmluZWQ4IHVWYXIxMDsKICB1bmRlZmluZWQ0ICppbl9zdGFja18wMDAwMDAwNDsKICBpbnQgaW5fc3RhY2tfMDAwMDAwMDg7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzQwIFsyOF07CiAgCiAgdVZhcjEwID0gZnVuY18weDBjMTU2NzY0KHBhcmFtXzEscGFyYW1fMiwqaW5fc3RhY2tfMDAwMDAwMDQsaW5fc3RhY2tfMDAwMDAwMDRbMV0pOwogIGlWYXI1ID0gKGludCkoKHVsb25nbG9uZyl1VmFyMTAgPj4gMHgyMCk7CiAgaVZhcjEgPSAoaW50KXVWYXIxMDsKICBpZiAoaVZhcjUgIT0gNikgewogICAgZnVuY18weDBjMTRlOTEwKHBhcmFtXzEsYXVTdGFja180MCwwKTsKICAgIGlWYXI4ID0gMDsKICAgIHVWYXI2ID0gZXh0cmFvdXRfcjE7CiAgICB3aGlsZSAoaVZhcjggPCAoaW50KSgqKHVpbnQgKikoaVZhcjEgKyA0KSAmIDB4N2ZmZmZmZmYpKSB7CiAgICAgIHVWYXIyID0gZnVuY18weDBjMTRiMDRjKGlWYXIxLGlWYXI4KTsKICAgICAgaWYgKHVWYXIyID09IDB4MjUpIHsKICAgICAgICB1VmFyMTAgPSBGVU5fMGMxNzhkMTgocGFyYW1fMSxpVmFyMSxpVmFyOCk7CiAgICAgICAgdVZhcjYgPSAodW5kZWZpbmVkNCkoKHVsb25nbG9uZyl1VmFyMTAgPj4gMHgyMCk7CiAgICAgICAgdVZhcjcgPSAodWludCl1VmFyMTA7CiAgICAgICAgaWYgKChpbnQpdVZhcjcgPCAwKSB7CkxBQl8wYzE3OGU4MDoKICAgICAgICAgIGZ1bmNfMHgwYzE0YzBkMChwYXJhbV8xLHVWYXI2LGlWYXIxLGlWYXI1KTsKICAgICAgICAgIGZ1bmNfMHgwYzE0YjAzOChhdVN0YWNrXzQwKTsKICAgICAgICAgIHJldHVybiAweDYwMDAwMDAwMDsKICAgICAgICB9CiAgICAgICAgaVZhcjkgPSBpVmFyOCArIDM7CiAgICAgICAgaWYgKChpbnQpdVZhcjcgPCAweDgwKSB7CiAgICAgICAgICBpZiAoKGluX3N0YWNrXzAwMDAwMDA4ID09IDApICYmCiAgICAgICAgICAgICAoaVZhcjMgPSBmdW5jXzB4MGM0MzQ5MjAoMHgyYzY2NTU5MCx1VmFyNywweGIpLCBpVmFyMyAhPSAwKSkgZ290byBMQUJfMGMxNzhkZjA7CiAgICAgICAgfQogICAgICAgIGVsc2UgewogICAgICAgICAgaWYgKHVWYXI3IC0gMHhjMCA8IDB4MjApIHsKICAgICAgICAgICAgaVZhcjggPSAweDgwOwogICAgICAgICAgICB1VmFyNyA9IHVWYXI3ICYgMHgxZjsKICAgICAgICAgICAgdVZhcjIgPSAxOwogICAgICAgICAgfQogICAgICAgICAgZWxzZSBpZiAodVZhcjcgLSAweGUwIDwgMHgxMCkgewogICAgICAgICAgICBpVmFyOCA9IDB4ODAwOwogICAgICAgICAgICB1VmFyNyA9IHVWYXI3ICYgMHhmOwogICAgICAgICAgICB1VmFyMiA9IDI7CiAgICAgICAgICB9CiAgICAgICAgICBlbHNlIGlmICh1VmFyNyAtIDB4ZjAgPCA4KSB7CiAgICAgICAgICAgIGlWYXI4ID0gMHgxMDAwMDsKICAgICAgICAgICAgdVZhcjcgPSB1VmFyNyAmIDc7CiAgICAgICAgICAgIHVWYXIyID0gMzsKICAgICAgICAgIH0KICAgICAgICAgIGVsc2UgewogICAgICAgICAgICB1VmFyNyA9IDA7CiAgICAgICAgICAgIGlWYXI4ID0gMTsKICAgICAgICAgICAgdVZhcjIgPSB1VmFyNzsKICAgICAgICAgIH0KICAgICAgICAgIHdoaWxlICh1VmFyMiAhPSAwKSB7CiAgICAgICAgICAgIHVWYXIxMCA9IEZVTl8wYzE3OGQxOChwYXJhbV8xLGlWYXIxLGlWYXI5KTsKICAgICAgICAgICAgdVZhcjYgPSAodW5kZWZpbmVkNCkoKHVsb25nbG9uZyl1VmFyMTAgPj4gMHgyMCk7CiAgICAgICAgICAgIHVWYXI0ID0gKHVpbnQpdVZhcjEwOwogICAgICAgICAgICBpZiAoKGludCl1VmFyNCA8IDApIGdvdG8gTEFCXzBjMTc4ZTgwOwogICAgICAgICAgICBpVmFyOSA9IGlWYXI5ICsgMzsKICAgICAgICAgICAgaWYgKCh1VmFyNCAmIDB4YzApICE9IDB4ODApIGdvdG8gTEFCXzBjMTc4ZTc4OwogICAgICAgICAgICB1VmFyNyA9IHVWYXI0ICYgMHgzZiB8IHVWYXI3IDw8IDY7CiAgICAgICAgICAgIHVWYXIyID0gdVZhcjIgLSAxOwogICAgICAgICAgfQogICAgICAgICAgaWYgKCgoKGludCl1VmFyNyA8IGlWYXI4KSB8fCAoMHgxMGZmZmYgPCAoaW50KXVWYXI3KSkgfHwgKHVWYXI3IC0gMHhkODAwIDwgMHg4MDApKSB7CkxBQl8wYzE3OGU3ODoKICAgICAgICAgICAgRlVOXzBjMTc4Y2VlKHBhcmFtXzEsMHgyYzY2NTU5Yyk7CiAgICAgICAgICAgIHVWYXI2ID0gZXh0cmFvdXRfcjFfMDE7CiAgICAgICAgICAgIGdvdG8gTEFCXzBjMTc4ZTgwOwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgICBlbHNlIHsKTEFCXzBjMTc4ZGYwOgogICAgICAgIHVWYXI3ID0gdVZhcjI7CiAgICAgICAgaVZhcjkgPSBpVmFyOCArIDE7CiAgICAgIH0KICAgICAgaVZhcjggPSBpVmFyOTsKICAgICAgZnVuY18weDBjMTRlNjA4KGF1U3RhY2tfNDAsdVZhcjcpOwogICAgICB1VmFyNiA9IGV4dHJhb3V0X3IxXzAwOwogICAgfQogICAgZnVuY18weDBjMTRjMGQwKHBhcmFtXzEsdVZhcjYsaVZhcjEsaVZhcjUpOwogICAgdVZhcjEwID0gZnVuY18weDBjMTRlZmIwKGF1U3RhY2tfNDApOwogIH0KICByZXR1cm4gdVZhcjEwOwp9CgoK
+//  @ 0xc178d68  (thumb)
+
+undefined8 FUN_0c178d68(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  int iVar5;
+  undefined4 extraout_r1;
+  undefined4 extraout_r1_00;
+  undefined4 extraout_r1_01;
+  undefined4 uVar6;
+  uint uVar7;
+  int iVar8;
+  int iVar9;
+  undefined8 uVar10;
+  undefined4 *in_stack_00000004;
+  int in_stack_00000008;
+  undefined1 auStack_40 [28];
+  
+  uVar10 = func_0x0c156764(param_1,param_2,*in_stack_00000004,in_stack_00000004[1]);
+  iVar5 = (int)((ulonglong)uVar10 >> 0x20);
+  iVar1 = (int)uVar10;
+  if (iVar5 != 6) {
+    func_0x0c14e910(param_1,auStack_40,0);
+    iVar8 = 0;
+    uVar6 = extraout_r1;
+    while (iVar8 < (int)(*(uint *)(iVar1 + 4) & 0x7fffffff)) {
+      uVar2 = func_0x0c14b04c(iVar1,iVar8);
+      if (uVar2 == 0x25) {
+        uVar10 = FUN_0c178d18(param_1,iVar1,iVar8);
+        uVar6 = (undefined4)((ulonglong)uVar10 >> 0x20);
+        uVar7 = (uint)uVar10;
+        if ((int)uVar7 < 0) {
+LAB_0c178e80:
+          func_0x0c14c0d0(param_1,uVar6,iVar1,iVar5);
+          func_0x0c14b038(auStack_40);
+          return 0x600000000;
+        }
+        iVar9 = iVar8 + 3;
+        if ((int)uVar7 < 0x80) {
+          if ((in_stack_00000008 == 0) &&
+             (iVar3 = func_0x0c434920(0x2c665590,uVar7,0xb), iVar3 != 0)) goto LAB_0c178df0;
+        }
+        else {
+          if (uVar7 - 0xc0 < 0x20) {
+            iVar8 = 0x80;
+            uVar7 = uVar7 & 0x1f;
+            uVar2 = 1;
+          }
+          else if (uVar7 - 0xe0 < 0x10) {
+            iVar8 = 0x800;
+            uVar7 = uVar7 & 0xf;
+            uVar2 = 2;
+          }
+          else if (uVar7 - 0xf0 < 8) {
+            iVar8 = 0x10000;
+            uVar7 = uVar7 & 7;
+            uVar2 = 3;
+          }
+          else {
+            uVar7 = 0;
+            iVar8 = 1;
+            uVar2 = uVar7;
+          }
+          while (uVar2 != 0) {
+            uVar10 = FUN_0c178d18(param_1,iVar1,iVar9);
+            uVar6 = (undefined4)((ulonglong)uVar10 >> 0x20);
+            uVar4 = (uint)uVar10;
+            if ((int)uVar4 < 0) goto LAB_0c178e80;
+            iVar9 = iVar9 + 3;
+            if ((uVar4 & 0xc0) != 0x80) goto LAB_0c178e78;
+            uVar7 = uVar4 & 0x3f | uVar7 << 6;
+            uVar2 = uVar2 - 1;
+          }
+          if ((((int)uVar7 < iVar8) || (0x10ffff < (int)uVar7)) || (uVar7 - 0xd800 < 0x800)) {
+LAB_0c178e78:
+            FUN_0c178cee(param_1,0x2c66559c);
+            uVar6 = extraout_r1_01;
+            goto LAB_0c178e80;
+          }
+        }
+      }
+      else {
+LAB_0c178df0:
+        uVar7 = uVar2;
+        iVar9 = iVar8 + 1;
+      }
+      iVar8 = iVar9;
+      func_0x0c14e608(auStack_40,uVar7);
+      uVar6 = extraout_r1_00;
+    }
+    func_0x0c14c0d0(param_1,uVar6,iVar1,iVar5);
+    uVar10 = func_0x0c14efb0(auStack_40);
+  }
+  return uVar10;
+}
+
+

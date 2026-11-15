@@ -1,1 +1,10 @@
-Ly8gZHJhd19yaW5nIEAgMHhjOWY0NzQ0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkcmF3X3JpbmcodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHNpbGVudF9vdGFfY29uZGl0aW9uX2NoZWNrKHBhcmFtXzEsMHhjYTVmZjJkKTsKICByZXR1cm47Cn0KCgo=
+// draw_ring @ 0xc9f4744  (FUN_0c3a2658)
+
+void draw_ring(undefined4 param_1)
+
+{
+  silent_ota_condition_check(param_1,0xca5ff2d);
+  return;
+}
+
+

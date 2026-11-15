@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMWU2OTYwICAodGh1bWIpCgp2b2lkIEZVTl8wYzFlNjk2MChmbG9hdCBwYXJhbV8xLGZsb2F0IHBhcmFtXzIsc2hvcnQgKnBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIHNob3J0IHNWYXIyOwogIGZsb2F0IGZWYXIzOwogIAogIGZWYXIzID0gKGZsb2F0KShsb25nbG9uZykoaW50KSpwYXJhbV8zOwogIGlmIChmVmFyMyA9PSBwYXJhbV8xIHx8IGZWYXIzIDwgcGFyYW1fMSAhPSAoTkFOKGZWYXIzKSB8fCBOQU4ocGFyYW1fMSkpKSB7CiAgICBzVmFyMiA9IHBhcmFtXzNbMl07CiAgICBpVmFyMSA9ICh1aW50KSgoZmxvYXQpKGxvbmdsb25nKShpbnQpc1ZhcjIgPCBwYXJhbV8xKSA8PCAweDFmOwogICAgaWYgKGlWYXIxIDwgMCkgewogICAgICBzVmFyMiA9IChzaG9ydCkoaW50KXBhcmFtXzE7CiAgICB9CiAgICBpZiAoaVZhcjEgPCAwKSB7CiAgICAgIHBhcmFtXzNbMl0gPSBzVmFyMjsKICAgIH0KICB9CiAgZWxzZSB7CiAgICAqcGFyYW1fMyA9IChzaG9ydCkoaW50KXBhcmFtXzE7CiAgfQogIGZWYXIzID0gKGZsb2F0KShsb25nbG9uZykoaW50KXBhcmFtXzNbMV07CiAgaWYgKGZWYXIzID09IHBhcmFtXzIgfHwgZlZhcjMgPCBwYXJhbV8yICE9IChOQU4oZlZhcjMpIHx8IE5BTihwYXJhbV8yKSkpIHsKICAgIHNWYXIyID0gcGFyYW1fM1szXTsKICAgIGZWYXIzID0gKGZsb2F0KShsb25nbG9uZykoaW50KXNWYXIyOwogICAgaWYgKHBhcmFtXzIgIT0gZlZhcjMgJiYgcGFyYW1fMiA8IGZWYXIzID09IChOQU4ocGFyYW1fMikgfHwgTkFOKGZWYXIzKSkpIHsKICAgICAgc1ZhcjIgPSAoc2hvcnQpKGludClwYXJhbV8yOwogICAgfQogICAgaWYgKHBhcmFtXzIgIT0gZlZhcjMgJiYgcGFyYW1fMiA8IGZWYXIzID09IChOQU4ocGFyYW1fMikgfHwgTkFOKGZWYXIzKSkpIHsKICAgICAgcGFyYW1fM1szXSA9IHNWYXIyOwogICAgfQogIH0KICBlbHNlIHsKICAgIHBhcmFtXzNbMV0gPSAoc2hvcnQpKGludClwYXJhbV8yOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc1e6960  (thumb)
+
+void FUN_0c1e6960(float param_1,float param_2,short *param_3)
+
+{
+  int iVar1;
+  short sVar2;
+  float fVar3;
+  
+  fVar3 = (float)(longlong)(int)*param_3;
+  if (fVar3 == param_1 || fVar3 < param_1 != (NAN(fVar3) || NAN(param_1))) {
+    sVar2 = param_3[2];
+    iVar1 = (uint)((float)(longlong)(int)sVar2 < param_1) << 0x1f;
+    if (iVar1 < 0) {
+      sVar2 = (short)(int)param_1;
+    }
+    if (iVar1 < 0) {
+      param_3[2] = sVar2;
+    }
+  }
+  else {
+    *param_3 = (short)(int)param_1;
+  }
+  fVar3 = (float)(longlong)(int)param_3[1];
+  if (fVar3 == param_2 || fVar3 < param_2 != (NAN(fVar3) || NAN(param_2))) {
+    sVar2 = param_3[3];
+    fVar3 = (float)(longlong)(int)sVar2;
+    if (param_2 != fVar3 && param_2 < fVar3 == (NAN(param_2) || NAN(fVar3))) {
+      sVar2 = (short)(int)param_2;
+    }
+    if (param_2 != fVar3 && param_2 < fVar3 == (NAN(param_2) || NAN(fVar3))) {
+      param_3[3] = sVar2;
+    }
+  }
+  else {
+    param_3[1] = (short)(int)param_2;
+  }
+  return;
+}
+
+

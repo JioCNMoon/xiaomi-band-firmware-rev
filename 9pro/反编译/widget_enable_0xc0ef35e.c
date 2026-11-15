@@ -1,1 +1,9 @@
-Ly8gd2lkZ2V0X2VuYWJsZSBAIDB4YzBlZjM1ZSAgKHRodW1iKQoKdm9pZCB3aWRnZXRfZW5hYmxlKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// widget_enable @ 0xc0ef35e  (thumb)
+
+void widget_enable(void)
+
+{
+  return;
+}
+
+

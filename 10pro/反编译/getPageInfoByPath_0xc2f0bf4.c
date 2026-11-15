@@ -1,1 +1,35 @@
-Ly8gZ2V0UGFnZUluZm9CeVBhdGggQCAweGMyZjBiZjQgIChGVU5fMGMzYTI2NTgpCgpjaGFyIGdldFBhZ2VJbmZvQnlQYXRoKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMix1bmRlZmluZWQyIHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80CiAgICAgICAgICAgICAgICAgICAgICAsdXNob3J0IHBhcmFtXzUpCgp7CiAgY2hhciBjVmFyMTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMmQ0IFsxMl07CiAgY2hhciBjU3RhY2tfMmM4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI5ODsKICB1bmRlZmluZWQ0IHVTdGFja18yOTQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjkwOwogIHVuZGVmaW5lZDIgdVN0YWNrXzI4YzsKICB1bmRlZmluZWQyIHVTdGFja18yOGE7CiAgdXNob3J0IHVTdGFja18yODg7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzI4NiBbNjMwXTsKICAKICBpZiAoKHBhcmFtXzEgIT0gKHVuZGVmaW5lZDQgKikweDApICYmIChwYXJhbV81IDwgMHgyMDMpKSB7CiAgICB1U3RhY2tfMjkwID0gKnBhcmFtXzI7CiAgICB1U3RhY2tfMjk4ID0gcGFyYW1fMVsyXTsKICAgIHVTdGFja18yOGMgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDEpOwogICAgdVN0YWNrXzI5NCA9IDA7CiAgICB1U3RhY2tfMjg4ID0gcGFyYW1fNTsKICAgIHVTdGFja18yOGEgPSBwYXJhbV8zOwogICAgZnVuY18weDBjNGM4ZGIwKGF1U3RhY2tfMjg2LHBhcmFtXzQscGFyYW1fNSk7CiAgICBjVmFyMSA9IGZ1bmNfMHgwYzJlYzQ3YygqcGFyYW1fMSxhdVN0YWNrXzJkNCwweDkxKTsKICAgIGlmIChjVmFyMSA9PSAnXDAnKSB7CiAgICAgIGNWYXIxID0gY1N0YWNrXzJjODsKICAgIH0KICAgIHJldHVybiBjVmFyMTsKICB9CiAgcmV0dXJuICdcYSc7Cn0KCgo=
+// getPageInfoByPath @ 0xc2f0bf4  (FUN_0c3a2658)
+
+char getPageInfoByPath(undefined4 *param_1,undefined4 *param_2,undefined2 param_3,undefined4 param_4
+                      ,ushort param_5)
+
+{
+  char cVar1;
+  undefined1 auStack_2d4 [12];
+  char cStack_2c8;
+  undefined4 uStack_298;
+  undefined4 uStack_294;
+  undefined4 uStack_290;
+  undefined2 uStack_28c;
+  undefined2 uStack_28a;
+  ushort uStack_288;
+  undefined1 auStack_286 [630];
+  
+  if ((param_1 != (undefined4 *)0x0) && (param_5 < 0x203)) {
+    uStack_290 = *param_2;
+    uStack_298 = param_1[2];
+    uStack_28c = *(undefined2 *)(param_2 + 1);
+    uStack_294 = 0;
+    uStack_288 = param_5;
+    uStack_28a = param_3;
+    func_0x0c4c8db0(auStack_286,param_4,param_5);
+    cVar1 = func_0x0c2ec47c(*param_1,auStack_2d4,0x91);
+    if (cVar1 == '\0') {
+      cVar1 = cStack_2c8;
+    }
+    return cVar1;
+  }
+  return '\a';
+}
+
+

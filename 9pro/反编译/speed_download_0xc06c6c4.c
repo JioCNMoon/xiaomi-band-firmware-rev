@@ -1,1 +1,12 @@
-Ly8gc3BlZWRfZG93bmxvYWQgQCAweGMwNmM2YzQgICh0aHVtYikKCnVpbnQgc3BlZWRfZG93bmxvYWQodW5kZWZpbmVkNCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgaWYgKHBhcmFtXzIgPCAweDgwKSB7CiAgICBwYXJhbV8zID0gcGFyYW1fMiAmIDB4ZmY7CiAgfQogIHJldHVybiBwYXJhbV8zOwp9CgoK
+// speed_download @ 0xc06c6c4  (thumb)
+
+uint speed_download(undefined4 param_1,uint param_2,uint param_3)
+
+{
+  if (param_2 < 0x80) {
+    param_3 = param_2 & 0xff;
+  }
+  return param_3;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gYWxpZ25fdG8gQCAweGM3ZDZhYTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFsaWduX3RvKHZvaWQpCgp7CiAgZnVuY18weDBjMjBmZjk4KCk7CiAgcmV0dXJuOwp9CgoK
+// align_to @ 0xc7d6aa0  (FUN_0c3a2658)
+
+void align_to(void)
+
+{
+  func_0x0c20ff98();
+  return;
+}
+
+

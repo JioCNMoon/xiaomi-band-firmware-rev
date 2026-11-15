@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjNDVkMjY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ1ZDI2NChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIAogIHVWYXIzID0gKCh1aW50KSoodXNob3J0ICopKHBhcmFtXzEgKyAweDIyKSA8PCAweDE3KSA+PiAweDFhOwogIGZvciAodVZhcjIgPSAwOyB1VmFyMiA8IHVWYXIzOyB1VmFyMiA9IHVWYXIyICsgMSkgewogICAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKSArIHVWYXIyICogODsKICAgIGlmICgoKGludCkoKHVpbnQpKihieXRlICopKGlWYXIxICsgNykgPDwgMHgxZikgPCAwKSAmJiAoKCoodWludCAqKShpVmFyMSArIDQpICYgMHhmZmZmZmYpID09IDApKQogICAgZ290byBMQUJfMGM0NWQyOGM7CiAgfQogIGlmICh1VmFyMiAhPSB1VmFyMykgewpMQUJfMGM0NWQyOGM6CiAgICBmdW5jXzB4MGM0NzQzY2MoKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweGMpICsgdVZhcjIgKiA4KSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc45d264  (thumb)
+
+void FUN_0c45d264(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar3 = ((uint)*(ushort *)(param_1 + 0x22) << 0x17) >> 0x1a;
+  for (uVar2 = 0; uVar2 < uVar3; uVar2 = uVar2 + 1) {
+    iVar1 = *(int *)(param_1 + 0xc) + uVar2 * 8;
+    if (((int)((uint)*(byte *)(iVar1 + 7) << 0x1f) < 0) && ((*(uint *)(iVar1 + 4) & 0xffffff) == 0))
+    goto LAB_0c45d28c;
+  }
+  if (uVar2 != uVar3) {
+LAB_0c45d28c:
+    func_0x0c4743cc(*(undefined4 *)(*(int *)(param_1 + 0xc) + uVar2 * 8));
+  }
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gbXVzaWNDb250cm9sbGVyIEAgMHhjODY1OTQ4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBtdXNpY0NvbnRyb2xsZXIodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIEZVTl8wYzg2NThkOCgpOwogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MjgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// musicController @ 0xc865948  (FUN_0c3a2658)
+
+undefined4 musicController(undefined4 param_1)
+
+{
+  FUN_0c8658d8();
+  func_0x0c688864(param_1,0x28);
+  return param_1;
+}
+
+

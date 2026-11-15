@@ -1,1 +1,12 @@
-Ly8gZW5kX2J0bl9jbGlja19oYW5kbGVyIEAgMHhjMTBhMTIwICAodGh1bWIpCgp1aW50IGVuZF9idG5fY2xpY2tfaGFuZGxlcih2b2lkKQoKewogIGludCBpbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgcmV0dXJuICh1aW50KSh1bmFmZl9yNCArIGluX3IzKSA+PiAxMDsKfQoKCg==
+// end_btn_click_handler @ 0xc10a120  (thumb)
+
+uint end_btn_click_handler(void)
+
+{
+  int in_r3;
+  int unaff_r4;
+  
+  return (uint)(unaff_r4 + in_r3) >> 10;
+}
+
+

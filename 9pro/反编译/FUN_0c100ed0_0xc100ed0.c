@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMTAwZWQwICAodGh1bWIpCgp1aW50IEZVTl8wYzEwMGVkMCh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIAogIHVWYXIzID0gMDsKICBkbyB7CiAgICB1VmFyMSA9IEZVTl8wYzEwMGVhMChwYXJhbV8xKTsKICAgIHVWYXIyID0gdVZhcjE7CiAgICBpZiAocGFyYW1fMiA+PiA3IDw9IHVWYXIzKSB7CiAgICAgIHVWYXIxID0gRlVOXzBjMTAwZTIwKHBhcmFtXzEsMHgyYzY0YjU0ZCk7CiAgICB9CiAgICB1VmFyMyA9IHVWYXIxICYgMHg3ZiB8IHVWYXIzIDw8IDc7CiAgfSB3aGlsZSAoLTEgPCAoaW50KSh1VmFyMiA8PCAweDE4KSk7CiAgcmV0dXJuIHVWYXIzOwp9CgoK
+//  @ 0xc100ed0  (thumb)
+
+uint FUN_0c100ed0(undefined4 param_1,uint param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar3 = 0;
+  do {
+    uVar1 = FUN_0c100ea0(param_1);
+    uVar2 = uVar1;
+    if (param_2 >> 7 <= uVar3) {
+      uVar1 = FUN_0c100e20(param_1,0x2c64b54d);
+    }
+    uVar3 = uVar1 & 0x7f | uVar3 << 7;
+  } while (-1 < (int)(uVar2 << 0x18));
+  return uVar3;
+}
+
+

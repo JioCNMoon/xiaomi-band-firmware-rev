@@ -1,1 +1,21 @@
-Ly8gZmV0Y2hfZGF0YV90b19jYXRlZ29yeV9saXN0IEAgMHhjMTBlNGE0ICAodGh1bWIpCgp1c2hvcnQgZmV0Y2hfZGF0YV90b19jYXRlZ29yeV9saXN0KHZvaWQpCgp7CiAgdXNob3J0IHVWYXIxOwogIAogIHVWYXIxID0gdVJhbTIwMGJjOTgwOwogIGlmICgoKHVSYW0yMDBiYzk4MCAhPSAwKSAmJiAodVZhcjEgPSAodXNob3J0KSooYnl0ZSAqKShpUmFtMjAwYmM5N2MgKyAyKSwgdVZhcjEgIT0gMCkpICYmCiAgICAgKHVWYXIxID0gKHVzaG9ydCkqKGJ5dGUgKikoaVJhbTIwMGJjOTdjICsgMyksIHVWYXIxICE9IDkpKSB7CiAgICBpZiAodVZhcjEgPT0gMCkgewogICAgICB1VmFyMSA9IDA7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjEgPSAweGZmOwogICAgfQogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// fetch_data_to_category_list @ 0xc10e4a4  (thumb)
+
+ushort fetch_data_to_category_list(void)
+
+{
+  ushort uVar1;
+  
+  uVar1 = uRam200bc980;
+  if (((uRam200bc980 != 0) && (uVar1 = (ushort)*(byte *)(iRam200bc97c + 2), uVar1 != 0)) &&
+     (uVar1 = (ushort)*(byte *)(iRam200bc97c + 3), uVar1 != 9)) {
+    if (uVar1 == 0) {
+      uVar1 = 0;
+    }
+    else {
+      uVar1 = 0xff;
+    }
+  }
+  return uVar1;
+}
+
+

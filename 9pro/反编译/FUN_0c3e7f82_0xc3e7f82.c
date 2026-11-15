@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjM2U3ZjgyICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNlN2Y4Mih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICAKICBGVU5fMGMzZTc3MjAocGFyYW1fMSwxLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICB1VmFyMSA9IGZ1bmNfMHgwYzFjMDc1ZSgpOwogIGZ1bmNfMHgwYzEwNzU0MChwYXJhbV8xLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCksKGludCl1VmFyMSwwKTsKICByZXR1cm4gMTsKfQoKCg==
+//  @ 0xc3e7f82  (thumb)
+
+undefined4 FUN_0c3e7f82(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined8 uVar1;
+  
+  FUN_0c3e7720(param_1,1,param_3,param_4,param_4);
+  uVar1 = func_0x0c1c075e();
+  func_0x0c107540(param_1,(int)((ulonglong)uVar1 >> 0x20),(int)uVar1,0);
+  return 1;
+}
+
+

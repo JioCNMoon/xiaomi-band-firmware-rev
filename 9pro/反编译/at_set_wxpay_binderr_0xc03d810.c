@@ -1,1 +1,10 @@
-Ly8gYXRfc2V0X3d4cGF5X2JpbmRlcnIgQCAweGMwM2Q4MTAgICh0aHVtYikKCnZvaWQgYXRfc2V0X3d4cGF5X2JpbmRlcnIodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBGVU5fMGMwM2Q1YzQocGFyYW1fMSwwLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// at_set_wxpay_binderr @ 0xc03d810  (thumb)
+
+void at_set_wxpay_binderr(undefined4 param_1,undefined4 param_2)
+
+{
+  FUN_0c03d5c4(param_1,0,param_2);
+  return;
+}
+
+

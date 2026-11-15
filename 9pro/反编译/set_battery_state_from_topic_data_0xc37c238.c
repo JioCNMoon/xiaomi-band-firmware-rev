@@ -1,1 +1,9 @@
-Ly8gc2V0X2JhdHRlcnlfc3RhdGVfZnJvbV90b3BpY19kYXRhIEAgMHhjMzdjMjM4ICAodGh1bWIpCgp2b2lkIHNldF9iYXR0ZXJ5X3N0YXRlX2Zyb21fdG9waWNfZGF0YSh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// set_battery_state_from_topic_data @ 0xc37c238  (thumb)
+
+void set_battery_state_from_topic_data(void)
+
+{
+  return;
+}
+
+

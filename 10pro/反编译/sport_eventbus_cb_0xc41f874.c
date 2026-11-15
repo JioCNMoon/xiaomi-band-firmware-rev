@@ -1,1 +1,17 @@
-Ly8gc3BvcnRfZXZlbnRidXNfY2IgQCAweGM0MWY4NzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNwb3J0X2V2ZW50YnVzX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0YzgyMTAoKTsKICBmdW5jXzB4MGM0YzgzMTAocGFyYW1fMSk7CiAgaWYgKGlWYXIxICE9IDcpIHsKICAgIHJldHVybjsKICB9CiAgY2xvY2tfZXZlbnRidXNfY2IoKTsKICByZXR1cm47Cn0KCgo=
+// sport_eventbus_cb @ 0xc41f874  (FUN_0c3a2658)
+
+void sport_eventbus_cb(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8210();
+  func_0x0c4c8310(param_1);
+  if (iVar1 != 7) {
+    return;
+  }
+  clock_eventbus_cb();
+  return;
+}
+
+

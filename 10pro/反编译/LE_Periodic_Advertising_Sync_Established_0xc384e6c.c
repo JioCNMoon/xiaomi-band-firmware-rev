@@ -1,1 +1,17 @@
-Ly8gTEVfUGVyaW9kaWNfQWR2ZXJ0aXNpbmdfU3luY19Fc3RhYmxpc2hlZCBAIDB4YzM4NGU2YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgTEVfUGVyaW9kaWNfQWR2ZXJ0aXNpbmdfU3luY19Fc3RhYmxpc2hlZChpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDggdVZhcjI7CiAgCiAgaVZhcjEgPSAqKGludCAqKSgqcGFyYW1fMSArIC0weDRjKTsKICB1VmFyMiA9ICgqKihjb2RlICoqKSgqKGludCAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMSkgKyAweDEwKSkoKGludClwYXJhbV8xICsgaVZhcjEpOwogIGlWYXIxID0gKGludClwYXJhbV8xICsgaVZhcjEgKyAqKGludCAqKSgqKGludCAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMSkgKyAtMHhjKTsKICBmdW5jXzB4MGMxMTA1MjQoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgzNCksKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKSwKICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQyICopKGlWYXIxICsgMHg5NiksMCwwKTsKICByZXR1cm4gKGludCl1VmFyMjsKfQoKCg==
+// LE_Periodic_Advertising_Sync_Established @ 0xc384e6c  (FUN_0c3a2658)
+
+undefined4 LE_Periodic_Advertising_Sync_Established(int *param_1)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  iVar1 = *(int *)(*param_1 + -0x4c);
+  uVar2 = (**(code **)(*(int *)((int)param_1 + iVar1) + 0x10))((int)param_1 + iVar1);
+  iVar1 = (int)param_1 + iVar1 + *(int *)(*(int *)((int)param_1 + iVar1) + -0xc);
+  func_0x0c110524(*(undefined4 *)(iVar1 + 0x34),(int)((ulonglong)uVar2 >> 0x20),
+                  *(undefined2 *)(iVar1 + 0x96),0,0);
+  return (int)uVar2;
+}
+
+

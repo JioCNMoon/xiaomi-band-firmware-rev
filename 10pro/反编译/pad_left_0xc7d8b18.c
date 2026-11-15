@@ -1,1 +1,11 @@
-Ly8gcGFkX2xlZnQgQCAweGM3ZDhiMTggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogcGFkX2xlZnQodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkYTY5YjQ7CiAgZnVuY18weDBjMTVjYTU0KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// pad_left @ 0xc7d8b18  (FUN_0c3a2658)
+
+undefined4 * pad_left(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda69b4;
+  func_0x0c15ca54();
+  return param_1;
+}
+
+

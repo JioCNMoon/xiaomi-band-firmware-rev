@@ -1,1 +1,32 @@
-Ly8gRlVOXzBjMGFkNjYwIEAgMHhjMGFkNjYwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMwYWQ2NjAoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGNvZGUgKnBjVmFyMzsKICB1bmRlZmluZWQ0IHVTdGFja18yODsKICB1bmRlZmluZWQxIGF1U3RhY2tfMjQgWzRdOwogIHVuZGVmaW5lZDIgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDIgdVN0YWNrXzFlOwogIAogIHBjVmFyMyA9ICooY29kZSAqKikoKihpbnQgKikocGFyYW1fMSArIDB4MTgpICsgMHgyNCk7CiAgaWYgKHBjVmFyMyAhPSAoY29kZSAqKTB4MCkgewogICAgdVN0YWNrXzI4ID0gMDsKICAgIGlWYXIxID0gKCpwY1ZhcjMpKHBhcmFtXzEscGFyYW1fMyxwYXJhbV80LCZ1U3RhY2tfMjgsCiAgICAgICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTgpICsgMHgyOCkpOwogICAgaWYgKChpVmFyMSAhPSAwKSAmJiAoaVZhcjIgPSBoWkYoaVZhcjEsYXVTdGFja18yNCksIGlWYXIyID09IDEpKSB7CiAgICAgICooc2hvcnQgKikocGFyYW1fMiArIDB4YykgPSAoc2hvcnQpdVN0YWNrXzI4OwogICAgICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDEwKSA9IDA7CiAgICAgICoodXNob3J0ICopKHBhcmFtXzIgKyAweGUpID0gKih1c2hvcnQgKikocGFyYW1fMiArIDB4ZSkgJiAweGZlMDAgfCA5OwogICAgICAqKGludCAqKShwYXJhbV8yICsgMHgxMCkgPSBpVmFyMTsKICAgICAgKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyA4KSA9IHVTdGFja18xZTsKICAgICAgKih1aW50ICopKHBhcmFtXzIgKyA0KSA9IENPTkNBVDIyKHVTdGFja18yMCx1U3RhY2tfMjApOwogICAgICByZXR1cm4gMTsKICAgIH0KICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// FUN_0c0ad660 @ 0xc0ad660  (FUN_0c3a2658)
+
+undefined4 FUN_0c0ad660(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  code *pcVar3;
+  undefined4 uStack_28;
+  undefined1 auStack_24 [4];
+  undefined2 uStack_20;
+  undefined2 uStack_1e;
+  
+  pcVar3 = *(code **)(*(int *)(param_1 + 0x18) + 0x24);
+  if (pcVar3 != (code *)0x0) {
+    uStack_28 = 0;
+    iVar1 = (*pcVar3)(param_1,param_3,param_4,&uStack_28,
+                      *(undefined4 *)(*(int *)(param_1 + 0x18) + 0x28));
+    if ((iVar1 != 0) && (iVar2 = hZF(iVar1,auStack_24), iVar2 == 1)) {
+      *(short *)(param_2 + 0xc) = (short)uStack_28;
+      *(undefined2 *)(param_2 + 10) = 0;
+      *(ushort *)(param_2 + 0xe) = *(ushort *)(param_2 + 0xe) & 0xfe00 | 9;
+      *(int *)(param_2 + 0x10) = iVar1;
+      *(undefined2 *)(param_2 + 8) = uStack_1e;
+      *(uint *)(param_2 + 4) = CONCAT22(uStack_20,uStack_20);
+      return 1;
+    }
+  }
+  return 0;
+}
+
+

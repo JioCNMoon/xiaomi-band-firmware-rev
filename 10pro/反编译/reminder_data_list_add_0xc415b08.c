@@ -1,1 +1,36 @@
-Ly8gcmVtaW5kZXJfZGF0YV9saXN0X2FkZCBAIDB4YzQxNWIwOCAgKEZVTl8wYzNhMjY1OCkKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCByZW1pbmRlcl9kYXRhX2xpc3RfYWRkKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0ICpleHRyYW91dF9yMTsKICB1bmRlZmluZWQ0IHVuYWZmX3I2OwogIHVuZGVmaW5lZDEgYXVTdGFja19iOCBbNF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfYjQ7CiAgdW5kZWZpbmVkMSB1U3RhY2tfYjA7CiAgdW5kZWZpbmVkMiAqcHVTdGFja19hYzsKICAKICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYjhlYmI4LDB4MmNiOGU4ODQsMHgyY2QxYzFkNCxwYXJhbV8yKTsKICBmdW5jXzB4MGM0Yzg5ODAoJnVTdGFja19iNCwwLDB4YTQpOwogIHVTdGFja19iNCA9IDB4OTAwMDc7CiAgdVN0YWNrX2IwID0gMjsKICBwdVN0YWNrX2FjID0gKHVuZGVmaW5lZDIgKilmdW5jXzB4MGMxMzkwM2MocGFyYW1fMiArIDQpOwogIGlmIChwdVN0YWNrX2FjICE9ICh1bmRlZmluZWQyICopMHgwKSB7CiAgICAqcHVTdGFja19hYyA9IChzaG9ydClwYXJhbV8yOwogICAgZnVuY18weDBjNGM4ZGIwKHB1U3RhY2tfYWMgKyAxLHBhcmFtXzEscGFyYW1fMik7CiAgICBmdW5jXzB4MGM5ZTUyZGMoJnVTdGFja19iNCwwKTsKICAgIGZ1bmNfMHgwYzEzOGZmOChwdVN0YWNrX2FjKTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMTI0MTgwKDB4MmNiOGViZGMsMHgxNWMpOwogICpleHRyYW91dF9yMSA9IHB1U3RhY2tfYWM7CiAgZXh0cmFvdXRfcjFbMV0gPSBwYXJhbV8yOwogIGV4dHJhb3V0X3IxWzJdID0gdW5hZmZfcjY7CiAgZXh0cmFvdXRfcjFbM10gPSBhdVN0YWNrX2I4OwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// reminder_data_list_add @ 0xc415b08  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void reminder_data_list_add(undefined4 param_1,int param_2)
+
+{
+  undefined4 *extraout_r1;
+  undefined4 unaff_r6;
+  undefined1 auStack_b8 [4];
+  undefined4 uStack_b4;
+  undefined1 uStack_b0;
+  undefined2 *puStack_ac;
+  
+  func_0x0c130d20(4,0x2cb8ebb8,0x2cb8e884,0x2cd1c1d4,param_2);
+  func_0x0c4c8980(&uStack_b4,0,0xa4);
+  uStack_b4 = 0x90007;
+  uStack_b0 = 2;
+  puStack_ac = (undefined2 *)func_0x0c13903c(param_2 + 4);
+  if (puStack_ac != (undefined2 *)0x0) {
+    *puStack_ac = (short)param_2;
+    func_0x0c4c8db0(puStack_ac + 1,param_1,param_2);
+    func_0x0c9e52dc(&uStack_b4,0);
+    func_0x0c138ff8(puStack_ac);
+    return;
+  }
+  func_0x0c124180(0x2cb8ebdc,0x15c);
+  *extraout_r1 = puStack_ac;
+  extraout_r1[1] = param_2;
+  extraout_r1[2] = unaff_r6;
+  extraout_r1[3] = auStack_b8;
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

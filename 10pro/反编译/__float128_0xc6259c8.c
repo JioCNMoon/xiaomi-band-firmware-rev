@@ -1,1 +1,17 @@
-Ly8gX19mbG9hdDEyOCBAIDB4YzYyNTljOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgX19mbG9hdDEyOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNjBjMTYwKHBhcmFtXzEsMSwweDJjYzA1Yjk0LHBhcmFtXzQscGFyYW1fNCk7CiAgaWYgKHB1VmFyMVsxXSAhPSAwKSB7CiAgICBmdW5jXzB4MGM2MDllN2MocGFyYW1fMSwweDJjYzA1YmZjLCpwdVZhcjEpOwogICAgcmV0dXJuIDE7CiAgfQogIHdvbWVuX2hlYWx0aF93cml0ZV9zZWN0aW9ucyhwYXJhbV8xLDB4MmNjMDViZWMpOwogIHJldHVybiAxOwp9CgoK
+// __float128 @ 0xc6259c8  (FUN_0c3a2658)
+
+undefined4 __float128(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c60c160(param_1,1,0x2cc05b94,param_4,param_4);
+  if (puVar1[1] != 0) {
+    func_0x0c609e7c(param_1,0x2cc05bfc,*puVar1);
+    return 1;
+  }
+  women_health_write_sections(param_1,0x2cc05bec);
+  return 1;
+}
+
+

@@ -1,1 +1,39 @@
-Ly8gRlVOXzBjMDc5Y2Q0IEAgMHhjMDc5Y2Q0ICAoRlVOXzBjM2EyNjU4KQoKdWludCBGVU5fMGMwNzljZDQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDQgdVN0YWNrXzMwOwogIGJ5dGUgYlN0YWNrXzJjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIAogIGlWYXIxID0gZnVuY18weDBjMDc2MWQ0KHBhcmFtXzEsMik7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIHVTdGFja18yNCA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyMCk7CiAgICB1U3RhY2tfMjAgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQpOwogICAgdVN0YWNrXzFjID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI4KTsKICAgIHVTdGFja18yOCA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxYyk7CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDgpICE9IDApIHsKICAgICAgZnVuY18weDBjMGE3N2NjKCZ1U3RhY2tfMjgsKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MjgpKTsKICAgIH0KICAgIHVWYXIyID0gZnVuY18weDBjMGE3OWYwKCZ1U3RhY2tfMjgscGFyYW1fMiwwKTsKICAgIGlmICh1VmFyMiAhPSAwKSB7CiAgICAgIGlWYXIxID0gZnVuY18weDBjMDc2MWQ0KHBhcmFtXzEsMHgxMDAwMCk7CiAgICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgICAgcmV0dXJuIHVWYXIyOwogICAgICB9CiAgICAgIGJTdGFja18yYyA9IDE7CiAgICAgIHVTdGFja18zMCA9IHBhcmFtXzI7CiAgICAgIGZ1bmNfMHgwYzBjN2RkMChwYXJhbV8xLDB4MTMsJnVTdGFja18zMCk7CiAgICAgIHJldHVybiAodWludCliU3RhY2tfMmM7CiAgICB9CiAgfQogIHJldHVybiAwOwp9CgoK
+// FUN_0c079cd4 @ 0xc079cd4  (FUN_0c3a2658)
+
+uint FUN_0c079cd4(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined4 uStack_30;
+  byte bStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  iVar1 = func_0x0c0761d4(param_1,2);
+  if (iVar1 != 0) {
+    uStack_24 = *(undefined4 *)(param_1 + 0x20);
+    uStack_20 = *(undefined4 *)(param_1 + 0x24);
+    uStack_1c = *(undefined4 *)(param_1 + 0x28);
+    uStack_28 = *(undefined4 *)(param_1 + 0x1c);
+    if (*(int *)(param_1 + 8) != 0) {
+      func_0x0c0a77cc(&uStack_28,*(undefined4 *)(*(int *)(param_1 + 8) + 0x28));
+    }
+    uVar2 = func_0x0c0a79f0(&uStack_28,param_2,0);
+    if (uVar2 != 0) {
+      iVar1 = func_0x0c0761d4(param_1,0x10000);
+      if (iVar1 == 0) {
+        return uVar2;
+      }
+      bStack_2c = 1;
+      uStack_30 = param_2;
+      func_0x0c0c7dd0(param_1,0x13,&uStack_30);
+      return (uint)bStack_2c;
+    }
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,48 @@
-Ly8gbW90b3JfdGVzdCBAIDB4YzFjNzQ3YSAgKHRodW1iKQoKdW5kZWZpbmVkNCBtb3Rvcl90ZXN0KGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGJ5dGUgYlZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBjaGFyIGNWYXIzOwogIHNob3J0IHNWYXI0OwogIGludCBpVmFyNTsKICBpbnQgaVZhcjY7CiAgYm9vbCBiVmFyNzsKICAKICBpVmFyNiA9IHBhcmFtXzIgKiAweGMgKyBwYXJhbV8xOwogIGJWYXIxID0gKiooYnl0ZSAqKikoaVZhcjYgKyA0KTsKICBpZiAoYlZhcjEgPT0gMCkgewpMQUJfMGMxYzc0Yzg6CiAgICB1VmFyMiA9IDA7CiAgfQogIGVsc2UgewogICAgY1ZhcjMgPSBiVmFyMSAtIDB4MjA7CiAgICBpVmFyNSA9IHBhcmFtXzEgKyBwYXJhbV8zICogMHhjOwogICAgaWYgKDB4M2YgPCAoYnl0ZSkoYlZhcjEgLSAweDIwKSkgewogICAgICBpZiAoMHgxZiA8IGJWYXIxKSB7CiAgICAgICAgKih1bmRlZmluZWQxICopKGlWYXI1ICsgMHhiKSA9IDB4ZmY7CiAgICAgICAgZ290byBMQUJfMGMxYzc0Yzg7CiAgICAgIH0KICAgICAgY1ZhcjMgPSBiVmFyMSArIDB4NDA7CiAgICB9CiAgICAqKGNoYXIgKikoaVZhcjUgKyAweGIpID0gY1ZhcjM7CiAgICAqKGludCAqKShwYXJhbV8xICsgcGFyYW1fMyAqIDB4YykgPSBwYXJhbV8yOwogICAgdVZhcjIgPSAxOwogICAgKihpbnQgKikoaVZhcjUgKyA0KSA9ICooaW50ICopKGlWYXI2ICsgNCkgKyAxOwogICAgKih1bmRlZmluZWQxICopKGlWYXI1ICsgMTApID0gMHg2MTsKICAgIHNWYXI0ID0gKihzaG9ydCAqKShpVmFyNiArIDgpOwogICAgKihzaG9ydCAqKShpVmFyNSArIDgpID0gc1ZhcjQgKyAweGI7CiAgICBiVmFyNyA9ICooY2hhciAqKShpVmFyNiArIDEwKSAhPSAnYSc7CiAgICBpZiAoYlZhcjcpIHsKICAgICAgc1ZhcjQgPSBzVmFyNCArIDB4MTY7CiAgICB9CiAgICBpZiAoYlZhcjcpIHsKICAgICAgKihzaG9ydCAqKShpVmFyNSArIDgpID0gc1ZhcjQ7CiAgICB9CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// motor_test @ 0xc1c747a  (thumb)
+
+undefined4 motor_test(int param_1,int param_2,int param_3)
+
+{
+  byte bVar1;
+  undefined4 uVar2;
+  char cVar3;
+  short sVar4;
+  int iVar5;
+  int iVar6;
+  bool bVar7;
+  
+  iVar6 = param_2 * 0xc + param_1;
+  bVar1 = **(byte **)(iVar6 + 4);
+  if (bVar1 == 0) {
+LAB_0c1c74c8:
+    uVar2 = 0;
+  }
+  else {
+    cVar3 = bVar1 - 0x20;
+    iVar5 = param_1 + param_3 * 0xc;
+    if (0x3f < (byte)(bVar1 - 0x20)) {
+      if (0x1f < bVar1) {
+        *(undefined1 *)(iVar5 + 0xb) = 0xff;
+        goto LAB_0c1c74c8;
+      }
+      cVar3 = bVar1 + 0x40;
+    }
+    *(char *)(iVar5 + 0xb) = cVar3;
+    *(int *)(param_1 + param_3 * 0xc) = param_2;
+    uVar2 = 1;
+    *(int *)(iVar5 + 4) = *(int *)(iVar6 + 4) + 1;
+    *(undefined1 *)(iVar5 + 10) = 0x61;
+    sVar4 = *(short *)(iVar6 + 8);
+    *(short *)(iVar5 + 8) = sVar4 + 0xb;
+    bVar7 = *(char *)(iVar6 + 10) != 'a';
+    if (bVar7) {
+      sVar4 = sVar4 + 0x16;
+    }
+    if (bVar7) {
+      *(short *)(iVar5 + 8) = sVar4;
+    }
+  }
+  return uVar2;
+}
+
+

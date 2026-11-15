@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMTI0MTRhICAodGh1bWIpCgp2b2lkIEZVTl8wYzEyNDE0YShpbnQgKnBhcmFtXzEpCgp7CiAgd2hpbGUgKHBhcmFtXzEgIT0gKGludCAqKTB4MCkgewogICAgcGFyYW1fMSA9IChpbnQgKikqcGFyYW1fMTsKICAgIEZVTl8wYzEyM2YyNCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc12414a  (thumb)
+
+void FUN_0c12414a(int *param_1)
+
+{
+  while (param_1 != (int *)0x0) {
+    param_1 = (int *)*param_1;
+    FUN_0c123f24();
+  }
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMGU4ZmMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzBlOGZjMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMSBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18xOCBbNl07CiAgdW5kZWZpbmVkMSB1U3RhY2tfMTI7CiAgCiAgZnVuY18weDBjMzQxM2E2KGF1U3RhY2tfMTgscGFyYW1fMSk7CiAgdVN0YWNrXzEyID0gcGFyYW1fMjsKICBzdGVwX3dpZGdldF9jcmVhdGUoJlVOS18wYzE2ODcwYixhdVN0YWNrXzE4KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0e8fc0  (thumb)
+
+void FUN_0c0e8fc0(undefined4 param_1,undefined1 param_2)
+
+{
+  undefined1 auStack_18 [6];
+  undefined1 uStack_12;
+  
+  func_0x0c3413a6(auStack_18,param_1);
+  uStack_12 = param_2;
+  step_widget_create(&UNK_0c16870b,auStack_18);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc2xvdF9jb25kaXRpb25fY2IgQCAweGM3ODIwZDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNsb3RfY29uZGl0aW9uX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsY29kZSAqcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICAoKnBhcmFtXzMpKCoodW5kZWZpbmVkNCAqKShwYXJhbV80ICsgNCkpOwogIHJldHVybjsKfQoKCg==
+// slot_condition_cb @ 0xc7820d0  (FUN_0c3a2658)
+
+void slot_condition_cb(undefined4 param_1,undefined4 param_2,code *param_3,int param_4)
+
+{
+  (*param_3)(*(undefined4 *)(param_4 + 4));
+  return;
+}
+
+

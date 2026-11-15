@@ -1,1 +1,24 @@
-Ly8gTEVfRW5jcnlwdCBAIDB4YzM5YzhkOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKgpMRV9FbmNyeXB0KHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgcGFyYW1fMVsxXSA9IDA7CiAgcGFyYW1fMVsyXSA9IDB4MmNiNzdlNDA7CiAgcGFyYW1fMVs0XSA9IDB4ZmZmZmZmZmY7CiAgcGFyYW1fMVs1XSA9IDA7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAzKSA9IDA7CiAgKnBhcmFtXzEgPSAweDJjZDEyZGMwOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgNikgPSAwOwogIGZ1bmNfMHgwYzM2NmQ4NChwYXJhbV8xICsgNywweDEwLDB4MjAxMGE3ODQsMHhmZmZmZmZmZixwYXJhbV80KTsKICBwYXJhbV8xWzB4ZF0gPSAwOwogIHBhcmFtXzFbMHhlXSA9IDA7CiAgcGFyYW1fMVs3XSA9IDB4MmNkMTE0NjQ7CiAgcGFyYW1fMVsweDEwXSA9IDA7CiAgZnVuY18weDBjNGM4OTgwKHBhcmFtXzEgKyAweDExLDAsMHg4MCk7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDMxKSA9IDA7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// LE_Encrypt @ 0xc39c8d8  (FUN_0c3a2658)
+
+undefined4 *
+LE_Encrypt(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  param_1[1] = 0;
+  param_1[2] = 0x2cb77e40;
+  param_1[4] = 0xffffffff;
+  param_1[5] = 0;
+  *(undefined1 *)(param_1 + 3) = 0;
+  *param_1 = 0x2cd12dc0;
+  *(undefined1 *)(param_1 + 6) = 0;
+  func_0x0c366d84(param_1 + 7,0x10,0x2010a784,0xffffffff,param_4);
+  param_1[0xd] = 0;
+  param_1[0xe] = 0;
+  param_1[7] = 0x2cd11464;
+  param_1[0x10] = 0;
+  func_0x0c4c8980(param_1 + 0x11,0,0x80);
+  *(undefined2 *)(param_1 + 0x31) = 0;
+  return param_1;
+}
+
+

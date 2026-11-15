@@ -1,1 +1,16 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzE1OGFiZSAgKHRodW1iKQoKdm9pZCBvbl9kZXN0cm95KHVuZGVmaW5lZDQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gb25fZGVzdHJveSgqcGFyYW1fMSk7CiAgaWYgKC0xIDwgaVZhcjEpIHsKICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMiArIDB4NzQpICsgaVZhcjEgKiAweDEwOwogICAgKihieXRlICopKGlWYXIxICsgMHhjKSA9ICooYnl0ZSAqKShpVmFyMSArIDB4YykgJiAweGZjIHwgMzsKICB9CiAgcmV0dXJuOwp9CgoK
+// on_destroy @ 0xc158abe  (thumb)
+
+void on_destroy(undefined4 *param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = on_destroy(*param_1);
+  if (-1 < iVar1) {
+    iVar1 = *(int *)(param_2 + 0x74) + iVar1 * 0x10;
+    *(byte *)(iVar1 + 0xc) = *(byte *)(iVar1 + 0xc) & 0xfc | 3;
+  }
+  return;
+}
+
+

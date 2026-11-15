@@ -1,1 +1,15 @@
-Ly8gYm9vdF9sb2FkZXJfY2FsbGJhY2tfY2IgQCAweGMxNzUzYmMgICh0aHVtYikKCnVuZGVmaW5lZDggYm9vdF9sb2FkZXJfY2FsbGJhY2tfY2Iodm9pZCkKCnsKICBpbnQgdW5hZmZfcjc7CiAgCiAgZnVuY18weDBjMTRiMDM4KHVuYWZmX3I3ICsgMHgxOCk7CiAgZnVuY18weDBjMTRjMGQwKCk7CiAgZnVuY18weDBjMTRjMGQwKCk7CiAgZnVuY18weDBjMTRjMGQwKCk7CiAgcmV0dXJuIDB4NjAwMDAwMDAwOwp9CgoK
+// boot_loader_callback_cb @ 0xc1753bc  (thumb)
+
+undefined8 boot_loader_callback_cb(void)
+
+{
+  int unaff_r7;
+  
+  func_0x0c14b038(unaff_r7 + 0x18);
+  func_0x0c14c0d0();
+  func_0x0c14c0d0();
+  func_0x0c14c0d0();
+  return 0x600000000;
+}
+
+

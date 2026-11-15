@@ -1,1 +1,10 @@
-Ly8gZHJhd19tZWRpYV9tYWluX3BhZ2UgQCAweGM5NTAyMTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRyYXdfbWVkaWFfbWFpbl9wYWdlKHZvaWQpCgp7CiAgZnVuY18weDBjOGM0NTVjKCk7CiAgcmV0dXJuOwp9CgoK
+// draw_media_main_page @ 0xc950210  (FUN_0c3a2658)
+
+void draw_media_main_page(void)
+
+{
+  func_0x0c8c455c();
+  return;
+}
+
+

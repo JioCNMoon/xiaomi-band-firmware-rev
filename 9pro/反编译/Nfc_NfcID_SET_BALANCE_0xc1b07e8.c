@@ -1,1 +1,10 @@
-Ly8gTmZjX05mY0lEX1NFVF9CQUxBTkNFIEAgMHhjMWIwN2U4ICAodGh1bWIpCgp1bmRlZmluZWQ0IE5mY19OZmNJRF9TRVRfQkFMQU5DRSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMTdmZGFjKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// Nfc_NfcID_SET_BALANCE @ 0xc1b07e8  (thumb)
+
+undefined4 Nfc_NfcID_SET_BALANCE(undefined4 param_1)
+
+{
+  func_0x0c17fdac();
+  return param_1;
+}
+
+

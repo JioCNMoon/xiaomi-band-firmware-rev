@@ -1,1 +1,13 @@
-Ly8gRlVOXzBjODNmNGE0IEAgMHhjODNmNGE0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM4M2Y0YTQodm9pZCkKCnsKICBpZiAocGlSYW0yMDEzY2ZlMCAhPSAoaW50ICopMHgwKSB7CiAgICAoKiooY29kZSAqKikoKnBpUmFtMjAxM2NmZTAgKyA0KSkoKTsKICAgIHBpUmFtMjAxM2NmZTAgPSAoaW50ICopMHgwOwogIH0KICByZXR1cm47Cn0KCgo=
+// FUN_0c83f4a4 @ 0xc83f4a4  (FUN_0c3a2658)
+
+void FUN_0c83f4a4(void)
+
+{
+  if (piRam2013cfe0 != (int *)0x0) {
+    (**(code **)(*piRam2013cfe0 + 4))();
+    piRam2013cfe0 = (int *)0x0;
+  }
+  return;
+}
+
+

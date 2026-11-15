@@ -1,1 +1,55 @@
-Ly8gc2F2ZV9hcHBfaWNvbl9maWxlX2JpbiBAIDB4YzFlMzgxYyAgKHRodW1iKQoKdm9pZCBzYXZlX2FwcF9pY29uX2ZpbGVfYmluKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHNob3J0IHNWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIHNob3J0IHNTdGFja18xYzsKICBzaG9ydCBzU3RhY2tfMWE7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDQ0KSAhPSBwYXJhbV8yKSB7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzFkNzM0MigqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MjQpICsgMHgyNCkpOwogICAgaWYgKHBhcmFtXzIgPCAwKSB7CiAgICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgaVZhcjI7CiAgICB9CiAgICBpZiAoKHBhcmFtXzIgPD0gaVZhcjIpICYmIChwYXJhbV8yICE9IDB4N2ZmZikpIHsKICAgICAgaVZhcjIgPSBwYXJhbV8yOwogICAgfQogICAgKihpbnQgKikocGFyYW1fMSArIDB4NDQpID0gaVZhcjI7CiAgICBmdW5jXzB4MGMxYmM4ODAocGFyYW1fMSk7CiAgICBpVmFyMyA9IGZ1bmNfMHgwYzFiYTdmNihwYXJhbV8xLDApOwogICAgY2hlY2tfY3VycmVudF9sYW5ndWFnZV9pZCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQpLGlWYXIyLCZzU3RhY2tfMWMpOwogICAgaVZhcjIgPSBmdW5jXzB4MGMxYmJkMDIocGFyYW1fMSk7CiAgICBpVmFyNCA9IChpbnQpc1N0YWNrXzFhOwogICAgc1ZhcjEgPSAqKHNob3J0ICopKGlWYXIzICsgOCk7CiAgICBpZiAoaVZhcjQgPCBpVmFyMikgewogICAgICBmdW5jXzB4MGMxYzJjYTAocGFyYW1fMSxpVmFyNCwxKTsKICAgIH0KICAgIGlWYXIyID0gZnVuY18weDBjMWJiMDI0KHBhcmFtXzEpOwogICAgaVZhcjMgPSBmdW5jXzB4MGMxYmJkMDIocGFyYW1fMSk7CiAgICBpVmFyNCA9IGlWYXI0ICsgc1ZhcjE7CiAgICBpZiAoaVZhcjIgPCBpVmFyNCAtIGlWYXIzKSB7CiAgICAgIGZ1bmNfMHgwYzFjMmNhMChwYXJhbV8xLChpbnQpKHNob3J0KSgoc2hvcnQpaVZhcjQgLSAoc2hvcnQpaVZhcjIpLDEpOwogICAgfQogICAgaVZhcjMgPSAoaW50KXNTdGFja18xYzsKICAgIGlWYXIyID0gZnVuY18weDBjMWMwNzZjKHBhcmFtXzEpOwogICAgaWYgKGlWYXIzIDwgaVZhcjIpIHsKICAgICAgZnVuY18weDBjMWMyNmI0KHBhcmFtXzEsaVZhcjMsMSk7CiAgICB9CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzFiYjAwMihwYXJhbV8xKTsKICAgIGlWYXI0ID0gZnVuY18weDBjMWMwNzZjKHBhcmFtXzEpOwogICAgaVZhcjMgPSBzVmFyMSArIGlWYXIzOwogICAgaWYgKGlWYXIyIDwgaVZhcjMgLSBpVmFyNCkgewogICAgICBmdW5jXzB4MGMxYzI2YjQocGFyYW1fMSwoaW50KShzaG9ydCkoKHNob3J0KWlWYXIzIC0gKHNob3J0KWlWYXIyKSwxKTsKICAgIH0KICAgICooc2hvcnQgKikocGFyYW1fMSArIDB4NDApID0gc1N0YWNrXzFjOwogICAgRlVOXzBjMWRmMTAwKHBhcmFtXzEpOwogICAgd2R0X2NiKHBhcmFtXzEpOwogIH0KICByZXR1cm47Cn0KCgo=
+// save_app_icon_file_bin @ 0xc1e381c  (thumb)
+
+void save_app_icon_file_bin(int param_1,int param_2)
+
+{
+  short sVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  short sStack_1c;
+  short sStack_1a;
+  
+  if (*(int *)(param_1 + 0x44) != param_2) {
+    iVar2 = func_0x0c1d7342(*(undefined4 *)(*(int *)(param_1 + 0x24) + 0x24));
+    if (param_2 < 0) {
+      param_2 = param_2 + iVar2;
+    }
+    if ((param_2 <= iVar2) && (param_2 != 0x7fff)) {
+      iVar2 = param_2;
+    }
+    *(int *)(param_1 + 0x44) = iVar2;
+    func_0x0c1bc880(param_1);
+    iVar3 = func_0x0c1ba7f6(param_1,0);
+    check_current_language_id(*(undefined4 *)(param_1 + 0x24),iVar2,&sStack_1c);
+    iVar2 = func_0x0c1bbd02(param_1);
+    iVar4 = (int)sStack_1a;
+    sVar1 = *(short *)(iVar3 + 8);
+    if (iVar4 < iVar2) {
+      func_0x0c1c2ca0(param_1,iVar4,1);
+    }
+    iVar2 = func_0x0c1bb024(param_1);
+    iVar3 = func_0x0c1bbd02(param_1);
+    iVar4 = iVar4 + sVar1;
+    if (iVar2 < iVar4 - iVar3) {
+      func_0x0c1c2ca0(param_1,(int)(short)((short)iVar4 - (short)iVar2),1);
+    }
+    iVar3 = (int)sStack_1c;
+    iVar2 = func_0x0c1c076c(param_1);
+    if (iVar3 < iVar2) {
+      func_0x0c1c26b4(param_1,iVar3,1);
+    }
+    iVar2 = func_0x0c1bb002(param_1);
+    iVar4 = func_0x0c1c076c(param_1);
+    iVar3 = sVar1 + iVar3;
+    if (iVar2 < iVar3 - iVar4) {
+      func_0x0c1c26b4(param_1,(int)(short)((short)iVar3 - (short)iVar2),1);
+    }
+    *(short *)(param_1 + 0x40) = sStack_1c;
+    FUN_0c1df100(param_1);
+    wdt_cb(param_1);
+  }
+  return;
+}
+
+

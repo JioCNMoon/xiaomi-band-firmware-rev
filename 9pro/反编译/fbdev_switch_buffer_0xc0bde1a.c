@@ -1,1 +1,9 @@
-Ly8gZmJkZXZfc3dpdGNoX2J1ZmZlciBAIDB4YzBiZGUxYSAgKHRodW1iKQoKdW5kZWZpbmVkNCBmYmRldl9zd2l0Y2hfYnVmZmVyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgcmV0dXJuIHBhcmFtXzI7Cn0KCgo=
+// fbdev_switch_buffer @ 0xc0bde1a  (thumb)
+
+undefined4 fbdev_switch_buffer(undefined4 param_1,undefined4 param_2)
+
+{
+  return param_2;
+}
+
+

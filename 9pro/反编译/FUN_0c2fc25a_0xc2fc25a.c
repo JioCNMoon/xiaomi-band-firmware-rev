@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMmZjMjVhICAodGh1bWIpCgp1aW50IEZVTl8wYzJmYzI1YShpbnQgcGFyYW1fMSxpbnQgKnBhcmFtXzIsdWludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICAKICBpZiAoKHBhcmFtXzIgIT0gKGludCAqKTB4MCkgJiYKICAgICAoaVZhcjEgPSBmdW5jXzB4MGMwNjY2MDgocGFyYW1fMSArIDQsKGludClwYXJhbV8yICsgMHgxMiwweDEwKSwgaVZhcjEgPT0gMCkpIHsKICAgIGlmICgoaW50KShwYXJhbV8zIDw8IDB4MTMpIDwgMCkgewogICAgICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8yICsgMHgxMSkgPSAxOwogICAgICAqKHVuZGVmaW5lZDIgKikoKGludClwYXJhbV8yICsgMHgyMikgPSAweGZmOWI7CiAgICAgICoodW5kZWZpbmVkMiAqKSgqcGFyYW1fMiArIDB4MTQpID0gMDsKICAgICAgKih1bmRlZmluZWQ0ICopKCpwYXJhbV8yICsgMHgxMCkgPSAwOwogICAgICAqKHVuZGVmaW5lZDQgKikoKnBhcmFtXzIgKyAweGMpID0gMDsKICAgIH0KICAgIGVsc2UgewogICAgICBpZiAoKHBhcmFtXzMgJiAyKSAhPSAwIHx8ICooc2hvcnQgKikocGFyYW1fMSArIDB4M2UpICE9IDApIHsKICAgICAgICByZXR1cm4gcGFyYW1fMzsKICAgICAgfQogICAgICBGVU5fMGMyZjY2ZWMocGFyYW1fMSxwYXJhbV8yWzldKTsKICAgICAgKih1aW50ICopKHBhcmFtXzEgKyAweDE0KSA9ICoodWludCAqKShwYXJhbV8xICsgMHgxNCkgfCAweDgwOwogICAgICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8yICsgMHgxMSkgPSAxOwogICAgICAqKHVuZGVmaW5lZDIgKikoKGludClwYXJhbV8yICsgMHgyMikgPSAwOwogICAgICAqKHVuZGVmaW5lZDIgKikoKnBhcmFtXzIgKyAweDE0KSA9IDA7CiAgICAgICoodW5kZWZpbmVkNCAqKSgqcGFyYW1fMiArIDB4MTApID0gMDsKICAgICAgKih1bmRlZmluZWQ0ICopKCpwYXJhbV8yICsgMHhjKSA9IDA7CiAgICB9CiAgICBmdW5jXzB4MGMwM2NhZjgocGFyYW1fMiArIDEpOwogIH0KICByZXR1cm4gcGFyYW1fMzsKfQoKCg==
+//  @ 0xc2fc25a  (thumb)
+
+uint FUN_0c2fc25a(int param_1,int *param_2,uint param_3)
+
+{
+  int iVar1;
+  
+  if ((param_2 != (int *)0x0) &&
+     (iVar1 = func_0x0c066608(param_1 + 4,(int)param_2 + 0x12,0x10), iVar1 == 0)) {
+    if ((int)(param_3 << 0x13) < 0) {
+      *(undefined1 *)((int)param_2 + 0x11) = 1;
+      *(undefined2 *)((int)param_2 + 0x22) = 0xff9b;
+      *(undefined2 *)(*param_2 + 0x14) = 0;
+      *(undefined4 *)(*param_2 + 0x10) = 0;
+      *(undefined4 *)(*param_2 + 0xc) = 0;
+    }
+    else {
+      if ((param_3 & 2) != 0 || *(short *)(param_1 + 0x3e) != 0) {
+        return param_3;
+      }
+      FUN_0c2f66ec(param_1,param_2[9]);
+      *(uint *)(param_1 + 0x14) = *(uint *)(param_1 + 0x14) | 0x80;
+      *(undefined1 *)((int)param_2 + 0x11) = 1;
+      *(undefined2 *)((int)param_2 + 0x22) = 0;
+      *(undefined2 *)(*param_2 + 0x14) = 0;
+      *(undefined4 *)(*param_2 + 0x10) = 0;
+      *(undefined4 *)(*param_2 + 0xc) = 0;
+    }
+    func_0x0c03caf8(param_2 + 1);
+  }
+  return param_3;
+}
+
+

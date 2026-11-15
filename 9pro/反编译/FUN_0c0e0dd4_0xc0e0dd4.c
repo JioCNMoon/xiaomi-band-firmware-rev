@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMGUwZGQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBlMGRkNChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIsY29kZSAqcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsY29kZSAqcGFyYW1fNSwKICAgICAgICAgICAgICAgICB1bmRlZmluZWQ0IHBhcmFtXzYsY29kZSAqcGFyYW1fNyx1bmRlZmluZWQ0IHBhcmFtXzgpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICAKICBpVmFyMiA9IHBhcmFtXzE7CiAgdVZhcjUgPSAwOwogIGRvIHsKICAgIHVWYXI0ID0gdVZhcjU7CiAgICB1VmFyNSA9IHVWYXI0ICsgMTsKICAgIGlmICh1VmFyNSA9PSBwYXJhbV8yICsgMSkgYnJlYWs7CiAgICBpVmFyMSA9ICgqcGFyYW1fMykoaVZhcjIscGFyYW1fNCk7CiAgICBpVmFyMiA9IGlWYXIyICsgMHgxYzsKICB9IHdoaWxlIChpVmFyMSA9PSAwKTsKICBkbyB7CiAgICBpZiAocGFyYW1fMiA8PSB1VmFyNCkgewogICAgICByZXR1cm47CiAgICB9CiAgICBkbyB7CiAgICAgIHVWYXIzID0gdVZhcjU7CiAgICAgIGlmIChwYXJhbV8yIDw9IHVWYXIzKSBicmVhazsKICAgICAgaVZhcjIgPSAoKnBhcmFtXzUpKHVWYXIzICogMHgxYyArIHBhcmFtXzEscGFyYW1fNik7CiAgICAgIHVWYXI1ID0gdVZhcjMgKyAxOwogICAgfSB3aGlsZSAoaVZhcjIgIT0gMCk7CiAgICAoKnBhcmFtXzcpKHVWYXI0ICogMHgxYyArIHBhcmFtXzEsdVZhcjMgLSB1VmFyNCxwYXJhbV84KTsKICAgIGRvIHsKICAgICAgdVZhcjQgPSB1VmFyMzsKICAgICAgdVZhcjUgPSB1VmFyNCArIDE7CiAgICAgIGlmIChwYXJhbV8yIDw9IHVWYXI0KSBicmVhazsKICAgICAgaVZhcjIgPSAoKnBhcmFtXzMpKHVWYXI0ICogMHgxYyArIHBhcmFtXzEscGFyYW1fNCk7CiAgICAgIHVWYXIzID0gdVZhcjU7CiAgICB9IHdoaWxlIChpVmFyMiA9PSAwKTsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc0e0dd4  (thumb)
+
+void FUN_0c0e0dd4(int param_1,uint param_2,code *param_3,undefined4 param_4,code *param_5,
+                 undefined4 param_6,code *param_7,undefined4 param_8)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  
+  iVar2 = param_1;
+  uVar5 = 0;
+  do {
+    uVar4 = uVar5;
+    uVar5 = uVar4 + 1;
+    if (uVar5 == param_2 + 1) break;
+    iVar1 = (*param_3)(iVar2,param_4);
+    iVar2 = iVar2 + 0x1c;
+  } while (iVar1 == 0);
+  do {
+    if (param_2 <= uVar4) {
+      return;
+    }
+    do {
+      uVar3 = uVar5;
+      if (param_2 <= uVar3) break;
+      iVar2 = (*param_5)(uVar3 * 0x1c + param_1,param_6);
+      uVar5 = uVar3 + 1;
+    } while (iVar2 != 0);
+    (*param_7)(uVar4 * 0x1c + param_1,uVar3 - uVar4,param_8);
+    do {
+      uVar4 = uVar3;
+      uVar5 = uVar4 + 1;
+      if (param_2 <= uVar4) break;
+      iVar2 = (*param_3)(uVar4 * 0x1c + param_1,param_4);
+      uVar3 = uVar5;
+    } while (iVar2 == 0);
+  } while( true );
+}
+
+

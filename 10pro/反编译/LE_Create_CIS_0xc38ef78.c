@@ -1,1 +1,15 @@
-Ly8gTEVfQ3JlYXRlX0NJUyBAIDB4YzM4ZWY3OCAgKEZVTl8wYzNhMjY1OCkKCmludCBMRV9DcmVhdGVfQ0lTKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM2ODk2NjQoMHg3ZjgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMzODNkZmMoaVZhcjEscGFyYW1fMSk7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// LE_Create_CIS @ 0xc38ef78  (FUN_0c3a2658)
+
+int LE_Create_CIS(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c689664(0x7f8);
+  if (iVar1 != 0) {
+    func_0x0c383dfc(iVar1,param_1);
+  }
+  return iVar1;
+}
+
+

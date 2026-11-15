@@ -1,1 +1,17 @@
-Ly8gc3BvcnRfY29ubl9kZXZzX3NldCBAIDB4YzE1ZTczOCAgKHRodW1iKQoKdm9pZCBzcG9ydF9jb25uX2RldnNfc2V0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNAogICAgICAgICAgICAgICAgICAgICAgICApCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gc3dpdGNoX2V2ZW50KHBhcmFtXzMscGFyYW1fNCwweDI4KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgc3BvcnRzX3J1bl9jb3Vyc2VfdGltZXJfcmVzdW1lKHBhcmFtXzEsaVZhcjEpOwogICAgRlVOXzBjMTRhZDU0KHBhcmFtXzEsaVZhcjEpOwogIH0KICByZXR1cm47Cn0KCgo=
+// sport_conn_devs_set @ 0xc15e738  (thumb)
+
+void sport_conn_devs_set(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4
+                        )
+
+{
+  int iVar1;
+  
+  iVar1 = switch_event(param_3,param_4,0x28);
+  if (iVar1 != 0) {
+    sports_run_course_timer_resume(param_1,iVar1);
+    FUN_0c14ad54(param_1,iVar1);
+  }
+  return;
+}
+
+

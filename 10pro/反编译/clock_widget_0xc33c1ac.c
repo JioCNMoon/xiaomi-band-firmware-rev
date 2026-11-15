@@ -1,1 +1,12 @@
-Ly8gY2xvY2tfd2lkZ2V0IEAgMHhjMzNjMWFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjbG9ja193aWRnZXQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgdVN0YWNrXzk7CiAgCiAgZnVuY18weDBjMzNkM2M4KHBhcmFtXzEsMiwxLCZ1U3RhY2tfOSk7CiAgcmV0dXJuOwp9CgoK
+// clock_widget @ 0xc33c1ac  (FUN_0c3a2658)
+
+void clock_widget(undefined4 param_1)
+
+{
+  undefined1 uStack_9;
+  
+  func_0x0c33d3c8(param_1,2,1,&uStack_9);
+  return;
+}
+
+

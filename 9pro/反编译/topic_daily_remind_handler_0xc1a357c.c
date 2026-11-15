@@ -1,1 +1,10 @@
-Ly8gdG9waWNfZGFpbHlfcmVtaW5kX2hhbmRsZXIgQCAweGMxYTM1N2MgICh0aHVtYikKCnVuZGVmaW5lZDQgdG9waWNfZGFpbHlfcmVtaW5kX2hhbmRsZXIodm9pZCkKCnsKICB0dl9zZXR0aW5nX2NyZWF0ZSgpOwogIHJldHVybiAwOwp9CgoK
+// topic_daily_remind_handler @ 0xc1a357c  (thumb)
+
+undefined4 topic_daily_remind_handler(void)
+
+{
+  tv_setting_create();
+  return 0;
+}
+
+

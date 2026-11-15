@@ -1,1 +1,15 @@
-Ly8gc2V0X2NvbnRfZGF0YSBAIDB4YzhmYTBjMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgc2V0X2NvbnRfZGF0YShpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ4IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICAKICB1U3RhY2tfMjAgPSAqKHVuZGVmaW5lZDggKikocGFyYW1fMSArIDB4MTApOwogIHVTdGFja18xOCA9IDA7CiAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyAweGMpKSgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpLCZ1U3RhY2tfMjApOwogIHJldHVybiAwOwp9CgoK
+// set_cont_data @ 0xc8fa0c0  (FUN_0c3a2658)
+
+undefined4 set_cont_data(int param_1)
+
+{
+  undefined8 uStack_20;
+  undefined4 uStack_18;
+  
+  uStack_20 = *(undefined8 *)(param_1 + 0x10);
+  uStack_18 = 0;
+  (**(code **)(param_1 + 0xc))(*(undefined4 *)(param_1 + 8),&uStack_20);
+  return 0;
+}
+
+

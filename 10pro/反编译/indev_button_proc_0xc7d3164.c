@@ -1,1 +1,10 @@
-Ly8gaW5kZXZfYnV0dG9uX3Byb2MgQCAweGM3ZDMxNjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGluZGV2X2J1dHRvbl9wcm9jKHZvaWQpCgp7CiAgc3RhdGVfY2hhbmdlZF9jYig4LDB4MmNkYTQwMDQpOwogIHJldHVybjsKfQoKCg==
+// indev_button_proc @ 0xc7d3164  (FUN_0c3a2658)
+
+void indev_button_proc(void)
+
+{
+  state_changed_cb(8,0x2cda4004);
+  return;
+}
+
+

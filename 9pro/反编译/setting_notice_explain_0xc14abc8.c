@@ -1,1 +1,9 @@
-Ly8gc2V0dGluZ19ub3RpY2VfZXhwbGFpbiBAIDB4YzE0YWJjOCAgKHRodW1iKQoKdm9pZCBzZXR0aW5nX25vdGljZV9leHBsYWluKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// setting_notice_explain @ 0xc14abc8  (thumb)
+
+void setting_notice_explain(void)
+
+{
+  return;
+}
+
+

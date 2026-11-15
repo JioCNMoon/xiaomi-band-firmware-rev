@@ -1,1 +1,16 @@
-Ly8gbGF5b3V0X2dldF9saW5lX21vZGVsX3ZhbHVlIEAgMHhjOTNkMTY0ICAoRlVOXzBjM2EyNjU4KQoKaW50IGxheW91dF9nZXRfbGluZV9tb2RlbF92YWx1ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGx2X3RpbWVyKCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzkzZDBhMChwYXJhbV8xLHBhcmFtXzIpOwogICAgZnVuY18weDBjOTNkMDNjKHBhcmFtXzEscGFyYW1fMik7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// layout_get_line_model_value @ 0xc93d164  (FUN_0c3a2658)
+
+int layout_get_line_model_value(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = lv_timer();
+  if (iVar1 == 0) {
+    func_0x0c93d0a0(param_1,param_2);
+    func_0x0c93d03c(param_1,param_2);
+  }
+  return iVar1;
+}
+
+

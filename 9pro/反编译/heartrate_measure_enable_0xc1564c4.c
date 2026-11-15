@@ -1,1 +1,67 @@
-Ly8gaGVhcnRyYXRlX21lYXN1cmVfZW5hYmxlIEAgMHhjMTU2NGM0ICAodGh1bWIpCgp1bmRlZmluZWQ4CmhlYXJ0cmF0ZV9tZWFzdXJlX2VuYWJsZQogICAgICAgICAgKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsdW5kZWZpbmVkNCBwYXJhbV81LAogICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV82KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMTsKICB1aW50IHVWYXIzOwogIGludCBpVmFyNDsKICB1aW50IHVWYXI1OwogIHVuZGVmaW5lZDQgKnB1VmFyNjsKICB1bmRlZmluZWQ4IHVWYXI3OwogIHVuZGVmaW5lZDggdVZhcjg7CiAgCiAgdVZhcjcgPSBGVU5fMGMxNGRkNTQocGFyYW1fMSwqKHVuZGVmaW5lZDIgKikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoKCgodWludCkqKGJ5dGUgKikocGFyYW1fMyArIDB4MTkpIDw8IDB4MWEpID4+IDB4MWUpICogMiArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMHgyYzY2MThhMikpOwogIGlWYXI0ID0gKGludCkoKHVsb25nbG9uZyl1VmFyNyA+PiAweDIwKTsKICBpZiAoaVZhcjQgPT0gNikgewogICAgRlVOXzBjMTRjMGQwKHBhcmFtXzEsNixwYXJhbV8zLHBhcmFtXzQpOwogICAgcmV0dXJuIDB4NjAwMDAwMDAwOwogIH0KICB1VmFyNyA9IHN5c3RlbV9zdGF0ZV9idF9jYihwYXJhbV8xLGlWYXI0LChpbnQpdVZhcjcsaVZhcjQscGFyYW1fMyxwYXJhbV81LHBhcmFtXzYpOwogIGlWYXIyID0gKGludCkoKHVsb25nbG9uZyl1VmFyNyA+PiAweDIwKTsKICBpVmFyMSA9IChpbnQpdVZhcjc7CiAgaVZhcjQgPSBpVmFyMjsKICBpZiAoaVZhcjIgIT0gNikgewogICAgaVZhcjQgPSAqKGludCAqKShwYXJhbV8zICsgMHgyNCk7CiAgICB1VmFyMyA9ICh1aW50KSoodXNob3J0ICopKHBhcmFtXzMgKyAweDM0KTsKICAgIGlmIChpVmFyNCA9PSAwKSB7CiAgICAgIGlWYXI0ID0gMHgzMTsKICAgIH0KICAgIEZVTl8wYzE0ZjA1MihwYXJhbV8xLGlWYXIyLGlWYXIxLGlWYXIyLGlWYXI0LHVWYXIzKTsKICAgIHVWYXI1ID0gKHVpbnQpKihieXRlICopKHBhcmFtXzMgKyAweDE5KTsKICAgIGlmICgtMSA8IChpbnQpKHVWYXI1IDw8IDB4MWIpKSB7CiAgICAgIGlmICgtMSA8IChpbnQpKHVWYXI1IDw8IDB4MWYpKSB7CiAgICAgICAgcmV0dXJuIHVWYXI3OwogICAgICB9CiAgICAgIGlmIChpVmFyMiArIDEgPT0gMCkgewogICAgICAgICooYnl0ZSAqKShpVmFyMSArIDUpID0gKihieXRlICopKGlWYXIxICsgNSkgfCAweDEwOwogICAgICB9CiAgICAgIG9uX3Jlc3VtZShwYXJhbV8xLGlWYXIyICsgMSxpVmFyMSxpVmFyMiwweDNkLDAsMCwyKTsKICAgICAgcmV0dXJuIHVWYXI3OwogICAgfQogICAgaWYgKCh1VmFyNSAmIDB4MzApID09IDB4MzApIHsKICAgICAgaVZhcjQgPSAweDMyOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXI0ID0gMHgyODsKICAgIH0KICAgIHB1VmFyNiA9ICh1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweDMwKSArIGlWYXI0ICogOCk7CiAgICB1VmFyOCA9IEZVTl8wYzE0ZGQ2ZShwYXJhbV8xLGV4dHJhb3V0X3IxLCpwdVZhcjYscHVWYXI2WzFdKTsKICAgIGlWYXI0ID0gKGludCkoKHVsb25nbG9uZyl1VmFyOCA+PiAweDIwKTsKICAgIGlmIChpVmFyNCAhPSA2KSB7CiAgICAgIG9uX3NpZ25hbChwYXJhbV8xLGlWYXI0LGlWYXIxLGlWYXIyLDB4M2QsdVZhcjMsdVZhcjgsMik7CiAgICAgIHJldHVybiB1VmFyNzsKICAgIH0KICB9CiAgRlVOXzBjMTRjMGQwKHBhcmFtXzEsaVZhcjQsaVZhcjEsaVZhcjIpOwogIHJldHVybiAweDYwMDAwMDAwMDsKfQoKCg==
+// heartrate_measure_enable @ 0xc1564c4  (thumb)
+
+undefined8
+heartrate_measure_enable
+          (int param_1,undefined4 param_2,int param_3,undefined4 param_4,undefined4 param_5,
+          undefined4 param_6)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 extraout_r1;
+  uint uVar3;
+  int iVar4;
+  uint uVar5;
+  undefined4 *puVar6;
+  undefined8 uVar7;
+  undefined8 uVar8;
+  
+  uVar7 = FUN_0c14dd54(param_1,*(undefined2 *)
+                                ((((uint)*(byte *)(param_3 + 0x19) << 0x1a) >> 0x1e) * 2 +
+                                0x2c6618a2));
+  iVar4 = (int)((ulonglong)uVar7 >> 0x20);
+  if (iVar4 == 6) {
+    FUN_0c14c0d0(param_1,6,param_3,param_4);
+    return 0x600000000;
+  }
+  uVar7 = system_state_bt_cb(param_1,iVar4,(int)uVar7,iVar4,param_3,param_5,param_6);
+  iVar2 = (int)((ulonglong)uVar7 >> 0x20);
+  iVar1 = (int)uVar7;
+  iVar4 = iVar2;
+  if (iVar2 != 6) {
+    iVar4 = *(int *)(param_3 + 0x24);
+    uVar3 = (uint)*(ushort *)(param_3 + 0x34);
+    if (iVar4 == 0) {
+      iVar4 = 0x31;
+    }
+    FUN_0c14f052(param_1,iVar2,iVar1,iVar2,iVar4,uVar3);
+    uVar5 = (uint)*(byte *)(param_3 + 0x19);
+    if (-1 < (int)(uVar5 << 0x1b)) {
+      if (-1 < (int)(uVar5 << 0x1f)) {
+        return uVar7;
+      }
+      if (iVar2 + 1 == 0) {
+        *(byte *)(iVar1 + 5) = *(byte *)(iVar1 + 5) | 0x10;
+      }
+      on_resume(param_1,iVar2 + 1,iVar1,iVar2,0x3d,0,0,2);
+      return uVar7;
+    }
+    if ((uVar5 & 0x30) == 0x30) {
+      iVar4 = 0x32;
+    }
+    else {
+      iVar4 = 0x28;
+    }
+    puVar6 = (undefined4 *)(*(int *)(param_1 + 0x30) + iVar4 * 8);
+    uVar8 = FUN_0c14dd6e(param_1,extraout_r1,*puVar6,puVar6[1]);
+    iVar4 = (int)((ulonglong)uVar8 >> 0x20);
+    if (iVar4 != 6) {
+      on_signal(param_1,iVar4,iVar1,iVar2,0x3d,uVar3,uVar8,2);
+      return uVar7;
+    }
+  }
+  FUN_0c14c0d0(param_1,iVar4,iVar1,iVar2);
+  return 0x600000000;
+}
+
+

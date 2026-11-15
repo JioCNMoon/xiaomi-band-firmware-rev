@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjNzllODBjIEAgMHhjNzllODBjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3OWU4MGModm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzRjODMxMCgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzRjOGRjMCgpOwogICAgZ2V0X2hlYXJ0cmF0ZV9tb25pdG9yX2NiKGlWYXIxLHVWYXIyKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c79e80c @ 0xc79e80c  (FUN_0c3a2658)
+
+void FUN_0c79e80c(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c4c8310();
+  if (iVar1 != 0) {
+    uVar2 = func_0x0c4c8dc0();
+    get_heartrate_monitor_cb(iVar1,uVar2);
+  }
+  return;
+}
+
+

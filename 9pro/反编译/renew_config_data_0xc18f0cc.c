@@ -1,1 +1,18 @@
-Ly8gcmVuZXdfY29uZmlnX2RhdGEgQCAweGMxOGYwY2MgICh0aHVtYikKCnZvaWQgcmVuZXdfY29uZmlnX2RhdGEoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgZmxvYXQgZlZhcjE7CiAgCiAgKihpbnQgKikocGFyYW1fMSArIDB4YmMpID0gKihpbnQgKikocGFyYW1fMSArIDB4YmMpICsgMTsKICBmVmFyMSA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4NTUwKTsKICBpZiAoKGZWYXIxIDwgNjU1MzUuMCA9PSBOQU4oZlZhcjEpKSAmJgogICAgIChmVmFyMSA9ICooZmxvYXQgKikocGFyYW1fMiArIDB4MTQpLCAoaW50KSgodWludCkoZlZhcjEgPCA2NTUzNS4wKSA8PCAweDFmKSA8IDApKSB7CiAgICAqKGZsb2F0ICopKHBhcmFtXzEgKyAweDU1MCkgPSBmVmFyMTsKICAgICooZmxvYXQgKikocGFyYW1fMSArIDB4NTc0KSA9IGZWYXIxOwogIH0KICByZXR1cm47Cn0KCgo=
+// renew_config_data @ 0xc18f0cc  (thumb)
+
+void renew_config_data(int param_1,int param_2)
+
+{
+  float fVar1;
+  
+  *(int *)(param_1 + 0xbc) = *(int *)(param_1 + 0xbc) + 1;
+  fVar1 = *(float *)(param_1 + 0x550);
+  if ((fVar1 < 65535.0 == NAN(fVar1)) &&
+     (fVar1 = *(float *)(param_2 + 0x14), (int)((uint)(fVar1 < 65535.0) << 0x1f) < 0)) {
+    *(float *)(param_1 + 0x550) = fVar1;
+    *(float *)(param_1 + 0x574) = fVar1;
+  }
+  return;
+}
+
+

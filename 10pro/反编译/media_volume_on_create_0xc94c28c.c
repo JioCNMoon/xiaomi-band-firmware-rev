@@ -1,1 +1,22 @@
-Ly8gbWVkaWFfdm9sdW1lX29uX2NyZWF0ZSBAIDB4Yzk0YzI4YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbWVkaWFfdm9sdW1lX29uX2NyZWF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICBpVmFyMSA9ICgqKihjb2RlICoqKSgqcGFyYW1fMiArIDgpKShwYXJhbV8yKTsKICBpZiAoaVZhcjEgIT0gMHgzMCkgewogICAgcmV0dXJuIDE7CiAgfQogIHBpVmFyMiA9IChpbnQgKiltZWRpYV9wcm90b2NvbF9zZW5kX3VpKHBhcmFtXzEpOwogIGlmIChwaVZhcjIgIT0gKGludCAqKTB4MCkgewogICAgKCoqKGNvZGUgKiopKCpwaVZhcjIgKyAweGRjKSkocGlWYXIyLDB4MTApOwogIH0KICB1VmFyMyA9IGZ1bmNfMHgwYzhjOTNmYyhwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgcmV0dXJuIHVWYXIzOwp9CgoK
+// media_volume_on_create @ 0xc94c28c  (FUN_0c3a2658)
+
+undefined4 media_volume_on_create(undefined4 param_1,int *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  
+  iVar1 = (**(code **)(*param_2 + 8))(param_2);
+  if (iVar1 != 0x30) {
+    return 1;
+  }
+  piVar2 = (int *)media_protocol_send_ui(param_1);
+  if (piVar2 != (int *)0x0) {
+    (**(code **)(*piVar2 + 0xdc))(piVar2,0x10);
+  }
+  uVar3 = func_0x0c8c93fc(param_1,param_2,param_3);
+  return uVar3;
+}
+
+

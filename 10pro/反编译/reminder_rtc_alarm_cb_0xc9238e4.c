@@ -1,1 +1,18 @@
-Ly8gcmVtaW5kZXJfcnRjX2FsYXJtX2NiIEAgMHhjOTIzOGU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZW1pbmRlcl9ydGNfYWxhcm1fY2IoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgaW50IGlTdGFja18xNDsKICAKICB1U3RhY2tfMTggPSAwOwogIGlTdGFja18xNCA9IHBhcmFtXzE7CiAgZnVuY18weDBjOTIyZTE4KDMsJnVTdGFja18xOCk7CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDI1YykgIT0gMCkgewogICAgZnVuY18weDBjYTAwMGMwKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCksMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// reminder_rtc_alarm_cb @ 0xc9238e4  (FUN_0c3a2658)
+
+void reminder_rtc_alarm_cb(int param_1)
+
+{
+  undefined4 uStack_18;
+  int iStack_14;
+  
+  uStack_18 = 0;
+  iStack_14 = param_1;
+  func_0x0c922e18(3,&uStack_18);
+  if (*(int *)(param_1 + 0x25c) != 0) {
+    func_0x0ca000c0(*(undefined4 *)(param_1 + 0x14),1);
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gaW5jb21pbmdfc2NyZWVuX3JlbGVhc2UgQCAweGMxMmJiODAgICh0aHVtYikKCnZvaWQgaW5jb21pbmdfc2NyZWVuX3JlbGVhc2Uodm9pZCkKCnsKICBmdW5jXzB4MGMwYTg1ZGMoKTsKICByZXR1cm47Cn0KCgo=
+// incoming_screen_release @ 0xc12bb80  (thumb)
+
+void incoming_screen_release(void)
+
+{
+  func_0x0c0a85dc();
+  return;
+}
+
+

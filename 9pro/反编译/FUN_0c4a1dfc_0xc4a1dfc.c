@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjNGExZGZjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRhMWRmYyhmbG9hdCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgZmxvYXQgZlZhcjI7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNDg7CiAgZmxvYXQgZlN0YWNrXzQ0OwogIHVuZGVmaW5lZDEgYXVTdGFja180MCBbNF07CiAgZmxvYXQgZlN0YWNrXzNjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzM4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI4OwogIAogIGZWYXIyID0gKHBhcmFtXzEgLyAxODAuMCkgKiAzLjE0MTU5Mjc7CiAgdVZhcjEgPSBmdW5jXzB4MGM0OGMyNGMoZlZhcjIpOwogIGZWYXIyID0gKGZsb2F0KWZ1bmNfMHgwYzQ4YzQ3OChmVmFyMik7CiAgZnVuY18weDBjNDM0OWMwKGF1U3RhY2tfNDAsMCk7CiAgZlN0YWNrXzQ0ID0gLWZWYXIyOwogIHVTdGFja18yOCA9IDB4M2Y4MDAwMDA7CiAgdVN0YWNrXzQ4ID0gdVZhcjE7CiAgZlN0YWNrXzNjID0gZlZhcjI7CiAgdVN0YWNrXzM4ID0gdVZhcjE7CiAgRlVOXzBjNGExY2RjKHBhcmFtXzIsJnVTdGFja180OCk7CiAgcGFyYW1fMSA9IHBhcmFtXzEgKyAqKGZsb2F0ICopKHBhcmFtXzIgKyAweDJjKTsKICBmVmFyMiA9IDM2MC4wOwogIGlmIChwYXJhbV8xIDwgMzYwLjAgPT0gTkFOKHBhcmFtXzEpKSB7CiAgICBmVmFyMiA9IChmbG9hdCkoKCgodWludCkoMC4wIDwgcGFyYW1fMSkgKiAoaW50KXBhcmFtXzEpIC8gMHgxNjgpICogMHgxNjgpOwogIH0KICBpZiAocGFyYW1fMSA8IDM2MC4wID09IE5BTihwYXJhbV8xKSkgewogICAgcGFyYW1fMSA9IHBhcmFtXzEgLSBmVmFyMjsKICB9CiAgKihmbG9hdCAqKShwYXJhbV8yICsgMHgyYykgPSBwYXJhbV8xOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc4a1dfc  (thumb)
+
+undefined4 FUN_0c4a1dfc(float param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  float fVar2;
+  undefined4 uStack_48;
+  float fStack_44;
+  undefined1 auStack_40 [4];
+  float fStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_28;
+  
+  fVar2 = (param_1 / 180.0) * 3.1415927;
+  uVar1 = func_0x0c48c24c(fVar2);
+  fVar2 = (float)func_0x0c48c478(fVar2);
+  func_0x0c4349c0(auStack_40,0);
+  fStack_44 = -fVar2;
+  uStack_28 = 0x3f800000;
+  uStack_48 = uVar1;
+  fStack_3c = fVar2;
+  uStack_38 = uVar1;
+  FUN_0c4a1cdc(param_2,&uStack_48);
+  param_1 = param_1 + *(float *)(param_2 + 0x2c);
+  fVar2 = 360.0;
+  if (param_1 < 360.0 == NAN(param_1)) {
+    fVar2 = (float)((((uint)(0.0 < param_1) * (int)param_1) / 0x168) * 0x168);
+  }
+  if (param_1 < 360.0 == NAN(param_1)) {
+    param_1 = param_1 - fVar2;
+  }
+  *(float *)(param_2 + 0x2c) = param_1;
+  return 0;
+}
+
+

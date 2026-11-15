@@ -1,1 +1,10 @@
-Ly8gZnJlZV9kYXRhX3Jlc291cmNlIEAgMHhjMzk4NTdjICAodGh1bWIpCgp2b2lkIGZyZWVfZGF0YV9yZXNvdXJjZSh2b2lkKQoKewogIEZVTl8wYzM5ODU1MCgpOwogIHJldHVybjsKfQoKCg==
+// free_data_resource @ 0xc39857c  (thumb)
+
+void free_data_resource(void)
+
+{
+  FUN_0c398550();
+  return;
+}
+
+

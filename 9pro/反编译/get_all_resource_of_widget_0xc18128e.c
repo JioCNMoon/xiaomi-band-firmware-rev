@@ -1,1 +1,9 @@
-Ly8gZ2V0X2FsbF9yZXNvdXJjZV9vZl93aWRnZXQgQCAweGMxODEyOGUgICh0aHVtYikKCnZvaWQgZ2V0X2FsbF9yZXNvdXJjZV9vZl93aWRnZXQodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// get_all_resource_of_widget @ 0xc18128e  (thumb)
+
+void get_all_resource_of_widget(void)
+
+{
+  return;
+}
+
+

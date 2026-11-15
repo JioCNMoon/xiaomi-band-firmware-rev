@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMjgxZjg4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI4MWY4OChpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxZDg0OTgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSk7CiAgdVJhbTIwMGNlNzk4ID0gMDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc281f88  (thumb)
+
+void FUN_0c281f88(int param_1)
+
+{
+  func_0x0c1d8498(*(undefined4 *)(param_1 + 8));
+  uRam200ce798 = 0;
+  return;
+}
+
+

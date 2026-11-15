@@ -1,1 +1,16 @@
-Ly8gZmluaXNoX2NhbGxiYWNrIEAgMHhjMDIxMjQ2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBmaW5pc2hfY2FsbGJhY2sodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwMjk0NGMoMHg1OCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4NDgpID0gMDsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4NTApID0gMHhiNTsKICB9CiAgcmV0dXJuOwp9CgoK
+// finish_callback @ 0xc021246  (FUN_0c3a2658)
+
+void finish_callback(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c02944c(0x58);
+  if (iVar1 != 0) {
+    *(undefined4 *)(iVar1 + 0x48) = 0;
+    *(undefined4 *)(iVar1 + 0x50) = 0xb5;
+  }
+  return;
+}
+
+

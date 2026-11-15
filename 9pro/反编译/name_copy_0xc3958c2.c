@@ -1,1 +1,10 @@
-Ly8gbmFtZV9jb3B5IEAgMHhjMzk1OGMyICAodGh1bWIpCgp2b2lkIG5hbWVfY29weShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDEgcGFyYW1fNCkKCnsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MjQzKSA9IHBhcmFtXzQ7CiAgcmV0dXJuOwp9CgoK
+// name_copy @ 0xc3958c2  (thumb)
+
+void name_copy(int param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  *(undefined1 *)(param_1 + 0x243) = param_4;
+  return;
+}
+
+

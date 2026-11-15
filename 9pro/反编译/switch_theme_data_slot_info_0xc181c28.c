@@ -1,1 +1,10 @@
-Ly8gc3dpdGNoX3RoZW1lX2RhdGFfc2xvdF9pbmZvIEAgMHhjMTgxYzI4ICAodGh1bWIpCgp1bmRlZmluZWQ0IHN3aXRjaF90aGVtZV9kYXRhX3Nsb3RfaW5mbyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgcGFnZV9vdXRfdGltZXJfY2IoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// switch_theme_data_slot_info @ 0xc181c28  (thumb)
+
+undefined4 switch_theme_data_slot_info(undefined4 param_1)
+
+{
+  page_out_timer_cb();
+  return param_1;
+}
+
+

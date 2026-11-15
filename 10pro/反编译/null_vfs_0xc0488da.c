@@ -1,1 +1,10 @@
-Ly8gbnVsbF92ZnMgQCAweGMwNDg4ZGEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG51bGxfdmZzKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDdkKTsKICByZXR1cm47Cn0KCgo=
+// null_vfs @ 0xc0488da  (FUN_0c3a2658)
+
+void null_vfs(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x7d);
+  return;
+}
+
+

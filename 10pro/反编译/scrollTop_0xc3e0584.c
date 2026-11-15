@@ -1,1 +1,19 @@
-Ly8gc2Nyb2xsVG9wIEAgMHhjM2UwNTg0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzY3JvbGxUb3AoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2I3ZmEzMCwweDJjYjdmOWJjLHBhcmFtXzMsKnBhcmFtXzIpOwogIGlmIChwYXJhbV8yID09ICh1bmRlZmluZWQ0ICopMHgyY2Q0NjRlNCkgewogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDFlKSA9IDE7CiAgICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDFkKSA9PSAnXDAnKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGZ1bmNfMHgwYzM2MGUxNChwYXJhbV8xLDB4MmNjZjJlMmMsMjAwLDIwMDAwMCwwKTsKICAgIGZ1bmNfMHgwYzM2MGUxNChwYXJhbV8xLDB4MmNjZjJlZmMsMjAwLDIwMDAwMCwwKTsKICB9CiAgZnVuY18weDBjNmU1MjFjKCk7CiAgcmV0dXJuOwp9CgoK
+// scrollTop @ 0xc3e0584  (FUN_0c3a2658)
+
+void scrollTop(int param_1,undefined4 *param_2,undefined4 param_3)
+
+{
+  func_0x0c130d20(4,0x2cb7fa30,0x2cb7f9bc,param_3,*param_2);
+  if (param_2 == (undefined4 *)0x2cd464e4) {
+    *(undefined1 *)(param_1 + 0x1e) = 1;
+    if (*(char *)(param_1 + 0x1d) == '\0') {
+      return;
+    }
+    func_0x0c360e14(param_1,0x2ccf2e2c,200,200000,0);
+    func_0x0c360e14(param_1,0x2ccf2efc,200,200000,0);
+  }
+  func_0x0c6e521c();
+  return;
+}
+
+

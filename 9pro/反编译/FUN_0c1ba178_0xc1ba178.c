@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMWJhMTc4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiYTE3OChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgRlVOXzBjMWJhMTRjKHBhcmFtXzIpOwogIH0KICBlbHNlIHsKICAgIGNvcHlfUmVtaW5kZXJJbmZvX0RhdGEoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1ba178  (thumb)
+
+void FUN_0c1ba178(int param_1,undefined4 param_2)
+
+{
+  if (param_1 == 0) {
+    FUN_0c1ba14c(param_2);
+  }
+  else {
+    copy_ReminderInfo_Data();
+  }
+  return;
+}
+
+

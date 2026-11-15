@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMzNiNzgwICAodGh1bWIpCgppbnQgRlVOXzBjMzNiNzgwKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgCiAgaVZhcjEgPSBGVU5fMGMzMzhkYzgoKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaWYgKChwYXJhbV8yID09IDApIHx8IChwYXJhbV8zID09IDApKSB7CiAgICAgIGlWYXIxID0gRlVOXzBjMzI0ZDk0KDAsMCwxKTsKICAgICAgcmV0dXJuIGlWYXIxOwogICAgfQogICAgaVZhcjEgPSBmdW5jXzB4MGMwNzExNzAocGFyYW1fMyAqIDcpOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgZnVuY18weDBjNDM0OWMwKGlWYXIxLDAscGFyYW1fMyAqIDcpOwogICAgICBpVmFyMiA9IEZVTl8wYzMyNGQ5NChpVmFyMSwxMCwxKTsKICAgICAgaVZhcjMgPSBpVmFyMTsKICAgICAgZm9yIChpVmFyNCA9IDA7IGlWYXI0IDwgaVZhcjI7IGlWYXI0ID0gaVZhcjQgKyAxKSB7CiAgICAgICAgZnVuY18weDBjNDM0OWYwKHBhcmFtXzIsaVZhcjMsNik7CiAgICAgICAgKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyA3KSA9ICoodW5kZWZpbmVkMSAqKShpVmFyMyArIDYpOwogICAgICAgIGlWYXIzID0gaVZhcjMgKyA3OwogICAgICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgMHhmMDsKICAgICAgfQogICAgICBmdW5jXzB4MGMwNzA3OTAoaVZhcjEpOwogICAgICByZXR1cm4gaVZhcjI7CiAgICB9CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzM0MTNkMCgzKTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2ZjkzYTYpOwogICAgfQogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc33b780  (thumb)
+
+int FUN_0c33b780(undefined4 param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  iVar1 = FUN_0c338dc8();
+  if (iVar1 != 0) {
+    if ((param_2 == 0) || (param_3 == 0)) {
+      iVar1 = FUN_0c324d94(0,0,1);
+      return iVar1;
+    }
+    iVar1 = func_0x0c071170(param_3 * 7);
+    if (iVar1 != 0) {
+      func_0x0c4349c0(iVar1,0,param_3 * 7);
+      iVar2 = FUN_0c324d94(iVar1,10,1);
+      iVar3 = iVar1;
+      for (iVar4 = 0; iVar4 < iVar2; iVar4 = iVar4 + 1) {
+        func_0x0c4349f0(param_2,iVar3,6);
+        *(undefined1 *)(param_2 + 7) = *(undefined1 *)(iVar3 + 6);
+        iVar3 = iVar3 + 7;
+        param_2 = param_2 + 0xf0;
+      }
+      func_0x0c070790(iVar1);
+      return iVar2;
+    }
+    iVar1 = func_0x0c3413d0(3);
+    if (iVar1 != 0) {
+      func_0x0c06b0e8(3,0x2c6f93a6);
+    }
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gQnJlYW1Bc3REYXRhX0luaXQgQCAweGMwMGFlNjQgICh0aHVtYikKCmJvb2wgQnJlYW1Bc3REYXRhX0luaXQodWludCBwYXJhbV8xKQoKewogIGlmICgweDFmID49IHBhcmFtXzEpIHsKICAgIGZ1bmNfMHgwYzAwYjE0YygpOwogICAgdVJhbTIwMDgyYmVjID0gdVJhbTIwMDgyYmVjICYgfigxIDw8IChwYXJhbV8xICYgMHhmZikpOwogICAgZnVuY18weDBjMDBiMTVhKCk7CiAgfQogIHJldHVybiAweDFmIDwgcGFyYW1fMTsKfQoKCg==
+// BreamAstData_Init @ 0xc00ae64  (thumb)
+
+bool BreamAstData_Init(uint param_1)
+
+{
+  if (0x1f >= param_1) {
+    func_0x0c00b14c();
+    uRam20082bec = uRam20082bec & ~(1 << (param_1 & 0xff));
+    func_0x0c00b15a();
+  }
+  return 0x1f < param_1;
+}
+
+

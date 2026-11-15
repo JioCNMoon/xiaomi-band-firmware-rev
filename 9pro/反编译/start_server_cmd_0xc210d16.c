@@ -1,1 +1,15 @@
-Ly8gc3RhcnRfc2VydmVyX2NtZCBAIDB4YzIxMGQxNiAgKHRodW1iKQoKdm9pZCBzdGFydF9zZXJ2ZXJfY21kKHZvaWQpCgp7CiAgaW50ICp1bmFmZl9yNDsKICAKICBmdW5jXzB4MGMwNmIwZTgoMyk7CiAgaWYgKCgqKGludCAqKSgqdW5hZmZfcjQgKyAweDI0KSAhPSAwKSAmJiAoY1JhbTIwMGI5NzE4ID09ICdceDAxJykpIHsKICAgIGhhbmRsZV9tc2dfcmVjZWl2ZWQoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// start_server_cmd @ 0xc210d16  (thumb)
+
+void start_server_cmd(void)
+
+{
+  int *unaff_r4;
+  
+  func_0x0c06b0e8(3);
+  if ((*(int *)(*unaff_r4 + 0x24) != 0) && (cRam200b9718 == '\x01')) {
+    handle_msg_received();
+  }
+  return;
+}
+
+

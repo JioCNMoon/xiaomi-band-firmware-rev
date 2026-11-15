@@ -1,1 +1,10 @@
-Ly8gbWl3ZWFyX2RmeF9maWxlX21hbmFnZXJfc3luY19idWZmZXJfdG9fZmlsZSBAIDB4YzM5NjJjNiAgKHRodW1iKQoKdm9pZCBtaXdlYXJfZGZ4X2ZpbGVfbWFuYWdlcl9zeW5jX2J1ZmZlcl90b19maWxlKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA3NjFkOChwYXJhbV8xICsgOCk7CiAgcmV0dXJuOwp9CgoK
+// miwear_dfx_file_manager_sync_buffer_to_file @ 0xc3962c6  (thumb)
+
+void miwear_dfx_file_manager_sync_buffer_to_file(int param_1)
+
+{
+  func_0x0c0761d8(param_1 + 8);
+  return;
+}
+
+

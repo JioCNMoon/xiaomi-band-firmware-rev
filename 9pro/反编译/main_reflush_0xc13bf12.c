@@ -1,1 +1,26 @@
-Ly8gbWFpbl9yZWZsdXNoIEAgMHhjMTNiZjEyICAodGh1bWIpCgp2b2lkIG1haW5fcmVmbHVzaChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICBib29sIGJWYXIyOwogIAogIGJWYXIyID0gcGFyYW1fNCA8IDA7CiAgaWYgKGJWYXIyKSB7CiAgICBwYXJhbV80ID0gMDsKICAgIHBhcmFtXzMgPSBwYXJhbV80OwogIH0KICBpZiAoYlZhcjIpIHsKICAgIHVWYXIxID0gKih1aW50ICopKHBhcmFtXzEgKyAweDZiNCkgJiAweGZmZmZmZmRmOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gKih1aW50ICopKHBhcmFtXzEgKyAweDZiNCkgfCAweDIwOwogIH0KICAqKGludCAqKShwYXJhbV8xICsgMHg2OTApID0gcGFyYW1fMzsKICAqKGludCAqKShwYXJhbV8xICsgMHg2OTQpID0gcGFyYW1fNDsKICAqKHVpbnQgKikocGFyYW1fMSArIDB4NmI0KSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// main_reflush @ 0xc13bf12  (thumb)
+
+void main_reflush(int param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  uint uVar1;
+  bool bVar2;
+  
+  bVar2 = param_4 < 0;
+  if (bVar2) {
+    param_4 = 0;
+    param_3 = param_4;
+  }
+  if (bVar2) {
+    uVar1 = *(uint *)(param_1 + 0x6b4) & 0xffffffdf;
+  }
+  else {
+    uVar1 = *(uint *)(param_1 + 0x6b4) | 0x20;
+  }
+  *(int *)(param_1 + 0x690) = param_3;
+  *(int *)(param_1 + 0x694) = param_4;
+  *(uint *)(param_1 + 0x6b4) = uVar1;
+  return;
+}
+
+

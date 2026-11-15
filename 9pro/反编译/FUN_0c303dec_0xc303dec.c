@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMzAzZGVjICAodGh1bWIpCgppbnQgRlVOXzBjMzAzZGVjKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCB1bmFmZl9yNTsKICBpbnQgKnVuYWZmX3I2OwogIGNoYXIgaW5fWlI7CiAgCiAgaWYgKGluX1pSID09ICdcMCcpIHsKICAgIGlWYXIxID0gZnVuY18weDBjMDY5ZTQwKCk7CiAgICBpZiAoaVZhcjEgPCAwKSB7CiAgICAgIHJldHVybiBpVmFyMTsKICAgIH0KICAgICooY2hhciAqKSh1bmFmZl9yNSArIDB4MTkpID0gKihjaGFyICopKHVuYWZmX3I1ICsgMHgxOSkgKyAnXHgwMSc7CiAgfQogICp1bmFmZl9yNiA9IHVuYWZmX3I1OwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc303dec  (thumb)
+
+int FUN_0c303dec(void)
+
+{
+  int iVar1;
+  int unaff_r5;
+  int *unaff_r6;
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+    iVar1 = func_0x0c069e40();
+    if (iVar1 < 0) {
+      return iVar1;
+    }
+    *(char *)(unaff_r5 + 0x19) = *(char *)(unaff_r5 + 0x19) + '\x01';
+  }
+  *unaff_r6 = unaff_r5;
+  return 0;
+}
+
+

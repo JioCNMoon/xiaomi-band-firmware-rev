@@ -1,1 +1,14 @@
-Ly8gYWxpcGF5X3NlY3VyZV9lY2RoX2RhdGFfcGFja19ibGUgQCAweGM2M2NlYjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFsaXBheV9zZWN1cmVfZWNkaF9kYXRhX3BhY2tfYmxlCiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjMTMwZDIwKDcsMHgyY2MwZWE0YywweDJjYmZjMWNjLHBhcmFtXzIscGFyYW1fNCk7CiAgZnVuY18weDBjMTI5YjFjKDB4MjAxMjU3MDQpOwogIGZ1bmNfMHgwYzVmN2U1NCg3LHBhcmFtXzEscGFyYW1fMiAmIDB4ZmZmZik7CiAgZnVuY18weDBjMTQ0ZjA4KDB4MjAxMjU3MDQpOwogIHJldHVybjsKfQoKCg==
+// alipay_secure_ecdh_data_pack_ble @ 0xc63ceb8  (FUN_0c3a2658)
+
+void alipay_secure_ecdh_data_pack_ble
+               (undefined4 param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c130d20(7,0x2cc0ea4c,0x2cbfc1cc,param_2,param_4);
+  func_0x0c129b1c(0x20125704);
+  func_0x0c5f7e54(7,param_1,param_2 & 0xffff);
+  func_0x0c144f08(0x20125704);
+  return;
+}
+
+

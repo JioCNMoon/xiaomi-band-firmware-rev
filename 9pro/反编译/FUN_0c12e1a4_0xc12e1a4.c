@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMTJlMWE0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEyZTFhNCh2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I3OwogIGludCB1bmFmZl9yMTE7CiAgCiAgaWYgKChpbl9yMyAhPSAwKSAmJgogICAgIChpVmFyMiA9IGZ1bmNfMHgwYzQ3NWJmYygqKHVuZGVmaW5lZDQgKikodW5hZmZfcjExICsgMHgyMTgpLDB4MmM2NTU3ODMsMHhkKSwgaVZhcjIgPT0gMCkpIHsKICAgICgqcGNSYW0yMDBhMTljYykoKih1bmRlZmluZWQ0ICopKHVuYWZmX3IxMSArIDB4YzYwKSk7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzEzNzA5NCgweDJjNjU1OWVlLCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yMTEgKyAweDVjNCkpOwogICAgKihpbnQgKikodW5hZmZfcjExICsgMHhjNjApID0gaVZhcjI7CiAgICBpZiAoaVZhcjIgPT0gMCkgewogICAgICByZXR1cm4gMHgxYjsKICAgIH0KICAgIHVuYWZmX3I0ID0gMHgyYzY1NTc3YzsKICB9CiAgKihieXRlICopKCooaW50ICopKHVuYWZmX3I3ICsgMHhjKSArIDB4YykgPSAqKGJ5dGUgKikoKihpbnQgKikodW5hZmZfcjcgKyAweGMpICsgMHhjKSB8IDE7CiAgaWYgKHVuYWZmX3I0ID09IDApIHsKICAgICooYnl0ZSAqKSgqKGludCAqKSh1bmFmZl9yNyArIDB4YykgKyAweGMpID0gKihieXRlICopKCooaW50ICopKHVuYWZmX3I3ICsgMHhjKSArIDB4YykgJiAweGZkOwogIH0KICBlbHNlIHsKICAgIG9uX2NyZWF0ZSgpOwogICAgYlZhcjEgPSAqKGJ5dGUgKikoKihpbnQgKikodW5hZmZfcjcgKyAweGMpICsgMHhjKTsKICAgICooYnl0ZSAqKSgqKGludCAqKSh1bmFmZl9yNyArIDB4YykgKyAweGMpID0gYlZhcjEgJiAweGZkIHwgKGJ5dGUpKCh+KHVpbnQpYlZhcjEgJiAxKSA8PCAxKTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc12e1a4  (thumb)
+
+undefined4 FUN_0c12e1a4(void)
+
+{
+  byte bVar1;
+  int iVar2;
+  int in_r3;
+  int unaff_r4;
+  int unaff_r7;
+  int unaff_r11;
+  
+  if ((in_r3 != 0) &&
+     (iVar2 = func_0x0c475bfc(*(undefined4 *)(unaff_r11 + 0x218),0x2c655783,0xd), iVar2 == 0)) {
+    (*pcRam200a19cc)(*(undefined4 *)(unaff_r11 + 0xc60));
+    iVar2 = func_0x0c137094(0x2c6559ee,*(undefined4 *)(unaff_r11 + 0x5c4));
+    *(int *)(unaff_r11 + 0xc60) = iVar2;
+    if (iVar2 == 0) {
+      return 0x1b;
+    }
+    unaff_r4 = 0x2c65577c;
+  }
+  *(byte *)(*(int *)(unaff_r7 + 0xc) + 0xc) = *(byte *)(*(int *)(unaff_r7 + 0xc) + 0xc) | 1;
+  if (unaff_r4 == 0) {
+    *(byte *)(*(int *)(unaff_r7 + 0xc) + 0xc) = *(byte *)(*(int *)(unaff_r7 + 0xc) + 0xc) & 0xfd;
+  }
+  else {
+    on_create();
+    bVar1 = *(byte *)(*(int *)(unaff_r7 + 0xc) + 0xc);
+    *(byte *)(*(int *)(unaff_r7 + 0xc) + 0xc) = bVar1 & 0xfd | (byte)((~(uint)bVar1 & 1) << 1);
+  }
+  return 0;
+}
+
+

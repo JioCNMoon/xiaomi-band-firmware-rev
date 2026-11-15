@@ -1,1 +1,22 @@
-Ly8gZnJlZXR5cGVfZ2V0X2dseXBoX2JpdG1hcF9jYiBAIDB4YzU4ZmQyMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZnJlZXR5cGVfZ2V0X2dseXBoX2JpdG1hcF9jYgogICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzRjOTFiMCh1UmFtMjAxMWU3ZjgsMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgZnVuY18weDBjNGM5MWIwKHVSYW0yMDExZTdmYywxKTsKICBmdW5jXzB4MGM0YzkxYjAodVJhbTIwMTFlODAwLDEpOwogIGZ1bmNfMHgwYzRjOTFiMCh1UmFtMjAxMWU4MDQsMSk7CiAgZnVuY18weDBjNGM5MWIwKHVSYW0yMDExZTgwOCwxKTsKICBmdW5jXzB4MGM0YzkxYjAodVJhbTIwMTFlODBjLDEpOwogIGZ1bmNfMHgwYzRjOTFiMCh1UmFtMjAxMWU4MTAsMSk7CiAgZnVuY18weDBjNGM5MWIwKHVSYW0yMDExZTgxNCwxKTsKICBmdW5jXzB4MGM0YzkxYjAodVJhbTIwMTFlODE4LDEpOwogIGZ1bmNfMHgwYzRjOTFiMCh1UmFtMjAxMWU4MWMsMSk7CiAgZnVuY18weDBjNGM5MWIwKHVSYW0yMDExZTgyMCwxKTsKICBmdW5jXzB4MGM0YzkxYjAodVJhbTIwMTFlODI0LDEpOwogIHJldHVybjsKfQoKCg==
+// freetype_get_glyph_bitmap_cb @ 0xc58fd20  (FUN_0c3a2658)
+
+void freetype_get_glyph_bitmap_cb
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c4c91b0(uRam2011e7f8,1,param_3,param_4,param_4);
+  func_0x0c4c91b0(uRam2011e7fc,1);
+  func_0x0c4c91b0(uRam2011e800,1);
+  func_0x0c4c91b0(uRam2011e804,1);
+  func_0x0c4c91b0(uRam2011e808,1);
+  func_0x0c4c91b0(uRam2011e80c,1);
+  func_0x0c4c91b0(uRam2011e810,1);
+  func_0x0c4c91b0(uRam2011e814,1);
+  func_0x0c4c91b0(uRam2011e818,1);
+  func_0x0c4c91b0(uRam2011e81c,1);
+  func_0x0c4c91b0(uRam2011e820,1);
+  func_0x0c4c91b0(uRam2011e824,1);
+  return;
+}
+
+

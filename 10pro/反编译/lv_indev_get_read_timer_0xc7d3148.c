@@ -1,1 +1,14 @@
-Ly8gbHZfaW5kZXZfZ2V0X3JlYWRfdGltZXIgQCAweGM3ZDMxNDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx2X2luZGV2X2dldF9yZWFkX3RpbWVyKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0ICppbl9zdGFja18wMDAwMDAwODsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzdiNzI5YygpOwogICppbl9zdGFja18wMDAwMDAwOCA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// lv_indev_get_read_timer @ 0xc7d3148  (FUN_0c3a2658)
+
+void lv_indev_get_read_timer(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_stack_00000008;
+  
+  uVar1 = func_0x0c7b729c();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

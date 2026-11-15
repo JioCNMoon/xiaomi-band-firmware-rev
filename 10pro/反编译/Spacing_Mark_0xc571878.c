@@ -1,1 +1,10 @@
-Ly8gU3BhY2luZ19NYXJrIEAgMHhjNTcxODc4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBTcGFjaW5nX01hcmsodm9pZCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmRiYmQ0LDB4MmNiZGFjNzQsMHgyY2QzODAxYyx1UmFtMjAxMWQxYzQpOwogIHJldHVybiB1UmFtMjAxMWQxYzQ7Cn0KCgo=
+// Spacing_Mark @ 0xc571878  (FUN_0c3a2658)
+
+undefined4 Spacing_Mark(void)
+
+{
+  func_0x0c130d20(6,0x2cbdbbd4,0x2cbdac74,0x2cd3801c,uRam2011d1c4);
+  return uRam2011d1c4;
+}
+
+

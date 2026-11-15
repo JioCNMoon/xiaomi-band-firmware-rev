@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMDdiOGFjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA3YjhhYyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBwYXJhbV8xICsgKCooYnl0ZSAqKShwYXJhbV8xICsgMHg0M2YpICsgMykgKiA4OwogIGlmICgqKGJ5dGUgKikoaVZhcjEgKyAweDQyYykgPj4gNiA9PSAzKSB7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NDQwKSA9ICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDB4NDJkKTsKICAgICooYnl0ZSAqKShpVmFyMSArIDB4NDJjKSA9ICooYnl0ZSAqKShpVmFyMSArIDB4NDJjKSAmIDB4ZmU7CiAgfQogIHJldHVybiAwOwp9CgoK
+//  @ 0xc07b8ac  (thumb)
+
+undefined4 FUN_0c07b8ac(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = param_1 + (*(byte *)(param_1 + 0x43f) + 3) * 8;
+  if (*(byte *)(iVar1 + 0x42c) >> 6 == 3) {
+    *(undefined1 *)(param_1 + 0x440) = *(undefined1 *)(iVar1 + 0x42d);
+    *(byte *)(iVar1 + 0x42c) = *(byte *)(iVar1 + 0x42c) & 0xfe;
+  }
+  return 0;
+}
+
+

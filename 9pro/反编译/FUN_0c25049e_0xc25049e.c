@@ -1,1 +1,58 @@
-Ly8gIEAgMHhjMjUwNDllICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMjUwNDllKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCB1bmFmZl9yNDsKICB1aW50IHVuYWZmX3I2OwogIGludCB1bmFmZl9yNzsKICB1c2hvcnQgdW5hZmZfcjg7CiAgCiAgaWYgKHVuYWZmX3I0ID09IDB4NjgpIHsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgICBoYWx0X2JhZGRhdGEoKTsKICB9CiAgZG8gewogICAgZnVuY18weDBjMWQ5ZTUwKCk7CiAgICBkbyB7CiAgICAgIGZ1bmNfMHgwYzFjMmQyOCh1bmFmZl9yNCk7CiAgICAgIHVWYXIxID0gZnVuY18weDBjMWRlYmJjKHVuYWZmX3I0KTsKICAgICAgZnVuY18weDBjMWMzMDVhKHVWYXIxLHVSYW0yMDBjZDIxNCwwKTsKICAgICAgdVZhcjIgPSAqKih1bmRlZmluZWQ0ICoqKSh1bmFmZl9yNyArIDQpOwogICAgICAqKHVuZGVmaW5lZDQgKiopKHVuYWZmX3I3ICsgNCkgPSAqKHVuZGVmaW5lZDQgKiopKHVuYWZmX3I3ICsgNCkgKyAxOwogICAgICBmdW5jXzB4MGMxZTNlMDgodVZhcjEsdVZhcjIpOwogICAgICBmdW5jXzB4MGMxZWZmZjYodVZhcjEpOwogICAgICBpZiAodW5hZmZfcjYgPT0gMTApIHsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgdW5hZmZfcjYgPSB1bmFmZl9yNiArIDE7CiAgICAgIGlmICgqKHVpbnQgKikodW5hZmZfcjcgKyAweGMpICUgMyA9PSAwKSB7CiAgICAgICAgdW5hZmZfcjggPSB1bmFmZl9yOCArIDEgJiAweGZmOwogICAgICB9CiAgICAgIHVuYWZmX3I0ID0gZnVuY18weDBjMWQ4ZTBjKCk7CiAgICAgIGZ1bmNfMHgwYzFiYTYzOCgpOwogICAgICAqKGludCAqKSh1bmFmZl9yNyArIDgpID0gKGludCkoc2hvcnQpKHVuYWZmX3I4ICogMHg2NiArIDB4NGIpOwogICAgICAqKHVpbnQgKikodW5hZmZfcjcgKyAweGMpID0gdW5hZmZfcjYgJiAweGZmOwogICAgICBpZiAodW5hZmZfcjYgPT0gMTApIHsKICAgICAgICBmdW5jXzB4MGMxYzExNTgodW5hZmZfcjQpOwogICAgICAgIGZ1bmNfMHgwYzFjMTE1OCh1bmFmZl9yNCk7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgZnVuY18weDBjMWMxMTU4KHVuYWZmX3I0KTsKICAgICAgICBmdW5jXzB4MGMxYzExNTgodW5hZmZfcjQpOwogICAgICB9CiAgICAgIGZ1bmNfMHgwYzFiYzhiOCh1bmFmZl9yNCk7CiAgICAgIGZ1bmNfMHgwYzFiYWY1OCh1bmFmZl9yNCwweDY4LDB4NjApOwogICAgfSB3aGlsZSAoY1JhbTIwMGNjZjE0ICE9ICdcMCcpOwogICAgY1JhbTIwMGNjZjE0ID0gJ1x4MDEnOwogICAgZnVuY18weDBjMWQ5MjBjKCk7CiAgICBmdW5jXzB4MGMxZDlmMjIoKTsKICAgIGZ1bmNfMHgwYzFkOWU1ZSgpOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc25049e  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c25049e(void)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int unaff_r4;
+  uint unaff_r6;
+  int unaff_r7;
+  ushort unaff_r8;
+  
+  if (unaff_r4 == 0x68) {
+                    /* WARNING: Bad instruction - Truncating control flow here */
+    halt_baddata();
+  }
+  do {
+    func_0x0c1d9e50();
+    do {
+      func_0x0c1c2d28(unaff_r4);
+      uVar1 = func_0x0c1debbc(unaff_r4);
+      func_0x0c1c305a(uVar1,uRam200cd214,0);
+      uVar2 = **(undefined4 **)(unaff_r7 + 4);
+      *(undefined4 **)(unaff_r7 + 4) = *(undefined4 **)(unaff_r7 + 4) + 1;
+      func_0x0c1e3e08(uVar1,uVar2);
+      func_0x0c1efff6(uVar1);
+      if (unaff_r6 == 10) {
+        return;
+      }
+      unaff_r6 = unaff_r6 + 1;
+      if (*(uint *)(unaff_r7 + 0xc) % 3 == 0) {
+        unaff_r8 = unaff_r8 + 1 & 0xff;
+      }
+      unaff_r4 = func_0x0c1d8e0c();
+      func_0x0c1ba638();
+      *(int *)(unaff_r7 + 8) = (int)(short)(unaff_r8 * 0x66 + 0x4b);
+      *(uint *)(unaff_r7 + 0xc) = unaff_r6 & 0xff;
+      if (unaff_r6 == 10) {
+        func_0x0c1c1158(unaff_r4);
+        func_0x0c1c1158(unaff_r4);
+      }
+      else {
+        func_0x0c1c1158(unaff_r4);
+        func_0x0c1c1158(unaff_r4);
+      }
+      func_0x0c1bc8b8(unaff_r4);
+      func_0x0c1baf58(unaff_r4,0x68,0x60);
+    } while (cRam200ccf14 != '\0');
+    cRam200ccf14 = '\x01';
+    func_0x0c1d920c();
+    func_0x0c1d9f22();
+    func_0x0c1d9e5e();
+  } while( true );
+}
+
+

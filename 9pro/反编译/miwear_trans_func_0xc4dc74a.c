@@ -1,1 +1,15 @@
-Ly8gbWl3ZWFyX3RyYW5zX2Z1bmMgQCAweGM0ZGM3NGEgICh0aHVtYikKCmludCBtaXdlYXJfdHJhbnNfZnVuYyh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICgqKGNvZGUgKikqcGFyYW1fMSkoMHgyOCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzQzNDljMChpVmFyMSwwLDB4MjgpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// miwear_trans_func @ 0xc4dc74a  (thumb)
+
+int miwear_trans_func(undefined4 *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)*param_1)(0x28);
+  if (iVar1 != 0) {
+    func_0x0c4349c0(iVar1,0,0x28);
+  }
+  return iVar1;
+}
+
+

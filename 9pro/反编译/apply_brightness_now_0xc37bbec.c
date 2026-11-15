@@ -1,1 +1,36 @@
-Ly8gYXBwbHlfYnJpZ2h0bmVzc19ub3cgQCAweGMzN2JiZWMgICh0aHVtYikKCnZvaWQgYXBwbHlfYnJpZ2h0bmVzc19ub3coaW50IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICAKICBwYXJhbV8zID0gcGFyYW1fMyAqIChwYXJhbV80ICsgLTEpOwogIGlWYXIxID0gcGFyYW1fMls0XSArIHBhcmFtXzM7CiAgaWYgKCooY2hhciAqKShpVmFyMSArIDgpICE9ICdcMCcpIHsKICAgIGlWYXI1ID0gKihpbnQgKikocGFyYW1fMls0XSArIHBhcmFtXzMpOwogICAgaVZhcjIgPSBwYXJhbV8yWzJdOwogICAgaVZhcjEgPSAqKGludCAqKShpVmFyMSArIDQpIC0gaVZhcjU7CiAgICBpZiAoaVZhcjEgPD0gcGFyYW1fMlszXSAtIGlWYXIyKSB7CiAgICAgIGZvciAoaVZhcjQgPSAwOyBpVmFyNCA8IGlWYXIxOyBpVmFyNCA9IGlWYXI0ICsgMSkgewogICAgICAgIGlmICgqKGNoYXIgKikoaVZhcjUgKyBpVmFyNCkgIT0gKihjaGFyICopKGlWYXIyICsgaVZhcjQpKSBnb3RvIExBQl8wYzM3YmMwYzsKICAgICAgfQogICAgICAqcGFyYW1fMiA9IDB4ZmZmZmZjMWU7CiAgICAgIHBhcmFtXzJbMl0gPSBpVmFyMiArIGlWYXIxOwogICAgICB1VmFyMyA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCk7CiAgICAgIGdvdG8gTEFCXzBjMzdiYzMwOwogICAgfQogIH0KTEFCXzBjMzdiYzBjOgogICpwYXJhbV8yID0gMHhmZmZmZmMxZjsKICB1VmFyMyA9IDA7CkxBQl8wYzM3YmMzMDoKICBwYXJhbV8yWzEwXSA9IHVWYXIzOwogIHJldHVybjsKfQoKCg==
+// apply_brightness_now @ 0xc37bbec  (thumb)
+
+void apply_brightness_now(int param_1,undefined4 *param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  int iVar5;
+  
+  param_3 = param_3 * (param_4 + -1);
+  iVar1 = param_2[4] + param_3;
+  if (*(char *)(iVar1 + 8) != '\0') {
+    iVar5 = *(int *)(param_2[4] + param_3);
+    iVar2 = param_2[2];
+    iVar1 = *(int *)(iVar1 + 4) - iVar5;
+    if (iVar1 <= param_2[3] - iVar2) {
+      for (iVar4 = 0; iVar4 < iVar1; iVar4 = iVar4 + 1) {
+        if (*(char *)(iVar5 + iVar4) != *(char *)(iVar2 + iVar4)) goto LAB_0c37bc0c;
+      }
+      *param_2 = 0xfffffc1e;
+      param_2[2] = iVar2 + iVar1;
+      uVar3 = *(undefined4 *)(param_1 + 4);
+      goto LAB_0c37bc30;
+    }
+  }
+LAB_0c37bc0c:
+  *param_2 = 0xfffffc1f;
+  uVar3 = 0;
+LAB_0c37bc30:
+  param_2[10] = uVar3;
+  return;
+}
+
+

@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMTJlZWEyICAodGh1bWIpCgppbnQgRlVOXzBjMTJlZWEyKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsdWludCBwYXJhbV81KQoKewogIGJ5dGUgKnBiVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGJ5dGUgKnBiVmFyNDsKICB1aW50IHVWYXI1OwogIAogIGlWYXIyID0gYWxhcm1fZGVsX2NiKCk7CiAgaWYgKGlWYXIyICE9IDApIHsKICAgIHBiVmFyMSA9IChieXRlICopKHBhcmFtXzEgKyBwYXJhbV8zKTsKICAgIGRvIHsKICAgICAgcGJWYXI0ID0gcGJWYXIxOwogICAgICB1VmFyNSA9ICh1aW50KSpwYlZhcjQ7CiAgICAgIGlmICh1VmFyNSA9PSAwKSBicmVhazsKICAgICAgcGJWYXIxID0gcGJWYXI0ICsgMTsKICAgIH0gd2hpbGUgKCh1VmFyNSA9PSAweDIwKSB8fCAodVZhcjUgLSA5IDwgNSkpOwogICAgaVZhcjIgPSBmdW5jXzB4MGMwNjY3YTQocGJWYXI0LDB4ZCk7CiAgICBpZiAoKGlWYXIyID09IDApICYmIChpVmFyMiA9IGZ1bmNfMHgwYzA2NjdhNChwYlZhcjQsMTApLCBpVmFyMiA9PSAwKSkgewogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzA2NjdhNChwYlZhcjQsMCk7CiAgICB9CiAgICBmb3IgKHVWYXI1ID0gaVZhcjIgLSAoaW50KXBiVmFyNDsgcGFyYW1fNSA8PSB1VmFyNTsgdVZhcjUgPSB1VmFyNSAtIDEpIHsKICAgICAgaVZhcjMgPSBhbGFybV9kZWxfY2IocGJWYXI0ICsgKChpVmFyMiAtIChpbnQpcGJWYXI0KSAtIHVWYXI1KSxwYXJhbV80LHBhcmFtXzUpOwogICAgICBpZiAoaVZhcjMgIT0gMCkgewogICAgICAgIHJldHVybiAxOwogICAgICB9CiAgICB9CiAgICBpVmFyMiA9IDA7CiAgfQogIHJldHVybiBpVmFyMjsKfQoKCg==
+//  @ 0xc12eea2  (thumb)
+
+int FUN_0c12eea2(int param_1,undefined4 param_2,int param_3,undefined4 param_4,uint param_5)
+
+{
+  byte *pbVar1;
+  int iVar2;
+  int iVar3;
+  byte *pbVar4;
+  uint uVar5;
+  
+  iVar2 = alarm_del_cb();
+  if (iVar2 != 0) {
+    pbVar1 = (byte *)(param_1 + param_3);
+    do {
+      pbVar4 = pbVar1;
+      uVar5 = (uint)*pbVar4;
+      if (uVar5 == 0) break;
+      pbVar1 = pbVar4 + 1;
+    } while ((uVar5 == 0x20) || (uVar5 - 9 < 5));
+    iVar2 = func_0x0c0667a4(pbVar4,0xd);
+    if ((iVar2 == 0) && (iVar2 = func_0x0c0667a4(pbVar4,10), iVar2 == 0)) {
+      iVar2 = func_0x0c0667a4(pbVar4,0);
+    }
+    for (uVar5 = iVar2 - (int)pbVar4; param_5 <= uVar5; uVar5 = uVar5 - 1) {
+      iVar3 = alarm_del_cb(pbVar4 + ((iVar2 - (int)pbVar4) - uVar5),param_4,param_5);
+      if (iVar3 != 0) {
+        return 1;
+      }
+    }
+    iVar2 = 0;
+  }
+  return iVar2;
+}
+
+

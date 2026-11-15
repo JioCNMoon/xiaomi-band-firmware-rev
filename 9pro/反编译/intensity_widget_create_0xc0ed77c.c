@@ -1,1 +1,40 @@
-Ly8gaW50ZW5zaXR5X3dpZGdldF9jcmVhdGUgQCAweGMwZWQ3N2MgICh0aHVtYikKCnZvaWQgaW50ZW5zaXR5X3dpZGdldF9jcmVhdGUKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgdW5hZmZfcjU7CiAgY2hhciAqdW5hZmZfcjY7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjg7CiAgCiAgKnBhcmFtXzEgPSBwYXJhbV80OwogIGlWYXIxID0gZnVuY18weDBjMDkyOTAwKCp1bmFmZl9yOCxwYXJhbV8xKTsKICBpZiAoaVZhcjEgPCAwKSB7CiAgICB1VmFyMiA9IDB4MmM2NDM2YmE7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSBmdW5jXzB4MGMwOTMwYzAoKTsKICAgIGlmICgtMSA8IGlWYXIxKSB7CiAgICAgIHVWYXIyID0gKnVuYWZmX3I4OwogICAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDE0KSA9IHVuYWZmX3I1OwogICAgICBmdW5jXzB4MGMzYjc2ODQodVZhcjIsMHgyYzYyNGZmMiwmVU5LXzBjMTZiMzQxKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgdVZhcjIgPSAweDJjNjQzNmRjOwogIH0KICBmdW5jXzB4MGMwNmIwZTgoMyx1VmFyMiwweDJjNzQzOWM1LDB4MmM2NDY0MmIpOwogIGZ1bmNfMHgwYzA3MDc5MCgpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MTQpID0gMDsKICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNjQzNmZmLDB4MmM3NDM5YzUsMHgyYzY0Njg0Myk7CiAgaWYgKCp1bmFmZl9yNiAhPSAnXDAnKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjQzNzE5LDB4MmM3NDM5YzUsMHgyYzY0Njg0Myk7CiAgICByZWZyZXNoX2NoYXJ0X2RhdGEoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// intensity_widget_create @ 0xc0ed77c  (thumb)
+
+void intensity_widget_create
+               (undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int unaff_r4;
+  undefined4 unaff_r5;
+  char *unaff_r6;
+  undefined4 *unaff_r8;
+  
+  *param_1 = param_4;
+  iVar1 = func_0x0c092900(*unaff_r8,param_1);
+  if (iVar1 < 0) {
+    uVar2 = 0x2c6436ba;
+  }
+  else {
+    iVar1 = func_0x0c0930c0();
+    if (-1 < iVar1) {
+      uVar2 = *unaff_r8;
+      *(undefined4 *)(unaff_r4 + 0x14) = unaff_r5;
+      func_0x0c3b7684(uVar2,0x2c624ff2,&UNK_0c16b341);
+      return;
+    }
+    uVar2 = 0x2c6436dc;
+  }
+  func_0x0c06b0e8(3,uVar2,0x2c7439c5,0x2c64642b);
+  func_0x0c070790();
+  *(undefined4 *)(unaff_r4 + 0x14) = 0;
+  func_0x0c06b0e8(3,0x2c6436ff,0x2c7439c5,0x2c646843);
+  if (*unaff_r6 != '\0') {
+    func_0x0c06b0e8(6,0x2c643719,0x2c7439c5,0x2c646843);
+    refresh_chart_data();
+  }
+  return;
+}
+
+

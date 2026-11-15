@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzRlMjY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM0ZTI2NChpbnQgcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICAKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNCwweDJjNjg0MzU5LDB4MmM3MDY5YWYsMHgyYzZjOTYwMCk7CiAgfQogIGVsc2UgewogICAgcGlWYXIxID0gKGludCAqKWJvcmRlckxlZnRDb2xvcigpOwogICAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICAgICgqKihjb2RlICoqKSgqcGlWYXIxICsgMHg0NCkpKHBpVmFyMSw1KTsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc34e264  (thumb)
+
+void FUN_0c34e264(int param_1)
+
+{
+  int *piVar1;
+  
+  if (param_1 == 0) {
+    func_0x0c06b0e8(4,0x2c684359,0x2c7069af,0x2c6c9600);
+  }
+  else {
+    piVar1 = (int *)borderLeftColor();
+    if (piVar1 != (int *)0x0) {
+      (**(code **)(*piVar1 + 0x44))(piVar1,5);
+    }
+  }
+  return;
+}
+
+

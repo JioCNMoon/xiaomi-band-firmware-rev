@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMjFlYmQ2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxZWJkNihpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDIgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAqcGFyYW1fMTsKICAqKHVuZGVmaW5lZDIgKikoaVZhcjEgKyAweDg4YykgPSBwYXJhbV8zOwogICooYnl0ZSAqKShpVmFyMSArIDB4ODhlKSA9ICooYnl0ZSAqKShpVmFyMSArIDB4ODhlKSAmIDB4ZjM7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc21ebd6  (thumb)
+
+void FUN_0c21ebd6(int *param_1,undefined4 param_2,undefined2 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = *param_1;
+  *(undefined2 *)(iVar1 + 0x88c) = param_3;
+  *(byte *)(iVar1 + 0x88e) = *(byte *)(iVar1 + 0x88e) & 0xf3;
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjFmYmRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxZmJkYyh2b2lkKQoKewogIGlmICgoY1JhbTIwMGNiMDZjID09ICdceDAyJykgJiYgKGJSYW0yMDBjYjA3MCAtIDIgPCAyKSkgewogICAgZnVuY18weDBjMjI3MjMwKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc21fbdc  (thumb)
+
+void FUN_0c21fbdc(void)
+
+{
+  if ((cRam200cb06c == '\x02') && (bRam200cb070 - 2 < 2)) {
+    func_0x0c227230();
+  }
+  return;
+}
+
+

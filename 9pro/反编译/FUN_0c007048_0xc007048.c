@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMDA3MDQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwNzA0OChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKiA0ICsgMHgyMDA4MTIxYykgKyBwYXJhbV8yICogMHgyMDsKICAqKHVpbnQgKikoaVZhcjEgKyA4KSA9ICoodWludCAqKShpVmFyMSArIDgpICYgMHhmZmZmZmY3ZjsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweGMpID0gMTsKICBEYXRhU3luY2hyb25pemF0aW9uQmFycmllcigweGYpOwogIGlWYXIxID0gcGFyYW1fMSAqIDIgKyAweDIwMDgwOGU1OwogIHVWYXIyID0gKHVpbnQpKihjaGFyICopKGlWYXIxICsgcGFyYW1fMik7CiAgaWYgKC0xIDwgKGludCl1VmFyMikgewogICAgKihpbnQgKikoKCh1VmFyMiA+PiA1KSArIDB4NjApICogNCArIC0weDFmZmYxZjAwKSA9IDEgPDwgKCooYnl0ZSAqKShpVmFyMSArIHBhcmFtXzIpICYgMHgxZik7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc007048  (thumb)
+
+void FUN_0c007048(int param_1,int param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  iVar1 = *(int *)(param_1 * 4 + 0x2008121c) + param_2 * 0x20;
+  *(uint *)(iVar1 + 8) = *(uint *)(iVar1 + 8) & 0xffffff7f;
+  *(undefined4 *)(iVar1 + 0xc) = 1;
+  DataSynchronizationBarrier(0xf);
+  iVar1 = param_1 * 2 + 0x200808e5;
+  uVar2 = (uint)*(char *)(iVar1 + param_2);
+  if (-1 < (int)uVar2) {
+    *(int *)(((uVar2 >> 5) + 0x60) * 4 + -0x1fff1f00) = 1 << (*(byte *)(iVar1 + param_2) & 0x1f);
+  }
+  return;
+}
+
+

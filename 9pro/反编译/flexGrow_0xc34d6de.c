@@ -1,1 +1,20 @@
-Ly8gZmxleEdyb3cgQCAweGMzNGQ2ZGUgICh0aHVtYikKCnZvaWQgZmxleEdyb3coaW50ICpwYXJhbV8xLGludCBwYXJhbV8yLGNoYXIgKnBhcmFtXzMpCgp7CiAgY2hhciAqcGNWYXIxOwogIAogIGRvIHsKICAgIHBjVmFyMSA9IHBhcmFtXzM7CiAgICBwYXJhbV8zID0gcGNWYXIxICsgMTsKICB9IHdoaWxlICgqcGNWYXIxICE9ICdcMCcpOwogICpwYXJhbV8xID0gcGFyYW1fMjsKICBwYXJhbV8xWzFdID0gKGludClwY1ZhcjEgLSBwYXJhbV8yOwogIGlmIChwYXJhbV8yID09IDApIHsKICAgIGZ1bmNfMHgwYzM1NTBiNCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// flexGrow @ 0xc34d6de  (thumb)
+
+void flexGrow(int *param_1,int param_2,char *param_3)
+
+{
+  char *pcVar1;
+  
+  do {
+    pcVar1 = param_3;
+    param_3 = pcVar1 + 1;
+  } while (*pcVar1 != '\0');
+  *param_1 = param_2;
+  param_1[1] = (int)pcVar1 - param_2;
+  if (param_2 == 0) {
+    func_0x0c3550b4();
+  }
+  return;
+}
+
+

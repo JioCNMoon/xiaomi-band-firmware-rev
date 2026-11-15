@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMmFiNzVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJhYjc1YyhieXRlIHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzcwIFs4XTsKICB1bmRlZmluZWQxIHVTdGFja182ODsKICBieXRlIGJTdGFja182NzsKICAKICBmdW5jXzB4MGM0MzQ5YzAoYXVTdGFja183MCwwLDB4NjApOwogIGF1U3RhY2tfNzBbMF0gPSAyOwogIGJTdGFja182NyA9IHBhcmFtXzEgXiAxOwogIHVTdGFja182OCA9IDM7CiAgZnVuY18weDBjMmY0MGZjKGF1U3RhY2tfNzApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2ab75c  (thumb)
+
+void FUN_0c2ab75c(byte param_1)
+
+{
+  undefined1 auStack_70 [8];
+  undefined1 uStack_68;
+  byte bStack_67;
+  
+  func_0x0c4349c0(auStack_70,0,0x60);
+  auStack_70[0] = 2;
+  bStack_67 = param_1 ^ 1;
+  uStack_68 = 3;
+  func_0x0c2f40fc(auStack_70);
+  return;
+}
+
+

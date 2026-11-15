@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfZGF0YV9yZW1vdW50X3NvbmdfZGF0YSBAIDB4Yzk0MzllYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWVkaWFfZGF0YV9yZW1vdW50X3NvbmdfZGF0YSh2b2lkKQoKewogIEZVTl91bnJlc29sdmVkKCk7CiAgcmV0dXJuOwp9CgoK
+// media_data_remount_song_data @ 0xc9439ec  (FUN_0c3a2658)
+
+void media_data_remount_song_data(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

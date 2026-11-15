@@ -1,1 +1,15 @@
-Ly8gdGltZU1pbnV0ZSBAIDB4YzNiNTZlYyAgKHRodW1iKQoKdm9pZCB0aW1lTWludXRlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkMSBwYXJhbV8zKQoKewogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjY7CiAgCiAgKih1bmRlZmluZWQxICopKCooaW50ICopKHVuYWZmX3I0ICsgMHg2YykgKyB1bmFmZl9yNiAqIDB4MTAgKyA4KSA9IHBhcmFtXzM7CiAgKih1bmRlZmluZWQxICopKCooaW50ICopKHVuYWZmX3I0ICsgMHg2YykgKyB1bmFmZl9yNiAqIDB4MTAgKyA5KSA9IHBhcmFtXzM7CiAgKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4NzQpID0gKHNob3J0KXVuYWZmX3I2OwogIHJldHVybjsKfQoKCg==
+// timeMinute @ 0xc3b56ec  (thumb)
+
+void timeMinute(undefined4 param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  int unaff_r4;
+  int unaff_r6;
+  
+  *(undefined1 *)(*(int *)(unaff_r4 + 0x6c) + unaff_r6 * 0x10 + 8) = param_3;
+  *(undefined1 *)(*(int *)(unaff_r4 + 0x6c) + unaff_r6 * 0x10 + 9) = param_3;
+  *(short *)(unaff_r4 + 0x74) = (short)unaff_r6;
+  return;
+}
+
+

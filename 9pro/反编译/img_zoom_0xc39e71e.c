@@ -1,1 +1,10 @@
-Ly8gaW1nX3pvb20gQCAweGMzOWU3MWUgICh0aHVtYikKCnVuZGVmaW5lZDQgaW1nX3pvb20odm9pZCkKCnsKICBmdW5jXzB4MGMzODJkNWEoKTsKICByZXR1cm4gMDsKfQoKCg==
+// img_zoom @ 0xc39e71e  (thumb)
+
+undefined4 img_zoom(void)
+
+{
+  func_0x0c382d5a();
+  return 0;
+}
+
+

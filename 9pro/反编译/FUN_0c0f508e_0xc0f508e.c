@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMGY1MDhlICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmNTA4ZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaVJhbTIwMGJiMmU4ID0gLXBhcmFtXzI7CiAgZnVuY18weDBjMDNjYzk0KCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0f508e  (thumb)
+
+void FUN_0c0f508e(undefined4 param_1,int param_2)
+
+{
+  iRam200bb2e8 = -param_2;
+  func_0x0c03cc94();
+  return;
+}
+
+

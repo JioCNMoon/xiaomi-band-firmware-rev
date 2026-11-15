@@ -1,1 +1,9 @@
-Ly8gdHJhbnNfdG9fbW9kZSBAIDB4YzExNGM2NCAgKHRodW1iKQoKdW5kZWZpbmVkNCB0cmFuc190b19tb2RlKHZvaWQpCgp7CiAgcmV0dXJuIDE7Cn0KCgo=
+// trans_to_mode @ 0xc114c64  (thumb)
+
+undefined4 trans_to_mode(void)
+
+{
+  return 1;
+}
+
+

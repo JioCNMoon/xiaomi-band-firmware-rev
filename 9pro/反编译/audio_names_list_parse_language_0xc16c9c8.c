@@ -1,1 +1,12 @@
-Ly8gYXVkaW9fbmFtZXNfbGlzdF9wYXJzZV9sYW5ndWFnZSBAIDB4YzE2YzljOCAgKHRodW1iKQoKdm9pZCBhdWRpb19uYW1lc19saXN0X3BhcnNlX2xhbmd1YWdlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCAqaW5fc3RhY2tfMDAwMDAwMDQ7CiAgCiAgc3BvcnRfcmVtaW5kZXJfaGFuZGxlKHBhcmFtXzEscGFyYW1fMiwqaW5fc3RhY2tfMDAwMDAwMDQsaW5fc3RhY2tfMDAwMDAwMDRbMV0sMSwwKTsKICByZXR1cm47Cn0KCgo=
+// audio_names_list_parse_language @ 0xc16c9c8  (thumb)
+
+void audio_names_list_parse_language(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 *in_stack_00000004;
+  
+  sport_reminder_handle(param_1,param_2,*in_stack_00000004,in_stack_00000004[1],1,0);
+  return;
+}
+
+

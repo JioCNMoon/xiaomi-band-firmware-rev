@@ -1,1 +1,10 @@
-Ly8gcXJjb2RlX2NsaWNrX2hhbmRsZXIgQCAweGMwZWU0YTggICh0aHVtYikKCnVuZGVmaW5lZDQgcXJjb2RlX2NsaWNrX2hhbmRsZXIodm9pZCkKCnsKICBkcmF3X2RldGFpbF9wYWdlX2NvbnRlbnQoKTsKICByZXR1cm4gMTsKfQoKCg==
+// qrcode_click_handler @ 0xc0ee4a8  (thumb)
+
+undefined4 qrcode_click_handler(void)
+
+{
+  draw_detail_page_content();
+  return 1;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjNDVjZmI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ1Y2ZiNCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMDsKICBwYXJhbV8xWzFdID0gMDsKICBwYXJhbV8xWzJdID0gMHhmZmZmZmZmZjsKICBwYXJhbV8xWzNdID0gMDsKICBnZXRfYXVkZGV2aWNlX2J5X2RldmljZXR5cGUoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc45cfb4  (thumb)
+
+void FUN_0c45cfb4(undefined4 *param_1)
+
+{
+  *param_1 = 0;
+  param_1[1] = 0;
+  param_1[2] = 0xffffffff;
+  param_1[3] = 0;
+  get_auddevice_by_devicetype();
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMzAwMWMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMwMDFjMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNDsKICAKICB1U3RhY2tfNCA9IHBhcmFtXzQ7CiAgZGF0YU1hcChwYXJhbV8xLHBhcmFtXzIscGFyYW1fMywwLCZ1U3RhY2tfNCwwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3001c0  (thumb)
+
+void FUN_0c3001c0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack_4;
+  
+  uStack_4 = param_4;
+  dataMap(param_1,param_2,param_3,0,&uStack_4,0);
+  return;
+}
+
+

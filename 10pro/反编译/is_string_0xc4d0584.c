@@ -1,1 +1,10 @@
-Ly8gaXNfc3RyaW5nIEAgMHhjNGQwNTg0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpc19zdHJpbmcodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixieXRlICpwYXJhbV8zKQoKewogICgqKihjb2RlICoqKSgodWludCkqcGFyYW1fMyAqIDB4YyArIDB4MmNkMjkxMmMpKShwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// is_string @ 0xc4d0584  (FUN_0c3a2658)
+
+void is_string(undefined4 param_1,undefined4 param_2,byte *param_3)
+
+{
+  (**(code **)((uint)*param_3 * 0xc + 0x2cd2912c))(param_2);
+  return;
+}
+
+

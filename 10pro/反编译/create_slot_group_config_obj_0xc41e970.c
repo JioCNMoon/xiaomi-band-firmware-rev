@@ -1,1 +1,10 @@
-Ly8gY3JlYXRlX3Nsb3RfZ3JvdXBfY29uZmlnX29iaiBAIDB4YzQxZTk3MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY3JlYXRlX3Nsb3RfZ3JvdXBfY29uZmlnX29iaih2b2lkKQoKewogIGZ1bmNfMHgwYzZmODY0YygpOwogIHJldHVybjsKfQoKCg==
+// create_slot_group_config_obj @ 0xc41e970  (FUN_0c3a2658)
+
+void create_slot_group_config_obj(void)
+
+{
+  func_0x0c6f864c();
+  return;
+}
+
+

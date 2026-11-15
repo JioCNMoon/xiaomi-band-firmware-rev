@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMjJlY2E0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzIyZWNhNCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGNvZGUgKnBjVmFyMTsKICAKICBpZiAoKnBhcmFtXzIgPT0gMHgyMDAwMDAzKSB7CiAgICBGVU5fMGMyMmVjNzAoKTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBEb2VzIG5vdCByZXR1cm4gKi8KICAgIHBjVmFyMSA9IChjb2RlICopc29mdHdhcmVfdWRmKDB4ZmYsMHhjMjJlY2I4KTsKICAgICgqcGNWYXIxKSgpOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc22eca4  (thumb)
+
+undefined4 FUN_0c22eca4(undefined4 param_1,int *param_2)
+
+{
+  code *pcVar1;
+  
+  if (*param_2 == 0x2000003) {
+    FUN_0c22ec70();
+                    /* WARNING: Does not return */
+    pcVar1 = (code *)software_udf(0xff,0xc22ecb8);
+    (*pcVar1)();
+  }
+  return 0;
+}
+
+

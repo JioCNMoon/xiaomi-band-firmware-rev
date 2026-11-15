@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjM2RiMmZhICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkYjJmYSh2b2lkKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgaW50IHVuYWZmX3I0OwogIGNoYXIgdW5hZmZfcjU7CiAgY2hhciB1bmFmZl9yNjsKICB1bmRlZmluZWQxICp1bmFmZl9yNzsKICAKICBmdW5jXzB4MGM0MzQ5YzAoKTsKICB1VmFyMyA9ICh1aW50KShieXRlKSh1bmFmZl9yNSArICdcYScgKyB1bmFmZl9yNik7CiAgaVZhcjIgPSB1bmFmZl9yNCArIHVWYXIzOwogIHVWYXIxID0gKih1bmRlZmluZWQxICopKGlWYXIyICsgMSk7CiAgKnVuYWZmX3I3ID0gKih1bmRlZmluZWQxICopKHVuYWZmX3I0ICsgdVZhcjMpOwogIHVuYWZmX3I3WzFdID0gdVZhcjE7CiAgdW5hZmZfcjdbMl0gPSAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyAyKTsKICB1bmFmZl9yN1szXSA9ICoodW5kZWZpbmVkMSAqKShpVmFyMiArIDMpOwogIHVuYWZmX3I3WzRdID0gKih1bmRlZmluZWQxICopKGlWYXIyICsgNSk7CiAgdW5hZmZfcjdbNV0gPSAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyA2KTsKICB1bmFmZl9yN1s2XSA9ICoodW5kZWZpbmVkMSAqKShpVmFyMiArIDgpOwogIHVuYWZmX3I3WzddID0gKih1bmRlZmluZWQxICopKGlWYXIyICsgOSk7CiAgdW5hZmZfcjdbOF0gPSAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyAweGIpOwogIHVuYWZmX3I3WzldID0gKih1bmRlZmluZWQxICopKGlWYXIyICsgMHhjKTsKICB1bmFmZl9yN1sxMF0gPSAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyAweGUpOwogIHVuYWZmX3I3WzB4Yl0gPSAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyAweGYpOwogIHVuYWZmX3I3WzB4Y10gPSAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyAweDExKTsKICB1bmFmZl9yN1sweGRdID0gKih1bmRlZmluZWQxICopKGlWYXIyICsgMHgxMik7CiAgZnVuY18weDBjMDY1Y2YwKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3db2fa  (thumb)
+
+void FUN_0c3db2fa(void)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  uint uVar3;
+  int unaff_r4;
+  char unaff_r5;
+  char unaff_r6;
+  undefined1 *unaff_r7;
+  
+  func_0x0c4349c0();
+  uVar3 = (uint)(byte)(unaff_r5 + '\a' + unaff_r6);
+  iVar2 = unaff_r4 + uVar3;
+  uVar1 = *(undefined1 *)(iVar2 + 1);
+  *unaff_r7 = *(undefined1 *)(unaff_r4 + uVar3);
+  unaff_r7[1] = uVar1;
+  unaff_r7[2] = *(undefined1 *)(iVar2 + 2);
+  unaff_r7[3] = *(undefined1 *)(iVar2 + 3);
+  unaff_r7[4] = *(undefined1 *)(iVar2 + 5);
+  unaff_r7[5] = *(undefined1 *)(iVar2 + 6);
+  unaff_r7[6] = *(undefined1 *)(iVar2 + 8);
+  unaff_r7[7] = *(undefined1 *)(iVar2 + 9);
+  unaff_r7[8] = *(undefined1 *)(iVar2 + 0xb);
+  unaff_r7[9] = *(undefined1 *)(iVar2 + 0xc);
+  unaff_r7[10] = *(undefined1 *)(iVar2 + 0xe);
+  unaff_r7[0xb] = *(undefined1 *)(iVar2 + 0xf);
+  unaff_r7[0xc] = *(undefined1 *)(iVar2 + 0x11);
+  unaff_r7[0xd] = *(undefined1 *)(iVar2 + 0x12);
+  func_0x0c065cf0();
+  return;
+}
+
+

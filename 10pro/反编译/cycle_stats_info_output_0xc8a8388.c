@@ -1,1 +1,17 @@
-Ly8gY3ljbGVfc3RhdHNfaW5mb19vdXRwdXQgQCAweGM4YTgzODggIChGVU5fMGMzYTI2NTgpCgppbnQgY3ljbGVfc3RhdHNfaW5mb19vdXRwdXQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgdVZhcjIgPSAqcGFyYW1fMjsKICBpVmFyMSA9IGZ1bmNfMHgwYzY4OTY2NCgweDI4MCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzkzNzkxOChpVmFyMSx1VmFyMiwwKTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// cycle_stats_info_output @ 0xc8a8388  (FUN_0c3a2658)
+
+int cycle_stats_info_output(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *param_2;
+  iVar1 = func_0x0c689664(0x280);
+  if (iVar1 != 0) {
+    func_0x0c937918(iVar1,uVar2,0);
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjNGU0N2FjICAodGh1bWIpCgppbnQgRlVOXzBjNGU0N2FjKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICB1bmRlZmluZWQyIHVTdGFja18xMDsKICBpbnQgaVN0YWNrX2M7CiAgCiAgdVN0YWNrXzIwID0gMDsKICB1U3RhY2tfMWMgPSAwOwogIHVTdGFja18xOCA9IDA7CiAgdVN0YWNrXzE0ID0gMDsKICB1U3RhY2tfMTAgPSAwOwogIHVTdGFja18yNCA9IDB4MTI7CiAgaVN0YWNrX2MgPSAwOwogIGlTdGFja19jID0gZnVuY18weDBjMjAxY2Y0KCZ1U3RhY2tfMjAsJnVTdGFja18yNCk7CiAgaWYgKGlTdGFja19jID09IDApIHsKICAgIGlWYXIxID0gZnVuY18weDBjNDM0ODg4KCZ1U3RhY2tfMjApOwogICAgaWYgKGlWYXIxID09IDB4MTEpIHsKICAgICAgKnBhcmFtXzIgPSAweDExOwogICAgICBmdW5jXzB4MGMwNjY5YjQocGFyYW1fMSwmdVN0YWNrXzIwKTsKICAgICAgaVN0YWNrX2MgPSAwOwogICAgfQogICAgZWxzZSB7CiAgICAgIGZ1bmNfMHgwYzRlNGRjMCgweDJjN2JkZGE4LDB4MmM3YmRkMzQsMHgyYzdiZGNmMywweDJjN2JlMGVjLDB4YjAsJnVTdGFja18yMCk7CiAgICAgIGlTdGFja19jID0gOTk7CiAgICB9CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjNGU0ZGMwKDB4MmM3YmRkM2MsMHgyYzdiZGQzNCwweDJjN2JkY2YzLDB4MmM3YmUwZWMsMHhhZSwweDJjN2JkZDY0KTsKICB9CiAgcmV0dXJuIGlTdGFja19jOwp9CgoK
+//  @ 0xc4e47ac  (thumb)
+
+int FUN_0c4e47ac(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined2 uStack_10;
+  int iStack_c;
+  
+  uStack_20 = 0;
+  uStack_1c = 0;
+  uStack_18 = 0;
+  uStack_14 = 0;
+  uStack_10 = 0;
+  uStack_24 = 0x12;
+  iStack_c = 0;
+  iStack_c = func_0x0c201cf4(&uStack_20,&uStack_24);
+  if (iStack_c == 0) {
+    iVar1 = func_0x0c434888(&uStack_20);
+    if (iVar1 == 0x11) {
+      *param_2 = 0x11;
+      func_0x0c0669b4(param_1,&uStack_20);
+      iStack_c = 0;
+    }
+    else {
+      func_0x0c4e4dc0(0x2c7bdda8,0x2c7bdd34,0x2c7bdcf3,0x2c7be0ec,0xb0,&uStack_20);
+      iStack_c = 99;
+    }
+  }
+  else {
+    func_0x0c4e4dc0(0x2c7bdd3c,0x2c7bdd34,0x2c7bdcf3,0x2c7be0ec,0xae,0x2c7bdd64);
+  }
+  return iStack_c;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMjZjNzZjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzI2Yzc2Yyh2b2lkKQoKewogIGludCBpbl9yMzsKICAKICByZXR1cm4gKih1bmRlZmluZWQ0ICopKGluX3IzICsgNCk7Cn0KCgo=
+//  @ 0xc26c76c  (thumb)
+
+undefined4 FUN_0c26c76c(void)
+
+{
+  int in_r3;
+  
+  return *(undefined4 *)(in_r3 + 4);
+}
+
+

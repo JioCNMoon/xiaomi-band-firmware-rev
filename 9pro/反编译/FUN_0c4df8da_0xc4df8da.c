@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjNGRmOGRhICAodGh1bWIpCgp2b2lkIEZVTl8wYzRkZjhkYShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBieXRlICpwYlZhcjE7CiAgdWludCB1U3RhY2tfNDsKICAKICBmb3IgKHVTdGFja180ID0gMDsgdVN0YWNrXzQgPCA4OyB1U3RhY2tfNCA9IHVTdGFja180ICsgMSkgewogICAgcGJWYXIxID0gKGJ5dGUgKikoKDcgLSB1U3RhY2tfNCkgKiA0ICsgcGFyYW1fMik7CiAgICAqKHVpbnQgKikodVN0YWNrXzQgKiA0ICsgcGFyYW1fMSkgPQogICAgICAgICAodWludCkqcGJWYXIxIDw8IDB4MTggfCAodWludClwYlZhcjFbMV0gPDwgMHgxMCB8ICh1aW50KXBiVmFyMVsyXSA8PCA4IHwgKHVpbnQpcGJWYXIxWzNdOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4df8da  (thumb)
+
+void FUN_0c4df8da(int param_1,int param_2)
+
+{
+  byte *pbVar1;
+  uint uStack_4;
+  
+  for (uStack_4 = 0; uStack_4 < 8; uStack_4 = uStack_4 + 1) {
+    pbVar1 = (byte *)((7 - uStack_4) * 4 + param_2);
+    *(uint *)(uStack_4 * 4 + param_1) =
+         (uint)*pbVar1 << 0x18 | (uint)pbVar1[1] << 0x10 | (uint)pbVar1[2] << 8 | (uint)pbVar1[3];
+  }
+  return;
+}
+
+

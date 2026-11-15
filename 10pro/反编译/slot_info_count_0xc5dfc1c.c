@@ -1,1 +1,10 @@
-Ly8gc2xvdF9pbmZvX2NvdW50IEAgMHhjNWRmYzFjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBzbG90X2luZm9fY291bnQodm9pZCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmFmZmFjLDB4MmNiZjcxYjAsMHgyY2Q0MjdlYyk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// slot_info_count @ 0xc5dfc1c  (FUN_0c3a2658)
+
+undefined4 slot_info_count(void)
+
+{
+  func_0x0c130d20(6,0x2cbaffac,0x2cbf71b0,0x2cd427ec);
+  return 0;
+}
+
+

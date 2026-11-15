@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNDA2ZDBjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwNmQwYyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIGludCBpU3RhY2swMDAwMDAwNDsKICAKICBpU3RhY2swMDAwMDAwNCA9IHBhcmFtXzQgKiBwYXJhbV8xOwogIHVTdGFjazAwMDAwMDAwID0gMHgyYzc1ZTU4MjsKICBmdW5jXzB4MGMxOGIzZTAoMiwweDJjNzVlNTgyLDB4MmM3NWU1YzUsMHg0OSk7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQ291bGQgbm90IHJlY292ZXIganVtcHRhYmxlIGF0IDB4MGM0MDZkMmEuIFRvbyBtYW55IGJyYW5jaGVzICovCiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVHJlYXRpbmcgaW5kaXJlY3QganVtcCBhcyBjYWxsICovCiAgKCoqKGNvZGUgKiopKHVuYWZmX3I0ICsgMHgyMCkpKDIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc406d0c  (thumb)
+
+void FUN_0c406d0c(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int unaff_r4;
+  undefined4 uStack00000000;
+  int iStack00000004;
+  
+  iStack00000004 = param_4 * param_1;
+  uStack00000000 = 0x2c75e582;
+  func_0x0c18b3e0(2,0x2c75e582,0x2c75e5c5,0x49);
+                    /* WARNING: Could not recover jumptable at 0x0c406d2a. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(unaff_r4 + 0x20))(2);
+  return;
+}
+
+

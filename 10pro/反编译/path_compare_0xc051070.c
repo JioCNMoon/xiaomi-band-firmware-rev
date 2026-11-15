@@ -1,1 +1,13 @@
-Ly8gcGF0aF9jb21wYXJlIEAgMHhjMDUxMDcwICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMDUxMDc4OiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwNTEwN2MpICovCgp2b2lkIHBhdGhfY29tcGFyZShpbnQgcGFyYW1fMSkKCnsKICAoKihjb2RlICopJlVOS18wYzFmOGZmOSkoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGMwKSk7CiAgcmV0dXJuOwp9CgoK
+// path_compare @ 0xc051070  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c051078: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c05107c) */
+
+void path_compare(int param_1)
+
+{
+  (*(code *)&UNK_0c1f8ff9)(*(undefined4 *)(param_1 + 0xc0));
+  return;
+}
+
+

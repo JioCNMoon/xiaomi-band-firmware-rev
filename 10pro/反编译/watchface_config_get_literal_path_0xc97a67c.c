@@ -1,1 +1,10 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19nZXRfbGl0ZXJhbF9wYXRoIEAgMHhjOTdhNjdjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3YXRjaGZhY2VfY29uZmlnX2dldF9saXRlcmFsX3BhdGgodm9pZCkKCnsKICBmdW5jXzB4MGM5N2E2MmMoMSwweDJjYzhjYjk4LDB4MmNjYTg3M2MsMHgxMywweDJjY2E4NzIwLDB4MmNjYTg3M2MpOwogIHJldHVybjsKfQoKCg==
+// watchface_config_get_literal_path @ 0xc97a67c  (FUN_0c3a2658)
+
+void watchface_config_get_literal_path(void)
+
+{
+  func_0x0c97a62c(1,0x2cc8cb98,0x2cca873c,0x13,0x2cca8720,0x2cca873c);
+  return;
+}
+
+

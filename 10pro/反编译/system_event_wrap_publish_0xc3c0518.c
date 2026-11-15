@@ -1,1 +1,47 @@
-Ly8gc3lzdGVtX2V2ZW50X3dyYXBfcHVibGlzaCBAIDB4YzNjMDUxOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBzeXN0ZW1fZXZlbnRfd3JhcF9wdWJsaXNoKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgaW50IGlWYXI0OwogIHVpbnQgdVZhcjU7CiAgYm9vbCBiVmFyNjsKICAKICB1VmFyMSA9IHBhcmFtXzFbM107CiAgKnBhcmFtXzEgPSAweDJjZDEzOTEwOwogIGlWYXI0ID0gcGFyYW1fMVsyXTsKICB1VmFyMiA9IHBhcmFtXzFbNF07CiAgaWYgKHVWYXIxID09IDB4ZmZmZmZmZmYpIHsKICAgIHdoaWxlICh1VmFyMiAhPSAwKSB7CiAgICAgIHVWYXIyID0gdVZhcjIgKyAxOwogICAgICBwYXJhbV8xWzRdID0gdVZhcjI7CiAgICB9CiAgfQogIGVsc2UgewogICAgdVZhcjUgPSAodVZhcjEgKyAxKSAtIGlWYXI0OwogICAgaWYgKGlWYXI0ID09IDApIHsKICAgICAgd2hpbGUgKHVWYXIxIDwgdVZhcjIpIHsKICAgICAgICBiVmFyNiA9IHVWYXIxICsgMSA9PSB1VmFyMjsKICAgICAgICB1VmFyMiA9IHVWYXIyICsgMTsKICAgICAgICBpZiAoYlZhcjYpIGdvdG8gTEFCXzBjM2MwNTVjOwogICAgICAgIHBhcmFtXzFbNF0gPSB1VmFyMjsKICAgICAgfQogICAgICBwYXJhbV8xWzRdID0gdVZhcjU7CiAgICB9CiAgICBlbHNlIHsKICAgICAgd2hpbGUgKCh1VmFyMyA9IHVWYXI1LCBpVmFyNCArIHVWYXIyIDw9IHVWYXIxIHx8ICh1VmFyMyA9IHVWYXIyLCB1VmFyMSAtIHVWYXIyICE9IC0xKSkpIHsKICAgICAgICB1VmFyMiA9IHVWYXIzICsgMTsKICAgICAgICBwYXJhbV8xWzRdID0gdVZhcjI7CiAgICAgIH0KICAgIH0KICB9CkxBQl8wYzNjMDU1YzoKICBmdW5jXzB4MGM2ODg4NjAocGFyYW1fMVsxXSk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// system_event_wrap_publish @ 0xc3c0518  (FUN_0c3a2658)
+
+undefined4 * system_event_wrap_publish(undefined4 *param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+  uint uVar5;
+  bool bVar6;
+  
+  uVar1 = param_1[3];
+  *param_1 = 0x2cd13910;
+  iVar4 = param_1[2];
+  uVar2 = param_1[4];
+  if (uVar1 == 0xffffffff) {
+    while (uVar2 != 0) {
+      uVar2 = uVar2 + 1;
+      param_1[4] = uVar2;
+    }
+  }
+  else {
+    uVar5 = (uVar1 + 1) - iVar4;
+    if (iVar4 == 0) {
+      while (uVar1 < uVar2) {
+        bVar6 = uVar1 + 1 == uVar2;
+        uVar2 = uVar2 + 1;
+        if (bVar6) goto LAB_0c3c055c;
+        param_1[4] = uVar2;
+      }
+      param_1[4] = uVar5;
+    }
+    else {
+      while ((uVar3 = uVar5, iVar4 + uVar2 <= uVar1 || (uVar3 = uVar2, uVar1 - uVar2 != -1))) {
+        uVar2 = uVar3 + 1;
+        param_1[4] = uVar2;
+      }
+    }
+  }
+LAB_0c3c055c:
+  func_0x0c688860(param_1[1]);
+  func_0x0c688864(param_1,0x14);
+  return param_1;
+}
+
+

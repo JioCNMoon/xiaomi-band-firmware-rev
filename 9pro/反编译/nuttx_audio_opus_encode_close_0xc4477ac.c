@@ -1,1 +1,14 @@
-Ly8gbnV0dHhfYXVkaW9fb3B1c19lbmNvZGVfY2xvc2UgQCAweGM0NDc3YWMgICh0aHVtYikKCnZvaWQgbnV0dHhfYXVkaW9fb3B1c19lbmNvZGVfY2xvc2UKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDEgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaWYgKHBhcmFtXzEgIT0gKHVuZGVmaW5lZDEgKikweDApIHsKICAgICpwYXJhbV8xID0gMDsKICAgIGZ1bmNfMHgwYzE4YjNlMCgyLDB4MmM3NWM4MjAsMHgyYzc3MGIzYywweDQ5LDB4MmM3NWM4MjAsMCwxLHBhcmFtXzQpOwogIH0KICByZXR1cm47Cn0KCgo=
+// nuttx_audio_opus_encode_close @ 0xc4477ac  (thumb)
+
+void nuttx_audio_opus_encode_close
+               (undefined1 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_1 != (undefined1 *)0x0) {
+    *param_1 = 0;
+    func_0x0c18b3e0(2,0x2c75c820,0x2c770b3c,0x49,0x2c75c820,0,1,param_4);
+  }
+  return;
+}
+
+

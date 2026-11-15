@@ -1,1 +1,26 @@
-Ly8gIEAgMHhjNDZhM2NjICAodGh1bWIpCgpzaG9ydCBGVU5fMGM0NmEzY2Moc2hvcnQgKnBhcmFtXzEpCgp7CiAgc2hvcnQgKnBzVmFyMTsKICBzaG9ydCBzVmFyMjsKICBzaG9ydCBzVmFyMzsKICAKICBzVmFyMyA9IDA7CiAgd2hpbGUgKHBhcmFtXzEgIT0gKHNob3J0ICopMHgwKSB7CiAgICBzVmFyMiA9ICpwYXJhbV8xOwogICAgcHNWYXIxID0gcGFyYW1fMSArIDE7CiAgICBwYXJhbV8xID0gKihzaG9ydCAqKikocGFyYW1fMSArIC00KTsKICAgIGlmIChzVmFyMiA9PSAqcHNWYXIxKSB7CiAgICAgIHNWYXIyID0gMzsKICAgIH0KICAgIGVsc2UgewogICAgICBzVmFyMiA9IDU7CiAgICB9CiAgICBzVmFyMyA9IHNWYXIzICsgc1ZhcjI7CiAgfQogIHJldHVybiBzVmFyMzsKfQoKCg==
+//  @ 0xc46a3cc  (thumb)
+
+short FUN_0c46a3cc(short *param_1)
+
+{
+  short *psVar1;
+  short sVar2;
+  short sVar3;
+  
+  sVar3 = 0;
+  while (param_1 != (short *)0x0) {
+    sVar2 = *param_1;
+    psVar1 = param_1 + 1;
+    param_1 = *(short **)(param_1 + -4);
+    if (sVar2 == *psVar1) {
+      sVar2 = 3;
+    }
+    else {
+      sVar2 = 5;
+    }
+    sVar3 = sVar3 + sVar2;
+  }
+  return sVar3;
+}
+
+

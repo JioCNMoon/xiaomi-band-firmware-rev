@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMzYxNTMwICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzNjE0ZGUpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzM2MTRmMCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMzYxNTNhKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzNjE1NDYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzM2MTU3MCkgKi8KCnZvaWQgRlVOXzBjMzYxNTMwKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgdW5kZWZpbmVkNCBpbl9yMzsKICBpbnQgaVZhcjM7CiAgaW50ICp1bmFmZl9yNzsKICAKICBkbyB7CiAgICBpVmFyMSA9ICp1bmFmZl9yNzsKICAgIGlWYXIzID0gdW5hZmZfcjdbMV07CiAgICB1bmFmZl9yNyA9IHVuYWZmX3I3ICsgNDsKICAgIGlmIChpVmFyMyA9PSAweDcwKSB7CiAgICAgIHJldHVybjsKICAgIH0KICB9IHdoaWxlIChpVmFyMyA9PSAweDcwKTsKICAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikoaVZhcjEgKyAweDIzOCkgKyAweGYwKSA9IGluX3IzOwogIHVWYXIyID0gKih1aW50ICopKGlWYXIxICsgMHgyNjApOwogICooaW50ICopKGlWYXIxICsgMHgyNjQpID0gaVZhcjM7CiAgaWYgKCgtMSA8IChpbnQpKHVWYXIyIDw8IDB4MWQpKSAmJgogICAgICgqKHVpbnQgKikoaVZhcjEgKyAweDI2MCkgPSB1VmFyMiB8IDQsIChpbnQpKHVWYXIyIDw8IDB4MWMpIDwgMCkpIHsKICAgICooaW50ICopKCooaW50ICopKGlWYXIxICsgMHgyMzgpICsgNCkgPSAqKGludCAqKSgqKGludCAqKShpVmFyMSArIDB4MjM4KSArIDQpICsgMTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc361530  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c3614de) */
+/* WARNING: Removing unreachable block (ram,0x0c3614f0) */
+/* WARNING: Removing unreachable block (ram,0x0c36153a) */
+/* WARNING: Removing unreachable block (ram,0x0c361546) */
+/* WARNING: Removing unreachable block (ram,0x0c361570) */
+
+void FUN_0c361530(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined4 in_r3;
+  int iVar3;
+  int *unaff_r7;
+  
+  do {
+    iVar1 = *unaff_r7;
+    iVar3 = unaff_r7[1];
+    unaff_r7 = unaff_r7 + 4;
+    if (iVar3 == 0x70) {
+      return;
+    }
+  } while (iVar3 == 0x70);
+  *(undefined4 *)(*(int *)(iVar1 + 0x238) + 0xf0) = in_r3;
+  uVar2 = *(uint *)(iVar1 + 0x260);
+  *(int *)(iVar1 + 0x264) = iVar3;
+  if ((-1 < (int)(uVar2 << 0x1d)) &&
+     (*(uint *)(iVar1 + 0x260) = uVar2 | 4, (int)(uVar2 << 0x1c) < 0)) {
+    *(int *)(*(int *)(iVar1 + 0x238) + 4) = *(int *)(*(int *)(iVar1 + 0x238) + 4) + 1;
+  }
+  return;
+}
+
+

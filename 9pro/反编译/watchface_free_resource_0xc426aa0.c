@@ -1,1 +1,17 @@
-Ly8gd2F0Y2hmYWNlX2ZyZWVfcmVzb3VyY2UgQCAweGM0MjZhYTAgICh0aHVtYikKCnZvaWQgd2F0Y2hmYWNlX2ZyZWVfcmVzb3VyY2UodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQxICpwdVZhcjE7CiAgCiAgcHVWYXIxID0gKHVuZGVmaW5lZDEgKilmdW5jXzB4MGMzMWEzMmUocGFyYW1fMSwwLDAsNSwwKTsKICAqcHVWYXIxID0gMTA7CiAgcHVWYXIxWzFdID0gKGNoYXIpKCh1aW50KXBhcmFtXzIgPj4gMHgxOCk7CiAgcHVWYXIxWzJdID0gKGNoYXIpKCh1aW50KXBhcmFtXzIgPj4gMHgxMCk7CiAgcHVWYXIxWzNdID0gKGNoYXIpKCh1aW50KXBhcmFtXzIgPj4gOCk7CiAgcHVWYXIxWzRdID0gKGNoYXIpcGFyYW1fMjsKICByZXR1cm47Cn0KCgo=
+// watchface_free_resource @ 0xc426aa0  (thumb)
+
+void watchface_free_resource(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined1 *puVar1;
+  
+  puVar1 = (undefined1 *)func_0x0c31a32e(param_1,0,0,5,0);
+  *puVar1 = 10;
+  puVar1[1] = (char)((uint)param_2 >> 0x18);
+  puVar1[2] = (char)((uint)param_2 >> 0x10);
+  puVar1[3] = (char)((uint)param_2 >> 8);
+  puVar1[4] = (char)param_2;
+  return;
+}
+
+

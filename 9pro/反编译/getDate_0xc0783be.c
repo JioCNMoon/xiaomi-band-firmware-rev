@@ -1,1 +1,13 @@
-Ly8gZ2V0RGF0ZSBAIDB4YzA3ODNiZSAgKHRodW1iKQoKdm9pZCBnZXREYXRlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzQzNDg4OChwYXJhbV8yKTsKICBnZXRVVENNb250aChwYXJhbV8xLHBhcmFtXzIsdVZhcjEpOwogIHJldHVybjsKfQoKCg==
+// getDate @ 0xc0783be  (thumb)
+
+void getDate(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c434888(param_2);
+  getUTCMonth(param_1,param_2,uVar1);
+  return;
+}
+
+

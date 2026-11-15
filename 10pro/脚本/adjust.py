@@ -1,1 +1,135 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIK55uu5qCH56ym5Y+35Zyw5Z2A5b6u6LCDIOKAlOKAlCDnlKggcHJvbG9ndWUg57qm5p2fICsg6K+t5LmJ5oyH57q55YGa5bGA6YOo5qCh5q2jLgoK5a+55q+P5Liq5YCZ6YCJ5Zyw5Z2ALCDlnKggKy02NCDlrZfoioLnqpflj6PlhoXlr7vmib46CiAgMS4g55yf5q2j55qE5Ye95pWw5bqP6KiAIChwdXNoIHsuLi4sbHJ9KQogIDIuIOacgOS8mOWAmemAiSAo5bqP6KiAICsg5ZCO57ut5oyH5Luk57uT5p6E5ZCI55CGKQrlubblr7nmr4/kuKrlgJnpgInmiZPliIY6CiAgLSArMTAgOiDmmK8gcHVzaCDluo/oqIAKICAtICs1ICA6IOW6j+iogOWQjiAxNiDlrZfoioLlhoXml6DlvILluLggKOiDvei/nue7reino+eggSkKICAtICszICA6IOWHveaVsOS9k+WcqCAweDQwMCDlrZfoioLlhoXpgYfliLAgcG9wIHsuLixwY30g5oiWIGJ4IGxyICjlrozmlbTlh73mlbApCiAgLSArMiAgOiDpppbkuKogQkwg55uu5qCH5LiOIuWQjOaXj+espuWPt+WcsOWdgCLpgrvov5EgKDwgMHgyMDAwKQoiIiIKaW1wb3J0IHN0cnVjdCwganNvbiwgc3lzLCBvcywgcmUsIGNvbGxlY3Rpb25zCgpCQVNFID0gMHgwQzAwMDAwMApGVyA9IHN5cy5hcmd2WzFdIGlmIGxlbihzeXMuYXJndikgPiAxIGVsc2UgJ3ZlbGFfYXAuYmluJwpPVVQgPSBzeXMuYXJndlsyXSBpZiBsZW4oc3lzLmFyZ3YpID4gMiBlbHNlICdhbmFseXNpcycKCmRhdGEgPSBvcGVuKEZXLCAncmInKS5yZWFkKCkKTiA9IGxlbihkYXRhKQpJTUcgPSBtaW4oTiwgMHhEMzAwMDApCgppbXBvcnQgY2Fwc3RvbmUKbWQgPSBjYXBzdG9uZS5DcyhjYXBzdG9uZS5DU19BUkNIX0FSTSwgY2Fwc3RvbmUuQ1NfTU9ERV9USFVNQikKCmRlZiBpc19wcm9sb2d1ZShvZmYpOgogICAgaWYgb2ZmICsgMiA+IElNRzogcmV0dXJuIEZhbHNlCiAgICBodyA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEgnLCBkYXRhLCBvZmYpWzBdCiAgICByZXR1cm4gKGh3ICYgMHhGRjAwKSA9PSAweEI1MDAKCmRlZiBhbmFseXplKG9mZiwgbGltaXQ9MHg0MDApOgogICAgIiIi6L+U5ZueIChzY29yZSwgbmluc3RyLCBibF90YXJnZXRzKSIiIgogICAgY3VyID0gb2ZmOyBuID0gMDsgYmxzID0gc2V0KCk7IGNvbXBsZXRlID0gRmFsc2UKICAgIHdoaWxlIG4gPCBsaW1pdCBhbmQgY3VyICsgMiA8PSBJTUc6CiAgICAgICAgaHcgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxIJywgZGF0YSwgY3VyKVswXQogICAgICAgIGxuID0gNCBpZiAoaHcgJiAweEY4MDApIGluICgweEU4MDAsIDB4RjAwMCwgMHhGODAwKSBlbHNlIDIKICAgICAgICB0cnk6CiAgICAgICAgICAgIGxzdCA9IGxpc3QobWQuZGlzYXNtKGRhdGFbY3VyOmN1citsbl0sIEJBU0UgKyBjdXIpKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIGJyZWFrCiAgICAgICAgaWYgbm90IGxzdDogYnJlYWsKICAgICAgICBpbnMgPSBsc3RbMF07IG4gKz0gMQogICAgICAgIGlmIGlucy5tbmVtb25pYyBpbiAoJ2JsJywgJ2JseCcpIGFuZCBpbnMub3Bfc3RyLnN0YXJ0c3dpdGgoJyMnKToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgdCA9IGludChpbnMub3Bfc3RyLmxzdHJpcCgnIycpLCAwKQogICAgICAgICAgICAgICAgaWYgQkFTRSA8PSB0IDwgQkFTRSArIElNRzogYmxzLmFkZCh0KQogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOiBwYXNzCiAgICAgICAgY3VyICs9IGxuCiAgICAgICAgaWYgaW5zLm1uZW1vbmljID09ICdwb3AnIGFuZCAncGMnIGluIGlucy5vcF9zdHI6IGNvbXBsZXRlID0gVHJ1ZTsgYnJlYWsKICAgICAgICBpZiBpbnMubW5lbW9uaWMgPT0gJ2J4JyBhbmQgJ2xyJyBpbiBpbnMub3Bfc3RyOiBjb21wbGV0ZSA9IFRydWU7IGJyZWFrCiAgICBzY29yZSA9IDAKICAgIGlmIGlzX3Byb2xvZ3VlKG9mZik6IHNjb3JlICs9IDEwCiAgICBpZiBuID49IDM6IHNjb3JlICs9IDUKICAgIGlmIGNvbXBsZXRlOiBzY29yZSArPSAzCiAgICByZXR1cm4gc2NvcmUsIG4sIGJscywgY29tcGxldGUKCiMg6K+75b2T5YmN5YCZ6YCJCmNhbmRzID0ge30KZm9yIGxpbmUgaW4gb3Blbihvcy5wYXRoLmpvaW4oT1VULCAnMTMwX3N5bWJvbHNfYWxsLnRzdicpKToKICAgIGlmIGxpbmUuc3RhcnRzd2l0aCgnYWRkcicpOiBjb250aW51ZQogICAgcCA9IGxpbmUucnN0cmlwKCdcbicpLnNwbGl0KCdcdCcpCiAgICBpZiBsZW4ocCkgPCAyOiBjb250aW51ZQogICAgdHJ5OiBhID0gaW50KHBbMF0sIDE2KQogICAgZXhjZXB0IEV4Y2VwdGlvbjogY29udGludWUKICAgIGNhbmRzW3BbMV1dID0geydhZGRyJzogYSwgJ2NvbmYnOiBmbG9hdChwWzRdKSBpZiBsZW4ocCkgPiA0IGVsc2UgMH0KCiMg5ZCM5peP5Zyw5Z2A6KGoICjnlKjkuo4gQkwg6YK76L+R5Yqg5YiGKQpmYW0gPSBjb2xsZWN0aW9ucy5kZWZhdWx0ZGljdChsaXN0KQpkZWYgZmFtb2Yobm0pOgogICAgdCA9IG5tLmxvd2VyKCkKICAgIGZvciBzdWYgaW4gKCdfY3JlYXRlJywnX2luaXQnLCdfZGVpbml0JywnX2Rlc3Ryb3knLCdfb25fY3JlYXRlJywnX29uX2Rlc3Ryb3knLAogICAgICAgICAgICAgICAgJ19jYWxsYmFjaycsJ19jYicsJ19oYW5kbGVyJywnX3Rhc2snLCdfdGhyZWFkJywnX3J1bicsJ19zdGFydCcsJ19zdG9wJywKICAgICAgICAgICAgICAgICdfb3BlbicsJ19jbG9zZScsJ19yZWFkJywnX3dyaXRlJywnX3NlbmQnLCdfcmVjdicsJ19nZXQnLCdfc2V0JywnX2FkZCcsCiAgICAgICAgICAgICAgICAnX3JlbW92ZScsJ191cGRhdGUnLCdfZW5hYmxlJywnX2Rpc2FibGUnLCdfcHJvY2VzcycsJ19oYW5kbGUnLCdfcmVwb3J0JywKICAgICAgICAgICAgICAgICdfYWRkX2VsZW1lbnRzJywnX3JlZ2lzdGVyJywnX3VucmVnaXN0ZXInKToKICAgICAgICBpZiB0LmVuZHN3aXRoKHN1Zik6IHJldHVybiB0WzotbGVuKHN1ZildCiAgICByZXR1cm4gdApmb3Igbm0sIHYgaW4gY2FuZHMuaXRlbXMoKToKICAgIGZhbVtmYW1vZihubSldLmFwcGVuZCh2WydhZGRyJ10pCgpwcmludCgnWypdIGNhbmRpZGF0ZXMgJWQnICUgbGVuKGNhbmRzKSkKCmZpeGVkID0ge30KcmVwb3J0ID0gW10KZm9yIG5tLCB2IGluIHNvcnRlZChjYW5kcy5pdGVtcygpKToKICAgIGEwID0gdlsnYWRkciddCiAgICBiZXN0ID0gTm9uZQogICAgZm9yIGRlbHRhIGluIHJhbmdlKDAsIDB4ODAsIDIpOgogICAgICAgIGZvciBzIGluIChbZGVsdGEsIC1kZWx0YV0gaWYgZGVsdGEgZWxzZSBbMF0pOgogICAgICAgICAgICBvZmYgPSAoYTAgLSBCQVNFKSArIHMKICAgICAgICAgICAgaWYgb2ZmIDwgMHgxMCBvciBvZmYgPj0gSU1HOiBjb250aW51ZQogICAgICAgICAgICBpZiBub3QgaXNfcHJvbG9ndWUob2ZmKTogY29udGludWUKICAgICAgICAgICAgc2MsIG4sIGJscywgY29tcCA9IGFuYWx5emUob2ZmKQogICAgICAgICAgICBpZiBub3QgY29tcDogc2MgLT0gMgogICAgICAgICAgICAjIOWQjOaXjyBCTCDpgrvov5HliqDliIYKICAgICAgICAgICAgZiA9IGZhbW9mKG5tKQogICAgICAgICAgICBuZWFyID0gc3VtKDEgZm9yIHggaW4gZmFtW2ZdIGlmIGFueShhYnMoeCAtIGIpIDwgMHg4MDAgZm9yIGIgaW4gYmxzKSkKICAgICAgICAgICAgc2MgKz0gbWluKG5lYXIsIDMpCiAgICAgICAgICAgIGlmIGJlc3QgaXMgTm9uZSBvciBzYyA+IGJlc3RbMF06CiAgICAgICAgICAgICAgICBiZXN0ID0gKHNjLCBCQVNFICsgb2ZmLCBuLCBjb21wLCBsZW4oYmxzKSkKICAgIGlmIGJlc3QgaXMgTm9uZToKICAgICAgICBmaXhlZFtubV0gPSB2WydhZGRyJ10KICAgICAgICBjb250aW51ZQogICAgc2MsIGEsIG4sIGNvbXAsIG5iID0gYmVzdAogICAgZml4ZWRbbm1dID0gYQogICAgaWYgYSAhPSBhMDoKICAgICAgICByZXBvcnQuYXBwZW5kKChubSwgYTAsIGEsIHNjLCBjb21wLCBuKSkKCnByaW50KCdbKl0gYWRqdXN0ZWQgJWQgc3ltYm9scycgJSBsZW4ocmVwb3J0KSkKZm9yIG5tLCBvLCBhLCBzYywgY29tcCwgbiBpbiByZXBvcnRbOjYwXToKICAgIHByaW50KCcgICAlLTM4cyAweCUwOFggLT4gMHglMDhYICBzY29yZT0lZCBjb21wbGV0ZT0lcyBuaW5zbj0lZCcgJSAobm0sIG8sIGEsIHNjLCBjb21wLCBuKSkKCndpdGggb3Blbihvcy5wYXRoLmpvaW4oT1VULCAnMTQwX3N5bWJvbHNfYWRqdXN0ZWQudHN2JyksICd3JykgYXMgZjoKICAgIGYud3JpdGUoJ2FkZHJcdG5hbWVcbicpCiAgICBmb3Igbm0gaW4gc29ydGVkKGZpeGVkLCBrZXk9bGFtYmRhIHg6IGZpeGVkW3hdKToKICAgICAgICBmLndyaXRlKCcweCUwOFhcdCVzXG4nICUgKGZpeGVkW25tXSwgbm0pKQpqc29uLmR1bXAoe25tOiBmaXhlZFtubV0gZm9yIG5tIGluIGZpeGVkfSwgb3Blbihvcy5wYXRoLmpvaW4oT1VULCAnMTQwX3N5bWJvbHNfYWRqdXN0ZWQuanNvbicpLCAndycpLCBpbmRlbnQ9MSwgZW5zdXJlX2FzY2lpPUZhbHNlKQoKVEFSR0VUUyA9IFsnYXBwX2xpc3RfY3JlYXRlJywnYXBwX3dpZGdldF9saXN0X2NyZWF0ZScsJ2FwcF9jb250cm9sX3BhZ2VfY3JlYXRlJywKICAgICdub3RpZmljYXRpb25zX21haW5fbGlzdCcsJ3RpbGV2aWV3X3NuYXBfbWFpbl9vbl9jcmVhdGUnLCdpbnNtb2QnLCdsc21vZCcsJ25zaF9tYWluJywKICAgICdhcHBfZmxhc2hfcmVnaXN0ZXJfbW9kdWxlJywnbHVhb3Blbl9taXdlYXInLCdsdWFvcGVuX2FjdGl2aXR5JywnbHVhb3Blbl9kYXRhbWFuJywKICAgICdsdWFvcGVuX25hdmlnYXRvcicsJ2x1YW9wZW5fc2NyZWVuJywnbHVhb3Blbl90b3BpYycsJ2x1YW9wZW5fdmlicmF0b3InLCdtaXdlYXJfbHVhX3J1bicsCiAgICAnYnRfc2FsX2dhdHRfc2VydmVyX2FkZF9lbGVtZW50cycsJ2J0X3NhbF9oaWRfZGV2aWNlX3NlbmRfcmVwb3J0JywnYTJkcF9zdGF0ZScsCiAgICAnbWl3ZWFyX2JsdWV0b290aF9hcF9pbml0JywnYXBwX3dpZGdldF9jcmVhdGUnLCdxdWlja2FwcF91bmluc3RhbGwnLCdycGtfaW5zdGFsbF9yZXN1bHRfY2FsbGJhY2snXQpwcmludCgnXG5bKl0gdGFyZ2V0IGNoZWNrIChhZGp1c3RlZCk6JykKbmggPSAwCmZvciB0IGluIFRBUkdFVFM6CiAgICBpZiB0IGluIGZpeGVkOgogICAgICAgIG5oICs9IDEKICAgICAgICBwcmludCgnICAgJS0zNHMgMHglMDhYJyAlICh0LCBmaXhlZFt0XSkpCiAgICBlbHNlOgogICAgICAgIHByaW50KCcgICAlLTM0cyBNSVNTJyAlIHQpCnByaW50KCdbKl0gJWQvJWQnICUgKG5oLCBsZW4oVEFSR0VUUykpKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+目标符号地址微调 —— 用 prologue 约束 + 语义指纹做局部校正.
+
+对每个候选地址, 在 +-64 字节窗口内寻找:
+  1. 真正的函数序言 (push {...,lr})
+  2. 最优候选 (序言 + 后续指令结构合理)
+并对每个候选打分:
+  - +10 : 是 push 序言
+  - +5  : 序言后 16 字节内无异常 (能连续解码)
+  - +3  : 函数体在 0x400 字节内遇到 pop {..,pc} 或 bx lr (完整函数)
+  - +2  : 首个 BL 目标与"同族符号地址"邻近 (< 0x2000)
+"""
+import struct, json, sys, os, re, collections
+
+BASE = 0x0C000000
+FW = sys.argv[1] if len(sys.argv) > 1 else 'vela_ap.bin'
+OUT = sys.argv[2] if len(sys.argv) > 2 else 'analysis'
+
+data = open(FW, 'rb').read()
+N = len(data)
+IMG = min(N, 0xD30000)
+
+import capstone
+md = capstone.Cs(capstone.CS_ARCH_ARM, capstone.CS_MODE_THUMB)
+
+def is_prologue(off):
+    if off + 2 > IMG: return False
+    hw = struct.unpack_from('<H', data, off)[0]
+    return (hw & 0xFF00) == 0xB500
+
+def analyze(off, limit=0x400):
+    """返回 (score, ninstr, bl_targets)"""
+    cur = off; n = 0; bls = set(); complete = False
+    while n < limit and cur + 2 <= IMG:
+        hw = struct.unpack_from('<H', data, cur)[0]
+        ln = 4 if (hw & 0xF800) in (0xE800, 0xF000, 0xF800) else 2
+        try:
+            lst = list(md.disasm(data[cur:cur+ln], BASE + cur))
+        except Exception:
+            break
+        if not lst: break
+        ins = lst[0]; n += 1
+        if ins.mnemonic in ('bl', 'blx') and ins.op_str.startswith('#'):
+            try:
+                t = int(ins.op_str.lstrip('#'), 0)
+                if BASE <= t < BASE + IMG: bls.add(t)
+            except Exception: pass
+        cur += ln
+        if ins.mnemonic == 'pop' and 'pc' in ins.op_str: complete = True; break
+        if ins.mnemonic == 'bx' and 'lr' in ins.op_str: complete = True; break
+    score = 0
+    if is_prologue(off): score += 10
+    if n >= 3: score += 5
+    if complete: score += 3
+    return score, n, bls, complete
+
+# 读当前候选
+cands = {}
+for line in open(os.path.join(OUT, '130_symbols_all.tsv')):
+    if line.startswith('addr'): continue
+    p = line.rstrip('\n').split('\t')
+    if len(p) < 2: continue
+    try: a = int(p[0], 16)
+    except Exception: continue
+    cands[p[1]] = {'addr': a, 'conf': float(p[4]) if len(p) > 4 else 0}
+
+# 同族地址表 (用于 BL 邻近加分)
+fam = collections.defaultdict(list)
+def famof(nm):
+    t = nm.lower()
+    for suf in ('_create','_init','_deinit','_destroy','_on_create','_on_destroy',
+                '_callback','_cb','_handler','_task','_thread','_run','_start','_stop',
+                '_open','_close','_read','_write','_send','_recv','_get','_set','_add',
+                '_remove','_update','_enable','_disable','_process','_handle','_report',
+                '_add_elements','_register','_unregister'):
+        if t.endswith(suf): return t[:-len(suf)]
+    return t
+for nm, v in cands.items():
+    fam[famof(nm)].append(v['addr'])
+
+print('[*] candidates %d' % len(cands))
+
+fixed = {}
+report = []
+for nm, v in sorted(cands.items()):
+    a0 = v['addr']
+    best = None
+    for delta in range(0, 0x80, 2):
+        for s in ([delta, -delta] if delta else [0]):
+            off = (a0 - BASE) + s
+            if off < 0x10 or off >= IMG: continue
+            if not is_prologue(off): continue
+            sc, n, bls, comp = analyze(off)
+            if not comp: sc -= 2
+            # 同族 BL 邻近加分
+            f = famof(nm)
+            near = sum(1 for x in fam[f] if any(abs(x - b) < 0x800 for b in bls))
+            sc += min(near, 3)
+            if best is None or sc > best[0]:
+                best = (sc, BASE + off, n, comp, len(bls))
+    if best is None:
+        fixed[nm] = v['addr']
+        continue
+    sc, a, n, comp, nb = best
+    fixed[nm] = a
+    if a != a0:
+        report.append((nm, a0, a, sc, comp, n))
+
+print('[*] adjusted %d symbols' % len(report))
+for nm, o, a, sc, comp, n in report[:60]:
+    print('   %-38s 0x%08X -> 0x%08X  score=%d complete=%s ninsn=%d' % (nm, o, a, sc, comp, n))
+
+with open(os.path.join(OUT, '140_symbols_adjusted.tsv'), 'w') as f:
+    f.write('addr\tname\n')
+    for nm in sorted(fixed, key=lambda x: fixed[x]):
+        f.write('0x%08X\t%s\n' % (fixed[nm], nm))
+json.dump({nm: fixed[nm] for nm in fixed}, open(os.path.join(OUT, '140_symbols_adjusted.json'), 'w'), indent=1, ensure_ascii=False)
+
+TARGETS = ['app_list_create','app_widget_list_create','app_control_page_create',
+    'notifications_main_list','tileview_snap_main_on_create','insmod','lsmod','nsh_main',
+    'app_flash_register_module','luaopen_miwear','luaopen_activity','luaopen_dataman',
+    'luaopen_navigator','luaopen_screen','luaopen_topic','luaopen_vibrator','miwear_lua_run',
+    'bt_sal_gatt_server_add_elements','bt_sal_hid_device_send_report','a2dp_state',
+    'miwear_bluetooth_ap_init','app_widget_create','quickapp_uninstall','rpk_install_result_callback']
+print('\n[*] target check (adjusted):')
+nh = 0
+for t in TARGETS:
+    if t in fixed:
+        nh += 1
+        print('   %-34s 0x%08X' % (t, fixed[t]))
+    else:
+        print('   %-34s MISS' % t)
+print('[*] %d/%d' % (nh, len(TARGETS)))

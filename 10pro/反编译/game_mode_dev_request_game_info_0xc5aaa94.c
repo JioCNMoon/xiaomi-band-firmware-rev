@@ -1,1 +1,21 @@
-Ly8gZ2FtZV9tb2RlX2Rldl9yZXF1ZXN0X2dhbWVfaW5mbyBAIDB4YzVhYWE5NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2FtZV9tb2RlX2Rldl9yZXF1ZXN0X2dhbWVfaW5mbyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMTQ7CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjNGM4YzA4KCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4NDgpKTsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4NDgpID0gMDsKICAgIHVTdGFja18xNCA9IENPTkNBVDExKCooaW50ICopKGlWYXIxICsgMHg0YykgLSA1VSA8IDIsMHgxNik7CiAgICBzcG9ydHNfY29udHJvbF9hbGdvKHVTdGFja18xNCk7CiAgICBmdW5jXzB4MGM1YWJmYjgoKTsKICAgIGZ1bmNfMHgwYzVhOWZjOCgweGUpOwogIH0KICByZXR1cm47Cn0KCgo=
+// game_mode_dev_request_game_info @ 0xc5aaa94  (FUN_0c3a2658)
+
+void game_mode_dev_request_game_info(int param_1)
+
+{
+  int iVar1;
+  undefined2 uStack_14;
+  
+  iVar1 = *(int *)(param_1 + 0xc);
+  if (iVar1 != 0) {
+    func_0x0c4c8c08(*(undefined4 *)(iVar1 + 0x48));
+    *(undefined4 *)(iVar1 + 0x48) = 0;
+    uStack_14 = CONCAT11(*(int *)(iVar1 + 0x4c) - 5U < 2,0x16);
+    sports_control_algo(uStack_14);
+    func_0x0c5abfb8();
+    func_0x0c5a9fc8(0xe);
+  }
+  return;
+}
+
+

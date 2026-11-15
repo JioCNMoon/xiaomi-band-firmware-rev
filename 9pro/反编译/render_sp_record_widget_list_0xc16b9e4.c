@@ -1,1 +1,22 @@
-Ly8gcmVuZGVyX3NwX3JlY29yZF93aWRnZXRfbGlzdCBAIDB4YzE2YjllNCAgKHRodW1iKQoKdm9pZCByZW5kZXJfc3BfcmVjb3JkX3dpZGdldF9saXN0CiAgICAgICAgICAgICAgIChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQsdW5kZWZpbmVkNCBwYXJhbV81LAogICAgICAgICAgICAgICB1bmRlZmluZWQ0ICpwYXJhbV82KQoKewogIGlmICgocGFyYW1fNCA9PSAzKSB8fCAoKihpbnQgKikoKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTgpICsgMHg4YykgKyA4KSA9PSBwYXJhbV8zKSkgewogICAgaWYgKHBhcmFtXzZbMV0gLSAyIDwgMikgewogICAgICBGVU5fMGMxNGRkODAoKTsKICAgIH0KICAgIGVsc2UgewogICAgICBzcG9ydF9yZWNvcmRfbGlzdF9kYXRhX3JlbGVhc2UocGFyYW1fMSxwYXJhbV8xLCpwYXJhbV82KTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBpdGVtX2xpc3RfY3JlYXRlKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// render_sp_record_widget_list @ 0xc16b9e4  (thumb)
+
+void render_sp_record_widget_list
+               (int param_1,undefined4 param_2,int param_3,int param_4,undefined4 param_5,
+               undefined4 *param_6)
+
+{
+  if ((param_4 == 3) || (*(int *)(*(int *)(*(int *)(param_1 + 0x18) + 0x8c) + 8) == param_3)) {
+    if (param_6[1] - 2 < 2) {
+      FUN_0c14dd80();
+    }
+    else {
+      sport_record_list_data_release(param_1,param_1,*param_6);
+    }
+  }
+  else {
+    item_list_create();
+  }
+  return;
+}
+
+

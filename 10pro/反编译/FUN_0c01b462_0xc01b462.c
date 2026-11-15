@@ -1,1 +1,38 @@
-Ly8gRlVOXzBjMDFiNDYyIEAgMHhjMDFiNDYyICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwMWI0NjIoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCx1bmRlZmluZWQxIHBhcmFtXzUpCgp7CiAgc2hvcnQgKnBzVmFyMTsKICBzaG9ydCBzVmFyMjsKICBzaG9ydCAqcHNWYXIzOwogIGludCBpVmFyNDsKICAKICBwc1ZhcjMgPSAoc2hvcnQgKikocGFyYW1fMSArIDB4MzQpOwogIGRvIHsKICAgIHBzVmFyMSA9IHBzVmFyMyArIC0yOwogICAgcHNWYXIzID0gcHNWYXIzICsgMTsKICAgIGlWYXI0ID0gKGludCkqcHNWYXIxIC0gKGludCkqcHNWYXIzOwogICAgaWYgKGlWYXI0IDwgMCkgewogICAgICBpVmFyNCA9IC1pVmFyNDsKICAgIH0KICAgIHBhcmFtXzIgPSAoaW50KShzaG9ydCkoKHNob3J0KXBhcmFtXzIgKyAoc2hvcnQpaVZhcjQpOwogICAgKnBzVmFyMyA9ICpwc1ZhcjE7CiAgfSB3aGlsZSAoKHNob3J0ICopKHBhcmFtXzEgKyAweDNhKSAhPSBwc1ZhcjMpOwogIGlmIChwYXJhbV8yIDwgMHgxZjUpIHsKICAgICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHg0OCkgPSAwOwogIH0KICBlbHNlIHsKICAgIHNWYXIyID0gKihzaG9ydCAqKShwYXJhbV8xICsgMHg0OCkgKyAxOwogICAgKihzaG9ydCAqKShwYXJhbV8xICsgMHg0OCkgPSBzVmFyMjsKICAgIGlmICgyIDwgc1ZhcjIpIHsKICAgICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA4KSA9IDE7CiAgICB9CiAgfQogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0MCkgPSBwYXJhbV8zOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0NCkgPSBwYXJhbV80OwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgOSkgPSBwYXJhbV81OwogIHJldHVybjsKfQoKCg==
+// FUN_0c01b462 @ 0xc01b462  (FUN_0c3a2658)
+
+void FUN_0c01b462(int param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined1 param_5)
+
+{
+  short *psVar1;
+  short sVar2;
+  short *psVar3;
+  int iVar4;
+  
+  psVar3 = (short *)(param_1 + 0x34);
+  do {
+    psVar1 = psVar3 + -2;
+    psVar3 = psVar3 + 1;
+    iVar4 = (int)*psVar1 - (int)*psVar3;
+    if (iVar4 < 0) {
+      iVar4 = -iVar4;
+    }
+    param_2 = (int)(short)((short)param_2 + (short)iVar4);
+    *psVar3 = *psVar1;
+  } while ((short *)(param_1 + 0x3a) != psVar3);
+  if (param_2 < 0x1f5) {
+    *(undefined2 *)(param_1 + 0x48) = 0;
+  }
+  else {
+    sVar2 = *(short *)(param_1 + 0x48) + 1;
+    *(short *)(param_1 + 0x48) = sVar2;
+    if (2 < sVar2) {
+      *(undefined1 *)(param_1 + 8) = 1;
+    }
+  }
+  *(undefined4 *)(param_1 + 0x40) = param_3;
+  *(undefined4 *)(param_1 + 0x44) = param_4;
+  *(undefined1 *)(param_1 + 9) = param_5;
+  return;
+}
+
+

@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjM2JlNTdjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiZTU3YyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgYnl0ZSB1bmFmZl9yNTsKICBpbnQgKnVuYWZmX3I2OwogIAogIHdoaWxlKCB0cnVlICkgewogICAgKnVuYWZmX3I2ID0gcGFyYW1fMTsKICAgIGlmIChwYXJhbV8xID09IDApIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgdW5hZmZfcjYgPSAqKGludCAqKikoKGludCl1bmFmZl9yNiArICooaW50ICopKHVuYWZmX3I0ICsgMHgyNCkpOwogICAgaWYgKHVuYWZmX3I2ID09IChpbnQgKikweDApIGJyZWFrOwogICAgcGFyYW1fMSA9IGZ1bmNfMHgwYzFkNzhlOCgodWludCkqKHVzaG9ydCAqKSh1bmFmZl9yNCArIDB4ODIpIDw8IDIpOwogIH0KICAqKGJ5dGUgKikodW5hZmZfcjQgKyAweDg4KSA9ICooYnl0ZSAqKSh1bmFmZl9yNCArIDB4ODgpICYgMHhmOCB8IHVuYWZmX3I1ICYgNzsKICBGVU5fMGMzYmU1MDAoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3be57c  (thumb)
+
+void FUN_0c3be57c(int param_1)
+
+{
+  int unaff_r4;
+  byte unaff_r5;
+  int *unaff_r6;
+  
+  while( true ) {
+    *unaff_r6 = param_1;
+    if (param_1 == 0) {
+      return;
+    }
+    unaff_r6 = *(int **)((int)unaff_r6 + *(int *)(unaff_r4 + 0x24));
+    if (unaff_r6 == (int *)0x0) break;
+    param_1 = func_0x0c1d78e8((uint)*(ushort *)(unaff_r4 + 0x82) << 2);
+  }
+  *(byte *)(unaff_r4 + 0x88) = *(byte *)(unaff_r4 + 0x88) & 0xf8 | unaff_r5 & 7;
+  FUN_0c3be500();
+  return;
+}
+
+

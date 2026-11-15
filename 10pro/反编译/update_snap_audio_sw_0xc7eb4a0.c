@@ -1,1 +1,13 @@
-Ly8gdXBkYXRlX3NuYXBfYXVkaW9fc3cgQCAweGM3ZWI0YTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogdXBkYXRlX3NuYXBfYXVkaW9fc3codW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkYTZjNzQ7CiAgcGFyYW1fMVsyXSA9IDB4MmNkYTZjZGM7CiAgZnVuY18weDBjN2UyMTg0KCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxODgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// update_snap_audio_sw @ 0xc7eb4a0  (FUN_0c3a2658)
+
+undefined4 * update_snap_audio_sw(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda6c74;
+  param_1[2] = 0x2cda6cdc;
+  func_0x0c7e2184();
+  func_0x0c688864(param_1,0x188);
+  return param_1;
+}
+
+

@@ -1,1 +1,62 @@
-Ly8gIEAgMHhjNDA1OTMwICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzQwNTkzMChmbG9hdCBwYXJhbV8xKQoKewogIGNoYXIgY1ZhcjE7CiAgaW50IHVuYWZmX3I0OwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGZsb2F0IGZWYXI1OwogIGZsb2F0IGZWYXI2OwogIGZsb2F0IGZWYXI3OwogIHVuZGVmaW5lZDggdW5hZmZfZDk7CiAgCiAgZlZhcjYgPSAoZmxvYXQpKCh1bG9uZ2xvbmcpdW5hZmZfZDkgPj4gMHgyMCk7CiAgZlZhcjYgPSBmVmFyNiArIGZWYXI2OwogIGlmICgtMSA8IChpbnQpKCh1aW50KShwYXJhbV8xIDwgZlZhcjYpIDw8IDB4MWYpKSB7CiAgICBwYXJhbV8xID0gZlZhcjY7CiAgfQogIGZWYXI3ID0gcGFyYW1fMSArICooZmxvYXQgKikodW5hZmZfcjQgKyAweDE5OCk7CiAgZlZhcjUgPSBmVmFyNyAtICooZmxvYXQgKikodW5hZmZfcjQgKyAweDE3NCk7CiAgZlZhcjYgPSAqKGZsb2F0ICopKHVuYWZmX3I0ICsgMHgxNzQpICogMC4wNTsKICBpZiAoZlZhcjUgPT0gMC4wIHx8IGZWYXI1IDwgMC4wICE9IE5BTihmVmFyNSkpIHsKICAgIGZWYXI1ID0gLWZWYXI1OwogIH0KICBpZiAoZlZhcjYgIT0gZlZhcjUgJiYgZlZhcjYgPCBmVmFyNSA9PSAoTkFOKGZWYXI2KSB8fCBOQU4oZlZhcjUpKSkgewogICAgKihmbG9hdCAqKSh1bmFmZl9yNCArIDB4MTc0KSA9IGZWYXI3OwogIH0KICBpVmFyNCA9ICooaW50ICopKCooaW50ICopKHVuYWZmX3I0ICsgMHg5OCkgKyA0KTsKICBpZiAoKihpbnQgKikodW5hZmZfcjQgKyAweDMwKSA9PSAwICYmICooaW50ICopKHVuYWZmX3I0ICsgMHgzNCkgPT0gMCkgewogICAgcGFyYW1fMSA9IDAuMDsKICB9CiAgZWxzZSB7CiAgICBmVmFyNiA9IChmbG9hdClmdW5jXzB4MGM0ODY4ZjgoKTsKICAgIHBhcmFtXzEgPSBwYXJhbV8xIC8gZlZhcjY7CiAgfQogIGlWYXIzID0gMTsKICBmb3IgKGlWYXIyID0gaVZhcjQgLSAqKGludCAqKSh1bmFmZl9yNCArIDB4MzgpOyBpVmFyMiA8IGlWYXI0OyBpVmFyMiA9IGlWYXIyICsgMSkgewogICAgaWYgKHBhcmFtXzEgIT0gMC4wICYmIHBhcmFtXzEgPCAwLjAgPT0gTkFOKHBhcmFtXzEpKSB7CiAgICAgIGZ1bmNfMHgwYzNmNDU5NCgqKGZsb2F0ICopKHVuYWZmX3I0ICsgMHgxOTgpICsgcGFyYW1fMSAqIChmbG9hdCkobG9uZ2xvbmcpaVZhcjMsCiAgICAgICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDk4KSxpVmFyMik7CiAgICAgIGlWYXIzID0gaVZhcjMgKyAxOwogICAgfQogIH0KICBpZiAoKihjaGFyICopKHVuYWZmX3I0ICsgMHhjKSA9PSAnXDAnKSB7CiAgICBpZiAoKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4OTApID09IDApIHsKICAgICAgY1ZhcjEgPSAnXDAnOwogICAgICBpZiAoJ1x4MDInIDwgKihjaGFyICopKHVuYWZmX3I0ICsgMHg0OCkpIHsKICAgICAgICBjVmFyMSA9ICooY2hhciAqKSh1bmFmZl9yNCArIDB4NDgpICsgLTI7CiAgICAgIH0KICAgICAgKihjaGFyICopKHVuYWZmX3I0ICsgMHg0OCkgPSBjVmFyMTsKICAgIH0KICAgIGlmICgqKGNoYXIgKikodW5hZmZfcjQgKyAweDQ4KSA8ICdcdCcpIHsKICAgICAgKih1bmRlZmluZWQxICopKHVuYWZmX3I0ICsgMHhjKSA9IDA7CiAgICB9CiAgfQogIEZVTl8wYzQwNGQwOCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyA4KSk7CiAgcmV0dXJuICoodW5kZWZpbmVkOCAqKSh1bmFmZl9yNCArIDB4MTc4KTsKfQoKCg==
+//  @ 0xc405930  (thumb)
+
+undefined8 FUN_0c405930(float param_1)
+
+{
+  char cVar1;
+  int unaff_r4;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  undefined8 unaff_d9;
+  
+  fVar6 = (float)((ulonglong)unaff_d9 >> 0x20);
+  fVar6 = fVar6 + fVar6;
+  if (-1 < (int)((uint)(param_1 < fVar6) << 0x1f)) {
+    param_1 = fVar6;
+  }
+  fVar7 = param_1 + *(float *)(unaff_r4 + 0x198);
+  fVar5 = fVar7 - *(float *)(unaff_r4 + 0x174);
+  fVar6 = *(float *)(unaff_r4 + 0x174) * 0.05;
+  if (fVar5 == 0.0 || fVar5 < 0.0 != NAN(fVar5)) {
+    fVar5 = -fVar5;
+  }
+  if (fVar6 != fVar5 && fVar6 < fVar5 == (NAN(fVar6) || NAN(fVar5))) {
+    *(float *)(unaff_r4 + 0x174) = fVar7;
+  }
+  iVar4 = *(int *)(*(int *)(unaff_r4 + 0x98) + 4);
+  if (*(int *)(unaff_r4 + 0x30) == 0 && *(int *)(unaff_r4 + 0x34) == 0) {
+    param_1 = 0.0;
+  }
+  else {
+    fVar6 = (float)func_0x0c4868f8();
+    param_1 = param_1 / fVar6;
+  }
+  iVar3 = 1;
+  for (iVar2 = iVar4 - *(int *)(unaff_r4 + 0x38); iVar2 < iVar4; iVar2 = iVar2 + 1) {
+    if (param_1 != 0.0 && param_1 < 0.0 == NAN(param_1)) {
+      func_0x0c3f4594(*(float *)(unaff_r4 + 0x198) + param_1 * (float)(longlong)iVar3,
+                      *(undefined4 *)(unaff_r4 + 0x98),iVar2);
+      iVar3 = iVar3 + 1;
+    }
+  }
+  if (*(char *)(unaff_r4 + 0xc) == '\0') {
+    if (*(short *)(unaff_r4 + 0x90) == 0) {
+      cVar1 = '\0';
+      if ('\x02' < *(char *)(unaff_r4 + 0x48)) {
+        cVar1 = *(char *)(unaff_r4 + 0x48) + -2;
+      }
+      *(char *)(unaff_r4 + 0x48) = cVar1;
+    }
+    if (*(char *)(unaff_r4 + 0x48) < '\t') {
+      *(undefined1 *)(unaff_r4 + 0xc) = 0;
+    }
+  }
+  FUN_0c404d08(*(undefined4 *)(unaff_r4 + 8));
+  return *(undefined8 *)(unaff_r4 + 0x178);
+}
+
+

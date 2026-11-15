@@ -1,1 +1,18 @@
-Ly8gbHZ4X2V2ZW50X2NiIEAgMHhjMTBhYTk2ICAodGh1bWIpCgp2b2lkIGx2eF9ldmVudF9jYih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgYm9vbCBiVmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzBmOWRlMihwYXJhbV8xLDYsKHBhcmFtXzIgKyA0KSAqIDQscGFyYW1fNCxwYXJhbV80KTsKICAqKGNoYXIgKikoaVZhcjEgKyA2KSA9IChjaGFyKXBhcmFtXzI7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHhjKSA9IDA7CiAgd2hpbGUgKGJWYXIyID0gcGFyYW1fMiAhPSAwLCBwYXJhbV8yID0gcGFyYW1fMiArIC0xLCBiVmFyMikgewogICAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxMCArIHBhcmFtXzIgKiA0KSA9IDA7CiAgfQogIHJldHVybjsKfQoKCg==
+// lvx_event_cb @ 0xc10aa96  (thumb)
+
+void lvx_event_cb(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  bool bVar2;
+  
+  iVar1 = func_0x0c0f9de2(param_1,6,(param_2 + 4) * 4,param_4,param_4);
+  *(char *)(iVar1 + 6) = (char)param_2;
+  *(undefined4 *)(iVar1 + 0xc) = 0;
+  while (bVar2 = param_2 != 0, param_2 = param_2 + -1, bVar2) {
+    *(undefined4 *)(iVar1 + 0x10 + param_2 * 4) = 0;
+  }
+  return;
+}
+
+

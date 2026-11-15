@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMjE4MDhlICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxODA4ZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVN0YWNrMDAwMDAwMDA7CiAgCiAgaVN0YWNrMDAwMDAwMDAgPSBwYXJhbV8xIC0gcGFyYW1fMjsKICBmdW5jXzB4MGMzZTJkNTQoKTsKICBmdW5jXzB4MGM0MzQ5YzAoMHgyMDBjYWU4OCwwLDB4MTgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc21808e  (thumb)
+
+void FUN_0c21808e(int param_1,int param_2)
+
+{
+  int iStack00000000;
+  
+  iStack00000000 = param_1 - param_2;
+  func_0x0c3e2d54();
+  func_0x0c4349c0(0x200cae88,0,0x18);
+  return;
+}
+
+

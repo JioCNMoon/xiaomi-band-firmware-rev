@@ -1,1 +1,10 @@
-Ly8gdG9Mb2NhbGVUaW1lU3RyaW5nIEAgMHhjN2QzYjc0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0b0xvY2FsZVRpbWVTdHJpbmcodm9pZCkKCnsKICBmdW5jXzB4MGM3YzhhODAoKTsKICByZXR1cm47Cn0KCgo=
+// toLocaleTimeString @ 0xc7d3b74  (FUN_0c3a2658)
+
+void toLocaleTimeString(void)
+
+{
+  func_0x0c7c8a80();
+  return;
+}
+
+

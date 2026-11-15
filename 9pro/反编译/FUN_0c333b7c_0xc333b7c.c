@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzMzYjdjICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzMzM2I3Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0ICpwYXJhbV80KQoKewogIGludCB1bmFmZl9yNDsKICAKICBGVU5fMGMzMzBmZmMoKih1bmRlZmluZWQ0ICopKnBhcmFtXzQscGFyYW1fMiwwKTsKICAqKHVzaG9ydCAqKSh1bmFmZl9yNCArIDB4YykgPSAqKHVzaG9ydCAqKSh1bmFmZl9yNCArIDB4YykgJiAweGZmZmM7CiAgKih1c2hvcnQgKikodW5hZmZfcjQgKyAweGMpID0gKih1c2hvcnQgKikodW5hZmZfcjQgKyAweGMpICYgMHhlZmZmOwogIHJldHVybiAxOwp9CgoK
+//  @ 0xc333b7c  (thumb)
+
+undefined4
+FUN_0c333b7c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
+
+{
+  int unaff_r4;
+  
+  FUN_0c330ffc(*(undefined4 *)*param_4,param_2,0);
+  *(ushort *)(unaff_r4 + 0xc) = *(ushort *)(unaff_r4 + 0xc) & 0xfffc;
+  *(ushort *)(unaff_r4 + 0xc) = *(ushort *)(unaff_r4 + 0xc) & 0xefff;
+  return 1;
+}
+
+

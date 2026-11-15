@@ -1,1 +1,11 @@
-Ly8gYnVpbGRWRG9tIEAgMHhjMDIzZDU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBidWlsZFZEb20odW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIEZVTl8wYzAyM2JhMCgweDIwMGIwMjM0LDIscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHVSYW00MDA4NjA1MCA9IHVSYW00MDA4NjA1MCB8IDB4MjAwMDA7CiAgcmV0dXJuOwp9CgoK
+// buildVDom @ 0xc023d54  (FUN_0c3a2658)
+
+void buildVDom(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  FUN_0c023ba0(0x200b0234,2,param_3,param_4,param_4);
+  uRam40086050 = uRam40086050 | 0x20000;
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gd2F0ZXJfcG9sbyBAIDB4YzJlYTc3YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgd2F0ZXJfcG9sbyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBmdW5jXzB4MGMyZjU2OTgocGFyYW1fMixwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// water_polo @ 0xc2ea77c  (FUN_0c3a2658)
+
+void water_polo(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c2f5698(param_2,param_3);
+  return;
+}
+
+

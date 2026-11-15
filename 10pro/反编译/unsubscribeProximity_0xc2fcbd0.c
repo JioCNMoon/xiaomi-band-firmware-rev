@@ -1,1 +1,17 @@
-Ly8gdW5zdWJzY3JpYmVQcm94aW1pdHkgQCAweGMyZmNiZDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHVuc3Vic2NyaWJlUHJveGltaXR5CiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQyICpwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICAgdW5kZWZpbmVkMiBwYXJhbV81LHVuZGVmaW5lZDIgcGFyYW1fNikKCnsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQyIHVTdGFja18xNDsKICAKICB1U3RhY2tfMTggPSAqcGFyYW1fMTsKICB1U3RhY2tfMTQgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDEpOwogIGZ1bmNfMHgwYzMwMDQ4YygmdVN0YWNrXzE4LHBhcmFtXzIsKnBhcmFtXzMscGFyYW1fNCxwYXJhbV81LHBhcmFtXzYpOwogIHJldHVybjsKfQoKCg==
+// unsubscribeProximity @ 0xc2fcbd0  (FUN_0c3a2658)
+
+void unsubscribeProximity
+               (undefined4 *param_1,undefined4 param_2,undefined2 *param_3,undefined4 param_4,
+               undefined2 param_5,undefined2 param_6)
+
+{
+  undefined4 uStack_18;
+  undefined2 uStack_14;
+  
+  uStack_18 = *param_1;
+  uStack_14 = *(undefined2 *)(param_1 + 1);
+  func_0x0c30048c(&uStack_18,param_2,*param_3,param_4,param_5,param_6);
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gbGFzdEluZGV4T2YgQCAweGM3ZDM5ZjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxhc3RJbmRleE9mKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0ICppbl9zdGFja18wMDAwMDAwODsKICAKICB1VmFyMSA9IEZVTl91bnJlc29sdmVkKCk7CiAgKmluX3N0YWNrXzAwMDAwMDA4ID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// lastIndexOf @ 0xc7d39f4  (FUN_0c3a2658)
+
+void lastIndexOf(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_stack_00000008;
+  
+  uVar1 = FUN_unresolved();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

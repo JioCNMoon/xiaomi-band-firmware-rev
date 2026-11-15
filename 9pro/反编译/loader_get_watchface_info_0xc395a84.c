@@ -1,1 +1,10 @@
-Ly8gbG9hZGVyX2dldF93YXRjaGZhY2VfaW5mbyBAIDB4YzM5NWE4NCAgKHRodW1iKQoKdm9pZCBsb2FkZXJfZ2V0X3dhdGNoZmFjZV9pbmZvKHZvaWQpCgp7CiAgZnVuY18weDBjMzg1ZGNjKCk7CiAgcmV0dXJuOwp9CgoK
+// loader_get_watchface_info @ 0xc395a84  (thumb)
+
+void loader_get_watchface_info(void)
+
+{
+  func_0x0c385dcc();
+  return;
+}
+
+

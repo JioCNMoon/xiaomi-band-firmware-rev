@@ -1,1 +1,42 @@
-Ly8gdXBkYXRhX2luZm9fdGl0bGUgQCAweGMxMDk5MDIgICh0aHVtYikKCnVuZGVmaW5lZDQgdXBkYXRhX2luZm9fdGl0bGUodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgdW5hZmZfcjc7CiAgbG9uZ2xvbmcgbFZhcjM7CiAgCiAgdVZhcjEgPSBGVU5fMGMxMDg5NTgoKTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDE0KSA9IHVWYXIxOwogIHVWYXIxID0gRlVOXzBjMTA4OTU4KCk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxMCkgPSB1VmFyMTsKICB1VmFyMSA9IEZVTl8wYzEwODk1OCgpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4YykgPSB1VmFyMTsKICB1VmFyMSA9IEZVTl8wYzEwODk1OCgpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDgpID0gdVZhcjE7CiAgdVZhcjEgPSBGVU5fMGMxMDg5NTgoKTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA0KSA9IHVWYXIxOwogIGlWYXIyID0gRlVOXzBjMTA4ODljKCk7CiAgaWYgKGlWYXIyID09IDApIHsKICAgIHVWYXIxID0gMHhmZmZmZmZmZjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IEZVTl8wYzBmZmYxYygpOwogIH0KICBGVU5fMGMwZmZkMTYoKTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDI0KSA9IHVWYXIxOwogIGxWYXIzID0gZnVuY18weDBjMDcxMmY0KHVuYWZmX3I3ICsgNCk7CiAgc3RvcF9idXR0b25fY2IoKTsKICBpZiAobFZhcjMgPT0gLTEpIHsKICAgIHVWYXIxID0gRlVOXzBjMTAwOTY4KCk7CiAgfQogIGVsc2UgewogICAgRlVOXzBjMTA3NTQwKCk7CiAgICB1VmFyMSA9IDE7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// updata_info_title @ 0xc109902  (thumb)
+
+undefined4 updata_info_title(void)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int unaff_r7;
+  longlong lVar3;
+  
+  uVar1 = FUN_0c108958();
+  *(undefined4 *)(unaff_r7 + 0x14) = uVar1;
+  uVar1 = FUN_0c108958();
+  *(undefined4 *)(unaff_r7 + 0x10) = uVar1;
+  uVar1 = FUN_0c108958();
+  *(undefined4 *)(unaff_r7 + 0xc) = uVar1;
+  uVar1 = FUN_0c108958();
+  *(undefined4 *)(unaff_r7 + 8) = uVar1;
+  uVar1 = FUN_0c108958();
+  *(undefined4 *)(unaff_r7 + 4) = uVar1;
+  iVar2 = FUN_0c10889c();
+  if (iVar2 == 0) {
+    uVar1 = 0xffffffff;
+  }
+  else {
+    uVar1 = FUN_0c0fff1c();
+  }
+  FUN_0c0ffd16();
+  *(undefined4 *)(unaff_r7 + 0x24) = uVar1;
+  lVar3 = func_0x0c0712f4(unaff_r7 + 4);
+  stop_button_cb();
+  if (lVar3 == -1) {
+    uVar1 = FUN_0c100968();
+  }
+  else {
+    FUN_0c107540();
+    uVar1 = 1;
+  }
+  return uVar1;
+}
+
+

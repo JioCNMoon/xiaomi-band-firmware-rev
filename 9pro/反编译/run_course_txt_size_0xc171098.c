@@ -1,1 +1,10 @@
-Ly8gcnVuX2NvdXJzZV90eHRfc2l6ZSBAIDB4YzE3MTA5OCAgKHRodW1iKQoKdm9pZCBydW5fY291cnNlX3R4dF9zaXplKHZvaWQpCgp7CiAgc3BvcnRfZXBoZW1lcmlzX2V4cGlyZWQoKTsKICByZXR1cm47Cn0KCgo=
+// run_course_txt_size @ 0xc171098  (thumb)
+
+void run_course_txt_size(void)
+
+{
+  sport_ephemeris_expired();
+  return;
+}
+
+

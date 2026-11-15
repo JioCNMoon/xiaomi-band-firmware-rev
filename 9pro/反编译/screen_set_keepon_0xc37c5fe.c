@@ -1,1 +1,10 @@
-Ly8gc2NyZWVuX3NldF9rZWVwb24gQCAweGMzN2M1ZmUgICh0aHVtYikKCnZvaWQgc2NyZWVuX3NldF9rZWVwb24odm9pZCkKCnsKICBmdW5jXzB4MGMzOGRmZDAoKTsKICByZXR1cm47Cn0KCgo=
+// screen_set_keepon @ 0xc37c5fe  (thumb)
+
+void screen_set_keepon(void)
+
+{
+  func_0x0c38dfd0();
+  return;
+}
+
+

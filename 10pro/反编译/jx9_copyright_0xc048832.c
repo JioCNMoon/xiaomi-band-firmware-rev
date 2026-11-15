@@ -1,1 +1,10 @@
-Ly8gang5X2NvcHlyaWdodCBAIDB4YzA0ODgzMiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgang5X2NvcHlyaWdodCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDQ3NzkwKHBhcmFtXzEsMHhjKTsKICByZXR1cm47Cn0KCgo=
+// jx9_copyright @ 0xc048832  (FUN_0c3a2658)
+
+void jx9_copyright(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0xc);
+  return;
+}
+
+

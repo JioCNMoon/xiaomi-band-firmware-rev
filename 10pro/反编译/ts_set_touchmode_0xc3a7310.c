@@ -1,1 +1,11 @@
-Ly8gdHNfc2V0X3RvdWNobW9kZSBAIDB4YzNhNzMxMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKdHNfc2V0X3RvdWNobW9kZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyMCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// ts_set_touchmode @ 0xc3a7310  (FUN_0c3a2658)
+
+undefined4
+ts_set_touchmode(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x20,param_3,param_4,param_4);
+  return param_1;
+}
+
+

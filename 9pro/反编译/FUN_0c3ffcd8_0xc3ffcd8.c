@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjM2ZmY2Q4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNmZmNkOChpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICAoKnBjUmFtMjAwYTA4ZjQpKCk7CiAgICByZXR1cm47CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3ffcd8  (thumb)
+
+void FUN_0c3ffcd8(int param_1)
+
+{
+  if (param_1 != 0) {
+    (*pcRam200a08f4)();
+    return;
+  }
+  return;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gcmVtaW5kZXJfbGlmZV9yZXN1bWUgQCAweGM0MjE1NzIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlbWluZGVyX2xpZmVfcmVzdW1lKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChpUmFtMjAxMGU5YjQgIT0gMCkgewogICAgaVZhcjEgPSBmdW5jXzB4MGM2Zjg5NjAoKTsKICAgIGlmIChpVmFyMSA9PSA1KSB7CiAgICAgIGZ1bmNfMHgwYzRjOGEzMChpUmFtMjAxMGU5YjQpOwogICAgICByZW1pbmRlcl9wb3BfZnJvbV90cmF5KGlSYW0yMDEwZTliNCk7CiAgICAgIGZ1bmNfMHgwYzQyMTFhMCgpOwogICAgICByZXR1cm47CiAgICB9CiAgICByZW1pbmRlcl9saWZlX3B1c2hfdG9fdHJheSgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// reminder_life_resume @ 0xc421572  (FUN_0c3a2658)
+
+void reminder_life_resume(void)
+
+{
+  int iVar1;
+  
+  if (iRam2010e9b4 != 0) {
+    iVar1 = func_0x0c6f8960();
+    if (iVar1 == 5) {
+      func_0x0c4c8a30(iRam2010e9b4);
+      reminder_pop_from_tray(iRam2010e9b4);
+      func_0x0c4211a0();
+      return;
+    }
+    reminder_life_push_to_tray();
+  }
+  return;
+}
+
+

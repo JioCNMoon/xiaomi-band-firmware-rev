@@ -1,1 +1,10 @@
-Ly8gbHZ4X2V2ZW50X2NiX3NldHRpbmdfcmVmbHVzaCBAIDB4YzE5ZjM5OCAgKHRodW1iKQoKdW5kZWZpbmVkNCBsdnhfZXZlbnRfY2Jfc2V0dGluZ19yZWZsdXNoKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxN2ZkYWMoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// lvx_event_cb_setting_reflush @ 0xc19f398  (thumb)
+
+undefined4 lvx_event_cb_setting_reflush(undefined4 param_1)
+
+{
+  func_0x0c17fdac();
+  return param_1;
+}
+
+

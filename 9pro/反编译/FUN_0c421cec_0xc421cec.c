@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjNDIxY2VjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQyMWNlYyh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjg7CiAgZmxvYXQgZlZhcjE7CiAgZmxvYXQgdW5hZmZfczE2OwogIAogIGZWYXIxID0gKGZsb2F0KWZ1bmNfMHgwYzNlZjRlMCgpOwogICooZmxvYXQgKikodW5hZmZfcjQgKyAodWludCkqKGJ5dGUgKikodW5hZmZfcjggKyAweDJjNzVkNzU2KSAqIDQgKyAweGQ4KSA9IHVuYWZmX3MxNiAtIGZWYXIxOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc421cec  (thumb)
+
+void FUN_0c421cec(void)
+
+{
+  int unaff_r4;
+  int unaff_r8;
+  float fVar1;
+  float unaff_s16;
+  
+  fVar1 = (float)func_0x0c3ef4e0();
+  *(float *)(unaff_r4 + (uint)*(byte *)(unaff_r8 + 0x2c75d756) * 4 + 0xd8) = unaff_s16 - fVar1;
+  return;
+}
+
+

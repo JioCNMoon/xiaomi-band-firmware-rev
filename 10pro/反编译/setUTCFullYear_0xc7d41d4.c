@@ -1,1 +1,10 @@
-Ly8gc2V0VVRDRnVsbFllYXIgQCAweGM3ZDQxZDQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNldFVUQ0Z1bGxZZWFyKHZvaWQpCgp7CiAgZnVuY18weDBjN2NjZjIwKCk7CiAgcmV0dXJuOwp9CgoK
+// setUTCFullYear @ 0xc7d41d4  (FUN_0c3a2658)
+
+void setUTCFullYear(void)
+
+{
+  func_0x0c7ccf20();
+  return;
+}
+
+

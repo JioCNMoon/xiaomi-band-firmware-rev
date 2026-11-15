@@ -1,1 +1,41 @@
-Ly8gcGFyc2VfZGF0YV90ZXh0X3BhcmFtIEAgMHhjMzk5NTljICAodGh1bWIpCgp2b2lkIHBhcnNlX2RhdGFfdGV4dF9wYXJhbShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVuZGVmaW5lZDggdVZhcjQ7CiAgCiAgdVZhcjMgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpOwogIGlWYXIxID0gZnVuY18weDBjMWJiZDAyKHVWYXIzKTsKICBpZiAoKGlWYXIxID09IDApICYmIChpVmFyMSA9IGZ1bmNfMHgwYzFjMWQ2OCh1VmFyMyksIGlWYXIxID09IDApKSB7CiAgICB1VmFyNCA9IGZ1bmNfMHgwYzFjMDc2Yyh1VmFyMyk7CiAgICB1VmFyMiA9ICh1bmRlZmluZWQ0KSgodWxvbmdsb25nKXVWYXI0ID4+IDB4MjApOwogICAgaWYgKChpbnQpdVZhcjQgPT0gMCkgZ290byBMQUJfMGMzOTk1ZGM7CiAgICB1VmFyNCA9IGZ1bmNfMHgwYzFjMDgyNCh1VmFyMyk7CiAgfQogIGVsc2UgewogICAgdVZhcjQgPSBmdW5jXzB4MGMxYmJkMDIodVZhcjMpOwogICAgdVZhcjIgPSAodW5kZWZpbmVkNCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKTsKICAgIGlmICgoaW50KXVWYXI0ID09IDApIHsKTEFCXzBjMzk5NWRjOgogICAgICB1VmFyMyA9IDB4NDAwMDA7CiAgICAgIGdvdG8gTEFCXzBjMzk5NWUwOwogICAgfQogICAgdVZhcjQgPSBmdW5jXzB4MGMxYzFkNjgodVZhcjMpOwogIH0KICB1VmFyMiA9ICh1bmRlZmluZWQ0KSgodWxvbmdsb25nKXVWYXI0ID4+IDB4MjApOwogIGlmICgoaW50KXVWYXI0ID09IDApIHsKICAgIHVWYXIzID0gMHgyMDAwMDsKICB9CiAgZWxzZSB7CiAgICB1VmFyMyA9IDB4MTAwMDA7CiAgfQpMQUJfMGMzOTk1ZTA6CiAgYXBwZW5kX3N5c3RlbV90aW1lX3RvX2J1ZmZlcihwYXJhbV8xLHVWYXIyLHVWYXIzLDApOwogIHJldHVybjsKfQoKCg==
+// parse_data_text_param @ 0xc39959c  (thumb)
+
+void parse_data_text_param(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined8 uVar4;
+  
+  uVar3 = *(undefined4 *)(param_1 + 0x14);
+  iVar1 = func_0x0c1bbd02(uVar3);
+  if ((iVar1 == 0) && (iVar1 = func_0x0c1c1d68(uVar3), iVar1 == 0)) {
+    uVar4 = func_0x0c1c076c(uVar3);
+    uVar2 = (undefined4)((ulonglong)uVar4 >> 0x20);
+    if ((int)uVar4 == 0) goto LAB_0c3995dc;
+    uVar4 = func_0x0c1c0824(uVar3);
+  }
+  else {
+    uVar4 = func_0x0c1bbd02(uVar3);
+    uVar2 = (undefined4)((ulonglong)uVar4 >> 0x20);
+    if ((int)uVar4 == 0) {
+LAB_0c3995dc:
+      uVar3 = 0x40000;
+      goto LAB_0c3995e0;
+    }
+    uVar4 = func_0x0c1c1d68(uVar3);
+  }
+  uVar2 = (undefined4)((ulonglong)uVar4 >> 0x20);
+  if ((int)uVar4 == 0) {
+    uVar3 = 0x20000;
+  }
+  else {
+    uVar3 = 0x10000;
+  }
+LAB_0c3995e0:
+  append_system_time_to_buffer(param_1,uVar2,uVar3,0);
+  return;
+}
+
+

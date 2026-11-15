@@ -1,1 +1,20 @@
-Ly8gbWl3ZWFyX2dhdHRfY2hhcl93cml0ZSBAIDB4YzRiOGEzMCAgKHRodW1iKQoKdm9pZCBtaXdlYXJfZ2F0dF9jaGFyX3dyaXRlKHVpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICAKICBmb3IgKHVWYXIxID0gMDsgdVZhcjEgPCAqcGFyYW1fMTsgdVZhcjEgPSB1VmFyMSArIDEpIHsKICAgIEZVTl8wYzRiODlmYShwYXJhbV8xLHBhcmFtXzIpOwogICAgRlVOXzBjNGI4OWZhKHBhcmFtXzEscGFyYW1fMiArIDEwMCk7CiAgICBGVU5fMGM0Yjc1MTgocGFyYW1fMiArIDIwMCk7CiAgICBGVU5fMGM0Yjc1MTgocGFyYW1fMiArIDB4ZDgpOwogICAgRlVOXzBjNGI3NTE4KHBhcmFtXzIgKyAweGU4KTsKICAgIEZVTl8wYzRiNmY5ZShwYXJhbV8yICsgMHhmOCk7CiAgICBwYXJhbV8yID0gcGFyYW1fMiArIDB4MTA0OwogIH0KICByZXR1cm47Cn0KCgo=
+// miwear_gatt_char_write @ 0xc4b8a30  (thumb)
+
+void miwear_gatt_char_write(uint *param_1,int param_2)
+
+{
+  uint uVar1;
+  
+  for (uVar1 = 0; uVar1 < *param_1; uVar1 = uVar1 + 1) {
+    FUN_0c4b89fa(param_1,param_2);
+    FUN_0c4b89fa(param_1,param_2 + 100);
+    FUN_0c4b7518(param_2 + 200);
+    FUN_0c4b7518(param_2 + 0xd8);
+    FUN_0c4b7518(param_2 + 0xe8);
+    FUN_0c4b6f9e(param_2 + 0xf8);
+    param_2 = param_2 + 0x104;
+  }
+  return;
+}
+
+

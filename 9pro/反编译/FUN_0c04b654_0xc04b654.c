@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMDRiNjU0ICAodGh1bWIpCgp1bmRlZmluZWQxIEZVTl8wYzA0YjY1NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfOTsKICAKICB1U3RhY2tfOSA9IDA7CiAgZnVuY18weDBjNDdkNGRjKHVSYW0yMDBiNDg1OCxwYXJhbV8xLCZ1U3RhY2tfOSwxKTsKICByZXR1cm4gdVN0YWNrXzk7Cn0KCgo=
+//  @ 0xc04b654  (thumb)
+
+undefined1 FUN_0c04b654(undefined4 param_1)
+
+{
+  undefined1 uStack_9;
+  
+  uStack_9 = 0;
+  func_0x0c47d4dc(uRam200b4858,param_1,&uStack_9,1);
+  return uStack_9;
+}
+
+

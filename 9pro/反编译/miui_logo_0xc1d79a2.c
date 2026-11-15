@@ -1,1 +1,11 @@
-Ly8gbWl1aV9sb2dvIEAgMHhjMWQ3OWEyICAodGh1bWIpCgp1bmRlZmluZWQ0IG1pdWlfbG9nbyh2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fcjM7CiAgCiAgcmV0dXJuIGluX3IzOwp9CgoK
+// miui_logo @ 0xc1d79a2  (thumb)
+
+undefined4 miui_logo(void)
+
+{
+  undefined4 in_r3;
+  
+  return in_r3;
+}
+
+

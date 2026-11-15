@@ -1,1 +1,17 @@
-Ly8gY3Vycl84aG91cnNfaGFzX2RhdGEgQCAweGM0MjY5ZmMgICh0aHVtYikKCnZvaWQgY3Vycl84aG91cnNfaGFzX2RhdGEodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDEgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IHVuYWZmX3I2OwogIHVpbnQgdW5hZmZfcjc7CiAgCiAgKih1bmRlZmluZWQxICopKHVuYWZmX3I2ICsgMHgxZSkgPSBwYXJhbV8yOwogIGlWYXIxID0gZnVuY18weDBjMzJhM2E0KHBhcmFtXzEsMHgxMSk7CiAgZnVuY18weDBjNDM0OWYwKGlWYXIxICsgMHhjLHVuYWZmX3I3ID4+IDB4MTAsOCk7CiAgZnVuY18weDBjMzE2Yjg4KHVSYW0yMDBkNTEzYywmVU5LXzBjM2FmMGY1LCZVTktfMGMzYWYwZjUsaVZhcjEsMSk7CiAgcmV0dXJuOwp9CgoK
+// curr_8hours_has_data @ 0xc4269fc  (thumb)
+
+void curr_8hours_has_data(undefined4 param_1,undefined1 param_2)
+
+{
+  int iVar1;
+  int unaff_r6;
+  uint unaff_r7;
+  
+  *(undefined1 *)(unaff_r6 + 0x1e) = param_2;
+  iVar1 = func_0x0c32a3a4(param_1,0x11);
+  func_0x0c4349f0(iVar1 + 0xc,unaff_r7 >> 0x10,8);
+  func_0x0c316b88(uRam200d513c,&UNK_0c3af0f5,&UNK_0c3af0f5,iVar1,1);
+  return;
+}
+
+

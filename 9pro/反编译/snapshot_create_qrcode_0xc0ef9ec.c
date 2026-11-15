@@ -1,1 +1,15 @@
-Ly8gc25hcHNob3RfY3JlYXRlX3FyY29kZSBAIDB4YzBlZjllYyAgKHRodW1iKQoKdm9pZCBzbmFwc2hvdF9jcmVhdGVfcXJjb2RlKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgCiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGMwNzExNzAocGFyYW1fMiArIDQpOwogIGlmIChwdVZhcjEgIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICpwdVZhcjEgPSBwYXJhbV8xOwogIH0KICByZXR1cm47Cn0KCgo=
+// snapshot_create_qrcode @ 0xc0ef9ec  (thumb)
+
+void snapshot_create_qrcode(undefined4 param_1,int param_2)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c071170(param_2 + 4);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = param_1;
+  }
+  return;
+}
+
+

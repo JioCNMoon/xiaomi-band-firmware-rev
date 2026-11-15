@@ -1,1 +1,35 @@
-Ly8gRlVOXzBjMTY3ZjVjIEAgMHhjMTY3ZjVjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxNjdmNWModWludCBwYXJhbV8xKQoKewogIHVzaG9ydCB1VmFyMTsKICB1c2hvcnQgdVZhcjI7CiAgdXNob3J0IHVWYXIzOwogIGZsb2F0IGZWYXI0OwogIHVzaG9ydCB1U3RhY2tfMjQ7CiAgdXNob3J0IGF1U3RhY2tfMjIgWzNdOwogIAogIHVWYXIxID0gMHgxOGU7CiAgdVN0YWNrXzI0ID0gMDsKICBkbyB7CiAgICB1VmFyMiA9IHVWYXIxIHwgMHgyMDAwOwogICAgZnVuY18weDBjNGM5MDEwKHVWYXIyLCZ1U3RhY2tfMjQpOwogICAgZlZhcjQgPSAoZmxvYXQpKCgodWludCl1U3RhY2tfMjQgPDwgMHgxNykgPj4gMHgxYikgKiAoZmxvYXQpcGFyYW1fMSAqIDAuMTI1OwogICAgdVN0YWNrXzI0ID0gKHVzaG9ydCkoMC4wIDwgZlZhcjQpICogKHNob3J0KShpbnQpZlZhcjQ7CiAgICBmdW5jXzB4MGM0YzkwMTAodVZhcjIsYXVTdGFja18yMik7CiAgICBhdVN0YWNrXzIyWzBdID0gYXVTdGFja18yMlswXSAmIDB4ZmUwZiB8ICh1c2hvcnQpKCh1U3RhY2tfMjQgJiAweGZmZikgPDwgNCk7CiAgICB1VmFyMyA9IHVWYXIxICsgOCB8IDB4MjAwMDsKICAgIGZ1bmNfMHgwYzRjODg3OCh1VmFyMik7CiAgICBmdW5jXzB4MGM0YzkwMTAodVZhcjMsJnVTdGFja18yNCk7CiAgICBmVmFyNCA9IChmbG9hdCkoKCh1aW50KXVTdGFja18yNCA8PCAweDE3KSA+PiAweDFiKSAqIChmbG9hdClwYXJhbV8xICogMC4xMjU7CiAgICB1U3RhY2tfMjQgPSAodXNob3J0KSgwLjAgPCBmVmFyNCkgKiAoc2hvcnQpKGludClmVmFyNDsKICAgIGZ1bmNfMHgwYzRjOTAxMCh1VmFyMyxhdVN0YWNrXzIyKTsKICAgIHVWYXIxID0gdVZhcjEgKyAxOwogICAgYXVTdGFja18yMlswXSA9IGF1U3RhY2tfMjJbMF0gJiAweGZlMGYgfCAodXNob3J0KSgodVN0YWNrXzI0ICYgMHhmZmYpIDw8IDQpOwogICAgZnVuY18weDBjNGM4ODc4KHVWYXIzKTsKICB9IHdoaWxlICh1VmFyMSAhPSAweDE5Mik7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c167f5c @ 0xc167f5c  (FUN_0c3a2658)
+
+void FUN_0c167f5c(uint param_1)
+
+{
+  ushort uVar1;
+  ushort uVar2;
+  ushort uVar3;
+  float fVar4;
+  ushort uStack_24;
+  ushort auStack_22 [3];
+  
+  uVar1 = 0x18e;
+  uStack_24 = 0;
+  do {
+    uVar2 = uVar1 | 0x2000;
+    func_0x0c4c9010(uVar2,&uStack_24);
+    fVar4 = (float)(((uint)uStack_24 << 0x17) >> 0x1b) * (float)param_1 * 0.125;
+    uStack_24 = (ushort)(0.0 < fVar4) * (short)(int)fVar4;
+    func_0x0c4c9010(uVar2,auStack_22);
+    auStack_22[0] = auStack_22[0] & 0xfe0f | (ushort)((uStack_24 & 0xfff) << 4);
+    uVar3 = uVar1 + 8 | 0x2000;
+    func_0x0c4c8878(uVar2);
+    func_0x0c4c9010(uVar3,&uStack_24);
+    fVar4 = (float)(((uint)uStack_24 << 0x17) >> 0x1b) * (float)param_1 * 0.125;
+    uStack_24 = (ushort)(0.0 < fVar4) * (short)(int)fVar4;
+    func_0x0c4c9010(uVar3,auStack_22);
+    uVar1 = uVar1 + 1;
+    auStack_22[0] = auStack_22[0] & 0xfe0f | (ushort)((uStack_24 & 0xfff) << 4);
+    func_0x0c4c8878(uVar3);
+  } while (uVar1 != 0x192);
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gc2xlZXBfY2hhcnQgQCAweGMzNWNhNzYgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNsZWVwX2NoYXJ0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfOTsKICAKICBmdW5jXzB4MGMzNWM5YjgocGFyYW1fMSxwYXJhbV8yLCZ1U3RhY2tfOSwxKTsKICByZXR1cm47Cn0KCgo=
+// sleep_chart @ 0xc35ca76  (FUN_0c3a2658)
+
+void sleep_chart(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined1 uStack_9;
+  
+  func_0x0c35c9b8(param_1,param_2,&uStack_9,1);
+  return;
+}
+
+

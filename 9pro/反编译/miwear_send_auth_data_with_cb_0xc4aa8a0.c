@@ -1,1 +1,40 @@
-Ly8gbWl3ZWFyX3NlbmRfYXV0aF9kYXRhX3dpdGhfY2IgQCAweGM0YWE4YTAgICh0aHVtYikKCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhYTM3OCkgKi8KCnZvaWQgbWl3ZWFyX3NlbmRfYXV0aF9kYXRhX3dpdGhfY2IoaW50IHBhcmFtXzEpCgp7CiAgYnl0ZSBiVmFyMTsKICBib29sIGJWYXIyOwogIAogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIGZ1bmNfMHgwYzQzNDlkMCgpOwogICAgdVJhbTQwMzAwMDY0ID0gdVJhbTQwMzAwMDY0ICYgMHhmZmZmZmRmZjsKICAgIHVSYW00MDMwMDA2MCA9IHVSYW00MDMwMDA2MCAmIDB4ZmZmZmZkZmY7CiAgICB1UmFtNDAzMDAwNzQgPSB1UmFtNDAzMDAwNzQgJiAweGZmZmZmMGZmIHwgMHhjMDA7CiAgICBmdW5jXzB4MGM0MzQ3YzgoKTsKICAgICgqKGNvZGUgKikweDI3ZGNhZCkoMCk7CiAgICByZXR1cm47CiAgfQogIHVSYW0yMDBlOWU1MCA9IDA7CiAgYlZhcjEgPSBiUmFtMjAwZTllNTggJiAweGZlOwogIGJWYXIyID0gYlJhbTIwMGU5ZTU4ICE9IGJWYXIxOwogIGJSYW0yMDBlOWU1OCA9IGJWYXIxOwogIGlmIChiVmFyMikgewogICAgZnVuY18weDBjNDM0OWQwKCk7CiAgICB1UmFtNDAzMDAwNjQgPSB1UmFtNDAzMDAwNjQgJiAweGZmZmZmYmZmOwogICAgdVJhbTQwMzAwMDYwID0gdVJhbTQwMzAwMDYwICYgMHhmZmZmZmJmZjsKICAgIGlmIChiUmFtMjAwZTllNTggPT0gMCkgewogICAgICB1UmFtNDAzMDAwNzQgPSB1UmFtNDAzMDAwNzQgJiAweGZmZmYwZmZmIHwgMHhjMDAwOwogICAgfQogICAgZnVuY18weDBjNDM0N2M4KCk7CiAgICBpZiAoYlJhbTIwMGU5ZTU4ID09IDApIHsKICAgICAgKCooY29kZSAqKTB4MjdkYzc5KSgpOwogICAgICByZXR1cm47CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// miwear_send_auth_data_with_cb @ 0xc4aa8a0  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c4aa378) */
+
+void miwear_send_auth_data_with_cb(int param_1)
+
+{
+  byte bVar1;
+  bool bVar2;
+  
+  if (param_1 != 0) {
+    func_0x0c4349d0();
+    uRam40300064 = uRam40300064 & 0xfffffdff;
+    uRam40300060 = uRam40300060 & 0xfffffdff;
+    uRam40300074 = uRam40300074 & 0xfffff0ff | 0xc00;
+    func_0x0c4347c8();
+    (*(code *)0x27dcad)(0);
+    return;
+  }
+  uRam200e9e50 = 0;
+  bVar1 = bRam200e9e58 & 0xfe;
+  bVar2 = bRam200e9e58 != bVar1;
+  bRam200e9e58 = bVar1;
+  if (bVar2) {
+    func_0x0c4349d0();
+    uRam40300064 = uRam40300064 & 0xfffffbff;
+    uRam40300060 = uRam40300060 & 0xfffffbff;
+    if (bRam200e9e58 == 0) {
+      uRam40300074 = uRam40300074 & 0xffff0fff | 0xc000;
+    }
+    func_0x0c4347c8();
+    if (bRam200e9e58 == 0) {
+      (*(code *)0x27dc79)();
+      return;
+    }
+  }
+  return;
+}
+
+

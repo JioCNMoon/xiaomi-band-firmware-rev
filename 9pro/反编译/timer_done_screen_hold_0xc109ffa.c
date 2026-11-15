@@ -1,1 +1,14 @@
-Ly8gdGltZXJfZG9uZV9zY3JlZW5faG9sZCBAIDB4YzEwOWZmYSAgKHRodW1iKQoKdm9pZCB0aW1lcl9kb25lX3NjcmVlbl9ob2xkKHZvaWQpCgp7CiAgdWludCBpbl9yMzsKICAKICBpZiAoKGluX3IzICYgMHgxOCkgIT0gMCkgewogICAgZnVuY18weDBjMGY4MGI0KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// timer_done_screen_hold @ 0xc109ffa  (thumb)
+
+void timer_done_screen_hold(void)
+
+{
+  uint in_r3;
+  
+  if ((in_r3 & 0x18) != 0) {
+    func_0x0c0f80b4();
+  }
+  return;
+}
+
+

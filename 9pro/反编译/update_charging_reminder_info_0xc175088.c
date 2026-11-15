@@ -1,1 +1,46 @@
-Ly8gdXBkYXRlX2NoYXJnaW5nX3JlbWluZGVyX2luZm8gQCAweGMxNzUwODggICh0aHVtYikKCnVuZGVmaW5lZDggdXBkYXRlX2NoYXJnaW5nX3JlbWluZGVyX2luZm8odm9pZCkKCnsKICBpbnQgZXh0cmFvdXRfcjE7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgdW5kZWZpbmVkOCAqdW5hZmZfcjc7CiAgaW50IHVuYWZmX3I4OwogIHVuZGVmaW5lZDQgdW5hZmZfcjk7CiAgY2hhciBpbl9ORzsKICBjaGFyIGluX09WOwogIHVuZGVmaW5lZDggdVZhcjE7CiAgCiAgaWYgKGluX05HID09IGluX09WKSB7CiAgICBpZiAoMSA8IHVuYWZmX3I2IC0gMlUpIHsKICAgICAgdVZhcjEgPSBmdW5jXzB4MGMxNWU0OTYoKTsKICAgICAgcmV0dXJuIHVWYXIxOwogICAgfQogICAgdVZhcjEgPSBmdW5jXzB4MGMxNTY3NjQoKTsKICAgICp1bmFmZl9yNyA9IHVWYXIxOwogICAgaWYgKChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCkgPT0gNikgewogICAgICByZXR1cm4gMHg2MDAwMDAwMDA7CiAgICB9CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAyKSA9IHVuYWZmX3I5OwogICAgKih1bmRlZmluZWQ0ICopKChpbnQpdW5hZmZfcjcgKyAweDE0KSA9IHVuYWZmX3I1OwogICAgaWYgKHVuYWZmX3I4ID09IDB4Y2EpIHsKICAgICAgdVZhcjEgPSBmdW5jXzB4MGMxNGVhN2EoKTsKICAgICAgaWYgKChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCkgPT0gNikgZ290byBMQUJfMGMxNzUwOGU7CiAgICAgIHVuYWZmX3I3WzNdID0gdVZhcjE7CiAgICB9CiAgICBmdW5jXzB4MGMxNWU2NmMoKTsKICAgIGZ1bmNfMHgwYzE0YzBkMCgpOwogICAgaWYgKGV4dHJhb3V0X3IxICE9IDYpIHsKICAgICAgdVZhcjEgPSBmdW5jXzB4MGMxNWU1MWUoKTsKICAgICAgZnVuY18weDBjMTRjMGQwKCk7CiAgICAgIHJldHVybiB1VmFyMTsKICAgIH0KICB9CkxBQl8wYzE3NTA4ZToKICBmdW5jXzB4MGMxNGMwZDAoKTsKICByZXR1cm4gMHg2MDAwMDAwMDA7Cn0KCgo=
+// update_charging_reminder_info @ 0xc175088  (thumb)
+
+undefined8 update_charging_reminder_info(void)
+
+{
+  int extraout_r1;
+  undefined4 unaff_r5;
+  int unaff_r6;
+  undefined8 *unaff_r7;
+  int unaff_r8;
+  undefined4 unaff_r9;
+  char in_NG;
+  char in_OV;
+  undefined8 uVar1;
+  
+  if (in_NG == in_OV) {
+    if (1 < unaff_r6 - 2U) {
+      uVar1 = func_0x0c15e496();
+      return uVar1;
+    }
+    uVar1 = func_0x0c156764();
+    *unaff_r7 = uVar1;
+    if ((int)((ulonglong)uVar1 >> 0x20) == 6) {
+      return 0x600000000;
+    }
+    *(undefined4 *)(unaff_r7 + 2) = unaff_r9;
+    *(undefined4 *)((int)unaff_r7 + 0x14) = unaff_r5;
+    if (unaff_r8 == 0xca) {
+      uVar1 = func_0x0c14ea7a();
+      if ((int)((ulonglong)uVar1 >> 0x20) == 6) goto LAB_0c17508e;
+      unaff_r7[3] = uVar1;
+    }
+    func_0x0c15e66c();
+    func_0x0c14c0d0();
+    if (extraout_r1 != 6) {
+      uVar1 = func_0x0c15e51e();
+      func_0x0c14c0d0();
+      return uVar1;
+    }
+  }
+LAB_0c17508e:
+  func_0x0c14c0d0();
+  return 0x600000000;
+}
+
+

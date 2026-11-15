@@ -1,1 +1,22 @@
-Ly8gcG1fbm90aWZ5IEAgMHhjMDA4Mjk2ICAodGh1bWIpCgp1aW50IHBtX25vdGlmeSh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsCiAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV81KQoKewogIHVpbnQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMwMGI3M2MocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzUsJnN0YWNrMHgwMDAwMDAwNCxwYXJhbV8xLCZzdGFjazB4MDAwMDAwMDQpOwogIGlmICgoaW50KXVWYXIxIDwgMCkgewogICAgdVZhcjEgPSAwOwogIH0KICBlbHNlIGlmIChwYXJhbV8yIDw9IHVWYXIxKSB7CiAgICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICAgIHBhcmFtXzIgPSAxOwogICAgfQogICAgdVZhcjEgPSBwYXJhbV8yIC0gMTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// pm_notify @ 0xc008296  (thumb)
+
+uint pm_notify(undefined4 param_1,uint param_2,undefined4 param_3,undefined4 param_4,
+              undefined4 param_5)
+
+{
+  uint uVar1;
+  
+  uVar1 = func_0x0c00b73c(param_1,param_2,param_5,&stack0x00000004,param_1,&stack0x00000004);
+  if ((int)uVar1 < 0) {
+    uVar1 = 0;
+  }
+  else if (param_2 <= uVar1) {
+    if (param_2 == 0) {
+      param_2 = 1;
+    }
+    uVar1 = param_2 - 1;
+  }
+  return uVar1;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gZ2V0VVRDRGF0ZSBAIDB4YzI5YTczNCAgKHRodW1iKQoKdW5kZWZpbmVkNCBnZXRVVENEYXRlKHZvaWQpCgp7CiAgcmV0dXJuIDB4MmM2Y2I2ZTg7Cn0KCgo=
+// getUTCDate @ 0xc29a734  (thumb)
+
+undefined4 getUTCDate(void)
+
+{
+  return 0x2c6cb6e8;
+}
+
+

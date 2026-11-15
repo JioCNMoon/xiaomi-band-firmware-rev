@@ -1,1 +1,10 @@
-Ly8gc3RhdHVzX2luaXQgQCAweGM3ODBjNjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHN0YXR1c19pbml0KHZvaWQpCgp7CiAgZnVuY18weDBjMTM4ZmY4KCk7CiAgcmV0dXJuOwp9CgoK
+// status_init @ 0xc780c60  (FUN_0c3a2658)
+
+void status_init(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gb3RhX3VwZ3JhZGVfZmFpbF9jYiBAIDB4YzEyZDRiYyAgKHRodW1iKQoKdm9pZCBvdGFfdXBncmFkZV9mYWlsX2NiKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpZiAoKHBhcmFtXzEgIT0gMCkgJiYgKCooaW50ICopKHBhcmFtXzEgKyAweDc0KSAhPSAwKSkgewogICAgZnVuY18weDBjNDVjODdjKHBhcmFtXzEsMyk7CiAgfQogIHVwZGF0ZV9tZXNzYWdlX3Jvd19mcm9tX2xpc3QocGFyYW1fMik7CiAgaWYgKChwYXJhbV8xICE9IDApICYmICgqKGludCAqKShwYXJhbV8xICsgMHg3NCkgIT0gMCkpIHsKICAgIGZ1bmNfMHgwYzEzNDcxYShwYXJhbV8xLDMpOwogIH0KICByZXR1cm47Cn0KCgo=
+// ota_upgrade_fail_cb @ 0xc12d4bc  (thumb)
+
+void ota_upgrade_fail_cb(int param_1,undefined4 param_2)
+
+{
+  if ((param_1 != 0) && (*(int *)(param_1 + 0x74) != 0)) {
+    func_0x0c45c87c(param_1,3);
+  }
+  update_message_row_from_list(param_2);
+  if ((param_1 != 0) && (*(int *)(param_1 + 0x74) != 0)) {
+    func_0x0c13471a(param_1,3);
+  }
+  return;
+}
+
+

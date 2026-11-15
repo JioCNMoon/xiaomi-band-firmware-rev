@@ -1,1 +1,10 @@
-Ly8gb25fY2FsbF9yZW1pbmRlcl9jcmVhdGUgQCAweGM5NTA1MWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG9uX2NhbGxfcmVtaW5kZXJfY3JlYXRlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDEwKTsKICByZXR1cm47Cn0KCgo=
+// on_call_reminder_create @ 0xc95051c  (FUN_0c3a2658)
+
+void on_call_reminder_create(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x10);
+  return;
+}
+
+

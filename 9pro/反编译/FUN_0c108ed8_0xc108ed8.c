@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMTA4ZWQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwOGVkOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgbG9uZ2xvbmcgbFZhcjM7CiAgdW5kZWZpbmVkOCB1VmFyNDsKICAKICBsVmFyMyA9IGNhbGN1bGF0ZV93aGV0aGVyX2hhdmVfZmVzKHBhcmFtXzEsMik7CiAgdVZhcjQgPSBGVU5fMGMxMDc1NDAocGFyYW1fMSwxKTsKICBpVmFyMSA9IEZVTl8wYzEwOGIwOCgoaW50KXVWYXI0LChpbnQpKCh1bG9uZ2xvbmcpdVZhcjQgPj4gMHgyMCksKGludCkobFZhcjMgKyAxKSwKICAgICAgICAgICAgICAgICAgICAgICAoaW50KSgodWxvbmdsb25nKShsVmFyMyArIDEpID4+IDB4MjApKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSAxOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMjsKICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+//  @ 0xc108ed8  (thumb)
+
+undefined4 FUN_0c108ed8(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  longlong lVar3;
+  undefined8 uVar4;
+  
+  lVar3 = calculate_whether_have_fes(param_1,2);
+  uVar4 = FUN_0c107540(param_1,1);
+  iVar1 = FUN_0c108b08((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),(int)(lVar3 + 1),
+                       (int)((ulonglong)(lVar3 + 1) >> 0x20));
+  if (iVar1 == 0) {
+    uVar2 = 1;
+  }
+  else {
+    uVar2 = 2;
+  }
+  return uVar2;
+}
+
+

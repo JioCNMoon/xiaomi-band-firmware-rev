@@ -1,1 +1,10 @@
-Ly8gaHVsYV9ob29wIEAgMHhjMGUwYThjICAodGh1bWIpCgp2b2lkIGh1bGFfaG9vcCh2b2lkKQoKewogIGZ1bmNfMHgwYzA3MTE3MCgpOwogIHJldHVybjsKfQoKCg==
+// hula_hoop @ 0xc0e0a8c  (thumb)
+
+void hula_hoop(void)
+
+{
+  func_0x0c071170();
+  return;
+}
+
+

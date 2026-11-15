@@ -1,1 +1,11 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTk3MDc4ICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZShpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGNoZWNrX3dtX3JlbWluZGVyKCooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzEscGFyYW1fMSArIDB4MWUpOwogIG9uX3ByZXNzdXJlX2Rlc3Ryb3koKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIChpbnQpcGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// on_create @ 0xc197078  (thumb)
+
+void on_create(int *param_1,undefined4 param_2)
+
+{
+  check_wm_reminder(*(int *)(*param_1 + -0xc) + (int)param_1,param_1 + 0x1e);
+  on_pressure_destroy(*(int *)(*param_1 + -0xc) + (int)param_1,param_2);
+  return;
+}
+
+

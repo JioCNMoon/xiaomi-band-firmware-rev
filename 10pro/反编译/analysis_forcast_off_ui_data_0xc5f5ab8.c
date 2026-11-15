@@ -1,1 +1,13 @@
-Ly8gYW5hbHlzaXNfZm9yY2FzdF9vZmZfdWlfZGF0YSBAIDB4YzVmNWFiOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgYW5hbHlzaXNfZm9yY2FzdF9vZmZfdWlfZGF0YSh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMzMWJmNDgoKTsKICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmZjU5MCx1VmFyMSk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// analysis_forcast_off_ui_data @ 0xc5f5ab8  (FUN_0c3a2658)
+
+undefined4 analysis_forcast_off_ui_data(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c31bf48();
+  func_0x0c5ed29c(0x2cbff590,uVar1);
+  return 1;
+}
+
+

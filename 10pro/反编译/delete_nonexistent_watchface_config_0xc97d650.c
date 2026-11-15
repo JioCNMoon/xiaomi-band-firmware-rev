@@ -1,1 +1,18 @@
-Ly8gZGVsZXRlX25vbmV4aXN0ZW50X3dhdGNoZmFjZV9jb25maWcgQCAweGM5N2Q2NTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0CmRlbGV0ZV9ub25leGlzdGVudF93YXRjaGZhY2VfY29uZmlnCiAgICAgICAgICAoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBpZiAoKGlSYW0yMDEzZGJiYyAhPSAwKSAmJiAocGFyYW1fMSAhPSAwKSkgewogICAgdVZhcjEgPSAoKiooY29kZSAqKikoaVJhbTIwMTNkYmJjICsgMHg4MCkpKGlSYW0yMDEzZGJiYyxwYXJhbV8xLHBhcmFtXzIpOwogICAgcmV0dXJuIHVWYXIxOwogIH0KICBmdW5jXzB4MGMxMzBkMjAoMywweDJjY2E5MWVjLHBhcmFtXzMsMHgyMDEzZGJiYyxwYXJhbV80KTsKICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+// delete_nonexistent_watchface_config @ 0xc97d650  (FUN_0c3a2658)
+
+undefined4
+delete_nonexistent_watchface_config
+          (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  if ((iRam2013dbbc != 0) && (param_1 != 0)) {
+    uVar1 = (**(code **)(iRam2013dbbc + 0x80))(iRam2013dbbc,param_1,param_2);
+    return uVar1;
+  }
+  func_0x0c130d20(3,0x2cca91ec,param_3,0x2013dbbc,param_4);
+  return 0xffffffff;
+}
+
+

@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjNGZjYjI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRmY2IyOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzEwOwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIAogIHVTdGFja18xMCA9IHBhcmFtXzE7CiAgdVN0YWNrX2MgPSBwYXJhbV8yOwogIGlmIChwY1JhbTIwMGYwMThjID09IChjb2RlICopMHgwKSB7CiAgICBmdW5jXzB4MGMwNjU3ZGMoJnVTdGFja18xMCk7CiAgICBpUmFtMjAwZjAxOTAgPSBmdW5jXzB4MGMwNjUzYzAoKTsKICAgIGlSYW0yMDBmMDE5MCA9IChpbnQpJnVTdGFja19jICsgaVJhbTIwMGYwMTkwOwogICAgaVJhbTIwMGYwMTk0ID0gZnVuY18weDBjMDY1M2MwKCk7CiAgICBpUmFtMjAwZjAxOTQgPSAoaW50KSZ1U3RhY2tfYyArIGlSYW0yMDBmMDE5NDsKICAgIGlSYW0yMDBmMDE5OCA9IGZ1bmNfMHgwYzA2NTNjMCgpOwogICAgaVJhbTIwMGYwMTk4ID0gKGludCkmdVN0YWNrX2MgKyBpUmFtMjAwZjAxOTg7CiAgICBpUmFtMjAwZjAxOWMgPSBmdW5jXzB4MGMwNjUzYzAoKTsKICAgIGlSYW0yMDBmMDE5YyA9IChpbnQpJnVTdGFja19jICsgaVJhbTIwMGYwMTljOwogIH0KICBlbHNlIHsKICAgIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopKCpwY1JhbTIwMGYwMThjKSgpOwogICAgcHVWYXIyID0gcHVWYXIxOwogICAgcHVWYXI0ID0gKHVuZGVmaW5lZDQgKikweDIwMGYwMTkwOwogICAgZG8gewogICAgICBwdVZhcjMgPSBwdVZhcjIgKyAxOwogICAgICAqcHVWYXI0ID0gKnB1VmFyMjsKICAgICAgcHVWYXIyID0gcHVWYXIzOwogICAgICBwdVZhcjQgPSBwdVZhcjQgKyAxOwogICAgfSB3aGlsZSAocHVWYXIzICE9IHB1VmFyMSArIDQpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4fcb28  (thumb)
+
+void FUN_0c4fcb28(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar4;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  undefined4 *puVar3;
+  
+  uStack_10 = param_1;
+  uStack_c = param_2;
+  if (pcRam200f018c == (code *)0x0) {
+    func_0x0c0657dc(&uStack_10);
+    iRam200f0190 = func_0x0c0653c0();
+    iRam200f0190 = (int)&uStack_c + iRam200f0190;
+    iRam200f0194 = func_0x0c0653c0();
+    iRam200f0194 = (int)&uStack_c + iRam200f0194;
+    iRam200f0198 = func_0x0c0653c0();
+    iRam200f0198 = (int)&uStack_c + iRam200f0198;
+    iRam200f019c = func_0x0c0653c0();
+    iRam200f019c = (int)&uStack_c + iRam200f019c;
+  }
+  else {
+    puVar1 = (undefined4 *)(*pcRam200f018c)();
+    puVar2 = puVar1;
+    puVar4 = (undefined4 *)0x200f0190;
+    do {
+      puVar3 = puVar2 + 1;
+      *puVar4 = *puVar2;
+      puVar2 = puVar3;
+      puVar4 = puVar4 + 1;
+    } while (puVar3 != puVar1 + 4);
+  }
+  return;
+}
+
+

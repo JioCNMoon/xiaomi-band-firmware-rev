@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjJlMzk4ICAodGh1bWIpCgppbnQgRlVOXzBjMjJlMzk4KHZvaWQpCgp7CiAgcmV0dXJuIChpbnQpc1JhbTIwMGNiYTYwOwp9CgoK
+//  @ 0xc22e398  (thumb)
+
+int FUN_0c22e398(void)
+
+{
+  return (int)sRam200cba60;
+}
+
+

@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMDBkZjJlICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwZGYyZSh1aW50IHBhcmFtXzEsdWludCAqcGFyYW1fMix1bmRlZmluZWQ0ICpwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICBib29sIGluX1pSOwogIGJvb2wgaW5fQ1k7CiAgCiAgdVZhcjIgPSBwYXJhbV8xID4+IDQ7CiAgdVZhcjUgPSBwYXJhbV8xICYgMHhmOwogIGlmICghaW5fQ1kgfHwgaW5fWlIpIGdvdG8gTEFCXzBjMDBkZjU0OwogIGZ1bmNfMHgwYzAwOTU5OCgweDExLDB4MmM3YWJkZDgsdVZhcjIscGFyYW1fNCxwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgdVZhcjEgPSAweDNmMTsKICB1VmFyMiA9IDB4MmM3YWJkZWQ7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBwYXJhbV8xID0gZnVuY18weDBjMDBlNjIwKDB4MmM3YWMwMzEsdVZhcjEpOwpMQUJfMGMwMGRmNTQ6CiAgICBpZiAoLTEgPCAoaW50KShwYXJhbV8xIDw8IDB4MWMpKSBicmVhazsKICAgIGZ1bmNfMHgwYzAwOTU5OCgweDEyLDB4MmM3YWJlMDUpOwogICAgdVZhcjEgPSAweDNmMjsKICAgIHVWYXIyID0gMHgyYzdhYmUxYzsKICB9CiAgZnVuY18weDBjMDA5NjM4KCk7CiAgaVZhcjMgPSAqKGludCAqKSh1VmFyMiAqIDQgKyAweDJjN2FjMGYwKSArIHVWYXI1ICogMHgyMDsKICB1VmFyNSA9ICoodWludCAqKShpVmFyMyArIDB4MTBjKTsKICB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKShpVmFyMyArIDB4MTAwKTsKICB1VmFyNCA9ICoodW5kZWZpbmVkNCAqKShpVmFyMyArIDB4MTAwKTsKICB1VmFyMiA9ICoodWludCAqKShpVmFyMyArIDB4MTBjKSAmIDB4ZmZmOwogIGdwc19sb2dfZmlsZV9wdXNoX2JhY2soKTsKICBpZiAoKHVWYXI1ICYgMHhmZmYpICE9IHVWYXIyKSB7CiAgICB1VmFyMSA9IHVWYXI0OwogIH0KICAqcGFyYW1fMiA9IHVWYXIyOwogICpwYXJhbV8zID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc00df2e  (thumb)
+
+void FUN_0c00df2e(uint param_1,uint *param_2,undefined4 *param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  uint uVar5;
+  bool in_ZR;
+  bool in_CY;
+  
+  uVar2 = param_1 >> 4;
+  uVar5 = param_1 & 0xf;
+  if (!in_CY || in_ZR) goto LAB_0c00df54;
+  func_0x0c009598(0x11,0x2c7abdd8,uVar2,param_4,param_1,param_2,param_3);
+  uVar1 = 0x3f1;
+  uVar2 = 0x2c7abded;
+  while( true ) {
+    param_1 = func_0x0c00e620(0x2c7ac031,uVar1);
+LAB_0c00df54:
+    if (-1 < (int)(param_1 << 0x1c)) break;
+    func_0x0c009598(0x12,0x2c7abe05);
+    uVar1 = 0x3f2;
+    uVar2 = 0x2c7abe1c;
+  }
+  func_0x0c009638();
+  iVar3 = *(int *)(uVar2 * 4 + 0x2c7ac0f0) + uVar5 * 0x20;
+  uVar5 = *(uint *)(iVar3 + 0x10c);
+  uVar1 = *(undefined4 *)(iVar3 + 0x100);
+  uVar4 = *(undefined4 *)(iVar3 + 0x100);
+  uVar2 = *(uint *)(iVar3 + 0x10c) & 0xfff;
+  gps_log_file_push_back();
+  if ((uVar5 & 0xfff) != uVar2) {
+    uVar1 = uVar4;
+  }
+  *param_2 = uVar2;
+  *param_3 = uVar1;
+  return;
+}
+
+

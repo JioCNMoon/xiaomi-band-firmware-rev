@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjNDE3NTM4ICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0MTc1MzgoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIGZsb2F0ICpwZlZhcjI7CiAgZmxvYXQgKnBmVmFyMzsKICBpbnQgaVZhcjQ7CiAgZmxvYXQgZlZhcjU7CiAgZmxvYXQgZlZhcjY7CiAgZmxvYXQgZlZhcjc7CiAgZmxvYXQgaW5fczE1OwogIGZsb2F0IGZWYXI4OwogIGZsb2F0IGZWYXI5OwogIGZsb2F0IGZWYXIxMDsKICAKICBwZlZhcjMgPSAoZmxvYXQgKikocGFyYW1fMSArIDB4N2MpOwogIGlWYXIxID0gcGFyYW1fMSArIHBhcmFtXzIgKiA0OwogIHBmVmFyMiA9IHBmVmFyMzsKICBpVmFyNCA9IGlWYXIxOwogIGZWYXI4ID0gaW5fczE1OwogIGRvIHsKICAgIGZWYXI1ID0gKnBmVmFyMjsKICAgIHBmVmFyMiA9IHBmVmFyMiArIDE7CiAgICBpbl9zMTUgPSBpbl9zMTUgKyBmVmFyNTsKICAgIGZWYXI4ID0gZlZhcjggKyAqKGZsb2F0ICopKGlWYXI0ICsgMHgxMCk7CiAgICBpVmFyNCA9IGlWYXI0ICsgMHhjOwogIH0gd2hpbGUgKChmbG9hdCAqKShwYXJhbV8xICsgMHhhMCkgIT0gcGZWYXIyKTsKICBmVmFyOSA9IDAuMDsKICBmVmFyNSA9IGZWYXI5OwogIGZWYXIxMCA9IGZWYXI5OwogIGRvIHsKICAgIGZWYXI2ID0gKnBmVmFyMzsKICAgIHBmVmFyMyA9IHBmVmFyMyArIDE7CiAgICBmVmFyNiA9IGZWYXI2IC0gaW5fczE1IC8gOS4wOwogICAgZlZhcjcgPSAqKGZsb2F0ICopKGlWYXIxICsgMHgxMCkgLSBmVmFyOCAvIDkuMDsKICAgIGZWYXI5ID0gZlZhcjkgKyBmVmFyNiAqIGZWYXI2OwogICAgZlZhcjEwID0gZlZhcjEwICsgZlZhcjcgKiBmVmFyNzsKICAgIGZWYXI1ID0gZlZhcjUgKyBmVmFyNiAqIGZWYXI3OwogICAgaVZhcjEgPSBpVmFyMSArIDB4YzsKICB9IHdoaWxlICgoZmxvYXQgKikocGFyYW1fMSArIDB4YTApICE9IHBmVmFyMyk7CiAgZlZhcjggPSAoZmxvYXQpZnVuY18weDBjNDg3ZWIwKGZWYXI5ICogZlZhcjEwKTsKICByZXR1cm4gKChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fMyAqIGZWYXI1KSAvIGZWYXI4Owp9CgoK
+//  @ 0xc417538  (thumb)
+
+float FUN_0c417538(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  float *pfVar2;
+  float *pfVar3;
+  int iVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  float in_s15;
+  float fVar8;
+  float fVar9;
+  float fVar10;
+  
+  pfVar3 = (float *)(param_1 + 0x7c);
+  iVar1 = param_1 + param_2 * 4;
+  pfVar2 = pfVar3;
+  iVar4 = iVar1;
+  fVar8 = in_s15;
+  do {
+    fVar5 = *pfVar2;
+    pfVar2 = pfVar2 + 1;
+    in_s15 = in_s15 + fVar5;
+    fVar8 = fVar8 + *(float *)(iVar4 + 0x10);
+    iVar4 = iVar4 + 0xc;
+  } while ((float *)(param_1 + 0xa0) != pfVar2);
+  fVar9 = 0.0;
+  fVar5 = fVar9;
+  fVar10 = fVar9;
+  do {
+    fVar6 = *pfVar3;
+    pfVar3 = pfVar3 + 1;
+    fVar6 = fVar6 - in_s15 / 9.0;
+    fVar7 = *(float *)(iVar1 + 0x10) - fVar8 / 9.0;
+    fVar9 = fVar9 + fVar6 * fVar6;
+    fVar10 = fVar10 + fVar7 * fVar7;
+    fVar5 = fVar5 + fVar6 * fVar7;
+    iVar1 = iVar1 + 0xc;
+  } while ((float *)(param_1 + 0xa0) != pfVar3);
+  fVar8 = (float)func_0x0c487eb0(fVar9 * fVar10);
+  return ((float)(longlong)param_3 * fVar5) / fVar8;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZmFpbF9xdWl0X3RpbWVyX2NiIEAgMHhjMGYwM2VjICAodGh1bWIpCgp1bmRlZmluZWQ0IGZhaWxfcXVpdF90aW1lcl9jYihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NDc0YmEsMHgyYzc0MzljNSwweDJjNjQ5YWQ4LCooaW50ICopKHBhcmFtXzEgKyAweDJjKSArIDB4MTgsKnBhcmFtXzIpOwogIHJldHVybiAwOwp9CgoK
+// fail_quit_timer_cb @ 0xc0f03ec  (thumb)
+
+undefined4 fail_quit_timer_cb(int param_1,undefined4 *param_2)
+
+{
+  func_0x0c06b0e8(6,0x2c6474ba,0x2c7439c5,0x2c649ad8,*(int *)(param_1 + 0x2c) + 0x18,*param_2);
+  return 0;
+}
+
+

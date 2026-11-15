@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMDQ2ZmQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA0NmZkOChpbnQgcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICAKICBwaVZhcjEgPSAqKGludCAqKikoKihpbnQgKikocGFyYW1fMSArIDB4MTApICsgMHgxYyk7CiAgKCoqKGNvZGUgKiopKCpwaVZhcjEgKyAweGMpKSgpOwogIGZ1bmNfMHgwYzJmYTU4YyhwaVZhcjEgKyAweDIwZSwyLDUpOwogIFJRYzNlUXAxZ0VGYm9QWXIocGlWYXIxICsgNik7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc046fd8  (thumb)
+
+undefined4 FUN_0c046fd8(int param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = *(int **)(*(int *)(param_1 + 0x10) + 0x1c);
+  (**(code **)(*piVar1 + 0xc))();
+  func_0x0c2fa58c(piVar1 + 0x20e,2,5);
+  RQc3eQp1gEFboPYr(piVar1 + 6);
+  return 0;
+}
+
+

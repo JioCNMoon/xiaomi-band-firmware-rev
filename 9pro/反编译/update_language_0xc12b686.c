@@ -1,1 +1,17 @@
-Ly8gdXBkYXRlX2xhbmd1YWdlIEAgMHhjMTJiNjg2ICAodGh1bWIpCgp1bmRlZmluZWQ0IHVwZGF0ZV9sYW5ndWFnZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBpZiAoKihpbnQgKikocGFyYW1fMiArIDQpID09IDApIHsKICAgIHVWYXIxID0gMHgxNzsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDA7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// update_language @ 0xc12b686  (thumb)
+
+undefined4 update_language(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (*(int *)(param_2 + 4) == 0) {
+    uVar1 = 0x17;
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

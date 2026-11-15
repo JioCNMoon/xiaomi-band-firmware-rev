@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMWIxNjZjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFiMTY2Yyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgTmZjX05mY0lEX0dFVF9DQVJEX1NXSVRDSEVSX1RJTUUoKTsKICBmdW5jXzB4MGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc1b166c  (thumb)
+
+undefined4 FUN_0c1b166c(undefined4 param_1)
+
+{
+  Nfc_NfcID_GET_CARD_SWITCHER_TIME();
+  func_0x0c17fdac(param_1);
+  return param_1;
+}
+
+

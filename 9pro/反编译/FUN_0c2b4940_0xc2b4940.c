@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMmI0OTQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzJiNDk0MCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgKnBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogICpwYXJhbV8zID0gcGFyYW1fNDsKICB1UmFtMjAwY2Y2ZTggPSBwYXJhbV80OwogIHVSYW0yMDBjZjYyNCA9IHBhcmFtXzQ7CiAgdVJhbTIwMGNmNjc0ID0gcGFyYW1fNDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2b4940  (thumb)
+
+void FUN_0c2b4940(undefined4 param_1,undefined4 param_2,undefined4 *param_3,undefined4 param_4)
+
+{
+  *param_3 = param_4;
+  uRam200cf6e8 = param_4;
+  uRam200cf624 = param_4;
+  uRam200cf674 = param_4;
+  return;
+}
+
+

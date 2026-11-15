@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMDc3NTYwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA3NzU2MCh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQxIHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkMSAqcHVWYXIxOwogIHVuZGVmaW5lZDEgKnB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMjQ7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzIzIFsxMF07CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzE5IFs1XTsKICAKICBpZiAoKGludClwYXJhbV8yIDwgMCkgewogICAgcGFyYW1fNCA9IDB4MmQ7CiAgICBwdVZhcjIgPSBhdVN0YWNrXzIzOwogIH0KICBlbHNlIHsKICAgIHB1VmFyMiA9ICZ1U3RhY2tfMjQ7CiAgfQogIHB1VmFyMSA9IGF1U3RhY2tfMTk7CiAgaWYgKChpbnQpcGFyYW1fMiA8IDApIHsKICAgIHBhcmFtXzIgPSAtcGFyYW1fMjsKICAgIHVTdGFja18yNCA9IHBhcmFtXzQ7CiAgfQogIGlmICgoaW50KXB1VmFyMSAtIChpbnQpcHVWYXIyIDwgMTApIHsKICAgIGlWYXIzID0gKDB4MjAgLSBMWkNPVU5UKHBhcmFtXzIgfCAxKSkgKiAweDRkMSA+PiAweGM7CiAgICBpZiAocGFyYW1fMiA8ICoodWludCAqKShpVmFyMyAqIDQgKyAweDJjNWU3NTQ4KSkgewogICAgICBpVmFyMyA9IGlWYXIzICsgLTE7CiAgICB9CiAgICBpZiAoKGludClwdVZhcjEgLSAoaW50KXB1VmFyMiA8PSBpVmFyMykgZ290byBMQUJfMGMwNzc1YjA7CiAgfQogIHB1VmFyMSA9ICh1bmRlZmluZWQxICopX19sb29rdXBTZXR0ZXJfXyhwYXJhbV8yKTsKTEFCXzBjMDc3NWIwOgogIGdldE93blByb3BlcnR5RGVzY3JpcHRvcnMocGFyYW1fMSwmdVN0YWNrXzI0LHB1VmFyMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc077560  (thumb)
+
+undefined4 FUN_0c077560(undefined4 param_1,uint param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  undefined1 *puVar1;
+  undefined1 *puVar2;
+  int iVar3;
+  undefined1 uStack_24;
+  undefined1 auStack_23 [10];
+  undefined1 auStack_19 [5];
+  
+  if ((int)param_2 < 0) {
+    param_4 = 0x2d;
+    puVar2 = auStack_23;
+  }
+  else {
+    puVar2 = &uStack_24;
+  }
+  puVar1 = auStack_19;
+  if ((int)param_2 < 0) {
+    param_2 = -param_2;
+    uStack_24 = param_4;
+  }
+  if ((int)puVar1 - (int)puVar2 < 10) {
+    iVar3 = (0x20 - LZCOUNT(param_2 | 1)) * 0x4d1 >> 0xc;
+    if (param_2 < *(uint *)(iVar3 * 4 + 0x2c5e7548)) {
+      iVar3 = iVar3 + -1;
+    }
+    if ((int)puVar1 - (int)puVar2 <= iVar3) goto LAB_0c0775b0;
+  }
+  puVar1 = (undefined1 *)__lookupSetter__(param_2);
+LAB_0c0775b0:
+  getOwnPropertyDescriptors(param_1,&uStack_24,puVar1);
+  return param_1;
+}
+
+

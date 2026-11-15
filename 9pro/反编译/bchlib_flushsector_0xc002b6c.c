@@ -1,1 +1,14 @@
-Ly8gYmNobGliX2ZsdXNoc2VjdG9yIEAgMHhjMDAyYjZjICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMwMDJiNmU6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwMmI3MikgKi8KCnZvaWQgYmNobGliX2ZsdXNoc2VjdG9yKGludCBwYXJhbV8xKQoKewogIGRvIHsKICB9IHdoaWxlICgqKGludCAqKSgqKGludCAqKShwYXJhbV8xICogNCArIDB4MjAwN2ZhMjApICsgMHhjKSA8PCAweDFmIDwgMCk7CiAgcmV0dXJuOwp9CgoK
+// bchlib_flushsector @ 0xc002b6c  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c002b6e: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c002b72) */
+
+void bchlib_flushsector(int param_1)
+
+{
+  do {
+  } while (*(int *)(*(int *)(param_1 * 4 + 0x2007fa20) + 0xc) << 0x1f < 0);
+  return;
+}
+
+

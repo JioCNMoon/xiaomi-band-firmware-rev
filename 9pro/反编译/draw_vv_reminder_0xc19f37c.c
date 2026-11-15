@@ -1,1 +1,10 @@
-Ly8gZHJhd192dl9yZW1pbmRlciBAIDB4YzE5ZjM3YyAgKHRodW1iKQoKdW5kZWZpbmVkNCBkcmF3X3Z2X3JlbWluZGVyKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxN2ZkYWMoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// draw_vv_reminder @ 0xc19f37c  (thumb)
+
+undefined4 draw_vv_reminder(undefined4 param_1)
+
+{
+  func_0x0c17fdac();
+  return param_1;
+}
+
+

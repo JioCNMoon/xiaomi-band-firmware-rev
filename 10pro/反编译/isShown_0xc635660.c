@@ -1,1 +1,13 @@
-Ly8gaXNTaG93biBAIDB4YzYzNTY2MCAgKEZVTl8wYzNhMjY1OCkKCnVpbnQgaXNTaG93bih2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0IGluX2NyMjsKICAKICBjb3Byb2Nlc3Nvcl9zdG9yZWxvbmcoMCxpbl9jcjIsdW5hZmZfcjQgKyAtMHgzNCk7CiAgcmV0dXJuIH51UmFtMjAwZGVkYzQgPj4gMHgxZjsKfQoKCg==
+// isShown @ 0xc635660  (FUN_0c3a2658)
+
+uint isShown(void)
+
+{
+  int unaff_r4;
+  undefined4 in_cr2;
+  
+  coprocessor_storelong(0,in_cr2,unaff_r4 + -0x34);
+  return ~uRam200dedc4 >> 0x1f;
+}
+
+

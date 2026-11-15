@@ -1,1 +1,17 @@
-Ly8gbWl3ZWFyX3Nhcl9wYXJzZV9kYXRhX2ZyYW1lIEAgMHhjNGRlNjI0ICAodGh1bWIpCgpib29sIG1pd2Vhcl9zYXJfcGFyc2VfZGF0YV9mcmFtZShpbnQgcGFyYW1fMSkKCnsKICBib29sIGJWYXIxOwogIAogIGlmIChwYXJhbV8xID09IDApIHsKICAgIGJWYXIxID0gZmFsc2U7CiAgfQogIGVsc2UgewogICAgYlZhcjEgPSAoKih1aW50ICopKHBhcmFtXzEgKyAweGMpICYgMHhmZikgPT0gMHgxMDsKICB9CiAgcmV0dXJuIGJWYXIxOwp9CgoK
+// miwear_sar_parse_data_frame @ 0xc4de624  (thumb)
+
+bool miwear_sar_parse_data_frame(int param_1)
+
+{
+  bool bVar1;
+  
+  if (param_1 == 0) {
+    bVar1 = false;
+  }
+  else {
+    bVar1 = (*(uint *)(param_1 + 0xc) & 0xff) == 0x10;
+  }
+  return bVar1;
+}
+
+

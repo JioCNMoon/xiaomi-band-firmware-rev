@@ -1,1 +1,25 @@
-Ly8gYWN0aXZpdGllc19yZW1pbmRlciBAIDB4YzIxYTEyMiAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgYWN0aXZpdGllc19yZW1pbmRlcihpbnQgKnBhcmFtXzEsdWludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICAKICBpZiAocGFyYW1fMVszXSA9PSAwKSB7CiAgICB1VmFyMiA9ICh1aW50KShwYXJhbV80ICogMykgPj4gMTsKICAgIGlmICh1VmFyMiA8IHBhcmFtXzIpIHsKICAgICAgdVZhcjIgPSBwYXJhbV8yOwogICAgfQogICAgaVZhcjEgPSAoKihjb2RlICopcGFyYW1fMVs0XSkocGFyYW1fMVs1XSwqcGFyYW1fMSx1VmFyMik7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICAqcGFyYW1fMSA9IGlWYXIxOwogICAgICBwYXJhbV8xWzJdID0gdVZhcjI7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgcGFyYW1fMVszXSA9IDE7CiAgfQogIHJldHVybiAweGZmZmZmZmZmOwp9CgoK
+// activities_reminder @ 0xc21a122  (FUN_0c3a2658)
+
+undefined4 activities_reminder(int *param_1,uint param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  if (param_1[3] == 0) {
+    uVar2 = (uint)(param_4 * 3) >> 1;
+    if (uVar2 < param_2) {
+      uVar2 = param_2;
+    }
+    iVar1 = (*(code *)param_1[4])(param_1[5],*param_1,uVar2);
+    if (iVar1 != 0) {
+      *param_1 = iVar1;
+      param_1[2] = uVar2;
+      return 0;
+    }
+    param_1[3] = 1;
+  }
+  return 0xffffffff;
+}
+
+

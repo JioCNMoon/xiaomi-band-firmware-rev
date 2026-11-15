@@ -1,1 +1,17 @@
-Ly8gdXBkYXRlX3B3ZF9zZXRfcm93X2Zyb21fbGlzdCBAIDB4YzE1NjdhMiAgKHRodW1iKQoKdm9pZCB1cGRhdGVfcHdkX3NldF9yb3dfZnJvbV9saXN0KHZvaWQpCgp7CiAgaW50IGluX3IzOwogIAogIGlmIChpbl9yMyAtIDJVIDwgMikgewogICAgc3RhcnR1cF91cGdyYWRlX2ZhaWxfY2IoKTsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMxNWU1MWUoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// update_pwd_set_row_from_list @ 0xc1567a2  (thumb)
+
+void update_pwd_set_row_from_list(void)
+
+{
+  int in_r3;
+  
+  if (in_r3 - 2U < 2) {
+    startup_upgrade_fail_cb();
+  }
+  else {
+    func_0x0c15e51e();
+  }
+  return;
+}
+
+

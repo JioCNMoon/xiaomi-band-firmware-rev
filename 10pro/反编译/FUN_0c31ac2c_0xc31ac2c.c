@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjMzFhYzJjIEAgMHhjMzFhYzJjICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzMxYWMyYyh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzBmOWU0OCgpOwogIGlmICgtMSA8IGlWYXIxKSB7CiAgICByZXR1cm4gaVZhcjE7CiAgfQogIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMxMjQ1YmMoKTsKICByZXR1cm4gLSpwaVZhcjI7Cn0KCgo=
+// FUN_0c31ac2c @ 0xc31ac2c  (FUN_0c3a2658)
+
+int FUN_0c31ac2c(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = func_0x0c0f9e48();
+  if (-1 < iVar1) {
+    return iVar1;
+  }
+  piVar2 = (int *)func_0x0c1245bc();
+  return -*piVar2;
+}
+
+

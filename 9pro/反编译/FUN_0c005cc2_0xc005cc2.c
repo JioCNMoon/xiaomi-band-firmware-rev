@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMDA1Y2MyICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDRjODYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwNGM2MikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA0YzNjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDRjMTgpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwNGMyYSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA0YzRlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDRjNzgpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwNGM5ZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA0YzhhKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDRjOTQpICovCgp1bmRlZmluZWQ0IEZVTl8wYzAwNWNjMih2b2lkKQoKewogIHVSYW00MDA4MDBjOCA9IDB4ODA7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc005cc2  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c004c86) */
+/* WARNING: Removing unreachable block (ram,0x0c004c62) */
+/* WARNING: Removing unreachable block (ram,0x0c004c3c) */
+/* WARNING: Removing unreachable block (ram,0x0c004c18) */
+/* WARNING: Removing unreachable block (ram,0x0c004c2a) */
+/* WARNING: Removing unreachable block (ram,0x0c004c4e) */
+/* WARNING: Removing unreachable block (ram,0x0c004c78) */
+/* WARNING: Removing unreachable block (ram,0x0c004c9e) */
+/* WARNING: Removing unreachable block (ram,0x0c004c8a) */
+/* WARNING: Removing unreachable block (ram,0x0c004c94) */
+
+undefined4 FUN_0c005cc2(void)
+
+{
+  uRam400800c8 = 0x80;
+  return 0;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMzE2ZGMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxNmRjMCh1bmRlZmluZWQ0IHBhcmFtXzEsc2hvcnQgcGFyYW1fMikKCnsKICBkbyB7CiAgICBwYXJhbV8yID0gcGFyYW1fMiArIC0xOwogIH0gd2hpbGUgKHBhcmFtXzIgIT0gMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc316dc0  (thumb)
+
+void FUN_0c316dc0(undefined4 param_1,short param_2)
+
+{
+  do {
+    param_2 = param_2 + -1;
+  } while (param_2 != 0);
+  return;
+}
+
+

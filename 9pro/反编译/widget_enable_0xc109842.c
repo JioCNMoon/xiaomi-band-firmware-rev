@@ -1,1 +1,19 @@
-Ly8gd2lkZ2V0X2VuYWJsZSBAIDB4YzEwOTg0MiAgKHRodW1iKQoKdm9pZCB3aWRnZXRfZW5hYmxlKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgRlVOXzBjMTA5N2RjKCk7CiAgRlVOXzBjMTA5N2RjKCk7CiAgRlVOXzBjMTA5N2RjKCk7CiAgaWYgKC0xIDwgKihpbnQgKikodW5hZmZfcjQgKyAweDIwKSkgewogICAgdVZhcjEgPSBvbl9zaWduYWwoKTsKICAgIGNvbnRyb2xfYnRuX2NsaWNrX2hhbmRsZXIodVZhcjEsMHhmZmZmZmZmZSwweDJjNjRjMGVhKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// widget_enable @ 0xc109842  (thumb)
+
+void widget_enable(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  
+  FUN_0c1097dc();
+  FUN_0c1097dc();
+  FUN_0c1097dc();
+  if (-1 < *(int *)(unaff_r4 + 0x20)) {
+    uVar1 = on_signal();
+    control_btn_click_handler(uVar1,0xfffffffe,0x2c64c0ea);
+  }
+  return;
+}
+
+

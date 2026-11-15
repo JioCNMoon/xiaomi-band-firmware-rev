@@ -1,1 +1,21 @@
-Ly8gRlVOXzBjMmU5MmE0IEAgMHhjMmU5MmE0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyZTkyYTQoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICpwYXJhbV8yOwogICooaW50ICopcGFyYW1fMlsxXSA9IGlWYXIxOwogICooaW50ICopKGlWYXIxICsgNCkgPSBwYXJhbV8yWzFdOwogICpwYXJhbV8yID0gMDsKICBwYXJhbV8yWzFdID0gMDsKICAqKGludCAqKShwYXJhbV8xICsgOCkgPSAqKGludCAqKShwYXJhbV8xICsgOCkgKyAtMTsKICBpZiAoKihjb2RlICoqKShwYXJhbV8xICsgMHhjKSAhPSAoY29kZSAqKTB4MCkgewogICAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyAweGMpKShwYXJhbV8yWzJdKTsKICB9CiAgc3NoKHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c2e92a4 @ 0xc2e92a4  (FUN_0c3a2658)
+
+void FUN_0c2e92a4(int param_1,int *param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = *param_2;
+  *(int *)param_2[1] = iVar1;
+  *(int *)(iVar1 + 4) = param_2[1];
+  *param_2 = 0;
+  param_2[1] = 0;
+  *(int *)(param_1 + 8) = *(int *)(param_1 + 8) + -1;
+  if (*(code **)(param_1 + 0xc) != (code *)0x0) {
+    (**(code **)(param_1 + 0xc))(param_2[2]);
+  }
+  ssh(param_2);
+  return;
+}
+
+

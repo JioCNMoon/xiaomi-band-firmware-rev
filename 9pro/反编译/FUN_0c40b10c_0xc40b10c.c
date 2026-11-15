@@ -1,1 +1,27 @@
-Ly8gIEAgMHhjNDBiMTBjICAodGh1bWIpCgpmbG9hdCAqIEZVTl8wYzQwYjEwYyh1c2hvcnQgKnBhcmFtXzEpCgp7CiAgZmxvYXQgKnBmVmFyMTsKICBmbG9hdCAqcGZWYXIyOwogIGludCBpVmFyMzsKICBmbG9hdCAqcGZWYXI0OwogIGZsb2F0IGZWYXI1OwogIAogIHBmVmFyMSA9IChmbG9hdCAqKWZ1bmNfMHgwYzNmMGU0NCgpOwogIGlWYXIzID0gMDsKICBwZlZhcjIgPSBwZlZhcjE7CiAgcGZWYXI0ID0gcGZWYXIxOwogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKChpbnQpKHVpbnQpKnBhcmFtXzEgPD0gaVZhcjMpIGJyZWFrOwogICAgZlZhcjUgPSAoZmxvYXQpZnVuY18weDBjNDg3ZWIwKHBmVmFyMlsxXSAqIHBmVmFyMlsxXSArICpwZlZhcjIgKiAqcGZWYXIyKTsKICAgIGlWYXIzID0gaVZhcjMgKyAxOwogICAgKnBmVmFyNCA9IGZWYXI1OwogICAgcGZWYXI0ID0gcGZWYXI0ICsgMTsKICAgIHBmVmFyMiA9IHBmVmFyMiArIDI7CiAgfQogIHJldHVybiBwZlZhcjE7Cn0KCgo=
+//  @ 0xc40b10c  (thumb)
+
+float * FUN_0c40b10c(ushort *param_1)
+
+{
+  float *pfVar1;
+  float *pfVar2;
+  int iVar3;
+  float *pfVar4;
+  float fVar5;
+  
+  pfVar1 = (float *)func_0x0c3f0e44();
+  iVar3 = 0;
+  pfVar2 = pfVar1;
+  pfVar4 = pfVar1;
+  while( true ) {
+    if ((int)(uint)*param_1 <= iVar3) break;
+    fVar5 = (float)func_0x0c487eb0(pfVar2[1] * pfVar2[1] + *pfVar2 * *pfVar2);
+    iVar3 = iVar3 + 1;
+    *pfVar4 = fVar5;
+    pfVar4 = pfVar4 + 1;
+    pfVar2 = pfVar2 + 2;
+  }
+  return pfVar1;
+}
+
+

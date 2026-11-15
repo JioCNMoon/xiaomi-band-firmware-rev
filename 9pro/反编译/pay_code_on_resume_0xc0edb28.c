@@ -1,1 +1,14 @@
-Ly8gcGF5X2NvZGVfb25fcmVzdW1lIEAgMHhjMGVkYjI4ICAodGh1bWIpCgp2b2lkIHBheV9jb2RlX29uX3Jlc3VtZSh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICB1aW50IHVTdGFjazAwMDAwMDAwOwogIAogIHVTdGFjazAwMDAwMDAwID0gKHVpbnQpKih1c2hvcnQgKikodW5hZmZfcjQgKyAweDM4KTsKICBmdW5jXzB4MGM0ZDJmOTgoKTsKICByZXR1cm47Cn0KCgo=
+// pay_code_on_resume @ 0xc0edb28  (thumb)
+
+void pay_code_on_resume(void)
+
+{
+  int unaff_r4;
+  uint uStack00000000;
+  
+  uStack00000000 = (uint)*(ushort *)(unaff_r4 + 0x38);
+  func_0x0c4d2f98();
+  return;
+}
+
+

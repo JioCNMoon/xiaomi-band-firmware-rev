@@ -1,1 +1,9 @@
-Ly8gdXBkYXRlX3Jvd19mcm9tX2xpc3QgQCAweGMxOTJiY2MgICh0aHVtYikKCnZvaWQgdXBkYXRlX3Jvd19mcm9tX2xpc3Qodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// update_row_from_list @ 0xc192bcc  (thumb)
+
+void update_row_from_list(void)
+
+{
+  return;
+}
+
+

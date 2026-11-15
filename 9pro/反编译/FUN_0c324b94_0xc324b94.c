@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMzI0Yjk0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyNGI5NCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICB3aGlsZSAoaVZhcjEgPSBmdW5jXzB4MGMzMGU4Y2UoMHgyMDBkNTMyMCksIGlWYXIxICE9IDApIHsKICAgIGlmICgqKGludCAqKShpVmFyMSArIDB4YykgIT0gMCkgewogICAgICBpZiAoKihieXRlICopKGlWYXIxICsgNCkgPCAzKSB7CiAgICAgICAgRlVOXzBjMzI0NWE4KCk7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgdHJhbnNsYXRlWSgqKGludCAqKShpVmFyMSArIDB4YyksMCk7CiAgICAgIH0KICAgIH0KICAgIGZ1bmNfMHgwYzA3MDc5MChpVmFyMSArIC04KTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc324b94  (thumb)
+
+void FUN_0c324b94(void)
+
+{
+  int iVar1;
+  
+  while (iVar1 = func_0x0c30e8ce(0x200d5320), iVar1 != 0) {
+    if (*(int *)(iVar1 + 0xc) != 0) {
+      if (*(byte *)(iVar1 + 4) < 3) {
+        FUN_0c3245a8();
+      }
+      else {
+        translateY(*(int *)(iVar1 + 0xc),0);
+      }
+    }
+    func_0x0c070790(iVar1 + -8);
+  }
+  return;
+}
+
+

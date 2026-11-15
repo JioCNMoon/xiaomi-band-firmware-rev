@@ -1,1 +1,14 @@
-Ly8gb25fZGV0YWlsc19kZXN0cm95IEAgMHhjMGU3YzEwICAodGh1bWIpCgp2b2lkIG9uX2RldGFpbHNfZGVzdHJveSh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBmb3IgKGlWYXIxID0gaVJhbTIwMGEwOTIwOyBpVmFyMSAhPSAweDIwMGEwOTFjOyBpVmFyMSA9ICooaW50ICopKGlWYXIxICsgNCkpIHsKICAgIGZ1bmNfMHgwYzBmMjJkMChpVmFyMSArIDgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// on_details_destroy @ 0xc0e7c10  (thumb)
+
+void on_details_destroy(void)
+
+{
+  int iVar1;
+  
+  for (iVar1 = iRam200a0920; iVar1 != 0x200a091c; iVar1 = *(int *)(iVar1 + 4)) {
+    func_0x0c0f22d0(iVar1 + 8);
+  }
+  return;
+}
+
+

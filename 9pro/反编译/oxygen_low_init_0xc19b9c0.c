@@ -1,1 +1,47 @@
-Ly8gb3h5Z2VuX2xvd19pbml0IEAgMHhjMTliOWMwICAodGh1bWIpCgp2b2lkIG94eWdlbl9sb3dfaW5pdChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICBib29sIGJWYXIzOwogIGZsb2F0IGZWYXI0OwogIAogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4Y2MpICsgMTsKICBiVmFyMyA9IGlWYXIxID09IDA7CiAgaWYgKGJWYXIzKSB7CiAgICBpVmFyMSA9IDA7CiAgfQogIGlmIChiVmFyMykgewogICAgKihpbnQgKikocGFyYW1fMSArIDB4Y2MpID0gaVZhcjE7CiAgfQogIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4ZTIpID09IC0xKSB7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4ZTIpID0gMDsKICB9CiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHhlNSkgPT0gLTEpIHsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhlNSkgPSAwOwogIH0KICB1VmFyMiA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHhlOCk7CiAgZlZhcjQgPSAqKGZsb2F0ICopKHBhcmFtXzEgKyAweGZjKTsKICBpZiAodVZhcjIgPT0gMHhmZikgewogICAgdVZhcjIgPSAwOwogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweGU4KSA9IDA7CiAgfQogIGlmICgqKGZsb2F0ICopKHBhcmFtXzEgKyAweGY4KSA8PSAtNjU1MzUuMCkgewogICAgdVZhcjIgPSAwOwogIH0KICBpZiAoKihmbG9hdCAqKShwYXJhbV8xICsgMHhmOCkgPD0gLTY1NTM1LjApIHsKICAgICoodWludCAqKShwYXJhbV8xICsgMHhmOCkgPSB1VmFyMjsKICB9CiAgaWYgKGZWYXI0IDwgNjU1MzUuMCA9PSBOQU4oZlZhcjQpKSB7CiAgICB1VmFyMiA9IDA7CiAgfQogIGlmIChmVmFyNCA8IDY1NTM1LjAgPT0gTkFOKGZWYXI0KSkgewogICAgKih1aW50ICopKHBhcmFtXzEgKyAweGZjKSA9IHVWYXIyOwogIH0KICBGVU5fMGMxODdhYWEoMHgyYzY3NGNhMCwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpLHBhcmFtXzEgKyAweGE4KTsKICByZXR1cm47Cn0KCgo=
+// oxygen_low_init @ 0xc19b9c0  (thumb)
+
+void oxygen_low_init(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  bool bVar3;
+  float fVar4;
+  
+  iVar1 = *(int *)(param_1 + 0xcc) + 1;
+  bVar3 = iVar1 == 0;
+  if (bVar3) {
+    iVar1 = 0;
+  }
+  if (bVar3) {
+    *(int *)(param_1 + 0xcc) = iVar1;
+  }
+  if (*(char *)(param_1 + 0xe2) == -1) {
+    *(undefined1 *)(param_1 + 0xe2) = 0;
+  }
+  if (*(char *)(param_1 + 0xe5) == -1) {
+    *(undefined1 *)(param_1 + 0xe5) = 0;
+  }
+  uVar2 = (uint)*(byte *)(param_1 + 0xe8);
+  fVar4 = *(float *)(param_1 + 0xfc);
+  if (uVar2 == 0xff) {
+    uVar2 = 0;
+    *(undefined1 *)(param_1 + 0xe8) = 0;
+  }
+  if (*(float *)(param_1 + 0xf8) <= -65535.0) {
+    uVar2 = 0;
+  }
+  if (*(float *)(param_1 + 0xf8) <= -65535.0) {
+    *(uint *)(param_1 + 0xf8) = uVar2;
+  }
+  if (fVar4 < 65535.0 == NAN(fVar4)) {
+    uVar2 = 0;
+  }
+  if (fVar4 < 65535.0 == NAN(fVar4)) {
+    *(uint *)(param_1 + 0xfc) = uVar2;
+  }
+  FUN_0c187aaa(0x2c674ca0,*(undefined4 *)(param_1 + 8),param_1 + 0xa8);
+  return;
+}
+
+

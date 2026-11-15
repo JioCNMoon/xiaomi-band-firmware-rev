@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfZGF0YV91cGRhdGVfcGxheWVyX2RhdGEgQCAweGM5NDM2MjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1lZGlhX2RhdGFfdXBkYXRlX3BsYXllcl9kYXRhKHZvaWQpCgp7CiAgRlVOX3VucmVzb2x2ZWQoKTsKICByZXR1cm47Cn0KCgo=
+// media_data_update_player_data @ 0xc943624  (FUN_0c3a2658)
+
+void media_data_update_player_data(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

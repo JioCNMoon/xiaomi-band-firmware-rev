@@ -1,1 +1,10 @@
-Ly8gc2V0X3NsZWVwX3N0YXRlIEAgMHhjMmVhNzA4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzZXRfc2xlZXBfc3RhdGUodm9pZCkKCnsKICBmdW5jXzB4MGMyZjU0NDgoKTsKICByZXR1cm47Cn0KCgo=
+// set_sleep_state @ 0xc2ea708  (FUN_0c3a2658)
+
+void set_sleep_state(void)
+
+{
+  func_0x0c2f5448();
+  return;
+}
+
+

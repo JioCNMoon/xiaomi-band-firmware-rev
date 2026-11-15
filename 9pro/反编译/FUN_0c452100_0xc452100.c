@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNDUyMTAwICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ1MjEwMCh2b2lkKQoKewogIHVSYW0yMDBiOGNhNCA9IDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc452100  (thumb)
+
+void FUN_0c452100(void)
+
+{
+  uRam200b8ca4 = 0;
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gTEVfTWV0YSBAIDB4YzM4YmVkMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgTEVfTWV0YShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ODAxKSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgyMCk7CiAgZnVuY18weDBjMzhmMWY4KCk7CiAgcmV0dXJuOwp9CgoK
+// LE_Meta @ 0xc38bed0  (FUN_0c3a2658)
+
+void LE_Meta(int param_1,int param_2)
+
+{
+  *(undefined4 *)(param_1 + 0x801) = *(undefined4 *)(param_2 + 0x20);
+  func_0x0c38f1f8();
+  return;
+}
+
+

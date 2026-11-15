@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjNGFiNWYwICAodGh1bWIpCgp2b2lkIHRodW5rX0ZVTl8wYzRhYjUxNCh1aW50IHBhcmFtXzEpCgp7CiAgaWYgKHBhcmFtXzEgPCAweDIwKSB7CiAgICB1UmFtNDAwODUwODAgPSAxIDw8IChwYXJhbV8xICYgMHhmZikgfCB1UmFtNDAwODUwODA7CiAgICByZXR1cm47CiAgfQogIGlmIChwYXJhbV8xIDwgMHg0MCkgewogICAgdVJhbTQwMDg1MDg0ID0gMSA8PCAocGFyYW1fMSAtIDB4MjAgJiAweGZmKSB8IHVSYW00MDA4NTA4NDsKICAgIHJldHVybjsKICB9CiAgaWYgKHBhcmFtXzEgPCAweDUwKSB7CiAgICB1UmFtNDAwODUwODggPSAxIDw8IChwYXJhbV8xIC0gMHg0MCAmIDB4ZmYpIHwgdVJhbTQwMDg1MDg4OwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4ab5f0  (thumb)
+
+void thunk_FUN_0c4ab514(uint param_1)
+
+{
+  if (param_1 < 0x20) {
+    uRam40085080 = 1 << (param_1 & 0xff) | uRam40085080;
+    return;
+  }
+  if (param_1 < 0x40) {
+    uRam40085084 = 1 << (param_1 - 0x20 & 0xff) | uRam40085084;
+    return;
+  }
+  if (param_1 < 0x50) {
+    uRam40085088 = 1 << (param_1 - 0x40 & 0xff) | uRam40085088;
+  }
+  return;
+}
+
+

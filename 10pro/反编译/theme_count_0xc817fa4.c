@@ -1,1 +1,24 @@
-Ly8gdGhlbWVfY291bnQgQCAweGM4MTdmYTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHRoZW1lX2NvdW50KGludCBwYXJhbV8xKQoKewogIGludCBpU3RhY2tfMjg7CiAgaW50IGlTdGFja18yNDsKICBpbnQgKnBpU3RhY2tfMTg7CiAgCiAgcGlTdGFja18xOCA9ICZpU3RhY2tfMjg7CiAgaVN0YWNrXzI4ID0gMHgyY2RhN2RiNDsKICBpU3RhY2tfMjQgPSAqKGludCAqKShwYXJhbV8xICsgNCk7CiAgZnVuY18weDBjODA5Mzc4KGlTdGFja18yNCArIDB4ODgsJmlTdGFja18yOCk7CiAgaWYgKHBpU3RhY2tfMTggIT0gJmlTdGFja18yOCkgewogICAgaWYgKHBpU3RhY2tfMTggIT0gKGludCAqKTB4MCkgewogICAgICAoKiooY29kZSAqKikoKnBpU3RhY2tfMTggKyAweDE0KSkoKTsKICAgIH0KICAgIHJldHVybjsKICB9CiAgKCoqKGNvZGUgKiopKGlTdGFja18yOCArIDB4MTApKSgpOwogIHJldHVybjsKfQoKCg==
+// theme_count @ 0xc817fa4  (FUN_0c3a2658)
+
+void theme_count(int param_1)
+
+{
+  int iStack_28;
+  int iStack_24;
+  int *piStack_18;
+  
+  piStack_18 = &iStack_28;
+  iStack_28 = 0x2cda7db4;
+  iStack_24 = *(int *)(param_1 + 4);
+  func_0x0c809378(iStack_24 + 0x88,&iStack_28);
+  if (piStack_18 != &iStack_28) {
+    if (piStack_18 != (int *)0x0) {
+      (**(code **)(*piStack_18 + 0x14))();
+    }
+    return;
+  }
+  (**(code **)(iStack_28 + 0x10))();
+  return;
+}
+
+

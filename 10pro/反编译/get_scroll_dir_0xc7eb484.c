@@ -1,1 +1,12 @@
-Ly8gZ2V0X3Njcm9sbF9kaXIgQCAweGM3ZWI0ODQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogZ2V0X3Njcm9sbF9kaXIodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkYTZjNzQ7CiAgcGFyYW1fMVsyXSA9IDB4MmNkYTZjZGM7CiAgZnVuY18weDBjN2UyMTg0KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// get_scroll_dir @ 0xc7eb484  (FUN_0c3a2658)
+
+undefined4 * get_scroll_dir(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda6c74;
+  param_1[2] = 0x2cda6cdc;
+  func_0x0c7e2184();
+  return param_1;
+}
+
+

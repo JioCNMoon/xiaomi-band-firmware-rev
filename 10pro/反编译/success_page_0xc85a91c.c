@@ -1,1 +1,10 @@
-Ly8gc3VjY2Vzc19wYWdlIEAgMHhjODVhOTFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzdWNjZXNzX3BhZ2Uodm9pZCkKCnsKICBmdW5jXzB4MGM4NWY1YzQoKTsKICByZXR1cm47Cn0KCgo=
+// success_page @ 0xc85a91c  (FUN_0c3a2658)
+
+void success_page(void)
+
+{
+  func_0x0c85f5c4();
+  return;
+}
+
+

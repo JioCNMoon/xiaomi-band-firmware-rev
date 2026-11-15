@@ -1,1 +1,10 @@
-Ly8gX19jcmVhdGVBbmltYXRpb24gQCAweGMyM2U3OGUgICh0aHVtYikKCnZvaWQgX19jcmVhdGVBbmltYXRpb24odW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdVJhbTIwMGNjMjI0ID0gcGFyYW1fMzsKICByZXR1cm47Cn0KCgo=
+// __createAnimation @ 0xc23e78e  (thumb)
+
+void __createAnimation(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  uRam200cc224 = param_3;
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjMWI0MTNlIEAgMHhjMWI0MTNlICAoRlVOXzBjM2EyNjU4KQoKdWludCBGVU5fMGMxYjQxM2UodWludCBwYXJhbV8xLHVpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgaW50IGluX3IxMjsKICAKICBpZiAoKChwYXJhbV8yICYgMHgxODAwKSAhPSAwKSAhPSAoaW5fcjEyID09IDApKSB7CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CiAgaWYgKChwYXJhbV8zICE9IDB4MTApICYmICgocGFyYW1fNCAmIDIpID09IDAgJiYgKHBhcmFtXzIgJiAweDE4MDApID09IDApKSB7CiAgICByZXR1cm4gKHVpbnQpKCh+cGFyYW1fMiAmIDB4MjAyKSAhPSAwKTsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+// FUN_0c1b413e @ 0xc1b413e  (FUN_0c3a2658)
+
+uint FUN_0c1b413e(uint param_1,uint param_2,int param_3,uint param_4)
+
+{
+  int in_r12;
+  
+  if (((param_2 & 0x1800) != 0) != (in_r12 == 0)) {
+    return param_1;
+  }
+  if ((param_3 != 0x10) && ((param_4 & 2) == 0 && (param_2 & 0x1800) == 0)) {
+    return (uint)((~param_2 & 0x202) != 0);
+  }
+  return 1;
+}
+
+

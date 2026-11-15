@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjEwOGQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxMDhkNCh2b2lkKQoKewogIGludCAqdW5hZmZfcjQ7CiAgCiAgZnVuY18weDBjMWJlZjU0KCoodW5kZWZpbmVkNCAqKSgqdW5hZmZfcjQgKyAweGMpLDB4ODApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2108d4  (thumb)
+
+void FUN_0c2108d4(void)
+
+{
+  int *unaff_r4;
+  
+  func_0x0c1bef54(*(undefined4 *)(*unaff_r4 + 0xc),0x80);
+  return;
+}
+
+

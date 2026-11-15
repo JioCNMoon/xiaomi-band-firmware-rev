@@ -1,1 +1,14 @@
-Ly8gbHZfY2hlY2tib3ggQCAweGMzYmVjODQgICh0aHVtYikKCnZvaWQgbHZfY2hlY2tib3goaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGlmICgoKChwYXJhbV8xICE9IDApICYmICgqKGludCAqKShwYXJhbV8xICsgMHgxOCkgIT0gMCkpICYmICgqKGJ5dGUgKikocGFyYW1fMSArIDB4MWMpICE9IHBhcmFtXzIpCiAgICAgICkgJiYgKCooY29kZSAqKikocGFyYW1fMSArIDgpICE9IChjb2RlICopMHgwKSkgewogICAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyA4KSkoKihpbnQgKikocGFyYW1fMSArIDB4MTgpLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCkscGFyYW1fMik7CiAgICAqKGNoYXIgKikocGFyYW1fMSArIDB4MWMpID0gKGNoYXIpcGFyYW1fMjsKICB9CiAgcmV0dXJuOwp9CgoK
+// lv_checkbox @ 0xc3bec84  (thumb)
+
+void lv_checkbox(int param_1,uint param_2)
+
+{
+  if ((((param_1 != 0) && (*(int *)(param_1 + 0x18) != 0)) && (*(byte *)(param_1 + 0x1c) != param_2)
+      ) && (*(code **)(param_1 + 8) != (code *)0x0)) {
+    (**(code **)(param_1 + 8))(*(int *)(param_1 + 0x18),*(undefined4 *)(param_1 + 0x14),param_2);
+    *(char *)(param_1 + 0x1c) = (char)param_2;
+  }
+  return;
+}
+
+

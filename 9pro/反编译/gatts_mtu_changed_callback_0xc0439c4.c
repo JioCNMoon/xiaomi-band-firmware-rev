@@ -1,1 +1,20 @@
-Ly8gZ2F0dHNfbXR1X2NoYW5nZWRfY2FsbGJhY2sgQCAweGMwNDM5YzQgICh0aHVtYikKCmludCBnYXR0c19tdHVfY2hhbmdlZF9jYWxsYmFjayh1bmRlZmluZWQ0IHBhcmFtXzEsY2hhciAqcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBjaGFyICpwY1ZhcjE7CiAgCiAgcGNWYXIxID0gcGFyYW1fMjsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmIChwY1ZhcjEgPT0gcGFyYW1fMiArIHBhcmFtXzMpIHsKICAgICAgcmV0dXJuIHBhcmFtXzM7CiAgICB9CiAgICBpZiAoKnBjVmFyMSA9PSAnXDAnKSBicmVhazsKICAgIGZ1bmNfMHgwYzA2ZTliMCgpOwogICAgcGNWYXIxID0gcGNWYXIxICsgMTsKICB9CiAgcmV0dXJuIHBhcmFtXzM7Cn0KCgo=
+// gatts_mtu_changed_callback @ 0xc0439c4  (thumb)
+
+int gatts_mtu_changed_callback(undefined4 param_1,char *param_2,int param_3)
+
+{
+  char *pcVar1;
+  
+  pcVar1 = param_2;
+  while( true ) {
+    if (pcVar1 == param_2 + param_3) {
+      return param_3;
+    }
+    if (*pcVar1 == '\0') break;
+    func_0x0c06e9b0();
+    pcVar1 = pcVar1 + 1;
+  }
+  return param_3;
+}
+
+

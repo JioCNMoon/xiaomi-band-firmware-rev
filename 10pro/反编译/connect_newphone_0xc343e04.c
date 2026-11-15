@@ -1,1 +1,20 @@
-Ly8gY29ubmVjdF9uZXdwaG9uZSBAIDB4YzM0M2UwNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgY29ubmVjdF9uZXdwaG9uZSh1bmRlZmluZWQ0IHBhcmFtXzEsYnl0ZSAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgYnl0ZSBiU3RhY2tfMTE7CiAgCiAgYlN0YWNrXzExID0gMDsKICBpVmFyMSA9IGZ1bmNfMHgwYzM0M2QwYyg4LCZiU3RhY2tfMTEpOwogIGlmICgtMSA8IGlWYXIxKSB7CiAgICAqcGFyYW1fMiA9IChieXRlKSgoKHVpbnQpYlN0YWNrXzExIDw8IDB4MWUpID4+IDB4MWYpOwogICAgcmV0dXJuIDA7CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNmIxY2MsMCk7CiAgKnBhcmFtXzIgPSAwOwogIHJldHVybiAwOwp9CgoK
+// connect_newphone @ 0xc343e04  (FUN_0c3a2658)
+
+undefined4 connect_newphone(undefined4 param_1,byte *param_2)
+
+{
+  int iVar1;
+  byte bStack_11;
+  
+  bStack_11 = 0;
+  iVar1 = func_0x0c343d0c(8,&bStack_11);
+  if (-1 < iVar1) {
+    *param_2 = (byte)(((uint)bStack_11 << 0x1e) >> 0x1f);
+    return 0;
+  }
+  func_0x0c130d20(3,0x2cb6b1cc,0);
+  *param_2 = 0;
+  return 0;
+}
+
+

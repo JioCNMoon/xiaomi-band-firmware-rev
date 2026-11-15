@@ -1,1 +1,10 @@
-Ly8gbWl3ZWFyX3ZpYnJhdG9yX2luaXQgQCAweGM0MmIyZmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1pd2Vhcl92aWJyYXRvcl9pbml0KHZvaWQpCgp7CiAgZnVuY18weDBjMTI1YzM4KDB4MmNiOTM1YjQpOwogIHJldHVybjsKfQoKCg==
+// miwear_vibrator_init @ 0xc42b2fc  (FUN_0c3a2658)
+
+void miwear_vibrator_init(void)
+
+{
+  func_0x0c125c38(0x2cb935b4);
+  return;
+}
+
+

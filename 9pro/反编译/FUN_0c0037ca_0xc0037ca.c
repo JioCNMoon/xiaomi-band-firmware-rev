@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDAzN2NhICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwMzdjYShpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwMDQ4OTAoKTsKICBkbyB7CiAgfSB3aGlsZSAoKihpbnQgKikoKihpbnQgKikocGFyYW1fMSAqIDQgKyAweDIwMDdmYTIwKSArIDB4YykgPDwgMHgxZiA8IDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0037ca  (thumb)
+
+void FUN_0c0037ca(int param_1)
+
+{
+  func_0x0c004890();
+  do {
+  } while (*(int *)(*(int *)(param_1 * 4 + 0x2007fa20) + 0xc) << 0x1f < 0);
+  return;
+}
+
+

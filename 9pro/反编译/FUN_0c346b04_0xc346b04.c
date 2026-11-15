@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMzQ2YjA0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM0NmIwNChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBjaGFyICpwY1ZhcjE7CiAgdW5kZWZpbmVkMSB1VmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIHVuZGVmaW5lZDEgKnB1VmFyNTsKICAKICBpZiAoKHBhcmFtXzEgIT0gMCkgJiYgKGlWYXIzID0gZnVuY18weDBjNDM0ODg4KCksIGlWYXIzID09IDB4MTEpKSB7CiAgICBpVmFyMyA9IHBhcmFtXzEgKyAzOwogICAgZG8gewogICAgICBpZiAoKihjaGFyICopKGlWYXIzICsgLTMpID09ICdcMCcpIHsKTEFCXzBjMzQ2YjFlOgogICAgICAgIHB1VmFyNSA9ICh1bmRlZmluZWQxICopKHBhcmFtXzIgKyA2KTsKICAgICAgICBpVmFyMyA9IHBhcmFtXzEgKyAweDEyOwogICAgICAgIGRvIHsKICAgICAgICAgIHVWYXIyID0gZnVuY18weDBjMDY1YTljKHBhcmFtXzEsMCwweDEwKTsKICAgICAgICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMzsKICAgICAgICAgIHB1VmFyNSA9IHB1VmFyNSArIC0xOwogICAgICAgICAgKnB1VmFyNSA9IHVWYXIyOwogICAgICAgIH0gd2hpbGUgKHBhcmFtXzEgIT0gaVZhcjMpOwogICAgICAgIHJldHVybiAwOwogICAgICB9CiAgICAgIGlWYXI0ID0gZnVuY18weDBjMDY0MGRlKCk7CiAgICAgIGlmICgoaVZhcjQgPT0gMCkgfHwgKGlWYXI0ID0gZnVuY18weDBjMDY0MGRlKCoodW5kZWZpbmVkMSAqKShpVmFyMyArIC0yKSksIGlWYXI0ID09IDApKSBicmVhazsKICAgICAgcGNWYXIxID0gKGNoYXIgKikoaVZhcjMgKyAtMSk7CiAgICAgIGlmICgqcGNWYXIxID09ICdcMCcpIGdvdG8gTEFCXzBjMzQ2YjFlOwogICAgICBpVmFyMyA9IGlWYXIzICsgMzsKICAgIH0gd2hpbGUgKCpwY1ZhcjEgPT0gJzonKTsKICB9CiAgZnVuY18weDBjNDM0OWMwKHBhcmFtXzIsMCw2KTsKICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+//  @ 0xc346b04  (thumb)
+
+undefined4 FUN_0c346b04(int param_1,int param_2)
+
+{
+  char *pcVar1;
+  undefined1 uVar2;
+  int iVar3;
+  int iVar4;
+  undefined1 *puVar5;
+  
+  if ((param_1 != 0) && (iVar3 = func_0x0c434888(), iVar3 == 0x11)) {
+    iVar3 = param_1 + 3;
+    do {
+      if (*(char *)(iVar3 + -3) == '\0') {
+LAB_0c346b1e:
+        puVar5 = (undefined1 *)(param_2 + 6);
+        iVar3 = param_1 + 0x12;
+        do {
+          uVar2 = func_0x0c065a9c(param_1,0,0x10);
+          param_1 = param_1 + 3;
+          puVar5 = puVar5 + -1;
+          *puVar5 = uVar2;
+        } while (param_1 != iVar3);
+        return 0;
+      }
+      iVar4 = func_0x0c0640de();
+      if ((iVar4 == 0) || (iVar4 = func_0x0c0640de(*(undefined1 *)(iVar3 + -2)), iVar4 == 0)) break;
+      pcVar1 = (char *)(iVar3 + -1);
+      if (*pcVar1 == '\0') goto LAB_0c346b1e;
+      iVar3 = iVar3 + 3;
+    } while (*pcVar1 == ':');
+  }
+  func_0x0c4349c0(param_2,0,6);
+  return 0xffffffff;
+}
+
+

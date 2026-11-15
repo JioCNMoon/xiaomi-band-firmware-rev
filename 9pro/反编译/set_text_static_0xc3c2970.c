@@ -1,1 +1,33 @@
-Ly8gc2V0X3RleHRfc3RhdGljIEAgMHhjM2MyOTcwICAodGh1bWIpCgp2b2lkIHNldF90ZXh0X3N0YXRpYyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGludCB1bmFmZl9yNDsKICBpbnQgaVZhcjQ7CiAgaW50IGlWYXI1OwogIGNoYXIgaW5fWlI7CiAgCiAgaWYgKGluX1pSID09ICdcMCcpIHsKICAgIHVuYWZmX3I0ID0gdW5hZmZfcjQgKyAweGIwOwogIH0KICBpZiAoKHBhcmFtXzEgIT0gMCkgJiYgKHBhcmFtXzIgIT0gMCkpIHsKICAgICooYnl0ZSAqKShwYXJhbV8yICsgMHg0MCkgPSAqKGJ5dGUgKikocGFyYW1fMiArIDB4NDApICYgMHhmZSB8ICooYnl0ZSAqKShwYXJhbV8xICsgMHgyZGYpICYgMTsKICAgIGlWYXIzID0gKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweDJkNik7CiAgICBpVmFyNSA9ICooaW50ICopKHBhcmFtXzEgKyAweDJkMCk7CiAgICBpVmFyNCA9IHBhcmFtXzMgLSBpVmFyMyAqIChwYXJhbV8zIC8gaVZhcjMpOwogICAgdVZhcjEgPSBmdW5jXzB4MGMxYzA3M2MocGFyYW1fMiwwLHBhcmFtXzMsaVZhcjMsdW5hZmZfcjQpOwogICAgdVZhcjEgPSBmdW5jXzB4MGMxYzA3M2ModVZhcjEsMCk7CiAgICBmdW5jXzB4MGMxZTNlMDgodVZhcjEsKih1bmRlZmluZWQ0ICopKGlWYXI1ICsgaVZhcjQgKiA4KSk7CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzFkMWRlYyhwYXJhbV8xLDApOwogICAgZnVuY18weDBjMWMzMDNhKHVWYXIxLHVWYXIyLDApOwogICAgKihpbnQgKikocGFyYW1fMiArIDB4MTApID0gaVZhcjUgKyBpVmFyNCAqIDg7CiAgICBvbkNsaWNrZWQocGFyYW1fMiwxKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// set_text_static @ 0xc3c2970  (thumb)
+
+void set_text_static(int param_1,int param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int unaff_r4;
+  int iVar4;
+  int iVar5;
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+    unaff_r4 = unaff_r4 + 0xb0;
+  }
+  if ((param_1 != 0) && (param_2 != 0)) {
+    *(byte *)(param_2 + 0x40) = *(byte *)(param_2 + 0x40) & 0xfe | *(byte *)(param_1 + 0x2df) & 1;
+    iVar3 = (int)*(short *)(param_1 + 0x2d6);
+    iVar5 = *(int *)(param_1 + 0x2d0);
+    iVar4 = param_3 - iVar3 * (param_3 / iVar3);
+    uVar1 = func_0x0c1c073c(param_2,0,param_3,iVar3,unaff_r4);
+    uVar1 = func_0x0c1c073c(uVar1,0);
+    func_0x0c1e3e08(uVar1,*(undefined4 *)(iVar5 + iVar4 * 8));
+    uVar2 = func_0x0c1d1dec(param_1,0);
+    func_0x0c1c303a(uVar1,uVar2,0);
+    *(int *)(param_2 + 0x10) = iVar5 + iVar4 * 8;
+    onClicked(param_2,1);
+  }
+  return;
+}
+
+

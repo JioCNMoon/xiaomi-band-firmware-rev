@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzVkMTdlICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1ZDE3ZShpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKHBhcmFtXzFbMV0gPCAxKSBicmVhazsKICAgIGlWYXIxID0gcGFyYW1fMVsxXSArIC0xOwogICAgcGFyYW1fMVsxXSA9IGlWYXIxOwogICAgZnVuY18weDBjMDcwNzkwKCoodW5kZWZpbmVkNCAqKSgqcGFyYW1fMSArIGlWYXIxICogOCkpOwogIH0KICBmdW5jXzB4MGMwNzA3OTAoKTsKICAqcGFyYW1fMSA9IDA7CiAgcGFyYW1fMVsyXSA9IDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc35d17e  (thumb)
+
+void FUN_0c35d17e(int *param_1)
+
+{
+  int iVar1;
+  
+  while( true ) {
+    if (param_1[1] < 1) break;
+    iVar1 = param_1[1] + -1;
+    param_1[1] = iVar1;
+    func_0x0c070790(*(undefined4 *)(*param_1 + iVar1 * 8));
+  }
+  func_0x0c070790();
+  *param_1 = 0;
+  param_1[2] = 0;
+  return;
+}
+
+

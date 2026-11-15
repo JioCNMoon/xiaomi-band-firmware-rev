@@ -1,1 +1,10 @@
-Ly8gZGVsYXlfYnRuX2V2ZW50X2NiIEAgMHhjMTA2MTg4ICAodGh1bWIpCgp1bmRlZmluZWQ0IGRlbGF5X2J0bl9ldmVudF9jYih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMGZmZTIyKHBhcmFtXzEsMHhmZmYwYjlkOCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// delay_btn_event_cb @ 0xc106188  (thumb)
+
+undefined4 delay_btn_event_cb(undefined4 param_1)
+
+{
+  FUN_0c0ffe22(param_1,0xfff0b9d8);
+  return 1;
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMDZjNjEwICAodGh1bWIpCgp1aW50ICogRlVOXzBjMDZjNjEwKHVuZGVmaW5lZDQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdWludCAqcGFyYW1fMyx1aW50ICpwYXJhbV80KQoKewogIHVpbnQgKnB1VmFyMTsKICB1aW50ICpwdVZhcjI7CiAgdWludCB1VmFyMzsKICAKICBkbyB7CiAgICBwdVZhcjEgPSBwYXJhbV8zOwogICAgaWYgKHBhcmFtXzMgPT0gcGFyYW1fNCkgewogICAgICByZXR1cm4gcHVWYXIxOwogICAgfQogICAgcHVWYXIyID0gcGFyYW1fMyArIDE7CiAgICB1VmFyMyA9ICpwYXJhbV8zOwogICAgcGFyYW1fMyA9IHB1VmFyMjsKICB9IHdoaWxlICgoMHg3ZiA8IHVWYXIzKSB8fCAoKHBhcmFtXzIgJiAqKHVpbnQgKikodVZhcjMgKiA0ICsgMHgyYzVlNmEyMCkpID09IDApKTsKICByZXR1cm4gcHVWYXIxOwp9CgoK
+//  @ 0xc06c610  (thumb)
+
+uint * FUN_0c06c610(undefined4 param_1,uint param_2,uint *param_3,uint *param_4)
+
+{
+  uint *puVar1;
+  uint *puVar2;
+  uint uVar3;
+  
+  do {
+    puVar1 = param_3;
+    if (param_3 == param_4) {
+      return puVar1;
+    }
+    puVar2 = param_3 + 1;
+    uVar3 = *param_3;
+    param_3 = puVar2;
+  } while ((0x7f < uVar3) || ((param_2 & *(uint *)(uVar3 * 4 + 0x2c5e6a20)) == 0));
+  return puVar1;
+}
+
+

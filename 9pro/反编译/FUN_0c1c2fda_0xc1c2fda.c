@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMWMyZmRhICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjMmZkYSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBydV9SVShwYXJhbV8xLDB4NDkscGFyYW1fMixwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc1c2fda  (thumb)
+
+void FUN_0c1c2fda(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  ru_RU(param_1,0x49,param_2,param_3);
+  return;
+}
+
+

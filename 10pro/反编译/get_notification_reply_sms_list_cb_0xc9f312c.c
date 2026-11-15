@@ -1,1 +1,10 @@
-Ly8gZ2V0X25vdGlmaWNhdGlvbl9yZXBseV9zbXNfbGlzdF9jYiBAIDB4YzlmMzEyYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgZ2V0X25vdGlmaWNhdGlvbl9yZXBseV9zbXNfbGlzdF9jYih2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiOGU5NjAsMHgyY2I4OWE3NCwweDJjZGMxZjI4KTsKICByZXR1cm4gMDsKfQoKCg==
+// get_notification_reply_sms_list_cb @ 0xc9f312c  (FUN_0c3a2658)
+
+undefined4 get_notification_reply_sms_list_cb(void)
+
+{
+  func_0x0c130d20(6,0x2cb8e960,0x2cb89a74,0x2cdc1f28);
+  return 0;
+}
+
+

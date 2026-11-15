@@ -1,1 +1,16 @@
-Ly8gb3NNZXNzYWdlR2V0U3BhY2UgQCAweGM0MzMyMjQgICh0aHVtYikKCnZvaWQgb3NNZXNzYWdlR2V0U3BhY2Uodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkMSB1bmFmZl9yNjsKICAKICBmdW5jXzB4MGMxYzMwNWEoKTsKICBmdW5jXzB4MGMxYmM4YjgoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHg1NCksKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgzOCksMHhlLDApOwogIGZ1bmNfMHgwYzA3MDc5MCgpOwogIHVSYW0yMDBjYmYwNyA9IHVuYWZmX3I2OwogIHJldHVybjsKfQoKCg==
+// osMessageGetSpace @ 0xc433224  (thumb)
+
+void osMessageGetSpace(void)
+
+{
+  int unaff_r4;
+  undefined1 unaff_r6;
+  
+  func_0x0c1c305a();
+  func_0x0c1bc8b8(*(undefined4 *)(unaff_r4 + 0x54),*(undefined4 *)(unaff_r4 + 0x38),0xe,0);
+  func_0x0c070790();
+  uRam200cbf07 = unaff_r6;
+  return;
+}
+
+

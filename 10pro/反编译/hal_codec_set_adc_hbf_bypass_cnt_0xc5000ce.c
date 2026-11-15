@@ -1,1 +1,10 @@
-Ly8gaGFsX2NvZGVjX3NldF9hZGNfaGJmX2J5cGFzc19jbnQgQCAweGM1MDAwY2UgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGhhbF9jb2RlY19zZXRfYWRjX2hiZl9ieXBhc3NfY250KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM0YzdmYTAocGFyYW1fMSwweDJjYmJmNTA0KTsKICByZXR1cm47Cn0KCgo=
+// hal_codec_set_adc_hbf_bypass_cnt @ 0xc5000ce  (FUN_0c3a2658)
+
+void hal_codec_set_adc_hbf_bypass_cnt(undefined4 param_1)
+
+{
+  func_0x0c4c7fa0(param_1,0x2cbbf504);
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMTEwMmVjICAodGh1bWIpCgp1bmRlZmluZWQxIEZVTl8wYzExMDJlYyh2b2lkKQoKewogIHVuZGVmaW5lZDIgKmluX3IzOwogIGludCB1bmFmZl9yNzsKICAKICAqKih1bmRlZmluZWQyICoqKSh1bmFmZl9yNyArIDB4MjApID0gKmluX3IzOwogIHJldHVybiB1UmFtMjAwYmJjMzA7Cn0KCgo=
+//  @ 0xc1102ec  (thumb)
+
+undefined1 FUN_0c1102ec(void)
+
+{
+  undefined2 *in_r3;
+  int unaff_r7;
+  
+  **(undefined2 **)(unaff_r7 + 0x20) = *in_r3;
+  return uRam200bbc30;
+}
+
+

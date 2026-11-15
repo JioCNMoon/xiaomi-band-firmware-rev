@@ -1,1 +1,28 @@
-Ly8gYXBwSW5zdCBAIDB4YzJlNmFiOCAgKHRodW1iKQoKLyogV0FSTklORzogSGVyaXRhZ2UgQUZURVIgZGVhZCByZW1vdmFsLiBFeGFtcGxlIGxvY2F0aW9uOiBzMSA6IDB4MGMyZTZhZGEgKi8KLyogV0FSTklORzogUmVzdGFydGVkIHRvIGRlbGF5IGRlYWRjb2RlIGVsaW1pbmF0aW9uIGZvciBzcGFjZTogcmVnaXN0ZXIgKi8KCnVpbnQgYXBwSW5zdCh1aW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDggaW5fZDA7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICAKICBpZiAoNTk5IDwgcGFyYW1fMSkgewogICAgcGFyYW1fMSA9IDYwMDsKICB9CiAgdVZhcjMgPSBmdW5jXzB4MGM0ODVmZTQocGFyYW1fMSk7CiAgdVZhcjEgPSBmdW5jXzB4MGM0ODYzMmMoKGludCl1VmFyMywoaW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApLDAsMHg0MDgyYzAwMCk7CiAgdVZhcjMgPSBmdW5jXzB4MGM0OGYyZjgodVZhcjEsKGludCkoKHVsb25nbG9uZylpbl9kMCA+PiAweDIwKSwweGQxNzQ1ZDE3KTsKICBmdW5jXzB4MGM0ODYwZDgoKGludCl1VmFyMywoaW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApLDAsMHg0MDZmZTAwMCk7CiAgdVZhcjIgPSBmdW5jXzB4MGM0ODY2ODgoKTsKICBpZiAoMHhmZSA8IHVWYXIyKSB7CiAgICB1VmFyMiA9IDB4ZmY7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// appInst @ 0xc2e6ab8  (thumb)
+
+/* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c2e6ada */
+/* WARNING: Restarted to delay deadcode elimination for space: register */
+
+uint appInst(uint param_1)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  undefined8 in_d0;
+  undefined8 uVar3;
+  
+  if (599 < param_1) {
+    param_1 = 600;
+  }
+  uVar3 = func_0x0c485fe4(param_1);
+  uVar1 = func_0x0c48632c((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,0x4082c000);
+  uVar3 = func_0x0c48f2f8(uVar1,(int)((ulonglong)in_d0 >> 0x20),0xd1745d17);
+  func_0x0c4860d8((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,0x406fe000);
+  uVar2 = func_0x0c486688();
+  if (0xfe < uVar2) {
+    uVar2 = 0xff;
+  }
+  return uVar2;
+}
+
+

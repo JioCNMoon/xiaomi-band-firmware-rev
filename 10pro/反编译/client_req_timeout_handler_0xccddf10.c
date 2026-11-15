@@ -1,1 +1,25 @@
-Ly8gY2xpZW50X3JlcV90aW1lb3V0X2hhbmRsZXIgQCAweGNjZGRmMTAgIChGVU5fMGMzYTI2NTgpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjY2RkOTc4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGNjZGQ5ODYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwY2NkZDk1YSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjY2RkOWYyKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGNjZGQ4ODIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwY2NkZDkxZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjY2RkOGVlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGNjZGQ5YTYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwY2NkZDliNikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjY2RkOTNjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGNjZGQ5ZDQpICovCgp2b2lkIGNsaWVudF9yZXFfdGltZW91dF9oYW5kbGVyKHZvaWQpCgp7CiAgdVJhbTAwMDAwMDIwID0gMDsKICB1UmFtMDAwMDAwMDAgPSAwOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// client_req_timeout_handler @ 0xccddf10  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Removing unreachable block (ram,0x0ccdd978) */
+/* WARNING: Removing unreachable block (ram,0x0ccdd986) */
+/* WARNING: Removing unreachable block (ram,0x0ccdd95a) */
+/* WARNING: Removing unreachable block (ram,0x0ccdd9f2) */
+/* WARNING: Removing unreachable block (ram,0x0ccdd882) */
+/* WARNING: Removing unreachable block (ram,0x0ccdd91e) */
+/* WARNING: Removing unreachable block (ram,0x0ccdd8ee) */
+/* WARNING: Removing unreachable block (ram,0x0ccdd9a6) */
+/* WARNING: Removing unreachable block (ram,0x0ccdd9b6) */
+/* WARNING: Removing unreachable block (ram,0x0ccdd93c) */
+/* WARNING: Removing unreachable block (ram,0x0ccdd9d4) */
+
+void client_req_timeout_handler(void)
+
+{
+  uRam00000020 = 0;
+  uRam00000000 = 0;
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

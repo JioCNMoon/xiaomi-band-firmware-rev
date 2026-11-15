@@ -1,1 +1,19 @@
-Ly8gbm90aWZpY2F0aW9uc19yZXBseV9hcHBseV9pY29uX2VyciBAIDB4YzExZWIwYSAgKHRodW1iKQoKdm9pZCBub3RpZmljYXRpb25zX3JlcGx5X2FwcGx5X2ljb25fZXJyKHZvaWQpCgp7CiAgdW5kZWZpbmVkMSBpbl9yMzsKICBpbnQgdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I3OwogIAogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNSArIDB4NTQpID0gaW5fcjM7CiAgKih1bmRlZmluZWQxICopKHVuYWZmX3I3ICsgMHgyMCkgPSAweGU3OwogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNSArIDB4MTQpID0gMTsKICByZXNldF9zd2lwZV9saW5lKHVuYWZmX3I3ICsgMHgyYyk7CiAgKCoqKGNvZGUgKiopKHVuYWZmX3I1ICsgMHgxYzQpKSgxMDAsdW5hZmZfcjcgKyAweDIwKTsKICBGVU5fMGMxMGU2MjAoKTsKICByZXR1cm47Cn0KCgo=
+// notifications_reply_apply_icon_err @ 0xc11eb0a  (thumb)
+
+void notifications_reply_apply_icon_err(void)
+
+{
+  undefined1 in_r3;
+  int unaff_r5;
+  int unaff_r7;
+  
+  *(undefined1 *)(unaff_r5 + 0x54) = in_r3;
+  *(undefined1 *)(unaff_r7 + 0x20) = 0xe7;
+  *(undefined1 *)(unaff_r5 + 0x14) = 1;
+  reset_swipe_line(unaff_r7 + 0x2c);
+  (**(code **)(unaff_r5 + 0x1c4))(100,unaff_r7 + 0x20);
+  FUN_0c10e620();
+  return;
+}
+
+

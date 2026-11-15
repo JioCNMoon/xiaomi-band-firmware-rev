@@ -1,1 +1,22 @@
-Ly8gcmVuZGVyX3VubG9ja192aWV3IEAgMHhjMTZhODUyICAodGh1bWIpCgp1bmRlZmluZWQ0IHJlbmRlcl91bmxvY2tfdmlldyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMiAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQyIGF1U3RhY2tfMTQgWzRdOwogIAogIGlWYXIxID0gdmlkZW9ncmFwaHlfYnRfc3RhdGUocGFyYW1fMSxhdVN0YWNrXzE0KTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSAwOwogIH0KICBlbHNlIHsKICAgIGF1U3RhY2tfMTRbMF0gPSAwOwogICAgdVZhcjIgPSAweGZmZmZmZmZmOwogIH0KICAqcGFyYW1fMiA9IGF1U3RhY2tfMTRbMF07CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// render_unlock_view @ 0xc16a852  (thumb)
+
+undefined4 render_unlock_view(undefined4 param_1,undefined2 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined2 auStack_14 [4];
+  
+  iVar1 = videography_bt_state(param_1,auStack_14);
+  if (iVar1 == 0) {
+    uVar2 = 0;
+  }
+  else {
+    auStack_14[0] = 0;
+    uVar2 = 0xffffffff;
+  }
+  *param_2 = auStack_14[0];
+  return uVar2;
+}
+
+

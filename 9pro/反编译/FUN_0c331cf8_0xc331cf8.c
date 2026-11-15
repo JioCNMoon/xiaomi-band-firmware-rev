@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzMxY2Y4ICAodGh1bWIpCgp1aW50IEZVTl8wYzMzMWNmOCh2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgaW50IHVuYWZmX3I1OwogIHVpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I4OwogIAogIHVWYXIxID0gdW5hZmZfcjYgJiA3OwogIGlmICgodW5hZmZfcjggIT0gMCkgJiYKICAgICAoKC0xIDwgKGludCkoKHVpbnQpKihieXRlICopKHVuYWZmX3I1ICsgMHgxNikgPDwgMHgxZikgfHwKICAgICAgKCgqKGJ5dGUgKikodW5hZmZfcjUgKyAweDE1KSAmIDB4YzApICE9IDB4NDApKSkpIHsKICAgIHVWYXIxID0gdW5hZmZfcjYgJiA1OwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc331cf8  (thumb)
+
+uint FUN_0c331cf8(void)
+
+{
+  uint uVar1;
+  int unaff_r5;
+  uint unaff_r6;
+  int unaff_r8;
+  
+  uVar1 = unaff_r6 & 7;
+  if ((unaff_r8 != 0) &&
+     ((-1 < (int)((uint)*(byte *)(unaff_r5 + 0x16) << 0x1f) ||
+      ((*(byte *)(unaff_r5 + 0x15) & 0xc0) != 0x40)))) {
+    uVar1 = unaff_r6 & 5;
+  }
+  return uVar1;
+}
+
+

@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMTQyZTJjICAodGh1bWIpCgp1bmRlZmluZWQxCkZVTl8wYzE0MmUyYyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCx1bmRlZmluZWQ0IHBhcmFtXzUKICAgICAgICAgICAgLHVuZGVmaW5lZDQgcGFyYW1fNix1bmRlZmluZWQ0IHBhcmFtXzcsdW5kZWZpbmVkNCBwYXJhbV84LHVuZGVmaW5lZDQgcGFyYW1fOSwKICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV8xMCkKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIAogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMjApID0gcGFyYW1fMzsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTI0KSA9IHBhcmFtXzQ7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEyOCkgPSBwYXJhbV81OwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMzAwKSA9IHBhcmFtXzY7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEzMCkgPSBwYXJhbV83OwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMzQpID0gcGFyYW1fODsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTM4KSA9IHBhcmFtXzk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEzYykgPSBwYXJhbV8xMDsKICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDExOCkgPT0gJ1wwJykgewogICAgaWYgKCooY2hhciAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDFiMikgPT0gJ1wwJykgewogICAgICB1VmFyMSA9IDA7CiAgICB9CiAgICBlbHNlIHsKICAgICAgKih1bmRlZmluZWQxICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MWIyKSA9IDA7CiAgICAgIGZ1bmNfMHgwYzQ1Y2I4NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4YykpOwogICAgICB1VmFyMSA9IDA7CiAgICB9CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAxOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc142e2c  (thumb)
+
+undefined1
+FUN_0c142e2c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
+            ,undefined4 param_6,undefined4 param_7,undefined4 param_8,undefined4 param_9,
+            undefined4 param_10)
+
+{
+  undefined1 uVar1;
+  
+  *(undefined4 *)(param_1 + 0x120) = param_3;
+  *(undefined4 *)(param_1 + 0x124) = param_4;
+  *(undefined4 *)(param_1 + 0x128) = param_5;
+  *(undefined4 *)(param_1 + 300) = param_6;
+  *(undefined4 *)(param_1 + 0x130) = param_7;
+  *(undefined4 *)(param_1 + 0x134) = param_8;
+  *(undefined4 *)(param_1 + 0x138) = param_9;
+  *(undefined4 *)(param_1 + 0x13c) = param_10;
+  if (*(char *)(param_1 + 0x118) == '\0') {
+    if (*(char *)(*(int *)(param_1 + 8) + 0x1b2) == '\0') {
+      uVar1 = 0;
+    }
+    else {
+      *(undefined1 *)(*(int *)(param_1 + 8) + 0x1b2) = 0;
+      func_0x0c45cb84(*(undefined4 *)(param_1 + 0xc));
+      uVar1 = 0;
+    }
+  }
+  else {
+    uVar1 = 1;
+  }
+  return uVar1;
+}
+
+

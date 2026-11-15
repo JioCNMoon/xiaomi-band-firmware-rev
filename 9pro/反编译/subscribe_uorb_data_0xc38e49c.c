@@ -1,1 +1,16 @@
-Ly8gc3Vic2NyaWJlX3VvcmJfZGF0YSBAIDB4YzM4ZTQ5YyAgKHRodW1iKQoKdm9pZCBzdWJzY3JpYmVfdW9yYl9kYXRhKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSBwYXJhbV8yWzVdOwogIHVWYXIxID0gdXBkYXRlX3RlbXBlcmF0dXJlX3VuaXQoKTsKICBmdW5jXzB4MGMxYzI4NDAoaVZhcjIsdVZhcjEpOwogICgqKihjb2RlICoqKSgqcGFyYW1fMiArIDB4YzQpKShwYXJhbV8yLDB4ODMsMCk7CiAgcmV0dXJuOwp9CgoK
+// subscribe_uorb_data @ 0xc38e49c  (thumb)
+
+void subscribe_uorb_data(undefined4 param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  iVar2 = param_2[5];
+  uVar1 = update_temperature_unit();
+  func_0x0c1c2840(iVar2,uVar1);
+  (**(code **)(*param_2 + 0xc4))(param_2,0x83,0);
+  return;
+}
+
+

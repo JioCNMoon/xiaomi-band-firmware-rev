@@ -1,1 +1,10 @@
-Ly8gang5X2luZm8gQCAweGMwNDg4MWEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGp4OV9pbmZvKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDVlKTsKICByZXR1cm47Cn0KCgo=
+// jx9_info @ 0xc04881a  (FUN_0c3a2658)
+
+void jx9_info(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x5e);
+  return;
+}
+
+

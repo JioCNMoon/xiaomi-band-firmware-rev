@@ -1,1 +1,11 @@
-Ly8gbWVkaWFfcGxheWVyX2NvbnRyb2wgQCAweGMxMWVhNjggICh0aHVtYikKCnZvaWQgbWVkaWFfcGxheWVyX2NvbnRyb2wodm9pZCkKCnsKICBGVU5fMGMxMGU2MjAoKTsKICBGVU5fMGMxMWU1MmMoKTsKICByZXR1cm47Cn0KCgo=
+// media_player_control @ 0xc11ea68  (thumb)
+
+void media_player_control(void)
+
+{
+  FUN_0c10e620();
+  FUN_0c11e52c();
+  return;
+}
+
+

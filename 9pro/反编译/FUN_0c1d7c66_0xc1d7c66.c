@@ -1,1 +1,31 @@
-Ly8gIEAgMHhjMWQ3YzY2ICAodGh1bWIpCgpieXRlIEZVTl8wYzFkN2M2NihzaG9ydCAqcGFyYW1fMSxzaG9ydCAqcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBzaG9ydCBzVmFyMTsKICBzaG9ydCBzVmFyMjsKICBzaG9ydCBzVmFyMzsKICBieXRlIGJWYXI0OwogIGludCBpVmFyNTsKICBzaG9ydCBzU3RhY2tfMjQ7CiAgc2hvcnQgc1N0YWNrXzIyOwogIAogIHNWYXIxID0gcGFyYW1fMVsyXTsKICBpZiAoKCgoKnBhcmFtXzIgPD0gc1ZhcjEpICYmIChzVmFyMiA9IHBhcmFtXzFbM10sIHBhcmFtXzJbMV0gPD0gc1ZhcjIpKSAmJgogICAgICAoc1ZhcjMgPSAqcGFyYW1fMSwgc1ZhcjMgPD0gcGFyYW1fMlsyXSkpICYmIChzU3RhY2tfMjIgPSBwYXJhbV8xWzFdLCBzU3RhY2tfMjIgPD0gcGFyYW1fMlszXSkpCiAgewogICAgaWYgKCgocGFyYW1fMyAhPSAwKSAmJiAoc1N0YWNrXzI0ID0gc1ZhcjMsIGlWYXI1ID0gRlVOXzBjMWQ3YTlhKHBhcmFtXzIsJnNTdGFja18yNCksIGlWYXI1ID09IDApCiAgICAgICAgKSAmJiAoKHNTdGFja18yNCA9IHNWYXIxLCBpVmFyNSA9IEZVTl8wYzFkN2E5YShwYXJhbV8yLCZzU3RhY2tfMjQscGFyYW1fMyksIGlWYXI1ID09IDAgJiYKICAgICAgICAgICAgICAoc1N0YWNrXzI0ID0gc1ZhcjMsIHNTdGFja18yMiA9IHNWYXIyLAogICAgICAgICAgICAgIGlWYXI1ID0gRlVOXzBjMWQ3YTlhKHBhcmFtXzIsJnNTdGFja18yNCxwYXJhbV8zKSwgaVZhcjUgPT0gMCkpKSkgewogICAgICBzU3RhY2tfMjQgPSBzVmFyMTsKICAgICAgYlZhcjQgPSBGVU5fMGMxZDdhOWEocGFyYW1fMiwmc1N0YWNrXzI0LHBhcmFtXzMpOwogICAgICByZXR1cm4gYlZhcjQgXiAxOwogICAgfQogICAgcmV0dXJuIDA7CiAgfQogIHJldHVybiAxOwp9CgoK
+//  @ 0xc1d7c66  (thumb)
+
+byte FUN_0c1d7c66(short *param_1,short *param_2,int param_3)
+
+{
+  short sVar1;
+  short sVar2;
+  short sVar3;
+  byte bVar4;
+  int iVar5;
+  short sStack_24;
+  short sStack_22;
+  
+  sVar1 = param_1[2];
+  if ((((*param_2 <= sVar1) && (sVar2 = param_1[3], param_2[1] <= sVar2)) &&
+      (sVar3 = *param_1, sVar3 <= param_2[2])) && (sStack_22 = param_1[1], sStack_22 <= param_2[3]))
+  {
+    if (((param_3 != 0) && (sStack_24 = sVar3, iVar5 = FUN_0c1d7a9a(param_2,&sStack_24), iVar5 == 0)
+        ) && ((sStack_24 = sVar1, iVar5 = FUN_0c1d7a9a(param_2,&sStack_24,param_3), iVar5 == 0 &&
+              (sStack_24 = sVar3, sStack_22 = sVar2,
+              iVar5 = FUN_0c1d7a9a(param_2,&sStack_24,param_3), iVar5 == 0)))) {
+      sStack_24 = sVar1;
+      bVar4 = FUN_0c1d7a9a(param_2,&sStack_24,param_3);
+      return bVar4 ^ 1;
+    }
+    return 0;
+  }
+  return 1;
+}
+
+

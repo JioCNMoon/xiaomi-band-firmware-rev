@@ -1,1 +1,10 @@
-Ly8gZG5kX3J1bGVfbWFuYWdlcl9zZXRfc3luY19waG9uZSBAIDB4YzQyNjAxOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZG5kX3J1bGVfbWFuYWdlcl9zZXRfc3luY19waG9uZSh2b2lkKQoKewogIGZ1bmNfMHgwYzEyNWMzOCgweDJjYjkzNWI0KTsKICByZXR1cm47Cn0KCgo=
+// dnd_rule_manager_set_sync_phone @ 0xc426018  (FUN_0c3a2658)
+
+void dnd_rule_manager_set_sync_phone(void)
+
+{
+  func_0x0c125c38(0x2cb935b4);
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMDQ0NjBjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA0NDYwYyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgY29kZSAqaW5fcjM7CiAgCiAgdVZhcjEgPSAoKmluX3IzKSgpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc04460c  (thumb)
+
+undefined4 FUN_0c04460c(void)
+
+{
+  undefined4 uVar1;
+  code *in_r3;
+  
+  uVar1 = (*in_r3)();
+  return uVar1;
+}
+
+

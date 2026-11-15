@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjNDY5YzIyICAodGh1bWIpCgpib29sIEZVTl8wYzQ2OWMyMih1bmRlZmluZWQ0ICpwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICBieXRlIGJWYXIxOwogIAogIGJWYXIxID0gKihieXRlICopKnBhcmFtXzE7CiAgaWYgKGJWYXIxID09IHBhcmFtXzIpIHsKICAgIEZVTl8wYzQ2OWMxNCgpOwogIH0KICByZXR1cm4gYlZhcjEgPT0gcGFyYW1fMjsKfQoKCg==
+//  @ 0xc469c22  (thumb)
+
+bool FUN_0c469c22(undefined4 *param_1,uint param_2)
+
+{
+  byte bVar1;
+  
+  bVar1 = *(byte *)*param_1;
+  if (bVar1 == param_2) {
+    FUN_0c469c14();
+  }
+  return bVar1 == param_2;
+}
+
+

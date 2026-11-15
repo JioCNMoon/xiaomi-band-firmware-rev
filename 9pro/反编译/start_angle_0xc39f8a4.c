@@ -1,1 +1,9 @@
-Ly8gc3RhcnRfYW5nbGUgQCAweGMzOWY4YTQgICh0aHVtYikKCnZvaWQgc3RhcnRfYW5nbGUodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// start_angle @ 0xc39f8a4  (thumb)
+
+void start_angle(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZ2V0X3Njcl9wcmV2IEAgMHhjN2VmOWI4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnZXRfc2NyX3ByZXYodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MTgpOwogIHJldHVybjsKfQoKCg==
+// get_scr_prev @ 0xc7ef9b8  (FUN_0c3a2658)
+
+void get_scr_prev(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x18);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gdHJpbVJpZ2h0IEAgMHhjNDA3MGM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0cmltUmlnaHQodm9pZCkKCnsKICBmdW5jXzB4MGM0YzhkZTgoKTsKICByZXR1cm47Cn0KCgo=
+// trimRight @ 0xc4070c8  (FUN_0c3a2658)
+
+void trimRight(void)
+
+{
+  func_0x0c4c8de8();
+  return;
+}
+
+

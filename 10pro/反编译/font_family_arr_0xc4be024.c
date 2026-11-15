@@ -1,1 +1,13 @@
-Ly8gZm9udF9mYW1pbHlfYXJyIEAgMHhjNGJlMDI0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBmb250X2ZhbWlseV9hcnIodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja19jID0gMDsKICB1UmFtMjAwZDQ4ZmMgPSBmdW5jXzB4MGMyMjk2NWMoMHgyY2QxMTMwNCwwLCZ1U3RhY2tfYywxLDApOwogIHJldHVybjsKfQoKCg==
+// font_family_arr @ 0xc4be024  (FUN_0c3a2658)
+
+void font_family_arr(void)
+
+{
+  undefined4 uStack_c;
+  
+  uStack_c = 0;
+  uRam200d48fc = func_0x0c22965c(0x2cd11304,0,&uStack_c,1,0);
+  return;
+}
+
+

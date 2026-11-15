@@ -1,1 +1,10 @@
-Ly8gY3JlYXRlX2dhbWVfbW9kZV92aWV3IEAgMHhjOGE3ZTljICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjcmVhdGVfZ2FtZV9tb2RlX3ZpZXcodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDgpOwogIHJldHVybjsKfQoKCg==
+// create_game_mode_view @ 0xc8a7e9c  (FUN_0c3a2658)
+
+void create_game_mode_view(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

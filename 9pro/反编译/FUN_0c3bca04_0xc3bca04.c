@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjM2JjYTA0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiY2EwNCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgZGF0ZU1vbnRoTG93KCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMTAwKSk7CiAgZnVuY18weDBjMWUwYzdjKCZVTktfMGM0NDAwMDkscGFyYW1fMik7CiAgZnVuY18weDBjMWUwYzdjKCZVTktfMGM0NDAxMTkscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3bca04  (thumb)
+
+void FUN_0c3bca04(undefined4 param_1,int param_2)
+
+{
+  dateMonthLow(*(undefined4 *)(param_2 + 100));
+  func_0x0c1e0c7c(&UNK_0c440009,param_2);
+  func_0x0c1e0c7c(&UNK_0c440119,param_2);
+  return;
+}
+
+

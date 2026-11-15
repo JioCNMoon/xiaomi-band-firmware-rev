@@ -1,1 +1,10 @@
-Ly8gY2xvY2tfZXZlbnRidXNfY2IgQCAweGMzOGNmY2UgICh0aHVtYikKCnVuZGVmaW5lZDQgY2xvY2tfZXZlbnRidXNfY2Iodm9pZCkKCnsKICBGVU5fMGMzODJkNWEoKTsKICByZXR1cm4gMDsKfQoKCg==
+// clock_eventbus_cb @ 0xc38cfce  (thumb)
+
+undefined4 clock_eventbus_cb(void)
+
+{
+  FUN_0c382d5a();
+  return 0;
+}
+
+

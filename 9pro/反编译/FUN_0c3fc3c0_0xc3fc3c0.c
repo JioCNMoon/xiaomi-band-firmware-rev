@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjM2ZjM2MwICAodGh1bWIpCgpib29sIEZVTl8wYzNmYzNjMChmbG9hdCBwYXJhbV8xLGZsb2F0IHBhcmFtXzIpCgp7CiAgcGFyYW1fMSA9IHBhcmFtXzEgLSBwYXJhbV8yOwogIGlmIChwYXJhbV8xID09IDAuMCB8fCBwYXJhbV8xIDwgMC4wICE9IE5BTihwYXJhbV8xKSkgewogICAgcGFyYW1fMSA9IC1wYXJhbV8xOwogIH0KICByZXR1cm4gcGFyYW1fMSA8PSAxZS0wNzsKfQoKCg==
+//  @ 0xc3fc3c0  (thumb)
+
+bool FUN_0c3fc3c0(float param_1,float param_2)
+
+{
+  param_1 = param_1 - param_2;
+  if (param_1 == 0.0 || param_1 < 0.0 != NAN(param_1)) {
+    param_1 = -param_1;
+  }
+  return param_1 <= 1e-07;
+}
+
+

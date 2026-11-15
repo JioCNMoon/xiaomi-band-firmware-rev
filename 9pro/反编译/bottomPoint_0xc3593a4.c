@@ -1,1 +1,10 @@
-Ly8gYm90dG9tUG9pbnQgQCAweGMzNTkzYTQgICh0aHVtYikKCnZvaWQgYm90dG9tUG9pbnQodm9pZCkKCnsKICBGVU5fMGMzNThmNDAoKTsKICByZXR1cm47Cn0KCgo=
+// bottomPoint @ 0xc3593a4  (thumb)
+
+void bottomPoint(void)
+
+{
+  FUN_0c358f40();
+  return;
+}
+
+

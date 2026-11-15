@@ -1,1 +1,38 @@
-Ly8gc3luY19kYXRhX3RpbWVvdXRfY2IgQCAweGMxYzEwYWMgICh0aHVtYikKCmludCBzeW5jX2RhdGFfdGltZW91dF9jYih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBjaGFyIGFjU3RhY2tfMjAgWzRdOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIAogIGlWYXIxID0gZnVuY18weDBjMWQ3YmQ0KHBhcmFtXzEscGFyYW1fMiArIDB4MTQsMCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHJldHVybiAwOwogIH0KICBpZiAoKCoodWludCAqKShwYXJhbV8yICsgMHgxYykgJiAxKSA9PSAwKSB7CiAgICBpZiAoKCooaW50ICopKHBhcmFtXzIgKyA4KSAhPSAwKSAmJiAoKihieXRlICopKCooaW50ICopKHBhcmFtXzIgKyA4KSArIDB4MWEpID4+IDYgIT0gMCkpIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBhY1N0YWNrXzIwWzBdID0gJ1wwJzsKICAgIHVTdGFja18xYyA9IHBhcmFtXzE7CiAgICBGVU5fMGMxYzBhZDQocGFyYW1fMiwweDEzLGFjU3RhY2tfMjApOwogICAgaWYgKGFjU3RhY2tfMjBbMF0gIT0gJ1x4MDInKSB7CiAgICAgIGlWYXIxID0gaW50ZXJjb25uZWN0X3N0YXRlX2NsZWFyKHBhcmFtXzIpOwogICAgICB3aGlsZSAoaVZhcjEgPSBpVmFyMSArIC0xLCAtMSA8IGlWYXIxKSB7CiAgICAgICAgaVZhcjIgPSBzeW5jX2RhdGFfdGltZW91dF9jYihwYXJhbV8xLCoodW5kZWZpbmVkNCAqKSgqKihpbnQgKiopKHBhcmFtXzIgKyA4KSArIGlWYXIxICogNCkpOwogICAgICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgICAgICByZXR1cm4gaVZhcjI7CiAgICAgICAgfQogICAgICB9CiAgICAgIGlmIChhY1N0YWNrXzIwWzBdID09ICdcMCcpIHsKICAgICAgICByZXR1cm4gcGFyYW1fMjsKICAgICAgfQogICAgfQogIH0KICByZXR1cm4gMDsKfQoKCg==
+// sync_data_timeout_cb @ 0xc1c10ac  (thumb)
+
+int sync_data_timeout_cb(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  char acStack_20 [4];
+  undefined4 uStack_1c;
+  
+  iVar1 = func_0x0c1d7bd4(param_1,param_2 + 0x14,0);
+  if (iVar1 == 0) {
+    return 0;
+  }
+  if ((*(uint *)(param_2 + 0x1c) & 1) == 0) {
+    if ((*(int *)(param_2 + 8) != 0) && (*(byte *)(*(int *)(param_2 + 8) + 0x1a) >> 6 != 0)) {
+      return 0;
+    }
+    acStack_20[0] = '\0';
+    uStack_1c = param_1;
+    FUN_0c1c0ad4(param_2,0x13,acStack_20);
+    if (acStack_20[0] != '\x02') {
+      iVar1 = interconnect_state_clear(param_2);
+      while (iVar1 = iVar1 + -1, -1 < iVar1) {
+        iVar2 = sync_data_timeout_cb(param_1,*(undefined4 *)(**(int **)(param_2 + 8) + iVar1 * 4));
+        if (iVar2 != 0) {
+          return iVar2;
+        }
+      }
+      if (acStack_20[0] == '\0') {
+        return param_2;
+      }
+    }
+  }
+  return 0;
+}
+
+

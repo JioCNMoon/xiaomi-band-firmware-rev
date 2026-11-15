@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMzlmMTQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5ZjE0NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgc2hvcnQgdW5hZmZfcjU7CiAgCiAgZnVuY18weDBjNDM0Zjc4KHBhcmFtXzEsKGludCl1bmFmZl9yNSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc39f144  (thumb)
+
+void FUN_0c39f144(undefined4 param_1)
+
+{
+  short unaff_r5;
+  
+  func_0x0c434f78(param_1,(int)unaff_r5);
+  return;
+}
+
+

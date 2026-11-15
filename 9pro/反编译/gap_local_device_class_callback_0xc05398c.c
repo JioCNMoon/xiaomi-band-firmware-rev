@@ -1,1 +1,10 @@
-Ly8gZ2FwX2xvY2FsX2RldmljZV9jbGFzc19jYWxsYmFjayBAIDB4YzA1Mzk4YyAgKHRodW1iKQoKdm9pZCBnYXBfbG9jYWxfZGV2aWNlX2NsYXNzX2NhbGxiYWNrKHZvaWQpCgp7CiAgRlVOXzBjMDNjMTQ2KDB4MjAwOTc5NjApOwogIHJldHVybjsKfQoKCg==
+// gap_local_device_class_callback @ 0xc05398c  (thumb)
+
+void gap_local_device_class_callback(void)
+
+{
+  FUN_0c03c146(0x20097960);
+  return;
+}
+
+

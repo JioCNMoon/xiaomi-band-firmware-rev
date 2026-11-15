@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmNkMzZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJjZDM2Yyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IHVuYWZmX3I0OwogIAogIEZVTl8wYzJjY2VmYyhwYXJhbV8xLHVuYWZmX3I0ICsgMHgyNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2cd36c  (thumb)
+
+void FUN_0c2cd36c(undefined4 param_1)
+
+{
+  int unaff_r4;
+  
+  FUN_0c2ccefc(param_1,unaff_r4 + 0x24);
+  return;
+}
+
+

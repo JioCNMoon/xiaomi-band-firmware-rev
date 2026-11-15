@@ -1,1 +1,18 @@
-Ly8gaHgzMjJ4X2kyY19yZWFkYmxvY2tfb2Zmc2V0cyBAIDB4YzZjZDExOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgaHgzMjJ4X2kyY19yZWFkYmxvY2tfb2Zmc2V0cyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gKGludCljUmFtMmNkNTQ4OWM7CiAgdVZhcjEgPSBmdW5jXzB4MGM2Y2Q3MmMoKTsKICBmdW5jXzB4MGMzNmYyMTgoNCwweDJjY2QyOTJiLDB4MmNjZDI5ZTcsaVZhcjIsMHgyY2NkMjkyYix1VmFyMSk7CiAgdVZhcjEgPSBmdW5jXzB4MGMzNmYwNzAoMSwweDE4KTsKICBmdW5jXzB4MGMzNmYyMTgoNCwweDJjY2QyOTJiLDB4MmNjZDJhMDUsaVZhcjIsMHgyY2NkMjkyYix1VmFyMSk7CiAgZnVuY18weDBjNmNkMDUwKHVWYXIxKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// hx322x_i2c_readblock_offsets @ 0xc6cd118  (FUN_0c3a2658)
+
+undefined4 hx322x_i2c_readblock_offsets(void)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  iVar2 = (int)cRam2cd5489c;
+  uVar1 = func_0x0c6cd72c();
+  func_0x0c36f218(4,0x2ccd292b,0x2ccd29e7,iVar2,0x2ccd292b,uVar1);
+  uVar1 = func_0x0c36f070(1,0x18);
+  func_0x0c36f218(4,0x2ccd292b,0x2ccd2a05,iVar2,0x2ccd292b,uVar1);
+  func_0x0c6cd050(uVar1);
+  return uVar1;
+}
+
+

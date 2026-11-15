@@ -1,1 +1,14 @@
-Ly8gY29udHJvbF9idG5fY2xpY2tfaGFuZGxlciBAIDB4YzY2YjRjYSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY29udHJvbF9idG5fY2xpY2tfaGFuZGxlcih1aW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKiA0ICsgMHgyMDBlMGE2MCkgPSBwYXJhbV8yOwogICooY2hhciAqKShwYXJhbV8xICsgMHgyMDBlMGE3YykgPSAoY2hhcilwYXJhbV80OwogIGlmIChwYXJhbV80IDwgcGFyYW1fMSkgewogICAgdVJhbTIwMGUwYWEyID0gKHVzaG9ydCkocGFyYW1fNCA8PCAocGFyYW1fMSAmIDB4ZmYpKSB8IHVSYW0yMDBlMGFhMjsKICB9CiAgcmV0dXJuOwp9CgoK
+// control_btn_click_handler @ 0xc66b4ca  (FUN_0c3a2658)
+
+void control_btn_click_handler(uint param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  *(undefined4 *)(param_1 * 4 + 0x200e0a60) = param_2;
+  *(char *)(param_1 + 0x200e0a7c) = (char)param_4;
+  if (param_4 < param_1) {
+    uRam200e0aa2 = (ushort)(param_4 << (param_1 & 0xff)) | uRam200e0aa2;
+  }
+  return;
+}
+
+

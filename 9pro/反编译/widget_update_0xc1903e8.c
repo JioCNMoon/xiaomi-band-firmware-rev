@@ -1,1 +1,32 @@
-Ly8gd2lkZ2V0X3VwZGF0ZSBAIDB4YzE5MDNlOCAgKHRodW1iKQoKdW5kZWZpbmVkNCB3aWRnZXRfdXBkYXRlKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgYm9vbCBiVmFyNDsKICAKICBpVmFyMSA9IHR2X3dlYXRoZXJfY3JlYXRlKCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHVWYXIzID0gKih1aW50ICopKHBhcmFtXzEgKyA4KTsKICAgIGlmICgodWludCkoKihpbnQgKikocGFyYW1fMSArIDB4YykgKyAqKGludCAqKShwYXJhbV8xICsgNCkpIDw9IHVWYXIzKSB7CiAgICAgIGJWYXI0ID0gdVZhcjMgIT0gMHhmZmZmZmZmZjsKICAgICAgaWYgKGJWYXI0KSB7CiAgICAgICAgdVZhcjMgPSAodVZhcjMgKyAxKSAtICooaW50ICopKHBhcmFtXzEgKyA0KTsKICAgICAgfQogICAgICBpZiAoYlZhcjQpIHsKICAgICAgICAqKHVpbnQgKikocGFyYW1fMSArIDB4YykgPSB1VmFyMzsKICAgICAgfQogICAgfQogICAgdVZhcjIgPSAxOwogICAgKihpbnQgKikocGFyYW1fMSArIDB4YykgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKSArIDE7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAwOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// widget_update @ 0xc1903e8  (thumb)
+
+undefined4 widget_update(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  bool bVar4;
+  
+  iVar1 = tv_weather_create();
+  if (iVar1 == 0) {
+    uVar3 = *(uint *)(param_1 + 8);
+    if ((uint)(*(int *)(param_1 + 0xc) + *(int *)(param_1 + 4)) <= uVar3) {
+      bVar4 = uVar3 != 0xffffffff;
+      if (bVar4) {
+        uVar3 = (uVar3 + 1) - *(int *)(param_1 + 4);
+      }
+      if (bVar4) {
+        *(uint *)(param_1 + 0xc) = uVar3;
+      }
+    }
+    uVar2 = 1;
+    *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 1;
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

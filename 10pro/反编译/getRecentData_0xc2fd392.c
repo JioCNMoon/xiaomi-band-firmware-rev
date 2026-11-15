@@ -1,1 +1,21 @@
-Ly8gZ2V0UmVjZW50RGF0YSBAIDB4YzJmZDM5MiAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgZ2V0UmVjZW50RGF0YSh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCBpbl9yMzsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzc1YmFhYygpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICByZXR1cm4gMDsKICB9CiAgaVZhcjIgPSBmdW5jXzB4MGMzMDQyYTQoMyk7CiAgaWYgKGlWYXIyICE9IDApIHsKICAgIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNTViY2MsMHgyY2NmZjkyOCxpVmFyMSxpbl9yMyk7CiAgfQogIHJldHVybiAxOwp9CgoK
+// getRecentData @ 0xc2fd392  (FUN_0c3a2658)
+
+undefined4 getRecentData(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 in_r3;
+  
+  iVar1 = func_0x0c75baac();
+  if (iVar1 == 0) {
+    return 0;
+  }
+  iVar2 = func_0x0c3042a4(3);
+  if (iVar2 != 0) {
+    func_0x0c130d20(3,0x2cb55bcc,0x2ccff928,iVar1,in_r3);
+  }
+  return 1;
+}
+
+

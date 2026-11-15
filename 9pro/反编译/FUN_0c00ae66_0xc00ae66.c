@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMDBhZTY2ICAodGh1bWIpCgpib29sIEZVTl8wYzAwYWU2Nih1aW50IHBhcmFtXzEpCgp7CiAgYm9vbCBpbl9aUjsKICBib29sIGluX0NZOwogIAogIGlmICghaW5fQ1kgfHwgaW5fWlIpIHsKICAgIGZ1bmNfMHgwYzAwYjE0YygpOwogICAgdVJhbTIwMDgyYmVjID0gdVJhbTIwMDgyYmVjICYgfigxIDw8IChwYXJhbV8xICYgMHhmZikpOwogICAgZnVuY18weDBjMDBiMTVhKCk7CiAgfQogIHJldHVybiBpbl9DWSAmJiAhaW5fWlI7Cn0KCgo=
+//  @ 0xc00ae66  (thumb)
+
+bool FUN_0c00ae66(uint param_1)
+
+{
+  bool in_ZR;
+  bool in_CY;
+  
+  if (!in_CY || in_ZR) {
+    func_0x0c00b14c();
+    uRam20082bec = uRam20082bec & ~(1 << (param_1 & 0xff));
+    func_0x0c00b15a();
+  }
+  return in_CY && !in_ZR;
+}
+
+

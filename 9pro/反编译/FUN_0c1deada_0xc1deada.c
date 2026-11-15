@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMWRlYWRhICAodGh1bWIpCgp2b2lkIEZVTl8wYzFkZWFkYShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICAqKHNob3J0ICopKHBhcmFtXzEgKyAweDI4KSA9CiAgICAgICAoc2hvcnQpcGFyYW1fMiAtCiAgICAgICAoc2hvcnQpKHBhcmFtXzIgLyAoaW50KSooc2hvcnQgKikocGFyYW1fMSArIDB4MmMpKSAqICooc2hvcnQgKikocGFyYW1fMSArIDB4MmMpOwogIGZ1bmNfMHgwYzFiYjM4YSgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc1deada  (thumb)
+
+void FUN_0c1deada(int param_1,int param_2)
+
+{
+  *(short *)(param_1 + 0x28) =
+       (short)param_2 -
+       (short)(param_2 / (int)*(short *)(param_1 + 0x2c)) * *(short *)(param_1 + 0x2c);
+  func_0x0c1bb38a();
+  return;
+}
+
+

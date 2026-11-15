@@ -1,1 +1,17 @@
-Ly8gX19taXdlYXJfc2VuZF9jYiBAIDB4YzRlNGYyYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgX19taXdlYXJfc2VuZF9jYih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMSAqcGFyYW1fMikKCnsKICBmdW5jXzB4MGM0YzkxODgocGFyYW1fMSwqcGFyYW1fMiwoaW50KSooc2hvcnQgKikocGFyYW1fMiArIDQpLChpbnQpKihzaG9ydCAqKShwYXJhbV8yICsgNikpOwogIGlmICgqKGludCAqKShwYXJhbV8yICsgMHhjKSAhPSAwKSB7CiAgICBmdW5jXzB4MGM0Yzg0MjAocGFyYW1fMSk7CiAgfQogIGlmICgqKGludCAqKShwYXJhbV8yICsgMHgxMCkgPT0gMCkgewogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGM0YzgwZTgocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// __miwear_send_cb @ 0xc4e4f2c  (FUN_0c3a2658)
+
+void __miwear_send_cb(undefined4 param_1,undefined1 *param_2)
+
+{
+  func_0x0c4c9188(param_1,*param_2,(int)*(short *)(param_2 + 4),(int)*(short *)(param_2 + 6));
+  if (*(int *)(param_2 + 0xc) != 0) {
+    func_0x0c4c8420(param_1);
+  }
+  if (*(int *)(param_2 + 0x10) == 0) {
+    return;
+  }
+  func_0x0c4c80e8(param_1);
+  return;
+}
+
+

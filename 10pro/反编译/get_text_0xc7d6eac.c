@@ -1,1 +1,10 @@
-Ly8gZ2V0X3RleHQgQCAweGM3ZDZlYWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldF90ZXh0KHZvaWQpCgp7CiAgZnVuY18weDBjMjBmYjQ0KCk7CiAgcmV0dXJuOwp9CgoK
+// get_text @ 0xc7d6eac  (FUN_0c3a2658)
+
+void get_text(void)
+
+{
+  func_0x0c20fb44();
+  return;
+}
+
+

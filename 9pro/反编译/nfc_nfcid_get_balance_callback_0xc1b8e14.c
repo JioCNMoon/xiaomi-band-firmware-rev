@@ -1,1 +1,10 @@
-Ly8gbmZjX25mY2lkX2dldF9iYWxhbmNlX2NhbGxiYWNrIEAgMHhjMWI4ZTE0ICAodGh1bWIpCgp2b2lkIG5mY19uZmNpZF9nZXRfYmFsYW5jZV9jYWxsYmFjayhpbnQgKnBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgyOCkpKCk7CiAgcmV0dXJuOwp9CgoK
+// nfc_nfcid_get_balance_callback @ 0xc1b8e14  (thumb)
+
+void nfc_nfcid_get_balance_callback(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x28))();
+  return;
+}
+
+

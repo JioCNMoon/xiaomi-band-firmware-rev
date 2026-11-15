@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGE0MzVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzRhNDM1Yyh2b2lkKQoKewogIHVSYW1kMDcwMjAwNCA9IDE7CiAgZnVuY18weDBjNDM0N2IwKDB4MTApOwogIHVSYW1kMDcwMjAwMCA9IDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4a435c  (thumb)
+
+void FUN_0c4a435c(void)
+
+{
+  uRamd0702004 = 1;
+  func_0x0c4347b0(0x10);
+  uRamd0702000 = 0;
+  return;
+}
+
+

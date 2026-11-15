@@ -1,1 +1,42 @@
-Ly8gZ2V0X2FsZ29faWQgQCAweGMxYWJkZjIgIChGVU5fMGMzYTI2NTgpCgppbnQgZ2V0X2FsZ29faWQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1aW50ICpwYXJhbV8zLGJ5dGUgKnBhcmFtXzQpCgp7CiAgYnl0ZSBiVmFyMTsKICB1c2hvcnQgdVZhcjI7CiAgdWludDMgdVZhcjM7CiAgaW50IGlWYXI0OwogIGJ5dGUgKnBiU3RhY2tfMWM7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMTg7CiAgYnl0ZSAqcGJTdGFja18xNDsKICAKICB1U3RhY2tfMTggPSBTVUI0MShwYXJhbV80LDApOwogIHBiU3RhY2tfMWMgPSBwYXJhbV80OwogIHBiU3RhY2tfMTQgPSBwYXJhbV80OwogIGlWYXI0ID0gRlVOXzBjMTgzNzQ0KHBhcmFtXzEscGFyYW1fMiwmcGJTdGFja18xYyk7CiAgaWYgKGlWYXI0ICE9IDApIHsKICAgIHJldHVybiBpVmFyNCArIC0weDI1MDA7CiAgfQogIGlmIChwYlN0YWNrXzFjICE9IChieXRlICopMHgwKSB7CiAgICAqcGFyYW1fMyA9IDA7CiAgICBiVmFyMSA9ICpwYlN0YWNrXzE0OwogICAgKnBhcmFtXzMgPSAodWludCliVmFyMTsKICAgIGlmIChwYlN0YWNrXzFjICE9IChieXRlICopMHgxKSB7CiAgICAgIHVWYXIyID0gQ09OQ0FUMTEocGJTdGFja18xNFsxXSxiVmFyMSk7CiAgICAgICpwYXJhbV8zID0gKHVpbnQpdVZhcjI7CiAgICAgIGlmIChwYlN0YWNrXzFjICE9IChieXRlICopMHgyKSB7CiAgICAgICAgdVZhcjMgPSBDT05DQVQxMihwYlN0YWNrXzE0WzJdLHVWYXIyKTsKICAgICAgICAqcGFyYW1fMyA9ICh1aW50KXVWYXIzOwogICAgICAgIGlmIChwYlN0YWNrXzFjICE9IChieXRlICopMHgzKSB7CiAgICAgICAgICAqcGFyYW1fMyA9IENPTkNBVDEzKHBiU3RhY2tfMTRbM10sdVZhcjMpOwogICAgICAgIH0KICAgICAgfQogICAgfQogICAgcmV0dXJuIDA7CiAgfQogICpwYXJhbV8zID0gMDsKICByZXR1cm4gMDsKfQoKCg==
+// get_algo_id @ 0xc1abdf2  (FUN_0c3a2658)
+
+int get_algo_id(undefined4 param_1,undefined4 param_2,uint *param_3,byte *param_4)
+
+{
+  byte bVar1;
+  ushort uVar2;
+  uint3 uVar3;
+  int iVar4;
+  byte *pbStack_1c;
+  undefined1 uStack_18;
+  byte *pbStack_14;
+  
+  uStack_18 = SUB41(param_4,0);
+  pbStack_1c = param_4;
+  pbStack_14 = param_4;
+  iVar4 = FUN_0c183744(param_1,param_2,&pbStack_1c);
+  if (iVar4 != 0) {
+    return iVar4 + -0x2500;
+  }
+  if (pbStack_1c != (byte *)0x0) {
+    *param_3 = 0;
+    bVar1 = *pbStack_14;
+    *param_3 = (uint)bVar1;
+    if (pbStack_1c != (byte *)0x1) {
+      uVar2 = CONCAT11(pbStack_14[1],bVar1);
+      *param_3 = (uint)uVar2;
+      if (pbStack_1c != (byte *)0x2) {
+        uVar3 = CONCAT12(pbStack_14[2],uVar2);
+        *param_3 = (uint)uVar3;
+        if (pbStack_1c != (byte *)0x3) {
+          *param_3 = CONCAT13(pbStack_14[3],uVar3);
+        }
+      }
+    }
+    return 0;
+  }
+  *param_3 = 0;
+  return 0;
+}
+
+

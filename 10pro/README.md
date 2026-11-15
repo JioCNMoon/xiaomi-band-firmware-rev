@@ -1,1 +1,190 @@
-IyDlsI/nsbPmiYvnjq8gMTAgUHJv77yIcDY3Y27vvInlm7rku7bpgIblkJHliIbmnpAgdjIKCj4gKirmnKzmrKHmmK/ph43lgZrniYgqKuOAguS4iuS4gOeJiOWtmOWcqOS4gOS4quiHtOWRveeahCBFTEYg5p6E6YCg6ZSZ6K+v77yM5a+86Ie05YWo6YOoIDEwLDUyMCDkuKrlh73mlbDnmoTlj43nvJbor5HlhoXlrrnmlbTkvZPplJnkvY3jgIIKPiDmnKzniYjlt7Lkv67lpI3vvIzlubblkIzml7blgZrkuoYgNiDpobnotKjph4/mlLnov5vjgILor6bop4Ei5LiJ44CB5LiK5LiA54mI5Li65LuA5LmI6LSo6YeP5beuIuOAggoKLSAqKuWbuuS7tioq77yaYG1pd2Vhci53YXRjaC5wNjdjbl92My4xMDEuMDQzX2Z1bGxfYTRjZTg1NjQuYmluYO+8iDkwLjdNQiBPVEHvvIkKLSAqKueJiOacrCoq77yaMy4xMDEuMDQzCi0gKirmnb/lj7cqKu+8mnA2N2Nu77yI5omL546vIDEwIFByb++8iQotICoqU29DKirvvJpCRVMgQkVTVDE1MDMgLyBCRVMyNzAwaU1QCi0gKipSVE9TKirvvJpOdXR0WCAxMi54ICsgTFZHTCB2OQotICoq5Y+N57yW6K+R5Ye95pWwKirvvJoxMCw0NTQg5Liq77yI5ZCrIDUsNDA0IOS4quW3suaBouWkjeespuWPt+WQje+8iQoKLS0tCgojIyDkuIDjgIHlm7rku7bnu5PmnoQKCjkwLjdNQiDnmoQgT1RBIOWMhemHjOaYr+WkmuS4quWtkOWMhe+8mgoKfCDmlofku7YgfCDlpKflsI8gfCDor7TmmI4gfAp8LS0tfC0tLXwtLS18CnwgYHZlbGFfYXAuYmluYCB8ICoqMTMuOE1CKiogfCAqKuS4u+W6lOeUqOWbuuS7tu+8iOacrOasoemAhuWQkeWvueixoe+8iSoqIHwKfCBgdmVsYV9ibDIuYmluYCB8IOKAlCB8IOS6jOe6pyBib290bG9hZGVyIHwKfCBgdmVsYV9vdGEuYmluYCB8IOKAlCB8IE9UQSDljYfnuqflmaggfAp8IGB2ZWxhX3Jlc291cmNlLmJpbmAgfCAxNzFNQiB8IOi1hOa6kOWMhe+8iOWtl+S9ky/lm77niYcv6KGo55uY77yJIHwKCiMjIyB2ZWxhX2FwLmJpbiDlhoXpg6gKCmBgYAoweDAwICBGRiBGRiBGRiBGRiAgICAgICAgQkVTIGJvb3QgaGVhZGVyIG1hZ2ljCjB4MDQgIGxvYWRfc2l6ZQoweDA4ICBlbnRyeSA9IDAKMHgwQyAgYm9vdF9zcAoweDEwICDku6PnoIHotbflp4sKMHhDMCAg5a2X6Z2i6YePIDB4MUNDMDAwMTUg4oaSIOWFpeWPoyAweDFDQzAwMDE0CmBgYAoKKirln7rlnYAgPSBgMHgxQ0MwMDAwMGAqKu+8iFBTUkFNX1gg5Yy677yJ44CCCgrmrrXliJLliIbvvIjmjIkgQVNDSUkg5a+G5bqm6Ieq5Yqo6K+G5Yir77yJ77yaCgp8IOautSB8IOWcsOWdgOiMg+WbtCB8IOWkp+WwjyB8IOivtOaYjiB8CnwtLS18LS0tfC0tLXwtLS18CnwgYC50ZXh0YCB8IGAweDBDMDAwMDEwYCDigJMgYDB4MENBMDEwMDBgIHwgMTAuME1CIHwg5Luj56CBIHwKfCBgLmRhdGFgIHwgYDB4MENBMDEwMDBgIOKAkyBgMHgwQ0E2MjAwMGAgfCAzOTZLQiB8IOaVsOaNru+8iOWQqyA2NCDkuKrlh73mlbDmjIfpkojooajvvIkgfAp8IGAucm9kYXRhYCB8IGAweDBDQTYyMDAwYCDigJMgYDB4MENEMjgxOTBgIHwgMi44TUIgfCDlrZfnrKbkuLLluLjph4/vvIhBU0NJSSDlr4bluqYgOTAlK++8iSB8CgotLS0KCiMjIOS6jOOAgemAhuWQkea1geeoiwoKMS4gKirliaXlo7MqKu+8muS7jiA5MC43TUIgT1RBIOmHjOWPluWHuiBgdmVsYV9hcC5iaW5g77yIMTMuOE1C77yJCjIuICoq5Ye95pWw5Y+R546wKirvvJpwcm9sb2d1ZSDmiavmj48gKyBCTCDnm67moIcgKyDlrZfpnaLph4/msaDmjIfpkogg4oaSIDEwLDUwNCDkuKoKMy4gKirnrKblj7fmgaLlpI0qKu+8muS7jiBgLnJvZGF0YWAg5o+Q5Y+W5qCH6K+G56ym77yM5oyJ6L+e57ut5Z2X5pig5bCE5YiwIGAudGV4dGAg6aG65bqPIOKGkiA5LDI1MSDkuKoKNC4gKirlh73mlbDkvZPpooTorqHnrpcqKu+8mmNhcHN0b25lIOmAkuW9kuaOp+WItua1gemBjeWOhu+8iOS4jei3n+majyBCTO+8iQo1LiAqKuaehOmAoCBFTEYqKu+8muS4ieautSBzZWN0aW9uICsg5a6M5pW0IGAuc3ltdGFiYO+8iDEwLDUwNCDmnaHvvIkKNi4gKipHaGlkcmEg5Y+N57yW6K+RKirvvJrliIbmibkgMTUwMCDkuKrvvIzmr4/mibkgMiDliIbpkp8KCi0tLQoKIyMg5LiJ44CB5LiK5LiA54mI5Li65LuA5LmI6LSo6YeP5beu77yI5pys5qyh5L+u5aSN5riF5Y2V77yJCgojIyMg6Ie05ZG9IGJ1Z++8mkVMRiBgcF9vZmZzZXQgPSAwYCDlr7zoh7QgODQg5a2X6IqC6ZSZ5L2NCgrkuIrkuIDniYjmnoTpgKAgRUxGIOaXtu+8jHByb2dyYW0gaGVhZGVyIOWGmeaIkO+8mgoKYGBgcHl0aG9uCnBoZHIucF9vZmZzZXQgPSAwICAgICAgICAjIOKGkCDplJkKcGhkci5wX3ZhZGRyICA9IDB4MEMwMDAwMDAKcGhkci5maWxlc3ogICA9IGxlbihiaW4pCmBgYAoK5ZCO5p6c77yaR2hpZHJhIOiupOS4uuWcsOWdgCBgMHgwQzAwMDAwMGAg5a+55bqUKirmlofku7blgY/np7sgMCoq77yM6ICM5paH5Lu25YGP56e7IDAg5pivICoqRUxGIGhlYWRlciDmnKzouqsqKu+8iDUyIOWtl+iKgu+8iQorIHByb2dyYW0gaGVhZGVy77yIMzIg5a2X6IqC77yJPSAqKjg0IOWtl+iKgioq44CCCgrkuo7mmK/mlbTkuKrplZzlg4/lhoXlrrnlnKggR2hpZHJhIOecvOmHjOWQkeWQjumUmeS6hiA4NCDlrZfoioIgPSAqKjQyIOadoSBUaHVtYiDmjIfku6QqKuOAggrmiYDmnInlh73mlbDlj43nvJbor5Hlh7rmnaXpg73mmK8i6ZqU5aOB5Ye95pWwIuaIliLlh73mlbDkuK3pl7Qi55qE5oyH5Luk44CCCgoqKuivgeaNrioq77yI5ZCM5LiA5Zyw5Z2AIGAweDBDMDQ5MURDYO+8ie+8mgoKYGBgCuecn+WunuWbuuS7tjogIDgwIGI1IDgyIGIwIDBhIDQ2IDAwIGFmIDQ5IDIxIGZmIGY3IDlkIGZjCiAgICAgICAgICAgcHVzaCB7cjcsbHJ9OyBzdWIgc3AsIzg7IG1vdiByMixyMTsgYWRkIHI3LHNwLCMwOyBtb3ZzIHIxLCMweDQ5OyBibCAuLi4K5penIEVMRjogICAgM2UgMjEgZmYgZjcgY2IgZmMgMDggMzcgYmQgNDYKICAgICAgICAgICBtb3ZzIHIxLCMweDNlOyBibCAuLi4gICAgICAgIOKGkCDlrozlhajmmK/lj6bkuIDmrrXku6PnoIEKYGBgCgrpqozor4HvvJpgRUxGWzg0Ol0gPT0gQklOYCDlrozlhajnm7jnrYkg4oCU4oCUIOmTgeivgeOAggoKKirkv67lpI0qKu+8mmBwX29mZnNldCA9IDg0YOOAguS/ruWkjeWQjiBgRUxGWzg0ICsgKGFkZHIgLSB2YmFzZSldID09IEJJTlthZGRyIC0gYmFzZV1gIOmAkOWtl+iKguebuOetieOAggoKIyMjIOWFtuS9mSA2IOmhueaUuei/mwoKfCAjIHwg6Zeu6aKYIHwg5pys5qyh5aSE55CGIHwKfC0tLXwtLS18LS0tfAp8IDEgfCDlrZfnrKbkuLLluLjph4/ooqvlvZPmjIfku6Tlj43msYfnvJYgfCDliJLliIYgYC50ZXh0YC9gLmRhdGFgL2Aucm9kYXRhYO+8jGAucm9kYXRhYCDlj6ror7vkuI3miafooYwgfAp8IDIgfCBgZV9zaHN0cm5keGAg5YaZ6ZSZIOKGkiBHaGlkcmEg5oqlIGBJbnZhbGlkIGJsb2NrIG5hbWVgIOaLkue7neWvvOWFpSB8IOS/ruato+S4uiBgLnNoc3RydGFiYCDnmoTlrp7pmYUgc2VjdGlvbiDntKLlvJUgfAp8IDMgfCDosIPnlKjnm67moIfmmL7npLogYGZ1bmNfMHgwYzAwMjFkMGAgfCBFTEYg5YaZ5YWlIDEwLDUwNCDmnaEgYC5zeW10YWJg77yIYEdMT0JBTCBGVU5DYO+8jGBzdF92YWx1ZWAgYml0MD0xIOihqOekuiBUaHVtYu+8iSB8CnwgNCB8IOWHveaVsOWQjeaYryBDU1Mg6aKc6Imy5ZCN77yIYHNpbHZlcmAvYGxpZ2h0c3RlZWxibHVlYO+8ieaIluWNj+iuruWQje+8iGBVTklYYC9gVENQYO+8iSB8IOWinuWKoOWQjeWtl+WQiOazleaAp+i/h+a7pO+8muWFqOWwj+WGmeaXoOS4i+WIkue6v+OAgee6r+WNleivjeOAgeW3suefpeW4uOmHj+ivjSDihpIg5pS55Li6IGBGVU5feHh4eHh4eHhg77yINSwwNTAg5Liq6KKr5pS55ZCN77yJIHwKfCA1IHwg6Lez6L2s6KGo6aG56KKr5b2T5Ye95pWwIHwg5YmU6Zmk6LW35aeL5oyH5Luk5Li6IGBsZHIudyBwYyxbcGMsIy0wXWAg55qE6aG5IHwKfCA2IHwg5Ye95pWw5L2T5LiN5a6M5pW077yI57y65Y+C5pWwL+WxgOmDqOWPmOmHj++8iSB8IOmAkuW9kuaOp+WItua1gemBjeWOhueul+WujOaVtOWHveaVsOS9k++8jOiAjOmdnuWPquWPlui1t+Wni+WHoOadoSB8CgotLS0KCiMjIOWbm+OAgeebruW9leivtOaYjgoKYGBgCjEwcHJvLWZpcm13YXJlLXJldi8K4pSc4pSA4pSAIFJFQURNRS5tZCAgICAgICAgICAgICAgICAgICAg4oaQIOacrOaWhwrilJzilIDilIAg5Y+N57yW6K+RLwrilIIgICDilJzilIDilIAgZGVjb21waWxlZC8gICAgICAgICAgICAgIOKGkCAxMCw0NTQg5LiqIC5jIOS8quS7o+eggQrilIIgICDilJTilIDilIAgZnVuY3Rpb25zLmNzdiAgICAgICAgICAgIOKGkCDntKLlvJXvvJphZGRyLG5hbWUsZmlsZQrilJzilIDilIAg5Zyw5Z2A6KGoLwrilIIgICDilJzilIDilIAgQUxMX3N5bWJvbHNfbWVyZ2VkLnRzdiAgIOKGkCAxMCw1MDUg5p2h56ym5Y+377yIYWRkcixuYW1lLHNvdXJjZSxjb25maWRlbmNl77yJCuKUgiAgIOKUlOKUgOKUgCBUQVJHRVRfYWRkcmVzc2VzX2ZpbmFsLnRzdiDihpAgMjUg5Liq5YWz6ZSu55uu5qCH77yIMjAgT0sgLyA1IE1JU1PvvIkK4pSU4pSA4pSAIOiEmuacrC8KICAgIOKUnOKUgOKUgCBta2VsZjIucHkgICAgICAgICAgICAgICAg4oaQIOaehOmAoOW4piAuc3ltdGFiIOeahCBFTEYzMu+8iOS/ruWkjSBwX29mZnNldO+8iQogICAg4pSc4pSA4pSAIGZ1bmNfYm9keS5weSAgICAgICAgICAgICDihpAg6YCS5b2S5o6n5Yi25rWB566X5Ye95pWw5L2TCiAgICDilJzilIDilIAgRGVjb21wLmphdmEgICAgICAgICAgICAgIOKGkCBHaGlkcmEg5om56YeP5Y+N57yW6K+RCiAgICDilJTilIDilIAgLi4u77yI5YW25L2Z5o6i57Si6ISa5pys77yJCmBgYAoKLS0tCgojIyDkupTjgIHlt7Lnoa7orqTnmoTlhbPplK7lnLDlnYAKCnwg5Zyw5Z2AIHwg5ZCN56ewIHwg54q25oCBIHwKfC0tLXwtLS18LS0tfAp8IGAweDBDMkVBODU0YCB8IGBhcHBfbGlzdF9jcmVhdGVgIHwg4pyTIOmqjOivgSB8CnwgYDB4MEM3REMyRjBgIHwgYGFwcF93aWRnZXRfbGlzdF9jcmVhdGVgIHwg4pyTIOmqjOivgSB8CnwgYDB4MEMwNDg1MDJgIHwgYGFwcF9jb250cm9sX3BhZ2VfY3JlYXRlYCB8IOKckyDpqozor4EgfAp8IGAweDBDN0REQjQ0YCB8IGB0aWxldmlld19zbmFwX21haW5fb25fY3JlYXRlYCB8IOKckyDpqozor4EgfAp8IGAweDBDNDFCRUI4YCB8IGBtaXdlYXJfYmx1ZXRvb3RoX2FwX2luaXRgIHwg4pyTIOmqjOivgSB8CnwgYDB4MEMwNDkxNENgIHwgYGJ0X3NhbF9nYXR0X3NlcnZlcl9hZGRfZWxlbWVudHNgIHwg4pyTIOmqjOivgSB8CnwgYDB4MEMwNDkxQjRgIHwgYGJ0X3NhbF9oaWRfZGV2aWNlX3NlbmRfcmVwb3J0YCB8IOKckyDpqozor4EgfAp8IGAweDBDMEUyRTI4YCB8IGBpbnNtb2RgIHwg4pyTIOmqjOivgSB8CnwgYDB4MEM1QzI1QkNgIHwgYGxzbW9kYCB8IOKckyDpqozor4EgfAp8IGAweDBDMDdBQjQ4YCB8IGBuc2hfc2Vzc2lvbmAgfCDinJMg6aqM6K+BIHwKfCBgMHgwQzc5RTgyQWAgfCBgbnNoX2NhdGZhaWxlYCB8IOKckyDpqozor4EgfAp8IGAweDBDNTY5MEZDYCB8IGBsdWFvcGVuX21pd2VhcmAgfCDinJMg6aqM6K+BIHwKfCBgMHgwQzU2OTM5MGAgfCBgbHVhb3Blbl9zY3JlZW5gIHwg4pyTIOmqjOivgSB8CnwgYDB4MEM1NjkzRThgIHwgYGx1YW9wZW5fbmF2aWdhdG9yYCB8IOKckyDpqozor4EgfAp8IGAweDBDNTY5NUM4YCB8IGBsdWFvcGVuX3ZpYnJhdG9yYCB8IOKckyDpqozor4EgfAp8IGAweDBDNTY5MDAwYCB8IGBtaXdlYXJfbHVhX3J1bmAgfCDinJMg6aqM6K+BIHwKfCBgMHgwQzJFQTlDOGAgfCBgYTJkcF9zdGF0ZWAgfCDinJMg6aqM6K+BIHwKfCBgMHgwQzMzRDYzOGAgfCBgcXVpY2thcHBfdW5pbnN0YWxsYCB8IOKckyDpqozor4EgfAp8IGAweDBDMzNEQTNDYCB8IGBycGtfaW5zdGFsbF9yZXN1bHRfY2FsbGJhY2tgIHwg4pyTIOmqjOivgSB8CnwgYDB4MEM2MThEMjBgIHwgYGFwcF9mbGFzaF9yZWdpc3Rlcl9tb2R1bGVgIHwg4pyTIOmqjOivgSB8CgpgbnNoX21haW5gIOacquaJvuWIsCDigJTigJQg5Yik5a6a5Li66ZO+5o6l5pyf6KKrIExUTy/lhoXogZTmtojpmaTjgILkvp3mja7vvJoKYC5yb2RhdGFgIOmHjCBgbnNoX21haW5gIOWtl+espuS4sue0p+mCuyBgIi4uLy4uL251dHR4L3NjaGVkL2luaXQvbnhfYnJpbmd1cC5jImDvvIzmmK/lraTnq4vnrKblj7fvvJsKMTMg5LiqIGBuc2hfc2Vzc2lvbmAg6LCD55So54K56YCQ5LiA5Y+N5rGH57yW77yM5YWo6YOo5LygIHNlc3Npb24g57uT5p6E5oyH6ZKI77yM5peg5LiA56ym5ZCIIGBuc2hfbWFpbmAg5b2i5oCB44CCCuWunumZheWFpeWPo+aYryBgbnNoX2NvbnNvbGVtYWluYO+8iOWbuuS7tuWQqyBgIkVSUk9SOiBuc2hfY29uc29sZW1haW4oKSByZXR1cm5lZDogJWQiYO+8ieOAggoKLS0tCgojIyDlha3jgIHlt7Lnn6XpmZDliLYKCjEuICoq5a2X56ym5Liy5Lqk5Y+J5byV55So5peg5rOV6YeN5bu6KirjgIIxMCBQcm8g5pivIFBJQyDku6PnoIHvvIzlrZfnrKbkuLLotbAgR09U77yIUkFN77yJ77yM6L+Q6KGM5pyf6YeN5a6a5L2N44CCCiAgIOWunua1i++8mmAucm9kYXRhYCDph4znmoQgYCJDT05CSU5FImAvYCJOdXR0WCJgL2AiIyNCQVNFIyMiYCDnrYnlrZfnrKbkuLLlnLDlnYDvvIzkvZzkuLogNCDlrZfoioLlrZfpnaLph4/lh7rnjrAgKiowIOasoSoq44CCCiAgIOKGkiDkvKrku6PnoIHph4znnIvkuI3liLDlrZfnrKbkuLLluLjph4/vvIzov5nmmK8gQkVTIOW5s+WPsOeJueaAp+OAggoKMi4gKirnrKblj7fooajmnInplJnphY0qKuOAgjEwIFBybyDnmoQgYC5yb2RhdGFgIOagh+ivhuespumhuuW6j+S4jiBgLnRleHRgIOmhuuW6j+WBj+W3rui+g+Wkp++8iExUTyDph43mjpLvvInvvIwKICAg5ZCv5Y+R5byP6YWN5a+55YeG56Gu546H5L2O5LqOIDkgUHJv44CC5bey6L+H5ruk5o6J5piO5pi+6ZSZ6K+v55qE77yIQ1NTIOminOiJsuWQjS/ljY/orq7lkI3vvInvvIwKICAg5L2G5L+d55WZ55qEIDUsNDA0IOS4quWQjeWtl+S7jeWPr+iDveacieivr+OAgioq5Lul5Zyw5Z2A5Li65YeGKirjgIIKCjMuICoqYG5zaF9tYWluYCDnvLrlpLEqKu+8iOingeS4iu+8ieOAggoKNC4gKirotYTmupDljIUgYHZlbGFfcmVzb3VyY2UuYmluYO+8iDE3MU1C77yJ5pyq6Kej5p6QKirjgILmoLzlvI/nlpHkvLzliqDlr4bmiJboh6rlrprkuYnljovnvKnjgIIKCi0tLQoKIyMg5LiD44CB5aSN546w5q2l6aqkCgpgYGBiYXNoCnBpcDMgaW5zdGFsbCBjYXBzdG9uZQojIEdoaWRyYSAxMS4zLjIgKyBKREsgMjEKCiMgMS4g5LuOIE9UQSDmj5Dlj5YgdmVsYV9hcC5iaW4KIyAyLiDlh73mlbDlj5HnjrDvvIhwcm9sb2d1ZSArIEJMICsg5a2X6Z2i6YeP5oyH6ZKI77yJCiMgMy4g56ym5Y+35oGi5aSNCiMgNC4g566X5Ye95pWw5L2TOiBweXRob24zIGZ1bmNfYm9keS5weSAuLi4KIyA1LiDmnoTpgKAgRUxGOiBweXRob24zIG1rZWxmMi5weSAuLi4gICDihpAg5YWz6ZSuOiBwX29mZnNldD04NCwgZV9zaHN0cm5keCDmraPnoa4KIyA2LiDliIbmibnlj43nvJbor5E6CmFuYWx5emVIZWFkbGVzcyA8cHJvaj4gPG5hbWU+IC1pbXBvcnQgdmVsYV9hcC5lbGYgLW5vYW5hbHlzaXMgXAogIC1zY3JpcHRQYXRoIOiEmuacrCAtcG9zdFNjcmlwdCBEZWNvbXAuamF2YSBib2RpZXNfMDAwMC5qc29uIG91dC8KYGBgCgotLS0KCirliIbmnpDml6XmnJ/vvJoyMDI2LTExLTE1Kgo=
+# 小米手环 10 Pro（p67cn）固件逆向分析 v2
+
+> **本次是重做版**。上一版存在一个致命的 ELF 构造错误，导致全部 10,520 个函数的反编译内容整体错位。
+> 本版已修复，并同时做了 6 项质量改进。详见"三、上一版为什么质量差"。
+
+- **固件**：`miwear.watch.p67cn_v3.101.043_full_a4ce8564.bin`（90.7MB OTA）
+- **版本**：3.101.043
+- **板号**：p67cn（手环 10 Pro）
+- **SoC**：BES BEST1503 / BES2700iMP
+- **RTOS**：NuttX 12.x + LVGL v9
+- **反编译函数**：10,454 个（含 5,404 个已恢复符号名）
+
+---
+
+## 一、固件结构
+
+90.7MB 的 OTA 包里是多个子包：
+
+| 文件 | 大小 | 说明 |
+|---|---|---|
+| `vela_ap.bin` | **13.8MB** | **主应用固件（本次逆向对象）** |
+| `vela_bl2.bin` | — | 二级 bootloader |
+| `vela_ota.bin` | — | OTA 升级器 |
+| `vela_resource.bin` | 171MB | 资源包（字体/图片/表盘） |
+
+### vela_ap.bin 内部
+
+```
+0x00  FF FF FF FF        BES boot header magic
+0x04  load_size
+0x08  entry = 0
+0x0C  boot_sp
+0x10  代码起始
+0xC0  字面量 0x1CC00015 → 入口 0x1CC00014
+```
+
+**基址 = `0x1CC00000`**（PSRAM_X 区）。
+
+段划分（按 ASCII 密度自动识别）：
+
+| 段 | 地址范围 | 大小 | 说明 |
+|---|---|---|---|
+| `.text` | `0x0C000010` – `0x0CA01000` | 10.0MB | 代码 |
+| `.data` | `0x0CA01000` – `0x0CA62000` | 396KB | 数据（含 64 个函数指针表） |
+| `.rodata` | `0x0CA62000` – `0x0CD28190` | 2.8MB | 字符串常量（ASCII 密度 90%+） |
+
+---
+
+## 二、逆向流程
+
+1. **剥壳**：从 90.7MB OTA 里取出 `vela_ap.bin`（13.8MB）
+2. **函数发现**：prologue 扫描 + BL 目标 + 字面量池指针 → 10,504 个
+3. **符号恢复**：从 `.rodata` 提取标识符，按连续块映射到 `.text` 顺序 → 9,251 个
+4. **函数体预计算**：capstone 递归控制流遍历（不跟随 BL）
+5. **构造 ELF**：三段 section + 完整 `.symtab`（10,504 条）
+6. **Ghidra 反编译**：分批 1500 个，每批 2 分钟
+
+---
+
+## 三、上一版为什么质量差（本次修复清单）
+
+### 致命 bug：ELF `p_offset = 0` 导致 84 字节错位
+
+上一版构造 ELF 时，program header 写成：
+
+```python
+phdr.p_offset = 0        # ← 错
+phdr.p_vaddr  = 0x0C000000
+phdr.filesz   = len(bin)
+```
+
+后果：Ghidra 认为地址 `0x0C000000` 对应**文件偏移 0**，而文件偏移 0 是 **ELF header 本身**（52 字节）
++ program header（32 字节）= **84 字节**。
+
+于是整个镜像内容在 Ghidra 眼里向后错了 84 字节 = **42 条 Thumb 指令**。
+所有函数反编译出来都是"隔壁函数"或"函数中间"的指令。
+
+**证据**（同一地址 `0x0C0491DC`）：
+
+```
+真实固件:  80 b5 82 b0 0a 46 00 af 49 21 ff f7 9d fc
+           push {r7,lr}; sub sp,#8; mov r2,r1; add r7,sp,#0; movs r1,#0x49; bl ...
+旧 ELF:    3e 21 ff f7 cb fc 08 37 bd 46
+           movs r1,#0x3e; bl ...        ← 完全是另一段代码
+```
+
+验证：`ELF[84:] == BIN` 完全相等 —— 铁证。
+
+**修复**：`p_offset = 84`。修复后 `ELF[84 + (addr - vbase)] == BIN[addr - base]` 逐字节相等。
+
+### 其余 6 项改进
+
+| # | 问题 | 本次处理 |
+|---|---|---|
+| 1 | 字符串常量被当指令反汇编 | 划分 `.text`/`.data`/`.rodata`，`.rodata` 只读不执行 |
+| 2 | `e_shstrndx` 写错 → Ghidra 报 `Invalid block name` 拒绝导入 | 修正为 `.shstrtab` 的实际 section 索引 |
+| 3 | 调用目标显示 `func_0x0c0021d0` | ELF 写入 10,504 条 `.symtab`（`GLOBAL FUNC`，`st_value` bit0=1 表示 Thumb） |
+| 4 | 函数名是 CSS 颜色名（`silver`/`lightsteelblue`）或协议名（`UNIX`/`TCP`） | 增加名字合法性过滤：全小写无下划线、纯单词、已知常量词 → 改为 `FUN_xxxxxxxx`（5,050 个被改名） |
+| 5 | 跳转表项被当函数 | 剔除起始指令为 `ldr.w pc,[pc,#-0]` 的项 |
+| 6 | 函数体不完整（缺参数/局部变量） | 递归控制流遍历算完整函数体，而非只取起始几条 |
+
+---
+
+## 四、目录说明
+
+```
+10pro-firmware-rev/
+├── README.md                    ← 本文
+├── 反编译/
+│   ├── decompiled/              ← 10,454 个 .c 伪代码
+│   └── functions.csv            ← 索引：addr,name,file
+├── 地址表/
+│   ├── ALL_symbols_merged.tsv   ← 10,505 条符号（addr,name,source,confidence）
+│   └── TARGET_addresses_final.tsv ← 25 个关键目标（20 OK / 5 MISS）
+└── 脚本/
+    ├── mkelf2.py                ← 构造带 .symtab 的 ELF32（修复 p_offset）
+    ├── func_body.py             ← 递归控制流算函数体
+    ├── Decomp.java              ← Ghidra 批量反编译
+    └── ...（其余探索脚本）
+```
+
+---
+
+## 五、已确认的关键地址
+
+| 地址 | 名称 | 状态 |
+|---|---|---|
+| `0x0C2EA854` | `app_list_create` | ✓ 验证 |
+| `0x0C7DC2F0` | `app_widget_list_create` | ✓ 验证 |
+| `0x0C048502` | `app_control_page_create` | ✓ 验证 |
+| `0x0C7DDB44` | `tileview_snap_main_on_create` | ✓ 验证 |
+| `0x0C41BEB8` | `miwear_bluetooth_ap_init` | ✓ 验证 |
+| `0x0C04914C` | `bt_sal_gatt_server_add_elements` | ✓ 验证 |
+| `0x0C0491B4` | `bt_sal_hid_device_send_report` | ✓ 验证 |
+| `0x0C0E2E28` | `insmod` | ✓ 验证 |
+| `0x0C5C25BC` | `lsmod` | ✓ 验证 |
+| `0x0C07AB48` | `nsh_session` | ✓ 验证 |
+| `0x0C79E82A` | `nsh_catfaile` | ✓ 验证 |
+| `0x0C5690FC` | `luaopen_miwear` | ✓ 验证 |
+| `0x0C569390` | `luaopen_screen` | ✓ 验证 |
+| `0x0C5693E8` | `luaopen_navigator` | ✓ 验证 |
+| `0x0C5695C8` | `luaopen_vibrator` | ✓ 验证 |
+| `0x0C569000` | `miwear_lua_run` | ✓ 验证 |
+| `0x0C2EA9C8` | `a2dp_state` | ✓ 验证 |
+| `0x0C33D638` | `quickapp_uninstall` | ✓ 验证 |
+| `0x0C33DA3C` | `rpk_install_result_callback` | ✓ 验证 |
+| `0x0C618D20` | `app_flash_register_module` | ✓ 验证 |
+
+`nsh_main` 未找到 —— 判定为链接期被 LTO/内联消除。依据：
+`.rodata` 里 `nsh_main` 字符串紧邻 `"../../nuttx/sched/init/nx_bringup.c"`，是孤立符号；
+13 个 `nsh_session` 调用点逐一反汇编，全部传 session 结构指针，无一符合 `nsh_main` 形态。
+实际入口是 `nsh_consolemain`（固件含 `"ERROR: nsh_consolemain() returned: %d"`）。
+
+---
+
+## 六、已知限制
+
+1. **字符串交叉引用无法重建**。10 Pro 是 PIC 代码，字符串走 GOT（RAM），运行期重定位。
+   实测：`.rodata` 里的 `"CONBINE"`/`"NuttX"`/`"##BASE##"` 等字符串地址，作为 4 字节字面量出现 **0 次**。
+   → 伪代码里看不到字符串常量，这是 BES 平台特性。
+
+2. **符号表有错配**。10 Pro 的 `.rodata` 标识符顺序与 `.text` 顺序偏差较大（LTO 重排），
+   启发式配对准确率低于 9 Pro。已过滤掉明显错误的（CSS 颜色名/协议名），
+   但保留的 5,404 个名字仍可能有误。**以地址为准**。
+
+3. **`nsh_main` 缺失**（见上）。
+
+4. **资源包 `vela_resource.bin`（171MB）未解析**。格式疑似加密或自定义压缩。
+
+---
+
+## 七、复现步骤
+
+```bash
+pip3 install capstone
+# Ghidra 11.3.2 + JDK 21
+
+# 1. 从 OTA 提取 vela_ap.bin
+# 2. 函数发现（prologue + BL + 字面量指针）
+# 3. 符号恢复
+# 4. 算函数体: python3 func_body.py ...
+# 5. 构造 ELF: python3 mkelf2.py ...   ← 关键: p_offset=84, e_shstrndx 正确
+# 6. 分批反编译:
+analyzeHeadless <proj> <name> -import vela_ap.elf -noanalysis \
+  -scriptPath 脚本 -postScript Decomp.java bodies_0000.json out/
+```
+
+---
+
+*分析日期：2026-11-15*

@@ -1,1 +1,10 @@
-Ly8gY3JlYXRlX3pvb25fdmlldyBAIDB4YzhmOGI3YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY3JlYXRlX3pvb25fdmlldyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjOGVhYjg4KHBhcmFtXzEsKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyA4KSk7CiAgcmV0dXJuOwp9CgoK
+// create_zoon_view @ 0xc8f8b7c  (FUN_0c3a2658)
+
+void create_zoon_view(undefined4 param_1,int param_2)
+
+{
+  func_0x0c8eab88(param_1,*(undefined4 *)(param_2 + 8));
+  return;
+}
+
+

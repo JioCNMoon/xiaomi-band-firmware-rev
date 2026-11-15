@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzk4NWZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5ODVmYyh2b2lkKQoKewogIGxvYWRfYnVpbHRpbl9yZXNvdXJjZSgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3985fc  (thumb)
+
+void FUN_0c3985fc(void)
+
+{
+  load_builtin_resource();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbW9ja19kZXZpY2VfYmFzaWNfaW5mbyBAIDB4YzExNDNmYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbW9ja19kZXZpY2VfYmFzaWNfaW5mbyh2b2lkKQoKewogIGZ1bmNfMHgwYzEzOGZmOCgpOwogIHJldHVybjsKfQoKCg==
+// mock_device_basic_info @ 0xc1143fc  (FUN_0c3a2658)
+
+void mock_device_basic_info(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

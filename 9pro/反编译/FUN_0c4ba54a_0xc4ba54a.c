@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGJhNTRhICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0YmE1NGEoZmxvYXQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGZsb2F0IHBhcmFtXzQpCgp7CiAgZmxvYXQgZlZhcjE7CiAgCiAgZlZhcjEgPSAoZmxvYXQpZnVuY18weDBjNDhjMDI4KC0ocGFyYW1fNCAqIHBhcmFtXzEpKTsKICByZXR1cm4gMTAwLjAgLyAoZlZhcjEgKyAxLjApOwp9CgoK
+//  @ 0xc4ba54a  (thumb)
+
+float FUN_0c4ba54a(float param_1,undefined4 param_2,undefined4 param_3,float param_4)
+
+{
+  float fVar1;
+  
+  fVar1 = (float)func_0x0c48c028(-(param_4 * param_1));
+  return 100.0 / (fVar1 + 1.0);
+}
+
+

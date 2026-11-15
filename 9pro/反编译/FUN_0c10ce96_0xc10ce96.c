@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMTBjZTk2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwY2U5Nih1aW50IHBhcmFtXzEsdWludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IDB4MjAwYmMxZjg7CiAgd2hpbGUgKCgoKihieXRlICopKGlWYXIxICsgMHgzYTMpICE9IHBhcmFtXzEgfHwgKCooYnl0ZSAqKShpVmFyMSArIDB4M2E0KSAhPSBwYXJhbV8yKSkgfHwKICAgICAgICAgKCooYnl0ZSAqKShpVmFyMSArIDB4M2EyKSAhPSBwYXJhbV8yKSkpIHsKICAgIHBhcmFtXzMgPSBwYXJhbV8zICsgMTsKICAgIGlWYXIxID0gaVZhcjEgKyA1OwogICAgaWYgKHBhcmFtXzMgPT0gMykgewogICAgICByZXR1cm4gMDsKICAgIH0KICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc10ce96  (thumb)
+
+undefined4 FUN_0c10ce96(uint param_1,uint param_2,int param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = 0x200bc1f8;
+  while (((*(byte *)(iVar1 + 0x3a3) != param_1 || (*(byte *)(iVar1 + 0x3a4) != param_2)) ||
+         (*(byte *)(iVar1 + 0x3a2) != param_2))) {
+    param_3 = param_3 + 1;
+    iVar1 = iVar1 + 5;
+    if (param_3 == 3) {
+      return 0;
+    }
+  }
+  return 1;
+}
+
+

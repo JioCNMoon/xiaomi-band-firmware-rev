@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmE4YTA0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMyYThhMmMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzJhOGEzMikgKi8KCnVuZGVmaW5lZDQgRlVOXzBjMmE4YTA0KHZvaWQpCgp7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc2a8a04  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c2a8a2c) */
+/* WARNING: Removing unreachable block (ram,0x0c2a8a32) */
+
+undefined4 FUN_0c2a8a04(void)
+
+{
+  return 0;
+}
+
+

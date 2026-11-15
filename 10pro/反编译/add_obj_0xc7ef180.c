@@ -1,1 +1,10 @@
-Ly8gYWRkX29iaiBAIDB4YzdlZjE4MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYWRkX29iaih2b2lkKQoKewogIGdldF9nZXN0dXJlX2RpcigpOwogIHJldHVybjsKfQoKCg==
+// add_obj @ 0xc7ef180  (FUN_0c3a2658)
+
+void add_obj(void)
+
+{
+  get_gesture_dir();
+  return;
+}
+
+

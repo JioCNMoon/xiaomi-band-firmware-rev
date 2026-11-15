@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjM2JkZWRjICAodGh1bWIpCgpieXRlICogRlVOXzBjM2JkZWRjKGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGJ5dGUgKnBiVmFyMTsKICAKICBwYlZhcjEgPSAqKGJ5dGUgKiopKHBhcmFtXzEgKyAweDc4KTsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmIChwYlZhcjEgPT0gKGJ5dGUgKikweDApIHsKICAgICAgcmV0dXJuIChieXRlICopMHgwOwogICAgfQogICAgaWYgKCgqcGJWYXIxID09IHBhcmFtXzIpICYmICgqKGludCAqKShwYlZhcjEgKyA4KSAhPSAwKSkgYnJlYWs7CiAgICBwYlZhcjEgPSAqKGJ5dGUgKiopKHBiVmFyMSArICooaW50ICopKHBhcmFtXzEgKyAweDc0KSArIDQpOwogIH0KICBmdW5jXzB4MGMxZDdlY2UocGFyYW1fMSArIDB4NzQscGJWYXIxLHBhcmFtXzMsKihpbnQgKikocGJWYXIxICsgOCkscGFyYW1fNCk7CiAgcmV0dXJuIHBiVmFyMTsKfQoKCg==
+//  @ 0xc3bdedc  (thumb)
+
+byte * FUN_0c3bdedc(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  byte *pbVar1;
+  
+  pbVar1 = *(byte **)(param_1 + 0x78);
+  while( true ) {
+    if (pbVar1 == (byte *)0x0) {
+      return (byte *)0x0;
+    }
+    if ((*pbVar1 == param_2) && (*(int *)(pbVar1 + 8) != 0)) break;
+    pbVar1 = *(byte **)(pbVar1 + *(int *)(param_1 + 0x74) + 4);
+  }
+  func_0x0c1d7ece(param_1 + 0x74,pbVar1,param_3,*(int *)(pbVar1 + 8),param_4);
+  return pbVar1;
+}
+
+

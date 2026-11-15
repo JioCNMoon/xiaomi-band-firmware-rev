@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMmEzMDU0ICAodGh1bWIpCgppbnQgRlVOXzBjMmEzMDU0KGludCBwYXJhbV8xKQoKewogIHJldHVybiAoaW50KSoqKHNob3J0ICoqKShwYXJhbV8xICsgMHgxMCk7Cn0KCgo=
+//  @ 0xc2a3054  (thumb)
+
+int FUN_0c2a3054(int param_1)
+
+{
+  return (int)**(short **)(param_1 + 0x10);
+}
+
+

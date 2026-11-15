@@ -1,1 +1,11 @@
-Ly8gY2Fsb3JpZV93aWRnZXRfY3JlYXRlIEAgMHhjMGU4ZjA0ICAodGh1bWIpCgp2b2lkIGNhbG9yaWVfd2lkZ2V0X2NyZWF0ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzBmMTA4OCgweDIwMGJhNGIwKTsKICBvbl9kZXRhaWxzX2Rlc3Ryb3koKTsKICByZXR1cm47Cn0KCgo=
+// calorie_widget_create @ 0xc0e8f04  (thumb)
+
+void calorie_widget_create(void)
+
+{
+  func_0x0c0f1088(0x200ba4b0);
+  on_details_destroy();
+  return;
+}
+
+

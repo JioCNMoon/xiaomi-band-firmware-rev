@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMjEyNzJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxMjcyYyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrX2IwOwogIHVuZGVmaW5lZDEgYXVTdGFja19hYyBbNF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfYTg7CiAgdW5kZWZpbmVkMSB1U3RhY2tfYTQ7CiAgdW5kZWZpbmVkMSB1U3RhY2tfYTM7CiAgdW5kZWZpbmVkMSB1U3RhY2tfYTI7CiAgdW5kZWZpbmVkNCB1U3RhY2tfOTQ7CiAgdW5kZWZpbmVkMSB1U3RhY2tfOGM7CiAgdW5kZWZpbmVkMSB1U3RhY2tfOGI7CiAgdW5kZWZpbmVkMSB1U3RhY2tfOGE7CiAgdW5kZWZpbmVkICpwdVN0YWNrXzg4OwogIHVuZGVmaW5lZCAqcHVTdGFja184NDsKICB1bmRlZmluZWQgKnB1U3RhY2tfN2M7CiAgCiAgZnVuY18weDBjMmVlZWIwKDB4MjYwMDAwKTsKICB1UmFtMjAwY2FjNjAgPSAwOwogIGZ1bmNfMHgwYzIwZjM1OCgpOwogIGZ1bmNfMHgwYzNkY2FlYygweDJjN2FkNGMwKTsKICB1UmFtMjAwY2FjMTQgPSAwOwogIGZ1bmNfMHgwYzQ1ZmUwNCgweDIwMGNhYWIwKTsKICBpZiAoY1JhbTIwMGNhOWY5ID09ICdceDAxJykgewogICAgZnVuY18weDBjMmVlZWIwKDB4MjYwMDAwKTsKICB9CiAgb25faGlkZF9nZXRfcmVwb3J0X2NhbGxiYWNrKCk7CiAgZnVuY18weDBjNDM0OWMwKGF1U3RhY2tfYWMsMCwweDljKTsKICB1U3RhY2tfYjAgPSAweDI2MDAwMDsKICB1U3RhY2tfOGMgPSAweGM7CiAgdVN0YWNrX2E0ID0gMTsKICB1U3RhY2tfYTIgPSAxOwogIHVTdGFja184YiA9IDB4YTY7CiAgdVN0YWNrXzhhID0gMTsKICB1U3RhY2tfOTQgPSAweGZmZmZmZmZmOwogIHB1U3RhY2tfODggPSAmVU5LXzBjMjkyODM5OwogIHVTdGFja19hMyA9IDB4ZDsKICBwdVN0YWNrXzdjID0gJlVOS18wYzI5MmIwZDsKICBwdVN0YWNrXzg0ID0gJlVOS18wYzI5MjAxNTsKICB1U3RhY2tfYTggPSAweDIwMGNhYWIwOwogIGZ1bmNfMHgwYzNlMzliNCgmdVN0YWNrX2IwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc21272c  (thumb)
+
+void FUN_0c21272c(void)
+
+{
+  undefined4 uStack_b0;
+  undefined1 auStack_ac [4];
+  undefined4 uStack_a8;
+  undefined1 uStack_a4;
+  undefined1 uStack_a3;
+  undefined1 uStack_a2;
+  undefined4 uStack_94;
+  undefined1 uStack_8c;
+  undefined1 uStack_8b;
+  undefined1 uStack_8a;
+  undefined *puStack_88;
+  undefined *puStack_84;
+  undefined *puStack_7c;
+  
+  func_0x0c2eeeb0(0x260000);
+  uRam200cac60 = 0;
+  func_0x0c20f358();
+  func_0x0c3dcaec(0x2c7ad4c0);
+  uRam200cac14 = 0;
+  func_0x0c45fe04(0x200caab0);
+  if (cRam200ca9f9 == '\x01') {
+    func_0x0c2eeeb0(0x260000);
+  }
+  on_hidd_get_report_callback();
+  func_0x0c4349c0(auStack_ac,0,0x9c);
+  uStack_b0 = 0x260000;
+  uStack_8c = 0xc;
+  uStack_a4 = 1;
+  uStack_a2 = 1;
+  uStack_8b = 0xa6;
+  uStack_8a = 1;
+  uStack_94 = 0xffffffff;
+  puStack_88 = &UNK_0c292839;
+  uStack_a3 = 0xd;
+  puStack_7c = &UNK_0c292b0d;
+  puStack_84 = &UNK_0c292015;
+  uStack_a8 = 0x200caab0;
+  func_0x0c3e39b4(&uStack_b0);
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gbmV0cHJvY2ZzX2R1cCBAIDB4YzFmN2JiNCAgKHRodW1iKQoKdm9pZCBuZXRwcm9jZnNfZHVwKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNTsKICAKICBmdW5jXzB4MGMzZTZmMjAoKTsKICAqdW5hZmZfcjUgPSB1bmFmZl9yNDsKICByZXR1cm47Cn0KCgo=
+// netprocfs_dup @ 0xc1f7bb4  (thumb)
+
+void netprocfs_dup(void)
+
+{
+  undefined4 unaff_r4;
+  undefined4 *unaff_r5;
+  
+  func_0x0c3e6f20();
+  *unaff_r5 = unaff_r4;
+  return;
+}
+
+

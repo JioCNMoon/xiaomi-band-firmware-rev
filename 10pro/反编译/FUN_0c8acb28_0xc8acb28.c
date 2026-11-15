@@ -1,1 +1,23 @@
-Ly8gRlVOXzBjOGFjYjI4IEAgMHhjOGFjYjI4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM4YWNiMjgoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkNCAqaW5fcjEyOwogIAogICppbl9yMTIgPSAweDJjZGIzMmI4OwogIHVWYXIxID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KTsKICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhjKTsKICB1VmFyMyA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMCk7CiAgaW5fcjEyWzFdID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KTsKICBpbl9yMTJbMl0gPSB1VmFyMTsKICBpbl9yMTJbM10gPSB1VmFyMjsKICBpbl9yMTJbNF0gPSB1VmFyMzsKICBpbl9yMTJbNV0gPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c8acb28 @ 0xc8acb28  (FUN_0c3a2658)
+
+void FUN_0c8acb28(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 *in_r12;
+  
+  *in_r12 = 0x2cdb32b8;
+  uVar1 = *(undefined4 *)(param_1 + 8);
+  uVar2 = *(undefined4 *)(param_1 + 0xc);
+  uVar3 = *(undefined4 *)(param_1 + 0x10);
+  in_r12[1] = *(undefined4 *)(param_1 + 4);
+  in_r12[2] = uVar1;
+  in_r12[3] = uVar2;
+  in_r12[4] = uVar3;
+  in_r12[5] = *(undefined4 *)(param_1 + 0x14);
+  return;
+}
+
+

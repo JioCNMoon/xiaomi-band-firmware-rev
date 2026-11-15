@@ -1,1 +1,38 @@
-Ly8gZGlzY29ubmVjdF9kZXZzX2NiIEAgMHhjMWMwOTBjICAodGh1bWIpCgp1bmRlZmluZWQ0IGRpc2Nvbm5lY3RfZGV2c19jYihpbnQgcGFyYW1fMSxjb2RlICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgCiAgaVZhcjEgPSBpUmFtMjAwYmYyYzQ7CiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgZm9yICg7IGlWYXIxICE9IDA7IGlWYXIxID0gZnVuY18weDBjMWQ3OTY0KGlWYXIxKSkgewogICAgICBmb3IgKHVWYXI0ID0gMDsgdVZhcjQgPCAqKHVpbnQgKikoaVZhcjEgKyAweDI0KTsgdVZhcjQgPSB1VmFyNCArIDEpIHsKICAgICAgICBkaXNjb25uZWN0X2RldnNfY2IoKih1bmRlZmluZWQ0ICopKCooaW50ICopKGlWYXIxICsgMHhjKSArIHVWYXI0ICogNCkscGFyYW1fMixwYXJhbV8zKTsKICAgICAgfQogICAgfQogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gKCpwYXJhbV8yKShwYXJhbV8xLHBhcmFtXzMpOwogICAgaWYgKGlWYXIxICE9IDIpIHsKICAgICAgaWYgKGlWYXIxICE9IDEpIHsKICAgICAgICBmb3IgKHVWYXI0ID0gMDsgdVZhcjMgPSBpbnRlcmNvbm5lY3Rfc3RhdGVfY2xlYXIocGFyYW1fMSksIHVWYXI0IDwgdVZhcjM7IHVWYXI0ID0gdVZhcjQgKyAxKQogICAgICAgIHsKICAgICAgICAgIHVWYXIyID0gRlVOXzBjMWMwNzNjKHBhcmFtXzEsdVZhcjQpOwogICAgICAgICAgaVZhcjEgPSBkaXNjb25uZWN0X2RldnNfY2IodVZhcjIscGFyYW1fMixwYXJhbV8zKTsKICAgICAgICAgIGlmIChpVmFyMSA9PSAyKSB7CiAgICAgICAgICAgIHJldHVybiAyOwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgICByZXR1cm4gMDsKICAgIH0KICB9CiAgcmV0dXJuIDI7Cn0KCgo=
+// disconnect_devs_cb @ 0xc1c090c  (thumb)
+
+undefined4 disconnect_devs_cb(int param_1,code *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  uint uVar4;
+  
+  iVar1 = iRam200bf2c4;
+  if (param_1 == 0) {
+    for (; iVar1 != 0; iVar1 = func_0x0c1d7964(iVar1)) {
+      for (uVar4 = 0; uVar4 < *(uint *)(iVar1 + 0x24); uVar4 = uVar4 + 1) {
+        disconnect_devs_cb(*(undefined4 *)(*(int *)(iVar1 + 0xc) + uVar4 * 4),param_2,param_3);
+      }
+    }
+  }
+  else {
+    iVar1 = (*param_2)(param_1,param_3);
+    if (iVar1 != 2) {
+      if (iVar1 != 1) {
+        for (uVar4 = 0; uVar3 = interconnect_state_clear(param_1), uVar4 < uVar3; uVar4 = uVar4 + 1)
+        {
+          uVar2 = FUN_0c1c073c(param_1,uVar4);
+          iVar1 = disconnect_devs_cb(uVar2,param_2,param_3);
+          if (iVar1 == 2) {
+            return 2;
+          }
+        }
+      }
+      return 0;
+    }
+  }
+  return 2;
+}
+
+

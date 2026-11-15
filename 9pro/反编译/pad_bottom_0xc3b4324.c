@@ -1,1 +1,20 @@
-Ly8gcGFkX2JvdHRvbSBAIDB4YzNiNDMyNCAgKHRodW1iKQoKdWludCBwYWRfYm90dG9tKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgdW5hZmZfcjc7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwODM5NWMocGFyYW1fMSx1bmFmZl9yNyArIDcpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICB1VmFyMiA9ICgodWludCkqKGJ5dGUgKikodW5hZmZfcjcgKyA3KSA8PCAweDFkKSA+PiAweDFmOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMDsKICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// pad_bottom @ 0xc3b4324  (thumb)
+
+uint pad_bottom(undefined4 param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  int unaff_r7;
+  
+  iVar1 = func_0x0c08395c(param_1,unaff_r7 + 7);
+  if (iVar1 == 0) {
+    uVar2 = ((uint)*(byte *)(unaff_r7 + 7) << 0x1d) >> 0x1f;
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMzhlY2Y4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4ZWNmOCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGlSYW0yMDBkNWRmODsKICBpZiAoaVJhbTIwMGQ1ZGZjICE9IDApIHsKICAgIGZvciAoOyBpVmFyMSAhPSAweDIwMGQ1ZGY0OyBpVmFyMSA9ICooaW50ICopKGlWYXIxICsgNCkpIHsKICAgICAgZnVuY18weDBjM2VmODY4KCoodW5kZWZpbmVkNCAqKSgqKGludCAqKShpVmFyMSArIDgpICsgMHgyMmMpKTsKICAgIH0KICAgIHdhdGNoZmFjZV9ub3RpZnlfcGFnZV9zdGF0dXMoMHgyMDBkNWRmNCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc38ecf8  (thumb)
+
+void FUN_0c38ecf8(void)
+
+{
+  int iVar1;
+  
+  iVar1 = iRam200d5df8;
+  if (iRam200d5dfc != 0) {
+    for (; iVar1 != 0x200d5df4; iVar1 = *(int *)(iVar1 + 4)) {
+      func_0x0c3ef868(*(undefined4 *)(*(int *)(iVar1 + 8) + 0x22c));
+    }
+    watchface_notify_page_status(0x200d5df4);
+  }
+  return;
+}
+
+

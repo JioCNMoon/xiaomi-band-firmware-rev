@@ -1,1 +1,10 @@
-Ly8gU2V0X01XU19QQVRURVJOX0NvbmZpZ3VyYXRpb24gQCAweGMzOTQ3YzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIFNldF9NV1NfUEFUVEVSTl9Db25maWd1cmF0aW9uKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzIyOTY1MCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4OTApKTsKICByZXR1cm47Cn0KCgo=
+// Set_MWS_PATTERN_Configuration @ 0xc3947c4  (FUN_0c3a2658)
+
+void Set_MWS_PATTERN_Configuration(int param_1)
+
+{
+  func_0x0c229650(*(undefined4 *)(param_1 + 0x90));
+  return;
+}
+
+

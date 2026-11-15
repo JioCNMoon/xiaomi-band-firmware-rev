@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMDcxM2JjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA3MTNiYyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDQ0KSAhPSAwKSB7CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4NDApID09IHBhcmFtXzIpIGdvdG8gTEFCXzBjMDcxM2VhOwogICAgRlVOXzBjMDcwODY2KHBhcmFtXzEscGFyYW1fMyxwYXJhbV8zLCooaW50ICopKHBhcmFtXzEgKyAweDQwKSxwYXJhbV80KTsKICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHg0NCkgIT0gMCkgZ290byBMQUJfMGMwNzEzZWE7CiAgfQogIGlmIChwYXJhbV8zID09IDIpIHsKICAgIHVWYXIxID0gRlVOXzBjMDcxMWY0KHBhcmFtXzIpOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gRlVOXzBjMDcxMTcwKHBhcmFtXzIpOwogIH0KICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NDQpID0gdVZhcjE7CkxBQl8wYzA3MTNlYToKICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweDQ0KTsKICBpZiAoaVZhcjIgPT0gMCkgewogICAgdVZhcjEgPSAweGZmZmZmZmZmOwogIH0KICBlbHNlIHsKICAgICooaW50ICopKHBhcmFtXzEgKyAweDQ4KSA9IGlWYXIyOwogICAgKih1aW50ICopKHBhcmFtXzEgKyAweDQwKSA9IChpVmFyMiArIHBhcmFtXzIgJiAweGZmZmZmZmY4VSkgLSBpVmFyMjsKICAgIEZVTl8wYzA2ZWNhNCgpOwogICAgdVZhcjEgPSAwOwogICAgKih1c2hvcnQgKikocGFyYW1fMSArIDB4MWUpID0gKih1c2hvcnQgKikocGFyYW1fMSArIDB4MWUpIHwgMHgxMDAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc0713bc  (thumb)
+
+undefined4 FUN_0c0713bc(int param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (*(int *)(param_1 + 0x44) != 0) {
+    if (*(int *)(param_1 + 0x40) == param_2) goto LAB_0c0713ea;
+    FUN_0c070866(param_1,param_3,param_3,*(int *)(param_1 + 0x40),param_4);
+    if (*(int *)(param_1 + 0x44) != 0) goto LAB_0c0713ea;
+  }
+  if (param_3 == 2) {
+    uVar1 = FUN_0c0711f4(param_2);
+  }
+  else {
+    uVar1 = FUN_0c071170(param_2);
+  }
+  *(undefined4 *)(param_1 + 0x44) = uVar1;
+LAB_0c0713ea:
+  iVar2 = *(int *)(param_1 + 0x44);
+  if (iVar2 == 0) {
+    uVar1 = 0xffffffff;
+  }
+  else {
+    *(int *)(param_1 + 0x48) = iVar2;
+    *(uint *)(param_1 + 0x40) = (iVar2 + param_2 & 0xfffffff8U) - iVar2;
+    FUN_0c06eca4();
+    uVar1 = 0;
+    *(ushort *)(param_1 + 0x1e) = *(ushort *)(param_1 + 0x1e) | 0x1000;
+  }
+  return uVar1;
+}
+
+

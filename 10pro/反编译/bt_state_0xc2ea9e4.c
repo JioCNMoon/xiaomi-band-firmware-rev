@@ -1,1 +1,10 @@
-Ly8gYnRfc3RhdGUgQCAweGMyZWE5ZTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJ0X3N0YXRlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMmY2M2Y4KHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// bt_state @ 0xc2ea9e4  (FUN_0c3a2658)
+
+void bt_state(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c2f63f8(param_2);
+  return;
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gZ2F0dHNfbXR1X2NoYW5nZWRfY2FsbGJhY2sgQCAweGMzMTM1N2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdhdHRzX210dV9jaGFuZ2VkX2NhbGxiYWNrKGJ5dGUgKnBhcmFtXzEpCgp7CiAgYnl0ZSBiVmFyMTsKICB1aW50IHVWYXIyOwogIGludCBpVmFyMzsKICAKICBiVmFyMSA9ICpwYXJhbV8xOwogIHdoaWxlICh1VmFyMiA9ICh1aW50KWJWYXIxLCB1VmFyMiAhPSAwKSB7CiAgICBpVmFyMyA9IGZ1bmNfMHgwYzEyNDIyNCh1VmFyMik7CiAgICBpZiAoKGlWYXIzID09IDApICYmICg5IDwgdVZhcjIgLSAweDMwKSkgewogICAgICAqcGFyYW1fMSA9IDB4NWY7CiAgICB9CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDE7CiAgICBiVmFyMSA9ICpwYXJhbV8xOwogIH0KICByZXR1cm47Cn0KCgo=
+// gatts_mtu_changed_callback @ 0xc31357c  (FUN_0c3a2658)
+
+void gatts_mtu_changed_callback(byte *param_1)
+
+{
+  byte bVar1;
+  uint uVar2;
+  int iVar3;
+  
+  bVar1 = *param_1;
+  while (uVar2 = (uint)bVar1, uVar2 != 0) {
+    iVar3 = func_0x0c124224(uVar2);
+    if ((iVar3 == 0) && (9 < uVar2 - 0x30)) {
+      *param_1 = 0x5f;
+    }
+    param_1 = param_1 + 1;
+    bVar1 = *param_1;
+  }
+  return;
+}
+
+

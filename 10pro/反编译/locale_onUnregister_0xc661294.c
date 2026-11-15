@@ -1,1 +1,10 @@
-Ly8gbG9jYWxlX29uVW5yZWdpc3RlciBAIDB4YzY2MTI5NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbG9jYWxlX29uVW5yZWdpc3Rlcih2b2lkKQoKewogIGZ1bmNfMHgwYzY2MmE3MCgpOwogIHJldHVybjsKfQoKCg==
+// locale_onUnregister @ 0xc661294  (FUN_0c3a2658)
+
+void locale_onUnregister(void)
+
+{
+  func_0x0c662a70();
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gbnV0dHhfYXVkaW9fZGVjb2RlX2Nsb3NlIEAgMHhjNDM0MDZjICAodGh1bWIpCgp2b2lkIG51dHR4X2F1ZGlvX2RlY29kZV9jbG9zZSh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// nuttx_audio_decode_close @ 0xc43406c  (thumb)
+
+void nuttx_audio_decode_close(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gRlVOXzBjNDA0YzE0IEAgMHhjNDA0YzE0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkMSBGVU5fMGM0MDRjMTQodm9pZCkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTAgWzhdOwogIAogIHJlYWRqdXN0X3Njcm9sbChhdVN0YWNrXzEwLDQpOwogIHJldHVybiBhdVN0YWNrXzEwWzBdOwp9CgoK
+// FUN_0c404c14 @ 0xc404c14  (FUN_0c3a2658)
+
+undefined1 FUN_0c404c14(void)
+
+{
+  undefined1 auStack_10 [8];
+  
+  readjust_scroll(auStack_10,4);
+  return auStack_10[0];
+}
+
+

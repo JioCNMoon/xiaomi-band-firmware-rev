@@ -1,1 +1,13 @@
-Ly8gYnRzX2JsZV9nZXRfaWRlbnRpZnlfYWRkcmVzcyBAIDB4YzIwYmQzMiAgKHRodW1iKQoKdm9pZCBidHNfYmxlX2dldF9pZGVudGlmeV9hZGRyZXNzKHZvaWQpCgp7CiAgZ2FwX2lmX2JsZV9hZGRyZXNzX2NhbGxiYWNrKCk7CiAgaWYgKGNSYW0yMDBjYTgxMCA9PSAnXDAnKSB7CiAgICByZWR1Y2VfYnJpZ2h0bmVzcygmVU5LXzBjMjhhMzJkKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// bts_ble_get_identify_address @ 0xc20bd32  (thumb)
+
+void bts_ble_get_identify_address(void)
+
+{
+  gap_if_ble_address_callback();
+  if (cRam200ca810 == '\0') {
+    reduce_brightness(&UNK_0c28a32d);
+  }
+  return;
+}
+
+

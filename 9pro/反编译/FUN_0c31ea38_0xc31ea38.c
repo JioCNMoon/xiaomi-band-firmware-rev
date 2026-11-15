@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMzFlYTM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxZWEzOCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1aW50ICppbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgdWludCB1VmFyMjsKICBpbnQgdW5hZmZfcjc7CiAgCiAgZG8gewogICAgaWYgKGluX3IzID09ICh1aW50ICopMHgwKSB7CkxBQl8wYzMxZWEwYzoKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMzMjJjMjgoMHgxNik7CiAgICAgIGlmICgoaVZhcjEgPT0gMCkgfHwgKGlWYXIxID09IDMpKSB7CiAgICAgICAgaVZhcjEgPSBmdW5jXzB4MGMwNzExNzAoMHgxOCk7CiAgICAgICAgZnVuY18weDBjNDM0OWYwKGlWYXIxLHVuYWZmX3I0ICsgNik7CiAgICAgICAgKih1bmRlZmluZWQxICopKGlWYXIxICsgMHgxNykgPSAwOwpMQUJfMGMzMWVhNTQ6CiAgICAgICAgZnVuY18weDBjMzE2YzgwKGlWYXIxKTsKICAgICAgfQogICAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKCgqaW5fcjMgJiAweGZmMDApID09IDB4NjAwKSB7CiAgICAgIHVWYXIyID0gaW5fcjNbNF07CiAgICAgICooaW50ICopKHVuYWZmX3I3ICsgNCkgPSB1bmFmZl9yNCArIDY7CiAgICAgIGlWYXIxID0gZnVuY18weDBjMDY2NzRlKHVWYXIyLHVuYWZmX3I0ICsgNiw2KTsKICAgICAgaWYgKChpVmFyMSA9PSAwKSAmJiAoKihjaGFyICopKHVWYXIyICsgNikgPT0gJ1wwJykpIHsKICAgICAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA0KSA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpOwogICAgICAgIGlWYXIxID0gZnVuY18weDBjMDcxMTcwKDB4MTgpOwogICAgICAgIGZ1bmNfMHgwYzQzNDlmMChpVmFyMSwqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA0KSw2KTsKICAgICAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyAweDE3KSA9IDA7CiAgICAgICAgZ290byBMQUJfMGMzMWVhNTQ7CiAgICAgIH0KICAgICAgZ290byBMQUJfMGMzMWVhMGM7CiAgICB9CiAgICBpbl9yMyA9ICh1aW50ICopaW5fcjNbLTJdOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc31ea38  (thumb)
+
+void FUN_0c31ea38(void)
+
+{
+  int iVar1;
+  uint *in_r3;
+  int unaff_r4;
+  uint uVar2;
+  int unaff_r7;
+  
+  do {
+    if (in_r3 == (uint *)0x0) {
+LAB_0c31ea0c:
+      iVar1 = func_0x0c322c28(0x16);
+      if ((iVar1 == 0) || (iVar1 == 3)) {
+        iVar1 = func_0x0c071170(0x18);
+        func_0x0c4349f0(iVar1,unaff_r4 + 6);
+        *(undefined1 *)(iVar1 + 0x17) = 0;
+LAB_0c31ea54:
+        func_0x0c316c80(iVar1);
+      }
+      func_0x0c070790();
+      return;
+    }
+    if ((*in_r3 & 0xff00) == 0x600) {
+      uVar2 = in_r3[4];
+      *(int *)(unaff_r7 + 4) = unaff_r4 + 6;
+      iVar1 = func_0x0c06674e(uVar2,unaff_r4 + 6,6);
+      if ((iVar1 == 0) && (*(char *)(uVar2 + 6) == '\0')) {
+        *(undefined4 *)(unaff_r7 + 4) = *(undefined4 *)(unaff_r7 + 4);
+        iVar1 = func_0x0c071170(0x18);
+        func_0x0c4349f0(iVar1,*(undefined4 *)(unaff_r7 + 4),6);
+        *(undefined1 *)(iVar1 + 0x17) = 0;
+        goto LAB_0c31ea54;
+      }
+      goto LAB_0c31ea0c;
+    }
+    in_r3 = (uint *)in_r3[-2];
+  } while( true );
+}
+
+

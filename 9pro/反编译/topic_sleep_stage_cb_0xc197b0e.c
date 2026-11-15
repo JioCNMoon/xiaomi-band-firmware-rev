@@ -1,1 +1,17 @@
-Ly8gdG9waWNfc2xlZXBfc3RhZ2VfY2IgQCAweGMxOTdiMGUgICh0aHVtYikKCmJvb2wgdG9waWNfc2xlZXBfc3RhZ2VfY2IoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGJvb2wgYlZhcjI7CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgNCk7CiAgYlZhcjIgPSAqKHVpbnQgKikoaVZhcjEgKyAweDQwKSA8PSAqKHVpbnQgKikoKihpbnQgKikoaVZhcjEgKyAweDU0KSArIDB4OGMpOwogIGlmIChiVmFyMikgewogICAgKih1bmRlZmluZWQxICopKGlWYXIxICsgMHg1YykgPSAweDE0OwogIH0KICByZXR1cm4gYlZhcjI7Cn0KCgo=
+// topic_sleep_stage_cb @ 0xc197b0e  (thumb)
+
+bool topic_sleep_stage_cb(int param_1)
+
+{
+  int iVar1;
+  bool bVar2;
+  
+  iVar1 = *(int *)(param_1 + 4);
+  bVar2 = *(uint *)(iVar1 + 0x40) <= *(uint *)(*(int *)(iVar1 + 0x54) + 0x8c);
+  if (bVar2) {
+    *(undefined1 *)(iVar1 + 0x5c) = 0x14;
+  }
+  return bVar2;
+}
+
+

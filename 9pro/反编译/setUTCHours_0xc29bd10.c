@@ -1,1 +1,18 @@
-Ly8gc2V0VVRDSG91cnMgQCAweGMyOWJkMTAgICh0aHVtYikKCnVuZGVmaW5lZDQgc2V0VVRDSG91cnMoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBpZiAoKHBhcmFtXzEgPT0gMCkgfHwgKHBhcmFtXzIgPT0gMCkpIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCg0LDB4MmM2Y2M1MGUsMHgyYzZjZDA2MiwweDJjNmNmNmQ4KTsKICAgIHVWYXIxID0gMHhmZmZmZmZmZjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzQzNGM3OCgpOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// setUTCHours @ 0xc29bd10  (thumb)
+
+undefined4 setUTCHours(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if ((param_1 == 0) || (param_2 == 0)) {
+    func_0x0c06b0e8(4,0x2c6cc50e,0x2c6cd062,0x2c6cf6d8);
+    uVar1 = 0xffffffff;
+  }
+  else {
+    uVar1 = func_0x0c434c78();
+  }
+  return uVar1;
+}
+
+

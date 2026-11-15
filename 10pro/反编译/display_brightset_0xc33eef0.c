@@ -1,1 +1,12 @@
-Ly8gZGlzcGxheV9icmlnaHRzZXQgQCAweGMzM2VlZjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRpc3BsYXlfYnJpZ2h0c2V0KGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiNjgxZWMsMHgyY2QwNzg4MCwweDQ0NCk7CiAgZnVuY18weDBjMzQwZGI0KHBhcmFtXzEsMHgzOSwqKHVzaG9ydCAqKShwYXJhbV8xICsgMHg0OTApID4+IDgsNCwwKTsKICBmdW5jXzB4MGMzNDBkOTgocGFyYW1fMSwweDM4LCoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHg0OTApKTsKICByZXR1cm47Cn0KCgo=
+// display_brightset @ 0xc33eef0  (FUN_0c3a2658)
+
+void display_brightset(int param_1)
+
+{
+  func_0x0c130d20(6,0x2cb681ec,0x2cd07880,0x444);
+  func_0x0c340db4(param_1,0x39,*(ushort *)(param_1 + 0x490) >> 8,4,0);
+  func_0x0c340d98(param_1,0x38,*(undefined1 *)(param_1 + 0x490));
+  return;
+}
+
+

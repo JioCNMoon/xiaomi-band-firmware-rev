@@ -1,1 +1,19 @@
-Ly8gbm90aWZpY2F0aW9uc191cGRhdGVfbWFpbl9wYWdlIEAgMHhjMTFlYzA4ICAodGh1bWIpCgp2b2lkIG5vdGlmaWNhdGlvbnNfdXBkYXRlX21haW5fcGFnZSh2b2lkKQoKewogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjc7CiAgaW50IHVuYWZmX3I4OwogIAogIGlmICgoKGludCkoKHVpbnQpKihieXRlICopKHVuYWZmX3I1ICsgMHg5ZikgPDwgMHgxZikgPCAwKSB8fAogICAgICh1bmFmZl9yOCA9IGZ1bmNfMHgwYzQ0ZTBkMCgpLCB1bmFmZl9yOCAhPSAwKSkgewogICAgKih1bmRlZmluZWQxICopKHVuYWZmX3I1ICsgMHgxNCkgPSAxOwogICAgKihjaGFyICopKHVuYWZmX3I3ICsgMHgyMCkgPSAoY2hhcil1bmFmZl9yODsKICAgICgqKihjb2RlICoqKSh1bmFmZl9yNSArIDB4MWM0KSkoMHg2MCx1bmFmZl9yNyArIDB4MjApOwogIH0KICByZXR1cm47Cn0KCgo=
+// notifications_update_main_page @ 0xc11ec08  (thumb)
+
+void notifications_update_main_page(void)
+
+{
+  int unaff_r5;
+  int unaff_r7;
+  int unaff_r8;
+  
+  if (((int)((uint)*(byte *)(unaff_r5 + 0x9f) << 0x1f) < 0) ||
+     (unaff_r8 = func_0x0c44e0d0(), unaff_r8 != 0)) {
+    *(undefined1 *)(unaff_r5 + 0x14) = 1;
+    *(char *)(unaff_r7 + 0x20) = (char)unaff_r8;
+    (**(code **)(unaff_r5 + 0x1c4))(0x60,unaff_r7 + 0x20);
+  }
+  return;
+}
+
+

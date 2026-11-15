@@ -1,1 +1,12 @@
-Ly8gYW5hbHl6ZV9ocl9hYm5vcm1hbF9yZWNvcmQgQCAweGM5OTI1NmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFuYWx5emVfaHJfYWJub3JtYWxfcmVjb3JkKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDc4KSA9IHBhcmFtXzI7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDdjKSA9IHBhcmFtXzM7CiAgZnVuY18weDBjYTAxMDI4KCk7CiAgcmV0dXJuOwp9CgoK
+// analyze_hr_abnormal_record @ 0xc99256c  (FUN_0c3a2658)
+
+void analyze_hr_abnormal_record(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  *(undefined4 *)(param_1 + 0x78) = param_2;
+  *(undefined4 *)(param_1 + 0x7c) = param_3;
+  func_0x0ca01028();
+  return;
+}
+
+

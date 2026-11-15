@@ -1,1 +1,13 @@
-Ly8gY3VzdG9tX3J1bGVfc2V0dGluZyBAIDB4YzMzYzM3MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY3VzdG9tX3J1bGVfc2V0dGluZyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfOTsKICAKICBmdW5jXzB4MGMzM2QzMWMocGFyYW1fMSwwLDEsJnVTdGFja185KTsKICBmdW5jXzB4MGMxMzVkMGMoNDAwMCk7CiAgcmV0dXJuOwp9CgoK
+// custom_rule_setting @ 0xc33c370  (FUN_0c3a2658)
+
+void custom_rule_setting(undefined4 param_1)
+
+{
+  undefined1 uStack_9;
+  
+  func_0x0c33d31c(param_1,0,1,&uStack_9);
+  func_0x0c135d0c(4000);
+  return;
+}
+
+

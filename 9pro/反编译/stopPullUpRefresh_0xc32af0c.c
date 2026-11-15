@@ -1,1 +1,11 @@
-Ly8gc3RvcFB1bGxVcFJlZnJlc2ggQCAweGMzMmFmMGMgICh0aHVtYikKCnZvaWQgc3RvcFB1bGxVcFJlZnJlc2godW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgKnBhcmFtXzEgPSBwYXJhbV8yOwogIGZ1bmNfMHgwYzQzNDljMChwYXJhbV8xICsgMSwwLDB4M2MpOwogIHJldHVybjsKfQoKCg==
+// stopPullUpRefresh @ 0xc32af0c  (thumb)
+
+void stopPullUpRefresh(undefined4 *param_1,undefined4 param_2)
+
+{
+  *param_1 = param_2;
+  func_0x0c4349c0(param_1 + 1,0,0x3c);
+  return;
+}
+
+

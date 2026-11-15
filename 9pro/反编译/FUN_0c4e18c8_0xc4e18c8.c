@@ -1,1 +1,62 @@
-Ly8gIEAgMHhjNGUxOGM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRlMThjOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMiBwYXJhbV8yLGNoYXIgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVN0YWNrXzk0OwogIHVuZGVmaW5lZDEgYXVTdGFja185MCBbMTI3XTsKICB1bmRlZmluZWQxIHVTdGFja18xMTsKICBpbnQgaVN0YWNrXzEwOwogIGludCBpU3RhY2tfYzsKICAKICBmdW5jXzB4MGM0ZTRkYzAoMHgyYzdiYzFhYywweDJjN2JiNGE4LDB4MmM3YmI0OWQsMHgyYzdiYzQyMCwweDFkYik7CiAgdVN0YWNrXzExID0gMTsKICBpU3RhY2tfYyA9IDB4ZmY7CiAgaVN0YWNrX2MgPSBmdW5jXzB4MGM0ZTRlNjAoKTsKICBpZiAoaVN0YWNrX2MgPT0gMHhhNSkgewogICAgZnVuY18weDBjNGU0ZGMwKDB4MmM3YmI3MDgsMHgyYzdiYjRhOCwweDJjN2JiNDlkLDB4MmM3YmM0MjAsMHgxZTApOwogICAgZnVuY18weDBjNGU0NTI0KDB4MmM3YmI3MzQsMHgyNCwmdVN0YWNrXzExLDEpOwogIH0KICBlbHNlIGlmIChwYXJhbV8zID09ICdcMCcpIHsKICAgIGZ1bmNfMHgwYzRlNDUyNCgweDJjN2JiOTQ4LDB4MjQsJnVTdGFja18xMSwxKTsKICAgIG1pd2Vhcl9zYXJfZnNtX2RlZmF1bHRfY2IoKTsKICB9CiAgZWxzZSB7CiAgICBpU3RhY2tfYyA9IGlSYW0yMDBhZjBhMDsKICAgIGlmIChpUmFtMjAwYWYwYTAgIT0gMykgewogICAgICBmdW5jXzB4MGM0ZTRkYzAoMHgyYzdiYzFjOCwweDJjN2JiNTUwLDB4MmM3YmI0OWQsMHgyYzdiYzQyMCwweDFlOCxpUmFtMjAwYWYwYTApOwogICAgfQogICAgaVJhbTIwMGFmMGEwID0gNDsKICAgIGlTdGFja18xMCA9IEZVTl8wYzRlMTU5NChwYXJhbV8xLHBhcmFtXzIpOwogICAgaWYgKGlTdGFja18xMCA9PSAwKSB7CiAgICAgIGlSYW0yMDBhZjBhMCA9IDU7CiAgICAgIGZ1bmNfMHgwYzRlNGRjMCgweDJjN2JjMjdjLDB4MmM3YmI0YTgsMHgyYzdiYjQ5ZCwweDJjN2JjNDIwLDB4MWZmLGNSYW0yMDBlZTk1NCk7CiAgICAgIGlmIChjUmFtMjAwZWU5NTQgPT0gJ1wwJykgewogICAgICAgIGZ1bmNfMHgwYzRlNDUyNCgweDJjN2JjMmFjLDB4MTAsJnVTdGFja18xMSwxKTsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBmdW5jXzB4MGM0ZTQ1MjQoMHgyYzdiYzJhYywweDEwLCZ1U3RhY2tfMTEsMSk7CiAgICAgICAgaVJhbTIwMGFmMGEwID0gNzsKICAgICAgICBtaXdlYXJfc2FyX2ZzbV9kZWZhdWx0X2NiKCk7CiAgICAgIH0KICAgIH0KICAgIGVsc2UgewogICAgICBmdW5jXzB4MGM0ZTRkYzAoMHgyYzdiYzIwOCwweDJjN2JiNTUwLDB4MmM3YmI0OWQsMHgyYzdiYzQyMCwweDFlZSxpU3RhY2tfMTApOwogICAgICBpZiAoaVN0YWNrXzEwID09IDB4MTIpIHsKICAgICAgICB1U3RhY2tfOTQgPSAwOwogICAgICAgIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzkwLDAsMHg3Yyk7CiAgICAgICAgZnVuY18weDBjMDY4MzUwKCZ1U3RhY2tfOTQsMHg4MCwweDJjN2JjMjQ4LHVSYW0yMDBlZTk1OCk7CiAgICAgICAgdVZhcjEgPSBmdW5jXzB4MGM0MzQ4ODgoJnVTdGFja185NCk7CiAgICAgICAgZnVuY18weDBjNGU0NTI0KCZ1U3RhY2tfOTQsdVZhcjEsJnVTdGFja18xMSwxKTsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBmdW5jXzB4MGM0ZTQ1MjQoMHgyYzdiYjkyMCwweDI0LCZ1U3RhY2tfMTEsMSk7CiAgICAgIH0KICAgICAgbWl3ZWFyX3Nhcl9mc21fZGVmYXVsdF9jYigpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4e18c8  (thumb)
+
+void FUN_0c4e18c8(undefined4 param_1,undefined2 param_2,char param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack_94;
+  undefined1 auStack_90 [127];
+  undefined1 uStack_11;
+  int iStack_10;
+  int iStack_c;
+  
+  func_0x0c4e4dc0(0x2c7bc1ac,0x2c7bb4a8,0x2c7bb49d,0x2c7bc420,0x1db);
+  uStack_11 = 1;
+  iStack_c = 0xff;
+  iStack_c = func_0x0c4e4e60();
+  if (iStack_c == 0xa5) {
+    func_0x0c4e4dc0(0x2c7bb708,0x2c7bb4a8,0x2c7bb49d,0x2c7bc420,0x1e0);
+    func_0x0c4e4524(0x2c7bb734,0x24,&uStack_11,1);
+  }
+  else if (param_3 == '\0') {
+    func_0x0c4e4524(0x2c7bb948,0x24,&uStack_11,1);
+    miwear_sar_fsm_default_cb();
+  }
+  else {
+    iStack_c = iRam200af0a0;
+    if (iRam200af0a0 != 3) {
+      func_0x0c4e4dc0(0x2c7bc1c8,0x2c7bb550,0x2c7bb49d,0x2c7bc420,0x1e8,iRam200af0a0);
+    }
+    iRam200af0a0 = 4;
+    iStack_10 = FUN_0c4e1594(param_1,param_2);
+    if (iStack_10 == 0) {
+      iRam200af0a0 = 5;
+      func_0x0c4e4dc0(0x2c7bc27c,0x2c7bb4a8,0x2c7bb49d,0x2c7bc420,0x1ff,cRam200ee954);
+      if (cRam200ee954 == '\0') {
+        func_0x0c4e4524(0x2c7bc2ac,0x10,&uStack_11,1);
+      }
+      else {
+        func_0x0c4e4524(0x2c7bc2ac,0x10,&uStack_11,1);
+        iRam200af0a0 = 7;
+        miwear_sar_fsm_default_cb();
+      }
+    }
+    else {
+      func_0x0c4e4dc0(0x2c7bc208,0x2c7bb550,0x2c7bb49d,0x2c7bc420,0x1ee,iStack_10);
+      if (iStack_10 == 0x12) {
+        uStack_94 = 0;
+        func_0x0c4349c0(auStack_90,0,0x7c);
+        func_0x0c068350(&uStack_94,0x80,0x2c7bc248,uRam200ee958);
+        uVar1 = func_0x0c434888(&uStack_94);
+        func_0x0c4e4524(&uStack_94,uVar1,&uStack_11,1);
+      }
+      else {
+        func_0x0c4e4524(0x2c7bb920,0x24,&uStack_11,1);
+      }
+      miwear_sar_fsm_default_cb();
+    }
+  }
+  return;
+}
+
+

@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMTMwOTU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzEzMDk1NCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGNvZGUgKnBjVmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgdW5kZWZpbmVkNCB1VmFyNTsKICBpbnQgaVZhcjY7CiAgCiAgcHVWYXIyID0gKHVuZGVmaW5lZDQgKilwYXJhbV8xWzJdOwogIGlmIChwdVZhcjIgPT0gKHVuZGVmaW5lZDQgKikweDApIGdvdG8gTEFCXzBjMTMwOWEyOwogIHVWYXI1ID0gcHVWYXIyWzhdOwogIHVWYXI0ID0gcHVWYXIyWzldOwogIGZ1bmNfMHgwYzA2YjU2ZShwdVZhcjJbNF0pOwogIGlWYXI2ID0gcHVWYXIyWzVdOwogIHB1VmFyMls1XSA9IDE7CiAgZnVuY18weDBjMDNjYzI4KHB1VmFyMls0XSk7CiAgcHVWYXIzID0gKHVuZGVmaW5lZDQgKikqcHVWYXIyOwogIGlmIChpVmFyNiA9PSAwKSB7CiAgICBpZiAocHVWYXIzICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICAgIGZ1bmNfMHgwYzA0MDFhYygqcHVWYXIzKTsKICAgICAgZ290byBMQUJfMGMxMzA5OTI7CiAgICB9CiAgfQogIGVsc2UgewogICAgaWYgKHB1VmFyMyAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgICBmdW5jXzB4MGMxM2E3NjQocHVWYXIyKTsKICAgIH0KICAgIEZVTl8wYzEzMDc4OChwdVZhcjIgKyA0KTsKICAgIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopcGFyYW1fMVsyXTsKTEFCXzBjMTMwOTkyOgogICAgKCpwY1JhbTIwMGExOWNjKShwdVZhcjMpOwogIH0KICBmdW5jXzB4MGMxMjRlM2ModVZhcjUsdVZhcjQpOwogIGZ1bmNfMHgwYzJmZGJhNCh1VmFyNCk7CkxBQl8wYzEzMDlhMjoKICBwY1ZhcjEgPSBwY1JhbTIwMGExOWNjOwogIHBhcmFtXzFbMl0gPSAwOwogICgqcGNWYXIxKSgqcGFyYW1fMSk7CiAgKnBhcmFtXzEgPSAwOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc130954  (thumb)
+
+void FUN_0c130954(undefined4 *param_1)
+
+{
+  code *pcVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  int iVar6;
+  
+  puVar2 = (undefined4 *)param_1[2];
+  if (puVar2 == (undefined4 *)0x0) goto LAB_0c1309a2;
+  uVar5 = puVar2[8];
+  uVar4 = puVar2[9];
+  func_0x0c06b56e(puVar2[4]);
+  iVar6 = puVar2[5];
+  puVar2[5] = 1;
+  func_0x0c03cc28(puVar2[4]);
+  puVar3 = (undefined4 *)*puVar2;
+  if (iVar6 == 0) {
+    if (puVar3 != (undefined4 *)0x0) {
+      func_0x0c0401ac(*puVar3);
+      goto LAB_0c130992;
+    }
+  }
+  else {
+    if (puVar3 != (undefined4 *)0x0) {
+      func_0x0c13a764(puVar2);
+    }
+    FUN_0c130788(puVar2 + 4);
+    puVar3 = (undefined4 *)param_1[2];
+LAB_0c130992:
+    (*pcRam200a19cc)(puVar3);
+  }
+  func_0x0c124e3c(uVar5,uVar4);
+  func_0x0c2fdba4(uVar4);
+LAB_0c1309a2:
+  pcVar1 = pcRam200a19cc;
+  param_1[2] = 0;
+  (*pcVar1)(*param_1);
+  *param_1 = 0;
+  return;
+}
+
+

@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMzUyNDk4ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzNTI0OTgoZmxvYXQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBzaG9ydCBzVmFyMTsKICBmbG9hdCBmVmFyMjsKICB1bmRlZmluZWQ4IHVWYXIzOwogIAogIHNWYXIxID0gKihzaG9ydCAqKShwYXJhbV8yICsgMHgxMCk7CiAgZlZhcjIgPSAxLjA7CiAgaWYgKHNWYXIxID09IDIpIHsKICAgIHBhcmFtXzEgPSBwYXJhbV8xIC0gMS4wOwogICAgZlZhcjIgPSBwYXJhbV8xICogcGFyYW1fMSAqCiAgICAgICAgICAgICgqKGZsb2F0ICopKHBhcmFtXzIgKyAweDE0KSArIHBhcmFtXzEgKiAoKihmbG9hdCAqKShwYXJhbV8yICsgMHgxNCkgKyAxLjApKSArIDEuMDsKICB9CiAgZWxzZSBpZiAoc1ZhcjEgPT0gMykgewogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyBwYXJhbV8xOwogICAgdVZhcjMgPSBmdW5jXzB4MGM0ODYwMjgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDE0KSk7CiAgICBmdW5jXzB4MGM0ODYwZDgoKGludCl1VmFyMywoaW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApLDB4NjY2NjY2NjYsMHgzZmY4NjY2Nik7CiAgICBmVmFyMiA9IChmbG9hdClmdW5jXzB4MGM0ODY2YzgoKTsKICAgIGlmICgoaW50KSgodWludCkocGFyYW1fMSA8IDEuMCkgPDwgMHgxZikgPCAwKSB7CiAgICAgIGZWYXIyID0gcGFyYW1fMSAqIHBhcmFtXzEgKiAoLWZWYXIyICsgcGFyYW1fMSAqIChmVmFyMiArIDEuMCkpICogMC41OwogICAgfQogICAgZWxzZSB7CiAgICAgIHBhcmFtXzEgPSBwYXJhbV8xIC0gMi4wOwogICAgICBmVmFyMiA9IChwYXJhbV8xICogcGFyYW1fMSAqIChmVmFyMiArIHBhcmFtXzEgKiAoZlZhcjIgKyAxLjApKSArIDIuMCkgKiAwLjU7CiAgICB9CiAgfQogIGVsc2UgaWYgKHNWYXIxID09IDEpIHsKICAgIGZWYXIyID0gcGFyYW1fMSAqIHBhcmFtXzEgKgogICAgICAgICAgICAoLSooZmxvYXQgKikocGFyYW1fMiArIDB4MTQpICsgcGFyYW1fMSAqICgqKGZsb2F0ICopKHBhcmFtXzIgKyAweDE0KSArIDEuMCkpOwogIH0KICByZXR1cm4gZlZhcjI7Cn0KCgo=
+//  @ 0xc352498  (thumb)
+
+float FUN_0c352498(float param_1,int param_2)
+
+{
+  short sVar1;
+  float fVar2;
+  undefined8 uVar3;
+  
+  sVar1 = *(short *)(param_2 + 0x10);
+  fVar2 = 1.0;
+  if (sVar1 == 2) {
+    param_1 = param_1 - 1.0;
+    fVar2 = param_1 * param_1 *
+            (*(float *)(param_2 + 0x14) + param_1 * (*(float *)(param_2 + 0x14) + 1.0)) + 1.0;
+  }
+  else if (sVar1 == 3) {
+    param_1 = param_1 + param_1;
+    uVar3 = func_0x0c486028(*(undefined4 *)(param_2 + 0x14));
+    func_0x0c4860d8((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0x66666666,0x3ff86666);
+    fVar2 = (float)func_0x0c4866c8();
+    if ((int)((uint)(param_1 < 1.0) << 0x1f) < 0) {
+      fVar2 = param_1 * param_1 * (-fVar2 + param_1 * (fVar2 + 1.0)) * 0.5;
+    }
+    else {
+      param_1 = param_1 - 2.0;
+      fVar2 = (param_1 * param_1 * (fVar2 + param_1 * (fVar2 + 1.0)) + 2.0) * 0.5;
+    }
+  }
+  else if (sVar1 == 1) {
+    fVar2 = param_1 * param_1 *
+            (-*(float *)(param_2 + 0x14) + param_1 * (*(float *)(param_2 + 0x14) + 1.0));
+  }
+  return fVar2;
+}
+
+

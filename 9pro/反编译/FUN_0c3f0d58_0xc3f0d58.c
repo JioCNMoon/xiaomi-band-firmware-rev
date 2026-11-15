@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjM2YwZDU4ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzZjBkNTgoZmxvYXQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgYm9vbCBiVmFyMTsKICBpbnQgaVZhcjI7CiAgZmxvYXQgZlZhcjM7CiAgZmxvYXQgZlZhcjQ7CiAgCiAgaWYgKDEgPCBwYXJhbV8yKSB7CiAgICBpVmFyMiA9IDE7CiAgICBmVmFyMyA9ICpwYXJhbV8xOwogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogICAgZG8gewogICAgICBmVmFyNCA9ICpwYXJhbV8xOwogICAgICBwYXJhbV8xID0gcGFyYW1fMSArIDE7CiAgICAgIGlWYXIyID0gaVZhcjIgKyAxOwogICAgICBiVmFyMSA9IGZWYXI0IDwgZlZhcjMgPT0gKE5BTihmVmFyNCkgfHwgTkFOKGZWYXIzKSk7CiAgICAgIGZWYXIzID0gKGZsb2F0KSgodWludCkoZlZhcjQgIT0gZlZhcjMgJiYgYlZhcjEpICogKGludClmVmFyNCArCiAgICAgICAgICAgICAgICAgICAgICh1aW50KShmVmFyNCA9PSBmVmFyMyB8fCAhYlZhcjEpICogKGludClmVmFyMyk7CiAgICB9IHdoaWxlIChwYXJhbV8yICE9IGlWYXIyKTsKICAgIHJldHVybiBmVmFyMzsKICB9CiAgcmV0dXJuICpwYXJhbV8xOwp9CgoK
+//  @ 0xc3f0d58  (thumb)
+
+float FUN_0c3f0d58(float *param_1,int param_2)
+
+{
+  bool bVar1;
+  int iVar2;
+  float fVar3;
+  float fVar4;
+  
+  if (1 < param_2) {
+    iVar2 = 1;
+    fVar3 = *param_1;
+    param_1 = param_1 + 1;
+    do {
+      fVar4 = *param_1;
+      param_1 = param_1 + 1;
+      iVar2 = iVar2 + 1;
+      bVar1 = fVar4 < fVar3 == (NAN(fVar4) || NAN(fVar3));
+      fVar3 = (float)((uint)(fVar4 != fVar3 && bVar1) * (int)fVar4 +
+                     (uint)(fVar4 == fVar3 || !bVar1) * (int)fVar3);
+    } while (param_2 != iVar2);
+    return fVar3;
+  }
+  return *param_1;
+}
+
+

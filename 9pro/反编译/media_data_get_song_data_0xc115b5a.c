@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfZGF0YV9nZXRfc29uZ19kYXRhIEAgMHhjMTE1YjVhICAodGh1bWIpCgp2b2lkIG1lZGlhX2RhdGFfZ2V0X3NvbmdfZGF0YShpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM0NzYyOGMoKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA4KSwqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDkpKTsKICByZXR1cm47Cn0KCgo=
+// media_data_get_song_data @ 0xc115b5a  (thumb)
+
+void media_data_get_song_data(int param_1)
+
+{
+  func_0x0c47628c(*(undefined1 *)(param_1 + 8),*(undefined1 *)(param_1 + 9));
+  return;
+}
+
+

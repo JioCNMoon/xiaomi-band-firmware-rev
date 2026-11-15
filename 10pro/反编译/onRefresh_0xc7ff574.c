@@ -1,1 +1,11 @@
-Ly8gb25SZWZyZXNoIEAgMHhjN2ZmNTc0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIG9uUmVmcmVzaCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2RhNzc5YzsKICBmdW5jXzB4MGMxNWNhNTQoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// onRefresh @ 0xc7ff574  (FUN_0c3a2658)
+
+undefined4 * onRefresh(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda779c;
+  func_0x0c15ca54();
+  return param_1;
+}
+
+

@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjNGM0YTk0ICAodGh1bWIpCgppbnQgRlVOXzBjNGM0YTk0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja180NDsKICB1bmRlZmluZWQ0IHVTdGFja180MDsKICB1bmRlZmluZWQ0IHVTdGFja18zYzsKICB1bmRlZmluZWQ0IHVTdGFja18zODsKICB1bmRlZmluZWQ0IHVTdGFja18zNDsKICB1bmRlZmluZWQ0IHVTdGFja18zMDsKICB1bmRlZmluZWQ0IHVTdGFja18yYzsKICB1bmRlZmluZWQ0IHVTdGFja18yODsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICB1U3RhY2tfNDQgPSAqcGFyYW1fMjsKICB1U3RhY2tfNDAgPSBwYXJhbV8yWzFdOwogIHVTdGFja18zYyA9IHBhcmFtXzJbMl07CiAgdVN0YWNrXzM4ID0gcGFyYW1fMlszXTsKICB1U3RhY2tfMzQgPSBwYXJhbV8yWzRdOwogIHVTdGFja18zMCA9IHBhcmFtXzJbNV07CiAgaVZhcjEgPSBGVU5fMGM0YzM5NjAocGFyYW1fMSwmdVN0YWNrXzQ0LCZ1U3RhY2tfMmMpOwogIGlmICgwIDwgaVZhcjEpIHsKICAgIHVSYW0yMDBlZTJhMCA9IHVTdGFja18yYzsKICAgIHVSYW0yMDBlZTJhNCA9IHVTdGFja18yODsKICAgIHVSYW0yMDBlZTJhOCA9IHVTdGFja18yNDsKICAgIHVSYW0yMDBlZTJhYyA9IHVTdGFja18yMDsKICAgIHVSYW0yMDBlZTJiMCA9IHVTdGFja18xYzsKICAgIHVSYW0yMDBlZTJiNCA9IHVTdGFja18xODsKICAgIHVSYW0yMDBlZTJiOCA9IHVTdGFja18xNDsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc4c4a94  (thumb)
+
+int FUN_0c4c4a94(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_44 = *param_2;
+  uStack_40 = param_2[1];
+  uStack_3c = param_2[2];
+  uStack_38 = param_2[3];
+  uStack_34 = param_2[4];
+  uStack_30 = param_2[5];
+  iVar1 = FUN_0c4c3960(param_1,&uStack_44,&uStack_2c);
+  if (0 < iVar1) {
+    uRam200ee2a0 = uStack_2c;
+    uRam200ee2a4 = uStack_28;
+    uRam200ee2a8 = uStack_24;
+    uRam200ee2ac = uStack_20;
+    uRam200ee2b0 = uStack_1c;
+    uRam200ee2b4 = uStack_18;
+    uRam200ee2b8 = uStack_14;
+  }
+  return iVar1;
+}
+
+

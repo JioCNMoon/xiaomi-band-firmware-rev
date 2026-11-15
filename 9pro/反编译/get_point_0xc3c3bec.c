@@ -1,1 +1,19 @@
-Ly8gZ2V0X3BvaW50IEAgMHhjM2MzYmVjICAodGh1bWIpCgp2b2lkIGdldF9wb2ludCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQ4IHVWYXIxOwogIAogIGZ1bmNfMHgwYzQ4NjBkOCgpOwogIGZ1bmNfMHgwYzQ4NjYzOCgpOwogIHVWYXIxID0gZnVuY18weDBjNDg2MDA0KChpbnQpKHNob3J0KSgoKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4MTgpICsgMSkgLQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICooc2hvcnQgKikodW5hZmZfcjQgKyAweDE0KSkpOwogIGZ1bmNfMHgwYzQ4NjBkOCgoaW50KXVWYXIxLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCksMHhjY2NjY2NjZCwweDNmZWNjY2NjKTsKICBmdW5jXzB4MGM0ODY2MzgoKTsKICBnZXRfb2JqX2FjdCgpOwogIHJldHVybjsKfQoKCg==
+// get_point @ 0xc3c3bec  (thumb)
+
+void get_point(void)
+
+{
+  int unaff_r4;
+  undefined8 uVar1;
+  
+  func_0x0c4860d8();
+  func_0x0c486638();
+  uVar1 = func_0x0c486004((int)(short)((*(short *)(unaff_r4 + 0x18) + 1) -
+                                      *(short *)(unaff_r4 + 0x14)));
+  func_0x0c4860d8((int)uVar1,(int)((ulonglong)uVar1 >> 0x20),0xcccccccd,0x3feccccc);
+  func_0x0c486638();
+  get_obj_act();
+  return;
+}
+
+

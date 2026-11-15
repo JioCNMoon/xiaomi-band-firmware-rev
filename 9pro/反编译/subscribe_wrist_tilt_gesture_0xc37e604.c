@@ -1,1 +1,21 @@
-Ly8gc3Vic2NyaWJlX3dyaXN0X3RpbHRfZ2VzdHVyZSBAIDB4YzM3ZTYwNCAgKHRodW1iKQoKdm9pZCBzdWJzY3JpYmVfd3Jpc3RfdGlsdF9nZXN0dXJlKHVuZGVmaW5lZDQgcGFyYW1fMSxieXRlICpwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgYnl0ZSAqcGJWYXIyOwogIAogIGlmICgoaW50KSgodWludCkqcGFyYW1fMiA8PCAweDFmKSA8IDApIHsKICAgIHVWYXIxID0gKih1aW50ICopKHBhcmFtXzIgKyA0KTsKICAgIHBiVmFyMiA9ICooYnl0ZSAqKikocGFyYW1fMiArIDgpOwogIH0KICBlbHNlIHsKICAgIHBiVmFyMiA9IHBhcmFtXzIgKyAxOwogICAgdVZhcjEgPSAodWludCkoKnBhcmFtXzIgPj4gMSk7CiAgfQogIGZ1bmNfMHgwYzA3YjMyMChwYXJhbV8xLHBiVmFyMix1VmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// subscribe_wrist_tilt_gesture @ 0xc37e604  (thumb)
+
+void subscribe_wrist_tilt_gesture(undefined4 param_1,byte *param_2)
+
+{
+  uint uVar1;
+  byte *pbVar2;
+  
+  if ((int)((uint)*param_2 << 0x1f) < 0) {
+    uVar1 = *(uint *)(param_2 + 4);
+    pbVar2 = *(byte **)(param_2 + 8);
+  }
+  else {
+    pbVar2 = param_2 + 1;
+    uVar1 = (uint)(*param_2 >> 1);
+  }
+  func_0x0c07b320(param_1,pbVar2,uVar1);
+  return;
+}
+
+

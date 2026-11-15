@@ -1,1 +1,15 @@
-Ly8gYXRfc2V0X3dlYXRoZXJfdGVtcGVyYXR1cmUgQCAweGMwM2ViNzAgICh0aHVtYikKCmludCBhdF9zZXRfd2VhdGhlcl90ZW1wZXJhdHVyZShpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxMCkpKCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM1ZDk3YTIsMHgyYzVkYTJkNixpVmFyMSk7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// at_set_weather_temperature @ 0xc03eb70  (thumb)
+
+int at_set_weather_temperature(int *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = (**(code **)(*param_1 + 0x10))();
+  if (iVar1 != 0) {
+    func_0x0c06b0e8(3,0x2c5d97a2,0x2c5da2d6,iVar1);
+  }
+  return iVar1;
+}
+
+

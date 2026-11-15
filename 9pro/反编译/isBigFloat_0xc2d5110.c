@@ -1,1 +1,10 @@
-Ly8gaXNCaWdGbG9hdCBAIDB4YzJkNTExMCAgKHRodW1iKQoKdm9pZCBpc0JpZ0Zsb2F0KHZvaWQpCgp7CiAgRlVOXzBjMmQ1MGJjKCk7CiAgcmV0dXJuOwp9CgoK
+// isBigFloat @ 0xc2d5110  (thumb)
+
+void isBigFloat(void)
+
+{
+  FUN_0c2d50bc();
+  return;
+}
+
+

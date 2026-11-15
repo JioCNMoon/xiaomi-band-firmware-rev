@@ -1,1 +1,16 @@
-Ly8gbmF2aWdhdGVfYXBwIEAgMHhjMzdjMDBjICAodGh1bWIpCgp2b2lkIG5hdmlnYXRlX2FwcChpbnQgcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHgyNDgpIDw8IDB4MWYpIDwgMCkgewogICAgcGFyYW1fMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDI1MCk7CiAgfQogIGVsc2UgewogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAweDI0OTsKICB9CiAgKnBhcmFtXzIgPSBwYXJhbV8xOwogIHJldHVybjsKfQoKCg==
+// navigate_app @ 0xc37c00c  (thumb)
+
+void navigate_app(int param_1,int *param_2)
+
+{
+  if ((int)((uint)*(byte *)(param_1 + 0x248) << 0x1f) < 0) {
+    param_1 = *(int *)(param_1 + 0x250);
+  }
+  else {
+    param_1 = param_1 + 0x249;
+  }
+  *param_2 = param_1;
+  return;
+}
+
+

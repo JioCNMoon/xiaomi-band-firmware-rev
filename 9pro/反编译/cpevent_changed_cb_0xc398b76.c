@@ -1,1 +1,16 @@
-Ly8gY3BldmVudF9jaGFuZ2VkX2NiIEAgMHhjMzk4Yjc2ICAodGh1bWIpCgp2b2lkIGNwZXZlbnRfY2hhbmdlZF9jYihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMiB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIHVWYXIyID0gZnVuY18weDBjMDY1YjE2KHBhcmFtXzIpOwogIHVWYXIxID0gZnVuY18weDBjMzhlNWQwKHBhcmFtXzEsdVZhcjIpOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgyNDYpID0gdVZhcjE7CiAgKihieXRlICopKHBhcmFtXzEgKyAweDI1YSkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4MjVhKSB8IDg7CiAgcmV0dXJuOwp9CgoK
+// cpevent_changed_cb @ 0xc398b76  (thumb)
+
+void cpevent_changed_cb(int param_1,undefined4 param_2)
+
+{
+  undefined2 uVar1;
+  undefined4 uVar2;
+  
+  uVar2 = func_0x0c065b16(param_2);
+  uVar1 = func_0x0c38e5d0(param_1,uVar2);
+  *(undefined2 *)(param_1 + 0x246) = uVar1;
+  *(byte *)(param_1 + 0x25a) = *(byte *)(param_1 + 0x25a) | 8;
+  return;
+}
+
+

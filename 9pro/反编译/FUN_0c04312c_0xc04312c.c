@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMDQzMTJjICAodGh1bWIpCgp1aW50IEZVTl8wYzA0MzEyYyh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICAKICB1VmFyMSA9IGFwcF9nYXR0c19zZW5kX3NlcnZpY2VfY2hhbmdlKDB4MjAwOTY4ZDQscGFyYW1fMiAmIDB4ZmYpOwogIGlmICgoLTEgPCAoaW50KXVWYXIxKSAmJgogICAgICh1VmFyMiA9IChpUmFtMjAwOTY4ZDQgKyB1UmFtMjAwOTY4ZWMpIC0gaVJhbTIwMDk2OGQ4LCB1VmFyMSA9IHBhcmFtXzIsCiAgICAgMHhmZmYgPCB1VmFyMiAtIHVSYW0yMDA5NjhlYyAqICh1VmFyMiAvIHVSYW0yMDA5NjhlYykpKSB7CiAgICBhbmFseXplX3ZpZ29yX2J5X3BhdGgoMHgyMDA5NjhkNCwxKTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc04312c  (thumb)
+
+uint FUN_0c04312c(undefined4 param_1,uint param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  uVar1 = app_gatts_send_service_change(0x200968d4,param_2 & 0xff);
+  if ((-1 < (int)uVar1) &&
+     (uVar2 = (iRam200968d4 + uRam200968ec) - iRam200968d8, uVar1 = param_2,
+     0xfff < uVar2 - uRam200968ec * (uVar2 / uRam200968ec))) {
+    analyze_vigor_by_path(0x200968d4,1);
+  }
+  return uVar1;
+}
+
+

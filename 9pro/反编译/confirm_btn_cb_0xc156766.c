@@ -1,1 +1,10 @@
-Ly8gY29uZmlybV9idG5fY2IgQCAweGMxNTY3NjYgICh0aHVtYikKCnZvaWQgY29uZmlybV9idG5fY2Iodm9pZCkKCnsKICBvbl9sYW5ndWFnZV9jaGFuZ2VkKCk7CiAgcmV0dXJuOwp9CgoK
+// confirm_btn_cb @ 0xc156766  (thumb)
+
+void confirm_btn_cb(void)
+
+{
+  on_language_changed();
+  return;
+}
+
+

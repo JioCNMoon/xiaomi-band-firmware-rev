@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjM2ZmNzhhICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjM2ZmNzhhKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQyIHVuYWZmX3I1OwogIAogICoodW5kZWZpbmVkMiAqKShwYXJhbV8zICogMikgPSB1bmFmZl9yNTsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDB4MTApID0gMHg4MjsKICBzb2Z0d2FyZV9ia3B0KDB4ZmMpOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc3ff78a  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c3ff78a(undefined4 param_1,int param_2,int param_3)
+
+{
+  undefined2 unaff_r5;
+  
+  *(undefined2 *)(param_3 * 2) = unaff_r5;
+  *(undefined2 *)(param_2 + 0x10) = 0x82;
+  software_bkpt(0xfc);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

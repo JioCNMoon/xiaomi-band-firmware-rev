@@ -1,1 +1,43 @@
-Ly8gYXBwX3d4cGF5X3JlZ2lzdGVyIEAgMHhjMGY5MjNjICAodGh1bWIpCgp2b2lkIGFwcF93eHBheV9yZWdpc3Rlcih1aW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgKnBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICB1aW50ICpwdVZhcjI7CiAgYnl0ZSAqcGJWYXIzOwogIGludCBpVmFyNDsKICB1aW50IHVuYWZmX3I1OwogIAogICpwYXJhbV8zID0gcGFyYW1fNCArIC0xOwogIHB1VmFyMiA9IHBhcmFtXzE7CiAgaWYgKHBhcmFtXzQgPT0gMCkgZ290byBMQUJfMGMwZjkyOGM7CiAgcGJWYXIzID0gKihieXRlICoqKShwYXJhbV8xWzB4ZV0gKyA0KTsKICAqKGJ5dGUgKiopKHBhcmFtXzFbMHhlXSArIDQpID0gcGJWYXIzICsgMTsKICB1VmFyMSA9ICh1aW50KSpwYlZhcjM7CiAgd2hpbGUoIHRydWUgKSB7CiAgICAqcGFyYW1fMSA9IHVWYXIxOwogICAgaWYgKCgodVZhcjEgPT0gMTApIHx8ICh1VmFyMSA9PSAweGQpKSAmJiAodVZhcjEgIT0gdW5hZmZfcjUpKSB7CiAgICAgIGlWYXI0ID0gKihpbnQgKilwYXJhbV8xWzB4ZV07CiAgICAgICooaW50ICopcGFyYW1fMVsweGVdID0gaVZhcjQgKyAtMTsKICAgICAgaWYgKGlWYXI0ID09IDApIHsKICAgICAgICB1VmFyMSA9IGZ1bmNfMHgwYzEwYWE2OChwYXJhbV8xWzB4ZV0pOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHBiVmFyMyA9ICooYnl0ZSAqKikocGFyYW1fMVsweGVdICsgNCk7CiAgICAgICAgKihieXRlICoqKShwYXJhbV8xWzB4ZV0gKyA0KSA9IHBiVmFyMyArIDE7CiAgICAgICAgdVZhcjEgPSAodWludCkqcGJWYXIzOwogICAgICB9CiAgICAgICpwYXJhbV8xID0gdVZhcjE7CiAgICB9CiAgICB1VmFyMSA9IHBhcmFtXzFbMV07CiAgICBwYXJhbV8xWzFdID0gdVZhcjEgKyAxOwogICAgaWYgKHVWYXIxICsgMSAhPSAweDdmZmZmZmZmKSBicmVhazsKICAgIHB1VmFyMiA9ICh1aW50ICopRlVOXzBjMGY5MTU0KHBhcmFtXzEsMHgyYzY0YTk5MiwwKTsKTEFCXzBjMGY5MjhjOgogICAgdVZhcjEgPSBmdW5jXzB4MGMxMGFhNjgocHVWYXIyWzB4ZV0pOwogIH0KICByZXR1cm47Cn0KCgo=
+// app_wxpay_register @ 0xc0f923c  (thumb)
+
+void app_wxpay_register(uint *param_1,undefined4 param_2,int *param_3,int param_4)
+
+{
+  uint uVar1;
+  uint *puVar2;
+  byte *pbVar3;
+  int iVar4;
+  uint unaff_r5;
+  
+  *param_3 = param_4 + -1;
+  puVar2 = param_1;
+  if (param_4 == 0) goto LAB_0c0f928c;
+  pbVar3 = *(byte **)(param_1[0xe] + 4);
+  *(byte **)(param_1[0xe] + 4) = pbVar3 + 1;
+  uVar1 = (uint)*pbVar3;
+  while( true ) {
+    *param_1 = uVar1;
+    if (((uVar1 == 10) || (uVar1 == 0xd)) && (uVar1 != unaff_r5)) {
+      iVar4 = *(int *)param_1[0xe];
+      *(int *)param_1[0xe] = iVar4 + -1;
+      if (iVar4 == 0) {
+        uVar1 = func_0x0c10aa68(param_1[0xe]);
+      }
+      else {
+        pbVar3 = *(byte **)(param_1[0xe] + 4);
+        *(byte **)(param_1[0xe] + 4) = pbVar3 + 1;
+        uVar1 = (uint)*pbVar3;
+      }
+      *param_1 = uVar1;
+    }
+    uVar1 = param_1[1];
+    param_1[1] = uVar1 + 1;
+    if (uVar1 + 1 != 0x7fffffff) break;
+    puVar2 = (uint *)FUN_0c0f9154(param_1,0x2c64a992,0);
+LAB_0c0f928c:
+    uVar1 = func_0x0c10aa68(puVar2[0xe]);
+  }
+  return;
+}
+
+

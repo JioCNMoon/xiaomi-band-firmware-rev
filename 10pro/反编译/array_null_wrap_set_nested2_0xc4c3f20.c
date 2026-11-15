@@ -1,1 +1,26 @@
-Ly8gYXJyYXlfbnVsbF93cmFwX3NldF9uZXN0ZWQyIEAgMHhjNGMzZjIwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBhcnJheV9udWxsX3dyYXBfc2V0X25lc3RlZDIodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgc3dpdGNoKHBhcmFtXzEpIHsKICBjYXNlIDA6CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzEyNWMzOCgweDJjYmIyYjk0KTsKICAgIHJldHVybiB1VmFyMTsKICBjYXNlIDE6CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzEyNWMzOCgweDJjYmJkZTJjKTsKICAgIHJldHVybiB1VmFyMTsKICBjYXNlIDI6CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzEyNWMzOCgweDJjYmIyYmI0KTsKICAgIHJldHVybiB1VmFyMTsKICBjYXNlIDM6CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzEyNWMzOCgweDJjYmIyYmM4KTsKICAgIHJldHVybiB1VmFyMTsKICBkZWZhdWx0OgogICAgcmV0dXJuIDA7CiAgfQp9CgoK
+// array_null_wrap_set_nested2 @ 0xc4c3f20  (FUN_0c3a2658)
+
+undefined4 array_null_wrap_set_nested2(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  
+  switch(param_1) {
+  case 0:
+    uVar1 = func_0x0c125c38(0x2cbb2b94);
+    return uVar1;
+  case 1:
+    uVar1 = func_0x0c125c38(0x2cbbde2c);
+    return uVar1;
+  case 2:
+    uVar1 = func_0x0c125c38(0x2cbb2bb4);
+    return uVar1;
+  case 3:
+    uVar1 = func_0x0c125c38(0x2cbb2bc8);
+    return uVar1;
+  default:
+    return 0;
+  }
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gcGFkZGluZ0JvdHRvbSBAIDB4YzhjMmViNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcGFkZGluZ0JvdHRvbSh2b2lkKQoKewogIGxjX3Byb3RvX29uX2FkdmVydGlzaW5nX3N0b3BwZWRfY2IoMHgyMDEzZDM2NCk7CiAgbGNfcHJvdG9fb25fYWR2ZXJ0aXNpbmdfc3RhcnRfY2IoMHgyMDEzZDM1MCk7CiAgbWluV2lkdGgoMHgyMDEzZDMzYyk7CiAgb2JqZWN0Rml0KDB4MjAxM2QzMjgpOwogIHJldHVybjsKfQoKCg==
+// paddingBottom @ 0xc8c2eb4  (FUN_0c3a2658)
+
+void paddingBottom(void)
+
+{
+  lc_proto_on_advertising_stopped_cb(0x2013d364);
+  lc_proto_on_advertising_start_cb(0x2013d350);
+  minWidth(0x2013d33c);
+  objectFit(0x2013d328);
+  return;
+}
+
+

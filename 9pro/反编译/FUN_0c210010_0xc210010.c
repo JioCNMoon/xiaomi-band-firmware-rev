@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjEwMDEwICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMjBmZjk4KSAqLwoKdm9pZCBGVU5fMGMyMTAwMTAodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICB1bmRlZmluZWQ0IHVTdGFja18xMDsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja18xMCA9IDA7CiAgdVN0YWNrX2MgPSAwOwogIHVTdGFja18xNCA9IDE7CiAgZnVuY18weDBjM2RkYzY4KCZ1U3RhY2tfMTQpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc210010  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Removing unreachable block (ram,0x0c20ff98) */
+
+void FUN_0c210010(void)
+
+{
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_10 = 0;
+  uStack_c = 0;
+  uStack_14 = 1;
+  func_0x0c3ddc68(&uStack_14);
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gZ2F0dGNfY29tbW9uX3N0YXRlX2VudGVyIEAgMHhjMDU2MmEwICAodGh1bWIpCgp2b2lkIGdhdHRjX2NvbW1vbl9zdGF0ZV9lbnRlcih2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// gattc_common_state_enter @ 0xc0562a0  (thumb)
+
+void gattc_common_state_enter(void)
+
+{
+  return;
+}
+
+

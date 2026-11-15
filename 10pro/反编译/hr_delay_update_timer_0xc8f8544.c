@@ -1,1 +1,13 @@
-Ly8gaHJfZGVsYXlfdXBkYXRlX3RpbWVyIEAgMHhjOGY4NTQ0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBocl9kZWxheV91cGRhdGVfdGltZXIoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzJlMTA5OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDgpKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpID0gdVZhcjE7CiAgcmV0dXJuIDA7Cn0KCgo=
+// hr_delay_update_timer @ 0xc8f8544  (FUN_0c3a2658)
+
+undefined4 hr_delay_update_timer(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c2e1098(*(undefined4 *)(param_2 + 8));
+  *(undefined4 *)(param_1 + 8) = uVar1;
+  return 0;
+}
+
+

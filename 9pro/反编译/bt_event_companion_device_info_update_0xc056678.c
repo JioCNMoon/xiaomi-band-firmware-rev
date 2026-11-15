@@ -1,1 +1,13 @@
-Ly8gYnRfZXZlbnRfY29tcGFuaW9uX2RldmljZV9pbmZvX3VwZGF0ZSBAIDB4YzA1NjY3OCAgKHRodW1iKQoKdm9pZCBidF9ldmVudF9jb21wYW5pb25fZGV2aWNlX2luZm9fdXBkYXRlKHZvaWQpCgp7CiAgaWYgKCgodWludCliUmFtMjAwOTdiYWQgJiAxIDw8IHNSYW0yMDBiNTZiOSkgIT0gMCkgewogICAgYlJhbTIwMDk3YmFkID0gYlJhbTIwMDk3YmFkICYgfihieXRlKSgxIDw8IHNSYW0yMDBiNTZiOSk7CiAgICBmdW5jXzB4MGM0NzhiNjQoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// bt_event_companion_device_info_update @ 0xc056678  (thumb)
+
+void bt_event_companion_device_info_update(void)
+
+{
+  if (((uint)bRam20097bad & 1 << sRam200b56b9) != 0) {
+    bRam20097bad = bRam20097bad & ~(byte)(1 << sRam200b56b9);
+    func_0x0c478b64();
+  }
+  return;
+}
+
+

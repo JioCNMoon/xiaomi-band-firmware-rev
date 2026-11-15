@@ -1,1 +1,16 @@
-Ly8gcmVsZWFzZV9jYW5jZWxfdGltZXIgQCAweGM1MTY1MTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlbGVhc2VfY2FuY2VsX3RpbWVyKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMjIxNWE0KDB4MjAxMTdhOTgpOwogIGlmICgtMSA8IGlWYXIxKSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiYzQyNTgsMHgyY2I4ODU4YywweDJjZDJkMjU4KTsKICByZXR1cm47Cn0KCgo=
+// release_cancel_timer @ 0xc516514  (FUN_0c3a2658)
+
+void release_cancel_timer(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c2215a4(0x20117a98);
+  if (-1 < iVar1) {
+    return;
+  }
+  func_0x0c130d20(3,0x2cbc4258,0x2cb8858c,0x2cd2d258);
+  return;
+}
+
+

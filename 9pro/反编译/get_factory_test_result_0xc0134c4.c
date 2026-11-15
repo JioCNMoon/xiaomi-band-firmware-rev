@@ -1,1 +1,18 @@
-Ly8gZ2V0X2ZhY3RvcnlfdGVzdF9yZXN1bHQgQCAweGMwMTM0YzQgICh0aHVtYikKCnVuZGVmaW5lZDQgZ2V0X2ZhY3RvcnlfdGVzdF9yZXN1bHQodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpbl9zdGFja18wMDAwMDAwMDsKICAKICBpZiAoaW5fc3RhY2tfMDAwMDAwMDAgPCAxKSB7CiAgICB1VmFyMSA9IDB4ZmZmZmZmZmY7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSBoeW5pdHJvbl9zZXRfcmVwb3J0KCk7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// get_factory_test_result @ 0xc0134c4  (thumb)
+
+undefined4 get_factory_test_result(void)
+
+{
+  undefined4 uVar1;
+  int in_stack_00000000;
+  
+  if (in_stack_00000000 < 1) {
+    uVar1 = 0xffffffff;
+  }
+  else {
+    uVar1 = hynitron_set_report();
+  }
+  return uVar1;
+}
+
+

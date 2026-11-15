@@ -1,1 +1,10 @@
-Ly8gc2V0dGluZ19wYWdlX2l0ZW1fc3RhdGUgQCAweGMxNTg1NmUgICh0aHVtYikKCnZvaWQgc2V0dGluZ19wYWdlX2l0ZW1fc3RhdGUoaW50IHBhcmFtXzEpCgp7CiAgc3lzdGVtX3N0YXRlX2J0X2NiKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0MCksMHhmZmZmZmZmZik7CiAgcmV0dXJuOwp9CgoK
+// setting_page_item_state @ 0xc15856e  (thumb)
+
+void setting_page_item_state(int param_1)
+
+{
+  system_state_bt_cb(*(undefined4 *)(param_1 + 0x40),0xffffffff);
+  return;
+}
+
+

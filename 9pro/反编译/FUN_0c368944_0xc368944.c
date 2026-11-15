@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMzY4OTQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM2ODk0NCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGNvZGUgKnBjVmFyMzsKICBpbnQgKnVuYWZmX3I0OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I2OwogIGludCB1bmFmZl9yNzsKICAKTEFCXzBjMzY4OTQ4OgogIGlmICh1bmFmZl9yNiA9PSAqKHVuZGVmaW5lZDQgKiopKHVuYWZmX3I3ICsgMHgxMCkpIHsKICAgIGZ1bmNfMHgwYzE4NzUxOCh1bmFmZl9yNyArIDB4Yyk7CiAgICByZXR1cm47CiAgfQogIHVWYXIyID0gKnVuYWZmX3I2OwogIHVuYWZmX3I2ID0gdW5hZmZfcjYgKyAxOwogIHN3aXRjaCh1VmFyMikgewogIGNhc2UgMDoKICAgIHBjVmFyMyA9ICooY29kZSAqKikoKnVuYWZmX3I0ICsgMHgxYyk7CiAgICBicmVhazsKICBjYXNlIDE6CiAgICBpVmFyMSA9ICgqKihjb2RlICoqKSgqdW5hZmZfcjQgKyAweDI4KSkoKTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIGlWYXIxID0gKCoqKGNvZGUgKiopKCp1bmFmZl9yNCArIDB4MjgpKSgpOwogICAgICBpZiAoKihjaGFyICopKGlWYXIxICsgMHg1YykgPT0gJ1wwJykgewogICAgICAgIGZ1bmNfMHgwYzM2ZTBhYyhpVmFyMSwweDJjNzExN2UxKTsKICAgICAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyAweDVjKSA9IDE7CiAgICAgIH0KICAgICAgZnVuY18weDBjMzZlMGFjKGlWYXIxKTsKICAgIH0KICAgICgqKihjb2RlICoqKSgqdW5hZmZfcjQgKyAweDMwKSkoKTsKICAgIGdvdG8gTEFCXzBjMzY4OTQ4OwogIGNhc2UgMjoKICBjYXNlIDM6CiAgICBwY1ZhcjMgPSAqKGNvZGUgKiopKCp1bmFmZl9yNCArIDB4MTQpOwogICAgYnJlYWs7CiAgZGVmYXVsdDoKICAgIGdvdG8gTEFCXzBjMzY4OTQ4OwogIH0KICAoKnBjVmFyMykoKTsKICBnb3RvIExBQl8wYzM2ODk0ODsKfQoKCg==
+//  @ 0xc368944  (thumb)
+
+void FUN_0c368944(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  code *pcVar3;
+  int *unaff_r4;
+  undefined4 *unaff_r6;
+  int unaff_r7;
+  
+LAB_0c368948:
+  if (unaff_r6 == *(undefined4 **)(unaff_r7 + 0x10)) {
+    func_0x0c187518(unaff_r7 + 0xc);
+    return;
+  }
+  uVar2 = *unaff_r6;
+  unaff_r6 = unaff_r6 + 1;
+  switch(uVar2) {
+  case 0:
+    pcVar3 = *(code **)(*unaff_r4 + 0x1c);
+    break;
+  case 1:
+    iVar1 = (**(code **)(*unaff_r4 + 0x28))();
+    if (iVar1 != 0) {
+      iVar1 = (**(code **)(*unaff_r4 + 0x28))();
+      if (*(char *)(iVar1 + 0x5c) == '\0') {
+        func_0x0c36e0ac(iVar1,0x2c7117e1);
+        *(undefined1 *)(iVar1 + 0x5c) = 1;
+      }
+      func_0x0c36e0ac(iVar1);
+    }
+    (**(code **)(*unaff_r4 + 0x30))();
+    goto LAB_0c368948;
+  case 2:
+  case 3:
+    pcVar3 = *(code **)(*unaff_r4 + 0x14);
+    break;
+  default:
+    goto LAB_0c368948;
+  }
+  (*pcVar3)();
+  goto LAB_0c368948;
+}
+
+

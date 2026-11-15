@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjNDIxZDYwICAodGh1bWIpCgp1c2hvcnQgKiBGVU5fMGM0MjFkNjAodXNob3J0ICpwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgYnl0ZSBiVmFyMTsKICBieXRlICpwYlZhcjI7CiAgYnl0ZSBiU3RhY2tfMWM7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzFiIFszXTsKICB1aW50IHVTdGFja18xODsKICB1bmRlZmluZWQxICpwdVN0YWNrXzE0OwogIAogIGZ1bmNfMHgwYzA3NzRkMCgmYlN0YWNrXzFjLHBhcmFtXzMscGFyYW1fNCk7CiAgaWYgKC0xIDwgKGludCkoKHVpbnQpYlN0YWNrXzFjIDw8IDB4MWYpKSB7CiAgICB1U3RhY2tfMTggPSAodWludCkoYlN0YWNrXzFjID4+IDEpOwogICAgcHVTdGFja18xNCA9IGF1U3RhY2tfMWI7CiAgfQogICgqKihjb2RlICoqKSgqKihpbnQgKiopKHBhcmFtXzIgKyA4KSArIDB4MTApKQogICAgICAgICAgICAocGFyYW1fMSwqKGludCAqKikocGFyYW1fMiArIDgpLHB1U3RhY2tfMTQscHVTdGFja18xNCArIHVTdGFja18xOCk7CiAgYlZhcjEgPSAoYnl0ZSkqcGFyYW1fMTsKICBpZiAoKGJWYXIxICYgMSkgPT0gMCkgewogICAgaWYgKGJWYXIxID4+IDEgPT0gMSkgZ290byBMQUJfMGM0MjFkYjY7CiAgICBpZiAoYlZhcjEgPj4gMSAhPSAweGMpIHsKICAgICAgKnBhcmFtXzEgPSBiVmFyMSAmIDE7CiAgICAgIGdvdG8gTEFCXzBjNDIxZGI2OwogICAgfQogICAgcGJWYXIyID0gKGJ5dGUgKikoKGludClwYXJhbV8xICsgMSk7CiAgfQogIGVsc2UgewogICAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAyKSA9PSAxKSBnb3RvIExBQl8wYzQyMWRiNjsKICAgIHBiVmFyMiA9ICooYnl0ZSAqKikocGFyYW1fMSArIDQpOwogICAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAyKSAhPSAweGMpIHsKICAgICAgKnBiVmFyMiA9IDA7CiAgICAgIHBhcmFtXzFbMl0gPSAwOwogICAgICBwYXJhbV8xWzNdID0gMDsKICAgICAgZ290byBMQUJfMGM0MjFkYjY7CiAgICB9CiAgfQogIHBiVmFyMlsweGJdID0gcGJWYXIyWzNdOwpMQUJfMGM0MjFkYjY6CiAgZnVuY18weDBjMDc2MWQ4KCZiU3RhY2tfMWMpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc421d60  (thumb)
+
+ushort * FUN_0c421d60(ushort *param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  byte bVar1;
+  byte *pbVar2;
+  byte bStack_1c;
+  undefined1 auStack_1b [3];
+  uint uStack_18;
+  undefined1 *puStack_14;
+  
+  func_0x0c0774d0(&bStack_1c,param_3,param_4);
+  if (-1 < (int)((uint)bStack_1c << 0x1f)) {
+    uStack_18 = (uint)(bStack_1c >> 1);
+    puStack_14 = auStack_1b;
+  }
+  (**(code **)(**(int **)(param_2 + 8) + 0x10))
+            (param_1,*(int **)(param_2 + 8),puStack_14,puStack_14 + uStack_18);
+  bVar1 = (byte)*param_1;
+  if ((bVar1 & 1) == 0) {
+    if (bVar1 >> 1 == 1) goto LAB_0c421db6;
+    if (bVar1 >> 1 != 0xc) {
+      *param_1 = bVar1 & 1;
+      goto LAB_0c421db6;
+    }
+    pbVar2 = (byte *)((int)param_1 + 1);
+  }
+  else {
+    if (*(int *)(param_1 + 2) == 1) goto LAB_0c421db6;
+    pbVar2 = *(byte **)(param_1 + 4);
+    if (*(int *)(param_1 + 2) != 0xc) {
+      *pbVar2 = 0;
+      param_1[2] = 0;
+      param_1[3] = 0;
+      goto LAB_0c421db6;
+    }
+  }
+  pbVar2[0xb] = pbVar2[3];
+LAB_0c421db6:
+  func_0x0c0761d8(&bStack_1c);
+  return param_1;
+}
+
+

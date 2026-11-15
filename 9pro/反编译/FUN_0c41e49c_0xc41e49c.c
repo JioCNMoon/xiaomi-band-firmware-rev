@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjNDFlNDljICAodGh1bWIpCgp2b2lkIEZVTl8wYzQxZTQ5Yyh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgYnl0ZSAqcGJWYXIzOwogIGJ5dGUgKnVuYWZmX3I1OwogIGludCBpVmFyNTsKICBpbnQgdW5hZmZfcjc7CiAgYnl0ZSAqcGJWYXI0OwogIAogIGZ1bmNfMHgwYzA2NTFlYygpOwogIGlWYXIxID0gZnVuY18weDBjNDM0ODg4KCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzA2NjliNCh1bmFmZl9yNyArIDB4MTAwKTsKICB9CiAgaVZhcjEgPSBmdW5jXzB4MGMwNjY4M2EoKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaVZhcjIgPSBmdW5jXzB4MGM0MzQ4ODgodW5hZmZfcjcgKyAweDEwMCk7CiAgICBpVmFyNSA9IGlWYXIxICsgaVZhcjI7CiAgICBpZiAoKihjaGFyICopKGlWYXIxICsgaVZhcjIpID09ICcvJykgewogICAgICBpVmFyNSA9IGlWYXI1ICsgMTsKICAgIH0KICAgIGlWYXIxID0gZnVuY18weDBjMDY2NjgyKGlWYXI1LDB4MmYpOwogICAgaWYgKChpVmFyMSAhPSAwKSAmJiAoaVZhcjEgPSBpVmFyMSAtIGlWYXI1LCBpVmFyMSAhPSAwKSkgewogICAgICBmdW5jXzB4MGM0MzQ5ZjAoKTsKICAgICAgcGJWYXI0ID0gdW5hZmZfcjU7CiAgICAgIGRvIHsKICAgICAgICBwYlZhcjMgPSBwYlZhcjQgKyAxOwogICAgICAgIGlmICgoKCpwYlZhcjQgJiAweGZkKSA9PSAweDJkKSB8fCAoKnBiVmFyNCA9PSAweDVjKSkgewogICAgICAgICAgKnBiVmFyNCA9IDB4NWY7CiAgICAgICAgfQogICAgICAgIHBiVmFyNCA9IHBiVmFyMzsKICAgICAgfSB3aGlsZSAocGJWYXIzICE9IHVuYWZmX3I1ICsgaVZhcjEpOwogICAgICB1bmFmZl9yNVtpVmFyMV0gPSAwOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc41e49c  (thumb)
+
+void FUN_0c41e49c(void)
+
+{
+  int iVar1;
+  int iVar2;
+  byte *pbVar3;
+  byte *unaff_r5;
+  int iVar5;
+  int unaff_r7;
+  byte *pbVar4;
+  
+  func_0x0c0651ec();
+  iVar1 = func_0x0c434888();
+  if (iVar1 == 0) {
+    func_0x0c0669b4(unaff_r7 + 0x100);
+  }
+  iVar1 = func_0x0c06683a();
+  if (iVar1 != 0) {
+    iVar2 = func_0x0c434888(unaff_r7 + 0x100);
+    iVar5 = iVar1 + iVar2;
+    if (*(char *)(iVar1 + iVar2) == '/') {
+      iVar5 = iVar5 + 1;
+    }
+    iVar1 = func_0x0c066682(iVar5,0x2f);
+    if ((iVar1 != 0) && (iVar1 = iVar1 - iVar5, iVar1 != 0)) {
+      func_0x0c4349f0();
+      pbVar4 = unaff_r5;
+      do {
+        pbVar3 = pbVar4 + 1;
+        if (((*pbVar4 & 0xfd) == 0x2d) || (*pbVar4 == 0x5c)) {
+          *pbVar4 = 0x5f;
+        }
+        pbVar4 = pbVar3;
+      } while (pbVar3 != unaff_r5 + iVar1);
+      unaff_r5[iVar1] = 0;
+    }
+  }
+  return;
+}
+
+

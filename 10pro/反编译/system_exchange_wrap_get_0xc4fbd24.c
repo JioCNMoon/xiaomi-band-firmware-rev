@@ -1,1 +1,54 @@
-Ly8gc3lzdGVtX2V4Y2hhbmdlX3dyYXBfZ2V0IEAgMHhjNGZiZDI0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzeXN0ZW1fZXhjaGFuZ2Vfd3JhcF9nZXQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHN3aXRjaChwYXJhbV8xKSB7CiAgY2FzZSAwOgogIGNhc2UgNjoKICBjYXNlIDc6CiAgY2FzZSAweGY6CiAgY2FzZSAweDIwOgogIGNhc2UgMHgyODoKICBjYXNlIDB4MzE6CiAgY2FzZSAweDMyOgogIGNhc2UgMHgzMzoKICAgIGZ1bmNfMHgwYzEyNWMzOCgweDJjYmIzNmI0KTsKICAgIHJldHVybjsKICBjYXNlIDE6CiAgY2FzZSAweDM0OgogICAgZnVuY18weDBjMTI1YzM4KDB4MmNiYmViNTApOwogICAgcmV0dXJuOwogIGNhc2UgMjoKICAgIGZ1bmNfMHgwYzEyNWM1NCgweDJjYmIzY2QwLDB4MmNiYjNjYmMsMSk7CiAgICByZXR1cm47CiAgY2FzZSAzOgogICAgZnVuY18weDBjMTI1YzM4KDB4MmNiYmVmOTgpOwogICAgcmV0dXJuOwogIGNhc2UgNDoKICBjYXNlIDB4MmI6CiAgICBmdW5jXzB4MGMxMjVjMzgoMHgyY2JiZWZjOCk7CiAgICByZXR1cm47CiAgY2FzZSA1OgogIGNhc2UgMHgyYzoKICAgIGZ1bmNfMHgwYzEyNWMzOCgweDJjYmJlZmIwKTsKICAgIHJldHVybjsKICBkZWZhdWx0OgogICAgZnVuY18weDBjMTI1YzM4KDB4MmNjMTI0ZDApOwogICAgcmV0dXJuOwogIGNhc2UgMTA6CiAgICBmdW5jXzB4MGMxMjVjMzgoMHgyY2JiYzNiOCk7CiAgICByZXR1cm47CiAgY2FzZSAweGM6CiAgICBmdW5jXzB4MGMxMjVjMzgoMHgyY2JiZWY1OCk7CiAgICByZXR1cm47CiAgY2FzZSAweDIzOgogICAgZnVuY18weDBjMTI1YzM4KDB4MmNiYjM5OWMpOwogICAgcmV0dXJuOwogIGNhc2UgMHgyZToKICAgIGZ1bmNfMHgwYzEyNWMzOCgweDJjYmJlZjdjKTsKICAgIHJldHVybjsKICB9Cn0KCgo=
+// system_exchange_wrap_get @ 0xc4fbd24  (FUN_0c3a2658)
+
+void system_exchange_wrap_get(undefined4 param_1)
+
+{
+  switch(param_1) {
+  case 0:
+  case 6:
+  case 7:
+  case 0xf:
+  case 0x20:
+  case 0x28:
+  case 0x31:
+  case 0x32:
+  case 0x33:
+    func_0x0c125c38(0x2cbb36b4);
+    return;
+  case 1:
+  case 0x34:
+    func_0x0c125c38(0x2cbbeb50);
+    return;
+  case 2:
+    func_0x0c125c54(0x2cbb3cd0,0x2cbb3cbc,1);
+    return;
+  case 3:
+    func_0x0c125c38(0x2cbbef98);
+    return;
+  case 4:
+  case 0x2b:
+    func_0x0c125c38(0x2cbbefc8);
+    return;
+  case 5:
+  case 0x2c:
+    func_0x0c125c38(0x2cbbefb0);
+    return;
+  default:
+    func_0x0c125c38(0x2cc124d0);
+    return;
+  case 10:
+    func_0x0c125c38(0x2cbbc3b8);
+    return;
+  case 0xc:
+    func_0x0c125c38(0x2cbbef58);
+    return;
+  case 0x23:
+    func_0x0c125c38(0x2cbb399c);
+    return;
+  case 0x2e:
+    func_0x0c125c38(0x2cbbef7c);
+    return;
+  }
+}
+
+

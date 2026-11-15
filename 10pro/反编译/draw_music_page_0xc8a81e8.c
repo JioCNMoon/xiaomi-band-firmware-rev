@@ -1,1 +1,17 @@
-Ly8gZHJhd19tdXNpY19wYWdlIEAgMHhjOGE4MWU4ICAoRlVOXzBjM2EyNjU4KQoKaW50IGRyYXdfbXVzaWNfcGFnZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICB1VmFyMiA9ICpwYXJhbV8yOwogIGlWYXIxID0gZnVuY18weDBjNjg5NjY0KDB4MjYwKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjOTQzZWY4KGlWYXIxLHVWYXIyLDApOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// draw_music_page @ 0xc8a81e8  (FUN_0c3a2658)
+
+int draw_music_page(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *param_2;
+  iVar1 = func_0x0c689664(0x260);
+  if (iVar1 != 0) {
+    func_0x0c943ef8(iVar1,uVar2,0);
+  }
+  return iVar1;
+}
+
+

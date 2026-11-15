@@ -1,1 +1,12 @@
-Ly8gc3lzdGVtX3ZpYnJhdG9yX29uUmVnaXN0ZXIgQCAweGMzYmJmNjAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogc3lzdGVtX3ZpYnJhdG9yX29uUmVnaXN0ZXIodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMTM4Njg7CiAgZnVuY18weDBjM2IzYTQ4KCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxNDApOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// system_vibrator_onRegister @ 0xc3bbf60  (FUN_0c3a2658)
+
+undefined4 * system_vibrator_onRegister(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd13868;
+  func_0x0c3b3a48();
+  func_0x0c688864(param_1,0x140);
+  return param_1;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMzIzMDcwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyMzA3MCh2b2lkKQoKewogIGludCB1bmFmZl9yNjsKICAKICBmdW5jXzB4MGMwNzA3OTAodW5hZmZfcjYgKyAtNCk7CiAgRlVOXzBjMzIyYzI4KDEpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc323070  (thumb)
+
+void FUN_0c323070(void)
+
+{
+  int unaff_r6;
+  
+  func_0x0c070790(unaff_r6 + -4);
+  FUN_0c322c28(1);
+  return;
+}
+
+

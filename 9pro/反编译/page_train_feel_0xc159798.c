@@ -1,1 +1,14 @@
-Ly8gcGFnZV90cmFpbl9mZWVsIEAgMHhjMTU5Nzk4ICAodGh1bWIpCgp1bmRlZmluZWQ0IHBhZ2VfdHJhaW5fZmVlbCh1bmRlZmluZWQ0IHBhcmFtXzEsY29kZSAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwNDsKICAKICB1U3RhY2swMDAwMDAwNCA9IHBhcmFtXzQ7CiAgdVZhcjEgPSAoKnBhcmFtXzIpKCk7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// page_train_feel @ 0xc159798  (thumb)
+
+undefined4 page_train_feel(undefined4 param_1,code *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack00000004;
+  
+  uStack00000004 = param_4;
+  uVar1 = (*param_2)();
+  return uVar1;
+}
+
+

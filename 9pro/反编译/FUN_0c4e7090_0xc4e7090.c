@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjNGU3MDkwICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzRlNzA5MCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVpbnQgKnBhcmFtXzQsaW50IHBhcmFtXzUsCiAgICAgICAgICAgIHVuZGVmaW5lZDQgcGFyYW1fNix1bmRlZmluZWQ0IHBhcmFtXzcsdWludCBwYXJhbV84KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTFjOwogIGludCBpU3RhY2tfMTE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzExNDsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTBjIFsyNDRdOwogIGludCBpU3RhY2tfMTg7CiAgaW50IGlTdGFja18xNDsKICAKICBpZiAoKHBhcmFtXzggPCAweDEwKSB8fCAocGFyYW1fNSA9PSAwKSkgewogICAgdVZhcjEgPSAweGZmZmZmZmZmOwogIH0KICBlbHNlIHsKICAgIHVTdGFja18xMWMgPSBwYXJhbV8zOwogICAgaVN0YWNrXzExOCA9IHBhcmFtXzI7CiAgICB1U3RhY2tfMTE0ID0gcGFyYW1fMTsKICAgIGlTdGFja18xNCA9IGFsaXBheV9pbm5lcl9iaW5kX2Vudl9pbml0KHBhcmFtXzIpOwogICAgKnBhcmFtXzQgPSBpU3RhY2tfMTQgKyBpU3RhY2tfMTE4OwogICAgaVN0YWNrXzE4ID0gZnVuY18weDBjMjAwZGY4KCpwYXJhbV80KTsKICAgIGZ1bmNfMHgwYzQzNDljMChpU3RhY2tfMTgsMCwqcGFyYW1fNCk7CiAgICBmdW5jXzB4MGM0MzQ5ZjAoaVN0YWNrXzE4LHVTdGFja18xMTQsaVN0YWNrXzExOCk7CiAgICBhbGlwYXlfaW5uZXJfYmluZF9lbnZfZGVpbml0KGlTdGFja18xOCxpU3RhY2tfMTE4KTsKICAgIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzEwYywwLDB4ZjQpOwogICAgZ2VuX2NvbXBsZXRlX3ZlcnNpb24ocGFyYW1fNyxwYXJhbV84IDw8IDMsYXVTdGFja18xMGMpOwogICAgYWxpcGF5X2lubmVyX2dldF9iaW5kaW5nX3N0cmluZwogICAgICAgICAgICAgIChpU3RhY2tfMTgsdVN0YWNrXzExYyxwYXJhbV81LCZ1U3RhY2tfMTFjLCpwYXJhbV80ID4+IDQsMCxhdVN0YWNrXzEwYyk7CiAgICBpZiAoaVN0YWNrXzE4ICE9IDApIHsKICAgICAgZnVuY18weDBjMWZmODdjKGlTdGFja18xOCk7CiAgICB9CiAgICB1VmFyMSA9IDA7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc4e7090  (thumb)
+
+undefined4
+FUN_0c4e7090(undefined4 param_1,int param_2,undefined4 param_3,uint *param_4,int param_5,
+            undefined4 param_6,undefined4 param_7,uint param_8)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack_11c;
+  int iStack_118;
+  undefined4 uStack_114;
+  undefined1 auStack_10c [244];
+  int iStack_18;
+  int iStack_14;
+  
+  if ((param_8 < 0x10) || (param_5 == 0)) {
+    uVar1 = 0xffffffff;
+  }
+  else {
+    uStack_11c = param_3;
+    iStack_118 = param_2;
+    uStack_114 = param_1;
+    iStack_14 = alipay_inner_bind_env_init(param_2);
+    *param_4 = iStack_14 + iStack_118;
+    iStack_18 = func_0x0c200df8(*param_4);
+    func_0x0c4349c0(iStack_18,0,*param_4);
+    func_0x0c4349f0(iStack_18,uStack_114,iStack_118);
+    alipay_inner_bind_env_deinit(iStack_18,iStack_118);
+    func_0x0c4349c0(auStack_10c,0,0xf4);
+    gen_complete_version(param_7,param_8 << 3,auStack_10c);
+    alipay_inner_get_binding_string
+              (iStack_18,uStack_11c,param_5,&uStack_11c,*param_4 >> 4,0,auStack_10c);
+    if (iStack_18 != 0) {
+      func_0x0c1ff87c(iStack_18);
+    }
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

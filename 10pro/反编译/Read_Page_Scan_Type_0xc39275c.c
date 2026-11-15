@@ -1,1 +1,36 @@
-Ly8gUmVhZF9QYWdlX1NjYW5fVHlwZSBAIDB4YzM5Mjc1YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKgpSZWFkX1BhZ2VfU2Nhbl9UeXBlKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgKnBhcmFtXzEgPSAweDJjZDEyYjg4OwogIHBhcmFtXzFbMHg5Ml0gPSAweDJjZDEyODUwOwogIHBhcmFtXzFbMHg2MF0gPSAweDJjZDEyOTU0OwogIHBhcmFtXzFbMHgxNzRdID0gMHgyY2QxMjllNDsKICBGVU5fdW5yZXNvbHZlZChwYXJhbV8xLDB4MmNkMTJiNTgsMHgyY2QxMjllNCwweDJjZDEyOTU0LHBhcmFtXzQpOwogIHBhcmFtXzFbMHgxNzRdID0gMHgyY2QxMjIyNDsKICBwYXJhbV8xWzB4MThlXSA9IDB4MmNkMTE0NjQ7CiAgaWYgKDAgPCAoaW50KXBhcmFtXzFbMzk5XSkgewogICAgZnVuY18weDBjMzY2ZjFjKHBhcmFtXzEgKyAweDE4ZSk7CiAgfQogIGdfbW5mY19oYXNobWFwX2lkKHBhcmFtXzEgKyAweDE4ZSk7CiAgcGFyYW1fMVsweDE4N10gPSAweDJjZDExNDY0OwogIGlmICgwIDwgKGludClwYXJhbV8xWzB4MTg4XSkgewogICAgZnVuY18weDBjMzY2ZjFjKHBhcmFtXzEgKyAweDE4Nyk7CiAgfQogIGdfbW5mY19oYXNobWFwX2lkKHBhcmFtXzEgKyAweDE4Nyk7CiAgcGFyYW1fMVsweDE4MF0gPSAweDJjZDExNDY0OwogIGlmICgwIDwgKGludClwYXJhbV8xWzB4MTgxXSkgewogICAgZnVuY18weDBjMzY2ZjFjKHBhcmFtXzEgKyAweDE4MCk7CiAgfQogIGdfbW5mY19oYXNobWFwX2lkKHBhcmFtXzEgKyAweDE4MCk7CiAgcGFyYW1fMVsweDE3Nl0gPSAweDJjZDExNDY0OwogIGlmICgwIDwgKGludClwYXJhbV8xWzB4MTc3XSkgewogICAgZnVuY18weDBjMzY2ZjFjKHBhcmFtXzEgKyAweDE3Nik7CiAgfQogIGdfbW5mY19oYXNobWFwX2lkKHBhcmFtXzEgKyAweDE3Nik7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// Read_Page_Scan_Type @ 0xc39275c  (FUN_0c3a2658)
+
+undefined4 *
+Read_Page_Scan_Type(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *param_1 = 0x2cd12b88;
+  param_1[0x92] = 0x2cd12850;
+  param_1[0x60] = 0x2cd12954;
+  param_1[0x174] = 0x2cd129e4;
+  FUN_unresolved(param_1,0x2cd12b58,0x2cd129e4,0x2cd12954,param_4);
+  param_1[0x174] = 0x2cd12224;
+  param_1[0x18e] = 0x2cd11464;
+  if (0 < (int)param_1[399]) {
+    func_0x0c366f1c(param_1 + 0x18e);
+  }
+  g_mnfc_hashmap_id(param_1 + 0x18e);
+  param_1[0x187] = 0x2cd11464;
+  if (0 < (int)param_1[0x188]) {
+    func_0x0c366f1c(param_1 + 0x187);
+  }
+  g_mnfc_hashmap_id(param_1 + 0x187);
+  param_1[0x180] = 0x2cd11464;
+  if (0 < (int)param_1[0x181]) {
+    func_0x0c366f1c(param_1 + 0x180);
+  }
+  g_mnfc_hashmap_id(param_1 + 0x180);
+  param_1[0x176] = 0x2cd11464;
+  if (0 < (int)param_1[0x177]) {
+    func_0x0c366f1c(param_1 + 0x176);
+  }
+  g_mnfc_hashmap_id(param_1 + 0x176);
+  return param_1;
+}
+
+

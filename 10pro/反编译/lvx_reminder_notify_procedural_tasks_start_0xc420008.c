@@ -1,1 +1,21 @@
-Ly8gbHZ4X3JlbWluZGVyX25vdGlmeV9wcm9jZWR1cmFsX3Rhc2tzX3N0YXJ0IEAgMHhjNDIwMDA4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdnhfcmVtaW5kZXJfbm90aWZ5X3Byb2NlZHVyYWxfdGFza3Nfc3RhcnQodm9pZCkKCnsKICB1bmRlZmluZWQ0IGluX3IzOwogIAogIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiOTIwMjAsMHgyY2I5MWMzNCwweDJjZDFkM2UwLGluX3IzKTsKICBmdW5jXzB4MGM0MjFmZTQoKTsKICBsdnhfcmVtaW5kZXJfbm90aWZ5X3Byb2NlZHVyYWxfdGFza3Nfc3RhcnRfc3BlY2lmaWVkX2xldmVsKCk7CiAgZnVuY18weDBjNDFlYWMwKCk7CiAgZnVuY18weDBjOWIyZjg4KCZVTktfMGM0ZGVkZTEpOwogIGZ1bmNfMHgwYzdhMDYzYygmVU5LXzBjNGRmYjk5LDApOwogIHVSYW0yMDEwZTg4YyA9IDA7CiAgdVJhbTIwMTBlN2QwID0gMDsKICBmdW5jXzB4MGM5ZDlkNWMoMHgyY2I5MjUxYyk7CiAgZnVuY18weDBjMTMxNjY0KDApOwogIHJldHVybjsKfQoKCg==
+// lvx_reminder_notify_procedural_tasks_start @ 0xc420008  (FUN_0c3a2658)
+
+void lvx_reminder_notify_procedural_tasks_start(void)
+
+{
+  undefined4 in_r3;
+  
+  func_0x0c130d20(4,0x2cb92020,0x2cb91c34,0x2cd1d3e0,in_r3);
+  func_0x0c421fe4();
+  lvx_reminder_notify_procedural_tasks_start_specified_level();
+  func_0x0c41eac0();
+  func_0x0c9b2f88(&UNK_0c4dede1);
+  func_0x0c7a063c(&UNK_0c4dfb99,0);
+  uRam2010e88c = 0;
+  uRam2010e7d0 = 0;
+  func_0x0c9d9d5c(0x2cb9251c);
+  func_0x0c131664(0);
+  return;
+}
+
+

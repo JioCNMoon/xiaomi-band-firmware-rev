@@ -1,1 +1,12 @@
-Ly8gdHZfd2VhdGhlcl9jcmVhdGUgQCAweGMxOTAzYTQgICh0aHVtYikKCmJvb2wgdHZfd2VhdGhlcl9jcmVhdGUodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBGVU5fMGMxOTAzODIoKTsKICByZXR1cm4gaVZhcjEgPT0gMDsKfQoKCg==
+// tv_weather_create @ 0xc1903a4  (thumb)
+
+bool tv_weather_create(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c190382();
+  return iVar1 == 0;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gaXNWaWV3IEAgMHhjN2QzYTJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpc1ZpZXcodm9pZCkKCnsKICBGVU5fdW5yZXNvbHZlZCgpOwogIHJldHVybjsKfQoKCg==
+// isView @ 0xc7d3a2c  (FUN_0c3a2658)
+
+void isView(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

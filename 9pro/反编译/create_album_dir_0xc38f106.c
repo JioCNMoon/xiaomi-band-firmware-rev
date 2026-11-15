@@ -1,1 +1,54 @@
-Ly8gY3JlYXRlX2FsYnVtX2RpciBAIDB4YzM4ZjEwNiAgKHRodW1iKQoKdm9pZCBjcmVhdGVfYWxidW1fZGlyKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0ICpwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIGludCAqdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I3OwogIHVpbnQgdW5hZmZfcjg7CiAgaW50IHVuYWZmX3I5OwogIGludCAqdW5hZmZfcjEwOwogIHVuZGVmaW5lZDQgKnVuYWZmX3IxMTsKICB1aW50IGluX3IxMjsKICBpbnQgaW5fbHI7CiAgCiAgZG8gewogICAgaWYgKHBhcmFtXzNbM10gPT0gKihpbnQgKikoKihpbnQgKikodW5hZmZfcjcgKyA0KSArIDB4YykgJiYgcGFyYW1fM1syXSA9PSAqKGludCAqKShwYXJhbV8yICsgOCkpCiAgICBnb3RvIExBQl8wYzM4ZjBmYTsKICAgIGRvIHsKICAgICAgKnVuYWZmX3IxMSA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpOwogICAgICAqdW5hZmZfcjEwID0gKiooaW50ICoqKSgqdW5hZmZfcjQgKyB1bmFmZl9yOSk7CiAgICAgICoqKHVuZGVmaW5lZDQgKiopKCp1bmFmZl9yNCArIHVuYWZmX3I5KSA9IHBhcmFtXzM7CiAgICAgIHVWYXIxID0gaW5fcjEyOwogICAgICBwYXJhbV8zID0gdW5hZmZfcjExOwogICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICBkbyB7CiAgICAgICAgICB1bmFmZl9yMTEgPSBwYXJhbV8zOwogICAgICAgICAgaW5fcjEyID0gdVZhcjE7CiAgICAgICAgICBwYXJhbV8zID0gKHVuZGVmaW5lZDQgKikqdW5hZmZfcjExOwogICAgICAgICAgaWYgKHBhcmFtXzMgPT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgfQogICAgICAgICAgdVZhcjEgPSBwYXJhbV8zWzFdOwogICAgICAgICAgaWYgKGluX2xyID09IDApIHsKICAgICAgICAgICAgdVZhcjEgPSB1VmFyMSAmIHVuYWZmX3I4OwogICAgICAgICAgfQogICAgICAgICAgZWxzZSBpZiAocGFyYW1fNCA8PSB1VmFyMSkgewogICAgICAgICAgICB1VmFyMSA9IHVWYXIxIC0gcGFyYW1fNCAqICh1VmFyMSAvIHBhcmFtXzQpOwogICAgICAgICAgfQogICAgICAgIH0gd2hpbGUgKGluX3IxMiA9PSB1VmFyMSk7CiAgICAgICAgdW5hZmZfcjkgPSB1VmFyMSA8PCAyOwogICAgICAgIGlmICgqKGludCAqKSgqdW5hZmZfcjQgKyB1VmFyMSAqIDQpICE9IDApIGJyZWFrOwogICAgICAgICoodW5kZWZpbmVkNCAqKikoKnVuYWZmX3I0ICsgdVZhcjEgKiA0KSA9IHVuYWZmX3IxMTsKICAgICAgfQogICAgICAqKHVuZGVmaW5lZDQgKiopKHVuYWZmX3I3ICsgNCkgPSBwYXJhbV8zOwpMQUJfMGMzOGYwZmE6CiAgICAgIHVuYWZmX3IxMCA9ICooaW50ICoqKSh1bmFmZl9yNyArIDQpOwogICAgICBwYXJhbV8yID0gKnVuYWZmX3IxMDsKICAgICAgKihpbnQgKikodW5hZmZfcjcgKyA0KSA9IHBhcmFtXzI7CiAgICB9IHdoaWxlIChwYXJhbV8yID09IDApOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+// create_album_dir @ 0xc38f106  (thumb)
+
+void create_album_dir(undefined4 param_1,int param_2,undefined4 *param_3,uint param_4)
+
+{
+  uint uVar1;
+  int *unaff_r4;
+  int unaff_r7;
+  uint unaff_r8;
+  int unaff_r9;
+  int *unaff_r10;
+  undefined4 *unaff_r11;
+  uint in_r12;
+  int in_lr;
+  
+  do {
+    if (param_3[3] == *(int *)(*(int *)(unaff_r7 + 4) + 0xc) && param_3[2] == *(int *)(param_2 + 8))
+    goto LAB_0c38f0fa;
+    do {
+      *unaff_r11 = *(undefined4 *)(unaff_r7 + 4);
+      *unaff_r10 = **(int **)(*unaff_r4 + unaff_r9);
+      **(undefined4 **)(*unaff_r4 + unaff_r9) = param_3;
+      uVar1 = in_r12;
+      param_3 = unaff_r11;
+      while( true ) {
+        do {
+          unaff_r11 = param_3;
+          in_r12 = uVar1;
+          param_3 = (undefined4 *)*unaff_r11;
+          if (param_3 == (undefined4 *)0x0) {
+            return;
+          }
+          uVar1 = param_3[1];
+          if (in_lr == 0) {
+            uVar1 = uVar1 & unaff_r8;
+          }
+          else if (param_4 <= uVar1) {
+            uVar1 = uVar1 - param_4 * (uVar1 / param_4);
+          }
+        } while (in_r12 == uVar1);
+        unaff_r9 = uVar1 << 2;
+        if (*(int *)(*unaff_r4 + uVar1 * 4) != 0) break;
+        *(undefined4 **)(*unaff_r4 + uVar1 * 4) = unaff_r11;
+      }
+      *(undefined4 **)(unaff_r7 + 4) = param_3;
+LAB_0c38f0fa:
+      unaff_r10 = *(int **)(unaff_r7 + 4);
+      param_2 = *unaff_r10;
+      *(int *)(unaff_r7 + 4) = param_2;
+    } while (param_2 == 0);
+  } while( true );
+}
+
+

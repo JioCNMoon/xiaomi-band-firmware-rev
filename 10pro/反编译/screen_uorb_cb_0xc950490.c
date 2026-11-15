@@ -1,1 +1,10 @@
-Ly8gc2NyZWVuX3VvcmJfY2IgQCAweGM5NTA0OTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNjcmVlbl91b3JiX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDEwKTsKICByZXR1cm47Cn0KCgo=
+// screen_uorb_cb @ 0xc950490  (FUN_0c3a2658)
+
+void screen_uorb_cb(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x10);
+  return;
+}
+
+

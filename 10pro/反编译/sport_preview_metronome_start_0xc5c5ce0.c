@@ -1,1 +1,11 @@
-Ly8gc3BvcnRfcHJldmlld19tZXRyb25vbWVfc3RhcnQgQCAweGM1YzVjZTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNwb3J0X3ByZXZpZXdfbWV0cm9ub21lX3N0YXJ0KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICByZXBvcnRfbGFwX3Njb3JpbmdfZXZlbnQoKTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDM0KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// sport_preview_metronome_start @ 0xc5c5ce0  (FUN_0c3a2658)
+
+undefined4 sport_preview_metronome_start(undefined4 param_1)
+
+{
+  report_lap_scoring_event();
+  func_0x0c688864(param_1,0x34);
+  return param_1;
+}
+
+

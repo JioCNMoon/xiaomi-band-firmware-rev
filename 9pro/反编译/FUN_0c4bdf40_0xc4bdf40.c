@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGJkZjQwICAodGh1bWIpCgp1bG9uZ2xvbmcgRlVOXzBjNGJkZjQwKHZvaWQpCgp7CiAgcmV0dXJuICh1bG9uZ2xvbmcpCiAgICAgICAgIENPTkNBVDI0KCh1c2hvcnQpKCh1UmFtMjAwYWVkYzAgJiAweGZmKSA8PCA4KSB8IHVSYW0yMDBhZWRjMCA+PiA4LAogICAgICAgICAgICAgICAgICBDT05DQVQyMigodXNob3J0KSgodVJhbTIwMGFlZGMyICYgMHhmZikgPDwgOCkgfCB1UmFtMjAwYWVkYzIgPj4gOCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgKHVzaG9ydCkoKHVSYW0yMDBhZWRjNCAmIDB4ZmYpIDw8IDgpIHwgdVJhbTIwMGFlZGM0ID4+IDgpKTsKfQoKCg==
+//  @ 0xc4bdf40  (thumb)
+
+ulonglong FUN_0c4bdf40(void)
+
+{
+  return (ulonglong)
+         CONCAT24((ushort)((uRam200aedc0 & 0xff) << 8) | uRam200aedc0 >> 8,
+                  CONCAT22((ushort)((uRam200aedc2 & 0xff) << 8) | uRam200aedc2 >> 8,
+                           (ushort)((uRam200aedc4 & 0xff) << 8) | uRam200aedc4 >> 8));
+}
+
+

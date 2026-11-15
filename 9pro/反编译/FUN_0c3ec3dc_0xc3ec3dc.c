@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjM2VjM2RjICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2VjNDM2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZWMwZWMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNlYzBmYykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2VjMTE4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZWMzY2MpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNlYzNkNikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2VjMTM4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZWMxNjApICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNlYzE2YSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2VjM2M0KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZWM0OTgpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNlYzQ5YykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2VjNDllKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZWM0YTYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNlYzVhZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2VjNGFjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZWM1YjIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNlYzVkYSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2VjNWUwKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZWM1OTIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNlYzBmNCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2VjMGNlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZWMwZDQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNlYzBkNikgKi8KCnZvaWQgRlVOXzBjM2VjM2RjKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNzsKICAKICBpZiAocGFyYW1fMSAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgKnBhcmFtXzEgPSB1bmFmZl9yNzsKICAgIGRvIHsKICAgIH0gd2hpbGUoIHRydWUgKTsKICB9CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+//  @ 0xc3ec3dc  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Removing unreachable block (ram,0x0c3ec436) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec0ec) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec0fc) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec118) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec3cc) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec3d6) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec138) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec160) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec16a) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec3c4) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec498) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec49c) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec49e) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec4a6) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec5ae) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec4ac) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec5b2) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec5da) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec5e0) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec592) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec0f4) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec0ce) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec0d4) */
+/* WARNING: Removing unreachable block (ram,0x0c3ec0d6) */
+
+void FUN_0c3ec3dc(undefined4 *param_1)
+
+{
+  undefined4 unaff_r7;
+  
+  if (param_1 != (undefined4 *)0x0) {
+    *param_1 = unaff_r7;
+    do {
+    } while( true );
+  }
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

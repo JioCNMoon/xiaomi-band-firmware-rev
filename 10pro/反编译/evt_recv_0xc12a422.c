@@ -1,1 +1,13 @@
-Ly8gZXZ0X3JlY3YgQCAweGMxMmE0MjIgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGV2dF9yZWN2KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IGluX3IxMjsKICAKICAqKHVpbnQgKikocGFyYW1fNCArICgoaW50KXBhcmFtXzIgPj4gNSkgKiA0KSA9CiAgICAgICAqKHVpbnQgKikocGFyYW1fMSArICgoaW50KXBhcmFtXzIgPj4gNSkgKiA0KSB8IGluX3IxMiA8PCAocGFyYW1fMiAmIDB4MWYpOwogIHJldHVybiAwOwp9CgoK
+// evt_recv @ 0xc12a422  (FUN_0c3a2658)
+
+undefined4 evt_recv(int param_1,uint param_2,undefined4 param_3,int param_4)
+
+{
+  int in_r12;
+  
+  *(uint *)(param_4 + ((int)param_2 >> 5) * 4) =
+       *(uint *)(param_1 + ((int)param_2 >> 5) * 4) | in_r12 << (param_2 & 0x1f);
+  return 0;
+}
+
+

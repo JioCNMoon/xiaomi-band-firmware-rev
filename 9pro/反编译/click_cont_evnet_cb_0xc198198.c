@@ -1,1 +1,10 @@
-Ly8gY2xpY2tfY29udF9ldm5ldF9jYiBAIDB4YzE5ODE5OCAgKHRodW1iKQoKdW5kZWZpbmVkNCBjbGlja19jb250X2V2bmV0X2NiKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGMxN2ZkYWMoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// click_cont_evnet_cb @ 0xc198198  (thumb)
+
+undefined4 click_cont_evnet_cb(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

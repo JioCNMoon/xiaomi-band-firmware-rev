@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjMjE5MTQwICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMyMTkxNTYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzIxOTE0YSkgKi8KCnZvaWQgRlVOXzBjMjE5MTQwKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I0OwogIGludCAqdW5hZmZfcjU7CiAgY2hhciBpbl9DWTsKICAKICBpZiAoaW5fQ1kgPT0gJ1wwJykgewogICAgcmV0dXJuOwogIH0KICAqdW5hZmZfcjUgPSB1bmFmZl9yNDsKICBpUmFtMjAwY2FkNDQgPSB1bmFmZl9yNDsKICBpUmFtMjAwY2FlMDggPSB1bmFmZl9yNDsKICBpZiAoaVJhbTIwMGNhZDM0ICE9IDApIHsKICAgIGZ1bmNfMHgwYzNiNWNhMCgpOwogICAgaVJhbTIwMGNhZDM0ID0gdW5hZmZfcjQ7CiAgfQogIEZVTl8wYzIxODA1NCgpOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2OWEzZmQsMHgyYzY5YjEwNCwweDJjNjliZWRkKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc219140  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c219156) */
+/* WARNING: Removing unreachable block (ram,0x0c21914a) */
+
+void FUN_0c219140(void)
+
+{
+  int unaff_r4;
+  int *unaff_r5;
+  char in_CY;
+  
+  if (in_CY == '\0') {
+    return;
+  }
+  *unaff_r5 = unaff_r4;
+  iRam200cad44 = unaff_r4;
+  iRam200cae08 = unaff_r4;
+  if (iRam200cad34 != 0) {
+    func_0x0c3b5ca0();
+    iRam200cad34 = unaff_r4;
+  }
+  FUN_0c218054();
+  func_0x0c06b0e8(6,0x2c69a3fd,0x2c69b104,0x2c69bedd);
+  return;
+}
+
+

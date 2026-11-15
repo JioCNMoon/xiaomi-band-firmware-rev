@@ -1,1 +1,17 @@
-Ly8gcmVzZXRfbG9uZ19wcmVzcyBAIDB4YzdlMTgyNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcmVzZXRfbG9uZ19wcmVzcyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0MCkgPSBwYXJhbV8yOwogIGlWYXIxID0gZnVuY18weDBjN2Y4MzEwKCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjN2Y4MzcwKHBhcmFtXzEsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDQwKSk7CiAgcmV0dXJuOwp9CgoK
+// reset_long_press @ 0xc7e1824  (FUN_0c3a2658)
+
+void reset_long_press(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  *(undefined4 *)(param_1 + 0x40) = param_2;
+  iVar1 = func_0x0c7f8310();
+  if (iVar1 != 0) {
+    return;
+  }
+  func_0x0c7f8370(param_1,*(undefined4 *)(param_1 + 0x40));
+  return;
+}
+
+

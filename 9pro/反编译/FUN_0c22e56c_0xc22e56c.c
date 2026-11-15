@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMjJlNTZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzIyZTU2YyhpbnQgcGFyYW1fMSkKCnsKICB0ZXN0X2xpbmtfbW9kZV9jaGFuZ2VfY2FsbGJhY2soKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGMpLDEpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc22e56c  (thumb)
+
+void FUN_0c22e56c(int param_1)
+
+{
+  test_link_mode_change_callback(*(undefined4 *)(param_1 + 0xc),1);
+  return;
+}
+
+

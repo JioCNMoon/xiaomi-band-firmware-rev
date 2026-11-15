@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjM2JjZmYwICAodGh1bWIpCgppbnQgRlVOXzBjM2JjZmYwKHVpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdWludCBwYXJhbV8zKQoKewogIHJldHVybiAoaW50KShzaG9ydCkocGFyYW1fMSAvIHBhcmFtXzMpOwp9CgoK
+//  @ 0xc3bcff0  (thumb)
+
+int FUN_0c3bcff0(uint param_1,undefined4 param_2,uint param_3)
+
+{
+  return (int)(short)(param_1 / param_3);
+}
+
+

@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMDY0YzMyICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMwNjRjNmM6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCgp1bmRlZmluZWQ0IEZVTl8wYzA2NGMzMih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGNvZGUgKnBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkMiAqcHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgdW5kZWZpbmVkNCAqcHVWYXI1OwogIHVuZGVmaW5lZDQgYXVTdGFja18zMCBbNl07CiAgdW5kZWZpbmVkNCBhdVN0YWNrXzE4IFs0XTsKICAKICBwdVZhcjMgPSAodW5kZWZpbmVkNCAqKSZzdGFjazB4ZmZmZmZmZjg7CiAgaWYgKHBhcmFtXzMgPT0gKGNvZGUgKikweDApIHsKICAgIHBhcmFtXzIgPSBGVU5fMGMwNjRiOGEoMHgyYzVkOGUzMSwweDM3KTsKICB9CiAgKCpwYXJhbV8zKShwYXJhbV8yKTsKICB1VmFyNCA9IDB4YzA2NGM0OTsKICBGVU5fMGMwNjRiYmMoKTsKICB3aGlsZSggdHJ1ZSApIHsKICAgIHB1VmFyM1stMV0gPSB1VmFyNDsKICAgIHB1VmFyNSA9IHB1VmFyMyArIC0yOwogICAgKnB1VmFyNSA9IHB1VmFyMzsKICAgIHVWYXIyID0gMDsKICAgIHVWYXI0ID0gMHhjMDY0YzViOwogICAgcHVWYXIxID0gKHVuZGVmaW5lZDIgKilGVU5fMGMwNjRiOGEoMHgyYzVlNDAxNCwweDQzKTsKICAgIHB1VmFyM1stM10gPSB1VmFyNDsKICAgIHB1VmFyMyA9IHB1VmFyMyArIC00OwogICAgKnB1VmFyMyA9IHB1VmFyNTsKICAgIGlmICgocHVWYXIxICE9ICh1bmRlZmluZWQyICopMHgwKSAmJiAodVZhcjIgPCAweDgwMDApKSBicmVhazsKICAgIHVWYXI0ID0gMHhjMDY0YzcxOwogIH0KICAqKHVuZGVmaW5lZDQgKikocHVWYXIxICsgMikgPSAwOwogICoodW5kZWZpbmVkNCAqKShwdVZhcjEgKyA0KSA9IDA7CiAgKnB1VmFyMSA9IChzaG9ydCl1VmFyMjsKICAqKHVuZGVmaW5lZDEgKikocHVWYXIxICsgMSkgPSAwOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc064c32  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c064c6c: Changing call to branch */
+
+undefined4 FUN_0c064c32(undefined4 param_1,undefined4 param_2,code *param_3)
+
+{
+  undefined2 *puVar1;
+  uint uVar2;
+  undefined4 *puVar3;
+  undefined4 uVar4;
+  undefined4 *puVar5;
+  undefined4 auStack_30 [6];
+  undefined4 auStack_18 [4];
+  
+  puVar3 = (undefined4 *)&stack0xfffffff8;
+  if (param_3 == (code *)0x0) {
+    param_2 = FUN_0c064b8a(0x2c5d8e31,0x37);
+  }
+  (*param_3)(param_2);
+  uVar4 = 0xc064c49;
+  FUN_0c064bbc();
+  while( true ) {
+    puVar3[-1] = uVar4;
+    puVar5 = puVar3 + -2;
+    *puVar5 = puVar3;
+    uVar2 = 0;
+    uVar4 = 0xc064c5b;
+    puVar1 = (undefined2 *)FUN_0c064b8a(0x2c5e4014,0x43);
+    puVar3[-3] = uVar4;
+    puVar3 = puVar3 + -4;
+    *puVar3 = puVar5;
+    if ((puVar1 != (undefined2 *)0x0) && (uVar2 < 0x8000)) break;
+    uVar4 = 0xc064c71;
+  }
+  *(undefined4 *)(puVar1 + 2) = 0;
+  *(undefined4 *)(puVar1 + 4) = 0;
+  *puVar1 = (short)uVar2;
+  *(undefined1 *)(puVar1 + 1) = 0;
+  return 0;
+}
+
+

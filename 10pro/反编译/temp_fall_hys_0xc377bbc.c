@@ -1,1 +1,10 @@
-Ly8gdGVtcF9mYWxsX2h5cyBAIDB4YzM3N2JiYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdGVtcF9mYWxsX2h5cyh2b2lkKQoKewogIGZ1bmNfMHgwYzM3N2E1OCgpOwogIHJldHVybjsKfQoKCg==
+// temp_fall_hys @ 0xc377bbc  (FUN_0c3a2658)
+
+void temp_fall_hys(void)
+
+{
+  func_0x0c377a58();
+  return;
+}
+
+

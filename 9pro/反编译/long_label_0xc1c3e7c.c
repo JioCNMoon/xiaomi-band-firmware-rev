@@ -1,1 +1,32 @@
-Ly8gbG9uZ19sYWJlbCBAIDB4YzFjM2U3YyAgKHRodW1iKQoKdm9pZCBsb25nX2xhYmVsKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkMSB1VmFyMjsKICAKICBmdW5jXzB4MGMwNjY3NDAocGFyYW1fMSwweDUwLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICB1VmFyMSA9IGFzeW5jX2NiKCk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSA9IHVWYXIxOwogIHVWYXIxID0gYXN5bmNfY2IoKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpID0gdVZhcjE7CiAgdVZhcjEgPSBGVU5fMGMxYzEzYTgoKTsKICB1VmFyMiA9IDB4ZmY7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDE0KSA9IDB4ZmY7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDE4KSA9IDI7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEwKSA9IHVWYXIxOwogIHVWYXIxID0gRlVOXzBjMWMxM2E4KCk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJjKSA9IHVWYXIxOwogIHVWYXIxID0gRlVOXzBjMWMxM2E4KCk7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAzKSA9IHVWYXIyOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyOCkgPSB1VmFyMjsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4M2MpID0gdVZhcjI7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDRjKSA9IHVWYXIyOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0MCkgPSB1VmFyMTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjApID0gMHgyYzY4MTczMDsKICAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgzMikgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgzMikgJiAweGMxMDAgfCAweDFlZmY7CiAgcmV0dXJuOwp9CgoK
+// long_label @ 0xc1c3e7c  (thumb)
+
+void long_label(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined1 uVar2;
+  
+  func_0x0c066740(param_1,0x50,param_3,param_4,param_4);
+  uVar1 = async_cb();
+  *(undefined4 *)(param_1 + 4) = uVar1;
+  uVar1 = async_cb();
+  *(undefined4 *)(param_1 + 8) = uVar1;
+  uVar1 = FUN_0c1c13a8();
+  uVar2 = 0xff;
+  *(undefined1 *)(param_1 + 0x14) = 0xff;
+  *(undefined1 *)(param_1 + 0x18) = 2;
+  *(undefined4 *)(param_1 + 0x10) = uVar1;
+  uVar1 = FUN_0c1c13a8();
+  *(undefined4 *)(param_1 + 0x2c) = uVar1;
+  uVar1 = FUN_0c1c13a8();
+  *(undefined1 *)(param_1 + 3) = uVar2;
+  *(undefined1 *)(param_1 + 0x28) = uVar2;
+  *(undefined1 *)(param_1 + 0x3c) = uVar2;
+  *(undefined1 *)(param_1 + 0x4c) = uVar2;
+  *(undefined4 *)(param_1 + 0x40) = uVar1;
+  *(undefined4 *)(param_1 + 0x20) = 0x2c681730;
+  *(ushort *)(param_1 + 0x32) = *(ushort *)(param_1 + 0x32) & 0xc100 | 0x1eff;
+  return;
+}
+
+

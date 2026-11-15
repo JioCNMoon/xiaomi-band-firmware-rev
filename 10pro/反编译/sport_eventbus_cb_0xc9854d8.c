@@ -1,1 +1,15 @@
-Ly8gc3BvcnRfZXZlbnRidXNfY2IgQCAweGM5ODU0ZDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNwb3J0X2V2ZW50YnVzX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgCiAgZm9yIChwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwY2EwMGM5OCgweDIwMGViNGIwKTsgcHVWYXIxICE9ICh1bmRlZmluZWQ0ICopMHgwOwogICAgICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwY2EwMGZiOCgweDIwMGViNGIwLHB1VmFyMSkpIHsKICAgIGZ1bmNfMHgwY2EwMGU2OChwYXJhbV8xLCpwdVZhcjEpOwogIH0KICByZXR1cm47Cn0KCgo=
+// sport_eventbus_cb @ 0xc9854d8  (FUN_0c3a2658)
+
+void sport_eventbus_cb(undefined4 param_1)
+
+{
+  undefined4 *puVar1;
+  
+  for (puVar1 = (undefined4 *)func_0x0ca00c98(0x200eb4b0); puVar1 != (undefined4 *)0x0;
+      puVar1 = (undefined4 *)func_0x0ca00fb8(0x200eb4b0,puVar1)) {
+    func_0x0ca00e68(param_1,*puVar1);
+  }
+  return;
+}
+
+

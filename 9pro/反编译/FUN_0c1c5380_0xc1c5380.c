@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMWM1MzgwICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjNTM4MCh2b2lkKQoKewogIGludCB1bmFmZl9yNzsKICAKICByZW5kZXJfc3BvcnRfbGlzdF9pdGVtKCk7CiAgaWYgKCooaW50ICopKHVuYWZmX3I3ICsgOCkgIT0gMCkgewogICAgcmVuZGVyX3Nwb3J0X2xpc3RfaXRlbSh1bmFmZl9yNyArIDEwMCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc1c5380  (thumb)
+
+void FUN_0c1c5380(void)
+
+{
+  int unaff_r7;
+  
+  render_sport_list_item();
+  if (*(int *)(unaff_r7 + 8) != 0) {
+    render_sport_list_item(unaff_r7 + 100);
+  }
+  return;
+}
+
+

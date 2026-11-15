@@ -1,1 +1,16 @@
-Ly8gbWl3ZWFyX3N5c3RlbV9leGVjdXRlX3NodXR0aW5nX3BlcmlvZF8zIEAgMHhjMzdlNzAyICAodGh1bWIpCgp2b2lkIG1pd2Vhcl9zeXN0ZW1fZXhlY3V0ZV9zaHV0dGluZ19wZXJpb2RfMyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzFjIFsxMl07CiAgCiAgZnVuY18weDBjM2IzZGNjKGF1U3RhY2tfMWMsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI1NCkpOwogIHVWYXIxID0gRlVOXzBjMzdlNjIwKHBhcmFtXzEsYXVTdGFja18xYyk7CiAgKnBhcmFtXzIgPSB1VmFyMTsKICBmdW5jXzB4MGMwNzYxZDgoYXVTdGFja18xYyk7CiAgcmV0dXJuOwp9CgoK
+// miwear_system_execute_shutting_period_3 @ 0xc37e702  (thumb)
+
+void miwear_system_execute_shutting_period_3(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_1c [12];
+  
+  func_0x0c3b3dcc(auStack_1c,*(undefined4 *)(param_1 + 0x254));
+  uVar1 = FUN_0c37e620(param_1,auStack_1c);
+  *param_2 = uVar1;
+  func_0x0c0761d8(auStack_1c);
+  return;
+}
+
+

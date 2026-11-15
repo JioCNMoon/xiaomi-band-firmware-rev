@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfc2VuZF9zb25nX3JlcG9ydF9yZXN1bHQgQCAweGM5NGFmN2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1lZGlhX3Byb3RvY29sX3NlbmRfc29uZ19yZXBvcnRfcmVzdWx0KHZvaWQpCgp7CiAgZnVuY18weDBjOGM5ZDRjKCk7CiAgcmV0dXJuOwp9CgoK
+// media_protocol_send_song_report_result @ 0xc94af7c  (FUN_0c3a2658)
+
+void media_protocol_send_song_report_result(void)
+
+{
+  func_0x0c8c9d4c();
+  return;
+}
+
+

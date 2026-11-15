@@ -1,1 +1,10 @@
-Ly8gRW5jbG9zaW5nX01hcmsgQCAweGM1NzUzMmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIEVuY2xvc2luZ19NYXJrKHZvaWQpCgp7CiAgZnVuY18weDBjMTI1YzM4KDB4MmNiZGMxMGMpOwogIHJldHVybjsKfQoKCg==
+// Enclosing_Mark @ 0xc57532c  (FUN_0c3a2658)
+
+void Enclosing_Mark(void)
+
+{
+  func_0x0c125c38(0x2cbdc10c);
+  return;
+}
+
+

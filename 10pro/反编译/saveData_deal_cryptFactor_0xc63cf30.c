@@ -1,1 +1,13 @@
-Ly8gc2F2ZURhdGFfZGVhbF9jcnlwdEZhY3RvciBAIDB4YzYzY2YzMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2F2ZURhdGFfZGVhbF9jcnlwdEZhY3RvcgogICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzEzMGQyMCg3LDB4MmNjMGVhN2MsMHgyY2JmYzFjYyxwYXJhbV8yLHBhcmFtXzQpOwogIGZ1bmNfMHgwYzEyOWIxYygweDIwMTI1NzA0KTsKICBmdW5jXzB4MGMxNDRmMDgoMHgyMDEyNTcwNCk7CiAgcmV0dXJuOwp9CgoK
+// saveData_deal_cryptFactor @ 0xc63cf30  (FUN_0c3a2658)
+
+void saveData_deal_cryptFactor
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c130d20(7,0x2cc0ea7c,0x2cbfc1cc,param_2,param_4);
+  func_0x0c129b1c(0x20125704);
+  func_0x0c144f08(0x20125704);
+  return;
+}
+
+

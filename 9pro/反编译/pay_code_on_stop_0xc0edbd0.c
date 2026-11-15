@@ -1,1 +1,9 @@
-Ly8gcGF5X2NvZGVfb25fc3RvcCBAIDB4YzBlZGJkMCAgKHRodW1iKQoKdm9pZCBwYXlfY29kZV9vbl9zdG9wKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// pay_code_on_stop @ 0xc0edbd0  (thumb)
+
+void pay_code_on_stop(void)
+
+{
+  return;
+}
+
+

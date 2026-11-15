@@ -1,1 +1,24 @@
-Ly8gc3BvcnRfcmVjb3JkX25vdGlmeV9oYW5kbGVyIEAgMHhjMTZjYjFjICAodGh1bWIpCgp1bmRlZmluZWQ0IHNwb3J0X3JlY29yZF9ub3RpZnlfaGFuZGxlcih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIAogIHVWYXIzID0gMHgzMjsKICB1VmFyMiA9IEZVTl8wYzE0ZWMxNCgpOwogIGlWYXIxID0gKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKTsKICBpZiAoaVZhcjEgPT0gNikgewogICAgdVZhcjMgPSAweGZmZmZmZmZmOwogICAgKnBhcmFtXzIgPSAwOwogICAgcGFyYW1fMlsxXSA9IDA7CiAgfQogIGVsc2UgewogICAgdVZhcjMgPSBvbl9jcmVhdGUocGFyYW1fMSxwYXJhbV8yLChpbnQpdVZhcjIsaVZhcjEsdVZhcjMpOwogIH0KICByZXR1cm4gdVZhcjM7Cn0KCgo=
+// sport_record_notify_handler @ 0xc16cb1c  (thumb)
+
+undefined4 sport_record_notify_handler(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  undefined4 uVar3;
+  
+  uVar3 = 0x32;
+  uVar2 = FUN_0c14ec14();
+  iVar1 = (int)((ulonglong)uVar2 >> 0x20);
+  if (iVar1 == 6) {
+    uVar3 = 0xffffffff;
+    *param_2 = 0;
+    param_2[1] = 0;
+  }
+  else {
+    uVar3 = on_create(param_1,param_2,(int)uVar2,iVar1,uVar3);
+  }
+  return uVar3;
+}
+
+

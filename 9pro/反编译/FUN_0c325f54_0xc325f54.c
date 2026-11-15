@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMzI1ZjU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyNWY1NCh1bmRlZmluZWQ0IHBhcmFtXzEsY2hhciBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGNoYXIgY1ZhcjM7CiAgaW50IGlTdGFja18xYzsKICAKICBpZiAoaVJhbTIwMGQ1MmQ0IDw8IDB4MTUgPCAwKSB7CiAgICBwYXJhbV8yID0gcGFyYW1fMiArIC0xOwogICAgaVZhcjEgPSBGVU5fMGMzMjFhYmMocGFyYW1fMywxLCZpU3RhY2tfMWMpOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgY1ZhcjMgPSBwYXJhbV8yOwogICAgICBpZiAocGFyYW1fMiAhPSAnXDAnKSB7CiAgICAgICAgY1ZhcjMgPSAnXHgwMSc7CiAgICAgIH0KICAgICAgaVZhcjEgPSBGVU5fMGMzMjEyNGMocGFyYW1fMywwLGNWYXIzKTsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGMzMGU5NTQoOCk7CiAgICAgIGlmIChwYXJhbV8yICE9ICdcMCcpIHsKICAgICAgICAqKHVzaG9ydCAqKShpVmFyMiArIDQpID0gKih1c2hvcnQgKikoaVZhcjIgKyA0KSB8IDE7CiAgICAgIH0KICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgMikgPSAxOwogICAgICBmdW5jXzB4MGMzMGU5NzYoaVZhcjEgKyAweDEwKTsKICAgICAgaWYgKGlSYW0yMDBkNTMwMCA9PSBpVmFyMSkgewogICAgICAgIEZVTl8wYzMyNWI4OCgpOwogICAgICB9CiAgICB9CiAgICBlbHNlIHsKICAgICAgaWYgKHBhcmFtXzIgIT0gJ1wwJykgewogICAgICAgICooYnl0ZSAqKShpVmFyMSArIDB4YykgPSAqKGJ5dGUgKikoaVZhcjEgKyAweGMpIHwgMTsKICAgICAgfQogICAgICBpZiAoKihjaGFyICopKGlTdGFja18xYyArIDMpID09ICdceDAyJykgewogICAgICAgIEZVTl8wYzMxZWYzYygpOwogICAgICB9CiAgICB9CiAgfQogIGZ1bmNfMHgwYzA3MDc5MChwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc325f54  (thumb)
+
+void FUN_0c325f54(undefined4 param_1,char param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  char cVar3;
+  int iStack_1c;
+  
+  if (iRam200d52d4 << 0x15 < 0) {
+    param_2 = param_2 + -1;
+    iVar1 = FUN_0c321abc(param_3,1,&iStack_1c);
+    if (iVar1 == 0) {
+      cVar3 = param_2;
+      if (param_2 != '\0') {
+        cVar3 = '\x01';
+      }
+      iVar1 = FUN_0c32124c(param_3,0,cVar3);
+      iVar2 = func_0x0c30e954(8);
+      if (param_2 != '\0') {
+        *(ushort *)(iVar2 + 4) = *(ushort *)(iVar2 + 4) | 1;
+      }
+      *(undefined1 *)(iVar2 + 2) = 1;
+      func_0x0c30e976(iVar1 + 0x10);
+      if (iRam200d5300 == iVar1) {
+        FUN_0c325b88();
+      }
+    }
+    else {
+      if (param_2 != '\0') {
+        *(byte *)(iVar1 + 0xc) = *(byte *)(iVar1 + 0xc) | 1;
+      }
+      if (*(char *)(iStack_1c + 3) == '\x02') {
+        FUN_0c31ef3c();
+      }
+    }
+  }
+  func_0x0c070790(param_3);
+  return;
+}
+
+

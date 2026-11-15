@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMGUwN2ZjICAodGh1bWIpCgpieXRlIEZVTl8wYzBlMDdmYyhpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKihieXRlICopKHBhcmFtXzEgKyAweDE0KSA+PiA3Owp9CgoK
+//  @ 0xc0e07fc  (thumb)
+
+byte FUN_0c0e07fc(int param_1)
+
+{
+  return *(byte *)(param_1 + 0x14) >> 7;
+}
+
+

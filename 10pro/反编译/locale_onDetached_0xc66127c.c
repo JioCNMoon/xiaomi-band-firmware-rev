@@ -1,1 +1,10 @@
-Ly8gbG9jYWxlX29uRGV0YWNoZWQgQCAweGM2NjEyN2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxvY2FsZV9vbkRldGFjaGVkKHZvaWQpCgp7CiAgZnVuY18weDBjNjU3NTU0KCk7CiAgcmV0dXJuOwp9CgoK
+// locale_onDetached @ 0xc66127c  (FUN_0c3a2658)
+
+void locale_onDetached(void)
+
+{
+  func_0x0c657554();
+  return;
+}
+
+

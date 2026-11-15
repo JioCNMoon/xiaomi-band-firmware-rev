@@ -1,1 +1,13 @@
-Ly8gZ2F0dGNfZGlzY29ubmVjdCBAIDB4YzIxMTM2NiAgKHRodW1iKQoKdm9pZCBnYXR0Y19kaXNjb25uZWN0KHZvaWQpCgp7CiAgZnVuY18weDBjMWJhZmUyKCk7CiAgZnVuY18weDBjMWU0NDUwKCk7CiAgZnVuY18weDBjNDczZjk4KCk7CiAgZnVuY18weDBjMWYwMDA4KCk7CiAgcmV0dXJuOwp9CgoK
+// gattc_disconnect @ 0xc211366  (thumb)
+
+void gattc_disconnect(void)
+
+{
+  func_0x0c1bafe2();
+  func_0x0c1e4450();
+  func_0x0c473f98();
+  func_0x0c1f0008();
+  return;
+}
+
+

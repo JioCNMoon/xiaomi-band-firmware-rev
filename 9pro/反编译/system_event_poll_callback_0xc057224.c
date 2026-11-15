@@ -1,1 +1,20 @@
-Ly8gc3lzdGVtX2V2ZW50X3BvbGxfY2FsbGJhY2sgQCAweGMwNTcyMjQgICh0aHVtYikKCnVpbnQgc3lzdGVtX2V2ZW50X3BvbGxfY2FsbGJhY2sodW5kZWZpbmVkNCBwYXJhbV8xLHVpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICB1aW50IHVWYXIxOwogIAogIGlmIChwY1JhbTIwMGI0OGM0ID09IChjb2RlICopMHgwKSB7CiAgICB1VmFyMSA9IDA7CiAgfQogIGVsc2UgewogICAgYnRfZXZlbnRfY29tcGFuaW9uX2RldmljZV9pbmZvX3VwZGF0ZSgpOwogICAgdVZhcjEgPSAoKnBjUmFtMjAwYjQ4YzQpKHBhcmFtXzEpOwogICAgdVZhcjEgPSAoaW50KSh1VmFyMSAmICgxIDw8ICgocGFyYW1fMyAtIHBhcmFtXzIpICsgMSAmIDB4ZmYpKSArIC0xIDw8IChwYXJhbV8yICYgMHhmZikgJiAweGZmZmYpCiAgICAgICAgICAgID4+IChwYXJhbV8yICYgMHhmZikgJiAweGZmZmY7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// system_event_poll_callback @ 0xc057224  (thumb)
+
+uint system_event_poll_callback(undefined4 param_1,uint param_2,int param_3)
+
+{
+  uint uVar1;
+  
+  if (pcRam200b48c4 == (code *)0x0) {
+    uVar1 = 0;
+  }
+  else {
+    bt_event_companion_device_info_update();
+    uVar1 = (*pcRam200b48c4)(param_1);
+    uVar1 = (int)(uVar1 & (1 << ((param_3 - param_2) + 1 & 0xff)) + -1 << (param_2 & 0xff) & 0xffff)
+            >> (param_2 & 0xff) & 0xffff;
+  }
+  return uVar1;
+}
+
+

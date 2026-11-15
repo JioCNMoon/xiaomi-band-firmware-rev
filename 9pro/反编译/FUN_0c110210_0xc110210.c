@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTEwMjEwICAodGh1bWIpCgppbnQgRlVOXzBjMTEwMjEwKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gcGFnZV9zZXR0aW5nX2xheW91dCgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBpVmFyMSA9IDE7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc110210  (thumb)
+
+int FUN_0c110210(void)
+
+{
+  int iVar1;
+  
+  iVar1 = page_setting_layout();
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

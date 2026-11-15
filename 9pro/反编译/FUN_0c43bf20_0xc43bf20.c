@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjNDNiZjIwICAodGh1bWIpCgovKiBXQVJOSU5HOiBHbG9iYWxzIHN0YXJ0aW5nIHdpdGggJ18nIG92ZXJsYXAgc21hbGxlciBzeW1ib2xzIGF0IHRoZSBzYW1lIGFkZHJlc3MgKi8KCnZvaWQgRlVOXzBjNDNiZjIwKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjc7CiAgYnl0ZSAqdW5hZmZfcjExOwogIAogIGZ1bmNfMHgwYzFjMmY0YSgpOwogIGZ1bmNfMHgwYzFjMmYzYSgpOwogIGZ1bmNfMHgwYzFiYWZlMigpOwogIHVWYXIxID0gZnVuY18weDBjMWRlYmEwKCk7CiAgZnVuY18weDBjMWUxN2Q4KHVWYXIxLDB4MmM3NmY2MDIpOwogIGZ1bmNfMHgwYzQ0ZjEzMCh1VmFyMSwweGZmKTsKICBmdW5jXzB4MGM0NGYxNDAodVZhcjEsMHhmZjIyMjIyMik7CiAgZnVuY18weDBjMWJjOGI4KHVWYXIxKTsKICBpZiAoKihpbnQgKikodW5hZmZfcjcgKyA0KSA8IDEwMCkgewogICAgZnVuY18weDBjMWRiYzM4KCk7CiAgICBmdW5jXzB4MGMxZTE3ZDgodVZhcjEsMHgyYzc2ZjYwMik7CiAgfQogIGVsc2UgewogICAgaWYgKCooaW50ICopKHVuYWZmX3I3ICsgNCkgIT0gMTAwKSBnb3RvIEZVTl8wYzQzYmUxODsKICAgIGZ1bmNfMHgwYzFkYmMzOCgpOwogICAgZnVuY18weDBjMWUxN2Q4KHVWYXIxLDB4MmM3NmY2MmIpOwogIH0KICBmdW5jXzB4MGM0NGYxNDAodVZhcjEpOwpGVU5fMGM0M2JlMTg6CiAgaWYgKCp1bmFmZl9yMTEgLSAxIDwgMikgewogICAgZnVuY18weDBjMWJiYWJhKCk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMWJiYTQ0KCk7CiAgfQogIGZ1bmNfMHgwYzA2NDVlMChfRlVOXzBjNDNiMzY4KTsKICB1VmFyMSA9IGZ1bmNfMHgwYzIyNzM1YygpOwogIGZ1bmNfMHgwYzFjMTE1OCgpOwogIGZ1bmNfMHgwYzFiYzhiOCh1VmFyMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc43bf20  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0c43bf20(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r7;
+  byte *unaff_r11;
+  
+  func_0x0c1c2f4a();
+  func_0x0c1c2f3a();
+  func_0x0c1bafe2();
+  uVar1 = func_0x0c1deba0();
+  func_0x0c1e17d8(uVar1,0x2c76f602);
+  func_0x0c44f130(uVar1,0xff);
+  func_0x0c44f140(uVar1,0xff222222);
+  func_0x0c1bc8b8(uVar1);
+  if (*(int *)(unaff_r7 + 4) < 100) {
+    func_0x0c1dbc38();
+    func_0x0c1e17d8(uVar1,0x2c76f602);
+  }
+  else {
+    if (*(int *)(unaff_r7 + 4) != 100) goto FUN_0c43be18;
+    func_0x0c1dbc38();
+    func_0x0c1e17d8(uVar1,0x2c76f62b);
+  }
+  func_0x0c44f140(uVar1);
+FUN_0c43be18:
+  if (*unaff_r11 - 1 < 2) {
+    func_0x0c1bbaba();
+  }
+  else {
+    func_0x0c1bba44();
+  }
+  func_0x0c0645e0(_FUN_0c43b368);
+  uVar1 = func_0x0c22735c();
+  func_0x0c1c1158();
+  func_0x0c1bc8b8(uVar1);
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gaGFsX25vcmZsYXNoX3dyaXRlX3Jlc3VtZSBAIDB4YzMwOTQzOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBoYWxfbm9yZmxhc2hfd3JpdGVfcmVzdW1lKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjZDAwODkwOwogIGZ1bmNfMHgwYzE1MGZhMChwYXJhbV8xICsgMik7CiAgKnBhcmFtXzEgPSAweDJjZDAwNjk0OwogIGlmICgoaW50ICopcGFyYW1fMVsxXSAhPSAoaW50ICopMHgwKSB7CiAgICAoKiooY29kZSAqKikoKihpbnQgKilwYXJhbV8xWzFdICsgNCkpKCk7CiAgfQogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// hal_norflash_write_resume @ 0xc309438  (FUN_0c3a2658)
+
+undefined4 * hal_norflash_write_resume(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd00890;
+  func_0x0c150fa0(param_1 + 2);
+  *param_1 = 0x2cd00694;
+  if ((int *)param_1[1] != (int *)0x0) {
+    (**(code **)(*(int *)param_1[1] + 4))();
+  }
+  return param_1;
+}
+
+

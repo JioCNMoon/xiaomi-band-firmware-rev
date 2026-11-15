@@ -1,1 +1,11 @@
-Ly8gbGNfYXRfYWxhcm1fd2luZG93IEAgMHhjNTFiMjY4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsY19hdF9hbGFybV93aW5kb3codm9pZCkKCnsKICBmdW5jXzB4MGM0YzdhYTgodVJhbTIwMTE4MjVjKTsKICB1UmFtMjAxMTgyNWMgPSAwOwogIHJldHVybjsKfQoKCg==
+// lc_at_alarm_window @ 0xc51b268  (FUN_0c3a2658)
+
+void lc_at_alarm_window(void)
+
+{
+  func_0x0c4c7aa8(uRam2011825c);
+  uRam2011825c = 0;
+  return;
+}
+
+

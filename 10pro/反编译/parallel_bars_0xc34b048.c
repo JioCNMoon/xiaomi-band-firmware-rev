@@ -1,1 +1,36 @@
-Ly8gcGFyYWxsZWxfYmFycyBAIDB4YzM0YjA0OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcGFyYWxsZWxfYmFycyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGNoYXIgY1ZhcjE7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMWI7CiAgY2hhciBjU3RhY2tfMWE7CiAgYnl0ZSBhYlN0YWNrXzE5IFs1XTsKICAKICBjU3RhY2tfMWEgPSAoY2hhcikoKHVpbnQpcGFyYW1fMiA+PiA4KTsKICBmdW5jXzB4MGMzNGFmMjgoKTsKICBpZiAoY1N0YWNrXzFhICE9ICdcMCcpIHsKICAgIGZ1bmNfMHgwYzM0OWFkYyhwYXJhbV8xLDB4N2MsJmNTdGFja18xYSwxKTsKICB9CiAgdVN0YWNrXzFiID0gKHVuZGVmaW5lZDEpcGFyYW1fMjsKICBmdW5jXzB4MGMzNDlhZGMocGFyYW1fMSwweDdkLCZ1U3RhY2tfMWIsMSk7CiAgZnVuY18weDBjMTM1ZDBjKDEwKTsKICBmdW5jXzB4MGMzNDliNzgocGFyYW1fMSwweDdlLHBhcmFtXzMsMSk7CiAgZnVuY18weDBjMTM1ZDBjKDEwKTsKICBpZiAoY1N0YWNrXzFhICE9ICdcMCcpIHsKICAgIHVTdGFja18xYiA9IDA7CiAgICBmdW5jXzB4MGMzNDlhZGMocGFyYW1fMSwweDdjLCZjU3RhY2tfMWEsMSk7CiAgfQogIGNWYXIxID0gKihjaGFyICopKHBhcmFtXzEgKyAweDFlMSk7CiAgaWYgKGNWYXIxID09ICdceDAxJykgewogICAgYWJTdGFja18xOVswXSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgxZTIpICYgMHhlZjsKICAgICooYnl0ZSAqKShwYXJhbV8xICsgMHgxZTIpID0gYWJTdGFja18xOVswXTsKICAgIGZ1bmNfMHgwYzM0OWFkYyhwYXJhbV8xLDB4MWYsYWJTdGFja18xOSk7CiAgICBjVmFyMSA9ICooY2hhciAqKShwYXJhbV8xICsgMHgxZTEpOwogIH0KICAqKGNoYXIgKikocGFyYW1fMSArIDB4MWUxKSA9IGNWYXIxICsgLTE7CiAgcmV0dXJuOwp9CgoK
+// parallel_bars @ 0xc34b048  (FUN_0c3a2658)
+
+void parallel_bars(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  char cVar1;
+  undefined1 uStack_1b;
+  char cStack_1a;
+  byte abStack_19 [5];
+  
+  cStack_1a = (char)((uint)param_2 >> 8);
+  func_0x0c34af28();
+  if (cStack_1a != '\0') {
+    func_0x0c349adc(param_1,0x7c,&cStack_1a,1);
+  }
+  uStack_1b = (undefined1)param_2;
+  func_0x0c349adc(param_1,0x7d,&uStack_1b,1);
+  func_0x0c135d0c(10);
+  func_0x0c349b78(param_1,0x7e,param_3,1);
+  func_0x0c135d0c(10);
+  if (cStack_1a != '\0') {
+    uStack_1b = 0;
+    func_0x0c349adc(param_1,0x7c,&cStack_1a,1);
+  }
+  cVar1 = *(char *)(param_1 + 0x1e1);
+  if (cVar1 == '\x01') {
+    abStack_19[0] = *(byte *)(param_1 + 0x1e2) & 0xef;
+    *(byte *)(param_1 + 0x1e2) = abStack_19[0];
+    func_0x0c349adc(param_1,0x1f,abStack_19);
+    cVar1 = *(char *)(param_1 + 0x1e1);
+  }
+  *(char *)(param_1 + 0x1e1) = cVar1 + -1;
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gdXBkYXRlX2x2X3Jvb3RfcG9zIEAgMHhjNWVlYTcwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCB1cGRhdGVfbHZfcm9vdF9wb3Modm9pZCkKCnsKICBmdW5jXzB4MGM1ZWQyMjAoMiwxKTsKICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYjQyYyk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// update_lv_root_pos @ 0xc5eea70  (FUN_0c3a2658)
+
+undefined4 update_lv_root_pos(void)
+
+{
+  func_0x0c5ed220(2,1);
+  func_0x0c5ed29c(0x2cbfb42c);
+  return 1;
+}
+
+

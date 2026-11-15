@@ -1,1 +1,14 @@
-Ly8gbm90aWZpY2F0aW9uc19tYWluX3VwZGF0ZV9tc2dfbGlzdCBAIDB4YzExZWFmMCAgKHRodW1iKQoKdm9pZCBub3RpZmljYXRpb25zX21haW5fdXBkYXRlX21zZ19saXN0CiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxjb2RlICpwYXJhbV80KQoKewogIGludCB1bmFmZl9yNzsKICAKICAoKnBhcmFtXzQpKHBhcmFtXzEsdW5hZmZfcjcgKyAweDIwKTsKICBGVU5fMGMxMGU2MjAoKTsKICByZXR1cm47Cn0KCgo=
+// notifications_main_update_msg_list @ 0xc11eaf0  (thumb)
+
+void notifications_main_update_msg_list
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,code *param_4)
+
+{
+  int unaff_r7;
+  
+  (*param_4)(param_1,unaff_r7 + 0x20);
+  FUN_0c10e620();
+  return;
+}
+
+

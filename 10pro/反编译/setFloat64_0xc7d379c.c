@@ -1,1 +1,10 @@
-Ly8gc2V0RmxvYXQ2NCBAIDB4YzdkMzc5YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2V0RmxvYXQ2NCh2b2lkKQoKewogIHN0YXRlX2NoYW5nZWRfY2IoOCwweDJjZGE0Y2Y0KTsKICByZXR1cm47Cn0KCgo=
+// setFloat64 @ 0xc7d379c  (FUN_0c3a2658)
+
+void setFloat64(void)
+
+{
+  state_changed_cb(8,0x2cda4cf4);
+  return;
+}
+
+

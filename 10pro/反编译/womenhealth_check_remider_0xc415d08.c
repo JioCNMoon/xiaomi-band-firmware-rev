@@ -1,1 +1,10 @@
-Ly8gd29tZW5oZWFsdGhfY2hlY2tfcmVtaWRlciBAIDB4YzQxNWQwOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgd29tZW5oZWFsdGhfY2hlY2tfcmVtaWRlcih2b2lkKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiOGVjYWMsMHgyY2I4ZWMyMCwweDJjZDFjM2QwLHVSYW0yMDBjZjBkYyk7CiAgcmV0dXJuIHVSYW0yMDBjZjBkYzsKfQoKCg==
+// womenhealth_check_remider @ 0xc415d08  (FUN_0c3a2658)
+
+undefined4 womenhealth_check_remider(void)
+
+{
+  func_0x0c130d20(4,0x2cb8ecac,0x2cb8ec20,0x2cd1c3d0,uRam200cf0dc);
+  return uRam200cf0dc;
+}
+
+

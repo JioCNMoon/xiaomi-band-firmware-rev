@@ -1,1 +1,10 @@
-Ly8gRXJyb3Jfb25DcmVhdGUgQCAweGM2NjE0ZjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIEVycm9yX29uQ3JlYXRlKHZvaWQpCgp7CiAgZnVuY18weDBjNjZjN2YwKCk7CiAgcmV0dXJuOwp9CgoK
+// Error_onCreate @ 0xc6614f8  (FUN_0c3a2658)
+
+void Error_onCreate(void)
+
+{
+  func_0x0c66c7f0();
+  return;
+}
+
+

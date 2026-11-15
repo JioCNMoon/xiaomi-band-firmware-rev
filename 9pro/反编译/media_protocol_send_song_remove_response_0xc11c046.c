@@ -1,1 +1,15 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfc2VuZF9zb25nX3JlbW92ZV9yZXNwb25zZSBAIDB4YzExYzA0NiAgKHRodW1iKQoKdm9pZCBtZWRpYV9wcm90b2NvbF9zZW5kX3NvbmdfcmVtb3ZlX3Jlc3BvbnNlCiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDEgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBpUmFtMjAwYmNkN2M7CiAgKih1bmRlZmluZWQxICopKGlSYW0yMDBiY2Q3YyArIDB4MTEpID0gcGFyYW1fMzsKICAoKiooY29kZSAqKikoaVZhcjEgKyAweDE0KSkoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxOCkscGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// media_protocol_send_song_remove_response @ 0xc11c046  (thumb)
+
+void media_protocol_send_song_remove_response
+               (undefined4 param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = iRam200bcd7c;
+  *(undefined1 *)(iRam200bcd7c + 0x11) = param_3;
+  (**(code **)(iVar1 + 0x14))(*(undefined4 *)(iVar1 + 0x18),param_1);
+  return;
+}
+
+

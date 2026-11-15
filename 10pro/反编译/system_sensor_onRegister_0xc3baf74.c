@@ -1,1 +1,12 @@
-Ly8gc3lzdGVtX3NlbnNvcl9vblJlZ2lzdGVyIEAgMHhjM2JhZjc0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIHN5c3RlbV9zZW5zb3Jfb25SZWdpc3Rlcih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2QxMzg0NDsKICBmdW5jXzB4MGMzYjNhNDgoKTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDI4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// system_sensor_onRegister @ 0xc3baf74  (FUN_0c3a2658)
+
+undefined4 * system_sensor_onRegister(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd13844;
+  func_0x0c3b3a48();
+  func_0x0c688864(param_1,0x28);
+  return param_1;
+}
+
+

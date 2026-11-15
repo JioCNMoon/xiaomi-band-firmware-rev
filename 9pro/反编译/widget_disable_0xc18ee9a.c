@@ -1,1 +1,26 @@
-Ly8gd2lkZ2V0X2Rpc2FibGUgQCAweGMxOGVlOWEgICh0aHVtYikKCnZvaWQgd2lkZ2V0X2Rpc2FibGUoaW50ICpwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDEgcGFyYW1fMykKCnsKICBieXRlICpwYlZhcjE7CiAgCiAgKihjaGFyICopKCooaW50ICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDEwOCkgKyA0KSA9IChjaGFyKXBhcmFtXzI7CiAgKih1bmRlZmluZWQxICopKCooaW50ICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDEwOCkgKyA2KSA9IHBhcmFtXzM7CiAgKih1bmRlZmluZWQxICopKCooaW50ICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDEwOCkgKyA3KSA9IDc7CiAgKihjaGFyICopKCooaW50ICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDEwOCkgKyA4KSA9CiAgICAgICAocGFyYW1fMiA9PSAxMCkgKiAnXHgwMic7CiAgKih1bmRlZmluZWQyICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDgwKSA9IDM7CiAgKih1bmRlZmluZWQyICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDkwKSA9IDY7CiAgcGJWYXIxID0gKihieXRlICoqKSgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHhiMCk7CiAgKnBiVmFyMSA9ICpwYlZhcjEgJiAweGYwOwogIHBiVmFyMSA9ICooYnl0ZSAqKikoKGludClwYXJhbV8xICsgKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIDB4YjApOwogICpwYlZhcjEgPSAqcGJWYXIxICYgMHhmOwogIHBiVmFyMSA9ICooYnl0ZSAqKikoKGludClwYXJhbV8xICsgKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIDB4YjQpOwogICpwYlZhcjEgPSAqcGJWYXIxICYgMHhmMDsKICBwYlZhcjEgPSAqKGJ5dGUgKiopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweGI0KTsKICAqcGJWYXIxID0gKnBiVmFyMSAmIDB4ZjsKICByZXR1cm47Cn0KCgo=
+// widget_disable @ 0xc18ee9a  (thumb)
+
+void widget_disable(int *param_1,int param_2,undefined1 param_3)
+
+{
+  byte *pbVar1;
+  
+  *(char *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 4) = (char)param_2;
+  *(undefined1 *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 6) = param_3;
+  *(undefined1 *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 7) = 7;
+  *(char *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 8) =
+       (param_2 == 10) * '\x02';
+  *(undefined2 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x80) = 3;
+  *(undefined2 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x90) = 6;
+  pbVar1 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0);
+  *pbVar1 = *pbVar1 & 0xf0;
+  pbVar1 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0);
+  *pbVar1 = *pbVar1 & 0xf;
+  pbVar1 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb4);
+  *pbVar1 = *pbVar1 & 0xf0;
+  pbVar1 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb4);
+  *pbVar1 = *pbVar1 & 0xf;
+  return;
+}
+
+

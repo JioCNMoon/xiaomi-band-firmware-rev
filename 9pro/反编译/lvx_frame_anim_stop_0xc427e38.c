@@ -1,1 +1,22 @@
-Ly8gbHZ4X2ZyYW1lX2FuaW1fc3RvcCBAIDB4YzQyN2UzOCAgKHRodW1iKQoKdm9pZCBsdnhfZnJhbWVfYW5pbV9zdG9wKHVpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIAogIHVWYXIxID0gRlVOXzBjNDIyMGI0KHVuYWZmX3I2ICsgcGFyYW1fMik7CiAgdVZhcjIgPSBGVU5fMGM0MjIwYjQodW5hZmZfcjYgKyA0LDIpOwogIGlWYXIzID0gRlVOXzBjNDIyMGI0KHVuYWZmX3I2ICsgNiwyKTsKICBmdW5jXzB4MGMwNzYxZDgodW5hZmZfcjcgKyAweGMpOwogICoodWludCAqKSh1bmFmZl9yNSArIDQpID0KICAgICAgIChwYXJhbV8xICYgMHhmZikgPDwgMHgxMCB8ICh1VmFyMSAmIDB4ZmYpIDw8IDggfCB1VmFyMiAmIDB4ZmYgfCBpVmFyMyA8PCAweDE4OwogIHJldHVybjsKfQoKCg==
+// lvx_frame_anim_stop @ 0xc427e38  (thumb)
+
+void lvx_frame_anim_stop(uint param_1,int param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  int unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  
+  uVar1 = FUN_0c4220b4(unaff_r6 + param_2);
+  uVar2 = FUN_0c4220b4(unaff_r6 + 4,2);
+  iVar3 = FUN_0c4220b4(unaff_r6 + 6,2);
+  func_0x0c0761d8(unaff_r7 + 0xc);
+  *(uint *)(unaff_r5 + 4) =
+       (param_1 & 0xff) << 0x10 | (uVar1 & 0xff) << 8 | uVar2 & 0xff | iVar3 << 0x18;
+  return;
+}
+
+

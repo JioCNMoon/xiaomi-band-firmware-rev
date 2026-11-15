@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjNGM2OWUwICAodGh1bWIpCgppbnQgRlVOXzBjNGM2OWUwKGludCBwYXJhbV8xKQoKewogIHJldHVybiBwYXJhbV8xICsgMHgzYWM7Cn0KCgo=
+//  @ 0xc4c69e0  (thumb)
+
+int FUN_0c4c69e0(int param_1)
+
+{
+  return param_1 + 0x3ac;
+}
+
+

@@ -1,1 +1,42 @@
-Ly8gRlVOXzBjMTZlYjVjIEAgMHhjMTZlYjVjICAoRlVOXzBjM2EyNjU4KQoKdWludCBGVU5fMGMxNmViNWModWludCBwYXJhbV8xKQoKewogIGZsb2F0IGZWYXIxOwogIHVpbnQgdVZhcjI7CiAgZmxvYXQgZlZhcjM7CiAgdXNob3J0IHVTdGFja18xYzsKICB1c2hvcnQgYXVTdGFja18xYSBbM107CiAgCiAgdVN0YWNrXzFjID0gMDsKICBhdVN0YWNrXzFhWzBdID0gMDsKICBpZiAoY1JhbTIwMGZlNTM4ID09ICdcMCcpIHsKICAgIGZ1bmNfMHgwYzRjOGI5OCgzLCZ1U3RhY2tfMWMpOwogICAgaWYgKHVTdGFja18xYyA9PSAwKSB7CiAgICAgIGZWYXIzID0gMTU5NjguMDsKICAgIH0KICAgIGVsc2UgewogICAgICBmVmFyMyA9IChmbG9hdCl1U3RhY2tfMWM7CiAgICB9CiAgICBmdW5jXzB4MGM0YzhiOTgoNCxhdVN0YWNrXzFhKTsKICAgIGlmIChhdVN0YWNrXzFhWzBdID09IDApIHsKICAgICAgZlZhcjEgPSAyMDgxNi4wOwogICAgfQogICAgZWxzZSB7CiAgICAgIGZWYXIxID0gKGZsb2F0KWF1U3RhY2tfMWFbMF07CiAgICB9CiAgICBmUmFtMjAwZmU1NDAgPSAyNTAuMCAvIChmVmFyMSAtIGZWYXIzKTsKICAgIGZSYW0yMDBmZTUzYyA9ICgtKGZWYXIzICogMTA1MC4wKSArIGZWYXIxICogODAwLjApIC8gKGZWYXIxIC0gZlZhcjMpOwogICAgY1JhbTIwMGZlNTM4ID0gJ1x4MDEnOwogICAgZnVuY18weDBjNGM4M2MwKDB4NDcsMHgyY2NjZjA5MiwweDJjY2RhOWQzLHVTdGFja18xYyxhdVN0YWNrXzFhWzBdLChpbnQpZlZhcjMsKGludClmVmFyMSwKICAgICAgICAgICAgICAgICAgICAoaW50KWZSYW0yMDBmZTU0MCwoaW50KWZSYW0yMDBmZTUzYyk7CiAgfQogIGlmIChwYXJhbV8xICE9IDB4ZmZmZikgewogICAgdVZhcjIgPSAodWludCkoZlJhbTIwMGZlNTNjICsgKGZsb2F0KShsb25nbG9uZykoaW50KXBhcmFtXzEgKiBmUmFtMjAwZmU1NDApOwogICAgcGFyYW1fMSA9IHVWYXIyICYgfigoaW50KXVWYXIyID4+IDB4MWYpICYgMHhmZmZmOwogIH0KICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// FUN_0c16eb5c @ 0xc16eb5c  (FUN_0c3a2658)
+
+uint FUN_0c16eb5c(uint param_1)
+
+{
+  float fVar1;
+  uint uVar2;
+  float fVar3;
+  ushort uStack_1c;
+  ushort auStack_1a [3];
+  
+  uStack_1c = 0;
+  auStack_1a[0] = 0;
+  if (cRam200fe538 == '\0') {
+    func_0x0c4c8b98(3,&uStack_1c);
+    if (uStack_1c == 0) {
+      fVar3 = 15968.0;
+    }
+    else {
+      fVar3 = (float)uStack_1c;
+    }
+    func_0x0c4c8b98(4,auStack_1a);
+    if (auStack_1a[0] == 0) {
+      fVar1 = 20816.0;
+    }
+    else {
+      fVar1 = (float)auStack_1a[0];
+    }
+    fRam200fe540 = 250.0 / (fVar1 - fVar3);
+    fRam200fe53c = (-(fVar3 * 1050.0) + fVar1 * 800.0) / (fVar1 - fVar3);
+    cRam200fe538 = '\x01';
+    func_0x0c4c83c0(0x47,0x2cccf092,0x2ccda9d3,uStack_1c,auStack_1a[0],(int)fVar3,(int)fVar1,
+                    (int)fRam200fe540,(int)fRam200fe53c);
+  }
+  if (param_1 != 0xffff) {
+    uVar2 = (uint)(fRam200fe53c + (float)(longlong)(int)param_1 * fRam200fe540);
+    param_1 = uVar2 & ~((int)uVar2 >> 0x1f) & 0xffff;
+  }
+  return param_1;
+}
+
+

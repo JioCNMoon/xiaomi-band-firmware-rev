@@ -1,1 +1,14 @@
-Ly8gbGF5ZXJDb2xvciBAIDB4YzNlYTU3NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbGF5ZXJDb2xvcih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I4MGZmMCwweDJjYjgwZmQwKTsKICBmdW5jXzB4MGMzNjBlMTQocGFyYW1fMSwweDJjY2YyZTJjLDB4MzIsMjAwMDAsMCk7CiAgZnVuY18weDBjMzYwZTE0KHBhcmFtXzEsMHgyY2NmMmVmYywweDMyLDIwMDAwLDApOwogIGZ1bmNfMHgwYzM2MGUxNChwYXJhbV8xLDB4MmNjZjJmNTQsMHgzMiwyMDAwMCwwKTsKICBmdW5jXzB4MGM2ZTkzYmMoMSk7CiAgcmV0dXJuOwp9CgoK
+// layerColor @ 0xc3ea574  (FUN_0c3a2658)
+
+void layerColor(undefined4 param_1)
+
+{
+  func_0x0c130d20(3,0x2cb80ff0,0x2cb80fd0);
+  func_0x0c360e14(param_1,0x2ccf2e2c,0x32,20000,0);
+  func_0x0c360e14(param_1,0x2ccf2efc,0x32,20000,0);
+  func_0x0c360e14(param_1,0x2ccf2f54,0x32,20000,0);
+  func_0x0c6e93bc(1);
+  return;
+}
+
+

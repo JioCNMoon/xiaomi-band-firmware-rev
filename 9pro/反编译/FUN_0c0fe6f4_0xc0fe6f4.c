@@ -1,1 +1,71 @@
-Ly8gIEAgMHhjMGZlNmY0ICAodGh1bWIpCgp1aW50IEZVTl8wYzBmZTZmNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMyx1aW50IHBhcmFtXzQsdWludCBwYXJhbV81LAogICAgICAgICAgICAgICAgIGludCBwYXJhbV82KQoKewogIHN3aXRjaChwYXJhbV8yKSB7CiAgY2FzZSAwOgogICAgcGFyYW1fMyA9IHBhcmFtXzMgKyBwYXJhbV81OwogICAgYnJlYWs7CiAgY2FzZSAxOgogICAgcGFyYW1fMyA9IHBhcmFtXzMgLSBwYXJhbV81OwogICAgYnJlYWs7CiAgY2FzZSAyOgogICAgcGFyYW1fMyA9IHBhcmFtXzMgKiBwYXJhbV81OwogICAgYnJlYWs7CiAgY2FzZSAzOgogICAgcGFyYW1fMyA9IEZVTl8wYzBmZTZhNCgpOwogICAgYnJlYWs7CiAgZGVmYXVsdDoKICAgIGdvdG8gTEFCXzBjMGZlODA2OwogIGNhc2UgNjoKICAgIHBhcmFtXzMgPSBGVU5fMGMwZmU2NTQoKTsKICAgIGJyZWFrOwogIGNhc2UgNzoKICAgIHBhcmFtXzMgPSBwYXJhbV8zICYgcGFyYW1fNTsKICAgIGJyZWFrOwogIGNhc2UgODoKICAgIHBhcmFtXzMgPSBwYXJhbV8zIHwgcGFyYW1fNTsKICAgIGJyZWFrOwogIGNhc2UgOToKICAgIHBhcmFtXzMgPSBwYXJhbV8zIF4gcGFyYW1fNTsKICAgIGJyZWFrOwogIGNhc2UgMTA6CiAgICBpZiAocGFyYW1fNiA8IDApIHsKICAgICAgaWYgKChpbnQpKChwYXJhbV82ICsgMSkgLSAodWludCkocGFyYW1fNSA8IDB4ZmZmZmZmYzEpKSA8IDAgPT0KICAgICAgICAgIChTQk9SUk9XNChwYXJhbV82LC0xKSAhPSBTQk9SUk9XNChwYXJhbV82ICsgMSwodWludCkocGFyYW1fNSA8IDB4ZmZmZmZmYzEpKSkpIHsKICAgICAgICByZXR1cm4gcGFyYW1fMyA+PiAoLXBhcmFtXzUgJiAweGZmKSB8IHBhcmFtXzQgPDwgKHBhcmFtXzUgKyAweDIwICYgMHhmZikgfAogICAgICAgICAgICAgICBwYXJhbV80ID4+ICgtcGFyYW1fNSAtIDB4MjAgJiAweGZmKTsKICAgICAgfQogICAgfQogICAgZWxzZSBpZiAocGFyYW1fNiA8IChpbnQpKHVpbnQpKHBhcmFtXzUgPCAweDQwKSkgewpjb2RlX3IweDBjMGZlNzllOgogICAgICByZXR1cm4gcGFyYW1fMyA8PCAocGFyYW1fNSAmIDB4ZmYpOwogICAgfQogICAgZ290byBMQUJfMGMwZmU4MDY7CiAgY2FzZSAweGI6CiAgICBpZiAocGFyYW1fNiA8IChpbnQpKHVpbnQpKHBhcmFtXzUgPT0gMCkpIHsKICAgICAgaWYgKChpbnQpKChwYXJhbV82ICsgMSkgLSAodWludCkocGFyYW1fNSA8IDB4ZmZmZmZmYzEpKSA8IDAgPT0KICAgICAgICAgIChTQk9SUk9XNChwYXJhbV82LC0xKSAhPSBTQk9SUk9XNChwYXJhbV82ICsgMSwodWludCkocGFyYW1fNSA8IDB4ZmZmZmZmYzEpKSkpIHsKICAgICAgICBwYXJhbV81ID0gLXBhcmFtXzU7CiAgICAgICAgZ290byBjb2RlX3IweDBjMGZlNzllOwogICAgICB9CiAgICB9CiAgICBlbHNlIGlmIChwYXJhbV82IDwgKGludCkodWludCkocGFyYW1fNSA8IDB4NDApKSB7CiAgICAgIHJldHVybiBwYXJhbV8zID4+IChwYXJhbV81ICYgMHhmZikgfCBwYXJhbV80IDw8ICgweDIwIC0gcGFyYW1fNSAmIDB4ZmYpIHwKICAgICAgICAgICAgIHBhcmFtXzQgPj4gKHBhcmFtXzUgLSAweDIwICYgMHhmZik7CiAgICB9CkxBQl8wYzBmZTgwNjoKICAgIHBhcmFtXzMgPSAwOwogICAgYnJlYWs7CiAgY2FzZSAweGM6CiAgICBwYXJhbV8zID0gLXBhcmFtXzM7CiAgICBicmVhazsKICBjYXNlIDB4ZDoKICAgIHBhcmFtXzMgPSB+cGFyYW1fMzsKICB9CiAgcmV0dXJuIHBhcmFtXzM7Cn0KCgo=
+//  @ 0xc0fe6f4  (thumb)
+
+uint FUN_0c0fe6f4(undefined4 param_1,undefined4 param_2,uint param_3,uint param_4,uint param_5,
+                 int param_6)
+
+{
+  switch(param_2) {
+  case 0:
+    param_3 = param_3 + param_5;
+    break;
+  case 1:
+    param_3 = param_3 - param_5;
+    break;
+  case 2:
+    param_3 = param_3 * param_5;
+    break;
+  case 3:
+    param_3 = FUN_0c0fe6a4();
+    break;
+  default:
+    goto LAB_0c0fe806;
+  case 6:
+    param_3 = FUN_0c0fe654();
+    break;
+  case 7:
+    param_3 = param_3 & param_5;
+    break;
+  case 8:
+    param_3 = param_3 | param_5;
+    break;
+  case 9:
+    param_3 = param_3 ^ param_5;
+    break;
+  case 10:
+    if (param_6 < 0) {
+      if ((int)((param_6 + 1) - (uint)(param_5 < 0xffffffc1)) < 0 ==
+          (SBORROW4(param_6,-1) != SBORROW4(param_6 + 1,(uint)(param_5 < 0xffffffc1)))) {
+        return param_3 >> (-param_5 & 0xff) | param_4 << (param_5 + 0x20 & 0xff) |
+               param_4 >> (-param_5 - 0x20 & 0xff);
+      }
+    }
+    else if (param_6 < (int)(uint)(param_5 < 0x40)) {
+code_r0x0c0fe79e:
+      return param_3 << (param_5 & 0xff);
+    }
+    goto LAB_0c0fe806;
+  case 0xb:
+    if (param_6 < (int)(uint)(param_5 == 0)) {
+      if ((int)((param_6 + 1) - (uint)(param_5 < 0xffffffc1)) < 0 ==
+          (SBORROW4(param_6,-1) != SBORROW4(param_6 + 1,(uint)(param_5 < 0xffffffc1)))) {
+        param_5 = -param_5;
+        goto code_r0x0c0fe79e;
+      }
+    }
+    else if (param_6 < (int)(uint)(param_5 < 0x40)) {
+      return param_3 >> (param_5 & 0xff) | param_4 << (0x20 - param_5 & 0xff) |
+             param_4 >> (param_5 - 0x20 & 0xff);
+    }
+LAB_0c0fe806:
+    param_3 = 0;
+    break;
+  case 0xc:
+    param_3 = -param_3;
+    break;
+  case 0xd:
+    param_3 = ~param_3;
+  }
+  return param_3;
+}
+
+

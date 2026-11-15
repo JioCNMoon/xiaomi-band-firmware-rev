@@ -1,1 +1,10 @@
-Ly8gcm93aW5nX21hY2hpbmUgQCAweGMyZWE5MTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJvd2luZ19tYWNoaW5lKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMmY1YmQwKHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// rowing_machine @ 0xc2ea914  (FUN_0c3a2658)
+
+void rowing_machine(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c2f5bd0(param_2);
+  return;
+}
+
+

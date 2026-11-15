@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMzhjOGMyICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4YzhjMihpbnQgcGFyYW1fMSkKCnsKICBpbnQgaW5fczE1OwogIAogIGZ1bmNfMHgwYzNlZmZmNigoZmxvYXQpKGxvbmdsb25nKWluX3MxNSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc38c8c2  (thumb)
+
+void FUN_0c38c8c2(int param_1)
+
+{
+  int in_s15;
+  
+  func_0x0c3efff6((float)(longlong)in_s15,*(undefined4 *)(param_1 + 8));
+  return;
+}
+
+

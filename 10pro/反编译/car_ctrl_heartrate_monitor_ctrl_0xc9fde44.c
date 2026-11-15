@@ -1,1 +1,10 @@
-Ly8gY2FyX2N0cmxfaGVhcnRyYXRlX21vbml0b3JfY3RybCBAIDB4YzlmZGU0NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY2FyX2N0cmxfaGVhcnRyYXRlX21vbml0b3JfY3RybChpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMyMWM4NjgocGFyYW1fMSArIDgpOwogIHJldHVybjsKfQoKCg==
+// car_ctrl_heartrate_monitor_ctrl @ 0xc9fde44  (FUN_0c3a2658)
+
+void car_ctrl_heartrate_monitor_ctrl(int param_1)
+
+{
+  func_0x0c21c868(param_1 + 8);
+  return;
+}
+
+

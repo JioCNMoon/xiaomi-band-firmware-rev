@@ -1,1 +1,10 @@
-Ly8gc3RhcnRfcG9sbCBAIDB4YzgxODFhOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3RhcnRfcG9sbCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxMCk7CiAgcmV0dXJuOwp9CgoK
+// start_poll @ 0xc8181a8  (FUN_0c3a2658)
+
+void start_poll(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x10);
+  return;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gRlVOXzBjMDQ5NzQwIEAgMHhjMDQ5NzQwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMwNDk3NDAoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1aW50IHVWYXIyOwogIAogIHVWYXIyID0gKih1c2hvcnQgKikocGFyYW1fMSArIDgpIC0gMTsKICBpZiAoKCh1VmFyMiAmIDB4ZmZmZikgPCAweDEyKSAmJiAoKGludCkoKDB4M2JkZmZVID4+ICh1VmFyMiAmIDB4ZmYpKSA8PCAweDFmKSA8IDApKSB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzA0OWJlNCgpOwogICAgcmV0dXJuIHVWYXIxOwogIH0KICBmdW5jXzB4MGMwNGNmZDQoMiwweDJjYjM0ODI4LDB4Y2EsMHgyY2NlMDQwYywweDJjYjM0ODYwKTsKICByZXR1cm4gMDsKfQoKCg==
+// FUN_0c049740 @ 0xc049740  (FUN_0c3a2658)
+
+undefined4 FUN_0c049740(int param_1)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  
+  uVar2 = *(ushort *)(param_1 + 8) - 1;
+  if (((uVar2 & 0xffff) < 0x12) && ((int)((0x3bdffU >> (uVar2 & 0xff)) << 0x1f) < 0)) {
+    uVar1 = func_0x0c049be4();
+    return uVar1;
+  }
+  func_0x0c04cfd4(2,0x2cb34828,0xca,0x2cce040c,0x2cb34860);
+  return 0;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbGF1bmNoZXJfb25fbGFuZ3VhZ2VfY2hhbmdlZCBAIDB4YzkzZDI0MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbGF1bmNoZXJfb25fbGFuZ3VhZ2VfY2hhbmdlZCh2b2lkKQoKewogIGZ1bmNfMHgwYzhkOWMyOCgpOwogIHJldHVybjsKfQoKCg==
+// launcher_on_language_changed @ 0xc93d240  (FUN_0c3a2658)
+
+void launcher_on_language_changed(void)
+
+{
+  func_0x0c8d9c28();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc2VhX2xldmVsX3ByZXNzdXJlIEAgMHhjMWQ0ZmNhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzZWFfbGV2ZWxfcHJlc3N1cmUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgWTkocGFyYW1fMSwqKHVuZGVmaW5lZDQgKikocGFyYW1fNCArIDB4NDApLDEpOwogIHJldHVybjsKfQoKCg==
+// sea_level_pressure @ 0xc1d4fca  (FUN_0c3a2658)
+
+void sea_level_pressure(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  Y9(param_1,*(undefined4 *)(param_4 + 0x40),1);
+  return;
+}
+
+

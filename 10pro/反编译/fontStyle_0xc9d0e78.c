@@ -1,1 +1,46 @@
-Ly8gZm9udFN0eWxlIEAgMHhjOWQwZTc4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBmb250U3R5bGUodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLGludCAqcGFyYW1fNCx1bmRlZmluZWQ0ICpwYXJhbV81KQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCB1VmFyNDsKICBpbnQgaVZhcjU7CiAgaW50IGlWYXI2OwogIGludCAqcGlWYXI3OwogIAogIHVWYXIzID0gKHVpbnQpKHBhcmFtXzMgPDwgNCkgPj4gMHgxYzsKICB1VmFyNCA9ICoodWludCAqKShwYXJhbV8yICsgdVZhcjMgKiA4KTsKICBpVmFyNSA9ICooaW50ICopKHBhcmFtXzIgKyB1VmFyMyAqIDggKyA0KTsKICBpZiAodVZhcjQgIT0gMCkgewogICAgaVZhcjYgPSAwOwogICAgdVZhcjMgPSAwOwogICAgZG8gewogICAgICBpVmFyMSA9IGlWYXI2ICogNDsKICAgICAgaVZhcjYgPSBpVmFyNiArIDM7CiAgICAgIGlmIChwYXJhbV8zID09ICooaW50ICopKGlWYXI1ICsgaVZhcjEpKSB7CiAgICAgICAgaWYgKHVWYXIzIDwgdVZhcjQpIHsKICAgICAgICAgIGlWYXI1ID0gaVZhcjUgKyB1VmFyMyAqIDB4YzsKICAgICAgICAgIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKGlWYXI1ICsgNCk7CiAgICAgICAgICAqcGFyYW1fNSA9IHVWYXIyOwogICAgICAgICAgcGlWYXI3ID0gcGFyYW1fNDsKICAgICAgICAgIGlWYXI2ID0gZmxleEJhc2lzKHBhcmFtXzEsdVZhcjIsKih1bmRlZmluZWQ0ICopKGlWYXI1ICsgOCkpOwogICAgICAgICAgKnBhcmFtXzQgPSBpVmFyNjsKICAgICAgICAgIGlmIChpVmFyNiA9PSAwKSB7CiAgICAgICAgICAgIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNjYjM3ODAsMHgyY2I4OTkxYywweDJjZGJlODljLHBpVmFyNyk7CiAgICAgICAgICAgIHJldHVybiAweGZmZmZmZmZmOwogICAgICAgICAgfQogICAgICAgICAgcmV0dXJuICoodW5kZWZpbmVkNCAqKShpVmFyNSArIDgpOwogICAgICAgIH0KICAgICAgICBicmVhazsKICAgICAgfQogICAgICB1VmFyMyA9IHVWYXIzICsgMTsKICAgIH0gd2hpbGUgKHVWYXIzICE9IHVWYXI0KTsKICB9CiAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2NiMzZhYywweDJjYjg5OTFjLDB4MmNkYmU4OWMscGFyYW1fNCk7CiAgcmV0dXJuIDB4ZmZmZmZmZmY7Cn0KCgo=
+// fontStyle @ 0xc9d0e78  (FUN_0c3a2658)
+
+undefined4 fontStyle(undefined4 param_1,int param_2,int param_3,int *param_4,undefined4 *param_5)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  uint uVar4;
+  int iVar5;
+  int iVar6;
+  int *piVar7;
+  
+  uVar3 = (uint)(param_3 << 4) >> 0x1c;
+  uVar4 = *(uint *)(param_2 + uVar3 * 8);
+  iVar5 = *(int *)(param_2 + uVar3 * 8 + 4);
+  if (uVar4 != 0) {
+    iVar6 = 0;
+    uVar3 = 0;
+    do {
+      iVar1 = iVar6 * 4;
+      iVar6 = iVar6 + 3;
+      if (param_3 == *(int *)(iVar5 + iVar1)) {
+        if (uVar3 < uVar4) {
+          iVar5 = iVar5 + uVar3 * 0xc;
+          uVar2 = *(undefined4 *)(iVar5 + 4);
+          *param_5 = uVar2;
+          piVar7 = param_4;
+          iVar6 = flexBasis(param_1,uVar2,*(undefined4 *)(iVar5 + 8));
+          *param_4 = iVar6;
+          if (iVar6 == 0) {
+            func_0x0c130d20(3,0x2ccb3780,0x2cb8991c,0x2cdbe89c,piVar7);
+            return 0xffffffff;
+          }
+          return *(undefined4 *)(iVar5 + 8);
+        }
+        break;
+      }
+      uVar3 = uVar3 + 1;
+    } while (uVar3 != uVar4);
+  }
+  func_0x0c130d20(3,0x2ccb36ac,0x2cb8991c,0x2cdbe89c,param_4);
+  return 0xffffffff;
+}
+
+

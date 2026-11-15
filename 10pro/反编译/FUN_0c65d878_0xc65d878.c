@@ -1,1 +1,44 @@
-Ly8gRlVOXzBjNjVkODc4IEAgMHhjNjVkODc4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkMSBGVU5fMGM2NWQ4NzgodW5kZWZpbmVkMSBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQxIHVWYXIyOwogIHVuZGVmaW5lZDEgdVN0YWNrXzJjOwogIHVuZGVmaW5lZDEgdVN0YWNrXzJiOwogIHVuZGVmaW5lZDEgYXVTdGFja18yOCBbMjBdOwogIAogIGlmIChjUmFtMjAwZTA5YTYgPT0gJ1x4MDEnKSB7CiAgICBpZiAoY1JhbTIwMTI3OWM1ID09ICdcMCcpIHsKICAgICAgcmV0dXJuIDQ7CiAgICB9CiAgICBpZiAocGFyYW1fMiAhPSAwKSB7CiAgICAgIHVSYW0yMDEyNzhiMCA9IDB4MTA7CiAgICAgIHVTdGFja18yYyA9IDB4MzA7CiAgICAgIHVSYW0yMDEyNzhiYyA9IDk7CiAgICAgIHB1UmFtMjAxMjc4YjQgPSBhdVN0YWNrXzI4OwogICAgICB1U3RhY2tfMmIgPSBwYXJhbV8xOwogICAgICBmdW5jXzB4MGM2NjI0NzQoJnVTdGFja18yYywyLDB4MmVlKTsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGM2NjBkMDAodVJhbTIwMTI3OGNjLDIwMCk7CiAgICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgICAgaWYgKChjUmFtMjAxMjc5NTggPT0gJ1wwJykgJiYgKHNSYW0yMDEyNzhhZSA9PSAweDEwKSkgewogICAgICAgICAgZnVuY18weDBjNjU2MTA4KHBhcmFtXzIsYXVTdGFja18yOCk7CiAgICAgICAgICByZXR1cm4gMDsKICAgICAgICB9CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2MxODJjOCk7CiAgICAgICAgdVJhbTIwMTI3OGJjID0gMHhmZjsKICAgICAgfQogICAgICByZXR1cm4gMzsKICAgIH0KICAgIHVWYXIyID0gOTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDE7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// FUN_0c65d878 @ 0xc65d878  (FUN_0c3a2658)
+
+undefined1 FUN_0c65d878(undefined1 param_1,int param_2)
+
+{
+  int iVar1;
+  undefined1 uVar2;
+  undefined1 uStack_2c;
+  undefined1 uStack_2b;
+  undefined1 auStack_28 [20];
+  
+  if (cRam200e09a6 == '\x01') {
+    if (cRam201279c5 == '\0') {
+      return 4;
+    }
+    if (param_2 != 0) {
+      uRam201278b0 = 0x10;
+      uStack_2c = 0x30;
+      uRam201278bc = 9;
+      puRam201278b4 = auStack_28;
+      uStack_2b = param_1;
+      func_0x0c662474(&uStack_2c,2,0x2ee);
+      iVar1 = func_0x0c660d00(uRam201278cc,200);
+      if (iVar1 == 0) {
+        if ((cRam20127958 == '\0') && (sRam201278ae == 0x10)) {
+          func_0x0c656108(param_2,auStack_28);
+          return 0;
+        }
+      }
+      else {
+        func_0x0c130d20(3,0x2cc182c8);
+        uRam201278bc = 0xff;
+      }
+      return 3;
+    }
+    uVar2 = 9;
+  }
+  else {
+    uVar2 = 1;
+  }
+  return uVar2;
+}
+
+

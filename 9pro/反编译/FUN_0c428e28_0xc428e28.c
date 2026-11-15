@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjNDI4ZTI4ICAodGh1bWIpCgppbnQgRlVOXzBjNDI4ZTI4KGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBzaG9ydCBzVmFyMjsKICBpbnQgaVZhcjM7CiAgdWludCB1VmFyNDsKICBpbnQgaVZhcjU7CiAgdWludCB1VmFyNjsKICBpbnQgaVZhcjc7CiAgCiAgdVZhcjYgPSAqKHVpbnQgKikocGFyYW1fMSArIDB4NDApOwogIGlWYXI3ID0gKihpbnQgKikocGFyYW1fMSArIDB4NDQpOwogIHNWYXIyID0gZnVuY18weDBjMWQ3ZjdhKDB4MjAwYTI4YWMpOwogIGlWYXIxID0gaVJhbTIwMGEyOGFjOwogIGlmIChzVmFyMiA9PSAwKSB7CiAgICBpVmFyMyA9IDE7CiAgICAqKHVpbnQgKikocGFyYW1fMSArIDB4NDApID0gdVZhcjYgKyA2MDA7CiAgICAqKHVpbnQgKikocGFyYW1fMSArIDB4NDQpID0gaVZhcjcgKyAodWludCkoMHhmZmZmZmRhNyA8IHVWYXI2KTsKICAgICooY2hhciAqKShwYXJhbV8xICsgMHg0OCkgPSAqKGNoYXIgKikocGFyYW1fMSArIDB4NDgpICsgJ1x4MDEnOwogIH0KICBlbHNlIHsKICAgIGlWYXIzID0gMDsKICAgIGZvciAoaVZhcjUgPSBpUmFtMjAwYTI4YjQ7IGlWYXI1ICE9IDA7IGlWYXI1ID0gKihpbnQgKikoaVZhcjUgKyBpVmFyMSkpIHsKICAgICAgaWYgKCooY2hhciAqKShpVmFyNSArIDB4MTQpICE9ICdceDBmJykgewogICAgICAgIHVWYXI0ID0gKih1aW50ICopKGlWYXI1ICsgMHg0MCk7CiAgICAgICAgaWYgKGlWYXI3ID09ICooaW50ICopKGlWYXI1ICsgMHg0NCkgJiYgdVZhcjYgPT0gdVZhcjQpIHsKICAgICAgICAgICoodWludCAqKShpVmFyNSArIDB4NDApID0gdVZhcjQgKyA2MDA7CiAgICAgICAgICAqKHVpbnQgKikoaVZhcjUgKyAweDQ0KSA9ICooaW50ICopKGlWYXI1ICsgMHg0NCkgKyAodWludCkoMHhmZmZmZmRhNyA8IHVWYXI0KTsKICAgICAgICAgICooY2hhciAqKShpVmFyNSArIDB4NDgpID0gKihjaGFyICopKGlWYXI1ICsgMHg0OCkgKyAnXHgwMSc7CiAgICAgICAgICBpVmFyMyA9IGlWYXIzICsgMTsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIGlWYXIzOwp9CgoK
+//  @ 0xc428e28  (thumb)
+
+int FUN_0c428e28(int param_1)
+
+{
+  int iVar1;
+  short sVar2;
+  int iVar3;
+  uint uVar4;
+  int iVar5;
+  uint uVar6;
+  int iVar7;
+  
+  uVar6 = *(uint *)(param_1 + 0x40);
+  iVar7 = *(int *)(param_1 + 0x44);
+  sVar2 = func_0x0c1d7f7a(0x200a28ac);
+  iVar1 = iRam200a28ac;
+  if (sVar2 == 0) {
+    iVar3 = 1;
+    *(uint *)(param_1 + 0x40) = uVar6 + 600;
+    *(uint *)(param_1 + 0x44) = iVar7 + (uint)(0xfffffda7 < uVar6);
+    *(char *)(param_1 + 0x48) = *(char *)(param_1 + 0x48) + '\x01';
+  }
+  else {
+    iVar3 = 0;
+    for (iVar5 = iRam200a28b4; iVar5 != 0; iVar5 = *(int *)(iVar5 + iVar1)) {
+      if (*(char *)(iVar5 + 0x14) != '\x0f') {
+        uVar4 = *(uint *)(iVar5 + 0x40);
+        if (iVar7 == *(int *)(iVar5 + 0x44) && uVar6 == uVar4) {
+          *(uint *)(iVar5 + 0x40) = uVar4 + 600;
+          *(uint *)(iVar5 + 0x44) = *(int *)(iVar5 + 0x44) + (uint)(0xfffffda7 < uVar4);
+          *(char *)(iVar5 + 0x48) = *(char *)(iVar5 + 0x48) + '\x01';
+          iVar3 = iVar3 + 1;
+        }
+      }
+    }
+  }
+  return iVar3;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gQnJlYW1IZWxwZXJfRW5hYmxlQmxpbmRHYWxTZWFyY2ggQCAweGMwMGIxNWEgICh0aHVtYikKCnVpbnQgQnJlYW1IZWxwZXJfRW5hYmxlQmxpbmRHYWxTZWFyY2goYnl0ZSBwYXJhbV8xKQoKewogIGJvb2wgYlZhcjE7CiAgCiAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMSkgewogICAgc2V0QmFzZVByaW9yaXR5KCh1aW50KXBhcmFtXzEpOwogIH0KICByZXR1cm4gKHVpbnQpcGFyYW1fMTsKfQoKCg==
+// BreamHelper_EnableBlindGalSearch @ 0xc00b15a  (thumb)
+
+uint BreamHelper_EnableBlindGalSearch(byte param_1)
+
+{
+  bool bVar1;
+  
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)param_1);
+  }
+  return (uint)param_1;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gc2VuZF93ZWF0aGVyX3JlcXVlc3QgQCAweGMxOGYwNzYgICh0aHVtYikKCnZvaWQgc2VuZF93ZWF0aGVyX3JlcXVlc3Qodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// send_weather_request @ 0xc18f076  (thumb)
+
+void send_weather_request(void)
+
+{
+  return;
+}
+
+

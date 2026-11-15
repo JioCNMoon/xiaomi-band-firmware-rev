@@ -1,1 +1,9 @@
-Ly8gcXVpY2thcHBfdW5yZWdpc3Rlcl9hcHAgQCAweGMxM2IzZWUgICh0aHVtYikKCnVuZGVmaW5lZDQgcXVpY2thcHBfdW5yZWdpc3Rlcl9hcHAodm9pZCkKCnsKICByZXR1cm4gMDsKfQoKCg==
+// quickapp_unregister_app @ 0xc13b3ee  (thumb)
+
+undefined4 quickapp_unregister_app(void)
+
+{
+  return 0;
+}
+
+

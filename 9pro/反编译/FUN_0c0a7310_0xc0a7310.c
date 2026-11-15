@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMGE3MzEwICAodGh1bWIpCgppbnQgRlVOXzBjMGE3MzEwKHVpbnQgKnBhcmFtXzEsdWludCBwYXJhbV8yLGludCAqcGFyYW1fMykKCnsKICB1aW50IHVWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVWYXIzOwogIGNoYXIgKnBjVmFyNDsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzQ4NDhlNihwYXJhbV8zKTsKICBpZiAodVZhcjEgPT0gMCkgewogICAgdVZhcjEgPSAxOwogIH0KICB1VmFyMyA9ICpwYXJhbV8xOwogIGlmICgocGFyYW1fMiA8PSB1VmFyMykgJiYgKHVWYXIxIDw9IHVWYXIzIC0gcGFyYW1fMikpIHsKICAgICpwYXJhbV8xID0gdVZhcjMgLSB1VmFyMTsKICAgIGlWYXIyID0gZnVuY18weDBjNDg0OTVhKHBhcmFtXzMsdVZhcjMgLSB1VmFyMSx1VmFyMSk7CiAgICBpZiAoaVZhcjIgIT0gMCkgewogICAgICByZXR1cm4gaVZhcjI7CiAgICB9CiAgICBpZiAoKCpwYXJhbV8zID09IDEpICYmIChwY1ZhcjQgPSAoY2hhciAqKSpwYXJhbV8xLCAqcGNWYXI0IDwgJ1wwJykpIHsKICAgICAgaWYgKChpbnQpKChpbnQpcGNWYXI0IC0gcGFyYW1fMikgPCAxKSB7CiAgICAgICAgcmV0dXJuIC0weDZjOwogICAgICB9CiAgICAgICpwYXJhbV8xID0gKHVpbnQpKHBjVmFyNCArIC0xKTsKICAgICAgdVZhcjEgPSB1VmFyMSArIDE7CiAgICAgIHBjVmFyNFstMV0gPSAnXDAnOwogICAgfQogICAgaVZhcjIgPSBGVU5fMGMwYTcyMjQocGFyYW1fMSxwYXJhbV8yLHVWYXIxKTsKICAgIGlmIChpVmFyMiA8IDApIHsKICAgICAgcmV0dXJuIGlWYXIyOwogICAgfQogICAgdVZhcjMgPSAqcGFyYW1fMTsKICAgIGlmICgwIDwgKGludCkodVZhcjMgLSBwYXJhbV8yKSkgewogICAgICAqcGFyYW1fMSA9IHVWYXIzIC0gMTsKICAgICAgKih1bmRlZmluZWQxICopKHVWYXIzIC0gMSkgPSAyOwogICAgICByZXR1cm4gaVZhcjIgKyB1VmFyMSArIDE7CiAgICB9CiAgfQogIHJldHVybiAtMHg2YzsKfQoKCg==
+//  @ 0xc0a7310  (thumb)
+
+int FUN_0c0a7310(uint *param_1,uint param_2,int *param_3)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+  char *pcVar4;
+  
+  uVar1 = func_0x0c4848e6(param_3);
+  if (uVar1 == 0) {
+    uVar1 = 1;
+  }
+  uVar3 = *param_1;
+  if ((param_2 <= uVar3) && (uVar1 <= uVar3 - param_2)) {
+    *param_1 = uVar3 - uVar1;
+    iVar2 = func_0x0c48495a(param_3,uVar3 - uVar1,uVar1);
+    if (iVar2 != 0) {
+      return iVar2;
+    }
+    if ((*param_3 == 1) && (pcVar4 = (char *)*param_1, *pcVar4 < '\0')) {
+      if ((int)((int)pcVar4 - param_2) < 1) {
+        return -0x6c;
+      }
+      *param_1 = (uint)(pcVar4 + -1);
+      uVar1 = uVar1 + 1;
+      pcVar4[-1] = '\0';
+    }
+    iVar2 = FUN_0c0a7224(param_1,param_2,uVar1);
+    if (iVar2 < 0) {
+      return iVar2;
+    }
+    uVar3 = *param_1;
+    if (0 < (int)(uVar3 - param_2)) {
+      *param_1 = uVar3 - 1;
+      *(undefined1 *)(uVar3 - 1) = 2;
+      return iVar2 + uVar1 + 1;
+    }
+  }
+  return -0x6c;
+}
+
+

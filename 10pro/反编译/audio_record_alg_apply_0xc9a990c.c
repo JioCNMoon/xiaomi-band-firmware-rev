@@ -1,1 +1,13 @@
-Ly8gYXVkaW9fcmVjb3JkX2FsZ19hcHBseSBAIDB4YzlhOTkwYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYXVkaW9fcmVjb3JkX2FsZ19hcHBseSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsY29kZSAqcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gKCpwYXJhbV80KSgpOwogICpwYXJhbV8yID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// audio_record_alg_apply @ 0xc9a990c  (FUN_0c3a2658)
+
+void audio_record_alg_apply(undefined4 param_1,undefined4 *param_2,undefined4 param_3,code *param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = (*param_4)();
+  *param_2 = uVar1;
+  return;
+}
+
+

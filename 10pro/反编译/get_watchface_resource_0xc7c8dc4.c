@@ -1,1 +1,10 @@
-Ly8gZ2V0X3dhdGNoZmFjZV9yZXNvdXJjZSBAIDB4YzdjOGRjNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X3dhdGNoZmFjZV9yZXNvdXJjZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMTMwY2Y4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICogNCArIDB4MmNkYTM4YjgpLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// get_watchface_resource @ 0xc7c8dc4  (FUN_0c3a2658)
+
+void get_watchface_resource(int param_1,undefined4 param_2)
+
+{
+  func_0x0c130cf8(*(undefined4 *)(param_1 * 4 + 0x2cda38b8),param_2);
+  return;
+}
+
+

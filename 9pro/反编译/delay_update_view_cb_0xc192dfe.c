@@ -1,1 +1,21 @@
-Ly8gZGVsYXlfdXBkYXRlX3ZpZXdfY2IgQCAweGMxOTJkZmUgICh0aHVtYikKCnZvaWQgZGVsYXlfdXBkYXRlX3ZpZXdfY2IoaW50IHBhcmFtXzEpCgp7CiAgY2hhciBjVmFyMTsKICAKICBjVmFyMSA9ICooY2hhciAqKShwYXJhbV8xICsgODAwKTsKICBpZiAoY1ZhcjEgPT0gJ1x4MDEnKSB7CiAgICBzZXRfZGVmX3NldHRpbmdzKHBhcmFtXzEgKyAweGRjKTsKICB9CiAgZWxzZSBpZiAoY1ZhcjEgPT0gJ1x4MDInKSB7CiAgICB3aWRnZXRfZW5hYmxlKHBhcmFtXzEgKyAweDE4OCk7CiAgfQogIGVsc2UgaWYgKGNWYXIxID09ICdcMCcpIHsKICAgIHdyaXRlX2RhdGFfY2IoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// delay_update_view_cb @ 0xc192dfe  (thumb)
+
+void delay_update_view_cb(int param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = *(char *)(param_1 + 800);
+  if (cVar1 == '\x01') {
+    set_def_settings(param_1 + 0xdc);
+  }
+  else if (cVar1 == '\x02') {
+    widget_enable(param_1 + 0x188);
+  }
+  else if (cVar1 == '\0') {
+    write_data_cb();
+  }
+  return;
+}
+
+

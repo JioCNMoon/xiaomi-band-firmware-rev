@@ -1,1 +1,38 @@
-Ly8gZXZlbnRidXNfY2IgQCAweGMxODMyZGMgICh0aHVtYikKCmludCBldmVudGJ1c19jYihpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0ICpwYXJhbV80LAogICAgICAgICAgICAgICB1bmRlZmluZWQ0IHBhcmFtXzUpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIGludCAqcGlWYXIyOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQ4IHVWYXI0OwogIHVuZGVmaW5lZDQgYXVTdGFja18xYyBbMl07CiAgCiAgYXVTdGFja18xY1swXSA9IHBhcmFtXzI7CiAgdVZhcjQgPSBGVU5fMGMxN2ZlZGUocGFyYW1fMSArIDcscGFyYW1fMyk7CiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKil1VmFyNDsKICBpZiAoKHB1VmFyMSA9PSAodW5kZWZpbmVkNCAqKTB4MCkgJiYKICAgICAocHVWYXIxID0gKHVuZGVmaW5lZDQgKikKICAgICAgICAgICAgICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHg0YykpCiAgICAgICAgICAgICAgICAgICAgICAgICAocGFyYW1fMSxhdVN0YWNrXzFjWzBdLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjQgPj4gMHgyMCkscGFyYW1fNSksCiAgICAgcHVWYXIxID09ICh1bmRlZmluZWQ0ICopMHgwKSkgewogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzY2NzZmMSwweDJjNjY3NjcwKTsKICAgIGlWYXIzID0gMDsKICB9CiAgZWxzZSB7CiAgICBpZiAocGFyYW1fNCAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgICAqcGFyYW1fNCA9ICpwdVZhcjE7CiAgICB9CiAgICBwaVZhcjIgPSAoaW50ICopc2V0X3Njcm9sbF9iYXIocHVWYXIxICsgMyxhdVN0YWNrXzFjKTsKICAgIGlWYXIzID0gKnBpVmFyMiArIDE7CiAgICAqcGlWYXIyID0gaVZhcjM7CiAgICBpZiAoaVZhcjMgIT0gMCkgewogICAgICBpVmFyMyA9IDE7CiAgICB9CiAgfQogIHJldHVybiBpVmFyMzsKfQoKCg==
+// eventbus_cb @ 0xc1832dc  (thumb)
+
+int eventbus_cb(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4,
+               undefined4 param_5)
+
+{
+  undefined4 *puVar1;
+  int *piVar2;
+  int iVar3;
+  undefined8 uVar4;
+  undefined4 auStack_1c [2];
+  
+  auStack_1c[0] = param_2;
+  uVar4 = FUN_0c17fede(param_1 + 7,param_3);
+  puVar1 = (undefined4 *)uVar4;
+  if ((puVar1 == (undefined4 *)0x0) &&
+     (puVar1 = (undefined4 *)
+               (**(code **)(*param_1 + 0x4c))
+                         (param_1,auStack_1c[0],(int)((ulonglong)uVar4 >> 0x20),param_5),
+     puVar1 == (undefined4 *)0x0)) {
+    func_0x0c06b0e8(3,0x2c6676f1,0x2c667670);
+    iVar3 = 0;
+  }
+  else {
+    if (param_4 != (undefined4 *)0x0) {
+      *param_4 = *puVar1;
+    }
+    piVar2 = (int *)set_scroll_bar(puVar1 + 3,auStack_1c);
+    iVar3 = *piVar2 + 1;
+    *piVar2 = iVar3;
+    if (iVar3 != 0) {
+      iVar3 = 1;
+    }
+  }
+  return iVar3;
+}
+
+

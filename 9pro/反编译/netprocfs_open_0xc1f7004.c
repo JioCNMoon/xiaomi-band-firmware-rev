@@ -1,1 +1,9 @@
-Ly8gbmV0cHJvY2ZzX29wZW4gQCAweGMxZjcwMDQgICh0aHVtYikKCnVuZGVmaW5lZDQgbmV0cHJvY2ZzX29wZW4odm9pZCkKCnsKICByZXR1cm4gMHgyYzY4ZGQyNTsKfQoKCg==
+// netprocfs_open @ 0xc1f7004  (thumb)
+
+undefined4 netprocfs_open(void)
+
+{
+  return 0x2c68dd25;
+}
+
+

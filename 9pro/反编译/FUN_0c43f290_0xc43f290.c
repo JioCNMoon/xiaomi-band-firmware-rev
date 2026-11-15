@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjNDNmMjkwICAodGh1bWIpCgp2b2lkIEZVTl8wYzQzZjI5MChmbG9hdCAqcGFyYW1fMSkKCnsKICBmbG9hdCAqcGZWYXIxOwogIGZsb2F0IGZWYXIyOwogIAogIHBmVmFyMSA9IHBhcmFtXzEgKyAweDI0OwogIGRvIHsKICAgIGZWYXIyID0gKGZsb2F0KWZ1bmNfMHgwYzQ4YzAyOCgtKnBhcmFtXzEpOwogICAgKnBhcmFtXzEgPSAxLjAgLyAoZlZhcjIgKyAxLjApOwogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogIH0gd2hpbGUgKHBhcmFtXzEgIT0gcGZWYXIxKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc43f290  (thumb)
+
+void FUN_0c43f290(float *param_1)
+
+{
+  float *pfVar1;
+  float fVar2;
+  
+  pfVar1 = param_1 + 0x24;
+  do {
+    fVar2 = (float)func_0x0c48c028(-*param_1);
+    *param_1 = 1.0 / (fVar2 + 1.0);
+    param_1 = param_1 + 1;
+  } while (param_1 != pfVar1);
+  return;
+}
+
+

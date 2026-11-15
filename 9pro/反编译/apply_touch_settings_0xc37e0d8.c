@@ -1,1 +1,28 @@
-Ly8gYXBwbHlfdG91Y2hfc2V0dGluZ3MgQCAweGMzN2UwZDggICh0aHVtYikKCnZvaWQgYXBwbHlfdG91Y2hfc2V0dGluZ3MoaW50IHBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIAogIHBpVmFyMSA9ICooaW50ICoqKShwYXJhbV8xICsgMHgyNTQpOwogIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgKCoqKGNvZGUgKiopKCpwaVZhcjEgKyAweDRjKSkocGlWYXIxLDB4YWEsMHgyYzc1ZDI2ZSk7CiAgICB1U3RhY2tfMjggPSAweDQwMDAwMDAwOwogICAgdVN0YWNrXzI0ID0gMDsKICAgIGlWYXIyID0gYXBwbHlfdG91Y2hwYWRfZ2VzdHVyZShwYXJhbV8xICsgMHg0YywmdVN0YWNrXzI4KTsKICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgIHVTdGFja18yOCA9IDB4NDAwMDAwMDA7CiAgICAgIHVTdGFja18yNCA9IDA7CiAgICAgIHVTdGFja18yMCA9IDA7CiAgICAgICgqKihjb2RlICoqKShpVmFyMiArIDB4MTgpKShwYXJhbV8xLCZ1U3RhY2tfMjgpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// apply_touch_settings @ 0xc37e0d8  (thumb)
+
+void apply_touch_settings(int param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  
+  piVar1 = *(int **)(param_1 + 0x254);
+  if (piVar1 != (int *)0x0) {
+    (**(code **)(*piVar1 + 0x4c))(piVar1,0xaa,0x2c75d26e);
+    uStack_28 = 0x40000000;
+    uStack_24 = 0;
+    iVar2 = apply_touchpad_gesture(param_1 + 0x4c,&uStack_28);
+    if (iVar2 != 0) {
+      uStack_28 = 0x40000000;
+      uStack_24 = 0;
+      uStack_20 = 0;
+      (**(code **)(iVar2 + 0x18))(param_1,&uStack_28);
+    }
+  }
+  return;
+}
+
+

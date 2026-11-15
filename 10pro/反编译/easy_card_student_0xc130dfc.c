@@ -1,1 +1,13 @@
-Ly8gZWFzeV9jYXJkX3N0dWRlbnQgQCAweGMxMzBkZmMgIChGVU5fMGMzYTI2NTgpCgp1aW50IGVhc3lfY2FyZF9zdHVkZW50KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18yOCBbMzJdOwogIAogIHVWYXIxID0gZnVuY18weDBjMTMwZTM0KHBhcmFtXzEsYXVTdGFja18yOCk7CiAgcmV0dXJuIH51VmFyMSA+PiAweDFmOwp9CgoK
+// easy_card_student @ 0xc130dfc  (FUN_0c3a2658)
+
+uint easy_card_student(undefined4 param_1)
+
+{
+  uint uVar1;
+  undefined1 auStack_28 [32];
+  
+  uVar1 = func_0x0c130e34(param_1,auStack_28);
+  return ~uVar1 >> 0x1f;
+}
+
+

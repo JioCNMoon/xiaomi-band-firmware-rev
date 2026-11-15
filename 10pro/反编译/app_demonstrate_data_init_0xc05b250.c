@@ -1,1 +1,16 @@
-Ly8gYXBwX2RlbW9uc3RyYXRlX2RhdGFfaW5pdCBAIDB4YzA1YjI1MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYXBwX2RlbW9uc3RyYXRlX2RhdGFfaW5pdChpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIxID0gcGFyYW1fMVsyXTsKICBpVmFyMiA9ICpwYXJhbV8xOwogIGZ1bmNfMHgwYzBjNzg5OCgocGFyYW1fMiAtIGlWYXIxKSArIGlWYXIyLChwYXJhbV8xWzFdIC0gaVZhcjEpICsgaVZhcjIsaVZhcjEsaVZhcjIscGFyYW1fNCk7CiAgcGFyYW1fMVsxXSA9IHBhcmFtXzI7CiAgcmV0dXJuOwp9CgoK
+// app_demonstrate_data_init @ 0xc05b250  (FUN_0c3a2658)
+
+void app_demonstrate_data_init(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = param_1[2];
+  iVar2 = *param_1;
+  func_0x0c0c7898((param_2 - iVar1) + iVar2,(param_1[1] - iVar1) + iVar2,iVar1,iVar2,param_4);
+  param_1[1] = param_2;
+  return;
+}
+
+

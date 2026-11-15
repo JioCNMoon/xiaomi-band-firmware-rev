@@ -1,1 +1,13 @@
-Ly8gYXBwX3dpZGdldF9sYXlvdXRfc2V0X3ByZXZpZXcgQCAweGMxMGQ3NTAgICh0aHVtYikKCnVuZGVmaW5lZDQgYXBwX3dpZGdldF9sYXlvdXRfc2V0X3ByZXZpZXcodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBzZXRfYnRuX2NsaWNrX2hhbmRsZXIoKTsKICBvbl9zaWduYWwocGFyYW1fMSx1VmFyMSk7CiAgcmV0dXJuIDI7Cn0KCgo=
+// app_widget_layout_set_preview @ 0xc10d750  (thumb)
+
+undefined4 app_widget_layout_set_preview(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = set_btn_click_handler();
+  on_signal(param_1,uVar1);
+  return 2;
+}
+
+

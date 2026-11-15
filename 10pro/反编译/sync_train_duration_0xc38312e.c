@@ -1,1 +1,13 @@
-Ly8gc3luY190cmFpbl9kdXJhdGlvbiBAIDB4YzM4MzEyZSAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDEgKgpzeW5jX3RyYWluX2R1cmF0aW9uKHVuZGVmaW5lZDEgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgKnBhcmFtXzEgPSAoY2hhcilwYXJhbV8yOwogIGZ1bmNfMHgwYzRjODk4MChwYXJhbV8xICsgMixwYXJhbV8yLDB4MWUscGFyYW1fNCxwYXJhbV80KTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjApID0gMHhmZmZmZmZmZjsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// sync_train_duration @ 0xc38312e  (FUN_0c3a2658)
+
+undefined1 *
+sync_train_duration(undefined1 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *param_1 = (char)param_2;
+  func_0x0c4c8980(param_1 + 2,param_2,0x1e,param_4,param_4);
+  *(undefined4 *)(param_1 + 0x20) = 0xffffffff;
+  return param_1;
+}
+
+

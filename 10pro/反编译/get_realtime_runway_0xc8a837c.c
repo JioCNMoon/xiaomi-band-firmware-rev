@@ -1,1 +1,10 @@
-Ly8gZ2V0X3JlYWx0aW1lX3J1bndheSBAIDB4YzhhODM3YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X3JlYWx0aW1lX3J1bndheSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCk7CiAgcmV0dXJuOwp9CgoK
+// get_realtime_runway @ 0xc8a837c  (FUN_0c3a2658)
+
+void get_realtime_runway(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjM2NhMzM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjYTMzNChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdWludCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBjaGFyIGNWYXIxOwogIHVpbnQgdW5hZmZfcjQ7CiAgY2hhciAqdW5hZmZfcjU7CiAgaW50ICp1bmFmZl9yNjsKICBjaGFyIGluX3IxMjsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgCiAgZG8gewogICAgY1ZhcjEgPSAoY2hhcilwYXJhbV80OwogICAgKnVuYWZmX3I1ID0gY1ZhcjE7CiAgICBwdVZhcjIgPSAodW5kZWZpbmVkNCAqKTB4MjAwZDZiNjg7CiAgICBmb3IgKDsgaW5fcjEyIDwgY1ZhcjE7IGluX3IxMiA9IGluX3IxMiArICdceDAxJykgewogICAgICAqcHVWYXIyID0gcHVWYXIyWzFdOwogICAgICBwdVZhcjIgPSBwdVZhcjIgKyAxOwogICAgfQogICAgdW5hZmZfcjZbKHNob3J0KXBhcmFtXzNdID0gdW5hZmZfcjQ7CiAgICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICAgIGlmIChjVmFyMSA9PSAnXDAnKSB7CkxBQl8wYzNjYTM1MDoKICAgICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNzRlZGZhLDB4MmM3NGVhMmMsMHgyYzc1MGI3YSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICB9CiAgICBlbHNlIHsKICAgICAgKihieXRlICopKHBhcmFtXzEgKyAweDE4KSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgxOCkgJiAweGJmIHwgKGJ5dGUpKCh1bmFmZl9yNCAmIDEpIDw8IDYpOwogICAgICBGVU5fMGMzY2ExNDAoKTsKICAgIH0KICAgIGlmICgqdW5hZmZfcjUgPCAxKSBnb3RvIExBQl8wYzNjYTM1MDsKICAgIGluX3IxMiA9ICdcMCc7CiAgICBwYXJhbV80ID0gKGludCkqdW5hZmZfcjUgLSAxOwogICAgcGFyYW1fMyA9IHBhcmFtXzQgJiAweGZmOwogICAgcGFyYW1fMSA9ICp1bmFmZl9yNjsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc3ca334  (thumb)
+
+void FUN_0c3ca334(int param_1,undefined4 param_2,uint param_3,uint param_4)
+
+{
+  char cVar1;
+  uint unaff_r4;
+  char *unaff_r5;
+  int *unaff_r6;
+  char in_r12;
+  undefined4 *puVar2;
+  
+  do {
+    cVar1 = (char)param_4;
+    *unaff_r5 = cVar1;
+    puVar2 = (undefined4 *)0x200d6b68;
+    for (; in_r12 < cVar1; in_r12 = in_r12 + '\x01') {
+      *puVar2 = puVar2[1];
+      puVar2 = puVar2 + 1;
+    }
+    unaff_r6[(short)param_3] = unaff_r4;
+    if (param_1 == 0) {
+      if (cVar1 == '\0') {
+LAB_0c3ca350:
+        func_0x0c06b0e8(6,0x2c74edfa,0x2c74ea2c,0x2c750b7a);
+        return;
+      }
+    }
+    else {
+      *(byte *)(param_1 + 0x18) = *(byte *)(param_1 + 0x18) & 0xbf | (byte)((unaff_r4 & 1) << 6);
+      FUN_0c3ca140();
+    }
+    if (*unaff_r5 < 1) goto LAB_0c3ca350;
+    in_r12 = '\0';
+    param_4 = (int)*unaff_r5 - 1;
+    param_3 = param_4 & 0xff;
+    param_1 = *unaff_r6;
+  } while( true );
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMWM0M2NlICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFjNDNjZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGNoYXIgY1ZhcjE7CiAgaW50ICpwaVZhcjI7CiAgCiAgaWYgKCgocGFyYW1fMSAhPSAwKSAmJiAocGlWYXIyID0gKGludCAqKUZVTl8wYzFjNDI3YyhwYXJhbV8xLHBhcmFtXzIsMHg2MSksIHBpVmFyMiAhPSAoaW50ICopMHgwKSkKICAgICAmJiAoKnBpVmFyMiAhPSAwKSkgewogICAgY1ZhcjEgPSBGVU5fMGMxYzQyN2MocGFyYW1fMSxwYXJhbV8yLDB4NjIpOwogICAgaWYgKGNWYXIxICE9ICdcMCcpIHsKICAgICAgcGFyYW1fMyA9ICgqKGNvZGUgKikqcGlWYXIyKShwaVZhcjIscGFyYW1fMyk7CiAgICB9CiAgfQogIHJldHVybiBwYXJhbV8zOwp9CgoK
+//  @ 0xc1c43ce  (thumb)
+
+undefined4 FUN_0c1c43ce(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  char cVar1;
+  int *piVar2;
+  
+  if (((param_1 != 0) && (piVar2 = (int *)FUN_0c1c427c(param_1,param_2,0x61), piVar2 != (int *)0x0))
+     && (*piVar2 != 0)) {
+    cVar1 = FUN_0c1c427c(param_1,param_2,0x62);
+    if (cVar1 != '\0') {
+      param_3 = (*(code *)*piVar2)(piVar2,param_3);
+    }
+  }
+  return param_3;
+}
+
+

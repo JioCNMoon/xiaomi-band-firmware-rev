@@ -1,1 +1,10 @@
-Ly8gc3RyaW5nX2FycmF5IEAgMHhjMzhjODU2ICAodGh1bWIpCgp2b2lkIHN0cmluZ19hcnJheSh2b2lkKQoKewogIEZVTl8wYzM4YzdhNCgpOwogIHJldHVybjsKfQoKCg==
+// string_array @ 0xc38c856  (thumb)
+
+void string_array(void)
+
+{
+  FUN_0c38c7a4();
+  return;
+}
+
+

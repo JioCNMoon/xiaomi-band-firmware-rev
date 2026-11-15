@@ -1,1 +1,9 @@
-Ly8gYnJpZ2h0bmVzc19ub3RpZnlfc2NyZWVuX3N0YXRlIEAgMHhjMzdjMDcwICAodGh1bWIpCgp2b2lkIGJyaWdodG5lc3Nfbm90aWZ5X3NjcmVlbl9zdGF0ZSh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// brightness_notify_screen_state @ 0xc37c070  (thumb)
+
+void brightness_notify_screen_state(void)
+
+{
+  return;
+}
+
+

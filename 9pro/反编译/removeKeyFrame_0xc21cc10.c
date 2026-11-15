@@ -1,1 +1,10 @@
-Ly8gcmVtb3ZlS2V5RnJhbWUgQCAweGMyMWNjMTAgICh0aHVtYikKCnZvaWQgcmVtb3ZlS2V5RnJhbWUodm9pZCkKCnsKICBGVU5fMGMyMWNiZDQoMHgyMDBjYWRjNCk7CiAgcmV0dXJuOwp9CgoK
+// removeKeyFrame @ 0xc21cc10  (thumb)
+
+void removeKeyFrame(void)
+
+{
+  FUN_0c21cbd4(0x200cadc4);
+  return;
+}
+
+

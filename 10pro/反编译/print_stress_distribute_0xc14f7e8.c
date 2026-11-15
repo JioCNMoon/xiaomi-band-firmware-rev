@@ -1,1 +1,10 @@
-Ly8gcHJpbnRfc3RyZXNzX2Rpc3RyaWJ1dGUgQCAweGMxNGY3ZTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHByaW50X3N0cmVzc19kaXN0cmlidXRlKGludCAqcGFyYW1fMSkKCnsKICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDI4KSkoKTsKICByZXR1cm47Cn0KCgo=
+// print_stress_distribute @ 0xc14f7e8  (FUN_0c3a2658)
+
+void print_stress_distribute(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x28))();
+  return;
+}
+
+

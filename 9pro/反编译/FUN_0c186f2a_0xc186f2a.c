@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMTg2ZjJhICAodGh1bWIpCgp1aW50IEZVTl8wYzE4NmYyYSh1aW50ICpwYXJhbV8xLHVpbnQgKnBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICAKICBpZiAoKnBhcmFtXzEgPCAqcGFyYW1fMikgewogICAgdVZhcjEgPSAxOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gKH4odWludCkoYnl0ZSlwYXJhbV8xWzVdIDw8IDB4MTgpID4+IDB4MWY7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc186f2a  (thumb)
+
+uint FUN_0c186f2a(uint *param_1,uint *param_2)
+
+{
+  uint uVar1;
+  
+  if (*param_1 < *param_2) {
+    uVar1 = 1;
+  }
+  else {
+    uVar1 = (~(uint)(byte)param_1[5] << 0x18) >> 0x1f;
+  }
+  return uVar1;
+}
+
+

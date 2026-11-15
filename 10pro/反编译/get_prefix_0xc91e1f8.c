@@ -1,1 +1,16 @@
-Ly8gZ2V0X3ByZWZpeCBAIDB4YzkxZTFmOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X3ByZWZpeChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMiB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIHVWYXIyID0gZnVuY18weDBjOTZmYmVjKHBhcmFtXzIpOwogIHVWYXIxID0gZnVuY18weDBjOGQwMzUwKHBhcmFtXzEsdVZhcjIpOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgyNjIpID0gdVZhcjE7CiAgKihieXRlICopKHBhcmFtXzEgKyAweDI3NikgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4Mjc2KSB8IDg7CiAgcmV0dXJuOwp9CgoK
+// get_prefix @ 0xc91e1f8  (FUN_0c3a2658)
+
+void get_prefix(int param_1,undefined4 param_2)
+
+{
+  undefined2 uVar1;
+  undefined4 uVar2;
+  
+  uVar2 = func_0x0c96fbec(param_2);
+  uVar1 = func_0x0c8d0350(param_1,uVar2);
+  *(undefined2 *)(param_1 + 0x262) = uVar1;
+  *(byte *)(param_1 + 0x276) = *(byte *)(param_1 + 0x276) | 8;
+  return;
+}
+
+

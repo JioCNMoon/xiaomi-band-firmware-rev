@@ -1,1 +1,24 @@
-Ly8gcmVuZGVyX2RldmljZXNfbGlzdCBAIDB4YzFjMTliMCAgKHRodW1iKQoKdW5kZWZpbmVkNCByZW5kZXJfZGV2aWNlc19saXN0KGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlmIChwYXJhbV8xID09IC0xKSB7CiAgICB1VmFyMSA9IDA7CiAgICBpVmFyMiA9IDA7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSAqIDggKyAweDIwMGJmNDEwKTsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICogOCArIDB4MjAwYmY0MTApID0gMDsKICAgIGlWYXIyID0gcGFyYW1fMSAqIDggKyAweDIwMGJmNDEwOwogIH0KICBpZiAocGFyYW1fMSAhPSAtMSkgewogICAgKih1bmRlZmluZWQ0ICopKGlWYXIyICsgNCkgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// render_devices_list @ 0xc1c19b0  (thumb)
+
+undefined4 render_devices_list(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (param_1 == -1) {
+    uVar1 = 0;
+    iVar2 = 0;
+  }
+  else {
+    uVar1 = *(undefined4 *)(param_1 * 8 + 0x200bf410);
+    *(undefined4 *)(param_1 * 8 + 0x200bf410) = 0;
+    iVar2 = param_1 * 8 + 0x200bf410;
+  }
+  if (param_1 != -1) {
+    *(undefined4 *)(iVar2 + 4) = 0;
+  }
+  return uVar1;
+}
+
+

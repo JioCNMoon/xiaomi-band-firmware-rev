@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMGM3M2E4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBjNzNhOChpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgaW50IGlWYXI2OwogIAogIGlmIChwYXJhbV8xWzddICE9IC0xKSB7CiAgICB1VmFyNCA9IHBhcmFtXzFbN10gKyAxOwogICAgZm9yICh1VmFyMyA9IHBhcmFtXzFbOV07IHVWYXIzIDwgKHVpbnQpcGFyYW1fMVsxMF07IHVWYXIzID0gdVZhcjMgKyAxKSB7CiAgICAgIGlWYXIxID0gdVZhcjMgKiAweGMgKyAweDEwOwogICAgICBpVmFyNiA9IHBhcmFtXzFbNF0gKyBpVmFyMTsKICAgICAgdVZhcjUgPSAqKHVpbnQgKikocGFyYW1fMVs0XSArIGlWYXIxKTsKICAgICAgdVZhcjIgPSAqKHVpbnQgKikoaVZhcjYgKyA0KTsKICAgICAgdVZhcjUgPSB1VmFyNSA8PCAweDE4IHwgKHVWYXI1ID4+IDggJiAweGZmKSA8PCAweDEwIHwgKHVWYXI1ID4+IDB4MTAgJiAweGZmKSA8PCA4IHwKICAgICAgICAgICAgICB1VmFyNSA+PiAweDE4OwogICAgICBpZiAodVZhcjQgPCB1VmFyNSkgewogICAgICAgIHVWYXI0ID0gdVZhcjU7CiAgICAgIH0KICAgICAgaWYgKHVWYXI0IDw9ICh1VmFyMiA8PCAweDE4IHwgKHVWYXIyID4+IDggJiAweGZmKSA8PCAweDEwIHwgKHVWYXIyID4+IDB4MTAgJiAweGZmKSA8PCA4IHwKICAgICAgICAgICAgICAgICAgIHVWYXIyID4+IDB4MTgpKSB7CiAgICAgICAgdVZhcjIgPSAqKHVpbnQgKikoaVZhcjYgKyA4KTsKICAgICAgICB1VmFyNSA9IHVWYXIyIDw8IDB4MTggfCAodVZhcjIgPj4gOCAmIDB4ZmYpIDw8IDB4MTAgfCAodVZhcjIgPj4gMHgxMCAmIDB4ZmYpIDw8IDggfAogICAgICAgICAgICAgICAgdVZhcjIgPj4gMHgxODsKICAgICAgICBpZiAoKHVWYXIyICE9IDApICYmICh1VmFyNSA8ICoodWludCAqKSgqcGFyYW1fMSArIDB4MTApKSkgewogICAgICAgICAgcGFyYW1fMVs3XSA9IHVWYXI0OwogICAgICAgICAgcGFyYW1fMVs4XSA9IHVWYXI1OwogICAgICAgICAgcGFyYW1fMVs5XSA9IHVWYXIzOwogICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgfQogICAgfQogIH0KICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDYpID0gMDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0c73a8  (thumb)
+
+void FUN_0c0c73a8(int *param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  int iVar6;
+  
+  if (param_1[7] != -1) {
+    uVar4 = param_1[7] + 1;
+    for (uVar3 = param_1[9]; uVar3 < (uint)param_1[10]; uVar3 = uVar3 + 1) {
+      iVar1 = uVar3 * 0xc + 0x10;
+      iVar6 = param_1[4] + iVar1;
+      uVar5 = *(uint *)(param_1[4] + iVar1);
+      uVar2 = *(uint *)(iVar6 + 4);
+      uVar5 = uVar5 << 0x18 | (uVar5 >> 8 & 0xff) << 0x10 | (uVar5 >> 0x10 & 0xff) << 8 |
+              uVar5 >> 0x18;
+      if (uVar4 < uVar5) {
+        uVar4 = uVar5;
+      }
+      if (uVar4 <= (uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 |
+                   uVar2 >> 0x18)) {
+        uVar2 = *(uint *)(iVar6 + 8);
+        uVar5 = uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 |
+                uVar2 >> 0x18;
+        if ((uVar2 != 0) && (uVar5 < *(uint *)(*param_1 + 0x10))) {
+          param_1[7] = uVar4;
+          param_1[8] = uVar5;
+          param_1[9] = uVar3;
+          return;
+        }
+      }
+    }
+  }
+  *(undefined1 *)(param_1 + 6) = 0;
+  return;
+}
+
+

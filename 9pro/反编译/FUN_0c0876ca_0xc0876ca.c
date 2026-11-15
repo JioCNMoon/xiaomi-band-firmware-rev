@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMDg3NmNhICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA4NzZjYSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgdW5kZWZpbmVkOCB1VmFyNDsKICBpbnQgaVN0YWNrXzM4OwogIHVuZGVmaW5lZDQgYXVTdGFja18zNCBbM107CiAgdW5kZWZpbmVkOCB1U3RhY2tfMjg7CiAgdWludCB1U3RhY2tfMjA7CiAgCiAgZnVuY18weDBjNDM0OWMwKChpbnQpYXVTdGFja18zNCArIHBhcmFtXzMgKyAtNCwwKTsKICBpVmFyMiA9IDA7CiAgd2hpbGUgKGlTdGFja18zOCA9IGlWYXIyLCBpVmFyMiA8IDMpIHsKICAgIHVWYXIxID0gc2NyZWVuX3N0YXR1cygweDJjNWViYTg0LCZ1U3RhY2tfMjgsJmlTdGFja18zOCwxKTsKICAgIGF1U3RhY2tfMzRbaVZhcjJdID0gdVZhcjE7CiAgICBpVmFyMiA9IGlTdGFja18zOCArIDE7CiAgfQogIEZVTl8wYzA2ZTgyYygxMDAwMDApOwogIGlWYXIyID0gMHg5NzsKICB1VmFyMyA9IDA7CiAgd2hpbGUgKGlWYXIyID0gaVZhcjIgKyAtMSwgaVZhcjIgIT0gMCkgewogICAgRlVOXzBjMDZlODJjKDIpOwogICAgdVZhcjQgPSBhbGdvX21hbmFnZXIoKTsKICAgIHVTdGFja18yOCA9IHVWYXI0OwogICAgdVN0YWNrXzIwID0gdVZhcjM7CiAgICBhcHBfZGF0YV91cGRhdGUoMHgyYzVlYmE4NCxhdVN0YWNrXzM0W3VWYXIzXSwmdVN0YWNrXzI4KTsKICAgIHVWYXIzID0gKHVWYXIzICsgMSkgJSAzOwogICAgaWYgKHVWYXIzID09IDApIHsKICAgICAgRlVOXzBjMDZlODJjKDUwMDAwKTsKICAgIH0KICB9CiAgRlVOXzBjMDZlODJjKDEwMDAwMCk7CiAgdVJhbTIwMGI4YjI5ID0gMTsKICBmb3IgKGlTdGFja18zOCA9IDA7IGlTdGFja18zOCA8IDM7IGlTdGFja18zOCA9IGlTdGFja18zOCArIDEpIHsKICAgIEZVTl8wYzA4MzQzNihhdVN0YWNrXzM0W2lTdGFja18zOF0pOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc0876ca  (thumb)
+
+undefined4 FUN_0c0876ca(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  int iStack_38;
+  undefined4 auStack_34 [3];
+  undefined8 uStack_28;
+  uint uStack_20;
+  
+  func_0x0c4349c0((int)auStack_34 + param_3 + -4,0);
+  iVar2 = 0;
+  while (iStack_38 = iVar2, iVar2 < 3) {
+    uVar1 = screen_status(0x2c5eba84,&uStack_28,&iStack_38,1);
+    auStack_34[iVar2] = uVar1;
+    iVar2 = iStack_38 + 1;
+  }
+  FUN_0c06e82c(100000);
+  iVar2 = 0x97;
+  uVar3 = 0;
+  while (iVar2 = iVar2 + -1, iVar2 != 0) {
+    FUN_0c06e82c(2);
+    uVar4 = algo_manager();
+    uStack_28 = uVar4;
+    uStack_20 = uVar3;
+    app_data_update(0x2c5eba84,auStack_34[uVar3],&uStack_28);
+    uVar3 = (uVar3 + 1) % 3;
+    if (uVar3 == 0) {
+      FUN_0c06e82c(50000);
+    }
+  }
+  FUN_0c06e82c(100000);
+  uRam200b8b29 = 1;
+  for (iStack_38 = 0; iStack_38 < 3; iStack_38 = iStack_38 + 1) {
+    FUN_0c083436(auStack_34[iStack_38]);
+  }
+  return 0;
+}
+
+

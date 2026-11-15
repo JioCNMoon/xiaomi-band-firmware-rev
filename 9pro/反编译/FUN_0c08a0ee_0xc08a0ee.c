@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDhhMGVlICAodGh1bWIpCgp2b2lkIEZVTl8wYzA4YTBlZShpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM0Nzc2YzgocGFyYW1fMSArIDQpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc08a0ee  (thumb)
+
+void FUN_0c08a0ee(int param_1)
+
+{
+  func_0x0c4776c8(param_1 + 4);
+  return;
+}
+
+

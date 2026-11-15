@@ -1,1 +1,29 @@
-Ly8gRlVOXzBjMDdlMDI0IEAgMHhjMDdlMDI0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwN2UwMjQodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwYzc4NTgoKTsKICBpZiAoKGlWYXIxICE9IDApICYmIChpVmFyMyA9ICooaW50ICopKGlWYXIxICsgMHgyYTgpLCBpVmFyMyAhPSAwKSkgewogICAgaVZhcjQgPSAwOwogICAgZG8gewogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzA3ZGVhMChpVmFyMSxpVmFyMyk7CiAgICAgIGlWYXIzID0gKihpbnQgKikoaVZhcjMgKyAweDZjKTsKICAgICAgaWYgKGlWYXIyICE9IDApIHsKICAgICAgICBpVmFyNCA9IGlWYXIyOwogICAgICB9CiAgICB9IHdoaWxlIChpVmFyMyAhPSAwKTsKICAgIGlmIChpVmFyNCAhPSAwKSB7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgdVJhbTIwMTAzMmFjID0gMTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c07e024 @ 0xc07e024  (FUN_0c3a2658)
+
+void FUN_0c07e024(void)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  iVar1 = func_0x0c0c7858();
+  if ((iVar1 != 0) && (iVar3 = *(int *)(iVar1 + 0x2a8), iVar3 != 0)) {
+    iVar4 = 0;
+    do {
+      iVar2 = func_0x0c07dea0(iVar1,iVar3);
+      iVar3 = *(int *)(iVar3 + 0x6c);
+      if (iVar2 != 0) {
+        iVar4 = iVar2;
+      }
+    } while (iVar3 != 0);
+    if (iVar4 != 0) {
+      return;
+    }
+  }
+  uRam201032ac = 1;
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbm9fcHJveHkgQCAweGMyZWE2ZjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG5vX3Byb3h5KHZvaWQpCgp7CiAgZnVuY18weDBjMmY1Mzg4KDApOwogIHJldHVybjsKfQoKCg==
+// no_proxy @ 0xc2ea6f0  (FUN_0c3a2658)
+
+void no_proxy(void)
+
+{
+  func_0x0c2f5388(0);
+  return;
+}
+
+

@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMzI5ZmY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMyOWZmOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I2OwogIAogIGlmIChwYXJhbV8zID09IHBhcmFtXzQpIHsKICAgIEZVTl8wYzMyM2QxOCgpOwogIH0KICBzY2FsZVgoKTsKICBpZiAoKihjaGFyICopKHVuYWZmX3I0ICsgMTApID09ICdcMCcpIHsKICAgIGlmICgqKGludCAqKSh1bmFmZl9yNiArIDB4MWU4KSAhPSAwKSB7CiAgICAgIGZvciAoaVZhcjEgPSAqKGludCAqKSh1bmFmZl9yNiArIDgpOyBpVmFyMSAhPSAwOyBpVmFyMSA9ICooaW50ICopKGlWYXIxICsgLTgpKSB7CiAgICAgICAgaWYgKCooaW50ICopKGlWYXIxICsgMHgxMDgpIDw8IDB4MWQgPCAwKSB7CiAgICAgICAgICByZXR1cm4gMDsKICAgICAgICB9CiAgICAgIH0KICAgICAgZm9yIChpVmFyMSA9ICooaW50ICopKHVuYWZmX3I2ICsgMHgxOCk7IGlWYXIxICE9IDA7IGlWYXIxID0gKihpbnQgKikoaVZhcjEgKyAtOCkpIHsKICAgICAgICBpZiAoKihpbnQgKikoaVZhcjEgKyA4KSA8PCAweDFkIDwgMCkgewogICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgfQogICAgICB9CiAgICAgIEZVTl8wYzMyM2RhOCgpOwogICAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjYgKyAweDFlOCkgPSAwOwogICAgICBmdW5jXzB4MGM0MjY5NWMoKTsKICAgIH0KICB9CiAgZWxzZSBpZiAoKCooaW50ICopKHVuYWZmX3I2ICsgMHg4YykgIT0gMCkgJiYgKGlWYXIxID0gRlVOXzBjMzIzYzQ4KCksIGlWYXIxICE9IDApKSB7CiAgICAoKiooY29kZSAqKikodW5hZmZfcjYgKyAweDhjKSkoKTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc329ff8  (thumb)
+
+undefined4 FUN_0c329ff8(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int unaff_r4;
+  int unaff_r6;
+  
+  if (param_3 == param_4) {
+    FUN_0c323d18();
+  }
+  scaleX();
+  if (*(char *)(unaff_r4 + 10) == '\0') {
+    if (*(int *)(unaff_r6 + 0x1e8) != 0) {
+      for (iVar1 = *(int *)(unaff_r6 + 8); iVar1 != 0; iVar1 = *(int *)(iVar1 + -8)) {
+        if (*(int *)(iVar1 + 0x108) << 0x1d < 0) {
+          return 0;
+        }
+      }
+      for (iVar1 = *(int *)(unaff_r6 + 0x18); iVar1 != 0; iVar1 = *(int *)(iVar1 + -8)) {
+        if (*(int *)(iVar1 + 8) << 0x1d < 0) {
+          return 0;
+        }
+      }
+      FUN_0c323da8();
+      *(undefined4 *)(unaff_r6 + 0x1e8) = 0;
+      func_0x0c42695c();
+    }
+  }
+  else if ((*(int *)(unaff_r6 + 0x8c) != 0) && (iVar1 = FUN_0c323c48(), iVar1 != 0)) {
+    (**(code **)(unaff_r6 + 0x8c))();
+  }
+  return 0;
+}
+
+

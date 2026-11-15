@@ -1,1 +1,29 @@
-Ly8geUF4aXMgQCAweGMzNTRkZmMgICh0aHVtYikKCmludCAqIHlBeGlzKGludCBwYXJhbV8xLGludCAqcGFyYW1fMix1aW50ICpwYXJhbV8zKQoKewogIGludCAqcGlWYXIxOwogIGludCAqcGlWYXIyOwogIGludCAqcGlWYXIzOwogIAogIHBpVmFyMSA9IChpbnQgKikocGFyYW1fMSArIDQpOwogIHBpVmFyMyA9IHBpVmFyMTsKICBwaVZhcjIgPSAoaW50ICopKnBpVmFyMTsKICB3aGlsZSAocGlWYXIyICE9IChpbnQgKikweDApIHsKICAgIHBpVmFyMyA9IHBpVmFyMjsKICAgIGlmICgqcGFyYW1fMyA8ICh1aW50KXBpVmFyMls0XSkgewogICAgICBwaVZhcjEgPSBwaVZhcjI7CiAgICAgIHBpVmFyMiA9IChpbnQgKikqcGlWYXIyOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlmICgqcGFyYW1fMyA8PSAodWludClwaVZhcjJbNF0pIGJyZWFrOwogICAgICBwaVZhcjEgPSBwaVZhcjIgKyAxOwogICAgICBwaVZhcjIgPSAoaW50ICopKnBpVmFyMTsKICAgIH0KICB9CiAgKnBhcmFtXzIgPSAoaW50KXBpVmFyMzsKICByZXR1cm4gcGlWYXIxOwp9CgoK
+// yAxis @ 0xc354dfc  (thumb)
+
+int * yAxis(int param_1,int *param_2,uint *param_3)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int *piVar3;
+  
+  piVar1 = (int *)(param_1 + 4);
+  piVar3 = piVar1;
+  piVar2 = (int *)*piVar1;
+  while (piVar2 != (int *)0x0) {
+    piVar3 = piVar2;
+    if (*param_3 < (uint)piVar2[4]) {
+      piVar1 = piVar2;
+      piVar2 = (int *)*piVar2;
+    }
+    else {
+      if (*param_3 <= (uint)piVar2[4]) break;
+      piVar1 = piVar2 + 1;
+      piVar2 = (int *)*piVar1;
+    }
+  }
+  *param_2 = (int)piVar3;
+  return piVar1;
+}
+
+

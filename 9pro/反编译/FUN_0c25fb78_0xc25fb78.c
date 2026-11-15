@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMjVmYjc4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI1ZmI3OChpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxYzI3ODQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGMpKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc25fb78  (thumb)
+
+void FUN_0c25fb78(int param_1)
+
+{
+  func_0x0c1c2784(*(undefined4 *)(param_1 + 0xc));
+  return;
+}
+
+

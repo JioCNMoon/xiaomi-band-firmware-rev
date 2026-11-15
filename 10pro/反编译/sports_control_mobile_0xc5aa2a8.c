@@ -1,1 +1,10 @@
-Ly8gc3BvcnRzX2NvbnRyb2xfbW9iaWxlIEAgMHhjNWFhMmE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcG9ydHNfY29udHJvbF9tb2JpbGUodm9pZCkKCnsKICBmdW5jXzB4MGMxMjVjMzgoMHgyY2JlNzE1MCk7CiAgcmV0dXJuOwp9CgoK
+// sports_control_mobile @ 0xc5aa2a8  (FUN_0c3a2658)
+
+void sports_control_mobile(void)
+
+{
+  func_0x0c125c38(0x2cbe7150);
+  return;
+}
+
+

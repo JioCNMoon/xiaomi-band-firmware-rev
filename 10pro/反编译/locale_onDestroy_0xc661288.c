@@ -1,1 +1,10 @@
-Ly8gbG9jYWxlX29uRGVzdHJveSBAIDB4YzY2MTI4OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbG9jYWxlX29uRGVzdHJveSh2b2lkKQoKewogIGZ1bmNfMHgwYzY1NzRmNCgpOwogIHJldHVybjsKfQoKCg==
+// locale_onDestroy @ 0xc661288  (FUN_0c3a2658)
+
+void locale_onDestroy(void)
+
+{
+  func_0x0c6574f4();
+  return;
+}
+
+

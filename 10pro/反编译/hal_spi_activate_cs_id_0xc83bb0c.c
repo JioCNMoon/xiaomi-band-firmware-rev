@@ -1,1 +1,11 @@
-Ly8gaGFsX3NwaV9hY3RpdmF0ZV9jc19pZCBAIDB4YzgzYmIwYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKaGFsX3NwaV9hY3RpdmF0ZV9jc19pZCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// hal_spi_activate_cs_id @ 0xc83bb0c  (FUN_0c3a2658)
+
+undefined4
+hal_spi_activate_cs_id(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,8,param_3,param_4,param_4);
+  return param_1;
+}
+
+

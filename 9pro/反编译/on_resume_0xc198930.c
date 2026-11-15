@@ -1,1 +1,10 @@
-Ly8gb25fcmVzdW1lIEAgMHhjMTk4OTMwICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX3Jlc3VtZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgcmVjb3Zlcl9kbmRfbW9kZSgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// on_resume @ 0xc198930  (thumb)
+
+undefined4 on_resume(undefined4 param_1)
+
+{
+  recover_dnd_mode();
+  return param_1;
+}
+
+

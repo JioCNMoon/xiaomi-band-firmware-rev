@@ -1,1 +1,48 @@
-Ly8gc2Vuc29yX2d5cm9fdW5jYWwgQCAweGMwMjY4NDggICh0aHVtYikKCnZvaWQgc2Vuc29yX2d5cm9fdW5jYWwoaW50IHBhcmFtXzEsY2hhciAqcGFyYW1fMixjaGFyICpwYXJhbV8zLGludCBwYXJhbV80LGludCBwYXJhbV81KQoKewogIGNoYXIgY1ZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkNCAqcHVWYXI0OwogIGludCBpVmFyNTsKICAKICBpZiAoMCA8IHBhcmFtXzUpIHsKICAgIGlWYXIzID0gMDsKICAgIHB1VmFyNCA9ICh1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAtNCk7CiAgICBkbyB7CiAgICAgIGlmIChwYXJhbV80ID09IDAgJiYgaVZhcjMgPT0gMCkgewogICAgICAgIGlWYXI1ID0gKnBhcmFtXzMgKyAtMHgxMDsKICAgICAgICBpZiAoKnBhcmFtXzMgKyAtMHgxMCA8IChpbnQpKnBhcmFtXzIpIHsKICAgICAgICAgIGlWYXI1ID0gKGludCkqcGFyYW1fMjsKICAgICAgICB9CiAgICAgICAgaVZhcjUgPSAoaW50KShjaGFyKWlWYXI1OwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGNWYXIxID0gKGNoYXIpKHBhcmFtXzJbaVZhcjNdICsgLTQpOwogICAgICAgIGlmICgqcGFyYW1fMyArIDggPCBwYXJhbV8yW2lWYXIzXSArIC00KSB7CiAgICAgICAgICBpVmFyNSA9IChpbnQpKGNoYXIpKGNWYXIxICogJ1x4MDInICsgLTgpOwogICAgICAgIH0KICAgICAgICBlbHNlIHsKICAgICAgICAgIGlWYXI1ID0gKGludCkoY2hhcikoY1ZhcjEgKyAqcGFyYW1fMyk7CiAgICAgICAgfQogICAgICB9CiAgICAgIHVWYXIyID0gVW5zaWduZWRTYXR1cmF0ZShpVmFyNSw2KTsKICAgICAgVW5zaWduZWREb2VzU2F0dXJhdGUoaVZhcjUsNik7CiAgICAgIGlWYXI1ID0gKGludCkoKHVsb25nbG9uZykoKGxvbmdsb25nKShzaG9ydCl1VmFyMiAqIDB4MWQxYzcxKSA+PiAweDEwKSArIDB4ODJhOwogICAgICBpZiAoMHhmN2UgPCBpVmFyNSkgewogICAgICAgIGlWYXI1ID0gMHhmN2Y7CiAgICAgIH0KICAgICAgKnBhcmFtXzMgPSAoY2hhcil1VmFyMjsKICAgICAgdVZhcjIgPSBmdW5jXzB4MGMwMmJiNzgoaVZhcjUpOwogICAgICBpVmFyMyA9IGlWYXIzICsgMTsKICAgICAgcHVWYXI0ID0gcHVWYXI0ICsgMTsKICAgICAgKnB1VmFyNCA9IHVWYXIyOwogICAgfSB3aGlsZSAocGFyYW1fNSAhPSBpVmFyMyk7CiAgfQogIHJldHVybjsKfQoKCg==
+// sensor_gyro_uncal @ 0xc026848  (thumb)
+
+void sensor_gyro_uncal(int param_1,char *param_2,char *param_3,int param_4,int param_5)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 *puVar4;
+  int iVar5;
+  
+  if (0 < param_5) {
+    iVar3 = 0;
+    puVar4 = (undefined4 *)(param_1 + -4);
+    do {
+      if (param_4 == 0 && iVar3 == 0) {
+        iVar5 = *param_3 + -0x10;
+        if (*param_3 + -0x10 < (int)*param_2) {
+          iVar5 = (int)*param_2;
+        }
+        iVar5 = (int)(char)iVar5;
+      }
+      else {
+        cVar1 = (char)(param_2[iVar3] + -4);
+        if (*param_3 + 8 < param_2[iVar3] + -4) {
+          iVar5 = (int)(char)(cVar1 * '\x02' + -8);
+        }
+        else {
+          iVar5 = (int)(char)(cVar1 + *param_3);
+        }
+      }
+      uVar2 = UnsignedSaturate(iVar5,6);
+      UnsignedDoesSaturate(iVar5,6);
+      iVar5 = (int)((ulonglong)((longlong)(short)uVar2 * 0x1d1c71) >> 0x10) + 0x82a;
+      if (0xf7e < iVar5) {
+        iVar5 = 0xf7f;
+      }
+      *param_3 = (char)uVar2;
+      uVar2 = func_0x0c02bb78(iVar5);
+      iVar3 = iVar3 + 1;
+      puVar4 = puVar4 + 1;
+      *puVar4 = uVar2;
+    } while (param_5 != iVar3);
+  }
+  return;
+}
+
+

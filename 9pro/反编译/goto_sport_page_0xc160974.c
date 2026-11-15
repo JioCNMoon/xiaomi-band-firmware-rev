@@ -1,1 +1,53 @@
-Ly8gZ290b19zcG9ydF9wYWdlIEAgMHhjMTYwOTc0ICAodGh1bWIpCgp1aW50IGdvdG9fc3BvcnRfcGFnZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICB1bmRlZmluZWQ0IHVWYXI1OwogIHVuZGVmaW5lZDQgdVZhcjY7CiAgCiAgaVZhcjEgPSBjcmVhdGVfcm93X3RvX2xpc3QocGFyYW1fMSwweDI5LHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgcmV0dXJuIDA7CiAgfQogIHVWYXI1ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KTsKICB1VmFyNCA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxOCk7CiAgdVZhcjYgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpOwogIHVWYXIzID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDMwKTsKICBpVmFyMSA9IG9uX2NyZWF0ZShwYXJhbV8xKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgdVZhcjIgPSAweGZmZmZmZmZmOwogICAgZ290byBMQUJfMGMxNjA5YjI7CiAgfQogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4MTApOwogIGlmIChpVmFyMSAhPSAweDViKSB7CiAgICBpZiAoaVZhcjEgIT0gMHg3YikgewogICAgICB1VmFyMiA9IDA7CiAgICAgIGlmIChpVmFyMSA9PSAtMHg3ZCkgewogICAgICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHgyOCkgIT0gMCkgZ290byBMQUJfMGMxNjA5YjI7CiAgICAgIH0KICAgICAgZWxzZSBpZiAoKGlWYXIxICE9IC0weDJkKSAmJiAoMSA8IGlWYXIxICsgMHgyN1UpKSBnb3RvIExBQl8wYzE2MDliMjsKICAgIH0KICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgNCkgIT0gKihpbnQgKikocGFyYW1fMSArIDB4MTQpKSB7CiAgICAgIHVWYXIyID0gKHVpbnQpKHBhcmFtXzIgPDwgMHgxZCkgPj4gMHgxZjsKICAgICAgZ290byBMQUJfMGMxNjA5YjI7CiAgICB9CiAgfQogIHVWYXIyID0gMTsKTEFCXzBjMTYwOWIyOgogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCkgPSB1VmFyNjsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpID0gdVZhcjU7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDM4KSA9IHVWYXI0OwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgzMCkgPSB1VmFyMzsKICBpVmFyMSA9IG9uX2NyZWF0ZShwYXJhbV8xKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgdVZhcjIgPSAweGZmZmZmZmZmOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// goto_sport_page @ 0xc160974  (thumb)
+
+uint goto_sport_page(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  
+  iVar1 = create_row_to_list(param_1,0x29,param_3,param_4,param_4);
+  if (iVar1 == 0) {
+    return 0;
+  }
+  uVar5 = *(undefined4 *)(param_1 + 0x14);
+  uVar4 = *(undefined4 *)(param_1 + 0x18);
+  uVar6 = *(undefined4 *)(param_1 + 4);
+  uVar3 = *(undefined4 *)(param_1 + 0x30);
+  iVar1 = on_create(param_1);
+  if (iVar1 != 0) {
+    uVar2 = 0xffffffff;
+    goto LAB_0c1609b2;
+  }
+  iVar1 = *(int *)(param_1 + 0x10);
+  if (iVar1 != 0x5b) {
+    if (iVar1 != 0x7b) {
+      uVar2 = 0;
+      if (iVar1 == -0x7d) {
+        if (*(int *)(param_1 + 0x28) != 0) goto LAB_0c1609b2;
+      }
+      else if ((iVar1 != -0x2d) && (1 < iVar1 + 0x27U)) goto LAB_0c1609b2;
+    }
+    if (*(int *)(param_1 + 4) != *(int *)(param_1 + 0x14)) {
+      uVar2 = (uint)(param_2 << 0x1d) >> 0x1f;
+      goto LAB_0c1609b2;
+    }
+  }
+  uVar2 = 1;
+LAB_0c1609b2:
+  *(undefined4 *)(param_1 + 0x14) = uVar6;
+  *(undefined4 *)(param_1 + 8) = uVar5;
+  *(undefined4 *)(param_1 + 0x38) = uVar4;
+  *(undefined4 *)(param_1 + 0x30) = uVar3;
+  iVar1 = on_create(param_1);
+  if (iVar1 != 0) {
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}
+
+

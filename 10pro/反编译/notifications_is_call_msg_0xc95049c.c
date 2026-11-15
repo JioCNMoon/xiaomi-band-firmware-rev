@@ -1,1 +1,17 @@
-Ly8gbm90aWZpY2F0aW9uc19pc19jYWxsX21zZyBAIDB4Yzk1MDQ5YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbm90aWZpY2F0aW9uc19pc19jYWxsX21zZyhpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICBpbnQgaVN0YWNrXzEwOwogIAogIHVTdGFja18xOCA9IDA7CiAgdVN0YWNrXzE0ID0gMjsKICBpU3RhY2tfMTAgPSBwYXJhbV8xICsgMHhjOwogICgqKihjb2RlICoqKShwYXJhbV8xICsgOCkpKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCksJnVTdGFja18xOCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// notifications_is_call_msg @ 0xc95049c  (FUN_0c3a2658)
+
+undefined4 notifications_is_call_msg(int param_1)
+
+{
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  int iStack_10;
+  
+  uStack_18 = 0;
+  uStack_14 = 2;
+  iStack_10 = param_1 + 0xc;
+  (**(code **)(param_1 + 8))(*(undefined4 *)(param_1 + 4),&uStack_18);
+  return 0;
+}
+
+

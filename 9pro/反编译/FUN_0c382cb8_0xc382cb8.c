@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzgyY2I4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4MmNiOChpbnQgcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChwYXJhbV8yICE9IChpbnQgKikweDApIHsKICAgIHdoaWxlIChpVmFyMSA9ICgqKihjb2RlICoqKSgqcGFyYW1fMiArIDB4MzApKShwYXJhbV8yKSwgaVZhcjEgIT0gMCkgewogICAgICBpVmFyMSA9ICgqKihjb2RlICoqKSgqcGFyYW1fMiArIDB4MzApKShwYXJhbV8yKTsKICAgICAgaWYgKHBhcmFtXzEgPT0gaVZhcjEpIHsKICAgICAgICByZXR1cm4gMTsKICAgICAgfQogICAgICBwYXJhbV8yID0gKGludCAqKSgqKihjb2RlICoqKSgqcGFyYW1fMiArIDB4MzApKShwYXJhbV8yKTsKICAgIH0KICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc382cb8  (thumb)
+
+undefined4 FUN_0c382cb8(int param_1,int *param_2)
+
+{
+  int iVar1;
+  
+  if (param_2 != (int *)0x0) {
+    while (iVar1 = (**(code **)(*param_2 + 0x30))(param_2), iVar1 != 0) {
+      iVar1 = (**(code **)(*param_2 + 0x30))(param_2);
+      if (param_1 == iVar1) {
+        return 1;
+      }
+      param_2 = (int *)(**(code **)(*param_2 + 0x30))(param_2);
+    }
+  }
+  return 0;
+}
+
+

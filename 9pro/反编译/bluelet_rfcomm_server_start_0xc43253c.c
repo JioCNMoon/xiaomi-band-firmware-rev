@@ -1,1 +1,14 @@
-Ly8gYmx1ZWxldF9yZmNvbW1fc2VydmVyX3N0YXJ0IEAgMHhjNDMyNTNjICAodGh1bWIpCgp2b2lkIGJsdWVsZXRfcmZjb21tX3NlcnZlcl9zdGFydCh2b2lkKQoKewogIGZ1bmNfMHgwYzFjMzA5YSgpOwogIGZ1bmNfMHgwYzFjMTNlYygpOwogIGZ1bmNfMHgwYzNiZGIzMCgpOwogIGZ1bmNfMHgwYzFiYmE0NCgpOwogIGZ1bmNfMHgwYzFjMTE1OCgpOwogIHJldHVybjsKfQoKCg==
+// bluelet_rfcomm_server_start @ 0xc43253c  (thumb)
+
+void bluelet_rfcomm_server_start(void)
+
+{
+  func_0x0c1c309a();
+  func_0x0c1c13ec();
+  func_0x0c3bdb30();
+  func_0x0c1bba44();
+  func_0x0c1c1158();
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gaXRlbV9jYXJkIEAgMHhjMWEzOTQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IGl0ZW1fY2FyZCh2b2lkKQoKewogIHVuZGVmaW5lZDEgaW5fcjM7CiAgaW50IHVuYWZmX3I0OwogIAogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDB4NDEpID0gaW5fcjM7CiAgcmV0dXJuIDA7Cn0KCgo=
+// item_card @ 0xc1a3948  (thumb)
+
+undefined4 item_card(void)
+
+{
+  undefined1 in_r3;
+  int unaff_r4;
+  
+  *(undefined1 *)(unaff_r4 + 0x41) = in_r3;
+  return 0;
+}
+
+

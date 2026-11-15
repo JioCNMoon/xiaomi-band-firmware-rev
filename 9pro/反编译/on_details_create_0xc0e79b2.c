@@ -1,1 +1,15 @@
-Ly8gb25fZGV0YWlsc19jcmVhdGUgQCAweGMwZTc5YjIgICh0aHVtYikKCnZvaWQgb25fZGV0YWlsc19jcmVhdGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18zOCBbMzZdOwogIAogIEZVTl8wYzBlNzlhNChhdVN0YWNrXzM4LHBhcmFtXzMscGFyYW1fNCk7CiAgbHZ4X3BhZ2VfdGl0bGVfY3JlYXRlKHBhcmFtXzEscGFyYW1fMSxhdVN0YWNrXzM4LHBhcmFtXzQpOwogIGx2eF9wYWdlX3RpdGxlX2NyZWF0ZShhdVN0YWNrXzM4LGF1U3RhY2tfMzgscGFyYW1fMyxwYXJhbV80KTsKICBsdnhfcGFnZV90aXRsZV9jcmVhdGUocGFyYW1fMixwYXJhbV8yLGF1U3RhY2tfMzgscGFyYW1fNCk7CiAgcmV0dXJuOwp9CgoK
+// on_details_create @ 0xc0e79b2  (thumb)
+
+void on_details_create(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 auStack_38 [36];
+  
+  FUN_0c0e79a4(auStack_38,param_3,param_4);
+  lvx_page_title_create(param_1,param_1,auStack_38,param_4);
+  lvx_page_title_create(auStack_38,auStack_38,param_3,param_4);
+  lvx_page_title_create(param_2,param_2,auStack_38,param_4);
+  return;
+}
+
+

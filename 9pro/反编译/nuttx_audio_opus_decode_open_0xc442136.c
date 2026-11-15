@@ -1,1 +1,22 @@
-Ly8gbnV0dHhfYXVkaW9fb3B1c19kZWNvZGVfb3BlbiBAIDB4YzQ0MjEzNiAgKHRodW1iKQoKdm9pZCBudXR0eF9hdWRpb19vcHVzX2RlY29kZV9vcGVuKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICBieXRlICpwYlZhcjI7CiAgCiAgaWYgKCooY2hhciAqKShwYXJhbV8yICsgNykgPCAnXDAnKSB7CiAgICBmdW5jXzB4MGM0MzQ5ZjAocGFyYW1fMSxwYXJhbV8yICsgMHgxMCxwYXJhbV8zIDw8IDEpOwogIH0KICBlbHNlIHsKICAgIHBiVmFyMiA9IChieXRlICopKHBhcmFtXzIgKyAweGYpOwogICAgZm9yIChpVmFyMSA9IDA7IHBhcmFtXzMgIT0gaVZhcjE7IGlWYXIxID0gaVZhcjEgKyAxKSB7CiAgICAgIHBiVmFyMiA9IHBiVmFyMiArIDE7CiAgICAgICoodXNob3J0ICopKHBhcmFtXzEgKyBpVmFyMSAqIDIpID0gKHVzaG9ydCkqcGJWYXIyOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// nuttx_audio_opus_decode_open @ 0xc442136  (thumb)
+
+void nuttx_audio_opus_decode_open(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  byte *pbVar2;
+  
+  if (*(char *)(param_2 + 7) < '\0') {
+    func_0x0c4349f0(param_1,param_2 + 0x10,param_3 << 1);
+  }
+  else {
+    pbVar2 = (byte *)(param_2 + 0xf);
+    for (iVar1 = 0; param_3 != iVar1; iVar1 = iVar1 + 1) {
+      pbVar2 = pbVar2 + 1;
+      *(ushort *)(param_1 + iVar1 * 2) = (ushort)*pbVar2;
+    }
+  }
+  return;
+}
+
+

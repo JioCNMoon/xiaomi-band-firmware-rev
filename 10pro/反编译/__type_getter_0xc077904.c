@@ -1,1 +1,17 @@
-Ly8gX190eXBlX2dldHRlciBAIDB4YzA3NzkwNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgX190eXBlX2dldHRlcihpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICAqKGJ5dGUgKikocGFyYW1fMSArIDB4MzIpID0gKihieXRlICopKHBhcmFtXzEgKyAweDMyKSB8IDE7CiAgaVZhcjEgPSBmdW5jXzB4MGMwN2M0YTAoKTsKICAqKGJ5dGUgKikoaVZhcjEgKyAweDMyKSA9ICooYnl0ZSAqKShpVmFyMSArIDB4MzIpIHwgNDsKICB1VmFyMiA9IGZ1bmNfMHgwYzA3YzRiOCgpOwogIGZ1bmNfMHgwYzA3ZDg2MCh1VmFyMiwweDMzLDApOwogIHJldHVybjsKfQoKCg==
+// __type_getter @ 0xc077904  (FUN_0c3a2658)
+
+void __type_getter(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  *(byte *)(param_1 + 0x32) = *(byte *)(param_1 + 0x32) | 1;
+  iVar1 = func_0x0c07c4a0();
+  *(byte *)(iVar1 + 0x32) = *(byte *)(iVar1 + 0x32) | 4;
+  uVar2 = func_0x0c07c4b8();
+  func_0x0c07d860(uVar2,0x33,0);
+  return;
+}
+
+

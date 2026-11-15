@@ -1,1 +1,12 @@
-Ly8gY3JlYXRlX2x2MmxhYmVsX3doaXRlIEAgMHhjNTFlZjkwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjcmVhdGVfbHYybGFiZWxfd2hpdGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1UmFtMjAwZDg4MTAgPSBwYXJhbV8xOwogIHVSYW0yMDBkODgxNCA9IHBhcmFtXzI7CiAgY3JlYXRlX2xvbmdfbGFiZWwoKTsKICByZXR1cm47Cn0KCgo=
+// create_lv2label_white @ 0xc51ef90  (FUN_0c3a2658)
+
+void create_lv2label_white(undefined4 param_1,undefined4 param_2)
+
+{
+  uRam200d8810 = param_1;
+  uRam200d8814 = param_2;
+  create_long_label();
+  return;
+}
+
+

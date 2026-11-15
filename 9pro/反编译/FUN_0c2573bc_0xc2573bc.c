@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMjU3M2JjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI1NzNiYyh1aW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIAogIHVWYXIxID0gKnBhcmFtXzE7CiAgZnVuY18weDBjMDY4MzUwKHBhcmFtXzIsMHgxNCwweDJjNmIwMjY3LHVWYXIxIC8gMHhlMTAgJiAweGZmZmYsKHVWYXIxICUgMHhlMTApIC8gMHgzYyx1VmFyMSAlIDB4M2MKICAgICAgICAgICAgICAgICApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2573bc  (thumb)
+
+void FUN_0c2573bc(uint *param_1,undefined4 param_2)
+
+{
+  uint uVar1;
+  
+  uVar1 = *param_1;
+  func_0x0c068350(param_2,0x14,0x2c6b0267,uVar1 / 0xe10 & 0xffff,(uVar1 % 0xe10) / 0x3c,uVar1 % 0x3c
+                 );
+  return;
+}
+
+

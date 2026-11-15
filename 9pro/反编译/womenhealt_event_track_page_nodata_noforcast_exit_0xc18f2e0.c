@@ -1,1 +1,21 @@
-Ly8gd29tZW5oZWFsdF9ldmVudF90cmFja19wYWdlX25vZGF0YV9ub2ZvcmNhc3RfZXhpdCBAIDB4YzE4ZjJlMCAgKHRodW1iKQoKdW5kZWZpbmVkNCB3b21lbmhlYWx0X2V2ZW50X3RyYWNrX3BhZ2Vfbm9kYXRhX25vZm9yY2FzdF9leGl0KGludCAqcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxOwogIGludCAqcGlWYXIxOwogIAogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweDU1OSkgPSAwOwogIHBpVmFyMSA9IHBhcmFtXzEgKyAxOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweDU1YSkgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIDB4MTApOwogIG9uX3NpZ25hbChwaVZhcjEpOwogIEZVTl8wYzE4YWFhNChwaVZhcjEsZXh0cmFvdXRfcjEscGFyYW1fMVsweDE1Ml0scGFyYW1fMVsweDE1M10sMCk7CiAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgzNCkpKHBhcmFtXzEscGFyYW1fMik7CiAgb25fc2lnbmFsKHBpVmFyMSk7CiAgcGFyYW1fMVsweDE1NF0gPSAweDQ3N2ZmZjAwOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgxNTYpID0gNTsKICByZXR1cm4gMTsKfQoKCg==
+// womenhealt_event_track_page_nodata_noforcast_exit @ 0xc18f2e0  (thumb)
+
+undefined4 womenhealt_event_track_page_nodata_noforcast_exit(int *param_1,int param_2)
+
+{
+  undefined4 extraout_r1;
+  int *piVar1;
+  
+  *(undefined1 *)((int)param_1 + 0x559) = 0;
+  piVar1 = param_1 + 1;
+  *(undefined1 *)((int)param_1 + 0x55a) = *(undefined1 *)(param_2 + 0x10);
+  on_signal(piVar1);
+  FUN_0c18aaa4(piVar1,extraout_r1,param_1[0x152],param_1[0x153],0);
+  (**(code **)(*param_1 + 0x34))(param_1,param_2);
+  on_signal(piVar1);
+  param_1[0x154] = 0x477fff00;
+  *(undefined1 *)(param_1 + 0x156) = 5;
+  return 1;
+}
+
+

@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMjk5ZDc4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI5OWQ3OCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCBpbl9yMzsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNDsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNzsKICAKICB1bmFmZl9yN1sweDFhXSA9IGluX3IzOwogIGZ1bmNfMHgwYzQzNDljMCgpOwogIHVuYWZmX3I3WzB4MTBdID0gJlVOS18wYzMxNDJjZDsKICB1bmFmZl9yN1sweDExXSA9ICZVTktfMGMzMTI4NDE7CiAgdW5hZmZfcjdbMHgxMl0gPSAmVU5LXzBjMzEyMmVkOwogIGZ1bmNfMHgwYzQzNDljMCh1bmFmZl9yNyArIDB4Yik7CiAgdW5hZmZfcjdbOF0gPSAmVU5LXzBjMzE0MmY1OwogIHVuYWZmX3I3WzldID0gJlVOS18wYzMxMjg1ZDsKICB1bmFmZl9yN1sxMF0gPSAmVU5LXzBjMzEyNWZkOwogIGZ1bmNfMHgwYzQzNDljMCh1bmFmZl9yNyArIDMpOwogICp1bmFmZl9yNyA9ICZVTktfMGMzMTQzMWQ7CiAgdVZhcjEgPSAqdW5hZmZfcjQ7CiAgdW5hZmZfcjdbMV0gPSAmVU5LXzBjMzEyODc5OwogIHVuYWZmX3I3WzJdID0gJlVOS18wYzMxNDM2OTsKICBmdW5jXzB4MGMzYmU4ZDAodVZhcjEsdW5hZmZfcjcgKyAweDE4KTsKICBmdW5jXzB4MGMzYmU4ZDAoKnVuYWZmX3I0LHVuYWZmX3I3ICsgMHgxMCk7CiAgZnVuY18weDBjM2JlOGQwKCp1bmFmZl9yNCx1bmFmZl9yNyArIDgpOwogIGZ1bmNfMHgwYzNiZThkMCgqdW5hZmZfcjQpOwogIGZ1bmNfMHgwYzNiZTZiYygqdW5hZmZfcjQsMSk7CiAgZnVuY18weDBjM2JlYjkwKCp1bmFmZl9yNCw0KTsKICBmdW5jXzB4MGMzYmY0MDAoKnVuYWZmX3I0KTsKICBpZiAoaVJhbTIwMGNlY2I4ICE9IDApIHsKICAgIGZ1bmNfMHgwYzNiZmYyMCgqdW5hZmZfcjQsKGludCkoc2hvcnQpaVJhbTIwMGNlY2I4KTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc299d78  (thumb)
+
+void FUN_0c299d78(void)
+
+{
+  undefined4 uVar1;
+  undefined4 in_r3;
+  undefined4 *unaff_r4;
+  undefined4 *unaff_r7;
+  
+  unaff_r7[0x1a] = in_r3;
+  func_0x0c4349c0();
+  unaff_r7[0x10] = &UNK_0c3142cd;
+  unaff_r7[0x11] = &UNK_0c312841;
+  unaff_r7[0x12] = &UNK_0c3122ed;
+  func_0x0c4349c0(unaff_r7 + 0xb);
+  unaff_r7[8] = &UNK_0c3142f5;
+  unaff_r7[9] = &UNK_0c31285d;
+  unaff_r7[10] = &UNK_0c3125fd;
+  func_0x0c4349c0(unaff_r7 + 3);
+  *unaff_r7 = &UNK_0c31431d;
+  uVar1 = *unaff_r4;
+  unaff_r7[1] = &UNK_0c312879;
+  unaff_r7[2] = &UNK_0c314369;
+  func_0x0c3be8d0(uVar1,unaff_r7 + 0x18);
+  func_0x0c3be8d0(*unaff_r4,unaff_r7 + 0x10);
+  func_0x0c3be8d0(*unaff_r4,unaff_r7 + 8);
+  func_0x0c3be8d0(*unaff_r4);
+  func_0x0c3be6bc(*unaff_r4,1);
+  func_0x0c3beb90(*unaff_r4,4);
+  func_0x0c3bf400(*unaff_r4);
+  if (iRam200cecb8 != 0) {
+    func_0x0c3bff20(*unaff_r4,(int)(short)iRam200cecb8);
+  }
+  return;
+}
+
+

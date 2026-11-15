@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjN2Q2NGFlIEAgMHhjN2Q2NGFlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3ZDY0YWUoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMWI4MDU4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c7d64ae @ 0xc7d64ae  (FUN_0c3a2658)
+
+void FUN_0c7d64ae(int param_1)
+
+{
+  func_0x0c1b8058(*(undefined4 *)(param_1 + 4));
+  return;
+}
+
+

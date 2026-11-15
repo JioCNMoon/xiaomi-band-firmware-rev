@@ -1,1 +1,29 @@
-Ly8gIEAgMHhjMmE3NTE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJhNzUxNCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQxIHBhcmFtXzMpCgp7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAxKSA9IHBhcmFtXzM7CiAgKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMSArIDUpID0gMHhhNjsKICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8xICsgNikgPSAweDJmOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyA3KSA9IDE7CiAgKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMSArIDB4ZCkgPSAxOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweGIpID0gMDsKICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8xICsgMHgxNykgPSAwOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyA5KSA9IDA7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA1KSA9IDA7CiAgKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMSArIDB4MTUpID0gMDsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDIpID0gMHhhYTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDYpID0gMHhjOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAxMCkgPSAweGJlOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweGUpID0gMHg3MDsKICBwYXJhbV8xWzRdID0gMDsKICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8xICsgMHhmKSA9IDB4MTc7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAzKSA9IDB4OTA7CiAgKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMSArIDB4MTYpID0gMHgxZTsKICAqcGFyYW1fMSA9IDB4NDI3MDAwMDA7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZkMDgyNiwweDJjNjg1NDQ2LDB4MmM2ZDIwM2EpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2a7514  (thumb)
+
+void FUN_0c2a7514(undefined4 *param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  *(undefined1 *)(param_1 + 1) = param_3;
+  *(undefined1 *)((int)param_1 + 5) = 0xa6;
+  *(undefined1 *)((int)param_1 + 6) = 0x2f;
+  *(undefined1 *)((int)param_1 + 7) = 1;
+  *(undefined1 *)((int)param_1 + 0xd) = 1;
+  *(undefined1 *)((int)param_1 + 0xb) = 0;
+  *(undefined1 *)((int)param_1 + 0x17) = 0;
+  *(undefined1 *)((int)param_1 + 9) = 0;
+  *(undefined1 *)(param_1 + 5) = 0;
+  *(undefined1 *)((int)param_1 + 0x15) = 0;
+  *(undefined1 *)(param_1 + 2) = 0xaa;
+  *(undefined1 *)(param_1 + 6) = 0xc;
+  *(undefined1 *)((int)param_1 + 10) = 0xbe;
+  *(undefined1 *)((int)param_1 + 0xe) = 0x70;
+  param_1[4] = 0;
+  *(undefined1 *)((int)param_1 + 0xf) = 0x17;
+  *(undefined1 *)(param_1 + 3) = 0x90;
+  *(undefined1 *)((int)param_1 + 0x16) = 0x1e;
+  *param_1 = 0x42700000;
+  func_0x0c06b0e8(6,0x2c6d0826,0x2c685446,0x2c6d203a);
+  return;
+}
+
+

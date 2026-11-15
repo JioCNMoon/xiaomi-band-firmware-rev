@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMGZlNjI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmZTYyOCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDEgYXVTdGFja180NCBbNTJdOwogIAogIHVWYXIxID0gRlVOXzBjMGZlNWJjKHBhcmFtXzIsYXVTdGFja180NCk7CiAgaVZhcjIgPSBmdW5jXzB4MGMwZmIzMDgocGFyYW1fMSxhdVN0YWNrXzQ0LHVWYXIxKTsKICAqcGFyYW1fMiA9IGlWYXIyOwogICooYnl0ZSAqKShwYXJhbV8yICsgMikgPSAqKGJ5dGUgKikoaVZhcjIgKyA0KSB8IDB4NDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0fe628  (thumb)
+
+void FUN_0c0fe628(undefined4 param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined1 auStack_44 [52];
+  
+  uVar1 = FUN_0c0fe5bc(param_2,auStack_44);
+  iVar2 = func_0x0c0fb308(param_1,auStack_44,uVar1);
+  *param_2 = iVar2;
+  *(byte *)(param_2 + 2) = *(byte *)(iVar2 + 4) | 0x40;
+  return;
+}
+
+

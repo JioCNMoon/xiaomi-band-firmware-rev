@@ -1,1 +1,11 @@
-Ly8gY2hhcmdlcl9jaGFyZ2VfZWZ1c2VfY2FsaWJfbG9hZCBAIDB4YzgxODJlNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBjaGFyZ2VyX2NoYXJnZV9lZnVzZV9jYWxpYl9sb2FkKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjZGE3ZDk4OwogIGZ1bmNfMHgwYzE1Y2E1NCgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// charger_charge_efuse_calib_load @ 0xc8182e4  (FUN_0c3a2658)
+
+undefined4 * charger_charge_efuse_calib_load(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda7d98;
+  func_0x0c15ca54();
+  return param_1;
+}
+
+

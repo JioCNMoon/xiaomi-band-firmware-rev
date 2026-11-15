@@ -1,1 +1,52 @@
-Ly8gIEAgMHhjM2Q0ZDMwICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMzZDRlMDY6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNkNGUwYSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2Q0ZDA0KSAqLwoKdm9pZCBGVU5fMGMzZDRkMzAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDEgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIGludCBpVmFyMzsKICBpbnQgdW5hZmZfcjc7CiAgY2hhciBpbl9ORzsKICBib29sIGluX1pSOwogIGNoYXIgaW5fT1Y7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMmM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjg7CiAgCiAgaWYgKGluX1pSIHx8IGluX05HICE9IGluX09WKSB7CiAgICB1bmFmZl9yNCA9IDEwOwogICAgcGFyYW1fMiA9ICh1bmRlZmluZWQ0ICopMHg4MzsKICB9CiAgZWxzZSB7CiAgICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjcgKyAweGMpID0gcGFyYW1fNDsKICB9CiAgaWYgKHBhcmFtXzJbMV0gIT0gKihpbnQgKikodW5hZmZfcjQgKyAweDIwKSkgewogICAgdVZhcjEgPSBwYXJhbV8yWzFdOwogICAgdVZhcjIgPSBwYXJhbV8yWzJdOwogICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxYykgPSAqcGFyYW1fMjsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MjApID0gdVZhcjE7CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDI0KSA9IHVWYXIyOwogICAgdVN0YWNrXzJjID0gKnBhcmFtXzI7CiAgICB1U3RhY2tfMjggPSBwYXJhbV8yWzFdOwogICAgdVZhcjEgPSBwYXJhbV8yWzJdOwogICAgZm9yIChpVmFyMyA9ICooaW50ICopKHVuYWZmX3I0ICsgMHhjKTsgaVZhcjMgIT0gdW5hZmZfcjQgKyA4OyBpVmFyMyA9ICooaW50ICopKGlWYXIzICsgNCkpIHsKICAgICAgdVN0YWNrXzJjID0gQ09OQ0FUMjIodVN0YWNrXzJjLl8yXzJfLCoodW5kZWZpbmVkMiAqKShpVmFyMyArIDgpKTsKICAgICAgaWYgKCooY2hhciAqKShwYXJhbV8yICsgMikgPT0gJ1wwJykgewogICAgICAgIHVTdGFja18yOCA9IEZVTl8wYzNkNDMyNChwYXJhbV8yWzFdKTsKICAgICAgfQogICAgICBpZiAoKihjb2RlICoqKShpVmFyMyArIDB4MTApICE9IChjb2RlICopMHgwKSB7CiAgICAgICAgKCoqKGNvZGUgKiopKGlWYXIzICsgMHgxMCkpCiAgICAgICAgICAgICAgICAgICgqKHVuZGVmaW5lZDQgKikoaVZhcjMgKyAweGMpLHVTdGFja18yYyx1U3RhY2tfMjgsdVZhcjEsCiAgICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjMgKyAweDE4KSk7CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3d4d30  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c3d4e06: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c3d4e0a) */
+/* WARNING: Removing unreachable block (ram,0x0c3d4d04) */
+
+void FUN_0c3d4d30(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int unaff_r4;
+  int iVar3;
+  int unaff_r7;
+  char in_NG;
+  bool in_ZR;
+  char in_OV;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  
+  if (in_ZR || in_NG != in_OV) {
+    unaff_r4 = 10;
+    param_2 = (undefined4 *)0x83;
+  }
+  else {
+    *(undefined1 *)(unaff_r7 + 0xc) = param_4;
+  }
+  if (param_2[1] != *(int *)(unaff_r4 + 0x20)) {
+    uVar1 = param_2[1];
+    uVar2 = param_2[2];
+    *(undefined4 *)(unaff_r4 + 0x1c) = *param_2;
+    *(undefined4 *)(unaff_r4 + 0x20) = uVar1;
+    *(undefined4 *)(unaff_r4 + 0x24) = uVar2;
+    uStack_2c = *param_2;
+    uStack_28 = param_2[1];
+    uVar1 = param_2[2];
+    for (iVar3 = *(int *)(unaff_r4 + 0xc); iVar3 != unaff_r4 + 8; iVar3 = *(int *)(iVar3 + 4)) {
+      uStack_2c = CONCAT22(uStack_2c._2_2_,*(undefined2 *)(iVar3 + 8));
+      if (*(char *)(param_2 + 2) == '\0') {
+        uStack_28 = FUN_0c3d4324(param_2[1]);
+      }
+      if (*(code **)(iVar3 + 0x10) != (code *)0x0) {
+        (**(code **)(iVar3 + 0x10))
+                  (*(undefined4 *)(iVar3 + 0xc),uStack_2c,uStack_28,uVar1,
+                   *(undefined4 *)(iVar3 + 0x18));
+      }
+    }
+  }
+  return;
+}
+
+

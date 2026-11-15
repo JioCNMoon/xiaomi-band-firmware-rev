@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMzViMmZhICAodGh1bWIpCgppbnQgRlVOXzBjMzViMmZhKGludCBwYXJhbV8xKQoKewogIHJldHVybiBwYXJhbV8xICsgMHgxMjA7Cn0KCgo=
+//  @ 0xc35b2fa  (thumb)
+
+int FUN_0c35b2fa(int param_1)
+
+{
+  return param_1 + 0x120;
+}
+
+

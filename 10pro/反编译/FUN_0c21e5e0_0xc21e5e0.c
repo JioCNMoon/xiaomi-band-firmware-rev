@@ -1,1 +1,18 @@
-Ly8gRlVOXzBjMjFlNWUwIEAgMHhjMjFlNWUwICAoRlVOXzBjM2EyNjU4KQoKYm9vbCBGVU5fMGMyMWU1ZTAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpU3RhY2tfOGM7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzg4IFsxMjhdOwogIAogIGlTdGFja184YyA9IHBhcmFtXzQ7CiAgaVZhcjEgPSBmdW5jXzB4MGMyMjQyYzAocGFyYW1fMSxhdVN0YWNrXzg4LCZpU3RhY2tfOGMpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICByZXR1cm4gZmFsc2U7CiAgfQogIHJldHVybiAwIDwgaVN0YWNrXzhjOwp9CgoK
+// FUN_0c21e5e0 @ 0xc21e5e0  (FUN_0c3a2658)
+
+bool FUN_0c21e5e0(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  int iStack_8c;
+  undefined1 auStack_88 [128];
+  
+  iStack_8c = param_4;
+  iVar1 = func_0x0c2242c0(param_1,auStack_88,&iStack_8c);
+  if (iVar1 != 0) {
+    return false;
+  }
+  return 0 < iStack_8c;
+}
+
+

@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMjU3NjBjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI1NzYwYyhmbG9hdCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIAogIGlmIChwYXJhbV8zID09IDApIHsKICAgIGZ1bmNfMHgwYzQ4NjAyOChwYXJhbV8xKTsKICAgIGZ1bmNfMHgwYzA2ODM1MChwYXJhbV8yLDB4MTQsMHgyYzZiMDA3NCwxKTsKICAgIHVuYWZmX3I0ID0gcGFyYW1fMjsKICAgIHN3aXRjaCgoaW50KXBhcmFtXzEpIHsKICAgIGNhc2UgMDoKICAgICAgZ290byBMQUJfMGMyNTc2NTQ7CiAgICBjYXNlIDE6CiAgICAgIHVWYXIxID0gMHgyYzZiMDNiZjsKICAgICAgYnJlYWs7CiAgICBjYXNlIDI6CiAgICAgIHVWYXIxID0gMHgyYzZiMDNkYzsKICAgICAgYnJlYWs7CiAgICBjYXNlIDM6CiAgICAgIHVWYXIxID0gMHgyYzZiMDNmOTsKICAgICAgYnJlYWs7CiAgICBjYXNlIDQ6CiAgICAgIHVWYXIxID0gMHgyYzZiMDQxNTsKICAgICAgYnJlYWs7CiAgICBjYXNlIDU6CiAgICAgIHVWYXIxID0gMHgyYzZiMDQzMTsKICAgICAgYnJlYWs7CiAgICBkZWZhdWx0OgogICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MWMpID0gMHgyYzY1NTc1ZDsKICAgICAgZnVuY18weDBjMDY4MzUwKHBhcmFtXzIsMHgxNCwweDJjNjRiYjEyKTsKICAgICAgcmV0dXJuOwogICAgfQogIH0KICBlbHNlIHsKTEFCXzBjMjU3NjU0OgogICAgdVZhcjEgPSAweDJjNmIwM2E1OwogICAgcGFyYW1fMiA9IHVuYWZmX3I0OwogIH0KICB1VmFyMSA9IGZ1bmNfMHgwYzA2NDVlMCh1VmFyMSk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDFjKSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc25760c  (thumb)
+
+void FUN_0c25760c(float param_1,int param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  
+  if (param_3 == 0) {
+    func_0x0c486028(param_1);
+    func_0x0c068350(param_2,0x14,0x2c6b0074,1);
+    unaff_r4 = param_2;
+    switch((int)param_1) {
+    case 0:
+      goto LAB_0c257654;
+    case 1:
+      uVar1 = 0x2c6b03bf;
+      break;
+    case 2:
+      uVar1 = 0x2c6b03dc;
+      break;
+    case 3:
+      uVar1 = 0x2c6b03f9;
+      break;
+    case 4:
+      uVar1 = 0x2c6b0415;
+      break;
+    case 5:
+      uVar1 = 0x2c6b0431;
+      break;
+    default:
+      *(undefined4 *)(param_2 + 0x1c) = 0x2c65575d;
+      func_0x0c068350(param_2,0x14,0x2c64bb12);
+      return;
+    }
+  }
+  else {
+LAB_0c257654:
+    uVar1 = 0x2c6b03a5;
+    param_2 = unaff_r4;
+  }
+  uVar1 = func_0x0c0645e0(uVar1);
+  *(undefined4 *)(param_2 + 0x1c) = uVar1;
+  return;
+}
+
+

@@ -1,1 +1,23 @@
-Ly8gc2hvd19wYWlyX3JlcSBAIDB4YzE1NTY3MCAgKHRodW1iKQoKdW5kZWZpbmVkNCBzaG93X3BhaXJfcmVxKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgdW5hZmZfcjg7CiAgCiAgZnVuY18weDBjNDQyZDQ4KCk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgNCkgPSB1bmFmZl9yODsKICBpVmFyMSA9IGdvX3RvX2Fsd2F5c29uX21pbnV0ZV9jb25maXJtX2VjYigpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICB1VmFyMiA9IDE7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAweGZmZmZmZmZmOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// show_pair_req @ 0xc155670  (thumb)
+
+undefined4 show_pair_req(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int unaff_r4;
+  undefined4 unaff_r8;
+  
+  func_0x0c442d48();
+  *(undefined4 *)(unaff_r4 + 4) = unaff_r8;
+  iVar1 = go_to_alwayson_minute_confirm_ecb();
+  if (iVar1 == 0) {
+    uVar2 = 1;
+  }
+  else {
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}
+
+

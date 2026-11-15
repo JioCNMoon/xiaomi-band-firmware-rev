@@ -1,1 +1,17 @@
-Ly8ga2lsbF9hcHAgQCAweGMzN2UyNDQgICh0aHVtYikKCnZvaWQga2lsbF9hcHAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIHVTdGFja18xNCA9IHBhcmFtXzI7CiAgaVZhcjEgPSBGVU5fMGMzN2UxZDYocGFyYW1fMSwweDIwMGQ1YjY0LCZ1U3RhY2tfMTQscGFyYW1fMyk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzM4NTVkMChwYXJhbV8xLHVTdGFja18xNCxwYXJhbV8zKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// kill_app @ 0xc37e244  (thumb)
+
+void kill_app(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 uStack_14;
+  
+  uStack_14 = param_2;
+  iVar1 = FUN_0c37e1d6(param_1,0x200d5b64,&uStack_14,param_3);
+  if (iVar1 != 0) {
+    func_0x0c3855d0(param_1,uStack_14,param_3);
+  }
+  return;
+}
+
+

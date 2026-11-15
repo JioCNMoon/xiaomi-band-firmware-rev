@@ -1,1 +1,11 @@
-Ly8gY3JlYXRlX3ZpZXcgQCAweGMxOTM1OTggICh0aHVtYikKCnZvaWQgY3JlYXRlX3ZpZXcoaW50ICpwYXJhbV8xKQoKewogICooaW50ICopKChpbnQpcGFyYW1fMSArIDB4OGEpID0gKihpbnQgKikoKGludClwYXJhbV8xICsgMHg4YSkgKyAxOwogIG9uX3Jlc3VtZSgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpKTsKICByZXR1cm47Cn0KCgo=
+// create_view @ 0xc193598  (thumb)
+
+void create_view(int *param_1)
+
+{
+  *(int *)((int)param_1 + 0x8a) = *(int *)((int)param_1 + 0x8a) + 1;
+  on_resume((int)param_1 + *(int *)(*param_1 + -0xc));
+  return;
+}
+
+

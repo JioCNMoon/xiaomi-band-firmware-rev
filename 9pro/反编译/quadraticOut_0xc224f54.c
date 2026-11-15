@@ -1,1 +1,16 @@
-Ly8gcXVhZHJhdGljT3V0IEAgMHhjMjI0ZjU0ICAodGh1bWIpCgpib29sIHF1YWRyYXRpY091dCh2b2lkKQoKewogIGJvb2wgYlZhcjE7CiAgCiAgYlZhcjEgPSAoKih1aW50ICopKGlSYW0yMDBjYjRjMCArIDB4ODgwKSAmIDB4ZmZmZjAwMDApICE9IDA7CiAgaWYgKGJWYXIxKSB7CiAgICBGVU5fMGMyMjRjODgoKTsKICAgIG1pblZpc2libGUoaVJhbTIwMGNiNGMwKTsKICB9CiAgcmV0dXJuIGJWYXIxOwp9CgoK
+// quadraticOut @ 0xc224f54  (thumb)
+
+bool quadraticOut(void)
+
+{
+  bool bVar1;
+  
+  bVar1 = (*(uint *)(iRam200cb4c0 + 0x880) & 0xffff0000) != 0;
+  if (bVar1) {
+    FUN_0c224c88();
+    minVisible(iRam200cb4c0);
+  }
+  return bVar1;
+}
+
+

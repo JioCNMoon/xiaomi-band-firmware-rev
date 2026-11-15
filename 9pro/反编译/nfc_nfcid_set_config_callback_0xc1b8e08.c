@@ -1,1 +1,9 @@
-Ly8gbmZjX25mY2lkX3NldF9jb25maWdfY2FsbGJhY2sgQCAweGMxYjhlMDggICh0aHVtYikKCnVuZGVmaW5lZDQgbmZjX25mY2lkX3NldF9jb25maWdfY2FsbGJhY2sodm9pZCkKCnsKICByZXR1cm4gMHgyYzY3YzdkNTsKfQoKCg==
+// nfc_nfcid_set_config_callback @ 0xc1b8e08  (thumb)
+
+undefined4 nfc_nfcid_set_config_callback(void)
+
+{
+  return 0x2c67c7d5;
+}
+
+

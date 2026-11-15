@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMmYwOWNhICAodGh1bWIpCgp2b2lkIEZVTl8wYzJmMDljYSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I1OwogIAogICoodWludCAqKSh1bmFmZl9yNSArIDB4MTQpID0gcGFyYW1fNCB8IHBhcmFtXzM7CiAgZnVuY18weDBjMmY3NmU0KCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2f09ca  (thumb)
+
+void FUN_0c2f09ca(undefined4 param_1,undefined4 param_2,uint param_3,uint param_4)
+
+{
+  int unaff_r5;
+  
+  *(uint *)(unaff_r5 + 0x14) = param_4 | param_3;
+  func_0x0c2f76e4();
+  return;
+}
+
+

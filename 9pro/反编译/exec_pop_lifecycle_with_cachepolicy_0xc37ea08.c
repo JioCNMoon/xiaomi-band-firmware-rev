@@ -1,1 +1,12 @@
-Ly8gZXhlY19wb3BfbGlmZWN5Y2xlX3dpdGhfY2FjaGVwb2xpY3kgQCAweGMzN2VhMDggICh0aHVtYikKCnZvaWQgZXhlY19wb3BfbGlmZWN5Y2xlX3dpdGhfY2FjaGVwb2xpY3kodm9pZCkKCnsKICB1bmRlZmluZWQ0IGluX3IzOwogIAogIGZ1bmNfMHgwYzQ3N2UxNihpbl9yMyk7CiAgcmV0dXJuOwp9CgoK
+// exec_pop_lifecycle_with_cachepolicy @ 0xc37ea08  (thumb)
+
+void exec_pop_lifecycle_with_cachepolicy(void)
+
+{
+  undefined4 in_r3;
+  
+  func_0x0c477e16(in_r3);
+  return;
+}
+
+

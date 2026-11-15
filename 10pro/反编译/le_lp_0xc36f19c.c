@@ -1,1 +1,10 @@
-Ly8gbGVfbHAgQCAweGMzNmYxOWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxlX2xwKHZvaWQpCgp7CiAgZnVuY18weDBjNjg0NDdjKCk7CiAgcmV0dXJuOwp9CgoK
+// le_lp @ 0xc36f19c  (FUN_0c3a2658)
+
+void le_lp(void)
+
+{
+  func_0x0c68447c();
+  return;
+}
+
+

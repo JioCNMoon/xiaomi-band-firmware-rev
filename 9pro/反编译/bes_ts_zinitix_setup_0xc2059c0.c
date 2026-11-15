@@ -1,1 +1,12 @@
-Ly8gYmVzX3RzX3ppbml0aXhfc2V0dXAgQCAweGMyMDU5YzAgICh0aHVtYikKCnZvaWQgYmVzX3RzX3ppbml0aXhfc2V0dXAodm9pZCkKCnsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjkzYWQyLDB4MmM2M2JlMjcsMHgyYzY5NGM5Yik7CiAgRlVOXzBjMjAxMjRjKCk7CiAgRlVOXzBjMjA1OTBjKCk7CiAgcmV0dXJuOwp9CgoK
+// bes_ts_zinitix_setup @ 0xc2059c0  (thumb)
+
+void bes_ts_zinitix_setup(void)
+
+{
+  func_0x0c06b0e8(6,0x2c693ad2,0x2c63be27,0x2c694c9b);
+  FUN_0c20124c();
+  FUN_0c20590c();
+  return;
+}
+
+

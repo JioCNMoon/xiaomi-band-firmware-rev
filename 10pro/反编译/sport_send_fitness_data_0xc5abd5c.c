@@ -1,1 +1,13 @@
-Ly8gc3BvcnRfc2VuZF9maXRuZXNzX2RhdGEgQCAweGM1YWJkNWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNwb3J0X3NlbmRfZml0bmVzc19kYXRhKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiZTc4NjQsMHgyY2JlNmY5YywweDJjZDNlNGQwKTsKICBmdW5jXzB4MGM0YzdiYTgoKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweGMpICsgMHgxMCkpOwogIHNwb3J0c19jb250cm9sX2FsZ28oNyk7CiAgZnVuY18weDBjNWE5ZmM4KDEwKTsKICByZXR1cm47Cn0KCgo=
+// sport_send_fitness_data @ 0xc5abd5c  (FUN_0c3a2658)
+
+void sport_send_fitness_data(int param_1)
+
+{
+  func_0x0c130d20(6,0x2cbe7864,0x2cbe6f9c,0x2cd3e4d0);
+  func_0x0c4c7ba8(*(undefined4 *)(*(int *)(param_1 + 0xc) + 0x10));
+  sports_control_algo(7);
+  func_0x0c5a9fc8(10);
+  return;
+}
+
+

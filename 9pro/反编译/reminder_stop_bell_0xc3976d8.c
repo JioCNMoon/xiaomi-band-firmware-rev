@@ -1,1 +1,10 @@
-Ly8gcmVtaW5kZXJfc3RvcF9iZWxsIEAgMHhjMzk3NmQ4ICAodGh1bWIpCgp2b2lkIHJlbWluZGVyX3N0b3BfYmVsbChpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMzODYxODYocGFyYW1fMSArIDQpOwogIHJldHVybjsKfQoKCg==
+// reminder_stop_bell @ 0xc3976d8  (thumb)
+
+void reminder_stop_bell(int param_1)
+
+{
+  func_0x0c386186(param_1 + 4);
+  return;
+}
+
+

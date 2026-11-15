@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMzc2MGVjICAodGh1bWIpCgpieXRlIEZVTl8wYzM3NjBlYyhpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBjb2RlICpwY1ZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzMwIFsyOF07CiAgCiAgcGNWYXIxID0gKihjb2RlICoqKSgqcGFyYW1fMSArIDB4M2MpOwogIGx2eF90aWxldmlld191cGRhdGVfaW5kaWNhdG9yKGF1U3RhY2tfMzAscGFyYW1fMyk7CiAgKCpwY1ZhcjEpKHBhcmFtXzEscGFyYW1fMixhdVN0YWNrXzMwKTsKICBmdW5jXzB4MGMzNjQ1MjAoYXVTdGFja18zMCk7CiAgcmV0dXJuICooYnl0ZSAqKShwYXJhbV8xICsgNykgJiAxOwp9CgoK
+//  @ 0xc3760ec  (thumb)
+
+byte FUN_0c3760ec(int *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  code *pcVar1;
+  undefined1 auStack_30 [28];
+  
+  pcVar1 = *(code **)(*param_1 + 0x3c);
+  lvx_tileview_update_indicator(auStack_30,param_3);
+  (*pcVar1)(param_1,param_2,auStack_30);
+  func_0x0c364520(auStack_30);
+  return *(byte *)(param_1 + 7) & 1;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gdG1zX2NpdHlDb25maWdfdXBkYXRlIEAgMHhjMDY0MDU2ICAodGh1bWIpCgp2b2lkIHRtc19jaXR5Q29uZmlnX3VwZGF0ZSh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0ICpwYXJhbV8zKQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICB1bmRlZmluZWQxICpwdVZhcjI7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkMSAqKSpwYXJhbV8xOwogIGRvIHsKICAgIHB1VmFyMiA9IHB1VmFyMTsKICAgIHVWYXIzID0gU2VBcGlfV2lyZWRFbmFibGVfbG93ZXJfbGF5ZXIoKnB1VmFyMixwdVZhcjIgKyAxKTsKICAgIHB1VmFyMSA9ICh1bmRlZmluZWQxICopKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCk7CiAgfSB3aGlsZSAoKGludCl1VmFyMyAhPSAwKTsKICAqcGFyYW1fMyA9IHB1VmFyMjsKICByZXR1cm47Cn0KCgo=
+// tms_cityConfig_update @ 0xc064056  (thumb)
+
+void tms_cityConfig_update(undefined4 *param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  undefined1 *puVar1;
+  undefined1 *puVar2;
+  undefined8 uVar3;
+  
+  puVar1 = (undefined1 *)*param_1;
+  do {
+    puVar2 = puVar1;
+    uVar3 = SeApi_WiredEnable_lower_layer(*puVar2,puVar2 + 1);
+    puVar1 = (undefined1 *)((ulonglong)uVar3 >> 0x20);
+  } while ((int)uVar3 != 0);
+  *param_3 = puVar2;
+  return;
+}
+
+

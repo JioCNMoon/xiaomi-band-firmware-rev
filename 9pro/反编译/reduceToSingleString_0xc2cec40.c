@@ -1,1 +1,9 @@
-Ly8gcmVkdWNlVG9TaW5nbGVTdHJpbmcgQCAweGMyY2VjNDAgICh0aHVtYikKCnZvaWQgcmVkdWNlVG9TaW5nbGVTdHJpbmcodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// reduceToSingleString @ 0xc2cec40  (thumb)
+
+void reduceToSingleString(void)
+
+{
+  return;
+}
+
+

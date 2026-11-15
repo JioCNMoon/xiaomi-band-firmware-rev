@@ -1,1 +1,43 @@
-Ly8gc3Vic2NyaWJlX2FsbF9wcm90b2J1ZiBAIDB4YzBlY2Q5OCAgKHRodW1iKQoKdm9pZCBzdWJzY3JpYmVfYWxsX3Byb3RvYnVmKHVuZGVmaW5lZDQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50ICp1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgdWludCB1bmFmZl9yNjsKICB1aW50IGluX3IxMjsKICBib29sIGJWYXIzOwogIAogIGJWYXIzID0gaW5fcjEyIDw9IHBhcmFtXzI7CiAgaWYgKGJWYXIzKSB7CiAgICBwYXJhbV80ID0gMTAwOwogIH0KICB1VmFyMSA9ICoodWludCAqKSh1bmFmZl9yNSArIDB4MTgpIC8gaW5fcjEyOwogIGlmIChiVmFyMykgewogICAgcGFyYW1fMiA9IHBhcmFtXzIgLyBpbl9yMTI7CiAgICBwYXJhbV80ID0gdVZhcjEgKiBwYXJhbV80OwogIH0KICBpZiAoYlZhcjMpIHsKICAgIHBhcmFtXzQgPSBwYXJhbV80IC8gcGFyYW1fMjsKICB9CiAgZWxzZSB7CiAgICBwYXJhbV80ID0gMDsKICB9CiAgZnVuY18weDBjMDY4MzAwKCp1bmFmZl9yNCArIDB4MTAwLDB4MmM2NDMyZTMsdVZhcjEscGFyYW1fNCk7CiAgZnVuY18weDBjMDY4MzAwKCp1bmFmZl9yNCArIDB4MTQwLDB4MmM2NDMyZTMpOwogIHVWYXIxID0gKih1aW50ICopKHVuYWZmX3I1ICsgOCk7CiAgaWYgKDk5OSA8IHVWYXIxKSB7CiAgICB1bmFmZl9yNiA9IDEwMDsKICB9CiAgdVZhcjIgPSAqKHVpbnQgKikodW5hZmZfcjUgKyAweDIwKSAvIDEwMDA7CiAgaWYgKDk5OSA8IHVWYXIxKSB7CiAgICB1bmFmZl9yNiA9ICh1VmFyMiAqIHVuYWZmX3I2KSAvICh1VmFyMSAvIDEwMDApOwogIH0KICBmdW5jXzB4MGMwNjgzMDAoKnVuYWZmX3I0ICsgMHgxODAsMHgyYzY0MzJlMyx1VmFyMix1bmFmZl9yNik7CiAgcmV0dXJuOwp9CgoK
+// subscribe_all_protobuf @ 0xc0ecd98  (thumb)
+
+void subscribe_all_protobuf(undefined4 param_1,uint param_2,undefined4 param_3,uint param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int *unaff_r4;
+  int unaff_r5;
+  uint unaff_r6;
+  uint in_r12;
+  bool bVar3;
+  
+  bVar3 = in_r12 <= param_2;
+  if (bVar3) {
+    param_4 = 100;
+  }
+  uVar1 = *(uint *)(unaff_r5 + 0x18) / in_r12;
+  if (bVar3) {
+    param_2 = param_2 / in_r12;
+    param_4 = uVar1 * param_4;
+  }
+  if (bVar3) {
+    param_4 = param_4 / param_2;
+  }
+  else {
+    param_4 = 0;
+  }
+  func_0x0c068300(*unaff_r4 + 0x100,0x2c6432e3,uVar1,param_4);
+  func_0x0c068300(*unaff_r4 + 0x140,0x2c6432e3);
+  uVar1 = *(uint *)(unaff_r5 + 8);
+  if (999 < uVar1) {
+    unaff_r6 = 100;
+  }
+  uVar2 = *(uint *)(unaff_r5 + 0x20) / 1000;
+  if (999 < uVar1) {
+    unaff_r6 = (uVar2 * unaff_r6) / (uVar1 / 1000);
+  }
+  func_0x0c068300(*unaff_r4 + 0x180,0x2c6432e3,uVar2,unaff_r6);
+  return;
+}
+
+

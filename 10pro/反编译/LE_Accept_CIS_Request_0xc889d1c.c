@@ -1,1 +1,10 @@
-Ly8gTEVfQWNjZXB0X0NJU19SZXF1ZXN0IEAgMHhjODg5ZDFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBMRV9BY2NlcHRfQ0lTX1JlcXVlc3QodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MTgpOwogIHJldHVybjsKfQoKCg==
+// LE_Accept_CIS_Request @ 0xc889d1c  (FUN_0c3a2658)
+
+void LE_Accept_CIS_Request(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x18);
+  return;
+}
+
+

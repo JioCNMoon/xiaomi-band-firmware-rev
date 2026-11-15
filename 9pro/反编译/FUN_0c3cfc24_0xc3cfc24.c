@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjM2NmYzI0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNjZmMyNCh2b2lkKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpbl9yMzsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNzsKICAKICB3aGlsZSAodW5hZmZfcjdbNV0gPSBpbl9yMyArIDEsICh1aW50KXVuYWZmX3I3WzVdIDwgKHVpbnQpdW5hZmZfcjdbMHhjXSkgewogICAgaVZhcjIgPSB1bmFmZl9yN1sxXTsKICAgIHVuYWZmX3I3WzFdID0gaVZhcjIgKyAxOwogICAgKCooY29kZSAqKXVuYWZmX3I3WzNdKSgweDIwLHVuYWZmX3I3WzJdLGlWYXIyLCp1bmFmZl9yNyk7CiAgICBpbl9yMyA9IHVuYWZmX3I3WzVdOwogIH0KICB3aGlsZSAodW5hZmZfcjdbMHhiXSAhPSAwKSB7CiAgICB1bmFmZl9yN1sweGJdID0gdW5hZmZfcjdbMHhiXSArIC0xOwogICAgdVZhcjEgPSAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjdbMHhiXSArIHVuYWZmX3I3WzEwXSk7CiAgICBpVmFyMiA9IHVuYWZmX3I3WzFdOwogICAgdW5hZmZfcjdbMV0gPSBpVmFyMiArIDE7CiAgICAoKihjb2RlICopdW5hZmZfcjdbM10pKHVWYXIxLHVuYWZmX3I3WzJdLGlWYXIyLCp1bmFmZl9yNyk7CiAgfQogIGlmICgodW5hZmZfcjdbMHhkXSAmIDIpICE9IDApIHsKICAgIHdoaWxlICgodWludCkodW5hZmZfcjdbMV0gLSB1bmFmZl9yN1s0XSkgPCAodWludCl1bmFmZl9yN1sweGNdKSB7CiAgICAgIGlWYXIyID0gdW5hZmZfcjdbMV07CiAgICAgIHVuYWZmX3I3WzFdID0gaVZhcjIgKyAxOwogICAgICAoKihjb2RlICopdW5hZmZfcjdbM10pKDB4MjAsdW5hZmZfcjdbMl0saVZhcjIsKnVuYWZmX3I3KTsKICAgIH0KICB9CiAgcmV0dXJuIHVuYWZmX3I3WzFdOwp9CgoK
+//  @ 0xc3cfc24  (thumb)
+
+undefined4 FUN_0c3cfc24(void)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  int in_r3;
+  undefined4 *unaff_r7;
+  
+  while (unaff_r7[5] = in_r3 + 1, (uint)unaff_r7[5] < (uint)unaff_r7[0xc]) {
+    iVar2 = unaff_r7[1];
+    unaff_r7[1] = iVar2 + 1;
+    (*(code *)unaff_r7[3])(0x20,unaff_r7[2],iVar2,*unaff_r7);
+    in_r3 = unaff_r7[5];
+  }
+  while (unaff_r7[0xb] != 0) {
+    unaff_r7[0xb] = unaff_r7[0xb] + -1;
+    uVar1 = *(undefined1 *)(unaff_r7[0xb] + unaff_r7[10]);
+    iVar2 = unaff_r7[1];
+    unaff_r7[1] = iVar2 + 1;
+    (*(code *)unaff_r7[3])(uVar1,unaff_r7[2],iVar2,*unaff_r7);
+  }
+  if ((unaff_r7[0xd] & 2) != 0) {
+    while ((uint)(unaff_r7[1] - unaff_r7[4]) < (uint)unaff_r7[0xc]) {
+      iVar2 = unaff_r7[1];
+      unaff_r7[1] = iVar2 + 1;
+      (*(code *)unaff_r7[3])(0x20,unaff_r7[2],iVar2,*unaff_r7);
+    }
+  }
+  return unaff_r7[1];
+}
+
+

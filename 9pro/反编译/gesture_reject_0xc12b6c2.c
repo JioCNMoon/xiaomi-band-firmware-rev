@@ -1,1 +1,9 @@
-Ly8gZ2VzdHVyZV9yZWplY3QgQCAweGMxMmI2YzIgICh0aHVtYikKCnZvaWQgZ2VzdHVyZV9yZWplY3Qodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// gesture_reject @ 0xc12b6c2  (thumb)
+
+void gesture_reject(void)
+
+{
+  return;
+}
+
+

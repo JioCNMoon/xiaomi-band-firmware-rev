@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfZGF0YV9yZWdpc3Rlcl9yZW1vdW50IEAgMHhjOTQzYzI4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtZWRpYV9kYXRhX3JlZ2lzdGVyX3JlbW91bnQodm9pZCkKCnsKICBmdW5jXzB4MGM4ZDE3ZjgoKTsKICByZXR1cm47Cn0KCgo=
+// media_data_register_remount @ 0xc943c28  (FUN_0c3a2658)
+
+void media_data_register_remount(void)
+
+{
+  func_0x0c8d17f8();
+  return;
+}
+
+

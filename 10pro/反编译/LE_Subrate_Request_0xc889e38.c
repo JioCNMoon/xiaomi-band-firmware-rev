@@ -1,1 +1,10 @@
-Ly8gTEVfU3VicmF0ZV9SZXF1ZXN0IEAgMHhjODg5ZTM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBMRV9TdWJyYXRlX1JlcXVlc3QodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MjgpOwogIHJldHVybjsKfQoKCg==
+// LE_Subrate_Request @ 0xc889e38  (FUN_0c3a2658)
+
+void LE_Subrate_Request(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x28);
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gbWVkaWFfcGxheWVyX2V2ZW50X2NiIEAgMHhjOTQ1ZmY0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIG1lZGlhX3BsYXllcl9ldmVudF9jYih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2RiNjAzYzsKICBuZmNfbmZjaWRfY2FwYWJpbGl0eV9zZXRfY2FsbGJhY2soKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// media_player_event_cb @ 0xc945ff4  (FUN_0c3a2658)
+
+undefined4 * media_player_event_cb(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cdb603c;
+  nfc_nfcid_capability_set_callback();
+  return param_1;
+}
+
+

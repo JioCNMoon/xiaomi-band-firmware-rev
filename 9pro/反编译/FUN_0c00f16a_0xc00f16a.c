@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMDBmMTZhICAodGh1bWIpCgp1aW50IEZVTl8wYzAwZjE2YSh2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgaW50IHVuYWZmX3I2OwogIGludCBpbl9zdGFja18wMDAwMDAxODsKICAKICB1VmFyMSA9IGdoM3gyeF9zZWxmdGVzdCgpOwogIGlmICgoaW50KXVWYXIxIDwgMSkgewogICAgaWYgKHVWYXIxICE9IDApIHsKICAgICAgcmV0dXJuIHVWYXIxOwogICAgfQogIH0KICBlbHNlIHsKICAgIGluX3N0YWNrXzAwMDAwMDE4ID0gaW5fc3RhY2tfMDAwMDAwMTggKyB1bmFmZl9yNjsKICB9CiAgdVZhcjEgPSBGVU5fMGMwMGVkZDQoJnN0YWNrMHgwMDAwMDAxNCwwLGluX3N0YWNrXzAwMDAwMDE4KTsKICByZXR1cm4gdVZhcjEgJiAoaW50KXVWYXIxID4+IDB4MWY7Cn0KCgo=
+//  @ 0xc00f16a  (thumb)
+
+uint FUN_0c00f16a(void)
+
+{
+  uint uVar1;
+  int unaff_r6;
+  int in_stack_00000018;
+  
+  uVar1 = gh3x2x_selftest();
+  if ((int)uVar1 < 1) {
+    if (uVar1 != 0) {
+      return uVar1;
+    }
+  }
+  else {
+    in_stack_00000018 = in_stack_00000018 + unaff_r6;
+  }
+  uVar1 = FUN_0c00edd4(&stack0x00000014,0,in_stack_00000018);
+  return uVar1 & (int)uVar1 >> 0x1f;
+}
+
+

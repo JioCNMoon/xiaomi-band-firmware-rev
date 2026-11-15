@@ -1,1 +1,26 @@
-Ly8gdXBkYXRlX3Nwb3J0IEAgMHhjOTg1NDkwICAoRlVOXzBjM2EyNjU4KQoKaW50IHVwZGF0ZV9zcG9ydCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIHN3aXRjaChwYXJhbV8xKSB7CiAgY2FzZSAxOgogICAgaVZhcjEgPSBmdW5jXzB4MGM0MDRkMDAoKTsKICAgIHJldHVybiAtaVZhcjE7CiAgY2FzZSAyOgogICAgaVZhcjEgPSBmdW5jXzB4MGM0MDRkMDAoKTsKICAgIHJldHVybiBpVmFyMTsKICBkZWZhdWx0OgogICAgcmV0dXJuIDA7CiAgY2FzZSA0OgogICAgaVZhcjEgPSBmdW5jXzB4MGM0MDRkMTAoKTsKICAgIHJldHVybiAtaVZhcjE7CiAgY2FzZSA4OgogICAgaVZhcjEgPSBmdW5jXzB4MGM0MDRkMTAoKTsKICAgIHJldHVybiBpVmFyMTsKICB9Cn0KCgo=
+// update_sport @ 0xc985490  (FUN_0c3a2658)
+
+int update_sport(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  switch(param_1) {
+  case 1:
+    iVar1 = func_0x0c404d00();
+    return -iVar1;
+  case 2:
+    iVar1 = func_0x0c404d00();
+    return iVar1;
+  default:
+    return 0;
+  case 4:
+    iVar1 = func_0x0c404d10();
+    return -iVar1;
+  case 8:
+    iVar1 = func_0x0c404d10();
+    return iVar1;
+  }
+}
+
+

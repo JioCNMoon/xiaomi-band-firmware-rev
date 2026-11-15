@@ -1,1 +1,18 @@
-Ly8gcGxheVN0YXRlIEAgMHhjMmUyNTI0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBwbGF5U3RhdGUoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMmRmMzk0KHBhcmFtXzEgKyAweDE4KTsKICBpZiAoKihpbnQgKikoaVZhcjEgKyAweGE4KSA9PSAweDdmYWFhYWFhKSB7CiAgICByZXR1cm47CiAgfQogIGlWYXIxID0gZnVuY18weDBjMmRmMzk0KHBhcmFtXzEgKyAweDE4KTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweGE4KSA9IDB4N2ZhYWFhYWE7CiAgZnVuY18weDBjMmRlM2U0KHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// playState @ 0xc2e2524  (FUN_0c3a2658)
+
+void playState(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c2df394(param_1 + 0x18);
+  if (*(int *)(iVar1 + 0xa8) == 0x7faaaaaa) {
+    return;
+  }
+  iVar1 = func_0x0c2df394(param_1 + 0x18);
+  *(undefined4 *)(iVar1 + 0xa8) = 0x7faaaaaa;
+  func_0x0c2de3e4(param_1);
+  return;
+}
+
+

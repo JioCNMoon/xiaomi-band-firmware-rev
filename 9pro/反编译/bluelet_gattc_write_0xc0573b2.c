@@ -1,1 +1,11 @@
-Ly8gYmx1ZWxldF9nYXR0Y193cml0ZSBAIDB4YzA1NzNiMiAgKHRodW1iKQoKdm9pZCBibHVlbGV0X2dhdHRjX3dyaXRlKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgKihieXRlICopKHBhcmFtXzEgKyAweDI1KSA9IChieXRlKXBhcmFtXzIgJiB+KGJ5dGUpKChpbnQpcGFyYW1fMiA+PiAweDFmKTsKICBmdW5jXzB4MGM0YTJlYmMoJlVOS18wYzBkYjAyZCxwYXJhbV8zLHBhcmFtXzMscGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// bluelet_gattc_write @ 0xc0573b2  (thumb)
+
+void bluelet_gattc_write(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  *(byte *)(param_1 + 0x25) = (byte)param_2 & ~(byte)((int)param_2 >> 0x1f);
+  func_0x0c4a2ebc(&UNK_0c0db02d,param_3,param_3,param_1);
+  return;
+}
+
+

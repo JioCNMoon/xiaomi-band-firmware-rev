@@ -1,1 +1,11 @@
-Ly8gcG93ZXJfZXZlbnRfcmVwb3J0X2NhbGxiYWNrIEAgMHhjMzdlYjQ0ICAodGh1bWIpCgppbnQgcG93ZXJfZXZlbnRfcmVwb3J0X2NhbGxiYWNrKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I1OwogIAogIHJldHVybiB1bmFmZl9yNSArIDM7Cn0KCgo=
+// power_event_report_callback @ 0xc37eb44  (thumb)
+
+int power_event_report_callback(void)
+
+{
+  int unaff_r5;
+  
+  return unaff_r5 + 3;
+}
+
+

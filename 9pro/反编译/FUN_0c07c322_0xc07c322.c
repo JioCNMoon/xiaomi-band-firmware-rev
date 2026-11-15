@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMDdjMzIyICAodGh1bWIpCgppbnQgRlVOXzBjMDdjMzIyKHVuZGVmaW5lZDQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIGJ5dGUgYWJTdGFja18xMSBbNV07CiAgCiAgaVZhcjEgPSBzZXRGbG9hdDMyKHBhcmFtXzEsYWJTdGFja18xMSwxKTsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgaWYgKGFiU3RhY2tfMTFbMF0gPT0gMHgxNSkgewogICAgICBpVmFyMSA9IC0weGI7CiAgICB9CiAgICBlbHNlIGlmIChhYlN0YWNrXzExWzBdID09IHBhcmFtXzIpIHsKICAgICAgaVZhcjEgPSAwOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXIxID0gLTB4MTY7CiAgICB9CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc07c322  (thumb)
+
+int FUN_0c07c322(undefined4 param_1,uint param_2)
+
+{
+  int iVar1;
+  byte abStack_11 [5];
+  
+  iVar1 = setFloat32(param_1,abStack_11,1);
+  if (-1 < iVar1) {
+    if (abStack_11[0] == 0x15) {
+      iVar1 = -0xb;
+    }
+    else if (abStack_11[0] == param_2) {
+      iVar1 = 0;
+    }
+    else {
+      iVar1 = -0x16;
+    }
+  }
+  return iVar1;
+}
+
+

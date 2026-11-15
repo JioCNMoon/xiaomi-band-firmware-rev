@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzUyZjFjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1MmYxYyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgZmxvYXQgZlZhcjE7CiAgZmxvYXQgZlZhcjI7CiAgCiAgZlZhcjIgPSAqKGZsb2F0ICopKHBhcmFtXzIgKyAweDE4KTsKICBmVmFyMSA9IChmbG9hdClmdW5jXzB4MGM0ODdkZjQoMS4wIC0gKihmbG9hdCAqKShwYXJhbV8yICsgMHgxNCkscGFyYW1fMSk7CiAgKihmbG9hdCAqKShwYXJhbV8yICsgMHgxOCkgPSBmVmFyMiAqIGZWYXIxOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc352f1c  (thumb)
+
+void FUN_0c352f1c(undefined4 param_1,int param_2)
+
+{
+  float fVar1;
+  float fVar2;
+  
+  fVar2 = *(float *)(param_2 + 0x18);
+  fVar1 = (float)func_0x0c487df4(1.0 - *(float *)(param_2 + 0x14),param_1);
+  *(float *)(param_2 + 0x18) = fVar2 * fVar1;
+  return;
+}
+
+

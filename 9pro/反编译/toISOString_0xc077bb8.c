@@ -1,1 +1,18 @@
-Ly8gdG9JU09TdHJpbmcgQCAweGMwNzdiYjggICh0aHVtYikKCnZvaWQgdG9JU09TdHJpbmcoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsdW5kZWZpbmVkNCBwYXJhbV81LAogICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV82KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjEgPSAoKiooY29kZSAqKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgNCkpKHBhcmFtXzEgKyA4KTsKICBpVmFyMiA9IHRvVVRDU3RyaW5nKHBhcmFtXzMscGFyYW1fNCxpVmFyMSxpVmFyMSArIDB4MTIwLHBhcmFtXzYscGFyYW1fNSwwKTsKICBpZiAoaVZhcjIgLSBpVmFyMSA8IDB4MTE1KSB7CiAgICAqcGFyYW1fMiA9ICgoaVZhcjIgLSBpVmFyMSA+PiAyKSAqIC0weDU1NTU1NTU1KSAlIDB4YzsKICB9CiAgcmV0dXJuOwp9CgoK
+// toISOString @ 0xc077bb8  (thumb)
+
+void toISOString(int param_1,int *param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5,
+                undefined4 param_6)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = (**(code **)(*(int *)(param_1 + 8) + 4))(param_1 + 8);
+  iVar2 = toUTCString(param_3,param_4,iVar1,iVar1 + 0x120,param_6,param_5,0);
+  if (iVar2 - iVar1 < 0x115) {
+    *param_2 = ((iVar2 - iVar1 >> 2) * -0x55555555) % 0xc;
+  }
+  return;
+}
+
+

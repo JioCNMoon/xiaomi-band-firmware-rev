@@ -1,1 +1,19 @@
-Ly8gRW5oYW5jZWRfRmx1c2ggQCAweGM4ODk3YzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIEVuaGFuY2VkX0ZsdXNoKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgOCkgPDwgMHgxZjsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxNCxwYXJhbV8zLGlWYXIxLHBhcmFtXzQpOwogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGM2ODg4NjQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEwKSwqKHVpbnQgKikocGFyYW1fMSArIDgpICYgMHhmZmZmZmZmZSxwYXJhbV8zLGlWYXIxLAogICAgICAgICAgICAgICAgICBwYXJhbV80KTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDE0KTsKICByZXR1cm47Cn0KCgo=
+// Enhanced_Flush @ 0xc8897c4  (FUN_0c3a2658)
+
+void Enhanced_Flush(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = (uint)*(byte *)(param_1 + 8) << 0x1f;
+  if (-1 < iVar1) {
+    func_0x0c688864(param_1,0x14,param_3,iVar1,param_4);
+    return;
+  }
+  func_0x0c688864(*(undefined4 *)(param_1 + 0x10),*(uint *)(param_1 + 8) & 0xfffffffe,param_3,iVar1,
+                  param_4);
+  func_0x0c688864(param_1,0x14);
+  return;
+}
+
+

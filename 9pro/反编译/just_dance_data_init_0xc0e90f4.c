@@ -1,1 +1,14 @@
-Ly8ganVzdF9kYW5jZV9kYXRhX2luaXQgQCAweGMwZTkwZjQgICh0aHVtYikKCnZvaWQganVzdF9kYW5jZV9kYXRhX2luaXQKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gRlVOXzBjMGU5MDA4KHBhcmFtXzEsMSk7CiAgaW5pdF9pbnRlcm5hdGlvbl90ZXh0KHVWYXIxLDQscGFyYW1fMyxwYXJhbV80KTsKICByZXR1cm47Cn0KCgo=
+// just_dance_data_init @ 0xc0e90f4  (thumb)
+
+void just_dance_data_init
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c0e9008(param_1,1);
+  init_internation_text(uVar1,4,param_3,param_4);
+  return;
+}
+
+

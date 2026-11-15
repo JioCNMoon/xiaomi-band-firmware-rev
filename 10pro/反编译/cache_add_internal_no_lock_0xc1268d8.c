@@ -1,1 +1,16 @@
-Ly8gY2FjaGVfYWRkX2ludGVybmFsX25vX2xvY2sgQCAweGMxMjY4ZDggIChGVU5fMGMzYTI2NTgpCgppbnQgY2FjaGVfYWRkX2ludGVybmFsX25vX2xvY2soaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMTJhMjVjKHBhcmFtXzEsMCwxKTsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGMpID0gMHhmZmZmZmZmZjsKICAgIGZ1bmNfMHgwYzEyYTJiOChwYXJhbV8xLDQpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// cache_add_internal_no_lock @ 0xc1268d8  (FUN_0c3a2658)
+
+int cache_add_internal_no_lock(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c12a25c(param_1,0,1);
+  if (-1 < iVar1) {
+    *(undefined4 *)(param_1 + 0xc) = 0xffffffff;
+    func_0x0c12a2b8(param_1,4);
+  }
+  return iVar1;
+}
+
+

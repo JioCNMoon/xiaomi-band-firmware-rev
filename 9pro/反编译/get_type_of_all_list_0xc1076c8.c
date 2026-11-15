@@ -1,1 +1,23 @@
-Ly8gZ2V0X3R5cGVfb2ZfYWxsX2xpc3QgQCAweGMxMDc2YzggICh0aHVtYikKCnVuZGVmaW5lZDQgZ2V0X3R5cGVfb2ZfYWxsX2xpc3QoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChwYXJhbV8xID09IDApIHsKICAgIGZ1bmNfMHgwYzQ4Y2QxMCgpOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzQ4Y2JiOCgpOwogIH0KICB2aWJyYXRvcl9ydW5fZGVsYXkoKTsKICBpVmFyMSA9IGZ1bmNfMHgwYzQ4NjVhOCgpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBmdW5jXzB4MGM0ODVkNjgoKTsKICB9CiAgY2FsZW5kYXJfZGVzdHJveSgpOwogIHJldHVybiAyOwp9CgoK
+// get_type_of_all_list @ 0xc1076c8  (thumb)
+
+undefined4 get_type_of_all_list(int param_1)
+
+{
+  int iVar1;
+  
+  if (param_1 == 0) {
+    func_0x0c48cd10();
+  }
+  else {
+    func_0x0c48cbb8();
+  }
+  vibrator_run_delay();
+  iVar1 = func_0x0c4865a8();
+  if (iVar1 == 0) {
+    func_0x0c485d68();
+  }
+  calendar_destroy();
+  return 2;
+}
+
+

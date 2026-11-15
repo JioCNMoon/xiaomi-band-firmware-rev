@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMDQwMDY2ICAodGh1bWIpCgppbnQgRlVOXzBjMDQwMDY2KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICAgIHVuZGVmaW5lZDQgcGFyYW1fNSx1bmRlZmluZWQ0IHBhcmFtXzYpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgCiAgdVZhcjMgPSB2b2ljZV9vbm9mZigpOwogIGlWYXIxID0gRlVOXzBjMDQwMDEwKHBhcmFtXzEsMCwoaW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApLHBhcmFtXzMscGFyYW1fNCxwYXJhbV81LHBhcmFtXzYsCiAgICAgICAgICAgICAgICAgICAgICAgKGludCl1VmFyMyk7CiAgaWYgKGlWYXIxIDwgMCkgewogICAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzA2NDEyMCgpOwogICAgKnBpVmFyMiA9IC1pVmFyMTsKICAgIGlWYXIxID0gLTE7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc040066  (thumb)
+
+int FUN_0c040066(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                undefined4 param_5,undefined4 param_6)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined8 uVar3;
+  
+  uVar3 = voice_onoff();
+  iVar1 = FUN_0c040010(param_1,0,(int)((ulonglong)uVar3 >> 0x20),param_3,param_4,param_5,param_6,
+                       (int)uVar3);
+  if (iVar1 < 0) {
+    piVar2 = (int *)func_0x0c064120();
+    *piVar2 = -iVar1;
+    iVar1 = -1;
+  }
+  return iVar1;
+}
+
+

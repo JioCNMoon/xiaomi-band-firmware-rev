@@ -1,1 +1,18 @@
-Ly8gZ2V0RW50cnlQYXRoIEAgMHhjMmZmMWVlICAodGh1bWIpCgp2b2lkIGdldEVudHJ5UGF0aChpbnQgcGFyYW1fMSkKCnsKICBsb25nbG9uZyBsVmFyMTsKICAKICBsVmFyMSA9IGZ1bmNfMHgwYzMwYWRiOCgqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTQpICsgMHgxMDQpKTsKICBpZiAobFZhcjEgPCAwKSB7CiAgICBGVU5fMGMyZmYxYmUoKTsKICB9CiAgZWxzZSB7CiAgICAqKGxvbmdsb25nICopKHBhcmFtXzEgKyA4KSA9IGxWYXIxOwogIH0KICByZXR1cm47Cn0KCgo=
+// getEntryPath @ 0xc2ff1ee  (thumb)
+
+void getEntryPath(int param_1)
+
+{
+  longlong lVar1;
+  
+  lVar1 = func_0x0c30adb8(*(undefined4 *)(*(int *)(param_1 + 0x14) + 0x104));
+  if (lVar1 < 0) {
+    FUN_0c2ff1be();
+  }
+  else {
+    *(longlong *)(param_1 + 8) = lVar1;
+  }
+  return;
+}
+
+

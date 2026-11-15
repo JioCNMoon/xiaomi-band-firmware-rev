@@ -1,1 +1,39 @@
-Ly8gb25fcmVzdW1lIEAgMHhjMWI3NWE4ICAodGh1bWIpCgp2b2lkIG9uX3Jlc3VtZShpbnQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ4IHVWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgdW5kZWZpbmVkOCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMTg7CiAgCiAgaWYgKHBhcmFtXzEgPT0gKGludCAqKTB4MCkgewogICAgdVZhcjEgPSAweDJjNjdiZjFkOwogIH0KICBlbHNlIHsKICAgIGlmICgxIDwgKnBhcmFtXzEgLSAweDFjMlUpIHsKICAgICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY3YmYzNSwweDJjNjdiMWVmKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKC0xIDwgaVJhbTIwMGExY2JjKSB7CiAgICAgIGZ1bmNfMHgwYzQzNDljMCgmdVN0YWNrXzIwLDAsMHgxMCk7CiAgICAgIHVTdGFja18yMCA9IGZ1bmNfMHgwYzE4YzgwNCgpOwogICAgICB1VmFyMiA9IGZ1bmNfMHgwYzQ4NjAyOChwYXJhbV8xWzNdKTsKICAgICAgdVZhcjMgPSBmdW5jXzB4MGM0ODYwMjgocGFyYW1fMVsyXSk7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2N2JmNmEsMHgyYzY3YjFlZik7CiAgICAgIHVTdGFja18xOCA9IDB4MWMzOwogICAgICBpZiAoKnBhcmFtXzEgPT0gMHgxYzIpIHsKICAgICAgICB1U3RhY2tfMTggPSAweDFjMjsKICAgICAgfQogICAgICBmdW5jXzB4MGMxODdhYWEoMHgyYzY3YzcwOCxpUmFtMjAwYTFjYmMsJnVTdGFja18yMCx1U3RhY2tfMTgsdVZhcjMsdVZhcjIpOwogICAgICByZXR1cm47CiAgICB9CiAgICB1VmFyMSA9IDB4MmM2N2JmNWI7CiAgfQogIGZ1bmNfMHgwYzA2YjBlOCgzLHVWYXIxLDB4MmM2N2IxZWYpOwogIHJldHVybjsKfQoKCg==
+// on_resume @ 0xc1b75a8  (thumb)
+
+void on_resume(int *param_1)
+
+{
+  undefined4 uVar1;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  undefined8 uStack_20;
+  undefined2 uStack_18;
+  
+  if (param_1 == (int *)0x0) {
+    uVar1 = 0x2c67bf1d;
+  }
+  else {
+    if (1 < *param_1 - 0x1c2U) {
+      func_0x0c06b0e8(6,0x2c67bf35,0x2c67b1ef);
+      return;
+    }
+    if (-1 < iRam200a1cbc) {
+      func_0x0c4349c0(&uStack_20,0,0x10);
+      uStack_20 = func_0x0c18c804();
+      uVar2 = func_0x0c486028(param_1[3]);
+      uVar3 = func_0x0c486028(param_1[2]);
+      func_0x0c06b0e8(6,0x2c67bf6a,0x2c67b1ef);
+      uStack_18 = 0x1c3;
+      if (*param_1 == 0x1c2) {
+        uStack_18 = 0x1c2;
+      }
+      func_0x0c187aaa(0x2c67c708,iRam200a1cbc,&uStack_20,uStack_18,uVar3,uVar2);
+      return;
+    }
+    uVar1 = 0x2c67bf5b;
+  }
+  func_0x0c06b0e8(3,uVar1,0x2c67b1ef);
+  return;
+}
+
+

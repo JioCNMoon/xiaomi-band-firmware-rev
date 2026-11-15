@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjNDY5MTNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2OTEzYyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGlmICgqKGludCAqKShwYXJhbV80ICsgMHgxYzQpICE9ICooaW50ICopKHBhcmFtXzQgKyAweDFiYykpIHsKICAgIGZ1bmNfMHgwYzQ4ZWU5OCgoKGZsb2F0KShsb25nbG9uZylwYXJhbV8yIC8gKGZsb2F0KShsb25nbG9uZykqKGludCAqKShwYXJhbV80ICsgMHgxYzQpKSAqCiAgICAgICAgICAgICAgICAgICAgKGZsb2F0KShsb25nbG9uZykqKGludCAqKShwYXJhbV80ICsgMHgxYmMpLHBhcmFtXzIpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc46913c  (thumb)
+
+void FUN_0c46913c(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  if (*(int *)(param_4 + 0x1c4) != *(int *)(param_4 + 0x1bc)) {
+    func_0x0c48ee98(((float)(longlong)param_2 / (float)(longlong)*(int *)(param_4 + 0x1c4)) *
+                    (float)(longlong)*(int *)(param_4 + 0x1bc),param_2);
+  }
+  return;
+}
+
+

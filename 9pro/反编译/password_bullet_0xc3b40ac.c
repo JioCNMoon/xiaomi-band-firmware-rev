@@ -1,1 +1,11 @@
-Ly8gcGFzc3dvcmRfYnVsbGV0IEAgMHhjM2I0MGFjICAodGh1bWIpCgp1bmRlZmluZWQ0IHBhc3N3b3JkX2J1bGxldCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgb25lX2xpbmUoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDI4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// password_bullet @ 0xc3b40ac  (thumb)
+
+undefined4 password_bullet(undefined4 param_1)
+
+{
+  one_line();
+  func_0x0c4908d4(param_1,0x28);
+  return param_1;
+}
+
+

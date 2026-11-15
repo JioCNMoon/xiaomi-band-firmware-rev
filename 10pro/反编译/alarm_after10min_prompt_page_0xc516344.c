@@ -1,1 +1,18 @@
-Ly8gYWxhcm1fYWZ0ZXIxMG1pbl9wcm9tcHRfcGFnZSBAIDB4YzUxNjM0NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYWxhcm1fYWZ0ZXIxMG1pbl9wcm9tcHRfcGFnZShpbnQgcGFyYW1fMSkKCnsKICBjaGFyICpwY1ZhcjE7CiAgCiAgcGNWYXIxID0gKihjaGFyICoqKShwYXJhbV8xICsgMHgxOCk7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JhZmMyNCwweDJjYjg4NThjLDB4MmNkMmQzMjgsKnBjVmFyMSk7CiAgaWYgKCgoKCpwY1ZhcjEgPT0gJ1x4MDMnKSAmJiAocGNWYXIxWzRdID09ICdceDAxJykpICYmIChjUmFtMjAxMTgwOGEgPT0gJ1wwJykpICYmCiAgICAgKGlSYW0yMDExODE5MCA9PSAxKSkgewogICAgZnVuY18weDBjMjFiZDBjKHVSYW0yMDEyNTcwMCk7CiAgICBmdW5jXzB4MGMyMjNiODQoMHgyMDExN2VkMCwmVU5LXzBjNWQ5N2FkLDEwMDAsMCwxMDAwLDApOwogIH0KICByZXR1cm47Cn0KCgo=
+// alarm_after10min_prompt_page @ 0xc516344  (FUN_0c3a2658)
+
+void alarm_after10min_prompt_page(int param_1)
+
+{
+  char *pcVar1;
+  
+  pcVar1 = *(char **)(param_1 + 0x18);
+  func_0x0c130d20(6,0x2cbafc24,0x2cb8858c,0x2cd2d328,*pcVar1);
+  if ((((*pcVar1 == '\x03') && (pcVar1[4] == '\x01')) && (cRam2011808a == '\0')) &&
+     (iRam20118190 == 1)) {
+    func_0x0c21bd0c(uRam20125700);
+    func_0x0c223b84(0x20117ed0,&UNK_0c5d97ad,1000,0,1000,0);
+  }
+  return;
+}
+
+

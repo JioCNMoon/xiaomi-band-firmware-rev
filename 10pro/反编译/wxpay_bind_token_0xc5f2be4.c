@@ -1,1 +1,18 @@
-Ly8gd3hwYXlfYmluZF90b2tlbiBAIDB4YzVmMmJlNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgd3hwYXlfYmluZF90b2tlbih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgYXVTdGFja18xNCBbMl07CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxMmFiOTAocGFyYW1fMSwweDJjYmJkNjY4LGF1U3RhY2tfMTQpOwogIGlmIChpVmFyMSA8IDApIHsKICAgIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiZmFmOTAsMHgyY2JmYzFjYyxwYXJhbV8xKTsKICB9CiAgdVJhbTIwMGRlNzBjID0gYXVTdGFja18xNFswXTsKICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmZDdiOCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// wxpay_bind_token @ 0xc5f2be4  (FUN_0c3a2658)
+
+undefined4 wxpay_bind_token(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 auStack_14 [2];
+  
+  iVar1 = func_0x0c12ab90(param_1,0x2cbbd668,auStack_14);
+  if (iVar1 < 0) {
+    func_0x0c130d20(3,0x2cbfaf90,0x2cbfc1cc,param_1);
+  }
+  uRam200de70c = auStack_14[0];
+  func_0x0c5ed29c(0x2cbfd7b8);
+  return 1;
+}
+
+

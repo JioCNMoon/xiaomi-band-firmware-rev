@@ -1,1 +1,32 @@
-Ly8gIEAgMHhjMzMwZDcwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzMGQ3MCh2b2lkKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgdW5kZWZpbmVkMSB1VmFyMjsKICBpbnQgaVZhcjM7CiAgCiAgaVZhcjMgPSBpUmFtMjAwZDU0MmM7CiAgdVZhcjEgPSAqKHVuZGVmaW5lZDEgKikoaVJhbTIwMGQ1NDJjICsgMSk7CiAgKih1bmRlZmluZWQxICopKGlSYW0yMDBkNTQyYyArIDEpID0gKih1bmRlZmluZWQxICopKGlSYW0yMDBkNTQyYyArIDUpOwogICoodW5kZWZpbmVkMSAqKShpVmFyMyArIDUpID0gKih1bmRlZmluZWQxICopKGlWYXIzICsgOSk7CiAgdVZhcjIgPSAqKHVuZGVmaW5lZDEgKikoaVZhcjMgKyAweGQpOwogICoodW5kZWZpbmVkMSAqKShpVmFyMyArIDB4ZCkgPSB1VmFyMTsKICAqKHVuZGVmaW5lZDEgKikoaVZhcjMgKyA5KSA9IHVWYXIyOwogIHVWYXIxID0gKih1bmRlZmluZWQxICopKGlWYXIzICsgMik7CiAgKih1bmRlZmluZWQxICopKGlWYXIzICsgMikgPSAqKHVuZGVmaW5lZDEgKikoaVZhcjMgKyAxMCk7CiAgKih1bmRlZmluZWQxICopKGlWYXIzICsgMTApID0gdVZhcjE7CiAgdVZhcjEgPSAqKHVuZGVmaW5lZDEgKikoaVZhcjMgKyA2KTsKICAqKHVuZGVmaW5lZDEgKikoaVZhcjMgKyA2KSA9ICoodW5kZWZpbmVkMSAqKShpVmFyMyArIDB4ZSk7CiAgKih1bmRlZmluZWQxICopKGlWYXIzICsgMHhlKSA9IHVWYXIxOwogIHVWYXIxID0gKih1bmRlZmluZWQxICopKGlWYXIzICsgMyk7CiAgKih1bmRlZmluZWQxICopKGlWYXIzICsgMykgPSAqKHVuZGVmaW5lZDEgKikoaVZhcjMgKyAweGYpOwogICoodW5kZWZpbmVkMSAqKShpVmFyMyArIDB4ZikgPSAqKHVuZGVmaW5lZDEgKikoaVZhcjMgKyAweGIpOwogIHVWYXIyID0gKih1bmRlZmluZWQxICopKGlWYXIzICsgNyk7CiAgKih1bmRlZmluZWQxICopKGlWYXIzICsgNykgPSB1VmFyMTsKICAqKHVuZGVmaW5lZDEgKikoaVZhcjMgKyAweGIpID0gdVZhcjI7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc330d70  (thumb)
+
+void FUN_0c330d70(void)
+
+{
+  undefined1 uVar1;
+  undefined1 uVar2;
+  int iVar3;
+  
+  iVar3 = iRam200d542c;
+  uVar1 = *(undefined1 *)(iRam200d542c + 1);
+  *(undefined1 *)(iRam200d542c + 1) = *(undefined1 *)(iRam200d542c + 5);
+  *(undefined1 *)(iVar3 + 5) = *(undefined1 *)(iVar3 + 9);
+  uVar2 = *(undefined1 *)(iVar3 + 0xd);
+  *(undefined1 *)(iVar3 + 0xd) = uVar1;
+  *(undefined1 *)(iVar3 + 9) = uVar2;
+  uVar1 = *(undefined1 *)(iVar3 + 2);
+  *(undefined1 *)(iVar3 + 2) = *(undefined1 *)(iVar3 + 10);
+  *(undefined1 *)(iVar3 + 10) = uVar1;
+  uVar1 = *(undefined1 *)(iVar3 + 6);
+  *(undefined1 *)(iVar3 + 6) = *(undefined1 *)(iVar3 + 0xe);
+  *(undefined1 *)(iVar3 + 0xe) = uVar1;
+  uVar1 = *(undefined1 *)(iVar3 + 3);
+  *(undefined1 *)(iVar3 + 3) = *(undefined1 *)(iVar3 + 0xf);
+  *(undefined1 *)(iVar3 + 0xf) = *(undefined1 *)(iVar3 + 0xb);
+  uVar2 = *(undefined1 *)(iVar3 + 7);
+  *(undefined1 *)(iVar3 + 7) = uVar1;
+  *(undefined1 *)(iVar3 + 0xb) = uVar2;
+  return;
+}
+
+

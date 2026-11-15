@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMzI5NDg4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyOTQ4OChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkMiAqcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgaW50IGlWYXI0OwogIAogIGlmICgocGFyYW1fMSAhPSAwKSAmJiAoaVZhcjEgPSBGVU5fMGMzMjcyZjgoKnBhcmFtXzMscGFyYW1fM1sxXSksIGlWYXIxICE9IDApKSB7CiAgICBpVmFyNCA9IDA7CiAgICAqKGNoYXIgKikoaVZhcjEgKyA3KSA9ICooY2hhciAqKShpVmFyMSArIDcpICsgLTE7CiAgICB3aGlsZSAoaVZhcjQgPSBGVU5fMGMzMjcxOWMoaVZhcjQsaVZhcjEpLCBpVmFyNCAhPSAwKSB7CiAgICAgIGlmICgqKGNoYXIgKikoaVZhcjQgKyA5KSAhPSAnXDAnKSB7CiAgICAgICAgKihjaGFyICopKGlWYXI0ICsgOSkgPSAqKGNoYXIgKikoaVZhcjQgKyA5KSArIC0xOwogICAgICB9CiAgICB9CiAgICBkbyB7CiAgICAgIGRvIHsKICAgICAgICBpVmFyNCA9IEZVTl8wYzMyNzE5YyhpVmFyNCxpVmFyMSk7CiAgICAgICAgaWYgKGlWYXI0ID09IDApIGdvdG8gTEFCXzBjMzI5NGYyOwogICAgICB9IHdoaWxlICgqKGNoYXIgKikoaVZhcjQgKyA5KSAhPSAnXDAnKTsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGM0NmEwZjQoKih1bmRlZmluZWQxICopKGlWYXI0ICsgOCksMik7CiAgICB9IHdoaWxlICgtMSA8IGlWYXIyIDw8IDB4MWYpOwogICAgdVZhcjMgPSBGVU5fMGMzMjcxZTQoKih1bmRlZmluZWQyICopKGlWYXI0ICsgNikpOwogICAgRlVOXzBjMzI5MmI0KGlWYXI0KTsKICAgIGlWYXI0ID0gbWFyZ2luVG9wKHVWYXIzKTsKICAgIGlmIChpVmFyNCA9PSAwKSB7CiAgICAgIEZVTl8wYzMyOTM0Yyh1VmFyMyxpVmFyMSwwLDApOwogICAgfQogIH0KTEFCXzBjMzI5NGYyOgogIGZ1bmNfMHgwYzA3MDc5MChwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc329488  (thumb)
+
+void FUN_0c329488(int param_1,undefined4 param_2,undefined2 *param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  
+  if ((param_1 != 0) && (iVar1 = FUN_0c3272f8(*param_3,param_3[1]), iVar1 != 0)) {
+    iVar4 = 0;
+    *(char *)(iVar1 + 7) = *(char *)(iVar1 + 7) + -1;
+    while (iVar4 = FUN_0c32719c(iVar4,iVar1), iVar4 != 0) {
+      if (*(char *)(iVar4 + 9) != '\0') {
+        *(char *)(iVar4 + 9) = *(char *)(iVar4 + 9) + -1;
+      }
+    }
+    do {
+      do {
+        iVar4 = FUN_0c32719c(iVar4,iVar1);
+        if (iVar4 == 0) goto LAB_0c3294f2;
+      } while (*(char *)(iVar4 + 9) != '\0');
+      iVar2 = func_0x0c46a0f4(*(undefined1 *)(iVar4 + 8),2);
+    } while (-1 < iVar2 << 0x1f);
+    uVar3 = FUN_0c3271e4(*(undefined2 *)(iVar4 + 6));
+    FUN_0c3292b4(iVar4);
+    iVar4 = marginTop(uVar3);
+    if (iVar4 == 0) {
+      FUN_0c32934c(uVar3,iVar1,0,0);
+    }
+  }
+LAB_0c3294f2:
+  func_0x0c070790(param_3);
+  return;
+}
+
+

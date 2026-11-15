@@ -1,1 +1,22 @@
-Ly8gaHJfbWFpbl9wYWdlX2NyZWF0ZSBAIDB4YzhmODQ3NCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgaHJfbWFpbl9wYWdlX2NyZWF0ZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIAogIHVWYXIzID0gMDsKICBkbyB7CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzJlMTQ5NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpKTsKICAgIGlmICh1VmFyMiA8PSB1VmFyMykgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlWYXIxID0gZnVuY18weDBjMmUxNDc0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCksdVZhcjMpOwogICAgdVZhcjMgPSB1VmFyMyArIDE7CiAgfSB3aGlsZSAoKihpbnQgKikocGFyYW1fMiArIDgpICE9IGlWYXIxKTsKICByZXR1cm4gMTsKfQoKCg==
+// hr_main_page_create @ 0xc8f8474  (FUN_0c3a2658)
+
+undefined4 hr_main_page_create(int param_1,int param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar3 = 0;
+  do {
+    uVar2 = func_0x0c2e1494(*(undefined4 *)(param_1 + 8));
+    if (uVar2 <= uVar3) {
+      return 0;
+    }
+    iVar1 = func_0x0c2e1474(*(undefined4 *)(param_1 + 8),uVar3);
+    uVar3 = uVar3 + 1;
+  } while (*(int *)(param_2 + 8) != iVar1);
+  return 1;
+}
+
+

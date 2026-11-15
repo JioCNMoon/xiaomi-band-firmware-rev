@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMWEzODUwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFhMzg1MCh2b2lkKQoKewogIGludCB1bmFmZl9yNTsKICBpbnQgaVN0YWNrMDAwMDAwMDQ7CiAgCiAgaVN0YWNrMDAwMDAwMDQgPSB1bmFmZl9yNSA+PiAweDFmOwogIHRvcGljX3NjcmVlbl9vZmZfaGFuZGxlcigpOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc1a3850  (thumb)
+
+undefined4 FUN_0c1a3850(void)
+
+{
+  int unaff_r5;
+  int iStack00000004;
+  
+  iStack00000004 = unaff_r5 >> 0x1f;
+  topic_screen_off_handler();
+  return 0;
+}
+
+

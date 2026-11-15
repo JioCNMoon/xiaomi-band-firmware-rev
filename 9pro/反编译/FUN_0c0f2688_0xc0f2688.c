@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMGYyNjg4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmMjY4OCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVuYWZmX3I1OwogIHVuZGVmaW5lZDEgdW5hZmZfcjg7CiAgCiAgaVZhcjEgPSBzbmFwc2hvdF9jcmVhdGVfcXJjb2RlKCk7CiAgZnVuY18weDBjNDM0OWYwKGlWYXIxICsgNCk7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHhjKSA9IHVuYWZmX3I1OwogICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDB4MTApID0gNzsKICB1VmFyMiA9IHVuYWZmX3I0WzFdOwogIHVWYXIzID0gdW5hZmZfcjRbMl07CiAgdVZhcjQgPSB1bmFmZl9yNFszXTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDE0KSA9ICp1bmFmZl9yNDsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDE4KSA9IHVWYXIyOwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MWMpID0gdVZhcjM7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgyMCkgPSB1VmFyNDsKICB1VmFyMiA9IHVuYWZmX3I0WzVdOwogIHVWYXIzID0gdW5hZmZfcjRbNl07CiAgdVZhcjQgPSB1bmFmZl9yNFs3XTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDI0KSA9IHVuYWZmX3I0WzRdOwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MjgpID0gdVZhcjI7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgyYykgPSB1VmFyMzsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDMwKSA9IHVWYXI0OwogICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDB4MzQpID0gdW5hZmZfcjg7CiAgRlVOXzBjMGYyM2U4KGlWYXIxKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0f2688  (thumb)
+
+void FUN_0c0f2688(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 *unaff_r4;
+  undefined4 unaff_r5;
+  undefined1 unaff_r8;
+  
+  iVar1 = snapshot_create_qrcode();
+  func_0x0c4349f0(iVar1 + 4);
+  *(undefined4 *)(iVar1 + 0xc) = unaff_r5;
+  *(undefined1 *)(iVar1 + 0x10) = 7;
+  uVar2 = unaff_r4[1];
+  uVar3 = unaff_r4[2];
+  uVar4 = unaff_r4[3];
+  *(undefined4 *)(iVar1 + 0x14) = *unaff_r4;
+  *(undefined4 *)(iVar1 + 0x18) = uVar2;
+  *(undefined4 *)(iVar1 + 0x1c) = uVar3;
+  *(undefined4 *)(iVar1 + 0x20) = uVar4;
+  uVar2 = unaff_r4[5];
+  uVar3 = unaff_r4[6];
+  uVar4 = unaff_r4[7];
+  *(undefined4 *)(iVar1 + 0x24) = unaff_r4[4];
+  *(undefined4 *)(iVar1 + 0x28) = uVar2;
+  *(undefined4 *)(iVar1 + 0x2c) = uVar3;
+  *(undefined4 *)(iVar1 + 0x30) = uVar4;
+  *(undefined1 *)(iVar1 + 0x34) = unaff_r8;
+  FUN_0c0f23e8(iVar1);
+  return;
+}
+
+

@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMzNmNmU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzZjZlNCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGNvZGUgKnBjVmFyNDsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzM0MTNkMCg3KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjMDZiMGU4KDcsMHgyYzZmYmNlMyxwYXJhbV8xKTsKICB9CiAgZnVuY18weDBjMDZiNTZlKDB4MjAwYWQwZGMpOwogIGlWYXIxID0gZnVuY18weDBjMzM4ZGVjKHBhcmFtXzEpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBmdW5jXzB4MGMwM2NjMjgoMHgyMDBhZDBkYyk7CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzMyYTI5NChwYXJhbV8xKTsKICAgIGlWYXIxID0gZnVuY18weDBjMzQxM2QwKDQpOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgZnVuY18weDBjMDZiMGU4KDQsMHgyYzZmYmQzNSxwYXJhbV8xLHVWYXIyKTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBpZiAoaVJhbTIwMGQ1NDk0ICE9IDApIHsKICAgICAgZm9yIChpVmFyMyA9ICooaW50ICopKGlSYW0yMDBkNTQ5NCArIDQpOyBpVmFyMyAhPSBpUmFtMjAwZDU0OTQ7IGlWYXIzID0gKihpbnQgKikoaVZhcjMgKyA0KSkgewogICAgICAgIGlmICgoKihpbnQgKikoaVZhcjMgKyAweGMpICE9IDApICYmCiAgICAgICAgICAgKHBjVmFyNCA9ICooY29kZSAqKikoKihpbnQgKikoaVZhcjMgKyAweGMpICsgMHg0YyksIHBjVmFyNCAhPSAoY29kZSAqKTB4MCkpIHsKICAgICAgICAgIGlmICgqKGludCAqKShpVmFyMyArIDgpID09ICooaW50ICopKGlWYXIxICsgMHhjKSkgewogICAgICAgICAgICAoKnBjVmFyNCkoKihpbnQgKikoaVZhcjMgKyA4KSxwYXJhbV8xKTsKICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICBmdW5jXzB4MGMwM2NjMjgoMHgyMDBhZDBkYyk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc33f6e4  (thumb)
+
+void FUN_0c33f6e4(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  code *pcVar4;
+  
+  iVar1 = func_0x0c3413d0(7);
+  if (iVar1 != 0) {
+    func_0x0c06b0e8(7,0x2c6fbce3,param_1);
+  }
+  func_0x0c06b56e(0x200ad0dc);
+  iVar1 = func_0x0c338dec(param_1);
+  if (iVar1 == 0) {
+    func_0x0c03cc28(0x200ad0dc);
+    uVar2 = func_0x0c32a294(param_1);
+    iVar1 = func_0x0c3413d0(4);
+    if (iVar1 != 0) {
+      func_0x0c06b0e8(4,0x2c6fbd35,param_1,uVar2);
+    }
+  }
+  else {
+    if (iRam200d5494 != 0) {
+      for (iVar3 = *(int *)(iRam200d5494 + 4); iVar3 != iRam200d5494; iVar3 = *(int *)(iVar3 + 4)) {
+        if ((*(int *)(iVar3 + 0xc) != 0) &&
+           (pcVar4 = *(code **)(*(int *)(iVar3 + 0xc) + 0x4c), pcVar4 != (code *)0x0)) {
+          if (*(int *)(iVar3 + 8) == *(int *)(iVar1 + 0xc)) {
+            (*pcVar4)(*(int *)(iVar3 + 8),param_1);
+            break;
+          }
+        }
+      }
+    }
+    func_0x0c03cc28(0x200ad0dc);
+  }
+  return;
+}
+
+

@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjNGJkZTk4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRiZGU5OChieXRlICpwYXJhbV8xLGJ5dGUgKnBhcmFtXzIsYnl0ZSBwYXJhbV8zLGJ5dGUgKnBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgaW50ICp1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I4OwogIHVuZGVmaW5lZDIgKnVuYWZmX3IxMDsKICB1bmRlZmluZWQyIHVTdGFjazAwMDAwMDI4OwogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAwMmM7CiAgCiAgd2hpbGUoIHRydWUgKSB7CiAgICB1bmFmZl9yNyA9IHVuYWZmX3I3ICsgLTE7CiAgICAqcGFyYW1fMiA9IHBhcmFtXzMgXiAqcGFyYW1fNDsKICAgIGlmICh1bmFmZl9yNyA9PSAwKSBicmVhazsKICAgIHBhcmFtXzMgPSAqcGFyYW1fMTsKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMTsKICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgMTsKICAgIHBhcmFtXzQgPSBwYXJhbV80ICsgMTsKICB9CiAgRlVOXzBjNGJkYzk4KCZzdGFjazB4MDAwMDAwMDgpOwogIGZ1bmNfMHgwYzQzNDlmMCh1bmFmZl9yNCArIDQsJnN0YWNrMHgwMDAwMDAyOCk7CiAgdVZhcjEgPSBGVU5fMGM0YmRhZDgoKTsKICBmdW5jXzB4MGMwNjgzMDAoJnN0YWNrMHgwMDAwMDAyOCwweDJjNjNmMzY3LHVWYXIxKTsKICAqdW5hZmZfcjggPSBfdVN0YWNrMDAwMDAwMjg7CiAgdW5hZmZfcjhbMV0gPSBpbl9zdGFja18wMDAwMDAyYzsKICBmdW5jXzB4MGMwNjgzMDAoJnN0YWNrMHgwMDAwMDAyOCwweDJjNjk1NGE3LHVuYWZmX3I2ICsgLTMsJnN0YWNrMHgwMDAwMDAzMCk7CiAgKnVuYWZmX3IxMCA9IHVTdGFjazAwMDAwMDI4OwogIGlmICh1bmFmZl9yNSAhPSAoaW50ICopMHgwKSB7CiAgICAqdW5hZmZfcjUgPSB1bmFmZl9yNjsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc4bde98  (thumb)
+
+undefined4 FUN_0c4bde98(byte *param_1,byte *param_2,byte param_3,byte *param_4)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  int *unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  undefined4 *unaff_r8;
+  undefined2 *unaff_r10;
+  undefined2 uStack00000028;
+  undefined4 in_stack_0000002c;
+  
+  while( true ) {
+    unaff_r7 = unaff_r7 + -1;
+    *param_2 = param_3 ^ *param_4;
+    if (unaff_r7 == 0) break;
+    param_3 = *param_1;
+    param_1 = param_1 + 1;
+    param_2 = param_2 + 1;
+    param_4 = param_4 + 1;
+  }
+  FUN_0c4bdc98(&stack0x00000008);
+  func_0x0c4349f0(unaff_r4 + 4,&stack0x00000028);
+  uVar1 = FUN_0c4bdad8();
+  func_0x0c068300(&stack0x00000028,0x2c63f367,uVar1);
+  *unaff_r8 = _uStack00000028;
+  unaff_r8[1] = in_stack_0000002c;
+  func_0x0c068300(&stack0x00000028,0x2c6954a7,unaff_r6 + -3,&stack0x00000030);
+  *unaff_r10 = uStack00000028;
+  if (unaff_r5 != (int *)0x0) {
+    *unaff_r5 = unaff_r6;
+  }
+  return 1;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gZ2F0dGNfcmVhZF9yZXN1bHRfY2FsbGJhY2sgQCAweGMzMTJiYjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdhdHRjX3JlYWRfcmVzdWx0X2NhbGxiYWNrKHZvaWQpCgp7CiAgY29kZSAqaW5fcjM7CiAgCiAgKCppbl9yMykoKTsKICByZXR1cm47Cn0KCgo=
+// gattc_read_result_callback @ 0xc312bb0  (FUN_0c3a2658)
+
+void gattc_read_result_callback(void)
+
+{
+  code *in_r3;
+  
+  (*in_r3)();
+  return;
+}
+
+

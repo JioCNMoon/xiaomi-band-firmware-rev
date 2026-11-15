@@ -1,1 +1,10 @@
-Ly8gbWF4X2hlaWdodCBAIDB4YzdkODhiNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWF4X2hlaWdodChpbnQgcGFyYW1fMSkKCnsKICAoKihjb2RlICopKioodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDB4MTApKShwYXJhbV8xICsgMHgxMCk7CiAgcmV0dXJuOwp9CgoK
+// max_height @ 0xc7d88b4  (FUN_0c3a2658)
+
+void max_height(int param_1)
+
+{
+  (*(code *)**(undefined4 **)(param_1 + 0x10))(param_1 + 0x10);
+  return;
+}
+
+

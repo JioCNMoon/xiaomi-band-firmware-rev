@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjM2Y0NTE4ICAodGh1bWIpCgppbnQgRlVOXzBjM2Y0NTE4KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGZsb2F0IGZWYXIzOwogIGZsb2F0IGZWYXI0OwogIAogIGlWYXIyID0gcGFyYW1fMjsKICBpVmFyMSA9IHBhcmFtXzI7CiAgaWYgKHBhcmFtXzIgPCBwYXJhbV8zKSB7CiAgICBkbyB7CiAgICAgIHdoaWxlIChwYXJhbV80ID09IDApIHsKICAgICAgICBmVmFyMyA9IChmbG9hdClGVU5fMGMzZjQ0YmMocGFyYW1fMSxwYXJhbV8yKTsKICAgICAgICBmVmFyNCA9IChmbG9hdClGVU5fMGMzZjQ0YmMocGFyYW1fMSxpVmFyMik7CiAgICAgICAgaWYgKGZWYXIzICE9IGZWYXI0ICYmIGZWYXIzIDwgZlZhcjQgPT0gKE5BTihmVmFyMykgfHwgTkFOKGZWYXI0KSkpIHsKICAgICAgICAgIGlWYXIyID0gcGFyYW1fMjsKICAgICAgICB9CiAgICAgICAgcGFyYW1fMiA9IHBhcmFtXzIgKyAxOwogICAgICAgIGlmIChwYXJhbV8zID09IHBhcmFtXzIpIGdvdG8gTEFCXzBjM2Y0NTdlOwogICAgICB9CiAgICAgIGZWYXIzID0gKGZsb2F0KUZVTl8wYzNmNDRiYyhwYXJhbV8xLHBhcmFtXzIpOwogICAgICBmVmFyNCA9IChmbG9hdClGVU5fMGMzZjQ0YmMocGFyYW1fMSxpVmFyMSk7CiAgICAgIGlmICgoaW50KSgodWludCkoZlZhcjMgPCBmVmFyNCkgPDwgMHgxZikgPCAwKSB7CiAgICAgICAgaVZhcjEgPSBwYXJhbV8yOwogICAgICB9CiAgICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgMTsKICAgIH0gd2hpbGUgKHBhcmFtXzMgIT0gcGFyYW1fMik7CiAgfQpMQUJfMGMzZjQ1N2U6CiAgaWYgKHBhcmFtXzQgPT0gMCkgewogICAgaVZhcjEgPSBpVmFyMjsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc3f4518  (thumb)
+
+int FUN_0c3f4518(undefined4 param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  float fVar3;
+  float fVar4;
+  
+  iVar2 = param_2;
+  iVar1 = param_2;
+  if (param_2 < param_3) {
+    do {
+      while (param_4 == 0) {
+        fVar3 = (float)FUN_0c3f44bc(param_1,param_2);
+        fVar4 = (float)FUN_0c3f44bc(param_1,iVar2);
+        if (fVar3 != fVar4 && fVar3 < fVar4 == (NAN(fVar3) || NAN(fVar4))) {
+          iVar2 = param_2;
+        }
+        param_2 = param_2 + 1;
+        if (param_3 == param_2) goto LAB_0c3f457e;
+      }
+      fVar3 = (float)FUN_0c3f44bc(param_1,param_2);
+      fVar4 = (float)FUN_0c3f44bc(param_1,iVar1);
+      if ((int)((uint)(fVar3 < fVar4) << 0x1f) < 0) {
+        iVar1 = param_2;
+      }
+      param_2 = param_2 + 1;
+    } while (param_3 != param_2);
+  }
+LAB_0c3f457e:
+  if (param_4 == 0) {
+    iVar1 = iVar2;
+  }
+  return iVar1;
+}
+
+

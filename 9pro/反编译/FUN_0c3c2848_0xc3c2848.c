@@ -1,1 +1,26 @@
-Ly8gIEAgMHhjM2MyODQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjMjg0OCh2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIHVpbnQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICB1VmFyMiA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyOCkgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDQ0KTsKICB3aGlsZSggdHJ1ZSApIHsKICAgIHVWYXIzID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgzOCk7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzFjMDc1ZSh1VmFyMyk7CiAgICBpZiAodVZhcjEgPD0gdVZhcjIpIGJyZWFrOwogICAgZnVuY18weDBjMWMwNzNjKHVWYXIzLHVWYXIyKTsKICAgIGZ1bmNfMHgwYzFiYWY5OCgpOwogICAgdVZhcjIgPSB1VmFyMiArIDE7CiAgfQogIGZ1bmNfMHgwYzFiYjBkYSgpOwogIGZ1bmNfMHgwYzFiYjM4YSgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3c2848  (thumb)
+
+void FUN_0c3c2848(void)
+
+{
+  uint uVar1;
+  int unaff_r4;
+  uint uVar2;
+  undefined4 uVar3;
+  
+  uVar2 = 0;
+  *(undefined4 *)(unaff_r4 + 0x28) = *(undefined4 *)(unaff_r4 + 0x44);
+  while( true ) {
+    uVar3 = *(undefined4 *)(unaff_r4 + 0x38);
+    uVar1 = func_0x0c1c075e(uVar3);
+    if (uVar1 <= uVar2) break;
+    func_0x0c1c073c(uVar3,uVar2);
+    func_0x0c1baf98();
+    uVar2 = uVar2 + 1;
+  }
+  func_0x0c1bb0da();
+  func_0x0c1bb38a();
+  return;
+}
+
+

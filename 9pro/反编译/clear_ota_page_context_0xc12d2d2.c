@@ -1,1 +1,16 @@
-Ly8gY2xlYXJfb3RhX3BhZ2VfY29udGV4dCBAIDB4YzEyZDJkMiAgKHRodW1iKQoKdm9pZCBjbGVhcl9vdGFfcGFnZV9jb250ZXh0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpZiAoKHBhcmFtXzEgIT0gMCkgJiYgKCooaW50ICopKHBhcmFtXzEgKyAweDc0KSAhPSAwKSkgewogICAgZnVuY18weDBjNDVjODdjKHBhcmFtXzEsMyk7CiAgfQogIG9uX2NyZWF0ZShwYXJhbV8yLDApOwogIGlmICgocGFyYW1fMSAhPSAwKSAmJiAoKihpbnQgKikocGFyYW1fMSArIDB4NzQpICE9IDApKSB7CiAgICBmdW5jXzB4MGMxMzQ3MWEocGFyYW1fMSwzKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// clear_ota_page_context @ 0xc12d2d2  (thumb)
+
+void clear_ota_page_context(int param_1,undefined4 param_2)
+
+{
+  if ((param_1 != 0) && (*(int *)(param_1 + 0x74) != 0)) {
+    func_0x0c45c87c(param_1,3);
+  }
+  on_create(param_2,0);
+  if ((param_1 != 0) && (*(int *)(param_1 + 0x74) != 0)) {
+    func_0x0c13471a(param_1,3);
+  }
+  return;
+}
+
+

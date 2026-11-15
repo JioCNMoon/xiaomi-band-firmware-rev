@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMDY5ZDljICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2OWQ5YyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwM2MwNGMoKTsKICBpZiAoaVZhcjEgPCAwKSB7CiAgICBuZmNfYnJpZGdlX3N0YWNrX21zZ3FfaW5pdCgpOwogIH0KICBlbHNlIHsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhjKSA9IDB4ZmZmZmZmZmY7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc069d9c  (thumb)
+
+void FUN_0c069d9c(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c03c04c();
+  if (iVar1 < 0) {
+    nfc_bridge_stack_msgq_init();
+  }
+  else {
+    *(undefined4 *)(param_1 + 0xc) = 0xffffffff;
+  }
+  return;
+}
+
+

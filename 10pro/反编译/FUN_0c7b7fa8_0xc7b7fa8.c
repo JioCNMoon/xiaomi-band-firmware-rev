@@ -1,1 +1,24 @@
-Ly8gRlVOXzBjN2I3ZmE4IEAgMHhjN2I3ZmE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM3YjdmYTgodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwMDsKICAKICBpVmFyMSA9IGFwcF93ZWF0aGVyX2dldF9sb2NhbF93ZWF0aGVyX2RlcygpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBnZXRfd2VhdGhlcl9kYXRhX2J5X3djbigqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDMwKSwqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDNjKSk7CiAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDNjKSA9IGluX3N0YWNrXzAwMDAwMDAwOwogICAgaWYgKCooaW50ICopKGlWYXIxICsgMHg0MCkgIT0gMCkgewogICAgICBmdW5jXzB4MGM3YTIwYTAoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgzMCksaW5fc3RhY2tfMDAwMDAwMDApOwogICAgICBmdW5jXzB4MGM3YTFjYzQoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHg0MCkpOwogICAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDQwKSA9IDA7CiAgICB9CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzdiNjAyOCgzLDB4MmNjOGQ5MzAsMHgyY2M4ZTgxMCwweDQ4ZCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c7b7fa8 @ 0xc7b7fa8  (FUN_0c3a2658)
+
+void FUN_0c7b7fa8(void)
+
+{
+  int iVar1;
+  undefined4 in_stack_00000000;
+  
+  iVar1 = app_weather_get_local_weather_des();
+  if (iVar1 != 0) {
+    get_weather_data_by_wcn(*(undefined4 *)(iVar1 + 0x30),*(undefined4 *)(iVar1 + 0x3c));
+    *(undefined4 *)(iVar1 + 0x3c) = in_stack_00000000;
+    if (*(int *)(iVar1 + 0x40) != 0) {
+      func_0x0c7a20a0(*(undefined4 *)(iVar1 + 0x30),in_stack_00000000);
+      func_0x0c7a1cc4(*(undefined4 *)(iVar1 + 0x40));
+      *(undefined4 *)(iVar1 + 0x40) = 0;
+    }
+    return;
+  }
+  func_0x0c7b6028(3,0x2cc8d930,0x2cc8e810,0x48d);
+  return;
+}
+
+

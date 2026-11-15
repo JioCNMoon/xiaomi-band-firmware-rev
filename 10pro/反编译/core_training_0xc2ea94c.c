@@ -1,1 +1,10 @@
-Ly8gY29yZV90cmFpbmluZyBAIDB4YzJlYTk0YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY29yZV90cmFpbmluZyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBmdW5jXzB4MGMyZjVkOTQocGFyYW1fMixwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// core_training @ 0xc2ea94c  (FUN_0c3a2658)
+
+void core_training(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c2f5d94(param_2,param_3);
+  return;
+}
+
+

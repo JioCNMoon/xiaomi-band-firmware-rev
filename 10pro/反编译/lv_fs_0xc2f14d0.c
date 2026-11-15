@@ -1,1 +1,10 @@
-Ly8gbHZfZnMgQCAweGMyZjE0ZDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx2X2ZzKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMmYxNDM0KHBhcmFtXzEsMCxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// lv_fs @ 0xc2f14d0  (FUN_0c3a2658)
+
+void lv_fs(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c2f1434(param_1,0,param_2);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gdG90YWxBbmdsZSBAIDB4YzlkNWU1YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdG90YWxBbmdsZSh2b2lkKQoKewogIGZ1bmNfMHgwYzliYjc2MCgpOwogIHJldHVybjsKfQoKCg==
+// totalAngle @ 0xc9d5e5c  (FUN_0c3a2658)
+
+void totalAngle(void)
+
+{
+  func_0x0c9bb760();
+  return;
+}
+
+

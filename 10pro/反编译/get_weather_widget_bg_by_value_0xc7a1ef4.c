@@ -1,1 +1,14 @@
-Ly8gZ2V0X3dlYXRoZXJfd2lkZ2V0X2JnX2J5X3ZhbHVlIEAgMHhjN2ExZWY0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNApnZXRfd2VhdGhlcl93aWRnZXRfYmdfYnlfdmFsdWUoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgcmV0dXJuICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgMHhjKSArIDB4Yyk7CiAgfQogIGZ1bmNfMHgwYzdhMTk3OCgzLDB4MmNjODg1ZTQsMHgyY2M4ODZiNCwweGRiLHBhcmFtXzQpOwogIHJldHVybiAwOwp9CgoK
+// get_weather_widget_bg_by_value @ 0xc7a1ef4  (FUN_0c3a2658)
+
+undefined4
+get_weather_widget_bg_by_value(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_1 != 0) {
+    return *(undefined4 *)(*(int *)(param_1 + 0xc) + 0xc);
+  }
+  func_0x0c7a1978(3,0x2cc885e4,0x2cc886b4,0xdb,param_4);
+  return 0;
+}
+
+

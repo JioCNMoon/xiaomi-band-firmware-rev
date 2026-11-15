@@ -1,1 +1,13 @@
-Ly8gcm90YXRlWCBAIDB4YzEyYWIxOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcm90YXRlWCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzEyYmM4YygxKTsKICBmdW5jXzB4MGMxMmI4YTQocGFyYW1fMSx1VmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// rotateX @ 0xc12ab18  (FUN_0c3a2658)
+
+void rotateX(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c12bc8c(1);
+  func_0x0c12b8a4(param_1,uVar1);
+  return;
+}
+
+

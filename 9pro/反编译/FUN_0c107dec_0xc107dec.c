@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMTA3ZGVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwN2RlYyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIAogIHB1VmFyMiA9ICZ1U3RhY2tfMTQ7CiAgaVZhcjEgPSBGVU5fMGMxMDdhYzQoKTsKICBpZiAoaVZhcjEgKyAyICE9IDApIHsKICAgIHRpbWVyX3NjcmVlbl9yZWxlYXNlKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhjKSx1U3RhY2tfMTQsaVZhcjEsaVZhcjEgKyAyLHB1VmFyMik7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc107dec  (thumb)
+
+void FUN_0c107dec(int param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 uStack_14;
+  
+  puVar2 = &uStack_14;
+  iVar1 = FUN_0c107ac4();
+  if (iVar1 + 2 != 0) {
+    timer_screen_release(*(undefined4 *)(param_1 + 0xc),uStack_14,iVar1,iVar1 + 2,puVar2);
+  }
+  return;
+}
+
+

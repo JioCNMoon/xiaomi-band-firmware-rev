@@ -1,1 +1,52 @@
-Ly8gIEAgMHhjNDBhMzVjICAodGh1bWIpCgovKiBXQVJOSU5HOiBIZXJpdGFnZSBBRlRFUiBkZWFkIHJlbW92YWwuIEV4YW1wbGUgbG9jYXRpb246IHMxIDogMHgwYzQwYTNjYyAqLwovKiBXQVJOSU5HOiBSZXN0YXJ0ZWQgdG8gZGVsYXkgZGVhZGNvZGUgZWxpbWluYXRpb24gZm9yIHNwYWNlOiByZWdpc3RlciAqLwoKdW5kZWZpbmVkOCBGVU5fMGM0MGEzNWMoZmxvYXQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBmbG9hdCAqcGZWYXIyOwogIHVzaG9ydCB1VmFyMzsKICB1c2hvcnQgKnVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICB1bmRlZmluZWQ0IHVWYXI0OwogIGZsb2F0IGZWYXI1OwogIGZsb2F0IGluX3MxNTsKICBmbG9hdCBmVmFyNjsKICBmbG9hdCBmVmFyNzsKICB1bmRlZmluZWQ4IHVuYWZmX2Q4OwogIHVuZGVmaW5lZDggdVZhcjg7CiAgdW5kZWZpbmVkOCB1VmFyOTsKICAKICBmVmFyNiA9IChpbl9zMTUgLSAoaW5fczE1ICogcGFyYW1fMSAqIGluX3MxNSkgLyAocGFyYW1fMSAqIGluX3MxNSArICooZmxvYXQgKikodW5hZmZfcjQgKyAxMCkpKSAqCiAgICAgICAgICAoMS4wIC8gKihmbG9hdCAqKSh1bmFmZl9yNCArIDEwKSk7CiAgdVZhcjMgPSAwOwogICooZmxvYXQgKikodW5hZmZfcjQgKyAweGMpID0gZlZhcjY7CiAgZlZhcjUgPSAwLjA7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBpZiAoKnVuYWZmX3I0IDw9IHVWYXIzKSBicmVhazsKICAgIGZWYXI3ID0gKGZsb2F0KXVuYWZmX2Q4ICogZlZhcjYgKiAqKGZsb2F0ICopKHVuYWZmX3I1ICsgKHVpbnQpdVZhcjMgKiA0KTsKICAgIHBmVmFyMiA9IChmbG9hdCAqKSgqKGludCAqKSh1bmFmZl9yNCArIDB4ZSkgKyAodWludCl1VmFyMyAqIDQpOwogICAgZlZhcjUgPSBmVmFyNSArIGZWYXI3ICogZlZhcjc7CiAgICAqcGZWYXIyID0gKnBmVmFyMiArIGZWYXI3OwogICAgdVZhcjMgPSB1VmFyMyArIDE7CiAgfQogICooZmxvYXQgKikodW5hZmZfcjQgKyAweDEwKSA9IGZWYXI1OwogIHVWYXI4ID0gZnVuY18weDBjNDg2MDA0KChpbnQpKGZWYXI1IC8gKihmbG9hdCAqKSh1bmFmZl9yNCArIDYpICsgMS4wKSk7CiAgdVZhcjEgPSBmdW5jXzB4MGM0ODYwMjgoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgOCkpOwogIGZWYXI1ID0gKihmbG9hdCAqKSh1bmFmZl9yNCArIDIpOwogIHVWYXI4ID0gZnVuY18weDBjNDhmMmY4KHVWYXIxLHBhcmFtXzIsKGludCl1VmFyOCwoaW50KSgodWxvbmdsb25nKXVWYXI4ID4+IDB4MjApKTsKICB1VmFyNCA9ICh1bmRlZmluZWQ0KSgodWxvbmdsb25nKXVWYXI4ID4+IDB4MjApOwogIHVWYXI5ID0gZnVuY18weDBjNDg2MDI4KDEuMCAtIGZWYXI1KTsKICB1VmFyOCA9IGZ1bmNfMHgwYzQ4NjBkOCgoaW50KXVWYXI5LChpbnQpKCh1bG9uZ2xvbmcpdVZhcjkgPj4gMHgyMCksKGludCl1VmFyOCx1VmFyNCk7CiAgdVZhcjkgPSBmdW5jXzB4MGM0ODYwMjgoZlZhcjUpOwogIGZ1bmNfMHgwYzQ4NWQ2YygoaW50KXVWYXI4LChpbnQpKCh1bG9uZ2xvbmcpdVZhcjggPj4gMHgyMCksKGludCl1VmFyOSwKICAgICAgICAgICAgICAgICAgKGludCkoKHVsb25nbG9uZyl1VmFyOSA+PiAweDIwKSk7CiAgdVZhcjEgPSBmdW5jXzB4MGM0ODY2YzgoKTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAxMCkgPSB1VmFyMTsKICByZXR1cm4gQ09OQ0FUNDQodVZhcjQsKGludCkoKHVsb25nbG9uZyl1bmFmZl9kOCA+PiAweDIwKSk7Cn0KCgo=
+//  @ 0xc40a35c  (thumb)
+
+/* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c40a3cc */
+/* WARNING: Restarted to delay deadcode elimination for space: register */
+
+undefined8 FUN_0c40a35c(float param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  float *pfVar2;
+  ushort uVar3;
+  ushort *unaff_r4;
+  int unaff_r5;
+  undefined4 uVar4;
+  float fVar5;
+  float in_s15;
+  float fVar6;
+  float fVar7;
+  undefined8 unaff_d8;
+  undefined8 uVar8;
+  undefined8 uVar9;
+  
+  fVar6 = (in_s15 - (in_s15 * param_1 * in_s15) / (param_1 * in_s15 + *(float *)(unaff_r4 + 10))) *
+          (1.0 / *(float *)(unaff_r4 + 10));
+  uVar3 = 0;
+  *(float *)(unaff_r4 + 0xc) = fVar6;
+  fVar5 = 0.0;
+  while( true ) {
+    if (*unaff_r4 <= uVar3) break;
+    fVar7 = (float)unaff_d8 * fVar6 * *(float *)(unaff_r5 + (uint)uVar3 * 4);
+    pfVar2 = (float *)(*(int *)(unaff_r4 + 0xe) + (uint)uVar3 * 4);
+    fVar5 = fVar5 + fVar7 * fVar7;
+    *pfVar2 = *pfVar2 + fVar7;
+    uVar3 = uVar3 + 1;
+  }
+  *(float *)(unaff_r4 + 0x10) = fVar5;
+  uVar8 = func_0x0c486004((int)(fVar5 / *(float *)(unaff_r4 + 6) + 1.0));
+  uVar1 = func_0x0c486028(*(undefined4 *)(unaff_r4 + 8));
+  fVar5 = *(float *)(unaff_r4 + 2);
+  uVar8 = func_0x0c48f2f8(uVar1,param_2,(int)uVar8,(int)((ulonglong)uVar8 >> 0x20));
+  uVar4 = (undefined4)((ulonglong)uVar8 >> 0x20);
+  uVar9 = func_0x0c486028(1.0 - fVar5);
+  uVar8 = func_0x0c4860d8((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),(int)uVar8,uVar4);
+  uVar9 = func_0x0c486028(fVar5);
+  func_0x0c485d6c((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),(int)uVar9,
+                  (int)((ulonglong)uVar9 >> 0x20));
+  uVar1 = func_0x0c4866c8();
+  *(undefined4 *)(unaff_r4 + 10) = uVar1;
+  return CONCAT44(uVar4,(int)((ulonglong)unaff_d8 >> 0x20));
+}
+
+

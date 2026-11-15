@@ -1,1 +1,10 @@
-Ly8gZ2F0dHNfd3JpdGVfcmVxdWVzdF9jYWxsYmFjayBAIDB4YzA0MzliOCAgKHRodW1iKQoKdm9pZCBnYXR0c193cml0ZV9yZXF1ZXN0X2NhbGxiYWNrKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMDZlOWIwKHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// gatts_write_request_callback @ 0xc0439b8  (thumb)
+
+void gatts_write_request_callback(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c06e9b0(param_2);
+  return;
+}
+
+

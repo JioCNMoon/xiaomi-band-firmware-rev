@@ -1,1 +1,10 @@
-Ly8gZ2V0X21heF9yb3cgQCAweGMwYWRjZmUgICh0aHVtYikKCnZvaWQgZ2V0X21heF9yb3coaW50IHBhcmFtXzEpCgp7CiAgRlVOXzBjMGE5MDc4KCooaW50ICopKHBhcmFtXzEgKyAweDQwKSArIDB4MmM4KTsKICByZXR1cm47Cn0KCgo=
+// get_max_row @ 0xc0adcfe  (thumb)
+
+void get_max_row(int param_1)
+
+{
+  FUN_0c0a9078(*(int *)(param_1 + 0x40) + 0x2c8);
+  return;
+}
+
+

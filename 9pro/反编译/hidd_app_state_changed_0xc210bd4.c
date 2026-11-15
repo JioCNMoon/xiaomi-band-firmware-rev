@@ -1,1 +1,10 @@
-Ly8gaGlkZF9hcHBfc3RhdGVfY2hhbmdlZCBAIDB4YzIxMGJkNCAgKHRodW1iKQoKdm9pZCBoaWRkX2FwcF9zdGF0ZV9jaGFuZ2VkKHZvaWQpCgp7CiAgZnVuY18weDBjMDZiMGU4KCk7CiAgcmV0dXJuOwp9CgoK
+// hidd_app_state_changed @ 0xc210bd4  (thumb)
+
+void hidd_app_state_changed(void)
+
+{
+  func_0x0c06b0e8();
+  return;
+}
+
+

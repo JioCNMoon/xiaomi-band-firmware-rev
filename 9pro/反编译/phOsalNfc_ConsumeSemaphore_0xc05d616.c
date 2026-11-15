@@ -1,1 +1,49 @@
-Ly8gcGhPc2FsTmZjX0NvbnN1bWVTZW1hcGhvcmUgQCAweGMwNWQ2MTYgICh0aHVtYikKCnVuZGVmaW5lZDQgcGhPc2FsTmZjX0NvbnN1bWVTZW1hcGhvcmUodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IGluX3IzOwogIGNoYXIgY1ZhcjM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgCiAgY1ZhcjMgPSAnXHgwNCc7CiAgdVN0YWNrXzE0ID0gaW5fcjM7CiAgZG8gewogICAgd2hpbGUoIHRydWUgKSB7CiAgICAgIGNWYXIzID0gY1ZhcjMgKyAtMTsKICAgICAgaWYgKGNWYXIzID09ICdcMCcpIGdvdG8gTEFCXzBjMDVkNjk4OwogICAgICBpVmFyMSA9IEZVTl8wYzA1Y2JiNCgpOwogICAgICBpZiAoKCgoaVZhcjEgPT0gMCkgJiYgKGlWYXIxID0gRlVOXzBjMDVjNmMwKDEsMHg3N2MscGJSYW0yMDBiNjc1MCArIDgpLCBpVmFyMSA9PSAwKSkgJiYKICAgICAgICAgIChpVmFyMSA9IEZVTl8wYzA1YzZjMCgwLDB4N2ZjMCxwYlJhbTIwMGI2NzUwICsgMHhjKSwgaVZhcjEgPT0gMCkpICYmCiAgICAgICAgIChpVmFyMSA9IEZVTl8wYzA1YzZjMCgwLDB4N2Y2OCxwYlJhbTIwMGI2NzUwICsgMHgyOCksIGlWYXIxID09IDApKSBicmVhazsKTEFCXzBjMDVkNjMwOgogICAgICBmdW5jXzB4MGMwNDlkNGMoMTAwMCk7CiAgICB9CiAgICB1U3RhY2tfMTQgPSBDT05DQVQxMyh1U3RhY2tfMTQuXzNfMV8sMHhlODA0YTApOwogICAgaVZhcjEgPSAoKiooY29kZSAqKikocGJSYW0yMDBiNjc1MCArIDB4NjgpKSgweDVhLCZ1U3RhY2tfMTQsMyk7CiAgICBpZiAoaVZhcjEgIT0gMCkgZ290byBMQUJfMGMwNWQ2MzA7CiAgfSB3aGlsZSAoKih1aW50ICopKHBiUmFtMjAwYjY3NTAgKyA4KSA+PiAweDEwICE9IDB4Y2FjYSk7CiAgKih1aW50ICopKHBiUmFtMjAwYjY3NTAgKyA4KSA9ICoodWludCAqKShwYlJhbTIwMGI2NzUwICsgOCkgJiAweGZmZmY7CkxBQl8wYzA1ZDY5ODoKICAoKiooY29kZSAqKikocGJSYW0yMDBiNjc1MCArIDB4OWMpKSgpOwogIGZ1bmNfMHgwYzA0OWQ0Yyg0MDAwMCk7CiAgaWYgKGNSYW0yMDBiNjc1NiAhPSAnXDAnKSB7CiAgICBGVU5fMGMwNWNhYTQoMSk7CiAgfQogIGlmICgoKCpwYlJhbTIwMGI2NzUwICYgMHgzMCkgPT0gMHgzMCkgJiYKICAgICAoaVZhcjEgPSAoKiooY29kZSAqKikocGJSYW0yMDBiNjc1MCArIDB4OTApKSgzKSwgaVZhcjEgIT0gMCkpIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM1ZTAyNDcsMHgyYzVlMmY0MSk7CiAgfQogIHVWYXIyID0gMDsKICBwYlJhbTIwMGI2NzUwWzFdID0gMDsKICBpZiAoKCooaW50ICopKHBiUmFtMjAwYjY3NTAgKyA4KSAhPSAweDkyMTcpICYmICgqKGludCAqKShwYlJhbTIwMGI2NzUwICsgOCkgIT0gMHg5MjIwKSkgewogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzVlMDIyMCwweDJjNWUyZjQxKTsKICAgIHVWYXIyID0gMHhmZmZmZmZmZjsKICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// phOsalNfc_ConsumeSemaphore @ 0xc05d616  (thumb)
+
+undefined4 phOsalNfc_ConsumeSemaphore(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 in_r3;
+  char cVar3;
+  undefined4 uStack_14;
+  
+  cVar3 = '\x04';
+  uStack_14 = in_r3;
+  do {
+    while( true ) {
+      cVar3 = cVar3 + -1;
+      if (cVar3 == '\0') goto LAB_0c05d698;
+      iVar1 = FUN_0c05cbb4();
+      if ((((iVar1 == 0) && (iVar1 = FUN_0c05c6c0(1,0x77c,pbRam200b6750 + 8), iVar1 == 0)) &&
+          (iVar1 = FUN_0c05c6c0(0,0x7fc0,pbRam200b6750 + 0xc), iVar1 == 0)) &&
+         (iVar1 = FUN_0c05c6c0(0,0x7f68,pbRam200b6750 + 0x28), iVar1 == 0)) break;
+LAB_0c05d630:
+      func_0x0c049d4c(1000);
+    }
+    uStack_14 = CONCAT13(uStack_14._3_1_,0xe804a0);
+    iVar1 = (**(code **)(pbRam200b6750 + 0x68))(0x5a,&uStack_14,3);
+    if (iVar1 != 0) goto LAB_0c05d630;
+  } while (*(uint *)(pbRam200b6750 + 8) >> 0x10 != 0xcaca);
+  *(uint *)(pbRam200b6750 + 8) = *(uint *)(pbRam200b6750 + 8) & 0xffff;
+LAB_0c05d698:
+  (**(code **)(pbRam200b6750 + 0x9c))();
+  func_0x0c049d4c(40000);
+  if (cRam200b6756 != '\0') {
+    FUN_0c05caa4(1);
+  }
+  if (((*pbRam200b6750 & 0x30) == 0x30) &&
+     (iVar1 = (**(code **)(pbRam200b6750 + 0x90))(3), iVar1 != 0)) {
+    func_0x0c06b0e8(3,0x2c5e0247,0x2c5e2f41);
+  }
+  uVar2 = 0;
+  pbRam200b6750[1] = 0;
+  if ((*(int *)(pbRam200b6750 + 8) != 0x9217) && (*(int *)(pbRam200b6750 + 8) != 0x9220)) {
+    func_0x0c06b0e8(3,0x2c5e0220,0x2c5e2f41);
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}
+
+

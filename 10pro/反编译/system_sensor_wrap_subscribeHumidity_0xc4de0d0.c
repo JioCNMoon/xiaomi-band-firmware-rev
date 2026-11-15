@@ -1,1 +1,22 @@
-Ly8gc3lzdGVtX3NlbnNvcl93cmFwX3N1YnNjcmliZUh1bWlkaXR5IEAgMHhjNGRlMGQwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzeXN0ZW1fc2Vuc29yX3dyYXBfc3Vic2NyaWJlSHVtaWRpdHkodm9pZCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmI5Y2Q0LDB4MmNiN2FhMjQsMHgyY2QyOWYwYyk7CiAgaWYgKGlSYW0yMDExNGJhYyA9PSAwKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmI5MDcwLDB4MmNiN2FhMjQsMHgyY2QyYTM1NCk7CiAgICBpUmFtMjAxMTRiYWMgPSBmdW5jXzB4MGM5YTcyNDQodVJhbTIwMTE0YmQ0KTsKICAgIGZ1bmNfMHgwYzNmZjZjMCgpOwogICAgZnVuY18weDBjNGM5MTg4KGlSYW0yMDExNGJhYyw5LDAsMCk7CiAgICBmdW5jXzB4MGM0YzgzZjgoaVJhbTIwMTE0YmFjLDAsMCk7CiAgICBmdW5jXzB4MGM0Yzg5NjAoaVJhbTIwMTE0YmFjLDIpOwogICAgZnVuY18weDBjNGM4M2YwKGlSYW0yMDExNGJhYywmVU5LXzBjNTk4MTI5LDcsMCk7CiAgfQogIGZ1bmNfMHgwYzRjOTFiMChpUmFtMjAxMTRiYWMsMSk7CiAgdVJhbTIwMTE0YmM4ID0gMTsKICBmdW5jXzB4MGM5ODE1ODQoMHhmMDAwYiwwKTsKICByZXR1cm47Cn0KCgo=
+// system_sensor_wrap_subscribeHumidity @ 0xc4de0d0  (FUN_0c3a2658)
+
+void system_sensor_wrap_subscribeHumidity(void)
+
+{
+  func_0x0c130d20(6,0x2cbb9cd4,0x2cb7aa24,0x2cd29f0c);
+  if (iRam20114bac == 0) {
+    func_0x0c130d20(6,0x2cbb9070,0x2cb7aa24,0x2cd2a354);
+    iRam20114bac = func_0x0c9a7244(uRam20114bd4);
+    func_0x0c3ff6c0();
+    func_0x0c4c9188(iRam20114bac,9,0,0);
+    func_0x0c4c83f8(iRam20114bac,0,0);
+    func_0x0c4c8960(iRam20114bac,2);
+    func_0x0c4c83f0(iRam20114bac,&UNK_0c598129,7,0);
+  }
+  func_0x0c4c91b0(iRam20114bac,1);
+  uRam20114bc8 = 1;
+  func_0x0c981584(0xf000b,0);
+  return;
+}
+
+

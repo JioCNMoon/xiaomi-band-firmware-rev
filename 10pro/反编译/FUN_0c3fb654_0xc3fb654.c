@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjM2ZiNjU0IEAgMHhjM2ZiNjU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMzZmI2NTQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzIyNGI0NCgwLDB4MmNiM2VkNWMscGFyYW1fMSwwLDAsMCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c3fb654 @ 0xc3fb654  (FUN_0c3a2658)
+
+void FUN_0c3fb654(undefined4 param_1)
+
+{
+  func_0x0c224b44(0,0x2cb3ed5c,param_1,0,0,0);
+  return;
+}
+
+

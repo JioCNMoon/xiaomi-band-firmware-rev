@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzhkZDNjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4ZGQzYyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgc3lzdGVtX3Bvd2Vyb2ZmX3BvcHVwKCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHgyODgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc38dd3c  (thumb)
+
+undefined4 FUN_0c38dd3c(undefined4 param_1)
+
+{
+  system_poweroff_popup();
+  func_0x0c4908d4(param_1,0x288);
+  return param_1;
+}
+
+

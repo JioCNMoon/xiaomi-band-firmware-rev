@@ -1,1 +1,10 @@
-Ly8gc3dpdGNoX3dhdGNoZmFjZV9kaWFsIEAgMHhjMTgxMWM0ICAodGh1bWIpCgp2b2lkIHN3aXRjaF93YXRjaGZhY2VfZGlhbCh2b2lkKQoKewogICgqcGNSYW0yMDBhMDhlYykoKTsKICByZXR1cm47Cn0KCgo=
+// switch_watchface_dial @ 0xc1811c4  (thumb)
+
+void switch_watchface_dial(void)
+
+{
+  (*pcRam200a08ec)();
+  return;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gc2V0dGluZ3Nfb25fYmFja3ByZXNzIEAgMHhjMGVjN2YyICAodGh1bWIpCgp2b2lkIHNldHRpbmdzX29uX2JhY2twcmVzcyhpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNzA3OTAoKTsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGM0NTRlOGMoKTsKICB9CiAgZnVuY18weDBjMDcwNzkwKCk7CiAgZnVuY18weDBjMGYwNzkwKCk7CiAgcmV0dXJuOwp9CgoK
+// settings_on_backpress @ 0xc0ec7f2  (thumb)
+
+void settings_on_backpress(int param_1)
+
+{
+  func_0x0c070790();
+  if (param_1 != 0) {
+    func_0x0c454e8c();
+  }
+  func_0x0c070790();
+  func_0x0c0f0790();
+  return;
+}
+
+

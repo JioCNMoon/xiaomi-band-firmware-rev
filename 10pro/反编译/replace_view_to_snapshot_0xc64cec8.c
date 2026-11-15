@@ -1,1 +1,10 @@
-Ly8gcmVwbGFjZV92aWV3X3RvX3NuYXBzaG90IEAgMHhjNjRjZWM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZXBsYWNlX3ZpZXdfdG9fc25hcHNob3QoaW50ICpwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY0Y2RkYygqcGFyYW1fMSArIDB4MTAsNCk7CiAgcmV0dXJuOwp9CgoK
+// replace_view_to_snapshot @ 0xc64cec8  (FUN_0c3a2658)
+
+void replace_view_to_snapshot(int *param_1)
+
+{
+  func_0x0c64cddc(*param_1 + 0x10,4);
+  return;
+}
+
+

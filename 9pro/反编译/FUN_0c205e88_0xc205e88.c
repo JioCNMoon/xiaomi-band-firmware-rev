@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMjA1ZTg4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwNWU4OChpbnQgcGFyYW1fMSkKCnsKICBpZiAoKCooYnl0ZSAqKShwYXJhbV8xICsgOCkgJiAweDdmKSA9PSA3KSB7CiAgICBmdW5jXzB4MGM0ZmIwZTAoKTsKICAgIEZVTl8wYzIwNWU1MCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc205e88  (thumb)
+
+void FUN_0c205e88(int param_1)
+
+{
+  if ((*(byte *)(param_1 + 8) & 0x7f) == 7) {
+    func_0x0c4fb0e0();
+    FUN_0c205e50();
+  }
+  return;
+}
+
+

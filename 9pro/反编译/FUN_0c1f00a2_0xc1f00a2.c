@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjMWYwMGEyICAodGh1bWIpCgp2b2lkIEZVTl8wYzFmMDBhMih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGZ1bmNfMHgwYzFiYmFiYShwYXJhbV8yLDIscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHVWYXIxID0gZnVuY18weDBjMWJmMDljKHBhcmFtXzIpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgyNCkgPSB1VmFyMTsKICBmdW5jXzB4MGMxYmFmNTgodVZhcjEsMHgyN2QxKTsKICBmdW5jXzB4MGMxYzJmNGEoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI0KSwwKTsKICBmdW5jXzB4MGMxYzJmYWEoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI0KSwwKTsKICBGVU5fMGMxZjAwNzQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI0KSwwKTsKICBmdW5jXzB4MGMxYzJmMmEoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI0KSwwKTsKICBmdW5jXzB4MGMxYzMwOWEoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI0KSwwKTsKICBmdW5jXzB4MGMxYzk2YzAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI0KSwwKTsKICBmdW5jXzB4MGMxYzk2ZGMoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI0KSwwLDEpOwogIGZ1bmNfMHgwYzFiYmFiYSgqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MjQpLDIpOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICsgMHgyOCkgPSAwOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMHgyYSkgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgyYykgPSAweGZmZmZmZmZmOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgzMCkgPSAweGZmZmZmZmZmOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgzNCkgPSAweGZmZmZmZmZmOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc1f00a2  (thumb)
+
+void FUN_0c1f00a2(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  func_0x0c1bbaba(param_2,2,param_3,param_4,param_4);
+  uVar1 = func_0x0c1bf09c(param_2);
+  *(undefined4 *)(param_2 + 0x24) = uVar1;
+  func_0x0c1baf58(uVar1,0x27d1);
+  func_0x0c1c2f4a(*(undefined4 *)(param_2 + 0x24),0);
+  func_0x0c1c2faa(*(undefined4 *)(param_2 + 0x24),0);
+  FUN_0c1f0074(*(undefined4 *)(param_2 + 0x24),0);
+  func_0x0c1c2f2a(*(undefined4 *)(param_2 + 0x24),0);
+  func_0x0c1c309a(*(undefined4 *)(param_2 + 0x24),0);
+  func_0x0c1c96c0(*(undefined4 *)(param_2 + 0x24),0);
+  func_0x0c1c96dc(*(undefined4 *)(param_2 + 0x24),0,1);
+  func_0x0c1bbaba(*(undefined4 *)(param_2 + 0x24),2);
+  *(undefined2 *)(param_2 + 0x28) = 0;
+  *(undefined1 *)(param_2 + 0x2a) = 0;
+  *(undefined4 *)(param_2 + 0x2c) = 0xffffffff;
+  *(undefined4 *)(param_2 + 0x30) = 0xffffffff;
+  *(undefined4 *)(param_2 + 0x34) = 0xffffffff;
+  return;
+}
+
+

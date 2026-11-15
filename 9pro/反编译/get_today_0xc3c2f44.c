@@ -1,1 +1,11 @@
-Ly8gZ2V0X3RvZGF5IEAgMHhjM2MyZjQ0ICAodGh1bWIpCgp2b2lkIGdldF90b2RheShpbnQgKnBhcmFtXzEpCgp7CiAgKihieXRlICopKCpwYXJhbV8xICsgMTk5KSA9ICooYnl0ZSAqKSgqcGFyYW1fMSArIDE5OSkgJiAweGVmOwogIGFkZF9idG4oKTsKICByZXR1cm47Cn0KCgo=
+// get_today @ 0xc3c2f44  (thumb)
+
+void get_today(int *param_1)
+
+{
+  *(byte *)(*param_1 + 199) = *(byte *)(*param_1 + 199) & 0xef;
+  add_btn();
+  return;
+}
+
+

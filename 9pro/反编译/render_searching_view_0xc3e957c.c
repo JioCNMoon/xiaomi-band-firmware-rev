@@ -1,1 +1,10 @@
-Ly8gcmVuZGVyX3NlYXJjaGluZ192aWV3IEAgMHhjM2U5NTdjICAodGh1bWIpCgp2b2lkIHJlbmRlcl9zZWFyY2hpbmdfdmlldyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgc2V0X3ZpdGFsaXR5X21vbml0b3JfY2IocGFyYW1fMSwmVU5LXzBjMjRmZDZkKTsKICByZXR1cm47Cn0KCgo=
+// render_searching_view @ 0xc3e957c  (thumb)
+
+void render_searching_view(undefined4 param_1)
+
+{
+  set_vitality_monitor_cb(param_1,&UNK_0c24fd6d);
+  return;
+}
+
+

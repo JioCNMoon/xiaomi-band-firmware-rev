@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjNGE3YmY0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0YTdjMjA6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhN2MyNCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGE3YzJhKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YTdjMzYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhN2M0NikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGE3YzUyKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YTdjNWEpICovCgp2b2lkIEZVTl8wYzRhN2JmNCh2b2lkKQoKewogIGludCBpVmFyMTsKICBjaGFyIGluX3IzOwogIGludCAqdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIHVpbnQgdW5hZmZfcjY7CiAgY2hhciAqdW5hZmZfcjc7CiAgCiAgZG8gewogICAgKnVuYWZmX3I3ID0gaW5fcjM7CiAgICBGVU5fMGM0YTcyMjQoKTsKICAgIGZ1bmNfMHgwYzQzNDYzMCgweDExLDB4MmM3YWE5YWIpOwogICAgZnVuY18weDBjMDY0YjhhKDB4MmM3YWFhYzMsMHhiMzEsMHgyYzY3OTdjNCk7CiAgICBkbyB7CiAgICAgIGRvIHsKICAgICAgICBpVmFyMSA9IGZ1bmNfMHgwYzRhZmI2NCgpOwogICAgICAgIGlmICgoaVZhcjEgPT0gMCkgfHwgKCp1bmFmZl9yNyAhPSAnXDAnKSkgewogICAgICAgICAgZnVuY18weDBjNDM0OWQwKCk7CiAgICAgICAgICAqdW5hZmZfcjQgPSAqdW5hZmZfcjQgKyAxOwogICAgICAgICAgKCooY29kZSAqKTB4MjdmMzY3KSgpOwogICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBmdW5jXzB4MGM0MzQ1ZTAoMTAwKTsKICAgICAgICBpVmFyMSA9IGZ1bmNfMHgwYzQzNGJmOCgpOwogICAgICB9IHdoaWxlICgodWludCkoaVZhcjEgLSB1bmFmZl9yNSkgPCAweDMxKTsKICAgICAgZnVuY18weDBjNDM0NjMwKDB4NDIpOwogICAgICBmdW5jXzB4MGM0YWZiNTQoKTsKICAgICAgdW5hZmZfcjUgPSBmdW5jXzB4MGM0MzRiZjgoKTsKICAgICAgdW5hZmZfcjYgPSB1bmFmZl9yNiArIDE7CiAgICB9IHdoaWxlICh1bmFmZl9yNiA8IDEwKTsKICAgIGluX3IzID0gJ1x4MDEnOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc4a7bf4  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4a7c20: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4a7c24) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7c2a) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7c36) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7c46) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7c52) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7c5a) */
+
+void FUN_0c4a7bf4(void)
+
+{
+  int iVar1;
+  char in_r3;
+  int *unaff_r4;
+  int unaff_r5;
+  uint unaff_r6;
+  char *unaff_r7;
+  
+  do {
+    *unaff_r7 = in_r3;
+    FUN_0c4a7224();
+    func_0x0c434630(0x11,0x2c7aa9ab);
+    func_0x0c064b8a(0x2c7aaac3,0xb31,0x2c6797c4);
+    do {
+      do {
+        iVar1 = func_0x0c4afb64();
+        if ((iVar1 == 0) || (*unaff_r7 != '\0')) {
+          func_0x0c4349d0();
+          *unaff_r4 = *unaff_r4 + 1;
+          (*(code *)0x27f367)();
+          return;
+        }
+        func_0x0c4345e0(100);
+        iVar1 = func_0x0c434bf8();
+      } while ((uint)(iVar1 - unaff_r5) < 0x31);
+      func_0x0c434630(0x42);
+      func_0x0c4afb54();
+      unaff_r5 = func_0x0c434bf8();
+      unaff_r6 = unaff_r6 + 1;
+    } while (unaff_r6 < 10);
+    in_r3 = '\x01';
+  } while( true );
+}
+
+

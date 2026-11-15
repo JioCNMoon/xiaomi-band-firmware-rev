@@ -1,1 +1,50 @@
-Ly8gRlVOXzBjMDFiNGRlIEAgMHhjMDFiNGRlICAoRlVOXzBjM2EyNjU4KQoKZmxvYXQgRlVOXzBjMDFiNGRlKGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICBmbG9hdCAqcGZWYXIxOwogIGZsb2F0ICpwZlZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIGJvb2wgaW5fWlI7CiAgYm9vbCBpbl9DWTsKICBib29sIGJWYXI1OwogIGZsb2F0IGZWYXI2OwogIGZsb2F0IGZWYXI3OwogIGZsb2F0IGZWYXI4OwogIAogIGlmIChpbl9DWSAmJiAhaW5fWlIpIHsKICAgIHBhcmFtXzIgPSAweDJkOwogIH0KICBlbHNlIGlmIChwYXJhbV8yIDwgMykgewogICAgcmV0dXJuIDEwMDAwLjA7CiAgfQogIHBmVmFyMSA9IChmbG9hdCAqKShwYXJhbV8xICsgMHg0Yyk7CiAgZlZhcjYgPSAwLjA7CiAgcGZWYXIyID0gcGZWYXIxOwogIHVWYXI0ID0gMDsKICBkbyB7CiAgICB1VmFyMyA9IHVWYXI0OwogICAgZlZhcjggPSAqcGZWYXIyOwogICAgcGZWYXIyID0gcGZWYXIyICsgMTsKICAgIHVWYXI0ID0gdVZhcjMgKyAxICYgMHhmZjsKICAgIGZWYXI2ID0gZlZhcjYgKyBmVmFyODsKICB9IHdoaWxlIChwYXJhbV8yICE9IHVWYXI0KTsKICB1VmFyNCA9IDA7CiAgZlZhcjggPSAwLjA7CiAgZG8gewogICAgZlZhcjcgPSAqcGZWYXIxOwogICAgcGZWYXIxID0gcGZWYXIxICsgMTsKICAgIGZWYXI3ID0gZlZhcjcgLSBmVmFyNiAvIChmbG9hdCkobG9uZ2xvbmcpKGludClwYXJhbV8yOwogICAgaWYgKGZWYXI3ID09IDAuMCB8fCBmVmFyNyA8IDAuMCAhPSBOQU4oZlZhcjcpKSB7CiAgICAgIGZWYXI3ID0gLWZWYXI3OwogICAgfQogICAgYlZhcjUgPSB1VmFyMyAhPSB1VmFyNDsKICAgIGZWYXI4ID0gZlZhcjggKyBmVmFyNzsKICAgIHVWYXI0ID0gdVZhcjQgKyAxICYgMHhmZjsKICB9IHdoaWxlIChiVmFyNSk7CiAgcmV0dXJuIGZWYXI4IC8gKGZsb2F0KShsb25nbG9uZykoaW50KXBhcmFtXzI7Cn0KCgo=
+// FUN_0c01b4de @ 0xc01b4de  (FUN_0c3a2658)
+
+float FUN_0c01b4de(int param_1,uint param_2)
+
+{
+  float *pfVar1;
+  float *pfVar2;
+  uint uVar3;
+  uint uVar4;
+  bool in_ZR;
+  bool in_CY;
+  bool bVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  
+  if (in_CY && !in_ZR) {
+    param_2 = 0x2d;
+  }
+  else if (param_2 < 3) {
+    return 10000.0;
+  }
+  pfVar1 = (float *)(param_1 + 0x4c);
+  fVar6 = 0.0;
+  pfVar2 = pfVar1;
+  uVar4 = 0;
+  do {
+    uVar3 = uVar4;
+    fVar8 = *pfVar2;
+    pfVar2 = pfVar2 + 1;
+    uVar4 = uVar3 + 1 & 0xff;
+    fVar6 = fVar6 + fVar8;
+  } while (param_2 != uVar4);
+  uVar4 = 0;
+  fVar8 = 0.0;
+  do {
+    fVar7 = *pfVar1;
+    pfVar1 = pfVar1 + 1;
+    fVar7 = fVar7 - fVar6 / (float)(longlong)(int)param_2;
+    if (fVar7 == 0.0 || fVar7 < 0.0 != NAN(fVar7)) {
+      fVar7 = -fVar7;
+    }
+    bVar5 = uVar3 != uVar4;
+    fVar8 = fVar8 + fVar7;
+    uVar4 = uVar4 + 1 & 0xff;
+  } while (bVar5);
+  return fVar8 / (float)(longlong)(int)param_2;
+}
+
+

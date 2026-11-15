@@ -1,1 +1,11 @@
-Ly8gdGltZXJfc2hvd19tYWluX3BhZ2UgQCAweGMxMDliZTAgICh0aHVtYikKCnZvaWQgdGltZXJfc2hvd19tYWluX3BhZ2UodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdXBkYXRlX2Jhcl9jb2xvcihwYXJhbV8xLHBhcmFtXzMpOwogIGNvbnRyb2xfYnRuX2NsaWNrX2hhbmRsZXIocGFyYW1fMSwweGZmZmZmZmZlLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// timer_show_main_page @ 0xc109be0  (thumb)
+
+void timer_show_main_page(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  update_bar_color(param_1,param_3);
+  control_btn_click_handler(param_1,0xfffffffe,param_2);
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gZHVtYmJlbGxfdHJhaW5pbmcgQCAweGMwZDQ1Y2UgICh0aHVtYikKCnVuZGVmaW5lZDQgZHVtYmJlbGxfdHJhaW5pbmcodm9pZCkKCnsKICBmdW5jXzB4MGMwNzA3OTAoKTsKICBmdW5jXzB4MGMwNzA3OTAoKTsKICBGVU5fMGMwZDIyMjgoMHgyYzYzYmU1MSk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// dumbbell_training @ 0xc0d45ce  (thumb)
+
+undefined4 dumbbell_training(void)
+
+{
+  func_0x0c070790();
+  func_0x0c070790();
+  FUN_0c0d2228(0x2c63be51);
+  return 1;
+}
+
+

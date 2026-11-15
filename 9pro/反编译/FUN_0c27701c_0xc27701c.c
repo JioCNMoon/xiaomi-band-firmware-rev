@@ -1,1 +1,13 @@
-Ly8gRlVOXzBjMjc3MDFjIEAgMHhjMjc3MDFjICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMjc3MDFjKHZvaWQpCgp7CiAgc2V0RW5kaWFuU3RhdGUoMSk7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// FUN_0c27701c @ 0xc27701c  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c27701c(void)
+
+{
+  setEndianState(1);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

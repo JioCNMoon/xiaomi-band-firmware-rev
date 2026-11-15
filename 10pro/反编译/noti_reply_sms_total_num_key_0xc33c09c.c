@@ -1,1 +1,14 @@
-Ly8gbm90aV9yZXBseV9zbXNfdG90YWxfbnVtX2tleSBAIDB4YzMzYzA5YyAgKEZVTl8wYzNhMjY1OCkKCmJ5dGUgbm90aV9yZXBseV9zbXNfdG90YWxfbnVtX2tleSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgYnl0ZSBpbl9yMTI7CiAgYnl0ZSBiU3RhY2tfOTsKICAKICBiU3RhY2tfOSA9IGluX3IxMjsKICBmdW5jXzB4MGMzM2QzYzgocGFyYW1fMSwweGUsMSwmYlN0YWNrXzkpOwogIHJldHVybiBiU3RhY2tfOSA+PiA3Owp9CgoK
+// noti_reply_sms_total_num_key @ 0xc33c09c  (FUN_0c3a2658)
+
+byte noti_reply_sms_total_num_key(undefined4 param_1)
+
+{
+  byte in_r12;
+  byte bStack_9;
+  
+  bStack_9 = in_r12;
+  func_0x0c33d3c8(param_1,0xe,1,&bStack_9);
+  return bStack_9 >> 7;
+}
+
+

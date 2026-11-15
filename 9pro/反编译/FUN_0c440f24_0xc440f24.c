@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjNDQwZjI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ0MGYyNChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBmbG9hdCBmVmFyMTsKICAKICAqKGludCAqKShwYXJhbV8xICsgMHhiYykgPSAqKGludCAqKShwYXJhbV8xICsgMHhiYykgKyAxOwogIGZWYXIxID0gKihmbG9hdCAqKShwYXJhbV8xICsgMHg1NTApOwogIGlmICgoZlZhcjEgPCA2NTUzNS4wID09IE5BTihmVmFyMSkpICYmCiAgICAgKGZWYXIxID0gKihmbG9hdCAqKShwYXJhbV8yICsgMHgxNCksIChpbnQpKCh1aW50KShmVmFyMSA8IDY1NTM1LjApIDw8IDB4MWYpIDwgMCkpIHsKICAgICooZmxvYXQgKikocGFyYW1fMSArIDB4NTUwKSA9IGZWYXIxOwogICAgKihmbG9hdCAqKShwYXJhbV8xICsgMHg1NzQpID0gZlZhcjE7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc440f24  (thumb)
+
+void FUN_0c440f24(int param_1,int param_2)
+
+{
+  float fVar1;
+  
+  *(int *)(param_1 + 0xbc) = *(int *)(param_1 + 0xbc) + 1;
+  fVar1 = *(float *)(param_1 + 0x550);
+  if ((fVar1 < 65535.0 == NAN(fVar1)) &&
+     (fVar1 = *(float *)(param_2 + 0x14), (int)((uint)(fVar1 < 65535.0) << 0x1f) < 0)) {
+    *(float *)(param_1 + 0x550) = fVar1;
+    *(float *)(param_1 + 0x574) = fVar1;
+  }
+  return;
+}
+
+

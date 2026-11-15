@@ -1,1 +1,15 @@
-Ly8gcmVmcl9hcmVhX3BhcnQgQCAweGMwYWM1ZDYgICh0aHVtYikKCnZvaWQgcmVmcl9hcmVhX3BhcnQoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICAKICBmb3IgKHVWYXIxID0gMTsgdVZhcjEgPCAodWludCkocGFyYW1fMiAtIHBhcmFtXzMpOyB1VmFyMSA9IHVWYXIxICsgMSAmIDB4ZmYpIHsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgdVZhcjEgKyBwYXJhbV8zICsgLTEpID0gMDsKICB9CiAgKihjaGFyICopKHBhcmFtXzIgKyBwYXJhbV8xICsgLTEpID0gKGNoYXIpKHBhcmFtXzIgLSBwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// refr_area_part @ 0xc0ac5d6  (thumb)
+
+void refr_area_part(int param_1,int param_2,int param_3)
+
+{
+  uint uVar1;
+  
+  for (uVar1 = 1; uVar1 < (uint)(param_2 - param_3); uVar1 = uVar1 + 1 & 0xff) {
+    *(undefined1 *)(param_1 + uVar1 + param_3 + -1) = 0;
+  }
+  *(char *)(param_2 + param_1 + -1) = (char)(param_2 - param_3);
+  return;
+}
+
+

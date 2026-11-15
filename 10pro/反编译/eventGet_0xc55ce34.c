@@ -1,1 +1,10 @@
-Ly8gZXZlbnRHZXQgQCAweGM1NWNlMzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGV2ZW50R2V0KHZvaWQpCgp7CiAgZ2V0X2pwZWdfc2l6ZSgpOwogIHJldHVybjsKfQoKCg==
+// eventGet @ 0xc55ce34  (FUN_0c3a2658)
+
+void eventGet(void)
+
+{
+  get_jpeg_size();
+  return;
+}
+
+

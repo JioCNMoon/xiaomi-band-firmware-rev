@@ -1,1 +1,61 @@
-Ly8gd2lkZ2V0XzEyX2RyYXdfZGFpbHkgQCAweGMxOGNmZTAgICh0aHVtYikKCnZvaWQgd2lkZ2V0XzEyX2RyYXdfZGFpbHkoaW50IHBhcmFtXzEsc2hvcnQgcGFyYW1fMikKCnsKICBpbnQgKnBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCAqcGlWYXIzOwogIGludCAqcGlWYXI0OwogIGJvb2wgYlZhcjU7CiAgCiAgdVJhbTIwMGJlM2IwID0gKih1c2hvcnQgKikocGFyYW1fMSArIDEwKTsKICAqKHVzaG9ydCAqKShwYXJhbV8xICsgMTApID0gcGFyYW1fMiArIHVSYW0yMDBiZTNiMDsKICB1VmFyMiA9IGNyZWF0ZV93YXJuaW5nX3BhZ2UoKTsKICAqKGludCAqKShwYXJhbV8xICsgMHhjKSA9ICooaW50ICopKHBhcmFtXzEgKyAweGMpICsgMTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTApID0gdVZhcjI7CiAgZnVuY18weDBjMDZiMGU4KDcsMHgyYzY3MjU3MiwweDJjNjcxMGMyKTsKICBiaW5hcnlfc2VhcmNoX2RzdF9kYXRhX2luZGV4KHBhcmFtXzEsMSk7CiAgcGlWYXI0ID0gcGlSYW0yMDBiZTNjYzsKICBpZiAoKHVpbnQpKCooaW50ICopKHBhcmFtXzEgKyAweGMpICogLTB4MzMzMzMzMzMpIDwgMHgzMzMzMzMzNCkgewogICAgd2hpbGUgKHBpVmFyNCAhPSAoaW50ICopMHgyMDBiZTNkMCkgewogICAgICBpZiAoKHVuZGVmaW5lZDQgKilwaVZhcjRbNF0gIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICAgICAoKihjb2RlICopKioodW5kZWZpbmVkNCAqKilwaVZhcjRbNF0pKCk7CiAgICAgIH0KICAgICAgcGlWYXIxID0gKGludCAqKXBpVmFyNFsxXTsKICAgICAgcGlWYXIzID0gcGlWYXI0OwogICAgICBpZiAoKGludCAqKXBpVmFyNFsxXSA9PSAoaW50ICopMHgwKSB7CiAgICAgICAgZG8gewogICAgICAgICAgcGlWYXI0ID0gKGludCAqKXBpVmFyM1syXTsKICAgICAgICAgIGJWYXI1ID0gcGlWYXIzICE9IChpbnQgKikqcGlWYXI0OwogICAgICAgICAgcGlWYXIzID0gcGlWYXI0OwogICAgICAgIH0gd2hpbGUgKGJWYXI1KTsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBkbyB7CiAgICAgICAgICBwaVZhcjQgPSBwaVZhcjE7CiAgICAgICAgICBwaVZhcjEgPSAoaW50ICopKnBpVmFyNDsKICAgICAgICB9IHdoaWxlICgoaW50ICopKnBpVmFyNCAhPSAoaW50ICopMHgwKTsKICAgICAgfQogICAgfQogICAgYmluYXJ5X3NlYXJjaF9kc3RfZGF0YV9pbmRleChwYXJhbV8xLDApOwogIH0KICBpZiAoKHVpbnQpKih1c2hvcnQgKikocGFyYW1fMSArIDEwKSAlIDUgPT0gMCkgewogICAgZnVuY18weDBjMThkMGYwKHBhcmFtXzEpOwogIH0KICBpZiAoKHVpbnQpKih1c2hvcnQgKikocGFyYW1fMSArIDEwKSAlIDB4M2MgPT0gMCkgewogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY3MjU2OCwweDJjNjcxMGMyKTsKICAgIGJpbmFyeV9zZWFyY2hfZHN0X2RhdGFfaW5kZXgocGFyYW1fMSwyKTsKICB9CiAgaWYgKCh1aW50KSoodXNob3J0ICopKHBhcmFtXzEgKyAxMCkgJSAweDVhMCA9PSAwKSB7CiAgICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDEwKSA9IDA7CiAgICBsaXN0X2dldF9udW0ocGFyYW1fMSk7CiAgfQogIGlmICgoKHVpbnQpKih1c2hvcnQgKikocGFyYW1fMSArIDEwKSA8ICh1aW50KXVSYW0yMDBiZTNiMCkgJiYKICAgICAoMTAwMCA8IChpbnQpKCh1aW50KXVSYW0yMDBiZTNiMCAtICh1aW50KSoodXNob3J0ICopKHBhcmFtXzEgKyAxMCkpKSkgewogICAgbGlzdF9nZXRfbnVtKHBhcmFtXzEpOwogIH0KICByZXR1cm47Cn0KCgo=
+// widget_12_draw_daily @ 0xc18cfe0  (thumb)
+
+void widget_12_draw_daily(int param_1,short param_2)
+
+{
+  int *piVar1;
+  undefined4 uVar2;
+  int *piVar3;
+  int *piVar4;
+  bool bVar5;
+  
+  uRam200be3b0 = *(ushort *)(param_1 + 10);
+  *(ushort *)(param_1 + 10) = param_2 + uRam200be3b0;
+  uVar2 = create_warning_page();
+  *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 1;
+  *(undefined4 *)(param_1 + 0x10) = uVar2;
+  func_0x0c06b0e8(7,0x2c672572,0x2c6710c2);
+  binary_search_dst_data_index(param_1,1);
+  piVar4 = piRam200be3cc;
+  if ((uint)(*(int *)(param_1 + 0xc) * -0x33333333) < 0x33333334) {
+    while (piVar4 != (int *)0x200be3d0) {
+      if ((undefined4 *)piVar4[4] != (undefined4 *)0x0) {
+        (*(code *)**(undefined4 **)piVar4[4])();
+      }
+      piVar1 = (int *)piVar4[1];
+      piVar3 = piVar4;
+      if ((int *)piVar4[1] == (int *)0x0) {
+        do {
+          piVar4 = (int *)piVar3[2];
+          bVar5 = piVar3 != (int *)*piVar4;
+          piVar3 = piVar4;
+        } while (bVar5);
+      }
+      else {
+        do {
+          piVar4 = piVar1;
+          piVar1 = (int *)*piVar4;
+        } while ((int *)*piVar4 != (int *)0x0);
+      }
+    }
+    binary_search_dst_data_index(param_1,0);
+  }
+  if ((uint)*(ushort *)(param_1 + 10) % 5 == 0) {
+    func_0x0c18d0f0(param_1);
+  }
+  if ((uint)*(ushort *)(param_1 + 10) % 0x3c == 0) {
+    func_0x0c06b0e8(6,0x2c672568,0x2c6710c2);
+    binary_search_dst_data_index(param_1,2);
+  }
+  if ((uint)*(ushort *)(param_1 + 10) % 0x5a0 == 0) {
+    *(undefined2 *)(param_1 + 10) = 0;
+    list_get_num(param_1);
+  }
+  if (((uint)*(ushort *)(param_1 + 10) < (uint)uRam200be3b0) &&
+     (1000 < (int)((uint)uRam200be3b0 - (uint)*(ushort *)(param_1 + 10)))) {
+    list_get_num(param_1);
+  }
+  return;
+}
+
+

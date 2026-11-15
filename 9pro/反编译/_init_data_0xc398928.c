@@ -1,1 +1,10 @@
-Ly8gX2luaXRfZGF0YSBAIDB4YzM5ODkyOCAgKHRodW1iKQoKdm9pZCBfaW5pdF9kYXRhKGludCBwYXJhbV8xKQoKewogIG1pd2Vhcl9kZnhfZmlsZV9tYW5hZ2VyX3NldF9jYW5fcmVtb3ZlX2ZpbGUocGFyYW1fMSArIDQpOwogIHJldHVybjsKfQoKCg==
+// _init_data @ 0xc398928  (thumb)
+
+void _init_data(int param_1)
+
+{
+  miwear_dfx_file_manager_set_can_remove_file(param_1 + 4);
+  return;
+}
+
+

@@ -1,1 +1,38 @@
-Ly8gdHJhbnNsYXRpb25XaXRoQ29udGVudCBAIDB4YzljYzliZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHJhbnNsYXRpb25XaXRoQ29udGVudChpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIHVuZGVmaW5lZDEgYXVTdGFja180MTAgWzEwMjRdOwogIAogIGlmICgqKGludCAqKShwYXJhbV8xICsgMHg0MCkgPT0gMCkgewogICAgaVZhcjIgPSAqKGludCAqKShwYXJhbV8xICsgMHg0YykgKyAxOwogICAgaVZhcjMgPSBpVmFyMjsKICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHg1MCkgPD0gaVZhcjIpIHsKICAgICAgaVZhcjMgPSAwOwogICAgfQogICAgKihpbnQgKikocGFyYW1fMSArIDB4NGMpID0gaVZhcjM7CiAgICBpVmFyNCA9IDA7CiAgICBpZiAoaVZhcjIgPCAqKGludCAqKShwYXJhbV8xICsgMHg1MCkpIHsKICAgICAgaVZhcjQgPSBpVmFyMyA8PCAyOwogICAgfQogICAgZnVuY18weDBjYTAwYzA4KGF1U3RhY2tfNDEwLDAsMHg0MDApOwogICAgZnVuY18weDBjMTJhOGJjKGF1U3RhY2tfNDEwLDB4NDAwLDB4MmNiNDE3YzQsKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweDU0KSArIGlWYXI0KSk7CiAgICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjY2IyZjAwLDB4MmNiODk5MWMsMHgyY2RiZGZhMCxhdVN0YWNrXzQxMCk7CiAgICBjVmFyMSA9ICooY2hhciAqKSgqKGludCAqKShwYXJhbV8xICsgMHg2OCkgKyAweDFjKTsKICAgIGlmIChjVmFyMSA9PSAnXDAnKSB7CiAgICAgIGZ1bmNfMHgwY2EwMTMyOCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MzgpLGF1U3RhY2tfNDEwKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKGNWYXIxID09ICdceDAxJykgewogICAgICBmdW5jXzB4MGM5OGVlYjQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDM4KSxhdVN0YWNrXzQxMCk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// translationWithContent @ 0xc9cc9be  (FUN_0c3a2658)
+
+void translationWithContent(int param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined1 auStack_410 [1024];
+  
+  if (*(int *)(param_1 + 0x40) == 0) {
+    iVar2 = *(int *)(param_1 + 0x4c) + 1;
+    iVar3 = iVar2;
+    if (*(int *)(param_1 + 0x50) <= iVar2) {
+      iVar3 = 0;
+    }
+    *(int *)(param_1 + 0x4c) = iVar3;
+    iVar4 = 0;
+    if (iVar2 < *(int *)(param_1 + 0x50)) {
+      iVar4 = iVar3 << 2;
+    }
+    func_0x0ca00c08(auStack_410,0,0x400);
+    func_0x0c12a8bc(auStack_410,0x400,0x2cb417c4,*(undefined4 *)(*(int *)(param_1 + 0x54) + iVar4));
+    func_0x0c130d20(4,0x2ccb2f00,0x2cb8991c,0x2cdbdfa0,auStack_410);
+    cVar1 = *(char *)(*(int *)(param_1 + 0x68) + 0x1c);
+    if (cVar1 == '\0') {
+      func_0x0ca01328(*(undefined4 *)(param_1 + 0x38),auStack_410);
+      return;
+    }
+    if (cVar1 == '\x01') {
+      func_0x0c98eeb4(*(undefined4 *)(param_1 + 0x38),auStack_410);
+    }
+  }
+  return;
+}
+
+

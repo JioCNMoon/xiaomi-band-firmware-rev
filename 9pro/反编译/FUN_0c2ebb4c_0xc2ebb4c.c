@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMmViYjRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlYmI0Yyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIHVuZGVmaW5lZDQgdVZhcjU7CiAgdW5kZWZpbmVkMiBhdVN0YWNrXzI0OCBbNF07CiAgdW5kZWZpbmVkMSB1U3RhY2tfMjQwOwogIHVuZGVmaW5lZDEgdVN0YWNrXzIzZjsKICB1bmRlZmluZWQ0IGF1U3RhY2tfMTYwIFsyXTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTU4IFszMzJdOwogIAogIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzI0OCwwLDB4ZTgpOwogIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzE2MCwwLDB4MTUwKTsKICBmdW5jXzB4MGMwNjY3NDAoYXVTdGFja18xNjAsMHgxNTApOwogIGF1U3RhY2tfMTYwWzBdID0gMHhhNTQwODsKICBhdVN0YWNrXzI0OFswXSA9IDB4NDM7CiAgdVN0YWNrXzI0MCA9IDE7CiAgdVN0YWNrXzIzZiA9ICh1bmRlZmluZWQxKXBhcmFtXzE7CiAgZnVuY18weDBjNDM0OWYwKGF1U3RhY2tfMTU4LGF1U3RhY2tfMjQ4LDB4ZTgpOwogIHVWYXI0ID0gODsKICB1VmFyNSA9IDEwOwogIHVWYXIzID0gMHg1NDsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmVhZDQ3LDB4MmM2OGI0ZjMsMHgyYzZlYjlhNCxwYXJhbV8xLDB4NTQsOCwxMCk7CiAgaVZhcjEgPSBmdW5jXzB4MGM0NGY1M2UoYXVTdGFja18xNjApOwogIGlmIChpVmFyMSA8IDApIHsKICAgIHVWYXIyID0gMHgyYzZlYWQ4YTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDB4MmM2ZWFkYTQ7CiAgfQogIGZ1bmNfMHgwYzA2YjBlOCg2LHVWYXIyLDB4MmM2OGI0ZjMsMHgyYzZlYjlhNCxwYXJhbV8xLHVWYXIzLHVWYXI0LHVWYXI1KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2ebb4c  (thumb)
+
+void FUN_0c2ebb4c(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined2 auStack_248 [4];
+  undefined1 uStack_240;
+  undefined1 uStack_23f;
+  undefined4 auStack_160 [2];
+  undefined1 auStack_158 [332];
+  
+  func_0x0c4349c0(auStack_248,0,0xe8);
+  func_0x0c4349c0(auStack_160,0,0x150);
+  func_0x0c066740(auStack_160,0x150);
+  auStack_160[0] = 0xa5408;
+  auStack_248[0] = 0x43;
+  uStack_240 = 1;
+  uStack_23f = (undefined1)param_1;
+  func_0x0c4349f0(auStack_158,auStack_248,0xe8);
+  uVar4 = 8;
+  uVar5 = 10;
+  uVar3 = 0x54;
+  func_0x0c06b0e8(6,0x2c6ead47,0x2c68b4f3,0x2c6eb9a4,param_1,0x54,8,10);
+  iVar1 = func_0x0c44f53e(auStack_160);
+  if (iVar1 < 0) {
+    uVar2 = 0x2c6ead8a;
+  }
+  else {
+    uVar2 = 0x2c6eada4;
+  }
+  func_0x0c06b0e8(6,uVar2,0x2c68b4f3,0x2c6eb9a4,param_1,uVar3,uVar4,uVar5);
+  return;
+}
+
+

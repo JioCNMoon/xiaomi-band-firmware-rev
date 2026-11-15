@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMjFjY2JjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzIxY2NiYyh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzIyNGU1NCgpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBGVU5fMGMyMWNjMjAoMSk7CiAgfQogIHJldHVybiAxOwp9CgoK
+//  @ 0xc21ccbc  (thumb)
+
+undefined4 FUN_0c21ccbc(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c224e54();
+  if (iVar1 == 0) {
+    FUN_0c21cc20(1);
+  }
+  return 1;
+}
+
+

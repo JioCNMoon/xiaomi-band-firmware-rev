@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMzkwMjE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5MDIxOChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICBpbnQgaVZhcjY7CiAgCiAgaWYgKHBhcmFtXzMgPT0gMCkgewogICAgd2F0Y2hmYWNlX3JlZnJlc2hfYXN5bmNfcmVuZGVyKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyMjgpKTsKICAgIGlWYXIzID0gKihpbnQgKikocGFyYW1fMSArIDB4MjJjKTsKICAgIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDIyYyk7CiAgICBpVmFyNSA9ICooaW50ICopKGlWYXIzICsgMHgyMDApIC0gKihpbnQgKikoaVZhcjMgKyAweDFmYykgPj4gMjsKTEFCXzBjMzkwMjc2OgogICAgZnVuY18weDBjM2ZhNmI4KGlWYXIzLHVWYXIyLGlWYXI1KTsKICAgIGlWYXIzID0gKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDB4MjI4KSArIDB4MTY4KSkoKTsKICAgIGlmICgoaVZhcjMgIT0gMCkgfHwgKGlWYXIzID0gKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDB4MjI4KSArIDB4MTZjKSkoKSwgaVZhcjMgIT0gMCkpCiAgICB7CiAgICAgIGZ1bmNfMHgwYzNmMDAzYSgwLCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgyMmMpKTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBpVmFyNiA9ICooaW50ICopKHBhcmFtXzEgKyAweDIyYyk7CiAgICBpVmFyMyA9ICooaW50ICopKGlWYXI2ICsgMHgxZmMpOwogICAgaVZhcjQgPSAqKGludCAqKShpVmFyNiArIDB4MjAwKTsKICAgIGZvciAoaVZhcjUgPSAwOyBpVmFyNSAhPSBpVmFyNCAtIGlWYXIzID4+IDI7IGlWYXI1ID0gaVZhcjUgKyAxKSB7CiAgICAgIGlWYXIxID0gZnVuY18weDBjM2Y0MDdhKGlWYXI2LGlWYXI1KTsKICAgICAgaWYgKCooaW50ICopKHBhcmFtXzMgKyAweDIyYykgPT0gaVZhcjEpIHsKICAgICAgICB3YXRjaGZhY2VfcmVmcmVzaF9hc3luY19yZW5kZXIoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDIyOCkpOwogICAgICAgIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDIyYyk7CiAgICAgICAgaVZhcjMgPSAqKGludCAqKShwYXJhbV8xICsgMHgyMmMpOwogICAgICAgIGdvdG8gTEFCXzBjMzkwMjc2OwogICAgICB9CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc390218  (thumb)
+
+void FUN_0c390218(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  
+  if (param_3 == 0) {
+    watchface_refresh_async_render(*(undefined4 *)(param_1 + 0x228));
+    iVar3 = *(int *)(param_1 + 0x22c);
+    uVar2 = *(undefined4 *)(param_2 + 0x22c);
+    iVar5 = *(int *)(iVar3 + 0x200) - *(int *)(iVar3 + 0x1fc) >> 2;
+LAB_0c390276:
+    func_0x0c3fa6b8(iVar3,uVar2,iVar5);
+    iVar3 = (**(code **)(**(int **)(param_1 + 0x228) + 0x168))();
+    if ((iVar3 != 0) || (iVar3 = (**(code **)(**(int **)(param_1 + 0x228) + 0x16c))(), iVar3 != 0))
+    {
+      func_0x0c3f003a(0,*(undefined4 *)(param_2 + 0x22c));
+    }
+  }
+  else {
+    iVar6 = *(int *)(param_1 + 0x22c);
+    iVar3 = *(int *)(iVar6 + 0x1fc);
+    iVar4 = *(int *)(iVar6 + 0x200);
+    for (iVar5 = 0; iVar5 != iVar4 - iVar3 >> 2; iVar5 = iVar5 + 1) {
+      iVar1 = func_0x0c3f407a(iVar6,iVar5);
+      if (*(int *)(param_3 + 0x22c) == iVar1) {
+        watchface_refresh_async_render(*(undefined4 *)(param_1 + 0x228));
+        uVar2 = *(undefined4 *)(param_2 + 0x22c);
+        iVar3 = *(int *)(param_1 + 0x22c);
+        goto LAB_0c390276;
+      }
+    }
+  }
+  return;
+}
+
+

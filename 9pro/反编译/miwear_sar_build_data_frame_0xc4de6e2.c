@@ -1,1 +1,9 @@
-Ly8gbWl3ZWFyX3Nhcl9idWlsZF9kYXRhX2ZyYW1lIEAgMHhjNGRlNmUyICAodGh1bWIpCgp1aW50IG1pd2Vhcl9zYXJfYnVpbGRfZGF0YV9mcmFtZShpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgcmV0dXJuIDEgPDwgKHBhcmFtXzIgJiAweDFmKSAmICoodWludCAqKSgoKGludClwYXJhbV8yID4+IDUpICogNCArIHBhcmFtXzEpOwp9CgoK
+// miwear_sar_build_data_frame @ 0xc4de6e2  (thumb)
+
+uint miwear_sar_build_data_frame(int param_1,uint param_2)
+
+{
+  return 1 << (param_2 & 0x1f) & *(uint *)(((int)param_2 >> 5) * 4 + param_1);
+}
+
+

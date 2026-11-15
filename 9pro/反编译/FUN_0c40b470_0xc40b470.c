@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjNDBiNDcwICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwYjQ3MChmbG9hdCAqcGFyYW1fMSxmbG9hdCAqcGFyYW1fMixmbG9hdCAqcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICBmbG9hdCAqcGZWYXIyOwogIHVpbnQgdVZhcjM7CiAgZmxvYXQgKnBmVmFyNDsKICBmbG9hdCBmVmFyNTsKICBmbG9hdCBmVmFyNjsKICBmbG9hdCBmVmFyNzsKICBmbG9hdCBmVmFyODsKICAKICBmVmFyNSA9IChmbG9hdClGVU5fMGM0MGIxNDgocGFyYW1fMSxwYXJhbV80ICYgMHhmZmZmKTsKICBmVmFyNSA9IGZWYXI1IC8gKGZsb2F0KShsb25nbG9uZykoaW50KXBhcmFtXzQ7CiAgZlZhcjcgPSAwLjA7CiAgdVZhcjEgPSAocGFyYW1fNCAmIDB4ZmZmZikgPj4gMjsKICBwZlZhcjIgPSBwYXJhbV8xOwogIGZvciAodVZhcjMgPSB1VmFyMTsgdVZhcjMgIT0gMDsgdVZhcjMgPSB1VmFyMyAtIDEgJiAweGZmZmYpIHsKICAgIGZWYXI3ID0gZlZhcjcgKyAoKnBmVmFyMiAtIGZWYXI1KSAqICgqcGZWYXIyIC0gZlZhcjUpICsKICAgICAgICAgICAgKHBmVmFyMlsxXSAtIGZWYXI1KSAqIChwZlZhcjJbMV0gLSBmVmFyNSkgKyAocGZWYXIyWzJdIC0gZlZhcjUpICogKHBmVmFyMlsyXSAtIGZWYXI1KSArCiAgICAgICAgICAgIChwZlZhcjJbM10gLSBmVmFyNSkgKiAocGZWYXIyWzNdIC0gZlZhcjUpOwogICAgcGZWYXIyID0gcGZWYXIyICsgNDsKICB9CiAgcGZWYXIyID0gcGFyYW1fMSArIHVWYXIxICogNDsKICBwZlZhcjQgPSBwZlZhcjIgKyAocGFyYW1fNCAmIDMpOwogIGZvciAoOyBwZlZhcjIgIT0gcGZWYXI0OyBwZlZhcjIgPSBwZlZhcjIgKyAxKSB7CiAgICBmVmFyNyA9IGZWYXI3ICsgKCpwZlZhcjIgLSBmVmFyNSkgKiAoKnBmVmFyMiAtIGZWYXI1KTsKICB9CiAgZlZhcjcgPSAoZmxvYXQpZnVuY18weDBjNDg3ZWIwKGZWYXI3IC8gKGZsb2F0KShsb25nbG9uZykoaW50KXBhcmFtXzQgKyAxZS0wNSk7CiAgcGZWYXIyID0gcGFyYW1fMSArIHBhcmFtXzQ7CiAgZG8gewogICAgZlZhcjYgPSAqcGFyYW1fMjsKICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgMTsKICAgIGZWYXI4ID0gKnBhcmFtXzM7CiAgICBwYXJhbV8zID0gcGFyYW1fMyArIDE7CiAgICAqcGFyYW1fMSA9IGZWYXI4ICsgKCgqcGFyYW1fMSAtIGZWYXI1KSAvIGZWYXI3KSAqIGZWYXI2OwogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogIH0gd2hpbGUgKHBhcmFtXzEgIT0gcGZWYXIyKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc40b470  (thumb)
+
+void FUN_0c40b470(float *param_1,float *param_2,float *param_3,uint param_4)
+
+{
+  uint uVar1;
+  float *pfVar2;
+  uint uVar3;
+  float *pfVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  
+  fVar5 = (float)FUN_0c40b148(param_1,param_4 & 0xffff);
+  fVar5 = fVar5 / (float)(longlong)(int)param_4;
+  fVar7 = 0.0;
+  uVar1 = (param_4 & 0xffff) >> 2;
+  pfVar2 = param_1;
+  for (uVar3 = uVar1; uVar3 != 0; uVar3 = uVar3 - 1 & 0xffff) {
+    fVar7 = fVar7 + (*pfVar2 - fVar5) * (*pfVar2 - fVar5) +
+            (pfVar2[1] - fVar5) * (pfVar2[1] - fVar5) + (pfVar2[2] - fVar5) * (pfVar2[2] - fVar5) +
+            (pfVar2[3] - fVar5) * (pfVar2[3] - fVar5);
+    pfVar2 = pfVar2 + 4;
+  }
+  pfVar2 = param_1 + uVar1 * 4;
+  pfVar4 = pfVar2 + (param_4 & 3);
+  for (; pfVar2 != pfVar4; pfVar2 = pfVar2 + 1) {
+    fVar7 = fVar7 + (*pfVar2 - fVar5) * (*pfVar2 - fVar5);
+  }
+  fVar7 = (float)func_0x0c487eb0(fVar7 / (float)(longlong)(int)param_4 + 1e-05);
+  pfVar2 = param_1 + param_4;
+  do {
+    fVar6 = *param_2;
+    param_2 = param_2 + 1;
+    fVar8 = *param_3;
+    param_3 = param_3 + 1;
+    *param_1 = fVar8 + ((*param_1 - fVar5) / fVar7) * fVar6;
+    param_1 = param_1 + 1;
+  } while (param_1 != pfVar2);
+  return;
+}
+
+

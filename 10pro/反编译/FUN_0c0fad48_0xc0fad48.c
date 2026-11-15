@@ -1,1 +1,42 @@
-Ly8gRlVOXzBjMGZhZDQ4IEAgMHhjMGZhZDQ4ICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzBmYWQ0OCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjQ7CiAgCiAgaWYgKChwYXJhbV8xICE9ICh1bmRlZmluZWQ0ICopMHgwKSAmJiAodW5hZmZfcjQgPSBwYXJhbV8xLCAoY2hhciAqKSpwYXJhbV8xICE9IChjaGFyICopMHgwKSkgewogICAgaWYgKCooY2hhciAqKSpwYXJhbV8xICE9ICcvJykgewogICAgICBpVmFyMSA9IGZ1bmNfMHgwYzE0MjViNCgweDJjYjRhYzk0KTsKICAgICAgaVZhcjIgPSAweDJjYjQ3YWE4OwogICAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICAgIGlWYXIyID0gaVZhcjE7CiAgICAgIH0KICAgICAgaVZhcjIgPSBmdW5jXzB4MGMxMmE4NzQocGFyYW1fMSArIDUsMHgyY2I1YzY0NCxpVmFyMiwqcGFyYW1fMSk7CiAgICAgIGlmIChpVmFyMiA8IDApIHsKICAgICAgICByZXR1cm4gLTB4YzsKICAgICAgfQogICAgICAqcGFyYW1fMSA9IHBhcmFtXzFbNV07CiAgICB9CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzBmYWFjNChwYXJhbV8xKTsKICAgIGlmICgtMSA8IGlWYXIyKSB7CiAgICAgIGlWYXIxID0gcGFyYW1fMVsxXTsKICAgICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgICBmdW5jXzB4MGMxMjQxODAoMHgyY2IyNTlkOCwweDFmOCk7CiAgICAgICAgcmV0dXJuIC0weGM7CiAgICAgIH0KICAgICAgaWYgKCgqKGNoYXIgKikocGFyYW1fMSArIDYpID09ICdcMCcpICYmICgoKih1c2hvcnQgKikoaVZhcjEgKyAweGUpICYgMHhmKSA9PSA4KSkKICAgICAgZ290byBMQUJfMGMwZmFkYTg7CiAgICB9CiAgICByZXR1cm4gaVZhcjI7CiAgfQogIGlWYXIxID0gMDsKICBmdW5jXzB4MGMxMjQxODAoMHgyY2IyNTlkOCwweDFkZSwwKTsKTEFCXzBjMGZhZGE4OgogIGlWYXIyID0gZnVuY18weDBjMGZhY2NjKGlWYXIxLHVuYWZmX3I0KTsKICByZXR1cm4gaVZhcjI7Cn0KCgo=
+// FUN_0c0fad48 @ 0xc0fad48  (FUN_0c3a2658)
+
+int FUN_0c0fad48(undefined4 *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 *unaff_r4;
+  
+  if ((param_1 != (undefined4 *)0x0) && (unaff_r4 = param_1, (char *)*param_1 != (char *)0x0)) {
+    if (*(char *)*param_1 != '/') {
+      iVar1 = func_0x0c1425b4(0x2cb4ac94);
+      iVar2 = 0x2cb47aa8;
+      if (iVar1 != 0) {
+        iVar2 = iVar1;
+      }
+      iVar2 = func_0x0c12a874(param_1 + 5,0x2cb5c644,iVar2,*param_1);
+      if (iVar2 < 0) {
+        return -0xc;
+      }
+      *param_1 = param_1[5];
+    }
+    iVar2 = func_0x0c0faac4(param_1);
+    if (-1 < iVar2) {
+      iVar1 = param_1[1];
+      if (iVar1 == 0) {
+        func_0x0c124180(0x2cb259d8,0x1f8);
+        return -0xc;
+      }
+      if ((*(char *)(param_1 + 6) == '\0') && ((*(ushort *)(iVar1 + 0xe) & 0xf) == 8))
+      goto LAB_0c0fada8;
+    }
+    return iVar2;
+  }
+  iVar1 = 0;
+  func_0x0c124180(0x2cb259d8,0x1de,0);
+LAB_0c0fada8:
+  iVar2 = func_0x0c0faccc(iVar1,unaff_r4);
+  return iVar2;
+}
+
+

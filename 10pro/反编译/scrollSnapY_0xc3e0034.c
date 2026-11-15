@@ -1,1 +1,16 @@
-Ly8gc2Nyb2xsU25hcFkgQCAweGMzZTAwMzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNjcm9sbFNuYXBZKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjNmU1NWEwKCk7CiAgaWYgKGlWYXIxICE9IDIpIHsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I3ZjlmYywweDJjYjdmOWJjKTsKICByZXR1cm47Cn0KCgo=
+// scrollSnapY @ 0xc3e0034  (FUN_0c3a2658)
+
+void scrollSnapY(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c6e55a0();
+  if (iVar1 != 2) {
+    return;
+  }
+  func_0x0c130d20(6,0x2cb7f9fc,0x2cb7f9bc);
+  return;
+}
+
+

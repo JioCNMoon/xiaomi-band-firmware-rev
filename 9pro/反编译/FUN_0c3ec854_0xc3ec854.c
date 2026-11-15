@@ -1,1 +1,30 @@
-Ly8gIEAgMHhjM2VjODU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNlYzg1NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjE7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMV8wMDsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxXzAxOwogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjFfMDI7CiAgc2hvcnQgc1N0YWNrXzE4OwogIHNob3J0IHNTdGFja18xNjsKICBzaG9ydCBzU3RhY2tfMTQ7CiAgc2hvcnQgc1N0YWNrXzEyOwogIAogIGlWYXIxID0gRlVOXzBjM2U3NzIwKHBhcmFtXzEsMSk7CiAgZnVuY18weDBjMWJhNTgwKCZzU3RhY2tfMTgsaVZhcjEgKyAweDE0KTsKICBmdW5jXzB4MGMxMDkxMjAocGFyYW1fMSwwKTsKICBmdW5jXzB4MGMxMDc1NDAocGFyYW1fMSxleHRyYW91dF9yMSwoaW50KXNTdGFja18xOCwoaW50KXNTdGFja18xOCA+PiAweDFmKTsKICBmdW5jXzB4MGMxMDk3YmUocGFyYW1fMSwweGZmZmZmZmZlLDB4MmM3NTk5ZDApOwogIGZ1bmNfMHgwYzEwNzU0MChwYXJhbV8xLGV4dHJhb3V0X3IxXzAwLChpbnQpc1N0YWNrXzE0LChpbnQpc1N0YWNrXzE0ID4+IDB4MWYpOwogIGZ1bmNfMHgwYzEwOTdiZShwYXJhbV8xLDB4ZmZmZmZmZmUsMHgyYzc1OTlkMyk7CiAgZnVuY18weDBjMTA3NTQwKHBhcmFtXzEsZXh0cmFvdXRfcjFfMDEsKGludClzU3RhY2tfMTYsKGludClzU3RhY2tfMTYgPj4gMHgxZik7CiAgZnVuY18weDBjMTA5N2JlKHBhcmFtXzEsMHhmZmZmZmZmZSwweDJjNzU5OWQ2KTsKICBmdW5jXzB4MGMxMDc1NDAocGFyYW1fMSxleHRyYW91dF9yMV8wMiwoaW50KXNTdGFja18xMiwoaW50KXNTdGFja18xMiA+PiAweDFmKTsKICBmdW5jXzB4MGMxMDk3YmUocGFyYW1fMSwweGZmZmZmZmZlLDB4MmM2Y2M0ZTgpOwogIHJldHVybiAxOwp9CgoK
+//  @ 0xc3ec854  (thumb)
+
+undefined4 FUN_0c3ec854(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 extraout_r1;
+  undefined4 extraout_r1_00;
+  undefined4 extraout_r1_01;
+  undefined4 extraout_r1_02;
+  short sStack_18;
+  short sStack_16;
+  short sStack_14;
+  short sStack_12;
+  
+  iVar1 = FUN_0c3e7720(param_1,1);
+  func_0x0c1ba580(&sStack_18,iVar1 + 0x14);
+  func_0x0c109120(param_1,0);
+  func_0x0c107540(param_1,extraout_r1,(int)sStack_18,(int)sStack_18 >> 0x1f);
+  func_0x0c1097be(param_1,0xfffffffe,0x2c7599d0);
+  func_0x0c107540(param_1,extraout_r1_00,(int)sStack_14,(int)sStack_14 >> 0x1f);
+  func_0x0c1097be(param_1,0xfffffffe,0x2c7599d3);
+  func_0x0c107540(param_1,extraout_r1_01,(int)sStack_16,(int)sStack_16 >> 0x1f);
+  func_0x0c1097be(param_1,0xfffffffe,0x2c7599d6);
+  func_0x0c107540(param_1,extraout_r1_02,(int)sStack_12,(int)sStack_12 >> 0x1f);
+  func_0x0c1097be(param_1,0xfffffffe,0x2c6cc4e8);
+  return 1;
+}
+
+

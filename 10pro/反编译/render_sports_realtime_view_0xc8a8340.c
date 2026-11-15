@@ -1,1 +1,15 @@
-Ly8gcmVuZGVyX3Nwb3J0c19yZWFsdGltZV92aWV3IEAgMHhjOGE4MzQwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZW5kZXJfc3BvcnRzX3JlYWx0aW1lX3ZpZXcodm9pZCkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgCiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGM2ODk2NjQoOCk7CiAgaWYgKHB1VmFyMSAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgKnB1VmFyMSA9IDB4MmNkYjJmMTA7CiAgfQogIHJldHVybjsKfQoKCg==
+// render_sports_realtime_view @ 0xc8a8340  (FUN_0c3a2658)
+
+void render_sports_realtime_view(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c689664(8);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = 0x2cdb2f10;
+  }
+  return;
+}
+
+

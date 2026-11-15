@@ -1,1 +1,29 @@
-Ly8gIEAgMHhjNGM2ZTk4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0YzZlYTA6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRjNmVhNCkgKi8KCnZvaWQgRlVOXzBjNGM2ZTk4KGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdW5hZmZfcjc7CiAgdW5kZWZpbmVkNCBpbl9scjsKICAKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDQpID09IDApIHsKICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgOCkgIT0gMCkgewogICAgICBmdW5jXzB4MGMwZTBhYTAoKTsKICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSA9IDA7CiAgICB9CiAgfQogIGVsc2UgewogICAgaW5fbHIgPSAweGM0YzZlYTU7CiAgICBwYXJhbV8xID0gKihpbnQgKikocGFyYW1fMSArIDQpOwogICAgcmVnaXN0ZXIweDAwMDAwMDU0ID0gKEJBRFNQQUNFQkFTRSAqKSZzdGFjazB4ZmZmZmZmZjg7CiAgfQogICoodW5kZWZpbmVkNCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIC00KSA9IGluX2xyOwogICoodW5kZWZpbmVkNCAqKSgoaW50KXJlZ2lzdGVyMHgwMDAwMDA1NCArIC04KSA9IHVuYWZmX3I3OwogIGZ1bmNfMHgwYzA3MDc5MChwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4c6e98  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4c6ea0: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4c6ea4) */
+
+void FUN_0c4c6e98(int param_1)
+
+{
+  undefined4 unaff_r7;
+  undefined4 in_lr;
+  
+  if (*(int *)(param_1 + 4) == 0) {
+    if (*(int *)(param_1 + 8) != 0) {
+      func_0x0c0e0aa0();
+      *(undefined4 *)(param_1 + 8) = 0;
+    }
+  }
+  else {
+    in_lr = 0xc4c6ea5;
+    param_1 = *(int *)(param_1 + 4);
+    register0x00000054 = (BADSPACEBASE *)&stack0xfffffff8;
+  }
+  *(undefined4 *)((int)register0x00000054 + -4) = in_lr;
+  *(undefined4 *)((int)register0x00000054 + -8) = unaff_r7;
+  func_0x0c070790(param_1);
+  return;
+}
+
+

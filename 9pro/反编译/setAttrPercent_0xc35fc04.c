@@ -1,1 +1,9 @@
-Ly8gc2V0QXR0clBlcmNlbnQgQCAweGMzNWZjMDQgICh0aHVtYikKCnZvaWQgc2V0QXR0clBlcmNlbnQodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// setAttrPercent @ 0xc35fc04  (thumb)
+
+void setAttrPercent(void)
+
+{
+  return;
+}
+
+

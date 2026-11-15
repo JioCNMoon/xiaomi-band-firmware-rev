@@ -1,1 +1,10 @@
-Ly8gZGJfY3JlYXRpb25fZGF0ZSBAIDB4YzA0ODRlYSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGJfY3JlYXRpb25fZGF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDQ3NzkwKHBhcmFtXzEsMHgzOCk7CiAgcmV0dXJuOwp9CgoK
+// db_creation_date @ 0xc0484ea  (FUN_0c3a2658)
+
+void db_creation_date(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x38);
+  return;
+}
+
+

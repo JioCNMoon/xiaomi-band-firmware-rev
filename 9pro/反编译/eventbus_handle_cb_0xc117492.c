@@ -1,1 +1,15 @@
-Ly8gZXZlbnRidXNfaGFuZGxlX2NiIEAgMHhjMTE3NDkyICAodGh1bWIpCgppbnQgZXZlbnRidXNfaGFuZGxlX2NiKHVpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgZG8gewogICAgaWYgKCooYnl0ZSAqKShwYXJhbV8zICogOCArIDB4MmM2NTAxOWMpID09IHBhcmFtXzEpIHsKICAgICAgcmV0dXJuIHBhcmFtXzMgKiA4ICsgMHgyYzY1MDE5YzsKICAgIH0KICAgIHBhcmFtXzMgPSBwYXJhbV8zICsgMTsKICB9IHdoaWxlIChwYXJhbV8zICE9IDB4MTMpOwogIHJldHVybiAwOwp9CgoK
+// eventbus_handle_cb @ 0xc117492  (thumb)
+
+int eventbus_handle_cb(uint param_1,undefined4 param_2,int param_3)
+
+{
+  do {
+    if (*(byte *)(param_3 * 8 + 0x2c65019c) == param_1) {
+      return param_3 * 8 + 0x2c65019c;
+    }
+    param_3 = param_3 + 1;
+  } while (param_3 != 0x13);
+  return 0;
+}
+
+

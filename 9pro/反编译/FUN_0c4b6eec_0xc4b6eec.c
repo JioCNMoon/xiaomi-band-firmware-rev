@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjNGI2ZWVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiNmVlYyhzaG9ydCAqcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkMiAqcGFyYW1fMykKCnsKICBzaG9ydCBzVmFyMTsKICB1aW50IHVWYXIyOwogIHNob3J0IHNWYXIzOwogIAogIHNWYXIzID0gKnBhcmFtXzE7CiAgKnBhcmFtXzMgPSAwOwogIGZvciAodVZhcjIgPSAxOyB1VmFyMiA8IHBhcmFtXzI7IHVWYXIyID0gdVZhcjIgKyAxICYgMHhmZmZmKSB7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDE7CiAgICBzVmFyMSA9ICpwYXJhbV8xOwogICAgaWYgKHNWYXIxIDwgc1ZhcjMpIHsKICAgICAgKnBhcmFtXzMgPSAoc2hvcnQpdVZhcjI7CiAgICB9CiAgICBpZiAoc1ZhcjEgPCBzVmFyMykgewogICAgICBzVmFyMyA9IHNWYXIxOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4b6eec  (thumb)
+
+void FUN_0c4b6eec(short *param_1,uint param_2,undefined2 *param_3)
+
+{
+  short sVar1;
+  uint uVar2;
+  short sVar3;
+  
+  sVar3 = *param_1;
+  *param_3 = 0;
+  for (uVar2 = 1; uVar2 < param_2; uVar2 = uVar2 + 1 & 0xffff) {
+    param_1 = param_1 + 1;
+    sVar1 = *param_1;
+    if (sVar1 < sVar3) {
+      *param_3 = (short)uVar2;
+    }
+    if (sVar1 < sVar3) {
+      sVar3 = sVar1;
+    }
+  }
+  return;
+}
+
+

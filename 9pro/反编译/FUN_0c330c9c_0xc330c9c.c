@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzMwYzljICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzMGM5YyhieXRlIHBhcmFtXzEsYnl0ZSBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogICooYnl0ZSAqKShwYXJhbV80ICsgNSkgPSBwYXJhbV8yIF4gcGFyYW1fMTsKICAqKGJ5dGUgKikocGFyYW1fNCArIDYpID0gKihieXRlICopKHBhcmFtXzMgKyA2KSBeICooYnl0ZSAqKShwYXJhbV80ICsgNik7CiAgKihieXRlICopKHBhcmFtXzQgKyA3KSA9ICooYnl0ZSAqKShwYXJhbV8zICsgNykgXiAqKGJ5dGUgKikocGFyYW1fNCArIDcpOwogICooYnl0ZSAqKShwYXJhbV80ICsgOCkgPSAqKGJ5dGUgKikocGFyYW1fMyArIDgpIF4gKihieXRlICopKHBhcmFtXzQgKyA4KTsKICAqKGJ5dGUgKikocGFyYW1fNCArIDkpID0gKihieXRlICopKHBhcmFtXzMgKyA5KSBeICooYnl0ZSAqKShwYXJhbV80ICsgOSk7CiAgKihieXRlICopKHBhcmFtXzQgKyAxMCkgPSAqKGJ5dGUgKikocGFyYW1fMyArIDEwKSBeICooYnl0ZSAqKShwYXJhbV80ICsgMTApOwogICooYnl0ZSAqKShwYXJhbV80ICsgMHhiKSA9ICooYnl0ZSAqKShwYXJhbV8zICsgMHhiKSBeICooYnl0ZSAqKShwYXJhbV80ICsgMHhiKTsKICAqKGJ5dGUgKikocGFyYW1fNCArIDB4YykgPSAqKGJ5dGUgKikocGFyYW1fMyArIDB4YykgXiAqKGJ5dGUgKikocGFyYW1fNCArIDB4Yyk7CiAgKihieXRlICopKHBhcmFtXzQgKyAweGQpID0gKihieXRlICopKHBhcmFtXzMgKyAweGQpIF4gKihieXRlICopKHBhcmFtXzQgKyAweGQpOwogICooYnl0ZSAqKShwYXJhbV80ICsgMHhlKSA9ICooYnl0ZSAqKShwYXJhbV8zICsgMHhlKSBeICooYnl0ZSAqKShwYXJhbV80ICsgMHhlKTsKICAqKGJ5dGUgKikocGFyYW1fNCArIDB4ZikgPSAqKGJ5dGUgKikocGFyYW1fMyArIDB4ZikgXiAqKGJ5dGUgKikocGFyYW1fNCArIDB4Zik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc330c9c  (thumb)
+
+void FUN_0c330c9c(byte param_1,byte param_2,int param_3,int param_4)
+
+{
+  *(byte *)(param_4 + 5) = param_2 ^ param_1;
+  *(byte *)(param_4 + 6) = *(byte *)(param_3 + 6) ^ *(byte *)(param_4 + 6);
+  *(byte *)(param_4 + 7) = *(byte *)(param_3 + 7) ^ *(byte *)(param_4 + 7);
+  *(byte *)(param_4 + 8) = *(byte *)(param_3 + 8) ^ *(byte *)(param_4 + 8);
+  *(byte *)(param_4 + 9) = *(byte *)(param_3 + 9) ^ *(byte *)(param_4 + 9);
+  *(byte *)(param_4 + 10) = *(byte *)(param_3 + 10) ^ *(byte *)(param_4 + 10);
+  *(byte *)(param_4 + 0xb) = *(byte *)(param_3 + 0xb) ^ *(byte *)(param_4 + 0xb);
+  *(byte *)(param_4 + 0xc) = *(byte *)(param_3 + 0xc) ^ *(byte *)(param_4 + 0xc);
+  *(byte *)(param_4 + 0xd) = *(byte *)(param_3 + 0xd) ^ *(byte *)(param_4 + 0xd);
+  *(byte *)(param_4 + 0xe) = *(byte *)(param_3 + 0xe) ^ *(byte *)(param_4 + 0xe);
+  *(byte *)(param_4 + 0xf) = *(byte *)(param_3 + 0xf) ^ *(byte *)(param_4 + 0xf);
+  return;
+}
+
+

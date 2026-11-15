@@ -1,1 +1,17 @@
-Ly8gc3BhY2VBcm91bmQgQCAweGM4YzUyZTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNwYWNlQXJvdW5kKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIGludCBpU3RhY2tfMTA7CiAgCiAgdVN0YWNrXzE4ID0gMHgyMDsKICB1U3RhY2tfMTQgPSAwOwogIGlTdGFja18xMCA9IHBhcmFtXzEgKyAweGM7CiAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyA4KSkoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSwmdVN0YWNrXzE4KTsKICByZXR1cm4gMDsKfQoKCg==
+// spaceAround @ 0xc8c52e0  (FUN_0c3a2658)
+
+undefined4 spaceAround(int param_1)
+
+{
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  int iStack_10;
+  
+  uStack_18 = 0x20;
+  uStack_14 = 0;
+  iStack_10 = param_1 + 0xc;
+  (**(code **)(param_1 + 8))(*(undefined4 *)(param_1 + 4),&uStack_18);
+  return 0;
+}
+
+

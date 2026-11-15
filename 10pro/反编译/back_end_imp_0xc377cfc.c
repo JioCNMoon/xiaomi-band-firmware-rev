@@ -1,1 +1,34 @@
-Ly8gYmFja19lbmRfaW1wIEAgMHhjMzc3Y2ZjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBiYWNrX2VuZF9pbXAoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIHVuZGVmaW5lZDEgYXVTdGFja18xYmMgWzY0XTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTdjIFszNjhdOwogIAogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrXzFiYywwLDB4NDApOwogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrXzE3YywwLDB4MTZjKTsKICBmdW5jXzB4MGM1ZmMyMWMoYXVTdGFja18xYmMsMHg0MCk7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I3MzBhMCwweDJjYjczMDRjLGF1U3RhY2tfMWJjKTsKICBpVmFyMSA9IGZ1bmNfMHgwYzVmYzI5MChhdVN0YWNrXzFiYyxhdVN0YWNrXzE3YywxKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjNGM4OTgwKGF1U3RhY2tfMTdjLDAsMHgxNmMpOwogIH0KICBpVmFyMSA9IGZ1bmNfMHgwYzM2NzIzYyhwYXJhbV8xICsgMHgyMCxhdVN0YWNrXzFiYywweDQwNiwweDFiNik7CiAgaWYgKGlWYXIxIDwgMCkgewogICAgcHVWYXIzID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGMxMjQ1YmMoKTsKICAgIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNzJkY2MsMHgyY2I3MzA0YywqcHVWYXIzKTsKICAgIHVWYXIyID0gMHhmZmZmZmZmZjsKICB9CiAgZWxzZSB7CiAgICB2b2xfZmFsbF9oeXMocGFyYW1fMSk7CiAgICBmdW5jXzB4MGM0YzhkYjAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDQ0KSxhdVN0YWNrXzE3YywweDE2Yyk7CiAgICB1VmFyMiA9IDA7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// back_end_imp @ 0xc377cfc  (FUN_0c3a2658)
+
+undefined4 back_end_imp(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 *puVar3;
+  undefined1 auStack_1bc [64];
+  undefined1 auStack_17c [368];
+  
+  func_0x0c4c8980(auStack_1bc,0,0x40);
+  func_0x0c4c8980(auStack_17c,0,0x16c);
+  func_0x0c5fc21c(auStack_1bc,0x40);
+  func_0x0c130d20(6,0x2cb730a0,0x2cb7304c,auStack_1bc);
+  iVar1 = func_0x0c5fc290(auStack_1bc,auStack_17c,1);
+  if (iVar1 != 0) {
+    func_0x0c4c8980(auStack_17c,0,0x16c);
+  }
+  iVar1 = func_0x0c36723c(param_1 + 0x20,auStack_1bc,0x406,0x1b6);
+  if (iVar1 < 0) {
+    puVar3 = (undefined4 *)func_0x0c1245bc();
+    func_0x0c130d20(3,0x2cb72dcc,0x2cb7304c,*puVar3);
+    uVar2 = 0xffffffff;
+  }
+  else {
+    vol_fall_hys(param_1);
+    func_0x0c4c8db0(*(undefined4 *)(param_1 + 0x44),auStack_17c,0x16c);
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

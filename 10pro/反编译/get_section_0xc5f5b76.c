@@ -1,1 +1,12 @@
-Ly8gZ2V0X3NlY3Rpb24gQCAweGM1ZjViNzYgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGdldF9zZWN0aW9uKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCBpbl9yMzsKICAKICBmdW5jXzB4MGMxNGE1OWMoaW5fcjMsMHgyMDEyNGViOCwmVU5LXzBjNmI1YmExKTsKICByZXR1cm4gMDsKfQoKCg==
+// get_section @ 0xc5f5b76  (FUN_0c3a2658)
+
+undefined4 get_section(void)
+
+{
+  undefined4 in_r3;
+  
+  func_0x0c14a59c(in_r3,0x20124eb8,&UNK_0c6b5ba1);
+  return 0;
+}
+
+

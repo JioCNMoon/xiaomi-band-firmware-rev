@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjMzhmMWM0ICAodGh1bWIpCgppbnQgRlVOXzBjMzhmMWM0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDEgKnB1VmFyMjsKICBpbnQgaVZhcjM7CiAgYnl0ZSBiU3RhY2tfMjQ7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzIzIFszXTsKICB1aW50IHVTdGFja18yMDsKICB1bmRlZmluZWQxICpwdVN0YWNrXzFjOwogIAogIHVWYXIxID0gZnVuY18weDBjNDM0ODg4KHBhcmFtXzIpOwogIGZ1bmNfMHgwYzA3ODFhOCgmYlN0YWNrXzI0LHBhcmFtXzIsdVZhcjEpOwogIGlmICgtMSA8IChpbnQpKCh1aW50KWJTdGFja18yNCA8PCAweDFmKSkgewogICAgdVN0YWNrXzIwID0gKHVpbnQpKGJTdGFja18yNCA+PiAxKTsKICAgIHB1U3RhY2tfMWMgPSBhdVN0YWNrXzIzOwogIH0KICBwdVZhcjIgPSAodW5kZWZpbmVkMSAqKWZ1bmNfMHgwYzA3NmZiNihwdVN0YWNrXzFjLHB1U3RhY2tfMWMgKyB1U3RhY2tfMjAsMHgyYzYyNGZkYik7CiAgaWYgKChwdVN0YWNrXzFjICsgdVN0YWNrXzIwID09IHB1VmFyMikgfHwgKChpbnQpcHVWYXIyIC0gKGludClwdVN0YWNrXzFjID09IC0xKSkgewogICAgdVZhcjEgPSBmdW5jXzB4MGMwNjViMTYocGFyYW1fMik7CiAgICBpVmFyMyA9IEZVTl8wYzM4ZTVkMChwYXJhbV8xLHVWYXIxKTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMyA9IGZ1bmNfMHgwYzA2NWIxNihwYXJhbV8yKTsKICAgIGlWYXIzID0gKGludCkoKGZsb2F0KShsb25nbG9uZylpVmFyMyAqICooZmxvYXQgKikoKihpbnQgKikocGFyYW1fMSArIDQpICsgMHgxY2MpKTsKICB9CiAgZnVuY18weDBjMDc2MWQ4KCZiU3RhY2tfMjQpOwogIHJldHVybiBpVmFyMzsKfQoKCg==
+//  @ 0xc38f1c4  (thumb)
+
+int FUN_0c38f1c4(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined1 *puVar2;
+  int iVar3;
+  byte bStack_24;
+  undefined1 auStack_23 [3];
+  uint uStack_20;
+  undefined1 *puStack_1c;
+  
+  uVar1 = func_0x0c434888(param_2);
+  func_0x0c0781a8(&bStack_24,param_2,uVar1);
+  if (-1 < (int)((uint)bStack_24 << 0x1f)) {
+    uStack_20 = (uint)(bStack_24 >> 1);
+    puStack_1c = auStack_23;
+  }
+  puVar2 = (undefined1 *)func_0x0c076fb6(puStack_1c,puStack_1c + uStack_20,0x2c624fdb);
+  if ((puStack_1c + uStack_20 == puVar2) || ((int)puVar2 - (int)puStack_1c == -1)) {
+    uVar1 = func_0x0c065b16(param_2);
+    iVar3 = FUN_0c38e5d0(param_1,uVar1);
+  }
+  else {
+    iVar3 = func_0x0c065b16(param_2);
+    iVar3 = (int)((float)(longlong)iVar3 * *(float *)(*(int *)(param_1 + 4) + 0x1cc));
+  }
+  func_0x0c0761d8(&bStack_24);
+  return iVar3;
+}
+
+

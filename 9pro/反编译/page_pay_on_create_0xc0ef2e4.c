@@ -1,1 +1,9 @@
-Ly8gcGFnZV9wYXlfb25fY3JlYXRlIEAgMHhjMGVmMmU0ICAodGh1bWIpCgp2b2lkIHBhZ2VfcGF5X29uX2NyZWF0ZSh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// page_pay_on_create @ 0xc0ef2e4  (thumb)
+
+void page_pay_on_create(void)
+
+{
+  return;
+}
+
+

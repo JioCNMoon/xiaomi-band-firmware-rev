@@ -1,1 +1,156 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIK56ys5YWr54mIIOKAlOKAlCDop6PmnpAgQkVTL0FSTSDph43lrprkvY3ooajlubbov5jljp/nnJ/lrp7lnLDlnYAuCgrnoa7orqTnmoTooajnu5PmnoQgKDB4MDBDRjE4MTgg6LW3KToKICAgIFt1MzIgd29yZF9vZmZzZXRdW3UzMiB2YWx1ZV0gICAgIDgg5a2X6IqCL+mhuSwgd29yZF9vZmZzZXQg6YCS5aKeICgweDExMywweDExNCwweDExNS4uLikKICB3b3JkX29mZnNldCDmmK8i56ys5Yeg5LiqIDMyIOS9jeWtlyIo55u45a+55p+Q5Liq5Z+65Z2AKSwgdmFsdWUg5piv6YeN5a6a5L2N5ZCO55qE55yf5a6eIFJBTSDlnLDlnYAuCgrpqozor4E6CiAgICBmbGFzaFtiYXNlICsgd29yZF9vZmZzZXQqNF0g5bqU5Li6IuWNoOS9jeWAvCIsIOmHjeWumuS9jeWQjuiiq+aUueaIkCB2YWx1ZS4KICDpgJrov4forqkgZmxhc2hbYmFzZSArIG9mZio0XSA9PSB2YWx1ZSDmiJDnq4ssIOWwseiDveWPjeino+WHuiBiYXNlLCDlubblvpfliLAKICAi5qe95YGP56e7IC0+IOecn+WunuWcsOWdgCIg55qE5a6M5pW05pig5bCELgoK54S25ZCOOgogICAgMS4g5a+55q+P5Liq5a2X6Z2i6YeP5rGg5qe9LCDmn6XlroPmmK/lkKbooqvph43lrprkvY0KICAgIDIuIOiLpemHjeWumuS9jeWAvOaMh+WQkSBmbGFzaCDlhoXnmoTlrZfnrKbkuLIv5Luj56CBIC0+IOW7uueri+W8leeUqOWFs+ezuwogICAgMy4g57uT5ZCI5Ye95pWw5b2S5bGeLCDlvpfliLDnnJ/lrp7lnLDlnYDooagKIiIiCmltcG9ydCBzdHJ1Y3QsIGpzb24sIHN5cywgb3MsIHJlLCBjb2xsZWN0aW9ucwpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBDb3VudGVyCgpCQVNFID0gMHgwQzAwMDAwMApGVyA9IHN5cy5hcmd2WzFdIGlmIGxlbihzeXMuYXJndikgPiAxIGVsc2UgJ3ZlbGFfYXAuYmluJwpPVVQgPSBzeXMuYXJndlsyXSBpZiBsZW4oc3lzLmFyZ3YpID4gMiBlbHNlICdhbmFseXNpcycKCmRhdGEgPSBvcGVuKEZXLCAncmInKS5yZWFkKCkKTiA9IGxlbihkYXRhKQpJTUcgPSBtaW4oTiwgMHhEMzAwMDApCgojIOWtl+espuS4suihqApzdHJzID0ge30KaSA9IDAKd2hpbGUgaSA8IE46CiAgICBpZiAzMiA8PSBkYXRhW2ldIDwgMTI3OgogICAgICAgIGogPSBpCiAgICAgICAgd2hpbGUgaiA8IE4gYW5kIDMyIDw9IGRhdGFbal0gPCAxMjc6IGogKz0gMQogICAgICAgIGlmIGogPCBOIGFuZCBkYXRhW2pdID09IDAgYW5kIGogLSBpID49IDM6CiAgICAgICAgICAgIHN0cnNbaV0gPSBkYXRhW2k6al0uZGVjb2RlKCdhc2NpaScpCiAgICAgICAgaSA9IGogKyAxCiAgICBlbHNlOgogICAgICAgIGkgKz0gMQpwcmludCgnWypdIHN0cmluZ3MgJWQnICUgbGVuKHN0cnMpKQoKIyDlrZfpnaLph4/msaDmp70KcG9vbHMgPSB7fQpmb3Igb2ZmIGluIHJhbmdlKDB4MTAsIElNRyAtIDIsIDIpOgogICAgaHcgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxIJywgZGF0YSwgb2ZmKVswXQogICAgaWYgKGh3ICYgMHhGODAwKSA9PSAweDQ4MDA6CiAgICAgICAgaW1tID0gaHcgJiAweEZGCiAgICAgICAgcGMgPSBCQVNFICsgb2ZmICsgNAogICAgICAgIHBvb2wgPSAoKHBjICYgfjMpICsgaW1tICogNCkgLSBCQVNFCiAgICAgICAgaWYgMCA8PSBwb29sIDwgTiAtIDQ6CiAgICAgICAgICAgIHBvb2xzW3Bvb2xdID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIGRhdGEsIHBvb2wpWzBdCnByaW50KCdbKl0gcG9vbCBzbG90cyAlZCcgJSBsZW4ocG9vbHMpKQoKIyAtLS0tIOaJvumHjeWumuS9jeihqDog6L+e57utIFt1MzIgb2Zmc2V0XVt1MzIgdmFsdWVdLCBvZmZzZXQg6YCS5aKeIDEuLjQsIHZhbHVlIOWDjyBSQU0g5Zyw5Z2AIC0tLS0KZGVmIGZpbmRfdGFibGVzKCk6CiAgICBvdXQgPSBbXQogICAgb2ZmID0gMAogICAgd2hpbGUgb2ZmIDwgSU1HIC0gMTY6CiAgICAgICAgbzAgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgb2ZmKVswXQogICAgICAgIHYwID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIGRhdGEsIG9mZiArIDQpWzBdCiAgICAgICAgaWYgKDEgPD0gbzAgPCAweDIwMDAwMCkgYW5kICgweDIwMDAwMDAwIDw9IHYwIDwgMHg0MDAwMDAwMCk6CiAgICAgICAgICAgICMg5ZCR5YmN5bu25Ly4CiAgICAgICAgICAgIHN0ID0gb2ZmCiAgICAgICAgICAgIHdoaWxlIHN0ID49IDg6CiAgICAgICAgICAgICAgICBwYSA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBkYXRhLCBzdCAtIDgpWzBdCiAgICAgICAgICAgICAgICBwYiA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBkYXRhLCBzdClbMF0KICAgICAgICAgICAgICAgIHZhID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIGRhdGEsIHN0IC0gNClbMF0KICAgICAgICAgICAgICAgIHZiID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIGRhdGEsIHN0ICsgNClbMF0KICAgICAgICAgICAgICAgIGlmIDEgPD0gcGIgLSBwYSA8PSA4IGFuZCAweDIwMDAwMDAwIDw9IHZhIDwgMHg0MDAwMDAwMCBhbmQgMHgyMDAwMDAwMCA8PSB2YiA8IDB4NDAwMDAwMDA6CiAgICAgICAgICAgICAgICAgICAgc3QgLT0gOAogICAgICAgICAgICAgICAgZWxzZTogYnJlYWsKICAgICAgICAgICAgZW4gPSBvZmYgKyA4CiAgICAgICAgICAgIGNudCA9IDEKICAgICAgICAgICAgd2hpbGUgZW4gKyA4IDw9IElNRzoKICAgICAgICAgICAgICAgIHBhID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIGRhdGEsIGVuKVswXQogICAgICAgICAgICAgICAgcGIgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgZW4gKyA4KVswXQogICAgICAgICAgICAgICAgdmEgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgZW4gKyA0KVswXQogICAgICAgICAgICAgICAgdmIgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgZW4gKyAxMilbMF0KICAgICAgICAgICAgICAgIGlmIDEgPD0gcGIgLSBwYSA8PSA4IGFuZCAweDIwMDAwMDAwIDw9IHZhIDwgMHg0MDAwMDAwMCBhbmQgMHgyMDAwMDAwMCA8PSB2YiA8IDB4NDAwMDAwMDA6CiAgICAgICAgICAgICAgICAgICAgZW4gKz0gODsgY250ICs9IDEKICAgICAgICAgICAgICAgIGVsc2U6IGJyZWFrCiAgICAgICAgICAgIGlmIGNudCA+PSAxNjoKICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoKHN0LCBlbiwgY250KSkKICAgICAgICAgICAgICAgIG9mZiA9IGVuCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgIG9mZiArPSA0CiAgICByZXR1cm4gb3V0Cgp0YWJzID0gZmluZF90YWJsZXMoKQpwcmludCgnWypdIHJlbG9jYXRpb24gdGFibGVzOiAlZCcgJSBsZW4odGFicykpCmZvciBzLCBlLCBjIGluIHNvcnRlZCh0YWJzLCBrZXk9bGFtYmRhIHg6IC14WzJdKVs6MTVdOgogICAgbzAgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgcylbMF0KICAgIHByaW50KCcgICAweCUwOFggLSAweCUwOFggICVkIGVudHJpZXMgIChmaXJzdCBvZmY9MHglWCknICUgKHMsIGUsIGMsIG8wKSkKCiMgLS0tLSDlr7nmr4/lvKDooajlj43op6MgYmFzZSAtLS0tCmFsbG1hcHMgPSB7fQpmb3IgcywgZSwgY250IGluIHRhYnM6CiAgICBlbnRzID0gW10KICAgIG9mZiA9IHMKICAgIHdoaWxlIG9mZiArIDggPD0gZToKICAgICAgICBlbnRzLmFwcGVuZCgoc3RydWN0LnVucGFja19mcm9tKCc8SScsIGRhdGEsIG9mZilbMF0sIHN0cnVjdC51bnBhY2tfZnJvbSgnPEknLCBkYXRhLCBvZmYgKyA0KVswXSkpCiAgICAgICAgb2ZmICs9IDgKICAgICMg5oqV56Wo5om+IGJhc2U6IOmcgOimgSBmbGFzaFtiYXNlICsgbyo0XSDnmoQi6YeN5a6a5L2N5YmN5YC8IiDkuI4gdmFsdWUg5peg5YWzLAogICAgIyAgIOaJgOS7peS4jeiDveeUqOetieWAvOWMuemFjS4g5pS555SoOiBiYXNlK28qNCDlv4XpobvokL3lnKjmnInmlYggZmxhc2gg6IyD5Zu05YaFLAogICAgIyAgIOW5tuS4lCBiYXNlIOWwvemHj+WwjyAtPiDor5XlpJrkuKogYmFzZSwg55SoIuiQveWcqCBwb29sIOanvemHjOeahOavlOS+iyLmiZPliIYuCiAgICBiZXN0ID0gTm9uZQogICAgZm9yIGJhc2UgaW4gcmFuZ2UoMCwgSU1HIC0gMHgyMDAwMDAsIDQpOgogICAgICAgICMg5oq95p+lCiAgICAgICAgaGl0ID0gMDsgdG90ID0gMAogICAgICAgIGZvciBvLCB2IGluIGVudHNbOjptYXgoMSwgbGVuKGVudHMpLy80MCldWzo0MF06CiAgICAgICAgICAgIHAgPSBiYXNlICsgbyAqIDQKICAgICAgICAgICAgaWYgMCA8PSBwIDwgTiAtIDQ6CiAgICAgICAgICAgICAgICB0b3QgKz0gMQogICAgICAgICAgICAgICAgaWYgcCBpbiBwb29sczogaGl0ICs9IDEKICAgICAgICBpZiB0b3QgYW5kIGhpdCAvIHRvdCA+IDAuNToKICAgICAgICAgICAgc2MgPSBoaXQgLyB0b3QKICAgICAgICAgICAgaWYgYmVzdCBpcyBOb25lIG9yIHNjID4gYmVzdFswXToKICAgICAgICAgICAgICAgIGJlc3QgPSAoc2MsIGJhc2UpCiAgICAgICAgICAgIGlmIHNjID4gMC45NTogYnJlYWsKICAgIGlmIGJlc3Q6CiAgICAgICAgc2MsIGJhc2UgPSBiZXN0CiAgICAgICAgbSA9IHtiYXNlICsgbyAqIDQ6IHYgZm9yIG8sIHYgaW4gZW50c30KICAgICAgICBwcmludCgnICAgLT4gdGFibGUgMHglMDhYOiBiYXNlPTB4JTA4WCBzY29yZT0lLjJmICBtYXBwZWQ9JWQnICUgKHMsIGJhc2UsIHNjLCBsZW4obSkpKQogICAgICAgIGZvciBrLCB2IGluIG0uaXRlbXMoKToKICAgICAgICAgICAgYWxsbWFwc1trXSA9IHYKCnByaW50KCdcblsqXSB0b3RhbCBtYXBwZWQgc2xvdHM6ICVkJyAlIGxlbihhbGxtYXBzKSkKanNvbi5kdW1wKHtzdHIoayk6IHYgZm9yIGssIHYgaW4gc29ydGVkKGFsbG1hcHMuaXRlbXMoKSl9LCBvcGVuKG9zLnBhdGguam9pbihPVVQsICc5Ml9zbG90bWFwLmpzb24nKSwgJ3cnKSkKCiMgLS0tLSDlupTnlKjliLDlrZfpnaLph4/msaAgLS0tLQpwcmludCgnXG5bKl0gYXBwbHlpbmcgdG8gbGl0ZXJhbCBwb29sczonKQpyZXNvbHZlZCA9IDAKc3RyX3JlZnMgPSBbXQpjb2RlX3JlZnMgPSBbXQpmb3IgcG9vbF9vZmYsIGN1ciBpbiBwb29scy5pdGVtcygpOgogICAgaWYgcG9vbF9vZmYgaW4gYWxsbWFwczoKICAgICAgICB2ID0gYWxsbWFwc1twb29sX29mZl0KICAgICAgICByZXNvbHZlZCArPSAxCiAgICAgICAgaWYgQkFTRSA8PSB2IDwgQkFTRSArIE46CiAgICAgICAgICAgIHMgPSBzdHJzLmdldCh2IC0gQkFTRSkKICAgICAgICAgICAgaWYgczoKICAgICAgICAgICAgICAgIHN0cl9yZWZzLmFwcGVuZCgocG9vbF9vZmYsIHYsIHMpKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgY29kZV9yZWZzLmFwcGVuZCgocG9vbF9vZmYsIHYpKQpwcmludCgnICAgIHBvb2wgc2xvdHMgcmVzb2x2ZWQ6ICVkIC8gJWQnICUgKHJlc29sdmVkLCBsZW4ocG9vbHMpKSkKcHJpbnQoJyAgICAtPiBzdHJpbmcgcmVmczogJWQnICUgbGVuKHN0cl9yZWZzKSkKcHJpbnQoJyAgICAtPiBjb2RlIHJlZnM6ICAgJWQnICUgbGVuKGNvZGVfcmVmcykpCgpmb3IgcCwgdiwgcyBpbiBzb3J0ZWQoc3RyX3JlZnMpWzo0MF06CiAgICBwcmludCgnICAgICAgcG9vbCAweCUwOFggLT4gMHglMDhYICAiJXMiJyAlIChwLCB2LCBzWzo1MF0pKQoKanNvbi5kdW1wKFtbcCwgdiwgc10gZm9yIHAsIHYsIHMgaW4gc3RyX3JlZnNdLCBvcGVuKG9zLnBhdGguam9pbihPVVQsICc5M19zdHJfcmVmcy5qc29uJyksICd3JykpCmpzb24uZHVtcChbW3AsIHZdIGZvciBwLCB2IGluIGNvZGVfcmVmc10sIG9wZW4ob3MucGF0aC5qb2luKE9VVCwgJzkzX2NvZGVfcmVmcy5qc29uJyksICd3JykpCg==
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+第八版 —— 解析 BES/ARM 重定位表并还原真实地址.
+
+确认的表结构 (0x00CF1818 起):
+    [u32 word_offset][u32 value]     8 字节/项, word_offset 递增 (0x113,0x114,0x115...)
+  word_offset 是"第几个 32 位字"(相对某个基址), value 是重定位后的真实 RAM 地址.
+
+验证:
+    flash[base + word_offset*4] 应为"占位值", 重定位后被改成 value.
+  通过让 flash[base + off*4] == value 成立, 就能反解出 base, 并得到
+  "槽偏移 -> 真实地址" 的完整映射.
+
+然后:
+    1. 对每个字面量池槽, 查它是否被重定位
+    2. 若重定位值指向 flash 内的字符串/代码 -> 建立引用关系
+    3. 结合函数归属, 得到真实地址表
+"""
+import struct, json, sys, os, re, collections
+from collections import Counter
+
+BASE = 0x0C000000
+FW = sys.argv[1] if len(sys.argv) > 1 else 'vela_ap.bin'
+OUT = sys.argv[2] if len(sys.argv) > 2 else 'analysis'
+
+data = open(FW, 'rb').read()
+N = len(data)
+IMG = min(N, 0xD30000)
+
+# 字符串表
+strs = {}
+i = 0
+while i < N:
+    if 32 <= data[i] < 127:
+        j = i
+        while j < N and 32 <= data[j] < 127: j += 1
+        if j < N and data[j] == 0 and j - i >= 3:
+            strs[i] = data[i:j].decode('ascii')
+        i = j + 1
+    else:
+        i += 1
+print('[*] strings %d' % len(strs))
+
+# 字面量池槽
+pools = {}
+for off in range(0x10, IMG - 2, 2):
+    hw = struct.unpack_from('<H', data, off)[0]
+    if (hw & 0xF800) == 0x4800:
+        imm = hw & 0xFF
+        pc = BASE + off + 4
+        pool = ((pc & ~3) + imm * 4) - BASE
+        if 0 <= pool < N - 4:
+            pools[pool] = struct.unpack_from('<I', data, pool)[0]
+print('[*] pool slots %d' % len(pools))
+
+# ---- 找重定位表: 连续 [u32 offset][u32 value], offset 递增 1..4, value 像 RAM 地址 ----
+def find_tables():
+    out = []
+    off = 0
+    while off < IMG - 16:
+        o0 = struct.unpack_from('<I', data, off)[0]
+        v0 = struct.unpack_from('<I', data, off + 4)[0]
+        if (1 <= o0 < 0x200000) and (0x20000000 <= v0 < 0x40000000):
+            # 向前延伸
+            st = off
+            while st >= 8:
+                pa = struct.unpack_from('<I', data, st - 8)[0]
+                pb = struct.unpack_from('<I', data, st)[0]
+                va = struct.unpack_from('<I', data, st - 4)[0]
+                vb = struct.unpack_from('<I', data, st + 4)[0]
+                if 1 <= pb - pa <= 8 and 0x20000000 <= va < 0x40000000 and 0x20000000 <= vb < 0x40000000:
+                    st -= 8
+                else: break
+            en = off + 8
+            cnt = 1
+            while en + 8 <= IMG:
+                pa = struct.unpack_from('<I', data, en)[0]
+                pb = struct.unpack_from('<I', data, en + 8)[0]
+                va = struct.unpack_from('<I', data, en + 4)[0]
+                vb = struct.unpack_from('<I', data, en + 12)[0]
+                if 1 <= pb - pa <= 8 and 0x20000000 <= va < 0x40000000 and 0x20000000 <= vb < 0x40000000:
+                    en += 8; cnt += 1
+                else: break
+            if cnt >= 16:
+                out.append((st, en, cnt))
+                off = en
+                continue
+        off += 4
+    return out
+
+tabs = find_tables()
+print('[*] relocation tables: %d' % len(tabs))
+for s, e, c in sorted(tabs, key=lambda x: -x[2])[:15]:
+    o0 = struct.unpack_from('<I', data, s)[0]
+    print('   0x%08X - 0x%08X  %d entries  (first off=0x%X)' % (s, e, c, o0))
+
+# ---- 对每张表反解 base ----
+allmaps = {}
+for s, e, cnt in tabs:
+    ents = []
+    off = s
+    while off + 8 <= e:
+        ents.append((struct.unpack_from('<I', data, off)[0], struct.unpack_from('<I', data, off + 4)[0]))
+        off += 8
+    # 投票找 base: 需要 flash[base + o*4] 的"重定位前值" 与 value 无关,
+    #   所以不能用等值匹配. 改用: base+o*4 必须落在有效 flash 范围内,
+    #   并且 base 尽量小 -> 试多个 base, 用"落在 pool 槽里的比例"打分.
+    best = None
+    for base in range(0, IMG - 0x200000, 4):
+        # 抽查
+        hit = 0; tot = 0
+        for o, v in ents[::max(1, len(ents)//40)][:40]:
+            p = base + o * 4
+            if 0 <= p < N - 4:
+                tot += 1
+                if p in pools: hit += 1
+        if tot and hit / tot > 0.5:
+            sc = hit / tot
+            if best is None or sc > best[0]:
+                best = (sc, base)
+            if sc > 0.95: break
+    if best:
+        sc, base = best
+        m = {base + o * 4: v for o, v in ents}
+        print('   -> table 0x%08X: base=0x%08X score=%.2f  mapped=%d' % (s, base, sc, len(m)))
+        for k, v in m.items():
+            allmaps[k] = v
+
+print('\n[*] total mapped slots: %d' % len(allmaps))
+json.dump({str(k): v for k, v in sorted(allmaps.items())}, open(os.path.join(OUT, '92_slotmap.json'), 'w'))
+
+# ---- 应用到字面量池 ----
+print('\n[*] applying to literal pools:')
+resolved = 0
+str_refs = []
+code_refs = []
+for pool_off, cur in pools.items():
+    if pool_off in allmaps:
+        v = allmaps[pool_off]
+        resolved += 1
+        if BASE <= v < BASE + N:
+            s = strs.get(v - BASE)
+            if s:
+                str_refs.append((pool_off, v, s))
+            else:
+                code_refs.append((pool_off, v))
+print('    pool slots resolved: %d / %d' % (resolved, len(pools)))
+print('    -> string refs: %d' % len(str_refs))
+print('    -> code refs:   %d' % len(code_refs))
+
+for p, v, s in sorted(str_refs)[:40]:
+    print('      pool 0x%08X -> 0x%08X  "%s"' % (p, v, s[:50]))
+
+json.dump([[p, v, s] for p, v, s in str_refs], open(os.path.join(OUT, '93_str_refs.json'), 'w'))
+json.dump([[p, v] for p, v in code_refs], open(os.path.join(OUT, '93_code_refs.json'), 'w'))

@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjNDM0ZDNlICAodGh1bWIpCgp2b2lkIEZVTl8wYzQzNGQzZShieXRlICpwYXJhbV8xKQoKewogIHVpbnQgdVZhcjE7CiAgYnl0ZSAqcGJWYXIyOwogIAogIGlmICgoaW50KSgodWludCkqcGFyYW1fMSA8PCAweDFmKSA8IDApIHsKICAgIHVWYXIxID0gKih1aW50ICopKHBhcmFtXzEgKyA0KTsKICAgIHBiVmFyMiA9ICooYnl0ZSAqKikocGFyYW1fMSArIDgpOwogIH0KICBlbHNlIHsKICAgIHBiVmFyMiA9IHBhcmFtXzEgKyAxOwogICAgdVZhcjEgPSAodWludCkoKnBhcmFtXzEgPj4gMSk7CiAgfQogIGZ1bmNfMHgwYzQ1MmFlMChwYlZhcjIsdVZhcjEpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc434d3e  (thumb)
+
+void FUN_0c434d3e(byte *param_1)
+
+{
+  uint uVar1;
+  byte *pbVar2;
+  
+  if ((int)((uint)*param_1 << 0x1f) < 0) {
+    uVar1 = *(uint *)(param_1 + 4);
+    pbVar2 = *(byte **)(param_1 + 8);
+  }
+  else {
+    pbVar2 = param_1 + 1;
+    uVar1 = (uint)(*param_1 >> 1);
+  }
+  func_0x0c452ae0(pbVar2,uVar1);
+  return;
+}
+
+

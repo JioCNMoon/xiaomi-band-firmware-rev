@@ -1,1 +1,10 @@
-Ly8gang5X2NyZWRpdHMgQCAweGMwNDg4MDIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGp4OV9jcmVkaXRzKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDVjKTsKICByZXR1cm47Cn0KCgo=
+// jx9_credits @ 0xc048802  (FUN_0c3a2658)
+
+void jx9_credits(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x5c);
+  return;
+}
+
+

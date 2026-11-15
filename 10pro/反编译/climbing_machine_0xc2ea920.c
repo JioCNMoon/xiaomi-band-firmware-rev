@@ -1,1 +1,11 @@
-Ly8gY2xpbWJpbmdfbWFjaGluZSBAIDB4YzJlYTkyMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY2xpbWJpbmdfbWFjaGluZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsCiAgICAgICAgICAgICAgICAgICAgIHVuZGVmaW5lZDQgcGFyYW1fNSkKCnsKICBmdW5jXzB4MGMyZjVjNGMocGFyYW1fMixwYXJhbV8zLHBhcmFtXzQscGFyYW1fNSk7CiAgcmV0dXJuOwp9CgoK
+// climbing_machine @ 0xc2ea920  (FUN_0c3a2658)
+
+void climbing_machine(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                     undefined4 param_5)
+
+{
+  func_0x0c2f5c4c(param_2,param_3,param_4,param_5);
+  return;
+}
+
+

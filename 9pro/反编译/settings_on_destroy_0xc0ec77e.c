@@ -1,1 +1,9 @@
-Ly8gc2V0dGluZ3Nfb25fZGVzdHJveSBAIDB4YzBlYzc3ZSAgKHRodW1iKQoKdm9pZCBzZXR0aW5nc19vbl9kZXN0cm95KHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// settings_on_destroy @ 0xc0ec77e  (thumb)
+
+void settings_on_destroy(void)
+
+{
+  return;
+}
+
+

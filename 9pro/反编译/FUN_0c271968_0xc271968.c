@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMjcxOTY4ICAodGh1bWIpCgp1aW50IEZVTl8wYzI3MTk2OCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9ICoodWludCAqKShwYXJhbV8yICogMHgyMDAwMDAwICsgMHhlKTsKICByZXR1cm4gdVZhcjEgJiAweGZmIHwgKCh1VmFyMSA8PCAweDEwKSA+PiAweDE4KSA8PCA4IHwgKCh1VmFyMSA8PCA4KSA+PiAweDE4KSA8PCAweDEwIHwKICAgICAgICAgdVZhcjEgJiAweGZmMDAwMDAwOwp9CgoK
+//  @ 0xc271968  (thumb)
+
+uint FUN_0c271968(undefined4 param_1,int param_2)
+
+{
+  uint uVar1;
+  
+  uVar1 = *(uint *)(param_2 * 0x2000000 + 0xe);
+  return uVar1 & 0xff | ((uVar1 << 0x10) >> 0x18) << 8 | ((uVar1 << 8) >> 0x18) << 0x10 |
+         uVar1 & 0xff000000;
+}
+
+

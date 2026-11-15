@@ -1,1 +1,16 @@
-Ly8gbWl3ZWFyX3Nob3dfbWVtb3J5X2luZm8gQCAweGMwNTFhYWMgICh0aHVtYikKCnZvaWQgbWl3ZWFyX3Nob3dfbWVtb3J5X2luZm8odm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBpUmFtMjAwYjQxYTg7CiAgaWYgKGlSYW0yMDBiNDFhOCA9PSAwKSB7CiAgICBmdW5jXzB4MGMwNjRiOGEoMHgyYzVkYzFhMSwweDVhMCk7CiAgfQogICgqKihjb2RlICoqKSgqKGludCAqKShpVmFyMSArIDB4MjQpICsgOCkpKCoodW5kZWZpbmVkMSAqKSgqKGludCAqKShpVmFyMSArIDB4MjQpICsgMSksMSk7CiAgcmV0dXJuOwp9CgoK
+// miwear_show_memory_info @ 0xc051aac  (thumb)
+
+void miwear_show_memory_info(void)
+
+{
+  int iVar1;
+  
+  iVar1 = iRam200b41a8;
+  if (iRam200b41a8 == 0) {
+    func_0x0c064b8a(0x2c5dc1a1,0x5a0);
+  }
+  (**(code **)(*(int *)(iVar1 + 0x24) + 8))(*(undefined1 *)(*(int *)(iVar1 + 0x24) + 1),1);
+  return;
+}
+
+

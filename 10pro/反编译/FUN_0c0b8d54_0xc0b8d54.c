@@ -1,1 +1,21 @@
-Ly8gRlVOXzBjMGI4ZDU0IEAgMHhjMGI4ZDU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwYjhkNTQodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGJ5dGUgYlZhcjE7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzIgKyAweDM0KSAhPSAwKSB7CiAgICBmdW5jXzB4MGMwN2MxMWMoKTsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgzNCkgPSAwOwogIH0KICBiVmFyMSA9ICooYnl0ZSAqKShwYXJhbV8yICsgMHg1NCk7CiAgaWYgKChiVmFyMSAmIDB4MTApICE9IDApIHsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMGFkYWU0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHg0MCkpOwogICoodWludCAqKShwYXJhbV8yICsgMHg0MCkgPSBiVmFyMSAmIDB4MTA7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c0b8d54 @ 0xc0b8d54  (FUN_0c3a2658)
+
+void FUN_0c0b8d54(undefined4 param_1,int param_2)
+
+{
+  byte bVar1;
+  
+  if (*(int *)(param_2 + 0x34) != 0) {
+    func_0x0c07c11c();
+    *(undefined4 *)(param_2 + 0x34) = 0;
+  }
+  bVar1 = *(byte *)(param_2 + 0x54);
+  if ((bVar1 & 0x10) != 0) {
+    return;
+  }
+  func_0x0c0adae4(*(undefined4 *)(param_2 + 0x40));
+  *(uint *)(param_2 + 0x40) = bVar1 & 0x10;
+  return;
+}
+
+

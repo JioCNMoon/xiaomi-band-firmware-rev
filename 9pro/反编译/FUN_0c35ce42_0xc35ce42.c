@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzVjZTQyICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1Y2U0Mih2b2lkKQoKewogIGZ1bmNfMHgwYzE0ZWMxNCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc35ce42  (thumb)
+
+void FUN_0c35ce42(void)
+
+{
+  func_0x0c14ec14();
+  return;
+}
+
+

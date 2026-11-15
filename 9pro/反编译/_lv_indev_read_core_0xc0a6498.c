@@ -1,1 +1,13 @@
-Ly8gX2x2X2luZGV2X3JlYWRfY29yZSBAIDB4YzBhNjQ5OCAgKHRodW1iKQoKdm9pZCBfbHZfaW5kZXZfcmVhZF9jb3JlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICAKICB1U3RhY2tfYyA9IHBhcmFtXzI7CiAgZnVuY18weDBjNDM0OWYwKHBhcmFtXzEsJnVTdGFja19jKTsKICByZXR1cm47Cn0KCgo=
+// _lv_indev_read_core @ 0xc0a6498  (thumb)
+
+void _lv_indev_read_core(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uStack_c;
+  
+  uStack_c = param_2;
+  func_0x0c4349f0(param_1,&uStack_c);
+  return;
+}
+
+

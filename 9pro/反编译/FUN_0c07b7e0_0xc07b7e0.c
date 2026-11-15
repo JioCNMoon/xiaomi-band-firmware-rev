@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDdiN2UwICAodGh1bWIpCgpib29sIEZVTl8wYzA3YjdlMChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICByZXR1cm4gcGFyYW1fMiA9PSBwYXJhbV8xOwp9CgoK
+//  @ 0xc07b7e0  (thumb)
+
+bool FUN_0c07b7e0(int param_1,int param_2)
+
+{
+  return param_2 == param_1;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gaGFsX2kyY19tc3Rfd3JpdGUgQCAweGMyZmJhMTIgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGhhbF9pMmNfbXN0X3dyaXRlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IGluX3IzOwogIAogIGlWYXIxID0gZnVuY18weDBjNzU3NDU0KCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHJldHVybiAwOwogIH0KICBpVmFyMiA9IGZ1bmNfMHgwYzMwNDJhNCgzKTsKICBpZiAoaVZhcjIgIT0gMCkgewogICAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I1NTQ4OCwweDJjY2ZmNDI0LGlWYXIxLGluX3IzKTsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+// hal_i2c_mst_write @ 0xc2fba12  (FUN_0c3a2658)
+
+undefined4 hal_i2c_mst_write(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 in_r3;
+  
+  iVar1 = func_0x0c757454();
+  if (iVar1 == 0) {
+    return 0;
+  }
+  iVar2 = func_0x0c3042a4(3);
+  if (iVar2 != 0) {
+    func_0x0c130d20(3,0x2cb55488,0x2ccff424,iVar1,in_r3);
+  }
+  return 1;
+}
+
+

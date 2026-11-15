@@ -1,1 +1,24 @@
-Ly8gd2lkZ2V0X3VwZGF0ZSBAIDB4YzE5MDNiNCAgKHRodW1iKQoKdW5kZWZpbmVkMSAqIHdpZGdldF91cGRhdGUodW5kZWZpbmVkMSAqcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlWYXIxID0gdHZfd2VhdGhlcl9jcmVhdGUocGFyYW1fMik7CiAgaVZhcjMgPSAqcGFyYW1fMjsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSBwYXJhbV8yWzFdOwogICAgKnBhcmFtXzEgPSAxOwogICAgaVZhcjMgPSAocGFyYW1fMlszXSAtIHVWYXIyICogKCh1aW50KXBhcmFtXzJbM10gLyB1VmFyMikpICogMHgxOCArIGlWYXIzOwogIH0KICBlbHNlIHsKICAgICpwYXJhbV8xID0gMDsKICB9CiAgKihpbnQgKikocGFyYW1fMSArIDQpID0gaVZhcjM7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// widget_update @ 0xc1903b4  (thumb)
+
+undefined1 * widget_update(undefined1 *param_1,int *param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  
+  iVar1 = tv_weather_create(param_2);
+  iVar3 = *param_2;
+  if (iVar1 == 0) {
+    uVar2 = param_2[1];
+    *param_1 = 1;
+    iVar3 = (param_2[3] - uVar2 * ((uint)param_2[3] / uVar2)) * 0x18 + iVar3;
+  }
+  else {
+    *param_1 = 0;
+  }
+  *(int *)(param_1 + 4) = iVar3;
+  return param_1;
+}
+
+

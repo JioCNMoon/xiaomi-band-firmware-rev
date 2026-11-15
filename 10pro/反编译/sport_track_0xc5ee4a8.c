@@ -1,1 +1,22 @@
-Ly8gc3BvcnRfdHJhY2sgQCAweGM1ZWU0YTggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNwb3J0X3RyYWNrKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzU0Mjg3NCgpOwogICAgaWYgKGlWYXIxID09IDEpIHsKICAgICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmIwNmMscGFyYW1fMSk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmIwNzgpOwogICAgfQogICAgcmV0dXJuIDE7CiAgfQogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZiMDE0KTsKICByZXR1cm4gMDsKfQoKCg==
+// sport_track @ 0xc5ee4a8  (FUN_0c3a2658)
+
+undefined4 sport_track(int param_1)
+
+{
+  int iVar1;
+  
+  if (param_1 != 0) {
+    iVar1 = func_0x0c542874();
+    if (iVar1 == 1) {
+      func_0x0c5ed29c(0x2cbfb06c,param_1);
+    }
+    else {
+      func_0x0c5ed29c(0x2cbfb078);
+    }
+    return 1;
+  }
+  func_0x0c5ed29c(0x2cbfb014);
+  return 0;
+}
+
+

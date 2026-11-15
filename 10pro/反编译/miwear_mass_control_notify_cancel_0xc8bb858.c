@@ -1,1 +1,22 @@
-Ly8gbWl3ZWFyX21hc3NfY29udHJvbF9ub3RpZnlfY2FuY2VsIEAgMHhjOGJiODU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtaXdlYXJfbWFzc19jb250cm9sX25vdGlmeV9jYW5jZWwoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzRjOTUxOChwYXJhbV8yLDB4MmNjMmExZDgpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4Mjg4KSA9IDA7CiAgICByZXR1cm47CiAgfQogIGlWYXIxID0gZnVuY18weDBjNGM5NTE4KHBhcmFtXzIsMHgyY2M5ZDI2MCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyODgpID0gMTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjOTA4OWI0KDIsMHgyY2NhNmYyMCwweDJjY2E2ZjBjLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// miwear_mass_control_notify_cancel @ 0xc8bb858  (FUN_0c3a2658)
+
+void miwear_mass_control_notify_cancel(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c9518(param_2,0x2cc2a1d8);
+  if (iVar1 == 0) {
+    *(undefined1 *)(param_1 + 0x288) = 0;
+    return;
+  }
+  iVar1 = func_0x0c4c9518(param_2,0x2cc9d260);
+  if (iVar1 == 0) {
+    *(undefined1 *)(param_1 + 0x288) = 1;
+    return;
+  }
+  func_0x0c9089b4(2,0x2cca6f20,0x2cca6f0c,param_2);
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gZXZlbnRfdHJhY2tfYXBwX2V2ZW50X3N0YXJ0IEAgMHhjMGU4ZTk0ICAodGh1bWIpCgpib29sIGV2ZW50X3RyYWNrX2FwcF9ldmVudF9zdGFydChpbnQgcGFyYW1fMSkKCnsKICBieXRlIGJWYXIxOwogIAogIGJWYXIxID0gKihieXRlICopKHBhcmFtXzEgKiAweDJmOCArIDB4MjAwYmE3N2QpOwogIHJldHVybiBiVmFyMSA+PiA0ID09IDIgJiYgKGJWYXIxICYgMHhmKSA9PSAweGY7Cn0KCgo=
+// event_track_app_event_start @ 0xc0e8e94  (thumb)
+
+bool event_track_app_event_start(int param_1)
+
+{
+  byte bVar1;
+  
+  bVar1 = *(byte *)(param_1 * 0x2f8 + 0x200ba77d);
+  return bVar1 >> 4 == 2 && (bVar1 & 0xf) == 0xf;
+}
+
+

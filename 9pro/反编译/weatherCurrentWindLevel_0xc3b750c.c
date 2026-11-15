@@ -1,1 +1,50 @@
-Ly8gd2VhdGhlckN1cnJlbnRXaW5kTGV2ZWwgQCAweGMzYjc1MGMgICh0aHVtYikKCmludCB3ZWF0aGVyQ3VycmVudFdpbmRMZXZlbCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVN0YWNrXzU4OwogIGludCBhaVN0YWNrXzU0IFsyXTsKICAKICBhaVN0YWNrXzU0WzFdID0gMDsKICBpU3RhY2tfNTggPSAwOwogIGFpU3RhY2tfNTRbMF0gPSBwYXJhbV80OwogIGlmIChwYXJhbV8yID09IDApIHsKICAgIGlWYXIxID0gMDsKICB9CiAgZWxzZSBpZiAocGFyYW1fMyA9PSAwKSB7CiAgICBpVmFyMSA9IDA7CiAgfQogIGVsc2UgaWYgKHBhcmFtXzQgPT0gMCkgewogICAgaVZhcjEgPSAwOwogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gd2VhdGhlckN1cnJlbnRTdW5SaXNlSG91cigpOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgZnVuY18weDBjMDZiNTZlKCk7CiAgICAgIGlWYXIyID0gZnVuY18weDBjMDgzYjEwKCZpU3RhY2tfNTgscGFyYW1fMSk7CiAgICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgICAgaVZhcjIgPSBmdW5jXzB4MGMwOGE0ZjgoaVN0YWNrXzU4LHBhcmFtXzIsMHhmZmZmZmZmZixwYXJhbV8zLGFpU3RhY2tfNTQpOwogICAgICB9CiAgICAgIGdvdG8gTEFCXzBjM2I3NTc4OwogICAgfQogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzc0YjVkNyk7CiAgfQogIGlWYXIyID0gLTE7CkxBQl8wYzNiNzU3ODoKICBpZiAoaVN0YWNrXzU4ICE9IDApIHsKICAgIGZ1bmNfMHgwYzA4NDBkNCgpOwogIH0KICBpZiAoaVZhcjIgPCAwKSB7CiAgICBhaVN0YWNrXzU0WzBdID0gMDsKICAgIGFpU3RhY2tfNTRbMV0gPSAwOwogIH0KICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjMDNjYzI4KGlWYXIxKTsKICB9CiAgcmV0dXJuIGFpU3RhY2tfNTRbMF07Cn0KCgo=
+// weatherCurrentWindLevel @ 0xc3b750c  (thumb)
+
+int weatherCurrentWindLevel(undefined4 param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iStack_58;
+  int aiStack_54 [2];
+  
+  aiStack_54[1] = 0;
+  iStack_58 = 0;
+  aiStack_54[0] = param_4;
+  if (param_2 == 0) {
+    iVar1 = 0;
+  }
+  else if (param_3 == 0) {
+    iVar1 = 0;
+  }
+  else if (param_4 == 0) {
+    iVar1 = 0;
+  }
+  else {
+    iVar1 = weatherCurrentSunRiseHour();
+    if (iVar1 != 0) {
+      func_0x0c06b56e();
+      iVar2 = func_0x0c083b10(&iStack_58,param_1);
+      if (iVar2 == 0) {
+        iVar2 = func_0x0c08a4f8(iStack_58,param_2,0xffffffff,param_3,aiStack_54);
+      }
+      goto LAB_0c3b7578;
+    }
+    func_0x0c06b0e8(3,0x2c74b5d7);
+  }
+  iVar2 = -1;
+LAB_0c3b7578:
+  if (iStack_58 != 0) {
+    func_0x0c0840d4();
+  }
+  if (iVar2 < 0) {
+    aiStack_54[0] = 0;
+    aiStack_54[1] = 0;
+  }
+  if (iVar1 != 0) {
+    func_0x0c03cc28(iVar1);
+  }
+  return aiStack_54[0];
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjNDZhMWM0ICAodGh1bWIpCgp1c2hvcnQgRlVOXzBjNDZhMWM0KGludCBwYXJhbV8xKQoKewogIHVzaG9ydCB1VmFyMTsKICB1c2hvcnQgdVZhcjI7CiAgdXNob3J0IHVWYXIzOwogIAogIHVWYXIyID0gMDsKICBmb3IgKDsgcGFyYW1fMSAhPSAwOyBwYXJhbV8xID0gKihpbnQgKikocGFyYW1fMSArIC00KSkgewogICAgdVZhcjEgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgNik7CiAgICB1VmFyMyA9IHVWYXIxOwogICAgaWYgKCgodVZhcjIgIT0gMCkgJiYgKHVWYXIzID0gdVZhcjIsIHVWYXIxICE9IDApKSAmJiAodVZhcjEgPD0gdVZhcjIpKSB7CiAgICAgIHVWYXIzID0gdVZhcjE7CiAgICB9CiAgICB1VmFyMiA9IHVWYXIzOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+//  @ 0xc46a1c4  (thumb)
+
+ushort FUN_0c46a1c4(int param_1)
+
+{
+  ushort uVar1;
+  ushort uVar2;
+  ushort uVar3;
+  
+  uVar2 = 0;
+  for (; param_1 != 0; param_1 = *(int *)(param_1 + -4)) {
+    uVar1 = *(ushort *)(param_1 + 6);
+    uVar3 = uVar1;
+    if (((uVar2 != 0) && (uVar3 = uVar2, uVar1 != 0)) && (uVar1 <= uVar2)) {
+      uVar3 = uVar1;
+    }
+    uVar2 = uVar3;
+  }
+  return uVar2;
+}
+
+

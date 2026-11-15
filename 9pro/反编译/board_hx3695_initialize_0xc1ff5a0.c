@@ -1,1 +1,21 @@
-Ly8gYm9hcmRfaHgzNjk1X2luaXRpYWxpemUgQCAweGMxZmY1YTAgICh0aHVtYikKCnVuZGVmaW5lZDQKYm9hcmRfaHgzNjk1X2luaXRpYWxpemUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgKnBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGlWYXIxID0gZnVuY18weDBjM2I3M2RjKDB4MmM2OTE5ZDcscGFyYW1fMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgaWYgKChpVmFyMSA9PSAwKSB8fCAoaVZhcjEgPSBmdW5jXzB4MGMzYjc1MTQoMHgyYzY5MTlkNyxwYXJhbV8xLHBhcmFtXzIsaVZhcjEpLCBpVmFyMSA9PSAwKSkgewogICAgdVZhcjIgPSAweGZmOwogIH0KICBlbHNlIHsKICAgICpwYXJhbV8zID0gaVZhcjE7CiAgICB1VmFyMiA9IDA7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// board_hx3695_initialize @ 0xc1ff5a0  (thumb)
+
+undefined4
+board_hx3695_initialize(undefined4 param_1,undefined4 param_2,int *param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c3b73dc(0x2c6919d7,param_1,param_3,param_4,param_4);
+  if ((iVar1 == 0) || (iVar1 = func_0x0c3b7514(0x2c6919d7,param_1,param_2,iVar1), iVar1 == 0)) {
+    uVar2 = 0xff;
+  }
+  else {
+    *param_3 = iVar1;
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gdG9HTVRTdHJpbmcgQCAweGMwNzdiNjQgICh0aHVtYikKCnZvaWQgdG9HTVRTdHJpbmcoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsdW5kZWZpbmVkNCBwYXJhbV81LAogICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV82KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjEgPSAoKihjb2RlICopKioodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDgpKShwYXJhbV8xICsgOCk7CiAgaVZhcjIgPSB0b1VUQ1N0cmluZyhwYXJhbV8zLHBhcmFtXzQsaVZhcjEsaVZhcjEgKyAweGE4LHBhcmFtXzYscGFyYW1fNSwwKTsKICBpZiAoaVZhcjIgLSBpVmFyMSA8IDB4OWQpIHsKICAgICpwYXJhbV8yID0gKChpVmFyMiAtIGlWYXIxID4+IDIpICogLTB4NTU1NTU1NTUpICUgNzsKICB9CiAgcmV0dXJuOwp9CgoK
+// toGMTString @ 0xc077b64  (thumb)
+
+void toGMTString(int param_1,int *param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5,
+                undefined4 param_6)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = (*(code *)**(undefined4 **)(param_1 + 8))(param_1 + 8);
+  iVar2 = toUTCString(param_3,param_4,iVar1,iVar1 + 0xa8,param_6,param_5,0);
+  if (iVar2 - iVar1 < 0x9d) {
+    *param_2 = ((iVar2 - iVar1 >> 2) * -0x55555555) % 7;
+  }
+  return;
+}
+
+

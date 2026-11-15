@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMTA2MzA2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwNjMwNihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdWludCBwYXJhbV8zLHVpbnQgcGFyYW1fNCxpbnQgcGFyYW1fNSxpbnQgcGFyYW1fNiwKICAgICAgICAgICAgICAgICBpbnQgcGFyYW1fNykKCnsKICB1aW50IHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIAogIGlWYXIyID0gRlVOXzBjMTAwYjVjKHBhcmFtXzEscGFyYW1fNik7CiAgaWYgKHBhcmFtXzUgPT0gMCkgewogICAgaVZhcjQgPSBwYXJhbV82ICsgLTE7CiAgfQogIGVsc2UgewogICAgaVZhcjQgPSAwOwogIH0KICAqKGNoYXIgKikoaVZhcjIgKyBpVmFyNCkgPSAoY2hhcilwYXJhbV8zOwogIGZvciAoaVZhcjQgPSAxOyBpVmFyNCA8IHBhcmFtXzY7IGlWYXI0ID0gaVZhcjQgKyAxKSB7CiAgICB1VmFyMSA9IHBhcmFtXzQgPDwgMHgxODsKICAgIHBhcmFtXzQgPSBwYXJhbV80ID4+IDg7CiAgICBpVmFyMyA9IGlWYXI0OwogICAgaWYgKHBhcmFtXzUgPT0gMCkgewogICAgICBpVmFyMyA9IChwYXJhbV82ICsgLTEpIC0gaVZhcjQ7CiAgICB9CiAgICAqKGNoYXIgKikoaVZhcjIgKyBpVmFyMykgPSAoY2hhcikocGFyYW1fMyA+PiA4KTsKICAgIHBhcmFtXzMgPSBwYXJhbV8zID4+IDggfCB1VmFyMTsKICB9CiAgaWYgKChwYXJhbV83ICE9IDApICYmICg4IDwgcGFyYW1fNikpIHsKICAgIGlWYXI0ID0gODsKICAgIGRvIHsKICAgICAgaVZhcjMgPSBpVmFyNDsKICAgICAgaWYgKHBhcmFtXzUgPT0gMCkgewogICAgICAgIGlWYXIzID0gKHBhcmFtXzYgKyAtMSkgLSBpVmFyNDsKICAgICAgfQogICAgICBpVmFyNCA9IGlWYXI0ICsgMTsKICAgICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgaVZhcjMpID0gMHhmZjsKICAgIH0gd2hpbGUgKHBhcmFtXzYgIT0gaVZhcjQpOwogIH0KICAqKGludCAqKShwYXJhbV8xICsgOCkgPSAqKGludCAqKShwYXJhbV8xICsgOCkgKyBwYXJhbV82OwogIHJldHVybjsKfQoKCg==
+//  @ 0xc106306  (thumb)
+
+void FUN_0c106306(int param_1,undefined4 param_2,uint param_3,uint param_4,int param_5,int param_6,
+                 int param_7)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  iVar2 = FUN_0c100b5c(param_1,param_6);
+  if (param_5 == 0) {
+    iVar4 = param_6 + -1;
+  }
+  else {
+    iVar4 = 0;
+  }
+  *(char *)(iVar2 + iVar4) = (char)param_3;
+  for (iVar4 = 1; iVar4 < param_6; iVar4 = iVar4 + 1) {
+    uVar1 = param_4 << 0x18;
+    param_4 = param_4 >> 8;
+    iVar3 = iVar4;
+    if (param_5 == 0) {
+      iVar3 = (param_6 + -1) - iVar4;
+    }
+    *(char *)(iVar2 + iVar3) = (char)(param_3 >> 8);
+    param_3 = param_3 >> 8 | uVar1;
+  }
+  if ((param_7 != 0) && (8 < param_6)) {
+    iVar4 = 8;
+    do {
+      iVar3 = iVar4;
+      if (param_5 == 0) {
+        iVar3 = (param_6 + -1) - iVar4;
+      }
+      iVar4 = iVar4 + 1;
+      *(undefined1 *)(iVar2 + iVar3) = 0xff;
+    } while (param_6 != iVar4);
+  }
+  *(int *)(param_1 + 8) = *(int *)(param_1 + 8) + param_6;
+  return;
+}
+
+

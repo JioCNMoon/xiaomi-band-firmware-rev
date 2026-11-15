@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMTE1MTg0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzExNTE4NCh2b2lkKQoKewogIGJSYW0yMDBiYzZhYyA9IGJSYW0yMDBiYzZhYyAmIDB4ZWY7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc115184  (thumb)
+
+void FUN_0c115184(void)
+
+{
+  bRam200bc6ac = bRam200bc6ac & 0xef;
+  return;
+}
+
+

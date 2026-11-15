@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMWMwNzNjICAodGh1bWIpCgppbnQgKiBGVU5fMGMxYzA3M2MoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGludCAqcGlWYXIxOwogIAogIHBpVmFyMSA9ICooaW50ICoqKShwYXJhbV8xICsgOCk7CiAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICBpZiAoKCgoaW50KXBhcmFtXzIgPCAwKSAmJiAocGFyYW1fMiA9IHBhcmFtXzIgKyBwaVZhcjFbMV0sIChpbnQpcGFyYW1fMiA8IDApKSB8fAogICAgICAgKCh1aW50KXBpVmFyMVsxXSA8PSBwYXJhbV8yKSkgewogICAgICBwaVZhcjEgPSAoaW50ICopMHgwOwogICAgfQogICAgZWxzZSB7CiAgICAgIHBpVmFyMSA9ICooaW50ICoqKSgqcGlWYXIxICsgcGFyYW1fMiAqIDQpOwogICAgfQogIH0KICByZXR1cm4gcGlWYXIxOwp9CgoK
+//  @ 0xc1c073c  (thumb)
+
+int * FUN_0c1c073c(int param_1,uint param_2)
+
+{
+  int *piVar1;
+  
+  piVar1 = *(int **)(param_1 + 8);
+  if (piVar1 != (int *)0x0) {
+    if ((((int)param_2 < 0) && (param_2 = param_2 + piVar1[1], (int)param_2 < 0)) ||
+       ((uint)piVar1[1] <= param_2)) {
+      piVar1 = (int *)0x0;
+    }
+    else {
+      piVar1 = *(int **)(*piVar1 + param_2 * 4);
+    }
+  }
+  return piVar1;
+}
+
+

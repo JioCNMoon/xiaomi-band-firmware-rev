@@ -1,1 +1,22 @@
-Ly8gdW9yYl9oYW5kbGVyIEAgMHhjMTg3NWE0ICAodGh1bWIpCgp2b2lkIHVvcmJfaGFuZGxlcih2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fcjM7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgCiAgdW5hZmZfcjRbMV0gPSBpbl9yMzsKICB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDQpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDQpID0gdW5hZmZfcjRbMl07CiAgdW5hZmZfcjRbMl0gPSB1VmFyMTsKICB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDgpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNSArIDgpID0gdW5hZmZfcjRbM107CiAgdW5hZmZfcjRbM10gPSB1VmFyMTsKICAqdW5hZmZfcjQgPSB1bmFmZl9yNFsxXTsKICByZXR1cm47Cn0KCgo=
+// uorb_handler @ 0xc1875a4  (thumb)
+
+void uorb_handler(void)
+
+{
+  undefined4 in_r3;
+  undefined4 uVar1;
+  undefined4 *unaff_r4;
+  int unaff_r5;
+  
+  unaff_r4[1] = in_r3;
+  uVar1 = *(undefined4 *)(unaff_r5 + 4);
+  *(undefined4 *)(unaff_r5 + 4) = unaff_r4[2];
+  unaff_r4[2] = uVar1;
+  uVar1 = *(undefined4 *)(unaff_r5 + 8);
+  *(undefined4 *)(unaff_r5 + 8) = unaff_r4[3];
+  unaff_r4[3] = uVar1;
+  *unaff_r4 = unaff_r4[1];
+  return;
+}
+
+

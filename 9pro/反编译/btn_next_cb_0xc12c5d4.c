@@ -1,1 +1,12 @@
-Ly8gYnRuX25leHRfY2IgQCAweGMxMmM1ZDQgICh0aHVtYikKCnZvaWQgYnRuX25leHRfY2IodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAoKnBjUmFtMjAwYTE5Y2MpKCpwYXJhbV8xKTsKICAoKnBjUmFtMjAwYTE5Y2MpKHBhcmFtXzFbMl0pOwogICgqcGNSYW0yMDBhMTljYykocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// btn_next_cb @ 0xc12c5d4  (thumb)
+
+void btn_next_cb(undefined4 *param_1)
+
+{
+  (*pcRam200a19cc)(*param_1);
+  (*pcRam200a19cc)(param_1[2]);
+  (*pcRam200a19cc)(param_1);
+  return;
+}
+
+

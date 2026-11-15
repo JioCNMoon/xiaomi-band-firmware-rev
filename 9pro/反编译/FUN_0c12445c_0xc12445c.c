@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMTI0NDVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzEyNDQ1YyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgCiAgcGFyYW1fMSA9IHBhcmFtXzEgKyBwYXJhbV8yICogNDsKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDRjKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaWYgKHBhcmFtXzMgPT0gMCkgZ290byBMQUJfMGMxMjQ0NmM7CiAgICBkbyB7CiAgICAgIGlWYXIxID0gKihpbnQgKikoaVZhcjEgKyAweDFjKTsKTEFCXzBjMTI0NDZjOgogICAgfSB3aGlsZSAoKGlWYXIxICE9IDApICYmICgqKGludCAqKShpVmFyMSArIDQpICE9ICooaW50ICopKHBhcmFtXzEgKyAweDE0MCkpKTsKICB9CiAgKihpbnQgKikocGFyYW1fMSArIDB4NGMpID0gaVZhcjE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc12445c  (thumb)
+
+void FUN_0c12445c(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  
+  param_1 = param_1 + param_2 * 4;
+  iVar1 = *(int *)(param_1 + 0x4c);
+  if (iVar1 != 0) {
+    if (param_3 == 0) goto LAB_0c12446c;
+    do {
+      iVar1 = *(int *)(iVar1 + 0x1c);
+LAB_0c12446c:
+    } while ((iVar1 != 0) && (*(int *)(iVar1 + 4) != *(int *)(param_1 + 0x140)));
+  }
+  *(int *)(param_1 + 0x4c) = iVar1;
+  return;
+}
+
+

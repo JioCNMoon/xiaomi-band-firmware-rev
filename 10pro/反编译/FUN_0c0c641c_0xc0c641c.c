@@ -1,1 +1,33 @@
-Ly8gRlVOXzBjMGM2NDFjIEAgMHhjMGM2NDFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwYzY0MWModW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgcmVtaW5kZXJfb25fb3RhKHBhcmFtXzIsMik7CiAgdVZhcjEgPSBIMShwYXJhbV8yLDApOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgzNCkgPSB1VmFyMTsKICBsdl9mcmVldHlwZV9jb250ZXh0X3QodVZhcjEsMHgyMDAwMDdkMSk7CiAgZnVuY18weDBjMGM3YTEwKCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgzNCksMCk7CiAgZnVuY18weDBjMGM3ZTEwKCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgzNCksMCk7CiAgdVZhcjEgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MzQpOwogIGZ1bmNfMHgwYzBjN2E5OCh1VmFyMSwwKTsKICBmdW5jXzB4MGMwYzdmMzgodVZhcjEsMCk7CiAgZnVuY18weDBjMGM3ZGUwKHVWYXIxLDApOwogIGZ1bmNfMHgwYzBjN2ZmOCh1VmFyMSwwKTsKICBmdW5jXzB4MGMwYzdmNjgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDM0KSwwKTsKICBmdW5jXzB4MGMwYzdjZDAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDM0KSwwKTsKICBmdW5jXzB4MGMwYTEzZjgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDM0KSwwKTsKICBmdW5jXzB4MGMwYTE0MTAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDM0KSwwLDEpOwogIHJlbWluZGVyX29uX290YSgqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MzQpLDIpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHg0MCkgPSAweGZmZmZmZmZmOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHg0NCkgPSAweGZmZmZmZmZmOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgzOCkgPSAwOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMHgzYykgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHg0OCkgPSAweGZmZmZmZmZmOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMHg0YykgPSAwOwogIHJldHVybjsKfQoKCg==
+// FUN_0c0c641c @ 0xc0c641c  (FUN_0c3a2658)
+
+void FUN_0c0c641c(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  reminder_on_ota(param_2,2);
+  uVar1 = H1(param_2,0);
+  *(undefined4 *)(param_2 + 0x34) = uVar1;
+  lv_freetype_context_t(uVar1,0x200007d1);
+  func_0x0c0c7a10(*(undefined4 *)(param_2 + 0x34),0);
+  func_0x0c0c7e10(*(undefined4 *)(param_2 + 0x34),0);
+  uVar1 = *(undefined4 *)(param_2 + 0x34);
+  func_0x0c0c7a98(uVar1,0);
+  func_0x0c0c7f38(uVar1,0);
+  func_0x0c0c7de0(uVar1,0);
+  func_0x0c0c7ff8(uVar1,0);
+  func_0x0c0c7f68(*(undefined4 *)(param_2 + 0x34),0);
+  func_0x0c0c7cd0(*(undefined4 *)(param_2 + 0x34),0);
+  func_0x0c0a13f8(*(undefined4 *)(param_2 + 0x34),0);
+  func_0x0c0a1410(*(undefined4 *)(param_2 + 0x34),0,1);
+  reminder_on_ota(*(undefined4 *)(param_2 + 0x34),2);
+  *(undefined4 *)(param_2 + 0x40) = 0xffffffff;
+  *(undefined4 *)(param_2 + 0x44) = 0xffffffff;
+  *(undefined4 *)(param_2 + 0x38) = 0;
+  *(undefined1 *)(param_2 + 0x3c) = 0;
+  *(undefined4 *)(param_2 + 0x48) = 0xffffffff;
+  *(undefined1 *)(param_2 + 0x4c) = 0;
+  return;
+}
+
+

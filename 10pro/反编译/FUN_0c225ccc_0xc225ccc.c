@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMjI1Y2NjIEAgMHhjMjI1Y2NjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyMjVjY2Modm9pZCkKCnsKICBzc2goKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c225ccc @ 0xc225ccc  (FUN_0c3a2658)
+
+void FUN_0c225ccc(void)
+
+{
+  ssh();
+  return;
+}
+
+

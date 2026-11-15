@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjI3YTJlICAodGh1bWIpCgp2b2lkIEZVTl8wYzIyN2EyZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDEgcGFyYW1fMykKCnsKICB1UmFtMjAwY2I1NDQgPSBwYXJhbV8zOwogIHF1aW50aWNJbk91dCgpOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2OWVlY2UsMHgyYzY5MjNiMywweDJjNmExNGQzKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc227a2e  (thumb)
+
+void FUN_0c227a2e(undefined4 param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  uRam200cb544 = param_3;
+  quinticInOut();
+  func_0x0c06b0e8(6,0x2c69eece,0x2c6923b3,0x2c6a14d3);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzFmNDRlICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxZjQ0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBmdW5jXzB4MGMwNzA3OTAocGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc31f44e  (thumb)
+
+void FUN_0c31f44e(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c070790(param_3);
+  return;
+}
+
+

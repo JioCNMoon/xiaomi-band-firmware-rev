@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMjhjNTI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI4YzUyNChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVuZGVmaW5lZDEgYXVTdGFja18zNCBbNF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMmM7CiAgdW5kZWZpbmVkICpwdVN0YWNrXzIwOwogIHVuZGVmaW5lZCAqcHVTdGFja18xNDsKICAKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4YykgPT0gMCkgewogICAgYXVTdGFja18zNFswXSA9IDE7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzNiNzQ3OCgweDJjNmM0NGM5LDB4MmM2YzQ3MmIsYXVTdGFja18zNCk7CiAgICBpZiAoaVZhcjEgPT0gMSkgZ290byBMQUJfMGMyOGM1NGU7CiAgICB1VmFyMyA9IDB4MmM2YzU5NmI7CiAgICB1VmFyMiA9IDB4MmM2YzQ3NDQ7CiAgfQogIGVsc2UgewogICAgYXVTdGFja18zNFswXSA9IDI7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzNiNzQ3OCgweDJjNmM0NGM5LDB4MmM2YzQ2ZDIsYXVTdGFja18zNCwxKTsKICAgIGlmIChpVmFyMSA9PSAxKSBnb3RvIExBQl8wYzI4YzU0ZTsKICAgIHVWYXIzID0gMHgyYzZjNWEwZDsKICAgIHVWYXIyID0gMHgyYzZjNDZmMTsKICB9CiAgZnVuY18weDBjMDZiMGU4KDMsdVZhcjIsMHgyYzY5ZDgyZSx1VmFyMyk7CkxBQl8wYzI4YzU0ZToKICBmdW5jXzB4MGM0MzQ5YzAoYXVTdGFja18zNCwwLDB4MmMpOwogIHVTdGFja18zMCA9IDB4MjAwMDI7CiAgcHVTdGFja18yMCA9ICZVTktfMGM0MzY0ODE7CiAgcHVTdGFja18xNCA9ICZVTktfMGM0MzY0ODE7CiAgdVN0YWNrXzJjID0gOTsKICBmdW5jXzB4MGMzY2E3YjQoYXVTdGFja18zNCk7CiAgdVN0YWNrXzMwID0gMHgyMDAwMzsKICBmdW5jXzB4MGMzY2Q2YTgoYXVTdGFja18zNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc28c524  (thumb)
+
+void FUN_0c28c524(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined1 auStack_34 [4];
+  undefined4 uStack_30;
+  undefined1 uStack_2c;
+  undefined *puStack_20;
+  undefined *puStack_14;
+  
+  if (*(int *)(param_1 + 0xc) == 0) {
+    auStack_34[0] = 1;
+    iVar1 = func_0x0c3b7478(0x2c6c44c9,0x2c6c472b,auStack_34);
+    if (iVar1 == 1) goto LAB_0c28c54e;
+    uVar3 = 0x2c6c596b;
+    uVar2 = 0x2c6c4744;
+  }
+  else {
+    auStack_34[0] = 2;
+    iVar1 = func_0x0c3b7478(0x2c6c44c9,0x2c6c46d2,auStack_34,1);
+    if (iVar1 == 1) goto LAB_0c28c54e;
+    uVar3 = 0x2c6c5a0d;
+    uVar2 = 0x2c6c46f1;
+  }
+  func_0x0c06b0e8(3,uVar2,0x2c69d82e,uVar3);
+LAB_0c28c54e:
+  func_0x0c4349c0(auStack_34,0,0x2c);
+  uStack_30 = 0x20002;
+  puStack_20 = &UNK_0c436481;
+  puStack_14 = &UNK_0c436481;
+  uStack_2c = 9;
+  func_0x0c3ca7b4(auStack_34);
+  uStack_30 = 0x20003;
+  func_0x0c3cd6a8(auStack_34);
+  return;
+}
+
+

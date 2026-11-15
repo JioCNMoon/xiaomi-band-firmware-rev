@@ -1,1 +1,36 @@
-Ly8gcGFja2FnZU5hbWUgQCAweGMyZTc4NjAgICh0aHVtYikKCnZvaWQgcGFja2FnZU5hbWUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkOCBpbl9kMDsKICB1bmRlZmluZWQ4IGluX2Q0OwogIHVuZGVmaW5lZDggaW5fZDE2OwogIHVuZGVmaW5lZDggaW5fZDE3OwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwNzQ7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDA5NDsKICAKICBWZWN0b3JTaGlmdFJpZ2h0QWNjdW11bGF0ZShpbl9kMTcsaW5fZDQsMSk7CiAgVmVjdG9yUm91bmRIYWx2aW5nQWRkKGluX2QwLGluX2QxNiwxLDEpOwogIHVTdGFjazAwMDAwMDc0ID0gMHhkOwogIHVTdGFjazAwMDAwMDk0ID0gcGFyYW1fMzsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmU5MDRiLDB4MmM2OGI0ZjMsMHgyYzZlYjliNCwwLCoodW5kZWZpbmVkMiAqKSh1UmFtMDAwMDAwNDcgKyAweDNhKSwKICAgICAgICAgICAgICAgICAgdVJhbTAwMDAwMDRiKTsKICB1UmFtMjAwZDE3NmMgPSAwOwogIGZ1bmNfMHgwYzNiNWNhMCh1UmFtMjAwZDE3NjQpOwogIEZVTl8wYzJlNjc2NCgpOwogIHVSYW0yMDBkMTc2NCA9IDA7CiAgdVJhbTIwMGQxMTE4ID0gMDsKICB1UmFtMjAwZDExMjAgPSAwOwogIHVSYW0yMDBkMTEyNCA9IDA7CiAgdVJhbTIwMGQxMTE0ID0gMDsKICB1UmFtMjAwZDExMWMgPSAwOwogIHVSYW0yMDBkMTExMCA9IDA7CiAgdVJhbTIwMGQxNmU0ID0gMDsKICB1UmFtMjAwZDE2ZTggPSAwOwogIHVSYW0yMDBkMTZlYyA9IDA7CiAgdVJhbTIwMGQxNmUwID0gMDsKICByZXR1cm47Cn0KCgo=
+// packageName @ 0xc2e7860  (thumb)
+
+void packageName(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined8 in_d0;
+  undefined8 in_d4;
+  undefined8 in_d16;
+  undefined8 in_d17;
+  undefined4 uStack00000074;
+  undefined4 uStack00000094;
+  
+  VectorShiftRightAccumulate(in_d17,in_d4,1);
+  VectorRoundHalvingAdd(in_d0,in_d16,1,1);
+  uStack00000074 = 0xd;
+  uStack00000094 = param_3;
+  func_0x0c06b0e8(6,0x2c6e904b,0x2c68b4f3,0x2c6eb9b4,0,*(undefined2 *)(uRam00000047 + 0x3a),
+                  uRam0000004b);
+  uRam200d176c = 0;
+  func_0x0c3b5ca0(uRam200d1764);
+  FUN_0c2e6764();
+  uRam200d1764 = 0;
+  uRam200d1118 = 0;
+  uRam200d1120 = 0;
+  uRam200d1124 = 0;
+  uRam200d1114 = 0;
+  uRam200d111c = 0;
+  uRam200d1110 = 0;
+  uRam200d16e4 = 0;
+  uRam200d16e8 = 0;
+  uRam200d16ec = 0;
+  uRam200d16e0 = 0;
+  return;
+}
+
+

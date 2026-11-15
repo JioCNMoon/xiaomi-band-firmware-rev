@@ -1,1 +1,42 @@
-Ly8gZ2F0dGNfdXBkYXRlX210dSBAIDB4YzIxMWM5OCAgKHRodW1iKQoKdm9pZCBnYXR0Y191cGRhdGVfbXR1KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDIgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNjsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNzsKICB1bmRlZmluZWQ0IHVuYWZmX3I4OwogIHVuZGVmaW5lZDQgdW5hZmZfcjk7CiAgdW5kZWZpbmVkNCB1bmFmZl9yMTA7CiAgdW5kZWZpbmVkNCB1bmFmZl9yMTE7CiAgCiAgdW5hZmZfcjdbM10gPSBwYXJhbV8xOwogIHVWYXIxID0gZnVuY18weDBjMDY0NWUwKCk7CiAgdW5hZmZfcjdbMl0gPSB1VmFyMTsKICB1UmFtMjAwY2FhNTAgPSBmdW5jXzB4MGMwNjQ1ZTAoKTsKICB1UmFtMjAwY2FhMTAgPSB1bmFmZl9yN1sxXTsKICB1UmFtMjAwY2FhMTQgPSAweDJhODsKICB1UmFtMjAwY2FhMWMgPSAweDQ2YTsKICB1UmFtMjAwY2FhMjQgPSAweDYyYzsKICB1UmFtMjAwY2FhMmMgPSAweDdlZTsKICB1UmFtMjAwY2FhMzQgPSAweDliMDsKICB1UmFtMjAwY2FhM2MgPSAweGI3MjsKICB1UmFtMjAwY2FhMDggPSAqdW5hZmZfcjc7CiAgdVJhbTIwMGNhYTQwID0gdW5hZmZfcjdbM107CiAgdVJhbTIwMGNhYTQ0ID0gMHhkMzQ7CiAgdVJhbTIwMGNhYTQ4ID0gdW5hZmZfcjdbMl07CiAgdVJhbTIwMGNhYTRjID0gMHhlMTA7CiAgdVJhbTIwMGNhYTA0ID0gdW5hZmZfcjQ7CiAgdVJhbTIwMGNhYTBjID0gMHhlNjsKICB1UmFtMjAwY2FhMTggPSB1bmFmZl9yMTE7CiAgdVJhbTIwMGNhYTIwID0gdW5hZmZfcjEwOwogIHVSYW0yMDBjYWEyOCA9IHVuYWZmX3I5OwogIHVSYW0yMDBjYWEzMCA9IHVuYWZmX3I4OwogIHVSYW0yMDBjYWEzOCA9IHVuYWZmX3I2OwogIHVSYW0yMDBjYWFlOCA9IDB4MjAwY2FhMDQ7CiAgcmV0dXJuOwp9CgoK
+// gattc_update_mtu @ 0xc211c98  (thumb)
+
+void gattc_update_mtu(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  undefined2 unaff_r4;
+  undefined4 unaff_r6;
+  undefined4 *unaff_r7;
+  undefined4 unaff_r8;
+  undefined4 unaff_r9;
+  undefined4 unaff_r10;
+  undefined4 unaff_r11;
+  
+  unaff_r7[3] = param_1;
+  uVar1 = func_0x0c0645e0();
+  unaff_r7[2] = uVar1;
+  uRam200caa50 = func_0x0c0645e0();
+  uRam200caa10 = unaff_r7[1];
+  uRam200caa14 = 0x2a8;
+  uRam200caa1c = 0x46a;
+  uRam200caa24 = 0x62c;
+  uRam200caa2c = 0x7ee;
+  uRam200caa34 = 0x9b0;
+  uRam200caa3c = 0xb72;
+  uRam200caa08 = *unaff_r7;
+  uRam200caa40 = unaff_r7[3];
+  uRam200caa44 = 0xd34;
+  uRam200caa48 = unaff_r7[2];
+  uRam200caa4c = 0xe10;
+  uRam200caa04 = unaff_r4;
+  uRam200caa0c = 0xe6;
+  uRam200caa18 = unaff_r11;
+  uRam200caa20 = unaff_r10;
+  uRam200caa28 = unaff_r9;
+  uRam200caa30 = unaff_r8;
+  uRam200caa38 = unaff_r6;
+  uRam200caae8 = 0x200caa04;
+  return;
+}
+
+

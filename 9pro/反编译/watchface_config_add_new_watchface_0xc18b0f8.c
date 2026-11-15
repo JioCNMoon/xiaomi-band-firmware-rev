@@ -1,1 +1,12 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19hZGRfbmV3X3dhdGNoZmFjZSBAIDB4YzE4YjBmOCAgKHRodW1iKQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIHdhdGNoZmFjZV9jb25maWdfYWRkX25ld193YXRjaGZhY2Uodm9pZCkKCnsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// watchface_config_add_new_watchface @ 0xc18b0f8  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void watchface_config_add_new_watchface(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

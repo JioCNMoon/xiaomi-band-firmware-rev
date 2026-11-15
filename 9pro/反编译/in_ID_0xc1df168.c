@@ -1,1 +1,21 @@
-Ly8gaW5fSUQgQCAweGMxZGYxNjggICh0aHVtYikKCnVuZGVmaW5lZDQgaW5fSUQoaW50IHBhcmFtXzEsdW5kZWZpbmVkMSAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpZiAoKHBhcmFtXzEgPT0gMCkgfHwgKCooaW50ICopKHBhcmFtXzEgKyA0KSA9PSAwKSkgewogICAgdVZhcjIgPSAweDE2OwogIH0KICBlbHNlIHsKICAgICpwYXJhbV8yID0gMDsKICAgIGlWYXIxID0gZnVuY18weDBjMWJjNDRjKCk7CiAgICB1VmFyMiA9IDA7CiAgICAqKGZsb2F0ICopKHBhcmFtXzIgKyA0KSA9IChmbG9hdCkobG9uZ2xvbmcpaVZhcjE7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// in_ID @ 0xc1df168  (thumb)
+
+undefined4 in_ID(int param_1,undefined1 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if ((param_1 == 0) || (*(int *)(param_1 + 4) == 0)) {
+    uVar2 = 0x16;
+  }
+  else {
+    *param_2 = 0;
+    iVar1 = func_0x0c1bc44c();
+    uVar2 = 0;
+    *(float *)(param_2 + 4) = (float)(longlong)iVar1;
+  }
+  return uVar2;
+}
+
+

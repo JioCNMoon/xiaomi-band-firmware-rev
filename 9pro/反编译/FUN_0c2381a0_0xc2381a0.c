@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMjM4MWEwICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMjM4MWEwKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQyIHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I2OwogIGludCB1bmFmZl9yNzsKICAKICAqKGludCAqKShwYXJhbV8xICsgdW5hZmZfcjYpID0gcGFyYW1fNDsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIHBhcmFtXzQpID0gcGFyYW1fMzsKICAqKHNob3J0ICopKHVuYWZmX3I3ICsgMHgyYykgPSAoc2hvcnQpcGFyYW1fNDsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+//  @ 0xc2381a0  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c2381a0(int param_1,undefined4 param_2,undefined2 param_3,int param_4)
+
+{
+  int unaff_r6;
+  int unaff_r7;
+  
+  *(int *)(param_1 + unaff_r6) = param_4;
+  *(undefined2 *)(param_1 + param_4) = param_3;
+  *(short *)(unaff_r7 + 0x2c) = (short)param_4;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

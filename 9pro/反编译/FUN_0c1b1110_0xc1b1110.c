@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMWIxMTEwICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiMTExMChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMTdmZDljKHBhcmFtXzMpOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhjKSA9IDE7CiAgKihpbnQgKikocGFyYW1fMSArIDQpID0gaVZhcjE7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSA9IHBhcmFtXzM7CiAgKihpbnQgKikoaVZhcjEgKyAweDEwKSA9IGlWYXIxICsgMHgxNDsKICBmdW5jXzB4MGM0MzQ5ZjAoaVZhcjEscGFyYW1fMiwweDEwKTsKICBmdW5jXzB4MGM0MzQ5ZjAoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxMCksKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDEwKSwKICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyA0KSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1b1110  (thumb)
+
+void FUN_0c1b1110(int param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c17fd9c(param_3);
+  *(undefined1 *)(param_1 + 0xc) = 1;
+  *(int *)(param_1 + 4) = iVar1;
+  *(undefined4 *)(param_1 + 8) = param_3;
+  *(int *)(iVar1 + 0x10) = iVar1 + 0x14;
+  func_0x0c4349f0(iVar1,param_2,0x10);
+  func_0x0c4349f0(*(undefined4 *)(iVar1 + 0x10),*(undefined4 *)(param_2 + 0x10),
+                  *(undefined4 *)(param_2 + 4));
+  return;
+}
+
+

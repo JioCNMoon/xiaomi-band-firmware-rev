@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjNGNmOTQ0ICAodGh1bWIpCgppbnQgRlVOXzBjNGNmOTQ0KHVpbnQgKnBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgZnVuY18weDBjMGVjMzU0KHBhcmFtXzFbMHg0MV0pOwogIHVWYXIxID0gKnBhcmFtXzE7CiAgaWYgKHVWYXIxICE9IDApIHsKICAgIGlWYXIyID0gMDsKICAgIGRvIHsKICAgICAgdVZhcjEgPSB1VmFyMSAmIHVWYXIxIC0gMTsKICAgICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgICB9IHdoaWxlICh1VmFyMSAhPSAwKTsKICAgIGZ1bmNfMHgwYzBlYzM3YyhwYXJhbV8xWzB4NDFdKTsKICAgIHJldHVybiBpVmFyMjsKICB9CiAgZnVuY18weDBjMGVjMzdjKHBhcmFtXzFbMHg0MV0pOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc4cf944  (thumb)
+
+int FUN_0c4cf944(uint *param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  
+  func_0x0c0ec354(param_1[0x41]);
+  uVar1 = *param_1;
+  if (uVar1 != 0) {
+    iVar2 = 0;
+    do {
+      uVar1 = uVar1 & uVar1 - 1;
+      iVar2 = iVar2 + 1;
+    } while (uVar1 != 0);
+    func_0x0c0ec37c(param_1[0x41]);
+    return iVar2;
+  }
+  func_0x0c0ec37c(param_1[0x41]);
+  return 0;
+}
+
+

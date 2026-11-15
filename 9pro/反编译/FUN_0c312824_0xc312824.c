@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMzEyODI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxMjgyNCh2b2lkKQoKewogIHVuZGVmaW5lZDIgKnB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDEgKnVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjc7CiAgaW50IHVuYWZmX3I5OwogIAogIGRvIHsKICAgICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNSArIDIpID0gKnVuYWZmX3I0OwogICAgRlVOXzBjMzEwZmI0KCk7CiAgICBwdVZhcjEgPSAodW5kZWZpbmVkMiAqKWZ1bmNfMHgwYzA3MTE3MCg4KTsKICAgIGZ1bmNfMHgwYzQzNDljMChwdVZhcjEsMCw4KTsKICAgICpwdVZhcjEgPSAweDEwMTsKICAgICoodW5kZWZpbmVkMSAqKShwdVZhcjEgKyAxKSA9ICp1bmFmZl9yNDsKICAgIEZVTl8wYzMxMGZiNCgpOwogICAgZG8gewogICAgICBmdW5jXzB4MGMwNzA3OTAodW5hZmZfcjQgKyAtOCk7CiAgICAgIHVuYWZmX3I0ID0gKHVuZGVmaW5lZDEgKilGVU5fMGMzMGU4Y2UodW5hZmZfcjcgKyA4KTsKICAgICAgaWYgKHVuYWZmX3I0ID09ICh1bmRlZmluZWQxICopMHgwKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGlmICgqKGludCAqKSh1bmFmZl9yNCArIDQpID09IDApIHsKICAgICAgICB1VmFyMiA9ICgodWludCkoYnl0ZSl1bmFmZl9yNFsxXSA8PCAweDFkKSA+PiAweDFmOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHVWYXIyID0gKHVpbnQpKiooYnl0ZSAqKikodW5hZmZfcjkgKyA0KTsKICAgICAgfQogICAgfSB3aGlsZSAodVZhcjIgPT0gMCk7CiAgICB1bmFmZl9yNSA9IGZ1bmNfMHgwYzA3MTE3MCg4KTsKICAgIGZ1bmNfMHgwYzQzNDljMCh1bmFmZl9yNSwwLDgpOwogICAgKih1bmRlZmluZWQxICopKHVuYWZmX3I1ICsgMSkgPSAxOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc312824  (thumb)
+
+void FUN_0c312824(void)
+
+{
+  undefined2 *puVar1;
+  uint uVar2;
+  undefined1 *unaff_r4;
+  int unaff_r5;
+  int unaff_r7;
+  int unaff_r9;
+  
+  do {
+    *(undefined1 *)(unaff_r5 + 2) = *unaff_r4;
+    FUN_0c310fb4();
+    puVar1 = (undefined2 *)func_0x0c071170(8);
+    func_0x0c4349c0(puVar1,0,8);
+    *puVar1 = 0x101;
+    *(undefined1 *)(puVar1 + 1) = *unaff_r4;
+    FUN_0c310fb4();
+    do {
+      func_0x0c070790(unaff_r4 + -8);
+      unaff_r4 = (undefined1 *)FUN_0c30e8ce(unaff_r7 + 8);
+      if (unaff_r4 == (undefined1 *)0x0) {
+        return;
+      }
+      if (*(int *)(unaff_r4 + 4) == 0) {
+        uVar2 = ((uint)(byte)unaff_r4[1] << 0x1d) >> 0x1f;
+      }
+      else {
+        uVar2 = (uint)**(byte **)(unaff_r9 + 4);
+      }
+    } while (uVar2 == 0);
+    unaff_r5 = func_0x0c071170(8);
+    func_0x0c4349c0(unaff_r5,0,8);
+    *(undefined1 *)(unaff_r5 + 1) = 1;
+  } while( true );
+}
+
+

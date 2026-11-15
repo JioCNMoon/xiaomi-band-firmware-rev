@@ -1,1 +1,15 @@
-Ly8gZnVzaW9uX3BiX3N1YnNjcmliZSBAIDB4YzY3ZmRkNiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZnVzaW9uX3BiX3N1YnNjcmliZSh2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYzsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzY4NDAyMCgmdVN0YWNrXzEwKTsKICBmdW5jXzB4MGM2ODI4NDQodVN0YWNrXzEwLHVTdGFja19jLCh1VmFyMSAmIDEpICogLTIgKyAxKTsKICByZXR1cm47Cn0KCgo=
+// fusion_pb_subscribe @ 0xc67fdd6  (FUN_0c3a2658)
+
+void fusion_pb_subscribe(void)
+
+{
+  uint uVar1;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uVar1 = func_0x0c684020(&uStack_10);
+  func_0x0c682844(uStack_10,uStack_c,(uVar1 & 1) * -2 + 1);
+  return;
+}
+
+

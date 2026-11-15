@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDg5YmI0ICAodGh1bWIpCgp1aW50IEZVTl8wYzA4OWJiNCh1aW50ICpwYXJhbV8xKQoKewogIHJldHVybiAqcGFyYW1fMSAmIDB4ZjsKfQoKCg==
+//  @ 0xc089bb4  (thumb)
+
+uint FUN_0c089bb4(uint *param_1)
+
+{
+  return *param_1 & 0xf;
+}
+
+

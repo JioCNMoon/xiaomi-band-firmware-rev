@@ -1,1 +1,14 @@
-Ly8gZGVmYXVsdF9wYXVzZV9idG5fY2xpY2tfaGFuZGxlciBAIDB4YzEwODg3YyAgKHRodW1iKQoKdm9pZCBkZWZhdWx0X3BhdXNlX2J0bl9jbGlja19oYW5kbGVyKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjMGY3YmE4KCoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgMHgxMCkgKyAweDI4KSwqKGludCAqKShwYXJhbV8xICsgMHgxMCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgMiwwKTsKICBsb2dvX2FuaW1fY2IocGFyYW1fMSx1VmFyMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// default_pause_btn_click_handler @ 0xc10887c  (thumb)
+
+void default_pause_btn_click_handler(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c0f7ba8(*(undefined4 *)(*(int *)(param_1 + 0x10) + 0x28),*(int *)(param_1 + 0x10),
+                          2,0);
+  logo_anim_cb(param_1,uVar1,param_2);
+  return;
+}
+
+

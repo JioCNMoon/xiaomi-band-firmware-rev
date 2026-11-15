@@ -1,1 +1,12 @@
-Ly8gc2Vuc29yX2N1c3RvbV9yZWdpc3RlciBAIDB4YzY0ZWE4YyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDEgc2Vuc29yX2N1c3RvbV9yZWdpc3Rlcih2b2lkKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGM2NGM2YzAoKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// sensor_custom_register @ 0xc64ea8c  (FUN_0c3a2658)
+
+undefined1 sensor_custom_register(void)
+
+{
+  undefined1 uVar1;
+  
+  uVar1 = func_0x0c64c6c0();
+  return uVar1;
+}
+
+

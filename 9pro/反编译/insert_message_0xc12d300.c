@@ -1,1 +1,14 @@
-Ly8gaW5zZXJ0X21lc3NhZ2UgQCAweGMxMmQzMDAgICh0aHVtYikKCnZvaWQgaW5zZXJ0X21lc3NhZ2UoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIHdoaWxlICgqKGludCAqKShwYXJhbV8xICsgMHhjKSAhPSAwKSB7CiAgICAgIG9uX2NyZWF0ZShwYXJhbV8xLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkscGFyYW1fMik7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// insert_message @ 0xc12d300  (thumb)
+
+void insert_message(int param_1,undefined4 param_2)
+
+{
+  if (param_1 != 0) {
+    while (*(int *)(param_1 + 0xc) != 0) {
+      on_create(param_1,*(undefined4 *)(param_1 + 4),param_2);
+    }
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMWEzNTY0ICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX2NyZWF0ZSh2b2lkKQoKewogIGRlbGF5X3VwZGF0ZV92aWV3X2NiKCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// on_create @ 0xc1a3564  (thumb)
+
+undefined4 on_create(void)
+
+{
+  delay_update_view_cb();
+  return 0;
+}
+
+

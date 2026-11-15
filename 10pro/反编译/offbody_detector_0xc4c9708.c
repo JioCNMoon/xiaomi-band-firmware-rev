@@ -1,1 +1,31 @@
-Ly8gb2ZmYm9keV9kZXRlY3RvciBAIDB4YzRjOTcwOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgb2ZmYm9keV9kZXRlY3RvcihpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzRiYTU4YygxMCk7CiAgaWYgKHBhcmFtXzEgPT0gMikgewogICAgcmV0dXJuIDI7CiAgfQogIGlmIChwYXJhbV8xID09IDMpIHsKICAgIGlmIChpVmFyMSA9PSA2KSB7CiAgICAgIHVWYXIyID0gMHgzMjsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyMiA9IDA7CiAgICB9CiAgICByZXR1cm4gdVZhcjI7CiAgfQogIGlmIChwYXJhbV8xID09IDEpIHsKICAgIHVWYXIyID0gMTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDB4M2E7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// offbody_detector @ 0xc4c9708  (FUN_0c3a2658)
+
+undefined4 offbody_detector(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c4ba58c(10);
+  if (param_1 == 2) {
+    return 2;
+  }
+  if (param_1 == 3) {
+    if (iVar1 == 6) {
+      uVar2 = 0x32;
+    }
+    else {
+      uVar2 = 0;
+    }
+    return uVar2;
+  }
+  if (param_1 == 1) {
+    uVar2 = 1;
+  }
+  else {
+    uVar2 = 0x3a;
+  }
+  return uVar2;
+}
+
+

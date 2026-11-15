@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjM2IzZThjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNiM2U4Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrX2E4OwogIHVuZGVmaW5lZDQgdVN0YWNrX2E0OwogIHVuZGVmaW5lZDQgdVN0YWNrX2EwOwogIHVuZGVmaW5lZDQgYXVTdGFja185YyBbOF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfN2M7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNzg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNzQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNzA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNmM7CiAgdW5kZWZpbmVkNCBhdVN0YWNrXzY4IFsyXTsKICBpbnQgaVN0YWNrXzYwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIAogIHVTdGFja19hOCA9IDB4MmM1ZTc2NmM7CiAgYXVTdGFja182OFswXSA9IDB4MmM1ZTc2ODA7CiAgdVN0YWNrX2E0ID0gMDsKICBmdW5jXzB4MGMwNzcwMDgoYXVTdGFja182OCxhdVN0YWNrXzljKTsKICB1U3RhY2tfMWMgPSAweGZmZmZmZmZmOwogIHVTdGFja19hOCA9IDB4MmM1ZTdiMTA7CiAgYXVTdGFja182OFswXSA9IDB4MmM1ZTdiMzg7CiAgdVN0YWNrXzIwID0gMDsKICB1U3RhY2tfYTAgPSAweDJjNWU3YjI0OwogIGZ1bmNfMHgwYzA3NmJiOChhdVN0YWNrXzljKTsKICBhdVN0YWNrXzljWzBdID0gMHgyYzVlN2FjYzsKICB1U3RhY2tfNmMgPSAweDE4OwogIGlmICgwIDwgcGFyYW1fMykgewogICAgaVN0YWNrXzYwID0gcGFyYW1fMzsKICB9CiAgdVN0YWNrXzdjID0gMDsKICB1U3RhY2tfNzggPSAwOwogIHVTdGFja183NCA9IDA7CiAgdVN0YWNrXzcwID0gMDsKICBmdW5jXzB4MGMwN2IyNTQocGFyYW1fMSwmdVN0YWNrX2EwKTsKICBmdW5jXzB4MGMwNzc1MmEocGFyYW1fMixhdVN0YWNrXzljKTsKICBmdW5jXzB4MGMwN2I1MzQoJnVTdGFja19hOCk7CiAgcmV0dXJuIHBhcmFtXzI7Cn0KCgo=
+//  @ 0xc3b3e8c  (thumb)
+
+undefined4 FUN_0c3b3e8c(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 uStack_a8;
+  undefined4 uStack_a4;
+  undefined4 uStack_a0;
+  undefined4 auStack_9c [8];
+  undefined4 uStack_7c;
+  undefined4 uStack_78;
+  undefined4 uStack_74;
+  undefined4 uStack_70;
+  undefined4 uStack_6c;
+  undefined4 auStack_68 [2];
+  int iStack_60;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  uStack_a8 = 0x2c5e766c;
+  auStack_68[0] = 0x2c5e7680;
+  uStack_a4 = 0;
+  func_0x0c077008(auStack_68,auStack_9c);
+  uStack_1c = 0xffffffff;
+  uStack_a8 = 0x2c5e7b10;
+  auStack_68[0] = 0x2c5e7b38;
+  uStack_20 = 0;
+  uStack_a0 = 0x2c5e7b24;
+  func_0x0c076bb8(auStack_9c);
+  auStack_9c[0] = 0x2c5e7acc;
+  uStack_6c = 0x18;
+  if (0 < param_3) {
+    iStack_60 = param_3;
+  }
+  uStack_7c = 0;
+  uStack_78 = 0;
+  uStack_74 = 0;
+  uStack_70 = 0;
+  func_0x0c07b254(param_1,&uStack_a0);
+  func_0x0c07752a(param_2,auStack_9c);
+  func_0x0c07b534(&uStack_a8);
+  return param_2;
+}
+
+

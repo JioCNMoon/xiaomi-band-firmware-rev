@@ -1,1 +1,11 @@
-Ly8gdXBkYXRlX3RpbWUgQCAweGM4MTlkMzggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHVwZGF0ZV90aW1lKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM4MTk0ZTgoKTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDFlMCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// update_time @ 0xc819d38  (FUN_0c3a2658)
+
+undefined4 update_time(undefined4 param_1)
+
+{
+  func_0x0c8194e8();
+  func_0x0c688864(param_1,0x1e0);
+  return param_1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc3BvcnRfbmV4dF9pbWdfY2IgQCAweGM4YTcyNzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNwb3J0X25leHRfaW1nX2NiKHZvaWQpCgp7CiAgZnVuY18weDBjOGE2ZDg0KCk7CiAgcmV0dXJuOwp9CgoK
+// sport_next_img_cb @ 0xc8a7278  (FUN_0c3a2658)
+
+void sport_next_img_cb(void)
+
+{
+  func_0x0c8a6d84();
+  return;
+}
+
+

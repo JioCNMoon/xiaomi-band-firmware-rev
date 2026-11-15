@@ -1,1 +1,29 @@
-Ly8gcG11X2V4dGVybmFsX2NyeXN0YWxfY2FsaWIgQCAweGMyN2QxNjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBtdV9leHRlcm5hbF9jcnlzdGFsX2NhbGliKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGxvbmdsb25nIGxWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzIgKyA4KTsKICBsVmFyMSA9IChsb25nbG9uZylpVmFyMiAqIChsb25nbG9uZykoaW50KSooc2hvcnQgKikocGFyYW1fMSArIDB4NDYpOwogIGxWYXIxID0gbFZhcjEgKyAodWxvbmdsb25nKSgoaW50KShsVmFyMSA+PiAweDNmKSArIDB4ODAwMCk7CiAgKih1aW50ICopKHBhcmFtXzIgKyAweGMpID0KICAgICAgICgodWludClsVmFyMSA+PiAweDEwIHwgKGludCkoKHVsb25nbG9uZylsVmFyMSA+PiAweDIwKSAqIDB4MTAwMDApICsgMHgzZiAmIDB4ZmZmZmZmYzA7CiAgbFZhcjEgPSAobG9uZ2xvbmcpaVZhcjIgKiAobG9uZ2xvbmcpKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweDQ4KTsKICBsVmFyMSA9IGxWYXIxICsgKHVsb25nbG9uZykoKGludCkobFZhcjEgPj4gMHgzZikgKyAweDgwMDApOwogICoodWludCAqKShwYXJhbV8yICsgMHgxMCkgPQogICAgICAgKHVpbnQpbFZhcjEgPj4gMHgxMCAmIDB4ZmZmZmZmYzAgfCAoaW50KSgodWxvbmdsb25nKWxWYXIxID4+IDB4MjApICogMHgxMDAwMDsKICBsVmFyMSA9IChsb25nbG9uZylpVmFyMiAqIChsb25nbG9uZykoaW50KSooc2hvcnQgKikocGFyYW1fMSArIDB4NGEpOwogIGxWYXIxID0gbFZhcjEgKyAodWxvbmdsb25nKSgoaW50KShsVmFyMSA+PiAweDNmKSArIDB4ODAwMCk7CiAgKih1aW50ICopKHBhcmFtXzIgKyAweDE0KSA9CiAgICAgICAoKHVpbnQpbFZhcjEgPj4gMHgxMCB8IChpbnQpKCh1bG9uZ2xvbmcpbFZhcjEgPj4gMHgyMCkgKiAweDEwMDAwKSArIDB4MjAgJiAweGZmZmZmZmMwOwogIGxWYXIxID0gKGxvbmdsb25nKSooaW50ICopKHBhcmFtXzIgKyA0KSAqIChsb25nbG9uZykoaW50KSooc2hvcnQgKikocGFyYW1fMSArIDB4NGMpOwogIGxWYXIxID0gbFZhcjEgKyAodWxvbmdsb25nKSgoaW50KShsVmFyMSA+PiAweDNmKSArIDB4ODAwMCk7CiAgKih1aW50ICopKHBhcmFtXzIgKyAweDE4KSA9CiAgICAgICAoKHVpbnQpbFZhcjEgPj4gMHgxMCB8IChpbnQpKCh1bG9uZ2xvbmcpbFZhcjEgPj4gMHgyMCkgKiAweDEwMDAwKSArIDB4MjAgJiAweGZmZmZmZmMwOwogIHJldHVybjsKfQoKCg==
+// pmu_external_crystal_calib @ 0xc27d168  (FUN_0c3a2658)
+
+void pmu_external_crystal_calib(int param_1,int param_2)
+
+{
+  longlong lVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_2 + 8);
+  lVar1 = (longlong)iVar2 * (longlong)(int)*(short *)(param_1 + 0x46);
+  lVar1 = lVar1 + (ulonglong)((int)(lVar1 >> 0x3f) + 0x8000);
+  *(uint *)(param_2 + 0xc) =
+       ((uint)lVar1 >> 0x10 | (int)((ulonglong)lVar1 >> 0x20) * 0x10000) + 0x3f & 0xffffffc0;
+  lVar1 = (longlong)iVar2 * (longlong)(int)*(short *)(param_1 + 0x48);
+  lVar1 = lVar1 + (ulonglong)((int)(lVar1 >> 0x3f) + 0x8000);
+  *(uint *)(param_2 + 0x10) =
+       (uint)lVar1 >> 0x10 & 0xffffffc0 | (int)((ulonglong)lVar1 >> 0x20) * 0x10000;
+  lVar1 = (longlong)iVar2 * (longlong)(int)*(short *)(param_1 + 0x4a);
+  lVar1 = lVar1 + (ulonglong)((int)(lVar1 >> 0x3f) + 0x8000);
+  *(uint *)(param_2 + 0x14) =
+       ((uint)lVar1 >> 0x10 | (int)((ulonglong)lVar1 >> 0x20) * 0x10000) + 0x20 & 0xffffffc0;
+  lVar1 = (longlong)*(int *)(param_2 + 4) * (longlong)(int)*(short *)(param_1 + 0x4c);
+  lVar1 = lVar1 + (ulonglong)((int)(lVar1 >> 0x3f) + 0x8000);
+  *(uint *)(param_2 + 0x18) =
+       ((uint)lVar1 >> 0x10 | (int)((ulonglong)lVar1 >> 0x20) * 0x10000) + 0x20 & 0xffffffc0;
+  return;
+}
+
+

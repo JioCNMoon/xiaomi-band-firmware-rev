@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMzA3OTU4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMwNzk1OChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICAKICBpVmFyMSA9IDA7CiAgd2hpbGUoIHRydWUgKSB7CiAgICB1VmFyMiA9IHNldE1vZGUoaVZhcjEpOwogICAgaWYgKCgoaW50KXVWYXIyICE9IDApICYmICgqKGludCAqKSgoaW50KXVWYXIyICsgOCkgPT0gcGFyYW1fMSkpIGJyZWFrOwogICAgaVZhcjEgPSAoaW50KSgodWxvbmdsb25nKXVWYXIyID4+IDB4MjApICsgMTsKICAgIGlmIChpVmFyMSA9PSAxMDApIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgfQogIHJldHVybiAxOwp9CgoK
+//  @ 0xc307958  (thumb)
+
+undefined4 FUN_0c307958(int param_1)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  iVar1 = 0;
+  while( true ) {
+    uVar2 = setMode(iVar1);
+    if (((int)uVar2 != 0) && (*(int *)((int)uVar2 + 8) == param_1)) break;
+    iVar1 = (int)((ulonglong)uVar2 >> 0x20) + 1;
+    if (iVar1 == 100) {
+      return 0;
+    }
+  }
+  return 1;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gcmVzZWFyY2hfcHJpdmFjeV9wb2xpY3kgQCAweGMzZjBjYTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogcmVzZWFyY2hfcHJpdmFjeV9wb2xpY3kodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMTgzYmM7CiAgRlVOX3VucmVzb2x2ZWQoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// research_privacy_policy @ 0xc3f0ca0  (FUN_0c3a2658)
+
+undefined4 * research_privacy_policy(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd183bc;
+  FUN_unresolved();
+  return param_1;
+}
+
+

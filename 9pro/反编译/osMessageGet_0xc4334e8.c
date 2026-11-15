@@ -1,1 +1,14 @@
-Ly8gb3NNZXNzYWdlR2V0IEAgMHhjNDMzNGU4ICAodGh1bWIpCgp2b2lkIG9zTWVzc2FnZUdldCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMmVlYmQwKCk7CiAgZnVuY18weDBjMWMwZDJjKHBhcmFtXzEsMHgyMDBjYWZhMCwwKTsKICBmdW5jXzB4MGMxYzJkMjgocGFyYW1fMSwweDIwMGNhZmEwLDApOwogIGZ1bmNfMHgwYzFjMGQyYyhwYXJhbV8xLDB4MjAwY2I3YjQsMCk7CiAgZnVuY18weDBjMWMyZDI4KHBhcmFtXzEsMHgyMDBjYjdiNCwwKTsKICByZXR1cm47Cn0KCgo=
+// osMessageGet @ 0xc4334e8  (thumb)
+
+void osMessageGet(undefined4 param_1)
+
+{
+  func_0x0c2eebd0();
+  func_0x0c1c0d2c(param_1,0x200cafa0,0);
+  func_0x0c1c2d28(param_1,0x200cafa0,0);
+  func_0x0c1c0d2c(param_1,0x200cb7b4,0);
+  func_0x0c1c2d28(param_1,0x200cb7b4,0);
+  return;
+}
+
+

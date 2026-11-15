@@ -1,1 +1,15 @@
-Ly8gZHJhd19saXN0IEAgMHhjMTA0N2JjICAodGh1bWIpCgp2b2lkIGRyYXdfbGlzdCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGFpU3RhY2tfMjggWzJdOwogIGJ5dGUgYlN0YWNrXzIwOwogIAogIGJTdGFja18yMCA9ICooYnl0ZSAqKShwYXJhbV8yICsgNCkgfCAweDQwOwogIGFpU3RhY2tfMjhbMF0gPSBwYXJhbV8yOwogIHN0b3BfYnRuX2V2ZW50X2NiKHBhcmFtXzEsYWlTdGFja18yOCxhaVN0YWNrXzI4KTsKICByZXR1cm47Cn0KCgo=
+// draw_list @ 0xc1047bc  (thumb)
+
+void draw_list(undefined4 param_1,int param_2)
+
+{
+  int aiStack_28 [2];
+  byte bStack_20;
+  
+  bStack_20 = *(byte *)(param_2 + 4) | 0x40;
+  aiStack_28[0] = param_2;
+  stop_btn_event_cb(param_1,aiStack_28,aiStack_28);
+  return;
+}
+
+

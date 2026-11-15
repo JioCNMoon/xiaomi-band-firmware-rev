@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjM2QxYmZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkMWJmYyh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGlmIChwYXJhbV8xICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICBiZ19pbWdfb3BhKDB4MzIsKnBhcmFtXzEsMSxwYXJhbV80LHBhcmFtXzQpOwogICAgZnVuY18weDBjMWMyY2YyKCpwYXJhbV8xKTsKICAgIGZ1bmNfMHgwYzA3MDc5MChwYXJhbV8xKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3d1bfc  (thumb)
+
+void FUN_0c3d1bfc(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_1 != (undefined4 *)0x0) {
+    bg_img_opa(0x32,*param_1,1,param_4,param_4);
+    func_0x0c1c2cf2(*param_1);
+    func_0x0c070790(param_1);
+  }
+  return;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gcmVxdWVzdEZ1bGxzY3JlZW4gQCAweGM4NjFkOTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlcXVlc3RGdWxsc2NyZWVuKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18yOCBbMTZdOwogIHVuZGVmaW5lZDEgYXVTdGFja18xOCBbMTZdOwogIAogIGlmIChwYXJhbV8xID09IDApIHsKICAgIGZ1bmNfMHgwYzhiMWIxOCgpOwogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGM0YzhjMzAoKTsKICBmdW5jXzB4MGM0Yzg1ZTgoYXVTdGFja18yOCk7CiAgZnVuY18weDBjNGM3OTcwKGF1U3RhY2tfMjgsYXVTdGFja18xOCk7CiAgZnVuY18weDBjN2EwNmJjKCk7CiAgZnVuY18weDBjOGIxYjE4KCk7CiAgcmV0dXJuOwp9CgoK
+// requestFullscreen @ 0xc861d98  (FUN_0c3a2658)
+
+void requestFullscreen(int param_1)
+
+{
+  undefined1 auStack_28 [16];
+  undefined1 auStack_18 [16];
+  
+  if (param_1 == 0) {
+    func_0x0c8b1b18();
+    return;
+  }
+  func_0x0c4c8c30();
+  func_0x0c4c85e8(auStack_28);
+  func_0x0c4c7970(auStack_28,auStack_18);
+  func_0x0c7a06bc();
+  func_0x0c8b1b18();
+  return;
+}
+
+

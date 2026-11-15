@@ -1,1 +1,10 @@
-Ly8gcmVzZXRfdGVzdF9yZXN1bHRzIEAgMHhjOGZhYWE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZXNldF90ZXN0X3Jlc3VsdHModm9pZCkKCnsKICBmdW5jXzB4MGM4ZGIyMzQoKTsKICByZXR1cm47Cn0KCgo=
+// reset_test_results @ 0xc8faaa8  (FUN_0c3a2658)
+
+void reset_test_results(void)
+
+{
+  func_0x0c8db234();
+  return;
+}
+
+

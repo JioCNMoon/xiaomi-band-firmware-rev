@@ -1,1 +1,14 @@
-Ly8gdXBkYXRlX3Bvc190YWJsZV9jb3VudCBAIDB4Yzk4MDMzOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdXBkYXRlX3Bvc190YWJsZV9jb3VudCh2b2lkKQoKewogIHVuZGVmaW5lZDQgaW5fcjM7CiAgCiAgZnVuY18weDBjOWU1MTU4KDB4MTEsNiwweGNhM2RkZmQsMCxpbl9yMyk7CiAgZnVuY18weDBjOWU1MTU4KDB4MTEsNywweGNhM2RkZmQsMCk7CiAgZnVuY18weDBjOWU1MDQ4KDB4MmNkYzMwODgsMHhjYTNmNjMxLDApOwogIHJldHVybjsKfQoKCg==
+// update_pos_table_count @ 0xc980338  (FUN_0c3a2658)
+
+void update_pos_table_count(void)
+
+{
+  undefined4 in_r3;
+  
+  func_0x0c9e5158(0x11,6,0xca3ddfd,0,in_r3);
+  func_0x0c9e5158(0x11,7,0xca3ddfd,0);
+  func_0x0c9e5048(0x2cdc3088,0xca3f631,0);
+  return;
+}
+
+

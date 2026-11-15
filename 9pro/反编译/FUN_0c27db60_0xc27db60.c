@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMjdkYjYwICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3ZGI2MCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzI4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDEgYXVTdGFja18xYyBbNF07CiAgdW5kZWZpbmVkMSAqcHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBpZiAoaVJhbTIwMGNkZmI4ICE9IDApIHsKICAgIGZ1bmNfMHgwYzFiYmE0NChpUmFtMjAwY2RmYjgsMSk7CiAgICBmdW5jXzB4MGMxYzJjZjIoaVJhbTIwMGNkZmI4KTsKICAgIGZ1bmNfMHgwYzNjOGI1YyhpUmFtMjAwY2RmYjgsMCk7CiAgfQogIGZ1bmNfMHgwYzNiNjA3OCgweDJjNmJlNTg5KTsKICB1U3RhY2tfMjggPSB1UmFtMmM2YmZkMTA7CiAgdVN0YWNrXzI0ID0gdVJhbTJjNmJmZDE0OwogIHVTdGFja18yMCA9IHVSYW0yYzZiZmQxODsKICBhdVN0YWNrXzFjWzBdID0gMTsKICB1U3RhY2tfMTQgPSAzOwogIHB1U3RhY2tfMTggPSAodW5kZWZpbmVkMSAqKSZ1U3RhY2tfMjg7CiAgZnVuY18weDBjM2I1ZmJjKDB4MmM2YmU1ODksYXVTdGFja18xYyk7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZiZTViNywweDJjNmJlNTY2LDB4MmM2YmZlZGEpOwogIGlmIChpUmFtMjAwY2RlMDggIT0gMCkgewogICAgZnVuY18weDBjMWQ4Njk4KCk7CiAgICBpUmFtMjAwY2RlMDggPSAwOwogIH0KICB1UmFtMjAwY2RlMTQgPSAwOwogIHVSYW0yMDBjZGUxOCA9IDA7CiAgdVJhbTIwMGNkZTA0ID0gMDsKICB1UmFtMjAwY2RmYjQgPSAwOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2YmU1ZTEsMHgyYzZiZTVkNSwweDJjNmJmZWRhKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc27db60  (thumb)
+
+void FUN_0c27db60(void)
+
+{
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined1 auStack_1c [4];
+  undefined1 *puStack_18;
+  undefined4 uStack_14;
+  
+  if (iRam200cdfb8 != 0) {
+    func_0x0c1bba44(iRam200cdfb8,1);
+    func_0x0c1c2cf2(iRam200cdfb8);
+    func_0x0c3c8b5c(iRam200cdfb8,0);
+  }
+  func_0x0c3b6078(0x2c6be589);
+  uStack_28 = uRam2c6bfd10;
+  uStack_24 = uRam2c6bfd14;
+  uStack_20 = uRam2c6bfd18;
+  auStack_1c[0] = 1;
+  uStack_14 = 3;
+  puStack_18 = (undefined1 *)&uStack_28;
+  func_0x0c3b5fbc(0x2c6be589,auStack_1c);
+  func_0x0c06b0e8(6,0x2c6be5b7,0x2c6be566,0x2c6bfeda);
+  if (iRam200cde08 != 0) {
+    func_0x0c1d8698();
+    iRam200cde08 = 0;
+  }
+  uRam200cde14 = 0;
+  uRam200cde18 = 0;
+  uRam200cde04 = 0;
+  uRam200cdfb4 = 0;
+  func_0x0c06b0e8(6,0x2c6be5e1,0x2c6be5d5,0x2c6bfeda);
+  return;
+}
+
+

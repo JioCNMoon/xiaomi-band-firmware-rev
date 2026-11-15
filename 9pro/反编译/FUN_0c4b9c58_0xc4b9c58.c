@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjNGI5YzU4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiOWM1OChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgKnBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1VmFyMzsKICBpbnQgaVZhcjQ7CiAgCiAgdVZhcjMgPSAodWludCkqKHVzaG9ydCAqKShwYXJhbV80ICsgMSk7CiAgaVZhcjQgPSAocGFyYW1fMyArIC01KSAqIDB4MTk7CiAgdVZhcjEgPSAodWludCkqKHVzaG9ydCAqKShwYXJhbV80ICsgMik7CiAgaWYgKHVWYXIzICE9IDApIHsKICAgIHVWYXIzID0gKih1aW50ICopKCpwYXJhbV80ICsgKHVWYXIzICsgMHgzZmZmZmZmZikgKiA0KTsKICB9CiAgKih1bmRlZmluZWQyICopKChpbnQpcGFyYW1fNCArIDEwKSA9IDA7CiAgZm9yIChpVmFyMiA9IDA7IGlWYXIyIDwgcGFyYW1fMjsgaVZhcjIgPSBpVmFyMiArIDEpIHsKICAgIGlmICgoaW50KXVWYXIzIDwgKihpbnQgKikocGFyYW1fMSArIGlWYXIyICogNCkgKyBpVmFyNCkgewogICAgICBpZiAoKHVWYXIxICE9IDApICYmICgoc2hvcnQpcGFyYW1fNFsxXSA9PSAqKHNob3J0ICopKChpbnQpcGFyYW1fNCArIDYpKSkgewogICAgICAgIHVWYXIxID0gdVZhcjEgLSAxOwogICAgICB9CiAgICAgIEZVTl8wYzRiN2FiYShwYXJhbV80KTsKICAgICAgKihzaG9ydCAqKSgoaW50KXBhcmFtXzQgKyAxMCkgPSAqKHNob3J0ICopKChpbnQpcGFyYW1fNCArIDEwKSArIDE7CiAgICB9CiAgfQogICooc2hvcnQgKikocGFyYW1fNCArIDIpID0gKHNob3J0KXVWYXIxOwogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKCoodXNob3J0ICopKHBhcmFtXzQgKyAxKSA8PSB1VmFyMSkgewogICAgICByZXR1cm47CiAgICB9CiAgICBpVmFyMiA9ICooaW50ICopKCpwYXJhbV80ICsgdVZhcjEgKiA0KTsKICAgIGlmIChpVmFyMiArIChwYXJhbV8zICsgLTUpICogLTB4MTkgPCAwID09IFNCT1JST1c0KGlWYXIyLGlWYXI0KSkgYnJlYWs7CiAgICB1VmFyMSA9IHVWYXIxICsgMTsKICB9CiAgKihzaG9ydCAqKShwYXJhbV80ICsgMikgPSAoc2hvcnQpdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4b9c58  (thumb)
+
+void FUN_0c4b9c58(int param_1,int param_2,int param_3,int *param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  
+  uVar3 = (uint)*(ushort *)(param_4 + 1);
+  iVar4 = (param_3 + -5) * 0x19;
+  uVar1 = (uint)*(ushort *)(param_4 + 2);
+  if (uVar3 != 0) {
+    uVar3 = *(uint *)(*param_4 + (uVar3 + 0x3fffffff) * 4);
+  }
+  *(undefined2 *)((int)param_4 + 10) = 0;
+  for (iVar2 = 0; iVar2 < param_2; iVar2 = iVar2 + 1) {
+    if ((int)uVar3 < *(int *)(param_1 + iVar2 * 4) + iVar4) {
+      if ((uVar1 != 0) && ((short)param_4[1] == *(short *)((int)param_4 + 6))) {
+        uVar1 = uVar1 - 1;
+      }
+      FUN_0c4b7aba(param_4);
+      *(short *)((int)param_4 + 10) = *(short *)((int)param_4 + 10) + 1;
+    }
+  }
+  *(short *)(param_4 + 2) = (short)uVar1;
+  while( true ) {
+    if (*(ushort *)(param_4 + 1) <= uVar1) {
+      return;
+    }
+    iVar2 = *(int *)(*param_4 + uVar1 * 4);
+    if (iVar2 + (param_3 + -5) * -0x19 < 0 == SBORROW4(iVar2,iVar4)) break;
+    uVar1 = uVar1 + 1;
+  }
+  *(short *)(param_4 + 2) = (short)uVar1;
+  return;
+}
+
+

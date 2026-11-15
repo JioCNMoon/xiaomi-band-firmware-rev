@@ -1,1 +1,44 @@
-Ly8gbHZfdHh0X2dldF9zaXplIEAgMHhjMGI5ZmU4ICAodGh1bWIpCgppbnQgbHZfdHh0X2dldF9zaXplKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIGNvZGUgKnBjVmFyMzsKICBpbnQgaVZhcjQ7CiAgdW5kZWZpbmVkNCB1VmFyNTsKICBpbnQgaVZhcjY7CiAgaW50IGlTdGFja18yNDsKICAKICBpVmFyNCA9IDA7CiAgKnBhcmFtXzIgPSAwOwogIHVWYXI1ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAxMDApOwogIGlWYXI2ID0gKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4NjApICsgMHhjKTsKICBwaVZhcjEgPSAoaW50ICopbHZfY2hhcnRfZ2V0X3BvaW50X3Bvc19ieV9pZCh1VmFyNSwqKHVuZGVmaW5lZDQgKikoaVZhcjYgKyAweDI4KSwmaVN0YWNrXzI0KTsKICBpZiAoKGlTdGFja18yNCA9PSAwKSAmJgogICAgIChpVmFyNCA9IGx2X2NoYXJ0X2dldF9wb2ludF9wb3NfYnlfaWQodVZhcjUsMHhjLCZpU3RhY2tfMjQpLCBpU3RhY2tfMjQgPT0gMCkpIHsKICAgICpwaVZhcjEgPSBwYXJhbV8xOwogICAgaVZhcjIgPSBsdl9jaGFydF9nZXRfcG9pbnRfcG9zX2J5X2lkKHVWYXI1LDB4MjQsJmlTdGFja18yNCk7CiAgICBpZiAoaVN0YWNrXzI0ID09IDApIHsKICAgICAgcGlWYXIxWzEwXSA9IGlWYXIyOwogICAgICBwY1ZhcjMgPSAqKGNvZGUgKiopKGlWYXI2ICsgMHgzOCk7CiAgICAgIGlmICgocGNWYXIzID09IChjb2RlICopMHgwKSB8fCAoaVN0YWNrXzI0ID0gKCpwY1ZhcjMpKHBpVmFyMSksIGlTdGFja18yNCA9PSAwKSkgewogICAgICAgICpwYXJhbV8yID0gcGlWYXIxOwogICAgICAgICooaW50ICoqKShpVmFyNCArIDgpID0gcGlWYXIxOwogICAgICAgIGx2X2ZzX29wZW4ocGFyYW1fMSArIDB4NmMsaVZhcjQpOwogICAgICB9CiAgICB9CiAgfQogIGlmIChpU3RhY2tfMjQgIT0gMCkgewogICAgRlVOXzBjMGI2NmJhKHVWYXI1LGlWYXI0KTsKICAgIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgICBGVU5fMGMwYjY2YmEodVZhcjUscGlWYXIxWzEwXSk7CiAgICAgIHBpVmFyMVsxMF0gPSAwOwogICAgfQogICAgRlVOXzBjMGI2NmJhKHVWYXI1LHBpVmFyMSk7CiAgfQogIHJldHVybiBpU3RhY2tfMjQ7Cn0KCgo=
+// lv_txt_get_size @ 0xc0b9fe8  (thumb)
+
+int lv_txt_get_size(int param_1,undefined4 *param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  code *pcVar3;
+  int iVar4;
+  undefined4 uVar5;
+  int iVar6;
+  int iStack_24;
+  
+  iVar4 = 0;
+  *param_2 = 0;
+  uVar5 = *(undefined4 *)(param_1 + 100);
+  iVar6 = *(int *)(*(int *)(param_1 + 0x60) + 0xc);
+  piVar1 = (int *)lv_chart_get_point_pos_by_id(uVar5,*(undefined4 *)(iVar6 + 0x28),&iStack_24);
+  if ((iStack_24 == 0) &&
+     (iVar4 = lv_chart_get_point_pos_by_id(uVar5,0xc,&iStack_24), iStack_24 == 0)) {
+    *piVar1 = param_1;
+    iVar2 = lv_chart_get_point_pos_by_id(uVar5,0x24,&iStack_24);
+    if (iStack_24 == 0) {
+      piVar1[10] = iVar2;
+      pcVar3 = *(code **)(iVar6 + 0x38);
+      if ((pcVar3 == (code *)0x0) || (iStack_24 = (*pcVar3)(piVar1), iStack_24 == 0)) {
+        *param_2 = piVar1;
+        *(int **)(iVar4 + 8) = piVar1;
+        lv_fs_open(param_1 + 0x6c,iVar4);
+      }
+    }
+  }
+  if (iStack_24 != 0) {
+    FUN_0c0b66ba(uVar5,iVar4);
+    if (piVar1 != (int *)0x0) {
+      FUN_0c0b66ba(uVar5,piVar1[10]);
+      piVar1[10] = 0;
+    }
+    FUN_0c0b66ba(uVar5,piVar1);
+  }
+  return iStack_24;
+}
+
+

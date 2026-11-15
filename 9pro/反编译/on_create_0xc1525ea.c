@@ -1,1 +1,10 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTUyNWVhICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzQ0MWUzOCgpOwogIHJldHVybjsKfQoKCg==
+// on_create @ 0xc1525ea  (thumb)
+
+void on_create(void)
+
+{
+  func_0x0c441e38();
+  return;
+}
+
+

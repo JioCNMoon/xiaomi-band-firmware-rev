@@ -1,1 +1,18 @@
-Ly8gbGNfcHJvdG9fc3RhcnRfYmxlX2FkdiBAIDB4YzhiYjkyMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbGNfcHJvdG9fc3RhcnRfYmxlX2FkdihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM5NmZkZDAocGFyYW1fMik7CiAgKihjaGFyICopKHBhcmFtXzEgKyAweDI4MSkgPSAoY2hhcilpVmFyMTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjNGM5MTg4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNWMpLDEsMCwwLHBhcmFtXzQpOwogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGM0YzkxODgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI1YyksOSwwLDAscGFyYW1fNCk7CiAgcmV0dXJuOwp9CgoK
+// lc_proto_start_ble_adv @ 0xc8bb920  (FUN_0c3a2658)
+
+void lc_proto_start_ble_adv(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c96fdd0(param_2);
+  *(char *)(param_1 + 0x281) = (char)iVar1;
+  if (iVar1 != 0) {
+    func_0x0c4c9188(*(undefined4 *)(param_1 + 0x25c),1,0,0,param_4);
+    return;
+  }
+  func_0x0c4c9188(*(undefined4 *)(param_1 + 0x25c),9,0,0,param_4);
+  return;
+}
+
+

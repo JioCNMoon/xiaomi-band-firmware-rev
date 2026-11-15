@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMzM1MDQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzNTA0MCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsY2hhciAqcGFyYW1fMykKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlmICgocGFyYW1fMiA9PSA3KSAmJiAocGFyYW1fM1s0XSA9PSAnXDAnKSkgewogICAgKnBhcmFtXzMgPSAnXHgwMSc7CiAgfQogIGlWYXIyID0gRlVOXzBjMzMwZWRjKCoodW5kZWZpbmVkMiAqKShwYXJhbV8zICsgMikpOwogIGlmIChpVmFyMiAhPSAwKSB7CiAgICBpZiAoKnBhcmFtXzMgPT0gJ1wwJykgewogICAgICAqKHVpbnQgKikoaVZhcjIgKyAweDIwKSA9ICoodWludCAqKShpVmFyMiArIDB4MjApIHwgMTsKICAgICAgcGlWYXIxID0gcGlSYW0yMDBkNTM1MDsKICAgICAgKih1bmRlZmluZWQ0ICopKCpwaVJhbTIwMGQ1MzUwICsgMHgyNCkgPSAwOwogICAgICBmdW5jXzB4MGMzMGViZjgoKih1bmRlZmluZWQ0ICopKCpwaVZhcjEgKyAweDEwKSk7CiAgICAgICoodW5kZWZpbmVkNCAqKSgqcGlSYW0yMDBkNTM1MCArIDB4MTApID0gMDsKICAgIH0KICAgIGlmICgoKCoodWludCAqKShpVmFyMiArIDB4MjApICYgMHg4MCkgPT0gMCkgJiYgKCooY2hhciAqKShpVmFyMiArIDB4MjYpID09IC0weDExKSkgewogICAgICAqKHVuZGVmaW5lZDEgKikoaVZhcjIgKyAweDI2KSA9IDA7CiAgICAgIGlmICgqcGFyYW1fMyA9PSAnXDAnKSB7CiAgICAgICAgaVZhcjMgPSBGVU5fMGMzMzBmMzQoKTsKICAgICAgICBpZiAoaVZhcjMgIT0gMCkgewogICAgICAgICAgaWYgKCooaW50ICopKGlWYXIyICsgNCkgPT0gMCkgewogICAgICAgICAgICBGVU5fMGMzMzIyNzAoKTsKICAgICAgICAgIH0KICAgICAgICAgIGVsc2UgewogICAgICAgICAgICBGVU5fMGMzMzRmYjQoKTsKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgRlVOXzBjMzMyNzQ4KGlWYXIyKTsKICAgICAgfQogICAgfQogIH0KICBmdW5jXzB4MGMwNzA3OTAocGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc335040  (thumb)
+
+void FUN_0c335040(undefined4 param_1,int param_2,char *param_3)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  
+  if ((param_2 == 7) && (param_3[4] == '\0')) {
+    *param_3 = '\x01';
+  }
+  iVar2 = FUN_0c330edc(*(undefined2 *)(param_3 + 2));
+  if (iVar2 != 0) {
+    if (*param_3 == '\0') {
+      *(uint *)(iVar2 + 0x20) = *(uint *)(iVar2 + 0x20) | 1;
+      piVar1 = piRam200d5350;
+      *(undefined4 *)(*piRam200d5350 + 0x24) = 0;
+      func_0x0c30ebf8(*(undefined4 *)(*piVar1 + 0x10));
+      *(undefined4 *)(*piRam200d5350 + 0x10) = 0;
+    }
+    if (((*(uint *)(iVar2 + 0x20) & 0x80) == 0) && (*(char *)(iVar2 + 0x26) == -0x11)) {
+      *(undefined1 *)(iVar2 + 0x26) = 0;
+      if (*param_3 == '\0') {
+        iVar3 = FUN_0c330f34();
+        if (iVar3 != 0) {
+          if (*(int *)(iVar2 + 4) == 0) {
+            FUN_0c332270();
+          }
+          else {
+            FUN_0c334fb4();
+          }
+        }
+      }
+      else {
+        FUN_0c332748(iVar2);
+      }
+    }
+  }
+  func_0x0c070790(param_3);
+  return;
+}
+
+

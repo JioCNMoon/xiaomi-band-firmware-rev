@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjNGZiZTM4ICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzRmYmUzOChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCxpbnQgcGFyYW1fNSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgdGh1bmtfRlVOXzBjNGZiOWQ4KCk7CiAgdVZhcjEgPSBmdW5jXzB4MGM0ZmM5MjgocGFyYW1fNSAqIDIgKyAxKTsKICBGVU5fMGM0ZmI5YjQodVZhcjEscGFyYW1fNCxwYXJhbV81KTsKICB1VmFyMiA9IEZVTl8wYzUwMTRjYyhwYXJhbV8xICsgMHgxMCx1VmFyMSwweDEwKTsKICBmdW5jXzB4MGM0ZmM5MzQodVZhcjEpOwogIHJldHVybiB1VmFyMjsKfQoKCg==
+//  @ 0xc4fbe38  (thumb)
+
+undefined4
+FUN_0c4fbe38(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  thunk_FUN_0c4fb9d8();
+  uVar1 = func_0x0c4fc928(param_5 * 2 + 1);
+  FUN_0c4fb9b4(uVar1,param_4,param_5);
+  uVar2 = FUN_0c5014cc(param_1 + 0x10,uVar1,0x10);
+  func_0x0c4fc934(uVar1);
+  return uVar2;
+}
+
+

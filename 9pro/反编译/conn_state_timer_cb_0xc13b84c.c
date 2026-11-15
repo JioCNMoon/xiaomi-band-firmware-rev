@@ -1,1 +1,15 @@
-Ly8gY29ubl9zdGF0ZV90aW1lcl9jYiBAIDB4YzEzYjg0YyAgKHRodW1iKQoKdm9pZCBjb25uX3N0YXRlX3RpbWVyX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzQ1MWZiMCgpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICAoKiooY29kZSAqKikoaVJhbTIwMGExYTA4ICsgMHg0MCkpKHBhcmFtXzEscGFyYW1fMixwYXJhbV8zKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// conn_state_timer_cb @ 0xc13b84c  (thumb)
+
+void conn_state_timer_cb(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c451fb0();
+  if (iVar1 == 0) {
+    (**(code **)(iRam200a1a08 + 0x40))(param_1,param_2,param_3);
+  }
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMzNkM2I0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzZDNiNCh2b2lkKQoKewogIGNvZGUgKmluX3IzOwogIAogICgqaW5fcjMpKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc33d3b4  (thumb)
+
+void FUN_0c33d3b4(void)
+
+{
+  code *in_r3;
+  
+  (*in_r3)();
+  return;
+}
+
+

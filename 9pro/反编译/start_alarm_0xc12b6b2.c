@@ -1,1 +1,17 @@
-Ly8gc3RhcnRfYWxhcm0gQCAweGMxMmI2YjIgICh0aHVtYikKCnVuZGVmaW5lZDQgc3RhcnRfYWxhcm0odW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzIgKyA0KSA9PSAwKSB7CiAgICB1VmFyMSA9IDB4MTc7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// start_alarm @ 0xc12b6b2  (thumb)
+
+undefined4 start_alarm(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (*(int *)(param_2 + 4) == 0) {
+    uVar1 = 0x17;
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

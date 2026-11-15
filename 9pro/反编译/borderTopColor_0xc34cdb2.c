@@ -1,1 +1,20 @@
-Ly8gYm9yZGVyVG9wQ29sb3IgQCAweGMzNGNkYjIgICh0aHVtYikKCnZvaWQgYm9yZGVyVG9wQ29sb3IoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQxIGF1U3RhY2tfMWMgWzEyXTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzQzNDg4OChwYXJhbV8yKTsKICBmdW5jXzB4MGMwNzgxYTgoYXVTdGFja18xYyxwYXJhbV8yLHVWYXIxKTsKICBpVmFyMiA9IEZVTl8wYzM0Y2NkMihwYXJhbV8xICsgMHg0YyxhdVN0YWNrXzFjKTsKICBmdW5jXzB4MGMwNzYxZDgoYXVTdGFja18xYyk7CiAgaWYgKChpVmFyMiAhPSAwKSAmJiAoKihjb2RlICoqKShpVmFyMiArIDB4MTgpICE9IChjb2RlICopMHgwKSkgewogICAgKCoqKGNvZGUgKiopKGlWYXIyICsgMHgxOCkpKHBhcmFtXzMpOwogIH0KICByZXR1cm47Cn0KCgo=
+// borderTopColor @ 0xc34cdb2  (thumb)
+
+void borderTopColor(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined1 auStack_1c [12];
+  
+  uVar1 = func_0x0c434888(param_2);
+  func_0x0c0781a8(auStack_1c,param_2,uVar1);
+  iVar2 = FUN_0c34ccd2(param_1 + 0x4c,auStack_1c);
+  func_0x0c0761d8(auStack_1c);
+  if ((iVar2 != 0) && (*(code **)(iVar2 + 0x18) != (code *)0x0)) {
+    (**(code **)(iVar2 + 0x18))(param_3);
+  }
+  return;
+}
+
+

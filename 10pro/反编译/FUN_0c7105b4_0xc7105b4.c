@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjNzEwNWI0IEAgMHhjNzEwNWI0ICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzcxMDViNChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gcGFyYW1fMSArIDB4M2M7CiAgaWYgKCgoKCoodXNob3J0ICopKHBhcmFtXzEgKyAweDEwKSAmIDB4ZikgPT0gMSkgJiYgKGlWYXIxID0gZnVuY18weDBjNzE3ZmQwKCksIGlWYXIxICE9IDB4ZmZmZikpCiAgICAgJiYgKGlWYXIxID0gZnVuY18weDBjNzE3ZTk0KCksIGlWYXIxICE9IDApKSB7CiAgICBpVmFyMiA9IGlWYXIxICsgMHgzYzsKICB9CiAgcmV0dXJuIGlWYXIyICsgMHg3YzsKfQoKCg==
+// FUN_0c7105b4 @ 0xc7105b4  (FUN_0c3a2658)
+
+int FUN_0c7105b4(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = param_1 + 0x3c;
+  if ((((*(ushort *)(param_1 + 0x10) & 0xf) == 1) && (iVar1 = func_0x0c717fd0(), iVar1 != 0xffff))
+     && (iVar1 = func_0x0c717e94(), iVar1 != 0)) {
+    iVar2 = iVar1 + 0x3c;
+  }
+  return iVar2 + 0x7c;
+}
+
+

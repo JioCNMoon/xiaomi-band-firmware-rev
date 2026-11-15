@@ -1,1 +1,12 @@
-Ly8gcmVuZGVyX3Nwcml0ZV9zZXRfdmlkZW9fc3JjIEAgMHhjODhiMzA0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNApyZW5kZXJfc3ByaXRlX3NldF92aWRlb19zcmMKICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxMCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// render_sprite_set_video_src @ 0xc88b304  (FUN_0c3a2658)
+
+undefined4
+render_sprite_set_video_src
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x10,param_3,param_4,param_4);
+  return param_1;
+}
+
+

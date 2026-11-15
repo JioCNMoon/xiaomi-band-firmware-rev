@@ -1,1 +1,10 @@
-Ly8gYXBwX3Jlc3VtZV9zcG9ydCBAIDB4YzVhNzUzMiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYXBwX3Jlc3VtZV9zcG9ydCh2b2lkKQoKewogIHNwb3J0c19yZXN1bWVfaW5fc2VnbWVudCgpOwogIHJldHVybjsKfQoKCg==
+// app_resume_sport @ 0xc5a7532  (FUN_0c3a2658)
+
+void app_resume_sport(void)
+
+{
+  sports_resume_in_segment();
+  return;
+}
+
+

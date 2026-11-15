@@ -1,1 +1,40 @@
-Ly8gbWl3ZWFyX25vdGlmeV91bmxvY2tfZGF0YSBAIDB4YzRjYTU2NCAgKHRodW1iKQoKaW50IG1pd2Vhcl9ub3RpZnlfdW5sb2NrX2RhdGEoYnl0ZSBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkMSAqcHVWYXIzOwogIGJvb2wgYlZhcjQ7CiAgdW5kZWZpbmVkOCB1VmFyNTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzBlMGE4YygweDQwKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjNDM0OWMwKGlWYXIxLDAsMHg0MCk7CiAgICB1VmFyNSA9IGZ1bmNfMHgwYzBlMGE4YyhwYXJhbV8yICsgOCk7CiAgICBpVmFyMiA9IChpbnQpdVZhcjU7CiAgICAqKGludCAqKShpVmFyMSArIDB4MTApID0gaVZhcjI7CiAgICBpZiAoaVZhcjIgPT0gMCkgewogICAgICBmdW5jXzB4MGMwZTBhYTAoaVZhcjEsKGludCkoKHVsb25nbG9uZyl1VmFyNSA+PiAweDIwKSxwYXJhbV8yICsgOCk7CiAgICAgIGlWYXIxID0gMDsKICAgIH0KICAgIGVsc2UgewogICAgICAqKHVpbnQgKikoaVZhcjEgKyAweDE4KSA9IHVSYW0yMDBhZWYzODsKICAgICAgYlZhcjQgPSAweGZmZmZmZmZlIDwgdVJhbTIwMGFlZjM4OwogICAgICB1UmFtMjAwYWVmMzggPSB1UmFtMjAwYWVmMzggKyAxOwogICAgICAqKGludCAqKShpVmFyMSArIDB4MWMpID0gaVJhbTIwMGFlZjNjOwogICAgICBpUmFtMjAwYWVmM2MgPSBpUmFtMjAwYWVmM2MgKyAodWludCliVmFyNDsKICAgICAgZnVuY18weDBjNDM0OWMwKGlWYXIyLDApOwogICAgICBwdVZhcjMgPSAqKHVuZGVmaW5lZDEgKiopKGlWYXIxICsgMHgxMCk7CiAgICAgICpwdVZhcjMgPSAweGE1OwogICAgICBwdVZhcjNbMV0gPSAweGE1OwogICAgICAqKGJ5dGUgKikoKihpbnQgKikoaVZhcjEgKyAweDEwKSArIDIpID0KICAgICAgICAgICAqKGJ5dGUgKikoKihpbnQgKikoaVZhcjEgKyAweDEwKSArIDIpICYgMHhmMCB8IHBhcmFtXzEgJiAweGY7CiAgICAgICooc2hvcnQgKikoKihpbnQgKikoaVZhcjEgKyAweDEwKSArIDQpID0gKHNob3J0KXBhcmFtXzI7CiAgICB9CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// miwear_notify_unlock_data @ 0xc4ca564  (thumb)
+
+int miwear_notify_unlock_data(byte param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 *puVar3;
+  bool bVar4;
+  undefined8 uVar5;
+  
+  iVar1 = func_0x0c0e0a8c(0x40);
+  if (iVar1 != 0) {
+    func_0x0c4349c0(iVar1,0,0x40);
+    uVar5 = func_0x0c0e0a8c(param_2 + 8);
+    iVar2 = (int)uVar5;
+    *(int *)(iVar1 + 0x10) = iVar2;
+    if (iVar2 == 0) {
+      func_0x0c0e0aa0(iVar1,(int)((ulonglong)uVar5 >> 0x20),param_2 + 8);
+      iVar1 = 0;
+    }
+    else {
+      *(uint *)(iVar1 + 0x18) = uRam200aef38;
+      bVar4 = 0xfffffffe < uRam200aef38;
+      uRam200aef38 = uRam200aef38 + 1;
+      *(int *)(iVar1 + 0x1c) = iRam200aef3c;
+      iRam200aef3c = iRam200aef3c + (uint)bVar4;
+      func_0x0c4349c0(iVar2,0);
+      puVar3 = *(undefined1 **)(iVar1 + 0x10);
+      *puVar3 = 0xa5;
+      puVar3[1] = 0xa5;
+      *(byte *)(*(int *)(iVar1 + 0x10) + 2) =
+           *(byte *)(*(int *)(iVar1 + 0x10) + 2) & 0xf0 | param_1 & 0xf;
+      *(short *)(*(int *)(iVar1 + 0x10) + 4) = (short)param_2;
+    }
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gYW5pbWF0aW9uVGltaW5nRnVuY3Rpb24gQCAweGMzZTM5N2UgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFuaW1hdGlvblRpbWluZ0Z1bmN0aW9uCiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjMzYwZTE0KHBhcmFtXzEsMHgyY2NmMmY0NCxwYXJhbV80LHBhcmFtXzQscGFyYW1fNCk7CiAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I3ZTAxMCwweDJjYjdmZWQ4KTsKICByZXR1cm47Cn0KCgo=
+// animationTimingFunction @ 0xc3e397e  (FUN_0c3a2658)
+
+void animationTimingFunction
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c360e14(param_1,0x2ccf2f44,param_4,param_4,param_4);
+  func_0x0c130d20(3,0x2cb7e010,0x2cb7fed8);
+  return;
+}
+
+

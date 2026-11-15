@@ -1,1 +1,16 @@
-Ly8gaXNfYXJyYXkgQCAweGM0ZDA4MjggIChGVU5fMGMzYTI2NTgpCgpzaG9ydCBpc19hcnJheShpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIHVuZGVmaW5lZDIgdVZhcjI7CiAgc2hvcnQgc1ZhcjM7CiAgCiAgdVZhcjEgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDEpOwogIHVWYXIyID0gZnVuY18weDBjNGNlMWY4KCk7CiAgc1ZhcjMgPSBmdW5jXzB4MGM0Y2UxNjgodVZhcjEsdVZhcjIpOwogIHJldHVybiBzVmFyMyArIDI7Cn0KCgo=
+// is_array @ 0xc4d0828  (FUN_0c3a2658)
+
+short is_array(int param_1)
+
+{
+  undefined1 uVar1;
+  undefined2 uVar2;
+  short sVar3;
+  
+  uVar1 = *(undefined1 *)(param_1 + 1);
+  uVar2 = func_0x0c4ce1f8();
+  sVar3 = func_0x0c4ce168(uVar1,uVar2);
+  return sVar3 + 2;
+}
+
+

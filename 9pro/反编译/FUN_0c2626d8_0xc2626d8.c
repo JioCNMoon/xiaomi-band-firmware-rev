@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjYyNmQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2MjZkOChjaGFyIHBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IHVuYWZmX3I5OwogIAogIGRvIHsKICAgIGlmIChwYXJhbV8xID09ICdcMCcpIGdvdG8gTEFCXzBjMjYyNmY2OwogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAtMTsKICAgIHBpVmFyMSA9IChpbnQgKilmdW5jXzB4MGMxYzA3M2MoKTsKICB9IHdoaWxlICgocGlWYXIxID09IChpbnQgKikweDApIHx8ICgqcGlWYXIxICE9IHVuYWZmX3I5KSk7CiAgZnVuY18weDBjMWMyNzg0KCk7CkxBQl8wYzI2MjZmNjoKICBGVU5fMGMyNjI0ODgoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2626d8  (thumb)
+
+void FUN_0c2626d8(char param_1)
+
+{
+  int *piVar1;
+  int unaff_r9;
+  
+  do {
+    if (param_1 == '\0') goto LAB_0c2626f6;
+    param_1 = param_1 + -1;
+    piVar1 = (int *)func_0x0c1c073c();
+  } while ((piVar1 == (int *)0x0) || (*piVar1 != unaff_r9));
+  func_0x0c1c2784();
+LAB_0c2626f6:
+  FUN_0c262488();
+  return;
+}
+
+

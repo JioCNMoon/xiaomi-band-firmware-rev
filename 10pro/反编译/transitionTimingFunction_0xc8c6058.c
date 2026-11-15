@@ -1,1 +1,15 @@
-Ly8gdHJhbnNpdGlvblRpbWluZ0Z1bmN0aW9uIEAgMHhjOGM2MDU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0cmFuc2l0aW9uVGltaW5nRnVuY3Rpb24oaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCk7CiAgdVZhcjEgPSBmdW5jXzB4MGM5NmZkZTgocGFyYW1fMik7CiAgZnVuY18weDBjYTAwMWYwKHVWYXIyLHVWYXIxLDApOwogIHJldHVybjsKfQoKCg==
+// transitionTimingFunction @ 0xc8c6058  (FUN_0c3a2658)
+
+void transitionTimingFunction(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *(undefined4 *)(param_1 + 0x14);
+  uVar1 = func_0x0c96fde8(param_2);
+  func_0x0ca001f0(uVar2,uVar1,0);
+  return;
+}
+
+

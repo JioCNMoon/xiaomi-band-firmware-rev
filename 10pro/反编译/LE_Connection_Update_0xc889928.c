@@ -1,1 +1,19 @@
-Ly8gTEVfQ29ubmVjdGlvbl9VcGRhdGUgQCAweGM4ODk5MjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIExFX0Nvbm5lY3Rpb25fVXBkYXRlKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgOCkgPDwgMHgxZjsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyMCxwYXJhbV8zLGlWYXIxLHBhcmFtXzQpOwogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGM2ODg4NjQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEwKSwqKHVpbnQgKikocGFyYW1fMSArIDgpICYgMHhmZmZmZmZmZSxwYXJhbV8zLGlWYXIxLAogICAgICAgICAgICAgICAgICBwYXJhbV80KTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDIwKTsKICByZXR1cm47Cn0KCgo=
+// LE_Connection_Update @ 0xc889928  (FUN_0c3a2658)
+
+void LE_Connection_Update(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = (uint)*(byte *)(param_1 + 8) << 0x1f;
+  if (-1 < iVar1) {
+    func_0x0c688864(param_1,0x20,param_3,iVar1,param_4);
+    return;
+  }
+  func_0x0c688864(*(undefined4 *)(param_1 + 0x10),*(uint *)(param_1 + 8) & 0xfffffffe,param_3,iVar1,
+                  param_4);
+  func_0x0c688864(param_1,0x20);
+  return;
+}
+
+

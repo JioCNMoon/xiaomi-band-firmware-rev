@@ -1,1 +1,29 @@
-Ly8gIEAgMHhjMzhlZWRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4ZWVkYyhpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGNvZGUgKnBjVmFyNDsKICBpbnQgaVZhcjU7CiAgCiAgcGNWYXI0ID0gKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MzApOwogIHdoaWxlIChwYXJhbV8xID0gKGludCAqKSgqcGNWYXI0KShwYXJhbV8xKSwgcGFyYW1fMSAhPSAoaW50ICopMHgwKSB7CiAgICBpVmFyMiA9IHBhcmFtXzFbMHgyNF07CiAgICBpVmFyNSA9IHBhcmFtXzFbMHgyY107CiAgICBpVmFyMyA9IHBhcmFtXzFbMHgxY107CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzFiYmNjOChwYXJhbV8xWzVdKTsKICAgICpwYXJhbV8yID0gKnBhcmFtXzIgKyAoKGlWYXI1ICsgaVZhcjIgKyBpVmFyMykgLSBpVmFyMSk7CiAgICBpVmFyMiA9IHBhcmFtXzFbMHgyNl07CiAgICBpVmFyNSA9IHBhcmFtXzFbMHgyZF07CiAgICBpVmFyMyA9IHBhcmFtXzFbMHgxZV07CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzFiYmQwMihwYXJhbV8xWzVdKTsKICAgIHBhcmFtXzJbMV0gPSBwYXJhbV8yWzFdICsgKChpVmFyNSArIGlWYXIyICsgaVZhcjMpIC0gaVZhcjEpOwogICAgcGNWYXI0ID0gKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MzApOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc38eedc  (thumb)
+
+void FUN_0c38eedc(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  code *pcVar4;
+  int iVar5;
+  
+  pcVar4 = *(code **)(*param_1 + 0x30);
+  while (param_1 = (int *)(*pcVar4)(param_1), param_1 != (int *)0x0) {
+    iVar2 = param_1[0x24];
+    iVar5 = param_1[0x2c];
+    iVar3 = param_1[0x1c];
+    iVar1 = func_0x0c1bbcc8(param_1[5]);
+    *param_2 = *param_2 + ((iVar5 + iVar2 + iVar3) - iVar1);
+    iVar2 = param_1[0x26];
+    iVar5 = param_1[0x2d];
+    iVar3 = param_1[0x1e];
+    iVar1 = func_0x0c1bbd02(param_1[5]);
+    param_2[1] = param_2[1] + ((iVar5 + iVar2 + iVar3) - iVar1);
+    pcVar4 = *(code **)(*param_1 + 0x30);
+  }
+  return;
+}
+
+

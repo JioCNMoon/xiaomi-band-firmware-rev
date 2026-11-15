@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjMzkyYTIwICAodGh1bWIpCgppbnQgKiBGVU5fMGMzOTJhMjAoaW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICAKICBwaVZhcjIgPSAoaW50ICopcGFyYW1fMVsyXTsKICB3aGlsZSAocGlWYXIyICE9IChpbnQgKikweDApIHsKICAgIGlWYXIxID0gKnBpVmFyMjsKICAgIGZ1bmNfMHgwYzE4MTRkMChwaVZhcjIgKyA1KTsKICAgIGZ1bmNfMHgwYzA3NjFkOChwaVZhcjIgKyAyKTsKICAgIGZ1bmNfMHgwYzQ5MDhkNChwaVZhcjIsMHgyMCk7CiAgICBwaVZhcjIgPSAoaW50ICopaVZhcjE7CiAgfQogIGlWYXIxID0gKnBhcmFtXzE7CiAgKnBhcmFtXzEgPSAwOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGM0OTA4ZDQoaVZhcjEscGFyYW1fMVsxXSA8PCAyKTsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc392a20  (thumb)
+
+int * FUN_0c392a20(int *param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  piVar2 = (int *)param_1[2];
+  while (piVar2 != (int *)0x0) {
+    iVar1 = *piVar2;
+    func_0x0c1814d0(piVar2 + 5);
+    func_0x0c0761d8(piVar2 + 2);
+    func_0x0c4908d4(piVar2,0x20);
+    piVar2 = (int *)iVar1;
+  }
+  iVar1 = *param_1;
+  *param_1 = 0;
+  if (iVar1 != 0) {
+    func_0x0c4908d4(iVar1,param_1[1] << 2);
+  }
+  return param_1;
+}
+
+

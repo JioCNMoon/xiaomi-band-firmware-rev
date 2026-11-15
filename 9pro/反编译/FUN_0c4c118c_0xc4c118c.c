@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjNGMxMThjICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0YzExYTI6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRjMTFhNikgKi8KCnZvaWQgRlVOXzBjNGMxMThjKGludCBwYXJhbV8xLGludCAqcGFyYW1fMikKCnsKICBib29sIGJWYXIxOwogIGJvb2wgYlZhcjI7CiAgYm9vbCBiVmFyMzsKICBmbG9hdCBmVmFyNDsKICBmbG9hdCBmVmFyNTsKICAKICBpZiAoMCA8ICpwYXJhbV8yKSB7CiAgICAqKGludCAqKShwYXJhbV8xICsgMHgxYykgPSAqcGFyYW1fMjsKICB9CiAgZlZhcjQgPSAoZmxvYXQpcGFyYW1fMlsxXTsKICBmVmFyNSA9IDFlLTA2OwogIGlmIChmVmFyNCAhPSAxZS0wNiAmJiBmVmFyNCA8IDFlLTA2ID09IE5BTihmVmFyNCkpIHsKICAgICooZmxvYXQgKikocGFyYW1fMSArIDB4MjApID0gZlZhcjQgKiA5LjgwNjY1OwogIH0KICBmVmFyNCA9IChmbG9hdClwYXJhbV8yWzJdOwogIGJWYXIxID0gZlZhcjQgPCAxZS0wNjsKICBiVmFyMiA9IGZWYXI0ICE9IDFlLTA2OwogIGJWYXIzID0gTkFOKGZWYXI0KTsKICBpZiAoYlZhcjIgJiYgYlZhcjEgPT0gYlZhcjMpIHsKICAgIGZWYXI0ID0gZlZhcjQgKiA5LjgwNjY1OwogIH0KICBpZiAoYlZhcjIgJiYgYlZhcjEgPT0gYlZhcjMpIHsKICAgICooZmxvYXQgKikocGFyYW1fMSArIDB4MjQpID0gZlZhcjQ7CiAgfQogIGZWYXI0ID0gKGZsb2F0KXBhcmFtXzJbM107CiAgaWYgKGZWYXI0ICE9IDFlLTA2ICYmIGZWYXI0IDwgMWUtMDYgPT0gTkFOKGZWYXI0KSkgewogICAgZlZhcjUgPSBmVmFyNCAvIDkuODA2NjU7CiAgfQogIGlmIChmVmFyNCAhPSAxZS0wNiAmJiBmVmFyNCA8IDFlLTA2ID09IE5BTihmVmFyNCkpIHsKICAgICooZmxvYXQgKikocGFyYW1fMSArIDB4MjgpID0gZlZhcjU7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc4c118c  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4c11a2: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4c11a6) */
+
+void FUN_0c4c118c(int param_1,int *param_2)
+
+{
+  bool bVar1;
+  bool bVar2;
+  bool bVar3;
+  float fVar4;
+  float fVar5;
+  
+  if (0 < *param_2) {
+    *(int *)(param_1 + 0x1c) = *param_2;
+  }
+  fVar4 = (float)param_2[1];
+  fVar5 = 1e-06;
+  if (fVar4 != 1e-06 && fVar4 < 1e-06 == NAN(fVar4)) {
+    *(float *)(param_1 + 0x20) = fVar4 * 9.80665;
+  }
+  fVar4 = (float)param_2[2];
+  bVar1 = fVar4 < 1e-06;
+  bVar2 = fVar4 != 1e-06;
+  bVar3 = NAN(fVar4);
+  if (bVar2 && bVar1 == bVar3) {
+    fVar4 = fVar4 * 9.80665;
+  }
+  if (bVar2 && bVar1 == bVar3) {
+    *(float *)(param_1 + 0x24) = fVar4;
+  }
+  fVar4 = (float)param_2[3];
+  if (fVar4 != 1e-06 && fVar4 < 1e-06 == NAN(fVar4)) {
+    fVar5 = fVar4 / 9.80665;
+  }
+  if (fVar4 != 1e-06 && fVar4 < 1e-06 == NAN(fVar4)) {
+    *(float *)(param_1 + 0x28) = fVar5;
+  }
+  return;
+}
+
+

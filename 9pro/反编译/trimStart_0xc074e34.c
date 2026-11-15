@@ -1,1 +1,9 @@
-Ly8gdHJpbVN0YXJ0IEAgMHhjMDc0ZTM0ICAodGh1bWIpCgp1bmRlZmluZWQ0IHRyaW1TdGFydCh2b2lkKQoKewogIHJldHVybiAwOwp9CgoK
+// trimStart @ 0xc074e34  (thumb)
+
+undefined4 trimStart(void)
+
+{
+  return 0;
+}
+
+

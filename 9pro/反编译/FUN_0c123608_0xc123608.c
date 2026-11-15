@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMTIzNjA4ICAodGh1bWIpCgppbnQgRlVOXzBjMTIzNjA4KHVpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICByZXR1cm4gKnBhcmFtXzEgLSAoKnBhcmFtXzEgLyBwYXJhbV8zKSAqIHBhcmFtXzM7Cn0KCgo=
+//  @ 0xc123608  (thumb)
+
+int FUN_0c123608(uint *param_1,undefined4 param_2,uint param_3)
+
+{
+  return *param_1 - (*param_1 / param_3) * param_3;
+}
+
+

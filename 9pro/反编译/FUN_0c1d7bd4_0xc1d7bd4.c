@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMWQ3YmQ0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFkN2JkNChzaG9ydCAqcGFyYW1fMSxzaG9ydCAqcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBzaG9ydCBzVmFyMTsKICBzaG9ydCBzVmFyMjsKICBzaG9ydCBzVmFyMzsKICBpbnQgaVZhcjQ7CiAgdW5kZWZpbmVkNCB1VmFyNTsKICBzaG9ydCBzU3RhY2tfMjQ7CiAgc2hvcnQgc1N0YWNrXzIyOwogIAogIHNWYXIxID0gKnBhcmFtXzE7CiAgaWYgKCgoKCpwYXJhbV8yIDw9IHNWYXIxKSAmJiAoc1N0YWNrXzIyID0gcGFyYW1fMVsxXSwgcGFyYW1fMlsxXSA8PSBzU3RhY2tfMjIpKSAmJgogICAgICAoc1ZhcjIgPSBwYXJhbV8xWzJdLCBzVmFyMiA8PSBwYXJhbV8yWzJdKSkgJiYgKHNWYXIzID0gcGFyYW1fMVszXSwgc1ZhcjMgPD0gcGFyYW1fMlszXSkpIHsKICAgIGlmIChwYXJhbV8zID09IDApIHsKICAgICAgcmV0dXJuIDE7CiAgICB9CiAgICBzU3RhY2tfMjQgPSBzVmFyMTsKICAgIGlWYXI0ID0gRlVOXzBjMWQ3YTlhKHBhcmFtXzIsJnNTdGFja18yNCk7CiAgICBpZiAoKChpVmFyNCAhPSAwKSAmJgogICAgICAgIChzU3RhY2tfMjQgPSBzVmFyMiwgaVZhcjQgPSBGVU5fMGMxZDdhOWEocGFyYW1fMiwmc1N0YWNrXzI0LHBhcmFtXzMpLCBpVmFyNCAhPSAwKSkgJiYKICAgICAgIChzU3RhY2tfMjQgPSBzVmFyMSwgc1N0YWNrXzIyID0gc1ZhcjMsIGlWYXI0ID0gRlVOXzBjMWQ3YTlhKHBhcmFtXzIsJnNTdGFja18yNCxwYXJhbV8zKSwKICAgICAgIGlWYXI0ICE9IDApKSB7CiAgICAgIHNTdGFja18yNCA9IHNWYXIyOwogICAgICB1VmFyNSA9IEZVTl8wYzFkN2E5YShwYXJhbV8yLCZzU3RhY2tfMjQscGFyYW1fMyk7CiAgICAgIHJldHVybiB1VmFyNTsKICAgIH0KICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc1d7bd4  (thumb)
+
+undefined4 FUN_0c1d7bd4(short *param_1,short *param_2,int param_3)
+
+{
+  short sVar1;
+  short sVar2;
+  short sVar3;
+  int iVar4;
+  undefined4 uVar5;
+  short sStack_24;
+  short sStack_22;
+  
+  sVar1 = *param_1;
+  if ((((*param_2 <= sVar1) && (sStack_22 = param_1[1], param_2[1] <= sStack_22)) &&
+      (sVar2 = param_1[2], sVar2 <= param_2[2])) && (sVar3 = param_1[3], sVar3 <= param_2[3])) {
+    if (param_3 == 0) {
+      return 1;
+    }
+    sStack_24 = sVar1;
+    iVar4 = FUN_0c1d7a9a(param_2,&sStack_24);
+    if (((iVar4 != 0) &&
+        (sStack_24 = sVar2, iVar4 = FUN_0c1d7a9a(param_2,&sStack_24,param_3), iVar4 != 0)) &&
+       (sStack_24 = sVar1, sStack_22 = sVar3, iVar4 = FUN_0c1d7a9a(param_2,&sStack_24,param_3),
+       iVar4 != 0)) {
+      sStack_24 = sVar2;
+      uVar5 = FUN_0c1d7a9a(param_2,&sStack_24,param_3);
+      return uVar5;
+    }
+  }
+  return 0;
+}
+
+

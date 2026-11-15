@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDg5ODUwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA4OTg1MChpbnQgKnBhcmFtXzEpCgp7CiAgcGFyYW1fMVsxXSA9ICooaW50ICopKCpwYXJhbV8xICsgMHg2MCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc089850  (thumb)
+
+undefined4 FUN_0c089850(int *param_1)
+
+{
+  param_1[1] = *(int *)(*param_1 + 0x60);
+  return 0;
+}
+
+

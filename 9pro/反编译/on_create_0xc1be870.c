@@ -1,1 +1,21 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMWJlODcwICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyA4KSA9PSAwKSB7CiAgICBpUmFtMjAwYmYzOWMgPSBpUmFtMjAwYmYzOWMgKyAxOwogICAgaVZhcjEgPSBmdW5jXzB4MGMwNzExNzAoMHgxYyk7CiAgICAqKGludCAqKShwYXJhbV8xICsgOCkgPSBpVmFyMTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIGZ1bmNfMHgwYzA2Njc0MChpVmFyMSwweDFjKTsKICAgICAgKihieXRlICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MTkpID0gKihieXRlICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MTkpIHwgMHhmOwogICAgICAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgxOCkgPSAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgxOCkgfCAzOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// on_create @ 0xc1be870  (thumb)
+
+void on_create(int param_1)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 8) == 0) {
+    iRam200bf39c = iRam200bf39c + 1;
+    iVar1 = func_0x0c071170(0x1c);
+    *(int *)(param_1 + 8) = iVar1;
+    if (iVar1 != 0) {
+      func_0x0c066740(iVar1,0x1c);
+      *(byte *)(*(int *)(param_1 + 8) + 0x19) = *(byte *)(*(int *)(param_1 + 8) + 0x19) | 0xf;
+      *(byte *)(*(int *)(param_1 + 8) + 0x18) = *(byte *)(*(int *)(param_1 + 8) + 0x18) | 3;
+    }
+  }
+  return;
+}
+
+

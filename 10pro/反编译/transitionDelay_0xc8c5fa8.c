@@ -1,1 +1,17 @@
-Ly8gdHJhbnNpdGlvbkRlbGF5IEAgMHhjOGM1ZmE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0cmFuc2l0aW9uRGVsYXkoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGZ1bmNfMHgwYzE1ZDk3NChwYXJhbV8xICsgMHhkMCwweDJjY2E3MTk0KTsKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAweGQwKSA8PCAweDFmKSA8IDApIHsKICAgIHBhcmFtXzEgPSAqKGludCAqKShwYXJhbV8xICsgMHhkOCk7CiAgfQogIGVsc2UgewogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAweGQxOwogIH0KICAqcGFyYW1fMiA9IHBhcmFtXzE7CiAgcmV0dXJuOwp9CgoK
+// transitionDelay @ 0xc8c5fa8  (FUN_0c3a2658)
+
+void transitionDelay(int param_1,int *param_2)
+
+{
+  func_0x0c15d974(param_1 + 0xd0,0x2cca7194);
+  if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
+    param_1 = *(int *)(param_1 + 0xd8);
+  }
+  else {
+    param_1 = param_1 + 0xd1;
+  }
+  *param_2 = param_1;
+  return;
+}
+
+

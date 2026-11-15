@@ -1,1 +1,16 @@
-Ly8gbHZfZGlyIEAgMHhjMmYxNDEwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdl9kaXIodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzJkNCBbNjBdOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI5ODsKICB1bmRlZmluZWQ0IHVTdGFja18yOTQ7CiAgCiAgdVN0YWNrXzI5OCA9ICpwYXJhbV8yOwogIHVTdGFja18yOTQgPSBwYXJhbV8yWzFdOwogIGZ1bmNfMHgwYzJlYzQ3YyhwYXJhbV8xLGF1U3RhY2tfMmQ0LDB4ZWUpOwogIHJldHVybjsKfQoKCg==
+// lv_dir @ 0xc2f1410  (FUN_0c3a2658)
+
+void lv_dir(undefined4 param_1,undefined4 *param_2)
+
+{
+  undefined1 auStack_2d4 [60];
+  undefined4 uStack_298;
+  undefined4 uStack_294;
+  
+  uStack_298 = *param_2;
+  uStack_294 = param_2[1];
+  func_0x0c2ec47c(param_1,auStack_2d4,0xee);
+  return;
+}
+
+

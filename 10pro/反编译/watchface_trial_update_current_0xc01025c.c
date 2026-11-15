@@ -1,1 +1,50 @@
-Ly8gd2F0Y2hmYWNlX3RyaWFsX3VwZGF0ZV9jdXJyZW50IEAgMHhjMDEwMjVjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkMiAqCndhdGNoZmFjZV90cmlhbF91cGRhdGVfY3VycmVudCh1bmRlZmluZWQxIHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQyICpwdVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIAogIHVWYXI0ID0gcGFyYW1fMjsKICBwdVZhcjEgPSAodW5kZWZpbmVkMiAqKSgqcGNSYW0yMDBlMGRhYykoMHg1MjgpOwogIGlmIChwdVZhcjEgPT0gKHVuZGVmaW5lZDIgKikweDApIHsKICAgIGZ1bmNfMHgwYzAyOTVjNCg0LDB4MjAwYTA4ODEsMHgyMDBhMDg1YiwoaW50KWNSYW0yY2Q1NDg5YywweDIwMGEwODgxLHVWYXI0LHBhcmFtXzMpOwogICAgcmV0dXJuICh1bmRlZmluZWQyICopMHgwOwogIH0KICBmdW5jXzB4MGMwMjk0MGMocHVWYXIxLDAsMHg1MjgpOwogICpwdVZhcjEgPSAweDEwMTsKICAqKHVuZGVmaW5lZDEgKikocHVWYXIxICsgMHgyN2EpID0gMDsKICAqKHVuZGVmaW5lZDEgKikocHVWYXIxICsgMSkgPSBwYXJhbV8xOwogICoodW5kZWZpbmVkNCAqKShwdVZhcjEgKyAweDI3YykgPSAwOwogICoodW5kZWZpbmVkNCAqKShwdVZhcjEgKyAweDI3ZSkgPSAwOwogICooY2hhciAqKShwdVZhcjEgKyAweDI4MCkgPSAoY2hhcilwYXJhbV8yOwogIGZ1bmNfMHgwYzAyOTNjYyhwdVZhcjEgKyAyKTsKICBwdVZhcjIgPSAodW5kZWZpbmVkNCAqKSgqcGNSYW0yMDBlMGRhYykoMHhjKTsKICBpZiAocHVWYXIyID09ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICBmdW5jXzB4MGMwMjk1YzQoNCwweDIwMGEwODgxLDB4MjAwYTA4ODcsKGludCljUmFtMmNkNTQ4OWMsMHgyMDBhMDg4MSx1VmFyNCxwYXJhbV8zKTsKICB9CiAgZWxzZSB7CiAgICAqcHVWYXIyID0gMHgyMDBhMmNiODsKICAgICoodW5kZWZpbmVkMSAqKShwdVZhcjIgKyAyKSA9IDB4Mzc7CiAgICBpVmFyMyA9ICgqcGNSYW0yMDBlMGRhYykoMHhkYyk7CiAgICBwdVZhcjJbMV0gPSBpVmFyMzsKICAgIGlmIChpVmFyMyAhPSAwKSB7CiAgICAgIGZ1bmNfMHgwYzAxMDEwMChwdVZhcjIpOwogICAgICAqKHVuZGVmaW5lZDQgKiopKHB1VmFyMSArIDB4MTQpID0gcHVWYXIyOwogICAgICBnb3RvIExBQl8wYzAxMDMyMjsKICAgIH0KICAgIGZ1bmNfMHgwYzAyOTVjNCg0LDB4MjAwYTA4ODEsMHgyMDBhMDhhNywoaW50KWNSYW0yY2Q1NDg5YywweDIwMGEwODgxKTsKICAgICgqcGNSYW0yMDBlMGRhNCkocHVWYXIyKTsKICB9CiAgKih1bmRlZmluZWQ0ICopKHB1VmFyMSArIDB4MTQpID0gMDsKICBmdW5jXzB4MGMwMjk1YzQoNCwweDIwMGEwODgxLDB4MjAwYTA4Y2YsKGludCljUmFtMmNkNTQ4OWMsMHgyMDBhMDg4MSk7CkxBQl8wYzAxMDMyMjoKICBmdW5jXzB4MGMwMTAxZjQocHVWYXIxKTsKICByZXR1cm4gcHVWYXIxOwp9CgoK
+// watchface_trial_update_current @ 0xc01025c  (FUN_0c3a2658)
+
+undefined2 *
+watchface_trial_update_current(undefined1 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined2 *puVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  undefined4 uVar4;
+  
+  uVar4 = param_2;
+  puVar1 = (undefined2 *)(*pcRam200e0dac)(0x528);
+  if (puVar1 == (undefined2 *)0x0) {
+    func_0x0c0295c4(4,0x200a0881,0x200a085b,(int)cRam2cd5489c,0x200a0881,uVar4,param_3);
+    return (undefined2 *)0x0;
+  }
+  func_0x0c02940c(puVar1,0,0x528);
+  *puVar1 = 0x101;
+  *(undefined1 *)(puVar1 + 0x27a) = 0;
+  *(undefined1 *)(puVar1 + 1) = param_1;
+  *(undefined4 *)(puVar1 + 0x27c) = 0;
+  *(undefined4 *)(puVar1 + 0x27e) = 0;
+  *(char *)(puVar1 + 0x280) = (char)param_2;
+  func_0x0c0293cc(puVar1 + 2);
+  puVar2 = (undefined4 *)(*pcRam200e0dac)(0xc);
+  if (puVar2 == (undefined4 *)0x0) {
+    func_0x0c0295c4(4,0x200a0881,0x200a0887,(int)cRam2cd5489c,0x200a0881,uVar4,param_3);
+  }
+  else {
+    *puVar2 = 0x200a2cb8;
+    *(undefined1 *)(puVar2 + 2) = 0x37;
+    iVar3 = (*pcRam200e0dac)(0xdc);
+    puVar2[1] = iVar3;
+    if (iVar3 != 0) {
+      func_0x0c010100(puVar2);
+      *(undefined4 **)(puVar1 + 0x14) = puVar2;
+      goto LAB_0c010322;
+    }
+    func_0x0c0295c4(4,0x200a0881,0x200a08a7,(int)cRam2cd5489c,0x200a0881);
+    (*pcRam200e0da4)(puVar2);
+  }
+  *(undefined4 *)(puVar1 + 0x14) = 0;
+  func_0x0c0295c4(4,0x200a0881,0x200a08cf,(int)cRam2cd5489c,0x200a0881);
+LAB_0c010322:
+  func_0x0c0101f4(puVar1);
+  return puVar1;
+}
+
+

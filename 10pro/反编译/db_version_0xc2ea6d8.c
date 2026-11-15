@@ -1,1 +1,10 @@
-Ly8gZGJfdmVyc2lvbiBAIDB4YzJlYTZkOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGJfdmVyc2lvbih2b2lkKQoKewogIGZ1bmNfMHgwYzJmNTM4OCgxKTsKICByZXR1cm47Cn0KCgo=
+// db_version @ 0xc2ea6d8  (FUN_0c3a2658)
+
+void db_version(void)
+
+{
+  func_0x0c2f5388(1);
+  return;
+}
+
+

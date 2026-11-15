@@ -1,1 +1,10 @@
-Ly8gZHJhd19hbGlwYXlfc2VsZWN0X2xpc3QgQCAweGMwZWMzMTggICh0aHVtYikKCnZvaWQgZHJhd19hbGlwYXlfc2VsZWN0X2xpc3QodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA2YWViOCg2LHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// draw_alipay_select_list @ 0xc0ec318  (thumb)
+
+void draw_alipay_select_list(undefined4 param_1)
+
+{
+  func_0x0c06aeb8(6,param_1);
+  return;
+}
+
+

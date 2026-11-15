@@ -1,1 +1,17 @@
-Ly8gcmVtaW5kZXJfbWlzcyBAIDB4YzMzYzEzMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcmVtaW5kZXJfbWlzcyh1bmRlZmluZWQ0IHBhcmFtXzEsdXNob3J0ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDIgaW5fcjEyOwogIHVuZGVmaW5lZDEgYXVTdGFja18xNCBbMl07CiAgdW5kZWZpbmVkMSB1U3RhY2tfMTI7CiAgCiAgX2F1U3RhY2tfMTQgPSBDT05DQVQxMigoY2hhcilpbl9yMTIsaW5fcjEyKTsKICBmdW5jXzB4MGMzM2QzYzgocGFyYW1fMSwweDJhLDMsYXVTdGFja18xNCk7CiAgKnBhcmFtXzIgPSBzdGFjazB4ZmZmZmZmZWQ7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I2NzAzOCwweDJjZDA2NTYwLChjaGFyKSgodWludDMpX2F1U3RhY2tfMTQgPj4gOCksc3RhY2sweGZmZmZmZmVkID4+IDgpOwogIHJldHVybjsKfQoKCg==
+// reminder_miss @ 0xc33c130  (FUN_0c3a2658)
+
+void reminder_miss(undefined4 param_1,ushort *param_2)
+
+{
+  undefined2 in_r12;
+  undefined1 auStack_14 [2];
+  undefined1 uStack_12;
+  
+  _auStack_14 = CONCAT12((char)in_r12,in_r12);
+  func_0x0c33d3c8(param_1,0x2a,3,auStack_14);
+  *param_2 = stack0xffffffed;
+  func_0x0c130d20(6,0x2cb67038,0x2cd06560,(char)((uint3)_auStack_14 >> 8),stack0xffffffed >> 8);
+  return;
+}
+
+

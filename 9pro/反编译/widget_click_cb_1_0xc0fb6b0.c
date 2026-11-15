@@ -1,1 +1,9 @@
-Ly8gd2lkZ2V0X2NsaWNrX2NiXzEgQCAweGMwZmI2YjAgICh0aHVtYikKCnZvaWQgd2lkZ2V0X2NsaWNrX2NiXzEodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// widget_click_cb_1 @ 0xc0fb6b0  (thumb)
+
+void widget_click_cb_1(void)
+
+{
+  return;
+}
+
+

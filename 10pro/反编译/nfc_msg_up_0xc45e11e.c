@@ -1,1 +1,17 @@
-Ly8gbmZjX21zZ191cCBAIDB4YzQ1ZTExZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbmZjX21zZ191cCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzQ1YjE2OCgpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICByZXR1cm47CiAgfQogIHVSYW0yMDBkMGZmOCA9ICh1bmRlZmluZWQyKXBhcmFtXzI7CiAgZnVuY18weDBjNGM3ZWYwKHBhcmFtXzEscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// nfc_msg_up @ 0xc45e11e  (FUN_0c3a2658)
+
+void nfc_msg_up(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c45b168();
+  if (iVar1 == 0) {
+    return;
+  }
+  uRam200d0ff8 = (undefined2)param_2;
+  func_0x0c4c7ef0(param_1,param_2);
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gZ19tbmZjX2hhc2htYXBfaWQgQCAweGMzNjcyMTggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogZ19tbmZjX2hhc2htYXBfaWQodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMTE0NTA7CiAgaWYgKC0xIDwgKGludClwYXJhbV8xWzFdKSB7CiAgICBmdW5jXzB4MGMzNjZmMWMoKTsKICB9CiAgZnVuY18weDBjNjg4ODYwKHBhcmFtXzFbM10pOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// g_mnfc_hashmap_id @ 0xc367218  (FUN_0c3a2658)
+
+undefined4 * g_mnfc_hashmap_id(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd11450;
+  if (-1 < (int)param_1[1]) {
+    func_0x0c366f1c();
+  }
+  func_0x0c688860(param_1[3]);
+  return param_1;
+}
+
+

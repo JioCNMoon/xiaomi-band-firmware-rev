@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjM2M3YTQ4ICAodGh1bWIpCgppbnQgRlVOXzBjM2M3YTQ4KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IHVuYWZmX3I3OwogIAogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4MTQpID0gcGFyYW1fMzsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDFjKSA9IHBhcmFtXzQ7CiAgaVZhcjEgPSBmdW5jXzB4MGM0MWUzZTgoKTsKICByZXR1cm4gaVZhcjEgPj4gMHgxZjsKfQoKCg==
+//  @ 0xc3c7a48  (thumb)
+
+int FUN_0c3c7a48(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int unaff_r7;
+  
+  *(undefined4 *)(unaff_r7 + 0x14) = param_3;
+  *(undefined4 *)(unaff_r7 + 0x1c) = param_4;
+  iVar1 = func_0x0c41e3e8();
+  return iVar1 >> 0x1f;
+}
+
+

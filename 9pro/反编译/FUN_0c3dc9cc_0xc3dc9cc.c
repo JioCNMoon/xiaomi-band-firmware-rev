@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjM2RjOWNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkYzljYyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlmICgocGFyYW1fMSA9PSAyKSAhPSAocGFyYW1fMiA9PSAyKSkgewogICAgaVZhcjEgPSBpUmFtMjAwYTJmZjg7CiAgICBpZiAocGFyYW1fMiA9PSAyKSB7CiAgICAgIGZvciAoOyBpVmFyMiA9IGlSYW0yMDBhMzAyYywgaVZhcjEgIT0gMDsgaVZhcjEgPSAqKGludCAqKShpVmFyMSArIGlSYW0yMDBhMmZmNCArIDQpKSB7CiAgICAgICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShpVmFyMSArIDB4OTgpIDw8IDB4MWMpIDwgMCkgewogICAgICAgICAgRlVOXzBjM2RjOTNjKGlWYXIxLCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MWMpKTsKICAgICAgICAgICooYnl0ZSAqKShpVmFyMSArIDB4OTgpID0gKihieXRlICopKGlWYXIxICsgMHg5OCkgJiAweGY3OwogICAgICAgIH0KICAgICAgfQogICAgICBmb3IgKDsgaVZhcjIgIT0gMDsgaVZhcjIgPSAqKGludCAqKShpVmFyMiArIGlSYW0yMDBhMzAyOCArIDQpKSB7CiAgICAgICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShpVmFyMiArIDB4OTgpIDw8IDB4MWMpIDwgMCkgewogICAgICAgICAgRlVOXzBjM2RjOTNjKGlWYXIyLCoodW5kZWZpbmVkNCAqKShpVmFyMiArIDB4MWMpKTsKICAgICAgICAgICooYnl0ZSAqKShpVmFyMiArIDB4OTgpID0gKihieXRlICopKGlWYXIyICsgMHg5OCkgJiAweGY3OwogICAgICAgIH0KICAgICAgfQogICAgICBpZiAoaVJhbTIwMGQ2ZGZjICE9IDApIHsKICAgICAgICBmdW5jXzB4MGMxYmJhYmEoaVJhbTIwMGQ2ZGZjLDEpOwogICAgICB9CiAgICB9CiAgICBlbHNlIGlmICgocGFyYW1fMiA9PSAxKSAmJiAoaVJhbTIwMGQ2ZGZjICE9IDApKSB7CiAgICAgIGZ1bmNfMHgwYzFiYmE0NCgpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3dc9cc  (thumb)
+
+void FUN_0c3dc9cc(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  if ((param_1 == 2) != (param_2 == 2)) {
+    iVar1 = iRam200a2ff8;
+    if (param_2 == 2) {
+      for (; iVar2 = iRam200a302c, iVar1 != 0; iVar1 = *(int *)(iVar1 + iRam200a2ff4 + 4)) {
+        if ((int)((uint)*(byte *)(iVar1 + 0x98) << 0x1c) < 0) {
+          FUN_0c3dc93c(iVar1,*(undefined4 *)(iVar1 + 0x1c));
+          *(byte *)(iVar1 + 0x98) = *(byte *)(iVar1 + 0x98) & 0xf7;
+        }
+      }
+      for (; iVar2 != 0; iVar2 = *(int *)(iVar2 + iRam200a3028 + 4)) {
+        if ((int)((uint)*(byte *)(iVar2 + 0x98) << 0x1c) < 0) {
+          FUN_0c3dc93c(iVar2,*(undefined4 *)(iVar2 + 0x1c));
+          *(byte *)(iVar2 + 0x98) = *(byte *)(iVar2 + 0x98) & 0xf7;
+        }
+      }
+      if (iRam200d6dfc != 0) {
+        func_0x0c1bbaba(iRam200d6dfc,1);
+      }
+    }
+    else if ((param_2 == 1) && (iRam200d6dfc != 0)) {
+      func_0x0c1bba44();
+    }
+  }
+  return;
+}
+
+

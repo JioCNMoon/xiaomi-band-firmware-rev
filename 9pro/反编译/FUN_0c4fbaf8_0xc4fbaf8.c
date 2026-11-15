@@ -1,1 +1,68 @@
-Ly8gIEAgMHhjNGZiYWY4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM1MDEzZTQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzUwMTNlNikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNTAxM2ZjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM1MDE0MDApICovCi8qIFdBUk5JTkc6IEdsb2JhbHMgc3RhcnRpbmcgd2l0aCAnXycgb3ZlcmxhcCBzbWFsbGVyIHN5bWJvbHMgYXQgdGhlIHNhbWUgYWRkcmVzcyAqLwoKdW5kZWZpbmVkMSAqIEZVTl8wYzRmYmFmOCh1bmRlZmluZWQxICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgdW5kZWZpbmVkNCB1VmFyNTsKICB1aW50IHVWYXI2OwogIGJ5dGUgKnBiVmFyNzsKICB1aW50IHVWYXI4OwogIGJvb2wgYlZhcjk7CiAgaW50IGlTdGFja18zMDsKICB1aW50IHVTdGFja18yYzsKICAKICBpVmFyMSA9IF9EQVRfMGM1MDE0Yzg7CiAgdVZhcjYgPSAweDEwOwogIGlWYXIyID0gZnVuY18weDBjNTAxMzI4KHBhcmFtXzIsMHgxMCk7CiAgaWYgKHBhcmFtXzEgPT0gKHVuZGVmaW5lZDEgKikweDApIHsKICAgIHBhcmFtXzEgPSAodW5kZWZpbmVkMSAqKSgqKGNvZGUgKikqX0RBVF8wYzUwMTRiYykoaVZhcjIgKyAyKTsKICB9CiAgaVZhcjIgPSAqKGludCAqKShwYXJhbV8yICsgNCk7CiAgYlZhcjkgPSBpVmFyMiA8IDA7CiAgaWYgKGlWYXIyID09IDApIHsKICAgIHBhcmFtXzFbMV0gPSAwOwogICAgKnBhcmFtXzEgPSAweDMwOwogIH0KICBlbHNlIHsKICAgIGlmIChiVmFyOSkgewogICAgICAqcGFyYW1fMSA9IDB4MmQ7CiAgICAgIGlWYXIyID0gLWlWYXIyOwogICAgfQogICAgdVZhcjggPSAodWludCliVmFyOTsKICAgIGlWYXIzID0gZnVuY18weDBjNGZmNWY0KDB4MTApOwogICAgcGJWYXI3ID0gcGFyYW1fMSArIHVWYXI4OwogICAgaWYgKGlWYXIzID09IDApIHsKICAgICAgaVN0YWNrXzMwID0gMTsKICAgICAgZG8gewogICAgICAgIHVWYXI2ID0gdVZhcjYgKiAweDEwOwogICAgICAgIGlTdGFja18zMCA9IGlTdGFja18zMCArIDE7CiAgICAgIH0gd2hpbGUgKChpbnQpKCh1bG9uZ2xvbmcpdVZhcjYgKiAweDEwID4+IDB4MjApID09IDApOwogICAgICB1U3RhY2tfMmMgPSB1VmFyNjsKICAgICAgdVZhcjQgPSBmdW5jXzB4MGM0ZmY1OTAoaVZhcjIpOwogICAgICB1VmFyNSA9IGZ1bmNfMHgwYzRmZjg5OCh1VmFyNCwqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDgpLGlWYXIyKTsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGM1MDAwOWUocGJWYXI3LDB4MTAsJmlTdGFja18zMCx1VmFyNSxpVmFyMik7CiAgICAgICgqKGNvZGUgKikqX0RBVF8wYzUwMTRjMCkodVZhcjQsMCk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGM0ZmY2NWUocGJWYXI3LGlWYXIzLCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgOCksaVZhcjIpOwogICAgfQogICAgdVZhcjggPSB1VmFyOCArIGlWYXIyOwogICAgZm9yICg7ICh1aW50KSgoaW50KXBiVmFyNyAtIChpbnQpcGFyYW1fMSkgPCB1VmFyODsgcGJWYXI3ID0gcGJWYXI3ICsgMSkgewogICAgICAqcGJWYXI3ID0gKihieXRlICopKGlWYXIxICsgKHVpbnQpKnBiVmFyNyk7CiAgICB9CiAgICBwYXJhbV8xW3VWYXI4XSA9IDA7CiAgfQogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc4fbaf8  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c5013e4) */
+/* WARNING: Removing unreachable block (ram,0x0c5013e6) */
+/* WARNING: Removing unreachable block (ram,0x0c5013fc) */
+/* WARNING: Removing unreachable block (ram,0x0c501400) */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined1 * FUN_0c4fbaf8(undefined1 *param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  uint uVar6;
+  byte *pbVar7;
+  uint uVar8;
+  bool bVar9;
+  int iStack_30;
+  uint uStack_2c;
+  
+  iVar1 = _DAT_0c5014c8;
+  uVar6 = 0x10;
+  iVar2 = func_0x0c501328(param_2,0x10);
+  if (param_1 == (undefined1 *)0x0) {
+    param_1 = (undefined1 *)(*(code *)*_DAT_0c5014bc)(iVar2 + 2);
+  }
+  iVar2 = *(int *)(param_2 + 4);
+  bVar9 = iVar2 < 0;
+  if (iVar2 == 0) {
+    param_1[1] = 0;
+    *param_1 = 0x30;
+  }
+  else {
+    if (bVar9) {
+      *param_1 = 0x2d;
+      iVar2 = -iVar2;
+    }
+    uVar8 = (uint)bVar9;
+    iVar3 = func_0x0c4ff5f4(0x10);
+    pbVar7 = param_1 + uVar8;
+    if (iVar3 == 0) {
+      iStack_30 = 1;
+      do {
+        uVar6 = uVar6 * 0x10;
+        iStack_30 = iStack_30 + 1;
+      } while ((int)((ulonglong)uVar6 * 0x10 >> 0x20) == 0);
+      uStack_2c = uVar6;
+      uVar4 = func_0x0c4ff590(iVar2);
+      uVar5 = func_0x0c4ff898(uVar4,*(undefined4 *)(param_2 + 8),iVar2);
+      iVar2 = func_0x0c50009e(pbVar7,0x10,&iStack_30,uVar5,iVar2);
+      (*(code *)*_DAT_0c5014c0)(uVar4,0);
+    }
+    else {
+      iVar2 = func_0x0c4ff65e(pbVar7,iVar3,*(undefined4 *)(param_2 + 8),iVar2);
+    }
+    uVar8 = uVar8 + iVar2;
+    for (; (uint)((int)pbVar7 - (int)param_1) < uVar8; pbVar7 = pbVar7 + 1) {
+      *pbVar7 = *(byte *)(iVar1 + (uint)*pbVar7);
+    }
+    param_1[uVar8] = 0;
+  }
+  return param_1;
+}
+
+

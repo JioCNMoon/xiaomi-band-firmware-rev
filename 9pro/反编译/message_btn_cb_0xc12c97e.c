@@ -1,1 +1,22 @@
-Ly8gbWVzc2FnZV9idG5fY2IgQCAweGMxMmM5N2UgICh0aHVtYikKCnVpbnQgbWVzc2FnZV9idG5fY2IoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1aW50IHVWYXIyOwogIAogIGlmIChwYXJhbV8xID09IDApIHsKICAgIHVWYXIyID0gTFpDT1VOVChwYXJhbV8yKTsKICB9CiAgZWxzZSB7CiAgICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgdVZhcjEgPSBmdW5jXzB4MGM0MzRjNzgoKTsKICAgIHVWYXIyID0gTFpDT1VOVCh1VmFyMSk7CiAgfQogIHJldHVybiB1VmFyMiA+PiA1Owp9CgoK
+// message_btn_cb @ 0xc12c97e  (thumb)
+
+uint message_btn_cb(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  
+  if (param_1 == 0) {
+    uVar2 = LZCOUNT(param_2);
+  }
+  else {
+    if (param_2 == 0) {
+      return 0;
+    }
+    uVar1 = func_0x0c434c78();
+    uVar2 = LZCOUNT(uVar1);
+  }
+  return uVar2 >> 5;
+}
+
+

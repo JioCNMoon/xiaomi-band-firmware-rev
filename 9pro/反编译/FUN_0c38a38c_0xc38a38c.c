@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzhhMzhjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4YTM4Yyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgY3VyX3Bob3RvX2lkeCgpOwogIGZ1bmNfMHgwYzQ5MDhkNChwYXJhbV8xLDB4MjQwKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc38a38c  (thumb)
+
+undefined4 FUN_0c38a38c(undefined4 param_1)
+
+{
+  cur_photo_idx();
+  func_0x0c4908d4(param_1,0x240);
+  return param_1;
+}
+
+

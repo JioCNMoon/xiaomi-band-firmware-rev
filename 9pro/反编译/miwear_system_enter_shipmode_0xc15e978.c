@@ -1,1 +1,12 @@
-Ly8gbWl3ZWFyX3N5c3RlbV9lbnRlcl9zaGlwbW9kZSBAIDB4YzE1ZTk3OCAgKHRodW1iKQoKdm9pZCBtaXdlYXJfc3lzdGVtX2VudGVyX3NoaXBtb2RlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaWYgKCooaW50ICopKHBhcmFtXzMgKyAweDI4KSAhPSAwKSB7CiAgICB0dl9jbWRfc2VudF90aW1lb3V0X2NiKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// miwear_system_enter_shipmode @ 0xc15e978  (thumb)
+
+void miwear_system_enter_shipmode(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  if (*(int *)(param_3 + 0x28) != 0) {
+    tv_cmd_sent_timeout_cb();
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjNTY4ZGIwIEAgMHhjNTY4ZGIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM1NjhkYjAodm9pZCkKCnsKICBmdW5jXzB4MGMxMjVjMzgoMHgyY2JkYzEwYyk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c568db0 @ 0xc568db0  (FUN_0c3a2658)
+
+void FUN_0c568db0(void)
+
+{
+  func_0x0c125c38(0x2cbdc10c);
+  return;
+}
+
+

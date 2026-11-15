@@ -1,1 +1,35 @@
-Ly8gRlVOXzBjOTM1Y2Y0IEAgMHhjOTM1Y2Y0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNApGVU5fMGM5MzVjZjQoaW50ICpwYXJhbV8xLGludCAqcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGlWYXIxID0gKCoqKGNvZGUgKiopKCpwYXJhbV8yICsgOCkpKHBhcmFtXzIpOwogIGlmIChpVmFyMSA9PSAweDQ1KSB7CiAgICBpZiAocGFyYW1fMVsweDliXSA9PSAwKSB7CiAgICAgIHBhcmFtXzFbMHg5Yl0gPSAoaW50KXBhcmFtXzI7CiAgICAgICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MTQ0KSkocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMsKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MTQ0KSxwYXJhbV80KTsKICAgICAgKCoqKGNvZGUgKiopKCooaW50ICopcGFyYW1fMVsweDliXSArIDB4ZDApKSgoaW50ICopcGFyYW1fMVsweDliXSxwYXJhbV8xKTsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzIgKyA4KSkocGFyYW1fMik7CiAgICBpZiAoaVZhcjEgIT0gMHg0NCkgewogICAgICB1VmFyMiA9IGZ1bmNfMHgwYzhjOTA3MChwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgICAgIHJldHVybiB1VmFyMjsKICAgIH0KICAgIGlmIChwYXJhbV8xWzB4OWNdID09IDApIHsKICAgICAgcGFyYW1fMVsweDljXSA9IChpbnQpcGFyYW1fMjsKICAgICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxNDQpKShwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgICAgICgqKihjb2RlICoqKSgqKGludCAqKXBhcmFtXzFbMHg5Y10gKyAweGQwKSkoKGludCAqKXBhcmFtXzFbMHg5Y10scGFyYW1fMSk7CiAgICAgIHJldHVybiAwOwogICAgfQogIH0KICByZXR1cm4gMjsKfQoKCg==
+// FUN_0c935cf4 @ 0xc935cf4  (FUN_0c3a2658)
+
+undefined4
+FUN_0c935cf4(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = (**(code **)(*param_2 + 8))(param_2);
+  if (iVar1 == 0x45) {
+    if (param_1[0x9b] == 0) {
+      param_1[0x9b] = (int)param_2;
+      (**(code **)(*param_1 + 0x144))(param_1,param_2,param_3,*(code **)(*param_1 + 0x144),param_4);
+      (**(code **)(*(int *)param_1[0x9b] + 0xd0))((int *)param_1[0x9b],param_1);
+      return 0;
+    }
+  }
+  else {
+    iVar1 = (**(code **)(*param_2 + 8))(param_2);
+    if (iVar1 != 0x44) {
+      uVar2 = func_0x0c8c9070(param_1,param_2,param_3);
+      return uVar2;
+    }
+    if (param_1[0x9c] == 0) {
+      param_1[0x9c] = (int)param_2;
+      (**(code **)(*param_1 + 0x144))(param_1,param_2,param_3);
+      (**(code **)(*(int *)param_1[0x9c] + 0xd0))((int *)param_1[0x9c],param_1);
+      return 0;
+    }
+  }
+  return 2;
+}
+
+

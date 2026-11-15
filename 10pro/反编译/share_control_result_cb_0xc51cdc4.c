@@ -1,1 +1,38 @@
-Ly8gc2hhcmVfY29udHJvbF9yZXN1bHRfY2IgQCAweGM1MWNkYzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNoYXJlX2NvbnRyb2xfcmVzdWx0X2NiKHVuZGVmaW5lZDEgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkMSB1U3RhY2tfYzk7CiAgdW5kZWZpbmVkMSBhdVN0YWNrX2M4IFsxODhdOwogIAogIHVTdGFja19jOSA9IHBhcmFtXzE7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JjNTczNCwweDJjYmM1NzI0LDB4MmNkMmQ2YTApOwogIGlWYXIxID0gZnVuY18weDBjNGM3YTQwKDEpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYmM1NzU0LDB4MmNiYzU3MjQsMHgyY2QyZDZhMCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzRjODlkMChpVmFyMSwmdVN0YWNrX2M5LDEpOwogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrX2M4LDAsMHhiOCk7CiAgZnVuY18weDBjOWQ5ODljKGF1U3RhY2tfYzgsMHgyMjAwMDgpOwogIGZ1bmNfMHgwYzlkOTg3YyhhdVN0YWNrX2M4LDEpOwogIGZ1bmNfMHgwYzlkOTg4YyhhdVN0YWNrX2M4LDMsMCk7CiAgZnVuY18weDBjOWQ4ZTM0KGF1U3RhY2tfYzgsMSk7CiAgZnVuY18weDBjOWQ4ZGI0KGF1U3RhY2tfYzgsMCk7CiAgZnVuY18weDBjOWQ4ZGVjKGF1U3RhY2tfYzgsMSk7CiAgZnVuY18weDBjOWQ4ZGNjKGF1U3RhY2tfYzgsMHhmZmZmZmZmZik7CiAgZnVuY18weDBjOWQ4ZDQ0KGF1U3RhY2tfYzgsJlVOS18wYzVkY2JlMSk7CiAgZnVuY18weDBjOWQ4ZDU0KGF1U3RhY2tfYzgsJlVOS18wYzVkYzhjOSk7CiAgZnVuY18weDBjOWQ5ODZjKGF1U3RhY2tfYzgsaVZhcjEpOwogIGZ1bmNfMHgwYzlkOGNmYyhhdVN0YWNrX2M4LDEpOwogIGZ1bmNfMHgwYzlkOGNjNChhdVN0YWNrX2M4LCZVTktfMGM1ZGM4YjkpOwogIGlmIChjUmFtMjAxMTgzZmMgIT0gJ1wwJykgewogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGM5ZDhlN2MoYXVTdGFja19jOCk7CiAgcmV0dXJuOwp9CgoK
+// share_control_result_cb @ 0xc51cdc4  (FUN_0c3a2658)
+
+void share_control_result_cb(undefined1 param_1)
+
+{
+  int iVar1;
+  undefined1 uStack_c9;
+  undefined1 auStack_c8 [188];
+  
+  uStack_c9 = param_1;
+  func_0x0c130d20(6,0x2cbc5734,0x2cbc5724,0x2cd2d6a0);
+  iVar1 = func_0x0c4c7a40(1);
+  if (iVar1 == 0) {
+    func_0x0c130d20(3,0x2cbc5754,0x2cbc5724,0x2cd2d6a0);
+    return;
+  }
+  func_0x0c4c89d0(iVar1,&uStack_c9,1);
+  func_0x0c4c8980(auStack_c8,0,0xb8);
+  func_0x0c9d989c(auStack_c8,0x220008);
+  func_0x0c9d987c(auStack_c8,1);
+  func_0x0c9d988c(auStack_c8,3,0);
+  func_0x0c9d8e34(auStack_c8,1);
+  func_0x0c9d8db4(auStack_c8,0);
+  func_0x0c9d8dec(auStack_c8,1);
+  func_0x0c9d8dcc(auStack_c8,0xffffffff);
+  func_0x0c9d8d44(auStack_c8,&UNK_0c5dcbe1);
+  func_0x0c9d8d54(auStack_c8,&UNK_0c5dc8c9);
+  func_0x0c9d986c(auStack_c8,iVar1);
+  func_0x0c9d8cfc(auStack_c8,1);
+  func_0x0c9d8cc4(auStack_c8,&UNK_0c5dc8b9);
+  if (cRam201183fc != '\0') {
+    return;
+  }
+  func_0x0c9d8e7c(auStack_c8);
+  return;
+}
+
+

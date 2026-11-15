@@ -1,1 +1,18 @@
-Ly8gb25fbGFuZ3VhZ2VfY2hhbmdlZF96b25lIEAgMHhjOGViMWFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBvbl9sYW5ndWFnZV9jaGFuZ2VkX3pvbmUoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaWYgKHBhcmFtXzMgPT0gMCkgewogICAgZnVuY18weDBjMmUyMzg4KChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fMiwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpKTsKICAgIHJldHVybjsKICB9CiAgaWYgKHBhcmFtXzMgIT0gMSkgewogICAgZnVuY18weDBjMmUyNTI0KCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzJlMjQ1NCgoZmxvYXQpKGxvbmdsb25nKXBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// on_language_changed_zone @ 0xc8eb1ac  (FUN_0c3a2658)
+
+void on_language_changed_zone(int param_1,int param_2,int param_3)
+
+{
+  if (param_3 == 0) {
+    func_0x0c2e2388((float)(longlong)param_2,*(undefined4 *)(param_1 + 8));
+    return;
+  }
+  if (param_3 != 1) {
+    func_0x0c2e2524();
+    return;
+  }
+  func_0x0c2e2454((float)(longlong)param_2);
+  return;
+}
+
+

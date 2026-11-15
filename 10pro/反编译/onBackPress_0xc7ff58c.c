@@ -1,1 +1,12 @@
-Ly8gb25CYWNrUHJlc3MgQCAweGM3ZmY1OGMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogb25CYWNrUHJlc3ModW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkYTc3OWM7CiAgZnVuY18weDBjMTVjYTU0KCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyMCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// onBackPress @ 0xc7ff58c  (FUN_0c3a2658)
+
+undefined4 * onBackPress(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda779c;
+  func_0x0c15ca54();
+  func_0x0c688864(param_1,0x20);
+  return param_1;
+}
+
+

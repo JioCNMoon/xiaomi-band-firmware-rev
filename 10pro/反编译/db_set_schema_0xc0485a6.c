@@ -1,1 +1,10 @@
-Ly8gZGJfc2V0X3NjaGVtYSBAIDB4YzA0ODVhNiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZGJfc2V0X3NjaGVtYSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDQ3NzkwKHBhcmFtXzEsMHg0Mik7CiAgcmV0dXJuOwp9CgoK
+// db_set_schema @ 0xc0485a6  (FUN_0c3a2658)
+
+void db_set_schema(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x42);
+  return;
+}
+
+

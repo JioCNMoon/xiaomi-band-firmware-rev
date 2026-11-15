@@ -1,1 +1,16 @@
-Ly8gYmluYXJ5X3BhcnNlX3YwNzFfZ2V0X3dhdGNoZmFjZV9pbmZvIEAgMHhjMzk1OTcwICAodGh1bWIpCgp2b2lkIGJpbmFyeV9wYXJzZV92MDcxX2dldF93YXRjaGZhY2VfaW5mbyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSAweDJjNjhlYzU5OwogIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4MjRkKSA9PSAnXDAnKSB7CiAgICB1VmFyMSA9IDB4MmM2YWYzNzI7CiAgfQogICpwYXJhbV8yID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// binary_parse_v071_get_watchface_info @ 0xc395970  (thumb)
+
+void binary_parse_v071_get_watchface_info(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = 0x2c68ec59;
+  if (*(char *)(param_1 + 0x24d) == '\0') {
+    uVar1 = 0x2c6af372;
+  }
+  *param_2 = uVar1;
+  return;
+}
+
+

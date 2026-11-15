@@ -1,1 +1,15 @@
-Ly8gbmZjX25mY2lkX2NhcGFiaWxpdHlfc2V0X2NhbGxiYWNrIEAgMHhjM2VjYzQ4ICAodGh1bWIpCgp2b2lkIG5mY19uZmNpZF9jYXBhYmlsaXR5X3NldF9jYWxsYmFjayh1bmRlZmluZWQxICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMDsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDIpID0gMDsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDQpID0gMDsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDYpID0gMDsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDgpID0gMDsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDEwKSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// nfc_nfcid_capability_set_callback @ 0xc3ecc48  (thumb)
+
+void nfc_nfcid_capability_set_callback(undefined1 *param_1)
+
+{
+  *param_1 = 0;
+  *(undefined2 *)(param_1 + 2) = 0;
+  *(undefined2 *)(param_1 + 4) = 0;
+  *(undefined2 *)(param_1 + 6) = 0;
+  *(undefined2 *)(param_1 + 8) = 0;
+  *(undefined2 *)(param_1 + 10) = 0;
+  return;
+}
+
+

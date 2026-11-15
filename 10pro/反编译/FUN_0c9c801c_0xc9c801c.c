@@ -1,1 +1,13 @@
-Ly8gRlVOXzBjOWM4MDFjIEAgMHhjOWM4MDFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM5YzgwMWModm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGNhMDBiODAoKTsKICAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyA0KSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c9c801c @ 0xc9c801c  (FUN_0c3a2658)
+
+void FUN_0c9c801c(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0ca00b80();
+  *(undefined1 *)(iVar1 + 4) = 0;
+  return;
+}
+
+

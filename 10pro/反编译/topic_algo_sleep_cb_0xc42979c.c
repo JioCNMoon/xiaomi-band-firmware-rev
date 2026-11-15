@@ -1,1 +1,21 @@
-Ly8gdG9waWNfYWxnb19zbGVlcF9jYiBAIDB4YzQyOTc5YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdG9waWNfYWxnb19zbGVlcF9jYih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzIgPT0gMHgxMikgewogICAgdVJhbTIwMTBlZDI0ID0gZnVuY18weDBjM2ZiODU4KCk7CiAgICBmdW5jXzB4MGM0Mjk1OTAoKTsKICAgIHJldHVybjsKICB9CiAgaWYgKHBhcmFtXzIgPT0gMHgxNSkgewogICAgZG5kX3J1bGVfdG9fanNvbigpOwogICAgaWYgKGNSYW0yMDEwZWQzMCA9PSAnXDAnKSB7CiAgICAgIGZ1bmNfMHgwYzdhMDYwOCgmVU5LXzBjNGU3YWE1KTsKICAgICAgcmV0dXJuOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// topic_algo_sleep_cb @ 0xc42979c  (FUN_0c3a2658)
+
+void topic_algo_sleep_cb(undefined4 param_1,int param_2)
+
+{
+  if (param_2 == 0x12) {
+    uRam2010ed24 = func_0x0c3fb858();
+    func_0x0c429590();
+    return;
+  }
+  if (param_2 == 0x15) {
+    dnd_rule_to_json();
+    if (cRam2010ed30 == '\0') {
+      func_0x0c7a0608(&UNK_0c4e7aa5);
+      return;
+    }
+  }
+  return;
+}
+
+

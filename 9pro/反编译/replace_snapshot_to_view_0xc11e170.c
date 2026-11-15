@@ -1,1 +1,19 @@
-Ly8gcmVwbGFjZV9zbmFwc2hvdF90b192aWV3IEAgMHhjMTFlMTcwICAodGh1bWIpCgp2b2lkIHJlcGxhY2Vfc25hcHNob3RfdG9fdmlldyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkMSBpbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I3OwogIAogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNyArIDB4MTQpID0gaW5fcjM7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHhjKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxMCkgPSAwOwogIHVWYXIxID0gZHJhd19ub3RpZmljYXRpb25zX21haW5fbGlzdCgpOwogICgqKihjb2RlICoqKSh1bmFmZl9yNCArIDB4MWM0KSkodVZhcjEsdW5hZmZfcjcgKyA4KTsKICByZXR1cm47Cn0KCgo=
+// replace_snapshot_to_view @ 0xc11e170  (thumb)
+
+void replace_snapshot_to_view(void)
+
+{
+  undefined4 uVar1;
+  undefined1 in_r3;
+  int unaff_r4;
+  int unaff_r7;
+  
+  *(undefined1 *)(unaff_r7 + 0x14) = in_r3;
+  *(undefined4 *)(unaff_r7 + 0xc) = 0;
+  *(undefined4 *)(unaff_r7 + 0x10) = 0;
+  uVar1 = draw_notifications_main_list();
+  (**(code **)(unaff_r4 + 0x1c4))(uVar1,unaff_r7 + 8);
+  return;
+}
+
+

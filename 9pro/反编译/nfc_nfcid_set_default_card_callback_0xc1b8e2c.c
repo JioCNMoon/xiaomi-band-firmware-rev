@@ -1,1 +1,9 @@
-Ly8gbmZjX25mY2lkX3NldF9kZWZhdWx0X2NhcmRfY2FsbGJhY2sgQCAweGMxYjhlMmMgICh0aHVtYikKCnVuZGVmaW5lZDQgbmZjX25mY2lkX3NldF9kZWZhdWx0X2NhcmRfY2FsbGJhY2sodm9pZCkKCnsKICByZXR1cm4gMHhmZjsKfQoKCg==
+// nfc_nfcid_set_default_card_callback @ 0xc1b8e2c  (thumb)
+
+undefined4 nfc_nfcid_set_default_card_callback(void)
+
+{
+  return 0xff;
+}
+
+

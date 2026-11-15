@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjM2NkNDA4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNjZDQwOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkICpwdVN0YWNrXzI4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDQgKnB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCAqcHVTdGFja18xYzsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzA3MTEwYygxLDB4Yyk7CiAgaWYgKHB1VmFyMSA9PSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzc0ZmQ5YSwweDJjNmVlZTAyLDB4MmM3NTA4ZDApOwogIH0KICBlbHNlIHsKICAgICpwdVZhcjEgPSBwYXJhbV8xOwogICAgcHVTdGFja18yOCA9ICZVTktfMGM0NGQzZDk7CiAgICB1U3RhY2tfMjQgPSB1UmFtMjAwZDI4OTQ7CiAgICBwdVN0YWNrXzIwID0gcHVWYXIxOwogICAgcHVTdGFja18xYyA9IHB1VmFyMTsKICAgIGlWYXIyID0gZnVuY18weDBjNDFlM2U4KCZwdVN0YWNrXzI4LDB4MTApOwogICAgaWYgKC0xIDwgaVZhcjIpIHsKICAgICAgdVZhcjMgPSBGVU5fMGMzYzhhNDAocGFyYW1fMSk7CiAgICAgIHVTdGFja18yNCA9IHVSYW0yMDBkMjg5NDsKICAgICAgcHVWYXIxWzJdID0gdVZhcjM7CiAgICAgIHB1U3RhY2tfMjggPSAmVU5LXzBjNDRjYTc1OwogICAgICBwdVN0YWNrXzIwID0gcHVWYXIxOwogICAgICBwdVN0YWNrXzFjID0gcHVWYXIxOwogICAgICBmdW5jXzB4MGM0MWUzZTgoJnB1U3RhY2tfMjgsMHgxMCk7CiAgICAgICpwYXJhbV8yID0gcHVWYXIxOwogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGZ1bmNfMHgwYzA3MDc5MChwdVZhcjEpOwogIH0KICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+//  @ 0xc3cd408  (thumb)
+
+undefined4 FUN_0c3cd408(undefined4 param_1,undefined4 *param_2)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined *puStack_28;
+  undefined4 uStack_24;
+  undefined4 *puStack_20;
+  undefined4 *puStack_1c;
+  
+  puVar1 = (undefined4 *)func_0x0c07110c(1,0xc);
+  if (puVar1 == (undefined4 *)0x0) {
+    func_0x0c06b0e8(3,0x2c74fd9a,0x2c6eee02,0x2c7508d0);
+  }
+  else {
+    *puVar1 = param_1;
+    puStack_28 = &UNK_0c44d3d9;
+    uStack_24 = uRam200d2894;
+    puStack_20 = puVar1;
+    puStack_1c = puVar1;
+    iVar2 = func_0x0c41e3e8(&puStack_28,0x10);
+    if (-1 < iVar2) {
+      uVar3 = FUN_0c3c8a40(param_1);
+      uStack_24 = uRam200d2894;
+      puVar1[2] = uVar3;
+      puStack_28 = &UNK_0c44ca75;
+      puStack_20 = puVar1;
+      puStack_1c = puVar1;
+      func_0x0c41e3e8(&puStack_28,0x10);
+      *param_2 = puVar1;
+      return 0;
+    }
+    func_0x0c070790(puVar1);
+  }
+  return 0xffffffff;
+}
+
+

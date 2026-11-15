@@ -1,1 +1,19 @@
-Ly8gRlVOXzBjOWU2NmI4IEAgMHhjOWU2NmI4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGM5ZTY2YjgodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVpbnQgdVZhcjE7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICAKICB1VmFyMiA9IGZ1bmNfMHgwYzYwOTkyOChwYXJhbV8xLDEsMCxwYXJhbV80LHBhcmFtXzQpOwogIHVWYXIxID0gKHVpbnQpdVZhcjI7CiAgaWYgKChpbnQpdVZhcjEgPCAwKSB7CiAgICB1VmFyMSA9IDEwMDAgLSB1VmFyMTsKICB9CiAgZnVuY18weDBjNjA5ZGJjKHBhcmFtXzEsKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKSx1VmFyMSB8IDB4MjAwMDAwMDAsCiAgICAgICAgICAgICAgICAgIChpbnQpKHVWYXIxIHwgMHgyMDAwMDAwMCkgPj4gMHgxZik7CiAgcmV0dXJuIDE7Cn0KCgo=
+// FUN_0c9e66b8 @ 0xc9e66b8  (FUN_0c3a2658)
+
+undefined4 FUN_0c9e66b8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  undefined8 uVar2;
+  
+  uVar2 = func_0x0c609928(param_1,1,0,param_4,param_4);
+  uVar1 = (uint)uVar2;
+  if ((int)uVar1 < 0) {
+    uVar1 = 1000 - uVar1;
+  }
+  func_0x0c609dbc(param_1,(int)((ulonglong)uVar2 >> 0x20),uVar1 | 0x20000000,
+                  (int)(uVar1 | 0x20000000) >> 0x1f);
+  return 1;
+}
+
+

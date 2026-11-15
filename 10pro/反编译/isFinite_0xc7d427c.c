@@ -1,1 +1,10 @@
-Ly8gaXNGaW5pdGUgQCAweGM3ZDQyN2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGlzRmluaXRlKHZvaWQpCgp7CiAgZnVuY18weDBjN2NkMmU4KCk7CiAgcmV0dXJuOwp9CgoK
+// isFinite @ 0xc7d427c  (FUN_0c3a2658)
+
+void isFinite(void)
+
+{
+  func_0x0c7cd2e8();
+  return;
+}
+
+

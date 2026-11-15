@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMzJhNWZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyYTVmYyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMiBwYXJhbV8yLHVuZGVmaW5lZDIgcGFyYW1fMyx1bmRlZmluZWQyIHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDcxMTcwKDB4MjApOwogIGZ1bmNfMHgwYzQzNDljMChwdVZhcjEsMCwweDIwKTsKICAqcHVWYXIxID0gcGFyYW1fMTsKICAqKHVuZGVmaW5lZDIgKikocHVWYXIxICsgNykgPSBwYXJhbV8yOwogICoodW5kZWZpbmVkMiAqKShwdVZhcjEgKyAxKSA9IHBhcmFtXzM7CiAgKih1bmRlZmluZWQyICopKChpbnQpcHVWYXIxICsgNikgPSBwYXJhbV80OwogIGZ1bmNfMHgwYzMxNmI4OCh1UmFtMjAwZDUxM2MsJlVOS18wYzNhZGM3NSwmVU5LXzBjM2FkYzc1LHB1VmFyMSwxKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc32a5fc  (thumb)
+
+void FUN_0c32a5fc(undefined4 param_1,undefined2 param_2,undefined2 param_3,undefined2 param_4)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c071170(0x20);
+  func_0x0c4349c0(puVar1,0,0x20);
+  *puVar1 = param_1;
+  *(undefined2 *)(puVar1 + 7) = param_2;
+  *(undefined2 *)(puVar1 + 1) = param_3;
+  *(undefined2 *)((int)puVar1 + 6) = param_4;
+  func_0x0c316b88(uRam200d513c,&UNK_0c3adc75,&UNK_0c3adc75,puVar1,1);
+  return;
+}
+
+

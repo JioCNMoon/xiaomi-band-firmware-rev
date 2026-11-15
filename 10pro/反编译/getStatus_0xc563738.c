@@ -1,1 +1,14 @@
-Ly8gZ2V0U3RhdHVzIEAgMHhjNTYzNzM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnZXRTdGF0dXModm9pZCkKCnsKICBpZiAoaVJhbTIwMTFjZTcwICE9IDApIHsKICAgIGZ1bmNfMHgwYzQwNmVmYygpOwogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGMxMzBkMjAoNCwweDJjYmQ4M2VjLDB4MmNiZDgzZDQsMHgyY2QzNzFkNCk7CiAgcmV0dXJuOwp9CgoK
+// getStatus @ 0xc563738  (FUN_0c3a2658)
+
+void getStatus(void)
+
+{
+  if (iRam2011ce70 != 0) {
+    func_0x0c406efc();
+    return;
+  }
+  func_0x0c130d20(4,0x2cbd83ec,0x2cbd83d4,0x2cd371d4);
+  return;
+}
+
+

@@ -1,1 +1,23 @@
-Ly8gX19kb19ub3RoaW5nX18gQCAweGMzMzQ2NWUgICh0aHVtYikKCnZvaWQgX19kb19ub3RoaW5nX18odW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzA3MTE3MCgweDEwKTsKICBmdW5jXzB4MGM0MzQ5YzAoaVZhcjEsMCwweDEwKTsKICB1VmFyMiA9IGZ1bmNfMHgwYzA3MTE3MCgweDEwKTsKICBmdW5jXzB4MGM0MzQ5YzAodVZhcjIsMCwweDEwKTsKICBmdW5jXzB4MGM0MzQ5ZjAodVZhcjIscGFyYW1fMiwzKTsKICBGVU5fMGMzMzQ0ZDQocGFyYW1fMSx1VmFyMixpVmFyMSk7CiAgZnVuY18weDBjMDcwNzkwKHVWYXIyKTsKICBmdW5jXzB4MGM0MzQ5YzAoaVZhcjEgKyAzLDAsMHhkKTsKICBmdW5jXzB4MGM0MzQ5ZjAocGFyYW1fMyxpVmFyMSwzKTsKICBmdW5jXzB4MGM0MzQ5ZjAocGFyYW1fMyArIDMscGFyYW1fMik7CiAgZnVuY18weDBjMDcwNzkwKGlWYXIxKTsKICByZXR1cm47Cn0KCgo=
+// __do_nothing__ @ 0xc33465e  (thumb)
+
+void __do_nothing__(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c071170(0x10);
+  func_0x0c4349c0(iVar1,0,0x10);
+  uVar2 = func_0x0c071170(0x10);
+  func_0x0c4349c0(uVar2,0,0x10);
+  func_0x0c4349f0(uVar2,param_2,3);
+  FUN_0c3344d4(param_1,uVar2,iVar1);
+  func_0x0c070790(uVar2);
+  func_0x0c4349c0(iVar1 + 3,0,0xd);
+  func_0x0c4349f0(param_3,iVar1,3);
+  func_0x0c4349f0(param_3 + 3,param_2);
+  func_0x0c070790(iVar1);
+  return;
+}
+
+

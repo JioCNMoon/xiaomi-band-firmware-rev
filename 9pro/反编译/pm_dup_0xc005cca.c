@@ -1,1 +1,22 @@
-Ly8gcG1fZHVwIEAgMHhjMDA1Y2NhICAodGh1bWIpCgp1bmRlZmluZWQ0IHBtX2R1cChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGJvb2wgaW5fWlI7CiAgYm9vbCBpbl9DWTsKICAKICBpZiAoaW5fQ1kgJiYgIWluX1pSKSB7CiAgICB1VmFyMSA9IDE7CiAgfQogIGVsc2UgewogICAgaWYgKHBhcmFtXzEgLSAweDUwVSA8IDIpIHsKICAgICAgZnVuY18weDBjMDA5ZDdjKCk7CiAgICB9CiAgICB1VmFyMSA9IDA7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// pm_dup @ 0xc005cca  (thumb)
+
+undefined4 pm_dup(int param_1)
+
+{
+  undefined4 uVar1;
+  bool in_ZR;
+  bool in_CY;
+  
+  if (in_CY && !in_ZR) {
+    uVar1 = 1;
+  }
+  else {
+    if (param_1 - 0x50U < 2) {
+      func_0x0c009d7c();
+    }
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

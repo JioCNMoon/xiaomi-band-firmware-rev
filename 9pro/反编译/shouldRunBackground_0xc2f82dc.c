@@ -1,1 +1,10 @@
-Ly8gc2hvdWxkUnVuQmFja2dyb3VuZCBAIDB4YzJmODJkYyAgKHRodW1iKQoKdm9pZCBzaG91bGRSdW5CYWNrZ3JvdW5kKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM0NzE5ODQoKih1bmRlZmluZWQ0ICopKGlSYW0yMDBiMTFkMCArIDgpLHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// shouldRunBackground @ 0xc2f82dc  (thumb)
+
+void shouldRunBackground(undefined4 param_1)
+
+{
+  func_0x0c471984(*(undefined4 *)(iRam200b11d0 + 8),param_1);
+  return;
+}
+
+

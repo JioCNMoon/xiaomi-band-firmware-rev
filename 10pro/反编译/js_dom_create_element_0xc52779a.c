@@ -1,1 +1,12 @@
-Ly8ganNfZG9tX2NyZWF0ZV9lbGVtZW50IEAgMHhjNTI3NzlhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBqc19kb21fY3JlYXRlX2VsZW1lbnQodm9pZCkKCnsKICB1bmRlZmluZWQxICppbl9yMzsKICAKICBmdW5jXzB4MGM1Mjc2YTQoKmluX3IzLDApOwogIHJldHVybjsKfQoKCg==
+// js_dom_create_element @ 0xc52779a  (FUN_0c3a2658)
+
+void js_dom_create_element(void)
+
+{
+  undefined1 *in_r3;
+  
+  func_0x0c5276a4(*in_r3,0);
+  return;
+}
+
+

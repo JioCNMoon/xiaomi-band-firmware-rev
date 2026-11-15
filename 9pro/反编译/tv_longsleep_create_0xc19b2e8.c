@@ -1,1 +1,11 @@
-Ly8gdHZfbG9uZ3NsZWVwX2NyZWF0ZSBAIDB4YzE5YjJlOCAgKHRodW1iKQoKdW5kZWZpbmVkNCB0dl9sb25nc2xlZXBfY3JlYXRlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBveHlnZW5fc2V0dGluZ190b3BpY19wdXNoKCk7CiAgRlVOXzBjMTdmZGFjKHBhcmFtXzEpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// tv_longsleep_create @ 0xc19b2e8  (thumb)
+
+undefined4 tv_longsleep_create(undefined4 param_1)
+
+{
+  oxygen_setting_topic_push();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

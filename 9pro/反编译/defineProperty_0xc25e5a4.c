@@ -1,1 +1,9 @@
-Ly8gZGVmaW5lUHJvcGVydHkgQCAweGMyNWU1YTQgICh0aHVtYikKCnZvaWQgZGVmaW5lUHJvcGVydHkodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// defineProperty @ 0xc25e5a4  (thumb)
+
+void defineProperty(void)
+
+{
+  return;
+}
+
+

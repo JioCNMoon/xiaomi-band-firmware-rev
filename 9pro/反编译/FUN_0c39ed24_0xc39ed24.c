@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMzllZDI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5ZWQyNCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIGludCB1bmFmZl9yODsKICB1bmRlZmluZWQ0IHVuYWZmX3I5OwogIAogIEZVTl8wYzM5ZWNjOCgpOwogIGZ1bmNfMHgwYzFkOTIxOCh1bmFmZl9yNyArIDQpOwogIHVWYXIyID0gKih1aW50ICopKHVuYWZmX3I1ICsgMHgyYTgpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I1ICsgMHgyNDApOwogIGlmICgoaW50KXVWYXIyIDwgMSkgewogICAgZnVuY18weDBjMWMwNmRjKCk7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzFkNzhmYygpOwogICAgdVZhcjIgPSBmdW5jXzB4MGMxZDc5YmMoKGlWYXIxIDw8IDEpID4+IDIsMCx1bmFmZl9yOCAtIHVuYWZmX3I2KTsKICAgIGlmICgzOTkgPCB1VmFyMikgewogICAgICB1VmFyMiA9IDQwMDsKICAgIH0KICAgIGlmICh1VmFyMiA8IDIwMCkgewogICAgICB1VmFyMiA9IDIwMDsKICAgIH0KICB9CiAgKih1aW50ICopKHVuYWZmX3I3ICsgMHgzMCkgPSB1VmFyMjsKICAqKHVuZGVmaW5lZCAqKikodW5hZmZfcjcgKyAweDIwKSA9ICZVTktfMGMyNTgzMWY7CiAgKihpbnQgKikodW5hZmZfcjcgKyAweDI0KSA9IHVuYWZmX3I2OwogICooaW50ICopKHVuYWZmX3I3ICsgMHgyOCkgPSB1bmFmZl9yNjsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDEwKSA9IDB4YzQyMWI3NTsKICAqKGludCAqKSh1bmFmZl9yNyArIDB4MmMpID0gdW5hZmZfcjg7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgOCkgPSB1bmFmZl9yOTsKICAqKGludCAqKSh1bmFmZl9yNyArIDB4MWMpID0gdW5hZmZfcjU7CiAgZnVuY18weDBjMWRiYjU4KHVuYWZmX3I3ICsgNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc39ed24  (thumb)
+
+void FUN_0c39ed24(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  int unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  int unaff_r8;
+  undefined4 unaff_r9;
+  
+  FUN_0c39ecc8();
+  func_0x0c1d9218(unaff_r7 + 4);
+  uVar2 = *(uint *)(unaff_r5 + 0x2a8);
+  *(undefined4 *)(unaff_r7 + 4) = *(undefined4 *)(unaff_r5 + 0x240);
+  if ((int)uVar2 < 1) {
+    func_0x0c1c06dc();
+    iVar1 = func_0x0c1d78fc();
+    uVar2 = func_0x0c1d79bc((iVar1 << 1) >> 2,0,unaff_r8 - unaff_r6);
+    if (399 < uVar2) {
+      uVar2 = 400;
+    }
+    if (uVar2 < 200) {
+      uVar2 = 200;
+    }
+  }
+  *(uint *)(unaff_r7 + 0x30) = uVar2;
+  *(undefined **)(unaff_r7 + 0x20) = &UNK_0c25831f;
+  *(int *)(unaff_r7 + 0x24) = unaff_r6;
+  *(int *)(unaff_r7 + 0x28) = unaff_r6;
+  *(undefined4 *)(unaff_r7 + 0x10) = 0xc421b75;
+  *(int *)(unaff_r7 + 0x2c) = unaff_r8;
+  *(undefined4 *)(unaff_r7 + 8) = unaff_r9;
+  *(int *)(unaff_r7 + 0x1c) = unaff_r5;
+  func_0x0c1dbb58(unaff_r7 + 4);
+  return;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMzRkNzgwICAodGh1bWIpCgp2b2lkIEZVTl8wYzM0ZDc4MChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIAogIGZsZXhXcmFwKCk7CiAgdVZhcjEgPSBwYXJhbV8yICsgKihpbnQgKikocGFyYW1fMSArIDB4Yyk7CiAgaWYgKCoodWludCAqKShwYXJhbV8xICsgMHgxMCkgPCB1VmFyMSkgewogICAgZnVuY18weDBjMzU1MGEwKCk7CiAgfQogICoodWludCAqKShwYXJhbV8xICsgMHhjKSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc34d780  (thumb)
+
+void FUN_0c34d780(int param_1,int param_2)
+
+{
+  uint uVar1;
+  
+  flexWrap();
+  uVar1 = param_2 + *(int *)(param_1 + 0xc);
+  if (*(uint *)(param_1 + 0x10) < uVar1) {
+    func_0x0c3550a0();
+  }
+  *(uint *)(param_1 + 0xc) = uVar1;
+  return;
+}
+
+

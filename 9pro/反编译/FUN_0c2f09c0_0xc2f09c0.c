@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMmYwOWMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzJmMDljMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVpbnQgdVZhcjE7CiAgaW50IHVuYWZmX3I1OwogIHVpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I4OwogIAogIHVWYXIxID0gcGFyYW1fMyA8PCAodW5hZmZfcjYgJiAweGZmKTsKICBpZiAodW5hZmZfcjggPT0gMCkgewogICAgdVZhcjEgPSAqKHVpbnQgKikodW5hZmZfcjUgKyAweDE0KSAmIH51VmFyMTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9ICoodWludCAqKSh1bmFmZl9yNSArIDB4MTQpIHwgdVZhcjE7CiAgfQogICoodWludCAqKSh1bmFmZl9yNSArIDB4MTQpID0gdVZhcjE7CiAgZnVuY18weDBjMmY3NmU0KCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2f09c0  (thumb)
+
+void FUN_0c2f09c0(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  uint uVar1;
+  int unaff_r5;
+  uint unaff_r6;
+  int unaff_r8;
+  
+  uVar1 = param_3 << (unaff_r6 & 0xff);
+  if (unaff_r8 == 0) {
+    uVar1 = *(uint *)(unaff_r5 + 0x14) & ~uVar1;
+  }
+  else {
+    uVar1 = *(uint *)(unaff_r5 + 0x14) | uVar1;
+  }
+  *(uint *)(unaff_r5 + 0x14) = uVar1;
+  func_0x0c2f76e4();
+  return;
+}
+
+

@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMDFlYmE0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAxZWJhNCh2b2lkKQoKewogIHNob3J0IHNWYXIxOwogIHNob3J0ICp1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I2OwogIGludCB1bmFmZl9yNzsKICBzaG9ydCAqdW5hZmZfcjg7CiAgc2hvcnQgKnVuYWZmX3IxMDsKICBpbnQgdW5hZmZfcjExOwogIHNob3J0ICppbl9zdGFja18wMDAwMDA4ODsKICAKY29kZV9yMHgwYzAxZWJhNDoKICBGVU5fMGMwMWM1YjgoKTsKICAqKGludCAqKSh1bmFmZl9yNyArIDB4MjApID0gKihpbnQgKikodW5hZmZfcjcgKyAweDIwKSArIC04OwogIGlmICgqKGludCAqKSh1bmFmZl9yNyArIDQpID09IDApIGdvdG8gTEFCXzBjMDFlYjhhOwogIGlmICgtMSA8IHVuYWZmX3IxMSkgZ290byBMQUJfMGMwMWViODI7CiAgc1ZhcjEgPSAtMHg0MDAwOwogIGRvIHsKICAgICp1bmFmZl9yOCA9IHNWYXIxOwpMQUJfMGMwMWViOGE6CiAgICBkbyB7CiAgICAgIGlmICh1bmFmZl9yNSA8PSB1bmFmZl9yNikgewogICAgICAgIGlmIChpbl9zdGFja18wMDAwMDA4OCAhPSAoc2hvcnQgKikweDApIHsKICAgICAgICAgICppbl9zdGFja18wMDAwMDA4OCA9ICp1bmFmZl9yMTAgPj4gNDsKICAgICAgICAgIHJldHVybiAxOwogICAgICAgIH0KICAgICAgICByZXR1cm4gMTsKICAgICAgfQogICAgICB1bmFmZl9yNiA9IDE7CiAgICAgIHVuYWZmX3I4ID0gdW5hZmZfcjQ7CiAgICAgIGlmICg3IDwgKihpbnQgKikodW5hZmZfcjcgKyAweDIwKSkgewogICAgICAgIHVuYWZmX3IxMSA9IChpbnQpKnVuYWZmX3I0OwogICAgICAgIGdvdG8gY29kZV9yMHgwYzAxZWJhNDsKICAgICAgfQogICAgfSB3aGlsZSAoKihpbnQgKikodW5hZmZfcjcgKyA0KSA9PSAwKTsKTEFCXzBjMDFlYjgyOgogICAgc1ZhcjEgPSAweDQwMDA7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+//  @ 0xc01eba4  (thumb)
+
+undefined4 FUN_0c01eba4(void)
+
+{
+  short sVar1;
+  short *unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  short *unaff_r8;
+  short *unaff_r10;
+  int unaff_r11;
+  short *in_stack_00000088;
+  
+code_r0x0c01eba4:
+  FUN_0c01c5b8();
+  *(int *)(unaff_r7 + 0x20) = *(int *)(unaff_r7 + 0x20) + -8;
+  if (*(int *)(unaff_r7 + 4) == 0) goto LAB_0c01eb8a;
+  if (-1 < unaff_r11) goto LAB_0c01eb82;
+  sVar1 = -0x4000;
+  do {
+    *unaff_r8 = sVar1;
+LAB_0c01eb8a:
+    do {
+      if (unaff_r5 <= unaff_r6) {
+        if (in_stack_00000088 != (short *)0x0) {
+          *in_stack_00000088 = *unaff_r10 >> 4;
+          return 1;
+        }
+        return 1;
+      }
+      unaff_r6 = 1;
+      unaff_r8 = unaff_r4;
+      if (7 < *(int *)(unaff_r7 + 0x20)) {
+        unaff_r11 = (int)*unaff_r4;
+        goto code_r0x0c01eba4;
+      }
+    } while (*(int *)(unaff_r7 + 4) == 0);
+LAB_0c01eb82:
+    sVar1 = 0x4000;
+  } while( true );
+}
+
+

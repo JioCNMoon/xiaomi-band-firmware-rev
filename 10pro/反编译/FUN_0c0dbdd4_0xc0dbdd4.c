@@ -1,1 +1,33 @@
-Ly8gRlVOXzBjMGRiZGQ0IEAgMHhjMGRiZGQ0ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIEZVTl8wYzBkYmRkNCh2b2lkKQoKewogIGNoYXIgY1ZhcjE7CiAgYm9vbCBiVmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICAKICBpVmFyMyA9IGZ1bmNfMHgwYzBkZmZlYygwKTsKICBpc1RocmVhZE1vZGVQcml2aWxlZ2VkKCk7CiAgY1ZhcjEgPSBpc1VzaW5nTWFpblN0YWNrKCk7CiAgaWYgKGNWYXIxID09ICdceDAxJykgewogICAgdVZhcjQgPSBnZXRNYWluU3RhY2tQb2ludGVyKCk7CiAgICBiVmFyMiA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgICBpZiAoYlZhcjIpIHsKICAgICAgc2V0UHJvY2Vzc1N0YWNrUG9pbnRlcih1VmFyNCk7CiAgICB9CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBGVU5fMGMxMjRmZDggZmxvdyBoZXJlICovCiAgICBoYWx0X2JhZGRhdGEoKTsKICB9CiAgYlZhcjIgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMikgewogICAgc2V0TWFpblN0YWNrUG9pbnRlcihpVmFyMyArIDB4MTAwMCk7CiAgfQogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// FUN_0c0dbdd4 @ 0xc0dbdd4  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c0dbdd4(void)
+
+{
+  char cVar1;
+  bool bVar2;
+  int iVar3;
+  undefined4 uVar4;
+  
+  iVar3 = func_0x0c0dffec(0);
+  isThreadModePrivileged();
+  cVar1 = isUsingMainStack();
+  if (cVar1 == '\x01') {
+    uVar4 = getMainStackPointer();
+    bVar2 = (bool)isCurrentModePrivileged();
+    if (bVar2) {
+      setProcessStackPointer(uVar4);
+    }
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+    halt_baddata();
+  }
+  bVar2 = (bool)isCurrentModePrivileged();
+  if (bVar2) {
+    setMainStackPointer(iVar3 + 0x1000);
+  }
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjMzYwZTRjIEAgMHhjMzYwZTRjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMzNjBlNGMoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgCiAgdVN0YWNrXzIwID0gcGFyYW1fMjsKICB1U3RhY2tfMWMgPSBwYXJhbV80OwogICgqKihjb2RlICoqKSgqKihpbnQgKiopKHBhcmFtXzEgKyA0KSArIDB4MTgpKSgqKGludCAqKikocGFyYW1fMSArIDQpLHBhcmFtXzEsJnVTdGFja18yMCxwYXJhbV8zLDApCiAgOwogIHJldHVybjsKfQoKCg==
+// FUN_0c360e4c @ 0xc360e4c  (FUN_0c3a2658)
+
+void FUN_0c360e4c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  uStack_20 = param_2;
+  uStack_1c = param_4;
+  (**(code **)(**(int **)(param_1 + 4) + 0x18))(*(int **)(param_1 + 4),param_1,&uStack_20,param_3,0)
+  ;
+  return;
+}
+
+

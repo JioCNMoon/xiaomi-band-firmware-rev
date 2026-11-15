@@ -1,1 +1,10 @@
-Ly8gc2V0TW9udGggQCAweGM3ZDQxODQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNldE1vbnRoKHZvaWQpCgp7CiAgc3RhdGVfY2hhbmdlZF9jYig0LDB4MmNkYTYwYmMpOwogIHJldHVybjsKfQoKCg==
+// setMonth @ 0xc7d4184  (FUN_0c3a2658)
+
+void setMonth(void)
+
+{
+  state_changed_cb(4,0x2cda60bc);
+  return;
+}
+
+

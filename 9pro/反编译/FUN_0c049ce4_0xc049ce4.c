@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMDQ5Y2U0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA0OWNlNChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDEgYXVTdGFja18yMCBbMTZdOwogIAogIGlmIChwYXJhbV8yID09IDApIHsKICAgIEZVTl8wYzAzYTk4YyhhdVN0YWNrXzIwKTsKICAgIGZ1bmNfMHgwYzA2NDk1MChhdVN0YWNrXzIwLHBhcmFtXzEgKyAweDU4LGF1U3RhY2tfMjApOwogICAgZnVuY18weDBjMDY0OTE0KGF1U3RhY2tfMjAscGFyYW1fMSArIDB4NjgpOwogIH0KICBlbHNlIHsKICAgIGlmICgoKihpbnQgKikocGFyYW1fMSArIDB4NTApID09IDApICYmICgqKGludCAqKShwYXJhbV8xICsgMHg1NCkgPT0gMCkpIHsKICAgICAgaVZhcjMgPSBwYXJhbV8xICsgMHg1MDsKICAgICAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgyMCkgKiAweDEwMDsKICAgICAgaWYgKCooaW50ICopKGlWYXIxICsgMHgyMDA5NjZiYykgIT0gaVZhcjMpIHsKICAgICAgICBwaVZhcjIgPSAqKGludCAqKikoaVZhcjEgKyAweDIwMDk2NmMwKTsKICAgICAgICAqKGludCAqKikocGFyYW1fMSArIDB4NTQpID0gcGlWYXIyOwogICAgICAgIGlmICgqKGludCAqKShpVmFyMSArIDB4MjAwOTY2YmMpID09IDApIHsKICAgICAgICAgICooaW50ICopKGlWYXIxICsgMHgyMDA5NjZiYykgPSBpVmFyMzsKICAgICAgICB9CiAgICAgICAgZWxzZSB7CiAgICAgICAgICAqcGlWYXIyID0gaVZhcjM7CiAgICAgICAgfQogICAgICAgICooaW50ICopKGlWYXIxICsgMHgyMDA5NjZjMCkgPSBpVmFyMzsKICAgICAgfQogICAgfQogICAgRlVOXzBjMDNhOThjKHBhcmFtXzEgKyAweDU4KTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc049ce4  (thumb)
+
+void FUN_0c049ce4(int param_1,int param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  undefined1 auStack_20 [16];
+  
+  if (param_2 == 0) {
+    FUN_0c03a98c(auStack_20);
+    func_0x0c064950(auStack_20,param_1 + 0x58,auStack_20);
+    func_0x0c064914(auStack_20,param_1 + 0x68);
+  }
+  else {
+    if ((*(int *)(param_1 + 0x50) == 0) && (*(int *)(param_1 + 0x54) == 0)) {
+      iVar3 = param_1 + 0x50;
+      iVar1 = *(int *)(param_1 + 0x20) * 0x100;
+      if (*(int *)(iVar1 + 0x200966bc) != iVar3) {
+        piVar2 = *(int **)(iVar1 + 0x200966c0);
+        *(int **)(param_1 + 0x54) = piVar2;
+        if (*(int *)(iVar1 + 0x200966bc) == 0) {
+          *(int *)(iVar1 + 0x200966bc) = iVar3;
+        }
+        else {
+          *piVar2 = iVar3;
+        }
+        *(int *)(iVar1 + 0x200966c0) = iVar3;
+      }
+    }
+    FUN_0c03a98c(param_1 + 0x58);
+  }
+  return;
+}
+
+

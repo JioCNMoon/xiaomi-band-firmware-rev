@@ -1,1 +1,25 @@
-Ly8gb25fYnRzX2dhdHRjX3BoeV91cGRhdGVfY2IgQCAweGMyMTQ1YTggICh0aHVtYikKCnZvaWQgb25fYnRzX2dhdHRjX3BoeV91cGRhdGVfY2Iodm9pZCkKCnsKICBpZiAoYlJhbTIwMGNhYzE0ID09IDApIHsKICAgIGlmICh1UmFtMjAwY2FhYjggPT0gMSkgewogICAgICB1UmFtMjAwY2FjMDAgPSB1UmFtMjAwY2FhYjA7CiAgICAgIHVSYW0yMDBjYWMwNCA9IHVSYW0yMDBjYWFiNDsKICAgICAgdVJhbTIwMGNhYWI4ID0gKHVpbnQpYlJhbTIwMGNhYzE0OwogICAgICB0ZXN0X3NlcnZlcl9yZWFkX3JlcXVlc3RfY2FsbGJhY2soKTsKICAgICAgZnVuY18weDBjMjBlYjA4KCk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgRlVOXzBjMjExZjljKCk7CiAgICB9CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMjBlYjA4KCk7CiAgICB0ZXN0X3NlcnZlcl9yZWFkX3JlcXVlc3RfY2FsbGJhY2soKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// on_bts_gattc_phy_update_cb @ 0xc2145a8  (thumb)
+
+void on_bts_gattc_phy_update_cb(void)
+
+{
+  if (bRam200cac14 == 0) {
+    if (uRam200caab8 == 1) {
+      uRam200cac00 = uRam200caab0;
+      uRam200cac04 = uRam200caab4;
+      uRam200caab8 = (uint)bRam200cac14;
+      test_server_read_request_callback();
+      func_0x0c20eb08();
+    }
+    else {
+      FUN_0c211f9c();
+    }
+  }
+  else {
+    func_0x0c20eb08();
+    test_server_read_request_callback();
+  }
+  return;
+}
+
+

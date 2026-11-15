@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMGM3MjAyICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBjNzIwMihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIAogICooaW50ICopKHBhcmFtXzEgKyAweDEwKSA9IHBhcmFtXzI7CiAgdVZhcjEgPSAqKHVpbnQgKikocGFyYW1fMiArIDB4Yyk7CiAgKih1aW50ICopKHBhcmFtXzEgKyAweDI4KSA9CiAgICAgICB1VmFyMSA8PCAweDE4IHwgKHVWYXIxID4+IDggJiAweGZmKSA8PCAweDEwIHwgKHVWYXIxID4+IDB4MTAgJiAweGZmKSA8PCA4IHwgdVZhcjEgPj4gMHgxODsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTgpID0gMDsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc0c7202  (thumb)
+
+undefined4 FUN_0c0c7202(int param_1,int param_2)
+
+{
+  uint uVar1;
+  
+  *(int *)(param_1 + 0x10) = param_2;
+  uVar1 = *(uint *)(param_2 + 0xc);
+  *(uint *)(param_1 + 0x28) =
+       uVar1 << 0x18 | (uVar1 >> 8 & 0xff) << 0x10 | (uVar1 >> 0x10 & 0xff) << 8 | uVar1 >> 0x18;
+  *(undefined1 *)(param_1 + 0x18) = 0;
+  return 0;
+}
+
+

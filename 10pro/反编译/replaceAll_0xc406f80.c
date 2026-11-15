@@ -1,1 +1,10 @@
-Ly8gcmVwbGFjZUFsbCBAIDB4YzQwNmY4MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcmVwbGFjZUFsbCh2b2lkKQoKewogIGZ1bmNfMHgwYzRjN2JmMCgpOwogIHJldHVybjsKfQoKCg==
+// replaceAll @ 0xc406f80  (FUN_0c3a2658)
+
+void replaceAll(void)
+
+{
+  func_0x0c4c7bf0();
+  return;
+}
+
+

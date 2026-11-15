@@ -1,1 +1,42 @@
-Ly8gdGhyZWFkX21lbW9yeV9zdGF0dXMgQCAweGMwMDFmMzAgIChGVU5fMGMzYTI2NTgpCgppbnQgdGhyZWFkX21lbW9yeV9zdGF0dXMKICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICB1bmRlZmluZWQ0IHVTdGFja18xMDsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja18xOCA9IHBhcmFtXzE7CiAgdVN0YWNrXzE0ID0gcGFyYW1fMjsKICB1U3RhY2tfMTAgPSBwYXJhbV8zOwogIHVTdGFja19jID0gcGFyYW1fNDsKICBmdW5jXzB4MGMwMDFmMjAoKTsKICB1U3RhY2tfMTQgPSB1UmFtMjAwYjA1MmM7CiAgdVN0YWNrXzEwID0gdVJhbTIwMGIwNTMwOwogIHVTdGFja19jID0gdVJhbTIwMGIwNTM0OwogIGZ1bmNfMHgwYzAwMjI4MCgmdVN0YWNrXzE0LDB4MjAwYjI3OWMpOwogIHVTdGFja18xNCA9IDEwMDAwMDA7CiAgZnVuY18weDBjMDAyMjgwKCZ1U3RhY2tfMTQsMHgyMDBiMjdiMCk7CiAgaVZhcjEgPSBmdW5jXzB4MGMwMDIxNTAoJnVTdGFja18xNCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHVSYW0yMDBiMjdjNCA9IDM7CiAgICBmdW5jXzB4MGMwMDIyNzgoKTsKICAgIGZ1bmNfMHgwYzAwMjIwOCgwLDB4YTAwMCk7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzAwMjFmMCgweDMwMDAsKGludCkmdVN0YWNrXzE4ICsgMik7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICBpZiAodVN0YWNrXzE4Ll8yXzJfID4+IDQgPT0gMHgxNTMpIHsKICAgICAgICBpVmFyMSA9IDA7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgaVZhcjEgPSAtMTsKICAgICAgfQogICAgfQogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// thread_memory_status @ 0xc001f30  (FUN_0c3a2658)
+
+int thread_memory_status
+              (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_18 = param_1;
+  uStack_14 = param_2;
+  uStack_10 = param_3;
+  uStack_c = param_4;
+  func_0x0c001f20();
+  uStack_14 = uRam200b052c;
+  uStack_10 = uRam200b0530;
+  uStack_c = uRam200b0534;
+  func_0x0c002280(&uStack_14,0x200b279c);
+  uStack_14 = 1000000;
+  func_0x0c002280(&uStack_14,0x200b27b0);
+  iVar1 = func_0x0c002150(&uStack_14);
+  if (iVar1 == 0) {
+    uRam200b27c4 = 3;
+    func_0x0c002278();
+    func_0x0c002208(0,0xa000);
+    iVar1 = func_0x0c0021f0(0x3000,(int)&uStack_18 + 2);
+    if (iVar1 == 0) {
+      if (uStack_18._2_2_ >> 4 == 0x153) {
+        iVar1 = 0;
+      }
+      else {
+        iVar1 = -1;
+      }
+    }
+  }
+  return iVar1;
+}
+
+

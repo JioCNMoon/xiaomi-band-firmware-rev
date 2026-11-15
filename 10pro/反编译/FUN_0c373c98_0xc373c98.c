@@ -1,1 +1,34 @@
-Ly8gRlVOXzBjMzczYzk4IEAgMHhjMzczYzk4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMzNzNjOTgoaW50ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpU3RhY2tfMTg7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMTQ7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMTI7CiAgCiAgKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMSArIDB4NTEpID0gMDsKICBpZiAoKCgoY2hhcilwYXJhbV8xWzB4MTRdICE9ICdcMCcpIHx8ICgoY2hhcilwYXJhbV8xWzJdID09ICdcMCcpKSB8fAogICAgIChpVmFyMiA9IGZ1bmNfMHgwYzEzNTc4NChwYXJhbV8xICsgMiksIGlWYXIyICE9IDApKSB7CiAgICBpU3RhY2tfMTggPSBwYXJhbV8xWzB4MTNdICsgMHgzYyArICh1aW50KSgqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgxYSkgPj4gNCkgKiAtMHgzYzsKICAgIHVTdGFja18xNCA9IDA7CiAgICB1U3RhY2tfMTIgPSAwOwogICAgdVZhcjEgPSBmdW5jXzB4MGMzNzA3YjAoKTsKICAgIHVTdGFja18xNCA9IENPTkNBVDExKHVTdGFja18xNC5fMV8xXyx1VmFyMSk7CiAgICBpZiAoKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MjQpID09IChjb2RlICopJlVOS18wYzQzMzZkZCkgewogICAgICB1VmFyMSA9IDQ7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDI0KSkocGFyYW1fMSk7CiAgICB9CiAgICB1U3RhY2tfMTQgPSBDT05DQVQxMSh1VmFyMSwodW5kZWZpbmVkMSl1U3RhY2tfMTQpOwogICAgZnVuY18weDBjNWZkMDcwKCZpU3RhY2tfMTgscGFyYW1fMSArIDIsMHg0MCk7CiAgICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8xICsgMHg1MSkgPSAxOwogICAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I3MjYxMCwweDJjYjcyNWFjLHBhcmFtXzEgKyAyKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c373c98 @ 0xc373c98  (FUN_0c3a2658)
+
+void FUN_0c373c98(int *param_1)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  int iStack_18;
+  undefined2 uStack_14;
+  undefined1 uStack_12;
+  
+  *(undefined1 *)((int)param_1 + 0x51) = 0;
+  if ((((char)param_1[0x14] != '\0') || ((char)param_1[2] == '\0')) ||
+     (iVar2 = func_0x0c135784(param_1 + 2), iVar2 != 0)) {
+    iStack_18 = param_1[0x13] + 0x3c + (uint)(*(ushort *)(param_1 + 0x1a) >> 4) * -0x3c;
+    uStack_14 = 0;
+    uStack_12 = 0;
+    uVar1 = func_0x0c3707b0();
+    uStack_14 = CONCAT11(uStack_14._1_1_,uVar1);
+    if (*(code **)(*param_1 + 0x24) == (code *)&UNK_0c4336dd) {
+      uVar1 = 4;
+    }
+    else {
+      uVar1 = (**(code **)(*param_1 + 0x24))(param_1);
+    }
+    uStack_14 = CONCAT11(uVar1,(undefined1)uStack_14);
+    func_0x0c5fd070(&iStack_18,param_1 + 2,0x40);
+    *(undefined1 *)((int)param_1 + 0x51) = 1;
+    func_0x0c130d20(6,0x2cb72610,0x2cb725ac,param_1 + 2);
+  }
+  return;
+}
+
+

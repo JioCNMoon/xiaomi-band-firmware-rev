@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjMWQyMTEwICAodGh1bWIpCgppbnQgRlVOXzBjMWQyMTEwKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBzd2l0Y2gocGFyYW1fMikgewogIGNhc2UgMDoKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMHgzYzsKICAgIGJyZWFrOwogIGNhc2UgMToKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMHg1NDsKICAgIGJyZWFrOwogIGNhc2UgMjoKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMHg0ODsKICAgIGJyZWFrOwogIGRlZmF1bHQ6CiAgICBwYXJhbV8xID0gMDsKICAgIGJyZWFrOwogIGNhc2UgNDoKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMHg2MDsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc1d2110  (thumb)
+
+int FUN_0c1d2110(int param_1,undefined4 param_2)
+
+{
+  switch(param_2) {
+  case 0:
+    param_1 = param_1 + 0x3c;
+    break;
+  case 1:
+    param_1 = param_1 + 0x54;
+    break;
+  case 2:
+    param_1 = param_1 + 0x48;
+    break;
+  default:
+    param_1 = 0;
+    break;
+  case 4:
+    param_1 = param_1 + 0x60;
+  }
+  return param_1;
+}
+
+

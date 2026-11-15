@@ -1,1 +1,11 @@
-Ly8gcHNrX3NjaGRfdXNlcl9jb25maXJtIEAgMHhjNzk3ZWUwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNApwc2tfc2NoZF91c2VyX2NvbmZpcm0odW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MTgscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// psk_schd_user_confirm @ 0xc797ee0  (FUN_0c3a2658)
+
+undefined4
+psk_schd_user_confirm(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x18,param_3,param_4,param_4);
+  return param_1;
+}
+
+

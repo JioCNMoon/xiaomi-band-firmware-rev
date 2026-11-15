@@ -1,1 +1,39 @@
-Ly8gc3BvcnRfc2V0X2FsZ29fcmVzdW1lX2FyZ3MgQCAweGMxNWU2Y2MgICh0aHVtYikKCnZvaWQgc3BvcnRfc2V0X2FsZ29fcmVzdW1lX2FyZ3MKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMTsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxXzAwOwogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjFfMDE7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMV8wMjsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjFfMDM7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIHVuZGVmaW5lZDQgKnB1VmFyMzsKICAKICBGVU5fMGMxNTMzMjgocGFyYW1fMSxwYXJhbV8yICsgNCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcHVWYXIyID0gKHVuZGVmaW5lZDQgKilwYXJhbV8yWzhdOwogIHVWYXIxID0gZXh0cmFvdXRfcjE7CiAgaWYgKHB1VmFyMiAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgaWYgKHBhcmFtXzJbMHhmXSAhPSAwKSBnb3RvIExBQl8wYzE1ZTZmNjsKICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjNjVkZWEwLDB4NGMwZik7CiAgICB1VmFyMSA9IGV4dHJhb3V0X3IxXzAwOwogICAgcHVWYXIzID0gcHVWYXIyOwogICAgZG8gewogICAgICBwdVZhcjIgPSBwdVZhcjMgKyAyOwogICAgICBGVU5fMGMxNGMxYTAocGFyYW1fMSx1VmFyMSwqcHVWYXIzLHB1VmFyM1sxXSk7CiAgICAgIHVWYXIxID0gZXh0cmFvdXRfcjFfMDE7CkxBQl8wYzE1ZTZmNjoKICAgICAgcHVWYXIzID0gcHVWYXIyOwogICAgfSB3aGlsZSAocHVWYXIyIDwgKHVuZGVmaW5lZDQgKilwYXJhbV8yWzB4Zl0pOwogICAgRlVOXzBjMTRhZDU0KHBhcmFtXzEscGFyYW1fMls4XSk7CiAgICB1VmFyMSA9IGV4dHJhb3V0X3IxXzAyOwogIH0KICBGVU5fMGMxNGMxYTAocGFyYW1fMSx1VmFyMSxwYXJhbV8yWzZdLHBhcmFtXzJbN10pOwogIEZVTl8wYzE0YzFhMChwYXJhbV8xLGV4dHJhb3V0X3IxXzAzLCpwYXJhbV8yLHBhcmFtXzJbMV0pOwogIHJldHVybjsKfQoKCg==
+// sport_set_algo_resume_args @ 0xc15e6cc  (thumb)
+
+void sport_set_algo_resume_args
+               (undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 extraout_r1;
+  undefined4 extraout_r1_00;
+  undefined4 extraout_r1_01;
+  undefined4 extraout_r1_02;
+  undefined4 uVar1;
+  undefined4 extraout_r1_03;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  
+  FUN_0c153328(param_1,param_2 + 4,param_3,param_4,param_4);
+  puVar2 = (undefined4 *)param_2[8];
+  uVar1 = extraout_r1;
+  if (puVar2 != (undefined4 *)0x0) {
+    if (param_2[0xf] != 0) goto LAB_0c15e6f6;
+    func_0x0c064b8a(0x2c65dea0,0x4c0f);
+    uVar1 = extraout_r1_00;
+    puVar3 = puVar2;
+    do {
+      puVar2 = puVar3 + 2;
+      FUN_0c14c1a0(param_1,uVar1,*puVar3,puVar3[1]);
+      uVar1 = extraout_r1_01;
+LAB_0c15e6f6:
+      puVar3 = puVar2;
+    } while (puVar2 < (undefined4 *)param_2[0xf]);
+    FUN_0c14ad54(param_1,param_2[8]);
+    uVar1 = extraout_r1_02;
+  }
+  FUN_0c14c1a0(param_1,uVar1,param_2[6],param_2[7]);
+  FUN_0c14c1a0(param_1,extraout_r1_03,*param_2,param_2[1]);
+  return;
+}
+
+

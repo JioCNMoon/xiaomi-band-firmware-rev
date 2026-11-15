@@ -1,1 +1,18 @@
-Ly8gdHJhbnNpdGlvblByb3BlcnR5IEAgMHhjOGM2MDE0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0cmFuc2l0aW9uUHJvcGVydHkoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDMgdVZhcjE7CiAgdW5kZWZpbmVkMSBleHRyYW91dF92YXI7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBmdW5jXzB4MGM5NzA0ZDgocGFyYW1fMik7CiAgdVZhcjIgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpOwogIHVWYXIxID0gZnVuY18weDBjOTcxODc4KCk7CiAgZnVuY18weDBjYTAxMGQwKHVWYXIyLHVWYXIxLDApOwogIGZ1bmNfMHgwY2EwMDBlMCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpLGV4dHJhb3V0X3ZhciwwKTsKICByZXR1cm47Cn0KCgo=
+// transitionProperty @ 0xc8c6014  (FUN_0c3a2658)
+
+void transitionProperty(int param_1,undefined4 param_2)
+
+{
+  undefined3 uVar1;
+  undefined1 extraout_var;
+  undefined4 uVar2;
+  
+  func_0x0c9704d8(param_2);
+  uVar2 = *(undefined4 *)(param_1 + 0x14);
+  uVar1 = func_0x0c971878();
+  func_0x0ca010d0(uVar2,uVar1,0);
+  func_0x0ca000e0(*(undefined4 *)(param_1 + 0x14),extraout_var,0);
+  return;
+}
+
+

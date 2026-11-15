@@ -1,1 +1,20 @@
-Ly8gRlVOXzBjMDNkNmJhIEAgMHhjMDNkNmJhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwM2Q2YmEodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDEgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVTdGFja18xMDsKICB1bmRlZmluZWQxIHVTdGFja19jOwogIHVuZGVmaW5lZDMgdVN0YWNrX2I7CiAgCiAgX3VTdGFja19jID0gQ09OQ0FUMzEoKGludDMpKCh1aW50KXBhcmFtXzIgPj4gOCkscGFyYW1fNCk7CiAgcHVTdGFja18xMCA9IHBhcmFtXzE7CiAgaVZhcjEgPSBmdW5jXzB4MGMwNDQyNGMoMHhiLCZwdVN0YWNrXzEwKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgKnBhcmFtXzEgPSBwdVN0YWNrXzEwOwogIH0KICByZXR1cm47Cn0KCgo=
+// FUN_0c03d6ba @ 0xc03d6ba  (FUN_0c3a2658)
+
+void FUN_0c03d6ba(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  int iVar1;
+  undefined4 *puStack_10;
+  undefined1 uStack_c;
+  undefined3 uStack_b;
+  
+  _uStack_c = CONCAT31((int3)((uint)param_2 >> 8),param_4);
+  puStack_10 = param_1;
+  iVar1 = func_0x0c04424c(0xb,&puStack_10);
+  if (iVar1 == 0) {
+    *param_1 = puStack_10;
+  }
+  return;
+}
+
+

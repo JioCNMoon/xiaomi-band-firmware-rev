@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMWNhMDZjICAodGh1bWIpCgppbnQgRlVOXzBjMWNhMDZjKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlWYXIzID0gcGFyYW1fMTsKICBpZiAoMHgyNyA8IHBhcmFtXzEgLSAxVSkgewogICAgaVZhcjMgPSAwOwogICAgcGFyYW1fMSA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNjgxOTRjLDB4MTUxKTsKICB9CiAgaVZhcjEgPSAocGFyYW1fMSAqIChwYXJhbV8xICsgOCkgKyA0KSAqIDB4MTA7CiAgaWYgKChpVmFyMyAhPSAxKSAmJgogICAgIChpVmFyMiA9IGlWYXIzIC8gNyArIDIsIGlWYXIxID0gaVZhcjEgLSAoaVZhcjIgKiAoaVZhcjIgKiAweDE5ICsgLTEwKSArIC0weDM3KSwgNiA8IGlWYXIzKSkgewogICAgaVZhcjEgPSBpVmFyMSArIC0weDI0OwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc1ca06c  (thumb)
+
+int FUN_0c1ca06c(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar3 = param_1;
+  if (0x27 < param_1 - 1U) {
+    iVar3 = 0;
+    param_1 = func_0x0c064b8a(0x2c68194c,0x151);
+  }
+  iVar1 = (param_1 * (param_1 + 8) + 4) * 0x10;
+  if ((iVar3 != 1) &&
+     (iVar2 = iVar3 / 7 + 2, iVar1 = iVar1 - (iVar2 * (iVar2 * 0x19 + -10) + -0x37), 6 < iVar3)) {
+    iVar1 = iVar1 + -0x24;
+  }
+  return iVar1;
+}
+
+

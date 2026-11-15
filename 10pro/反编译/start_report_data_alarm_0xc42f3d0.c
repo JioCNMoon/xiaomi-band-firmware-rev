@@ -1,1 +1,15 @@
-Ly8gc3RhcnRfcmVwb3J0X2RhdGFfYWxhcm0gQCAweGM0MmYzZDAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0CnN0YXJ0X3JlcG9ydF9kYXRhX2FsYXJtKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVSYW0yMDEwZjA1MCA9ICh1bmRlZmluZWQxKXBhcmFtXzI7CiAgdVZhcjEgPSBmdW5jXzB4MGM0YzkxZjgoMHgyY2QxZTA2NCxwYXJhbV8xLHBhcmFtXzIsMHgyMDEwZjA1MCxwYXJhbV80KTsKICBmdW5jXzB4MGM0YzdkNDAodVZhcjEsMCk7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// start_report_data_alarm @ 0xc42f3d0  (FUN_0c3a2658)
+
+undefined4
+start_report_data_alarm(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uRam2010f050 = (undefined1)param_2;
+  uVar1 = func_0x0c4c91f8(0x2cd1e064,param_1,param_2,0x2010f050,param_4);
+  func_0x0c4c7d40(uVar1,0);
+  return uVar1;
+}
+
+

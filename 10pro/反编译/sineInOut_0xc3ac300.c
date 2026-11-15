@@ -1,1 +1,12 @@
-Ly8gc2luZUluT3V0IEAgMHhjM2FjMzAwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIHNpbmVJbk91dCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2QxMzVmMDsKICBmdW5jXzB4MGMzYTM4Y2MoKTsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDY1MCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// sineInOut @ 0xc3ac300  (FUN_0c3a2658)
+
+undefined4 * sineInOut(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd135f0;
+  func_0x0c3a38cc();
+  func_0x0c688864(param_1,0x650);
+  return param_1;
+}
+
+

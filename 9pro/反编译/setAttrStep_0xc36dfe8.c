@@ -1,1 +1,12 @@
-Ly8gc2V0QXR0clN0ZXAgQCAweGMzNmRmZTggICh0aHVtYikKCnZvaWQgc2V0QXR0clN0ZXAodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgKih1bmRlZmluZWQ0ICopKCooaW50ICopKHVuYWZmX3I0ICsgNCkgKyAweDE4KSA9IDE7CiAgcmV0dXJuOwp9CgoK
+// setAttrStep @ 0xc36dfe8  (thumb)
+
+void setAttrStep(void)
+
+{
+  int unaff_r4;
+  
+  *(undefined4 *)(*(int *)(unaff_r4 + 4) + 0x18) = 1;
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gcGFyc2Vfd2F0Y2hmYWNlX2xpc3RfanNvbiBAIDB4YzFmNjViMCAgKHRodW1iKQoKdm9pZCBwYXJzZV93YXRjaGZhY2VfbGlzdF9qc29uKHZvaWQpCgp7CiAgZnVuY18weDBjMWMyY2YyKHVSYW0yMDBjOTE4MCk7CiAgZGVhbF9qc29uX3JlYWRfd2F0Y2hmYWNlX2xpc3QodVJhbTIwMGM5MTgwKTsKICBGVU5fMGMxZjVkMjAodVJhbTIwMGM5MTgwKTsKICByZXR1cm47Cn0KCgo=
+// parse_watchface_list_json @ 0xc1f65b0  (thumb)
+
+void parse_watchface_list_json(void)
+
+{
+  func_0x0c1c2cf2(uRam200c9180);
+  deal_json_read_watchface_list(uRam200c9180);
+  FUN_0c1f5d20(uRam200c9180);
+  return;
+}
+
+

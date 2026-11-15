@@ -1,1 +1,38 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzEwNTMzNCAgKHRodW1iKQoKdm9pZCBvbl9kZXN0cm95KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDEgYXVTdGFja183NCBbNF07CiAgaW50IGlTdGFja183MDsKICB1bmRlZmluZWQ0IHVTdGFja182YzsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzBmN2U1MihwYXJhbV8xLDAsYXVTdGFja183NCk7CiAgaVZhcjMgPSBwYXJhbV8yOwogIGlmIChpVmFyMSAhPSAwKSBnb3RvIExBQl8wYzEwNTM1NjsKICB1VmFyMiA9IDB4MmM2NGI2NWU7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBGVU5fMGMxMDA5NjgocGFyYW1fMSx1VmFyMixwYXJhbV8yLHBhcmFtXzMpOwpMQUJfMGMxMDUzNTY6CiAgICBmdW5jXzB4MGMwZmE3MjgocGFyYW1fMSwweDJjNmQzZjUwLGF1U3RhY2tfNzQpOwogICAgaVZhcjEgPSBmdW5jXzB4MGM0MzRjNzgodVN0YWNrXzZjLDB4MmM2NjI4NjEpOwogICAgaWYgKChpVmFyMSAhPSAwKSB8fCAoaVZhcjMgPSBpVmFyMyArIC0xLCBpVmFyMyAhPSAwKSkgYnJlYWs7CiAgICB1VmFyMiA9IDB4MmM2NGI2NzQ7CiAgICBwYXJhbV8yID0gaVN0YWNrXzcwOwogIH0KICBpZiAoaVN0YWNrXzcwID09IDApIHsKICAgIGlWYXIxID0gb25fY3JlYXRlKHBhcmFtXzEsYXVTdGFja183NCk7CiAgICBpZiAoaVZhcjEgPT0gMCkgZ290byBMQUJfMGMxMDUzYTY7CiAgICBpU3RhY2tfNzAgPSBGVU5fMGMwZmZmMzgocGFyYW1fMSwweGZmZmZmZmZmLDApOwogIH0KICBkbyB7CiAgICBGVU5fMGMxMDA5NjgocGFyYW1fMSwweDJjNjRiNjkyLGlWYXIzLGlTdGFja183MCxwYXJhbV8zKTsKTEFCXzBjMTA1M2E2OgogICAgaVN0YWNrXzcwID0gMHgyYzc0MjQ3MDsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+// on_destroy @ 0xc105334  (thumb)
+
+void on_destroy(undefined4 param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined1 auStack_74 [4];
+  int iStack_70;
+  undefined4 uStack_6c;
+  
+  iVar1 = func_0x0c0f7e52(param_1,0,auStack_74);
+  iVar3 = param_2;
+  if (iVar1 != 0) goto LAB_0c105356;
+  uVar2 = 0x2c64b65e;
+  while( true ) {
+    FUN_0c100968(param_1,uVar2,param_2,param_3);
+LAB_0c105356:
+    func_0x0c0fa728(param_1,0x2c6d3f50,auStack_74);
+    iVar1 = func_0x0c434c78(uStack_6c,0x2c662861);
+    if ((iVar1 != 0) || (iVar3 = iVar3 + -1, iVar3 != 0)) break;
+    uVar2 = 0x2c64b674;
+    param_2 = iStack_70;
+  }
+  if (iStack_70 == 0) {
+    iVar1 = on_create(param_1,auStack_74);
+    if (iVar1 == 0) goto LAB_0c1053a6;
+    iStack_70 = FUN_0c0fff38(param_1,0xffffffff,0);
+  }
+  do {
+    FUN_0c100968(param_1,0x2c64b692,iVar3,iStack_70,param_3);
+LAB_0c1053a6:
+    iStack_70 = 0x2c742470;
+  } while( true );
+}
+
+

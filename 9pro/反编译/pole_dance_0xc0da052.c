@@ -1,1 +1,45 @@
-Ly8gcG9sZV9kYW5jZSBAIDB4YzBkYTA1MiAgKHRodW1iKQoKdm9pZCBwb2xlX2RhbmNlKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCAqcGFyYW1fMyxpbnQgKnBhcmFtXzQpCgp7CiAgYm9vbCBiVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgaW50IGlWYXI1OwogIGludCBpVmFyNjsKICBpbnQgaVZhcjc7CiAgaW50ICpwaVZhcjg7CiAgaW50IGlWYXI5OwogIAogIGlWYXIyID0gKnBhcmFtXzQ7CiAgZm9yIChpVmFyNSA9IDA7IGlWYXI1IDwgKihpbnQgKikocGFyYW1fMSArIDB4MTM4KTsgaVZhcjUgPSBpVmFyNSArIDIpIHsKICAgIGJWYXIxID0gZmFsc2U7CiAgICBwaVZhcjggPSAoaW50ICopKGlWYXIyICsgaVZhcjUgKiA0KTsKICAgIHdoaWxlKCB0cnVlICkgewogICAgICBpVmFyMyA9ICpwYXJhbV8zOwogICAgICBpZiAoYlZhcjEpIHsKICAgICAgICBpVmFyNiA9IDI7CiAgICAgICAgaVZhcjkgPSBwYXJhbV8zWzFdOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlWYXI2ID0gMTsKICAgICAgICBpVmFyOSA9IHBhcmFtXzNbLTFdOwogICAgICB9CiAgICAgIGlWYXI3ID0gKnBpVmFyODsKICAgICAgZm9yICh1VmFyNCA9IDA7IHVWYXI0IDwgKih1aW50ICopKHBhcmFtXzIgKyAweDI4KTsgdVZhcjQgPSB1VmFyNCArIDEpIHsKICAgICAgICAqKGNoYXIgKikoaVZhcjcgKyB1VmFyNCkgPQogICAgICAgICAgICAgKGNoYXIpKChpbnQpKChzaG9ydCkodXNob3J0KSooYnl0ZSAqKShpVmFyMyArIHVWYXI0KSAqIDMgKwogICAgICAgICAgICAgICAgICAgICAgICAgICh1aW50KSooYnl0ZSAqKShpVmFyOSArIHVWYXI0KSArIGlWYXI2KSA+PiAyKTsKICAgICAgfQogICAgICBpZiAoYlZhcjEpIGJyZWFrOwogICAgICBiVmFyMSA9IHRydWU7CiAgICAgIHBpVmFyOCA9IHBpVmFyOCArIDE7CiAgICB9CiAgICBwYXJhbV8zID0gcGFyYW1fMyArIDE7CiAgfQogIHJldHVybjsKfQoKCg==
+// pole_dance @ 0xc0da052  (thumb)
+
+void pole_dance(int param_1,int param_2,int *param_3,int *param_4)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  int *piVar8;
+  int iVar9;
+  
+  iVar2 = *param_4;
+  for (iVar5 = 0; iVar5 < *(int *)(param_1 + 0x138); iVar5 = iVar5 + 2) {
+    bVar1 = false;
+    piVar8 = (int *)(iVar2 + iVar5 * 4);
+    while( true ) {
+      iVar3 = *param_3;
+      if (bVar1) {
+        iVar6 = 2;
+        iVar9 = param_3[1];
+      }
+      else {
+        iVar6 = 1;
+        iVar9 = param_3[-1];
+      }
+      iVar7 = *piVar8;
+      for (uVar4 = 0; uVar4 < *(uint *)(param_2 + 0x28); uVar4 = uVar4 + 1) {
+        *(char *)(iVar7 + uVar4) =
+             (char)((int)((short)(ushort)*(byte *)(iVar3 + uVar4) * 3 +
+                          (uint)*(byte *)(iVar9 + uVar4) + iVar6) >> 2);
+      }
+      if (bVar1) break;
+      bVar1 = true;
+      piVar8 = piVar8 + 1;
+    }
+    param_3 = param_3 + 1;
+  }
+  return;
+}
+
+

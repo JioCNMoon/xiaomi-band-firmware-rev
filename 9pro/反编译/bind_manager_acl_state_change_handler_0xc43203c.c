@@ -1,1 +1,15 @@
-Ly8gYmluZF9tYW5hZ2VyX2FjbF9zdGF0ZV9jaGFuZ2VfaGFuZGxlciBAIDB4YzQzMjAzYyAgKHRodW1iKQoKdm9pZCBiaW5kX21hbmFnZXJfYWNsX3N0YXRlX2NoYW5nZV9oYW5kbGVyKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I3OwogIAogIGZ1bmNfMHgwYzA2ODM1MCh1bmFmZl9yNyArIDgpOwogIGZ1bmNfMHgwYzFlM2UwOCgpOwogIGZ1bmNfMHgwYzFjMzA4YSgpOwogIGZ1bmNfMHgwYzFiYzhiOCgpOwogIHJldHVybjsKfQoKCg==
+// bind_manager_acl_state_change_handler @ 0xc43203c  (thumb)
+
+void bind_manager_acl_state_change_handler(void)
+
+{
+  int unaff_r7;
+  
+  func_0x0c068350(unaff_r7 + 8);
+  func_0x0c1e3e08();
+  func_0x0c1c308a();
+  func_0x0c1bc8b8();
+  return;
+}
+
+

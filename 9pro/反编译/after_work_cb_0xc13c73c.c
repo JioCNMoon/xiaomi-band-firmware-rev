@@ -1,1 +1,29 @@
-Ly8gYWZ0ZXJfd29ya19jYiBAIDB4YzEzYzczYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBhZnRlcl93b3JrX2NiKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I0OwogIHVpbnQgdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I2OwogIGludCB1bmFmZl9yODsKICAKICBvbl9jcmVhdGUoKTsKICAqKGludCAqKSh1bmFmZl9yOCArIDB4MmFjKSA9IHVuYWZmX3I0OwogICoodWludCAqKSh1bmFmZl9yNCArIDB4MWJjKSA9IHVuYWZmX3I1OwogICoodWludCAqKSh1bmFmZl9yNCArIDB4MWMwKSA9IHVuYWZmX3I1OwogICoodWludCAqKSh1bmFmZl9yNCArIDB4MWM0KSA9IHVuYWZmX3I1OwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MWM4KSA9IDB4NDAwMDsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDFiOCkgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjYgKyAweDEyNCk7CiAgKihpbnQgKikodW5hZmZfcjYgKyAweDEyNCkgPSB1bmFmZl9yNDsKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHVuYWZmX3I4ICsgMHgyMDgpIDw8IDB4MTkpIDwgMCkgewogICAgKihieXRlICopKHVuYWZmX3I4ICsgMHgyMDgpID0gKihieXRlICopKHVuYWZmX3I4ICsgMHgyMDgpICYgMHhiZiB8IChieXRlKSgodW5hZmZfcjUgJiAxKSA8PCA2KTsKICB9CiAgKih1bmRlZmluZWQxICopKHVuYWZmX3I0ICsgMHgxZTQpID0gMTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDFlOCkgPSAwOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MWVjKSA9IDA7CiAgKih1c2hvcnQgKikodW5hZmZfcjQgKyAweDFmMCkgPSAqKHVzaG9ydCAqKSh1bmFmZl9yNCArIDB4MWYwKSAmIDB4ZmQwMDsKICByZXR1cm4gMDsKfQoKCg==
+// after_work_cb @ 0xc13c73c  (thumb)
+
+undefined4 after_work_cb(void)
+
+{
+  int unaff_r4;
+  uint unaff_r5;
+  int unaff_r6;
+  int unaff_r8;
+  
+  on_create();
+  *(int *)(unaff_r8 + 0x2ac) = unaff_r4;
+  *(uint *)(unaff_r4 + 0x1bc) = unaff_r5;
+  *(uint *)(unaff_r4 + 0x1c0) = unaff_r5;
+  *(uint *)(unaff_r4 + 0x1c4) = unaff_r5;
+  *(undefined4 *)(unaff_r4 + 0x1c8) = 0x4000;
+  *(undefined4 *)(unaff_r4 + 0x1b8) = *(undefined4 *)(unaff_r6 + 0x124);
+  *(int *)(unaff_r6 + 0x124) = unaff_r4;
+  if ((int)((uint)*(byte *)(unaff_r8 + 0x208) << 0x19) < 0) {
+    *(byte *)(unaff_r8 + 0x208) = *(byte *)(unaff_r8 + 0x208) & 0xbf | (byte)((unaff_r5 & 1) << 6);
+  }
+  *(undefined1 *)(unaff_r4 + 0x1e4) = 1;
+  *(undefined4 *)(unaff_r4 + 0x1e8) = 0;
+  *(undefined4 *)(unaff_r4 + 0x1ec) = 0;
+  *(ushort *)(unaff_r4 + 0x1f0) = *(ushort *)(unaff_r4 + 0x1f0) & 0xfd00;
+  return 0;
+}
+
+

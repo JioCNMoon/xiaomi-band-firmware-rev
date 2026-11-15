@@ -1,1 +1,10 @@
-Ly8gZGF0ZVllYXJEaWdpdDIgQCAweGMzYjViMjggICh0aHVtYikKCnZvaWQgZGF0ZVllYXJEaWdpdDIodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBkYXRlWWVhckRpZ2l0MShwYXJhbV8xLHBhcmFtXzIsMCk7CiAgcmV0dXJuOwp9CgoK
+// dateYearDigit2 @ 0xc3b5b28  (thumb)
+
+void dateYearDigit2(undefined4 param_1,undefined4 param_2)
+
+{
+  dateYearDigit1(param_1,param_2,0);
+  return;
+}
+
+

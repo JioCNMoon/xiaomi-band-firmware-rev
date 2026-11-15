@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMTI0MDEwICAodGh1bWIpCgp2b2lkIEZVTl8wYzEyNDAxMCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogICgqcGNSYW0yMDBhMTljYykoKnBhcmFtXzEpOwogIHVWYXIxID0gKCpwY1JhbTIwMGExYTA0KShwYXJhbV8yKTsKICAqcGFyYW1fMSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc124010  (thumb)
+
+void FUN_0c124010(undefined4 *param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  (*pcRam200a19cc)(*param_1);
+  uVar1 = (*pcRam200a1a04)(param_2);
+  *param_1 = uVar1;
+  return;
+}
+
+

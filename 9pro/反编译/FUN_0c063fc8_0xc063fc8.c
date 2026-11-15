@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMDYzZmM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2M2ZjOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMSBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDEgdVN0YWNrXzk7CiAgCiAgdVN0YWNrXzkgPSBwYXJhbV8yOwogIG5mY19wcmludF9oZXgocGFyYW1fMSwmdVN0YWNrXzksMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc063fc8  (thumb)
+
+void FUN_0c063fc8(undefined4 param_1,undefined1 param_2)
+
+{
+  undefined1 uStack_9;
+  
+  uStack_9 = param_2;
+  nfc_print_hex(param_1,&uStack_9,1);
+  return;
+}
+
+

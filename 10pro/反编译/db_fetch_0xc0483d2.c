@@ -1,1 +1,10 @@
-Ly8gZGJfZmV0Y2ggQCAweGMwNDgzZDIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRiX2ZldGNoKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDI4KTsKICByZXR1cm47Cn0KCgo=
+// db_fetch @ 0xc0483d2  (FUN_0c3a2658)
+
+void db_fetch(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x28);
+  return;
+}
+
+

@@ -1,1 +1,59 @@
-Ly8gIEAgMHhjMTg4MjljICAodGh1bWIpCgp2b2lkIEZVTl8wYzE4ODI5Yyh2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgaW50IHVuYWZmX3I0OwogIGludCBpVmFyNTsKICBpbnQgdW5hZmZfcjY7CiAgaW50IGlWYXI2OwogIAogIGlWYXI2ID0gdW5hZmZfcjQgKiA0OwogIGlWYXI1ID0gdW5hZmZfcjYgKiAweDIwMDsKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjQgKiAweDQwICsgMHgzYykgPSAqKHVuZGVmaW5lZDEgKikoaVZhcjUgKyAweDQ4KTsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjcxMDhmLDB4MmM2NzBlMzUsKih1bmRlZmluZWQ0ICopKHVuYWZmX3I2ICsgOCkpOwogICoodW5kZWZpbmVkMSAqKShpVmFyNiArIDIwMCkgPSAweDJhOwogICoodW5kZWZpbmVkMSAqKShpVmFyNiArIDB4NzApID0gKih1bmRlZmluZWQxICopKGlWYXI1ICsgOCk7CiAgKih1bmRlZmluZWQxICopKGlWYXI2ICsgMHg2OCkgPSA3OwogIHVWYXIzID0gdVJhbTIwMGJlNDEwOwogIHVWYXIyID0gdVJhbTIwMGJlNDBjOwogIHVWYXI0ID0gdVJhbTIwMGJlNDA4OwogICoodW5kZWZpbmVkNCAqKShpVmFyNiArIDB4NzQpID0gdVJhbTIwMGJlNDA0OwogICoodW5kZWZpbmVkNCAqKShpVmFyNiArIDB4NzgpID0gdVZhcjQ7CiAgKih1bmRlZmluZWQ0ICopKGlWYXI2ICsgMHg3YykgPSB1VmFyMjsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjYgKyAweDgwKSA9IHVWYXIzOwogIHVWYXIzID0gdVJhbTIwMGJlNDIwOwogIHVWYXIyID0gdVJhbTIwMGJlNDFjOwogIHVWYXI0ID0gdVJhbTIwMGJlNDE4OwogICoodW5kZWZpbmVkNCAqKShpVmFyNiArIDB4ODQpID0gdVJhbTIwMGJlNDE0OwogICoodW5kZWZpbmVkNCAqKShpVmFyNiArIDB4ODgpID0gdVZhcjQ7CiAgKih1bmRlZmluZWQ0ICopKGlWYXI2ICsgMHg4YykgPSB1VmFyMjsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjYgKyAweDkwKSA9IHVWYXIzOwogIHVWYXIzID0gdVJhbTIwMGJlNDMwOwogIHVWYXIyID0gdVJhbTIwMGJlNDJjOwogIHVWYXI0ID0gdVJhbTIwMGJlNDI4OwogICoodW5kZWZpbmVkNCAqKShpVmFyNiArIDB4OTQpID0gdVJhbTIwMGJlNDI0OwogICoodW5kZWZpbmVkNCAqKShpVmFyNiArIDB4OTgpID0gdVZhcjQ7CiAgKih1bmRlZmluZWQ0ICopKGlWYXI2ICsgMHg5YykgPSB1VmFyMjsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjYgKyAweGEwKSA9IHVWYXIzOwogIHVWYXIzID0gdVJhbTIwMGJlNDQwOwogIHVWYXIyID0gdVJhbTIwMGJlNDNjOwogIHVWYXI0ID0gdVJhbTIwMGJlNDM4OwogICoodW5kZWZpbmVkNCAqKShpVmFyNiArIDB4YTQpID0gdVJhbTIwMGJlNDM0OwogICoodW5kZWZpbmVkNCAqKShpVmFyNiArIDB4YTgpID0gdVZhcjQ7CiAgKih1bmRlZmluZWQ0ICopKGlWYXI2ICsgMHhhYykgPSB1VmFyMjsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjYgKyAweGIwKSA9IHVWYXIzOwogIEZVTl8wYzE4N2FhYSgweDJjNjczMDA0LCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNiArIDB4MTApLGlWYXI2ICsgMHg2OCk7CiAgYlZhcjEgPSAqKGJ5dGUgKikoaVZhcjUgKyA4KTsKICB1VmFyNCA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNiArIDQpOwogICoodW5kZWZpbmVkMSAqKShpVmFyNiArIDgpID0gNzsKICAqKHVpbnQgKikoaVZhcjYgKyAweDEwKSA9ICh1aW50KWJWYXIxOwogIEZVTl8wYzE4NmM3OCh1VmFyNCxpVmFyNiArIDgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc18829c  (thumb)
+
+void FUN_0c18829c(void)
+
+{
+  byte bVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  int unaff_r4;
+  int iVar5;
+  int unaff_r6;
+  int iVar6;
+  
+  iVar6 = unaff_r4 * 4;
+  iVar5 = unaff_r6 * 0x200;
+  *(undefined1 *)(unaff_r4 * 0x40 + 0x3c) = *(undefined1 *)(iVar5 + 0x48);
+  func_0x0c06b0e8(6,0x2c67108f,0x2c670e35,*(undefined4 *)(unaff_r6 + 8));
+  *(undefined1 *)(iVar6 + 200) = 0x2a;
+  *(undefined1 *)(iVar6 + 0x70) = *(undefined1 *)(iVar5 + 8);
+  *(undefined1 *)(iVar6 + 0x68) = 7;
+  uVar3 = uRam200be410;
+  uVar2 = uRam200be40c;
+  uVar4 = uRam200be408;
+  *(undefined4 *)(iVar6 + 0x74) = uRam200be404;
+  *(undefined4 *)(iVar6 + 0x78) = uVar4;
+  *(undefined4 *)(iVar6 + 0x7c) = uVar2;
+  *(undefined4 *)(iVar6 + 0x80) = uVar3;
+  uVar3 = uRam200be420;
+  uVar2 = uRam200be41c;
+  uVar4 = uRam200be418;
+  *(undefined4 *)(iVar6 + 0x84) = uRam200be414;
+  *(undefined4 *)(iVar6 + 0x88) = uVar4;
+  *(undefined4 *)(iVar6 + 0x8c) = uVar2;
+  *(undefined4 *)(iVar6 + 0x90) = uVar3;
+  uVar3 = uRam200be430;
+  uVar2 = uRam200be42c;
+  uVar4 = uRam200be428;
+  *(undefined4 *)(iVar6 + 0x94) = uRam200be424;
+  *(undefined4 *)(iVar6 + 0x98) = uVar4;
+  *(undefined4 *)(iVar6 + 0x9c) = uVar2;
+  *(undefined4 *)(iVar6 + 0xa0) = uVar3;
+  uVar3 = uRam200be440;
+  uVar2 = uRam200be43c;
+  uVar4 = uRam200be438;
+  *(undefined4 *)(iVar6 + 0xa4) = uRam200be434;
+  *(undefined4 *)(iVar6 + 0xa8) = uVar4;
+  *(undefined4 *)(iVar6 + 0xac) = uVar2;
+  *(undefined4 *)(iVar6 + 0xb0) = uVar3;
+  FUN_0c187aaa(0x2c673004,*(undefined4 *)(unaff_r6 + 0x10),iVar6 + 0x68);
+  bVar1 = *(byte *)(iVar5 + 8);
+  uVar4 = *(undefined4 *)(unaff_r6 + 4);
+  *(undefined1 *)(iVar6 + 8) = 7;
+  *(uint *)(iVar6 + 0x10) = (uint)bVar1;
+  FUN_0c186c78(uVar4,iVar6 + 8);
+  return;
+}
+
+

@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMGQ4OGJlICAodGh1bWIpCgp2b2lkIEZVTl8wYzBkODhiZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50ICpwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGNvZGUgKnBjVmFyNDsKICBpbnQgaVZhcjU7CiAgaW50IGlWYXI2OwogIAogIGlWYXI1ID0gMDsKICBpVmFyMyA9IHBhcmFtXzJbMl07CiAgaVZhcjYgPSBwYXJhbV8yWzZdICogaVZhcjMgKiAweDgwOwogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKHBhcmFtXzJbNF0gPD0gaVZhcjUpIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgaVZhcjIgPSBwYXJhbV8yWzRdIC0gaVZhcjU7CiAgICBpZiAocGFyYW1fMls1XSA8PSBpVmFyMikgewogICAgICBpVmFyMiA9IHBhcmFtXzJbNV07CiAgICB9CiAgICBpVmFyMSA9IHBhcmFtXzJbN10gLSAocGFyYW1fMls2XSArIGlWYXI1KTsKICAgIGlmIChpVmFyMiA8PSBpVmFyMSkgewogICAgICBpVmFyMSA9IGlWYXIyOwogICAgfQogICAgaVZhcjIgPSBwYXJhbV8yWzFdIC0gKHBhcmFtXzJbNl0gKyBpVmFyNSk7CiAgICBpZiAoaVZhcjEgPD0gaVZhcjIpIHsKICAgICAgaVZhcjIgPSBpVmFyMTsKICAgIH0KICAgIGlmIChpVmFyMiA8IDEpIGJyZWFrOwogICAgaVZhcjIgPSBpVmFyMiAqIGlWYXIzICogMHg4MDsKICAgIGlmIChwYXJhbV8zID09IDApIHsKICAgICAgcGNWYXI0ID0gKGNvZGUgKilwYXJhbV8yWzB4Y107CiAgICB9CiAgICBlbHNlIHsKICAgICAgcGNWYXI0ID0gKGNvZGUgKilwYXJhbV8yWzB4ZF07CiAgICB9CiAgICAoKnBjVmFyNCkocGFyYW1fMSxwYXJhbV8yICsgMHhjLCoodW5kZWZpbmVkNCAqKSgqcGFyYW1fMiArIGlWYXI1ICogNCksaVZhcjYsaVZhcjIpOwogICAgaVZhcjYgPSBpVmFyNiArIGlWYXIyOwogICAgaVZhcjUgPSBpVmFyNSArIHBhcmFtXzJbNV07CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc0d88be  (thumb)
+
+void FUN_0c0d88be(undefined4 param_1,int *param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  code *pcVar4;
+  int iVar5;
+  int iVar6;
+  
+  iVar5 = 0;
+  iVar3 = param_2[2];
+  iVar6 = param_2[6] * iVar3 * 0x80;
+  while( true ) {
+    if (param_2[4] <= iVar5) {
+      return;
+    }
+    iVar2 = param_2[4] - iVar5;
+    if (param_2[5] <= iVar2) {
+      iVar2 = param_2[5];
+    }
+    iVar1 = param_2[7] - (param_2[6] + iVar5);
+    if (iVar2 <= iVar1) {
+      iVar1 = iVar2;
+    }
+    iVar2 = param_2[1] - (param_2[6] + iVar5);
+    if (iVar1 <= iVar2) {
+      iVar2 = iVar1;
+    }
+    if (iVar2 < 1) break;
+    iVar2 = iVar2 * iVar3 * 0x80;
+    if (param_3 == 0) {
+      pcVar4 = (code *)param_2[0xc];
+    }
+    else {
+      pcVar4 = (code *)param_2[0xd];
+    }
+    (*pcVar4)(param_1,param_2 + 0xc,*(undefined4 *)(*param_2 + iVar5 * 4),iVar6,iVar2);
+    iVar6 = iVar6 + iVar2;
+    iVar5 = iVar5 + param_2[5];
+  }
+  return;
+}
+
+

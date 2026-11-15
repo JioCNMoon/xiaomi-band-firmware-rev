@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMmExNmEwICAodGh1bWIpCgppbnQgRlVOXzBjMmExNmEwKHZvaWQpCgp7CiAgdXNob3J0IHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICBpbnQgaVZhcjY7CiAgaW50IGlWYXI3OwogIAogIGlWYXI0ID0gaVJhbTIwMGI5Njg0ICsgMHhlODc7CiAgaVZhcjUgPSBpUmFtMjAwYjk2ODQgKyAweDYzZDc7CiAgZG8gewogICAgaVZhcjcgPSBpVmFyNCArIC0weGEzOwogICAgaWYgKChpVmFyNCA9PSAwKSB8fCAoaVZhcjIgPSBzZXRVVENIb3VycyhpVmFyNCwweDJjNjI5OTZlKSwgaVZhcjIgPT0gMCkpIHsKICAgICAgZnVuY18weDBjMDZiMGU4KDQsMHgyYzZjYzUxZiwweDJjNmNkMDYyLDB4MmM2Y2Y0ZTkpOwogICAgICByZXR1cm4gaVZhcjc7CiAgICB9CiAgICBpVmFyNiA9IDA7CiAgICB1VmFyMSA9ICoodXNob3J0ICopKGlSYW0yMDBiOTY4NCArIDB4YTBjKTsKICAgIGlWYXIyID0gaVJhbTIwMGI5Njg0ICsgMHhhMGU7CiAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgaWYgKChpbnQpKHVpbnQpdVZhcjEgPD0gaVZhcjYpIHsKICAgICAgICByZXR1cm4gaVZhcjc7CiAgICAgIH0KICAgICAgaWYgKGlWYXI2ID09IDEwKSB7CiAgICAgICAgcmV0dXJuIGlWYXI3OwogICAgICB9CiAgICAgIGlWYXIzID0gZnVuY18weDBjMDY2ODNhKGlWYXIyLGlWYXI0KTsKICAgICAgaVZhcjIgPSBpVmFyMiArIDB4NjI7CiAgICAgIGlmIChpVmFyMyAhPSAwKSBicmVhazsKICAgICAgaVZhcjYgPSBpVmFyNiArIDE7CiAgICB9CiAgICBpVmFyNCA9IGlWYXI0ICsgMHg4ODg7CiAgICBpZiAoaVZhcjQgPT0gaVZhcjUpIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+//  @ 0xc2a16a0  (thumb)
+
+int FUN_0c2a16a0(void)
+
+{
+  ushort uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  
+  iVar4 = iRam200b9684 + 0xe87;
+  iVar5 = iRam200b9684 + 0x63d7;
+  do {
+    iVar7 = iVar4 + -0xa3;
+    if ((iVar4 == 0) || (iVar2 = setUTCHours(iVar4,0x2c62996e), iVar2 == 0)) {
+      func_0x0c06b0e8(4,0x2c6cc51f,0x2c6cd062,0x2c6cf4e9);
+      return iVar7;
+    }
+    iVar6 = 0;
+    uVar1 = *(ushort *)(iRam200b9684 + 0xa0c);
+    iVar2 = iRam200b9684 + 0xa0e;
+    while( true ) {
+      if ((int)(uint)uVar1 <= iVar6) {
+        return iVar7;
+      }
+      if (iVar6 == 10) {
+        return iVar7;
+      }
+      iVar3 = func_0x0c06683a(iVar2,iVar4);
+      iVar2 = iVar2 + 0x62;
+      if (iVar3 != 0) break;
+      iVar6 = iVar6 + 1;
+    }
+    iVar4 = iVar4 + 0x888;
+    if (iVar4 == iVar5) {
+      return 0;
+    }
+  } while( true );
+}
+
+

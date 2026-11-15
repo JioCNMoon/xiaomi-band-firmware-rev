@@ -1,1 +1,10 @@
-Ly8gdGV4dE92ZXJmbG93IEAgMHhjOGM1NTc4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCB0ZXh0T3ZlcmZsb3codW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MjgscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// textOverflow @ 0xc8c5578  (FUN_0c3a2658)
+
+undefined4 textOverflow(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x28,param_3,param_4,param_4);
+  return param_1;
+}
+
+

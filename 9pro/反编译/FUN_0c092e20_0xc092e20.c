@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDkyZTIwICAodGh1bWIpCgpib29sIEZVTl8wYzA5MmUyMChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgcmV0dXJuIChwYXJhbV8yICYgKih1aW50ICopKHBhcmFtXzEgKyAweDFjKSkgIT0gMDsKfQoKCg==
+//  @ 0xc092e20  (thumb)
+
+bool FUN_0c092e20(int param_1,uint param_2)
+
+{
+  return (param_2 & *(uint *)(param_1 + 0x1c)) != 0;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZ2V0RnVsbFllYXIgQCAweGM3ZDNjNDQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldEZ1bGxZZWFyKHZvaWQpCgp7CiAgRlVOX3VucmVzb2x2ZWQoKTsKICByZXR1cm47Cn0KCgo=
+// getFullYear @ 0xc7d3c44  (FUN_0c3a2658)
+
+void getFullYear(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

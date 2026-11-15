@@ -1,1 +1,58 @@
-Ly8gQnJlYW1IYW5kbGVyX1VuaW5pdCBAIDB4YzAwOGY2NCAgKHRodW1iKQoKdm9pZCBCcmVhbUhhbmRsZXJfVW5pbml0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsc2hvcnQgcGFyYW1fNQogICAgICAgICAgICAgICAgICAgICAgICApCgp7CiAgdXNob3J0IHVWYXIxOwogIHVzaG9ydCB1VmFyMjsKICB1aW50IHVWYXIzOwogIHVuZGVmaW5lZDggdVZhcjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgCiAgdVN0YWNrXzFjID0gcGFyYW1fMjsKICB1VmFyNCA9IEZVTl8wYzAwODcwOCgpOwogIHVWYXIzID0gKHVpbnQpdVZhcjQgJiAweGZmZiB8IDB4MzAwMDsKICBGVU5fMGMwMDY0NTQodVZhcjMsKGludCkmdVN0YWNrXzFjICsgMik7CiAgdVZhcjIgPSAqKHVzaG9ydCAqKShwYXJhbV8xICogMHgxNiArIDB4MjAwODEwMjgpOwogIGlmICgoaW50KSgodWxvbmdsb25nKXVWYXI0ID4+IDB4MjApID09IDApIHsKICAgIHVWYXIyID0gdVN0YWNrXzFjLl8yXzJfICYgfnVWYXIyOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gdVN0YWNrXzFjLl8yXzJfIHwgdVZhcjI7CiAgfQogIHVWYXIxID0gKih1c2hvcnQgKikocGFyYW1fMSAqIDB4MTYgKyAweDIwMDgxMDJhKTsKICBpZiAocGFyYW1fMyA9PSAwKSB7CiAgICB1VmFyMiA9IHVWYXIyICYgfnVWYXIxOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gdVZhcjIgfCB1VmFyMTsKICB9CiAgaWYgKGNSYW0yMDA4MTIzYSA9PSAnXDAnKSB7CiAgICB1U3RhY2tfMWMuXzJfMl8gPSB1VmFyMjsKICAgIGlmICgocGFyYW1fMSAhPSA1KSB8fCAocGFyYW1fMyA9PSAwKSkgZ290byBMQUJfMGMwMDhmZDg7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAqKHVzaG9ydCAqKShwYXJhbV8xICogMHgxNiArIDB4MjAwODEwMmUpOwogICAgdVN0YWNrXzFjLl8yXzJfID0gdVZhcjIgfCAqKHVzaG9ydCAqKShwYXJhbV8xICogMHgxNiArIDB4MjAwODEwMmMpOwogICAgaWYgKHBhcmFtXzMgPT0gMCkgewogICAgICB1U3RhY2tfMWMuXzJfMl8gPSB1U3RhY2tfMWMuXzJfMl8gJiB+dVZhcjE7CiAgICAgIGdvdG8gTEFCXzBjMDA4ZmQ4OwogICAgfQogICAgdVN0YWNrXzFjLl8yXzJfID0gdVZhcjEgfCB1U3RhY2tfMWMuXzJfMl87CiAgICBpZiAocGFyYW1fMSAhPSA1KSBnb3RvIExBQl8wYzAwOGZkODsKICB9CiAgdVN0YWNrXzFjLl8yXzJfID0gdVN0YWNrXzFjLl8yXzJfICYgMHhmN2ZmOwpMQUJfMGMwMDhmZDg6CiAgdVZhcjIgPSAqKHVzaG9ydCAqKShwYXJhbV8xICogMHgxNiArIDB4MjAwODEwMzApOwogIGlmIChwYXJhbV81ID09IDApIHsKICAgIHVTdGFja18xYy5fMl8yXyA9IHVTdGFja18xYy5fMl8yXyAmIH51VmFyMjsKICB9CiAgZWxzZSB7CiAgICB1U3RhY2tfMWMuXzJfMl8gPSB1U3RhY2tfMWMuXzJfMl8gfCB1VmFyMjsKICB9CiAgRlVOXzBjMDA2NTA0KHVWYXIzKTsKICByZXR1cm47Cn0KCgo=
+// BreamHandler_Uninit @ 0xc008f64  (thumb)
+
+void BreamHandler_Uninit(int param_1,undefined4 param_2,int param_3,undefined4 param_4,short param_5
+                        )
+
+{
+  ushort uVar1;
+  ushort uVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  undefined4 uStack_1c;
+  
+  uStack_1c = param_2;
+  uVar4 = FUN_0c008708();
+  uVar3 = (uint)uVar4 & 0xfff | 0x3000;
+  FUN_0c006454(uVar3,(int)&uStack_1c + 2);
+  uVar2 = *(ushort *)(param_1 * 0x16 + 0x20081028);
+  if ((int)((ulonglong)uVar4 >> 0x20) == 0) {
+    uVar2 = uStack_1c._2_2_ & ~uVar2;
+  }
+  else {
+    uVar2 = uStack_1c._2_2_ | uVar2;
+  }
+  uVar1 = *(ushort *)(param_1 * 0x16 + 0x2008102a);
+  if (param_3 == 0) {
+    uVar2 = uVar2 & ~uVar1;
+  }
+  else {
+    uVar2 = uVar2 | uVar1;
+  }
+  if (cRam2008123a == '\0') {
+    uStack_1c._2_2_ = uVar2;
+    if ((param_1 != 5) || (param_3 == 0)) goto LAB_0c008fd8;
+  }
+  else {
+    uVar1 = *(ushort *)(param_1 * 0x16 + 0x2008102e);
+    uStack_1c._2_2_ = uVar2 | *(ushort *)(param_1 * 0x16 + 0x2008102c);
+    if (param_3 == 0) {
+      uStack_1c._2_2_ = uStack_1c._2_2_ & ~uVar1;
+      goto LAB_0c008fd8;
+    }
+    uStack_1c._2_2_ = uVar1 | uStack_1c._2_2_;
+    if (param_1 != 5) goto LAB_0c008fd8;
+  }
+  uStack_1c._2_2_ = uStack_1c._2_2_ & 0xf7ff;
+LAB_0c008fd8:
+  uVar2 = *(ushort *)(param_1 * 0x16 + 0x20081030);
+  if (param_5 == 0) {
+    uStack_1c._2_2_ = uStack_1c._2_2_ & ~uVar2;
+  }
+  else {
+    uStack_1c._2_2_ = uStack_1c._2_2_ | uVar2;
+  }
+  FUN_0c006504(uVar3);
+  return;
+}
+
+

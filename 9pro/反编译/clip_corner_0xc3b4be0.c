@@ -1,1 +1,16 @@
-Ly8gY2xpcF9jb3JuZXIgQCAweGMzYjRiZTAgICh0aHVtYikKCnVuZGVmaW5lZDEgY2xpcF9jb3JuZXIodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ4IHVWYXIzOwogIAogIHVWYXIzID0gZnVuY18weDBjMDY2NTc4KHBhcmFtXzEsMCk7CiAgdVZhcjIgPSBmdW5jXzB4MGM0ODYwZDgoKGludCl1VmFyMywoaW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApLDAsMHg0MDZmZTAwMCk7CiAgdVZhcjEgPSBmdW5jXzB4MGM0OGQzYTQodVZhcjIpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// clip_corner @ 0xc3b4be0  (thumb)
+
+undefined1 clip_corner(undefined4 param_1)
+
+{
+  undefined1 uVar1;
+  undefined4 uVar2;
+  undefined8 uVar3;
+  
+  uVar3 = func_0x0c066578(param_1,0);
+  uVar2 = func_0x0c4860d8((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,0x406fe000);
+  uVar1 = func_0x0c48d3a4(uVar2);
+  return uVar1;
+}
+
+

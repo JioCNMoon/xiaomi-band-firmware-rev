@@ -1,1 +1,12 @@
-Ly8gaHJfYWxnb19ocl9lbmFibGUgQCAweGMxOWZhYjggICh0aHVtYikKCnVuZGVmaW5lZDQgKiBocl9hbGdvX2hyX2VuYWJsZSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyYzY3ODQ2YzsKICBmdW5jXzB4MGMxODE0ZDAocGFyYW1fMSArIDcpOwogIHJldHJ5X2J0bl9jYihwYXJhbV8xICsgNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// hr_algo_hr_enable @ 0xc19fab8  (thumb)
+
+undefined4 * hr_algo_hr_enable(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c67846c;
+  func_0x0c1814d0(param_1 + 7);
+  retry_btn_cb(param_1 + 4);
+  return param_1;
+}
+
+

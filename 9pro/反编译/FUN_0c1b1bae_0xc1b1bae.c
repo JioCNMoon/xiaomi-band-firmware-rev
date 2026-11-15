@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMWIxYmFlICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiMWJhZShpbnQgcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICAKICBwaVZhcjIgPSAqKGludCAqKikocGFyYW1fMSArIDQpOwogIHBpVmFyMSA9IChpbnQgKilwaVZhcjJbMV07CiAgKihpbnQgKiopKCpwaVZhcjIgKyA0KSA9IHBpVmFyMTsKICAqcGlWYXIxID0gKnBpVmFyMjsKICAqKGludCAqKShwYXJhbV8xICsgOCkgPSAqKGludCAqKShwYXJhbV8xICsgOCkgKyAtMTsKICBmdW5jXzB4MGM0OTA4ZDQocGlWYXIyLDB4Yyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1b1bae  (thumb)
+
+void FUN_0c1b1bae(int param_1)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  piVar2 = *(int **)(param_1 + 4);
+  piVar1 = (int *)piVar2[1];
+  *(int **)(*piVar2 + 4) = piVar1;
+  *piVar1 = *piVar2;
+  *(int *)(param_1 + 8) = *(int *)(param_1 + 8) + -1;
+  func_0x0c4908d4(piVar2,0xc);
+  return;
+}
+
+

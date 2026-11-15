@@ -1,1 +1,10 @@
-Ly8gYXBwX2hlYXJ0cmF0ZV9hZHZfc3RhcnRlZF9jYWxsYmFjayBAIDB4YzA0ZmNhOCAgKHRodW1iKQoKdW5kZWZpbmVkNCBhcHBfaGVhcnRyYXRlX2Fkdl9zdGFydGVkX2NhbGxiYWNrKHZvaWQpCgp7CiAgZnVuY18weDBjMDZiMGU4KDcsMHgyYzVkYmM0MCwweDJjNWRkMDY2LDB4YmM0KTsKICByZXR1cm4gMDsKfQoKCg==
+// app_heartrate_adv_started_callback @ 0xc04fca8  (thumb)
+
+undefined4 app_heartrate_adv_started_callback(void)
+
+{
+  func_0x0c06b0e8(7,0x2c5dbc40,0x2c5dd066,0xbc4);
+  return 0;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gY2xvY2tfc2V0dGltZSBAIDB4YzNhMjViOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKY2xvY2tfc2V0dGltZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHhjLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// clock_settime @ 0xc3a25b8  (FUN_0c3a2658)
+
+undefined4
+clock_settime(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0xc,param_3,param_4,param_4);
+  return param_1;
+}
+
+

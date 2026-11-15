@@ -1,1 +1,19 @@
-Ly8gbm90aWZ5X3NldF9pY29uIEAgMHhjOTUwN2JjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBub3RpZnlfc2V0X2ljb24oaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzk2ZmRkMChwYXJhbV8yKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjYTAwMGMwKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNWMpKTsKICAgICooY2hhciAqKShwYXJhbV8xICsgMHgyY2QpID0gKGNoYXIpaVZhcjE7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwY2EwMDU0MCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjVjKSwweDEwKTsKICAqKGNoYXIgKikocGFyYW1fMSArIDB4MmNkKSA9IChjaGFyKWlWYXIxOwogIHJldHVybjsKfQoKCg==
+// notify_set_icon @ 0xc9507bc  (FUN_0c3a2658)
+
+void notify_set_icon(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c96fdd0(param_2);
+  if (iVar1 != 0) {
+    func_0x0ca000c0(*(undefined4 *)(param_1 + 0x25c));
+    *(char *)(param_1 + 0x2cd) = (char)iVar1;
+    return;
+  }
+  func_0x0ca00540(*(undefined4 *)(param_1 + 0x25c),0x10);
+  *(char *)(param_1 + 0x2cd) = (char)iVar1;
+  return;
+}
+
+

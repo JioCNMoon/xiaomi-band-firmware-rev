@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjM2VhODRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNlYTg0Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgKnVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICBpbnQgdW5hZmZfcjc7CiAgCiAgd2hpbGUgKHBhcmFtXzQgPCBwYXJhbV8zKSB7CiAgICBmdW5jXzB4MGMxMDkxMjAoKTsKICAgIGZ1bmNfMHgwYzQ4NjA2YygqdW5hZmZfcjUsdW5hZmZfcjVbMV0pOwogICAgZnVuY18weDBjMTA3MjMyKCk7CiAgICBmdW5jXzB4MGMxMDk3YmUoKTsKICAgIGZ1bmNfMHgwYzQ4NjAyOCh1bmFmZl9yNVsyXSk7CiAgICBmdW5jXzB4MGMxMDcyMzIoKTsKICAgIGZ1bmNfMHgwYzEwOTdiZSgpOwogICAgZnVuY18weDBjNDg2MDI4KHVuYWZmX3I1WzNdKTsKICAgIGZ1bmNfMHgwYzEwNzIzMigpOwogICAgZnVuY18weDBjMTA5N2JlKCk7CiAgICBmdW5jXzB4MGM0ODYwMjgodW5hZmZfcjVbNF0pOwogICAgZnVuY18weDBjMTA3MjMyKCk7CiAgICBmdW5jXzB4MGMxMDk3YmUoKTsKICAgIGZ1bmNfMHgwYzQ4NjAyOCh1bmFmZl9yNVs1XSk7CiAgICBmdW5jXzB4MGMxMDcyMzIoKTsKICAgIGZ1bmNfMHgwYzEwOTdiZSgpOwogICAgZnVuY18weDBjNDg2MDA0KHVuYWZmX3I1WzZdKTsKICAgIGZ1bmNfMHgwYzEwNzIzMigpOwogICAgZnVuY18weDBjMTA5N2JlKCk7CiAgICBmdW5jXzB4MGMxMDljZDIoKTsKICAgIHBhcmFtXzQgPSB1bmFmZl9yNjsKICAgIHVuYWZmX3I1ID0gdW5hZmZfcjUgKyA4OwogICAgdW5hZmZfcjYgPSB1bmFmZl9yNiArIDE7CiAgICBwYXJhbV8zID0gKihpbnQgKikodW5hZmZfcjcgKyA0KTsKICB9CiAgZnVuY18weDBjMGZhMWEwKCk7CiAgZnVuY18weDBjMGZmZDE2KCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3ea84c  (thumb)
+
+void FUN_0c3ea84c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  undefined4 *unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  
+  while (param_4 < param_3) {
+    func_0x0c109120();
+    func_0x0c48606c(*unaff_r5,unaff_r5[1]);
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c486028(unaff_r5[2]);
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c486028(unaff_r5[3]);
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c486028(unaff_r5[4]);
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c486028(unaff_r5[5]);
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c486004(unaff_r5[6]);
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c109cd2();
+    param_4 = unaff_r6;
+    unaff_r5 = unaff_r5 + 8;
+    unaff_r6 = unaff_r6 + 1;
+    param_3 = *(int *)(unaff_r7 + 4);
+  }
+  func_0x0c0fa1a0();
+  func_0x0c0ffd16();
+  return;
+}
+
+

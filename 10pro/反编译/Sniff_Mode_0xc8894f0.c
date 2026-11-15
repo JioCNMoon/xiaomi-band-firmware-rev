@@ -1,1 +1,18 @@
-Ly8gU25pZmZfTW9kZSBAIDB4Yzg4OTRmMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgU25pZmZfTW9kZShpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzY4OTY2NCg4KTsKICBpZiAocHVWYXIxICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCk7CiAgICAqcHVWYXIxID0gMHgyY2RiMjE1ODsKICAgIHB1VmFyMVsxXSA9IHVWYXIyOwogIH0KICByZXR1cm47Cn0KCgo=
+// Sniff_Mode @ 0xc8894f0  (FUN_0c3a2658)
+
+void Sniff_Mode(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  
+  puVar1 = (undefined4 *)func_0x0c689664(8);
+  if (puVar1 != (undefined4 *)0x0) {
+    uVar2 = *(undefined4 *)(param_1 + 4);
+    *puVar1 = 0x2cdb2158;
+    puVar1[1] = uVar2;
+  }
+  return;
+}
+
+

@@ -1,1 +1,44 @@
-Ly8gZG5kX21vZGVfcnRjX2FsYXJtX2NiIEAgMHhjMzk5M2IwICAodGh1bWIpCgp2b2lkIGRuZF9tb2RlX3J0Y19hbGFybV9jYihpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHNob3J0IHNWYXIzOwogIGludCBpVmFyNDsKICB1bmRlZmluZWQ0IHVWYXI1OwogIAogIGZ1bmNfMHgwYzM4ZWU3ZSgpOwogIGZ1bmNfMHgwYzFiYzg4MCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpKTsKICB1VmFyNSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCk7CiAgaVZhcjEgPSBmdW5jXzB4MGMxYmJkMDIodVZhcjUpOwogIGlWYXIyID0gZnVuY18weDBjMWMxZDY4KHVWYXI1KTsKICBpVmFyMSA9IGlWYXIxICsgaVZhcjI7CiAgaWYgKDAgPCBpVmFyMSkgewogICAgaVZhcjIgPSAqKGludCAqKShwYXJhbV8xICsgMHgyNDQpOwogICAgaWYgKC0xIDwgaVZhcjIpIHsKICAgICAgaWYgKGlWYXIyIDwgaVZhcjEpIHsKICAgICAgICBpVmFyMiA9IGlWYXIxOwogICAgICB9CiAgICAgIGZ1bmNfMHgwYzFjMmNhMCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpLChpbnQpKHNob3J0KWlWYXIyLDApOwogICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQ0KSA9IDB4ZmZmZmZmZmY7CiAgICB9CiAgICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweDI0OCk7CiAgICBpZiAoLTEgPCBpVmFyMikgewogICAgICBpVmFyNCA9IGlWYXIxOwogICAgICBpZiAoaVZhcjIgPD0gaVZhcjEpIHsKICAgICAgICBpVmFyNCA9IGlWYXIxIC0gaVZhcjI7CiAgICAgIH0KICAgICAgc1ZhcjMgPSAoc2hvcnQpaVZhcjQ7CiAgICAgIGlmIChpVmFyMSA8IGlWYXIyKSB7CiAgICAgICAgc1ZhcjMgPSAwOwogICAgICB9CiAgICAgIGZ1bmNfMHgwYzFjMmNhMCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpLChpbnQpc1ZhcjMsMCk7CiAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNDgpID0gMHhmZmZmZmZmZjsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// dnd_mode_rtc_alarm_cb @ 0xc3993b0  (thumb)
+
+void dnd_mode_rtc_alarm_cb(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  short sVar3;
+  int iVar4;
+  undefined4 uVar5;
+  
+  func_0x0c38ee7e();
+  func_0x0c1bc880(*(undefined4 *)(param_1 + 0x14));
+  uVar5 = *(undefined4 *)(param_1 + 0x14);
+  iVar1 = func_0x0c1bbd02(uVar5);
+  iVar2 = func_0x0c1c1d68(uVar5);
+  iVar1 = iVar1 + iVar2;
+  if (0 < iVar1) {
+    iVar2 = *(int *)(param_1 + 0x244);
+    if (-1 < iVar2) {
+      if (iVar2 < iVar1) {
+        iVar2 = iVar1;
+      }
+      func_0x0c1c2ca0(*(undefined4 *)(param_1 + 0x14),(int)(short)iVar2,0);
+      *(undefined4 *)(param_1 + 0x244) = 0xffffffff;
+    }
+    iVar2 = *(int *)(param_1 + 0x248);
+    if (-1 < iVar2) {
+      iVar4 = iVar1;
+      if (iVar2 <= iVar1) {
+        iVar4 = iVar1 - iVar2;
+      }
+      sVar3 = (short)iVar4;
+      if (iVar1 < iVar2) {
+        sVar3 = 0;
+      }
+      func_0x0c1c2ca0(*(undefined4 *)(param_1 + 0x14),(int)sVar3,0);
+      *(undefined4 *)(param_1 + 0x248) = 0xffffffff;
+    }
+  }
+  return;
+}
+
+

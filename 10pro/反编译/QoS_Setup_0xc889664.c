@@ -1,1 +1,19 @@
-Ly8gUW9TX1NldHVwIEAgMHhjODg5NjY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBRb1NfU2V0dXAoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyA4KSA8PCAweDFmOwogIGlmICgtMSA8IGlWYXIxKSB7CiAgICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDE4LHBhcmFtXzMsaVZhcjEscGFyYW1fNCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzY4ODg2NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTApLCoodWludCAqKShwYXJhbV8xICsgOCkgJiAweGZmZmZmZmZlLHBhcmFtXzMsaVZhcjEsCiAgICAgICAgICAgICAgICAgIHBhcmFtXzQpOwogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MTgpOwogIHJldHVybjsKfQoKCg==
+// QoS_Setup @ 0xc889664  (FUN_0c3a2658)
+
+void QoS_Setup(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = (uint)*(byte *)(param_1 + 8) << 0x1f;
+  if (-1 < iVar1) {
+    func_0x0c688864(param_1,0x18,param_3,iVar1,param_4);
+    return;
+  }
+  func_0x0c688864(*(undefined4 *)(param_1 + 0x10),*(uint *)(param_1 + 8) & 0xfffffffe,param_3,iVar1,
+                  param_4);
+  func_0x0c688864(param_1,0x18);
+  return;
+}
+
+

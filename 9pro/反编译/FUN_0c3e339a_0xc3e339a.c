@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjM2UzMzlhICAodGh1bWIpCgp2b2lkIEZVTl8wYzNlMzM5YShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I3OwogIAogICoodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDB4NDgpID0gcGFyYW1fMjsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDQ4KSA9IHVuYWZmX3I1OwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM3NTc5Y2EsMHgyYzZkNTNlZiwweDJjNzU4ZTgyLHBhcmFtXzEpOwogIGlmIChjUmFtMjAwYzlhYjUgPT0gJ1wwJykgewogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAyKSA9IDc7CiAgICBwYXJhbV8yWzVdID0gJlVOS18wYzQzNjQ4MTsKICAgIHBhcmFtXzJbOF0gPSAmVU5LXzBjNDM2NGJkOwogICAgZnVuY18weDBjM2NhN2I0KHBhcmFtXzIpOwogICAgZnVuY18weDBjNDJhMjEwKCk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjM2I1Y2VjKDB4MmM2ZDUzZWYpOwogICAgZnVuY18weDBjMDY2NzQwKDB4MjAwZDZkODgsMHgzMCk7CiAgICB1UmFtMjAwZDZkOGMgPSAqcGFyYW1fMjsKICAgIHVSYW0yMDBkNmQ5MCA9IHBhcmFtXzJbMV07CiAgICB1UmFtMjAwZDZkOTQgPSBwYXJhbV8yWzJdOwogICAgdVJhbTIwMGQ2ZDk4ID0gcGFyYW1fMlszXTsKICAgIHVSYW0yMDBkNmQ5YyA9IHBhcmFtXzJbNF07CiAgICB1UmFtMjAwZDZkYTAgPSBwYXJhbV8yWzVdOwogICAgdVJhbTIwMGQ2ZGE0ID0gcGFyYW1fMls2XTsKICAgIHVSYW0yMDBkNmRhOCA9IHBhcmFtXzJbN107CiAgICB1UmFtMjAwZDZkYWMgPSBwYXJhbV8yWzhdOwogICAgdVJhbTIwMGQ2ZGIwID0gcGFyYW1fMls5XTsKICAgIHVSYW0yMDBkNmRiNCA9IHBhcmFtXzJbMTBdOwogICAgaVJhbTIwMGQ2ZDg4ID0gcGFyYW1fMTsKICAgIHVSYW0yMDBkNmRiOCA9IGZ1bmNfMHgwYzNiNDUzNCgweDFmLCZVTktfMGM0NjMzM2QsMCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3e339a  (thumb)
+
+void FUN_0c3e339a(int param_1,undefined4 *param_2)
+
+{
+  undefined4 unaff_r5;
+  int unaff_r7;
+  
+  *(undefined4 **)(param_1 + 0x48) = param_2;
+  *(undefined4 *)(unaff_r7 + 0x48) = unaff_r5;
+  func_0x0c06b0e8(6,0x2c7579ca,0x2c6d53ef,0x2c758e82,param_1);
+  if (cRam200c9ab5 == '\0') {
+    *(undefined1 *)(param_2 + 2) = 7;
+    param_2[5] = &UNK_0c436481;
+    param_2[8] = &UNK_0c4364bd;
+    func_0x0c3ca7b4(param_2);
+    func_0x0c42a210();
+  }
+  else {
+    func_0x0c3b5cec(0x2c6d53ef);
+    func_0x0c066740(0x200d6d88,0x30);
+    uRam200d6d8c = *param_2;
+    uRam200d6d90 = param_2[1];
+    uRam200d6d94 = param_2[2];
+    uRam200d6d98 = param_2[3];
+    uRam200d6d9c = param_2[4];
+    uRam200d6da0 = param_2[5];
+    uRam200d6da4 = param_2[6];
+    uRam200d6da8 = param_2[7];
+    uRam200d6dac = param_2[8];
+    uRam200d6db0 = param_2[9];
+    uRam200d6db4 = param_2[10];
+    iRam200d6d88 = param_1;
+    uRam200d6db8 = func_0x0c3b4534(0x1f,&UNK_0c46333d,0);
+  }
+  return;
+}
+
+

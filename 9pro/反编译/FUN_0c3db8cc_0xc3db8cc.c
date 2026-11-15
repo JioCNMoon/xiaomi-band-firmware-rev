@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjM2RiOGNjICAodGh1bWIpCgppbnQgRlVOXzBjM2RiOGNjKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzFiZWY5MCgweDJjNzU5MzU0LHBhcmFtXzEpOwogICooY2hhciAqKShpVmFyMSArIDB4NzYpID0gKGNoYXIpcGFyYW1fMjsKICBmdW5jXzB4MGMxYmU5MDgoKTsKICB1VmFyMiA9IEZVTl8wYzNkYjg1OChwYXJhbV8yKTsKICB1VmFyMyA9IEZVTl8wYzNkYjg5NChwYXJhbV8yLHVWYXIyKTsKICBmdW5jXzB4MGMxYmFmNTgoaVZhcjEsKGludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSwoaW50KXVWYXIzKTsKICAqKGJ5dGUgKikoaVZhcjEgKyAxMDApID0gKihieXRlICopKGlWYXIxICsgMTAwKSB8IDg7CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc3db8cc  (thumb)
+
+int FUN_0c3db8cc(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined8 uVar3;
+  
+  iVar1 = func_0x0c1bef90(0x2c759354,param_1);
+  *(char *)(iVar1 + 0x76) = (char)param_2;
+  func_0x0c1be908();
+  uVar2 = FUN_0c3db858(param_2);
+  uVar3 = FUN_0c3db894(param_2,uVar2);
+  func_0x0c1baf58(iVar1,(int)((ulonglong)uVar3 >> 0x20),(int)uVar3);
+  *(byte *)(iVar1 + 100) = *(byte *)(iVar1 + 100) | 8;
+  return iVar1;
+}
+
+

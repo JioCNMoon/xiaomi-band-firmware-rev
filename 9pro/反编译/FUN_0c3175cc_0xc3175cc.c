@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMzE3NWNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxNzVjYyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgYnl0ZSBiVmFyMTsKICAKICBpZiAoKihzaG9ydCAqKShwYXJhbV8yICsgNikgPT0gMCkgewogICAgaWYgKCooc2hvcnQgKikocGFyYW1fMiArIDQpID09IDIpIHsKICAgICAgaWYgKHBhcmFtXzMgIT0gOCkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBmdW5jXzB4MGM0MzQ5ZjAocGFyYW1fMSArIDB4MTkscGFyYW1fMiArIDgsNCwyLHBhcmFtXzQpOwogICAgICBiVmFyMSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgxOCk7CiAgICAgIGlmICgoaW50KSgodWludCliVmFyMSA8PCAweDFlKSA8IDApIHsKICAgICAgICBiVmFyMSA9IGJWYXIxIHwgMHg4NDsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBiVmFyMSA9IGJWYXIxIHwgMHg4MDsKICAgICAgfQogICAgfQogICAgZWxzZSB7CiAgICAgIGlmICgqKHNob3J0ICopKHBhcmFtXzIgKyA0KSAhPSAzKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGlmIChwYXJhbV8zICE9IDB4YykgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBmdW5jXzB4MGM0MzQ5ZjAocGFyYW1fMSArIDB4MWQscGFyYW1fMiArIDgsOCwzLHBhcmFtXzQpOwogICAgICBiVmFyMSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgxOCk7CiAgICAgIGlmICgoaW50KSgodWludCliVmFyMSA8PCAweDFlKSA8IDApIHsKICAgICAgICBiVmFyMSA9IGJWYXIxIHwgMHg0NDsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBiVmFyMSA9IGJWYXIxIHwgMHg0MDsKICAgICAgfQogICAgfQogICAgKihieXRlICopKHBhcmFtXzEgKyAweDE4KSA9IGJWYXIxOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3175cc  (thumb)
+
+void FUN_0c3175cc(int param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  byte bVar1;
+  
+  if (*(short *)(param_2 + 6) == 0) {
+    if (*(short *)(param_2 + 4) == 2) {
+      if (param_3 != 8) {
+        return;
+      }
+      func_0x0c4349f0(param_1 + 0x19,param_2 + 8,4,2,param_4);
+      bVar1 = *(byte *)(param_1 + 0x18);
+      if ((int)((uint)bVar1 << 0x1e) < 0) {
+        bVar1 = bVar1 | 0x84;
+      }
+      else {
+        bVar1 = bVar1 | 0x80;
+      }
+    }
+    else {
+      if (*(short *)(param_2 + 4) != 3) {
+        return;
+      }
+      if (param_3 != 0xc) {
+        return;
+      }
+      func_0x0c4349f0(param_1 + 0x1d,param_2 + 8,8,3,param_4);
+      bVar1 = *(byte *)(param_1 + 0x18);
+      if ((int)((uint)bVar1 << 0x1e) < 0) {
+        bVar1 = bVar1 | 0x44;
+      }
+      else {
+        bVar1 = bVar1 | 0x40;
+      }
+    }
+    *(byte *)(param_1 + 0x18) = bVar1;
+  }
+  return;
+}
+
+

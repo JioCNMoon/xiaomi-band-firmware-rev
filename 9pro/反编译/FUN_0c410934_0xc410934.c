@@ -1,1 +1,30 @@
-Ly8gIEAgMHhjNDEwOTM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQxMDkzNChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVpbnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIHVWYXIxID0gKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyA1KTsKICAgIGlWYXIyID0gcGFyYW1fMjsKICAgIGZ1bmNfMHgwYzE4YjNlMCgyLDB4MmM3NjQ4ZmUsMHgyYzc2NDliMSwweDQ5LDB4MmM3NjQ4ZmUsdVZhcjEscGFyYW1fMixwYXJhbV80KTsKICAgIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDUpID09ICdcMCcpIHsKICAgICAgaWYgKHBhcmFtXzIgPT0gMSkgewogICAgICAgICooY2hhciAqKShwYXJhbV8xICsgNSkgPSAoY2hhcilwYXJhbV8yOwogICAgICB9CiAgICB9CiAgICBlbHNlIGlmICgoKCooY2hhciAqKShwYXJhbV8xICsgNSkgPT0gJ1x4MDInKSAmJgogICAgICAgICAgICAgKCooY2hhciAqKShwYXJhbV8xICsgNSkgPSAoY2hhcilwYXJhbV8yLCBwYXJhbV8yICE9IDIpKSAmJgogICAgICAgICAgICAoKihjaGFyICopKCooaW50ICopKHBhcmFtXzEgKyAweGNiYykgKyAweGFlKSA9PSAnXDAnKSkgewogICAgICBmdW5jXzB4MGMxOGIzZTAoMiwweDJjNzY0OGZlLDB4MmM3NjQ5YzUsMHg0OSwweDJjNzY0OGZlLHVWYXIxLGlWYXIyLHBhcmFtXzQpOwogICAgICBGVU5fMGM0MTA1YjQocGFyYW1fMSxwYXJhbV8xKTsKICAgIH0KICAgIGZ1bmNfMHgwYzE4YjNlMCgyLDB4MmM3NjQ4ZmUsMHgyYzc2NDlkMCwweDQ5LDB4MmM3NjQ4ZmUsKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA1KSxpVmFyMiwKICAgICAgICAgICAgICAgICAgICBwYXJhbV80KTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc410934  (thumb)
+
+void FUN_0c410934(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  
+  if (param_1 != 0) {
+    uVar1 = (uint)*(byte *)(param_1 + 5);
+    iVar2 = param_2;
+    func_0x0c18b3e0(2,0x2c7648fe,0x2c7649b1,0x49,0x2c7648fe,uVar1,param_2,param_4);
+    if (*(char *)(param_1 + 5) == '\0') {
+      if (param_2 == 1) {
+        *(char *)(param_1 + 5) = (char)param_2;
+      }
+    }
+    else if (((*(char *)(param_1 + 5) == '\x02') &&
+             (*(char *)(param_1 + 5) = (char)param_2, param_2 != 2)) &&
+            (*(char *)(*(int *)(param_1 + 0xcbc) + 0xae) == '\0')) {
+      func_0x0c18b3e0(2,0x2c7648fe,0x2c7649c5,0x49,0x2c7648fe,uVar1,iVar2,param_4);
+      FUN_0c4105b4(param_1,param_1);
+    }
+    func_0x0c18b3e0(2,0x2c7648fe,0x2c7649d0,0x49,0x2c7648fe,*(undefined1 *)(param_1 + 5),iVar2,
+                    param_4);
+  }
+  return;
+}
+
+

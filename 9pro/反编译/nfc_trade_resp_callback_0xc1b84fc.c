@@ -1,1 +1,42 @@
-Ly8gbmZjX3RyYWRlX3Jlc3BfY2FsbGJhY2sgQCAweGMxYjg0ZmMgICh0aHVtYikKCnVuZGVmaW5lZDQgbmZjX3RyYWRlX3Jlc3BfY2FsbGJhY2soaW50IHBhcmFtXzEpCgp7CiAgY2hhciBjVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgCiAgY1ZhcjEgPSAqKGNoYXIgKikocGFyYW1fMSArIDB4YTApOwogIGlmIChjVmFyMSA9PSAnXHgwMycpIHsKICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHgxNDQpID09IDApIHsKICAgICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweGExKSA9IDA7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjIgPSAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTQwKSArIDgpOwogICAgICBGVU5fMGMxYjFiYWUocGFyYW1fMSArIDB4MTNjKTsKICAgICAgRlVOXzBjMWI0Yzk4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCksdVZhcjIpOwogICAgfQogICAgdVZhcjMgPSBkcmF3X3RvZGF5X3JlcG9ydF9wb2ludCgpOwogICAgKih1bmRlZmluZWQ4ICopKHBhcmFtXzEgKyAweDE2OCkgPSB1VmFyMzsKICB9CiAgZWxzZSBpZiAoY1ZhcjEgPT0gJ1wwJykgewogICAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDE0NCkgPT0gMCkgewogICAgICBGVU5fMGMxYjEzNWMoKTsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgMHgxNDApICsgOCk7CiAgICAgIEZVTl8wYzFiMWJhZShwYXJhbV8xICsgMHgxM2MpOwogICAgICBGVU5fMGMxYjRjOTgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSx1VmFyMik7CiAgICB9CiAgfQogIGVsc2UgaWYgKGNWYXIxID09ICdceDA1JykgewogICAgZnVuY18weDBjNDM0OWMwKHBhcmFtXzEgKyAweDIwLDAsMHg4MCk7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4YTEpID0gMDsKICAgIHVWYXIyID0gdGx2X2NhbGN1bGF0ZShwYXJhbV8xKTsKICAgIHJldHVybiB1VmFyMjsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// nfc_trade_resp_callback @ 0xc1b84fc  (thumb)
+
+undefined4 nfc_trade_resp_callback(int param_1)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  undefined8 uVar3;
+  
+  cVar1 = *(char *)(param_1 + 0xa0);
+  if (cVar1 == '\x03') {
+    if (*(int *)(param_1 + 0x144) == 0) {
+      *(undefined1 *)(param_1 + 0xa1) = 0;
+    }
+    else {
+      uVar2 = *(undefined4 *)(*(int *)(param_1 + 0x140) + 8);
+      FUN_0c1b1bae(param_1 + 0x13c);
+      FUN_0c1b4c98(*(undefined4 *)(param_1 + 4),uVar2);
+    }
+    uVar3 = draw_today_report_point();
+    *(undefined8 *)(param_1 + 0x168) = uVar3;
+  }
+  else if (cVar1 == '\0') {
+    if (*(int *)(param_1 + 0x144) == 0) {
+      FUN_0c1b135c();
+    }
+    else {
+      uVar2 = *(undefined4 *)(*(int *)(param_1 + 0x140) + 8);
+      FUN_0c1b1bae(param_1 + 0x13c);
+      FUN_0c1b4c98(*(undefined4 *)(param_1 + 4),uVar2);
+    }
+  }
+  else if (cVar1 == '\x05') {
+    func_0x0c4349c0(param_1 + 0x20,0,0x80);
+    *(undefined1 *)(param_1 + 0xa1) = 0;
+    uVar2 = tlv_calculate(param_1);
+    return uVar2;
+  }
+  return 0;
+}
+
+

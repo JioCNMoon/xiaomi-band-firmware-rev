@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMjc5MDg0ICAodGh1bWIpCgpieXRlICogRlVOXzBjMjc5MDg0KHZvaWQpCgp7CiAgYnl0ZSAqcGJWYXIxOwogIAogIHBiVmFyMSA9IHBiUmFtMjAwY2Q1NzA7CiAgaWYgKHBiUmFtMjAwY2Q1NzAgIT0gKGJ5dGUgKikweDApIHsKICAgIHBiVmFyMSA9IChieXRlICopKHVpbnQpKnBiUmFtMjAwY2Q1NzA7CiAgfQogIHJldHVybiBwYlZhcjE7Cn0KCgo=
+//  @ 0xc279084  (thumb)
+
+byte * FUN_0c279084(void)
+
+{
+  byte *pbVar1;
+  
+  pbVar1 = pbRam200cd570;
+  if (pbRam200cd570 != (byte *)0x0) {
+    pbVar1 = (byte *)(uint)*pbRam200cd570;
+  }
+  return pbVar1;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gY2FuX3JlcG9ydF9wb3dlcl9jb25zdW1lIEAgMHhjMzdjNTM0ICAodGh1bWIpCgp2b2lkIGNhbl9yZXBvcnRfcG93ZXJfY29uc3VtZSh2b2lkKQoKewogIGludCBpbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgKCoqKGNvZGUgKiopKGluX3IzICsgMHgyMCkpKCk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyNTQpID0gMDsKICByZXR1cm47Cn0KCgo=
+// can_report_power_consume @ 0xc37c534  (thumb)
+
+void can_report_power_consume(void)
+
+{
+  int in_r3;
+  int unaff_r4;
+  
+  (**(code **)(in_r3 + 0x20))();
+  *(undefined4 *)(unaff_r4 + 0x254) = 0;
+  return;
+}
+
+

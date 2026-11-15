@@ -1,1 +1,53 @@
-Ly8gIEAgMHhjM2RiN2RlICAodGh1bWIpCgp1aW50IEZVTl8wYzNkYjdkZSh1aW50IHBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICBib29sIGJWYXIyOwogIAogIGlmIChwYXJhbV8xID09IDB4NDApIHsKICAgIHJldHVybiAyOwogIH0KICBpZiAocGFyYW1fMSA8IDB4NDEpIHsKICAgIGlmIChwYXJhbV8xID09IDEpIHsKICAgICAgcmV0dXJuIDQ7CiAgICB9CiAgICB1VmFyMSA9IHBhcmFtXzEgLSAyICYgMHhmZmZmOwogICAgaWYgKDB4MWUgPCB1VmFyMSkgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlmICgoMSA8PCAocGFyYW1fMSAtIDIgJiAweGZmKSAmIDB4NDA0NVUpID09IDApIHsKICAgICAgYlZhcjIgPSB1VmFyMSA9PSAweDFlOwpMQUJfMGMzZGI4MDI6CiAgICAgIHJldHVybiAodWludCliVmFyMiA8PCAxOwogICAgfQogIH0KICBlbHNlIGlmIChwYXJhbV8xICE9IDB4NDAwKSB7CiAgICBpZiAocGFyYW1fMSA8IDB4NDAxKSB7CiAgICAgIGlmIChwYXJhbV8xICE9IDB4MTAwKSB7CiAgICAgICAgaWYgKHBhcmFtXzEgPT0gMHgyMDApIHsKICAgICAgICAgIHJldHVybiAxOwogICAgICAgIH0KICAgICAgICBiVmFyMiA9IHBhcmFtXzEgPT0gMHg4MDsKTEFCXzBjM2RiODIyOgogICAgICAgIHJldHVybiAodWludCliVmFyMjsKICAgICAgfQogICAgfQogICAgZWxzZSBpZiAocGFyYW1fMSAhPSAweDIwMDApIHsKICAgICAgaWYgKHBhcmFtXzEgPCAweDIwMDEpIHsKICAgICAgICBpZiAocGFyYW1fMSA9PSAweDgwMCkgewogICAgICAgICAgcmV0dXJuIDM7CiAgICAgICAgfQogICAgICAgIGJWYXIyID0gcGFyYW1fMSA9PSAweDEwMDA7CiAgICAgICAgZ290byBMQUJfMGMzZGI4MDI7CiAgICAgIH0KICAgICAgYlZhcjIgPSBwYXJhbV8xID09IDB4NDAwMDsKICAgICAgZ290byBMQUJfMGMzZGI4MjI7CiAgICB9CiAgICByZXR1cm4gMjsKICB9CiAgcmV0dXJuIDM7Cn0KCgo=
+//  @ 0xc3db7de  (thumb)
+
+uint FUN_0c3db7de(uint param_1)
+
+{
+  uint uVar1;
+  bool bVar2;
+  
+  if (param_1 == 0x40) {
+    return 2;
+  }
+  if (param_1 < 0x41) {
+    if (param_1 == 1) {
+      return 4;
+    }
+    uVar1 = param_1 - 2 & 0xffff;
+    if (0x1e < uVar1) {
+      return 0;
+    }
+    if ((1 << (param_1 - 2 & 0xff) & 0x4045U) == 0) {
+      bVar2 = uVar1 == 0x1e;
+LAB_0c3db802:
+      return (uint)bVar2 << 1;
+    }
+  }
+  else if (param_1 != 0x400) {
+    if (param_1 < 0x401) {
+      if (param_1 != 0x100) {
+        if (param_1 == 0x200) {
+          return 1;
+        }
+        bVar2 = param_1 == 0x80;
+LAB_0c3db822:
+        return (uint)bVar2;
+      }
+    }
+    else if (param_1 != 0x2000) {
+      if (param_1 < 0x2001) {
+        if (param_1 == 0x800) {
+          return 3;
+        }
+        bVar2 = param_1 == 0x1000;
+        goto LAB_0c3db802;
+      }
+      bVar2 = param_1 == 0x4000;
+      goto LAB_0c3db822;
+    }
+    return 2;
+  }
+  return 3;
+}
+
+

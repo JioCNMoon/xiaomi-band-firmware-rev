@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMzlmNDVhICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5ZjQ1YSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IGlWYXIxOwogIGludCAqdW5hZmZfcjY7CiAgCiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHhkOCkgPSBwYXJhbV8xOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4ZGMpID0gcGFyYW1fMjsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweGUwKSA9IHBhcmFtXzM7CiAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKSh1bmFmZl9yNCArIDB4ZDgpIDw8IDB4MWYpIDwgMCkgewogICAgaVZhcjEgPSAqKGludCAqKSh1bmFmZl9yNCArIDB4ZTApOwogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gdW5hZmZfcjQgKyAweGQ5OwogIH0KICAqdW5hZmZfcjYgPSBpVmFyMTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc39f45a  (thumb)
+
+void FUN_0c39f45a(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int unaff_r4;
+  int iVar1;
+  int *unaff_r6;
+  
+  *(undefined4 *)(unaff_r4 + 0xd8) = param_1;
+  *(undefined4 *)(unaff_r4 + 0xdc) = param_2;
+  *(undefined4 *)(unaff_r4 + 0xe0) = param_3;
+  if ((int)((uint)*(byte *)(unaff_r4 + 0xd8) << 0x1f) < 0) {
+    iVar1 = *(int *)(unaff_r4 + 0xe0);
+  }
+  else {
+    iVar1 = unaff_r4 + 0xd9;
+  }
+  *unaff_r6 = iVar1;
+  return;
+}
+
+

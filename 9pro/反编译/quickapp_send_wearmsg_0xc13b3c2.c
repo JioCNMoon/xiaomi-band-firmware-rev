@@ -1,1 +1,9 @@
-Ly8gcXVpY2thcHBfc2VuZF93ZWFybXNnIEAgMHhjMTNiM2MyICAodGh1bWIpCgp1bmRlZmluZWQ0IHF1aWNrYXBwX3NlbmRfd2Vhcm1zZyh2b2lkKQoKewogIHJldHVybiA0Owp9CgoK
+// quickapp_send_wearmsg @ 0xc13b3c2  (thumb)
+
+undefined4 quickapp_send_wearmsg(void)
+
+{
+  return 4;
+}
+
+

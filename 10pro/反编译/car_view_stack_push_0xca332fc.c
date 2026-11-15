@@ -1,1 +1,18 @@
-Ly8gY2FyX3ZpZXdfc3RhY2tfcHVzaCBAIDB4Y2EzMzJmYyAgKEZVTl8wYzNhMjY1OCkKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBjYXJfdmlld19zdGFja19wdXNoKHVuZGVmaW5lZDQgcGFyYW1fMSx1c2hvcnQgKnBhcmFtXzIsaW50IHBhcmFtXzMsdXNob3J0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkMiB1bmFmZl9yNzsKICAKICAqcGFyYW1fMiA9ICh1c2hvcnQpKGJ5dGUpcGFyYW1fMlsweGZdOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8zICsgNCkgPSB1bmFmZl9yNzsKICBwYXJhbV8yWzB4MTBdID0gcGFyYW1fNDsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMyArIDQpID0gdW5hZmZfcjc7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBGVU5fMGMxMjRmZDggZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// car_view_stack_push @ 0xca332fc  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void car_view_stack_push(undefined4 param_1,ushort *param_2,int param_3,ushort param_4)
+
+{
+  undefined2 unaff_r7;
+  
+  *param_2 = (ushort)(byte)param_2[0xf];
+  *(undefined2 *)(param_3 + 4) = unaff_r7;
+  param_2[0x10] = param_4;
+  *(undefined2 *)(param_3 + 4) = unaff_r7;
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

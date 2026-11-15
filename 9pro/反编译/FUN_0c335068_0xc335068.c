@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMzM1MDY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzNTA2OChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIGNoYXIgKnVuYWZmX3I1OwogIHVuZGVmaW5lZDQgdW5hZmZfcjY7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjg7CiAgCiAgKih1aW50ICopKHBhcmFtXzEgKyAweDIwKSA9IHBhcmFtXzQgfCAxOwogIHBpVmFyMiA9IChpbnQgKikqdW5hZmZfcjg7CiAgKih1bmRlZmluZWQ0ICopKCpwaVZhcjIgKyAweDI0KSA9IHVuYWZmX3I2OwogIGZ1bmNfMHgwYzMwZWJmOCgqKHVuZGVmaW5lZDQgKikoKnBpVmFyMiArIDB4MTApKTsKICAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikqdW5hZmZfcjggKyAweDEwKSA9IHVuYWZmX3I2OwogIGlmICgoKCoodWludCAqKSh1bmFmZl9yNCArIDB4MjApICYgMHg4MCkgPT0gMCkgJiYgKCooY2hhciAqKSh1bmFmZl9yNCArIDB4MjYpID09IC0weDExKSkgewogICAgKih1bmRlZmluZWQxICopKHVuYWZmX3I0ICsgMHgyNikgPSAwOwogICAgaWYgKCp1bmFmZl9yNSA9PSAnXDAnKSB7CiAgICAgIGlWYXIxID0gRlVOXzBjMzMwZjM0KCk7CiAgICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgICAgaWYgKCooaW50ICopKHVuYWZmX3I0ICsgNCkgPT0gMCkgewogICAgICAgICAgRlVOXzBjMzMyMjcwKCk7CiAgICAgICAgfQogICAgICAgIGVsc2UgewogICAgICAgICAgRlVOXzBjMzM0ZmI0KCk7CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICBlbHNlIHsKICAgICAgRlVOXzBjMzMyNzQ4KCk7CiAgICB9CiAgfQogIGZ1bmNfMHgwYzA3MDc5MCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc335068  (thumb)
+
+void FUN_0c335068(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  int iVar1;
+  int *piVar2;
+  int unaff_r4;
+  char *unaff_r5;
+  undefined4 unaff_r6;
+  undefined4 *unaff_r8;
+  
+  *(uint *)(param_1 + 0x20) = param_4 | 1;
+  piVar2 = (int *)*unaff_r8;
+  *(undefined4 *)(*piVar2 + 0x24) = unaff_r6;
+  func_0x0c30ebf8(*(undefined4 *)(*piVar2 + 0x10));
+  *(undefined4 *)(*(int *)*unaff_r8 + 0x10) = unaff_r6;
+  if (((*(uint *)(unaff_r4 + 0x20) & 0x80) == 0) && (*(char *)(unaff_r4 + 0x26) == -0x11)) {
+    *(undefined1 *)(unaff_r4 + 0x26) = 0;
+    if (*unaff_r5 == '\0') {
+      iVar1 = FUN_0c330f34();
+      if (iVar1 != 0) {
+        if (*(int *)(unaff_r4 + 4) == 0) {
+          FUN_0c332270();
+        }
+        else {
+          FUN_0c334fb4();
+        }
+      }
+    }
+    else {
+      FUN_0c332748();
+    }
+  }
+  func_0x0c070790();
+  return;
+}
+
+

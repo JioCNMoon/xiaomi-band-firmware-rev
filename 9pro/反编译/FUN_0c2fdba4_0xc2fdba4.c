@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMmZkYmE0ICAodGh1bWIpCgppbnQgRlVOXzBjMmZkYmE0KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIAogIGlWYXIxID0gc2hvdWxkUnVuQmFja2dyb3VuZCgpOwogIGlmIChpVmFyMSA8IDApIHsKICAgIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMwNjQxMjAoKTsKICAgICpwaVZhcjIgPSAtaVZhcjE7CiAgICBpVmFyMSA9IC0xOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc2fdba4  (thumb)
+
+int FUN_0c2fdba4(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = shouldRunBackground();
+  if (iVar1 < 0) {
+    piVar2 = (int *)func_0x0c064120();
+    *piVar2 = -iVar1;
+    iVar1 = -1;
+  }
+  return iVar1;
+}
+
+

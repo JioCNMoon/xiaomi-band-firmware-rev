@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjM2U0MGU0ICAodGh1bWIpCgp1bmRlZmluZWQ0ICogRlVOXzBjM2U0MGU0KGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgCiAgcHVWYXIxID0gcHVSYW0yMDBkNmRmODsKICBpZiAoKCgocHVSYW0yMDBkNmRmOCAhPSAodW5kZWZpbmVkNCAqKTB4MCkgJiYKICAgICAgIChwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzNjOGY4YygpLCBwdVZhcjEgIT0gKHVuZGVmaW5lZDQgKikweDApKSAmJgogICAgICAocHVWYXIyID0gKHVuZGVmaW5lZDQgKilGVU5fMGMzZGI1Y2UocHVWYXIxWzRdLDB4MjAwYTJmZjQpLCBwdVZhcjEgPSBwdVZhcjIsCiAgICAgIHB1VmFyMiAhPSAodW5kZWZpbmVkNCAqKTB4MCkpICYmCiAgICAgKCgoY29kZSAqKXB1VmFyMlsweGVdID09IChjb2RlICopMHgwIHx8CiAgICAgIChwdVZhcjEgPSAodW5kZWZpbmVkNCAqKSgqKGNvZGUgKilwdVZhcjJbMHhlXSkocHVWYXIyLHBhcmFtXzEpLCBwdVZhcjEgPT0gKHVuZGVmaW5lZDQgKikweDApKSkKICAgICApIHsKICAgIGlmICgqKihpbnQgKiopKHBhcmFtXzEgKyAweGMpID09IDB4MTAwMDAwMykgewogICAgICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKChpbnQpcHVWYXIyICsgMHgyNSkgPDwgMHgxYikgPCAwKSB7CiAgICAgICAgX19jaV9fKCk7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgRlVOXzBjM2UzODA0KCpwdVZhcjIsMyk7CiAgICAgIH0KICAgICAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKikweDE7CiAgICB9CiAgICBlbHNlIHsKICAgICAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKikodWludCkoKiooaW50ICoqKShwYXJhbV8xICsgMHhjKSA9PSAweDIwMDAwMDMpOwogICAgfQogIH0KICByZXR1cm4gcHVWYXIxOwp9CgoK
+//  @ 0xc3e40e4  (thumb)
+
+undefined4 * FUN_0c3e40e4(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  
+  puVar1 = puRam200d6df8;
+  if ((((puRam200d6df8 != (undefined4 *)0x0) &&
+       (puVar1 = (undefined4 *)func_0x0c3c8f8c(), puVar1 != (undefined4 *)0x0)) &&
+      (puVar2 = (undefined4 *)FUN_0c3db5ce(puVar1[4],0x200a2ff4), puVar1 = puVar2,
+      puVar2 != (undefined4 *)0x0)) &&
+     (((code *)puVar2[0xe] == (code *)0x0 ||
+      (puVar1 = (undefined4 *)(*(code *)puVar2[0xe])(puVar2,param_1), puVar1 == (undefined4 *)0x0)))
+     ) {
+    if (**(int **)(param_1 + 0xc) == 0x1000003) {
+      if ((int)((uint)*(byte *)((int)puVar2 + 0x25) << 0x1b) < 0) {
+        __ci__();
+      }
+      else {
+        FUN_0c3e3804(*puVar2,3);
+      }
+      puVar1 = (undefined4 *)0x1;
+    }
+    else {
+      puVar1 = (undefined4 *)(uint)(**(int **)(param_1 + 0xc) == 0x2000003);
+    }
+  }
+  return puVar1;
+}
+
+

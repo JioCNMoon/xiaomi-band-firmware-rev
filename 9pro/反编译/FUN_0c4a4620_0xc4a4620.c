@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGE0NjIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzRhNDYyMChpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBpUmFtMjAwZTljNzQgPSBwYXJhbV8xOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4a4620  (thumb)
+
+void FUN_0c4a4620(int param_1)
+
+{
+  if (param_1 != 0) {
+    iRam200e9c74 = param_1;
+  }
+  return;
+}
+
+

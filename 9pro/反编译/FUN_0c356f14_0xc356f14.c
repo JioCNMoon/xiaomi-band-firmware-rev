@@ -1,1 +1,53 @@
-Ly8gIEAgMHhjMzU2ZjE0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBIZXJpdGFnZSBBRlRFUiBkZWFkIHJlbW92YWwuIEV4YW1wbGUgbG9jYXRpb246IHMxIDogMHgwYzM1NmY4NiAqLwovKiBXQVJOSU5HOiBSZXN0YXJ0ZWQgdG8gZGVsYXkgZGVhZGNvZGUgZWxpbWluYXRpb24gZm9yIHNwYWNlOiByZWdpc3RlciAqLwoKdW5kZWZpbmVkNCBGVU5fMGMzNTZmMTQoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCB1VmFyNDsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNjsKICBpbnQgaVZhcjU7CiAgYm9vbCBpbl9aUjsKICBib29sIGluX0NZOwogIHVuZGVmaW5lZDggaW5fZDA7CiAgdW5kZWZpbmVkOCB1VmFyNjsKICAKICBpZiAoaW5fQ1kgJiYgIWluX1pSKSB7CiAgICBpVmFyMiA9IEZVTl8wYzM1MjQwOCgqdW5hZmZfcjYpOwogICAgaWYgKGlWYXIyICE9IDApIHsKICAgICAgKnVuYWZmX3I2ID0gMHgzZjRjY2NjZDsKICAgIH0KICAgIGlWYXI1ID0gKnBhcmFtXzI7CiAgICBpVmFyMiA9IEZVTl8wYzM1MjQwOCgqKHVuZGVmaW5lZDQgKikoaVZhcjUgKyA0KSk7CiAgICBpZiAoaVZhcjIgIT0gMCkgewogICAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjUgKyA0KSA9IDB4M2U5OTk5OWE7CiAgICB9CiAgICB1VmFyMyA9IHBhcmFtXzJbMV0gLSAqcGFyYW1fMjsKICAgIHVWYXI0ID0gdVZhcjM7CiAgICBpZiAoOCA8IHVWYXIzKSB7CiAgICAgIHVWYXI0ID0gKih1aW50ICopKCpwYXJhbV8yICsgOCk7CiAgICB9CiAgICBpZiAoOCA8IHVWYXIzKSB7CiAgICAgICoodWludCAqKShwYXJhbV8xICsgMHgxNCkgPSB1VmFyNDsKICAgIH0KICAgIHVWYXI2ID0gZnVuY18weDBjNDg2MDI4KCoodW5kZWZpbmVkNCAqKSgqcGFyYW1fMiArIDQpKTsKICAgIHVWYXIxID0gZnVuY18weDBjNDg2MzJjKDB4NDAwMDAwMDAsMHg0MDE5MjFmYiwoaW50KXVWYXI2LChpbnQpKCh1bG9uZ2xvbmcpdVZhcjYgPj4gMHgyMCkpOwogICAgdVZhcjYgPSBmdW5jXzB4MGM0OGYyZjgodVZhcjEsKGludCkoKHVsb25nbG9uZylpbl9kMCA+PiAweDIwKSwwKTsKICAgIHVWYXIxID0gZnVuY18weDBjNDg2NmM4KChpbnQpdVZhcjYsKGludCkoKHVsb25nbG9uZyl1VmFyNiA+PiAweDIwKSk7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTgpID0gdVZhcjE7CiAgICB1VmFyMSA9IDE7CiAgICAqKGZsb2F0ICopKHBhcmFtXzEgKyAweDFjKSA9ICgqKGZsb2F0ICopKnBhcmFtXzIgKiAxMi41NjYzNykgLyAoKGZsb2F0ICopKnBhcmFtXzIpWzFdOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCg0LDB4MmM3MGFhZjEsMHgyYzY3YjI3ZCwweDJjNmUwYTU4KTsKICAgIHVWYXIxID0gMDsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc356f14  (thumb)
+
+/* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c356f86 */
+/* WARNING: Restarted to delay deadcode elimination for space: register */
+
+undefined4 FUN_0c356f14(int param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  undefined4 *unaff_r6;
+  int iVar5;
+  bool in_ZR;
+  bool in_CY;
+  undefined8 in_d0;
+  undefined8 uVar6;
+  
+  if (in_CY && !in_ZR) {
+    iVar2 = FUN_0c352408(*unaff_r6);
+    if (iVar2 != 0) {
+      *unaff_r6 = 0x3f4ccccd;
+    }
+    iVar5 = *param_2;
+    iVar2 = FUN_0c352408(*(undefined4 *)(iVar5 + 4));
+    if (iVar2 != 0) {
+      *(undefined4 *)(iVar5 + 4) = 0x3e99999a;
+    }
+    uVar3 = param_2[1] - *param_2;
+    uVar4 = uVar3;
+    if (8 < uVar3) {
+      uVar4 = *(uint *)(*param_2 + 8);
+    }
+    if (8 < uVar3) {
+      *(uint *)(param_1 + 0x14) = uVar4;
+    }
+    uVar6 = func_0x0c486028(*(undefined4 *)(*param_2 + 4));
+    uVar1 = func_0x0c48632c(0x40000000,0x401921fb,(int)uVar6,(int)((ulonglong)uVar6 >> 0x20));
+    uVar6 = func_0x0c48f2f8(uVar1,(int)((ulonglong)in_d0 >> 0x20),0);
+    uVar1 = func_0x0c4866c8((int)uVar6,(int)((ulonglong)uVar6 >> 0x20));
+    *(undefined4 *)(param_1 + 0x18) = uVar1;
+    uVar1 = 1;
+    *(float *)(param_1 + 0x1c) = (*(float *)*param_2 * 12.56637) / ((float *)*param_2)[1];
+  }
+  else {
+    func_0x0c06b0e8(4,0x2c70aaf1,0x2c67b27d,0x2c6e0a58);
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

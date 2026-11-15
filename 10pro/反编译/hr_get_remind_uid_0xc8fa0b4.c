@@ -1,1 +1,10 @@
-Ly8gaHJfZ2V0X3JlbWluZF91aWQgQCAweGM4ZmEwYjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGhyX2dldF9yZW1pbmRfdWlkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDE4KTsKICByZXR1cm47Cn0KCgo=
+// hr_get_remind_uid @ 0xc8fa0b4  (FUN_0c3a2658)
+
+void hr_get_remind_uid(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0x18);
+  return;
+}
+
+

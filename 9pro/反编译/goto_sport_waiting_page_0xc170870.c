@@ -1,1 +1,39 @@
-Ly8gZ290b19zcG9ydF93YWl0aW5nX3BhZ2UgQCAweGMxNzA4NzAgICh0aHVtYikKCnVuZGVmaW5lZDgKZ290b19zcG9ydF93YWl0aW5nX3BhZ2UoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICB1bmRlZmluZWQ4IHVWYXI2OwogIAogIHVWYXIzID0gKih1aW50ICopKHBhcmFtXzEgKyAweGRjKTsKICB1VmFyNCA9IHVWYXIzIF4gdVZhcjMgPj4gMHhjOwogIHVWYXIzID0gKih1aW50ICopKHBhcmFtXzEgKyAweGQ4KSBeICgqKHVpbnQgKikocGFyYW1fMSArIDB4ZDgpID4+IDB4YyB8IHVWYXIzIDw8IDB4MTQpOwogIHVWYXI1ID0gdVZhcjMgXiB1VmFyMyA8PCAweDE5OwogIHVWYXI0ID0gdVZhcjQgXiAodVZhcjQgPDwgMHgxOSB8IHVWYXIzID4+IDcpOwogIHVWYXI1ID0gdVZhcjUgXiAodVZhcjUgPj4gMHgxYiB8IHVWYXI0IDw8IDUpOwogIHVWYXI0ID0gdVZhcjQgXiB1VmFyNCA+PiAweDFiOwogICoodWludCAqKShwYXJhbV8xICsgMHhkOCkgPSB1VmFyNTsKICAqKHVpbnQgKikocGFyYW1fMSArIDB4ZGMpID0gdVZhcjQ7CiAgdVZhcjMgPSB1VmFyNCAqIDB4NGY2Y2RkMWQgKyB1VmFyNSAqIDB4MjU0NWY0OTEgKyAoaW50KSgodWxvbmdsb25nKXVWYXI1ICogMHg0ZjZjZGQxZCA+PiAweDIwKTsKICB1VmFyNiA9IGZ1bmNfMHgwYzQ4NWQ2OCgodWludCkoKHVsb25nbG9uZyl1VmFyNSAqIDB4NGY2Y2RkMWQpID4+IDB4YyB8IHVWYXIzICogMHgxMDAwMDAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgdVZhcjMgPj4gMHhjIHwgMHgzZmYwMDAwMCwwLDB4M2ZmMDAwMDAscGFyYW1fNCk7CiAgdVZhcjMgPSAodWludCkoKHVsb25nbG9uZyl1VmFyNiA+PiAweDIwKTsKICBpVmFyMSA9IChpbnQpdVZhcjY7CiAgdVZhcjQgPSB1VmFyMyAmIDB4N2ZmZmZmZmY7CiAgaWYgKHVWYXI0IDwgMHg3ZmYwMDAwMCB8fCAweDdmZjAwMDAwIC0gdVZhcjQgPCAodWludCkoaVZhcjEgPT0gMCkpIHsKICAgIGlWYXIyID0gdVZhcjMgKyAweDgwMDdmZmY0OwogIH0KICBlbHNlIHsKICAgIGlWYXIyID0gLTB4YzsKICAgIGlWYXIxID0gMDsKICB9CiAgcmV0dXJuIENPTkNBVDQ0KGlWYXIyLGlWYXIxKTsKfQoKCg==
+// goto_sport_waiting_page @ 0xc170870  (thumb)
+
+undefined8
+goto_sport_waiting_page(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  undefined8 uVar6;
+  
+  uVar3 = *(uint *)(param_1 + 0xdc);
+  uVar4 = uVar3 ^ uVar3 >> 0xc;
+  uVar3 = *(uint *)(param_1 + 0xd8) ^ (*(uint *)(param_1 + 0xd8) >> 0xc | uVar3 << 0x14);
+  uVar5 = uVar3 ^ uVar3 << 0x19;
+  uVar4 = uVar4 ^ (uVar4 << 0x19 | uVar3 >> 7);
+  uVar5 = uVar5 ^ (uVar5 >> 0x1b | uVar4 << 5);
+  uVar4 = uVar4 ^ uVar4 >> 0x1b;
+  *(uint *)(param_1 + 0xd8) = uVar5;
+  *(uint *)(param_1 + 0xdc) = uVar4;
+  uVar3 = uVar4 * 0x4f6cdd1d + uVar5 * 0x2545f491 + (int)((ulonglong)uVar5 * 0x4f6cdd1d >> 0x20);
+  uVar6 = func_0x0c485d68((uint)((ulonglong)uVar5 * 0x4f6cdd1d) >> 0xc | uVar3 * 0x100000,
+                          uVar3 >> 0xc | 0x3ff00000,0,0x3ff00000,param_4);
+  uVar3 = (uint)((ulonglong)uVar6 >> 0x20);
+  iVar1 = (int)uVar6;
+  uVar4 = uVar3 & 0x7fffffff;
+  if (uVar4 < 0x7ff00000 || 0x7ff00000 - uVar4 < (uint)(iVar1 == 0)) {
+    iVar2 = uVar3 + 0x8007fff4;
+  }
+  else {
+    iVar2 = -0xc;
+    iVar1 = 0;
+  }
+  return CONCAT44(iVar2,iVar1);
+}
+
+

@@ -1,1 +1,55 @@
-Ly8gaGVhcnRyYXRlX2hlYXJ0X2hlYWx0aF9lbmFibGUgQCAweGMwZWJiNDAgICh0aHVtYikKCnZvaWQgaGVhcnRyYXRlX2hlYXJ0X2hlYWx0aF9lbmFibGUKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdWludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNjsKICB1bmRlZmluZWQ0IGF1U3RhY2tfMjAgWzNdOwogIAogICooc2hvcnQgKikodW5hZmZfcjUgKyBwYXJhbV8yKSA9IChzaG9ydCl1bmFmZl9yNTsKICB1VmFyMSA9IHBhcmFtXzE7CiAgaWYgKHVuYWZmX3I1ID09IDApIHsKICAgIHJlZ2lzdGVyMHgwMDAwMDA1NCA9IChCQURTUEFDRUJBU0UgKilhdVN0YWNrXzIwOwogICAgYXVTdGFja18yMFswXSA9IGZ1bmNfMHgwYzM0NTFlMCgpOwogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY0MmMzMywweDJjNzQzOWM1LDB4MmM2NDYzMjEpOwogICAgdW5hZmZfcjUgPSBmdW5jXzB4MGMwZWY5MWMocGFyYW1fMSk7CiAgICB1bmFmZl9yNCA9IGZ1bmNfMHgwYzBlZjhmNChwYXJhbV8xKTsKICAgIGlmICh1bmFmZl9yNCAhPSAwKSB7CiAgICAgIHVuYWZmX3I0ID0gKHVpbnQpKihieXRlICopKCooaW50ICopKHVuYWZmX3I0ICsgMHgyYykgKyAweDNlKTsKICAgIH0KICAgIGlmICh1bmFmZl9yNSA9PSAwKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIHBhcmFtXzQgPSAweDJjNjQ2MzIxOwogICAgcGFyYW1fMyA9IDB4MmM3NDM5YzU7CiAgICB1VmFyMSA9IDY7CiAgICBwYXJhbV8yID0gMHgyYzY0MmM1MTsKICAgIHVuYWZmX3I2ID0gcGFyYW1fMTsKICB9CiAgKih1aW50ICopcmVnaXN0ZXIweDAwMDAwMDU0ID0gdW5hZmZfcjQ7CiAgZnVuY18weDBjMDZiMGU4KHVWYXIxLHBhcmFtXzIscGFyYW1fMyxwYXJhbV80KTsKICBmdW5jXzB4MGMwZWY4ZDgoKTsKICBmdW5jXzB4MGMwZWY5NjQodW5hZmZfcjYsMCk7CiAgZnVuY18weDBjMGVmYzJjKHVuYWZmX3I2LDQsdW5hZmZfcjQsMCk7CiAgaWYgKCooY2hhciAqKSh1bmFmZl9yNSArIDB4M2EpID09ICdcMCcpIHsKICAgIEZVTl8wYzBlYjk1MCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjUgKyAweDEwKSwqKHVuZGVmaW5lZDQgKikodW5hZmZfcjUgKyAweDE0KSwKICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjUgKyAweDQwKSk7CiAgfQogIGVsc2UgewogICAgaWYgKHVuYWZmX3I0ID09IDkpIHsKICAgICAgdVZhcjEgPSAxOwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXIxID0gMzsKICAgIH0KICAgIGZ1bmNfMHgwYzQ1NTM3OCgqKHVuZGVmaW5lZDEgKikodW5hZmZfcjUgKyAweDQwKSx1VmFyMSx1bmFmZl9yNCk7CiAgfQogIEZVTl8wYzBlOGY1Yyh1bmFmZl9yNSk7CiAgcmV0dXJuOwp9CgoK
+// heartrate_heart_health_enable @ 0xc0ebb40  (thumb)
+
+void heartrate_heart_health_enable
+               (undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  uint unaff_r4;
+  int unaff_r5;
+  undefined4 unaff_r6;
+  undefined4 auStack_20 [3];
+  
+  *(short *)(unaff_r5 + param_2) = (short)unaff_r5;
+  uVar1 = param_1;
+  if (unaff_r5 == 0) {
+    register0x00000054 = (BADSPACEBASE *)auStack_20;
+    auStack_20[0] = func_0x0c3451e0();
+    func_0x0c06b0e8(6,0x2c642c33,0x2c7439c5,0x2c646321);
+    unaff_r5 = func_0x0c0ef91c(param_1);
+    unaff_r4 = func_0x0c0ef8f4(param_1);
+    if (unaff_r4 != 0) {
+      unaff_r4 = (uint)*(byte *)(*(int *)(unaff_r4 + 0x2c) + 0x3e);
+    }
+    if (unaff_r5 == 0) {
+      return;
+    }
+    param_4 = 0x2c646321;
+    param_3 = 0x2c7439c5;
+    uVar1 = 6;
+    param_2 = 0x2c642c51;
+    unaff_r6 = param_1;
+  }
+  *(uint *)register0x00000054 = unaff_r4;
+  func_0x0c06b0e8(uVar1,param_2,param_3,param_4);
+  func_0x0c0ef8d8();
+  func_0x0c0ef964(unaff_r6,0);
+  func_0x0c0efc2c(unaff_r6,4,unaff_r4,0);
+  if (*(char *)(unaff_r5 + 0x3a) == '\0') {
+    FUN_0c0eb950(*(undefined4 *)(unaff_r5 + 0x10),*(undefined4 *)(unaff_r5 + 0x14),
+                 *(undefined1 *)(unaff_r5 + 0x40));
+  }
+  else {
+    if (unaff_r4 == 9) {
+      uVar1 = 1;
+    }
+    else {
+      uVar1 = 3;
+    }
+    func_0x0c455378(*(undefined1 *)(unaff_r5 + 0x40),uVar1,unaff_r4);
+  }
+  FUN_0c0e8f5c(unaff_r5);
+  return;
+}
+
+

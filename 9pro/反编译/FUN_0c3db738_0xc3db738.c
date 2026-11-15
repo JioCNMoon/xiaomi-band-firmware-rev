@@ -1,1 +1,26 @@
-Ly8gIEAgMHhjM2RiNzM4ICAodGh1bWIpCgppbnQgRlVOXzBjM2RiNzM4KHVpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIGludCBpVmFyMjsKICBib29sIGJWYXIzOwogIAogIHVWYXIxID0gRlVOXzBjM2RiNmQ0KCk7CiAgaWYgKHBhcmFtXzEgPCB1VmFyMSkgewogICAgZm9yIChpVmFyMiA9IGlSYW0yMDBhNDA3MDsgaVZhcjIgIT0gMDsgaVZhcjIgPSAqKGludCAqKShpVmFyMiArIGlSYW0yMDBhNDA2YyArIDQpKSB7CiAgICAgIGJWYXIzID0gcGFyYW1fMSA9PSAwOwogICAgICBwYXJhbV8xID0gcGFyYW1fMSAtIDE7CiAgICAgIGlmIChiVmFyMykgewogICAgICAgIHJldHVybiAqKGludCAqKShpVmFyMiArIDQpOwogICAgICB9CiAgICB9CiAgfQogIGVsc2UgewogICAgaVZhcjIgPSAwOwogIH0KICByZXR1cm4gaVZhcjI7Cn0KCgo=
+//  @ 0xc3db738  (thumb)
+
+int FUN_0c3db738(uint param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  bool bVar3;
+  
+  uVar1 = FUN_0c3db6d4();
+  if (param_1 < uVar1) {
+    for (iVar2 = iRam200a4070; iVar2 != 0; iVar2 = *(int *)(iVar2 + iRam200a406c + 4)) {
+      bVar3 = param_1 == 0;
+      param_1 = param_1 - 1;
+      if (bVar3) {
+        return *(int *)(iVar2 + 4);
+      }
+    }
+  }
+  else {
+    iVar2 = 0;
+  }
+  return iVar2;
+}
+
+

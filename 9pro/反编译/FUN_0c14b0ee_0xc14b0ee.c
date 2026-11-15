@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMTRiMGVlICAodGh1bWIpCgp2b2lkIEZVTl8wYzE0YjBlZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgKnBpVmFyMTsKICAKICBmb3IgKHBpVmFyMSA9IChpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4ZDQpICsKICAgICAgICAgICAgICAgICAgICAgICAoKih1aW50ICopKHBhcmFtXzIgKyAweDFjKSA+PiAoMHgyMFUgLSAqKGludCAqKShwYXJhbV8xICsgMjAwKSAmIDB4ZmYpKSAqIDQpOwogICAgICAqcGlWYXIxICE9IHBhcmFtXzI7IHBpVmFyMSA9IChpbnQgKikoKnBpVmFyMSArIDB4MzApKSB7CiAgfQogICpwaVZhcjEgPSAqKGludCAqKShwYXJhbV8yICsgMHgzMCk7CiAgKihpbnQgKikocGFyYW1fMSArIDB4ZDApID0gKihpbnQgKikocGFyYW1fMSArIDB4ZDApICsgLTE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc14b0ee  (thumb)
+
+void FUN_0c14b0ee(int param_1,int param_2)
+
+{
+  int *piVar1;
+  
+  for (piVar1 = (int *)(*(int *)(param_1 + 0xd4) +
+                       (*(uint *)(param_2 + 0x1c) >> (0x20U - *(int *)(param_1 + 200) & 0xff)) * 4);
+      *piVar1 != param_2; piVar1 = (int *)(*piVar1 + 0x30)) {
+  }
+  *piVar1 = *(int *)(param_2 + 0x30);
+  *(int *)(param_1 + 0xd0) = *(int *)(param_1 + 0xd0) + -1;
+  return;
+}
+
+

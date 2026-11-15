@@ -1,1 +1,10 @@
-Ly8gbXNxX3BvbGxfc3RhcnQgQCAweGMzNmYwZjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1zcV9wb2xsX3N0YXJ0KHZvaWQpCgp7CiAgZnVuY18weDBjNjg3MmUwKCk7CiAgcmV0dXJuOwp9CgoK
+// msq_poll_start @ 0xc36f0f8  (FUN_0c3a2658)
+
+void msq_poll_start(void)
+
+{
+  func_0x0c6872e0();
+  return;
+}
+
+

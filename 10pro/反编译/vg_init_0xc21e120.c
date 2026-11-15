@@ -1,1 +1,10 @@
-Ly8gdmdfaW5pdCBAIDB4YzIxZTEyMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdmdfaW5pdCh2b2lkKQoKewogICgqcGNSYW0yMDBjOTg1YykoKTsKICByZXR1cm47Cn0KCgo=
+// vg_init @ 0xc21e120  (FUN_0c3a2658)
+
+void vg_init(void)
+
+{
+  (*pcRam200c985c)();
+  return;
+}
+
+

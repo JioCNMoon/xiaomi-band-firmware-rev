@@ -1,1 +1,20 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl90cmlnZ2VyX2NsaWNrX2FnZ3JlZ2F0aW9uX2NiIEAgMHhjMDc2MjQwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdnhfbm90aWZpY2F0aW9uX3RyaWdnZXJfY2xpY2tfYWdncmVnYXRpb25fY2IoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmICgqKGludCAqKShwYXJhbV8xICsgOCkgPT0gMCkgewogICAgaVZhcjEgPSBmdW5jXzB4MGMwYWRhYmMoMHgzNCk7CiAgICAqKGludCAqKShwYXJhbV8xICsgOCkgPSBpVmFyMTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgICoodXNob3J0ICopKGlWYXIxICsgMHgzMikgPSAqKHVzaG9ydCAqKShpVmFyMSArIDB4MzIpIHwgMHgzYzA7CiAgICAgICooYnl0ZSAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDMyKSA9ICooYnl0ZSAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDMyKSB8IDM7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// lvx_notification_trigger_click_aggregation_cb @ 0xc076240  (FUN_0c3a2658)
+
+void lvx_notification_trigger_click_aggregation_cb(int param_1)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 8) == 0) {
+    iVar1 = func_0x0c0adabc(0x34);
+    *(int *)(param_1 + 8) = iVar1;
+    if (iVar1 != 0) {
+      *(ushort *)(iVar1 + 0x32) = *(ushort *)(iVar1 + 0x32) | 0x3c0;
+      *(byte *)(*(int *)(param_1 + 8) + 0x32) = *(byte *)(*(int *)(param_1 + 8) + 0x32) | 3;
+      return;
+    }
+  }
+  return;
+}
+
+

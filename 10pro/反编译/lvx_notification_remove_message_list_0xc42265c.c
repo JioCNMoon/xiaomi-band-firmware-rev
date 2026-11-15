@@ -1,1 +1,10 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9yZW1vdmVfbWVzc2FnZV9saXN0IEAgMHhjNDIyNjVjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdnhfbm90aWZpY2F0aW9uX3JlbW92ZV9tZXNzYWdlX2xpc3Qodm9pZCkKCnsKICBmdW5jXzB4MGMxMzE2NjQoMCk7CiAgcmV0dXJuOwp9CgoK
+// lvx_notification_remove_message_list @ 0xc42265c  (FUN_0c3a2658)
+
+void lvx_notification_remove_message_list(void)
+
+{
+  func_0x0c131664(0);
+  return;
+}
+
+

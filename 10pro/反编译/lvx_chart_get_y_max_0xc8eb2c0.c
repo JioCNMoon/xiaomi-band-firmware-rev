@@ -1,1 +1,10 @@
-Ly8gbHZ4X2NoYXJ0X2dldF95X21heCBAIDB4YzhlYjJjMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbHZ4X2NoYXJ0X2dldF95X21heChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGMyZTIwZDgoKGZsb2F0KShsb25nbG9uZylwYXJhbV8xLCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgOCksOCk7CiAgcmV0dXJuOwp9CgoK
+// lvx_chart_get_y_max @ 0xc8eb2c0  (FUN_0c3a2658)
+
+void lvx_chart_get_y_max(int param_1,int param_2)
+
+{
+  func_0x0c2e20d8((float)(longlong)param_1,*(undefined4 *)(param_2 + 8),8);
+  return;
+}
+
+

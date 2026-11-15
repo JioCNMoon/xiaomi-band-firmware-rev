@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjM2Y4ODQ0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNmODg0NChieXRlICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgZmxvYXQgZlZhcjI7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICAKICBpZiAoKCgqKHNob3J0ICopKHBhcmFtXzEgKyAyKSA9PSAxKSAmJiAoNyA8ICooc2hvcnQgKikocGFyYW1fMSArIDB4NDYpKSkgJiYgKDAgPCBwYXJhbV8yKSkgewpMQUJfMGMzZjg4NWM6CiAgICB1VmFyMSA9IDE7CiAgfQogIGVsc2UgewogICAgaWYgKCooZmxvYXQgKikocGFyYW1fMSArIDB4NzApICE9IDAuMCkgewogICAgICB1VmFyMyA9IGZ1bmNfMHgwYzQ4NjAyOCgqKGZsb2F0ICopKHBhcmFtXzEgKyAweDcwKSk7CiAgICAgIGZ1bmNfMHgwYzE4YjNlMCgyLDB4MmM3NWM3Y2MsMHgyYzc1Y2EyMSwweDQ5LDB4MmM3NWM3Y2MsKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweDVjKSx1VmFyMykKICAgICAgOwogICAgICBmVmFyMiA9IChmbG9hdCkobG9uZ2xvbmcpKCooc2hvcnQgKikocGFyYW1fMSArIDB4NWMpICsgNikgLyAqKGZsb2F0ICopKHBhcmFtXzEgKyAweDcwKTsKICAgICAgaWYgKC0xIDwgKGludCkoKHVpbnQpKGZWYXIyIDwgMC4zKSA8PCAweDFmKSkgewogICAgICAgIGlmICgoaW50KSgodWludCkoZlZhcjIgPCAwLjM1KSA8PCAweDFmKSA8IDApIHsKICAgICAgICAgIGlmICgoaW50KSgodWludCkoKGZsb2F0KShsb25nbG9uZykKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICgoKCooc2hvcnQgKikocGFyYW1fMSArIDB4NWMpICsgNikgKiAxMDApIC8gKGludCkodWludCkqcGFyYW1fMSkgPAogICAgICAgICAgICAgICAgICAgICAgICAgIDYwLjApIDw8IDB4MWYpIDwgMCkgewogICAgICAgICAgICByZXR1cm4gMDsKICAgICAgICAgIH0KICAgICAgICAgIHJldHVybiAxOwogICAgICAgIH0KICAgICAgICBnb3RvIExBQl8wYzNmODg1YzsKICAgICAgfQogICAgfQogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc3f8844  (thumb)
+
+undefined4 FUN_0c3f8844(byte *param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  float fVar2;
+  undefined8 uVar3;
+  
+  if (((*(short *)(param_1 + 2) == 1) && (7 < *(short *)(param_1 + 0x46))) && (0 < param_2)) {
+LAB_0c3f885c:
+    uVar1 = 1;
+  }
+  else {
+    if (*(float *)(param_1 + 0x70) != 0.0) {
+      uVar3 = func_0x0c486028(*(float *)(param_1 + 0x70));
+      func_0x0c18b3e0(2,0x2c75c7cc,0x2c75ca21,0x49,0x2c75c7cc,(int)*(short *)(param_1 + 0x5c),uVar3)
+      ;
+      fVar2 = (float)(longlong)(*(short *)(param_1 + 0x5c) + 6) / *(float *)(param_1 + 0x70);
+      if (-1 < (int)((uint)(fVar2 < 0.3) << 0x1f)) {
+        if ((int)((uint)(fVar2 < 0.35) << 0x1f) < 0) {
+          if ((int)((uint)((float)(longlong)
+                                  (((*(short *)(param_1 + 0x5c) + 6) * 100) / (int)(uint)*param_1) <
+                          60.0) << 0x1f) < 0) {
+            return 0;
+          }
+          return 1;
+        }
+        goto LAB_0c3f885c;
+      }
+    }
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc2Nyb2xsX3RpbWVyX2NiIEAgMHhjNjUyYmMwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBzY3JvbGxfdGltZXJfY2Iodm9pZCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmY3NjUwLDB4MmNiOWRhNTgsMHgyY2Q0YmI3NCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// scroll_timer_cb @ 0xc652bc0  (FUN_0c3a2658)
+
+undefined4 scroll_timer_cb(void)
+
+{
+  func_0x0c130d20(6,0x2cbf7650,0x2cb9da58,0x2cd4bb74);
+  return 0;
+}
+
+

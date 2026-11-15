@@ -1,1 +1,10 @@
-Ly8gcmVnZW5lcmF0ZV93YXRjaGZhY2VfY29uZmlnIEAgMHhjOTdkYjRjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZWdlbmVyYXRlX3dhdGNoZmFjZV9jb25maWcodm9pZCkKCnsKICB0cnlfc2V0X2RlZmF1bHRfd2F0Y2hmYWNlKCk7CiAgcmV0dXJuOwp9CgoK
+// regenerate_watchface_config @ 0xc97db4c  (FUN_0c3a2658)
+
+void regenerate_watchface_config(void)
+
+{
+  try_set_default_watchface();
+  return;
+}
+
+

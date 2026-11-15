@@ -1,1 +1,28 @@
-Ly8gYWRkRXZlbnQgQCAweGMzNDJkYjggICh0aHVtYikKCnZvaWQgYWRkRXZlbnQoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGNvZGUgKnBjVmFyMjsKICAKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICBpVmFyMSA9IEZVTl8wYzM0MTNkMCgzKTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2ZmVkNTApOwogICAgfQogIH0KICBlbHNlIGlmICgoKihpbnQgKikocGFyYW1fMSArIDB4YykgPT0gMCkgfHwKICAgICAgICAgIChwY1ZhcjIgPSAqKGNvZGUgKiopKCooaW50ICopKHBhcmFtXzEgKyAweGMpICsgOCksIHBjVmFyMiA9PSAoY29kZSAqKTB4MCkpIHsKICAgIGlWYXIxID0gRlVOXzBjMzQxM2QwKDMpOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzZmZWQ2ZCwweDJjNzA0ZTQyKTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICAoKnBjVmFyMikoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// addEvent @ 0xc342db8  (thumb)
+
+void addEvent(int param_1)
+
+{
+  int iVar1;
+  code *pcVar2;
+  
+  if (param_1 == 0) {
+    iVar1 = FUN_0c3413d0(3);
+    if (iVar1 != 0) {
+      func_0x0c06b0e8(3,0x2c6fed50);
+    }
+  }
+  else if ((*(int *)(param_1 + 0xc) == 0) ||
+          (pcVar2 = *(code **)(*(int *)(param_1 + 0xc) + 8), pcVar2 == (code *)0x0)) {
+    iVar1 = FUN_0c3413d0(3);
+    if (iVar1 != 0) {
+      func_0x0c06b0e8(3,0x2c6fed6d,0x2c704e42);
+    }
+  }
+  else {
+    (*pcVar2)();
+  }
+  return;
+}
+
+

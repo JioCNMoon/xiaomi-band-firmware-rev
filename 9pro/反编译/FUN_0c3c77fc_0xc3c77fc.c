@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjM2M3N2ZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjNzdmYyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNDg7CiAgdW5kZWZpbmVkMSB1U3RhY2tfNDQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNDA7CiAgdW5kZWZpbmVkMSB1U3RhY2tfM2M7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzg7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMzQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgdW5kZWZpbmVkNCAqcHVTdGFja18yYzsKICB1bmRlZmluZWQ0ICpwdVN0YWNrXzI4OwogIHVuZGVmaW5lZDQgKnB1U3RhY2tfMjQ7CiAgCiAgdVN0YWNrXzM4ID0gMDsKICB1U3RhY2tfMzQgPSAwOwogIGZ1bmNfMHgwYzA2ODM1MCgmdVN0YWNrXzM4LDUsMHgyYzc3ZjFmMCxiUmFtMjAwYmQ0MjApOwogIHVTdGFja180MCA9IDA7CiAgdVN0YWNrXzNjID0gMDsKICBmdW5jXzB4MGMwNjgzNTAoJnVTdGFja180MCw1LDB4MmM3N2YxZjAscGFyYW1fMSk7CiAgdVN0YWNrXzQ4ID0gMDsKICB1U3RhY2tfNDQgPSAwOwogIGZ1bmNfMHgwYzA2ODM1MCgmdVN0YWNrXzQ4LDUsMHgyYzc3ZjFmMCwodWludCliUmFtMjAwYmQ0MjAgLSBwYXJhbV8xICYgMHhmZik7CiAgdVN0YWNrXzMwID0gZnVuY18weDBjNDRmNWU4KCk7CiAgcHVTdGFja18yYyA9ICZ1U3RhY2tfMzg7CiAgcHVTdGFja18yOCA9ICZ1U3RhY2tfNDA7CiAgcHVTdGFja18yNCA9ICZ1U3RhY2tfNDg7CiAgaVZhcjEgPSBmdW5jXzB4MGMzZTFhOWMoKTsKICBmdW5jXzB4MGMzZTI4NzAoNSwxLHVSYW0yMDBiZDQxMCx1UmFtMjAwYmQ0MTQsaVZhcjEgLSBpUmFtMjAwYmQ0MTgsJnVTdGFja18zMCw0KTsKICB1UmFtMjAwYmQ0MDggPSBmdW5jXzB4MGMzZTFhOWMoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3c77fc  (thumb)
+
+void FUN_0c3c77fc(int param_1)
+
+{
+  int iVar1;
+  undefined4 uStack_48;
+  undefined1 uStack_44;
+  undefined4 uStack_40;
+  undefined1 uStack_3c;
+  undefined4 uStack_38;
+  undefined1 uStack_34;
+  undefined4 uStack_30;
+  undefined4 *puStack_2c;
+  undefined4 *puStack_28;
+  undefined4 *puStack_24;
+  
+  uStack_38 = 0;
+  uStack_34 = 0;
+  func_0x0c068350(&uStack_38,5,0x2c77f1f0,bRam200bd420);
+  uStack_40 = 0;
+  uStack_3c = 0;
+  func_0x0c068350(&uStack_40,5,0x2c77f1f0,param_1);
+  uStack_48 = 0;
+  uStack_44 = 0;
+  func_0x0c068350(&uStack_48,5,0x2c77f1f0,(uint)bRam200bd420 - param_1 & 0xff);
+  uStack_30 = func_0x0c44f5e8();
+  puStack_2c = &uStack_38;
+  puStack_28 = &uStack_40;
+  puStack_24 = &uStack_48;
+  iVar1 = func_0x0c3e1a9c();
+  func_0x0c3e2870(5,1,uRam200bd410,uRam200bd414,iVar1 - iRam200bd418,&uStack_30,4);
+  uRam200bd408 = func_0x0c3e1a9c();
+  return;
+}
+
+

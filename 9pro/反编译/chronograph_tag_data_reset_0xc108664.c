@@ -1,1 +1,16 @@
-Ly8gY2hyb25vZ3JhcGhfdGFnX2RhdGFfcmVzZXQgQCAweGMxMDg2NjQgICh0aHVtYikKCnVuZGVmaW5lZDQgY2hyb25vZ3JhcGhfdGFnX2RhdGFfcmVzZXQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IEZVTl8wYzBmZmVhNChwYXJhbV8xLDEpOwogIGlmIChpVmFyMSA9PSAtMSkgewogICAgb25fZGVzdHJveShwYXJhbV8xLDEsMHgyYzY0YjZjNCk7CiAgfQogIHVwZGF0ZV9iYXJfY29sb3IocGFyYW1fMSwqKHVuZGVmaW5lZDQgKikoKGlWYXIxICsgMSkgKiA0ICsgMHgyYzY0Yjk2OCkpOwogIHJldHVybiAxOwp9CgoK
+// chronograph_tag_data_reset @ 0xc108664  (thumb)
+
+undefined4 chronograph_tag_data_reset(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c0ffea4(param_1,1);
+  if (iVar1 == -1) {
+    on_destroy(param_1,1,0x2c64b6c4);
+  }
+  update_bar_color(param_1,*(undefined4 *)((iVar1 + 1) * 4 + 0x2c64b968));
+  return 1;
+}
+
+

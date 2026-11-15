@@ -1,1 +1,33 @@
-Ly8gRlVOXzBjMDMzNjc4IEAgMHhjMDMzNjc4ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgpsb25nbG9uZyBGVU5fMGMwMzM2NzgodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCxpbnQgcGFyYW1fNSx1aW50IHBhcmFtXzYpCgp7CiAgdWludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I2OwogIHVuZGVmaW5lZDEgdW5hZmZfcjc7CiAgCiAgaWYgKDB4YjMgPCB1bmFmZl9yNCkgewogICAgcmV0dXJuIENPTkNBVDQ0KHBhcmFtXzIscGFyYW1fMik7CiAgfQogICoodW5kZWZpbmVkMSAqKShwYXJhbV8zICsgMTApID0gdW5hZmZfcjc7CiAgaWYgKHBhcmFtXzMgPT0gMCkgewogICAgaWYgKHBhcmFtXzIgPT0gMCkgewogICAgICAqKHNob3J0ICopKHVuYWZmX3I2ICsgMHhlKSA9IChzaG9ydCkqKHVuZGVmaW5lZDQgKikodW5hZmZfcjUgKyAweDQ4KTsKICAgICAgcmV0dXJuICh1bG9uZ2xvbmcpcGFyYW1fNiA8PCAweDIwOwogICAgfQogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogICAgaGFsdF9iYWRkYXRhKCk7CiAgfQogIGlmIChwYXJhbV81ID09IDApIHsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIEZVTl8wYzEyNGZkOCBmbG93IGhlcmUgKi8KICAgIGhhbHRfYmFkZGF0YSgpOwogIH0KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIEZVTl8wYzEyNGZkOCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// FUN_0c033678 @ 0xc033678  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+longlong FUN_0c033678(undefined4 param_1,int param_2,int param_3,undefined4 param_4,int param_5,uint param_6)
+
+{
+  uint unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  undefined1 unaff_r7;
+  
+  if (0xb3 < unaff_r4) {
+    return CONCAT44(param_2,param_2);
+  }
+  *(undefined1 *)(param_3 + 10) = unaff_r7;
+  if (param_3 == 0) {
+    if (param_2 == 0) {
+      *(short *)(unaff_r6 + 0xe) = (short)*(undefined4 *)(unaff_r5 + 0x48);
+      return (ulonglong)param_6 << 0x20;
+    }
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+    halt_baddata();
+  }
+  if (param_5 == 0) {
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+    halt_baddata();
+  }
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

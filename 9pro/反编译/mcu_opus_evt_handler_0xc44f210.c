@@ -1,1 +1,12 @@
-Ly8gbWN1X29wdXNfZXZ0X2hhbmRsZXIgQCAweGM0NGYyMTAgICh0aHVtYikKCnVuZGVmaW5lZDEgbWN1X29wdXNfZXZ0X2hhbmRsZXIodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMxYzQyN2MocGFyYW1fMSwwLDkpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// mcu_opus_evt_handler @ 0xc44f210  (thumb)
+
+undefined1 mcu_opus_evt_handler(undefined4 param_1)
+
+{
+  undefined1 uVar1;
+  
+  uVar1 = func_0x0c1c427c(param_1,0,9);
+  return uVar1;
+}
+
+

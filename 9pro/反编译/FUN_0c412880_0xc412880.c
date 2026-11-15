@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjNDEyODgwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQxMjg4MCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I0OwogIGZsb2F0IGZWYXIxOwogIGZsb2F0IGZWYXIyOwogIHVuZGVmaW5lZDggdW5hZmZfZDg7CiAgZmxvYXQgZlZhcjM7CiAgZmxvYXQgdW5hZmZfczE4OwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMTA7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAxNDsKICAKICB1U3RhY2swMDAwMDAxMCA9IHBhcmFtXzM7CiAgdVN0YWNrMDAwMDAwMTQgPSBwYXJhbV80OwogIGZ1bmNfMHgwYzQ4NjAyOCgpOwogIGZ1bmNfMHgwYzE4YjNlMCgyKTsKICBmVmFyMSA9ICooZmxvYXQgKikodW5hZmZfcjQgKyAweDcyNCk7CiAgZlZhcjIgPSAoZmxvYXQpdW5hZmZfZDg7CiAgaWYgKGZWYXIxICE9IGZWYXIyICYmIGZWYXIxIDwgZlZhcjIgPT0gKE5BTihmVmFyMSkgfHwgTkFOKGZWYXIyKSkpIHsKICAgIGZWYXIzID0gKGZsb2F0KSgodWxvbmdsb25nKXVuYWZmX2Q4ID4+IDB4MjApOwogICAgaWYgKCgoZlZhcjEgIT0gZlZhcjMgJiYgZlZhcjEgPCBmVmFyMyA9PSAoTkFOKGZWYXIxKSB8fCBOQU4oZlZhcjMpKSkgJiYKICAgICAgICAoZlZhcjEgIT0gdW5hZmZfczE4ICYmIGZWYXIxIDwgdW5hZmZfczE4ID09IChOQU4oZlZhcjEpIHx8IE5BTih1bmFmZl9zMTgpKSkpICYmCiAgICAgICAoKGludCkoKHVpbnQpKGZWYXIyICsgZlZhcjMgKyB1bmFmZl9zMTggPCAqKGZsb2F0ICopKHVuYWZmX3I0ICsgMHg3MjgpKSA8PCAweDFmKSA8IDApKSB7CiAgICAgIGZ1bmNfMHgwYzE4YjNlMCgyKTsKICAgICAgcmV0dXJuIDE7CiAgICB9CiAgfQogIGZ1bmNfMHgwYzE4YjNlMCgyLDB4MmM3NjRhNzgsMHgyYzc2NGE4MCwweDQ5KTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc412880  (thumb)
+
+undefined4 FUN_0c412880(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int unaff_r4;
+  float fVar1;
+  float fVar2;
+  undefined8 unaff_d8;
+  float fVar3;
+  float unaff_s18;
+  undefined4 uStack00000010;
+  undefined4 uStack00000014;
+  
+  uStack00000010 = param_3;
+  uStack00000014 = param_4;
+  func_0x0c486028();
+  func_0x0c18b3e0(2);
+  fVar1 = *(float *)(unaff_r4 + 0x724);
+  fVar2 = (float)unaff_d8;
+  if (fVar1 != fVar2 && fVar1 < fVar2 == (NAN(fVar1) || NAN(fVar2))) {
+    fVar3 = (float)((ulonglong)unaff_d8 >> 0x20);
+    if (((fVar1 != fVar3 && fVar1 < fVar3 == (NAN(fVar1) || NAN(fVar3))) &&
+        (fVar1 != unaff_s18 && fVar1 < unaff_s18 == (NAN(fVar1) || NAN(unaff_s18)))) &&
+       ((int)((uint)(fVar2 + fVar3 + unaff_s18 < *(float *)(unaff_r4 + 0x728)) << 0x1f) < 0)) {
+      func_0x0c18b3e0(2);
+      return 1;
+    }
+  }
+  func_0x0c18b3e0(2,0x2c764a78,0x2c764a80,0x49);
+  return 0;
+}
+
+

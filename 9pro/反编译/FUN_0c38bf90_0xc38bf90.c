@@ -1,1 +1,31 @@
-Ly8gIEAgMHhjMzhiZjkwICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4YmY5MChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHhkMCkpKHBhcmFtXzEsMHgyMCxwYXJhbV8zLCooY29kZSAqKikoKnBhcmFtXzEgKyAweGQwKSxwYXJhbV80KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxMDApKShwYXJhbV8xKTsKICAgICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4ZDQpKShwYXJhbV8xLDB4MjApOwogIH0KICBpVmFyMSA9ICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4ZDApKShwYXJhbV8xLDIpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDEwMCkpKHBhcmFtXzEpOwogICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHhkNCkpKHBhcmFtXzEsMik7CiAgfQogIGlWYXIxID0gKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHhkMCkpKHBhcmFtXzEsNCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MTA0KSkocGFyYW1fMSk7CiAgICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweGQ0KSkocGFyYW1fMSw0KTsKICB9CiAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweGQwKSkocGFyYW1fMSw4KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxMDgpKShwYXJhbV8xKTsKICAgICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4ZDQpKShwYXJhbV8xLDgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc38bf90  (thumb)
+
+void FUN_0c38bf90(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = (**(code **)(*param_1 + 0xd0))(param_1,0x20,param_3,*(code **)(*param_1 + 0xd0),param_4);
+  if (iVar1 != 0) {
+    (**(code **)(*param_1 + 0x100))(param_1);
+    (**(code **)(*param_1 + 0xd4))(param_1,0x20);
+  }
+  iVar1 = (**(code **)(*param_1 + 0xd0))(param_1,2);
+  if (iVar1 != 0) {
+    (**(code **)(*param_1 + 0x100))(param_1);
+    (**(code **)(*param_1 + 0xd4))(param_1,2);
+  }
+  iVar1 = (**(code **)(*param_1 + 0xd0))(param_1,4);
+  if (iVar1 != 0) {
+    (**(code **)(*param_1 + 0x104))(param_1);
+    (**(code **)(*param_1 + 0xd4))(param_1,4);
+  }
+  iVar1 = (**(code **)(*param_1 + 0xd0))(param_1,8);
+  if (iVar1 != 0) {
+    (**(code **)(*param_1 + 0x108))(param_1);
+    (**(code **)(*param_1 + 0xd4))(param_1,8);
+  }
+  return;
+}
+
+

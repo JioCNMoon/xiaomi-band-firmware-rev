@@ -1,1 +1,9 @@
-Ly8gYmluYXJ5X3BhcnNlX2dldF9pbWdhcnJheV9udW0gQCAweGMzOTVkYjQgICh0aHVtYikKCnZvaWQgYmluYXJ5X3BhcnNlX2dldF9pbWdhcnJheV9udW0odm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// binary_parse_get_imgarray_num @ 0xc395db4  (thumb)
+
+void binary_parse_get_imgarray_num(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjNGZiYjM4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBHbG9iYWxzIHN0YXJ0aW5nIHdpdGggJ18nIG92ZXJsYXAgc21hbGxlciBzeW1ib2xzIGF0IHRoZSBzYW1lIGFkZHJlc3MgKi8KCnZvaWQgRlVOXzBjNGZiYjM4KGludCAqcGFyYW1fMSkKCnsKICBGVU5fMGM1MDE0Y2MocGFyYW1fMSwweDJjN2MyZWIyLDB4MTApOwogIGlmICgqcGFyYW1fMSAhPSAwKSB7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQ291bGQgbm90IHJlY292ZXIganVtcHRhYmxlIGF0IDB4MGM1MDAyYzguIFRvbyBtYW55IGJyYW5jaGVzICovCiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVHJlYXRpbmcgaW5kaXJlY3QganVtcCBhcyBjYWxsICovCiAgICAoKihjb2RlICopKl9EQVRfMGM1MDAyY2MpKHBhcmFtXzFbMl0sMCk7CiAgICByZXR1cm47CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc4fbb38  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0c4fbb38(int *param_1)
+
+{
+  FUN_0c5014cc(param_1,0x2c7c2eb2,0x10);
+  if (*param_1 != 0) {
+                    /* WARNING: Could not recover jumptable at 0x0c5002c8. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*(code *)*_DAT_0c5002cc)(param_1[2],0);
+    return;
+  }
+  return;
+}
+
+

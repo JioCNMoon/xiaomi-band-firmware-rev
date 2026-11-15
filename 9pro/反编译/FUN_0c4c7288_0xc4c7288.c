@@ -1,1 +1,26 @@
-Ly8gIEAgMHhjNGM3Mjg4ICAodGh1bWIpCgp1aW50IEZVTl8wYzRjNzI4OCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGJ5dGUgYlZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50ICpwdVZhcjM7CiAgCiAgZnVuY18weDBjMGVjMzU0KHBhcmFtXzFbNV0pOwogIGJWYXIxID0gKihieXRlICopKHBhcmFtXzEgKyA2KTsKICBmdW5jXzB4MGMwZWMzN2MocGFyYW1fMVs1XSk7CiAgdVZhcjIgPSBiVmFyMSAmIDB4ZjA7CiAgaWYgKChiVmFyMSAmIDB4ZjApICE9IDApIHsKICAgIHB1VmFyMyA9ICh1aW50ICopKnBhcmFtXzE7CiAgICBpZiAodVZhcjIgIT0gMHgxMCkgewogICAgICBwdVZhcjMgPSAodWludCAqKXBhcmFtXzFbMV07CiAgICB9CiAgICBmdW5jXzB4MGMwZWMzNTQocHVWYXIzWzFdKTsKICAgIHVWYXIyID0gKnB1VmFyMzsKICAgIGZ1bmNfMHgwYzBlYzM3YyhwdVZhcjNbMV0pOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+//  @ 0xc4c7288  (thumb)
+
+uint FUN_0c4c7288(undefined4 *param_1)
+
+{
+  byte bVar1;
+  uint uVar2;
+  uint *puVar3;
+  
+  func_0x0c0ec354(param_1[5]);
+  bVar1 = *(byte *)(param_1 + 6);
+  func_0x0c0ec37c(param_1[5]);
+  uVar2 = bVar1 & 0xf0;
+  if ((bVar1 & 0xf0) != 0) {
+    puVar3 = (uint *)*param_1;
+    if (uVar2 != 0x10) {
+      puVar3 = (uint *)param_1[1];
+    }
+    func_0x0c0ec354(puVar3[1]);
+    uVar2 = *puVar3;
+    func_0x0c0ec37c(puVar3[1]);
+  }
+  return uVar2;
+}
+
+

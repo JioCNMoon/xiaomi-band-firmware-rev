@@ -1,1 +1,14 @@
-Ly8gdG9UaW1lU3RyaW5nIEAgMHhjN2QzYjNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0b1RpbWVTdHJpbmcodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgKmluX3N0YWNrXzAwMDAwMDA4OwogIAogIHVWYXIxID0gZnVuY18weDBjN2M4YjcwKCk7CiAgKmluX3N0YWNrXzAwMDAwMDA4ID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// toTimeString @ 0xc7d3b3c  (FUN_0c3a2658)
+
+void toTimeString(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_stack_00000008;
+  
+  uVar1 = func_0x0c7c8b70();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

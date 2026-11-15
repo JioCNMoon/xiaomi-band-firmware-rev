@@ -1,1 +1,16 @@
-Ly8gdXBkYXRlX3NrdV93YXRjaGZhY2VfY29uZmlnIEAgMHhjOTdkNWU0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCB1cGRhdGVfc2t1X3dhdGNoZmFjZV9jb25maWcodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKGlSYW0yMDEzZGJiYyAhPSAwKSB7CiAgICB1VmFyMSA9ICgqKihjb2RlICoqKShpUmFtMjAxM2RiYmMgKyAweDcwKSkoaVJhbTIwMTNkYmJjLHBhcmFtXzEpOwogICAgcmV0dXJuIHVWYXIxOwogIH0KICBmdW5jXzB4MGMxMzBkMjAoMywweDJjY2E5MWVjKTsKICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+// update_sku_watchface_config @ 0xc97d5e4  (FUN_0c3a2658)
+
+undefined4 update_sku_watchface_config(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (iRam2013dbbc != 0) {
+    uVar1 = (**(code **)(iRam2013dbbc + 0x70))(iRam2013dbbc,param_1);
+    return uVar1;
+  }
+  func_0x0c130d20(3,0x2cca91ec);
+  return 0xffffffff;
+}
+
+

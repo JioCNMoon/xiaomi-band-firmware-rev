@@ -1,1 +1,19 @@
-Ly8gbGF1bmNoZXJfcGFnZV9pbnNlcnRfaWNvbiBAIDB4YzExNGZmYyAgKHRodW1iKQoKdm9pZCBsYXVuY2hlcl9wYWdlX2luc2VydF9pY29uKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQxIGF1U3RhY2tfMjQgWzI4XTsKICAKICBpZiAocGNSYW0yMDBiYzFlOCAhPSAoY29kZSAqKTB4MCkgewogICAgKCpwY1JhbTIwMGJjMWU4KSgyKTsKICB9CiAgaWYgKCh1UmFtMjAwYmJlNGMgJiAweDgxMjEpID09IDEpIHsKICAgIHVWYXIxID0gZnVuY18weDBjMTE0ZWJjKGF1U3RhY2tfMjQpOwogICAgZ2V0X3dhdGNoZmFjZV9zbG90X2FwcF93aWRnZXRfaW5kZXgoMHhmLHVWYXIxKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// launcher_page_insert_icon @ 0xc114ffc  (thumb)
+
+void launcher_page_insert_icon(void)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_24 [28];
+  
+  if (pcRam200bc1e8 != (code *)0x0) {
+    (*pcRam200bc1e8)(2);
+  }
+  if ((uRam200bbe4c & 0x8121) == 1) {
+    uVar1 = func_0x0c114ebc(auStack_24);
+    get_watchface_slot_app_widget_index(0xf,uVar1);
+  }
+  return;
+}
+
+

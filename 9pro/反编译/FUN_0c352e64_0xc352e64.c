@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMzUyZTY0ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzNTJlNjQoZmxvYXQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBzaG9ydCBzVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGZsb2F0IGZWYXIzOwogIHVuZGVmaW5lZDggdVZhcjQ7CiAgCiAgc1ZhcjEgPSAqKHNob3J0ICopKHBhcmFtXzIgKyAweDEwKTsKICBpZiAoc1ZhcjEgPT0gNSkgewogICAgZlZhcjMgPSAoZmxvYXQpZnVuY18weDBjNDI2MDc4KCk7CiAgfQogIGVsc2UgaWYgKHNWYXIxID09IDYpIHsKICAgIGlmICgoaW50KSgodWludCkocGFyYW1fMSA8IDAuNSkgPDwgMHgxZikgPCAwKSB7CiAgICAgIGZWYXIzID0gKGZsb2F0KWZ1bmNfMHgwYzQyNjA3OCgtcGFyYW1fMSAqIDIuMCArIDEuMCk7CiAgICAgIGZWYXIzID0gKDEuMCAtIGZWYXIzKSAqIDAuNTsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyNCA9IGZ1bmNfMHgwYzQ4NjAyOChwYXJhbV8xKTsKICAgICAgdVZhcjIgPSAodW5kZWZpbmVkNCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKTsKICAgICAgdVZhcjQgPSBmdW5jXzB4MGM0ODVkNmMoKGludCl1VmFyNCx1VmFyMiwoaW50KXVWYXI0LHVWYXIyKTsKICAgICAgZnVuY18weDBjNDg1ZDY4KChpbnQpdVZhcjQsKGludCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKSwwLDB4M2ZmMDAwMDApOwogICAgICB1VmFyMiA9IGZ1bmNfMHgwYzQ4NjZjOCgpOwogICAgICB1VmFyMiA9IGZ1bmNfMHgwYzQyNjA3OCh1VmFyMik7CiAgICAgIHVWYXI0ID0gZnVuY18weDBjNDg2MDI4KHVWYXIyKTsKICAgICAgdVZhcjQgPSBmdW5jXzB4MGM0ODYwZDgoKGludCl1VmFyNCwoaW50KSgodWxvbmdsb25nKXVWYXI0ID4+IDB4MjApLDAsMHgzZmUwMDAwMCk7CiAgICAgIGZ1bmNfMHgwYzQ4NWQ2YygoaW50KXVWYXI0LChpbnQpKCh1bG9uZ2xvbmcpdVZhcjQgPj4gMHgyMCksMCwweDNmZTAwMDAwKTsKICAgICAgZlZhcjMgPSAoZmxvYXQpZnVuY18weDBjNDg2NmM4KCk7CiAgICB9CiAgfQogIGVsc2UgewogICAgZlZhcjMgPSAxLjA7CiAgICBpZiAoc1ZhcjEgPT0gNCkgewogICAgICBmVmFyMyA9IChmbG9hdClmdW5jXzB4MGM0MjYwNzgoMS4wIC0gcGFyYW1fMSk7CiAgICAgIGZWYXIzID0gMS4wIC0gZlZhcjM7CiAgICB9CiAgfQogIHJldHVybiBmVmFyMzsKfQoKCg==
+//  @ 0xc352e64  (thumb)
+
+float FUN_0c352e64(float param_1,int param_2)
+
+{
+  short sVar1;
+  undefined4 uVar2;
+  float fVar3;
+  undefined8 uVar4;
+  
+  sVar1 = *(short *)(param_2 + 0x10);
+  if (sVar1 == 5) {
+    fVar3 = (float)func_0x0c426078();
+  }
+  else if (sVar1 == 6) {
+    if ((int)((uint)(param_1 < 0.5) << 0x1f) < 0) {
+      fVar3 = (float)func_0x0c426078(-param_1 * 2.0 + 1.0);
+      fVar3 = (1.0 - fVar3) * 0.5;
+    }
+    else {
+      uVar4 = func_0x0c486028(param_1);
+      uVar2 = (undefined4)((ulonglong)uVar4 >> 0x20);
+      uVar4 = func_0x0c485d6c((int)uVar4,uVar2,(int)uVar4,uVar2);
+      func_0x0c485d68((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x3ff00000);
+      uVar2 = func_0x0c4866c8();
+      uVar2 = func_0x0c426078(uVar2);
+      uVar4 = func_0x0c486028(uVar2);
+      uVar4 = func_0x0c4860d8((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x3fe00000);
+      func_0x0c485d6c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x3fe00000);
+      fVar3 = (float)func_0x0c4866c8();
+    }
+  }
+  else {
+    fVar3 = 1.0;
+    if (sVar1 == 4) {
+      fVar3 = (float)func_0x0c426078(1.0 - param_1);
+      fVar3 = 1.0 - fVar3;
+    }
+  }
+  return fVar3;
+}
+
+

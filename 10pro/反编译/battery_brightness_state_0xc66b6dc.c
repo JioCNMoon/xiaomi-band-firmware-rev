@@ -1,1 +1,15 @@
-Ly8gYmF0dGVyeV9icmlnaHRuZXNzX3N0YXRlIEAgMHhjNjZiNmRjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiYXR0ZXJ5X2JyaWdodG5lc3Nfc3RhdGUoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKCooaW50ICopKHBhcmFtXzIgKyAweDE4KSA9PSAwKSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzY2MGZkMCgqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTQpKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MTgpID0gMDsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIDB4MTYpID0gMDsKICByZXR1cm47Cn0KCgo=
+// battery_brightness_state @ 0xc66b6dc  (FUN_0c3a2658)
+
+void battery_brightness_state(int param_1,int param_2)
+
+{
+  if (*(int *)(param_2 + 0x18) == 0) {
+    return;
+  }
+  func_0x0c660fd0(*(undefined1 *)(param_1 + 0x14));
+  *(undefined4 *)(param_2 + 0x18) = 0;
+  *(undefined1 *)(param_2 + 0x16) = 0;
+  return;
+}
+
+

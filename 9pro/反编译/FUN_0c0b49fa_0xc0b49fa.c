@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMGI0OWZhICAodGh1bWIpCgp2b2lkIEZVTl8wYzBiNDlmYShpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgY2hhciBjVmFyMTsKICBpbnQgaVZhcjI7CiAgY29kZSAqcGNWYXIzOwogIAogIGNWYXIxID0gKihjaGFyICopcGFyYW1fMVsweDEwXTsKICBpZiAocGFyYW1fMVsyXSA9PSAxKSB7CiAgICBwYXJhbV8xWzJdID0gMjsKICAgIHBhcmFtXzFbM10gPSAwOwogIH0KICBpZiAocGFyYW1fMVsweGVdICE9IDApIHsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xWzB4Zl0gKyAweDdjKSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xWzB4ZV0gKyAweDdjKTsKICAgIEZVTl8wYzBhZmI2MihwYXJhbV8xWzB4ZV0pOwogICAgZnVuY18weDBjMDcwNzkwKHBhcmFtXzFbMHhlXSk7CiAgfQogIGlWYXIyID0gcGFyYW1fMVsweGZdOwogIHBhcmFtXzFbMHhlXSA9IGlWYXIyOwogIHBhcmFtXzFbMHhmXSA9IDA7CiAgcGNWYXIzID0gKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MmMpOwogIGlmICgoKHBjVmFyMyAhPSAoY29kZSAqKTB4MCkgJiYgKCooaW50ICopKGlWYXIyICsgMHgxNCkgIT0gMCkpICYmIChjVmFyMSA9PSAnXDAnKSkgewogICAgKCpwY1ZhcjMpKCoodW5kZWZpbmVkNCAqKSgqcGFyYW1fMSArIDB4MzApLGlWYXIyICsgMHgxOCwqKGludCAqKShpVmFyMiArIDB4MTQpLGlWYXIyLHBhcmFtXzQpOwogIH0KICBpZiAoKCooY2hhciAqKSgqcGFyYW1fMSArIDUpID09ICdceDAxJykgJiYgKCooaW50ICopKHBhcmFtXzFbMHgxMF0gKyAweDI4OCkgIT0gMCkpIHsKICAgIEZVTl8wYzBhNTBjNChwYXJhbV8xLDApOwogIH0KICBlbHNlIHsKICAgIEZVTl8wYzBiNDljZShwYXJhbV8xKTsKICB9CiAgcGFyYW1fMVsxXSA9IDB4MWM7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0b49fa  (thumb)
+
+void FUN_0c0b49fa(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  char cVar1;
+  int iVar2;
+  code *pcVar3;
+  
+  cVar1 = *(char *)param_1[0x10];
+  if (param_1[2] == 1) {
+    param_1[2] = 2;
+    param_1[3] = 0;
+  }
+  if (param_1[0xe] != 0) {
+    *(undefined4 *)(param_1[0xf] + 0x7c) = *(undefined4 *)(param_1[0xe] + 0x7c);
+    FUN_0c0afb62(param_1[0xe]);
+    func_0x0c070790(param_1[0xe]);
+  }
+  iVar2 = param_1[0xf];
+  param_1[0xe] = iVar2;
+  param_1[0xf] = 0;
+  pcVar3 = *(code **)(*param_1 + 0x2c);
+  if (((pcVar3 != (code *)0x0) && (*(int *)(iVar2 + 0x14) != 0)) && (cVar1 == '\0')) {
+    (*pcVar3)(*(undefined4 *)(*param_1 + 0x30),iVar2 + 0x18,*(int *)(iVar2 + 0x14),iVar2,param_4);
+  }
+  if ((*(char *)(*param_1 + 5) == '\x01') && (*(int *)(param_1[0x10] + 0x288) != 0)) {
+    FUN_0c0a50c4(param_1,0);
+  }
+  else {
+    FUN_0c0b49ce(param_1);
+  }
+  param_1[1] = 0x1c;
+  return;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gYW5pbV9yZWdpc3Rlcl9ldmVudCBAIDB4YzIxZWRmMCAgKHRodW1iKQoKdm9pZCBhbmltX3JlZ2lzdGVyX2V2ZW50KHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBjb2RlICppbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I2OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I3OwogIAogICgqaW5fcjMpKCk7CiAgdVZhcjEgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDNjKTsKICAqdW5hZmZfcjcgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDM4KTsKICB1bmFmZl9yN1sxXSA9IHVWYXIxOwogICgqKihjb2RlICoqKSh1bmFmZl9yNiArIDB4MzQpKSgpOwogIHJldHVybjsKfQoKCg==
+// anim_register_event @ 0xc21edf0  (thumb)
+
+void anim_register_event(void)
+
+{
+  undefined4 uVar1;
+  code *in_r3;
+  int unaff_r4;
+  int unaff_r6;
+  undefined4 *unaff_r7;
+  
+  (*in_r3)();
+  uVar1 = *(undefined4 *)(unaff_r4 + 0x3c);
+  *unaff_r7 = *(undefined4 *)(unaff_r4 + 0x38);
+  unaff_r7[1] = uVar1;
+  (**(code **)(unaff_r6 + 0x34))();
+  return;
+}
+
+

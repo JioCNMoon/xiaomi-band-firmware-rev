@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjMGYxNzAwICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmMTcwMCh2b2lkKQoKewogIHNldEVuZGlhblN0YXRlKDApOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NDc4ZmIsMHgyYzc0MzljNSwweDJjNjRhMDAyKTsKICBpZiAoY1JhbTIwMGExNzMwID09ICdceDAyJykgewogICAgY1JhbTIwMGExNzMwID0gJ1wwJzsKICAgIGNhbG9yaWVfd2lkZ2V0X2NyZWF0ZSgpOwogICAgb25fY3JlYXRlKDApOwogICAgZnVuY18weDBjNDdkMDEwKCk7CiAgICBpZiAoY1JhbTIwMGJiNTE1ID09ICdcMCcpIHsKICAgICAgY1JhbTIwMGJiNTE1ID0gJ1x4MDEnOwogICAgICBmdW5jXzB4MGMwOTk5M2ModVJhbTIwMGJhNGQ4LDB4MjAwYmI0MTgpOwogICAgfQogICAgZnVuY18weDBjMDk5YTc0KDB4MjAwYmI0MTgsJlVOS18wYzE3NmUyMSwxMDAwLDAsMCwwKTsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNCwweDJjNjQ3OWFjLDB4MmM3NDM5YzUsMHgyYzY0YTAwMixjUmFtMjAwYTE3MzAsMik7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc0f1700  (thumb)
+
+void FUN_0c0f1700(void)
+
+{
+  setEndianState(0);
+  func_0x0c06b0e8(6,0x2c6478fb,0x2c7439c5,0x2c64a002);
+  if (cRam200a1730 == '\x02') {
+    cRam200a1730 = '\0';
+    calorie_widget_create();
+    on_create(0);
+    func_0x0c47d010();
+    if (cRam200bb515 == '\0') {
+      cRam200bb515 = '\x01';
+      func_0x0c09993c(uRam200ba4d8,0x200bb418);
+    }
+    func_0x0c099a74(0x200bb418,&UNK_0c176e21,1000,0,0,0);
+  }
+  else {
+    func_0x0c06b0e8(4,0x2c6479ac,0x2c7439c5,0x2c64a002,cRam200a1730,2);
+  }
+  return;
+}
+
+

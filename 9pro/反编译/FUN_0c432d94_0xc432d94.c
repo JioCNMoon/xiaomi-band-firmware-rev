@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNDMyZDk0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQzMmQ5NCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICAKICBmdW5jXzB4MGMxYzMwYWEoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxOCksMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc432d94  (thumb)
+
+void FUN_0c432d94(void)
+
+{
+  int unaff_r4;
+  
+  func_0x0c1c30aa(*(undefined4 *)(unaff_r4 + 0x18),0);
+  return;
+}
+
+

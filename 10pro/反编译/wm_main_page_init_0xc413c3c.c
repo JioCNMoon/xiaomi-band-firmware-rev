@@ -1,1 +1,10 @@
-Ly8gd21fbWFpbl9wYWdlX2luaXQgQCAweGM0MTNjM2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdtX21haW5fcGFnZV9pbml0KHZvaWQpCgp7CiAgZnVuY18weDBjMTI1YzM4KHVSYW0yY2QxYTZkNCk7CiAgcmV0dXJuOwp9CgoK
+// wm_main_page_init @ 0xc413c3c  (FUN_0c3a2658)
+
+void wm_main_page_init(void)
+
+{
+  func_0x0c125c38(uRam2cd1a6d4);
+  return;
+}
+
+

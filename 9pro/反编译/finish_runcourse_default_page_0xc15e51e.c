@@ -1,1 +1,16 @@
-Ly8gZmluaXNoX3J1bmNvdXJzZV9kZWZhdWx0X3BhZ2UgQCAweGMxNWU1MWUgICh0aHVtYikKCnVuZGVmaW5lZDgKZmluaXNoX3J1bmNvdXJzZV9kZWZhdWx0X3BhZ2UKICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsCiAgICAgICAgICB1bmRlZmluZWQ0IHBhcmFtXzUsdW5kZWZpbmVkNCBwYXJhbV82LHVuZGVmaW5lZDQgcGFyYW1fNykKCnsKICB1bmRlZmluZWQ4IHVWYXIxOwogIAogIHVWYXIxID0gc3BvcnRfYXVkaW9fcGxheSgpOwogIEZVTl8wYzE0YzBkMChwYXJhbV8xLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCkscGFyYW1fMyxwYXJhbV80LHBhcmFtXzUscGFyYW1fNixwYXJhbV83KTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// finish_runcourse_default_page @ 0xc15e51e  (thumb)
+
+undefined8
+finish_runcourse_default_page
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+          undefined4 param_5,undefined4 param_6,undefined4 param_7)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = sport_audio_play();
+  FUN_0c14c0d0(param_1,(int)((ulonglong)uVar1 >> 0x20),param_3,param_4,param_5,param_6,param_7);
+  return uVar1;
+}
+
+

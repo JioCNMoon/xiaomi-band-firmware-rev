@@ -1,1 +1,10 @@
-Ly8gZHJhd19hbGlwYXlfcGFnZSBAIDB4YzhhODI0NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZHJhd19hbGlwYXlfcGFnZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCk7CiAgcmV0dXJuOwp9CgoK
+// draw_alipay_page @ 0xc8a8244  (FUN_0c3a2658)
+
+void draw_alipay_page(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

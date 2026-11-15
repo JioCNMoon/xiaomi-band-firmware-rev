@@ -1,1 +1,19 @@
-Ly8gaXNfb3BlbiBAIDB4YzdkN2ExMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDEgaXNfb3Blbih2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaW5fcjM7CiAgdW5kZWZpbmVkMSBpbl9zdGFja18wMDAwMDAwMDsKICAKICBpZiAoaW5fcjMgIT0gMykgewogICAgaVZhcjEgPSBmdW5jXzB4MGMxYmRiNzQoKTsKICAgIGlmICgtMSA8IGlWYXIxKSB7CiAgICAgIHJldHVybiBpVmFyMSAhPSAwOwogICAgfQogIH0KICByZXR1cm4gaW5fc3RhY2tfMDAwMDAwMDA7Cn0KCgo=
+// is_open @ 0xc7d7a10  (FUN_0c3a2658)
+
+undefined1 is_open(void)
+
+{
+  int iVar1;
+  int in_r3;
+  undefined1 in_stack_00000000;
+  
+  if (in_r3 != 3) {
+    iVar1 = func_0x0c1bdb74();
+    if (-1 < iVar1) {
+      return iVar1 != 0;
+    }
+  }
+  return in_stack_00000000;
+}
+
+

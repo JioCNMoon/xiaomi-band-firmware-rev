@@ -1,1 +1,32 @@
-Ly8gIEAgMHhjM2QyMzk0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkMjM5NCh2b2lkKQoKewogIHNob3J0IHNWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IHVuYWZmX3I3OwogIHVuZGVmaW5lZDggdVZhcjM7CiAgdW5kZWZpbmVkOCB1VmFyNDsKICB1bmRlZmluZWQ4IHVWYXI1OwogIAogIHVWYXIzID0gZnVuY18weDBjNDg1ZDY4KCk7CiAgZnVuY18weDBjNDg2MGQ4KChpbnQpdVZhcjMsKGludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSwwLDB4M2ZlMDAwMDApOwogIGZ1bmNfMHgwYzQ4NWQ2OCgpOwogIHNWYXIxID0gZnVuY18weDBjNDg2NjM4KCk7CiAgKihpbnQgKikodW5hZmZfcjcgKyA0KSA9IChpbnQpc1ZhcjE7CiAgdVZhcjMgPSBmdW5jXzB4MGM0ODYwMDQoKTsKICB1VmFyMiA9ICh1bmRlZmluZWQ0KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApOwogIGZ1bmNfMHgwYzQ4NjAwNCgpOwogIHVWYXI0ID0gZnVuY18weDBjNDg2MGQ4KCk7CiAgdVZhcjUgPSBmdW5jXzB4MGM0ODYwZDgoKGludCl1VmFyMyx1VmFyMik7CiAgdVZhcjMgPSBmdW5jXzB4MGM0ODVkNjgoKGludCl1VmFyMyx1VmFyMiwoaW50KXVWYXI1LChpbnQpKCh1bG9uZ2xvbmcpdVZhcjUgPj4gMHgyMCkpOwogIHVWYXIzID0gZnVuY18weDBjNDg2MGQ4KChpbnQpdVZhcjMsKGludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSwwLDB4M2ZlMDAwMDApOwogIGZ1bmNfMHgwYzQ4NWQ2OCgoaW50KXVWYXI0LChpbnQpKCh1bG9uZ2xvbmcpdVZhcjQgPj4gMHgyMCksKGludCl1VmFyMywKICAgICAgICAgICAgICAgICAgKGludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSk7CiAgZnVuY18weDBjNDg2NjM4KCk7CiAgZnVuY18weDBjMWJhZjQyKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3d2394  (thumb)
+
+void FUN_0c3d2394(void)
+
+{
+  short sVar1;
+  undefined4 uVar2;
+  int unaff_r7;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  
+  uVar3 = func_0x0c485d68();
+  func_0x0c4860d8((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,0x3fe00000);
+  func_0x0c485d68();
+  sVar1 = func_0x0c486638();
+  *(int *)(unaff_r7 + 4) = (int)sVar1;
+  uVar3 = func_0x0c486004();
+  uVar2 = (undefined4)((ulonglong)uVar3 >> 0x20);
+  func_0x0c486004();
+  uVar4 = func_0x0c4860d8();
+  uVar5 = func_0x0c4860d8((int)uVar3,uVar2);
+  uVar3 = func_0x0c485d68((int)uVar3,uVar2,(int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
+  uVar3 = func_0x0c4860d8((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,0x3fe00000);
+  func_0x0c485d68((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),(int)uVar3,
+                  (int)((ulonglong)uVar3 >> 0x20));
+  func_0x0c486638();
+  func_0x0c1baf42();
+  return;
+}
+
+

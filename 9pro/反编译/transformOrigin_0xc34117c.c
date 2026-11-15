@@ -1,1 +1,19 @@
-Ly8gdHJhbnNmb3JtT3JpZ2luIEAgMHhjMzQxMTdjICAodGh1bWIpCgppbnQgdHJhbnNmb3JtT3JpZ2luKHVpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBpUmFtMjAwYWQ1Zjg7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBpZiAoaVZhcjEgPT0gMHgyMDBhZDVmNCkgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlmICgqKGJ5dGUgKikoaVZhcjEgKyA4KSA9PSBwYXJhbV8xKSBicmVhazsKICAgIGlWYXIxID0gKihpbnQgKikoaVZhcjEgKyA0KTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// transformOrigin @ 0xc34117c  (thumb)
+
+int transformOrigin(uint param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = iRam200ad5f8;
+  while( true ) {
+    if (iVar1 == 0x200ad5f4) {
+      return 0;
+    }
+    if (*(byte *)(iVar1 + 8) == param_1) break;
+    iVar1 = *(int *)(iVar1 + 4);
+  }
+  return iVar1;
+}
+
+

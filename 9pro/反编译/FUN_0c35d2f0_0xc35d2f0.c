@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMzVkMmYwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM1ZDJmMCh1bmRlZmluZWQ0ICpwYXJhbV8xLGJ5dGUgKnBhcmFtXzIsdWludCBwYXJhbV8zKQoKewogIGJ5dGUgYlZhcjE7CiAgY2hhciBjVmFyMjsKICB1aW50IHVWYXIzOwogIGJ5dGUgKnBiU3RhY2tfMzA7CiAgYnl0ZSAqcGJTdGFja18yYzsKICAKICBmbGV4V3JhcCgqcGFyYW1fMSxwYXJhbV8zICogNiArIDIpOwogIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4MjIpOwogIHBiU3RhY2tfMzAgPSBwYXJhbV8yOwogIHBiU3RhY2tfMmMgPSBwYXJhbV8yOwpMQUJfMGMzNWQzMWU6CiAgaWYgKHBhcmFtXzMgPD0gKHVpbnQpKChpbnQpcGJTdGFja18zMCAtIChpbnQpcGFyYW1fMikpIHsKICAgIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4MjIpOwogICAgcmV0dXJuIDE7CiAgfQogIGJWYXIxID0gKnBiU3RhY2tfMzA7CiAgdVZhcjMgPSAodWludCliVmFyMTsKICBjVmFyMiA9ICooY2hhciAqKSh1VmFyMyArIDB4MmM3MGY2ZTQpOwogIGlmIChjVmFyMiAhPSAnXDAnKSBnb3RvIGNvZGVfcjB4MGMzNWQzNDQ7CiAgcGJTdGFja18zMCA9IHBiU3RhY2tfMzAgKyAxOwogIGdvdG8gTEFCXzBjMzVkMzg0Owpjb2RlX3IweDBjMzVkMzQ0OgogIGZ1bmNfMHgwYzQ2OWM0OCgmcGJTdGFja18zMCk7CiAgYW5pbV9jYW5jZWwoKnBhcmFtXzEsMHg1Yyk7CiAgYW5pbV9jYW5jZWwoKnBhcmFtXzEsY1ZhcjIpOwogIGlmIChjVmFyMiA9PSAndScpIHsKICAgIGFuaW1fY2FuY2VsKCpwYXJhbV8xLDB4MzApOwogICAgYW5pbV9jYW5jZWwoKnBhcmFtXzEsMHgzMCk7CiAgICBhbmltX2NhbmNlbCgqcGFyYW1fMSwqKHVuZGVmaW5lZDEgKikoKGJWYXIxID4+IDQpICsgMHgyYzYzODVmYykpOwogICAgdVZhcjMgPSAodWludCkqKGJ5dGUgKikoKHVWYXIzICYgMHhmKSArIDB4MmM2Mzg1ZmMpOwpMQUJfMGMzNWQzODQ6CiAgICBhbmltX2NhbmNlbCgqcGFyYW1fMSx1VmFyMyk7CiAgfQogIGdvdG8gTEFCXzBjMzVkMzFlOwp9CgoK
+//  @ 0xc35d2f0  (thumb)
+
+undefined4 FUN_0c35d2f0(undefined4 *param_1,byte *param_2,uint param_3)
+
+{
+  byte bVar1;
+  char cVar2;
+  uint uVar3;
+  byte *pbStack_30;
+  byte *pbStack_2c;
+  
+  flexWrap(*param_1,param_3 * 6 + 2);
+  anim_cancel(*param_1,0x22);
+  pbStack_30 = param_2;
+  pbStack_2c = param_2;
+LAB_0c35d31e:
+  if (param_3 <= (uint)((int)pbStack_30 - (int)param_2)) {
+    anim_cancel(*param_1,0x22);
+    return 1;
+  }
+  bVar1 = *pbStack_30;
+  uVar3 = (uint)bVar1;
+  cVar2 = *(char *)(uVar3 + 0x2c70f6e4);
+  if (cVar2 != '\0') goto code_r0x0c35d344;
+  pbStack_30 = pbStack_30 + 1;
+  goto LAB_0c35d384;
+code_r0x0c35d344:
+  func_0x0c469c48(&pbStack_30);
+  anim_cancel(*param_1,0x5c);
+  anim_cancel(*param_1,cVar2);
+  if (cVar2 == 'u') {
+    anim_cancel(*param_1,0x30);
+    anim_cancel(*param_1,0x30);
+    anim_cancel(*param_1,*(undefined1 *)((bVar1 >> 4) + 0x2c6385fc));
+    uVar3 = (uint)*(byte *)((uVar3 & 0xf) + 0x2c6385fc);
+LAB_0c35d384:
+    anim_cancel(*param_1,uVar3);
+  }
+  goto LAB_0c35d31e;
+}
+
+

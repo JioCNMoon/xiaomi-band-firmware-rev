@@ -1,1 +1,11 @@
-Ly8gY2FyX2N0cmxfbmF2aV9zY3JlZW5fc3RhdGVfY2IgQCAweGMzYWMyZTggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogY2FyX2N0cmxfbmF2aV9zY3JlZW5fc3RhdGVfY2IodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMTM1ZjA7CiAgZnVuY18weDBjM2EzOGNjKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// car_ctrl_navi_screen_state_cb @ 0xc3ac2e8  (FUN_0c3a2658)
+
+undefined4 * car_ctrl_navi_screen_state_cb(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd135f0;
+  func_0x0c3a38cc();
+  return param_1;
+}
+
+

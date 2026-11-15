@@ -1,1 +1,18 @@
-Ly8gdG9waWNfZGF0YV92aWdvciBAIDB4YzA4MzUwNCAgKHRodW1iKQoKaW50ICogdG9waWNfZGF0YV92aWdvcihpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzIgPCAwKSB7CiAgICBwYXJhbV8xID0gKGludCAqKTB4MDsKICB9CiAgZWxzZSBpZiAocGFyYW1fMSAhPSAoaW50ICopMHgwKSB7CiAgICBwYXJhbV8xID0gKihpbnQgKiopKChpbnQpcGFyYW1fMSArIDgpOwogICAgZm9yICg7IChwYXJhbV8xICE9IChpbnQgKikweDAgJiYgKHBhcmFtXzIgIT0gMCkpOyBwYXJhbV8yID0gcGFyYW1fMiArIC0xKSB7CiAgICAgIHBhcmFtXzEgPSAoaW50ICopKnBhcmFtXzE7CiAgICB9CiAgfQogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// topic_data_vigor @ 0xc083504  (thumb)
+
+int * topic_data_vigor(int *param_1,int param_2)
+
+{
+  if (param_2 < 0) {
+    param_1 = (int *)0x0;
+  }
+  else if (param_1 != (int *)0x0) {
+    param_1 = *(int **)((int)param_1 + 8);
+    for (; (param_1 != (int *)0x0 && (param_2 != 0)); param_2 = param_2 + -1) {
+      param_1 = (int *)*param_1;
+    }
+  }
+  return param_1;
+}
+
+

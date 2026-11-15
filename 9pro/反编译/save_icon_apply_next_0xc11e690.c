@@ -1,1 +1,9 @@
-Ly8gc2F2ZV9pY29uX2FwcGx5X25leHQgQCAweGMxMWU2OTAgICh0aHVtYikKCnVuZGVmaW5lZDEgc2F2ZV9pY29uX2FwcGx5X25leHQodm9pZCkKCnsKICByZXR1cm4gdVJhbTIwMGJkNDM2Owp9CgoK
+// save_icon_apply_next @ 0xc11e690  (thumb)
+
+undefined1 save_icon_apply_next(void)
+
+{
+  return uRam200bd436;
+}
+
+

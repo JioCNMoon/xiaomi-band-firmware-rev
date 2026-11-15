@@ -1,1 +1,12 @@
-Ly8gcmVmcmVzaF9BbGxfUmVtaW5kZXJUaW1lIEAgMHhjMWI5MDlhICAodGh1bWIpCgppbnQgcmVmcmVzaF9BbGxfUmVtaW5kZXJUaW1lKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgCiAgc1ZhcjEgPSBmdW5jXzB4MGMxYzQyN2MocGFyYW1fMSxwYXJhbV8yLDB4MWIpOwogIHJldHVybiAoaW50KXNWYXIxOwp9CgoK
+// refresh_All_ReminderTime @ 0xc1b909a  (thumb)
+
+int refresh_All_ReminderTime(undefined4 param_1,undefined4 param_2)
+
+{
+  short sVar1;
+  
+  sVar1 = func_0x0c1c427c(param_1,param_2,0x1b);
+  return (int)sVar1;
+}
+
+

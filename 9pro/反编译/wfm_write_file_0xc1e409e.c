@@ -1,1 +1,10 @@
-Ly8gd2ZtX3dyaXRlX2ZpbGUgQCAweGMxZTQwOWUgICh0aHVtYikKCnZvaWQgd2ZtX3dyaXRlX2ZpbGUodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBnZXRfZG93bmtleV9hcHBpZCgqcGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// wfm_write_file @ 0xc1e409e  (thumb)
+
+void wfm_write_file(undefined4 *param_1)
+
+{
+  get_downkey_appid(*param_1);
+  return;
+}
+
+

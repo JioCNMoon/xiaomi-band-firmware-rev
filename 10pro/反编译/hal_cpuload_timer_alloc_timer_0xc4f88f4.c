@@ -1,1 +1,11 @@
-Ly8gaGFsX2NwdWxvYWRfdGltZXJfYWxsb2NfdGltZXIgQCAweGM0Zjg4ZjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGhhbF9jcHVsb2FkX3RpbWVyX2FsbG9jX3RpbWVyKHZvaWQpCgp7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JiZTUxMCwweDJjYjdhYTI0LDB4MmNkMmI3YmMsdVJhbTIwMTE3MGYyKTsKICBmdW5jXzB4MGM0Y2FlNzAoKTsKICByZXR1cm47Cn0KCgo=
+// hal_cpuload_timer_alloc_timer @ 0xc4f88f4  (FUN_0c3a2658)
+
+void hal_cpuload_timer_alloc_timer(void)
+
+{
+  func_0x0c130d20(6,0x2cbbe510,0x2cb7aa24,0x2cd2b7bc,uRam201170f2);
+  func_0x0c4cae70();
+  return;
+}
+
+

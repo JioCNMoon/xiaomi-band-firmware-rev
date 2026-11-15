@@ -1,1 +1,11 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfcGFyc2VfcGxheWVyX2luZm8gQCAweGM5NDljMjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1lZGlhX3Byb3RvY29sX3BhcnNlX3BsYXllcl9pbmZvKHZvaWQpCgp7CiAgbWVkaWFfcHJvdG9jb2xfcGFyc2Vfc29uZ2xpc3RfcmVxdWVzdCgweDIwMTNkOTg0KTsKICBtZWRpYV9wcm90b2NvbF9zZW5kX3Nvbmdfc3VtbWFyeSgweDIwMTNkOTcwKTsKICByZXR1cm47Cn0KCgo=
+// media_protocol_parse_player_info @ 0xc949c28  (FUN_0c3a2658)
+
+void media_protocol_parse_player_info(void)
+
+{
+  media_protocol_parse_songlist_request(0x2013d984);
+  media_protocol_send_song_summary(0x2013d970);
+  return;
+}
+
+

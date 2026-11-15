@@ -1,1 +1,11 @@
-Ly8gZ2V0X290aGVyX2l0ZW1faWQgQCAweGM1YzVjZjggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0CmdldF9vdGhlcl9pdGVtX2lkKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweGMscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// get_other_item_id @ 0xc5c5cf8  (FUN_0c3a2658)
+
+undefined4
+get_other_item_id(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0xc,param_3,param_4,param_4);
+  return param_1;
+}
+
+

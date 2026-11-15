@@ -1,1 +1,14 @@
-Ly8gcGlsbGFyX3JlZnJlc2ggQCAweGMxOGVkNGMgICh0aHVtYikKCnZvaWQgcGlsbGFyX3JlZnJlc2goaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweGI0KSArIDE7CiAgKihieXRlICopKGlWYXIxICsgKHBhcmFtXzIgPj4gMykpID0KICAgICAgICooYnl0ZSAqKShpVmFyMSArIChwYXJhbV8yID4+IDMpKSAmIH4oYnl0ZSkoMSA8PCAoNyAtIChwYXJhbV8yICYgNykgJiAweGZmKSk7CiAgcmV0dXJuOwp9CgoK
+// pillar_refresh @ 0xc18ed4c  (thumb)
+
+void pillar_refresh(int param_1,uint param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0xb4) + 1;
+  *(byte *)(iVar1 + (param_2 >> 3)) =
+       *(byte *)(iVar1 + (param_2 >> 3)) & ~(byte)(1 << (7 - (param_2 & 7) & 0xff));
+  return;
+}
+
+

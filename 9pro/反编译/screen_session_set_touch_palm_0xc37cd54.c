@@ -1,1 +1,14 @@
-Ly8gc2NyZWVuX3Nlc3Npb25fc2V0X3RvdWNoX3BhbG0gQCAweGMzN2NkNTQgICh0aHVtYikKCnZvaWQgc2NyZWVuX3Nlc3Npb25fc2V0X3RvdWNoX3BhbG0oaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMzYjRkMzAocGFyYW1fMik7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI3MCkgPSB1VmFyMTsKICAqKGJ5dGUgKikocGFyYW1fMSArIDB4Mjc0KSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgyNzQpIHwgMjsKICByZXR1cm47Cn0KCgo=
+// screen_session_set_touch_palm @ 0xc37cd54  (thumb)
+
+void screen_session_set_touch_palm(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c3b4d30(param_2);
+  *(undefined4 *)(param_1 + 0x270) = uVar1;
+  *(byte *)(param_1 + 0x274) = *(byte *)(param_1 + 0x274) | 2;
+  return;
+}
+
+

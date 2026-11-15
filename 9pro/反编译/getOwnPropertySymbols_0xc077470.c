@@ -1,1 +1,43 @@
-Ly8gZ2V0T3duUHJvcGVydHlTeW1ib2xzIEAgMHhjMDc3NDcwICAodGh1bWIpCgp1aW50ICogZ2V0T3duUHJvcGVydHlTeW1ib2xzKHVpbnQgKnBhcmFtXzEpCgp7CiAgdWludCAqcHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCBleHRyYW91dF9yMTsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCAqaW5fc3RhY2tfMDAwMDAwMDQ7CiAgCiAgaWYgKChpbnQpKCh1aW50KShieXRlKSppbl9zdGFja18wMDAwMDAwNCA8PCAweDFmKSA8IDApIHsKICAgIHVWYXIzID0gaW5fc3RhY2tfMDAwMDAwMDRbMV07CiAgICB1VmFyMiA9IGluX3N0YWNrXzAwMDAwMDA0WzJdOwogICAgaWYgKHVWYXIzIDwgMikgewogICAgICBwdVZhcjEgPSBwYXJhbV8xICsgMTsKICAgICAgKihjaGFyICopcGFyYW1fMSA9IChjaGFyKSh1VmFyMyA8PCAxKTsKICAgIH0KICAgIGVsc2UgewogICAgICBpZiAoMHgzZmZmZmZlZiA8IHVWYXIzKSB7CiAgICAgICAgRlVOXzBjMDY0YjgwKCk7CiAgICAgICAgdVZhcjIgPSBleHRyYW91dF9yMTsKICAgICAgfQogICAgICB1VmFyNCA9IHVWYXIzICsgNCAmIDB4ZmZmZmZmZmM7CiAgICAgIHB1VmFyMSA9ICh1aW50ICopZnVuY18weDBjNDkxNmQ4KHVWYXI0IDw8IDIpOwogICAgICAqcGFyYW1fMSA9IHVWYXI0IHwgMTsKICAgICAgcGFyYW1fMVsxXSA9IHVWYXIzOwogICAgICBwYXJhbV8xWzJdID0gKHVpbnQpcHVWYXIxOwogICAgfQogICAgRlVOXzBjMDZlZTJjKHB1VmFyMSx1VmFyMix1VmFyMyArIDEpOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gaW5fc3RhY2tfMDAwMDAwMDRbMV07CiAgICB1VmFyMyA9IGluX3N0YWNrXzAwMDAwMDA0WzJdOwogICAgKnBhcmFtXzEgPSAqaW5fc3RhY2tfMDAwMDAwMDQ7CiAgICBwYXJhbV8xWzFdID0gdVZhcjI7CiAgICBwYXJhbV8xWzJdID0gdVZhcjM7CiAgfQogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// getOwnPropertySymbols @ 0xc077470  (thumb)
+
+uint * getOwnPropertySymbols(uint *param_1)
+
+{
+  uint *puVar1;
+  uint uVar2;
+  uint extraout_r1;
+  uint uVar3;
+  uint uVar4;
+  uint *in_stack_00000004;
+  
+  if ((int)((uint)(byte)*in_stack_00000004 << 0x1f) < 0) {
+    uVar3 = in_stack_00000004[1];
+    uVar2 = in_stack_00000004[2];
+    if (uVar3 < 2) {
+      puVar1 = param_1 + 1;
+      *(char *)param_1 = (char)(uVar3 << 1);
+    }
+    else {
+      if (0x3fffffef < uVar3) {
+        FUN_0c064b80();
+        uVar2 = extraout_r1;
+      }
+      uVar4 = uVar3 + 4 & 0xfffffffc;
+      puVar1 = (uint *)func_0x0c4916d8(uVar4 << 2);
+      *param_1 = uVar4 | 1;
+      param_1[1] = uVar3;
+      param_1[2] = (uint)puVar1;
+    }
+    FUN_0c06ee2c(puVar1,uVar2,uVar3 + 1);
+  }
+  else {
+    uVar2 = in_stack_00000004[1];
+    uVar3 = in_stack_00000004[2];
+    *param_1 = *in_stack_00000004;
+    param_1[1] = uVar2;
+    param_1[2] = uVar3;
+  }
+  return param_1;
+}
+
+

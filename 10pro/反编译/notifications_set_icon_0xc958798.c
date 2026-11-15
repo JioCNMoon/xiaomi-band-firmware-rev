@@ -1,1 +1,11 @@
-Ly8gbm90aWZpY2F0aW9uc19zZXRfaWNvbiBAIDB4Yzk1ODc5OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbm90aWZpY2F0aW9uc19zZXRfaWNvbih2b2lkKQoKewogIG5vdGlmaWNhdGlvbnNfZ2V0X2ljb25fY29sb3IoMHgyMDEzZDlmOCk7CiAgbm90aWZpY2F0aW9uc19zZXRfc21hbGxfaWNvbigweDIwMTNkOWU0KTsKICByZXR1cm47Cn0KCgo=
+// notifications_set_icon @ 0xc958798  (FUN_0c3a2658)
+
+void notifications_set_icon(void)
+
+{
+  notifications_get_icon_color(0x2013d9f8);
+  notifications_set_small_icon(0x2013d9e4);
+  return;
+}
+
+

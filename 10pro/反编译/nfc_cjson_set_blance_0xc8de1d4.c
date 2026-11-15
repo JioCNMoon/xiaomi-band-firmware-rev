@@ -1,1 +1,10 @@
-Ly8gbmZjX2Nqc29uX3NldF9ibGFuY2UgQCAweGM4ZGUxZDQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG5mY19janNvbl9zZXRfYmxhbmNlKHZvaWQpCgp7CiAgZnVuY18weDBjOGM2Yjk4KCk7CiAgcmV0dXJuOwp9CgoK
+// nfc_cjson_set_blance @ 0xc8de1d4  (FUN_0c3a2658)
+
+void nfc_cjson_set_blance(void)
+
+{
+  func_0x0c8c6b98();
+  return;
+}
+
+

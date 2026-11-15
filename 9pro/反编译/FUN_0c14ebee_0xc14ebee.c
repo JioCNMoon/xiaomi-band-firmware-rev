@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMTRlYmVlICAodGh1bWIpCgp2b2lkIEZVTl8wYzE0ZWJlZSh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDIgdVN0YWNrX2E7CiAgCiAgaWYgKHBhcmFtXzIgPCAweDEwMCkgewogICAgdVN0YWNrX2EgPSBDT05DQVQxMSh1U3RhY2tfYS5fMV8xXywoY2hhcilwYXJhbV8yKTsKICAgIEZVTl8wYzE0ZWJiNChwYXJhbV8xLCZ1U3RhY2tfYSwxKTsKICB9CiAgZWxzZSB7CiAgICB1U3RhY2tfYSA9ICh1bmRlZmluZWQyKXBhcmFtXzI7CiAgICBGVU5fMGMxNGU4YmEocGFyYW1fMSwmdVN0YWNrX2EsMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc14ebee  (thumb)
+
+void FUN_0c14ebee(undefined4 param_1,uint param_2)
+
+{
+  undefined2 uStack_a;
+  
+  if (param_2 < 0x100) {
+    uStack_a = CONCAT11(uStack_a._1_1_,(char)param_2);
+    FUN_0c14ebb4(param_1,&uStack_a,1);
+  }
+  else {
+    uStack_a = (undefined2)param_2;
+    FUN_0c14e8ba(param_1,&uStack_a,1);
+  }
+  return;
+}
+
+

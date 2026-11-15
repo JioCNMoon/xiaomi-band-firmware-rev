@@ -1,1 +1,13 @@
-Ly8gb3V0bGluZV93aWR0aCBAIDB4YzNiNDc4YSAgKHRodW1iKQoKdm9pZCBvdXRsaW5lX3dpZHRoKGludCBwYXJhbV8xKQoKewogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIGZ1bmNfMHgwYzFjMWM4OCgpOwogICAgZnVuY18weDBjMWU4YWQwKHBhcmFtXzEpOwogIH0KICByZXR1cm47Cn0KCgo=
+// outline_width @ 0xc3b478a  (thumb)
+
+void outline_width(int param_1)
+
+{
+  if (param_1 != 0) {
+    func_0x0c1c1c88();
+    func_0x0c1e8ad0(param_1);
+  }
+  return;
+}
+
+

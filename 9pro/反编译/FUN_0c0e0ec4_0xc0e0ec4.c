@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMGUwZWM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBlMGVjNCh1bmRlZmluZWQ0ICpwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDEgdVN0YWNrXzFjOwogIHVuZGVmaW5lZDEgdVN0YWNrXzFiOwogIGJ5dGUgYlN0YWNrXzFhOwogIAogIHVTdGFja18yMCA9ICpwYXJhbV8xOwogIHVTdGFja18xYyA9ICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyA1KTsKICBiU3RhY2tfMWEgPSAoKihieXRlICopKHBhcmFtXzEgKyAxKSAmIDB4MWYpIDw8IDIgfCAweDgwOwogIHVTdGFja18xYiA9ICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyA2KTsKICBGVU5fMGMwZTBlNmMoJnVTdGFja18yMCxwYXJhbV8yLDB4MTAwKTsKICBpZiAocGFyYW1fMyAhPSAwKSB7CiAgICBmdW5jXzB4MGM0NGVlNTAoJnVTdGFja18yMCxwYXJhbV8yKTsKICB9CiAgYlN0YWNrXzFhID0gYlN0YWNrXzFhICYgMHhmYyB8IDE7CiAgdVN0YWNrXzFiID0gKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMSArIDcpOwogIEZVTl8wYzBlMGU2YygmdVN0YWNrXzIwLHBhcmFtXzIgKyAweDEwMCwweDEwMCk7CiAgaWYgKHBhcmFtXzMgIT0gMCkgewogICAgZnVuY18weDBjNDRlZTUwKCZ1U3RhY2tfMjAscGFyYW1fMiArIDB4MTAwKTsKICB9CiAgYlN0YWNrXzFhID0gYlN0YWNrXzFhICYgMHhmYyB8IDI7CiAgdVN0YWNrXzFiID0gKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAyKTsKICBGVU5fMGMwZTBlNmMoJnVTdGFja18yMCxwYXJhbV8yICsgMHgyMDAsMHgxMDApOwogIGlmIChwYXJhbV8zICE9IDApIHsKICAgIGZ1bmNfMHgwYzQ0ZWU1MCgmdVN0YWNrXzIwLHBhcmFtXzIgKyAweDIwMCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc0e0ec4  (thumb)
+
+void FUN_0c0e0ec4(undefined4 *param_1,int param_2,int param_3)
+
+{
+  undefined4 uStack_20;
+  undefined1 uStack_1c;
+  undefined1 uStack_1b;
+  byte bStack_1a;
+  
+  uStack_20 = *param_1;
+  uStack_1c = *(undefined1 *)((int)param_1 + 5);
+  bStack_1a = (*(byte *)(param_1 + 1) & 0x1f) << 2 | 0x80;
+  uStack_1b = *(undefined1 *)((int)param_1 + 6);
+  FUN_0c0e0e6c(&uStack_20,param_2,0x100);
+  if (param_3 != 0) {
+    func_0x0c44ee50(&uStack_20,param_2);
+  }
+  bStack_1a = bStack_1a & 0xfc | 1;
+  uStack_1b = *(undefined1 *)((int)param_1 + 7);
+  FUN_0c0e0e6c(&uStack_20,param_2 + 0x100,0x100);
+  if (param_3 != 0) {
+    func_0x0c44ee50(&uStack_20,param_2 + 0x100);
+  }
+  bStack_1a = bStack_1a & 0xfc | 2;
+  uStack_1b = *(undefined1 *)(param_1 + 2);
+  FUN_0c0e0e6c(&uStack_20,param_2 + 0x200,0x100);
+  if (param_3 != 0) {
+    func_0x0c44ee50(&uStack_20,param_2 + 0x200);
+  }
+  return;
+}
+
+

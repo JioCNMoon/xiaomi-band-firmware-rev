@@ -1,1 +1,38 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTE1NzM4ICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX2NyZWF0ZSh2b2lkKQoKewogIGNoYXIgY1ZhcjE7CiAgY2hhciBhY1N0YWNrX2JjIFsxNzZdOwogIAogIHVSYW0yMDBiYmUxYyA9IHVSYW0yMDBiYmUxYyAmIDB4ZmZmZmZmZmQ7CiAgaWYgKC0xIDwgKGludCkodVJhbTIwMGJiZTI0IDw8IDB4MWYpKSBnb3RvIExBQl8wYzExNTc2ZTsKICBpZiAoKCh1UmFtMjAwYmJlMjQgJiAweDg0MDApID09IDApIHx8IChjUmFtMjAwYmJlNDQgIT0gJ1wwJykpIHsKICAgIGlmIChjUmFtMjAwYmJkODEgPT0gJ1x4MDQnKSB7CiAgICAgIGlmICgoLTEgPCAoaW50KSgodWludCliUmFtMjAwYmJlMmMgPDwgMHgxYykpIHx8CiAgICAgICAgIChjVmFyMSA9IChjaGFyKSh1UmFtMjAwYmJlMjQgJiAweDQwKSwgKHVSYW0yMDBiYmUyNCAmIDB4NDApICE9IDApKSBnb3RvIExBQl8wYzExNTc2ZTsKICAgIH0KICAgIGVsc2UgewogICAgICBpZiAoKGNSYW0yMDBiYmQ4MSAhPSAnXHgwMycpIHx8ICgtMSA8IChpbnQpKCh1aW50KWJSYW0yMDBiYmUyYyA8PCAweDFkKSkpIGdvdG8gTEFCXzBjMTE1NzZlOwogICAgICBjVmFyMSA9ICdcMCc7CiAgICB9CiAgfQogIGVsc2UgewogICAgYWNTdGFja19iY1swXSA9IGNSYW0yMDBiYmU0NDsKICAgIGNWYXIxID0gYWNTdGFja19iY1swXTsKICB9CiAgYWNTdGFja19iY1swXSA9IGNWYXIxOwogIGlmIChwY1JhbTIwMGJiZTIwICE9IChjb2RlICopMHgwKSB7CiAgICAoKnBjUmFtMjAwYmJlMjApKDYsYWNTdGFja19iYyk7CiAgfQpMQUJfMGMxMTU3NmU6CiAgcGNSYW0yMDBiYmUyMCA9IChjb2RlICopMHgwOwogIGNSYW0yMDBiYmU0NCA9IDE7CiAgaWYgKChpbnQpKHVSYW0yMDBiYmUyNCA8PCAweDFmKSA8IDApIHsKICAgIGxheW91dF9nZXRfbGluZV9tb2RlbF92YWx1ZSgpOwogIH0KICByZXR1cm4gMTsKfQoKCg==
+// on_create @ 0xc115738  (thumb)
+
+undefined4 on_create(void)
+
+{
+  char cVar1;
+  char acStack_bc [176];
+  
+  uRam200bbe1c = uRam200bbe1c & 0xfffffffd;
+  if (-1 < (int)(uRam200bbe24 << 0x1f)) goto LAB_0c11576e;
+  if (((uRam200bbe24 & 0x8400) == 0) || (cRam200bbe44 != '\0')) {
+    if (cRam200bbd81 == '\x04') {
+      if ((-1 < (int)((uint)bRam200bbe2c << 0x1c)) ||
+         (cVar1 = (char)(uRam200bbe24 & 0x40), (uRam200bbe24 & 0x40) != 0)) goto LAB_0c11576e;
+    }
+    else {
+      if ((cRam200bbd81 != '\x03') || (-1 < (int)((uint)bRam200bbe2c << 0x1d))) goto LAB_0c11576e;
+      cVar1 = '\0';
+    }
+  }
+  else {
+    acStack_bc[0] = cRam200bbe44;
+    cVar1 = acStack_bc[0];
+  }
+  acStack_bc[0] = cVar1;
+  if (pcRam200bbe20 != (code *)0x0) {
+    (*pcRam200bbe20)(6,acStack_bc);
+  }
+LAB_0c11576e:
+  pcRam200bbe20 = (code *)0x0;
+  cRam200bbe44 = 1;
+  if ((int)(uRam200bbe24 << 0x1f) < 0) {
+    layout_get_line_model_value();
+  }
+  return 1;
+}
+
+

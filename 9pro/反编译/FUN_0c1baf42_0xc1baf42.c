@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMWJhZjQyICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiYWY0Mih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBuZmNjYXJkX2FkZF9tb3JlX2J5ZF9rZXlfc3VjY2VzcygpOwogIG5mY19uZmNpZF9jcmFja19zZWN0b3JfY2FsbGJhY2socGFyYW1fMSxwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc1baf42  (thumb)
+
+void FUN_0c1baf42(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  nfccard_add_more_byd_key_success();
+  nfc_nfcid_crack_sector_callback(param_1,param_3);
+  return;
+}
+
+

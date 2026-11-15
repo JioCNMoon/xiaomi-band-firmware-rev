@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMGZmZWYwICAodGh1bWIpCgpib29sIEZVTl8wYzBmZmVmMCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IEZVTl8wYzBmZmJiMCgpOwogIHJldHVybiAqKGNoYXIgKikoaVZhcjEgKyA4KSA9PSAnXHgwMyc7Cn0KCgo=
+//  @ 0xc0ffef0  (thumb)
+
+bool FUN_0c0ffef0(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c0ffbb0();
+  return *(char *)(iVar1 + 8) == '\x03';
+}
+
+

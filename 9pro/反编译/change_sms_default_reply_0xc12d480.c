@@ -1,1 +1,13 @@
-Ly8gY2hhbmdlX3Ntc19kZWZhdWx0X3JlcGx5IEAgMHhjMTJkNDgwICAodGh1bWIpCgp2b2lkIGNoYW5nZV9zbXNfZGVmYXVsdF9yZXBseShpbnQgcGFyYW1fMSkKCnsKICB3aGlsZSAocGFyYW1fMSAhPSAwKSB7CiAgICBwYXJhbV8xID0gKihpbnQgKikocGFyYW1fMSArIDB4MWMpOwogICAgKCpwY1JhbTIwMGExOWNjKSgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// change_sms_default_reply @ 0xc12d480  (thumb)
+
+void change_sms_default_reply(int param_1)
+
+{
+  while (param_1 != 0) {
+    param_1 = *(int *)(param_1 + 0x1c);
+    (*pcRam200a19cc)();
+  }
+  return;
+}
+
+

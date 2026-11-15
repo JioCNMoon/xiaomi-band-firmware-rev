@@ -1,1 +1,16 @@
-Ly8gc3lzdGVtX3NldF9zbmFwX21vZGUgQCAweGM0MmEyOTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHN5c3RlbV9zZXRfc25hcF9tb2RlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjNGM4MjEwKCk7CiAgaWYgKChpVmFyMSA9PSA3KSAmJiAoaVJhbTIwMTBlZGM4ICE9IDApKSB7CiAgICBmdW5jXzB4MGM0YzdlMjgoKTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+// system_set_snap_mode @ 0xc42a298  (FUN_0c3a2658)
+
+void system_set_snap_mode(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8210();
+  if ((iVar1 == 7) && (iRam2010edc8 != 0)) {
+    func_0x0c4c7e28();
+    return;
+  }
+  return;
+}
+
+

@@ -1,1 +1,40 @@
-Ly8gZGVjb2RlX2Zyb21fZmlsZSBAIDB4YzBiZTBmMCAgKHRodW1iKQoKdm9pZCBkZWNvZGVfZnJvbV9maWxlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgaW5fcjM7CiAgaW50ICp1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgCiAgZG8gewogICAgaWYgKCgoY2hhcil1bmFmZl9yNFsweDlhXSAhPSAnXDAnKSAmJiAoKihjaGFyICopKChpbnQpdW5hZmZfcjQgKyAweDI2OSkgIT0gJ1wwJykpCiAgICBnb3RvIExBQl8wYzBiZTEyMjsKICAgIGlmICgoKChjaGFyKXVuYWZmX3I0WzB4OGRdID09ICdcMCcpIHx8ICgoc2hvcnQpdW5hZmZfcjRbMHg0Y10gPT0gMCkpICYmCiAgICAgICAoLTEgPCAoaW50KSgodWludCkqKGJ5dGUgKikodW5hZmZfcjRbMHgyMV0gKyAoaW5fcjMgJiAweGZmZmYpKSA8PCAweDFiKSkpIGdvdG8gTEFCXzBjMGJlMTIyOwogICAgZG8gewogICAgICBGVU5fMGMwYmRmZDgoKTsKTEFCXzBjMGJlMTIyOgogICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICB1bmFmZl9yNFsweDRkXSA9IHVuYWZmX3I0WzB4NGRdICsgLTE7CiAgICAgICAgaVZhcjEgPSB1bmFmZl9yNFs3XTsKICAgICAgICBpZiAodW5hZmZfcjRbMHg0ZF0gPCAxKSB7CiAgICAgICAgICB1bmFmZl9yNFsweDRkXSA9IDE7CiAgICAgICAgICB1bmFmZl9yNFs4XSA9IHVuYWZmX3I0WzddOwogICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICB1bmFmZl9yNFs3XSA9IGlWYXIxICsgLTE7CiAgICAgICAgaW5fcjMgPSAqKHVpbnQgKikodW5hZmZfcjRbNl0gKyAoaVZhcjEgKyAtMSkgKiA0KTsKICAgICAgICBpZiAoKGluX3IzICYgMHhmZmZmKSA8ICh1aW50KSoodXNob3J0ICopKHVuYWZmX3I0ICsgMHgxZCkpIGJyZWFrOwogICAgICAgIGlmICgqKGNoYXIgKikoKGludCl1bmFmZl9yNCArIDB4MjM1KSAhPSAnXDAnKSB7CiAgICAgICAgICB1bmFmZl9yNFszXSA9IDB4ODY7CiAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICB9CiAgICB9IHdoaWxlICgoKCooaW50ICopKCooaW50ICopKCp1bmFmZl9yNCArIDB4NjApICsgMHg0MCkgIT0gMHgyOCkgfHwKICAgICAgICAgICAgICgqKGNoYXIgKikoKGludCl1bmFmZl9yNCArIDB4MjY3KSA9PSAnXDAnKSkgfHwgKHVuYWZmX3I1ICE9IDApKTsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+// decode_from_file @ 0xc0be0f0  (thumb)
+
+void decode_from_file(void)
+
+{
+  int iVar1;
+  uint in_r3;
+  int *unaff_r4;
+  int unaff_r5;
+  
+  do {
+    if (((char)unaff_r4[0x9a] != '\0') && (*(char *)((int)unaff_r4 + 0x269) != '\0'))
+    goto LAB_0c0be122;
+    if ((((char)unaff_r4[0x8d] == '\0') || ((short)unaff_r4[0x4c] == 0)) &&
+       (-1 < (int)((uint)*(byte *)(unaff_r4[0x21] + (in_r3 & 0xffff)) << 0x1b))) goto LAB_0c0be122;
+    do {
+      FUN_0c0bdfd8();
+LAB_0c0be122:
+      while( true ) {
+        unaff_r4[0x4d] = unaff_r4[0x4d] + -1;
+        iVar1 = unaff_r4[7];
+        if (unaff_r4[0x4d] < 1) {
+          unaff_r4[0x4d] = 1;
+          unaff_r4[8] = unaff_r4[7];
+          return;
+        }
+        unaff_r4[7] = iVar1 + -1;
+        in_r3 = *(uint *)(unaff_r4[6] + (iVar1 + -1) * 4);
+        if ((in_r3 & 0xffff) < (uint)*(ushort *)(unaff_r4 + 0x1d)) break;
+        if (*(char *)((int)unaff_r4 + 0x235) != '\0') {
+          unaff_r4[3] = 0x86;
+          return;
+        }
+      }
+    } while (((*(int *)(*(int *)(*unaff_r4 + 0x60) + 0x40) != 0x28) ||
+             (*(char *)((int)unaff_r4 + 0x267) == '\0')) || (unaff_r5 != 0));
+  } while( true );
+}
+
+

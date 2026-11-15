@@ -1,1 +1,21 @@
-Ly8gQ1VSTF9TU0xWRVJTSU9OX1NTTHYyIEAgMHhjMDY0YjI2ICAodGh1bWIpCgp1aW50IENVUkxfU1NMVkVSU0lPTl9TU0x2MihpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIAogIGlmIChwYXJhbV8xID09IDApIHsKICAgIHVWYXIxID0gMHhmZmZmZmZlYTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9ICoodWludCAqKShwYXJhbV8xICsgMHgxYyk7CiAgICBpZiAoKHVWYXIxICE9IDApICYmCiAgICAgICAodVZhcjEgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHg2YykgJiAyLCAoKih1c2hvcnQgKikocGFyYW1fMSArIDB4NmMpICYgMikgIT0gMCkpIHsKICAgICAgdVZhcjEgPSBGVU5fMGMwNjRhOWUocGFyYW1fMSwxKTsKICAgIH0KICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// CURL_SSLVERSION_SSLv2 @ 0xc064b26  (thumb)
+
+uint CURL_SSLVERSION_SSLv2(int param_1)
+
+{
+  uint uVar1;
+  
+  if (param_1 == 0) {
+    uVar1 = 0xffffffea;
+  }
+  else {
+    uVar1 = *(uint *)(param_1 + 0x1c);
+    if ((uVar1 != 0) &&
+       (uVar1 = *(ushort *)(param_1 + 0x6c) & 2, (*(ushort *)(param_1 + 0x6c) & 2) != 0)) {
+      uVar1 = FUN_0c064a9e(param_1,1);
+    }
+  }
+  return uVar1;
+}
+
+

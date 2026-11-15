@@ -1,1 +1,12 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19lZGl0X2xpdGVyYWwgQCAweGM5N2E2MmUgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdhdGNoZmFjZV9jb25maWdfZWRpdF9saXRlcmFsKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwMDsKICAKICBmdW5jXzB4MGMxMzBjZjgoNixpbl9zdGFja18wMDAwMDAwMCk7CiAgcmV0dXJuOwp9CgoK
+// watchface_config_edit_literal @ 0xc97a62e  (FUN_0c3a2658)
+
+void watchface_config_edit_literal(void)
+
+{
+  undefined4 in_stack_00000000;
+  
+  func_0x0c130cf8(6,in_stack_00000000);
+  return;
+}
+
+

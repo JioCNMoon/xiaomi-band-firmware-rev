@@ -1,1 +1,10 @@
-Ly8gc3Vic2NyaWJlX2V2ZW50YnVzX2RhdGEgQCAweGMzOGQwMTIgICh0aHVtYikKCnZvaWQgc3Vic2NyaWJlX2V2ZW50YnVzX2RhdGEodm9pZCkKCnsKICBGVU5fMGMzODUzZDAoKTsKICByZXR1cm47Cn0KCgo=
+// subscribe_eventbus_data @ 0xc38d012  (thumb)
+
+void subscribe_eventbus_data(void)
+
+{
+  FUN_0c3853d0();
+  return;
+}
+
+

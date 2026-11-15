@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMjE3Y2EwICAodGh1bWIpCgp1aW50IEZVTl8wYzIxN2NhMCh2b2lkKQoKewogIHNob3J0IHNWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIHVpbnQgdVZhcjU7CiAgaW50IGlWYXI2OwogIAogIGZ1bmNfMHgwYzFiYzg4MCgpOwogIHNWYXIxID0gc1JhbTIwMGNhZGE4OwogIGlWYXI2ID0gKGludClzUmFtMjAwY2FkYTg7CiAgaVZhcjIgPSBmdW5jXzB4MGM0MzRlZjAoKTsKICBpVmFyMyA9IGZ1bmNfMHgwYzFiYTE4YygpOwogIGlWYXI0ID0gZnVuY18weDBjMWJhMTlhKCk7CiAgdVZhcjUgPSBpVmFyNCArIHNWYXIxICogMHg1MCArIChpVmFyNiArIC0xKSAqIGlWYXIyICsgaVZhcjM7CiAgcmV0dXJuIHVWYXI1ICYgfigoaW50KXVWYXI1ID4+IDB4MWYpOwp9CgoK
+//  @ 0xc217ca0  (thumb)
+
+uint FUN_0c217ca0(void)
+
+{
+  short sVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  int iVar6;
+  
+  func_0x0c1bc880();
+  sVar1 = sRam200cada8;
+  iVar6 = (int)sRam200cada8;
+  iVar2 = func_0x0c434ef0();
+  iVar3 = func_0x0c1ba18c();
+  iVar4 = func_0x0c1ba19a();
+  uVar5 = iVar4 + sVar1 * 0x50 + (iVar6 + -1) * iVar2 + iVar3;
+  return uVar5 & ~((int)uVar5 >> 0x1f);
+}
+
+

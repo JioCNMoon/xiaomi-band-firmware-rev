@@ -1,1 +1,14 @@
-Ly8gYWxhcm1fY2IgQCAweGMxOTRlMDAgICh0aHVtYikKCnZvaWQgYWxhcm1fY2IoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMTsKICAKICBhcHBfd2F0Y2hmYWNlX2dldF9zdXBwb3J0X2RhdGFfY2IocGFyYW1fMSArIDB4MmMpOwogIEZVTl8wYzE4YWFhNChwYXJhbV8xICsgMHgyYyxleHRyYW91dF9yMSwwLDAsMCk7CiAgb25fZGVzdHJveShwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// alarm_cb @ 0xc194e00  (thumb)
+
+void alarm_cb(int param_1)
+
+{
+  undefined4 extraout_r1;
+  
+  app_watchface_get_support_data_cb(param_1 + 0x2c);
+  FUN_0c18aaa4(param_1 + 0x2c,extraout_r1,0,0,0);
+  on_destroy(param_1);
+  return;
+}
+
+

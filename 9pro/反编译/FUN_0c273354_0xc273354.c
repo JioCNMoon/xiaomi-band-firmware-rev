@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMjczMzU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3MzM1NChpbnQgcGFyYW1fMSkKCnsKICBGVU5fMGMyNzMwNjgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGMpKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc273354  (thumb)
+
+void FUN_0c273354(int param_1)
+
+{
+  FUN_0c273068(*(undefined4 *)(param_1 + 0xc));
+  return;
+}
+
+

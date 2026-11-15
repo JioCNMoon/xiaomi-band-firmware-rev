@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjNGNkNzI4ICAodGh1bWIpCgppbnQgRlVOXzBjNGNkNzI4KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDIgdVZhcjE7CiAgdW5kZWZpbmVkMiB1VmFyMjsKICB1aW50IHVWYXIzOwogIGludCBpVmFyNDsKICBpbnQgaVZhcjU7CiAgCiAgdVZhcjEgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4ZSk7CiAgdVZhcjMgPSBGVU5fMGM0Y2ExYzgoMHgyYzdiMTJlMCk7CiAgaWYgKDQgPCB1VmFyMykgewogICAgZnVuY18weDBjMGVjMzE4KDB4MmM3YjI4MjgsMHgyYzdiMmFlMCx1VmFyMSxwYXJhbV8yLHBhcmFtXzQpOwogIH0KICB1VmFyMiA9IHVSYW0yMDBlZTRhMDsKICBpZiAoMHhjIDwgcGFyYW1fMikgewogICAgdVZhcjIgPSB1UmFtMjAwZWU0YTI7CiAgfQogIGlmICgqKHNob3J0ICopKChwYXJhbV8yICsgNCkgKiAyICsgMHgyMDBlZTQ5YykgPT0gLTEpIHsKICAgIGlWYXI0ID0gRlVOXzBjNGNhMWM4KDB4MmM3YjEyZTAsdVZhcjIpOwogICAgaWYgKGlWYXI0ID09IDApIHsKICAgICAgaVZhcjQgPSAweGU7CiAgICB9CiAgICBlbHNlIHsKICAgICAgZnVuY18weDBjMGVjMzE4KDB4MmM3YjI4NzgsMHgyYzdiMmFlMCwweGZmZmYpOwogICAgICBpVmFyNCA9IDB4ZTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBpVmFyNCA9IGZ1bmNfMHgwYzBlOTIwNCh1VmFyMSk7CiAgICBpZiAoKGlWYXI0ICE9IDApICYmIChpVmFyNSA9IEZVTl8wYzRjYTFjOCgweDJjN2IxMmUwKSwgaVZhcjUgIT0gMCkpIHsKICAgICAgZnVuY18weDBjMGVjMzE4KDB4MmM3YjI4YTQsaVZhcjQpOwogICAgfQogIH0KICByZXR1cm4gaVZhcjQ7Cn0KCgo=
+//  @ 0xc4cd728  (thumb)
+
+int FUN_0c4cd728(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined2 uVar1;
+  undefined2 uVar2;
+  uint uVar3;
+  int iVar4;
+  int iVar5;
+  
+  uVar1 = *(undefined2 *)(param_1 + 0xe);
+  uVar3 = FUN_0c4ca1c8(0x2c7b12e0);
+  if (4 < uVar3) {
+    func_0x0c0ec318(0x2c7b2828,0x2c7b2ae0,uVar1,param_2,param_4);
+  }
+  uVar2 = uRam200ee4a0;
+  if (0xc < param_2) {
+    uVar2 = uRam200ee4a2;
+  }
+  if (*(short *)((param_2 + 4) * 2 + 0x200ee49c) == -1) {
+    iVar4 = FUN_0c4ca1c8(0x2c7b12e0,uVar2);
+    if (iVar4 == 0) {
+      iVar4 = 0xe;
+    }
+    else {
+      func_0x0c0ec318(0x2c7b2878,0x2c7b2ae0,0xffff);
+      iVar4 = 0xe;
+    }
+  }
+  else {
+    iVar4 = func_0x0c0e9204(uVar1);
+    if ((iVar4 != 0) && (iVar5 = FUN_0c4ca1c8(0x2c7b12e0), iVar5 != 0)) {
+      func_0x0c0ec318(0x2c7b28a4,iVar4);
+    }
+  }
+  return iVar4;
+}
+
+

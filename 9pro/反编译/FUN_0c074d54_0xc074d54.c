@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDc0ZDU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA3NGQ1NCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGMwNzgxM2UocGFyYW1fMSxwYXJhbV8yICsgMHgxMCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc074d54  (thumb)
+
+undefined4 FUN_0c074d54(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c07813e(param_1,param_2 + 0x10,param_3,param_4,param_4);
+  return param_1;
+}
+
+

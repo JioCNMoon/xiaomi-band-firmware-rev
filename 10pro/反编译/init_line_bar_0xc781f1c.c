@@ -1,1 +1,10 @@
-Ly8gaW5pdF9saW5lX2JhciBAIDB4Yzc4MWYxYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgaW5pdF9saW5lX2Jhcih2b2lkKQoKewogIGZ1bmNfMHgwYzEyYTgxMCgweDJjYzg0NjJjLDB4MmNkYTBiMTgpOwogIHJldHVybiAwOwp9CgoK
+// init_line_bar @ 0xc781f1c  (FUN_0c3a2658)
+
+undefined4 init_line_bar(void)
+
+{
+  func_0x0c12a810(0x2cc8462c,0x2cda0b18);
+  return 0;
+}
+
+

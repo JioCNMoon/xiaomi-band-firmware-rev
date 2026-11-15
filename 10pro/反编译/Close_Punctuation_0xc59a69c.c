@@ -1,1 +1,29 @@
-Ly8gQ2xvc2VfUHVuY3R1YXRpb24gQCAweGM1OWE2OWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIENsb3NlX1B1bmN0dWF0aW9uKGludCBwYXJhbV8xKQoKewogIHN3aXRjaCgqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDgpKSB7CiAgY2FzZSAxOgogICAgZnVuY18weDBjNTlhMmI4KDEsMCk7CiAgICByZXR1cm47CiAgY2FzZSAyOgogICAgZnVuY18weDBjNTlhMmI4KDIsMCk7CiAgICByZXR1cm47CiAgY2FzZSAzOgogICAgZnVuY18weDBjNTlhMmI4KDMsMCk7CiAgICByZXR1cm47CiAgY2FzZSA0OgogICAgZnVuY18weDBjNTlhMmI4KDQsMCk7CiAgICByZXR1cm47CiAgY2FzZSA1OgogICAgZnVuY18weDBjNTlhMmI4KDUsMCk7CiAgICBicmVhazsKICBjYXNlIDY6CiAgICBmdW5jXzB4MGM1OWEyYjgoNiwwKTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+// Close_Punctuation @ 0xc59a69c  (FUN_0c3a2658)
+
+void Close_Punctuation(int param_1)
+
+{
+  switch(*(undefined1 *)(param_1 + 8)) {
+  case 1:
+    func_0x0c59a2b8(1,0);
+    return;
+  case 2:
+    func_0x0c59a2b8(2,0);
+    return;
+  case 3:
+    func_0x0c59a2b8(3,0);
+    return;
+  case 4:
+    func_0x0c59a2b8(4,0);
+    return;
+  case 5:
+    func_0x0c59a2b8(5,0);
+    break;
+  case 6:
+    func_0x0c59a2b8(6,0);
+    return;
+  }
+  return;
+}
+
+

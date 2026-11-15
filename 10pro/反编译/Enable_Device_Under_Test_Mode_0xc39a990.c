@@ -1,1 +1,20 @@
-Ly8gRW5hYmxlX0RldmljZV9VbmRlcl9UZXN0X01vZGUgQCAweGMzOWE5OTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogRW5hYmxlX0RldmljZV9VbmRlcl9UZXN0X01vZGUodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMTJkODg7CiAgcGFyYW1fMVsweDVmXSA9IDB4MmNkMTE0NjQ7CiAgaWYgKDAgPCAoaW50KXBhcmFtXzFbMHg2MF0pIHsKICAgIGZ1bmNfMHgwYzM2NmYxYyhwYXJhbV8xICsgMHg1Zik7CiAgfQogIGdfbW5mY19oYXNobWFwX2lkKHBhcmFtXzEgKyAweDVmKTsKICBwYXJhbV8xWzB4NThdID0gMHgyY2QxMTQ2NDsKICBpZiAoMCA8IChpbnQpcGFyYW1fMVsweDU5XSkgewogICAgZnVuY18weDBjMzY2ZjFjKHBhcmFtXzEgKyAweDU4KTsKICB9CiAgZ19tbmZjX2hhc2htYXBfaWQocGFyYW1fMSArIDB4NTgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// Enable_Device_Under_Test_Mode @ 0xc39a990  (FUN_0c3a2658)
+
+undefined4 * Enable_Device_Under_Test_Mode(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd12d88;
+  param_1[0x5f] = 0x2cd11464;
+  if (0 < (int)param_1[0x60]) {
+    func_0x0c366f1c(param_1 + 0x5f);
+  }
+  g_mnfc_hashmap_id(param_1 + 0x5f);
+  param_1[0x58] = 0x2cd11464;
+  if (0 < (int)param_1[0x59]) {
+    func_0x0c366f1c(param_1 + 0x58);
+  }
+  g_mnfc_hashmap_id(param_1 + 0x58);
+  return param_1;
+}
+
+

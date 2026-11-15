@@ -1,1 +1,61 @@
-Ly8gIEAgMHhjMGExNmNjICAodGh1bWIpCgppbnQgRlVOXzBjMGExNmNjKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzEwOCBbOF07CiAgdWludCB1U3RhY2tfMTAwOwogIGNoYXIgYWNTdGFja19hOSBbMTMzXTsKICAKICBmdW5jXzB4MGMwNjgzNTAoYWNTdGFja19hOSArIDEsMHg4MCwweDJjNjRiYjEyLHBhcmFtXzEpOwogIGlWYXIxID0gZnVuY18weDBjMmZmYzU2KGFjU3RhY2tfYTkgKyAxLGF1U3RhY2tfMTA4KTsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgaWYgKCh1U3RhY2tfMTAwICYgMHhmMDAwKSA9PSAweDQwMDApIHsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGMwNjQxMzgoYWNTdGFja19hOSArIDEpOwogICAgICBpZiAoaVZhcjIgPT0gMCkgewogICAgICAgIGlWYXIxID0gLTE7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgaVZhcjMgPSBmdW5jXzB4MGM0MzQ4ODgoYWNTdGFja19hOSArIDEpOwogICAgICAgIGlmICgoaVZhcjMgIT0gMCkgJiYgKGFjU3RhY2tfYTlbaVZhcjNdID09ICcvJykpIHsKICAgICAgICAgIGFjU3RhY2tfYTlbaVZhcjNdID0gJ1wwJzsKICAgICAgICAgIGlWYXIzID0gaVZhcjMgKyAtMTsKICAgICAgICB9CiAgICAgICAgZG8gewogICAgICAgICAgZG8gewogICAgICAgICAgICBpVmFyMSA9IGZ1bmNfMHgwYzA2NDE5OChpVmFyMik7CiAgICAgICAgICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgICAgICAgICAgaVZhcjEgPSBmdW5jXzB4MGMwNjQxNzAoaVZhcjIpOwogICAgICAgICAgICAgIGlmICgtMSA8IGlWYXIxKSB7CiAgICAgICAgICAgICAgICBhY1N0YWNrX2E5W2lWYXIzICsgMV0gPSAnXDAnOwogICAgICAgICAgICAgICAgaVZhcjEgPSBmdW5jXzB4MGMyZmY3NzQoYWNTdGFja19hOSArIDEpOwogICAgICAgICAgICAgICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgICAgICAgICAgICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzYyOGU4MCxhY1N0YWNrX2E5ICsgMSk7CiAgICAgICAgICAgICAgICAgIHJldHVybiAwOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgIH0KICAgICAgICAgICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjI4ZTY4LGFjU3RhY2tfYTkgKyAxLGlWYXIxKTsKICAgICAgICAgICAgICByZXR1cm4gaVZhcjE7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaVZhcjEgPSBpVmFyMSArIDE7CiAgICAgICAgICAgIGlWYXI0ID0gZnVuY18weDBjNDM0Yzc4KGlWYXIxLDB4MmM2MmIwMGYpOwogICAgICAgICAgfSB3aGlsZSAoKGlWYXI0ID09IDApIHx8IChpVmFyNCA9IGZ1bmNfMHgwYzQzNGM3OChpVmFyMSwweDJjNmY2YTA4KSwgaVZhcjQgPT0gMCkpOwogICAgICAgICAgZnVuY18weDBjMDY4MzUwKGFjU3RhY2tfYTkgKyBpVmFyMyArIDEsMHg4MCAtIGlWYXIzLDB4MmM2NTgwOTcsaVZhcjEpOwogICAgICAgICAgaVZhcjEgPSBGVU5fMGMwYTE2Y2MoYWNTdGFja19hOSArIDEpOwogICAgICAgIH0gd2hpbGUgKC0xIDwgaVZhcjEpOwogICAgICAgIGZ1bmNfMHgwYzA2NDE3MChpVmFyMik7CiAgICAgIH0KICAgIH0KICAgIGVsc2UgewogICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjI4ZTU5LGFjU3RhY2tfYTkgKyAxKTsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMyZmZlMDAoYWNTdGFja19hOSArIDEpOwogICAgfQogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc0a16cc  (thumb)
+
+int FUN_0c0a16cc(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined1 auStack_108 [8];
+  uint uStack_100;
+  char acStack_a9 [133];
+  
+  func_0x0c068350(acStack_a9 + 1,0x80,0x2c64bb12,param_1);
+  iVar1 = func_0x0c2ffc56(acStack_a9 + 1,auStack_108);
+  if (-1 < iVar1) {
+    if ((uStack_100 & 0xf000) == 0x4000) {
+      iVar2 = func_0x0c064138(acStack_a9 + 1);
+      if (iVar2 == 0) {
+        iVar1 = -1;
+      }
+      else {
+        iVar3 = func_0x0c434888(acStack_a9 + 1);
+        if ((iVar3 != 0) && (acStack_a9[iVar3] == '/')) {
+          acStack_a9[iVar3] = '\0';
+          iVar3 = iVar3 + -1;
+        }
+        do {
+          do {
+            iVar1 = func_0x0c064198(iVar2);
+            if (iVar1 == 0) {
+              iVar1 = func_0x0c064170(iVar2);
+              if (-1 < iVar1) {
+                acStack_a9[iVar3 + 1] = '\0';
+                iVar1 = func_0x0c2ff774(acStack_a9 + 1);
+                if (iVar1 == 0) {
+                  func_0x0c06b0e8(6,0x2c628e80,acStack_a9 + 1);
+                  return 0;
+                }
+              }
+              func_0x0c06b0e8(6,0x2c628e68,acStack_a9 + 1,iVar1);
+              return iVar1;
+            }
+            iVar1 = iVar1 + 1;
+            iVar4 = func_0x0c434c78(iVar1,0x2c62b00f);
+          } while ((iVar4 == 0) || (iVar4 = func_0x0c434c78(iVar1,0x2c6f6a08), iVar4 == 0));
+          func_0x0c068350(acStack_a9 + iVar3 + 1,0x80 - iVar3,0x2c658097,iVar1);
+          iVar1 = FUN_0c0a16cc(acStack_a9 + 1);
+        } while (-1 < iVar1);
+        func_0x0c064170(iVar2);
+      }
+    }
+    else {
+      func_0x0c06b0e8(6,0x2c628e59,acStack_a9 + 1);
+      iVar1 = func_0x0c2ffe00(acStack_a9 + 1);
+    }
+  }
+  return iVar1;
+}
+
+

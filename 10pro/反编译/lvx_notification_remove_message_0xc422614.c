@@ -1,1 +1,18 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9yZW1vdmVfbWVzc2FnZSBAIDB4YzQyMjYxNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgbHZ4X25vdGlmaWNhdGlvbl9yZW1vdmVfbWVzc2FnZShpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgdVZhcjEgPSBwYXJhbV8xIC0gMVUgJiAweGZmOwogIGlmICgxMCA8IHVWYXIxKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjkyOTA4LDB4MmNiOTFjMzQsMHgyY2QxZDc3MCwweGIpOwogICAgcmV0dXJuIDA7CiAgfQogIHVWYXIyID0gZnVuY18weDBjNDIyOGFjKCoodW5kZWZpbmVkNCAqKSh1VmFyMSAqIDQgKyAweDJjZDFkNzE0KSk7CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// lvx_notification_remove_message @ 0xc422614  (FUN_0c3a2658)
+
+undefined4 lvx_notification_remove_message(int param_1)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  
+  uVar1 = param_1 - 1U & 0xff;
+  if (10 < uVar1) {
+    func_0x0c130d20(3,0x2cb92908,0x2cb91c34,0x2cd1d770,0xb);
+    return 0;
+  }
+  uVar2 = func_0x0c4228ac(*(undefined4 *)(uVar1 * 4 + 0x2cd1d714));
+  return uVar2;
+}
+
+

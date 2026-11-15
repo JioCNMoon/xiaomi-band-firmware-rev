@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjM2U2ZGM4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNlNmRjOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0MTdlYjAoKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSBmdW5jXzB4MGMxMDUzMzQocGFyYW1fMSwxLDB4MmM3NTk3NTApOwogIH0KICBlbHNlIHsKICAgICooYnl0ZSAqKShpVmFyMSArIDB4MTQpID0gKihieXRlICopKGlWYXIxICsgMHgxNCkgJiAweGZlOwogICAgZnVuY18weDBjMWQ4NmJjKCk7CiAgICB1VmFyMiA9IDA7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+//  @ 0xc3e6dc8  (thumb)
+
+undefined4 FUN_0c3e6dc8(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c417eb0();
+  if (iVar1 == 0) {
+    uVar2 = func_0x0c105334(param_1,1,0x2c759750);
+  }
+  else {
+    *(byte *)(iVar1 + 0x14) = *(byte *)(iVar1 + 0x14) & 0xfe;
+    func_0x0c1d86bc();
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

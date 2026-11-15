@@ -1,1 +1,20 @@
-Ly8gcm9tZnNfdW5iaW5kIEAgMHhjMWZlZjU2ICAodGh1bWIpCgp2b2lkIHJvbWZzX3VuYmluZCh2b2lkKQoKewogIHVuZGVmaW5lZDQgKnVuYWZmX3I2OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I5OwogIAogIGZ1bmNfMHgwYzFjMzA0YSgqdW5hZmZfcjYsMHhmZik7CiAgRlVOXzBjMWZiMTg0KCp1bmFmZl9yNik7CiAgZnVuY18weDBjMWJjOGI4KCp1bmFmZl9yNik7CiAgZnVuY18weDBjMWJiYTQ0KCp1bmFmZl9yNiwyKTsKICBmdW5jXzB4MGMxYzExNTgoKnVuYWZmX3I2LCZVTktfMGMyN2IwOWQsNyk7CiAgcHJvY2ZzX29wZW5kaXIoKnVuYWZmX3I5KTsKICB1UmFtMjAwYzlkNDggPSBGVU5fMGMxZGEyODgoJlVOS18wYzI3ZTUyOSw2MDAwMCk7CiAgZnVuY18weDBjMDZiMGU4KDQsMHgyYzY0OGY5MywweDJjNjhhOGIyLDB4MmM2OTExMGIpOwogIHJldHVybjsKfQoKCg==
+// romfs_unbind @ 0xc1fef56  (thumb)
+
+void romfs_unbind(void)
+
+{
+  undefined4 *unaff_r6;
+  undefined4 *unaff_r9;
+  
+  func_0x0c1c304a(*unaff_r6,0xff);
+  FUN_0c1fb184(*unaff_r6);
+  func_0x0c1bc8b8(*unaff_r6);
+  func_0x0c1bba44(*unaff_r6,2);
+  func_0x0c1c1158(*unaff_r6,&UNK_0c27b09d,7);
+  procfs_opendir(*unaff_r9);
+  uRam200c9d48 = FUN_0c1da288(&UNK_0c27e529,60000);
+  func_0x0c06b0e8(4,0x2c648f93,0x2c68a8b2,0x2c69110b);
+  return;
+}
+
+

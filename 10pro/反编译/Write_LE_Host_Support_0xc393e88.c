@@ -1,1 +1,58 @@
-Ly8gV3JpdGVfTEVfSG9zdF9TdXBwb3J0IEAgMHhjMzkzZTg4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqCldyaXRlX0xFX0hvc3RfU3VwcG9ydCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0ICpwYXJhbV8zLHVuZGVmaW5lZDEgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQ0IGF1U3RhY2tfMWMgWzJdOwogIAogICpwYXJhbV8xID0gcGFyYW1fMjsKICB1VmFyMSA9IHBhcmFtXzNbMV07CiAgdVZhcjIgPSBwYXJhbV8zWzJdOwogIHVWYXIzID0gcGFyYW1fM1szXTsKICBwYXJhbV8xWzFdID0gKnBhcmFtXzM7CiAgcGFyYW1fMVsyXSA9IHVWYXIxOwogIHBhcmFtXzFbM10gPSB1VmFyMjsKICBwYXJhbV8xWzRdID0gdVZhcjM7CiAgdVZhcjEgPSBwYXJhbV8zWzVdOwogIHVWYXIyID0gcGFyYW1fM1s2XTsKICB1VmFyMyA9IHBhcmFtXzNbN107CiAgcGFyYW1fMVs1XSA9IHBhcmFtXzNbNF07CiAgcGFyYW1fMVs2XSA9IHVWYXIxOwogIHBhcmFtXzFbN10gPSB1VmFyMjsKICBwYXJhbV8xWzhdID0gdVZhcjM7CiAgdVZhcjEgPSBwYXJhbV8zWzldOwogIHVWYXIyID0gcGFyYW1fM1sxMF07CiAgdVZhcjMgPSBwYXJhbV8zWzB4Yl07CiAgcGFyYW1fMVs5XSA9IHBhcmFtXzNbOF07CiAgcGFyYW1fMVsxMF0gPSB1VmFyMTsKICBwYXJhbV8xWzB4Yl0gPSB1VmFyMjsKICBwYXJhbV8xWzB4Y10gPSB1VmFyMzsKICB1VmFyMSA9IHBhcmFtXzNbMHhkXTsKICB1VmFyMiA9IHBhcmFtXzNbMHhlXTsKICB1VmFyMyA9IHBhcmFtXzNbMHhmXTsKICBwYXJhbV8xWzB4ZF0gPSBwYXJhbV8zWzB4Y107CiAgcGFyYW1fMVsweGVdID0gdVZhcjE7CiAgcGFyYW1fMVsweGZdID0gdVZhcjI7CiAgcGFyYW1fMVsweDEwXSA9IHVWYXIzOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgxMSkgPSBwYXJhbV80OwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweDQ1KSA9IDA7CiAgKih1bmRlZmluZWQyICopKChpbnQpcGFyYW1fMSArIDB4NDYpID0gMDsKICBmdW5jXzB4MGM0Yzg5ODAocGFyYW1fMSArIDB4MTIsMCwweDc4KTsKICBwYXJhbV8xWzB4MzJdID0gMHhmZmZmZmZmZjsKICBwYXJhbV8xWzB4MzNdID0gMHhmZmZmZmZmZjsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MzYpID0gMzsKICBwYXJhbV8xWzB4MzBdID0gMDsKICBwYXJhbV8xWzB4MzFdID0gMDsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4MzQpID0gMDsKICBwYXJhbV8xWzB4MzVdID0gMDsKICBhdVN0YWNrXzFjWzBdID0gMDsKICB1VmFyMSA9IGZ1bmNfMHgwYzIyOTY1YygweDJjZDQ2NGRjLDAsYXVTdGFja18xYywxLDApOwogIHBhcmFtXzFbMHgzMl0gPSB1VmFyMTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// Write_LE_Host_Support @ 0xc393e88  (FUN_0c3a2658)
+
+undefined4 *
+Write_LE_Host_Support(undefined4 *param_1,undefined4 param_2,undefined4 *param_3,undefined1 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 auStack_1c [2];
+  
+  *param_1 = param_2;
+  uVar1 = param_3[1];
+  uVar2 = param_3[2];
+  uVar3 = param_3[3];
+  param_1[1] = *param_3;
+  param_1[2] = uVar1;
+  param_1[3] = uVar2;
+  param_1[4] = uVar3;
+  uVar1 = param_3[5];
+  uVar2 = param_3[6];
+  uVar3 = param_3[7];
+  param_1[5] = param_3[4];
+  param_1[6] = uVar1;
+  param_1[7] = uVar2;
+  param_1[8] = uVar3;
+  uVar1 = param_3[9];
+  uVar2 = param_3[10];
+  uVar3 = param_3[0xb];
+  param_1[9] = param_3[8];
+  param_1[10] = uVar1;
+  param_1[0xb] = uVar2;
+  param_1[0xc] = uVar3;
+  uVar1 = param_3[0xd];
+  uVar2 = param_3[0xe];
+  uVar3 = param_3[0xf];
+  param_1[0xd] = param_3[0xc];
+  param_1[0xe] = uVar1;
+  param_1[0xf] = uVar2;
+  param_1[0x10] = uVar3;
+  *(undefined1 *)(param_1 + 0x11) = param_4;
+  *(undefined1 *)((int)param_1 + 0x45) = 0;
+  *(undefined2 *)((int)param_1 + 0x46) = 0;
+  func_0x0c4c8980(param_1 + 0x12,0,0x78);
+  param_1[0x32] = 0xffffffff;
+  param_1[0x33] = 0xffffffff;
+  *(undefined1 *)(param_1 + 0x36) = 3;
+  param_1[0x30] = 0;
+  param_1[0x31] = 0;
+  *(undefined2 *)(param_1 + 0x34) = 0;
+  param_1[0x35] = 0;
+  auStack_1c[0] = 0;
+  uVar1 = func_0x0c22965c(0x2cd464dc,0,auStack_1c,1,0);
+  param_1[0x32] = uVar1;
+  return param_1;
+}
+
+

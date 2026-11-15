@@ -1,1 +1,10 @@
-Ly8gaGFsX3VhcnRfaXJxX3NldF9oYW5kbGVyIEAgMHhjNGE0MDJlICAodGh1bWIpCgp1bmRlZmluZWQ0IGhhbF91YXJ0X2lycV9zZXRfaGFuZGxlcih2b2lkKQoKewogIEZVTl8wYzRhM2Q1OCgpOwogIHJldHVybiAwOwp9CgoK
+// hal_uart_irq_set_handler @ 0xc4a402e  (thumb)
+
+undefined4 hal_uart_irq_set_handler(void)
+
+{
+  FUN_0c4a3d58();
+  return 0;
+}
+
+

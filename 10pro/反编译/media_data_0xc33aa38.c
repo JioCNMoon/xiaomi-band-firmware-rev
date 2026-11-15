@@ -1,1 +1,31 @@
-Ly8gbWVkaWFfZGF0YSBAIDB4YzMzYWEzOCAgKEZVTl8wYzNhMjY1OCkKCmludCBtZWRpYV9kYXRhKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICB1c2hvcnQgcGFyYW1fNSkKCnsKICBzaG9ydCBzVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18yODsKICB1c2hvcnQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDIgdVN0YWNrXzIyOwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVpbnQgdVN0YWNrXzFjOwogIAogIHVTdGFja18yOCA9ICoodW5kZWZpbmVkNCAqKSgqKGJ5dGUgKiopKGlSYW0yMDEwNmQzYyArIDB4MWMpICsgNCk7CiAgdVN0YWNrXzIyID0gMDsKICB1U3RhY2tfMjQgPSAodXNob3J0KSoqKGJ5dGUgKiopKGlSYW0yMDEwNmQzYyArIDB4MWMpOwogIHVTdGFja18yMCA9IHBhcmFtXzI7CiAgdVN0YWNrXzFjID0gcGFyYW1fMzsKICAoKiooY29kZSAqKikqKih1bmRlZmluZWQ0ICoqKShpUmFtMjAxMDZkM2MgKyAweDIwKSkKICAgICAgICAgICAgKCoodW5kZWZpbmVkNCAqKikoaVJhbTIwMTA2ZDNjICsgMHgyMCksJnVTdGFja18yOCwxKTsKICB1U3RhY2tfMjggPSAqKHVuZGVmaW5lZDQgKikoKihieXRlICoqKShpUmFtMjAxMDZkM2MgKyAweDFjKSArIDQpOwogIHVTdGFja18yMiA9IDE7CiAgdVN0YWNrXzI0ID0gKHVzaG9ydCkqKihieXRlICoqKShpUmFtMjAxMDZkM2MgKyAweDFjKTsKICB1U3RhY2tfMjAgPSBwYXJhbV80OwogIHVTdGFja18xYyA9ICh1aW50KXBhcmFtXzU7CiAgc1ZhcjEgPSAoKiooY29kZSAqKikqKih1bmRlZmluZWQ0ICoqKShpUmFtMjAxMDZkM2MgKyAweDIwKSkKICAgICAgICAgICAgICAgICAgICAoKih1bmRlZmluZWQ0ICoqKShpUmFtMjAxMDZkM2MgKyAweDIwKSwmdVN0YWNrXzI4KTsKICByZXR1cm4gKGludClzVmFyMTsKfQoKCg==
+// media_data @ 0xc33aa38  (FUN_0c3a2658)
+
+int media_data(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+              ushort param_5)
+
+{
+  short sVar1;
+  undefined4 uStack_28;
+  ushort uStack_24;
+  undefined2 uStack_22;
+  undefined4 uStack_20;
+  uint uStack_1c;
+  
+  uStack_28 = *(undefined4 *)(*(byte **)(iRam20106d3c + 0x1c) + 4);
+  uStack_22 = 0;
+  uStack_24 = (ushort)**(byte **)(iRam20106d3c + 0x1c);
+  uStack_20 = param_2;
+  uStack_1c = param_3;
+  (**(code **)**(undefined4 **)(iRam20106d3c + 0x20))
+            (*(undefined4 **)(iRam20106d3c + 0x20),&uStack_28,1);
+  uStack_28 = *(undefined4 *)(*(byte **)(iRam20106d3c + 0x1c) + 4);
+  uStack_22 = 1;
+  uStack_24 = (ushort)**(byte **)(iRam20106d3c + 0x1c);
+  uStack_20 = param_4;
+  uStack_1c = (uint)param_5;
+  sVar1 = (**(code **)**(undefined4 **)(iRam20106d3c + 0x20))
+                    (*(undefined4 **)(iRam20106d3c + 0x20),&uStack_28);
+  return (int)sVar1;
+}
+
+

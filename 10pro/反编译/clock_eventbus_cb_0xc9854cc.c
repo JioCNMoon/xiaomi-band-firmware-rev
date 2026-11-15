@@ -1,1 +1,12 @@
-Ly8gY2xvY2tfZXZlbnRidXNfY2IgQCAweGM5ODU0Y2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNsb2NrX2V2ZW50YnVzX2NiKHZvaWQpCgp7CiAgY29kZSAqaW5fcjM7CiAgCiAgKCppbl9yMykoKTsKICByZXR1cm47Cn0KCgo=
+// clock_eventbus_cb @ 0xc9854cc  (FUN_0c3a2658)
+
+void clock_eventbus_cb(void)
+
+{
+  code *in_r3;
+  
+  (*in_r3)();
+  return;
+}
+
+

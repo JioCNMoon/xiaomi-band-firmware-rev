@@ -1,1 +1,10 @@
-Ly8gcmVuZGVyX3VubG9ja192aWV3IEAgMHhjOGE3ZmQ0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZW5kZXJfdW5sb2NrX3ZpZXcodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDgpOwogIHJldHVybjsKfQoKCg==
+// render_unlock_view @ 0xc8a7fd4  (FUN_0c3a2658)
+
+void render_unlock_view(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

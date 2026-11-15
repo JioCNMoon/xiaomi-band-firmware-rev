@@ -1,1 +1,16 @@
-Ly8gdHZfZ2V0X2Nyb3duX3Njcm9sbF9kaXIgQCAweGMzNzMwZGEgICh0aHVtYikKCnVuZGVmaW5lZDQgdHZfZ2V0X2Nyb3duX3Njcm9sbF9kaXIoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18yOCBbMTZdOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIAogIHVTdGFja18xOCA9IDA7CiAgdVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDNjKSkocGFyYW1fMSxwYXJhbV8yLGF1U3RhY2tfMjgpOwogIGZ1bmNfMHgwYzM2NDUyMChhdVN0YWNrXzI4KTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// tv_get_crown_scroll_dir @ 0xc3730da  (thumb)
+
+undefined4 tv_get_crown_scroll_dir(int *param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_28 [16];
+  undefined4 uStack_18;
+  
+  uStack_18 = 0;
+  uVar1 = (**(code **)(*param_1 + 0x3c))(param_1,param_2,auStack_28);
+  func_0x0c364520(auStack_28);
+  return uVar1;
+}
+
+

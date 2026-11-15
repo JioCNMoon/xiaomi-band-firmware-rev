@@ -1,1 +1,39 @@
-Ly8gRlVOXzBjMTI1MmVhIEAgMHhjMTI1MmVhICAoRlVOXzBjM2EyNjU4KQoKY2hhciAqIEZVTl8wYzEyNTJlYShjaGFyICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVpbnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIGNoYXIgKnBjVmFyMzsKICBjaGFyICpwY1ZhcjQ7CiAgCiAgaWYgKCpwYXJhbV8xID09ICdcMCcpIHsKICAgIHJldHVybiAoY2hhciAqKTB4MmNiOWUzNTA7CiAgfQogIHVWYXIxID0gZnVuY18weDBjNGM4NWIwKCk7CiAgcGNWYXIzID0gKGNoYXIgKikodWludCkoYnl0ZSlwYXJhbV8xW3VWYXIxIC0gMV07CiAgcGNWYXI0ID0gcGFyYW1fMSArICh1VmFyMSAtIDEpOwogIGlmIChwY1ZhcjMgPT0gKGNoYXIgKikweDJmKSB7CiAgICBpZiAoMSA8IHVWYXIxKSB7CiAgICAgIGlWYXIyID0gKHVWYXIxIC0gMikgLSAoaW50KXBjVmFyNDsKICAgICAgcGNWYXIzID0gcGNWYXI0OwogICAgICBkbyB7CiAgICAgICAgKnBjVmFyNCA9ICdcMCc7CiAgICAgICAgcGNWYXIzID0gcGNWYXIzICsgLTE7CiAgICAgICAgcGNWYXI0ID0gcGNWYXI0ICsgKGludCkocGFyYW1fMSArIGlWYXIyKTsKICAgICAgICBpZiAoKnBjVmFyMyAhPSAnLycpIGdvdG8gTEFCXzBjMTI1MzI2OwogICAgICB9IHdoaWxlIChwY1ZhcjQgIT0gcGFyYW1fMSk7CiAgICB9CiAgfQogIGVsc2UgewpMQUJfMGMxMjUzMjY6CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzEzMGM3NChwYXJhbV8xLDB4MmYscGNWYXIzLHBjVmFyNCxwYXJhbV80KTsKICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgIHJldHVybiAoY2hhciAqKShpVmFyMiArIDEpOwogICAgfQogIH0KICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// FUN_0c1252ea @ 0xc1252ea  (FUN_0c3a2658)
+
+char * FUN_0c1252ea(char *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  char *pcVar3;
+  char *pcVar4;
+  
+  if (*param_1 == '\0') {
+    return (char *)0x2cb9e350;
+  }
+  uVar1 = func_0x0c4c85b0();
+  pcVar3 = (char *)(uint)(byte)param_1[uVar1 - 1];
+  pcVar4 = param_1 + (uVar1 - 1);
+  if (pcVar3 == (char *)0x2f) {
+    if (1 < uVar1) {
+      iVar2 = (uVar1 - 2) - (int)pcVar4;
+      pcVar3 = pcVar4;
+      do {
+        *pcVar4 = '\0';
+        pcVar3 = pcVar3 + -1;
+        pcVar4 = pcVar4 + (int)(param_1 + iVar2);
+        if (*pcVar3 != '/') goto LAB_0c125326;
+      } while (pcVar4 != param_1);
+    }
+  }
+  else {
+LAB_0c125326:
+    iVar2 = func_0x0c130c74(param_1,0x2f,pcVar3,pcVar4,param_4);
+    if (iVar2 != 0) {
+      return (char *)(iVar2 + 1);
+    }
+  }
+  return param_1;
+}
+
+

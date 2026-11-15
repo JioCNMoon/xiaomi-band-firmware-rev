@@ -1,1 +1,34 @@
-Ly8gYXBwX2xhdW5jaGVyX2NyZWF0ZV9tYWluIEAgMHhjMTBjZmM2ICAodGh1bWIpCgp1bmRlZmluZWQ0CmFwcF9sYXVuY2hlcl9jcmVhdGVfbWFpbihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgdWludCB1VmFyNDsKICBpbnQgaVZhcjU7CiAgCiAgdVZhcjEgPSBjYWxjdWxhdGVfd2hldGhlcl9oYXZlX2ZlcyhwYXJhbV8xLDEscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIGlWYXI1ID0gKihpbnQgKikocGFyYW1fMSArIDB4MTApOwogIGZ1bmNfMHgwYzBmODIwMihwYXJhbV8xKTsKICBpZiAoKCh1VmFyMSA8IDQwMDAwKSAmJiAocGFyYW1fMSA9PSAqKGludCAqKShpVmFyNSArIDB4YTApKSkgJiYKICAgICAodVZhcjQgPSAqKHVpbnQgKikocGFyYW1fMSArIDB4NjApICYgMHhmZmZmLCAweDUwIDwgdVZhcjQpKSB7CiAgICBpVmFyMyA9ICooaW50ICopKGlWYXI1ICsgMHgyZTApOwogICAgaVZhcjIgPSAodVZhcjEgKyAweDUwKSAtIGlWYXIzOwogICAgaWYgKDB4NTAgPCAoaW50KSh1VmFyNCArIGlWYXIyKSkgewogICAgICAqKHVpbnQgKikoaVZhcjUgKyAweDJlMCkgPSB1VmFyMSArIDB4NTA7CiAgICAgIGlWYXIzID0gaVZhcjMgKyAtMHg1MDsKICAgICAgKihpbnQgKikocGFyYW1fMSArIDB4NjApID0gKihpbnQgKikocGFyYW1fMSArIDB4NjApICsgaVZhcjI7CiAgICAgIGlmIChpVmFyMyAhPSAwKSB7CiAgICAgICAgRlVOXzBjMTA3NTQwKHBhcmFtXzEsaVZhcjIsaVZhcjMsaVZhcjMgPj4gMHgxZik7CiAgICAgICAgcmV0dXJuIDE7CiAgICAgIH0KICAgIH0KICB9CiAgb25fc2lnbmFsKHBhcmFtXzEsMCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// app_launcher_create_main @ 0xc10cfc6  (thumb)
+
+undefined4
+app_launcher_create_main(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  int iVar5;
+  
+  uVar1 = calculate_whether_have_fes(param_1,1,param_3,param_4,param_4);
+  iVar5 = *(int *)(param_1 + 0x10);
+  func_0x0c0f8202(param_1);
+  if (((uVar1 < 40000) && (param_1 == *(int *)(iVar5 + 0xa0))) &&
+     (uVar4 = *(uint *)(param_1 + 0x60) & 0xffff, 0x50 < uVar4)) {
+    iVar3 = *(int *)(iVar5 + 0x2e0);
+    iVar2 = (uVar1 + 0x50) - iVar3;
+    if (0x50 < (int)(uVar4 + iVar2)) {
+      *(uint *)(iVar5 + 0x2e0) = uVar1 + 0x50;
+      iVar3 = iVar3 + -0x50;
+      *(int *)(param_1 + 0x60) = *(int *)(param_1 + 0x60) + iVar2;
+      if (iVar3 != 0) {
+        FUN_0c107540(param_1,iVar2,iVar3,iVar3 >> 0x1f);
+        return 1;
+      }
+    }
+  }
+  on_signal(param_1,0);
+  return 1;
+}
+
+

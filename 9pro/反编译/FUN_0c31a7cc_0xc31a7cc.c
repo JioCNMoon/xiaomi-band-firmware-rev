@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzFhN2NjICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzMWE3OGEpICovCgp2b2lkIEZVTl8wYzMxYTdjYyh1bmRlZmluZWQyICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgKnVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICB1bmRlZmluZWQyIHVuYWZmX3IxMDsKICAKICBwYXJhbV8xWzFdID0gMzsKICAqcGFyYW1fMSA9IHVuYWZmX3IxMDsKICBmdW5jXzB4MGMzMGU3ODgodW5hZmZfcjYgKyAweGMscGFyYW1fMSk7CiAgKihzaG9ydCAqKSh1bmFmZl9yNiArIDgpID0gKihzaG9ydCAqKSh1bmFmZl9yNiArIDgpICsgMTsKICBmdW5jXzB4MGMzMzhiMDAoKnVuYWZmX3I1KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc31a7cc  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c31a78a) */
+
+void FUN_0c31a7cc(undefined2 *param_1)
+
+{
+  undefined4 *unaff_r5;
+  int unaff_r6;
+  undefined2 unaff_r10;
+  
+  param_1[1] = 3;
+  *param_1 = unaff_r10;
+  func_0x0c30e788(unaff_r6 + 0xc,param_1);
+  *(short *)(unaff_r6 + 8) = *(short *)(unaff_r6 + 8) + 1;
+  func_0x0c338b00(*unaff_r5);
+  return;
+}
+
+

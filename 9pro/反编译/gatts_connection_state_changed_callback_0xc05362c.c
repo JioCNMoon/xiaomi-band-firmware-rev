@@ -1,1 +1,33 @@
-Ly8gZ2F0dHNfY29ubmVjdGlvbl9zdGF0ZV9jaGFuZ2VkX2NhbGxiYWNrIEAgMHhjMDUzNjJjICAodGh1bWIpCgp1bmRlZmluZWQ0IGdhdHRzX2Nvbm5lY3Rpb25fc3RhdGVfY2hhbmdlZF9jYWxsYmFjayhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzExOCBbMjYwXTsKICAKICBpZiAoKHBhcmFtXzEgPT0gMCkgfHwgKHBhcmFtXzMgPT0gMCkpIHsKICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjNWRjNDEwLDB4ZjIsMCk7CiAgfQogIGZ1bmNfMHgwYzQzNDljMChwYXJhbV8zLDAsMHg1OCk7CiAgRlVOXzBjMDRiMzQ4KHBhcmFtXzEscGFyYW1fMik7CiAgaVZhcjEgPSBnYXR0X21zZ19kaXNwYXRjaChwYXJhbV8xLHBhcmFtXzIsMHgyYzVkYzQzYSxhdVN0YWNrXzExOCxwYXJhbV8zICsgMHgyMCxwYXJhbV8zICsgMHgyOCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhcmFtXzMgKyAweDMwLHBhcmFtXzMgKyAweDM4LHBhcmFtXzMgKyAweDQwLHBhcmFtXzMgKyAweDQ4LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFyYW1fMyArIDB4NTApOwogIGlmIChpVmFyMSA9PSA4KSB7CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzQzNDg4OChhdVN0YWNrXzExOCk7CiAgICBpVmFyMSA9IHN0YXJ0X2JlYWNvbl9hZHZlcnRpc2luZyhhdVN0YWNrXzExOCx1VmFyMixwYXJhbV8zKTsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIHJldHVybiAxOwogICAgfQogICAgdVZhcjIgPSAweDJjNWRjNDZkOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMHgyYzVkYzQ1YTsKICB9CiAgYmx1ZWxldF9oaWRkX3dhdGNoX2RlaW5pdCh1VmFyMik7CiAgcmV0dXJuIDA7Cn0KCgo=
+// gatts_connection_state_changed_callback @ 0xc05362c  (thumb)
+
+undefined4 gatts_connection_state_changed_callback(int param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined1 auStack_118 [260];
+  
+  if ((param_1 == 0) || (param_3 == 0)) {
+    func_0x0c064b8a(0x2c5dc410,0xf2,0);
+  }
+  func_0x0c4349c0(param_3,0,0x58);
+  FUN_0c04b348(param_1,param_2);
+  iVar1 = gatt_msg_dispatch(param_1,param_2,0x2c5dc43a,auStack_118,param_3 + 0x20,param_3 + 0x28,
+                            param_3 + 0x30,param_3 + 0x38,param_3 + 0x40,param_3 + 0x48,
+                            param_3 + 0x50);
+  if (iVar1 == 8) {
+    uVar2 = func_0x0c434888(auStack_118);
+    iVar1 = start_beacon_advertising(auStack_118,uVar2,param_3);
+    if (iVar1 == 0) {
+      return 1;
+    }
+    uVar2 = 0x2c5dc46d;
+  }
+  else {
+    uVar2 = 0x2c5dc45a;
+  }
+  bluelet_hidd_watch_deinit(uVar2);
+  return 0;
+}
+
+

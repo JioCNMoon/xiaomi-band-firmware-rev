@@ -1,1 +1,11 @@
-Ly8gcmVzb3VyY2VfbWFuYWdlcl90cmF2ZXJzYWxfc2xvdCBAIDB4YzM5NjI2MCAgKHRodW1iKQoKdm9pZCByZXNvdXJjZV9tYW5hZ2VyX3RyYXZlcnNhbF9zbG90KGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA3NjFkOChwYXJhbV8xICsgOCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHgxNCk7CiAgcmV0dXJuOwp9CgoK
+// resource_manager_traversal_slot @ 0xc396260  (thumb)
+
+void resource_manager_traversal_slot(int param_1)
+
+{
+  func_0x0c0761d8(param_1 + 8);
+  func_0x0c4908d4(param_1,0x14);
+  return;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDg5NzU4ICAodGh1bWIpCgppbnQgRlVOXzBjMDg5NzU4KGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDQpID09IDIpIHsKICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4Yyk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICBpVmFyMSA9IDE7CiAgICB9CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSAwOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc089758  (thumb)
+
+int FUN_0c089758(int param_1)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 4) == 2) {
+    iVar1 = *(int *)(param_1 + 0xc);
+    if (iVar1 != 0) {
+      iVar1 = 1;
+    }
+  }
+  else {
+    iVar1 = 0;
+  }
+  return iVar1;
+}
+
+

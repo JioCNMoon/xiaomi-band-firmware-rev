@@ -1,1 +1,10 @@
-Ly8gc2V0VWludDggQCAweGMwN2I5MDAgICh0aHVtYikKCnVuZGVmaW5lZDQgc2V0VWludDgoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgKnBhcmFtXzMpCgp7CiAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyAweDE0KSkocGFyYW1fMSwweDJjNWVhMmRkLCpwYXJhbV8zKTsKICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+// setUint8 @ 0xc07b900  (thumb)
+
+undefined4 setUint8(int param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  (**(code **)(param_1 + 0x14))(param_1,0x2c5ea2dd,*param_3);
+  return 0xffffffff;
+}
+
+

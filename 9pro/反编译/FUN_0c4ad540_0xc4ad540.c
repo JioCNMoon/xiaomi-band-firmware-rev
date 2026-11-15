@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGFkNTQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzRhZDU0MCh1aW50IHBhcmFtXzEsdWludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVSYW00MDIwMDIxYyA9IChwYXJhbV8yICYgMHhmZmYpIDw8IDB4YyB8IHBhcmFtXzEgJiAweGZmZiB8IHBhcmFtXzMgPDwgMHgxODsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4ad540  (thumb)
+
+void FUN_0c4ad540(uint param_1,uint param_2,int param_3)
+
+{
+  uRam4020021c = (param_2 & 0xfff) << 0xc | param_1 & 0xfff | param_3 << 0x18;
+  return;
+}
+
+

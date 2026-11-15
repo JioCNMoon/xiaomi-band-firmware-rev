@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjM2M5YTIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjOWEyMCh2b2lkKQoKewogIGJnX2ltZ19vcGEoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3c9a20  (thumb)
+
+void FUN_0c3c9a20(void)
+
+{
+  bg_img_opa();
+  return;
+}
+
+

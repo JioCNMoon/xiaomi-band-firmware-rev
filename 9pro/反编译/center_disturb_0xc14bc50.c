@@ -1,1 +1,17 @@
-Ly8gY2VudGVyX2Rpc3R1cmIgQCAweGMxNGJjNTAgICh0aHVtYikKCnZvaWQgY2VudGVyX2Rpc3R1cmIodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1aW50IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIHVpbnQgKnVuYWZmX3I0OwogIGNoYXIgaW5fTkc7CiAgY2hhciBpbl9PVjsKICAKICBpZiAoaW5fTkcgPT0gaW5fT1YpIHsKICAgIHBhcmFtXzQgPSBwYXJhbV80IF4gcGFyYW1fMyA+PiAxOwogIH0KICAqdW5hZmZfcjQgPSBwYXJhbV80OwogIHJldHVybjsKfQoKCg==
+// center_disturb @ 0xc14bc50  (thumb)
+
+void center_disturb(undefined4 param_1,undefined4 param_2,uint param_3,uint param_4)
+
+{
+  uint *unaff_r4;
+  char in_NG;
+  char in_OV;
+  
+  if (in_NG == in_OV) {
+    param_4 = param_4 ^ param_3 >> 1;
+  }
+  *unaff_r4 = param_4;
+  return;
+}
+
+

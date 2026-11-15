@@ -1,1 +1,10 @@
-Ly8gcmVhbF90aW1lX3NjcmVlbl9jaGFuZ2VfaXRlbV9vbmUgQCAweGM4YTdlMzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlYWxfdGltZV9zY3JlZW5fY2hhbmdlX2l0ZW1fb25lKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSw4KTsKICByZXR1cm47Cn0KCgo=
+// real_time_screen_change_item_one @ 0xc8a7e34  (FUN_0c3a2658)
+
+void real_time_screen_change_item_one(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

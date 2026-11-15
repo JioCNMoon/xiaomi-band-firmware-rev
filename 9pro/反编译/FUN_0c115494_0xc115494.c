@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTE1NDk0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzExNTQ5NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfYjQ7CiAgdW5kZWZpbmVkMSBhdVN0YWNrX2IzIFsxNzFdOwogIAogIHVTdGFja19iNCA9IDA7CiAgZnVuY18weDBjNDM0OWYwKGF1U3RhY2tfYjMscGFyYW1fMSwweDI2KTsKICBsYXVuY2hlcl9kYXRhX3JlbG9hZF9hcHBfbmFtZSgyLCZ1U3RhY2tfYjQpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc115494  (thumb)
+
+void FUN_0c115494(undefined4 param_1)
+
+{
+  undefined1 uStack_b4;
+  undefined1 auStack_b3 [171];
+  
+  uStack_b4 = 0;
+  func_0x0c4349f0(auStack_b3,param_1,0x26);
+  launcher_data_reload_app_name(2,&uStack_b4);
+  return;
+}
+
+

@@ -1,1 +1,45 @@
-Ly8gbnV0dHhfaGFsX3BtdV9ydGNfZW5hYmxlIEAgMHhjNDMzYTJjICAodGh1bWIpCgp2b2lkIG51dHR4X2hhbF9wbXVfcnRjX2VuYWJsZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwNzExNzAoMHgxMCk7CiAgaVZhcjMgPSAwOwogIGRvIHsKICAgIGlWYXIyID0gKihpbnQgKikocGFyYW1fMiArIGlWYXIzICogNCk7CiAgICBpZiAoaVZhcjIgPT0gcGFyYW1fMSkgewogICAgICBpVmFyMiA9IDA7CiAgICB9CiAgICAqKGludCAqKShpVmFyMSArIGlWYXIzICogNCkgPSBpVmFyMjsKICAgIGlWYXIzID0gaVZhcjMgKyAxOwogIH0gd2hpbGUgKGlWYXIzICE9IDQpOwogIGlWYXIyID0gMzsKICBpVmFyMyA9IDA7CiAgZG8gewogICAgaVZhcjQgPSAqKGludCAqKShpVmFyMSArIGlWYXIyICogNCk7CiAgICBpZiAoKihpbnQgKikoaVZhcjEgKyBpVmFyMyAqIDQpID09IDApIHsKICAgICAgaWYgKGlWYXI0ICE9IDApIHsKICAgICAgICAqKGludCAqKShpVmFyMSArIGlWYXIzICogNCkgPSBpVmFyNDsKICAgICAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyBpVmFyMiAqIDQpID0gMDsKICAgICAgICBpZiAoKihpbnQgKikoaVZhcjEgKyBpVmFyMyAqIDQpICE9IDApIGdvdG8gTEFCXzBjNDMzYTYyOwogICAgICB9CiAgICB9CiAgICBlbHNlIHsKTEFCXzBjNDMzYTYyOgogICAgICBpVmFyMyA9IGlWYXIzICsgMTsKICAgIH0KICAgIGlmICgqKGludCAqKShpVmFyMSArIGlWYXIyICogNCkgPT0gMCkgewogICAgICBpVmFyMiA9IGlWYXIyICsgLTE7CiAgICB9CiAgICBpZiAoaVZhcjIgPD0gaVZhcjMpIHsKICAgICAgcmV0dXJuOwogICAgfQogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+// nuttx_hal_pmu_rtc_enable @ 0xc433a2c  (thumb)
+
+void nuttx_hal_pmu_rtc_enable(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  iVar1 = func_0x0c071170(0x10);
+  iVar3 = 0;
+  do {
+    iVar2 = *(int *)(param_2 + iVar3 * 4);
+    if (iVar2 == param_1) {
+      iVar2 = 0;
+    }
+    *(int *)(iVar1 + iVar3 * 4) = iVar2;
+    iVar3 = iVar3 + 1;
+  } while (iVar3 != 4);
+  iVar2 = 3;
+  iVar3 = 0;
+  do {
+    iVar4 = *(int *)(iVar1 + iVar2 * 4);
+    if (*(int *)(iVar1 + iVar3 * 4) == 0) {
+      if (iVar4 != 0) {
+        *(int *)(iVar1 + iVar3 * 4) = iVar4;
+        *(undefined4 *)(iVar1 + iVar2 * 4) = 0;
+        if (*(int *)(iVar1 + iVar3 * 4) != 0) goto LAB_0c433a62;
+      }
+    }
+    else {
+LAB_0c433a62:
+      iVar3 = iVar3 + 1;
+    }
+    if (*(int *)(iVar1 + iVar2 * 4) == 0) {
+      iVar2 = iVar2 + -1;
+    }
+    if (iVar2 <= iVar3) {
+      return;
+    }
+  } while( true );
+}
+
+

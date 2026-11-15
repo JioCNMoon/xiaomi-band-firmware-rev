@@ -1,1 +1,72 @@
-Ly8gd2F0Y2hmYWNlX21hbmFnZXJfZ2V0X3dhdGNoZmFjZV9pbmZvX2Zyb21fZmlsZSBAIDB4YzM4ZWE0MCAgKHRodW1iKQoKaW50IHdhdGNoZmFjZV9tYW5hZ2VyX2dldF93YXRjaGZhY2VfaW5mb19mcm9tX2ZpbGUoaW50ICpwYXJhbV8xLGludCAqcGFyYW1fMikKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdWludCB1VmFyNTsKICB1aW50IHVWYXI2OwogIGludCBpVmFyNzsKICB1aW50IHVWYXI4OwogIAogIHVWYXI1ID0gcGFyYW1fMVsxXTsKICB1VmFyNiA9IHVWYXI1IC0gMTsKICB1VmFyOCA9IHVWYXI1ICYgdVZhcjY7CiAgaVZhcjcgPSAqcGFyYW1fMjsKICB1VmFyNCA9IHBhcmFtXzJbMV07CiAgaWYgKHVWYXI4ID09IDApIHsKICAgIHVWYXI0ID0gdVZhcjQgJiB1VmFyNjsKICB9CiAgZWxzZSBpZiAodVZhcjUgPD0gdVZhcjQpIHsKICAgIHVWYXI0ID0gdVZhcjQgLSB1VmFyNSAqICh1VmFyNCAvIHVWYXI1KTsKICB9CiAgcGlWYXIxID0gKihpbnQgKiopKCpwYXJhbV8xICsgdVZhcjQgKiA0KTsKICBkbyB7CiAgICBwaVZhcjIgPSBwaVZhcjE7CiAgICBwaVZhcjEgPSAoaW50ICopKnBpVmFyMjsKICB9IHdoaWxlIChwYXJhbV8yICE9IChpbnQgKikqcGlWYXIyKTsKICBpZiAocGlWYXIyICE9IHBhcmFtXzEgKyAyKSB7CiAgICB1VmFyMyA9IHBpVmFyMlsxXTsKICAgIGlmICh1VmFyOCA9PSAwKSB7CiAgICAgIHVWYXIzID0gdVZhcjMgJiB1VmFyNjsKICAgIH0KICAgIGVsc2UgaWYgKHVWYXI1IDw9IHVWYXIzKSB7CiAgICAgIHVWYXIzID0gdVZhcjMgLSB1VmFyNSAqICh1VmFyMyAvIHVWYXI1KTsKICAgIH0KICAgIGlmICh1VmFyNCA9PSB1VmFyMykgZ290byBMQUJfMGMzOGVhOWM7CiAgfQogIGlmIChpVmFyNyAhPSAwKSB7CiAgICB1VmFyMyA9ICoodWludCAqKShpVmFyNyArIDQpOwogICAgaWYgKHVWYXI4ID09IDApIHsKICAgICAgdVZhcjMgPSB1VmFyMyAmIHVWYXI2OwogICAgfQogICAgZWxzZSBpZiAodVZhcjUgPD0gdVZhcjMpIHsKICAgICAgdVZhcjMgPSB1VmFyMyAtIHVWYXI1ICogKHVWYXIzIC8gdVZhcjUpOwogICAgfQogICAgaWYgKHVWYXI0ID09IHVWYXIzKSBnb3RvIExBQl8wYzM4ZWE5YzsKICB9CiAgKih1bmRlZmluZWQ0ICopKCpwYXJhbV8xICsgdVZhcjQgKiA0KSA9IDA7CkxBQl8wYzM4ZWE5YzoKICBpZiAoKnBhcmFtXzIgIT0gMCkgewogICAgdVZhcjMgPSAqKHVpbnQgKikoKnBhcmFtXzIgKyA0KTsKICAgIGlmICh1VmFyOCA9PSAwKSB7CiAgICAgIHVWYXIzID0gdVZhcjMgJiB1VmFyNjsKICAgIH0KICAgIGVsc2UgaWYgKHVWYXI1IDw9IHVWYXIzKSB7CiAgICAgIHVWYXIzID0gdVZhcjMgLSB1VmFyNSAqICh1VmFyMyAvIHVWYXI1KTsKICAgIH0KICAgIGlmICh1VmFyNCAhPSB1VmFyMykgewogICAgICAqKGludCAqKikoKnBhcmFtXzEgKyB1VmFyMyAqIDQpID0gcGlWYXIyOwogICAgfQogIH0KICAqcGlWYXIyID0gKnBhcmFtXzI7CiAgKnBhcmFtXzIgPSAwOwogIHBhcmFtXzFbM10gPSBwYXJhbV8xWzNdICsgLTE7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzIsMHgyMCk7CiAgcmV0dXJuIGlWYXI3Owp9CgoK
+// watchface_manager_get_watchface_info_from_file @ 0xc38ea40  (thumb)
+
+int watchface_manager_get_watchface_info_from_file(int *param_1,int *param_2)
+
+{
+  int *piVar1;
+  int *piVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  int iVar7;
+  uint uVar8;
+  
+  uVar5 = param_1[1];
+  uVar6 = uVar5 - 1;
+  uVar8 = uVar5 & uVar6;
+  iVar7 = *param_2;
+  uVar4 = param_2[1];
+  if (uVar8 == 0) {
+    uVar4 = uVar4 & uVar6;
+  }
+  else if (uVar5 <= uVar4) {
+    uVar4 = uVar4 - uVar5 * (uVar4 / uVar5);
+  }
+  piVar1 = *(int **)(*param_1 + uVar4 * 4);
+  do {
+    piVar2 = piVar1;
+    piVar1 = (int *)*piVar2;
+  } while (param_2 != (int *)*piVar2);
+  if (piVar2 != param_1 + 2) {
+    uVar3 = piVar2[1];
+    if (uVar8 == 0) {
+      uVar3 = uVar3 & uVar6;
+    }
+    else if (uVar5 <= uVar3) {
+      uVar3 = uVar3 - uVar5 * (uVar3 / uVar5);
+    }
+    if (uVar4 == uVar3) goto LAB_0c38ea9c;
+  }
+  if (iVar7 != 0) {
+    uVar3 = *(uint *)(iVar7 + 4);
+    if (uVar8 == 0) {
+      uVar3 = uVar3 & uVar6;
+    }
+    else if (uVar5 <= uVar3) {
+      uVar3 = uVar3 - uVar5 * (uVar3 / uVar5);
+    }
+    if (uVar4 == uVar3) goto LAB_0c38ea9c;
+  }
+  *(undefined4 *)(*param_1 + uVar4 * 4) = 0;
+LAB_0c38ea9c:
+  if (*param_2 != 0) {
+    uVar3 = *(uint *)(*param_2 + 4);
+    if (uVar8 == 0) {
+      uVar3 = uVar3 & uVar6;
+    }
+    else if (uVar5 <= uVar3) {
+      uVar3 = uVar3 - uVar5 * (uVar3 / uVar5);
+    }
+    if (uVar4 != uVar3) {
+      *(int **)(*param_1 + uVar3 * 4) = piVar2;
+    }
+  }
+  *piVar2 = *param_2;
+  *param_2 = 0;
+  param_1[3] = param_1[3] + -1;
+  func_0x0c4908d4(param_2,0x20);
+  return iVar7;
+}
+
+

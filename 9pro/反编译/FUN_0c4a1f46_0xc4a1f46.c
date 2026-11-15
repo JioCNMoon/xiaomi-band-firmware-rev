@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGExZjQ2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRhMWY0NihpbnQgcGFyYW1fMSkKCnsKICAoKihjb2RlICopMHgyN2Y2ZGQpKHBhcmFtXzEgPDwgNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4a1f46  (thumb)
+
+void FUN_0c4a1f46(int param_1)
+
+{
+  (*(code *)0x27f6dd)(param_1 << 4);
+  return;
+}
+
+

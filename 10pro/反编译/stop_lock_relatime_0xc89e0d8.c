@@ -1,1 +1,11 @@
-Ly8gc3RvcF9sb2NrX3JlbGF0aW1lIEAgMHhjODllMGQ4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBzdG9wX2xvY2tfcmVsYXRpbWUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzg5ZGQ3OCgpOwogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MjgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// stop_lock_relatime @ 0xc89e0d8  (FUN_0c3a2658)
+
+undefined4 stop_lock_relatime(undefined4 param_1)
+
+{
+  func_0x0c89dd78();
+  func_0x0c688864(param_1,0x28);
+  return param_1;
+}
+
+

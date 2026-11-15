@@ -1,1 +1,10 @@
-Ly8gaGVhcnRyYXRlX2V2ZW50X3RyYWNrX3NpbmdsZV9tZWFzdXJlX2Fib3J0IEAgMHhjMWEwOGVjICAodGh1bWIpCgp1bmRlZmluZWQ0IGhlYXJ0cmF0ZV9ldmVudF90cmFja19zaW5nbGVfbWVhc3VyZV9hYm9ydCh2b2lkKQoKewogIHdpZGdldF9lbmFibGUoKTsKICByZXR1cm4gMDsKfQoKCg==
+// heartrate_event_track_single_measure_abort @ 0xc1a08ec  (thumb)
+
+undefined4 heartrate_event_track_single_measure_abort(void)
+
+{
+  widget_enable();
+  return 0;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gcmVqZWN0X2J0bl9jYiBAIDB4YzEyYzU0NCAgKHRodW1iKQoKdm9pZCByZWplY3RfYnRuX2NiKHZvaWQpCgp7CiAgb25fcmVtaW5kZXJfY3JlYXRlKCk7CiAgcmV0dXJuOwp9CgoK
+// reject_btn_cb @ 0xc12c544  (thumb)
+
+void reject_btn_cb(void)
+
+{
+  on_reminder_create();
+  return;
+}
+
+

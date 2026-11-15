@@ -1,1 +1,25 @@
-Ly8gUmVzdWx0VHlwZV9FUlJPUl9DT05URU5UX1RPT19MT05HIEAgMHhjNjMzOTI0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNApSZXN1bHRUeXBlX0VSUk9SX0NPTlRFTlRfVE9PX0xPTkcodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0ICpwYXJhbV8zKQoKewogIHVpbnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgdVZhcjMgPSAqcGFyYW1fMzsKICB1VmFyMSA9IGZ1bmNfMHgwYzRjODViMCh1VmFyMyk7CiAgaWYgKDB4M2YgPCB1VmFyMSkgewogICAgZnVuY18weDBjMTJhYjMwKDB4MmNjMDliNjApOwogICAgcmV0dXJuIDB4ZmZmZmZmZmY7CiAgfQogIGlWYXIyID0gZnVuY18weDBjMmVmNWM4KHBhcmFtXzEsdVZhcjMpOwogIGlmIChpVmFyMiA9PSAwKSB7CiAgICBmdW5jXzB4MGMxMmE4MTAoMHgyY2MwOWI4MCx1VmFyMyk7CiAgICByZXR1cm4gMDsKICB9CiAgcmV0dXJuIDB4ZmZmZmZmZjc7Cn0KCgo=
+// ResultType_ERROR_CONTENT_TOO_LONG @ 0xc633924  (FUN_0c3a2658)
+
+undefined4
+ResultType_ERROR_CONTENT_TOO_LONG(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  uint uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  
+  uVar3 = *param_3;
+  uVar1 = func_0x0c4c85b0(uVar3);
+  if (0x3f < uVar1) {
+    func_0x0c12ab30(0x2cc09b60);
+    return 0xffffffff;
+  }
+  iVar2 = func_0x0c2ef5c8(param_1,uVar3);
+  if (iVar2 == 0) {
+    func_0x0c12a810(0x2cc09b80,uVar3);
+    return 0;
+  }
+  return 0xfffffff7;
+}
+
+

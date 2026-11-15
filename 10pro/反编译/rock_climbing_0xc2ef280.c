@@ -1,1 +1,36 @@
-Ly8gcm9ja19jbGltYmluZyBAIDB4YzJlZjI4MCAgKEZVTl8wYzNhMjY1OCkKCmludCByb2NrX2NsaW1iaW5nKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBjaGFyIGNWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVuZGVmaW5lZDEgYXVTdGFja18yZGMgWzEyXTsKICBjaGFyIGNTdGFja18yZDA7CiAgCiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDgwKSAhPSAwKSB7CiAgICAgIGlWYXIyID0gZnVuY18weDBjMmU5NmVjKCooaW50ICopKHBhcmFtXzEgKyAweDgwKSwwLHBhcmFtXzIpOwogICAgICByZXR1cm4gaVZhcjI7CiAgICB9CiAgICB1VmFyMyA9IGZ1bmNfMHgwYzJlOTY4OCg2KTsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg4MCkgPSB1VmFyMzsKICAgIGlWYXIyID0gZnVuY18weDBjMmU5NmVjKHVWYXIzLDAscGFyYW1fMik7CiAgICBpZiAoaVZhcjIgPT0gMCkgewogICAgICBmdW5jXzB4MGMyZTk3ZjQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDgwKSk7CiAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg4MCkgPSAwOwogICAgfQogICAgZWxzZSB7CiAgICAgIGNWYXIxID0gZnVuY18weDBjMmVjNDdjKHBhcmFtXzEsYXVTdGFja18yZGMsMHhjKTsKICAgICAgaWYgKGNTdGFja18yZDAgPT0gJ1wwJyAmJiBjVmFyMSA9PSAnXDAnKSB7CiAgICAgICAgcmV0dXJuIGlWYXIyOwogICAgICB9CiAgICAgIGZ1bmNfMHgwYzJlOTdmNCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ODApKTsKICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDgwKSA9IDA7CiAgICB9CiAgfQogIHJldHVybiAwOwp9CgoK
+// rock_climbing @ 0xc2ef280  (FUN_0c3a2658)
+
+int rock_climbing(int param_1,undefined4 param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined1 auStack_2dc [12];
+  char cStack_2d0;
+  
+  if (param_1 != 0) {
+    if (*(int *)(param_1 + 0x80) != 0) {
+      iVar2 = func_0x0c2e96ec(*(int *)(param_1 + 0x80),0,param_2);
+      return iVar2;
+    }
+    uVar3 = func_0x0c2e9688(6);
+    *(undefined4 *)(param_1 + 0x80) = uVar3;
+    iVar2 = func_0x0c2e96ec(uVar3,0,param_2);
+    if (iVar2 == 0) {
+      func_0x0c2e97f4(*(undefined4 *)(param_1 + 0x80));
+      *(undefined4 *)(param_1 + 0x80) = 0;
+    }
+    else {
+      cVar1 = func_0x0c2ec47c(param_1,auStack_2dc,0xc);
+      if (cStack_2d0 == '\0' && cVar1 == '\0') {
+        return iVar2;
+      }
+      func_0x0c2e97f4(*(undefined4 *)(param_1 + 0x80));
+      *(undefined4 *)(param_1 + 0x80) = 0;
+    }
+  }
+  return 0;
+}
+
+

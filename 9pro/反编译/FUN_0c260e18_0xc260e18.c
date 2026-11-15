@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMjYwZTE4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMyNjBlOWMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzI2MGU5ZSkgKi8KCnZvaWQgRlVOXzBjMjYwZTE4KGJ5dGUgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSAqdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCB1bmFmZl9yODsKICB1aW50IHVTdGFjazAwMDAwMDA0OwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMDg7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwYzsKICAKICB1U3RhY2swMDAwMDAwOCA9IDA7CiAgdVN0YWNrMDAwMDAwMGMgPSAwOwogIHVTdGFjazAwMDAwMDA0ID0gKHVpbnQpKnBhcmFtXzE7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZiNGQzNiwweDJjNmJmMzFhLDB4MmM2YjZhZjMpOwogICp1bmFmZl9yNCA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgNCkgPSB1bmFmZl9yODsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc260e18  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c260e9c) */
+/* WARNING: Removing unreachable block (ram,0x0c260e9e) */
+
+void FUN_0c260e18(byte *param_1)
+
+{
+  undefined1 *unaff_r4;
+  undefined4 unaff_r8;
+  uint uStack00000004;
+  undefined4 uStack00000008;
+  undefined4 uStack0000000c;
+  
+  uStack00000008 = 0;
+  uStack0000000c = 0;
+  uStack00000004 = (uint)*param_1;
+  func_0x0c06b0e8(6,0x2c6b4d36,0x2c6bf31a,0x2c6b6af3);
+  *unaff_r4 = 0;
+  *(undefined4 *)(unaff_r4 + 4) = unaff_r8;
+  return;
+}
+
+

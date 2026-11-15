@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjNGEyOGRjICAodGh1bWIpCgp2b2lkIGhhbF91YXJ0X2NoYW5nZV9iYXVkX3JhdGUKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDggdVZhcjI7CiAgCiAgdVZhcjIgPSBmdW5jXzB4MGM0MzRiYzAoKTsKICBpZiAoKGludCl1VmFyMiA9PSAwKSB7CiAgICB1VmFyMSA9IDB4NjA7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAyMDA7CiAgfQogICgqKGNvZGUgKikweDI3OTk0ZCkodVZhcjEsKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKSxwYXJhbV8zLHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc4a28dc  (thumb)
+
+void hal_uart_change_baud_rate
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined8 uVar2;
+  
+  uVar2 = func_0x0c434bc0();
+  if ((int)uVar2 == 0) {
+    uVar1 = 0x60;
+  }
+  else {
+    uVar1 = 200;
+  }
+  (*(code *)0x27994d)(uVar1,(int)((ulonglong)uVar2 >> 0x20),param_3,param_4);
+  return;
+}
+
+

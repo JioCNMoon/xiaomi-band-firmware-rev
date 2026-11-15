@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjM2NGRjICAodGh1bWIpCgppbnQgRlVOXzBjMjM2NGRjKHZvaWQpCgp7CiAgcmV0dXJuICh1aW50KWJSYW0yMDBjYjY4YSAqIDB4MTg4ICsgaVJhbTIwMGNiNjk4ICsgMTsKfQoKCg==
+//  @ 0xc2364dc  (thumb)
+
+int FUN_0c2364dc(void)
+
+{
+  return (uint)bRam200cb68a * 0x188 + iRam200cb698 + 1;
+}
+
+

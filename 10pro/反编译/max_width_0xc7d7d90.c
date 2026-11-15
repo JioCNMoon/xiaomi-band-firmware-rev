@@ -1,1 +1,10 @@
-Ly8gbWF4X3dpZHRoIEAgMHhjN2Q3ZDkwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtYXhfd2lkdGgodm9pZCkKCnsKICBmdW5jXzB4MGMxZmZhZTgoKTsKICByZXR1cm47Cn0KCgo=
+// max_width @ 0xc7d7d90  (FUN_0c3a2658)
+
+void max_width(void)
+
+{
+  func_0x0c1ffae8();
+  return;
+}
+
+

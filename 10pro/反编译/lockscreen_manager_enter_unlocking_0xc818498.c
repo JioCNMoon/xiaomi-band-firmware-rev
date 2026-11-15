@@ -1,1 +1,12 @@
-Ly8gbG9ja3NjcmVlbl9tYW5hZ2VyX2VudGVyX3VubG9ja2luZyBAIDB4YzgxODQ5OCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKbG9ja3NjcmVlbl9tYW5hZ2VyX2VudGVyX3VubG9ja2luZwogICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzgzY2UwMChwYXJhbV8xLCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgxMDgpLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// lockscreen_manager_enter_unlocking @ 0xc818498  (FUN_0c3a2658)
+
+undefined4
+lockscreen_manager_enter_unlocking
+          (undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c83ce00(param_1,*(undefined4 *)(param_2 + 0x108),param_3,param_4,param_4);
+  return param_1;
+}
+
+

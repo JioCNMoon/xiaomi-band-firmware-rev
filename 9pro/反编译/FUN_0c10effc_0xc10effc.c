@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTBlZmZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwZWZmYyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBjb2RlICpwY1ZhcjE7CiAgCiAgaWYgKCgoKHBhcmFtXzMgJiAweGZmMDApID09IDB4ODAwKSAmJiAoKHBhcmFtXzMgJiAweGZmKSA8IDUpKSAmJgogICAgIChwY1ZhcjEgPSAqKGNvZGUgKiopKChwYXJhbV8zICYgMHhmZikgKiA0ICsgMHgyMDBiYzU3YyksIHBjVmFyMSAhPSAoY29kZSAqKTB4MCkpIHsKICAgICgqcGNWYXIxKSgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc10effc  (thumb)
+
+void FUN_0c10effc(undefined4 param_1,undefined4 param_2,uint param_3)
+
+{
+  code *pcVar1;
+  
+  if ((((param_3 & 0xff00) == 0x800) && ((param_3 & 0xff) < 5)) &&
+     (pcVar1 = *(code **)((param_3 & 0xff) * 4 + 0x200bc57c), pcVar1 != (code *)0x0)) {
+    (*pcVar1)();
+  }
+  return;
+}
+
+

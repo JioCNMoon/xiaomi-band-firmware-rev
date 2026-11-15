@@ -1,1 +1,19 @@
-Ly8gcmVzZXRfd2F0Y2hmYWNlIEAgMHhjMTgxMjY4ICAodGh1bWIpCgppbnQgcmVzZXRfd2F0Y2hmYWNlKGZsb2F0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgZmxvYXQgZlZhcjE7CiAgCiAgaWYgKHBhcmFtXzIgPT0gMikgewogICAgcGFyYW1fMSA9IHBhcmFtXzEgLyAwLjAwMDU5Nzg7CiAgICBmVmFyMSA9IDAuMDMxMjU7CiAgfQogIGVsc2UgewogICAgcGFyYW1fMSA9IHBhcmFtXzEgLyAwLjAwMjM5MTI7CiAgICBmVmFyMSA9IDAuMTI1OwogIH0KICByZXR1cm4gKGludCkocGFyYW1fMSAqIGZWYXIxKTsKfQoKCg==
+// reset_watchface @ 0xc181268  (thumb)
+
+int reset_watchface(float param_1,int param_2)
+
+{
+  float fVar1;
+  
+  if (param_2 == 2) {
+    param_1 = param_1 / 0.0005978;
+    fVar1 = 0.03125;
+  }
+  else {
+    param_1 = param_1 / 0.0023912;
+    fVar1 = 0.125;
+  }
+  return (int)(param_1 * fVar1);
+}
+
+

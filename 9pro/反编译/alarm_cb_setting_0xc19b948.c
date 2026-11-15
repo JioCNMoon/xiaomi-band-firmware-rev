@@ -1,1 +1,24 @@
-Ly8gYWxhcm1fY2Jfc2V0dGluZyBAIDB4YzE5Yjk0OCAgKHRodW1iKQoKdm9pZCBhbGFybV9jYl9zZXR0aW5nKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDJjKSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgOCk7CiAgKih1bmRlZmluZWQxICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MzgpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweDEwKTsKICAqKHVuZGVmaW5lZDIgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgzYSkgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDB4Yyk7CiAgKih1bmRlZmluZWQyICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4M2MpID0gKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyAweGUpOwogICoodW5kZWZpbmVkMiAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDNlKSA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICsgMHgxYyk7CiAgKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MzQpID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDE4KTsKICAqKHVuZGVmaW5lZDIgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHg0MCkgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDB4MWUpOwogICoodW5kZWZpbmVkMiAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDQyKSA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICsgMHgyMCk7CiAgKih1bmRlZmluZWQxICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4NDQpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweDIyKTsKICAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgzMCkgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MTQpOwogICoodW5kZWZpbmVkMSAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDQ1KSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMHgyNCk7CiAgKih1bmRlZmluZWQxICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4NDYpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweDI1KTsKICAqKHVuZGVmaW5lZDIgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHg0OCkgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDB4MjYpOwogICoodW5kZWZpbmVkMiAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyAweDRhKSA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICsgMHgyOCk7CiAgd2lkZ2V0MTJfdXBkYXRlKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkpOwogIHJldHVybjsKfQoKCg==
+// alarm_cb_setting @ 0xc19b948  (thumb)
+
+void alarm_cb_setting(int param_1,int param_2)
+
+{
+  *(undefined4 *)(*(int *)(param_1 + 8) + 0x2c) = *(undefined4 *)(param_2 + 8);
+  *(undefined1 *)(*(int *)(param_1 + 8) + 0x38) = *(undefined1 *)(param_2 + 0x10);
+  *(undefined2 *)(*(int *)(param_1 + 8) + 0x3a) = *(undefined2 *)(param_2 + 0xc);
+  *(undefined2 *)(*(int *)(param_1 + 8) + 0x3c) = *(undefined2 *)(param_2 + 0xe);
+  *(undefined2 *)(*(int *)(param_1 + 8) + 0x3e) = *(undefined2 *)(param_2 + 0x1c);
+  *(undefined4 *)(*(int *)(param_1 + 8) + 0x34) = *(undefined4 *)(param_2 + 0x18);
+  *(undefined2 *)(*(int *)(param_1 + 8) + 0x40) = *(undefined2 *)(param_2 + 0x1e);
+  *(undefined2 *)(*(int *)(param_1 + 8) + 0x42) = *(undefined2 *)(param_2 + 0x20);
+  *(undefined1 *)(*(int *)(param_1 + 8) + 0x44) = *(undefined1 *)(param_2 + 0x22);
+  *(undefined4 *)(*(int *)(param_1 + 8) + 0x30) = *(undefined4 *)(param_2 + 0x14);
+  *(undefined1 *)(*(int *)(param_1 + 8) + 0x45) = *(undefined1 *)(param_2 + 0x24);
+  *(undefined1 *)(*(int *)(param_1 + 8) + 0x46) = *(undefined1 *)(param_2 + 0x25);
+  *(undefined2 *)(*(int *)(param_1 + 8) + 0x48) = *(undefined2 *)(param_2 + 0x26);
+  *(undefined2 *)(*(int *)(param_1 + 8) + 0x4a) = *(undefined2 *)(param_2 + 0x28);
+  widget12_update(*(undefined4 *)(param_1 + 4));
+  return;
+}
+
+

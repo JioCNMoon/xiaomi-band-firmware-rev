@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjM2JiZDVhICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiYmQ1YSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4N2MpID0gcGFyYW1fMzsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4ODApID0gcGFyYW1fNDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4ODQpID0gMHgxMDAwMTAwOwogICoodWludCAqKShwYXJhbV8yICsgMHg4OCkgPSAqKHVpbnQgKikocGFyYW1fMiArIDB4ODgpICYgMHhmMCB8IDE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3bbd5a  (thumb)
+
+void FUN_0c3bbd5a(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)(param_2 + 0x7c) = param_3;
+  *(undefined4 *)(param_2 + 0x80) = param_4;
+  *(undefined4 *)(param_2 + 0x84) = 0x1000100;
+  *(uint *)(param_2 + 0x88) = *(uint *)(param_2 + 0x88) & 0xf0 | 1;
+  return;
+}
+
+

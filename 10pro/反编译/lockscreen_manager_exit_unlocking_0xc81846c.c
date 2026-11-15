@@ -1,1 +1,11 @@
-Ly8gbG9ja3NjcmVlbl9tYW5hZ2VyX2V4aXRfdW5sb2NraW5nIEAgMHhjODE4NDZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsb2Nrc2NyZWVuX21hbmFnZXJfZXhpdF91bmxvY2tpbmcoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMjIzOWRjKHBhcmFtXzEgKyAweDE0MCk7CiAgZnVuY18weDBjMjFiODc0KHBhcmFtXzEgKyAweDE0MCwwKTsKICByZXR1cm47Cn0KCgo=
+// lockscreen_manager_exit_unlocking @ 0xc81846c  (FUN_0c3a2658)
+
+void lockscreen_manager_exit_unlocking(int param_1)
+
+{
+  func_0x0c2239dc(param_1 + 0x140);
+  func_0x0c21b874(param_1 + 0x140,0);
+  return;
+}
+
+

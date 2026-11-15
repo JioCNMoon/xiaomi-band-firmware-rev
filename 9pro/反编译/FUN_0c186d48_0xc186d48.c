@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMTg2ZDQ4ICAodGh1bWIpCgpib29sIEZVTl8wYzE4NmQ0OCh1bmRlZmluZWQ0IHBhcmFtXzEsY2hhciAqcGFyYW1fMikKCnsKICByZXR1cm4gKnBhcmFtXzIgPT0gJ1x0JzsKfQoKCg==
+//  @ 0xc186d48  (thumb)
+
+bool FUN_0c186d48(undefined4 param_1,char *param_2)
+
+{
+  return *param_2 == '\t';
+}
+
+

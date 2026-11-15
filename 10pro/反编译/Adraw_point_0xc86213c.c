@@ -1,1 +1,10 @@
-Ly8gQWRyYXdfcG9pbnQgQCAweGM4NjIxM2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIEFkcmF3X3BvaW50KHZvaWQpCgp7CiAgZnVuY18weDBjOGFhZDE0KCk7CiAgcmV0dXJuOwp9CgoK
+// Adraw_point @ 0xc86213c  (FUN_0c3a2658)
+
+void Adraw_point(void)
+
+{
+  func_0x0c8aad14();
+  return;
+}
+
+

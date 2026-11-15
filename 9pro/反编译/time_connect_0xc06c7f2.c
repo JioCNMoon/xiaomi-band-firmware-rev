@@ -1,1 +1,9 @@
-Ly8gdGltZV9jb25uZWN0IEAgMHhjMDZjN2YyICAodGh1bWIpCgp1bmRlZmluZWQ0IHRpbWVfY29ubmVjdCh2b2lkKQoKewogIHJldHVybiAwOwp9CgoK
+// time_connect @ 0xc06c7f2  (thumb)
+
+undefined4 time_connect(void)
+
+{
+  return 0;
+}
+
+

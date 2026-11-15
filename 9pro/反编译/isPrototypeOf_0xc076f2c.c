@@ -1,1 +1,27 @@
-Ly8gaXNQcm90b3R5cGVPZiBAIDB4YzA3NmYyYyAgKHRodW1iKQoKaW50IGlzUHJvdG90eXBlT2YodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdWludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgCiAgdVZhcjMgPSBwYXJhbV8xWzFdOwogIHVWYXIyID0gdVZhcjM7CiAgaWYgKHBhcmFtXzMgPD0gdVZhcjMpIHsKICAgIHVWYXIyID0gcGFyYW1fMzsKICB9CiAgaVZhcjEgPSBGVU5fMGMwNmVlMDIoKnBhcmFtXzEscGFyYW1fMix1VmFyMik7CiAgaWYgKChpVmFyMSA9PSAwKSAmJiAodVZhcjMgIT0gcGFyYW1fMykpIHsKICAgIGlmICh1VmFyMyA8IHBhcmFtXzMpIHsKICAgICAgaVZhcjEgPSAtMTsKICAgIH0KICAgIGVsc2UgewogICAgICBpVmFyMSA9IDE7CiAgICB9CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// isPrototypeOf @ 0xc076f2c  (thumb)
+
+int isPrototypeOf(undefined4 *param_1,undefined4 param_2,uint param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar3 = param_1[1];
+  uVar2 = uVar3;
+  if (param_3 <= uVar3) {
+    uVar2 = param_3;
+  }
+  iVar1 = FUN_0c06ee02(*param_1,param_2,uVar2);
+  if ((iVar1 == 0) && (uVar3 != param_3)) {
+    if (uVar3 < param_3) {
+      iVar1 = -1;
+    }
+    else {
+      iVar1 = 1;
+    }
+  }
+  return iVar1;
+}
+
+

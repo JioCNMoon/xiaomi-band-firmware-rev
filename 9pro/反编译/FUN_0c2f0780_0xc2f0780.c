@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMmYwNzgwICAodGh1bWIpCgppbnQgRlVOXzBjMmYwNzgwKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpbl9yMzsKICB1bmRlZmluZWQxICpwdVZhcjI7CiAgaW50ICp1bmFmZl9yNTsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNjsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNzsKICAKICBpZiAoaW5fcjMgPT0gMSkgewogICAgcHVWYXIyID0gKHVuZGVmaW5lZDEgKil1bmFmZl9yNVsxXTsKICAgIGlWYXIxID0gRlVOXzBjMmYwNjQ4KCpwdVZhcjIscHVWYXIyWzFdLHB1VmFyMlsyXSx1bmFmZl9yNyArIDEpOwogICAgaWYgKGlWYXIxIDwgMCkgewogICAgICByZXR1cm4gaVZhcjE7CiAgICB9CiAgICB1bmFmZl9yNiA9IHVuYWZmX3I3ICsgMTsKICB9CiAgaVZhcjEgPSBGVU5fMGMyZjA0MmModW5hZmZfcjYsdW5hZmZfcjcgKyAweGIsKnVuYWZmX3I3KTsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgRlVOXzBjMmYwNTJjKHVuYWZmX3I2LHVuYWZmX3I3ICsgMHhiKTsKICAgIGlmICgoKCgqKGNoYXIgKikoKnVuYWZmX3I1ICsgMSkgIT0gJ1x4MDInKSB8fAogICAgICAgICAoKGlWYXIxID0gRlVOXzBjMmYwNGE4KCp1bmFmZl9yNSx1bmFmZl9yNyArIDB4YiwqdW5hZmZfcjcpLCAtMSA8IGlWYXIxICYmCiAgICAgICAgICAoaVZhcjEgPSBGVU5fMGMyZjA0YTgodW5hZmZfcjYsdW5hZmZfcjcgKyA0LCp1bmFmZl9yNyksIC0xIDwgaVZhcjEpKSkpICYmCiAgICAgICAgKCooY2hhciAqKSgqdW5hZmZfcjUgKyAxKSA9PSAnXHgwMScpKSAmJgogICAgICAgKChpVmFyMSA9IEZVTl8wYzJmMDYwNCh1bmFmZl9yNiwyKSwgLTEgPCBpVmFyMSAmJgogICAgICAgIChpVmFyMSA9IEZVTl8wYzJmMDRhOCgqdW5hZmZfcjUsdW5hZmZfcjcgKyAweGIsKnVuYWZmX3I3KSwgLTEgPCBpVmFyMSkpKSkgewogICAgICBGVU5fMGMyZjA2ZTgodW5hZmZfcjVbMV0pOwogICAgICBpVmFyMSA9IEZVTl8wYzJmMDNhNCh1bmFmZl9yNix1bmFmZl9yNyArIDB4Yik7CiAgICB9CiAgfQogIGlmICgqKGNoYXIgKikoKGludCl1bmFmZl9yNiArIDEpID09ICdceDAxJykgewogICAgRlVOXzBjMmYwNmU4KHVuYWZmX3I2KTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc2f0780  (thumb)
+
+int FUN_0c2f0780(void)
+
+{
+  int iVar1;
+  int in_r3;
+  undefined1 *puVar2;
+  int *unaff_r5;
+  undefined4 *unaff_r6;
+  undefined4 *unaff_r7;
+  
+  if (in_r3 == 1) {
+    puVar2 = (undefined1 *)unaff_r5[1];
+    iVar1 = FUN_0c2f0648(*puVar2,puVar2[1],puVar2[2],unaff_r7 + 1);
+    if (iVar1 < 0) {
+      return iVar1;
+    }
+    unaff_r6 = unaff_r7 + 1;
+  }
+  iVar1 = FUN_0c2f042c(unaff_r6,unaff_r7 + 0xb,*unaff_r7);
+  if (-1 < iVar1) {
+    FUN_0c2f052c(unaff_r6,unaff_r7 + 0xb);
+    if ((((*(char *)(*unaff_r5 + 1) != '\x02') ||
+         ((iVar1 = FUN_0c2f04a8(*unaff_r5,unaff_r7 + 0xb,*unaff_r7), -1 < iVar1 &&
+          (iVar1 = FUN_0c2f04a8(unaff_r6,unaff_r7 + 4,*unaff_r7), -1 < iVar1)))) &&
+        (*(char *)(*unaff_r5 + 1) == '\x01')) &&
+       ((iVar1 = FUN_0c2f0604(unaff_r6,2), -1 < iVar1 &&
+        (iVar1 = FUN_0c2f04a8(*unaff_r5,unaff_r7 + 0xb,*unaff_r7), -1 < iVar1)))) {
+      FUN_0c2f06e8(unaff_r5[1]);
+      iVar1 = FUN_0c2f03a4(unaff_r6,unaff_r7 + 0xb);
+    }
+  }
+  if (*(char *)((int)unaff_r6 + 1) == '\x01') {
+    FUN_0c2f06e8(unaff_r6);
+  }
+  return iVar1;
+}
+
+

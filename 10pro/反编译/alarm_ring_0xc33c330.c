@@ -1,1 +1,10 @@
-Ly8gYWxhcm1fcmluZyBAIDB4YzMzYzMzMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYWxhcm1fcmluZyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGMzM2Q0NmMocGFyYW1fMSw0LHBhcmFtXzMscGFyYW1fNCA8PCA3ICYgcGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// alarm_ring @ 0xc33c330  (FUN_0c3a2658)
+
+void alarm_ring(undefined4 param_1,undefined4 param_2,uint param_3,int param_4)
+
+{
+  func_0x0c33d46c(param_1,4,param_3,param_4 << 7 & param_3);
+  return;
+}
+
+

@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjM2UyNDI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNlMjQyNChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgdVZhcjEgPSAzOwogICAgdVZhcjMgPSAweDJjNmVlODc3OwogIH0KICBlbHNlIHsKICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHg0MCkgIT0gMCkgewogICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNzU3NDk2LDB4MmM2ZWU4NmMsMHgyYzc1ODc3MSxwYXJhbV80KTsKICAgICAgaVZhcjIgPSBGVU5fMGMzZTFkNDQocGFyYW1fMSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NDApKTsKICAgICAgaWYgKGlWYXIyICE9IC0xKSB7CiAgICAgICAgdVZhcjEgPSBGVU5fMGMzZTIwNzQocGFyYW1fMSk7CiAgICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDQ0KSA9IHVWYXIxOwogICAgICB9CiAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0MCkgPSAwOwogICAgICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIEZVTl8wYzNkZGVkNChwYXJhbV8xLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyYykpOwogICAgICByZXR1cm47CiAgICB9CiAgICB1VmFyMSA9IDY7CiAgICB1VmFyMyA9IDB4MmM3NTc0N2I7CiAgfQogIGZ1bmNfMHgwYzA2YjBlOCh1VmFyMSx1VmFyMywweDJjNmVlODZjLDB4MmM3NTg3NzEscGFyYW1fNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3e2424  (thumb)
+
+void FUN_0c3e2424(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  
+  if (param_1 == 0) {
+    uVar1 = 3;
+    uVar3 = 0x2c6ee877;
+  }
+  else {
+    if (*(int *)(param_1 + 0x40) != 0) {
+      func_0x0c06b0e8(6,0x2c757496,0x2c6ee86c,0x2c758771,param_4);
+      iVar2 = FUN_0c3e1d44(param_1,*(undefined4 *)(param_1 + 0x40));
+      if (iVar2 != -1) {
+        uVar1 = FUN_0c3e2074(param_1);
+        *(undefined4 *)(param_1 + 0x44) = uVar1;
+      }
+      *(undefined4 *)(param_1 + 0x40) = 0;
+      if (param_2 == 0) {
+        return;
+      }
+      if (iVar2 != 0) {
+        return;
+      }
+      FUN_0c3dded4(param_1,*(undefined4 *)(param_1 + 0x2c));
+      return;
+    }
+    uVar1 = 6;
+    uVar3 = 0x2c75747b;
+  }
+  func_0x0c06b0e8(uVar1,uVar3,0x2c6ee86c,0x2c758771,param_4);
+  return;
+}
+
+

@@ -1,1 +1,26 @@
-Ly8gIEAgMHhjMTc4MDdjICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzE3ODA3Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdWludCB1VmFyNDsKICB1bmRlZmluZWQ4IHVWYXI1OwogIAogIHVWYXI1ID0gZnVuY18weDBjNDg2MDI4KCpwYXJhbV8yKTsKICB1VmFyMiA9ICh1aW50KSgodWxvbmdsb25nKXVWYXI1ID4+IDB4MjApOwogIGlWYXIxID0gKGludCl1VmFyNTsKICB1VmFyNCA9IHVWYXIyICYgMHg3ZmZmZmZmZjsKICBpZiAodVZhcjQgPCAweDdmZjAwMDAwIHx8IDB4N2ZmMDAwMDAgLSB1VmFyNCA8ICh1aW50KShpVmFyMSA9PSAwKSkgewogICAgaVZhcjMgPSB1VmFyMiArIDB4ODAwN2ZmZjQ7CiAgfQogIGVsc2UgewogICAgaVZhcjMgPSAtMHhjOwogICAgaVZhcjEgPSAwOwogIH0KICByZXR1cm4gQ09OQ0FUNDQoaVZhcjMsaVZhcjEpOwp9CgoK
+//  @ 0xc17807c  (thumb)
+
+undefined8 FUN_0c17807c(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  undefined8 uVar5;
+  
+  uVar5 = func_0x0c486028(*param_2);
+  uVar2 = (uint)((ulonglong)uVar5 >> 0x20);
+  iVar1 = (int)uVar5;
+  uVar4 = uVar2 & 0x7fffffff;
+  if (uVar4 < 0x7ff00000 || 0x7ff00000 - uVar4 < (uint)(iVar1 == 0)) {
+    iVar3 = uVar2 + 0x8007fff4;
+  }
+  else {
+    iVar3 = -0xc;
+    iVar1 = 0;
+  }
+  return CONCAT44(iVar3,iVar1);
+}
+
+

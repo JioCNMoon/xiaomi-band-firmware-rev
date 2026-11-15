@@ -1,1 +1,9 @@
-Ly8gdXBkYXRlX3dlYXRoZXJfdGltZSBAIDB4YzNlY2E4OCAgKHRodW1iKQoKdm9pZCB1cGRhdGVfd2VhdGhlcl90aW1lKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// update_weather_time @ 0xc3eca88  (thumb)
+
+void update_weather_time(void)
+
+{
+  return;
+}
+
+

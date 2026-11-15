@@ -1,1 +1,11 @@
-Ly8gb3B0aW9uX2luZGV4IEAgMHhjM2E4NjI0ICAodGh1bWIpCgp2b2lkIG9wdGlvbl9pbmRleCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMzhjN2E0KCk7CiAgRlVOXzBjM2E4NDRlKHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// option_index @ 0xc3a8624  (thumb)
+
+void option_index(undefined4 param_1)
+
+{
+  func_0x0c38c7a4();
+  FUN_0c3a844e(param_1);
+  return;
+}
+
+

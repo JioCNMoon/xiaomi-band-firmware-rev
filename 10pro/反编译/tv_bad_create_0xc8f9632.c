@@ -1,1 +1,10 @@
-Ly8gdHZfYmFkX2NyZWF0ZSBAIDB4YzhmOTYzMiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHZfYmFkX2NyZWF0ZShpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM4Zjk0ZWMocGFyYW1fMSArIDB4MjgpOwogIHJldHVybjsKfQoKCg==
+// tv_bad_create @ 0xc8f9632  (FUN_0c3a2658)
+
+void tv_bad_create(int param_1)
+
+{
+  func_0x0c8f94ec(param_1 + 0x28);
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gd3hwYXlfcGF5IEAgMHhjMzM0M2E0ICAoRlVOXzBjM2EyNjU4KQoKYm9vbCB3eHBheV9wYXkodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICAoKnBjUmFtMjAxMDU4NGMpKDB4ZDkpOwogICgqcGNSYW0yMDEwNTg0YykocGFyYW1fMSk7CiAgaVZhcjEgPSAoKnBjUmFtMjAxMDU4NDApKCk7CiAgcmV0dXJuIGlWYXIxID09IDB4NWE7Cn0KCgo=
+// wxpay_pay @ 0xc3343a4  (FUN_0c3a2658)
+
+bool wxpay_pay(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  (*pcRam2010584c)(0xd9);
+  (*pcRam2010584c)(param_1);
+  iVar1 = (*pcRam20105840)();
+  return iVar1 == 0x5a;
+}
+
+

@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMGM3NWNlICAodGh1bWIpCgppbnQgRlVOXzBjMGM3NWNlKHVpbnQgKnBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCB1VmFyNDsKICB1aW50IHVWYXI1OwogIAogIHVWYXI1ID0gMDsKICB1VmFyMyA9ICpwYXJhbV8xOwogIHVWYXIzID0gdVZhcjMgPDwgMHgxOCB8ICh1VmFyMyA+PiA4ICYgMHhmZikgPDwgMHgxMCB8ICh1VmFyMyA+PiAweDEwICYgMHhmZikgPDwgOCB8IHVWYXIzID4+IDB4MTg7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBkbyB7CiAgICAgIHVWYXI0ID0gdVZhcjM7CiAgICAgIGlmICh1VmFyNCA8PSB1VmFyNSkgewogICAgICAgIHJldHVybiAwOwogICAgICB9CiAgICAgIHVWYXIzID0gdVZhcjUgKyB1VmFyNCA+PiAxOwogICAgICBpVmFyMSA9IHVWYXIzICogMHhiOwogICAgICB1VmFyMiA9ICh1aW50KSooYnl0ZSAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMSArIDUpIDw8IDggfAogICAgICAgICAgICAgICh1aW50KSooYnl0ZSAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMSArIDQpIDw8IDB4MTAgfAogICAgICAgICAgICAgICh1aW50KSooYnl0ZSAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMSArIDYpOwogICAgfSB3aGlsZSAocGFyYW1fMiA8IHVWYXIyKTsKICAgIGlmIChwYXJhbV8yIDw9IHVWYXIyKSBicmVhazsKICAgIHVWYXI1ID0gdVZhcjMgKyAxOwogICAgdVZhcjMgPSB1VmFyNDsKICB9CiAgcmV0dXJuIChpbnQpcGFyYW1fMSArIGlWYXIxICsgNzsKfQoKCg==
+//  @ 0xc0c75ce  (thumb)
+
+int FUN_0c0c75ce(uint *param_1,uint param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  
+  uVar5 = 0;
+  uVar3 = *param_1;
+  uVar3 = uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 | uVar3 >> 0x18;
+  while( true ) {
+    do {
+      uVar4 = uVar3;
+      if (uVar4 <= uVar5) {
+        return 0;
+      }
+      uVar3 = uVar5 + uVar4 >> 1;
+      iVar1 = uVar3 * 0xb;
+      uVar2 = (uint)*(byte *)((int)param_1 + iVar1 + 5) << 8 |
+              (uint)*(byte *)((int)param_1 + iVar1 + 4) << 0x10 |
+              (uint)*(byte *)((int)param_1 + iVar1 + 6);
+    } while (param_2 < uVar2);
+    if (param_2 <= uVar2) break;
+    uVar5 = uVar3 + 1;
+    uVar3 = uVar4;
+  }
+  return (int)param_1 + iVar1 + 7;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjNDM0ZDdhICAodGh1bWIpCgp2b2lkIEZVTl8wYzQzNGQ3YShpbnQgcGFyYW1fMSxieXRlIHBhcmFtXzIpCgp7CiAgKihieXRlICopKHBhcmFtXzEgKyAweDVjKSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHg1YykgJiAweGZjIHwgcGFyYW1fMiAmIDM7CiAgZnVuY18weDBjMWJiMzhhKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc434d7a  (thumb)
+
+void FUN_0c434d7a(int param_1,byte param_2)
+
+{
+  *(byte *)(param_1 + 0x5c) = *(byte *)(param_1 + 0x5c) & 0xfc | param_2 & 3;
+  func_0x0c1bb38a();
+  return;
+}
+
+

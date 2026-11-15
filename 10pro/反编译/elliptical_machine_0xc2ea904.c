@@ -1,1 +1,10 @@
-Ly8gZWxsaXB0aWNhbF9tYWNoaW5lIEAgMHhjMmVhOTA0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBlbGxpcHRpY2FsX21hY2hpbmUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgZnVuY18weDBjMmY1YjM4KHBhcmFtXzIscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// elliptical_machine @ 0xc2ea904  (FUN_0c3a2658)
+
+void elliptical_machine(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c2f5b38(param_2,param_3);
+  return;
+}
+
+

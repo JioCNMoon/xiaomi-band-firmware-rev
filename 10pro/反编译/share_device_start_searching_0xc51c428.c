@@ -1,1 +1,10 @@
-Ly8gc2hhcmVfZGV2aWNlX3N0YXJ0X3NlYXJjaGluZyBAIDB4YzUxYzQyOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2hhcmVfZGV2aWNlX3N0YXJ0X3NlYXJjaGluZyh2b2lkKQoKewogIGZ1bmNfMHgwYzlkOTg2MCgweDIyMDAwNSk7CiAgcmV0dXJuOwp9CgoK
+// share_device_start_searching @ 0xc51c428  (FUN_0c3a2658)
+
+void share_device_start_searching(void)
+
+{
+  func_0x0c9d9860(0x220005);
+  return;
+}
+
+

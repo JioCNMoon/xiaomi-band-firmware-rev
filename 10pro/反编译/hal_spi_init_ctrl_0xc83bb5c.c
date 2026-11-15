@@ -1,1 +1,10 @@
-Ly8gaGFsX3NwaV9pbml0X2N0cmwgQCAweGM4M2JiNWMgIChGVU5fMGMzYTI2NTgpCgppbnQgaGFsX3NwaV9pbml0X2N0cmwoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjODU0NzVjKDEsMHgyY2NhMmEyNCwweDJjYzk1MDQwLDB4ODEscGFyYW1fNCk7CiAgcmV0dXJuICooaW50ICopKHBhcmFtXzEgKyAweDI4KSAtICooaW50ICopKHBhcmFtXzEgKyAweDI0KSA+PiAzOwp9CgoK
+// hal_spi_init_ctrl @ 0xc83bb5c  (FUN_0c3a2658)
+
+int hal_spi_init_ctrl(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c85475c(1,0x2cca2a24,0x2cc95040,0x81,param_4);
+  return *(int *)(param_1 + 0x28) - *(int *)(param_1 + 0x24) >> 3;
+}
+
+

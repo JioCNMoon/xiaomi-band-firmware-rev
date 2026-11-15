@@ -1,1 +1,12 @@
-Ly8gd2FpdF9yZWxlYXNlIEAgMHhjN2ViNTAwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIHdhaXRfcmVsZWFzZSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHBhcmFtXzFbLTJdID0gMHgyY2RhNmM3NDsKICAqcGFyYW1fMSA9IDB4MmNkYTZjZGM7CiAgZnVuY18weDBjN2UyMTg0KHBhcmFtXzEgKyAtMik7CiAgcmV0dXJuIHBhcmFtXzEgKyAtMjsKfQoKCg==
+// wait_release @ 0xc7eb500  (FUN_0c3a2658)
+
+undefined4 * wait_release(undefined4 *param_1)
+
+{
+  param_1[-2] = 0x2cda6c74;
+  *param_1 = 0x2cda6cdc;
+  func_0x0c7e2184(param_1 + -2);
+  return param_1 + -2;
+}
+
+

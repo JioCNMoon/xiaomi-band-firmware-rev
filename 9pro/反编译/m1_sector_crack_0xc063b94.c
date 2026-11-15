@@ -1,1 +1,15 @@
-Ly8gbTFfc2VjdG9yX2NyYWNrIEAgMHhjMDYzYjk0ICAodGh1bWIpCgp2b2lkIG0xX3NlY3Rvcl9jcmFjayhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBwYXJhbV8xICsgNzsKICBkbyB7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDE7CiAgfSB3aGlsZSAoaVZhcjEgIT0gcGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// m1_sector_crack @ 0xc063b94  (thumb)
+
+void m1_sector_crack(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = param_1 + 7;
+  do {
+    param_1 = param_1 + 1;
+  } while (iVar1 != param_1);
+  return;
+}
+
+

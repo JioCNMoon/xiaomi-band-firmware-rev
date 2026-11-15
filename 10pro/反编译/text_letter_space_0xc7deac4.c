@@ -1,1 +1,10 @@
-Ly8gdGV4dF9sZXR0ZXJfc3BhY2UgQCAweGM3ZGVhYzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHRleHRfbGV0dGVyX3NwYWNlKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzEzOGZmOChwYXJhbV8xICsgLTQpOwogIHJldHVybjsKfQoKCg==
+// text_letter_space @ 0xc7deac4  (FUN_0c3a2658)
+
+void text_letter_space(int param_1)
+
+{
+  func_0x0c138ff8(param_1 + -4);
+  return;
+}
+
+

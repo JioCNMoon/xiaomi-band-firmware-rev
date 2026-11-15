@@ -1,1 +1,44 @@
-Ly8gaXNGcm96ZW4gQCAweGMwNzc1YzggICh0aHVtYikKCnZvaWQgaXNGcm96ZW4odWludCAqcGFyYW1fMSx1aW50ICpwYXJhbV8yLHVpbnQgKnBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICB1aW50ICpwdVZhcjI7CiAgdWludCAqcHVWYXIzOwogIGludCBpVmFyNDsKICB1aW50ICpwdVZhcjU7CiAgdWludCB1VmFyNjsKICAKICBpVmFyNCA9IChpbnQpcGFyYW1fMyAtIChpbnQpcGFyYW1fMjsKICB1VmFyMSA9IGlWYXI0ID4+IDI7CiAgcHVWYXIyID0gcGFyYW1fMTsKICBpZiAoLTEgPCBpVmFyNCkgZ290byBMQUJfMGMwNzc1ZTI7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBwdVZhcjIgPSAodWludCAqKUZVTl8wYzA2NGI4MCgpOwpMQUJfMGMwNzc1ZTI6CiAgICBwdVZhcjUgPSBwYXJhbV8yOwogICAgaWYgKGlWYXI0IDwgNSkgYnJlYWs7CiAgICB1VmFyNiA9IHVWYXIxICsgNCAmIDB4ZmZmZmZmZmM7CiAgICBpZiAodVZhcjYgPCAweDQwMDAwMDAwKSB7CiAgICAgIHB1VmFyMyA9ICh1aW50ICopZnVuY18weDBjNDkxNmQ4KHVWYXI2IDw8IDIpOwogICAgICAqcGFyYW1fMSA9IHVWYXI2IHwgMTsKICAgICAgcGFyYW1fMVsxXSA9IHVWYXIxOwogICAgICBwYXJhbV8xWzJdID0gKHVpbnQpcHVWYXIzOwogICAgICBwdVZhcjIgPSBwdVZhcjM7CkxBQl8wYzA3NzVmMjoKICAgICAgZm9yICg7IHB1VmFyNSAhPSBwYXJhbV8zOyBwdVZhcjUgPSBwdVZhcjUgKyAxKSB7CiAgICAgICAgKnB1VmFyMyA9ICpwdVZhcjU7CiAgICAgICAgcHVWYXIzID0gcHVWYXIzICsgMTsKICAgICAgfQogICAgICAqKHVuZGVmaW5lZDQgKikoKGludClwdVZhcjIgKyAoKGludClwdVZhcjUgLSAoaW50KXBhcmFtXzIpKSA9IDA7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgcHVWYXIzID0gcHVWYXIyICsgMTsKICAqKGNoYXIgKilwdVZhcjIgPSAoY2hhcikodVZhcjEgPDwgMSk7CiAgcHVWYXIyID0gcHVWYXIzOwogIGdvdG8gTEFCXzBjMDc3NWYyOwp9CgoK
+// isFrozen @ 0xc0775c8  (thumb)
+
+void isFrozen(uint *param_1,uint *param_2,uint *param_3)
+
+{
+  uint uVar1;
+  uint *puVar2;
+  uint *puVar3;
+  int iVar4;
+  uint *puVar5;
+  uint uVar6;
+  
+  iVar4 = (int)param_3 - (int)param_2;
+  uVar1 = iVar4 >> 2;
+  puVar2 = param_1;
+  if (-1 < iVar4) goto LAB_0c0775e2;
+  while( true ) {
+    puVar2 = (uint *)FUN_0c064b80();
+LAB_0c0775e2:
+    puVar5 = param_2;
+    if (iVar4 < 5) break;
+    uVar6 = uVar1 + 4 & 0xfffffffc;
+    if (uVar6 < 0x40000000) {
+      puVar3 = (uint *)func_0x0c4916d8(uVar6 << 2);
+      *param_1 = uVar6 | 1;
+      param_1[1] = uVar1;
+      param_1[2] = (uint)puVar3;
+      puVar2 = puVar3;
+LAB_0c0775f2:
+      for (; puVar5 != param_3; puVar5 = puVar5 + 1) {
+        *puVar3 = *puVar5;
+        puVar3 = puVar3 + 1;
+      }
+      *(undefined4 *)((int)puVar2 + ((int)puVar5 - (int)param_2)) = 0;
+      return;
+    }
+  }
+  puVar3 = puVar2 + 1;
+  *(char *)puVar2 = (char)(uVar1 << 1);
+  puVar2 = puVar3;
+  goto LAB_0c0775f2;
+}
+
+

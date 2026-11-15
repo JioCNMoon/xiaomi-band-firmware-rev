@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMzI3YmZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyN2JmYyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IEZVTl8wYzMyNzNkOCgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBpZiAoKCoodWludCAqKShwYXJhbV8xICsgOCkgJiAxKSA9PSAwKSB7CiAgICAgIHVWYXIyID0gNDsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyMiA9IDY7CiAgICB9CiAgICBtYXBXaWRnZXRUcmVlKHVWYXIyLHBhcmFtXzEsaVZhcjEsKih1aW50ICopKHBhcmFtXzEgKyA4KSxwYXJhbV80KTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc327bfc  (thumb)
+
+void FUN_0c327bfc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = FUN_0c3273d8();
+  if (iVar1 != 0) {
+    if ((*(uint *)(param_1 + 8) & 1) == 0) {
+      uVar2 = 4;
+    }
+    else {
+      uVar2 = 6;
+    }
+    mapWidgetTree(uVar2,param_1,iVar1,*(uint *)(param_1 + 8),param_4);
+  }
+  return;
+}
+
+

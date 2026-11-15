@@ -1,1 +1,20 @@
-Ly8gQURQVF9TUFBfRGlzY29ubmVjdCBAIDB4YzE2MDcyMCAgKEZVTl8wYzNhMjY1OCkKCmJvb2wgQURQVF9TUFBfRGlzY29ubmVjdCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMiBwYXJhbV8yLHVuZGVmaW5lZDIgcGFyYW1fMyx1bmRlZmluZWQyIHBhcmFtXzQKICAgICAgICAgICAgICAgICAgICAgICAgLHVuZGVmaW5lZDQgcGFyYW1fNSkKCnsKICB1bmRlZmluZWQyIHVTdGFja18xYzsKICB1bmRlZmluZWQyIHVTdGFja18xYTsKICB1bmRlZmluZWQyIHVTdGFja18xODsKICB1bmRlZmluZWQyIHVTdGFja18xNjsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICB1U3RhY2tfMTQgPSBwYXJhbV81OwogIF91U3RhY2tfMTggPSBDT05DQVQyMihwYXJhbV80LDB4MTApOwogIF91U3RhY2tfMWMgPSBDT05DQVQyMihwYXJhbV8zLHBhcmFtXzIpOwogIGlSYW0yMDBmNzVmYyA9IHNlbmRfcmVwb3J0KCZ1U3RhY2tfMWMpOwogIHJldHVybiBpUmFtMjAwZjc1ZmMgPT0gMDsKfQoKCg==
+// ADPT_SPP_Disconnect @ 0xc160720  (FUN_0c3a2658)
+
+bool ADPT_SPP_Disconnect(undefined4 param_1,undefined2 param_2,undefined2 param_3,undefined2 param_4
+                        ,undefined4 param_5)
+
+{
+  undefined2 uStack_1c;
+  undefined2 uStack_1a;
+  undefined2 uStack_18;
+  undefined2 uStack_16;
+  undefined4 uStack_14;
+  
+  uStack_14 = param_5;
+  _uStack_18 = CONCAT22(param_4,0x10);
+  _uStack_1c = CONCAT22(param_3,param_2);
+  iRam200f75fc = send_report(&uStack_1c);
+  return iRam200f75fc == 0;
+}
+
+

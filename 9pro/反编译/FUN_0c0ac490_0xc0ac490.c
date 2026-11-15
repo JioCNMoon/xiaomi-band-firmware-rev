@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMGFjNDkwICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzBhYzQ5MCh1aW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIHJldHVybiBDT05DQVQ0NChwYXJhbV8xIDw8IDB4MTggfCAocGFyYW1fMSA+PiA4ICYgMHhmZikgPDwgMHgxMCB8IChwYXJhbV8xID4+IDB4MTAgJiAweGZmKSA8PCA4IHwKICAgICAgICAgICAgICAgICAgcGFyYW1fMSA+PiAweDE4LAogICAgICAgICAgICAgICAgICBwYXJhbV8yIDw8IDB4MTggfCAocGFyYW1fMiA+PiA4ICYgMHhmZikgPDwgMHgxMCB8IChwYXJhbV8yID4+IDB4MTAgJiAweGZmKSA8PCA4IHwKICAgICAgICAgICAgICAgICAgcGFyYW1fMiA+PiAweDE4KTsKfQoKCg==
+//  @ 0xc0ac490  (thumb)
+
+undefined8 FUN_0c0ac490(uint param_1,uint param_2)
+
+{
+  return CONCAT44(param_1 << 0x18 | (param_1 >> 8 & 0xff) << 0x10 | (param_1 >> 0x10 & 0xff) << 8 |
+                  param_1 >> 0x18,
+                  param_2 << 0x18 | (param_2 >> 8 & 0xff) << 0x10 | (param_2 >> 0x10 & 0xff) << 8 |
+                  param_2 >> 0x18);
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gdW5zdWJzY3JpYmVfdW9yYiBAIDB4YzE4ZWRiMCAgKHRodW1iKQoKdm9pZCB1bnN1YnNjcmliZV91b3JiKGludCAqcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAoaW50ICopMHgwKSB7CiAgICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyA0KSkoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// unsubscribe_uorb @ 0xc18edb0  (thumb)
+
+void unsubscribe_uorb(int *param_1)
+
+{
+  if (param_1 != (int *)0x0) {
+    (**(code **)(*param_1 + 4))();
+  }
+  return;
+}
+
+

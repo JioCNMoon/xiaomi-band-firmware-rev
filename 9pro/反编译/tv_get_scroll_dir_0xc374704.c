@@ -1,1 +1,11 @@
-Ly8gdHZfZ2V0X3Njcm9sbF9kaXIgQCAweGMzNzQ3MDQgICh0aHVtYikKCnVuZGVmaW5lZDQgdHZfZ2V0X3Njcm9sbF9kaXIodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIEZVTl8wYzM3NDZjMCgpOwogIGZ1bmNfMHgwYzQ5MDhkNChwYXJhbV8xLDB4ODApOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// tv_get_scroll_dir @ 0xc374704  (thumb)
+
+undefined4 tv_get_scroll_dir(undefined4 param_1)
+
+{
+  FUN_0c3746c0();
+  func_0x0c4908d4(param_1,0x80);
+  return param_1;
+}
+
+

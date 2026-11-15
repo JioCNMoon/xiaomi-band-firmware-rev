@@ -1,1 +1,17 @@
-Ly8gdmlicmF0b3JfaW1wbCBAIDB4YzQyN2JkNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdmlicmF0b3JfaW1wbCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzRjODIxMCgpOwogIGlmICgoaVZhcjEgPT0gNykgJiYgKGlSYW0yMDEwZWQ0NCAhPSAwKSkgewogICAgZnVuY18weDBjOWEzMWQwKGlSYW0yMDEwZWQ0NCwwLDEpOwogICAgZnVuY18weDBjNGM4MDkwKGlSYW0yMDEwZWQ0NCk7CiAgICByZXR1cm47CiAgfQogIHJldHVybjsKfQoKCg==
+// vibrator_impl @ 0xc427bd4  (FUN_0c3a2658)
+
+void vibrator_impl(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8210();
+  if ((iVar1 == 7) && (iRam2010ed44 != 0)) {
+    func_0x0c9a31d0(iRam2010ed44,0,1);
+    func_0x0c4c8090(iRam2010ed44);
+    return;
+  }
+  return;
+}
+
+

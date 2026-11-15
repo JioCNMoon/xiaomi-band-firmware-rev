@@ -1,1 +1,14 @@
-Ly8gZ2V0VG9kYXlDYWxvcmllIEAgMHhjMzBiNTA0ICAodGh1bWIpCgp2b2lkIGdldFRvZGF5Q2Fsb3JpZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQxIHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkMSAqdW5hZmZfcjY7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjg7CiAgCiAgKnVuYWZmX3I2ID0gcGFyYW1fNDsKICAqdW5hZmZfcjggPSBwYXJhbV8xOwogIHJldHVybjsKfQoKCg==
+// getTodayCalorie @ 0xc30b504  (thumb)
+
+void getTodayCalorie(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  undefined1 *unaff_r6;
+  undefined4 *unaff_r8;
+  
+  *unaff_r6 = param_4;
+  *unaff_r8 = param_1;
+  return;
+}
+
+

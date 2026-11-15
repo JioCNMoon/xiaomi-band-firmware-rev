@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjNDZhNDc2ICAodGh1bWIpCgp1aW50IEZVTl8wYzQ2YTQ3NihpbnQgcGFyYW1fMSxieXRlIHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBieXRlICpwYlZhcjE7CiAgCiAgd2hpbGUgKHBhcmFtXzEgIT0gMCkgewogICAgcGJWYXIxID0gKGJ5dGUgKikocGFyYW1fMSArIDgpOwogICAgcGFyYW1fMSA9ICooaW50ICopKHBhcmFtXzEgKyAtOCk7CiAgICBpZiAoKHBhcmFtXzIgJiAqcGJWYXIxKSAhPSAwKSB7CiAgICAgIHBhcmFtXzQgPSBwYXJhbV80ICsgMSAmIDB4ZmY7CiAgICB9CiAgfQogIHJldHVybiBwYXJhbV80Owp9CgoK
+//  @ 0xc46a476  (thumb)
+
+uint FUN_0c46a476(int param_1,byte param_2,undefined4 param_3,uint param_4)
+
+{
+  byte *pbVar1;
+  
+  while (param_1 != 0) {
+    pbVar1 = (byte *)(param_1 + 8);
+    param_1 = *(int *)(param_1 + -8);
+    if ((param_2 & *pbVar1) != 0) {
+      param_4 = param_4 + 1 & 0xff;
+    }
+  }
+  return param_4;
+}
+
+

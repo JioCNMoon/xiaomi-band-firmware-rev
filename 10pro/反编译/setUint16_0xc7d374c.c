@@ -1,1 +1,10 @@
-Ly8gc2V0VWludDE2IEAgMHhjN2QzNzRjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzZXRVaW50MTYodm9pZCkKCnsKICBzdGF0ZV9jaGFuZ2VkX2NiKDgsMHgyY2RhNGYyNCk7CiAgcmV0dXJuOwp9CgoK
+// setUint16 @ 0xc7d374c  (FUN_0c3a2658)
+
+void setUint16(void)
+
+{
+  state_changed_cb(8,0x2cda4f24);
+  return;
+}
+
+

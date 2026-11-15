@@ -1,1 +1,66 @@
-Ly8gRlVOXzBjMDI4ZTYwIEAgMHhjMDI4ZTYwICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMDI4ZTdlOiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjhlODIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyOGU5ZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI4ZTg2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjhlOTQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmMzMCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2YzQyKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZjNDgpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmQwYSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2YzUwKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZkMTApICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmM1NCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2ZDE4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZkMGMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmM1YSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2ZDFjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZjNWUpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmM2NikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2YzY4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZjNmEpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmM2YykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2YzZlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZjN2MpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmM3ZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2ZDQ4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZkNjQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmNiOCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2Y2NhKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZjY2MpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmQyMikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2ZDI4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZkMzYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmQzOCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2ZDNlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZkNDQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmNkMikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2Y2RhKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZjZGMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmNlYSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI2Y2VjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjZjZjgpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAyNmNmZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDI4ZThjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMjkzNjQpICovCgp1aW50IEZVTl8wYzAyOGU2MCh1aW50IHBhcmFtXzEpCgp7CiAgYm9vbCBiVmFyMTsKICBieXRlIGJWYXIyOwogIAogIGJWYXIyID0gZnVuY18weDBjMDI4Y2U4KCk7CiAgdVJhbTIwMGIyNzk0ID0gdVJhbTIwMGIyNzk0ICYgMHhmZTdmOwogIGlmICg2IDwgcGFyYW1fMSkgewogICAgdVJhbTIwMGIyNzk0ID0gdVJhbTIwMGIyNzk0IHwgMHg4MDsKICB9CiAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMSkgewogICAgc2V0QmFzZVByaW9yaXR5KCh1aW50KWJWYXIyKTsKICB9CiAgcmV0dXJuICh1aW50KWJWYXIyOwp9CgoK
+// FUN_0c028e60 @ 0xc028e60  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c028e7e: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c028e82) */
+/* WARNING: Removing unreachable block (ram,0x0c028e9e) */
+/* WARNING: Removing unreachable block (ram,0x0c028e86) */
+/* WARNING: Removing unreachable block (ram,0x0c028e94) */
+/* WARNING: Removing unreachable block (ram,0x0c026c30) */
+/* WARNING: Removing unreachable block (ram,0x0c026c42) */
+/* WARNING: Removing unreachable block (ram,0x0c026c48) */
+/* WARNING: Removing unreachable block (ram,0x0c026d0a) */
+/* WARNING: Removing unreachable block (ram,0x0c026c50) */
+/* WARNING: Removing unreachable block (ram,0x0c026d10) */
+/* WARNING: Removing unreachable block (ram,0x0c026c54) */
+/* WARNING: Removing unreachable block (ram,0x0c026d18) */
+/* WARNING: Removing unreachable block (ram,0x0c026d0c) */
+/* WARNING: Removing unreachable block (ram,0x0c026c5a) */
+/* WARNING: Removing unreachable block (ram,0x0c026d1c) */
+/* WARNING: Removing unreachable block (ram,0x0c026c5e) */
+/* WARNING: Removing unreachable block (ram,0x0c026c66) */
+/* WARNING: Removing unreachable block (ram,0x0c026c68) */
+/* WARNING: Removing unreachable block (ram,0x0c026c6a) */
+/* WARNING: Removing unreachable block (ram,0x0c026c6c) */
+/* WARNING: Removing unreachable block (ram,0x0c026c6e) */
+/* WARNING: Removing unreachable block (ram,0x0c026c7c) */
+/* WARNING: Removing unreachable block (ram,0x0c026c7e) */
+/* WARNING: Removing unreachable block (ram,0x0c026d48) */
+/* WARNING: Removing unreachable block (ram,0x0c026d64) */
+/* WARNING: Removing unreachable block (ram,0x0c026cb8) */
+/* WARNING: Removing unreachable block (ram,0x0c026cca) */
+/* WARNING: Removing unreachable block (ram,0x0c026ccc) */
+/* WARNING: Removing unreachable block (ram,0x0c026d22) */
+/* WARNING: Removing unreachable block (ram,0x0c026d28) */
+/* WARNING: Removing unreachable block (ram,0x0c026d36) */
+/* WARNING: Removing unreachable block (ram,0x0c026d38) */
+/* WARNING: Removing unreachable block (ram,0x0c026d3e) */
+/* WARNING: Removing unreachable block (ram,0x0c026d44) */
+/* WARNING: Removing unreachable block (ram,0x0c026cd2) */
+/* WARNING: Removing unreachable block (ram,0x0c026cda) */
+/* WARNING: Removing unreachable block (ram,0x0c026cdc) */
+/* WARNING: Removing unreachable block (ram,0x0c026cea) */
+/* WARNING: Removing unreachable block (ram,0x0c026cec) */
+/* WARNING: Removing unreachable block (ram,0x0c026cf8) */
+/* WARNING: Removing unreachable block (ram,0x0c026cfe) */
+/* WARNING: Removing unreachable block (ram,0x0c028e8c) */
+/* WARNING: Removing unreachable block (ram,0x0c029364) */
+
+uint FUN_0c028e60(uint param_1)
+
+{
+  bool bVar1;
+  byte bVar2;
+  
+  bVar2 = func_0x0c028ce8();
+  uRam200b2794 = uRam200b2794 & 0xfe7f;
+  if (6 < param_1) {
+    uRam200b2794 = uRam200b2794 | 0x80;
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)bVar2);
+  }
+  return (uint)bVar2;
+}
+
+

@@ -1,1 +1,57 @@
-Ly8gIEAgMHhjMmQ5NDJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJkOTQyYyh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBzaG9ydCAqdW5hZmZfcjY7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjg7CiAgCiAgZnVuY18weDBjMWU0NGQ4KCk7CiAgZnVuY18weDBjMWI5MTNhKCk7CiAgZnVuY18weDBjMWMzMDhhKCk7CiAgZnVuY18weDBjMWJhZmUyKCk7CiAgZnVuY18weDBjMWUzZTA4KCk7CiAgdVZhcjEgPSBmdW5jXzB4MGMxZGViYmMoKnVuYWZmX3I4KTsKICBmdW5jXzB4MGM0NGYwYjgoKTsKICB1VmFyMiA9IGZ1bmNfMHgwYzFjMTNlYygpOwogIGZ1bmNfMHgwYzFjMzAzYSh1VmFyMSx1VmFyMiwwKTsKICBmdW5jXzB4MGMxYzMwNGEodVZhcjEsMHhmZiwwKTsKICBmdW5jXzB4MGMxZTQ0ZDgodVZhcjEsMCk7CiAgZnVuY18weDBjMWI5MTNhKHVWYXIxLDB4MTMwKTsKICBmdW5jXzB4MGMxYzMwOGEodVZhcjEsMSwwKTsKICBmdW5jXzB4MGMxZTNlMDgodVZhcjEsMHgyYzZlMzA0ZSk7CiAgZnVuY18weDBjMWJjOGI4KHVWYXIxKTsKICBGVU5fMGMyZDg1ZTgoKnVuYWZmX3I4KTsKICBzd2l0Y2goKnVuYWZmX3I2KSB7CiAgY2FzZSAweDExMjoKICAgIGZ1bmNfMHgwYzNjOTVkOCgyLDApOwogICAgZ290byBMQUJfMGMyZDk0ZTA7CiAgY2FzZSAweDExMzoKICBjYXNlIDB4MTE3OgogICAgdVZhcjEgPSAyOwogICAgYnJlYWs7CiAgY2FzZSAweDExNDoKICAgIHVWYXIxID0gMzsKICAgIGJyZWFrOwogIGNhc2UgMHgxMTU6CiAgICB1VmFyMSA9IDE7CiAgICBicmVhazsKICBjYXNlIDB4MTE2OgogICAgdVZhcjEgPSAwOwogICAgYnJlYWs7CiAgZGVmYXVsdDoKICAgIGdvdG8gTEFCXzBjMmQ5NGUwOwogIH0KICBmdW5jXzB4MGM0N2I5MjQodVZhcjEpOwpMQUJfMGMyZDk0ZTA6CiAgaWYgKCp1bmFmZl9yNiA9PSAweDExMykgewogICAgdVJhbTIwMGQwNjQ4ID0gMHgxNTsKICAgIHVSYW0yMDBkMDY0YyA9IDA7CiAgICBmdW5jXzB4MGM0MjhkZjAoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2d942c  (thumb)
+
+void FUN_0c2d942c(void)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  short *unaff_r6;
+  undefined4 *unaff_r8;
+  
+  func_0x0c1e44d8();
+  func_0x0c1b913a();
+  func_0x0c1c308a();
+  func_0x0c1bafe2();
+  func_0x0c1e3e08();
+  uVar1 = func_0x0c1debbc(*unaff_r8);
+  func_0x0c44f0b8();
+  uVar2 = func_0x0c1c13ec();
+  func_0x0c1c303a(uVar1,uVar2,0);
+  func_0x0c1c304a(uVar1,0xff,0);
+  func_0x0c1e44d8(uVar1,0);
+  func_0x0c1b913a(uVar1,0x130);
+  func_0x0c1c308a(uVar1,1,0);
+  func_0x0c1e3e08(uVar1,0x2c6e304e);
+  func_0x0c1bc8b8(uVar1);
+  FUN_0c2d85e8(*unaff_r8);
+  switch(*unaff_r6) {
+  case 0x112:
+    func_0x0c3c95d8(2,0);
+    goto LAB_0c2d94e0;
+  case 0x113:
+  case 0x117:
+    uVar1 = 2;
+    break;
+  case 0x114:
+    uVar1 = 3;
+    break;
+  case 0x115:
+    uVar1 = 1;
+    break;
+  case 0x116:
+    uVar1 = 0;
+    break;
+  default:
+    goto LAB_0c2d94e0;
+  }
+  func_0x0c47b924(uVar1);
+LAB_0c2d94e0:
+  if (*unaff_r6 == 0x113) {
+    uRam200d0648 = 0x15;
+    uRam200d064c = 0;
+    func_0x0c428df0();
+  }
+  return;
+}
+
+

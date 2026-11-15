@@ -1,1 +1,10 @@
-Ly8gc2xlZXBfc3RhZ2VfdXBkYXRhIEAgMHhjMTk4MDhlICAodGh1bWIpCgp1bmRlZmluZWQ0IHNsZWVwX3N0YWdlX3VwZGF0YSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMTdmZGFjKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// sleep_stage_updata @ 0xc19808e  (thumb)
+
+undefined4 sleep_stage_updata(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

@@ -1,1 +1,45 @@
-Ly8gcXVhZHJhdGljSW5PdXQgQCAweGM5YjQ2NjAgIChGVU5fMGMzYTI2NTgpCgppbnQgKiBxdWFkcmF0aWNJbk91dCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICBpbnQgaVZhcjY7CiAgaW50ICpwaVZhcjc7CiAgaW50IGlWYXI4OwogIAogIHBpVmFyNyA9IChpbnQgKilmdW5jXzB4MGMxMzhmY2MoMSwweDI4KTsKICBpZiAocGlWYXI3ICE9IChpbnQgKikweDApIHsKICAgIGlWYXI4ID0gZnVuY18weDBjMTM4ZmNjKDEsMHg3MCk7CiAgICAqcGlWYXI3ID0gaVZhcjg7CiAgICBpZiAoaVZhcjggIT0gMCkgewogICAgICBmdW5jXzB4MGMyMjE0ZTgocGFyYW1fMSxpVmFyOCwweGNhNzQ1ZjkpOwogICAgICBpVmFyMyA9IGlSYW0yY2RiYmZjODsKICAgICAgaVZhcjIgPSBpUmFtMmNkYmJmYzQ7CiAgICAgIGlWYXIxID0gaVJhbTJjZGJiZmMwOwogICAgICBpVmFyOCA9IGlSYW0yY2RiYmZiYzsKICAgICAgKihpbnQgKiopKnBpVmFyNyA9IHBpVmFyNzsKICAgICAgcGlWYXI3WzFdID0gKGludCkocGlWYXI3ICsgMSk7CiAgICAgIHBpVmFyN1syXSA9IChpbnQpKHBpVmFyNyArIDEpOwogICAgICBpVmFyNiA9IGlSYW0yY2RiYmZkNDsKICAgICAgaVZhcjUgPSBpUmFtMmNkYmJmZDA7CiAgICAgIGlWYXI0ID0gaVJhbTJjZGJiZmNjOwogICAgICBwaVZhcjdbM10gPSBpVmFyODsKICAgICAgcGlWYXI3WzRdID0gaVZhcjE7CiAgICAgIHBpVmFyN1s1XSA9IGlWYXIyOwogICAgICBwaVZhcjdbNl0gPSBpVmFyMzsKICAgICAgcGlWYXI3WzddID0gaVZhcjQ7CiAgICAgIHBpVmFyN1s4XSA9IGlWYXI1OwogICAgICBwaVZhcjdbOV0gPSBpVmFyNjsKICAgICAgcmV0dXJuIHBpVmFyNzsKICAgIH0KICAgIGZ1bmNfMHgwYzEzOGZmOChwaVZhcjcsMCk7CiAgfQogIHJldHVybiAoaW50ICopMHgwOwp9CgoK
+// quadraticInOut @ 0xc9b4660  (FUN_0c3a2658)
+
+int * quadraticInOut(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int *piVar7;
+  int iVar8;
+  
+  piVar7 = (int *)func_0x0c138fcc(1,0x28);
+  if (piVar7 != (int *)0x0) {
+    iVar8 = func_0x0c138fcc(1,0x70);
+    *piVar7 = iVar8;
+    if (iVar8 != 0) {
+      func_0x0c2214e8(param_1,iVar8,0xca745f9);
+      iVar3 = iRam2cdbbfc8;
+      iVar2 = iRam2cdbbfc4;
+      iVar1 = iRam2cdbbfc0;
+      iVar8 = iRam2cdbbfbc;
+      *(int **)*piVar7 = piVar7;
+      piVar7[1] = (int)(piVar7 + 1);
+      piVar7[2] = (int)(piVar7 + 1);
+      iVar6 = iRam2cdbbfd4;
+      iVar5 = iRam2cdbbfd0;
+      iVar4 = iRam2cdbbfcc;
+      piVar7[3] = iVar8;
+      piVar7[4] = iVar1;
+      piVar7[5] = iVar2;
+      piVar7[6] = iVar3;
+      piVar7[7] = iVar4;
+      piVar7[8] = iVar5;
+      piVar7[9] = iVar6;
+      return piVar7;
+    }
+    func_0x0c138ff8(piVar7,0);
+  }
+  return (int *)0x0;
+}
+
+

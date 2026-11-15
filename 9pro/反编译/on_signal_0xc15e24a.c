@@ -1,1 +1,29 @@
-Ly8gb25fc2lnbmFsIEAgMHhjMTVlMjRhICAodGh1bWIpCgp2b2lkIG9uX3NpZ25hbCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGNvZGUgKlVOUkVDT1ZFUkVEX0pVTVBUQUJMRTsKICBpbnQgdW5hZmZfcjQ7CiAgYnl0ZSAqdW5hZmZfcjEwOwogIHVuZGVmaW5lZDggdVZhcjE7CiAgCiAgdVZhcjEgPSBDT05DQVQ0NChwYXJhbV8yLHBhcmFtXzEpOwogIGlmICgqKGludCAqKSh1bmFmZl9yNCArIC00KSA9PSAzKSB7CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAtOCkgPSAxOwogICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgLTQpID0gMTsKICAgIFVOUkVDT1ZFUkVEX0pVTVBUQUJMRSA9ICooY29kZSAqKikoKHVpbnQpKnVuYWZmX3IxMCAqIDQgKyAweDJjNjYyMTYwKTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IEZVTl8wYzE0YzBkMCgpOwogICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgLTgpID0gMDsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIC00KSA9IDE7CiAgICBVTlJFQ09WRVJFRF9KVU1QVEFCTEUgPSAqKGNvZGUgKiopKCh1aW50KSp1bmFmZl9yMTAgKiA0ICsgMHgyYzY2MjE2MCk7CiAgfQogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCByZWNvdmVyIGp1bXB0YWJsZSBhdCAweDBjMTU5NzQ0LiBUb28gbWFueSBicmFuY2hlcyAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICgqVU5SRUNPVkVSRURfSlVNUFRBQkxFKSgoaW50KXVWYXIxLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCksdW5hZmZfcjEwICsgMSk7CiAgcmV0dXJuOwp9CgoK
+// on_signal @ 0xc15e24a  (thumb)
+
+void on_signal(undefined4 param_1,undefined4 param_2)
+
+{
+  code *UNRECOVERED_JUMPTABLE;
+  int unaff_r4;
+  byte *unaff_r10;
+  undefined8 uVar1;
+  
+  uVar1 = CONCAT44(param_2,param_1);
+  if (*(int *)(unaff_r4 + -4) == 3) {
+    *(undefined4 *)(unaff_r4 + -8) = 1;
+    *(undefined4 *)(unaff_r4 + -4) = 1;
+    UNRECOVERED_JUMPTABLE = *(code **)((uint)*unaff_r10 * 4 + 0x2c662160);
+  }
+  else {
+    uVar1 = FUN_0c14c0d0();
+    *(undefined4 *)(unaff_r4 + -8) = 0;
+    *(undefined4 *)(unaff_r4 + -4) = 1;
+    UNRECOVERED_JUMPTABLE = *(code **)((uint)*unaff_r10 * 4 + 0x2c662160);
+  }
+                    /* WARNING: Could not recover jumptable at 0x0c159744. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)((int)uVar1,(int)((ulonglong)uVar1 >> 0x20),unaff_r10 + 1);
+  return;
+}
+
+

@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjMjNmZTM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIzZmUzOChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICAKICBpZiAoKHBhcmFtXzIgIT0gMCkgJiYgKHBhcmFtXzEgIT0gMCkpIHsKICAgIGZ1bmNfMHgwYzFiYmFiYShwYXJhbV8yLDB4MTApOwogICAgdVZhcjEgPSBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzZhOGUxMSk7CiAgICB1UmFtMjAwY2MxYTAgPSBmdW5jXzB4MGMxZjU1MDAocGFyYW1fMix1VmFyMSwwLDAsMCk7CiAgICBmdW5jXzB4MGMxYmFmZTIodVJhbTIwMGNjMWEwLDIsMCwwKTsKICAgIGZ1bmNfMHgwYzNiZTZiYyhwYXJhbV8yLDEpOwogICAgaVZhcjIgPSBmdW5jXzB4MGMzYmRiZGMocGFyYW1fMik7CiAgICBmdW5jXzB4MGMzYmRiZjgoaVZhcjIsMHgyMDBhNGIxYyk7CiAgICBmdW5jXzB4MGMxYmFmNTgoaVZhcjIsMHgxNTAsMHgxOWMpOwogICAgZnVuY18weDBjM2JlNmJjKGlWYXIyLDEpOwogICAgZnVuY18weDBjMWJhZjQyKGlWYXIyLDAsMHg0NCk7CiAgICBpUmFtMjAwY2MyMzggPSBpVmFyMjsKICAgIGZ1bmNfMHgwYzFmMDA3NChpVmFyMiwwLDApOwogICAgZnVuY18weDBjMWMyZjJhKGlWYXIyLDgsMCk7CiAgICBmdW5jXzB4MGMxYzJlZmEoaVZhcjIsMHgyMCwwKTsKICAgICooYnl0ZSAqKShpVmFyMiArIDB4OTMpID0gKihieXRlICopKGlWYXIyICsgMHg5MykgfCAweDEwOwogICAgZnVuY18weDBjM2MxZmYyKGlWYXIyKTsKICAgIGlSYW0yMDBjYzBiMCA9IGlWYXIyOwogICAgdVJhbTIwMGNjMTE0ID0gZnVuY18weDBjM2I0NTM0KDB4MTYwMDEyLCZVTktfMGMyYzNjMDUsMCxwYXJhbV8yKTsKICAgIGZ1bmNfMHgwYzI0OWY1OCgweDIwMGNjMmMwLDB4MjAwY2JlOTgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc23fe38  (thumb)
+
+void FUN_0c23fe38(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if ((param_2 != 0) && (param_1 != 0)) {
+    func_0x0c1bbaba(param_2,0x10);
+    uVar1 = func_0x0c0645e0(0x2c6a8e11);
+    uRam200cc1a0 = func_0x0c1f5500(param_2,uVar1,0,0,0);
+    func_0x0c1bafe2(uRam200cc1a0,2,0,0);
+    func_0x0c3be6bc(param_2,1);
+    iVar2 = func_0x0c3bdbdc(param_2);
+    func_0x0c3bdbf8(iVar2,0x200a4b1c);
+    func_0x0c1baf58(iVar2,0x150,0x19c);
+    func_0x0c3be6bc(iVar2,1);
+    func_0x0c1baf42(iVar2,0,0x44);
+    iRam200cc238 = iVar2;
+    func_0x0c1f0074(iVar2,0,0);
+    func_0x0c1c2f2a(iVar2,8,0);
+    func_0x0c1c2efa(iVar2,0x20,0);
+    *(byte *)(iVar2 + 0x93) = *(byte *)(iVar2 + 0x93) | 0x10;
+    func_0x0c3c1ff2(iVar2);
+    iRam200cc0b0 = iVar2;
+    uRam200cc114 = func_0x0c3b4534(0x160012,&UNK_0c2c3c05,0,param_2);
+    func_0x0c249f58(0x200cc2c0,0x200cbe98);
+  }
+  return;
+}
+
+

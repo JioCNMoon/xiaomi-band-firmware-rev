@@ -1,1 +1,87 @@
-Ly8gIEAgMHhjMmM1N2FjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJjNTdhYyhpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIHVuZGVmaW5lZDIgdVZhcjI7CiAgYm9vbCBiVmFyMzsKICAKICBpZiAoY1JhbTIwMGM5MzE5ID09ICdceDAxJykgewogICAgaWYgKGNSYW0yMDBjOTMxYSA9PSAnXHgwMScpIHsKICAgICAgdVZhcjEgPSAwOwogICAgICBnb3RvIExBQl8wYzJjNTdjMjsKICAgIH0KICAgIGlmIChjUmFtMjAwYzkzMWEgIT0gJ1x4MDInKSB7CiAgICAgIGlmIChjUmFtMjAwYzkzMWEgPT0gJ1x4MDMnKSB7CiAgICAgICAgdVZhcjEgPSAxMDsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBpZiAoY1JhbTIwMGM5MzFhICE9ICdceDA0JykgZ290byBMQUJfMGMyYzU3Y2M7CiAgICAgICAgdVZhcjEgPSAweDFlOwogICAgICB9CiAgICAgIGdvdG8gTEFCXzBjMmM1N2MyOwogICAgfQogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDE5KSA9IDE7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAweGZmOwpMQUJfMGMyYzU3YzI6CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTkpID0gdVZhcjE7CiAgfQpMQUJfMGMyYzU3Y2M6CiAgaWYgKGNSYW0yMDBjOTMxZiAhPSAnXHgwMScpIHsKICAgIHVWYXIyID0gMHhmZmZmOwogICAgZ290byBMQUJfMGMyYzU3ZGE7CiAgfQogIGlmIChjUmFtMjAwYzkzMjAgPT0gJ1x4MDEnKSB7CiAgICB1VmFyMiA9IDEwMDsKICAgIGdvdG8gTEFCXzBjMmM1N2RhOwogIH0KICBzd2l0Y2goY1JhbTIwMGM5MzIwKSB7CiAgY2FzZSAnXHgwMic6CiAgICB1VmFyMiA9IDB4NmU7CiAgICBicmVhazsKICBjYXNlICdceDAzJzoKICAgIHVWYXIyID0gMHg3ODsKICAgIGJyZWFrOwogIGNhc2UgJ1x4MDQnOgogICAgdVZhcjIgPSAweDgyOwogICAgYnJlYWs7CiAgY2FzZSAnXHgwNSc6CiAgICB1VmFyMiA9IDB4OGM7CiAgICBicmVhazsKICBjYXNlICdceDA2JzoKICAgIHVWYXIyID0gMHg5NjsKICAgIGJyZWFrOwogIGRlZmF1bHQ6CiAgICBnb3RvIExBQl8wYzJjNTdkYzsKICB9CkxBQl8wYzJjNTdkYToKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4MWMpID0gdVZhcjI7CkxBQl8wYzJjNTdkYzoKICBpZiAoY1JhbTIwMGM5MzIxID09ICdceDAxJykgewogICAgaWYgKGNSYW0yMDBjOTMyMiA9PSAnXHgwMScpIHsKICAgICAgdVZhcjEgPSAweDI4OwogICAgfQogICAgZWxzZSBpZiAoY1JhbTIwMGM5MzIyID09ICdceDAyJykgewogICAgICB1VmFyMSA9IDB4MmQ7CiAgICB9CiAgICBlbHNlIHsKICAgICAgaWYgKGNSYW0yMDBjOTMyMiAhPSAnXHgwMycpIGdvdG8gTEFCXzBjMmM1N2VjOwogICAgICB1VmFyMSA9IDB4MzI7CiAgICB9CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAweGZmOwogIH0KICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MWEpID0gdVZhcjE7CkxBQl8wYzJjNTdlYzoKICBiVmFyMyA9IGNSYW0yMDBjOTMxZSA9PSAnXHgwMSc7CiAgKihib29sICopKHBhcmFtXzEgKyAweDFlKSA9IGJWYXIzOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2ZGEyYWMsMHgyYzZkYTI5OCwweDJjNmRjODhjLChpbnQpKihjaGFyICopKHBhcmFtXzEgKyAweDE5KSxiVmFyMywKICAgICAgICAgICAgICAgICAgKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweDFjKSwoaW50KSooY2hhciAqKShwYXJhbV8xICsgMHgxYSkpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2c57ac  (thumb)
+
+void FUN_0c2c57ac(int param_1)
+
+{
+  undefined1 uVar1;
+  undefined2 uVar2;
+  bool bVar3;
+  
+  if (cRam200c9319 == '\x01') {
+    if (cRam200c931a == '\x01') {
+      uVar1 = 0;
+      goto LAB_0c2c57c2;
+    }
+    if (cRam200c931a != '\x02') {
+      if (cRam200c931a == '\x03') {
+        uVar1 = 10;
+      }
+      else {
+        if (cRam200c931a != '\x04') goto LAB_0c2c57cc;
+        uVar1 = 0x1e;
+      }
+      goto LAB_0c2c57c2;
+    }
+    *(undefined1 *)(param_1 + 0x19) = 1;
+  }
+  else {
+    uVar1 = 0xff;
+LAB_0c2c57c2:
+    *(undefined1 *)(param_1 + 0x19) = uVar1;
+  }
+LAB_0c2c57cc:
+  if (cRam200c931f != '\x01') {
+    uVar2 = 0xffff;
+    goto LAB_0c2c57da;
+  }
+  if (cRam200c9320 == '\x01') {
+    uVar2 = 100;
+    goto LAB_0c2c57da;
+  }
+  switch(cRam200c9320) {
+  case '\x02':
+    uVar2 = 0x6e;
+    break;
+  case '\x03':
+    uVar2 = 0x78;
+    break;
+  case '\x04':
+    uVar2 = 0x82;
+    break;
+  case '\x05':
+    uVar2 = 0x8c;
+    break;
+  case '\x06':
+    uVar2 = 0x96;
+    break;
+  default:
+    goto LAB_0c2c57dc;
+  }
+LAB_0c2c57da:
+  *(undefined2 *)(param_1 + 0x1c) = uVar2;
+LAB_0c2c57dc:
+  if (cRam200c9321 == '\x01') {
+    if (cRam200c9322 == '\x01') {
+      uVar1 = 0x28;
+    }
+    else if (cRam200c9322 == '\x02') {
+      uVar1 = 0x2d;
+    }
+    else {
+      if (cRam200c9322 != '\x03') goto LAB_0c2c57ec;
+      uVar1 = 0x32;
+    }
+  }
+  else {
+    uVar1 = 0xff;
+  }
+  *(undefined1 *)(param_1 + 0x1a) = uVar1;
+LAB_0c2c57ec:
+  bVar3 = cRam200c931e == '\x01';
+  *(bool *)(param_1 + 0x1e) = bVar3;
+  func_0x0c06b0e8(6,0x2c6da2ac,0x2c6da298,0x2c6dc88c,(int)*(char *)(param_1 + 0x19),bVar3,
+                  (int)*(short *)(param_1 + 0x1c),(int)*(char *)(param_1 + 0x1a));
+  return;
+}
+
+

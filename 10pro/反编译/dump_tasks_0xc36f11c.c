@@ -1,1 +1,10 @@
-Ly8gZHVtcF90YXNrcyBAIDB4YzM2ZjExYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZHVtcF90YXNrcyh2b2lkKQoKewogIGZ1bmNfMHgwYzY3ZmJkMCgpOwogIHJldHVybjsKfQoKCg==
+// dump_tasks @ 0xc36f11c  (FUN_0c3a2658)
+
+void dump_tasks(void)
+
+{
+  func_0x0c67fbd0();
+  return;
+}
+
+

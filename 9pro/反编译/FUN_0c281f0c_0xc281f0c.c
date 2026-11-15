@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjgxZjBjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI4MWYwYyh2b2lkKQoKewogIGlmIChjUmFtMjAwY2UxNTggPT0gJ1x4MDEnKSB7CiAgICBmdW5jXzB4MGMzZTM5YTgoMHgyMjAwMDcpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc281f0c  (thumb)
+
+void FUN_0c281f0c(void)
+
+{
+  if (cRam200ce158 == '\x01') {
+    func_0x0c3e39a8(0x220007);
+  }
+  return;
+}
+
+

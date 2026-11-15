@@ -1,1 +1,13 @@
-Ly8gaHluX2dldF9maWxlX3NpemUgQCAweGM5MmZiODQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGh5bl9nZXRfZmlsZV9zaXplKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjOTZmZGQwKHBhcmFtXzIpOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyNjIpID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// hyn_get_file_size @ 0xc92fb84  (FUN_0c3a2658)
+
+void hyn_get_file_size(int param_1,undefined4 param_2)
+
+{
+  undefined1 uVar1;
+  
+  uVar1 = func_0x0c96fdd0(param_2);
+  *(undefined1 *)(param_1 + 0x262) = uVar1;
+  return;
+}
+
+

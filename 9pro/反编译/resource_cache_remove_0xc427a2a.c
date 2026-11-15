@@ -1,1 +1,15 @@
-Ly8gcmVzb3VyY2VfY2FjaGVfcmVtb3ZlIEAgMHhjNDI3YTJhICAodGh1bWIpCgp2b2lkIHJlc291cmNlX2NhY2hlX3JlbW92ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCB1bmFmZl9yNDsKICBpbnQgKnVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICAKICBmdW5jXzB4MGM0MzQ5ZjAodW5hZmZfcjcgKyA4LHBhcmFtXzIsNik7CiAgKCoqKGNvZGUgKiopKCp1bmFmZl9yNSArIDB4MWMpKSh1bmFmZl9yNyArIDgsKih1bmRlZmluZWQxICopKHVuYWZmX3I0ICsgMHgxYykpOwogIHJldHVybjsKfQoKCg==
+// resource_cache_remove @ 0xc427a2a  (thumb)
+
+void resource_cache_remove(undefined4 param_1,undefined4 param_2)
+
+{
+  int unaff_r4;
+  int *unaff_r5;
+  int unaff_r7;
+  
+  func_0x0c4349f0(unaff_r7 + 8,param_2,6);
+  (**(code **)(*unaff_r5 + 0x1c))(unaff_r7 + 8,*(undefined1 *)(unaff_r4 + 0x1c));
+  return;
+}
+
+

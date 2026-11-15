@@ -1,1 +1,9 @@
-Ly8gUmVzdWx0VHlwZV9FUlJPUl9UT09fTUFOWV9ERVZJQ0VTIEAgMHhjMWVmM2NlICAodGh1bWIpCgp2b2lkIFJlc3VsdFR5cGVfRVJST1JfVE9PX01BTllfREVWSUNFUyh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// ResultType_ERROR_TOO_MANY_DEVICES @ 0xc1ef3ce  (thumb)
+
+void ResultType_ERROR_TOO_MANY_DEVICES(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gbmZjX2FwcF9pbml0IEAgMHhjMGViZTI2ICAodGh1bWIpCgp2b2lkIG5mY19hcHBfaW5pdCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// nfc_app_init @ 0xc0ebe26  (thumb)
+
+void nfc_app_init(void)
+
+{
+  return;
+}
+
+

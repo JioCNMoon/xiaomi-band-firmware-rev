@@ -1,1 +1,37 @@
-Ly8gdGltZW91dF90aW1lcl9jYiBAIDB4YzY2N2FiYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdGltZW91dF90aW1lcl9jYih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgdWludCB1VmFyMTsKICAKICBpZiAocGFyYW1fMyA9PSAweDE5KSB7CiAgICB1VmFyMSA9ICh1aW50KXVSYW0yMDEyODA3ODsKICAgIGlmICgoaW50KSh1aW50KXVSYW0yMDEyODA3YSA8IChpbnQpKHBhcmFtXzIgKyB1VmFyMSkpIHsKICAgICAgZnVuY18weDBjNGM4ZGIwKGlSYW0yMDEyODFhOCArIHVWYXIxLHBhcmFtXzEsdVJhbTIwMTI4MDdhIC0gdVZhcjEpOwogICAgICB1UmFtMjAxMjgwNzggPSB1UmFtMjAxMjgwN2E7CiAgICAgIHVSYW0yMDEyODA2YSA9IDE7CiAgICAgIGJSYW0yMDEyODA2YyA9IGJSYW0yMDEyODA2YyB8IDI7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGZ1bmNfMHgwYzRjOGRiMChpUmFtMjAxMjgxYTggKyB1VmFyMSxwYXJhbV8xLHBhcmFtXzIpOwogICAgdVJhbTIwMTI4MDc4ID0gdVJhbTIwMTI4MDc4ICsgKHNob3J0KXBhcmFtXzI7CiAgICByZXR1cm47CiAgfQogIGlmICgocGFyYW1fMyAhPSAweDE2KSAmJiAocGFyYW1fMyAhPSAxMCkpIHsKICAgIHJldHVybjsKICB9CiAgdVZhcjEgPSAodWludCl1UmFtMjAxMjgxYjA7CiAgaWYgKChpbnQpKHVpbnQpdVJhbTIwMTI4MWIyIDwgKGludCkocGFyYW1fMiArIHVWYXIxKSkgewogICAgZnVuY18weDBjNGM4ZGIwKGlSYW0yMDEyODFhYyArIHVWYXIxLHBhcmFtXzEsdVJhbTIwMTI4MWIyIC0gdVZhcjEpOwogICAgdVJhbTIwMTI4MWIwID0gdVJhbTIwMTI4MWIyOwogICAgdVJhbTIwMTI4MDZhID0gMTsKICAgIGJSYW0yMDEyODA2YyA9IGJSYW0yMDEyODA2YyB8IDE7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzRjOGRiMChpUmFtMjAxMjgxYWMgKyB1VmFyMSxwYXJhbV8xLHBhcmFtXzIpOwogIHVSYW0yMDEyODFiMCA9IChzaG9ydClwYXJhbV8yICsgdVJhbTIwMTI4MWIwOwogIHJldHVybjsKfQoKCg==
+// timeout_timer_cb @ 0xc667abc  (FUN_0c3a2658)
+
+void timeout_timer_cb(undefined4 param_1,int param_2,int param_3)
+
+{
+  uint uVar1;
+  
+  if (param_3 == 0x19) {
+    uVar1 = (uint)uRam20128078;
+    if ((int)(uint)uRam2012807a < (int)(param_2 + uVar1)) {
+      func_0x0c4c8db0(iRam201281a8 + uVar1,param_1,uRam2012807a - uVar1);
+      uRam20128078 = uRam2012807a;
+      uRam2012806a = 1;
+      bRam2012806c = bRam2012806c | 2;
+      return;
+    }
+    func_0x0c4c8db0(iRam201281a8 + uVar1,param_1,param_2);
+    uRam20128078 = uRam20128078 + (short)param_2;
+    return;
+  }
+  if ((param_3 != 0x16) && (param_3 != 10)) {
+    return;
+  }
+  uVar1 = (uint)uRam201281b0;
+  if ((int)(uint)uRam201281b2 < (int)(param_2 + uVar1)) {
+    func_0x0c4c8db0(iRam201281ac + uVar1,param_1,uRam201281b2 - uVar1);
+    uRam201281b0 = uRam201281b2;
+    uRam2012806a = 1;
+    bRam2012806c = bRam2012806c | 1;
+    return;
+  }
+  func_0x0c4c8db0(iRam201281ac + uVar1,param_1,param_2);
+  uRam201281b0 = (short)param_2 + uRam201281b0;
+  return;
+}
+
+

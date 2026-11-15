@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMDk0ZTU4ICAodGh1bWIpCgppbnQgRlVOXzBjMDk0ZTU4KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgYnl0ZSBhYlN0YWNrX2MgWzRdOwogIAogIGFiU3RhY2tfY1swXSA9IGFiU3RhY2tfY1swXSAmIDB4ZjggfCAyOwogIGlWYXIxID0gZnVuY18weDBjMDNhYjQwKHBhcmFtXzEsYWJTdGFja19jKTsKICByZXR1cm4gLWlWYXIxOwp9CgoK
+//  @ 0xc094e58  (thumb)
+
+int FUN_0c094e58(undefined4 param_1)
+
+{
+  int iVar1;
+  byte abStack_c [4];
+  
+  abStack_c[0] = abStack_c[0] & 0xf8 | 2;
+  iVar1 = func_0x0c03ab40(param_1,abStack_c);
+  return -iVar1;
+}
+
+

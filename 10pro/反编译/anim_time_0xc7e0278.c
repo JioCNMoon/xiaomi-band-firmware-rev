@@ -1,1 +1,38 @@
-Ly8gYW5pbV90aW1lIEAgMHhjN2UwMjc4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBhbmltX3RpbWUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAwMDA7CiAgCiAgdVZhcjIgPSB1UmFtMjAxM2NlYWM7CiAgaVZhcjEgPSBzZXRfZmxleF9ncm93KCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHJldHVybiAwOwogIH0KICBzd2l0Y2goaW5fc3RhY2tfMDAwMDAwMDApIHsKICBjYXNlIDA6CiAgICB1VmFyMiA9IGluZGV2X3NlYXJjaChwYXJhbV8xLGluX3N0YWNrXzAwMDAwMDAwLCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4NDApLAogICAgICAgICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHg0NCksdVZhcjIpOwogICAgcmV0dXJuIHVWYXIyOwogIGNhc2UgMToKICAgIHVWYXIyID0gaW5kZXZfc2VhcmNoKHBhcmFtXzEsaW5fc3RhY2tfMDAwMDAwMDAsKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgzOCksCiAgICAgICAgICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDNjKSx1VmFyMik7CiAgICByZXR1cm4gdVZhcjI7CiAgY2FzZSAyOgogICAgdVZhcjIgPSBpbmRldl9zZWFyY2gocGFyYW1fMSxpbl9zdGFja18wMDAwMDAwMCwqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDMwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MzQpLHVWYXIyKTsKICAgIHJldHVybiB1VmFyMjsKICBjYXNlIDM6CiAgICB1VmFyMiA9IGluZGV2X3NlYXJjaChwYXJhbV8xLGluX3N0YWNrXzAwMDAwMDAwLCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MjgpLAogICAgICAgICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgyYyksdVZhcjIpOwogICAgYnJlYWs7CiAgZGVmYXVsdDoKICAgIHVWYXIyID0gMDsKICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// anim_time @ 0xc7e0278  (FUN_0c3a2658)
+
+undefined4 anim_time(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 in_stack_00000000;
+  
+  uVar2 = uRam2013ceac;
+  iVar1 = set_flex_grow();
+  if (iVar1 == 0) {
+    return 0;
+  }
+  switch(in_stack_00000000) {
+  case 0:
+    uVar2 = indev_search(param_1,in_stack_00000000,*(undefined4 *)(iVar1 + 0x40),
+                         *(undefined4 *)(iVar1 + 0x44),uVar2);
+    return uVar2;
+  case 1:
+    uVar2 = indev_search(param_1,in_stack_00000000,*(undefined4 *)(iVar1 + 0x38),
+                         *(undefined4 *)(iVar1 + 0x3c),uVar2);
+    return uVar2;
+  case 2:
+    uVar2 = indev_search(param_1,in_stack_00000000,*(undefined4 *)(iVar1 + 0x30),
+                         *(undefined4 *)(iVar1 + 0x34),uVar2);
+    return uVar2;
+  case 3:
+    uVar2 = indev_search(param_1,in_stack_00000000,*(undefined4 *)(iVar1 + 0x28),
+                         *(undefined4 *)(iVar1 + 0x2c),uVar2);
+    break;
+  default:
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

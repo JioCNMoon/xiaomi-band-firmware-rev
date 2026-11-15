@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNGIwZjAwICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiMGYwMCh1aW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpZiAoYlJhbTIwMGVhZjcwICE9IHBhcmFtXzEpIHsKICAgIGZ1bmNfMHgwYzQzNDYzMCgweDEzLDB4MmM3YWQ0MDAsMHgyYzdhZDQ0YSxwYXJhbV8xLCh1aW50KWJSYW0yMDBlYWY3MCxwYXJhbV8yLHBhcmFtXzMpOwogICAgZnVuY18weDBjMDY0YjhhKDB4MmM3YWQ0MzYsMHgxZTcsMHgyYzdhZDQyMyk7CiAgfQogIGlmIChwY1JhbTIwMGVhZjZjICE9IChjb2RlICopMHgwKSB7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQ291bGQgbm90IHJlY292ZXIganVtcHRhYmxlIGF0IDB4MGM0YjBmMzAuIFRvbyBtYW55IGJyYW5jaGVzICovCiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVHJlYXRpbmcgaW5kaXJlY3QganVtcCBhcyBjYWxsICovCiAgICAoKnBjUmFtMjAwZWFmNmMpKCk7CiAgICByZXR1cm47CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc4b0f00  (thumb)
+
+void FUN_0c4b0f00(uint param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  if (bRam200eaf70 != param_1) {
+    func_0x0c434630(0x13,0x2c7ad400,0x2c7ad44a,param_1,(uint)bRam200eaf70,param_2,param_3);
+    func_0x0c064b8a(0x2c7ad436,0x1e7,0x2c7ad423);
+  }
+  if (pcRam200eaf6c != (code *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x0c4b0f30. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*pcRam200eaf6c)();
+    return;
+  }
+  return;
+}
+
+

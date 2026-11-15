@@ -1,1 +1,10 @@
-Ly8gcmVuZGVyX3Nwcml0ZV9zZXRfdmlkZW9fc3JjIEAgMHhjNzgyMTI0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZW5kZXJfc3ByaXRlX3NldF92aWRlb19zcmModm9pZCkKCnsKICBmdW5jXzB4MGMxMzhmZjgoKTsKICByZXR1cm47Cn0KCgo=
+// render_sprite_set_video_src @ 0xc782124  (FUN_0c3a2658)
+
+void render_sprite_set_video_src(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

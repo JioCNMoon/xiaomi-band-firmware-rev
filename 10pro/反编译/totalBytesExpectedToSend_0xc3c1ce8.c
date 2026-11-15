@@ -1,1 +1,14 @@
-Ly8gdG90YWxCeXRlc0V4cGVjdGVkVG9TZW5kIEAgMHhjM2MxY2U4ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIHRvdGFsQnl0ZXNFeHBlY3RlZFRvU2VuZCh2b2lkKQoKewogIGRpc2FibGVEYXRhQWJvcnRJbnRlcnJ1cHRzKCk7CiAgc2V0RW5kaWFuU3RhdGUoMSk7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBGVU5fMGMxMjRmZDggZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// totalBytesExpectedToSend @ 0xc3c1ce8  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void totalBytesExpectedToSend(void)
+
+{
+  disableDataAbortInterrupts();
+  setEndianState(1);
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

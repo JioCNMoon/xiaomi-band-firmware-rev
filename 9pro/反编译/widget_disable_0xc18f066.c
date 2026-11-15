@@ -1,1 +1,9 @@
-Ly8gd2lkZ2V0X2Rpc2FibGUgQCAweGMxOGYwNjYgICh0aHVtYikKCnVuZGVmaW5lZDQgd2lkZ2V0X2Rpc2FibGUodm9pZCkKCnsKICByZXR1cm4gMTsKfQoKCg==
+// widget_disable @ 0xc18f066  (thumb)
+
+undefined4 widget_disable(void)
+
+{
+  return 1;
+}
+
+

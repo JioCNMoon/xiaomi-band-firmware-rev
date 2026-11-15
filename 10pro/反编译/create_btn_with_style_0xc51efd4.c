@@ -1,1 +1,52 @@
-Ly8gY3JlYXRlX2J0bl93aXRoX3N0eWxlIEAgMHhjNTFlZmQ0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjcmVhdGVfYnRuX3dpdGhfc3R5bGUoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgKnB1VmFyMjsKICB1bmRlZmluZWQ0IHVTdGFja182MDsKICB1bmRlZmluZWQ0IHVTdGFja181YzsKICB1bmRlZmluZWQ0IHVTdGFja181ODsKICB1bmRlZmluZWQ0IHVTdGFja181NDsKICB1bmRlZmluZWQ0IHVTdGFja181MDsKICB1bmRlZmluZWQ0ICpwdVN0YWNrXzRjOwogIHVuZGVmaW5lZDQgYXVTdGFja180OCBbMl07CiAgdW5kZWZpbmVkMSB1U3RhY2tfNDA7CiAgdW5kZWZpbmVkOCB1U3RhY2tfMzg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMjg7CiAgdW5kZWZpbmVkOCB1U3RhY2tfMjA7CiAgCiAgcHVWYXIyID0gKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgMHgxOCk7CiAgaWYgKHB1VmFyMiAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgdVJhbTIwMTE4OTc0ID0gMTsKICAgIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiYzYwMGMsMHgyY2JjNWZlOCwweDJjZDJkYWQ4LCpwdVZhcjIsKih1bmRlZmluZWQyICopKHB1VmFyMiArIDEpKTsKICAgIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiYzYwNDQsMHgyY2JjNWZlOCwweDJjZDJkYWQ4LENPTkNBVDQ0KHVSYW0yMDExOGNjNCx1UmFtMjAxMThjYzApKTsKICAgIHVTdGFja182MCA9IDA7CiAgICB1U3RhY2tfNWMgPSAwOwogICAgdVN0YWNrXzU4ID0gMDsKICAgIHVTdGFja181NCA9IDA7CiAgICB1U3RhY2tfNTAgPSAwOwogICAgcHVTdGFja180YyA9ICh1bmRlZmluZWQ0ICopMHgwOwogICAgaVZhcjEgPSBmdW5jXzB4MGM2MDM4MzAoKTsKICAgIHVTdGFja181YyA9ICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDgpOwogICAgaVZhcjEgPSBmdW5jXzB4MGM2MDM4MzAoKTsKICAgIHVTdGFja181OCA9ICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MjApOwogICAgdVN0YWNrXzUwID0gMjsKICAgIGlWYXIxID0gZnVuY18weDBjNjAzODMwKCk7CiAgICBhdVN0YWNrXzQ4WzBdID0gKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHhjKTsKICAgIHVTdGFja180MCA9IDI7CiAgICB1U3RhY2tfMzggPSBmdW5jXzB4MGM2N2RkYjgoKnB1VmFyMik7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzYwMzgzMCgpOwogICAgdVN0YWNrXzMwID0gKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxOCk7CiAgICB1U3RhY2tfMjggPSAyOwogICAgdVN0YWNrXzIwID0gZnVuY18weDBjNjdkZGI4KCoodW5kZWZpbmVkMiAqKShwdVZhcjIgKyAxKSk7CiAgICBwdVN0YWNrXzRjID0gYXVTdGFja180ODsKICAgICgqKihjb2RlICoqKShpUmFtMjAxMThjYjggKyAweDE4KSkKICAgICAgICAgICAgICAodVJhbTIwMTE4Y2JjLCooY29kZSAqKikoaVJhbTIwMTE4Y2I4ICsgMHgxOCksdVJhbTIwMTE4Y2MwLHVSYW0yMDExOGNjNCwmdVN0YWNrXzYwKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// create_btn_with_style @ 0xc51efd4  (FUN_0c3a2658)
+
+void create_btn_with_style(int param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 uStack_60;
+  undefined4 uStack_5c;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 *puStack_4c;
+  undefined4 auStack_48 [2];
+  undefined1 uStack_40;
+  undefined8 uStack_38;
+  undefined4 uStack_30;
+  undefined1 uStack_28;
+  undefined8 uStack_20;
+  
+  puVar2 = *(undefined4 **)(param_1 + 0x18);
+  if (puVar2 != (undefined4 *)0x0) {
+    uRam20118974 = 1;
+    func_0x0c130d20(6,0x2cbc600c,0x2cbc5fe8,0x2cd2dad8,*puVar2,*(undefined2 *)(puVar2 + 1));
+    func_0x0c130d20(6,0x2cbc6044,0x2cbc5fe8,0x2cd2dad8,CONCAT44(uRam20118cc4,uRam20118cc0));
+    uStack_60 = 0;
+    uStack_5c = 0;
+    uStack_58 = 0;
+    uStack_54 = 0;
+    uStack_50 = 0;
+    puStack_4c = (undefined4 *)0x0;
+    iVar1 = func_0x0c603830();
+    uStack_5c = *(undefined4 *)(iVar1 + 8);
+    iVar1 = func_0x0c603830();
+    uStack_58 = *(undefined4 *)(iVar1 + 0x20);
+    uStack_50 = 2;
+    iVar1 = func_0x0c603830();
+    auStack_48[0] = *(undefined4 *)(iVar1 + 0xc);
+    uStack_40 = 2;
+    uStack_38 = func_0x0c67ddb8(*puVar2);
+    iVar1 = func_0x0c603830();
+    uStack_30 = *(undefined4 *)(iVar1 + 0x18);
+    uStack_28 = 2;
+    uStack_20 = func_0x0c67ddb8(*(undefined2 *)(puVar2 + 1));
+    puStack_4c = auStack_48;
+    (**(code **)(iRam20118cb8 + 0x18))
+              (uRam20118cbc,*(code **)(iRam20118cb8 + 0x18),uRam20118cc0,uRam20118cc4,&uStack_60);
+  }
+  return;
+}
+
+

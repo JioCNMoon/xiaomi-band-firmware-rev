@@ -1,1 +1,10 @@
-Ly8gcGFnZV9vdXRfdGltZXJfY2IgQCAweGMxODE0ZDAgICh0aHVtYikKCmludCBwYWdlX291dF90aW1lcl9jYihpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM0NzUwMDgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// page_out_timer_cb @ 0xc1814d0  (thumb)
+
+int page_out_timer_cb(int param_1)
+
+{
+  func_0x0c475008(*(undefined4 *)(param_1 + 4));
+  return param_1;
+}
+
+

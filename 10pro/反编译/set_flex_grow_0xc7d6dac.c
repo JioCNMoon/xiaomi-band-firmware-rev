@@ -1,1 +1,10 @@
-Ly8gc2V0X2ZsZXhfZ3JvdyBAIDB4YzdkNmRhYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2V0X2ZsZXhfZ3Jvdyh2b2lkKQoKewogIGZ1bmNfMHgwYzFjZTNiYygpOwogIHJldHVybjsKfQoKCg==
+// set_flex_grow @ 0xc7d6dac  (FUN_0c3a2658)
+
+void set_flex_grow(void)
+
+{
+  func_0x0c1ce3bc();
+  return;
+}
+
+

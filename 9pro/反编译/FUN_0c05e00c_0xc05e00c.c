@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDVlMDBjICAodGh1bWIpCgpib29sIEZVTl8wYzA1ZTAwYyh2b2lkKQoKewogIHVpbnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgCiAgdVZhcjMgPSBmdW5jXzB4MGMwNmI0NzAoMCk7CiAgaVZhcjIgPSAoaW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApOwogIHVWYXIxID0gKHVpbnQpdVZhcjM7CiAgdVJhbTIwMGI1OWE4ID0gZnVuY18weDBjNDFkOTBjKDB4MmM1ZTNkMGMsaVZhcjIsMCwwKTsKICBmdW5jXzB4MGMwNmIwZTgoMSwweDJjNWUwODQ4LHVWYXIxLGlWYXIyLHVSYW0yMDBiNTlhOCk7CiAgcmV0dXJuIGlWYXIyIC0gdVJhbTIwMGI1OWE4Ll80XzRfID09ICh1aW50KSh1VmFyMSA8ICh1aW50KXVSYW0yMDBiNTlhOCkgJiYKICAgICAgICAgKHVpbnQpKDB4M2IgPCB1VmFyMSAtICh1aW50KXVSYW0yMDBiNTlhOCkgPD0KICAgICAgICAgKGlWYXIyIC0gdVJhbTIwMGI1OWE4Ll80XzRfKSAtICh1aW50KSh1VmFyMSA8ICh1aW50KXVSYW0yMDBiNTlhOCk7Cn0KCgo=
+//  @ 0xc05e00c  (thumb)
+
+bool FUN_0c05e00c(void)
+
+{
+  uint uVar1;
+  int iVar2;
+  undefined8 uVar3;
+  
+  uVar3 = func_0x0c06b470(0);
+  iVar2 = (int)((ulonglong)uVar3 >> 0x20);
+  uVar1 = (uint)uVar3;
+  uRam200b59a8 = func_0x0c41d90c(0x2c5e3d0c,iVar2,0,0);
+  func_0x0c06b0e8(1,0x2c5e0848,uVar1,iVar2,uRam200b59a8);
+  return iVar2 - uRam200b59a8._4_4_ == (uint)(uVar1 < (uint)uRam200b59a8) &&
+         (uint)(0x3b < uVar1 - (uint)uRam200b59a8) <=
+         (iVar2 - uRam200b59a8._4_4_) - (uint)(uVar1 < (uint)uRam200b59a8);
+}
+
+

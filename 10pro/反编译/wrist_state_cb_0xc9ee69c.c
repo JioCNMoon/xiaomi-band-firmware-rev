@@ -1,1 +1,10 @@
-Ly8gd3Jpc3Rfc3RhdGVfY2IgQCAweGM5ZWU2OWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdyaXN0X3N0YXRlX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBzaWxlbnRfb3RhX2NvbmRpdGlvbl9jaGVjayhwYXJhbV8xLDB4MWMwNmZmMWQpOwogIHJldHVybjsKfQoKCg==
+// wrist_state_cb @ 0xc9ee69c  (FUN_0c3a2658)
+
+void wrist_state_cb(undefined4 param_1)
+
+{
+  silent_ota_condition_check(param_1,0x1c06ff1d);
+  return;
+}
+
+

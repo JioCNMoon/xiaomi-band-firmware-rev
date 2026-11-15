@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMWU0ZjRhICAodGh1bWIpCgp2b2lkIEZVTl8wYzFlNGY0YSh1aW50IHBhcmFtXzEpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgY2hhciAqcGNWYXIyOwogIGludCB1bmFmZl9yNDsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgaW50IHVuYWZmX3I2OwogIGludCB1bmFmZl9yODsKICBpbnQgdW5hZmZfcjk7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwMDsKICAKICBzVmFyMSA9IDA7CiAgZm9yICh1VmFyNCA9IDA7IHVWYXI0ICE9IHBhcmFtXzE7IHVWYXI0ID0gdVZhcjQgKyAxKSB7CiAgICBpZiAoKihzaG9ydCAqKSh1bmFmZl9yOSArIDB4MjYpID09IHNWYXIxKSB7CiAgICAgIHVWYXIzID0gMDsKICAgICAgcGNWYXIyID0gKGNoYXIgKikodW5hZmZfcjQgKyB1VmFyNCk7CiAgICAgIGdvdG8gTEFCXzBjMWU0ZjY0OwogICAgfQogICAgaWYgKCooY2hhciAqKSh1bmFmZl9yNCArIHVWYXI0KSA9PSAnXG4nKSB7CiAgICAgIHNWYXIxID0gc1ZhcjEgKyAxOwogICAgfQogIH0KICB1VmFyMyA9IDA7CiAgZ290byBMQUJfMGMxZTRmODA7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBpZiAodW5hZmZfcjggLSAxVSA8PSB1VmFyMykgewogICAgICB1U3RhY2swMDAwMDAwMCA9IDB4MmM2ODNjNjA7CiAgICAgIGZ1bmNfMHgwYzFkOTdlYygyLDB4MmM2ODQ2MjUsMHhmYSwweDJjNjg0Yzg3KTsKICAgICAgYnJlYWs7CiAgICB9CiAgICAqKGNoYXIgKikodW5hZmZfcjYgKyB1VmFyMykgPSAqcGNWYXIyOwogICAgdVZhcjMgPSB1VmFyMyArIDE7CiAgICBwY1ZhcjIgPSBwY1ZhcjIgKyAxOwogICAgaWYgKHBhcmFtXzEgPD0gdVZhcjQgKyB1VmFyMykgYnJlYWs7CkxBQl8wYzFlNGY2NDoKICAgIGlmICgqcGNWYXIyID09ICdcbicpIGJyZWFrOwogIH0KTEFCXzBjMWU0ZjgwOgogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNiArIHVWYXIzKSA9IDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1e4f4a  (thumb)
+
+void FUN_0c1e4f4a(uint param_1)
+
+{
+  short sVar1;
+  char *pcVar2;
+  int unaff_r4;
+  uint uVar3;
+  uint uVar4;
+  int unaff_r6;
+  int unaff_r8;
+  int unaff_r9;
+  undefined4 uStack00000000;
+  
+  sVar1 = 0;
+  for (uVar4 = 0; uVar4 != param_1; uVar4 = uVar4 + 1) {
+    if (*(short *)(unaff_r9 + 0x26) == sVar1) {
+      uVar3 = 0;
+      pcVar2 = (char *)(unaff_r4 + uVar4);
+      goto LAB_0c1e4f64;
+    }
+    if (*(char *)(unaff_r4 + uVar4) == '\n') {
+      sVar1 = sVar1 + 1;
+    }
+  }
+  uVar3 = 0;
+  goto LAB_0c1e4f80;
+  while( true ) {
+    if (unaff_r8 - 1U <= uVar3) {
+      uStack00000000 = 0x2c683c60;
+      func_0x0c1d97ec(2,0x2c684625,0xfa,0x2c684c87);
+      break;
+    }
+    *(char *)(unaff_r6 + uVar3) = *pcVar2;
+    uVar3 = uVar3 + 1;
+    pcVar2 = pcVar2 + 1;
+    if (param_1 <= uVar4 + uVar3) break;
+LAB_0c1e4f64:
+    if (*pcVar2 == '\n') break;
+  }
+LAB_0c1e4f80:
+  *(undefined1 *)(unaff_r6 + uVar3) = 0;
+  return;
+}
+
+

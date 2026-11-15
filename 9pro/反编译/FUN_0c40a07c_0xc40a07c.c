@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjNDBhMDdjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwYTA3YyhmbG9hdCAqcGFyYW1fMSxmbG9hdCAqcGFyYW1fMixmbG9hdCAqcGFyYW1fMyxmbG9hdCAqcGFyYW1fNCkKCnsKICBmbG9hdCAqcGZWYXIxOwogIGZsb2F0ICp1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgZmxvYXQgKnVuYWZmX3I2OwogIHVpbnQgdW5hZmZfcjc7CiAgaW50IGluX3IxMjsKICB1aW50IGluX2xyOwogIAogIGRvIHsKICAgIHVuYWZmX3I0Wy0zXSA9ICpwYXJhbV8yICsgdW5hZmZfcjRbLTNdICogKnBhcmFtXzE7CiAgICB1bmFmZl9yNFstMl0gPSAqcGFyYW1fMiArIHVuYWZmX3I0Wy0yXSAqICpwYXJhbV8xOwogICAgdW5hZmZfcjRbLTFdID0gKnBhcmFtXzIgKyB1bmFmZl9yNFstMV0gKiAqcGFyYW1fMTsKICAgIHBmVmFyMSA9IHVuYWZmX3I0OwogICAgdW5hZmZfcjcgPSB1bmFmZl9yNyAtIDEgJiAweGZmZmY7CiAgICB3aGlsZSAodW5hZmZfcjQgPSBwZlZhcjEgKyA0LCB1bmFmZl9yNyA9PSAwKSB7CiAgICAgIGZvciAocGZWYXIxID0gdW5hZmZfcjY7IHBmVmFyMSAhPSAoZmxvYXQgKikoKGludCl1bmFmZl9yNiArIHVuYWZmX3I1KTsgcGZWYXIxID0gcGZWYXIxICsgMSkgewogICAgICAgICpwZlZhcjEgPSAqcGFyYW1fMiArICpwZlZhcjEgKiAqcGFyYW1fMTsKICAgICAgfQogICAgICBwYXJhbV8xID0gcGFyYW1fMSArIDE7CiAgICAgIHBhcmFtXzMgPSAoZmxvYXQgKikoKGludClwYXJhbV8zICsgaW5fcjEyKTsKICAgICAgcGFyYW1fMiA9IHBhcmFtXzIgKyAxOwogICAgICB1bmFmZl9yNiA9IChmbG9hdCAqKSgoaW50KXVuYWZmX3I2ICsgaW5fcjEyKTsKICAgICAgcGZWYXIxID0gcGFyYW1fMzsKICAgICAgdW5hZmZfcjcgPSBpbl9scjsKICAgICAgaWYgKHBhcmFtXzEgPT0gcGFyYW1fNCkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgfQogICAgKnBmVmFyMSA9ICpwYXJhbV8yICsgKnBmVmFyMSAqICpwYXJhbV8xOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc40a07c  (thumb)
+
+void FUN_0c40a07c(float *param_1,float *param_2,float *param_3,float *param_4)
+
+{
+  float *pfVar1;
+  float *unaff_r4;
+  int unaff_r5;
+  float *unaff_r6;
+  uint unaff_r7;
+  int in_r12;
+  uint in_lr;
+  
+  do {
+    unaff_r4[-3] = *param_2 + unaff_r4[-3] * *param_1;
+    unaff_r4[-2] = *param_2 + unaff_r4[-2] * *param_1;
+    unaff_r4[-1] = *param_2 + unaff_r4[-1] * *param_1;
+    pfVar1 = unaff_r4;
+    unaff_r7 = unaff_r7 - 1 & 0xffff;
+    while (unaff_r4 = pfVar1 + 4, unaff_r7 == 0) {
+      for (pfVar1 = unaff_r6; pfVar1 != (float *)((int)unaff_r6 + unaff_r5); pfVar1 = pfVar1 + 1) {
+        *pfVar1 = *param_2 + *pfVar1 * *param_1;
+      }
+      param_1 = param_1 + 1;
+      param_3 = (float *)((int)param_3 + in_r12);
+      param_2 = param_2 + 1;
+      unaff_r6 = (float *)((int)unaff_r6 + in_r12);
+      pfVar1 = param_3;
+      unaff_r7 = in_lr;
+      if (param_1 == param_4) {
+        return;
+      }
+    }
+    *pfVar1 = *param_2 + *pfVar1 * *param_1;
+  } while( true );
+}
+
+

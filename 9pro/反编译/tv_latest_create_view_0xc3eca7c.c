@@ -1,1 +1,9 @@
-Ly8gdHZfbGF0ZXN0X2NyZWF0ZV92aWV3IEAgMHhjM2VjYTdjICAodGh1bWIpCgp2b2lkIHR2X2xhdGVzdF9jcmVhdGVfdmlldyh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// tv_latest_create_view @ 0xc3eca7c  (thumb)
+
+void tv_latest_create_view(void)
+
+{
+  return;
+}
+
+

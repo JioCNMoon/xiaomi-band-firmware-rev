@@ -1,1 +1,13 @@
-Ly8gY3JlYXRlQW5pbSBAIDB4YzIyMzMyMCAgKHRodW1iKQoKdm9pZCBjcmVhdGVBbmltKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpZiAocGFyYW1fMiA9PSAweDEyKSB7CiAgICBGVU5fMGMyMjMxNzQoKTsKICAgIEZVTl8wYzIyMWFiNCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// createAnim @ 0xc223320  (thumb)
+
+void createAnim(undefined4 param_1,int param_2)
+
+{
+  if (param_2 == 0x12) {
+    FUN_0c223174();
+    FUN_0c221ab4();
+  }
+  return;
+}
+
+

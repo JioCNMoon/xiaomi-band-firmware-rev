@@ -1,1 +1,11 @@
-Ly8gYnRfZHJ2X3JmX2JsZV90eHB3cl9zZXQgQCAweGM3NTc2MDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJ0X2Rydl9yZl9ibGVfdHhwd3Jfc2V0KHZvaWQpCgp7CiAgZnVuY18weDBjNzUxM2ZjKCk7CiAgZnVuY18weDBjNzUyMDI4KCk7CiAgcmV0dXJuOwp9CgoK
+// bt_drv_rf_ble_txpwr_set @ 0xc757600  (FUN_0c3a2658)
+
+void bt_drv_rf_ble_txpwr_set(void)
+
+{
+  func_0x0c7513fc();
+  func_0x0c752028();
+  return;
+}
+
+

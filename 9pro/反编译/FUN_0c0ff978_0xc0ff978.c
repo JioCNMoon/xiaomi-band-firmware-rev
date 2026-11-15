@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMGZmOTc4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBmZjk3OChjaGFyICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdWludCB1VmFyMjsKICAKICBpZiAoKCpwYXJhbV8xID09ICdceDA2JykgJiYgKCooaW50ICopKHBhcmFtXzEgKyAweDEwKSA9PSAqKGludCAqKShwYXJhbV8xICsgMHgxNCkpKSB7CiAgICB1VmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweGMpICsgKHVpbnQpKDB4ZmZmZmZmODAgPCAqKHVpbnQgKikocGFyYW1fMSArIDgpKTsKICAgIGlmICh1VmFyMiA9PSAwICYmICgweGZmIDwgKih1aW50ICopKHBhcmFtXzEgKyA4KSArIDB4N2YpIDw9IHVWYXIyKSB7CiAgICAgIHVWYXIxID0gMTsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyMSA9IDA7CiAgICB9CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAwOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc0ff978  (thumb)
+
+undefined4 FUN_0c0ff978(char *param_1)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  
+  if ((*param_1 == '\x06') && (*(int *)(param_1 + 0x10) == *(int *)(param_1 + 0x14))) {
+    uVar2 = *(int *)(param_1 + 0xc) + (uint)(0xffffff80 < *(uint *)(param_1 + 8));
+    if (uVar2 == 0 && (0xff < *(uint *)(param_1 + 8) + 0x7f) <= uVar2) {
+      uVar1 = 1;
+    }
+    else {
+      uVar1 = 0;
+    }
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

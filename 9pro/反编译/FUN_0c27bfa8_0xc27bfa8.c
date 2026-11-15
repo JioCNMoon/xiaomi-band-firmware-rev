@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMjdiZmE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3YmZhOCh2b2lkKQoKewogIGludCBpbl9yMzsKICAKICAoKiooY29kZSAqKikoKihpbnQgKikoaW5fcjMgKyA0KSArIDB4YykpKCk7CiAgZnVuY18weDBjNDZhZmU0KCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc27bfa8  (thumb)
+
+void FUN_0c27bfa8(void)
+
+{
+  int in_r3;
+  
+  (**(code **)(*(int *)(in_r3 + 4) + 0xc))();
+  func_0x0c46afe4();
+  return;
+}
+
+

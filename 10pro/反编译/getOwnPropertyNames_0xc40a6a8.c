@@ -1,1 +1,10 @@
-Ly8gZ2V0T3duUHJvcGVydHlOYW1lcyBAIDB4YzQwYTZhOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0T3duUHJvcGVydHlOYW1lcyh2b2lkKQoKewogIGZ1bmNfMHgwYzliNmZiNCgpOwogIHJldHVybjsKfQoKCg==
+// getOwnPropertyNames @ 0xc40a6a8  (FUN_0c3a2658)
+
+void getOwnPropertyNames(void)
+
+{
+  func_0x0c9b6fb4();
+  return;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMGVmOGY0ICAodGh1bWIpCgppbnQgRlVOXzBjMGVmOGY0KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gaVJhbTIwMGExNjQ0OwogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKGlWYXIyID09IDB4MjAwYTE2NDApIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzM0NTFjYygqKHVuZGVmaW5lZDQgKikoaVZhcjIgKyAweDJjKSxwYXJhbV8xKTsKICAgIGlmIChpVmFyMSAhPSAwKSBicmVhazsKICAgIGlWYXIyID0gKihpbnQgKikoaVZhcjIgKyA0KTsKICB9CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+//  @ 0xc0ef8f4  (thumb)
+
+int FUN_0c0ef8f4(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = iRam200a1644;
+  while( true ) {
+    if (iVar2 == 0x200a1640) {
+      return 0;
+    }
+    iVar1 = func_0x0c3451cc(*(undefined4 *)(iVar2 + 0x2c),param_1);
+    if (iVar1 != 0) break;
+    iVar2 = *(int *)(iVar2 + 4);
+  }
+  return iVar2;
+}
+
+

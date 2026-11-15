@@ -1,1 +1,16 @@
-Ly8gc2VydmljZV9pbml0X3N1Y2Nlc3MgQCAweGM3OGJkZjQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNlcnZpY2VfaW5pdF9zdWNjZXNzKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgdVZhcjEgPSBmdW5jXzB4MGM3OTAwMDAoKTsKICAgIHJldHVybiB1VmFyMTsKICB9CiAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2M4NmI1YywweDJjYzg2YzAwLDB4MmNjODZiZmMpOwogIHJldHVybiAweDE2Owp9CgoK
+// service_init_success @ 0xc78bdf4  (FUN_0c3a2658)
+
+undefined4 service_init_success(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 != 0) {
+    uVar1 = func_0x0c790000();
+    return uVar1;
+  }
+  func_0x0c130d20(3,0x2cc86b5c,0x2cc86c00,0x2cc86bfc);
+  return 0x16;
+}
+
+

@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMzU1NDBlICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM1NTQwZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICAKICBpVmFyMyA9ICooaW50ICopKHBhcmFtXzEgKyAweDIwKTsKICBpVmFyNSA9ICooaW50ICopKHBhcmFtXzEgKyAweDI0KTsKICBpZiAoKHVpbnQpKGlWYXI1IC0gaVZhcjMpIDwgKHVpbnQpKHBhcmFtXzIgPDwgNSkpIHsKICAgIHBhcmFtXzEgPSBGVU5fMGMzNTUxMzQoKTsKICB9CiAgaVZhcjQgPSBpVmFyNSArIHBhcmFtXzIgKiAtMHgyMDsKICAqKGludCAqKShwYXJhbV8xICsgMHgyNCkgPSBpVmFyNDsKICBpZiAoKHVpbnQpKGlWYXI0IC0gaVZhcjMpIDwgMHgxMCkgewogICAgcGFyYW1fMSA9IEZVTl8wYzM1NTM4YygpOwogIH0KICB1VmFyMSA9IGZ1bmNfMHgwYzQ3MDIxYygqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTApKTsKICAqKHVuZGVmaW5lZDIgKikoaVZhcjQgKyAtMikgPSAzOwogIGlmIChwYXJhbV8yID09IDApIHsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyNCArIC04KSA9IDA7CiAgfQogIGVsc2UgewogICAgaVZhcjIgPSBGVU5fMGMzNTQ4NjAodVZhcjEscGFyYW1fMiAqIDB4MjApOwogICAgKihpbnQgKikoaVZhcjQgKyAtOCkgPSBpVmFyMjsKICAgIGZvciAoaVZhcjMgPSBpVmFyNDsgaVZhcjMgIT0gaVZhcjU7IGlWYXIzID0gaVZhcjMgKyAweDIwKSB7CiAgICAgIGZ1bmNfMHgwYzQ2OWM1NChpVmFyMixpVmFyMyk7CiAgICAgIGZ1bmNfMHgwYzQ2OWM1NChpVmFyMiArIDB4MTAsaVZhcjMgKyAweDEwKTsKICAgICAgaVZhcjIgPSBpVmFyMiArIDB4MjA7CiAgICB9CiAgfQogICooaW50ICopKGlWYXI0ICsgLTB4MTApID0gcGFyYW1fMjsKICAqKGludCAqKShpVmFyNCArIC0weGMpID0gcGFyYW1fMjsKICByZXR1cm4gMTsKfQoKCg==
+//  @ 0xc35540e  (thumb)
+
+undefined4 FUN_0c35540e(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  
+  iVar3 = *(int *)(param_1 + 0x20);
+  iVar5 = *(int *)(param_1 + 0x24);
+  if ((uint)(iVar5 - iVar3) < (uint)(param_2 << 5)) {
+    param_1 = FUN_0c355134();
+  }
+  iVar4 = iVar5 + param_2 * -0x20;
+  *(int *)(param_1 + 0x24) = iVar4;
+  if ((uint)(iVar4 - iVar3) < 0x10) {
+    param_1 = FUN_0c35538c();
+  }
+  uVar1 = func_0x0c47021c(*(undefined4 *)(param_1 + 0x10));
+  *(undefined2 *)(iVar4 + -2) = 3;
+  if (param_2 == 0) {
+    *(undefined4 *)(iVar4 + -8) = 0;
+  }
+  else {
+    iVar2 = FUN_0c354860(uVar1,param_2 * 0x20);
+    *(int *)(iVar4 + -8) = iVar2;
+    for (iVar3 = iVar4; iVar3 != iVar5; iVar3 = iVar3 + 0x20) {
+      func_0x0c469c54(iVar2,iVar3);
+      func_0x0c469c54(iVar2 + 0x10,iVar3 + 0x10);
+      iVar2 = iVar2 + 0x20;
+    }
+  }
+  *(int *)(iVar4 + -0x10) = param_2;
+  *(int *)(iVar4 + -0xc) = param_2;
+  return 1;
+}
+
+

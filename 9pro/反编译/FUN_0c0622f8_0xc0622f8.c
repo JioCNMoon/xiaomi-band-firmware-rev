@@ -1,1 +1,48 @@
-Ly8gIEAgMHhjMDYyMmY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA2MjJmOChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdWludCAqcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVWYXIzOwogIHVuZGVmaW5lZDggdVZhcjQ7CiAgCiAgdVZhcjQgPSBDT05DQVQ0NChwYXJhbV8yLHBhcmFtXzEpOwogIGlWYXIyID0gcGFyYW1fMSArIC0weDU0OwogIGlmIChwYXJhbV8xICE9IDApIGdvdG8gTEFCXzBjMDYyMzBlOwogIHVWYXIxID0gMHgzOWQ7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBwYXJhbV8zID0gKHVpbnQgKikweDA7CiAgICB1VmFyNCA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNWUyM2E4LHVWYXIxKTsKTEFCXzBjMDYyMzBlOgogICAgaWYgKChpbnQpdVZhcjQgIT0gMHg1NCkgYnJlYWs7CiAgICB1VmFyMSA9IDB4MzllOwogIH0KICBzd2l0Y2goKGludCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKSkgewogIGNhc2UgMHg5MDE6CiAgICAqKHNob3J0ICopKCooaW50ICopKGlWYXIyICsgMHgxYykgKyAyKSA9IChzaG9ydClwYXJhbV8zOwogICAgYnJlYWs7CiAgY2FzZSAweDkwMjoKICAgIHVWYXIzID0gKHVpbnQpKih1c2hvcnQgKikoKihpbnQgKikoaVZhcjIgKyAweDFjKSArIDIpOwogICAgZ290byBjb2RlX3IweDBjMDYyMzQwOwogIGNhc2UgMHg5MDM6CiAgICAqKHVpbnQgKikoKihpbnQgKikoaVZhcjIgKyAweDFjKSArIDQpID0gKnBhcmFtXzM7CiAgICBicmVhazsKICBjYXNlIDB4OTA0OgogICAgdVZhcjMgPSAqKHVpbnQgKikoKihpbnQgKikoaVZhcjIgKyAweDFjKSArIDQpOwpjb2RlX3IweDBjMDYyMzQwOgogICAgKnBhcmFtXzMgPSB1VmFyMzsKICAgIGJyZWFrOwogIGNhc2UgMHg5MDU6CiAgICAqcGFyYW1fMyA9IDA7CiAgICByZXR1cm4gMDsKICBjYXNlIDB4OTA2OgogICAgYnJlYWs7CiAgZGVmYXVsdDoKICAgIHJldHVybiAweGZmZmZmZmU3OwogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc0622f8  (thumb)
+
+undefined4 FUN_0c0622f8(int param_1,undefined4 param_2,uint *param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  
+  uVar4 = CONCAT44(param_2,param_1);
+  iVar2 = param_1 + -0x54;
+  if (param_1 != 0) goto LAB_0c06230e;
+  uVar1 = 0x39d;
+  while( true ) {
+    param_3 = (uint *)0x0;
+    uVar4 = func_0x0c064b8a(0x2c5e23a8,uVar1);
+LAB_0c06230e:
+    if ((int)uVar4 != 0x54) break;
+    uVar1 = 0x39e;
+  }
+  switch((int)((ulonglong)uVar4 >> 0x20)) {
+  case 0x901:
+    *(short *)(*(int *)(iVar2 + 0x1c) + 2) = (short)param_3;
+    break;
+  case 0x902:
+    uVar3 = (uint)*(ushort *)(*(int *)(iVar2 + 0x1c) + 2);
+    goto code_r0x0c062340;
+  case 0x903:
+    *(uint *)(*(int *)(iVar2 + 0x1c) + 4) = *param_3;
+    break;
+  case 0x904:
+    uVar3 = *(uint *)(*(int *)(iVar2 + 0x1c) + 4);
+code_r0x0c062340:
+    *param_3 = uVar3;
+    break;
+  case 0x905:
+    *param_3 = 0;
+    return 0;
+  case 0x906:
+    break;
+  default:
+    return 0xffffffe7;
+  }
+  return 0;
+}
+
+

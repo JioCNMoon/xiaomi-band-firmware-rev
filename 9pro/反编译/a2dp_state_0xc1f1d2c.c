@@ -1,1 +1,17 @@
-Ly8gYTJkcF9zdGF0ZSBAIDB4YzFmMWQyYyAgKHRodW1iKQoKdm9pZCBhMmRwX3N0YXRlKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGZ1bmNfMHgwYzFjMmYzYSgpOwogIGZ1bmNfMHgwYzFjMmY0YSgpOwogIGlWYXIxID0gZnVuY18weDBjMWJhZjM0KCk7CiAgaWYgKGlWYXIxID09IDEpIHsKICAgIEZVTl8wYzFlZjc3OCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// a2dp_state @ 0xc1f1d2c  (thumb)
+
+void a2dp_state(void)
+
+{
+  int iVar1;
+  
+  func_0x0c1c2f3a();
+  func_0x0c1c2f4a();
+  iVar1 = func_0x0c1baf34();
+  if (iVar1 == 1) {
+    FUN_0c1ef778();
+  }
+  return;
+}
+
+

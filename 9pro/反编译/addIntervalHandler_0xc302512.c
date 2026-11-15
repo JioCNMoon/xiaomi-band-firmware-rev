@@ -1,1 +1,20 @@
-Ly8gYWRkSW50ZXJ2YWxIYW5kbGVyIEAgMHhjMzAyNTEyICAodGh1bWIpCgp2b2lkIGFkZEludGVydmFsSGFuZGxlcih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICAKICBpVmFyMSA9IEZVTl8wYzMwMjQzYygpOwogIEZVTl8wYzMwMjQ5YyhwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgdVZhcjIgPSBwYXJhbV8zOwogIGlmICgoaW50KXBhcmFtXzMgPCAwKSB7CiAgICB1VmFyMiA9IHBhcmFtXzMgKyA3OwogIH0KICAqKGJ5dGUgKikoaVZhcjEgKyAoKGludCl1VmFyMiA+PiAzKSkgPQogICAgICAgKGJ5dGUpKDEgPDwgKHBhcmFtXzMgJiA3KSkgfCAqKGJ5dGUgKikoaVZhcjEgKyAoKGludCl1VmFyMiA+PiAzKSk7CiAgcmV0dXJuOwp9CgoK
+// addIntervalHandler @ 0xc302512  (thumb)
+
+void addIntervalHandler(undefined4 param_1,undefined4 param_2,uint param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  iVar1 = FUN_0c30243c();
+  FUN_0c30249c(param_1,param_2,param_3);
+  uVar2 = param_3;
+  if ((int)param_3 < 0) {
+    uVar2 = param_3 + 7;
+  }
+  *(byte *)(iVar1 + ((int)uVar2 >> 3)) =
+       (byte)(1 << (param_3 & 7)) | *(byte *)(iVar1 + ((int)uVar2 >> 3));
+  return;
+}
+
+

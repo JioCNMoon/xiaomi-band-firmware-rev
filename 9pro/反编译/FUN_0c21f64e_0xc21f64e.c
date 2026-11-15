@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjFmNjRlICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxZjY0ZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBjaGFyIGNWYXIxOwogIAogIGZ1bmNfMHgwYzQ3Yjk3NChwYXJhbV8xLChpbnQpKihzaG9ydCAqKShwYXJhbV8yICsgMikpOwogIGlmICgqKHNob3J0ICopKHBhcmFtXzIgKyAyKSA8IDApIHsKICAgIGNWYXIxID0gJ1x4MDQnOwogIH0KICBlbHNlIHsKICAgIGNWYXIxID0gKCooc2hvcnQgKikocGFyYW1fMiArIDIpICE9IDApIDw8IDM7CiAgfQogICooY2hhciAqKShwYXJhbV8xICsgMHg4OGQpID0gY1ZhcjE7CiAgZnVuY18weDBjM2JlNzkwKHBhcmFtXzEsKGludCktKihzaG9ydCAqKShwYXJhbV8xICsgMHg4OGEpKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc21f64e  (thumb)
+
+void FUN_0c21f64e(int param_1,int param_2)
+
+{
+  char cVar1;
+  
+  func_0x0c47b974(param_1,(int)*(short *)(param_2 + 2));
+  if (*(short *)(param_2 + 2) < 0) {
+    cVar1 = '\x04';
+  }
+  else {
+    cVar1 = (*(short *)(param_2 + 2) != 0) << 3;
+  }
+  *(char *)(param_1 + 0x88d) = cVar1;
+  func_0x0c3be790(param_1,(int)-*(short *)(param_1 + 0x88a));
+  return;
+}
+
+

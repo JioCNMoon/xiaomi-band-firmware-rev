@@ -1,1 +1,10 @@
-Ly8gZG90c19zYW1wbGUgQCAweGMwNDJjOTQgICh0aHVtYikKCnZvaWQgZG90c19zYW1wbGUoaW50IHBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKCooaW50ICopKHBhcmFtXzEgKyAweDE0KSArIDB4ODgpKSgpOwogIHJldHVybjsKfQoKCg==
+// dots_sample @ 0xc042c94  (thumb)
+
+void dots_sample(int param_1)
+
+{
+  (**(code **)(*(int *)(param_1 + 0x14) + 0x88))();
+  return;
+}
+
+

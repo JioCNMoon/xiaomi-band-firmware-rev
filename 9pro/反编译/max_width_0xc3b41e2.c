@@ -1,1 +1,24 @@
-Ly8gbWF4X3dpZHRoIEAgMHhjM2I0MWUyICAodGh1bWIpCgp2b2lkIG1heF93aWR0aChpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlWYXIxID0gKnBhcmFtXzE7CiAgICBpZiAocGFyYW1fMVsxXSA8IDEpIGJyZWFrOwogICAgaVZhcjIgPSBwYXJhbV8xWzFdICsgLTE7CiAgICBwYXJhbV8xWzFdID0gaVZhcjI7CiAgICBpVmFyMiA9IGlWYXIyICogMHhjOwogICAgZnVuY18weDBjMDcwNzkwKCoodW5kZWZpbmVkNCAqKShpVmFyMSArIGlWYXIyKSk7CiAgICBmdW5jXzB4MGMwNzA3OTAoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgaVZhcjIgKyA0KSk7CiAgfQogIGZ1bmNfMHgwYzA3MDc5MCgpOwogICpwYXJhbV8xID0gMDsKICBwYXJhbV8xWzJdID0gMDsKICByZXR1cm47Cn0KCgo=
+// max_width @ 0xc3b41e2  (thumb)
+
+void max_width(int *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  while( true ) {
+    iVar1 = *param_1;
+    if (param_1[1] < 1) break;
+    iVar2 = param_1[1] + -1;
+    param_1[1] = iVar2;
+    iVar2 = iVar2 * 0xc;
+    func_0x0c070790(*(undefined4 *)(iVar1 + iVar2));
+    func_0x0c070790(*(undefined4 *)(iVar1 + iVar2 + 4));
+  }
+  func_0x0c070790();
+  *param_1 = 0;
+  param_1[2] = 0;
+  return;
+}
+
+

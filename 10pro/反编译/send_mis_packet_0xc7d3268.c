@@ -1,1 +1,14 @@
-Ly8gc2VuZF9taXNfcGFja2V0IEAgMHhjN2QzMjY4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzZW5kX21pc19wYWNrZXQodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgKmluX3N0YWNrXzAwMDAwMDA4OwogIAogIHVWYXIxID0gZnVuY18weDBjN2JlMzgwKCk7CiAgKmluX3N0YWNrXzAwMDAwMDA4ID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// send_mis_packet @ 0xc7d3268  (FUN_0c3a2658)
+
+void send_mis_packet(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_stack_00000008;
+  
+  uVar1 = func_0x0c7be380();
+  *in_stack_00000008 = uVar1;
+  return;
+}
+
+

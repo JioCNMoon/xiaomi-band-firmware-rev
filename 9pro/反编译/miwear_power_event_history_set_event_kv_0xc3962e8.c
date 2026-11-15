@@ -1,1 +1,10 @@
-Ly8gbWl3ZWFyX3Bvd2VyX2V2ZW50X2hpc3Rvcnlfc2V0X2V2ZW50X2t2IEAgMHhjMzk2MmU4ICAodGh1bWIpCgp2b2lkIG1pd2Vhcl9wb3dlcl9ldmVudF9oaXN0b3J5X3NldF9ldmVudF9rdihpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNzYxZDgocGFyYW1fMSArIDgpOwogIHJldHVybjsKfQoKCg==
+// miwear_power_event_history_set_event_kv @ 0xc3962e8  (thumb)
+
+void miwear_power_event_history_set_event_kv(int param_1)
+
+{
+  func_0x0c0761d8(param_1 + 8);
+  return;
+}
+
+

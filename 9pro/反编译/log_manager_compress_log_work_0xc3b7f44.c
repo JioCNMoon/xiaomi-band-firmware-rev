@@ -1,1 +1,22 @@
-Ly8gbG9nX21hbmFnZXJfY29tcHJlc3NfbG9nX3dvcmsgQCAweGMzYjdmNDQgICh0aHVtYikKCnZvaWQgbG9nX21hbmFnZXJfY29tcHJlc3NfbG9nX3dvcmsodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I2OwogIGNoYXIgaW5fTkc7CiAgYm9vbCBpbl9aUjsKICBjaGFyIGluX09WOwogIAogIGlmIChpbl9aUiB8fCBpbl9ORyAhPSBpbl9PVikgewogICAgdW5hZmZfcjQgPSB1bmFmZl9yNiAvIHVuYWZmX3I0OwogIH0KICBmdW5jXzB4MGMzN2RiMmUoKTsKICBpZiAoMCA8IHVuYWZmX3I0KSB7CiAgICBmdW5jXzB4MGMxZGVmMmMoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// log_manager_compress_log_work @ 0xc3b7f44  (thumb)
+
+void log_manager_compress_log_work(void)
+
+{
+  int unaff_r4;
+  int unaff_r6;
+  char in_NG;
+  bool in_ZR;
+  char in_OV;
+  
+  if (in_ZR || in_NG != in_OV) {
+    unaff_r4 = unaff_r6 / unaff_r4;
+  }
+  func_0x0c37db2e();
+  if (0 < unaff_r4) {
+    func_0x0c1def2c();
+  }
+  return;
+}
+
+

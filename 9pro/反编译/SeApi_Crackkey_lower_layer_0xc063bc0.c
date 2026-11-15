@@ -1,1 +1,27 @@
-Ly8gU2VBcGlfQ3JhY2trZXlfbG93ZXJfbGF5ZXIgQCAweGMwNjNiYzAgICh0aHVtYikKCmJ5dGUgKiBTZUFwaV9DcmFja2tleV9sb3dlcl9sYXllcihieXRlICpwYXJhbV8xKQoKewogIGJ5dGUgKnBiVmFyMTsKICB1aW50IHVWYXIyOwogIAogIGRvIHsKICAgIHdoaWxlKCB0cnVlICkgewogICAgICBwYlZhcjEgPSBwYXJhbV8xOwogICAgICB1VmFyMiA9ICh1aW50KSpwYXJhbV8xOwogICAgICBpZiAodVZhcjIgPT0gMCkgewogICAgICAgIHJldHVybiBwYlZhcjE7CiAgICAgIH0KICAgICAgaWYgKHVWYXIyIDwgMHgyZSkgYnJlYWs7CiAgICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMTsKICAgICAgaWYgKHVWYXIyIC0gMHgzMCA8IDEwKSB7CiAgICAgICAgcmV0dXJuIHBiVmFyMTsKICAgICAgfQogICAgfQogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogIH0gd2hpbGUgKHVWYXIyIDwgMHgyYik7CiAgcmV0dXJuIHBiVmFyMTsKfQoKCg==
+// SeApi_Crackkey_lower_layer @ 0xc063bc0  (thumb)
+
+byte * SeApi_Crackkey_lower_layer(byte *param_1)
+
+{
+  byte *pbVar1;
+  uint uVar2;
+  
+  do {
+    while( true ) {
+      pbVar1 = param_1;
+      uVar2 = (uint)*param_1;
+      if (uVar2 == 0) {
+        return pbVar1;
+      }
+      if (uVar2 < 0x2e) break;
+      param_1 = param_1 + 1;
+      if (uVar2 - 0x30 < 10) {
+        return pbVar1;
+      }
+    }
+    param_1 = param_1 + 1;
+  } while (uVar2 < 0x2b);
+  return pbVar1;
+}
+
+

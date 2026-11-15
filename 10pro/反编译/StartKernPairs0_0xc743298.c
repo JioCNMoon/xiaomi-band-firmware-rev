@@ -1,1 +1,53 @@
-Ly8gU3RhcnRLZXJuUGFpcnMwIEAgMHhjNzQzMjk4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBTdGFydEtlcm5QYWlyczAoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsc2hvcnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdXNob3J0IHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgKnBpVmFyMzsKICAKICBwaVZhcjMgPSAqKGludCAqKikqcHVSYW0yMDEzYmRiYzsKICBpZiAocGlWYXIzICE9IChpbnQgKikweDApIHsKICAgIGlmIChwYXJhbV8xID09IDApIHsKICAgICAgZG8gewogICAgICAgIGlmICgoc2hvcnQpcGlWYXIzWzB4MWRdID09ICooc2hvcnQgKikocGFyYW1fMiArIDQpKSB7CkxBQl8wYzc0MzJjNDoKICAgICAgICAgIGlWYXIyID0gZnVuY18weDBjNzNmYzA4KHBpVmFyMywwLHBhcmFtXzIgKyAxMCxwYXJhbV8zICsgLTYscGFyYW1fNCk7CiAgICAgICAgICBpZiAoaVZhcjIgPT0gMCkgewogICAgICAgICAgICBpZiAoKihzaG9ydCAqKShwYXJhbV8yICsgOCkgPT0gMCkgewogICAgICAgICAgICAgIGlmICgoaW50KSgodWludCkqKHVzaG9ydCAqKShwYXJhbV8yICsgNikgPDwgMHgxZikgPCAwKSB7CiAgICAgICAgICAgICAgICBmdW5jXzB4MGM3NDA4OTAocGFyYW1fMSxwaVZhcjMpOwogICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICAgIH0KICAgICAgICAgICAgICB1VmFyMSA9ICoodXNob3J0ICopKChpbnQpcGlWYXIzICsgMHg3Mik7CiAgICAgICAgICAgICAgKih1c2hvcnQgKikoKGludClwaVZhcjMgKyAweDcyKSA9IHVWYXIxIHwgMTsKICAgICAgICAgICAgICBpZiAoKHVWYXIxICYgMyB8IDEpICE9IDMpIHsKICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgUENDKHBpVmFyMyk7CiAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICgqKHNob3J0ICopKHBhcmFtXzIgKyA4KSA9PSAxKSB7CiAgICAgICAgICAgICAgZnVuY18weDBjNzQwODkwKHBhcmFtXzEscGlWYXIzLCoodW5kZWZpbmVkMiAqKSgoaW50KXBpVmFyMyArIDB4MzYpKTsKICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgIH0KICAgICAgICAgIH0KICAgICAgICAgIGZ1bmNfMHgwYzc0MGE5NChwaVZhcjMpOwogICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBwaVZhcjMgPSAoaW50ICopcGlWYXIzWy0yXTsKICAgICAgfSB3aGlsZSAocGlWYXIzICE9IChpbnQgKikweDApOwogICAgfQogICAgZWxzZSB7CiAgICAgIGRvIHsKICAgICAgICBpZiAoKCpwaVZhcjMgPT0gcGFyYW1fMSkgJiYgKChzaG9ydClwaVZhcjNbMHgxZF0gPT0gKihzaG9ydCAqKShwYXJhbV8yICsgNCkpKQogICAgICAgIGdvdG8gTEFCXzBjNzQzMmM0OwogICAgICAgIHBpVmFyMyA9IChpbnQgKilwaVZhcjNbLTJdOwogICAgICB9IHdoaWxlIChwaVZhcjMgIT0gKGludCAqKTB4MCk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// StartKernPairs0 @ 0xc743298  (FUN_0c3a2658)
+
+void StartKernPairs0(int param_1,int param_2,short param_3,undefined4 param_4)
+
+{
+  ushort uVar1;
+  int iVar2;
+  int *piVar3;
+  
+  piVar3 = *(int **)*puRam2013bdbc;
+  if (piVar3 != (int *)0x0) {
+    if (param_1 == 0) {
+      do {
+        if ((short)piVar3[0x1d] == *(short *)(param_2 + 4)) {
+LAB_0c7432c4:
+          iVar2 = func_0x0c73fc08(piVar3,0,param_2 + 10,param_3 + -6,param_4);
+          if (iVar2 == 0) {
+            if (*(short *)(param_2 + 8) == 0) {
+              if ((int)((uint)*(ushort *)(param_2 + 6) << 0x1f) < 0) {
+                func_0x0c740890(param_1,piVar3);
+                return;
+              }
+              uVar1 = *(ushort *)((int)piVar3 + 0x72);
+              *(ushort *)((int)piVar3 + 0x72) = uVar1 | 1;
+              if ((uVar1 & 3 | 1) != 3) {
+                return;
+              }
+              PCC(piVar3);
+              return;
+            }
+            if (*(short *)(param_2 + 8) == 1) {
+              func_0x0c740890(param_1,piVar3,*(undefined2 *)((int)piVar3 + 0x36));
+              return;
+            }
+          }
+          func_0x0c740a94(piVar3);
+          return;
+        }
+        piVar3 = (int *)piVar3[-2];
+      } while (piVar3 != (int *)0x0);
+    }
+    else {
+      do {
+        if ((*piVar3 == param_1) && ((short)piVar3[0x1d] == *(short *)(param_2 + 4)))
+        goto LAB_0c7432c4;
+        piVar3 = (int *)piVar3[-2];
+      } while (piVar3 != (int *)0x0);
+    }
+  }
+  return;
+}
+
+

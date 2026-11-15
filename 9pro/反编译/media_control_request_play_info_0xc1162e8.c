@@ -1,1 +1,22 @@
-Ly8gbWVkaWFfY29udHJvbF9yZXF1ZXN0X3BsYXlfaW5mbyBAIDB4YzExNjJlOCAgKHRodW1iKQoKdW5kZWZpbmVkNCBtZWRpYV9jb250cm9sX3JlcXVlc3RfcGxheV9pbmZvKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDIgdVN0YWNrX2I0OwogIHVuZGVmaW5lZDEgdVN0YWNrX2IyOwogIAogIHVTdGFja19iMiA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMTApOwogIGlmIChjUmFtMjAwYmJlOTggPT0gJ1x4MDMnKSB7CiAgICB1UmFtMjAwYmJlOTYgPSB1UmFtMjAwYmJlOTYgfCAweDEwOwogICAgdVN0YWNrX2I0ID0gKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyA4KTsKICAgIG9uX2Rlc3Ryb3koMywmdVN0YWNrX2I0KTsKICB9CiAgZWxzZSB7CiAgICB1U3RhY2tfYjQgPSBDT05DQVQxMSh1U3RhY2tfYjQuXzFfMV8sMyk7CiAgICBsYXVuY2hlcl9kYXRhX3JlbG9hZF9hcHBfbmFtZSgzLCZ1U3RhY2tfYjQpOwogIH0KICByZXR1cm4gMTsKfQoKCg==
+// media_control_request_play_info @ 0xc1162e8  (thumb)
+
+undefined4 media_control_request_play_info(int param_1)
+
+{
+  undefined2 uStack_b4;
+  undefined1 uStack_b2;
+  
+  uStack_b2 = *(undefined1 *)(param_1 + 10);
+  if (cRam200bbe98 == '\x03') {
+    uRam200bbe96 = uRam200bbe96 | 0x10;
+    uStack_b4 = *(undefined2 *)(param_1 + 8);
+    on_destroy(3,&uStack_b4);
+  }
+  else {
+    uStack_b4 = CONCAT11(uStack_b4._1_1_,3);
+    launcher_data_reload_app_name(3,&uStack_b4);
+  }
+  return 1;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gc3BvcnRzX3BhZ2VfbW9udGlvbl9yZWNvcmRpbmcgQCAweGMyZGM3YWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNwb3J0c19wYWdlX21vbnRpb25fcmVjb3JkaW5nCiAgICAgICAgICAgICAgIChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV81LHVuZGVmaW5lZDQgcGFyYW1fNix1bmRlZmluZWQ0IHBhcmFtXzcpCgp7CiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgOSkgIT0gJ1wwJykgewogICAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyA0KSkoKTsKICAgIHJldHVybjsKICB9CiAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyA0KSkocGFyYW1fMixwYXJhbV8zLHBhcmFtXzQscGFyYW1fNixwYXJhbV83KTsKICByZXR1cm47Cn0KCgo=
+// sports_page_montion_recording @ 0xc2dc7ac  (FUN_0c3a2658)
+
+void sports_page_montion_recording
+               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+               undefined4 param_5,undefined4 param_6,undefined4 param_7)
+
+{
+  if (*(char *)(param_1 + 9) != '\0') {
+    (**(code **)(param_1 + 4))();
+    return;
+  }
+  (**(code **)(param_1 + 4))(param_2,param_3,param_4,param_6,param_7);
+  return;
+}
+
+

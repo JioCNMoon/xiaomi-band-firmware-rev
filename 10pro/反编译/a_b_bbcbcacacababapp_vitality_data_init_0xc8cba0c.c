@@ -1,1 +1,12 @@
-Ly8gYV9iX2JiY2JjYWNhY2FiYWJhcHBfdml0YWxpdHlfZGF0YV9pbml0IEAgMHhjOGNiYTBjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhX2JfYmJjYmNhY2FjYWJhYmFwcF92aXRhbGl0eV9kYXRhX2luaXQKICAgICAgICAgICAgICAgKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg3MCkgPSBwYXJhbV8yOwogIGZ1bmNfMHgwYzhmOGQ2OChwYXJhbV8xICsgMHgyMjgsMHg0NyxwYXJhbV8yLHBhcmFtXzMscGFyYW1fNCk7CiAgcmV0dXJuOwp9CgoK
+// a_b_bbcbcacacababapp_vitality_data_init @ 0xc8cba0c  (FUN_0c3a2658)
+
+void a_b_bbcbcacacababapp_vitality_data_init
+               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)(param_1 + 0x70) = param_2;
+  func_0x0c8f8d68(param_1 + 0x228,0x47,param_2,param_3,param_4);
+  return;
+}
+
+

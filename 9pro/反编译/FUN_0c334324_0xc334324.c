@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMzM0MzI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzNDMyNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQxIHVWYXIyOwogIHVzaG9ydCB1VmFyMzsKICAKICBpVmFyMSA9IEZVTl8wYzMzM2U4NCgqKHVuZGVmaW5lZDIgKikocGFyYW1fMyArIDB4NmMpKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaWYgKCoodXNob3J0ICopKHBhcmFtXzMgKyAweDcyKSA9PSAwKSB7CiAgICAgIHVWYXIzID0gKih1c2hvcnQgKikocGFyYW1fMyArIDB4NDgpOwogICAgICBpZiAoKih1c2hvcnQgKikocGFyYW1fMyArIDB4MWMpIDw9ICoodXNob3J0ICopKHBhcmFtXzMgKyAweDQ4KSkgewogICAgICAgIHVWYXIzID0gKih1c2hvcnQgKikocGFyYW1fMyArIDB4MWMpOwogICAgICB9CiAgICAgICoodXNob3J0ICopKGlWYXIxICsgMHgxMikgPSB1VmFyMzsKICAgICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShpVmFyMSArIDB4MTUpIDw8IDB4MWYpIDwgMCkgewogICAgICAgIEZVTl8wYzMzM2UwZShpVmFyMSwweDNmKTsKICAgICAgICAqKGJ5dGUgKikoaVZhcjEgKyAweDE1KSA9ICooYnl0ZSAqKShpVmFyMSArIDB4MTUpIHwgMjsKICAgICAgICB1VmFyMiA9IDE7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgdVZhcjIgPSAyOwogICAgICB9CiAgICAgICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDB4MTQpID0gdVZhcjI7CiAgICB9CiAgICBlbHNlIHsKICAgICAgRlVOXzBjMzM0Mjk0KGlWYXIxLCh1aW50KSoodXNob3J0ICopKHBhcmFtXzMgKyAweDcyKSA8PCA4IHwgMSk7CiAgICB9CiAgfQogIGZ1bmNfMHgwYzA3MDc5MChwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc334324  (thumb)
+
+void FUN_0c334324(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  undefined1 uVar2;
+  ushort uVar3;
+  
+  iVar1 = FUN_0c333e84(*(undefined2 *)(param_3 + 0x6c));
+  if (iVar1 != 0) {
+    if (*(ushort *)(param_3 + 0x72) == 0) {
+      uVar3 = *(ushort *)(param_3 + 0x48);
+      if (*(ushort *)(param_3 + 0x1c) <= *(ushort *)(param_3 + 0x48)) {
+        uVar3 = *(ushort *)(param_3 + 0x1c);
+      }
+      *(ushort *)(iVar1 + 0x12) = uVar3;
+      if ((int)((uint)*(byte *)(iVar1 + 0x15) << 0x1f) < 0) {
+        FUN_0c333e0e(iVar1,0x3f);
+        *(byte *)(iVar1 + 0x15) = *(byte *)(iVar1 + 0x15) | 2;
+        uVar2 = 1;
+      }
+      else {
+        uVar2 = 2;
+      }
+      *(undefined1 *)(iVar1 + 0x14) = uVar2;
+    }
+    else {
+      FUN_0c334294(iVar1,(uint)*(ushort *)(param_3 + 0x72) << 8 | 1);
+    }
+  }
+  func_0x0c070790(param_3);
+  return;
+}
+
+

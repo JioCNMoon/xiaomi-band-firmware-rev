@@ -1,1 +1,53 @@
-Ly8gIEAgMHhjMzg2N2U4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4NjdlOChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdWludCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVuZGVmaW5lZDQgdVN0YWNrXzM0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzMwOwogIHVpbnQgdVN0YWNrXzJjOwogIHVpbnQgdVN0YWNrXzI4OwogIHVpbnQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDQgKnB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgCiAgdVN0YWNrXzI4ID0gcGFyYW1fMzsKICB1U3RhY2tfMjQgPSBwYXJhbV80OwogIGlWYXIxID0gYXBwbHlfdG91Y2hwYWRfZ2VzdHVyZShwYXJhbV8xICsgMHg0YywmdVN0YWNrXzI4KTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgcmV0dXJuOwogIH0KICBwdVN0YWNrXzIwID0gKHVuZGVmaW5lZDQgKikweDA7CiAgdVN0YWNrXzFjID0gMDsKICB1U3RhY2tfMjggPSBwYXJhbV8zOwogIHVTdGFja18yNCA9IHBhcmFtXzQ7CiAgaWYgKHBhcmFtXzMgPT0gMHgyMDAwMCAmJiBwYXJhbV80ID09IDApIHsKTEFCXzBjMzg2ODUyOgogICAgKCoqKGNvZGUgKiopKGlWYXIxICsgMHgxOCkpKHBhcmFtXzEsJnVTdGFja18yOCk7CiAgfQogIGVsc2UgewogICAgaWYgKHBhcmFtXzQgPT0gMCAmJiAoMHgyMDAwMCA8IHBhcmFtXzMpIDw9IHBhcmFtXzQpIHsKICAgICAgdVZhcjIgPSBwYXJhbV8zIC0gMHgxMDAwMCB8IHBhcmFtXzQ7CiAgICAgIGlmICh1VmFyMiA9PSAwKSB7CiAgICAgICAgdVZhcjMgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpOwogICAgICAgIHVTdGFja18zNCA9IGZ1bmNfMHgwYzFiYmNjOCh1VmFyMyk7CiAgICAgICAgdVN0YWNrXzMwID0gZnVuY18weDBjMWJiZDAyKHVWYXIzKTsKICAgICAgICB1U3RhY2tfMmMgPSAodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4MjY1KTsKICAgICAgICBpZiAodVN0YWNrXzJjICE9IDApIHsKICAgICAgICAgIHVTdGFja18yYyA9IDIgLSAqKGJ5dGUgKikocGFyYW1fMSArIDB4MjY2KTsKICAgICAgICB9CiAgICAgICAgcHVTdGFja18yMCA9ICZ1U3RhY2tfMzQ7CiAgICAgICAgZ290byBMQUJfMGMzODY4NTI7CiAgICAgIH0KICAgIH0KICAgIGVsc2UgaWYgKChwYXJhbV8zID09IDB4NDAwMDAgJiYgcGFyYW1fNCA9PSAwKSB8fAogICAgICAgICAgICAodVZhcjIgPSBwYXJhbV8zIC0gMHg4MDAwMCB8IHBhcmFtXzQsIHVWYXIyID09IDApKSBnb3RvIExBQl8wYzM4Njg1MjsKICAgIGZ1bmNfMHgwYzM5OGU0OCgyLDB4MmM3NDMzYWQsMHgyYzc0MzM5Nyx1VmFyMixwYXJhbV8zLHBhcmFtXzQpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3867e8  (thumb)
+
+void FUN_0c3867e8(int param_1,undefined4 param_2,uint param_3,uint param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  uint uStack_2c;
+  uint uStack_28;
+  uint uStack_24;
+  undefined4 *puStack_20;
+  undefined4 uStack_1c;
+  
+  uStack_28 = param_3;
+  uStack_24 = param_4;
+  iVar1 = apply_touchpad_gesture(param_1 + 0x4c,&uStack_28);
+  if (iVar1 == 0) {
+    return;
+  }
+  puStack_20 = (undefined4 *)0x0;
+  uStack_1c = 0;
+  uStack_28 = param_3;
+  uStack_24 = param_4;
+  if (param_3 == 0x20000 && param_4 == 0) {
+LAB_0c386852:
+    (**(code **)(iVar1 + 0x18))(param_1,&uStack_28);
+  }
+  else {
+    if (param_4 == 0 && (0x20000 < param_3) <= param_4) {
+      uVar2 = param_3 - 0x10000 | param_4;
+      if (uVar2 == 0) {
+        uVar3 = *(undefined4 *)(param_1 + 0x14);
+        uStack_34 = func_0x0c1bbcc8(uVar3);
+        uStack_30 = func_0x0c1bbd02(uVar3);
+        uStack_2c = (uint)*(byte *)(param_1 + 0x265);
+        if (uStack_2c != 0) {
+          uStack_2c = 2 - *(byte *)(param_1 + 0x266);
+        }
+        puStack_20 = &uStack_34;
+        goto LAB_0c386852;
+      }
+    }
+    else if ((param_3 == 0x40000 && param_4 == 0) ||
+            (uVar2 = param_3 - 0x80000 | param_4, uVar2 == 0)) goto LAB_0c386852;
+    func_0x0c398e48(2,0x2c7433ad,0x2c743397,uVar2,param_3,param_4);
+  }
+  return;
+}
+
+

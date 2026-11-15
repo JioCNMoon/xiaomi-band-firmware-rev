@@ -1,1 +1,39 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzE4OWIwMCAgKHRodW1iKQoKdm9pZCBvbl9kZXN0cm95KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCBhdVN0YWNrXzgwIFszXTsKICB1bmRlZmluZWQ0IHVTdGFja183NDsKICB1bmRlZmluZWQxIGF1U3RhY2tfNzAgWzEyXTsKICBpbnQgaVN0YWNrXzY0OwogIGludCBpU3RhY2tfNjA7CiAgaW50IGlTdGFja181YzsKICB1bmRlZmluZWQxIGF1U3RhY2tfNDQgWzEyXTsKICBpbnQgaVN0YWNrXzM4OwogIGludCBpU3RhY2tfMzQ7CiAgaW50IGlTdGFja18zMDsKICAKICB1VmFyMiA9ICoodWludCAqKShwYXJhbV8xICsgMHg0Yyk7CiAgdVZhcjEgPSAqKHVpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4NDgpICsgMHgxMCk7CiAgaWYgKCh1VmFyMSA8PSB1VmFyMikgfHwgKHBhcmFtXzIgPCB1VmFyMSkpIHsKICAgIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzcwLDAsMHgyYyk7CiAgICBmdW5jXzB4MGM0MzQ5YzAoYXVTdGFja180NCwwLDB4MmMpOwogICAgYXVTdGFja184MFsxXSA9IDA7CiAgICB1U3RhY2tfNzQgPSAwOwogICAgYXVTdGFja184MFswXSA9IHVWYXIyOwogICAgYXVTdGFja184MFsyXSA9IHBhcmFtXzI7CiAgICBGVU5fMGMxODcyMTQoYXVTdGFja184MCxhdVN0YWNrXzcwKTsKICAgIEZVTl8wYzE4NzIxNChhdVN0YWNrXzgwICsgMixhdVN0YWNrXzQ0KTsKICAgIGlmICgoaVN0YWNrXzVjID09IGlTdGFja18zMCkgJiYgKChpU3RhY2tfNjAgPT0gaVN0YWNrXzM0ICYmIChpU3RhY2tfNjQgPT0gaVN0YWNrXzM4KSkpKSB7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgb25fY3JlYXRlKHBhcmFtXzEpOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHg1MCkgPSAxOwogIHJldHVybjsKfQoKCg==
+// on_destroy @ 0xc189b00  (thumb)
+
+void on_destroy(int param_1,uint param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint auStack_80 [3];
+  undefined4 uStack_74;
+  undefined1 auStack_70 [12];
+  int iStack_64;
+  int iStack_60;
+  int iStack_5c;
+  undefined1 auStack_44 [12];
+  int iStack_38;
+  int iStack_34;
+  int iStack_30;
+  
+  uVar2 = *(uint *)(param_1 + 0x4c);
+  uVar1 = *(uint *)(*(int *)(param_1 + 0x48) + 0x10);
+  if ((uVar1 <= uVar2) || (param_2 < uVar1)) {
+    func_0x0c4349c0(auStack_70,0,0x2c);
+    func_0x0c4349c0(auStack_44,0,0x2c);
+    auStack_80[1] = 0;
+    uStack_74 = 0;
+    auStack_80[0] = uVar2;
+    auStack_80[2] = param_2;
+    FUN_0c187214(auStack_80,auStack_70);
+    FUN_0c187214(auStack_80 + 2,auStack_44);
+    if ((iStack_5c == iStack_30) && ((iStack_60 == iStack_34 && (iStack_64 == iStack_38)))) {
+      return;
+    }
+  }
+  on_create(param_1);
+  *(undefined1 *)(param_1 + 0x50) = 1;
+  return;
+}
+
+

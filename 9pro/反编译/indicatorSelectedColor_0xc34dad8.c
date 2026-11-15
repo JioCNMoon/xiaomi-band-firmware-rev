@@ -1,1 +1,38 @@
-Ly8gaW5kaWNhdG9yU2VsZWN0ZWRDb2xvciBAIDB4YzM0ZGFkOCAgKHRodW1iKQoKdm9pZCBpbmRpY2F0b3JTZWxlY3RlZENvbG9yKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQxIGF1U3RhY2tfMWMgWzZdOwogIHVuZGVmaW5lZDIgdVN0YWNrXzE2OwogIAogIGlWYXIxID0gRlVOXzBjMzQxM2QwKDcpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNywweDJjNzA2NGEyLDB4MmM3MDk3MDksKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweGMpLHBhcmFtXzIgKyAweDE0KTsKICB9CiAgaWYgKCooY2hhciAqKShwYXJhbV8yICsgMHhjKSA9PSAnXDAnKSB7CiAgICBmdW5jXzB4MGM0MzQ5ZjAoYXVTdGFja18xYyxwYXJhbV8yLDYpOwogICAgdVN0YWNrXzE2ID0gMTsKICAgICgqKihjb2RlICoqKShpUmFtMjAwZDU1ZWMgKyAweDI4KSkodVJhbTIwMGQ1NWU0LGF1U3RhY2tfMWMpOwogIH0KICBpZiAoKihjaGFyICopKHBhcmFtXzIgKyAweGMpID09ICdceDAxJykgewogICAgaVZhcjEgPSBGVU5fMGMzNDEzZDAoNyk7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICByZXR1cm47CiAgICB9CiAgICBmdW5jXzB4MGMwNmIwZTgoNywweDJjNzA2NGUwKTsKICB9CiAgaWYgKCgqKGNoYXIgKikocGFyYW1fMiArIDB4YykgPT0gJ1x4MDMnKSAmJiAoaVZhcjEgPSBGVU5fMGMzNDEzZDAoNyksIGlWYXIxICE9IDApKSB7CiAgICB1VmFyMiA9IEZVTl8wYzM0NTFlMChwYXJhbV8yKTsKICAgIGZ1bmNfMHgwYzA2YjBlOCg3LDB4MmM3MDY1MWIsMHgyYzcwOTcwOSx1VmFyMiwqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDgpKTsKICAgIGlWYXIxID0gRlVOXzBjMzQxM2QwKDcpOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgZnVuY18weDBjMDZiMGU4KDcsMHgyYzcwNjU0YSk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// indicatorSelectedColor @ 0xc34dad8  (thumb)
+
+void indicatorSelectedColor(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined1 auStack_1c [6];
+  undefined2 uStack_16;
+  
+  iVar1 = FUN_0c3413d0(7);
+  if (iVar1 != 0) {
+    func_0x0c06b0e8(7,0x2c7064a2,0x2c709709,*(undefined1 *)(param_2 + 0xc),param_2 + 0x14);
+  }
+  if (*(char *)(param_2 + 0xc) == '\0') {
+    func_0x0c4349f0(auStack_1c,param_2,6);
+    uStack_16 = 1;
+    (**(code **)(iRam200d55ec + 0x28))(uRam200d55e4,auStack_1c);
+  }
+  if (*(char *)(param_2 + 0xc) == '\x01') {
+    iVar1 = FUN_0c3413d0(7);
+    if (iVar1 == 0) {
+      return;
+    }
+    func_0x0c06b0e8(7,0x2c7064e0);
+  }
+  if ((*(char *)(param_2 + 0xc) == '\x03') && (iVar1 = FUN_0c3413d0(7), iVar1 != 0)) {
+    uVar2 = FUN_0c3451e0(param_2);
+    func_0x0c06b0e8(7,0x2c70651b,0x2c709709,uVar2,*(undefined4 *)(param_2 + 8));
+    iVar1 = FUN_0c3413d0(7);
+    if (iVar1 != 0) {
+      func_0x0c06b0e8(7,0x2c70654a);
+    }
+  }
+  return;
+}
+
+

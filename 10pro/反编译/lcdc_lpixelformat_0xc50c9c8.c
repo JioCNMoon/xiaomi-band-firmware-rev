@@ -1,1 +1,16 @@
-Ly8gbGNkY19scGl4ZWxmb3JtYXQgQCAweGM1MGM5YzggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGxjZGNfbHBpeGVsZm9ybWF0KGludCBwYXJhbV8xKQoKewogIGlmICgqKihpbnQgKiopKHBhcmFtXzEgKyAweDNjKSAtIDB4MmM0VSA8IDMpIHsKICAgIGZ1bmNfMHgwYzUwZDdlMCgpOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzUwZDRkYygpOwogIH0KICBmdW5jXzB4MGM0YmQwYTQoMywxLDAsMHhlKTsKICByZXR1cm4gMTsKfQoKCg==
+// lcdc_lpixelformat @ 0xc50c9c8  (FUN_0c3a2658)
+
+undefined4 lcdc_lpixelformat(int param_1)
+
+{
+  if (**(int **)(param_1 + 0x3c) - 0x2c4U < 3) {
+    func_0x0c50d7e0();
+  }
+  else {
+    func_0x0c50d4dc();
+  }
+  func_0x0c4bd0a4(3,1,0,0xe);
+  return 1;
+}
+
+

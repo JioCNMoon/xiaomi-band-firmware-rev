@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjNGQ5YmY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRkOWJmOChpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpZiAoMHhjIDwgcGFyYW1fMikgewogICAgcmV0dXJuIDE7CiAgfQogIHBhcmFtXzEgPSBwYXJhbV8xICsgcGFyYW1fMiAqIDB4MzA7CiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHhlKSAhPSAnXHgwNCcpIHsKICAgIHJldHVybiAwOwogIH0KICBmdW5jXzB4MGM0ZGE4ZjQocGFyYW1fMSxwYXJhbV8zLHBhcmFtXzMsNCxwYXJhbV80KTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc4d9bf8  (thumb)
+
+undefined4 FUN_0c4d9bf8(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (0xc < param_2) {
+    return 1;
+  }
+  param_1 = param_1 + param_2 * 0x30;
+  if (*(char *)(param_1 + 0xe) != '\x04') {
+    return 0;
+  }
+  func_0x0c4da8f4(param_1,param_3,param_3,4,param_4);
+  return 0;
+}
+
+

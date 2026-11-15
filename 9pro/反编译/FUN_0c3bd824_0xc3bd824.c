@@ -1,1 +1,51 @@
-Ly8gIEAgMHhjM2JkODI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiZDgyNCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBzaG9ydCBzVmFyMTsKICBzaG9ydCBzVmFyMjsKICBzaG9ydCBzVmFyMzsKICBzaG9ydCBzVmFyNDsKICB1bmRlZmluZWQ0IHVWYXI1OwogIGludCB1bmFmZl9yNDsKICBzaG9ydCB1bmFmZl9yNTsKICBzaG9ydCBzVmFyNjsKICBzaG9ydCB1bmFmZl9yNjsKICBpbnQgdW5hZmZfcjc7CiAgdW5kZWZpbmVkMiB1bmFmZl9yODsKICB1bmRlZmluZWQyIHVuYWZmX3IxMDsKICBzaG9ydCB1bmFmZl9yMTE7CiAgc2hvcnQgc1Zhcjc7CiAgc2hvcnQgaW5fcjEyOwogIHVuZGVmaW5lZDIgaW5fbHI7CiAgaW50IHVuYWZmX3MxNjsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIAogICooc2hvcnQgKikodW5hZmZfcjcgKyAweDI2KSA9IHVuYWZmX3I2OwogICoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNyArIDB4MWEpID0gaW5fbHI7CiAgKih1bmRlZmluZWQyICopKHVuYWZmX3I3ICsgMHgxOCkgPSB1bmFmZl9yODsKICAqKHNob3J0ICopKHVuYWZmX3I3ICsgMHgyYSkgPSB1bmFmZl9yNiArIGluX3IxMjsKICB1U3RhY2swMDAwMDAwMCA9IHBhcmFtXzQ7CiAgZnVuY18weDBjMWMxYjg2KHVuYWZmX3I3ICsgMHgxYywodWludCkocGFyYW1fMiA8PCAweGIpID4+IDB4MTUpOwogIHNWYXIxID0gKihzaG9ydCAqKSh1bmFmZl9yNyArIDB4MWMpOwogIHNWYXI2ID0gdW5hZmZfcjUgKyAqKHNob3J0ICopKHVuYWZmX3I0ICsgMHgxNCk7CiAgc1ZhcjIgPSAqKHNob3J0ICopKHVuYWZmX3I3ICsgMHgyMCk7CiAgc1ZhcjQgPSAqKHNob3J0ICopKHVuYWZmX3I3ICsgMHgxZSk7CiAgc1ZhcjcgPSB1bmFmZl9yMTEgKyAqKHNob3J0ICopKHVuYWZmX3I0ICsgMHgxNik7CiAgc1ZhcjMgPSAqKHNob3J0ICopKHVuYWZmX3I3ICsgMHgyMik7CiAgZnVuY18weDBjMWMzZGY0KHVuYWZmX3I3ICsgMHg2MCk7CiAgZnVuY18weDBjMWJhYjg0KCk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMTAwKSA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4MTgpOwogIHVWYXI1ID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3MxNiArIDB4Yyk7CiAgKih1bmRlZmluZWQyICopKHVuYWZmX3I3ICsgMHg2MCkgPSB1bmFmZl9yMTA7CiAgKihzaG9ydCAqKSh1bmFmZl9yNyArIDB4MmMpID0gc1ZhcjEgKyBzVmFyNjsKICAqKHNob3J0ICopKHVuYWZmX3I3ICsgMHgyZSkgPSBzVmFyNCArIHNWYXI3OwogICooc2hvcnQgKikodW5hZmZfcjcgKyAweDMwKSA9IHNWYXIyICsgc1ZhcjY7CiAgKihzaG9ydCAqKSh1bmFmZl9yNyArIDB4MzIpID0gc1ZhcjMgKyBzVmFyNzsKICBmdW5jXzB4MGMxZDdhNDQodW5hZmZfcjcgKyAweDJjLHVWYXI1KTsKICBmdW5jXzB4MGMxYzYzNzgoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3bd824  (thumb)
+
+void FUN_0c3bd824(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  short sVar1;
+  short sVar2;
+  short sVar3;
+  short sVar4;
+  undefined4 uVar5;
+  int unaff_r4;
+  short unaff_r5;
+  short sVar6;
+  short unaff_r6;
+  int unaff_r7;
+  undefined2 unaff_r8;
+  undefined2 unaff_r10;
+  short unaff_r11;
+  short sVar7;
+  short in_r12;
+  undefined2 in_lr;
+  int unaff_s16;
+  undefined4 uStack00000000;
+  
+  *(short *)(unaff_r7 + 0x26) = unaff_r6;
+  *(undefined2 *)(unaff_r7 + 0x1a) = in_lr;
+  *(undefined2 *)(unaff_r7 + 0x18) = unaff_r8;
+  *(short *)(unaff_r7 + 0x2a) = unaff_r6 + in_r12;
+  uStack00000000 = param_4;
+  func_0x0c1c1b86(unaff_r7 + 0x1c,(uint)(param_2 << 0xb) >> 0x15);
+  sVar1 = *(short *)(unaff_r7 + 0x1c);
+  sVar6 = unaff_r5 + *(short *)(unaff_r4 + 0x14);
+  sVar2 = *(short *)(unaff_r7 + 0x20);
+  sVar4 = *(short *)(unaff_r7 + 0x1e);
+  sVar7 = unaff_r11 + *(short *)(unaff_r4 + 0x16);
+  sVar3 = *(short *)(unaff_r7 + 0x22);
+  func_0x0c1c3df4(unaff_r7 + 0x60);
+  func_0x0c1bab84();
+  *(undefined4 *)(unaff_r7 + 100) = *(undefined4 *)(unaff_r7 + 0x18);
+  uVar5 = *(undefined4 *)(unaff_s16 + 0xc);
+  *(undefined2 *)(unaff_r7 + 0x60) = unaff_r10;
+  *(short *)(unaff_r7 + 0x2c) = sVar1 + sVar6;
+  *(short *)(unaff_r7 + 0x2e) = sVar4 + sVar7;
+  *(short *)(unaff_r7 + 0x30) = sVar2 + sVar6;
+  *(short *)(unaff_r7 + 0x32) = sVar3 + sVar7;
+  func_0x0c1d7a44(unaff_r7 + 0x2c,uVar5);
+  func_0x0c1c6378();
+  return;
+}
+
+

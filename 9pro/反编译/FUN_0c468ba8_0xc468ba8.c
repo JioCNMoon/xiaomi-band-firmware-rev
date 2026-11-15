@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjNDY4YmE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2OGJhOChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlTdGFja18xNDsKICAKICBpU3RhY2tfMTQgPSBwYXJhbV8yOwogIGlmIChwYXJhbV8yID09IDApIHsKICAgIGZ1bmNfMHgwYzFkOTdlYygzLDB4MmM3NDI4MWIsMHg3YSwweDJjNjVlOTRmLDB4MmM2ODE5MzEsMHgyYzc5OTExMSk7CiAgICBkbyB7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogRG8gbm90aGluZyBibG9jayB3aXRoIGluZmluaXRlIGxvb3AgKi8KICAgIH0gd2hpbGUoIHRydWUgKTsKICB9CiAgaWYgKCooaW50ICoqKShwYXJhbV8yICsgMHgyNDApICE9IChpbnQgKikweDApIHsKICAgIGlWYXIxID0gKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMiArIDB4MjQwKSArIDgpKSgpOwogICAgaWYgKGlWYXIxID09IDEpIHsKICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAweDEwOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXIxID0gKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMiArIDB4MjQwKSArIDgpKSgpOwogICAgICBpZiAoaVZhcjEgIT0gMikgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBwYXJhbV8xID0gcGFyYW1fMSArIDB4MWM7CiAgICB9CiAgICBmdW5jXzB4MGMxOWY3MzgocGFyYW1fMSwmaVN0YWNrXzE0KTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMWQ5N2VjKDMsMHgyYzc0MjgxYiwweDdiLDB4MmM2NWU5NGYsMHgyYzY4MTkzMSwweDJjNzQyODNhKTsKICBkbyB7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogRG8gbm90aGluZyBibG9jayB3aXRoIGluZmluaXRlIGxvb3AgKi8KICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc468ba8  (thumb)
+
+void FUN_0c468ba8(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iStack_14;
+  
+  iStack_14 = param_2;
+  if (param_2 == 0) {
+    func_0x0c1d97ec(3,0x2c74281b,0x7a,0x2c65e94f,0x2c681931,0x2c799111);
+    do {
+                    /* WARNING: Do nothing block with infinite loop */
+    } while( true );
+  }
+  if (*(int **)(param_2 + 0x240) != (int *)0x0) {
+    iVar1 = (**(code **)(**(int **)(param_2 + 0x240) + 8))();
+    if (iVar1 == 1) {
+      param_1 = param_1 + 0x10;
+    }
+    else {
+      iVar1 = (**(code **)(**(int **)(param_2 + 0x240) + 8))();
+      if (iVar1 != 2) {
+        return;
+      }
+      param_1 = param_1 + 0x1c;
+    }
+    func_0x0c19f738(param_1,&iStack_14);
+    return;
+  }
+  func_0x0c1d97ec(3,0x2c74281b,0x7b,0x2c65e94f,0x2c681931,0x2c74283a);
+  do {
+                    /* WARNING: Do nothing block with infinite loop */
+  } while( true );
+}
+
+

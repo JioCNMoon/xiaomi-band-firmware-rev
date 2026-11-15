@@ -1,1 +1,35 @@
-Ly8gRlVOXzBjODAzMDhjIEAgMHhjODAzMDhjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGM4MDMwOGMoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgY29kZSAqcGNWYXIyOwogIGludCBpU3RhY2tfMjg7CiAgaW50IGlTdGFja18yNDsKICBpbnQgKnBpU3RhY2tfMTg7CiAgCiAgaVN0YWNrXzI4ID0gMHgyY2RhNzdmODsKICBpU3RhY2tfMjQgPSBwYXJhbV8xOwogIHBpU3RhY2tfMTggPSAmaVN0YWNrXzI4OwogIHVWYXIxID0gZnVuY18weDBjODAyYWZjKHBhcmFtXzIsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjgpLAogICAgICAgICAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyYyksKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDM4KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4M2MpLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyMCksJmlTdGFja18yOAogICAgICAgICAgICAgICAgICAgICAgICAgKTsKICBpZiAocGlTdGFja18xOCA9PSAmaVN0YWNrXzI4KSB7CiAgICBwY1ZhcjIgPSAqKGNvZGUgKiopKGlTdGFja18yOCArIDB4MTApOwogICAgaWYgKHBjVmFyMiAhPSAoY29kZSAqKSZVTktfMGM4YmYxYTUpIHsKTEFCXzBjODAzMGU0OgogICAgICAoKnBjVmFyMikocGlTdGFja18xOCk7CiAgICAgIHJldHVybiB1VmFyMTsKICAgIH0KICB9CiAgZWxzZSBpZiAocGlTdGFja18xOCAhPSAoaW50ICopMHgwKSB7CiAgICBwY1ZhcjIgPSAqKGNvZGUgKiopKCpwaVN0YWNrXzE4ICsgMHgxNCk7CiAgICBpZiAocGNWYXIyICE9IChjb2RlICopJlVOS18wYzhiZjFiMSkgZ290byBMQUJfMGM4MDMwZTQ7CiAgICBmdW5jXzB4MGM2ODg4NjQocGlTdGFja18xOCw4KTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// FUN_0c80308c @ 0xc80308c  (FUN_0c3a2658)
+
+undefined4 FUN_0c80308c(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  code *pcVar2;
+  int iStack_28;
+  int iStack_24;
+  int *piStack_18;
+  
+  iStack_28 = 0x2cda77f8;
+  iStack_24 = param_1;
+  piStack_18 = &iStack_28;
+  uVar1 = func_0x0c802afc(param_2,*(undefined4 *)(param_1 + 8),*(undefined4 *)(param_1 + 0x28),
+                          *(undefined4 *)(param_1 + 0x2c),*(undefined4 *)(param_1 + 0x38),
+                          *(undefined4 *)(param_1 + 0x3c),*(undefined4 *)(param_1 + 0x20),&iStack_28
+                         );
+  if (piStack_18 == &iStack_28) {
+    pcVar2 = *(code **)(iStack_28 + 0x10);
+    if (pcVar2 != (code *)&UNK_0c8bf1a5) {
+LAB_0c8030e4:
+      (*pcVar2)(piStack_18);
+      return uVar1;
+    }
+  }
+  else if (piStack_18 != (int *)0x0) {
+    pcVar2 = *(code **)(*piStack_18 + 0x14);
+    if (pcVar2 != (code *)&UNK_0c8bf1b1) goto LAB_0c8030e4;
+    func_0x0c688864(piStack_18,8);
+  }
+  return uVar1;
+}
+
+

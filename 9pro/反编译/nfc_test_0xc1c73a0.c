@@ -1,1 +1,26 @@
-Ly8gbmZjX3Rlc3QgQCAweGMxYzczYTAgICh0aHVtYikKCnVuZGVmaW5lZDQgbmZjX3Rlc3QoYnl0ZSAqcGFyYW1fMSkKCnsKICBieXRlIGJWYXIxOwogIGludCBpVmFyMjsKICAKICBpZiAoKChwYXJhbV8xWzFdICE9IDApICYmICgodWludClwYXJhbV8xWzJdID09ICh1aW50KXBhcmFtXzFbMV0pKSAmJgogICAgICgodWludClwYXJhbV8xWzRdID09ICh1aW50KXBhcmFtXzFbMl0pKSB7CiAgICBiVmFyMSA9IHBhcmFtXzFbNV07CiAgICBpZiAoKCh1aW50KWJWYXIxID09ICh1aW50KXBhcmFtXzFbNF0pICYmCiAgICAgICAoaVZhcjIgPSAoaW50KShzaG9ydCkodXNob3J0KWJWYXIxLCAodWludClwYXJhbV8xWzNdID09ICh1aW50KWJWYXIxICogMykpIHsKICAgICAgaWYgKChpbnQpKCh1aW50KSpwYXJhbV8xICsgaVZhcjIgKiAtNCkgPCAwID09IFNCT1JST1c0KCh1aW50KSpwYXJhbV8xLGlWYXIyICogNCkpIHsKICAgICAgICByZXR1cm4gMTsKICAgICAgfQogICAgICBpZiAoaVZhcjIgKiA0IC0gKHVpbnQpcGFyYW1fMVs2XSA9PSAwIHx8ICh1aW50KShpVmFyMiAqIDQpIDwgKHVpbnQpcGFyYW1fMVs2XSkgewogICAgICAgIHJldHVybiAxOwogICAgICB9CiAgICAgIHJldHVybiAwOwogICAgfQogIH0KICByZXR1cm4gMDsKfQoKCg==
+// nfc_test @ 0xc1c73a0  (thumb)
+
+undefined4 nfc_test(byte *param_1)
+
+{
+  byte bVar1;
+  int iVar2;
+  
+  if (((param_1[1] != 0) && ((uint)param_1[2] == (uint)param_1[1])) &&
+     ((uint)param_1[4] == (uint)param_1[2])) {
+    bVar1 = param_1[5];
+    if (((uint)bVar1 == (uint)param_1[4]) &&
+       (iVar2 = (int)(short)(ushort)bVar1, (uint)param_1[3] == (uint)bVar1 * 3)) {
+      if ((int)((uint)*param_1 + iVar2 * -4) < 0 == SBORROW4((uint)*param_1,iVar2 * 4)) {
+        return 1;
+      }
+      if (iVar2 * 4 - (uint)param_1[6] == 0 || (uint)(iVar2 * 4) < (uint)param_1[6]) {
+        return 1;
+      }
+      return 0;
+    }
+  }
+  return 0;
+}
+
+

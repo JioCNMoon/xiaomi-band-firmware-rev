@@ -1,1 +1,18 @@
-Ly8gYWxnb19nbnNzX3Nwb3J0IEAgMHhjNWVkYzYwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBhbGdvX2duc3Nfc3BvcnQodm9pZCkKCnsKICB1bmRlZmluZWQyIHVWYXIxOwogIAogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZhZTkwKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzM0NTNmOCgpOwogIGZ1bmNfMHgwYzVmN2FkYygweDJjYjg2YWQwLHVWYXIxKTsKICBmdW5jXzB4MGMxODAzOTgoMHgyY2JmYWVhMCk7CiAgZnVuY18weDBjMTgwMzk4KDB4MmNiZmFlYjQpOwogIGZ1bmNfMHgwYzEzNWMxNCgxKTsKICBmdW5jXzB4MGMxODAzOTgoMHgyY2JmYWVjOCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// algo_gnss_sport @ 0xc5edc60  (FUN_0c3a2658)
+
+undefined4 algo_gnss_sport(void)
+
+{
+  undefined2 uVar1;
+  
+  func_0x0c5ed29c(0x2cbfae90);
+  uVar1 = func_0x0c3453f8();
+  func_0x0c5f7adc(0x2cb86ad0,uVar1);
+  func_0x0c180398(0x2cbfaea0);
+  func_0x0c180398(0x2cbfaeb4);
+  func_0x0c135c14(1);
+  func_0x0c180398(0x2cbfaec8);
+  return 1;
+}
+
+

@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMWQwNzM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFkMDczOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGludCBpVmFyMzsKICAKICBGVU5fMGMxYzBlZDAocGFyYW1fMiwwKTsKICBjb21wYXNzX3Rlc3QocGFyYW1fMiwwKTsKICBGVU5fMGMxYzk2ZGMocGFyYW1fMiwwLDIpOwogIGlWYXIxID0gZnVuY18weDBjMWQ4ZTBjKHBhcmFtXzIpOwogIEZVTl8wYzFjMmY3YShpVmFyMSwweDJjNjgyNmE5LDApOwogIG5mY19uZmNpZF9jb21tYW5kX2JhdGNoKGlWYXIxLDB4MjA2NCk7CiAgRlVOXzBjMWJjODgwKGlWYXIxKTsKICBpVmFyMyA9IChpbnQpKHNob3J0KSgoKihzaG9ydCAqKShpVmFyMSArIDB4MWEpICsgMSkgLSAqKHNob3J0ICopKGlWYXIxICsgMHgxNikpOwogIG5mY19janNvbl9kYXRhX2R1bXAoaVZhcjEsaVZhcjMpOwogIGNsb3NlX3N5bmNfdGltZXIoaVZhcjEsJlVOS18wYzI1Mjc3ZCw3LDApOwogIEZVTl8wYzFiYmFiYShpVmFyMSw0KTsKICB1VmFyMiA9IGZ1bmNfMHgwYzFkZWJiYyhwYXJhbV8yKTsKICBmdW5jXzB4MGMxZTQ0ZDgodVZhcjIsMyk7CiAgRlVOXzBjMWMzMDhhKHVWYXIyLDIsMCk7CiAgRlVOXzBjMWM5NzFjKHVWYXIyLDEpOwogIHVWYXIyID0gZnVuY18weDBjMWQ4ZTBjKHBhcmFtXzIpOwogIEZVTl8wYzFjMmY3YSh1VmFyMiwweDJjNjgyNmFkLDApOwogIEZVTl8wYzFiYWY1OCh1VmFyMixpVmFyMyxpVmFyMyk7CiAgY2xvc2Vfc3luY190aW1lcih1VmFyMiwmVU5LXzBjMjUyNzdkLDcsMCk7CiAgRlVOXzBjMWJiYWJhKHVWYXIyLDQpOwogIGNsb3NlX3N5bmNfdGltZXIocGFyYW1fMiwmVU5LXzBjMjUwODIxLDB4MWQsMCk7CiAgRlVOXzBjMWMwYWQ0KHBhcmFtXzIsMHgxZCwwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc1d0738  (thumb)
+
+void FUN_0c1d0738(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  
+  FUN_0c1c0ed0(param_2,0);
+  compass_test(param_2,0);
+  FUN_0c1c96dc(param_2,0,2);
+  iVar1 = func_0x0c1d8e0c(param_2);
+  FUN_0c1c2f7a(iVar1,0x2c6826a9,0);
+  nfc_nfcid_command_batch(iVar1,0x2064);
+  FUN_0c1bc880(iVar1);
+  iVar3 = (int)(short)((*(short *)(iVar1 + 0x1a) + 1) - *(short *)(iVar1 + 0x16));
+  nfc_cjson_data_dump(iVar1,iVar3);
+  close_sync_timer(iVar1,&UNK_0c25277d,7,0);
+  FUN_0c1bbaba(iVar1,4);
+  uVar2 = func_0x0c1debbc(param_2);
+  func_0x0c1e44d8(uVar2,3);
+  FUN_0c1c308a(uVar2,2,0);
+  FUN_0c1c971c(uVar2,1);
+  uVar2 = func_0x0c1d8e0c(param_2);
+  FUN_0c1c2f7a(uVar2,0x2c6826ad,0);
+  FUN_0c1baf58(uVar2,iVar3,iVar3);
+  close_sync_timer(uVar2,&UNK_0c25277d,7,0);
+  FUN_0c1bbaba(uVar2,4);
+  close_sync_timer(param_2,&UNK_0c250821,0x1d,0);
+  FUN_0c1c0ad4(param_2,0x1d,0);
+  return;
+}
+
+

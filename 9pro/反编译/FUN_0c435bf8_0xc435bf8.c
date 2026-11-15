@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjNDM1YmY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQzNWJmOCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQxICp1bmFmZl9yNTsKICAKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjQgKyAweDI0KSA9IDB4MTE7CiAgKnVuYWZmX3I1ID0gY1JhbTIwMGNhZGE3ID09ICdcMCc7CiAgZnVuY18weDBjMjFjZDBjKCp1bmFmZl9yNSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc435bf8  (thumb)
+
+void FUN_0c435bf8(void)
+
+{
+  int unaff_r4;
+  undefined1 *unaff_r5;
+  
+  *(undefined1 *)(unaff_r4 + 0x24) = 0x11;
+  *unaff_r5 = cRam200cada7 == '\0';
+  func_0x0c21cd0c(*unaff_r5);
+  return;
+}
+
+

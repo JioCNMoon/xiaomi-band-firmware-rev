@@ -1,1 +1,12 @@
-Ly8gU2VBcGlfcmVib290X3VwcGVyX2xheWVyIEAgMHhjMWI5MDcwICAodGh1bWIpCgppbnQgU2VBcGlfcmVib290X3VwcGVyX2xheWVyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgCiAgc1ZhcjEgPSBmdW5jXzB4MGMxYzQyN2MocGFyYW1fMSxwYXJhbV8yLDB4MTgpOwogIHJldHVybiAoaW50KXNWYXIxOwp9CgoK
+// SeApi_reboot_upper_layer @ 0xc1b9070  (thumb)
+
+int SeApi_reboot_upper_layer(undefined4 param_1,undefined4 param_2)
+
+{
+  short sVar1;
+  
+  sVar1 = func_0x0c1c427c(param_1,param_2,0x18);
+  return (int)sVar1;
+}
+
+

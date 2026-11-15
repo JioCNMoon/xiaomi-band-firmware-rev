@@ -1,1 +1,38 @@
-Ly8gYWxhcm1fbmVlZF9kaXNwbGF5X3VwZGF0ZV9ob2xpZGF5X3Byb21wdCBAIDB4YzEzMzc1MiAgKHRodW1iKQoKaW50IGFsYXJtX25lZWRfZGlzcGxheV91cGRhdGVfaG9saWRheV9wcm9tcHQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBjaGFyICpwY1N0YWNrXzEzODsKICB1bmRlZmluZWQ0IHVTdGFja18xMzQ7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMTMwOwogIGNoYXIgYWNTdGFja18xMWMgWzI2NF07CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgxYmMpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBkbyB7CiAgICAgIHVTdGFja18xMzQgPSAweDEwMDsKICAgICAgdVN0YWNrXzEzMCA9IHVTdGFja18xMzAgJiAweGZlOwogICAgICBhY1N0YWNrXzExY1swXSA9ICdcMCc7CiAgICAgIHBjU3RhY2tfMTM4ID0gYWNTdGFja18xMWM7CiAgICAgIGlWYXIxID0gKCoqKGNvZGUgKiopKHBhcmFtXzEgKyAweDFiYykpKHBhcmFtXzEsJnBjU3RhY2tfMTM4LCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxYzApKTsKICAgICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgICBpZiAoaVZhcjEgPT0gMikgewogICAgICAgICAgcmV0dXJuIDB4MmE7CiAgICAgICAgfQogICAgICAgIHJldHVybiAwOwogICAgICB9CiAgICAgIGlmICgqcGNTdGFja18xMzggPT0gJ1wwJykgewogICAgICAgIHJldHVybiAweDJiOwogICAgICB9CiAgICAgIGlmICh1U3RhY2tfMTMwLl8xXzFfICE9ICdcMCcpIHsKICAgICAgICBhbGFybV9jb25maXJtX2NiKChpbnQpJnVTdGFja18xMzAgKyAxKTsKICAgICAgfQogICAgICBpVmFyMSA9IHJlbW92ZV9iYXRjaF9hbGFybV9jbG9ja19jYihwYXJhbV8yLHBjU3RhY2tfMTM4LChieXRlKXVTdGFja18xMzAgJiAxKTsKICAgIH0gd2hpbGUgKGlWYXIxID09IDApOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// alarm_need_display_update_holiday_prompt @ 0xc133752  (thumb)
+
+int alarm_need_display_update_holiday_prompt(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  char *pcStack_138;
+  undefined4 uStack_134;
+  undefined2 uStack_130;
+  char acStack_11c [264];
+  
+  iVar1 = *(int *)(param_1 + 0x1bc);
+  if (iVar1 != 0) {
+    do {
+      uStack_134 = 0x100;
+      uStack_130 = uStack_130 & 0xfe;
+      acStack_11c[0] = '\0';
+      pcStack_138 = acStack_11c;
+      iVar1 = (**(code **)(param_1 + 0x1bc))(param_1,&pcStack_138,*(undefined4 *)(param_1 + 0x1c0));
+      if (iVar1 != 0) {
+        if (iVar1 == 2) {
+          return 0x2a;
+        }
+        return 0;
+      }
+      if (*pcStack_138 == '\0') {
+        return 0x2b;
+      }
+      if (uStack_130._1_1_ != '\0') {
+        alarm_confirm_cb((int)&uStack_130 + 1);
+      }
+      iVar1 = remove_batch_alarm_clock_cb(param_2,pcStack_138,(byte)uStack_130 & 1);
+    } while (iVar1 == 0);
+  }
+  return iVar1;
+}
+
+

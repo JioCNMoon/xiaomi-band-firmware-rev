@@ -1,1 +1,9 @@
-Ly8gZ2F0dGNfbm9maXR5X3JlcXVlc3RfY2FsbGJhY2sgQCAweGMwNTYxYmEgICh0aHVtYikKCnZvaWQgZ2F0dGNfbm9maXR5X3JlcXVlc3RfY2FsbGJhY2sodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// gattc_nofity_request_callback @ 0xc0561ba  (thumb)
+
+void gattc_nofity_request_callback(void)
+
+{
+  return;
+}
+
+

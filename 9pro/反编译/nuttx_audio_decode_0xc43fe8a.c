@@ -1,1 +1,68 @@
-Ly8gbnV0dHhfYXVkaW9fZGVjb2RlIEAgMHhjNDNmZThhICAodGh1bWIpCgpieXRlIG51dHR4X2F1ZGlvX2RlY29kZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgYnl0ZSBiVmFyMTsKICB1aW50IHVWYXIyOwogIGJ5dGUgYlZhcjM7CiAgYnl0ZSBiVmFyNDsKICBieXRlIGJWYXI1OwogIGludCBpVmFyNjsKICB1aW50IHVWYXI3OwogIGJ5dGUgYlZhcjg7CiAgdW5kZWZpbmVkMyB1U3RhY2swMDAwMDAwNTsKICB1bmRlZmluZWQxIHVTdGFjazAwMDAwMDA4OwogIHVuZGVmaW5lZDMgdVN0YWNrMDAwMDAwMDk7CiAgdW5kZWZpbmVkMSB1U3RhY2swMDAwMDAwYzsKICBieXRlIGJTdGFjazAwMDAwMDBlOwogIGJ5dGUgYlN0YWNrMDAwMDAwMTA7CiAgaW50IGlTdGFjazAwMDAwMDExOwogIAogIHVTdGFjazAwMDAwMDBjID0gKHVuZGVmaW5lZDEpcGFyYW1fNDsKICBiU3RhY2swMDAwMDAwZSA9IChieXRlKShwYXJhbV80ID4+IDB4MTApOwogIGlWYXI2ID0gMDsKICBiVmFyOCA9IDA7CiAgZG8gewogICAgaVZhcjYgPSBpVmFyNiArIDE7CiAgICBiVmFyOCA9IGJWYXI4IF4gMTsKICB9IHdoaWxlIChpVmFyNiAhPSAweDFiKTsKICBiVmFyMyA9IDA7CiAgdVN0YWNrMDAwMDAwMDUgPSAodW5kZWZpbmVkMykoKHVpbnQpcGFyYW1fMiA+PiA4KTsKICB1U3RhY2swMDAwMDAwOCA9ICh1bmRlZmluZWQxKXBhcmFtXzM7CiAgdVN0YWNrMDAwMDAwMDkgPSAodW5kZWZpbmVkMykoKHVpbnQpcGFyYW1fMyA+PiA4KTsKICB1VmFyMiA9IENPTkNBVDEzKHVTdGFjazAwMDAwMDBjLHVTdGFjazAwMDAwMDA5KTsKICBmb3IgKHVWYXI3ID0gQ09OQ0FUMTModVN0YWNrMDAwMDAwMDgsdVN0YWNrMDAwMDAwMDUpOyB1VmFyNyAhPSAwIHx8IHVWYXIyICE9IDA7CiAgICAgIHVWYXI3ID0gdVZhcjcgJiB1VmFyNyAtIDEpIHsKICAgIGJWYXIzID0gYlZhcjMgXiAxOwogICAgdVZhcjIgPSB1VmFyMiAmICh1VmFyMiAtIDEpICsgKHVpbnQpKHVWYXI3ICE9IDApOwogIH0KICBiVmFyNCA9IDA7CiAgZm9yICg7IGJTdGFjazAwMDAwMDBlICE9IDA7IGJTdGFjazAwMDAwMDBlID0gYlN0YWNrMDAwMDAwMGUgJiBiU3RhY2swMDAwMDAwZSAtIDEpIHsKICAgIGJWYXI0ID0gYlZhcjQgXiAxOwogIH0KICBiVmFyNSA9IDA7CiAgZm9yICh1VmFyNyA9IHBhcmFtXzQgPj4gMHgxODsgdVZhcjcgIT0gMDsgdVZhcjcgPSB1VmFyNyAmIHVWYXI3IC0gMSkgewogICAgYlZhcjUgPSBiVmFyNSBeIDE7CiAgfQogIGJWYXIxID0gMDsKICBmb3IgKHVWYXI3ID0gKHVpbnQpYlN0YWNrMDAwMDAwMTA7IHVWYXI3ICE9IDA7IHVWYXI3ID0gdVZhcjcgJiB1VmFyNyAtIDEpIHsKICAgIGJWYXIxID0gYlZhcjEgXiAxOwogIH0KICBiVmFyMSA9IGJWYXIxICsgYlZhcjUgKyBiVmFyNCArIGJWYXIzICsgYlZhcjg7CiAgdVZhcjcgPSAodWludCliU3RhY2swMDAwMDAxMCArIChwYXJhbV80ID4+IDB4MTgpICogMHgxMDAgJiAweGZmZmY7CiAgaWYgKCh1VmFyNyAhPSAwKSAmJiAoaVN0YWNrMDAwMDAwMTEgIT0gMCkpIHsKICAgIGlWYXI2ID0gMDsKICAgIGRvIHsKICAgICAgYlZhcjMgPSAwOwogICAgICBmb3IgKGJWYXI4ID0gKihieXRlICopKGlTdGFjazAwMDAwMDExICsgaVZhcjYpOyBiVmFyOCAhPSAwOyBiVmFyOCA9IGJWYXI4ICYgYlZhcjggLSAxKSB7CiAgICAgICAgYlZhcjMgPSBiVmFyMyBeIDE7CiAgICAgIH0KICAgICAgaVZhcjYgPSBpVmFyNiArIDE7CiAgICAgIGJWYXIxID0gYlZhcjEgKyBiVmFyMzsKICAgIH0gd2hpbGUgKGlWYXI2IDwgKGludCl1VmFyNyk7CiAgfQogIHJldHVybiBiVmFyMSAmIDE7Cn0KCgo=
+// nuttx_audio_decode @ 0xc43fe8a  (thumb)
+
+byte nuttx_audio_decode(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  byte bVar1;
+  uint uVar2;
+  byte bVar3;
+  byte bVar4;
+  byte bVar5;
+  int iVar6;
+  uint uVar7;
+  byte bVar8;
+  undefined3 uStack00000005;
+  undefined1 uStack00000008;
+  undefined3 uStack00000009;
+  undefined1 uStack0000000c;
+  byte bStack0000000e;
+  byte bStack00000010;
+  int iStack00000011;
+  
+  uStack0000000c = (undefined1)param_4;
+  bStack0000000e = (byte)(param_4 >> 0x10);
+  iVar6 = 0;
+  bVar8 = 0;
+  do {
+    iVar6 = iVar6 + 1;
+    bVar8 = bVar8 ^ 1;
+  } while (iVar6 != 0x1b);
+  bVar3 = 0;
+  uStack00000005 = (undefined3)((uint)param_2 >> 8);
+  uStack00000008 = (undefined1)param_3;
+  uStack00000009 = (undefined3)((uint)param_3 >> 8);
+  uVar2 = CONCAT13(uStack0000000c,uStack00000009);
+  for (uVar7 = CONCAT13(uStack00000008,uStack00000005); uVar7 != 0 || uVar2 != 0;
+      uVar7 = uVar7 & uVar7 - 1) {
+    bVar3 = bVar3 ^ 1;
+    uVar2 = uVar2 & (uVar2 - 1) + (uint)(uVar7 != 0);
+  }
+  bVar4 = 0;
+  for (; bStack0000000e != 0; bStack0000000e = bStack0000000e & bStack0000000e - 1) {
+    bVar4 = bVar4 ^ 1;
+  }
+  bVar5 = 0;
+  for (uVar7 = param_4 >> 0x18; uVar7 != 0; uVar7 = uVar7 & uVar7 - 1) {
+    bVar5 = bVar5 ^ 1;
+  }
+  bVar1 = 0;
+  for (uVar7 = (uint)bStack00000010; uVar7 != 0; uVar7 = uVar7 & uVar7 - 1) {
+    bVar1 = bVar1 ^ 1;
+  }
+  bVar1 = bVar1 + bVar5 + bVar4 + bVar3 + bVar8;
+  uVar7 = (uint)bStack00000010 + (param_4 >> 0x18) * 0x100 & 0xffff;
+  if ((uVar7 != 0) && (iStack00000011 != 0)) {
+    iVar6 = 0;
+    do {
+      bVar3 = 0;
+      for (bVar8 = *(byte *)(iStack00000011 + iVar6); bVar8 != 0; bVar8 = bVar8 & bVar8 - 1) {
+        bVar3 = bVar3 ^ 1;
+      }
+      iVar6 = iVar6 + 1;
+      bVar1 = bVar1 + bVar3;
+    } while (iVar6 < (int)uVar7);
+  }
+  return bVar1 & 1;
+}
+
+

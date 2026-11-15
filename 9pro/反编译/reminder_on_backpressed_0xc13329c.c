@@ -1,1 +1,10 @@
-Ly8gcmVtaW5kZXJfb25fYmFja3ByZXNzZWQgQCAweGMxMzMyOWMgICh0aHVtYikKCnZvaWQgcmVtaW5kZXJfb25fYmFja3ByZXNzZWQodm9pZCkKCnsKICAoKnBjUmFtMjAwYTE5YzgpKDB4MmMsMSk7CiAgcmV0dXJuOwp9CgoK
+// reminder_on_backpressed @ 0xc13329c  (thumb)
+
+void reminder_on_backpressed(void)
+
+{
+  (*pcRam200a19c8)(0x2c,1);
+  return;
+}
+
+

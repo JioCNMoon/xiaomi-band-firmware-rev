@@ -1,1 +1,52 @@
-Ly8gRlVOXzBjMzFjNTU0IEAgMHhjMzFjNTU0ICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzMxYzU1NCh1aW50IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgKnB1VmFyMjsKICBmbG9hdCBmVmFyMzsKICAKICBmVmFyMyA9IChmbG9hdClGVU5fdW5yZXNvbHZlZCgpOwogIGlmICgoaW50KSgodWludCkoZlZhcjMgPCAxMi4wKSA8PCAweDFmKSA8IDApIHsKICAgIHBhcmFtXzMgPSAwOwogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gKHVpbnQpKGZWYXIzIDwgNTAuMCkgPDwgMHgxZjsKICAgIGlmIChpVmFyMSA8IDApIHsKICAgICAgcGFyYW1fMyA9IDE7CiAgICB9CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICBwYXJhbV8zID0gMjsKICAgIH0KICB9CiAgaVJhbTIwMGNhOGNjID0gcGFyYW1fMzsKICBmdW5jXzB4MGMxMzBkMjAoMCwweDJjYjVmOTE4KTsKICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICBwYXJhbV8xID0gcGFyYW1fMSAtIDUwMDAwOwogIH0KICBwdVZhcjIgPSAqKHVpbnQgKiopKGlSYW0yMDBjYThjYyAqIDQgKyAweDJjZDA0ZmM4KTsKICBpZiAocGFyYW1fMSA8ICpwdVZhcjIpIHsKICAgIGlmIChwdVZhcjJbMTAwXSA8IHBhcmFtXzEpIHsKICAgICAgaVZhcjEgPSAxOwogICAgICBkbyB7CiAgICAgICAgaWYgKChwdVZhcjJbMV0gPCBwYXJhbV8xKSAmJiAocGFyYW1fMSA8PSAqcHVWYXIyKSkgewogICAgICAgICAgaVZhcjEgPSAweDY1IC0gaVZhcjE7CiAgICAgICAgICBnb3RvIExBQl8wYzMxYzVkODsKICAgICAgICB9CiAgICAgICAgaVZhcjEgPSBpVmFyMSArIDE7CiAgICAgICAgcHVWYXIyID0gcHVWYXIyICsgMTsKICAgICAgfSB3aGlsZSAoaVZhcjEgIT0gMHg2Nik7CiAgICB9CiAgICBpVmFyMSA9IDA7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSAxMDA7CiAgfQpMQUJfMGMzMWM1ZDg6CiAgaVJhbTIwMTA1MTU4ID0gaVZhcjE7CiAgZnVuY18weDBjMTMwZDIwKDAsMHgyY2I1ZjkzOCxpVmFyMSwoaW50KWZWYXIzKTsKICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// FUN_0c31c554 @ 0xc31c554  (FUN_0c3a2658)
+
+int FUN_0c31c554(uint param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  uint *puVar2;
+  float fVar3;
+  
+  fVar3 = (float)FUN_unresolved();
+  if ((int)((uint)(fVar3 < 12.0) << 0x1f) < 0) {
+    param_3 = 0;
+  }
+  else {
+    iVar1 = (uint)(fVar3 < 50.0) << 0x1f;
+    if (iVar1 < 0) {
+      param_3 = 1;
+    }
+    if (-1 < iVar1) {
+      param_3 = 2;
+    }
+  }
+  iRam200ca8cc = param_3;
+  func_0x0c130d20(0,0x2cb5f918);
+  if (param_2 == 0) {
+    param_1 = param_1 - 50000;
+  }
+  puVar2 = *(uint **)(iRam200ca8cc * 4 + 0x2cd04fc8);
+  if (param_1 < *puVar2) {
+    if (puVar2[100] < param_1) {
+      iVar1 = 1;
+      do {
+        if ((puVar2[1] < param_1) && (param_1 <= *puVar2)) {
+          iVar1 = 0x65 - iVar1;
+          goto LAB_0c31c5d8;
+        }
+        iVar1 = iVar1 + 1;
+        puVar2 = puVar2 + 1;
+      } while (iVar1 != 0x66);
+    }
+    iVar1 = 0;
+  }
+  else {
+    iVar1 = 100;
+  }
+LAB_0c31c5d8:
+  iRam20105158 = iVar1;
+  func_0x0c130d20(0,0x2cb5f938,iVar1,(int)fVar3);
+  return iVar1;
+}
+
+

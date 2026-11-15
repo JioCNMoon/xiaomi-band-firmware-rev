@@ -1,1 +1,25 @@
-Ly8gd2F0Y2hmYWNlX21hbmFnZXIgQCAweGMxNGViYjggICh0aHVtYikKCmludCB3YXRjaGZhY2VfbWFuYWdlcih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjU7CiAgY2hhciBpbl9ORzsKICBib29sIGluX1pSOwogIGNoYXIgaW5fT1Y7CiAgCiAgaWYgKGluX1pSIHx8IGluX05HICE9IGluX09WKSB7CiAgICBpVmFyMSA9IEZVTl8wYzE0ZWJhOChwYXJhbV8xLDB4MzEpOwogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gRlVOXzBjMTRlOGEwKCk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICBmdW5jXzB4MGM0MzQ5ZjAoaVZhcjEgKyAweDEwLHBhcmFtXzIpOwogICAgICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjUgKyBpVmFyMSArIDB4MTApID0gMDsKICAgIH0KICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// watchface_manager @ 0xc14ebb8  (thumb)
+
+int watchface_manager(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int unaff_r5;
+  char in_NG;
+  bool in_ZR;
+  char in_OV;
+  
+  if (in_ZR || in_NG != in_OV) {
+    iVar1 = FUN_0c14eba8(param_1,0x31);
+  }
+  else {
+    iVar1 = FUN_0c14e8a0();
+    if (iVar1 != 0) {
+      func_0x0c4349f0(iVar1 + 0x10,param_2);
+      *(undefined1 *)(unaff_r5 + iVar1 + 0x10) = 0;
+    }
+  }
+  return iVar1;
+}
+
+

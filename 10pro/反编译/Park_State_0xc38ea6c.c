@@ -1,1 +1,15 @@
-Ly8gUGFya19TdGF0ZSBAIDB4YzM4ZWE2YyAgKEZVTl8wYzNhMjY1OCkKCmludCBQYXJrX1N0YXRlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM2ODk2NjQoMHg3YjgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBMRV9CSUdfU3luY19Fc3RhYmxpc2hlZChpVmFyMSxwYXJhbV8xKTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// Park_State @ 0xc38ea6c  (FUN_0c3a2658)
+
+int Park_State(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c689664(0x7b8);
+  if (iVar1 != 0) {
+    LE_BIG_Sync_Established(iVar1,param_1);
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,44 @@
-Ly8gZG90c19zYW1wbGUgQCAweGMwNDI2NWMgICh0aHVtYikKCnZvaWQgZG90c19zYW1wbGUodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBib29sIGJWYXIxOwogIHVuZGVmaW5lZDQgKnB1VmFyMjsKICB1bmRlZmluZWQ0ICpwdVZhcjM7CiAgYnl0ZSBiVmFyNDsKICBpbnQgYWlTdGFja18xNCBbMl07CiAgdW5kZWZpbmVkNCB1VmFyNTsKICAKICBiVmFyNCA9IDA7CiAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMSkgewogICAgdVZhcjUgPSBnZXRCYXNlUHJpb3JpdHkoKTsKICAgIGJWYXI0ID0gKGJ5dGUpdVZhcjU7CiAgfQogIGJWYXIxID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICBpZiAoYlZhcjEpIHsKICAgIHNldEJhc2VQcmlvcml0eSgweDgwKTsKICB9CiAgKnBhcmFtXzEgPSAwOwogIHB1VmFyMiA9IHB1UmFtMjAwYjBkMTg7CiAgcGFyYW1fMVsxXSA9IHB1UmFtMjAwYjBkMWM7CiAgcHVWYXIzID0gcGFyYW1fMTsKICBpZiAocHVWYXIyICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICAqcHVSYW0yMDBiMGQxYyA9IHBhcmFtXzE7CiAgICBwdVZhcjMgPSBwdVJhbTIwMGIwZDE4OwogIH0KICBwdVJhbTIwMGIwZDE4ID0gcHVWYXIzOwogIHB1UmFtMjAwYjBkMWMgPSBwYXJhbV8xOwogIGZ1bmNfMHgwYzA2NGExNigweDIwMGIwZDIwLGFpU3RhY2tfMTQpOwogIGlmIChhaVN0YWNrXzE0WzBdIDwgMCkgewogICAgRlVOXzBjMDNjYWY4KDB4MjAwYjBkMjApOwogIH0KICBiVmFyMSA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgaWYgKGJWYXIxKSB7CiAgICBzZXRCYXNlUHJpb3JpdHkoKHVpbnQpYlZhcjQpOwogIH0KICByZXR1cm47Cn0KCgo=
+// dots_sample @ 0xc04265c  (thumb)
+
+void dots_sample(undefined4 *param_1)
+
+{
+  bool bVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  byte bVar4;
+  int aiStack_14 [2];
+  undefined4 uVar5;
+  
+  bVar4 = 0;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    uVar5 = getBasePriority();
+    bVar4 = (byte)uVar5;
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority(0x80);
+  }
+  *param_1 = 0;
+  puVar2 = puRam200b0d18;
+  param_1[1] = puRam200b0d1c;
+  puVar3 = param_1;
+  if (puVar2 != (undefined4 *)0x0) {
+    *puRam200b0d1c = param_1;
+    puVar3 = puRam200b0d18;
+  }
+  puRam200b0d18 = puVar3;
+  puRam200b0d1c = param_1;
+  func_0x0c064a16(0x200b0d20,aiStack_14);
+  if (aiStack_14[0] < 0) {
+    FUN_0c03caf8(0x200b0d20);
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)bVar4);
+  }
+  return;
+}
+
+

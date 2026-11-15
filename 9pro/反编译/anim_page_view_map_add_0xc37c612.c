@@ -1,1 +1,10 @@
-Ly8gYW5pbV9wYWdlX3ZpZXdfbWFwX2FkZCBAIDB4YzM3YzYxMiAgKHRodW1iKQoKdm9pZCBhbmltX3BhZ2Vfdmlld19tYXBfYWRkKHZvaWQpCgp7CiAgZnVuY18weDBjMzkwNmMwKCk7CiAgcmV0dXJuOwp9CgoK
+// anim_page_view_map_add @ 0xc37c612  (thumb)
+
+void anim_page_view_map_add(void)
+
+{
+  func_0x0c3906c0();
+  return;
+}
+
+

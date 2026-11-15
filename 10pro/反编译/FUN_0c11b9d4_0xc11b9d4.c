@@ -1,1 +1,53 @@
-Ly8gRlVOXzBjMTFiOWQ0IEAgMHhjMTFiOWQ0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMxMWI5ZDQoaW50IHBhcmFtXzEpCgp7CiAgY29kZSAqcGNWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgCiAgaVZhcjMgPSAqKGludCAqKShwYXJhbV8xICsgMHg3OCk7CiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IERvZXMgbm90IHJldHVybiAqLwogICAgcGNWYXIxID0gKGNvZGUgKilzb2Z0d2FyZV91ZGYoMHhmZiwweGMxMWJhMzYpOwogICAgKCpwY1ZhcjEpKCk7CiAgfQogIGlmIChpVmFyMyA9PSA0KSB7CiAgICBwYXJhbV8xID0gKihpbnQgKikocGFyYW1fMSArIDB4ODApOwogICAgZnVuY18weDBjMTE2NTE0KHBhcmFtXzEpOwogICAgaVZhcjMgPSAqKGludCAqKShwYXJhbV8xICsgMHg3OCk7CiAgfQogIGlmIChpVmFyMyA9PSAzKSB7CiAgICByZXR1cm4gNDsKICB9CiAgaWYgKGlWYXIzICE9IDUpIHsKICAgIGlmIChpVmFyMyA9PSAyKSB7CiAgICAgIHVWYXIyID0gMTA7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjIgPSA4OwogICAgfQogICAgcmV0dXJuIHVWYXIyOwogIH0KICB1VmFyNCA9ICoodWludCAqKShwYXJhbV8xICsgMHgzNCkgJiAweGYwMDA7CiAgaWYgKHVWYXI0ID09IDB4MTAwMCkgewogICAgcmV0dXJuIDE7CiAgfQogIGlmICh1VmFyNCA9PSAweDIwMDApIHsKICAgIHJldHVybiAyOwogIH0KICBpZiAodVZhcjQgPT0gMHg2MDAwKSB7CiAgICByZXR1cm4gNjsKICB9CiAgaWYgKHVWYXI0ID09IDB4YzAwMCkgewogICAgdVZhcjIgPSAweGM7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSA4OwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// FUN_0c11b9d4 @ 0xc11b9d4  (FUN_0c3a2658)
+
+undefined4 FUN_0c11b9d4(int param_1)
+
+{
+  code *pcVar1;
+  undefined4 uVar2;
+  int iVar3;
+  uint uVar4;
+  
+  iVar3 = *(int *)(param_1 + 0x78);
+  if (param_1 == 0) {
+                    /* WARNING: Does not return */
+    pcVar1 = (code *)software_udf(0xff,0xc11ba36);
+    (*pcVar1)();
+  }
+  if (iVar3 == 4) {
+    param_1 = *(int *)(param_1 + 0x80);
+    func_0x0c116514(param_1);
+    iVar3 = *(int *)(param_1 + 0x78);
+  }
+  if (iVar3 == 3) {
+    return 4;
+  }
+  if (iVar3 != 5) {
+    if (iVar3 == 2) {
+      uVar2 = 10;
+    }
+    else {
+      uVar2 = 8;
+    }
+    return uVar2;
+  }
+  uVar4 = *(uint *)(param_1 + 0x34) & 0xf000;
+  if (uVar4 == 0x1000) {
+    return 1;
+  }
+  if (uVar4 == 0x2000) {
+    return 2;
+  }
+  if (uVar4 == 0x6000) {
+    return 6;
+  }
+  if (uVar4 == 0xc000) {
+    uVar2 = 0xc;
+  }
+  else {
+    uVar2 = 8;
+  }
+  return uVar2;
+}
+
+

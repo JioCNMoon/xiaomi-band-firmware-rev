@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfcGFyc2VfbGlzdF9xdWVyeV9zb25nIEAgMHhjOTQ2MWQwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtZWRpYV9wcm90b2NvbF9wYXJzZV9saXN0X3F1ZXJ5X3Nvbmcodm9pZCkKCnsKICBmdW5jXzB4MGM4ZGEwOTQoKTsKICByZXR1cm47Cn0KCgo=
+// media_protocol_parse_list_query_song @ 0xc9461d0  (FUN_0c3a2658)
+
+void media_protocol_parse_list_query_song(void)
+
+{
+  func_0x0c8da094();
+  return;
+}
+
+

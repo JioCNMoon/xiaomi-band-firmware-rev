@@ -1,1 +1,22 @@
-Ly8gbWl3ZWFyX3Nhcl9wYXJzZV9zaW5nbGVfcGFja2V0X2FjayBAIDB4YzRkZTg2YyAgKHRodW1iKQoKdm9pZCBtaXdlYXJfc2FyX3BhcnNlX3NpbmdsZV9wYWNrZXRfYWNrKHVpbnQgKnBhcmFtXzEpCgp7CiAgdWludCAqcHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCAqcHVTdGFja18xNDsKICB1aW50IHVTdGFja180OwogIAogIHVTdGFja180ID0gMDsKICBwdVN0YWNrXzE0ID0gcGFyYW1fMSArIDg7CiAgd2hpbGUgKHB1VmFyMSA9IHB1U3RhY2tfMTQgKyAtMSwgcGFyYW1fMSA8IHB1U3RhY2tfMTQpIHsKICAgIHVWYXIyID0gKnB1VmFyMTsKICAgICpwdVZhcjEgPSB1VmFyMiA+PiAxIHwgdVN0YWNrXzQ7CiAgICB1U3RhY2tfNCA9IHVWYXIyIDw8IDB4MWY7CiAgICBwdVN0YWNrXzE0ID0gcHVWYXIxOwogIH0KICByZXR1cm47Cn0KCgo=
+// miwear_sar_parse_single_packet_ack @ 0xc4de86c  (thumb)
+
+void miwear_sar_parse_single_packet_ack(uint *param_1)
+
+{
+  uint *puVar1;
+  uint uVar2;
+  uint *puStack_14;
+  uint uStack_4;
+  
+  uStack_4 = 0;
+  puStack_14 = param_1 + 8;
+  while (puVar1 = puStack_14 + -1, param_1 < puStack_14) {
+    uVar2 = *puVar1;
+    *puVar1 = uVar2 >> 1 | uStack_4;
+    uStack_4 = uVar2 << 0x1f;
+    puStack_14 = puVar1;
+  }
+  return;
+}
+
+

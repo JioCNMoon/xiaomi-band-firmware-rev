@@ -1,1 +1,13 @@
-Ly8gd2ZfZ2V0X2RlZmF1bHRfc2t1X3dhdGNoZmFjZSBAIDB4YzM4ZGQ1NCAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIHdmX2dldF9kZWZhdWx0X3NrdV93YXRjaGZhY2UodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmM3NDQ0YmM7CiAgZnVuY18weDBjMTg3NTE4KHBhcmFtXzEgKyAweDkzKTsKICBmdW5jXzB4MGMxODc1MTgocGFyYW1fMSArIDB4OTApOwogIEZVTl8wYzM4YTFmNChwYXJhbV8xKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// wf_get_default_sku_watchface @ 0xc38dd54  (thumb)
+
+undefined4 * wf_get_default_sku_watchface(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c7444bc;
+  func_0x0c187518(param_1 + 0x93);
+  func_0x0c187518(param_1 + 0x90);
+  FUN_0c38a1f4(param_1);
+  return param_1;
+}
+
+

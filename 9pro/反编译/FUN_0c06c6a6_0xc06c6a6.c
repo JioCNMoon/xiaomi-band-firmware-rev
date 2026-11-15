@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDZjNmE2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA2YzZhNih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHJldHVybiBwYXJhbV8yOwp9CgoK
+//  @ 0xc06c6a6  (thumb)
+
+undefined4 FUN_0c06c6a6(undefined4 param_1,undefined4 param_2)
+
+{
+  return param_2;
+}
+
+

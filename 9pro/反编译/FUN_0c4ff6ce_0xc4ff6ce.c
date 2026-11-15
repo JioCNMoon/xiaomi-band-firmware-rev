@@ -1,1 +1,48 @@
-Ly8gIEAgMHhjNGZmNmNlICAodGh1bWIpCgppbnQgRlVOXzBjNGZmNmNlKGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1aW50ICpwYXJhbV8zKQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdWludCB1VmFyNDsKICB1aW50IHVWYXI1OwogIHVpbnQgdVZhcjY7CiAgaW50IGlWYXI3OwogIAogIGlWYXIzID0gMDsKICB3aGlsZSAocGFyYW1fMiAhPSAwKSB7CiAgICB1VmFyNCA9ICpwYXJhbV8zOwogICAgdVZhcjIgPSBwYXJhbV8yID4+ICgweDIwIC0gdVZhcjQgJiAweGZmKTsKICAgIHBhcmFtXzIgPSBwYXJhbV8yIDw8ICh1VmFyNCAmIDB4ZmYpOwogICAgdVZhcjUgPSBwYXJhbV8zWzNdICYgMHhmZmZmOwogICAgdVZhcjYgPSBwYXJhbV8zWzNdID4+IDB4MTA7CiAgICB1VmFyMSA9IHVWYXI1ICogKHVWYXIyICYgMHhmZmZmKTsKICAgIHVWYXI1ID0gdVZhcjUgKiAodVZhcjIgPj4gMHgxMCk7CiAgICBpVmFyNyA9IHVWYXI2ICogKHVWYXIyID4+IDB4MTApOwogICAgdVZhcjYgPSB1VmFyNiAqICh1VmFyMiAmIDB4ZmZmZikgKyB1VmFyNSArICh1VmFyMSA+PiAweDEwKTsKICAgIHVWYXIxID0gKHVWYXIxICYgMHhmZmZmKSArIHVWYXI2ICogMHgxMDAwMDsKICAgIGlmICh1VmFyNiA8PSB1VmFyNSAmJiB1VmFyNSAtIHVWYXI2ICE9IDApIHsKICAgICAgaVZhcjcgPSBpVmFyNyArIDB4MTAwMDA7CiAgICB9CiAgICB1VmFyNSA9IHBhcmFtXzNbMV07CiAgICBpVmFyNyA9IHVWYXIyICsgMSArICh1VmFyNiA+PiAweDEwKSArICh1aW50KUNBUlJZNChwYXJhbV8yLHVWYXIxKSArIGlWYXI3OwogICAgdVZhcjIgPSBwYXJhbV8yIC0gaVZhcjcgKiB1VmFyNTsKICAgIHVWYXIxID0gKHVpbnQpKHBhcmFtXzIgKyB1VmFyMSA8IHVWYXIyKTsKICAgIHBhcmFtXzIgPSBpVmFyNyAtIHVWYXIxOwogICAgdVZhcjIgPSB1VmFyMiArICgtdVZhcjEgJiB1VmFyNSk7CiAgICB1VmFyMSA9IHVWYXIyOwogICAgaWYgKHVWYXI1IDw9IHVWYXIyKSB7CiAgICAgIHVWYXIxID0gdVZhcjIgLSB1VmFyNTsKICAgIH0KICAgICooY2hhciAqKShwYXJhbV8xICsgaVZhcjMpID0gKGNoYXIpKHVWYXIxID4+ICh1VmFyNCAmIDB4ZmYpKTsKICAgIGlmICh1VmFyNSA8PSB1VmFyMikgewogICAgICBwYXJhbV8yID0gcGFyYW1fMiArIDE7CiAgICB9CiAgICBpVmFyMyA9IGlWYXIzICsgMTsKICB9CiAgcmV0dXJuIGlWYXIzOwp9CgoK
+//  @ 0xc4ff6ce  (thumb)
+
+int FUN_0c4ff6ce(int param_1,uint param_2,uint *param_3)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  int iVar7;
+  
+  iVar3 = 0;
+  while (param_2 != 0) {
+    uVar4 = *param_3;
+    uVar2 = param_2 >> (0x20 - uVar4 & 0xff);
+    param_2 = param_2 << (uVar4 & 0xff);
+    uVar5 = param_3[3] & 0xffff;
+    uVar6 = param_3[3] >> 0x10;
+    uVar1 = uVar5 * (uVar2 & 0xffff);
+    uVar5 = uVar5 * (uVar2 >> 0x10);
+    iVar7 = uVar6 * (uVar2 >> 0x10);
+    uVar6 = uVar6 * (uVar2 & 0xffff) + uVar5 + (uVar1 >> 0x10);
+    uVar1 = (uVar1 & 0xffff) + uVar6 * 0x10000;
+    if (uVar6 <= uVar5 && uVar5 - uVar6 != 0) {
+      iVar7 = iVar7 + 0x10000;
+    }
+    uVar5 = param_3[1];
+    iVar7 = uVar2 + 1 + (uVar6 >> 0x10) + (uint)CARRY4(param_2,uVar1) + iVar7;
+    uVar2 = param_2 - iVar7 * uVar5;
+    uVar1 = (uint)(param_2 + uVar1 < uVar2);
+    param_2 = iVar7 - uVar1;
+    uVar2 = uVar2 + (-uVar1 & uVar5);
+    uVar1 = uVar2;
+    if (uVar5 <= uVar2) {
+      uVar1 = uVar2 - uVar5;
+    }
+    *(char *)(param_1 + iVar3) = (char)(uVar1 >> (uVar4 & 0xff));
+    if (uVar5 <= uVar2) {
+      param_2 = param_2 + 1;
+    }
+    iVar3 = iVar3 + 1;
+  }
+  return iVar3;
+}
+
+

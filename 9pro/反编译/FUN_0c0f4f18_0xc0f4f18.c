@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMGY0ZjE4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMGY0ZjE4KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQyIHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNzsKICB1bmRlZmluZWQ0IGluX2NyODsKICBpbnQgaW5fc3RhY2tfMDAwMDAxYjg7CiAgCiAgKihzaG9ydCAqKSh1bmFmZl9yNSArIDB4MmMpID0gKHNob3J0KXVuYWZmX3I3OwogIHVWYXIxID0gKHVuZGVmaW5lZDIpcGFyYW1fMzsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMyArIDB4MmUpID0gdVZhcjE7CiAgKnVuYWZmX3I3ID0gcGFyYW1fMTsKICB1bmFmZl9yN1sxXSA9IHBhcmFtXzIgKyAtMHhjNTsKICB1bmFmZl9yN1syXSA9IHBhcmFtXzM7CiAgdW5hZmZfcjdbM10gPSB1bmFmZl9yNDsKICBpZiAocGFyYW1fMyA9PSAwKSB7CiAgICAqKHVuZGVmaW5lZDIgKikoKGludCl1bmFmZl9yNyArIDB4M2UpID0gdVZhcjE7CiAgICAqKHVuZGVmaW5lZDIgKikoaW5fc3RhY2tfMDAwMDAxYjggKyAweDJhKSA9IHVWYXIxOwogICAgdVZhcjIgPSBjb3Byb2Nlc3Nvcl9tb3ZlZnJvbVJ0KDB4Yyw2LGluX2NyOCk7CiAgICBjb3Byb2Nlc3Nvcl9tb3ZlZnJvbVJ0MigweGMsNixpbl9jcjgpOwogICAgKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4MzIpID0gKHNob3J0KXVWYXIyOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICAgIGhhbHRfYmFkZGF0YSgpOwogIH0KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+//  @ 0xc0f4f18  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c0f4f18(undefined4 param_1,int param_2,int param_3)
+
+{
+  undefined2 uVar1;
+  undefined4 uVar2;
+  int unaff_r4;
+  int unaff_r5;
+  undefined4 *unaff_r7;
+  undefined4 in_cr8;
+  int in_stack_000001b8;
+  
+  *(short *)(unaff_r5 + 0x2c) = (short)unaff_r7;
+  uVar1 = (undefined2)param_3;
+  *(undefined2 *)(param_3 + 0x2e) = uVar1;
+  *unaff_r7 = param_1;
+  unaff_r7[1] = param_2 + -0xc5;
+  unaff_r7[2] = param_3;
+  unaff_r7[3] = unaff_r4;
+  if (param_3 == 0) {
+    *(undefined2 *)((int)unaff_r7 + 0x3e) = uVar1;
+    *(undefined2 *)(in_stack_000001b8 + 0x2a) = uVar1;
+    uVar2 = coprocessor_movefromRt(0xc,6,in_cr8);
+    coprocessor_movefromRt2(0xc,6,in_cr8);
+    *(short *)(unaff_r4 + 0x32) = (short)uVar2;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+    halt_baddata();
+  }
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

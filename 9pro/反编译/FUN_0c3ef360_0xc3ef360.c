@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjM2VmMzYwICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzZWYzNjAoZmxvYXQgcGFyYW1fMSxmbG9hdCBwYXJhbV8yKQoKewogIGZsb2F0IGZWYXIxOwogIAogIGZWYXIxID0gcGFyYW1fMTsKICBpZiAoKC0xIDwgKGludCkoKHVpbnQpKHBhcmFtXzIgPCBwYXJhbV8xKSA8PCAweDFmKSkgJiYgKHBhcmFtXzIgIT0gcGFyYW1fMSkpIHsKICAgIGZWYXIxID0gcGFyYW1fMjsKICAgIGlmIChOQU4ocGFyYW1fMSkpIHsKICAgICAgaWYgKE5BTihwYXJhbV8yKSkgewogICAgICAgIHJldHVybiBwYXJhbV8xOwogICAgICB9CiAgICB9CiAgICBlbHNlIGlmIChwYXJhbV8yID09IHBhcmFtXzEgfHwgcGFyYW1fMiA8IHBhcmFtXzEgIT0gKE5BTihwYXJhbV8yKSB8fCBOQU4ocGFyYW1fMSkpKSB7CiAgICAgIHJldHVybiBwYXJhbV8xOwogICAgfQogIH0KICByZXR1cm4gZlZhcjE7Cn0KCgo=
+//  @ 0xc3ef360  (thumb)
+
+float FUN_0c3ef360(float param_1,float param_2)
+
+{
+  float fVar1;
+  
+  fVar1 = param_1;
+  if ((-1 < (int)((uint)(param_2 < param_1) << 0x1f)) && (param_2 != param_1)) {
+    fVar1 = param_2;
+    if (NAN(param_1)) {
+      if (NAN(param_2)) {
+        return param_1;
+      }
+    }
+    else if (param_2 == param_1 || param_2 < param_1 != (NAN(param_2) || NAN(param_1))) {
+      return param_1;
+    }
+  }
+  return fVar1;
+}
+
+

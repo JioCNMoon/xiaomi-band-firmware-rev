@@ -1,1 +1,15 @@
-Ly8gZmV0Y2hfc2NlbmVfbGlzdCBAIDB4YzEwZDA3OCAgKHRodW1iKQoKaW50IGZldGNoX3NjZW5lX2xpc3QodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IEZVTl8wYzEwNmU2NihwYXJhbV8xLDEpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBmdW5jXzB4MGM0NzY4OWMocGFyYW1fMSwxLDB4MmM3YTFkYmEpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// fetch_scene_list @ 0xc10d078  (thumb)
+
+int fetch_scene_list(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c106e66(param_1,1);
+  if (iVar1 == 0) {
+    func_0x0c47689c(param_1,1,0x2c7a1dba);
+  }
+  return iVar1;
+}
+
+

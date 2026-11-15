@@ -1,1 +1,12 @@
-Ly8gd2lkZ2V0X2Rpc2FibGUgQCAweGMxOGVlNDIgICh0aHVtYikKCnZvaWQgd2lkZ2V0X2Rpc2FibGUoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDIwKSA9IHBhcmFtXzQ7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI0KSA9IDA7CiAgKihpbnQgKikocGFyYW1fMSArIDB4MjgpID0gcGFyYW1fMTsKICByZXR1cm47Cn0KCgo=
+// widget_disable @ 0xc18ee42  (thumb)
+
+void widget_disable(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)(param_1 + 0x20) = param_4;
+  *(undefined4 *)(param_1 + 0x24) = 0;
+  *(int *)(param_1 + 0x28) = param_1;
+  return;
+}
+
+

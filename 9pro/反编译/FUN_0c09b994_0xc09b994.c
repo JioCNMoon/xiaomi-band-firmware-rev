@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMDliOTk0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5Yjk5NChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIC0weGMpOwogIGlWYXIxID0gKihpbnQgKikoaVZhcjIgKyAweDEwKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgcGFyYW1fMSA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNjIzYmI0LDB4MTVlKTsKICB9CiAgKihpbnQgKikoaVZhcjIgKyAweDEwKSA9IGlWYXIxICsgLTE7CiAgaWYgKCooY29kZSAqKikocGFyYW1fMSArIC00KSAhPSAoY29kZSAqKTB4MCkgewogICAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyAtNCkpKHBhcmFtXzEgKyAtMHgyYyk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc09b994  (thumb)
+
+void FUN_0c09b994(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_1 + -0xc);
+  iVar1 = *(int *)(iVar2 + 0x10);
+  if (iVar1 == 0) {
+    param_1 = func_0x0c064b8a(0x2c623bb4,0x15e);
+  }
+  *(int *)(iVar2 + 0x10) = iVar1 + -1;
+  if (*(code **)(param_1 + -4) != (code *)0x0) {
+    (**(code **)(param_1 + -4))(param_1 + -0x2c);
+  }
+  return;
+}
+
+

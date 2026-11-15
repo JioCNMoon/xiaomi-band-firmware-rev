@@ -1,1 +1,19 @@
-Ly8gRlVOXzBjNDAzNTc0IEAgMHhjNDAzNTc0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGM0MDM1NzQoaW50IHBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgCiAgcGlWYXIxID0gKGludCAqKWZ1bmNfMHgwYzRjOTA1MCgweDIwMGNlYzY0KTsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmIChwaVZhcjEgPT0gKGludCAqKTB4MCkgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlmIChwYXJhbV8xID09ICpwaVZhcjEpIGJyZWFrOwogICAgcGlWYXIxID0gKGludCAqKWZ1bmNfMHgwYzRjODgxMCgweDIwMGNlYzY0KTsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+// FUN_0c403574 @ 0xc403574  (FUN_0c3a2658)
+
+undefined4 FUN_0c403574(int param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)func_0x0c4c9050(0x200cec64);
+  while( true ) {
+    if (piVar1 == (int *)0x0) {
+      return 0;
+    }
+    if (param_1 == *piVar1) break;
+    piVar1 = (int *)func_0x0c4c8810(0x200cec64);
+  }
+  return 1;
+}
+
+

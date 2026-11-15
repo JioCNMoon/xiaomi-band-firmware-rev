@@ -1,1 +1,12 @@
-Ly8gRlVOXzBjNDAyNmE4IEAgMHhjNDAyNmE4ICAoRlVOXzBjM2EyNjU4KQoKYm9vbCBGVU5fMGM0MDI2YTgodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0YzdmODAoKTsKICByZXR1cm4gaVZhcjEgPT0gMHgzYzA7Cn0KCgo=
+// FUN_0c4026a8 @ 0xc4026a8  (FUN_0c3a2658)
+
+bool FUN_0c4026a8(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c7f80();
+  return iVar1 == 0x3c0;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gd2lkZ2V0X3dlZWtfdXBkYXRlIEAgMHhjN2ZlZmZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3aWRnZXRfd2Vla191cGRhdGUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzgxZDE0OChwYXJhbV8xLDApOwogIHJldHVybjsKfQoKCg==
+// widget_week_update @ 0xc7feffc  (FUN_0c3a2658)
+
+void widget_week_update(undefined4 param_1)
+
+{
+  func_0x0c81d148(param_1,0);
+  return;
+}
+
+

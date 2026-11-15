@@ -1,1 +1,13 @@
-Ly8gY29udHJvbF9idG5fY2xpY2tfaGFuZGxlciBAIDB4YzEwOTdiZSAgKHRodW1iKQoKdm9pZCBjb250cm9sX2J0bl9jbGlja19oYW5kbGVyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBGVU5fMGMwZmZiYjAoKTsKICBkcmF3X3VwZGF0YV9ob2xpZGF5KHBhcmFtXzEsdVZhcjEscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// control_btn_click_handler @ 0xc1097be  (thumb)
+
+void control_btn_click_handler(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c0ffbb0();
+  draw_updata_holiday(param_1,uVar1,param_3);
+  return;
+}
+
+

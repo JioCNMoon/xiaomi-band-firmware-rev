@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDZkMjA0ICAodGh1bWIpCgpib29sIEZVTl8wYzA2ZDIwNChpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKihpbnQgKikocGFyYW1fMSArIDgpID09IDA7Cn0KCgo=
+//  @ 0xc06d204  (thumb)
+
+bool FUN_0c06d204(int param_1)
+
+{
+  return *(int *)(param_1 + 8) == 0;
+}
+
+

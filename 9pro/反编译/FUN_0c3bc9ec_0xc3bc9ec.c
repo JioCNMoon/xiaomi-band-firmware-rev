@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjM2JjOWVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiYzllYyhpbnQgKnBhcmFtXzEpCgp7CiAgKihieXRlICopKCpwYXJhbV8xICsgMHgzNCkgPSAqKGJ5dGUgKikoKnBhcmFtXzEgKyAweDM0KSAmIDB4ZmU7CiAgRlVOXzBjM2JjOWQ0KCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3bc9ec  (thumb)
+
+void FUN_0c3bc9ec(int *param_1)
+
+{
+  *(byte *)(*param_1 + 0x34) = *(byte *)(*param_1 + 0x34) & 0xfe;
+  FUN_0c3bc9d4();
+  return;
+}
+
+

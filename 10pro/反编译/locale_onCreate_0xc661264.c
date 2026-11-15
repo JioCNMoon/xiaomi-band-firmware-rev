@@ -1,1 +1,10 @@
-Ly8gbG9jYWxlX29uQ3JlYXRlIEAgMHhjNjYxMjY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsb2NhbGVfb25DcmVhdGUodm9pZCkKCnsKICBmdW5jXzB4MGM2NTc2MTAoKTsKICByZXR1cm47Cn0KCgo=
+// locale_onCreate @ 0xc661264  (FUN_0c3a2658)
+
+void locale_onCreate(void)
+
+{
+  func_0x0c657610();
+  return;
+}
+
+

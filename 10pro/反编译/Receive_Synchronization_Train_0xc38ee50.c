@@ -1,1 +1,16 @@
-Ly8gUmVjZWl2ZV9TeW5jaHJvbml6YXRpb25fVHJhaW4gQCAweGMzOGVlNTAgIChGVU5fMGMzYTI2NTgpCgppbnQgKiBSZWNlaXZlX1N5bmNocm9uaXphdGlvbl9UcmFpbih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgCiAgcGlWYXIxID0gKGludCAqKWZ1bmNfMHgwYzY4OTY2NCgweGFhOCk7CiAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICBMb29wYmFja19Db21tYW5kKHBpVmFyMSxwYXJhbV8xKTsKICAgIHBpVmFyMSA9IChpbnQgKikoKGludClwaVZhcjEgKyAqKGludCAqKSgqcGlWYXIxICsgLTB4YykpOwogIH0KICByZXR1cm4gcGlWYXIxOwp9CgoK
+// Receive_Synchronization_Train @ 0xc38ee50  (FUN_0c3a2658)
+
+int * Receive_Synchronization_Train(undefined4 param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)func_0x0c689664(0xaa8);
+  if (piVar1 != (int *)0x0) {
+    Loopback_Command(piVar1,param_1);
+    piVar1 = (int *)((int)piVar1 + *(int *)(*piVar1 + -0xc));
+  }
+  return piVar1;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gZXZlbnRfdHJhY2tfYXBwX2V2ZW50X3N0b3AgQCAweGMwZTdiNzQgICh0aHVtYikKCnZvaWQgZXZlbnRfdHJhY2tfYXBwX2V2ZW50X3N0b3AoaW50IHBhcmFtXzEpCgp7CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyA4KSAhPSAwKSB7CiAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICB9CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDEwKSAhPSAwKSB7CiAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICB9CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDE0KSAhPSAwKSB7CiAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// event_track_app_event_stop @ 0xc0e7b74  (thumb)
+
+void event_track_app_event_stop(int param_1)
+
+{
+  if (*(int *)(param_1 + 8) != 0) {
+    func_0x0c070790();
+  }
+  if (*(int *)(param_1 + 0x10) != 0) {
+    func_0x0c070790();
+  }
+  if (*(int *)(param_1 + 0x14) != 0) {
+    func_0x0c070790();
+  }
+  return;
+}
+
+

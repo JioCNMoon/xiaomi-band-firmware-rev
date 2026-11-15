@@ -1,1 +1,11 @@
-Ly8gcmVuZXdfcHJlc3N1cmVfd2VhdGhlciBAIDB4YzE4ZjRhMCAgKHRodW1iKQoKdm9pZCByZW5ld19wcmVzc3VyZV93ZWF0aGVyKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHg2NjApID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweDE2KTsKICBjaGVja193bV9yZW1pbmRlcigpOwogIHJldHVybjsKfQoKCg==
+// renew_pressure_weather @ 0xc18f4a0  (thumb)
+
+void renew_pressure_weather(int param_1,int param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x660) = *(undefined1 *)(param_2 + 0x16);
+  check_wm_reminder();
+  return;
+}
+
+

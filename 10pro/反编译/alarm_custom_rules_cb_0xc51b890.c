@@ -1,1 +1,10 @@
-Ly8gYWxhcm1fY3VzdG9tX3J1bGVzX2NiIEAgMHhjNTFiODkwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhbGFybV9jdXN0b21fcnVsZXNfY2IoaW50IHBhcmFtXzEpCgp7CiAgYWxhcm1fcmV2ZXJzZV9zdGF0ZSgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpKTsKICByZXR1cm47Cn0KCgo=
+// alarm_custom_rules_cb @ 0xc51b890  (FUN_0c3a2658)
+
+void alarm_custom_rules_cb(int param_1)
+
+{
+  alarm_reverse_state(*(undefined4 *)(param_1 + 8));
+  return;
+}
+
+

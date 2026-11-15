@@ -1,1 +1,67 @@
-Ly8gIEAgMHhjMmM0YjljICAodGh1bWIpCgp2b2lkIEZVTl8wYzJjNGI5Yyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIGludCAqcGlWYXI0OwogIAogIHN3aXRjaChwYXJhbV8xKSB7CiAgY2FzZSA4OgogICAgdVJhbTIwMGQwMGE0ID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZDg0NWMpOwogICAgdVJhbTIwMGQwMGE4ID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZGExZTApOwogICAgdVJhbTIwMGQwMDYwID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZDg0MWMpOwogICAgdVJhbTIwMGQwMDY0ID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZDg0MmMpOwogICAgdVJhbTIwMGQwMDY4ID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZDg0M2IpOwogICAgdVJhbTIwMGQwMDZjID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZDg0NDUpOwogICAgdVJhbTIwMGQwMDcwID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZDg0NGYpOwogICAgYnJlYWs7CiAgY2FzZSA5OgogICAgdVJhbTIwMGQwMGE0ID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZDg0NjcpOwogICAgdVJhbTIwMGQwMGE4ID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZGExZjMpOwogICAgdVJhbTIwMGQwMDYwID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZDg0NjcpOwogICAgYnJlYWs7CiAgY2FzZSAxMDoKICAgIHVSYW0yMDBkMDBhNCA9IGZ1bmNfMHgwYzA2NDVlMCgweDJjNmQ4NDg4KTsKICAgIGlWYXIyID0gMTAwOwogICAgdVJhbTIwMGQwMGE4ID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZGEyMGIpOwogICAgcHVWYXIzID0gKHVuZGVmaW5lZDQgKikweDIwMGQwMDYwOwogICAgdVJhbTIwMGQwMDYwID0gZnVuY18weDBjMDY0NWUwKDB4MmM2ZDg0MWMpOwogICAgcGlWYXI0ID0gKGludCAqKTB4MjAwZDAwN2M7CiAgICBkbyB7CiAgICAgIHBpVmFyNCA9IHBpVmFyNCArIDE7CiAgICAgICpwaVZhcjQgPSBpVmFyMjsKICAgICAgdVZhcjEgPSBmdW5jXzB4MGMwNjQ1ZmEoMHgyYzZiNjNkMSwweDJjNmI2M2U2LGlWYXIyKTsKICAgICAgaVZhcjIgPSBpVmFyMiArIDEwOwogICAgICBwdVZhcjMgPSBwdVZhcjMgKyAxOwogICAgICAqcHVWYXIzID0gdVZhcjE7CiAgICB9IHdoaWxlIChpVmFyMiAhPSAweGEwKTsKICAgIGdvdG8gY29kZV9yMHgwYzJjNGM1YTsKICBjYXNlIDB4YjoKICAgIHVSYW0yMDBkMDBhNCA9IGZ1bmNfMHgwYzA2NDVlMCgweDJjNmQ4NDk4KTsKICAgIGlWYXIyID0gMHgyODsKICAgIHVSYW0yMDBkMDBhOCA9IGZ1bmNfMHgwYzA2NDVlMCgweDJjNmRhMjFjKTsKICAgIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopMHgyMDBkMDA2MDsKICAgIHVSYW0yMDBkMDA2MCA9IGZ1bmNfMHgwYzA2NDVlMCgweDJjNmQ4NDFjKTsKICAgIHBpVmFyNCA9IChpbnQgKikweDIwMGQwMDdjOwogICAgZG8gewogICAgICBwaVZhcjQgPSBwaVZhcjQgKyAxOwogICAgICAqcGlWYXI0ID0gaVZhcjI7CiAgICAgIHVWYXIxID0gZnVuY18weDBjMDY0NWZhKDB4MmM2YjYzZDEsMHgyYzZiNjNlNixpVmFyMik7CiAgICAgIGlWYXIyID0gaVZhcjIgKyA1OwogICAgICBwdVZhcjMgPSBwdVZhcjMgKyAxOwogICAgICAqcHVWYXIzID0gdVZhcjE7CiAgICB9IHdoaWxlIChpVmFyMiAhPSAweDM3KTsKY29kZV9yMHgwYzJjNGM1YToKICAgIHVSYW0yMDBkMDA5OCA9IDE7CiAgZGVmYXVsdDoKICAgIGdvdG8gTEFCXzBjMmM0YmY0OwogIH0KICB1UmFtMjAwZDAwOTggPSAwOwpMQUJfMGMyYzRiZjQ6CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2c4b9c  (thumb)
+
+void FUN_0c2c4b9c(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  
+  switch(param_1) {
+  case 8:
+    uRam200d00a4 = func_0x0c0645e0(0x2c6d845c);
+    uRam200d00a8 = func_0x0c0645e0(0x2c6da1e0);
+    uRam200d0060 = func_0x0c0645e0(0x2c6d841c);
+    uRam200d0064 = func_0x0c0645e0(0x2c6d842c);
+    uRam200d0068 = func_0x0c0645e0(0x2c6d843b);
+    uRam200d006c = func_0x0c0645e0(0x2c6d8445);
+    uRam200d0070 = func_0x0c0645e0(0x2c6d844f);
+    break;
+  case 9:
+    uRam200d00a4 = func_0x0c0645e0(0x2c6d8467);
+    uRam200d00a8 = func_0x0c0645e0(0x2c6da1f3);
+    uRam200d0060 = func_0x0c0645e0(0x2c6d8467);
+    break;
+  case 10:
+    uRam200d00a4 = func_0x0c0645e0(0x2c6d8488);
+    iVar2 = 100;
+    uRam200d00a8 = func_0x0c0645e0(0x2c6da20b);
+    puVar3 = (undefined4 *)0x200d0060;
+    uRam200d0060 = func_0x0c0645e0(0x2c6d841c);
+    piVar4 = (int *)0x200d007c;
+    do {
+      piVar4 = piVar4 + 1;
+      *piVar4 = iVar2;
+      uVar1 = func_0x0c0645fa(0x2c6b63d1,0x2c6b63e6,iVar2);
+      iVar2 = iVar2 + 10;
+      puVar3 = puVar3 + 1;
+      *puVar3 = uVar1;
+    } while (iVar2 != 0xa0);
+    goto code_r0x0c2c4c5a;
+  case 0xb:
+    uRam200d00a4 = func_0x0c0645e0(0x2c6d8498);
+    iVar2 = 0x28;
+    uRam200d00a8 = func_0x0c0645e0(0x2c6da21c);
+    puVar3 = (undefined4 *)0x200d0060;
+    uRam200d0060 = func_0x0c0645e0(0x2c6d841c);
+    piVar4 = (int *)0x200d007c;
+    do {
+      piVar4 = piVar4 + 1;
+      *piVar4 = iVar2;
+      uVar1 = func_0x0c0645fa(0x2c6b63d1,0x2c6b63e6,iVar2);
+      iVar2 = iVar2 + 5;
+      puVar3 = puVar3 + 1;
+      *puVar3 = uVar1;
+    } while (iVar2 != 0x37);
+code_r0x0c2c4c5a:
+    uRam200d0098 = 1;
+  default:
+    goto LAB_0c2c4bf4;
+  }
+  uRam200d0098 = 0;
+LAB_0c2c4bf4:
+  return;
+}
+
+

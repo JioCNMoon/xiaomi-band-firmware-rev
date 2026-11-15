@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMzM1ZjMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzNWYzMCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICAKICBuZXdWYWx1ZSgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyA4KSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc335f30  (thumb)
+
+void FUN_0c335f30(void)
+
+{
+  int unaff_r4;
+  
+  newValue(*(undefined4 *)(unaff_r4 + 8));
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMTA5YWMyICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwOWFjMih2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBGVU5fMGMxMDc1NDAoKTsKICBjb250cm9sX2J0bl9jbGlja19oYW5kbGVyKHVWYXIxLDEsMHgyYzZkM2Y1MCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc109ac2  (thumb)
+
+undefined4 FUN_0c109ac2(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c107540();
+  control_btn_click_handler(uVar1,1,0x2c6d3f50);
+  return 1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZG91X2RpcmVjdCBAIDB4YzM2NmJiMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZG91X2RpcmVjdCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBmdW5jXzB4MGMzNjZhNTgocGFyYW1fMSxwYXJhbV8yLCZVTktfMGM0MjI2NjEscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// dou_direct @ 0xc366bb0  (FUN_0c3a2658)
+
+void dou_direct(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c366a58(param_1,param_2,&UNK_0c422661,param_3);
+  return;
+}
+
+

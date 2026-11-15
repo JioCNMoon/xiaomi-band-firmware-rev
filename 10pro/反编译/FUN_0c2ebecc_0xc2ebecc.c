@@ -1,1 +1,43 @@
-Ly8gRlVOXzBjMmViZWNjIEAgMHhjMmViZWNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyZWJlY2MKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgKnBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkMiB1VmFyMTsKICB1bmRlZmluZWQyIHVWYXIyOwogIHVuZGVmaW5lZDEgdVZhcjM7CiAgdW5kZWZpbmVkNCAqcHVWYXI0OwogIGludCBpVmFyNTsKICAKICBzd2l0Y2goKnBhcmFtXzQpIHsKICBjYXNlIDB4NDM6CiAgICBwdVZhcjQgPSAodW5kZWZpbmVkNCAqKXJlcG9ydF9zY3JlZW5fb25fY291bnRfcG93ZXJfZXZlbnQoMHgxMCk7CiAgICB1VmFyMSA9ICoodW5kZWZpbmVkMiAqKSgoaW50KXBhcmFtXzQgKyAweDYyKTsKICAgIHB1VmFyNFsyXSA9IHBhcmFtXzRbMHhmXTsKICAgICpwdVZhcjQgPSBwYXJhbV8zOwogICAgdVZhcjIgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fNCArIDB4MTgpOwogICAgcHVWYXI0WzNdID0gcGFyYW1fNFsweDEwXTsKICAgIGlWYXI1ID0gZnVuY18weDBjMmY5YTc4KHB1VmFyNCxwYXJhbV80ICsgMHgxMSxwYXJhbV80ICsgMHgxOSx1VmFyMixwYXJhbV80ICsgMHg1OSx1VmFyMSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4MjAwYzllNTApOwogICAgcGFyYW1fNFszXSA9IGlWYXI1OwogICAgcGFyYW1fNFs0XSA9IDA7CiAgICBpZiAoaVZhcjUgPT0gMCkgewogICAgICBzc2gocHVWYXI0KTsKICAgIH0KICAgIGJyZWFrOwogIGNhc2UgMHg0NDoKICAgIGZ1bmNfMHgwYzJmOWI3OChwYXJhbV80WzB4Zl0pOwogICAgcmV0dXJuOwogIGNhc2UgMHg0NToKICAgIGZ1bmNfMHgwYzJmOWJhMCgqKHVuZGVmaW5lZDEgKikocGFyYW1fNCArIDB4ZikpOwogICAgYnJlYWs7CiAgY2FzZSAweDQ2OgogICAgdVZhcjMgPSBmdW5jXzB4MGMyZjliY2MoKTsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV80ICsgMykgPSB1VmFyMzsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c2ebecc @ 0xc2ebecc  (FUN_0c3a2658)
+
+void FUN_0c2ebecc
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
+
+{
+  undefined2 uVar1;
+  undefined2 uVar2;
+  undefined1 uVar3;
+  undefined4 *puVar4;
+  int iVar5;
+  
+  switch(*param_4) {
+  case 0x43:
+    puVar4 = (undefined4 *)report_screen_on_count_power_event(0x10);
+    uVar1 = *(undefined2 *)((int)param_4 + 0x62);
+    puVar4[2] = param_4[0xf];
+    *puVar4 = param_3;
+    uVar2 = *(undefined2 *)(param_4 + 0x18);
+    puVar4[3] = param_4[0x10];
+    iVar5 = func_0x0c2f9a78(puVar4,param_4 + 0x11,param_4 + 0x19,uVar2,param_4 + 0x59,uVar1,
+                            0x200c9e50);
+    param_4[3] = iVar5;
+    param_4[4] = 0;
+    if (iVar5 == 0) {
+      ssh(puVar4);
+    }
+    break;
+  case 0x44:
+    func_0x0c2f9b78(param_4[0xf]);
+    return;
+  case 0x45:
+    func_0x0c2f9ba0(*(undefined1 *)(param_4 + 0xf));
+    break;
+  case 0x46:
+    uVar3 = func_0x0c2f9bcc();
+    *(undefined1 *)(param_4 + 3) = uVar3;
+    return;
+  }
+  return;
+}
+
+

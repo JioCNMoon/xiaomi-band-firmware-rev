@@ -1,1 +1,11 @@
-Ly8gZ2V0X25vdF9kaXN0dXJiX3N0YXRlIEAgMHhjMWU0MWFhICAodGh1bWIpCgp2b2lkIGdldF9ub3RfZGlzdHVyYl9zdGF0ZSh2b2lkKQoKewogIHNhdmVfYXBwX2ljb25fZmlsZV9iaW4oKTsKICBmdW5jXzB4MGMxYzBhZDQoKTsKICByZXR1cm47Cn0KCgo=
+// get_not_disturb_state @ 0xc1e41aa  (thumb)
+
+void get_not_disturb_state(void)
+
+{
+  save_app_icon_file_bin();
+  func_0x0c1c0ad4();
+  return;
+}
+
+

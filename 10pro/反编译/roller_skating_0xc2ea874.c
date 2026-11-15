@@ -1,1 +1,10 @@
-Ly8gcm9sbGVyX3NrYXRpbmcgQCAweGMyZWE4NzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJvbGxlcl9za2F0aW5nKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMmY2N2IwKHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// roller_skating @ 0xc2ea874  (FUN_0c3a2658)
+
+void roller_skating(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c2f67b0(param_2);
+  return;
+}
+
+

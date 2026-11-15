@@ -1,1 +1,28 @@
-Ly8gcHJvdG9idWZfZ2V0X29yZGVyZWRfYXBwX2xpc3QgQCAweGMxMTUxMmMgICh0aHVtYikKCnZvaWQgcHJvdG9idWZfZ2V0X29yZGVyZWRfYXBwX2xpc3QoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMiBhdVN0YWNrXzM4IFszXTsKICB1c2hvcnQgdVN0YWNrXzMyOwogIGludCBpU3RhY2tfMzA7CiAgCiAgaWYgKHBhcmFtXzEgPT0gMSkgewogICAgYXVTdGFja18zOFswXSA9IDB4NDA0OwogICAgaVN0YWNrXzMwID0gcGFyYW1fMjsKICB9CiAgZWxzZSB7CiAgICBpZiAocGFyYW1fMSAhPSAyKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICgtMSA8IGlSYW0yMDBiYmUxYyA8PCAweDFlKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGF1U3RhY2tfMzhbMF0gPSAweDQwNTsKICAgIHVTdGFja18zMiA9ICh1c2hvcnQpKihieXRlICopKHBhcmFtXzIgKyAxKTsKICB9CiAgRlVOXzBjMTE1MGY4KGF1U3RhY2tfMzgpOwogIHJldHVybjsKfQoKCg==
+// protobuf_get_ordered_app_list @ 0xc11512c  (thumb)
+
+void protobuf_get_ordered_app_list(int param_1,int param_2)
+
+{
+  undefined2 auStack_38 [3];
+  ushort uStack_32;
+  int iStack_30;
+  
+  if (param_1 == 1) {
+    auStack_38[0] = 0x404;
+    iStack_30 = param_2;
+  }
+  else {
+    if (param_1 != 2) {
+      return;
+    }
+    if (-1 < iRam200bbe1c << 0x1e) {
+      return;
+    }
+    auStack_38[0] = 0x405;
+    uStack_32 = (ushort)*(byte *)(param_2 + 1);
+  }
+  FUN_0c1150f8(auStack_38);
+  return;
+}
+
+

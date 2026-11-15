@@ -1,1 +1,32 @@
-Ly8gb25fbGFuZ3VhZ2VfY2hhbmdlZCBAIDB4YzE5YWNkNCAgKHRodW1iKQoKdm9pZCBvbl9sYW5ndWFnZV9jaGFuZ2VkKHVuZGVmaW5lZDIgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIHVuZGVmaW5lZCAqcHVTdGFjazAwMDAwMDAwOwogIAogIHB1U3RhY2swMDAwMDAwMCA9ICh1bmRlZmluZWQgKikweDE7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY3NTJmZiwweDJjNjc0Y2MwLDB4MmM2NzUyZjYpOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgNCkgPSAxOwogICpwYXJhbV8xID0gMjsKICBwYXJhbV8xWzldID0gMDsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDEwKSA9IDA7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA4KSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA2KSA9IDB4MmM2NzUyZjY7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgNCkgPSAwOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDgpID0gMDsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweGMpID0gMDsKICB3aWRnZXRfc3RydWN0dXJlX3VwZGF0ZSh1bmFmZl9yNyArIDQsMHg3MCk7CiAgdVZhcjEgPSBmdW5jXzB4MGM1MTNjODQoMSxwYXJhbV8xLCooaW50ICopKHVuYWZmX3I3ICsgNCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgKihpbnQgKikodW5hZmZfcjcgKyA4KSAtICooaW50ICopKHVuYWZmX3I3ICsgNCkpOwogIHB1U3RhY2swMDAwMDAwMCA9ICZVTktfMGMyMThhMTk7CiAgZnVuY18weDBjM2I5Y2I0KCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNiArIDB4MTQpLDEwLCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpLHVWYXIxKTsKICBGVU5fMGMxODc1MTgodW5hZmZfcjcgKyA0KTsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjc1MzE0LDB4MmM2NzRjYzApOwogIHJldHVybjsKfQoKCg==
+// on_language_changed @ 0xc19acd4  (thumb)
+
+void on_language_changed(undefined2 *param_1)
+
+{
+  undefined4 uVar1;
+  int unaff_r6;
+  int unaff_r7;
+  undefined *puStack00000000;
+  
+  puStack00000000 = (undefined *)0x1;
+  func_0x0c06b0e8(6,0x2c6752ff,0x2c674cc0,0x2c6752f6);
+  *(undefined1 *)(param_1 + 4) = 1;
+  *param_1 = 2;
+  param_1[9] = 0;
+  *(undefined1 *)(param_1 + 10) = 0;
+  *(undefined1 *)(param_1 + 8) = 0;
+  *(undefined4 *)(param_1 + 6) = 0x2c6752f6;
+  *(undefined4 *)(unaff_r7 + 4) = 0;
+  *(undefined4 *)(unaff_r7 + 8) = 0;
+  *(undefined4 *)(unaff_r7 + 0xc) = 0;
+  widget_structure_update(unaff_r7 + 4,0x70);
+  uVar1 = func_0x0c513c84(1,param_1,*(int *)(unaff_r7 + 4),
+                          *(int *)(unaff_r7 + 8) - *(int *)(unaff_r7 + 4));
+  puStack00000000 = &UNK_0c218a19;
+  func_0x0c3b9cb4(*(undefined4 *)(unaff_r6 + 0x14),10,*(undefined4 *)(unaff_r7 + 4),uVar1);
+  FUN_0c187518(unaff_r7 + 4);
+  func_0x0c06b0e8(6,0x2c675314,0x2c674cc0);
+  return;
+}
+
+

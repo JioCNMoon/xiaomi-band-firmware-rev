@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjMTBlZmIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwZWZiMCh2b2lkKQoKewogIGNoYXIgY1ZhcjE7CiAgYnl0ZSBiVmFyMjsKICBpbnQgaVZhcjM7CiAgCiAgYlZhcjIgPSAwOwogIGlWYXIzID0gMHgyMDBiYzFmODsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmIChiUmFtMjAwYmMxZmEgPD0gYlZhcjIpIHsKICAgICAgaWYgKGJSYW0yMDBiYzFmYSA9PSBiVmFyMikgewogICAgICAgIEZVTl8wYzEwZWY4NCgxLDQpOwogICAgICB9CiAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICgoKihjaGFyICopKGlWYXIzICsgNikgPT0gJ1x4MDEnKSAmJiAoY1ZhcjEgPSAqKGNoYXIgKikoaVZhcjMgKyA0KSwgY1ZhcjEgIT0gJ1x4MTAnKSkgYnJlYWs7CiAgICBiVmFyMiA9IGJWYXIyICsgMTsKICAgIGlWYXIzID0gaVZhcjMgKyAweDFhOwogIH0KICBmdW5jXzB4MGM0NzYyOGMoY1ZhcjEsMyk7CiAgZnVuY18weDBjMTFjZmQwKGNWYXIxLDEpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc10efb0  (thumb)
+
+void FUN_0c10efb0(void)
+
+{
+  char cVar1;
+  byte bVar2;
+  int iVar3;
+  
+  bVar2 = 0;
+  iVar3 = 0x200bc1f8;
+  while( true ) {
+    if (bRam200bc1fa <= bVar2) {
+      if (bRam200bc1fa == bVar2) {
+        FUN_0c10ef84(1,4);
+      }
+      return;
+    }
+    if ((*(char *)(iVar3 + 6) == '\x01') && (cVar1 = *(char *)(iVar3 + 4), cVar1 != '\x10')) break;
+    bVar2 = bVar2 + 1;
+    iVar3 = iVar3 + 0x1a;
+  }
+  func_0x0c47628c(cVar1,3);
+  func_0x0c11cfd0(cVar1,1);
+  return;
+}
+
+

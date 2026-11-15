@@ -1,1 +1,10 @@
-Ly8gcm9tZnNfc3RhdCBAIDB4YzM2ZjFmMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcm9tZnNfc3RhdCh2b2lkKQoKewogIGZ1bmNfMHgwYzY4MTIzMCgpOwogIHJldHVybjsKfQoKCg==
+// romfs_stat @ 0xc36f1f0  (FUN_0c3a2658)
+
+void romfs_stat(void)
+
+{
+  func_0x0c681230();
+  return;
+}
+
+

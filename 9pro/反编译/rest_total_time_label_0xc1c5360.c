@@ -1,1 +1,22 @@
-Ly8gcmVzdF90b3RhbF90aW1lX2xhYmVsIEAgMHhjMWM1MzYwICAodGh1bWIpCgp2b2lkIHJlc3RfdG90YWxfdGltZV9sYWJlbCh2b2lkKQoKewogIHVuZGVmaW5lZDIgaW5fcjM7CiAgaW50IHVuYWZmX3I3OwogIAogICoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNyArIDB4OTQpID0gaW5fcjM7CiAgaW5xdWlyZV9saXN0X251bSgpOwogIHJlbmRlcl9kZXZpY2VzX2xpc3QoKTsKICBpZiAoKihpbnQgKikodW5hZmZfcjcgKyAweGMpICE9IC0xKSB7CiAgICByZW5kZXJfZGV2aWNlc19saXN0KCooaW50ICopKHVuYWZmX3I3ICsgMHhjKSk7CiAgfQogIHJlbmRlcl9zcG9ydF9saXN0X2l0ZW0odW5hZmZfcjcgKyAweDRjKTsKICBpZiAoKihpbnQgKikodW5hZmZfcjcgKyA4KSAhPSAwKSB7CiAgICByZW5kZXJfc3BvcnRfbGlzdF9pdGVtKHVuYWZmX3I3ICsgMTAwKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// rest_total_time_label @ 0xc1c5360  (thumb)
+
+void rest_total_time_label(void)
+
+{
+  undefined2 in_r3;
+  int unaff_r7;
+  
+  *(undefined2 *)(unaff_r7 + 0x94) = in_r3;
+  inquire_list_num();
+  render_devices_list();
+  if (*(int *)(unaff_r7 + 0xc) != -1) {
+    render_devices_list(*(int *)(unaff_r7 + 0xc));
+  }
+  render_sport_list_item(unaff_r7 + 0x4c);
+  if (*(int *)(unaff_r7 + 8) != 0) {
+    render_sport_list_item(unaff_r7 + 100);
+  }
+  return;
+}
+
+

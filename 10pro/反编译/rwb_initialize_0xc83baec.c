@@ -1,1 +1,11 @@
-Ly8gcndiX2luaXRpYWxpemUgQCAweGM4M2JhZWMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0CnJ3Yl9pbml0aWFsaXplKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSw4LHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// rwb_initialize @ 0xc83baec  (FUN_0c3a2658)
+
+undefined4
+rwb_initialize(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,8,param_3,param_4,param_4);
+  return param_1;
+}
+
+

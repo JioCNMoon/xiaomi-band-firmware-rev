@@ -1,1 +1,13 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzE3MDBkYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBvbl9kZXN0cm95KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsYnl0ZSBwYXJhbV8zKQoKewogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjc7CiAgCiAgKihieXRlICopKHVuYWZmX3I0ICsgNSkgPSBwYXJhbV8zICYgMHhiZiB8IChieXRlKSgoKih1aW50ICopKHVuYWZmX3I3ICsgMHhjKSAmIDEpIDw8IDYpOwogIHJldHVybiAweGZmZmZmZmZmOwp9CgoK
+// on_destroy @ 0xc1700dc  (thumb)
+
+undefined4 on_destroy(undefined4 param_1,undefined4 param_2,byte param_3)
+
+{
+  int unaff_r4;
+  int unaff_r7;
+  
+  *(byte *)(unaff_r4 + 5) = param_3 & 0xbf | (byte)((*(uint *)(unaff_r7 + 0xc) & 1) << 6);
+  return 0xffffffff;
+}
+
+

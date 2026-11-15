@@ -1,1 +1,26 @@
-Ly8gIEAgMHhjMWJjODgwICAodGh1bWIpCgp2b2lkIEZVTl8wYzFiYzg4MCh2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgYnl0ZSBiVmFyMjsKICBpbnQgaVZhcjM7CiAgCiAgYlZhcjIgPSBiUmFtMjAwYmYzOTY7CiAgaWYgKGJSYW0yMDBiZjM5NiA9PSAwKSB7CiAgICBiUmFtMjAwYmYzOTYgPSAxOwogICAgaVZhcjMgPSBmdW5jXzB4MGMxYzA2Y2MoKTsKICAgIHdoaWxlKCB0cnVlICkgewogICAgICBiVmFyMSA9ICooYnl0ZSAqKShpVmFyMyArIDB4MjIpOwogICAgICBiVmFyMiA9IGJWYXIxICYgMjsKICAgICAgaWYgKChiVmFyMSAmIDIpID09IDApIGJyZWFrOwogICAgICAqKGJ5dGUgKikoaVZhcjMgKyAweDIyKSA9IGJWYXIxICYgMHhmZDsKICAgICAgRlVOXzBjMWJjODA4KGlWYXIzKTsKICAgIH0KICB9CiAgYlJhbTIwMGJmMzk2ID0gYlZhcjI7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1bc880  (thumb)
+
+void FUN_0c1bc880(void)
+
+{
+  byte bVar1;
+  byte bVar2;
+  int iVar3;
+  
+  bVar2 = bRam200bf396;
+  if (bRam200bf396 == 0) {
+    bRam200bf396 = 1;
+    iVar3 = func_0x0c1c06cc();
+    while( true ) {
+      bVar1 = *(byte *)(iVar3 + 0x22);
+      bVar2 = bVar1 & 2;
+      if ((bVar1 & 2) == 0) break;
+      *(byte *)(iVar3 + 0x22) = bVar1 & 0xfd;
+      FUN_0c1bc808(iVar3);
+    }
+  }
+  bRam200bf396 = bVar2;
+  return;
+}
+
+

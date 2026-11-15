@@ -1,1 +1,10 @@
-Ly8gY3Jvc3Nfdmlld19mb3JjZV9zaG93X3dhdGNoZmFjZSBAIDB4YzY5MTgyNiAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgY3Jvc3Nfdmlld19mb3JjZV9zaG93X3dhdGNoZmFjZSh2b2lkKQoKewogIGZ1bmNfMHgwYzY5MTczMCgpOwogIHJldHVybiAwOwp9CgoK
+// cross_view_force_show_watchface @ 0xc691826  (FUN_0c3a2658)
+
+undefined4 cross_view_force_show_watchface(void)
+
+{
+  func_0x0c691730();
+  return 0;
+}
+
+

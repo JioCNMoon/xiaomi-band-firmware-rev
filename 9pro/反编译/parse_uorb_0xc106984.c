@@ -1,1 +1,15 @@
-Ly8gcGFyc2VfdW9yYiBAIDB4YzEwNjk4NCAgKHRodW1iKQoKdm9pZCBwYXJzZV91b3JiKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmICgocGFyYW1fMSAhPSBwYXJhbV8yKSAmJgogICAgIChpVmFyMSA9IEZVTl8wYzBmZmMwYyhwYXJhbV8yLHBhcmFtXzMscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpLCBpVmFyMSA9PSAwKSkgewogICAgRlVOXzBjMTAwOTY4KHBhcmFtXzEsMHgyYzY0YWE2Nyk7CiAgfQogIHJldHVybjsKfQoKCg==
+// parse_uorb @ 0xc106984  (thumb)
+
+void parse_uorb(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  if ((param_1 != param_2) &&
+     (iVar1 = FUN_0c0ffc0c(param_2,param_3,param_3,param_4,param_4), iVar1 == 0)) {
+    FUN_0c100968(param_1,0x2c64aa67);
+  }
+  return;
+}
+
+

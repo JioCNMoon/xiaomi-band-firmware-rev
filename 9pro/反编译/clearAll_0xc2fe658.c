@@ -1,1 +1,9 @@
-Ly8gY2xlYXJBbGwgQCAweGMyZmU2NTggICh0aHVtYikKCnVuZGVmaW5lZDQgY2xlYXJBbGwodm9pZCkKCnsKICByZXR1cm4gMTsKfQoKCg==
+// clearAll @ 0xc2fe658  (thumb)
+
+undefined4 clearAll(void)
+
+{
+  return 1;
+}
+
+

@@ -1,1 +1,39 @@
-Ly8gc3BvcnRfc2V0X3RyaWF0aGxvbl9sb2FkX3BhZ2VfZmxhZyBAIDB4Yzg5YmY5OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3BvcnRfc2V0X3RyaWF0aGxvbl9sb2FkX3BhZ2VfZmxhZyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMykKCnsKICBib29sIGJWYXIxOwogIGludCBpVmFyMjsKICBpbnQgKnBpVmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI4OwogIGludCAqcGlTdGFja18yNDsKICB1bmRlZmluZWQxIGF1U3RhY2tfMjAgWzEyXTsKICAKICB1VmFyNCA9ICpwYXJhbV8zOwogICoodW5kZWZpbmVkMSAqKSgqKGludCAqKShwYXJhbV8xICsgMHgxNCkgKyAweDE4KSA9IDE7CiAgdVN0YWNrXzI4ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KTsKICBwaVN0YWNrXzI0ID0gKihpbnQgKiopKHBhcmFtXzEgKyA4KTsKICBpZiAocGlTdGFja18yNCAhPSAoaW50ICopMHgwKSB7CiAgICBwaVZhcjMgPSBwaVN0YWNrXzI0ICsgMTsKICAgIGRvIHsKICAgICAgRXhjbHVzaXZlQWNjZXNzKHBpVmFyMyk7CiAgICAgIGJWYXIxID0gKGJvb2wpaGFzRXhjbHVzaXZlQWNjZXNzKHBpVmFyMyk7CiAgICB9IHdoaWxlICghYlZhcjEpOwogICAgKnBpVmFyMyA9ICpwaVZhcjMgKyAxOwogIH0KICBmdW5jXzB4MGM4OTQ4ZTQoYXVTdGFja18yMCwmdVN0YWNrXzI4LDEpOwogIHBpVmFyMyA9IHBpU3RhY2tfMjQ7CiAgaWYgKChwaVN0YWNrXzI0ICE9IChpbnQgKikweDApICYmIChpVmFyMiA9IHBpU3RhY2tfMjRbMV0sIHBpU3RhY2tfMjRbMV0gPSBpVmFyMiArIC0xLCBpVmFyMiA9PSAwKSkKICB7CiAgICAoKiooY29kZSAqKikoKnBpU3RhY2tfMjQgKyA4KSkocGlTdGFja18yNCk7CiAgICBmdW5jXzB4MGMxNWNhNjAocGlWYXIzKTsKICB9CiAgKih1bmRlZmluZWQ0ICopKCooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDE0KSArIDB4MTApICsgMHgyNCkgPSB1VmFyNDsKICAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgMHgxNCkgKyAweDY4KSkoKihpbnQgKiopKHBhcmFtXzEgKyAweDE0KSxhdVN0YWNrXzIwKTsKICBmdW5jXzB4MGM4OTQ5MjgoYXVTdGFja18yMCk7CiAgcmV0dXJuOwp9CgoK
+// sport_set_triathlon_load_page_flag @ 0xc89bf98  (FUN_0c3a2658)
+
+void sport_set_triathlon_load_page_flag(int param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  bool bVar1;
+  int iVar2;
+  int *piVar3;
+  undefined4 uVar4;
+  undefined4 uStack_28;
+  int *piStack_24;
+  undefined1 auStack_20 [12];
+  
+  uVar4 = *param_3;
+  *(undefined1 *)(*(int *)(param_1 + 0x14) + 0x18) = 1;
+  uStack_28 = *(undefined4 *)(param_1 + 4);
+  piStack_24 = *(int **)(param_1 + 8);
+  if (piStack_24 != (int *)0x0) {
+    piVar3 = piStack_24 + 1;
+    do {
+      ExclusiveAccess(piVar3);
+      bVar1 = (bool)hasExclusiveAccess(piVar3);
+    } while (!bVar1);
+    *piVar3 = *piVar3 + 1;
+  }
+  func_0x0c8948e4(auStack_20,&uStack_28,1);
+  piVar3 = piStack_24;
+  if ((piStack_24 != (int *)0x0) && (iVar2 = piStack_24[1], piStack_24[1] = iVar2 + -1, iVar2 == 0))
+  {
+    (**(code **)(*piStack_24 + 8))(piStack_24);
+    func_0x0c15ca60(piVar3);
+  }
+  *(undefined4 *)(*(int *)(*(int *)(param_1 + 0x14) + 0x10) + 0x24) = uVar4;
+  (**(code **)(**(int **)(param_1 + 0x14) + 0x68))(*(int **)(param_1 + 0x14),auStack_20);
+  func_0x0c894928(auStack_20);
+  return;
+}
+
+

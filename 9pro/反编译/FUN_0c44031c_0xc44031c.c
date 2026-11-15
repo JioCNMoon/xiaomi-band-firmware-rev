@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjNDQwMzFjICAodGh1bWIpCgppbnQgRlVOXzBjNDQwMzFjKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBkbyB7CiAgICBpZiAoKih1c2hvcnQgKikocGFyYW1fMSArIHBhcmFtXzMgKiAyKSA8ICoodXNob3J0ICopKHBhcmFtXzEgKyBwYXJhbV80ICogMikpIHsKICAgICAgcGFyYW1fMyA9IHBhcmFtXzQ7CiAgICB9CiAgICBwYXJhbV80ID0gcGFyYW1fNCArIDE7CiAgfSB3aGlsZSAocGFyYW1fNCAhPSA1KTsKICByZXR1cm4gcGFyYW1fMzsKfQoKCg==
+//  @ 0xc44031c  (thumb)
+
+int FUN_0c44031c(int param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  do {
+    if (*(ushort *)(param_1 + param_3 * 2) < *(ushort *)(param_1 + param_4 * 2)) {
+      param_3 = param_4;
+    }
+    param_4 = param_4 + 1;
+  } while (param_4 != 5);
+  return param_3;
+}
+
+

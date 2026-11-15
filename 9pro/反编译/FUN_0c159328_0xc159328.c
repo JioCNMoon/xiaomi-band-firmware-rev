@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMTU5MzI4ICAodGh1bWIpCgppbnQgRlVOXzBjMTU5MzI4KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBvbl9jcmVhdGUocGFyYW1fMSwweDI4LHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBpZiAoKGlWYXIxID09IDApICYmIChpVmFyMSA9IGZ1bmNfMHgwYzE2Mjk1NChwYXJhbV8xKSwgaVZhcjEgPT0gMCkpIHsKICAgIGlWYXIxID0gb25fY3JlYXRlKHBhcmFtXzEsMHgyOSk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICBpVmFyMSA9IDE7CiAgICB9CiAgICBpVmFyMSA9IC1pVmFyMTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IC0xOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc159328  (thumb)
+
+int FUN_0c159328(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = on_create(param_1,0x28,param_3,param_4,param_4);
+  if ((iVar1 == 0) && (iVar1 = func_0x0c162954(param_1), iVar1 == 0)) {
+    iVar1 = on_create(param_1,0x29);
+    if (iVar1 != 0) {
+      iVar1 = 1;
+    }
+    iVar1 = -iVar1;
+  }
+  else {
+    iVar1 = -1;
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gU2V0X0Vjb3N5c3RlbV9CYXNlX0ludGVydmFsIEAgMHhjMzk3MjE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBTZXRfRWNvc3lzdGVtX0Jhc2VfSW50ZXJ2YWwoaW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBpVmFyMSA9ICpwYXJhbV8xOwogIHVTdGFja18xOCA9IDA7CiAgdVN0YWNrXzE0ID0gMDsKICBmdW5jXzB4MGMxMjQ1ZDQoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHg3YyksJnVTdGFja18xOCk7CiAgaWYgKCooaW50ICopKGlWYXIxICsgMHgxYykgIT0gKihpbnQgKikoaVZhcjEgKyAweDIwKSkgewogICAgZnVuY18weDBjMzk3MGJjKGlWYXIxLGlWYXIxICsgMHgxYyxpVmFyMSArIDB4MzQpOwogIH0KICByZXR1cm47Cn0KCgo=
+// Set_Ecosystem_Base_Interval @ 0xc397218  (FUN_0c3a2658)
+
+void Set_Ecosystem_Base_Interval(int *param_1)
+
+{
+  int iVar1;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  iVar1 = *param_1;
+  uStack_18 = 0;
+  uStack_14 = 0;
+  func_0x0c1245d4(*(undefined4 *)(iVar1 + 0x7c),&uStack_18);
+  if (*(int *)(iVar1 + 0x1c) != *(int *)(iVar1 + 0x20)) {
+    func_0x0c3970bc(iVar1,iVar1 + 0x1c,iVar1 + 0x34);
+  }
+  return;
+}
+
+

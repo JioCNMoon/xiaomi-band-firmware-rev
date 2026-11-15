@@ -1,1 +1,19 @@
-Ly8gc2VuZEltYWdlRXZlbnQgQCAweGM1ZWRhOGMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHNlbmRJbWFnZUV2ZW50KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18yOCBbMzJdOwogIAogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrXzI4LDAsMHgyMCk7CiAgaVZhcjEgPSBmdW5jXzB4MGMzMWFkYjAoMHgyY2JmYTlkYyxhdVN0YWNrXzI4LDApOwogIGlmICgwIDwgaVZhcjEpIHsKICAgIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZhYzdjLGF1U3RhY2tfMjgpOwogICAgcmV0dXJuIDE7CiAgfQogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZhYzcwKTsKICByZXR1cm4gMTsKfQoKCg==
+// sendImageEvent @ 0xc5eda8c  (FUN_0c3a2658)
+
+undefined4 sendImageEvent(void)
+
+{
+  int iVar1;
+  undefined1 auStack_28 [32];
+  
+  func_0x0c4c8980(auStack_28,0,0x20);
+  iVar1 = func_0x0c31adb0(0x2cbfa9dc,auStack_28,0);
+  if (0 < iVar1) {
+    func_0x0c5ed29c(0x2cbfac7c,auStack_28);
+    return 1;
+  }
+  func_0x0c5ed29c(0x2cbfac70);
+  return 1;
+}
+
+

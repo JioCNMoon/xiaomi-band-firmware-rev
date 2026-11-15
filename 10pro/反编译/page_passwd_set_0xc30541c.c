@@ -1,1 +1,10 @@
-Ly8gcGFnZV9wYXNzd2Rfc2V0IEAgMHhjMzA1NDFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBwYWdlX3Bhc3N3ZF9zZXQodm9pZCkKCnsKICBmdW5jXzB4MGMxMmE4MTAoMHgyY2I1OGM2NCk7CiAgcmV0dXJuOwp9CgoK
+// page_passwd_set @ 0xc30541c  (FUN_0c3a2658)
+
+void page_passwd_set(void)
+
+{
+  func_0x0c12a810(0x2cb58c64);
+  return;
+}
+
+

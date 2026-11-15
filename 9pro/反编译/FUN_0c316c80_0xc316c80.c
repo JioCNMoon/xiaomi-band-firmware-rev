@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzE2YzgwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxNmM4MCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgcGx1Z2luc0luc3RhbGxlZCh1UmFtMjAwZDRlODQsJlVOS18wYzM5NjA2NSwmVU5LXzBjMzk2MDY1LHBhcmFtXzEsMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc316c80  (thumb)
+
+void FUN_0c316c80(undefined4 param_1)
+
+{
+  pluginsInstalled(uRam200d4e84,&UNK_0c396065,&UNK_0c396065,param_1,1);
+  return;
+}
+
+

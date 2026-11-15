@@ -1,1 +1,29 @@
-Ly8gY3JlYXRlX2JveF9ib2R5IEAgMHhjMTMyZmE0ICAodGh1bWIpCgppbnQgY3JlYXRlX2JveF9ib2R5KGJ5dGUgKnBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICBieXRlICpwYlZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgCiAgaVZhcjIgPSAwOwogIHdoaWxlKCB0cnVlICkgewogICAgcGJWYXIxID0gcGFyYW1fMSArIDE7CiAgICB1VmFyMyA9ICpwYXJhbV8xIC0gMHgzMDsKICAgIGlmICg5IDwgKHVWYXIzICYgMHhmZikpIGJyZWFrOwogICAgcGFyYW1fMSA9IHBiVmFyMTsKICAgIGlmIChpVmFyMiA8IDB4ODApIHsKICAgICAgaVZhcjIgPSBpVmFyMiAqIDEwICsgdVZhcjM7CiAgICB9CiAgfQogIGlmICgoaVZhcjIgPCAweDgxKSAmJiAoKnBhcmFtXzEgPT0gMHgyNCkpIHsKICAgICpwYXJhbV8yID0gcGJWYXIxOwogIH0KICBlbHNlIHsKICAgIGlWYXIyID0gMDsKICB9CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+// create_box_body @ 0xc132fa4  (thumb)
+
+int create_box_body(byte *param_1,undefined4 *param_2)
+
+{
+  byte *pbVar1;
+  int iVar2;
+  uint uVar3;
+  
+  iVar2 = 0;
+  while( true ) {
+    pbVar1 = param_1 + 1;
+    uVar3 = *param_1 - 0x30;
+    if (9 < (uVar3 & 0xff)) break;
+    param_1 = pbVar1;
+    if (iVar2 < 0x80) {
+      iVar2 = iVar2 * 10 + uVar3;
+    }
+  }
+  if ((iVar2 < 0x81) && (*param_1 == 0x24)) {
+    *param_2 = pbVar1;
+  }
+  else {
+    iVar2 = 0;
+  }
+  return iVar2;
+}
+
+

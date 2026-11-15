@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMWU2ZmZhICAodGh1bWIpCgp2b2lkIEZVTl8wYzFlNmZmYSh2b2lkKQoKewogIGZsb2F0IGluX3MxNDsKICBmbG9hdCBpbl9zMTU7CiAgCiAgZnVuY18weDBjNDhiZmNjKGluX3MxNSAqIGluX3MxNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1e6ffa  (thumb)
+
+void FUN_0c1e6ffa(void)
+
+{
+  float in_s14;
+  float in_s15;
+  
+  func_0x0c48bfcc(in_s15 * in_s14);
+  return;
+}
+
+

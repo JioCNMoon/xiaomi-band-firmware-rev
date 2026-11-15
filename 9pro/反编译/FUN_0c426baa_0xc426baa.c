@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjNDI2YmFhICAodGh1bWIpCgp2b2lkIEZVTl8wYzQyNmJhYSh2b2lkKQoKewogIGludCAqcGlWYXIxOwogIGludCAqdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIAogIGZ1bmNfMHgwYzQzNDlmMCgpOwogIGZ1bmNfMHgwYzQzNDlmMCh1bmFmZl9yNSArIDB4MmMsdW5hZmZfcjQgKyAweDExKTsKICAqKGJ5dGUgKikodW5hZmZfcjUgKyAweDYwKSA9ICdceDAyJyAtICgqKGJ5dGUgKikoKnVuYWZmX3I0ICsgMHgyYikgJiAxKTsKICBmdW5jXzB4MGMzMTljYmMoKTsKICBwaVZhcjEgPSB1bmFmZl9yNDsKICB3aGlsZSAocGlWYXIxID0gKGludCAqKWZ1bmNfMHgwYzMxOTg0YyhwaVZhcjEpLCBwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgZnVuY18weDBjMzE5Y2JjKCk7CiAgfQogICgqKGNvZGUgKil1bmFmZl9yNFs1XSkoMHhlKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc426baa  (thumb)
+
+void FUN_0c426baa(void)
+
+{
+  int *piVar1;
+  int *unaff_r4;
+  int unaff_r5;
+  
+  func_0x0c4349f0();
+  func_0x0c4349f0(unaff_r5 + 0x2c,unaff_r4 + 0x11);
+  *(byte *)(unaff_r5 + 0x60) = '\x02' - (*(byte *)(*unaff_r4 + 0x2b) & 1);
+  func_0x0c319cbc();
+  piVar1 = unaff_r4;
+  while (piVar1 = (int *)func_0x0c31984c(piVar1), piVar1 != (int *)0x0) {
+    func_0x0c319cbc();
+  }
+  (*(code *)unaff_r4[5])(0xe);
+  return;
+}
+
+

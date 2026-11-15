@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjc5MGEwICAodGh1bWIpCgppbnQgRlVOXzBjMjc5MGEwKHZvaWQpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgCiAgc1ZhcjEgPSBGVU5fMGMyNzkwODQoKTsKICByZXR1cm4gKGludClzVmFyMTsKfQoKCg==
+//  @ 0xc2790a0  (thumb)
+
+int FUN_0c2790a0(void)
+
+{
+  short sVar1;
+  
+  sVar1 = FUN_0c279084();
+  return (int)sVar1;
+}
+
+

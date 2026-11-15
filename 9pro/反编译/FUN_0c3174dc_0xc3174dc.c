@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzE3NGRjICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzMxNzRkYyh1bmRlZmluZWQxICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkMSBwYXJhbV80KQoKewogICpwYXJhbV8xID0gcGFyYW1fNDsKICByZXR1cm4gcGFyYW1fMzsKfQoKCg==
+//  @ 0xc3174dc  (thumb)
+
+undefined4
+FUN_0c3174dc(undefined1 *param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  *param_1 = param_4;
+  return param_3;
+}
+
+

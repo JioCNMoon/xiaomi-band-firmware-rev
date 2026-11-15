@@ -1,1 +1,14 @@
-Ly8gY2hhcmdlcl9jaGFyZ2Vfb3BlbiBAIDB4YzgxODMxYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY2hhcmdlcl9jaGFyZ2Vfb3BlbihpbnQgcGFyYW1fMSkKCnsKICAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgMHg3MCkgKyAweDIwKSkoKihpbnQgKiopKHBhcmFtXzEgKyAweDcwKSwxKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NzApID0gMDsKICBmdW5jXzB4MGM4NjMyODgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDZjKSk7CiAgZnVuY18weDBjODYxZWQwKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg2YykpOwogIGZ1bmNfMHgwYzg2MjExYygqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NmMpLDAsMSk7CiAgcmV0dXJuOwp9CgoK
+// charger_charge_open @ 0xc81831c  (FUN_0c3a2658)
+
+void charger_charge_open(int param_1)
+
+{
+  (**(code **)(**(int **)(param_1 + 0x70) + 0x20))(*(int **)(param_1 + 0x70),1);
+  *(undefined4 *)(param_1 + 0x70) = 0;
+  func_0x0c863288(*(undefined4 *)(param_1 + 0x6c));
+  func_0x0c861ed0(*(undefined4 *)(param_1 + 0x6c));
+  func_0x0c86211c(*(undefined4 *)(param_1 + 0x6c),0,1);
+  return;
+}
+
+

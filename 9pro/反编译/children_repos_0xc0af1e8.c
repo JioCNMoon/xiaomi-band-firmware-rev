@@ -1,1 +1,19 @@
-Ly8gY2hpbGRyZW5fcmVwb3MgQCAweGMwYWYxZTggICh0aHVtYikKCmludCBjaGlsZHJlbl9yZXBvcyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkMSBhdVN0YWNrX2YwIFsyMTZdOwogIAogIG1hcF9ibGVuZGVkKGF1U3RhY2tfZjApOwogIGlWYXIxID0gRlVOXzBjMGFlZWE4KGF1U3RhY2tfZjAscGFyYW1fNCk7CiAgaWYgKChpVmFyMSA9PSAwKSAmJgogICAgICgocGFyYW1fMiA9PSAwIHx8IChpVmFyMSA9IEZVTl8wYzBhZjEzYyhhdVN0YWNrX2YwLHBhcmFtXzEscGFyYW1fMiksIGlWYXIxID09IDApKSkpIHsKICAgIGlWYXIxID0gZHJhd19iZ19pbWcoYXVTdGFja19mMCxwYXJhbV8zKTsKICB9CiAgbHZfZ3JhZGllbnRfY2FsY3VsYXRlKGF1U3RhY2tfZjApOwogIHJldHVybiBpVmFyMTsKfQoKCg==
+// children_repos @ 0xc0af1e8  (thumb)
+
+int children_repos(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined1 auStack_f0 [216];
+  
+  map_blended(auStack_f0);
+  iVar1 = FUN_0c0aeea8(auStack_f0,param_4);
+  if ((iVar1 == 0) &&
+     ((param_2 == 0 || (iVar1 = FUN_0c0af13c(auStack_f0,param_1,param_2), iVar1 == 0)))) {
+    iVar1 = draw_bg_img(auStack_f0,param_3);
+  }
+  lv_gradient_calculate(auStack_f0);
+  return iVar1;
+}
+
+

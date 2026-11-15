@@ -1,1 +1,10 @@
-Ly8gdG9TdHJpbmdUYWcgQCAweGMyOTVkMTAgICh0aHVtYikKCnZvaWQgdG9TdHJpbmdUYWcodm9pZCkKCnsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmM3ZGU3LDB4MmM2Y2QwMjksMHgyYzZjOWZlMik7CiAgcmV0dXJuOwp9CgoK
+// toStringTag @ 0xc295d10  (thumb)
+
+void toStringTag(void)
+
+{
+  func_0x0c06b0e8(6,0x2c6c7de7,0x2c6cd029,0x2c6c9fe2);
+  return;
+}
+
+

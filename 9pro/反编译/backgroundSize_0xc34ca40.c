@@ -1,1 +1,9 @@
-Ly8gYmFja2dyb3VuZFNpemUgQCAweGMzNGNhNDAgICh0aHVtYikKCnZvaWQgYmFja2dyb3VuZFNpemUodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// backgroundSize @ 0xc34ca40  (thumb)
+
+void backgroundSize(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjNGZiYTBhICAodGh1bWIpCgp2b2lkIEZVTl8wYzRmYmEwYShpbnQgcGFyYW1fMSxieXRlICpwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGJ5dGUgYlZhcjE7CiAgY2hhciAqcGNWYXIyOwogIGJ5dGUgYlZhcjM7CiAgCiAgKnBhcmFtXzIgPSAwOwogIHBjVmFyMiA9IChjaGFyICopKHBhcmFtXzEgKyAtMSk7CiAgd2hpbGUgKCgoaW50KShwY1ZhcjIgKyAoMSAtIHBhcmFtXzEpKSA8IHBhcmFtXzMgJiYgKHBjVmFyMlsxXSAhPSAnXDAnKSkpIHsKICAgIGJWYXIxID0gKnBhcmFtXzI7CiAgICAqcGFyYW1fMiA9IGJWYXIxIDw8IDQ7CiAgICBwY1ZhcjIgPSBwY1ZhcjIgKyAxOwogICAgYlZhcjMgPSAqcGNWYXIyIC0gMHgzMDsKICAgIGlmICg5IDwgYlZhcjMpIHsKICAgICAgYlZhcjMgPSAqcGNWYXIyICsgMHhhOTsKICAgIH0KICAgICpwYXJhbV8yID0gYlZhcjEgPDwgNCB8IGJWYXIzOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc4fba0a  (thumb)
+
+void FUN_0c4fba0a(int param_1,byte *param_2,int param_3)
+
+{
+  byte bVar1;
+  char *pcVar2;
+  byte bVar3;
+  
+  *param_2 = 0;
+  pcVar2 = (char *)(param_1 + -1);
+  while (((int)(pcVar2 + (1 - param_1)) < param_3 && (pcVar2[1] != '\0'))) {
+    bVar1 = *param_2;
+    *param_2 = bVar1 << 4;
+    pcVar2 = pcVar2 + 1;
+    bVar3 = *pcVar2 - 0x30;
+    if (9 < bVar3) {
+      bVar3 = *pcVar2 + 0xa9;
+    }
+    *param_2 = bVar1 << 4 | bVar3;
+  }
+  return;
+}
+
+

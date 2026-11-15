@@ -1,1 +1,11 @@
-Ly8gYWRkX2NpdHlrZXkgQCAweGMxOGY0MmMgICh0aHVtYikKCnZvaWQgYWRkX2NpdHlrZXkoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDYwYSkgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIDB4MTYpOwogIGNoZWNrX3dtX3JlbWluZGVyKCk7CiAgcmV0dXJuOwp9CgoK
+// add_citykey @ 0xc18f42c  (thumb)
+
+void add_citykey(int param_1,int param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x60a) = *(undefined1 *)(param_2 + 0x16);
+  check_wm_reminder();
+  return;
+}
+
+

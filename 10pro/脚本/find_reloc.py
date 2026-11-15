@@ -1,1 +1,159 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIK6YeN5a6a5L2N6KGo5a6a5L2N5ZmoIOKAlOKAlCDmib7lh7ogQkVTIOWbuuS7tueahOmHjeWumuS9jeihqCwg5LuO6ICM5oqKIFJBTSDmjIfpkojov5jljp/miJAgZmxhc2gg5YGP56e7Cgrljp/nkIY6CiAgUElDIOS7o+eggeeahOWtl+mdoumHj+axoOmHjOWtmOeahOaYryBSQU0g6Jma5ouf5Zyw5Z2AICgweDJ4eHh4eHh4IC8gMHgzQ3h4eHh4eCkuCiAg5Zu65Lu25YaF5b+F6aG75pyJ5LiA5byg6YeN5a6a5L2N6KGoLCDlvaLlpoI6CiAgICAgIFt1MzIgcmFtX2FkZHJdW3UzMiBmbGFzaF9vZmZzZXRdICAg5oiWICAgW3UzMiBmbGFzaF9vZmZzZXRdW3UzMiByYW1fYWRkcl0KICBsb2FkZXIg5Zyo5ZCv5Yqo5pe25oqKIGZsYXNoX29mZnNldCDlpITnmoTlhoXlrrkgcGF0Y2gg5YiwIHJhbV9hZGRyLgoKICDmiJHku6zpgJrov4fnu5/orqHmiavmj4/mib7lh7ror6Xooag6CiAgICAgIOWvueavj+S4qiA4IOWtl+iKgumhuSwg5qOA5p+lIChhLGIpIOaYr+WQpua7oei2swogICAgICAgICAgYSDlnKggUkFNIOautSwgYiDokL3lnKggZmxhc2gg5a2X56ym5LiyL+aVsOaNruWMugogICAgICDlr4bluqbmnIDpq5jnmoTljLrln5/ljbPph43lrprkvY3ooaguCiIiIgppbXBvcnQgc3RydWN0LCBqc29uLCBvcywgc3lzLCBjb2xsZWN0aW9ucwoKQVAgPSAweDBDMDAwMDAwClJBTV9SQU5HRVMgPSBbKDB4MjAwMDAwMDAsIDB4MjEwMDAwMDApLCAoMHgyQzAwMDAwMCwgMHgyRDAwMDAwMCksCiAgICAgICAgICAgICAgKDB4M0MwMDAwMDAsIDB4NDAwMDAwMDApLCAoMHgyODAwMDAwMCwgMHgyOTAwMDAwMCldCgpkZWYgaXNfcmFtKHYpOgogICAgcmV0dXJuIGFueShsbyA8PSB2IDwgaGkgZm9yIGxvLCBoaSBpbiBSQU1fUkFOR0VTKQoKZGVmIG1haW4oKToKICAgIHNyYyA9IHN5cy5hcmd2WzFdIGlmIGxlbihzeXMuYXJndikgPiAxIGVsc2UgJ3ZlbGFfYXAuYmluJwogICAgb3V0ZGlyID0gc3lzLmFyZ3ZbMl0gaWYgbGVuKHN5cy5hcmd2KSA+IDIgZWxzZSAnYW5hbHlzaXMnCiAgICBvcy5tYWtlZGlycyhvdXRkaXIsIGV4aXN0X29rPVRydWUpCiAgICB3aXRoIG9wZW4oc3JjLCAncmInKSBhcyBmOgogICAgICAgIGRhdGEgPSBmLnJlYWQoKQogICAgTiA9IGxlbihkYXRhKQoKICAgICMg5om+5a2X56ym5Liy5Yy66IyD5Zu0CiAgICBsbyA9IGhpID0gTm9uZQogICAgaSA9IDAKICAgIHdoaWxlIGkgPCBOOgogICAgICAgIGlmIDB4MjAgPD0gZGF0YVtpXSA8IDB4N2Y6CiAgICAgICAgICAgIGogPSBpCiAgICAgICAgICAgIHdoaWxlIGogPCBOIGFuZCAweDIwIDw9IGRhdGFbal0gPCAweDdmOiBqICs9IDEKICAgICAgICAgICAgaWYgaiA8IE4gYW5kIGRhdGFbal0gPT0gMCBhbmQgKGogLSBpKSA+PSA0OgogICAgICAgICAgICAgICAgaWYgbG8gaXMgTm9uZTogbG8gPSBpCiAgICAgICAgICAgICAgICBoaSA9IGoKICAgICAgICAgICAgaSA9IGogKyAxCiAgICAgICAgZWxzZToKICAgICAgICAgICAgaSArPSAxCiAgICBwcmludChmJ1sqXSDlrZfnrKbkuLLljLog5aSn6Ie06IyD5Zu0IDB4e2xvOlh9IC0gMHh7aGk6WH0nKQoKICAgICMg5omr5o+P6YeN5a6a5L2N5a+55a+G5bqmCiAgICBwcmludCgnWypdIOaJq+aPj+mHjeWumuS9jeihqOWAmemAieWMuiAuLi4nKQogICAgYmVzdCA9IFtdCiAgICBXID0gMHgxMDAwCiAgICBmb3IgYmFzZSBpbiByYW5nZSgweDEwLCBOIC0gVywgMHg0MDApOgogICAgICAgIGNudCA9IDAKICAgICAgICBmb3Igb2ZmIGluIHJhbmdlKGJhc2UsIGJhc2UgKyBXLCA4KToKICAgICAgICAgICAgYSwgYiA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPElJJywgZGF0YSwgb2ZmKQogICAgICAgICAgICBpZiBpc19yYW0oYSkgYW5kIChsbyA8PSBiIDw9IGhpKToKICAgICAgICAgICAgICAgIGNudCArPSAxCiAgICAgICAgaWYgY250ID4gMTIwOgogICAgICAgICAgICBiZXN0LmFwcGVuZCgoYmFzZSwgY250KSkKICAgIGJlc3Quc29ydChrZXk9bGFtYmRhIHg6IC14WzFdKQogICAgcHJpbnQoZidbKl0g6auY5a+G5bqm5Yy6IHtsZW4oYmVzdCl9IOS4qicpCiAgICBmb3IgYiwgYyBpbiBiZXN0WzoxNV06CiAgICAgICAgcHJpbnQoZicgICAgMHh7YjowOFh9OiB7Y30ve1cvLzh9IOmhueWMuemFjSAoe2MvKFcvLzgpKjEwMDouMWZ9JSknKQoKICAgIGlmIG5vdCBiZXN0OgogICAgICAgIHByaW50KCdbIV0g5pyq5om+5Yiw5qCH5YeG6YeN5a6a5L2N5a+5JykKICAgICAgICAjIOWkh+mAiTog5Y2V5YC85omr5o+PIC0gZmxhc2gg5YaF5piv5ZCm5pyJ5aSn6YePIHUzMiDnrYnkuo4gUkFNIOWcsOWdgAogICAgICAgIHByaW50KCdcblsqXSDlpIfpgIk6IOe7n+iuoSBSQU0g5Zyw5Z2A5YC85ZyoIGZsYXNoIOS4reeahOWIhuW4gycpCiAgICAgICAgY250ID0gY29sbGVjdGlvbnMuQ291bnRlcigpCiAgICAgICAgZm9yIG9mZiBpbiByYW5nZSgweDEwLCBOIC0gNCwgNCk6CiAgICAgICAgICAgIHYgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJywgZGF0YSwgb2ZmKVswXQogICAgICAgICAgICBpZiBpc19yYW0odik6CiAgICAgICAgICAgICAgICBjbnRbdiA+PiAxMl0gKz0gMQogICAgICAgIGZvciBrLCBjIGluIGNudC5tb3N0X2NvbW1vbigxNSk6CiAgICAgICAgICAgIHByaW50KGYnICAgIDB4e2s6MDNYfXh4eHg6IHtjfSDmrKEnKQogICAgICAgIHJldHVybgoKICAgICMg5o+Q5Y+W5pyA5aSn55qE6YeN5a6a5L2N6KGoCiAgICBiYXNlID0gYmVzdFswXVswXQogICAgIyDlkJHliY3lkI7mianlsZUKICAgIHN0YXJ0ID0gYmFzZQogICAgd2hpbGUgc3RhcnQgLSA4ID49IDA6CiAgICAgICAgYSwgYiA9IHN0cnVjdC51bnBhY2tfZnJvbSgnPElJJywgZGF0YSwgc3RhcnQgLSA4KQogICAgICAgIGlmIGlzX3JhbShhKSBhbmQgKGxvIDw9IGIgPD0gaGkpOgogICAgICAgICAgICBzdGFydCAtPSA4CiAgICAgICAgZWxzZToKICAgICAgICAgICAgYnJlYWsKICAgIGVuZCA9IGJhc2UKICAgIHdoaWxlIGVuZCArIDggPD0gTjoKICAgICAgICBhLCBiID0gc3RydWN0LnVucGFja19mcm9tKCc8SUknLCBkYXRhLCBlbmQpCiAgICAgICAgaWYgaXNfcmFtKGEpIGFuZCAobG8gPD0gYiA8PSBoaSk6CiAgICAgICAgICAgIGVuZCArPSA4CiAgICAgICAgZWxzZToKICAgICAgICAgICAgYnJlYWsKICAgIHByaW50KGYnXG5bKl0g5Li76YeN5a6a5L2N6KGoOiAweHtzdGFydDpYfSAtIDB4e2VuZDpYfSAoeyhlbmQtc3RhcnQpLy84fSDpobkpJykKCiAgICByZWxvYyA9IHt9CiAgICBmb3Igb2ZmIGluIHJhbmdlKHN0YXJ0LCBlbmQsIDgpOgogICAgICAgIGEsIGIgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJSScsIGRhdGEsIG9mZikKICAgICAgICByZWxvY1thXSA9IGIKCiAgICAjIOeUqOmHjeWumuS9jeihqOino+aekOaJgOacieWtl+mdoumHj+axoAogICAgcHJpbnQoJ1sqXSDlupTnlKjph43lrprkvY3ooajop6PmnpAgTERSIOaxoCAuLi4nKQogICAgc3RyaW5ncyA9IHt9CiAgICBpID0gMAogICAgd2hpbGUgaSA8IE46CiAgICAgICAgaWYgMHgyMCA8PSBkYXRhW2ldIDwgMHg3ZjoKICAgICAgICAgICAgaiA9IGkKICAgICAgICAgICAgd2hpbGUgaiA8IE4gYW5kIDB4MjAgPD0gZGF0YVtqXSA8IDB4N2Y6IGogKz0gMQogICAgICAgICAgICBpZiBqIDwgTiBhbmQgZGF0YVtqXSA9PSAwIGFuZCAoaiAtIGkpID49IDM6CiAgICAgICAgICAgICAgICBzdHJpbmdzW2ldID0gZGF0YVtpOmpdLmRlY29kZSgnYXNjaWknLCAnaWdub3JlJykKICAgICAgICAgICAgaSA9IGogKyAxCiAgICAgICAgZWxzZToKICAgICAgICAgICAgaSArPSAxCgogICAgIyBwb29sIHNsb3QgLT4gc3RyCiAgICBzbG90X3RvX3N0ciA9IHt9CiAgICBmb3Igb2ZmIGluIHJhbmdlKDB4MTAsIG1pbihOIC0gNCwgMHhBMDAwMDApLCA0KToKICAgICAgICB2ID0gc3RydWN0LnVucGFja19mcm9tKCc8SScsIGRhdGEsIG9mZilbMF0KICAgICAgICBmbyA9IHJlbG9jLmdldCh2KQogICAgICAgIGlmIGZvIGlzIG5vdCBOb25lIGFuZCBmbyBpbiBzdHJpbmdzOgogICAgICAgICAgICBzbG90X3RvX3N0cltvZmZdID0gZm8KCiAgICAjIGluc24gLT4gcG9vbAogICAgaW5zbl9wb29sID0ge30KICAgIGZvciBvZmYgaW4gcmFuZ2UoMHgxMCwgbWluKE4sIDB4QTAwMDAwKSwgMik6CiAgICAgICAgaHcgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oJzxIJywgZGF0YSwgb2ZmKVswXQogICAgICAgIGlmIDB4NDgwMCA8PSBodyA8PSAweDRGRkY6CiAgICAgICAgICAgIGltbSA9IChodyA+PiA2KSAmIDB4M0YKICAgICAgICAgICAgcG9vbCA9ICgoKEFQICsgb2ZmICsgNCkgJiB+MykgKyBpbW0gKiA0KSAtIEFQCiAgICAgICAgICAgIGlmIDAgPD0gcG9vbCA8IE4gLSA0OgogICAgICAgICAgICAgICAgaW5zbl9wb29sW0FQICsgb2ZmXSA9IHBvb2wKCiAgICBoaXRzID0gY29sbGVjdGlvbnMuZGVmYXVsdGRpY3QobGlzdCkKICAgIGZvciBpYSwgcG9mZiBpbiBpbnNuX3Bvb2wuaXRlbXMoKToKICAgICAgICBzbyA9IHNsb3RfdG9fc3RyLmdldChwb2ZmKQogICAgICAgIGlmIHNvIGlzIG5vdCBOb25lOgogICAgICAgICAgICBoaXRzW3NvXS5hcHBlbmQoaWEpCgogICAgcHJpbnQoZidbKl0g5qe95L2NLT7lrZfnrKbkuLIge2xlbihzbG90X3RvX3N0cil9IOS4qicpCiAgICBwcmludChmJ1sqXSDpgJrov4fph43lrprkvY3op6PmnpDlh7rnmoTlrZfnrKbkuLLlvJXnlKg6IHtsZW4oaGl0cyl9IOS4qiwge3N1bShsZW4odikgZm9yIHYgaW4gaGl0cy52YWx1ZXMoKSl9IOWkhCcpCgogICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbihvdXRkaXIsICcxOV9yZWxvY19yZXNvbHZlZC50eHQnKSwgJ3cnKSBhcyBmOgogICAgICAgIGYud3JpdGUoZic9PT09PSDph43lrprkvY3ooajop6PmnpDlkI7nmoTlrZfnrKbkuLLlvJXnlKggPT09PT1cbicpCiAgICAgICAgZi53cml0ZShmJ+mHjeWumuS9jeihqCAweHtzdGFydDpYfS0weHtlbmQ6WH0gKHtsZW4ocmVsb2MpfSDpobkpXG5cbicpCiAgICAgICAgZm9yIHNvIGluIHNvcnRlZChoaXRzKToKICAgICAgICAgICAgZi53cml0ZShmJ1sweHtzbzowOFh9XSAie3N0cmluZ3Nbc29dWzoxMDBdfSJcbicpCiAgICAgICAgICAgIGZvciBpYSBpbiBzb3J0ZWQoaGl0c1tzb10pWzoxNl06CiAgICAgICAgICAgICAgICBmLndyaXRlKGYnICAgICAgTERSIEAgMHh7aWE6MDhYfVxuJykKCiAgICB3aXRoIG9wZW4ob3MucGF0aC5qb2luKG91dGRpciwgJzE5X3JlbG9jX3RhYmxlLmpzb24nKSwgJ3cnKSBhcyBmOgogICAgICAgIGpzb24uZHVtcCh7J3N0YXJ0Jzogc3RhcnQsICdlbmQnOiBlbmQsCiAgICAgICAgICAgICAgICAgICAncmVsb2MnOiB7c3RyKGspOiB2IGZvciBrLCB2IGluIHJlbG9jLml0ZW1zKCl9LAogICAgICAgICAgICAgICAgICAgJ2hpdHMnOiB7c3RyKGspOiB2IGZvciBrLCB2IGluIGhpdHMuaXRlbXMoKX19LCBmLCBpbmRlbnQ9MSkKICAgIHByaW50KGYnWypdIC0+IHtvdXRkaXJ9LzE5X3JlbG9jX3Jlc29sdmVkLnR4dCcpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""
+重定位表定位器 —— 找出 BES 固件的重定位表, 从而把 RAM 指针还原成 flash 偏移
+
+原理:
+  PIC 代码的字面量池里存的是 RAM 虚拟地址 (0x2xxxxxxx / 0x3Cxxxxxx).
+  固件内必须有一张重定位表, 形如:
+      [u32 ram_addr][u32 flash_offset]   或   [u32 flash_offset][u32 ram_addr]
+  loader 在启动时把 flash_offset 处的内容 patch 到 ram_addr.
+
+  我们通过统计扫描找出该表:
+      对每个 8 字节项, 检查 (a,b) 是否满足
+          a 在 RAM 段, b 落在 flash 字符串/数据区
+      密度最高的区域即重定位表.
+"""
+import struct, json, os, sys, collections
+
+AP = 0x0C000000
+RAM_RANGES = [(0x20000000, 0x21000000), (0x2C000000, 0x2D000000),
+              (0x3C000000, 0x40000000), (0x28000000, 0x29000000)]
+
+def is_ram(v):
+    return any(lo <= v < hi for lo, hi in RAM_RANGES)
+
+def main():
+    src = sys.argv[1] if len(sys.argv) > 1 else 'vela_ap.bin'
+    outdir = sys.argv[2] if len(sys.argv) > 2 else 'analysis'
+    os.makedirs(outdir, exist_ok=True)
+    with open(src, 'rb') as f:
+        data = f.read()
+    N = len(data)
+
+    # 找字符串区范围
+    lo = hi = None
+    i = 0
+    while i < N:
+        if 0x20 <= data[i] < 0x7f:
+            j = i
+            while j < N and 0x20 <= data[j] < 0x7f: j += 1
+            if j < N and data[j] == 0 and (j - i) >= 4:
+                if lo is None: lo = i
+                hi = j
+            i = j + 1
+        else:
+            i += 1
+    print(f'[*] 字符串区 大致范围 0x{lo:X} - 0x{hi:X}')
+
+    # 扫描重定位对密度
+    print('[*] 扫描重定位表候选区 ...')
+    best = []
+    W = 0x1000
+    for base in range(0x10, N - W, 0x400):
+        cnt = 0
+        for off in range(base, base + W, 8):
+            a, b = struct.unpack_from('<II', data, off)
+            if is_ram(a) and (lo <= b <= hi):
+                cnt += 1
+        if cnt > 120:
+            best.append((base, cnt))
+    best.sort(key=lambda x: -x[1])
+    print(f'[*] 高密度区 {len(best)} 个')
+    for b, c in best[:15]:
+        print(f'    0x{b:08X}: {c}/{W//8} 项匹配 ({c/(W//8)*100:.1f}%)')
+
+    if not best:
+        print('[!] 未找到标准重定位对')
+        # 备选: 单值扫描 - flash 内是否有大量 u32 等于 RAM 地址
+        print('\n[*] 备选: 统计 RAM 地址值在 flash 中的分布')
+        cnt = collections.Counter()
+        for off in range(0x10, N - 4, 4):
+            v = struct.unpack_from('<I', data, off)[0]
+            if is_ram(v):
+                cnt[v >> 12] += 1
+        for k, c in cnt.most_common(15):
+            print(f'    0x{k:03X}xxxx: {c} 次')
+        return
+
+    # 提取最大的重定位表
+    base = best[0][0]
+    # 向前后扩展
+    start = base
+    while start - 8 >= 0:
+        a, b = struct.unpack_from('<II', data, start - 8)
+        if is_ram(a) and (lo <= b <= hi):
+            start -= 8
+        else:
+            break
+    end = base
+    while end + 8 <= N:
+        a, b = struct.unpack_from('<II', data, end)
+        if is_ram(a) and (lo <= b <= hi):
+            end += 8
+        else:
+            break
+    print(f'\n[*] 主重定位表: 0x{start:X} - 0x{end:X} ({(end-start)//8} 项)')
+
+    reloc = {}
+    for off in range(start, end, 8):
+        a, b = struct.unpack_from('<II', data, off)
+        reloc[a] = b
+
+    # 用重定位表解析所有字面量池
+    print('[*] 应用重定位表解析 LDR 池 ...')
+    strings = {}
+    i = 0
+    while i < N:
+        if 0x20 <= data[i] < 0x7f:
+            j = i
+            while j < N and 0x20 <= data[j] < 0x7f: j += 1
+            if j < N and data[j] == 0 and (j - i) >= 3:
+                strings[i] = data[i:j].decode('ascii', 'ignore')
+            i = j + 1
+        else:
+            i += 1
+
+    # pool slot -> str
+    slot_to_str = {}
+    for off in range(0x10, min(N - 4, 0xA00000), 4):
+        v = struct.unpack_from('<I', data, off)[0]
+        fo = reloc.get(v)
+        if fo is not None and fo in strings:
+            slot_to_str[off] = fo
+
+    # insn -> pool
+    insn_pool = {}
+    for off in range(0x10, min(N, 0xA00000), 2):
+        hw = struct.unpack_from('<H', data, off)[0]
+        if 0x4800 <= hw <= 0x4FFF:
+            imm = (hw >> 6) & 0x3F
+            pool = (((AP + off + 4) & ~3) + imm * 4) - AP
+            if 0 <= pool < N - 4:
+                insn_pool[AP + off] = pool
+
+    hits = collections.defaultdict(list)
+    for ia, poff in insn_pool.items():
+        so = slot_to_str.get(poff)
+        if so is not None:
+            hits[so].append(ia)
+
+    print(f'[*] 槽位->字符串 {len(slot_to_str)} 个')
+    print(f'[*] 通过重定位解析出的字符串引用: {len(hits)} 个, {sum(len(v) for v in hits.values())} 处')
+
+    with open(os.path.join(outdir, '19_reloc_resolved.txt'), 'w') as f:
+        f.write(f'===== 重定位表解析后的字符串引用 =====\n')
+        f.write(f'重定位表 0x{start:X}-0x{end:X} ({len(reloc)} 项)\n\n')
+        for so in sorted(hits):
+            f.write(f'[0x{so:08X}] "{strings[so][:100]}"\n')
+            for ia in sorted(hits[so])[:16]:
+                f.write(f'      LDR @ 0x{ia:08X}\n')
+
+    with open(os.path.join(outdir, '19_reloc_table.json'), 'w') as f:
+        json.dump({'start': start, 'end': end,
+                   'reloc': {str(k): v for k, v in reloc.items()},
+                   'hits': {str(k): v for k, v in hits.items()}}, f, indent=1)
+    print(f'[*] -> {outdir}/19_reloc_resolved.txt')
+
+
+if __name__ == '__main__':
+    main()

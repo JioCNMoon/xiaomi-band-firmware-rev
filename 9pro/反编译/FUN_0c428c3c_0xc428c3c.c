@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjNDI4YzNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzQyOGMzYyhpbnQgKnBhcmFtXzEsdWludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBpbnQgKnBpVmFyMTsKICAKICBwaVZhcjEgPSAoaW50ICopMHgyMDBkMjgyODsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGRvIHsKICAgICAgcGlWYXIxID0gKGludCAqKSpwaVZhcjE7CiAgICAgIGlmIChwaVZhcjEgPT0gKGludCAqKTB4MCkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgfSB3aGlsZSAoKCgoKHBhcmFtXzMgJiAweDgwMCkgIT0gMCkgJiYgKHBpVmFyMVs1XSA8PCAweDE0IDwgMCkpIHx8CiAgICAgICAgICAgICAoKihjaGFyICopKChpbnQpcGlWYXIxICsgMHgyZCkgIT0gJ1x4MDInKSkgfHwgKCoodXNob3J0ICopKHBpVmFyMSArIDEwKSAhPSBwYXJhbV8yKSk7CiAgICBpZiAocGlWYXIxWzhdID09ICpwYXJhbV8xKSBicmVhazsKICAgIGlmIChwaVZhcjFbOF0gPT0gMCkgewogICAgICByZXR1cm47CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc428c3c  (thumb)
+
+void FUN_0c428c3c(int *param_1,uint param_2,uint param_3)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)0x200d2828;
+  while( true ) {
+    do {
+      piVar1 = (int *)*piVar1;
+      if (piVar1 == (int *)0x0) {
+        return;
+      }
+    } while (((((param_3 & 0x800) != 0) && (piVar1[5] << 0x14 < 0)) ||
+             (*(char *)((int)piVar1 + 0x2d) != '\x02')) || (*(ushort *)(piVar1 + 10) != param_2));
+    if (piVar1[8] == *param_1) break;
+    if (piVar1[8] == 0) {
+      return;
+    }
+  }
+  return;
+}
+
+

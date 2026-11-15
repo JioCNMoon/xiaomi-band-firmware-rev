@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNGUzZTU0ICAodGh1bWIpCgp1aW50IEZVTl8wYzRlM2U1NCh1aW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9IDB4MjBVIC0gcGFyYW1fMiAmIDB4MWY7CiAgcmV0dXJuIHBhcmFtXzEgPj4gdVZhcjEgfCBwYXJhbV8xIDw8IDB4MjAgLSB1VmFyMTsKfQoKCg==
+//  @ 0xc4e3e54  (thumb)
+
+uint FUN_0c4e3e54(uint param_1,int param_2)
+
+{
+  uint uVar1;
+  
+  uVar1 = 0x20U - param_2 & 0x1f;
+  return param_1 >> uVar1 | param_1 << 0x20 - uVar1;
+}
+
+

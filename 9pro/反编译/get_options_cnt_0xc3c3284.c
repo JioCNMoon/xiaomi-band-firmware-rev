@@ -1,1 +1,15 @@
-Ly8gZ2V0X29wdGlvbnNfY250IEAgMHhjM2MzMjg0ICAodGh1bWIpCgp2b2lkIGdldF9vcHRpb25zX2NudCh1bmRlZmluZWQyIHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I0OwogIHVuZGVmaW5lZDIgdW5hZmZfcjk7CiAgCiAgKih1bmRlZmluZWQyICopKHVuYWZmX3I0ICsgMHhiNikgPSBwYXJhbV8xOwogICoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNCArIDB4YjgpID0gdW5hZmZfcjk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHhjMCkgPSBwYXJhbV80OwogIHJldHVybjsKfQoKCg==
+// get_options_cnt @ 0xc3c3284  (thumb)
+
+void get_options_cnt(undefined2 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int unaff_r4;
+  undefined2 unaff_r9;
+  
+  *(undefined2 *)(unaff_r4 + 0xb6) = param_1;
+  *(undefined2 *)(unaff_r4 + 0xb8) = unaff_r9;
+  *(undefined4 *)(unaff_r4 + 0xc0) = param_4;
+  return;
+}
+
+

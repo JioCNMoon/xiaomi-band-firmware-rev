@@ -1,1 +1,10 @@
-Ly8gcmVsZWFzZV90aW1lciBAIDB4YzFiOTEyZSAgKHRodW1iKQoKdm9pZCByZWxlYXNlX3RpbWVyKHVuZGVmaW5lZDQgcGFyYW1fMSxzaG9ydCBwYXJhbV8yKQoKewogIG5mY19uZmNpZF9jcmFja19zZWN0b3JfY2FsbGJhY2socGFyYW1fMSwoaW50KXBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// release_timer @ 0xc1b912e  (thumb)
+
+void release_timer(undefined4 param_1,short param_2)
+
+{
+  nfc_nfcid_crack_sector_callback(param_1,(int)param_2);
+  return;
+}
+
+

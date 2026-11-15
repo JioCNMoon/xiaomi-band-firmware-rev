@@ -1,1 +1,15 @@
-Ly8gc3lzdGVtX2ZvbG1lX3dyYXBfc2V0VG8gQCAweGMwMDUyMGMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHN5c3RlbV9mb2xtZV93cmFwX3NldFRvKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdWludCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzAwNGQ0OCgpOwogIGlmICgyIDwgcGFyYW1fMykgewogICAgcGFyYW1fMyA9IDM7CiAgfQogIGZ1bmNfMHgwYzAwNGRhMChwYXJhbV8xLDB4OWYscGFyYW1fMixwYXJhbV8zKTsKICBmdW5jXzB4MGMwMDRkOTgocGFyYW1fMSk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// system_folme_wrap_setTo @ 0xc00520c  (FUN_0c3a2658)
+
+undefined4 system_folme_wrap_setTo(undefined4 param_1,undefined4 param_2,uint param_3)
+
+{
+  func_0x0c004d48();
+  if (2 < param_3) {
+    param_3 = 3;
+  }
+  func_0x0c004da0(param_1,0x9f,param_2,param_3);
+  func_0x0c004d98(param_1);
+  return 0;
+}
+
+

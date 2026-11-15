@@ -1,1 +1,15 @@
-Ly8gYXBwX2dhcF9zZXRfcmVtb3RlX25hbWUgQCAweGMwNTEzNDAgICh0aHVtYikKCnZvaWQgYXBwX2dhcF9zZXRfcmVtb3RlX25hbWUodWludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHN0YXJ0X3N0YXRlX2hhbmRsZV9ldmVudCgweDJhLDMyMDAwIC8gcGFyYW1fMSAmIDB4ZmYscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHN0YXJ0X3N0YXRlX2hhbmRsZV9ldmVudCgweDJiLDMyMDAwIC8gcGFyYW1fMSA+PiA4KTsKICBzdGFydF9zdGF0ZV9oYW5kbGVfZXZlbnQoMHgyYywwKTsKICBzdGFydF9zdGF0ZV9oYW5kbGVfZXZlbnQoMHg1YywyKTsKICBmdW5jXzB4MGMwNmU4MmMoMTAwMCk7CiAgc3RhcnRfc3RhdGVfaGFuZGxlX2V2ZW50KDB4NWMsMCk7CiAgcmV0dXJuOwp9CgoK
+// app_gap_set_remote_name @ 0xc051340  (thumb)
+
+void app_gap_set_remote_name(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  start_state_handle_event(0x2a,32000 / param_1 & 0xff,param_3,param_4,param_4);
+  start_state_handle_event(0x2b,32000 / param_1 >> 8);
+  start_state_handle_event(0x2c,0);
+  start_state_handle_event(0x5c,2);
+  func_0x0c06e82c(1000);
+  start_state_handle_event(0x5c,0);
+  return;
+}
+
+

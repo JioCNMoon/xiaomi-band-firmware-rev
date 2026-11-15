@@ -1,1 +1,15 @@
-Ly8gd2lkZ2V0X2dldF9kYXRhIEAgMHhjMGZhNTI0ICAodGh1bWIpCgp2b2lkIHdpZGdldF9nZXRfZGF0YSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSB3eHBheV9iaW5kX3Rva2VuKHBhcmFtXzIscGFyYW1fMyk7CiAgaWYgKCooY2hhciAqKShpVmFyMSArIDgpID09ICcgJykgewogICAgb25fY3JlYXRlKHBhcmFtXzEscGFyYW1fMixwYXJhbV8zKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// widget_get_data @ 0xc0fa524  (thumb)
+
+void widget_get_data(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = wxpay_bind_token(param_2,param_3);
+  if (*(char *)(iVar1 + 8) == ' ') {
+    on_create(param_1,param_2,param_3);
+  }
+  return;
+}
+
+

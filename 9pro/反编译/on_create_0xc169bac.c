@@ -1,1 +1,23 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTY5YmFjICAodGh1bWIpCgp1bmRlZmluZWQ4IG9uX2NyZWF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkNCAqaW5fc3RhY2tfMDAwMDAwMDQ7CiAgCiAgaVZhcjEgPSBhcHBseV9zd2l0Y2hfc3R5bGUocGFyYW1fMSxwYXJhbV8yLCppbl9zdGFja18wMDAwMDAwNCxpbl9zdGFja18wMDAwMDAwNFsxXSk7CiAgaWYgKGlWYXIxIDwgMCkgewogICAgdVZhcjIgPSAwOwogICAgdVZhcjMgPSA2OwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gKHVpbnQpKGlWYXIxICE9IDApOwogICAgdVZhcjMgPSAxOwogIH0KICByZXR1cm4gQ09OQ0FUNDQodVZhcjMsdVZhcjIpOwp9CgoK
+// on_create @ 0xc169bac  (thumb)
+
+undefined8 on_create(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  undefined4 *in_stack_00000004;
+  
+  iVar1 = apply_switch_style(param_1,param_2,*in_stack_00000004,in_stack_00000004[1]);
+  if (iVar1 < 0) {
+    uVar2 = 0;
+    uVar3 = 6;
+  }
+  else {
+    uVar2 = (uint)(iVar1 != 0);
+    uVar3 = 1;
+  }
+  return CONCAT44(uVar3,uVar2);
+}
+
+

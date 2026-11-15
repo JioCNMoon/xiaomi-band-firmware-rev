@@ -1,1 +1,22 @@
-Ly8gZGVzdHJveV9zaHV0dGVyIEAgMHhjMTNiZWYyICAodGh1bWIpCgp2b2lkIGRlc3Ryb3lfc2h1dHRlcihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIGNoYXIgaW5fTkc7CiAgY2hhciBpbl9PVjsKICAKICBpZiAoaW5fTkcgPT0gaW5fT1YpIHsKICAgIHVWYXIxID0gKih1aW50ICopKHBhcmFtXzEgKyAweDZiNCkgfCAweDQwOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gKih1aW50ICopKHBhcmFtXzEgKyAweDZiNCkgJiAweGZmZmZmZmJmOwogIH0KICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4Njg4KSA9IHBhcmFtXzM7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDY4YykgPSBwYXJhbV80OwogICoodWludCAqKShwYXJhbV8xICsgMHg2YjQpID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// destroy_shutter @ 0xc13bef2  (thumb)
+
+void destroy_shutter(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  char in_NG;
+  char in_OV;
+  
+  if (in_NG == in_OV) {
+    uVar1 = *(uint *)(param_1 + 0x6b4) | 0x40;
+  }
+  else {
+    uVar1 = *(uint *)(param_1 + 0x6b4) & 0xffffffbf;
+  }
+  *(undefined4 *)(param_1 + 0x688) = param_3;
+  *(undefined4 *)(param_1 + 0x68c) = param_4;
+  *(uint *)(param_1 + 0x6b4) = uVar1;
+  return;
+}
+
+

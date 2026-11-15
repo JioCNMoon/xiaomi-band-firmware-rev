@@ -1,1 +1,9 @@
-Ly8gY2FyZF9zdGF0ZSBAIDB4YzFhNjc4MCAgKHRodW1iKQoKdm9pZCBjYXJkX3N0YXRlKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// card_state @ 0xc1a6780  (thumb)
+
+void card_state(void)
+
+{
+  return;
+}
+
+

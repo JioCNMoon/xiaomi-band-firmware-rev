@@ -1,1 +1,22 @@
-Ly8gX19tb2QgQCAweGMwNTgxYWUgICh0aHVtYikKCnVuZGVmaW5lZDQgX19tb2Qodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgaW50ICp1bmFmZl9yNTsKICBmbG9hdCBmVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkOCB1bmFmZl9kODsKICBmbG9hdCB1bmFmZl9zMTg7CiAgCiAgRlVOXzBjMDU4MDY0KCk7CiAgZlZhcjEgPSB1bmFmZl9zMTggLyAoZmxvYXQpKCh1bG9uZ2xvbmcpdW5hZmZfZDggPj4gMHgyMCk7CiAgaVZhcjIgPSAodWludCkoMC4wIDwgZlZhcjEpICogKGludClmVmFyMTsKICAqdW5hZmZfcjUgPSBpVmFyMjsKICAqKGludCAqKSh1bmFmZl9yNCArIDB4NDgpID0gaVZhcjI7CiAgRlVOXzBjMDU3Zjk4KCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// __mod @ 0xc0581ae  (thumb)
+
+undefined4 __mod(void)
+
+{
+  int unaff_r4;
+  int *unaff_r5;
+  float fVar1;
+  int iVar2;
+  undefined8 unaff_d8;
+  float unaff_s18;
+  
+  FUN_0c058064();
+  fVar1 = unaff_s18 / (float)((ulonglong)unaff_d8 >> 0x20);
+  iVar2 = (uint)(0.0 < fVar1) * (int)fVar1;
+  *unaff_r5 = iVar2;
+  *(int *)(unaff_r4 + 0x48) = iVar2;
+  FUN_0c057f98();
+  return 0;
+}
+
+

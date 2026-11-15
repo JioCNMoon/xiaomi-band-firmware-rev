@@ -1,1 +1,19 @@
-Ly8gYW5hbHl6ZV9waG9uZV9zZW5kX21lc3NhZ2UgQCAweGM5NTA4YTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFuYWx5emVfcGhvbmVfc2VuZF9tZXNzYWdlKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjYTAwN2I4KCk7CiAgaVZhcjEgPSBpVmFyMSAtIHBhcmFtXzI7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwY2EwMGRhOChwYXJhbV8xKTsKICAgICooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIDB4MjQpID0gKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgyNCkgKyBpVmFyMTsKICAgIGZ1bmNfMHgwY2EwMDQ4MChwYXJhbV8xLDAsaVZhcjEsMSxwYXJhbV80KTsKICAgIGZ1bmNfMHgwY2EwMTAyOChwYXJhbV8xKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// analyze_phone_send_message @ 0xc9508a8  (FUN_0c3a2658)
+
+void analyze_phone_send_message(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0ca007b8();
+  iVar1 = iVar1 - param_2;
+  if (iVar1 != 0) {
+    func_0x0ca00da8(param_1);
+    *(int *)(*(int *)(param_1 + 8) + 0x24) = *(int *)(*(int *)(param_1 + 8) + 0x24) + iVar1;
+    func_0x0ca00480(param_1,0,iVar1,1,param_4);
+    func_0x0ca01028(param_1);
+  }
+  return;
+}
+
+

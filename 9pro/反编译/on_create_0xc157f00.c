@@ -1,1 +1,15 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTU3ZjAwICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4MTApID09IHBhcmFtXzIpIHsKICAgIG9uX2NyZWF0ZShwYXJhbV8xLHBhcmFtXzIscGFyYW1fMik7CiAgfQogIGVsc2UgewogICAgY29tbW9uX2VjYihwYXJhbV8xLDB4MmM2NjFhNTYpOwogIH0KICByZXR1cm47Cn0KCgo=
+// on_create @ 0xc157f00  (thumb)
+
+void on_create(int param_1,int param_2)
+
+{
+  if (*(int *)(param_1 + 0x10) == param_2) {
+    on_create(param_1,param_2,param_2);
+  }
+  else {
+    common_ecb(param_1,0x2c661a56);
+  }
+  return;
+}
+
+

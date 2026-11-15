@@ -1,1 +1,39 @@
-Ly8gZW5kX2FuZ2xlIEAgMHhjM2EwMDM0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGVuZF9hbmdsZShpbnQgcGFyYW1fMSxpbnQgKnBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgaW50ICpwaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCAqcGlWYXI1OwogIGludCAqYXBpU3RhY2tfMWMgWzJdOwogIAogIHBpVmFyMSA9ICooaW50ICoqKShwYXJhbV8xICsgMHgyNGMpOwogIHBpVmFyMyA9IHBpVmFyMTsKICB3aGlsZSAocGlWYXI1ID0gcGlWYXIxLCAqKGludCAqKikocGFyYW1fMSArIDB4MjUwKSAhPSBwaVZhcjMpIHsKICAgIHBpVmFyNSA9IChpbnQgKikqcGlWYXIzOwogICAgcGlWYXIzID0gcGlWYXIzICsgMTsKICAgIGlmIChwaVZhcjUgPT0gcGFyYW1fMikgewogICAgICByZXR1cm4gMjsKICAgIH0KICB9CiAgZG8gewogICAgcGlWYXIyID0gcGlWYXIxOwogICAgaWYgKHBpVmFyNSA9PSBwaVZhcjMpIGJyZWFrOwogICAgcGlWYXIyID0gcGlWYXI1ICsgMTsKICAgIGlWYXI0ID0gKnBpVmFyNTsKICAgIHBpVmFyNSA9IHBpVmFyMjsKICB9IHdoaWxlIChpVmFyNCAhPSBwYXJhbV8zKTsKICBhcGlTdGFja18xY1swXSA9IHBhcmFtXzI7CiAgZnVuY18weDBjMzY0ODQ4KHBhcmFtXzEgKyAweDI0YyxwaVZhcjIsYXBpU3RhY2tfMWMpOwogIHBpVmFyMyA9IGFwaVN0YWNrXzFjWzBdOwogICgqKihjb2RlICoqKSgqYXBpU3RhY2tfMWNbMF0gKyAweGJjKSkoYXBpU3RhY2tfMWNbMF0scGFyYW1fMSk7CiAgZnVuY18weDBjMWMyODQwKHBpVmFyM1s1XSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQwKSk7CiAgRlVOXzBjMzlmZjgwKHBhcmFtXzEpOwogIEZVTl8wYzM5Zjk3MChwYXJhbV8xKTsKICByZXR1cm4gMDsKfQoKCg==
+// end_angle @ 0xc3a0034  (thumb)
+
+undefined4 end_angle(int param_1,int *param_2,int param_3)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int *piVar3;
+  int iVar4;
+  int *piVar5;
+  int *apiStack_1c [2];
+  
+  piVar1 = *(int **)(param_1 + 0x24c);
+  piVar3 = piVar1;
+  while (piVar5 = piVar1, *(int **)(param_1 + 0x250) != piVar3) {
+    piVar5 = (int *)*piVar3;
+    piVar3 = piVar3 + 1;
+    if (piVar5 == param_2) {
+      return 2;
+    }
+  }
+  do {
+    piVar2 = piVar1;
+    if (piVar5 == piVar3) break;
+    piVar2 = piVar5 + 1;
+    iVar4 = *piVar5;
+    piVar5 = piVar2;
+  } while (iVar4 != param_3);
+  apiStack_1c[0] = param_2;
+  func_0x0c364848(param_1 + 0x24c,piVar2,apiStack_1c);
+  piVar3 = apiStack_1c[0];
+  (**(code **)(*apiStack_1c[0] + 0xbc))(apiStack_1c[0],param_1);
+  func_0x0c1c2840(piVar3[5],*(undefined4 *)(param_1 + 0x240));
+  FUN_0c39ff80(param_1);
+  FUN_0c39f970(param_1);
+  return 0;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gY29udHJvbF9idG5fY2xpY2tfaGFuZGxlciBAIDB4YzEwOWVkOCAgKHRodW1iKQoKdm9pZCBjb250cm9sX2J0bl9jbGlja19oYW5kbGVyKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IEZVTl8wYzBmZmQwNCgpOwogIEZVTl8wYzBmZmVjOChwYXJhbV8xLDIsNik7CiAgb25fc2lnbmFsKHBhcmFtXzEsMSk7CiAgRlVOXzBjMGZmZTIyKCk7CiAgRlVOXzBjMGZmZDllKHBhcmFtXzEsMywyKTsKICB1VmFyMiA9IGRlZmF1bHRfY29udHJvbF9idG5fY2xpY2tfaGFuZGxlcihwYXJhbV8xLGlWYXIxICsgLTIsMHhmZmZmZmZmZiwyLDIsJlVOS18wYzE4ODdlMSk7CiAgcmVhZF9jdXN0b21fdGltZXIocGFyYW1fMSx1VmFyMiwyKTsKICByZXR1cm47Cn0KCgo=
+// control_btn_click_handler @ 0xc109ed8  (thumb)
+
+void control_btn_click_handler(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = FUN_0c0ffd04();
+  FUN_0c0ffec8(param_1,2,6);
+  on_signal(param_1,1);
+  FUN_0c0ffe22();
+  FUN_0c0ffd9e(param_1,3,2);
+  uVar2 = default_control_btn_click_handler(param_1,iVar1 + -2,0xffffffff,2,2,&UNK_0c1887e1);
+  read_custom_timer(param_1,uVar2,2);
+  return;
+}
+
+

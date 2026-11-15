@@ -1,1 +1,33 @@
-Ly8gY2FsbGJhY2tfdGVtcCBAIDB4YzE3MDg5NCAgKHRodW1iKQoKdW5kZWZpbmVkOCBjYWxsYmFja190ZW1wKGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVuZGVmaW5lZDggdVZhcjU7CiAgCiAgcGFyYW1fNCA9IHBhcmFtXzQgXiBwYXJhbV8yOwogIHBhcmFtXzMgPSBwYXJhbV8zIF4gcGFyYW1fMyA+PiAweDFiOwogICoodWludCAqKShwYXJhbV8xICsgMHhkOCkgPSBwYXJhbV80OwogICoodWludCAqKShwYXJhbV8xICsgMHhkYykgPSBwYXJhbV8zOwogIHVWYXIzID0gcGFyYW1fMyAqIDB4NGY2Y2RkMWQgKyBwYXJhbV80ICogMHgyNTQ1ZjQ5MSArCiAgICAgICAgICAoaW50KSgodWxvbmdsb25nKXBhcmFtXzQgKiAweDRmNmNkZDFkID4+IDB4MjApOwogIHVWYXI1ID0gZnVuY18weDBjNDg1ZDY4KCh1aW50KSgodWxvbmdsb25nKXBhcmFtXzQgKiAweDRmNmNkZDFkKSA+PiAweGMgfCB1VmFyMyAqIDB4MTAwMDAwLAogICAgICAgICAgICAgICAgICAgICAgICAgIHVWYXIzID4+IDB4YyB8IDB4M2ZmMDAwMDAsMCwweDNmZjAwMDAwKTsKICB1VmFyMyA9ICh1aW50KSgodWxvbmdsb25nKXVWYXI1ID4+IDB4MjApOwogIGlWYXIxID0gKGludCl1VmFyNTsKICB1VmFyNCA9IHVWYXIzICYgMHg3ZmZmZmZmZjsKICBpZiAodVZhcjQgPCAweDdmZjAwMDAwIHx8IDB4N2ZmMDAwMDAgLSB1VmFyNCA8ICh1aW50KShpVmFyMSA9PSAwKSkgewogICAgaVZhcjIgPSB1VmFyMyArIDB4ODAwN2ZmZjQ7CiAgfQogIGVsc2UgewogICAgaVZhcjIgPSAtMHhjOwogICAgaVZhcjEgPSAwOwogIH0KICByZXR1cm4gQ09OQ0FUNDQoaVZhcjIsaVZhcjEpOwp9CgoK
+// callback_temp @ 0xc170894  (thumb)
+
+undefined8 callback_temp(int param_1,uint param_2,uint param_3,uint param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  undefined8 uVar5;
+  
+  param_4 = param_4 ^ param_2;
+  param_3 = param_3 ^ param_3 >> 0x1b;
+  *(uint *)(param_1 + 0xd8) = param_4;
+  *(uint *)(param_1 + 0xdc) = param_3;
+  uVar3 = param_3 * 0x4f6cdd1d + param_4 * 0x2545f491 +
+          (int)((ulonglong)param_4 * 0x4f6cdd1d >> 0x20);
+  uVar5 = func_0x0c485d68((uint)((ulonglong)param_4 * 0x4f6cdd1d) >> 0xc | uVar3 * 0x100000,
+                          uVar3 >> 0xc | 0x3ff00000,0,0x3ff00000);
+  uVar3 = (uint)((ulonglong)uVar5 >> 0x20);
+  iVar1 = (int)uVar5;
+  uVar4 = uVar3 & 0x7fffffff;
+  if (uVar4 < 0x7ff00000 || 0x7ff00000 - uVar4 < (uint)(iVar1 == 0)) {
+    iVar2 = uVar3 + 0x8007fff4;
+  }
+  else {
+    iVar2 = -0xc;
+    iVar1 = 0;
+  }
+  return CONCAT44(iVar2,iVar1);
+}
+
+

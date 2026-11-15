@@ -1,1 +1,13 @@
-Ly8gb25fcGF1c2UgQCAweGMxOTA0NDggICh0aHVtYikKCnVuZGVmaW5lZDQgKiBvbl9wYXVzZSh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyYzY3NDQ5NDsKICBGVU5fMGMxOTA0MmEocGFyYW1fMSArIDB4YjYpOwogIEZVTl8wYzE5MDQyYShwYXJhbV8xICsgMHhiMik7CiAgcmVjb3Zlcl9kbmRfbW9kZShwYXJhbV8xICsgMHhhZSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// on_pause @ 0xc190448  (thumb)
+
+undefined4 * on_pause(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c674494;
+  FUN_0c19042a(param_1 + 0xb6);
+  FUN_0c19042a(param_1 + 0xb2);
+  recover_dnd_mode(param_1 + 0xae);
+  return param_1;
+}
+
+

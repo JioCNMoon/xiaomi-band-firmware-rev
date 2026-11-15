@@ -1,1 +1,15 @@
-Ly8gTEVfRGF0YV9MZW5ndGhfQ2hhbmdlIEAgMHhjMzg0NzZjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBMRV9EYXRhX0xlbmd0aF9DaGFuZ2UoaW50ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDggdVZhcjE7CiAgCiAgdVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDEwKSkoKTsKICBmdW5jXzB4MGMxMTA1MjQoKih1bmRlZmluZWQ0ICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDM0KSwKICAgICAgICAgICAgICAgICAgKGludCkoKHVsb25nbG9uZyl1VmFyMSA+PiAweDIwKSwKICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQyICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDk2KSwwLDApOwogIHJldHVybiAoaW50KXVWYXIxOwp9CgoK
+// LE_Data_Length_Change @ 0xc38476c  (FUN_0c3a2658)
+
+undefined4 LE_Data_Length_Change(int *param_1)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = (**(code **)(*param_1 + 0x10))();
+  func_0x0c110524(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x34),
+                  (int)((ulonglong)uVar1 >> 0x20),
+                  *(undefined2 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x96),0,0);
+  return (int)uVar1;
+}
+
+

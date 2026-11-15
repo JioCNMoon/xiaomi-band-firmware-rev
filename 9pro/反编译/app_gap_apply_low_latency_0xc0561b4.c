@@ -1,1 +1,9 @@
-Ly8gYXBwX2dhcF9hcHBseV9sb3dfbGF0ZW5jeSBAIDB4YzA1NjFiNCAgKHRodW1iKQoKdm9pZCBhcHBfZ2FwX2FwcGx5X2xvd19sYXRlbmN5KHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// app_gap_apply_low_latency @ 0xc0561b4  (thumb)
+
+void app_gap_apply_low_latency(void)
+
+{
+  return;
+}
+
+

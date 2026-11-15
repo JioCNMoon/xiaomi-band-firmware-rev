@@ -1,1 +1,11 @@
-Ly8gYWxnb19hZiBAIDB4YzVlZGI1NCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgYWxnb19hZih2b2lkKQoKewogIGZ1bmNfMHgwYzE4MDM5OCgweDJjYmZhZDc0KTsKICBmdW5jXzB4MGM1ZWQyOWMoMHgyY2JmYWQ5OCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// algo_af @ 0xc5edb54  (FUN_0c3a2658)
+
+undefined4 algo_af(void)
+
+{
+  func_0x0c180398(0x2cbfad74);
+  func_0x0c5ed29c(0x2cbfad98);
+  return 1;
+}
+
+

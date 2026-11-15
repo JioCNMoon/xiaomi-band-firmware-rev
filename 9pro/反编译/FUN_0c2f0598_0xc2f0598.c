@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMmYwNTk4ICAodGh1bWIpCgppbnQgRlVOXzBjMmYwNTk4KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgKnBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIGludCBhaVN0YWNrXzFjIFsyXTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzJmZWVmMChwYXJhbV8xLGFpU3RhY2tfMWMpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBpZiAoKGFpU3RhY2tfMWNbMF0gPT0gMCkgfHwgKCooaW50ICopKGFpU3RhY2tfMWNbMF0gKyA0KSA9PSAwKSkgewogICAgICBpVmFyMSA9IC05OwogICAgICBnb3RvIExBQl8wYzJmMDVkODsKICAgIH0KICAgIGlmICgoKHBhcmFtXzIgPT0gMCkgfHwgKHBhcmFtXzMgPT0gKGludCAqKTB4MCkpIHx8ICgqcGFyYW1fMyA9PSAwKSkgewogICAgICBpVmFyMSA9IC0weDE2OwogICAgICBnb3RvIExBQl8wYzJmMDVkODsKICAgIH0KICAgIGlWYXIxID0gKihpbnQgKikoYWlTdGFja18xY1swXSArIDgpOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgYWlTdGFja18xY1swXSA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNmVkZDllLDEwMCk7CiAgICB9CiAgICBpZiAoKihjb2RlICoqKShpVmFyMSArIDB4MTQpID09IChjb2RlICopMHgwKSB7CiAgICAgIGlWYXIxID0gLTB4NWY7CiAgICAgIGdvdG8gTEFCXzBjMmYwNWQ4OwogICAgfQogICAgaVZhcjEgPSAoKiooY29kZSAqKikoaVZhcjEgKyAweDE0KSkoYWlTdGFja18xY1swXSxwYXJhbV8yLHBhcmFtXzMpOwogIH0KICBpZiAoLTEgPCBpVmFyMSkgewogICAgcmV0dXJuIGlWYXIxOwogIH0KTEFCXzBjMmYwNWQ4OgogIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMwNjQxMjAoKTsKICAqcGlWYXIyID0gLWlWYXIxOwogIHJldHVybiAtMTsKfQoKCg==
+//  @ 0xc2f0598  (thumb)
+
+int FUN_0c2f0598(undefined4 param_1,int param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  int aiStack_1c [2];
+  
+  iVar1 = func_0x0c2feef0(param_1,aiStack_1c);
+  if (iVar1 == 0) {
+    if ((aiStack_1c[0] == 0) || (*(int *)(aiStack_1c[0] + 4) == 0)) {
+      iVar1 = -9;
+      goto LAB_0c2f05d8;
+    }
+    if (((param_2 == 0) || (param_3 == (int *)0x0)) || (*param_3 == 0)) {
+      iVar1 = -0x16;
+      goto LAB_0c2f05d8;
+    }
+    iVar1 = *(int *)(aiStack_1c[0] + 8);
+    if (iVar1 == 0) {
+      aiStack_1c[0] = func_0x0c064b8a(0x2c6edd9e,100);
+    }
+    if (*(code **)(iVar1 + 0x14) == (code *)0x0) {
+      iVar1 = -0x5f;
+      goto LAB_0c2f05d8;
+    }
+    iVar1 = (**(code **)(iVar1 + 0x14))(aiStack_1c[0],param_2,param_3);
+  }
+  if (-1 < iVar1) {
+    return iVar1;
+  }
+LAB_0c2f05d8:
+  piVar2 = (int *)func_0x0c064120();
+  *piVar2 = -iVar1;
+  return -1;
+}
+
+

@@ -1,1 +1,34 @@
-Ly8gd3JpdGVfZmlsZXJlY29yZF90b19kaXNrIEAgMHhjOTdlNzIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3cml0ZV9maWxlcmVjb3JkX3RvX2Rpc2soaW50ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ4ICpwdVZhcjI7CiAgaW50ICpwaVZhcjM7CiAgCiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKikqcGFyYW1fMTsKICBpZiAocHVWYXIxICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjY2E5NTYwLDB4MmNjYTkyMGMsMHgyY2RiOTNkOCwqcHVWYXIxLHB1VmFyMVsxXSk7CiAgICBwdVZhcjIgPSAodW5kZWZpbmVkOCAqKSpwYXJhbV8xOwogICAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2NhOTU5MCwweDJjY2E5MjBjLDB4MmNkYjkzYzgsKnB1VmFyMik7CiAgICBwaVZhcjMgPSAqKGludCAqKikocHVWYXIyICsgMHgxMyk7CiAgICBpZiAocGlWYXIzICE9IChpbnQgKikweDApIHsKICAgICAgaWYgKCgqKGNoYXIgKikocHVWYXIyICsgMHgxNykgPT0gJ1x4MDInKSAmJiAoKnBpVmFyMyAhPSAwKSkgewogICAgICAgIGZ1bmNfMHgwYzEzOGZmOCgpOwogICAgICAgICpwaVZhcjMgPSAwOwogICAgICAgIHBpVmFyMyA9ICooaW50ICoqKShwdVZhcjIgKyAweDEzKTsKICAgICAgfQogICAgICBmdW5jXzB4MGMxMzhmZjgocGlWYXIzKTsKICAgIH0KICAgIGlmICgqKGludCAqKSgoaW50KXB1VmFyMiArIDB4OWMpICE9IDApIHsKICAgICAgZnVuY18weDBjMTM4ZmY4KCk7CiAgICB9CiAgICBmdW5jXzB4MGMxMzhmZjgocHVWYXIyKTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2NhOTViOCwweDJjY2E5MjBjLDB4MmNkYjkzZDgpOwogIHJldHVybjsKfQoKCg==
+// write_filerecord_to_disk @ 0xc97e720  (FUN_0c3a2658)
+
+void write_filerecord_to_disk(int *param_1)
+
+{
+  undefined4 *puVar1;
+  undefined8 *puVar2;
+  int *piVar3;
+  
+  puVar1 = (undefined4 *)*param_1;
+  if (puVar1 != (undefined4 *)0x0) {
+    func_0x0c130d20(6,0x2cca9560,0x2cca920c,0x2cdb93d8,*puVar1,puVar1[1]);
+    puVar2 = (undefined8 *)*param_1;
+    func_0x0c130d20(6,0x2cca9590,0x2cca920c,0x2cdb93c8,*puVar2);
+    piVar3 = *(int **)(puVar2 + 0x13);
+    if (piVar3 != (int *)0x0) {
+      if ((*(char *)(puVar2 + 0x17) == '\x02') && (*piVar3 != 0)) {
+        func_0x0c138ff8();
+        *piVar3 = 0;
+        piVar3 = *(int **)(puVar2 + 0x13);
+      }
+      func_0x0c138ff8(piVar3);
+    }
+    if (*(int *)((int)puVar2 + 0x9c) != 0) {
+      func_0x0c138ff8();
+    }
+    func_0x0c138ff8(puVar2);
+    return;
+  }
+  func_0x0c130d20(3,0x2cca95b8,0x2cca920c,0x2cdb93d8);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gcmVtb3ZlX3Byb3AgQCAweGM3ZDdkNzAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlbW92ZV9wcm9wKHZvaWQpCgp7CiAgZnVuY18weDBjMWRiNWJjKCk7CiAgcmV0dXJuOwp9CgoK
+// remove_prop @ 0xc7d7d70  (FUN_0c3a2658)
+
+void remove_prop(void)
+
+{
+  func_0x0c1db5bc();
+  return;
+}
+
+

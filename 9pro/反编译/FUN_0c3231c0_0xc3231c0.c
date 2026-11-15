@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzIzMWMwICAodGh1bWIpCgp2b2lkIHRodW5rX0ZVTl8wYzMyMzIyNih2b2lkKQoKewogIGZ1bmNfMHgwYzA3MDc5MCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3231c0  (thumb)
+
+void thunk_FUN_0c323226(void)
+
+{
+  func_0x0c070790();
+  return;
+}
+
+

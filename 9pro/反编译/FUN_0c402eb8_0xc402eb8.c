@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjNDAyZWI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwMmViOChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxICpwdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDIgKnB1VmFyMzsKICAKICBmdW5jXzB4MGM0MzQ5YzAocGFyYW1fMSArIDB4NDg4LDApOwogIGlWYXIyID0gMDsKICBwdVZhcjEgPSAodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHg5MzgpOwogIHB1VmFyMyA9ICh1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDk0Mik7CiAgZG8gewogICAgaWYgKGlWYXIyID09IDApIHsKICAgICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDkzOCkgPSAweDE0OwogICAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4OTNiKSA9IDB4M2M7CiAgICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHg5M2UpID0gMHg3ODsKICAgICAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDk0MikgPSAzMDA7CiAgICAgICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHg5NDgpID0gNjAwOwogICAgICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4OTRlKSA9IDkwMDsKICAgICAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDk1NCkgPSAweDRiMDsKICAgIH0KICAgIGVsc2UgewogICAgICAqcHVWYXIxID0gMDsKICAgICAgcHVWYXIxWzNdID0gMDsKICAgICAgcHVWYXIxWzZdID0gMDsKICAgICAgKnB1VmFyMyA9IDA7CiAgICAgIHB1VmFyM1szXSA9IDA7CiAgICAgIHB1VmFyM1s2XSA9IDA7CiAgICAgIHB1VmFyM1s5XSA9IDA7CiAgICB9CiAgICBpVmFyMiA9IGlWYXIyICsgMTsKICAgIHB1VmFyMSA9IHB1VmFyMSArIDE7CiAgICBwdVZhcjMgPSBwdVZhcjMgKyAxOwogIH0gd2hpbGUgKGlWYXIyICE9IDMpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc402eb8  (thumb)
+
+void FUN_0c402eb8(int param_1)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  undefined2 *puVar3;
+  
+  func_0x0c4349c0(param_1 + 0x488,0);
+  iVar2 = 0;
+  puVar1 = (undefined1 *)(param_1 + 0x938);
+  puVar3 = (undefined2 *)(param_1 + 0x942);
+  do {
+    if (iVar2 == 0) {
+      *(undefined1 *)(param_1 + 0x938) = 0x14;
+      *(undefined1 *)(param_1 + 0x93b) = 0x3c;
+      *(undefined1 *)(param_1 + 0x93e) = 0x78;
+      *(undefined2 *)(param_1 + 0x942) = 300;
+      *(undefined2 *)(param_1 + 0x948) = 600;
+      *(undefined2 *)(param_1 + 0x94e) = 900;
+      *(undefined2 *)(param_1 + 0x954) = 0x4b0;
+    }
+    else {
+      *puVar1 = 0;
+      puVar1[3] = 0;
+      puVar1[6] = 0;
+      *puVar3 = 0;
+      puVar3[3] = 0;
+      puVar3[6] = 0;
+      puVar3[9] = 0;
+    }
+    iVar2 = iVar2 + 1;
+    puVar1 = puVar1 + 1;
+    puVar3 = puVar3 + 1;
+  } while (iVar2 != 3);
+  return;
+}
+
+

@@ -1,1 +1,23 @@
-Ly8gTEQyT1Nfd3JpdGVGaWxlIEAgMHhjMDBiMTRjICAodGh1bWIpCgp1bmRlZmluZWQxIExEMk9TX3dyaXRlRmlsZSh2b2lkKQoKewogIGJvb2wgYlZhcjE7CiAgdW5kZWZpbmVkMSB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIAogIHVWYXIyID0gMDsKICBiVmFyMSA9IChib29sKWlzQ3VycmVudE1vZGVQcml2aWxlZ2VkKCk7CiAgaWYgKGJWYXIxKSB7CiAgICB1VmFyMyA9IGdldEJhc2VQcmlvcml0eSgpOwogICAgdVZhcjIgPSAodW5kZWZpbmVkMSl1VmFyMzsKICB9CiAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMSkgewogICAgc2V0QmFzZVByaW9yaXR5KDB4ODApOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// LD2OS_writeFile @ 0xc00b14c  (thumb)
+
+undefined1 LD2OS_writeFile(void)
+
+{
+  bool bVar1;
+  undefined1 uVar2;
+  undefined4 uVar3;
+  
+  uVar2 = 0;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    uVar3 = getBasePriority();
+    uVar2 = (undefined1)uVar3;
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority(0x80);
+  }
+  return uVar2;
+}
+
+

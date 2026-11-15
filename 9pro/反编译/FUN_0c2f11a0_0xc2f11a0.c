@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMmYxMWEwICAodGh1bWIpCgp2b2lkIEZVTl8wYzJmMTFhMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKHBhcmFtXzMgIT0gMCkgZ290byBMQUJfMGMyZjExYWM7CiAgdVZhcjEgPSAweGMxOwogIHdoaWxlKCB0cnVlICkgewogICAgcGFyYW1fMyA9IDA7CiAgICBmdW5jXzB4MGMwNjRiOGEoMHgyYzZlZGU2ZCx1VmFyMSk7CkxBQl8wYzJmMTFhYzoKICAgIGlmICgoYnl0ZSkoKihjaGFyICopKHBhcmFtXzMgKyAweDIyKSAtIDFVKSA8IDB4ZmUpIGJyZWFrOwogICAgdVZhcjEgPSAweGM0OwogIH0KICAqKGNoYXIgKikocGFyYW1fMyArIDB4MjIpID0gKihjaGFyICopKHBhcmFtXzMgKyAweDIyKSArICdceDAxJzsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2f11a0  (thumb)
+
+void FUN_0c2f11a0(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  
+  if (param_3 != 0) goto LAB_0c2f11ac;
+  uVar1 = 0xc1;
+  while( true ) {
+    param_3 = 0;
+    func_0x0c064b8a(0x2c6ede6d,uVar1);
+LAB_0c2f11ac:
+    if ((byte)(*(char *)(param_3 + 0x22) - 1U) < 0xfe) break;
+    uVar1 = 0xc4;
+  }
+  *(char *)(param_3 + 0x22) = *(char *)(param_3 + 0x22) + '\x01';
+  return;
+}
+
+

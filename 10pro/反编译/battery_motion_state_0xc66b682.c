@@ -1,1 +1,10 @@
-Ly8gYmF0dGVyeV9tb3Rpb25fc3RhdGUgQCAweGM2NmI2ODIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJhdHRlcnlfbW90aW9uX3N0YXRlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2NmI2YzQoMHgyMDBlMGE4NCxwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// battery_motion_state @ 0xc66b682  (FUN_0c3a2658)
+
+void battery_motion_state(undefined4 param_1)
+
+{
+  func_0x0c66b6c4(0x200e0a84,param_1);
+  return;
+}
+
+

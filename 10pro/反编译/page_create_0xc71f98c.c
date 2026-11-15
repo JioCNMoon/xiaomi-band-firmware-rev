@@ -1,1 +1,16 @@
-Ly8gcGFnZV9jcmVhdGUgQCAweGM3MWY5OGMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQxIHBhZ2VfY3JlYXRlKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4NzQpOwogIGZ1bmNfMHgwYzY0MjgyOCgqKHVuZGVmaW5lZDQgKikoaVZhcjIgKyAweGYwKSk7CiAgdVZhcjEgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MzkpOwogIGZ1bmNfMHgwYzY0Mjg1MCgqKHVuZGVmaW5lZDQgKikoaVZhcjIgKyAweGYwKSk7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// page_create @ 0xc71f98c  (FUN_0c3a2658)
+
+undefined1 page_create(int param_1)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_1 + 0x74);
+  func_0x0c642828(*(undefined4 *)(iVar2 + 0xf0));
+  uVar1 = *(undefined1 *)(param_1 + 0x39);
+  func_0x0c642850(*(undefined4 *)(iVar2 + 0xf0));
+  return uVar1;
+}
+
+

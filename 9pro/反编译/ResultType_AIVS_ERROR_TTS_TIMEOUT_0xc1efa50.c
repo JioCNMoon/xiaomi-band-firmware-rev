@@ -1,1 +1,18 @@
-Ly8gUmVzdWx0VHlwZV9BSVZTX0VSUk9SX1RUU19USU1FT1VUIEAgMHhjMWVmYTUwICAodGh1bWIpCgp2b2lkIFJlc3VsdFR5cGVfQUlWU19FUlJPUl9UVFNfVElNRU9VVCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I3OwogIAogIGZ1bmNfMHgwYzQzNDljMCh1bmFmZl9yNyArIDB4Yyk7CiAgKih1bmRlZmluZWQyICopKHVuYWZmX3I3ICsgMHgxMikgPSAweDEzOwogICoodW5kZWZpbmVkICoqKSh1bmFmZl9yNyArIDB4MjApID0gJlVOS18wYzQzNjQ4MTsKICAqKHVuZGVmaW5lZCAqKikodW5hZmZfcjcgKyAweDJjKSA9ICZVTktfMGM0MzY0ODE7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxOCkgPSB1bmFmZl9yNTsKICBmdW5jXzB4MGMzY2E3YjQodW5hZmZfcjcgKyAweGMpOwogIHJldHVybjsKfQoKCg==
+// ResultType_AIVS_ERROR_TTS_TIMEOUT @ 0xc1efa50  (thumb)
+
+void ResultType_AIVS_ERROR_TTS_TIMEOUT(void)
+
+{
+  undefined4 unaff_r5;
+  int unaff_r7;
+  
+  func_0x0c4349c0(unaff_r7 + 0xc);
+  *(undefined2 *)(unaff_r7 + 0x12) = 0x13;
+  *(undefined **)(unaff_r7 + 0x20) = &UNK_0c436481;
+  *(undefined **)(unaff_r7 + 0x2c) = &UNK_0c436481;
+  *(undefined4 *)(unaff_r7 + 0x18) = unaff_r5;
+  func_0x0c3ca7b4(unaff_r7 + 0xc);
+  return;
+}
+
+

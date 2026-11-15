@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMTZhMTg0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzE2YTE4NCh2b2lkKQoKewogIGdldF93YXJtdXBfY291cnNlX3RpbWVvdXQoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc16a184  (thumb)
+
+void FUN_0c16a184(void)
+
+{
+  get_warmup_course_timeout();
+  return;
+}
+
+

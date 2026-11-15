@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDkwYjQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5MGI0NCh2b2lkKQoKewogICgqcGNSYW0yMDA5ZmYzNCkoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc090b44  (thumb)
+
+void FUN_0c090b44(void)
+
+{
+  (*pcRam2009ff34)();
+  return;
+}
+
+

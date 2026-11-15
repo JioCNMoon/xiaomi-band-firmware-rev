@@ -1,1 +1,10 @@
-Ly8gcmFuZF9zdHIgQCAweGMwNDg3NWUgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJhbmRfc3RyKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDUzKTsKICByZXR1cm47Cn0KCgo=
+// rand_str @ 0xc04875e  (FUN_0c3a2658)
+
+void rand_str(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x53);
+  return;
+}
+
+

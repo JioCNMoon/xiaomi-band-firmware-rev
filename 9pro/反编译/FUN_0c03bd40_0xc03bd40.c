@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMDNiZDQwICAodGh1bWIpCgp1bG9uZ2xvbmcgRlVOXzBjMDNiZDQwKHVpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIGJvb2wgYlZhcjE7CiAgaW50IGlWYXIyOwogIGJ5dGUgYlZhcjM7CiAgdWludCB1VmFyNTsKICBpbnQgaVZhcjY7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICAKICBpZiAocGFyYW1fMiA9PSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgcGFyYW1fMSA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNWQ4ZTg2LDB4YzUpOwogIH0KICBpVmFyMiA9IGlSYW0yMDBiMGU3YzsKICBiVmFyMyA9IDA7CiAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMSkgewogICAgdVZhcjQgPSBnZXRCYXNlUHJpb3JpdHkoKTsKICAgIGJWYXIzID0gKGJ5dGUpdVZhcjQ7CiAgfQogIGJWYXIxID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICBpZiAoYlZhcjEpIHsKICAgIHNldEJhc2VQcmlvcml0eSgweDgwKTsKICB9CiAgdVZhcjUgPSBpUmFtMjAwYjBlNjggLSAxVSAmIHBhcmFtXzE7CiAgaVZhcjYgPSAqKGludCAqKShpUmFtMjAwYjBlN2MgKyB1VmFyNSAqIDQpOwogIGlmICgoaVZhcjYgPT0gMCkgfHwgKCoodWludCAqKShpVmFyNiArIDB4YykgIT0gcGFyYW1fMSkpIHsKICAgIHVWYXI0ID0gMHhmZmZmZmZmZDsKICB9CiAgZWxzZSB7CiAgICAqcGFyYW1fMiA9IHVSYW0yMDBhZmIxMDsKICAgIHVWYXI0ID0gMDsKICAgIHBhcmFtXzJbMV0gPSAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikoaVZhcjIgKyB1VmFyNSAqIDQpICsgMHg4MCk7CiAgfQogIGJWYXIxID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICBpZiAoYlZhcjEpIHsKICAgIHNldEJhc2VQcmlvcml0eSgodWludCliVmFyMyk7CiAgfQogIHJldHVybiAodWxvbmdsb25nKUNPTkNBVDE0KGJWYXIzLHVWYXI0KTsKfQoKCg==
+//  @ 0xc03bd40  (thumb)
+
+ulonglong FUN_0c03bd40(uint param_1,undefined4 *param_2)
+
+{
+  bool bVar1;
+  int iVar2;
+  byte bVar3;
+  uint uVar5;
+  int iVar6;
+  undefined4 uVar4;
+  
+  if (param_2 == (undefined4 *)0x0) {
+    param_1 = func_0x0c064b8a(0x2c5d8e86,0xc5);
+  }
+  iVar2 = iRam200b0e7c;
+  bVar3 = 0;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    uVar4 = getBasePriority();
+    bVar3 = (byte)uVar4;
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority(0x80);
+  }
+  uVar5 = iRam200b0e68 - 1U & param_1;
+  iVar6 = *(int *)(iRam200b0e7c + uVar5 * 4);
+  if ((iVar6 == 0) || (*(uint *)(iVar6 + 0xc) != param_1)) {
+    uVar4 = 0xfffffffd;
+  }
+  else {
+    *param_2 = uRam200afb10;
+    uVar4 = 0;
+    param_2[1] = *(undefined4 *)(*(int *)(iVar2 + uVar5 * 4) + 0x80);
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority((uint)bVar3);
+  }
+  return (ulonglong)CONCAT14(bVar3,uVar4);
+}
+
+

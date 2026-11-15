@@ -1,1 +1,63 @@
-Ly8gIEAgMHhjNDU0ZTEwICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ1NGUxMCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICBpbnQgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjc7CiAgaW50IGlWYXI1OwogIAogIGZ1bmNfMHgwYzA5MzM0OCgpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4YWMpID0gMDsKICBpZiAoKihpbnQgKikodW5hZmZfcjQgKyAweGFjKSA9PSAyKSB7CiAgICByZXR1cm47CiAgfQogIGlWYXI1ID0gKihpbnQgKikodW5hZmZfcjQgKyAweDY4KTsKICBpZiAoKihpbnQgKikodW5hZmZfcjQgKyAweGFjKSA9PSAwKSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzA2ODczYyhpVmFyNSwodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4OGMpKTsKICAgIGlmIChpVmFyMSAhPSAwKSBnb3RvIExBQl8wYzQ1NGRlYzsKICAgIHdoaWxlKCB0cnVlICkgewogICAgICBpVmFyMSA9IGlSYW0yMDBlMTI2NDsKICAgICAgRXhjbHVzaXZlQWNjZXNzKDB4MjAwZTEyNjQpOwogICAgICBpZiAoaVJhbTIwMGUxMjY0ID09IDApIHsKICAgICAgICBpUmFtMjAwZTEyNjQgPSAxOwogICAgICB9CiAgICAgIERhdGFNZW1vcnlCYXJyaWVyKDB4MWIpOwogICAgICBpZiAoaVZhcjEgPT0gMCkgYnJlYWs7CiAgICAgIEhpbnRZaWVsZCgpOwogICAgfQogICAgaWYgKGlSYW0yMDBhZGZkOCA9PSAtMSkgewogICAgICBpUmFtMjAwYWRmZDggPSBpVmFyNTsKICAgIH0KICAgIGlSYW0yMDBlMTI2NCA9IDA7CiAgfQogIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHg5MCk7CiAgdVZhcjMgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDk0KTsKICB1VmFyNCA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4OTgpOwogICp1bmFmZl9yNyA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4OGMpOwogIHVuYWZmX3I3WzFdID0gdVZhcjI7CiAgdW5hZmZfcjdbMl0gPSB1VmFyMzsKICB1bmFmZl9yN1szXSA9IHVWYXI0OwogIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHhhMCk7CiAgdVZhcjMgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweGE0KTsKICB1VmFyNCA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4YTgpOwogIHVuYWZmX3I3WzRdID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHg5Yyk7CiAgdW5hZmZfcjdbNV0gPSB1VmFyMjsKICB1bmFmZl9yN1s2XSA9IHVWYXIzOwogIHVuYWZmX3I3WzddID0gdVZhcjQ7CiAgZnVuY18weDBjMDY4NzBhKCk7CiAgaVZhcjUgPSBmdW5jXzB4MGMwNjg3NGMoaVZhcjUsMSk7CiAgaWYgKGlWYXI1ID09IDApIHsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4YWMpID0gMjsKICAgIHJldHVybjsKICB9CkxBQl8wYzQ1NGRlYzoKICBmdW5jXzB4MGMwNjQxMjAoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc454e10  (thumb)
+
+void FUN_0c454e10(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  int unaff_r4;
+  undefined4 *unaff_r7;
+  int iVar5;
+  
+  func_0x0c093348();
+  *(undefined4 *)(unaff_r4 + 0xac) = 0;
+  if (*(int *)(unaff_r4 + 0xac) == 2) {
+    return;
+  }
+  iVar5 = *(int *)(unaff_r4 + 0x68);
+  if (*(int *)(unaff_r4 + 0xac) == 0) {
+    iVar1 = func_0x0c06873c(iVar5,(undefined4 *)(unaff_r4 + 0x8c));
+    if (iVar1 != 0) goto LAB_0c454dec;
+    while( true ) {
+      iVar1 = iRam200e1264;
+      ExclusiveAccess(0x200e1264);
+      if (iRam200e1264 == 0) {
+        iRam200e1264 = 1;
+      }
+      DataMemoryBarrier(0x1b);
+      if (iVar1 == 0) break;
+      HintYield();
+    }
+    if (iRam200adfd8 == -1) {
+      iRam200adfd8 = iVar5;
+    }
+    iRam200e1264 = 0;
+  }
+  uVar2 = *(undefined4 *)(unaff_r4 + 0x90);
+  uVar3 = *(undefined4 *)(unaff_r4 + 0x94);
+  uVar4 = *(undefined4 *)(unaff_r4 + 0x98);
+  *unaff_r7 = *(undefined4 *)(unaff_r4 + 0x8c);
+  unaff_r7[1] = uVar2;
+  unaff_r7[2] = uVar3;
+  unaff_r7[3] = uVar4;
+  uVar2 = *(undefined4 *)(unaff_r4 + 0xa0);
+  uVar3 = *(undefined4 *)(unaff_r4 + 0xa4);
+  uVar4 = *(undefined4 *)(unaff_r4 + 0xa8);
+  unaff_r7[4] = *(undefined4 *)(unaff_r4 + 0x9c);
+  unaff_r7[5] = uVar2;
+  unaff_r7[6] = uVar3;
+  unaff_r7[7] = uVar4;
+  func_0x0c06870a();
+  iVar5 = func_0x0c06874c(iVar5,1);
+  if (iVar5 == 0) {
+    *(undefined4 *)(unaff_r4 + 0xac) = 2;
+    return;
+  }
+LAB_0c454dec:
+  func_0x0c064120();
+  return;
+}
+
+

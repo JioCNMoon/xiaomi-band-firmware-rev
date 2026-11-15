@@ -1,1 +1,10 @@
-Ly8gaXNMb2NrRnJlZSBAIDB4YzdkMzY3MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgaXNMb2NrRnJlZSh2b2lkKQoKewogIEZVTl8wYzdjNDhhOCgpOwogIHJldHVybjsKfQoKCg==
+// isLockFree @ 0xc7d3670  (FUN_0c3a2658)
+
+void isLockFree(void)
+
+{
+  FUN_0c7c48a8();
+  return;
+}
+
+

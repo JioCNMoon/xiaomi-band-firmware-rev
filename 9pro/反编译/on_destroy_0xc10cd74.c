@@ -1,1 +1,23 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzEwY2Q3NCAgKHRodW1iKQoKdWludCBvbl9kZXN0cm95KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICBieXRlICpwYlZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIAogIHVWYXIzID0gMHhmZmZmOwogIGlmICgocGFyYW1fMSAhPSAwKSAmJiAocGFyYW1fMiAhPSAwKSkgewogICAgdVZhcjIgPSAwOwogICAgZG8gewogICAgICBwYlZhcjEgPSAoYnl0ZSAqKShwYXJhbV8xICsgdVZhcjIpOwogICAgICB1VmFyMiA9IHVWYXIyICsgMTsKICAgICAgdVZhcjMgPSAodVZhcjMgJiAweGZmKSA8PCA4IF4gKHVpbnQpKih1c2hvcnQgKikoKCh1aW50KSpwYlZhcjEgXiB1VmFyMyA+PiA4KSAqIDIgKyAweDJjNWU0OTdhKQogICAgICA7CiAgICB9IHdoaWxlICh1VmFyMiA8IHBhcmFtXzIpOwogIH0KICByZXR1cm4gdVZhcjM7Cn0KCgo=
+// on_destroy @ 0xc10cd74  (thumb)
+
+uint on_destroy(int param_1,uint param_2)
+
+{
+  byte *pbVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar3 = 0xffff;
+  if ((param_1 != 0) && (param_2 != 0)) {
+    uVar2 = 0;
+    do {
+      pbVar1 = (byte *)(param_1 + uVar2);
+      uVar2 = uVar2 + 1;
+      uVar3 = (uVar3 & 0xff) << 8 ^ (uint)*(ushort *)(((uint)*pbVar1 ^ uVar3 >> 8) * 2 + 0x2c5e497a)
+      ;
+    } while (uVar2 < param_2);
+  }
+  return uVar3;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gYnRuX29wZW4gQCAweGMwMDJhMzAgICh0aHVtYikKCnVuZGVmaW5lZDQgYnRuX29wZW4odm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMwMDI5ZmMoKTsKICBpVmFyMSA9ICooaW50ICopKGlWYXIxICogNCArIDB4MjAwN2ZhMjApOwogICoodWludCAqKShpVmFyMSArIDQpID0gKih1aW50ICopKGlWYXIxICsgNCkgJiAweGZkZmZmZmZmOwogIHJldHVybiAwOwp9CgoK
+// btn_open @ 0xc002a30  (thumb)
+
+undefined4 btn_open(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c0029fc();
+  iVar1 = *(int *)(iVar1 * 4 + 0x2007fa20);
+  *(uint *)(iVar1 + 4) = *(uint *)(iVar1 + 4) & 0xfdffffff;
+  return 0;
+}
+
+

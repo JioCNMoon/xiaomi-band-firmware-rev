@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMzE5ODRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxOTg0YyhpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzEgIT0gMCkgZ290byBMQUJfMGMzMTk4NjY7CiAgZm9yIChwYXJhbV8xID0gKihpbnQgKikqcHVSYW0yMDBkNGU4ODsgKHBhcmFtXzEgIT0gMCAmJiAoKihieXRlICopKHBhcmFtXzEgKyAweDdhKSAhPSBwYXJhbV8yKSk7CiAgICAgIHBhcmFtXzEgPSAqKGludCAqKShwYXJhbV8xICsgLTgpKSB7CkxBQl8wYzMxOTg2NjoKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc31984c  (thumb)
+
+void FUN_0c31984c(int param_1,uint param_2)
+
+{
+  if (param_1 != 0) goto LAB_0c319866;
+  for (param_1 = *(int *)*puRam200d4e88; (param_1 != 0 && (*(byte *)(param_1 + 0x7a) != param_2));
+      param_1 = *(int *)(param_1 + -8)) {
+LAB_0c319866:
+  }
+  return;
+}
+
+

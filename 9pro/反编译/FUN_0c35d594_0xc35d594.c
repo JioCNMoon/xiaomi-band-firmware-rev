@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjMzVkNTk0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1ZDU5NCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIAogIHB1VmFyMiA9IHBhcmFtXzEgKyAxOwogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopcGFyYW1fMVsyXTsKICBwdVZhcjMgPSAodW5kZWZpbmVkNCAqKSgodW5kZWZpbmVkNCAqKXBhcmFtXzFbMl0pWzFdOwogIHdoaWxlIChwdVZhcjIgIT0gcHVWYXIxKSB7CiAgICBGVU5fMGMzNWQ1NTAocHVWYXIxKTsKICAgIGZ1bmNfMHgwYzQ5MDhkNChwdVZhcjEsMHgxYyk7CiAgICBwdVZhcjEgPSBwdVZhcjM7CiAgICBwdVZhcjMgPSAodW5kZWZpbmVkNCAqKXB1VmFyM1sxXTsKICB9CiAgcGFyYW1fMVsxXSA9IHB1VmFyMjsKICBwYXJhbV8xWzJdID0gcHVWYXIyOwogICpwYXJhbV8xID0gMDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc35d594  (thumb)
+
+void FUN_0c35d594(undefined4 *param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  
+  puVar2 = param_1 + 1;
+  puVar1 = (undefined4 *)param_1[2];
+  puVar3 = (undefined4 *)((undefined4 *)param_1[2])[1];
+  while (puVar2 != puVar1) {
+    FUN_0c35d550(puVar1);
+    func_0x0c4908d4(puVar1,0x1c);
+    puVar1 = puVar3;
+    puVar3 = (undefined4 *)puVar3[1];
+  }
+  param_1[1] = puVar2;
+  param_1[2] = puVar2;
+  *param_1 = 0;
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbG9jYWx0aW1lX3IgQCAweGMzYTI1ZDggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGxvY2FsdGltZV9yKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSw4LHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// localtime_r @ 0xc3a25d8  (FUN_0c3a2658)
+
+undefined4 localtime_r(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,8,param_3,param_4,param_4);
+  return param_1;
+}
+
+

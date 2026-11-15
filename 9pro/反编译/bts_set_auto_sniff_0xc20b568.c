@@ -1,1 +1,16 @@
-Ly8gYnRzX3NldF9hdXRvX3NuaWZmIEAgMHhjMjBiNTY4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgYnRzX3NldF9hdXRvX3NuaWZmKHZvaWQpCgp7CiAgdW5kZWZpbmVkOCB1bmFmZl9kMTI7CiAgdW5kZWZpbmVkOCBpbl9kMTg7CiAgCiAgVmVjdG9ySGFsdmluZ1N1YnRyYWN0KGluX2QxOCx1bmFmZl9kMTIsNCwxKTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// bts_set_auto_sniff @ 0xc20b568  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void bts_set_auto_sniff(void)
+
+{
+  undefined8 unaff_d12;
+  undefined8 in_d18;
+  
+  VectorHalvingSubtract(in_d18,unaff_d12,4,1);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

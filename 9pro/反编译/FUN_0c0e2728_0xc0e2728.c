@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMGUyNzI4ICAodGh1bWIpCgppbnQgRlVOXzBjMGUyNzI4KHVpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIHVuZGVmaW5lZDEgYXVTdGFja18zOCBbOF07CiAgdWludCB1U3RhY2tfMzA7CiAgdWludCB1U3RhY2tfMTg7CiAgaW50IGlTdGFja18xNDsKICAKICBmdW5jXzB4MGMyZmZjNzQoMHgyYzVlNDQxZSxhdVN0YWNrXzM4KTsKICBpZiAodW5hZmZfcjQgIT0gMCkgewogICAgdVZhcjEgPSB1U3RhY2tfMzAgKiBpU3RhY2tfMTQgKyAoaW50KSgodWxvbmdsb25nKXVTdGFja18xOCAqICh1bG9uZ2xvbmcpdVN0YWNrXzMwID4+IDB4MjApOwogICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzYzZjY5YywweDJjNjNmNjhmLDB4MmM2NDE2MjksCiAgICAgICAgICAgICAgICAgICAgKHVpbnQpKCh1bG9uZ2xvbmcpdVN0YWNrXzE4ICogKHVsb25nbG9uZyl1U3RhY2tfMzApID4+IDB4MTQgfCB1VmFyMSAqIDB4MTAwMCwKICAgICAgICAgICAgICAgICAgICB1VmFyMSA+PiAweDE0KTsKICB9CiAgdVZhcjIgPSAodWludCkoKHVsb25nbG9uZyl1U3RhY2tfMTggKiAodWxvbmdsb25nKXVTdGFja18zMCk7CiAgdVZhcjEgPSB1U3RhY2tfMzAgKiBpU3RhY2tfMTQgKyAoaW50KSgodWxvbmdsb25nKXVTdGFja18xOCAqICh1bG9uZ2xvbmcpdVN0YWNrXzMwID4+IDB4MjApOwogIGlmICh1VmFyMSA8ICh1aW50KSgoaW50KXBhcmFtXzEgPj4gMHgxZikgfHwKICAgICAgKChpbnQpcGFyYW1fMSA+PiAweDFmKSAtIHVWYXIxIDwgKHVpbnQpKHVWYXIyIDw9IHBhcmFtXzEpKSB7CiAgICBpZiAodW5hZmZfcjQgIT0gMCkgewogICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjNmNmM5LDB4MmM2M2Y2OGYsMHgyYzY0MTYyOSx1VmFyMiA+PiAweDE0IHwgdVZhcjEgKiAweDEwMDAsCiAgICAgICAgICAgICAgICAgICAgICB1VmFyMSA+PiAweDE0KTsKICAgICAgdW5hZmZfcjQgPSAwOwogICAgfQogIH0KICBlbHNlIHsKICAgIHVuYWZmX3I0ID0gMTsKICB9CiAgcmV0dXJuIHVuYWZmX3I0Owp9CgoK
+//  @ 0xc0e2728  (thumb)
+
+int FUN_0c0e2728(uint param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int unaff_r4;
+  undefined1 auStack_38 [8];
+  uint uStack_30;
+  uint uStack_18;
+  int iStack_14;
+  
+  func_0x0c2ffc74(0x2c5e441e,auStack_38);
+  if (unaff_r4 != 0) {
+    uVar1 = uStack_30 * iStack_14 + (int)((ulonglong)uStack_18 * (ulonglong)uStack_30 >> 0x20);
+    func_0x0c06b0e8(6,0x2c63f69c,0x2c63f68f,0x2c641629,
+                    (uint)((ulonglong)uStack_18 * (ulonglong)uStack_30) >> 0x14 | uVar1 * 0x1000,
+                    uVar1 >> 0x14);
+  }
+  uVar2 = (uint)((ulonglong)uStack_18 * (ulonglong)uStack_30);
+  uVar1 = uStack_30 * iStack_14 + (int)((ulonglong)uStack_18 * (ulonglong)uStack_30 >> 0x20);
+  if (uVar1 < (uint)((int)param_1 >> 0x1f) ||
+      ((int)param_1 >> 0x1f) - uVar1 < (uint)(uVar2 <= param_1)) {
+    if (unaff_r4 != 0) {
+      func_0x0c06b0e8(6,0x2c63f6c9,0x2c63f68f,0x2c641629,uVar2 >> 0x14 | uVar1 * 0x1000,
+                      uVar1 >> 0x14);
+      unaff_r4 = 0;
+    }
+  }
+  else {
+    unaff_r4 = 1;
+  }
+  return unaff_r4;
+}
+
+

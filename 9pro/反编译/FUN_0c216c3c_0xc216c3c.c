@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMjE2YzNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxNmMzYyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgYnl0ZSBiVmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1VmFyMzsKICB1bmRlZmluZWQ0IHVTdGFja181YzsKICB1bmRlZmluZWQgKnB1U3RhY2tfNTg7CiAgdW5kZWZpbmVkICpwdVN0YWNrXzUwOwogIHVpbnQgdVN0YWNrXzNjOwogIHVpbnQgdVN0YWNrXzM4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzM0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzMwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzJjOwogIHVzaG9ydCB1U3RhY2tfMWM7CiAgCiAgYlZhcjEgPSBiUmFtMjAwY2FkYTU7CiAgaWYgKHBhcmFtXzIgPT0gMCkgewogICAgYlJhbTIwMGNhZGE1ID0gMDsKICAgIGRvIHsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGMxZDg3MTAocGFyYW1fMSwmVU5LXzBjMjk3ZmY5KTsKICAgIH0gd2hpbGUgKGlWYXIyICE9IDApOwogICAgRlVOXzBjMjEwMGVjKHBhcmFtXzEsMHgyYzY5NzZmNCk7CiAgfQogIGVsc2UgewogICAgdVZhcjMgPSAodWludCliUmFtMjAwY2FkYTU7CiAgICBpZiAodVZhcjMgPT0gMCkgewogICAgICBiUmFtMjAwY2FkYTUgPSAxOwogICAgICBmdW5jXzB4MGMxZDkyMTgoJnVTdGFja181Yyk7CiAgICAgIHVTdGFja18zNCA9IDB4M2U7CiAgICAgIHVTdGFja18zMCA9IDB4NWRjOwogICAgICB1U3RhY2tfMmMgPSAweGZmZmZmZmNlOwogICAgICBwdVN0YWNrXzU4ID0gJlVOS18wYzI5N2ZmOTsKICAgICAgdVN0YWNrXzFjID0gKHVzaG9ydCliVmFyMTsKICAgICAgcHVTdGFja181MCA9ICZVTktfMGMyOTZjMjE7CiAgICAgIHVTdGFja181YyA9IHBhcmFtXzE7CiAgICAgIHVTdGFja18zYyA9IHVWYXIzOwogICAgICB1U3RhY2tfMzggPSB1VmFyMzsKICAgICAgZnVuY18weDBjMWRiYjU4KCZ1U3RhY2tfNWMpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc216c3c  (thumb)
+
+void FUN_0c216c3c(undefined4 param_1,int param_2)
+
+{
+  byte bVar1;
+  int iVar2;
+  uint uVar3;
+  undefined4 uStack_5c;
+  undefined *puStack_58;
+  undefined *puStack_50;
+  uint uStack_3c;
+  uint uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  ushort uStack_1c;
+  
+  bVar1 = bRam200cada5;
+  if (param_2 == 0) {
+    bRam200cada5 = 0;
+    do {
+      iVar2 = func_0x0c1d8710(param_1,&UNK_0c297ff9);
+    } while (iVar2 != 0);
+    FUN_0c2100ec(param_1,0x2c6976f4);
+  }
+  else {
+    uVar3 = (uint)bRam200cada5;
+    if (uVar3 == 0) {
+      bRam200cada5 = 1;
+      func_0x0c1d9218(&uStack_5c);
+      uStack_34 = 0x3e;
+      uStack_30 = 0x5dc;
+      uStack_2c = 0xffffffce;
+      puStack_58 = &UNK_0c297ff9;
+      uStack_1c = (ushort)bVar1;
+      puStack_50 = &UNK_0c296c21;
+      uStack_5c = param_1;
+      uStack_3c = uVar3;
+      uStack_38 = uVar3;
+      func_0x0c1dbb58(&uStack_5c);
+    }
+  }
+  return;
+}
+
+

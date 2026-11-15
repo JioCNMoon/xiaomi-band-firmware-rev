@@ -1,1 +1,12 @@
-Ly8gdXBkYXRlX3RlbXBlcmF0dXJlX3VuaXQgQCAweGMzOGU0N2MgICh0aHVtYikKCnZvaWQgdXBkYXRlX3RlbXBlcmF0dXJlX3VuaXQoaW50IHBhcmFtXzEpCgp7CiAgaWYgKCgqKGludCAqKShwYXJhbV8xICsgNCkgPT0gMCkgfHwgKCooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyA0KSArIDB4MTNjKSA9PSAwKSkgewogICAgZnVuY18weDBjMWI5YjY4KHVSYW0yMDBiMzc1MCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// update_temperature_unit @ 0xc38e47c  (thumb)
+
+void update_temperature_unit(int param_1)
+
+{
+  if ((*(int *)(param_1 + 4) == 0) || (*(int *)(*(int *)(param_1 + 4) + 0x13c) == 0)) {
+    func_0x0c1b9b68(uRam200b3750);
+  }
+  return;
+}
+
+

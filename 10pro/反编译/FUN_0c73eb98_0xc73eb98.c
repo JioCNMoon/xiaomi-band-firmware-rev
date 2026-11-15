@@ -1,1 +1,15 @@
-Ly8gRlVOXzBjNzNlYjk4IEAgMHhjNzNlYjk4ICAoRlVOXzBjM2EyNjU4KQoKdWludCBGVU5fMGM3M2ViOTgodm9pZCkKCnsKICB1aW50IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjNzM1OGE0KDApOwogIGlmICh1VmFyMSAhPSAwKSB7CiAgICB1VmFyMSA9ICh1aW50KSgqKGludCAqKSh1VmFyMSArIDB4OGMpIDw8IDB4MTgpID4+IDB4MWY7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// FUN_0c73eb98 @ 0xc73eb98  (FUN_0c3a2658)
+
+uint FUN_0c73eb98(void)
+
+{
+  uint uVar1;
+  
+  uVar1 = func_0x0c7358a4(0);
+  if (uVar1 != 0) {
+    uVar1 = (uint)(*(int *)(uVar1 + 0x8c) << 0x18) >> 0x1f;
+  }
+  return uVar1;
+}
+
+

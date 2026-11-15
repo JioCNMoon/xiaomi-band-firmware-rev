@@ -1,1 +1,10 @@
-Ly8gc2NyZWVuX3N0YXR1cyBAIDB4YzA4NGI4NCAgKHRodW1iKQoKdm9pZCBzY3JlZW5fc3RhdHVzKHZvaWQpCgp7CiAgRlVOXzBjMDg0YjI0KCk7CiAgcmV0dXJuOwp9CgoK
+// screen_status @ 0xc084b84  (thumb)
+
+void screen_status(void)
+
+{
+  FUN_0c084b24();
+  return;
+}
+
+

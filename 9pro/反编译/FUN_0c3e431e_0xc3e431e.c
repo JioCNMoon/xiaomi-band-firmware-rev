@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjM2U0MzFlICAodGh1bWIpCgp2b2lkIEZVTl8wYzNlNDMxZShpbnQgcGFyYW1fMSxieXRlIHBhcmFtXzIpCgp7CiAgKihieXRlICopKHBhcmFtXzEgKyAweDQyKSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHg0MikgJiAweGZlIHwgcGFyYW1fMiAmIDE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3e431e  (thumb)
+
+void FUN_0c3e431e(int param_1,byte param_2)
+
+{
+  *(byte *)(param_1 + 0x42) = *(byte *)(param_1 + 0x42) & 0xfe | param_2 & 1;
+  return;
+}
+
+

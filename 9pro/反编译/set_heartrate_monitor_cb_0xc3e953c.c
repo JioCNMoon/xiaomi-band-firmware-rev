@@ -1,1 +1,10 @@
-Ly8gc2V0X2hlYXJ0cmF0ZV9tb25pdG9yX2NiIEAgMHhjM2U5NTNjICAodGh1bWIpCgp2b2lkIHNldF9oZWFydHJhdGVfbW9uaXRvcl9jYih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgc2V0X3ZpdGFsaXR5X21vbml0b3JfY2IocGFyYW1fMSwmVU5LXzBjMjRmZGMxKTsKICByZXR1cm47Cn0KCgo=
+// set_heartrate_monitor_cb @ 0xc3e953c  (thumb)
+
+void set_heartrate_monitor_cb(undefined4 param_1)
+
+{
+  set_vitality_monitor_cb(param_1,&UNK_0c24fdc1);
+  return;
+}
+
+

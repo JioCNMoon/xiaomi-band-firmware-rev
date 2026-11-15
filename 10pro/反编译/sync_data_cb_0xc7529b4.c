@@ -1,1 +1,18 @@
-Ly8gc3luY19kYXRhX2NiIEAgMHhjNzUyOWI0ICAoRlVOXzBjM2EyNjU4KQoKY2hhciBzeW5jX2RhdGFfY2IoaW50IHBhcmFtXzEpCgp7CiAgY2hhciBjVmFyMTsKICAKICBmdW5jXzB4MGM3MmEwZjAoMHgyY2M4MTNmMCwqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4ZCksKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweGMpLAogICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4YiksKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAxMCksCiAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgOSksKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA4KSk7CiAgY1ZhcjEgPSAqKGNoYXIgKikocGFyYW1fMSArIDB4MTQpOwogIGlmIChjVmFyMSAhPSAnXHgwMicpIHsKICAgIGNWYXIxID0gJ1x4MDMnOwogIH0KICByZXR1cm4gY1ZhcjE7Cn0KCgo=
+// sync_data_cb @ 0xc7529b4  (FUN_0c3a2658)
+
+char sync_data_cb(int param_1)
+
+{
+  char cVar1;
+  
+  func_0x0c72a0f0(0x2cc813f0,*(undefined1 *)(param_1 + 0xd),*(undefined1 *)(param_1 + 0xc),
+                  *(undefined1 *)(param_1 + 0xb),*(undefined1 *)(param_1 + 10),
+                  *(undefined1 *)(param_1 + 9),*(undefined1 *)(param_1 + 8));
+  cVar1 = *(char *)(param_1 + 0x14);
+  if (cVar1 != '\x02') {
+    cVar1 = '\x03';
+  }
+  return cVar1;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMzY0NDkwICAodGh1bWIpCgp2b2lkIEZVTl8wYzM2NDQ5MChpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gcGFyYW1fMVsweDMyXTsKICBwYXJhbV8xWzB4MzJdID0gaVZhcjEgKyAtMTsKICBpZiAoaVZhcjEgKyAtMSA8IDEpIHsKICAgICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDQpKSgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc364490  (thumb)
+
+void FUN_0c364490(int *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = param_1[0x32];
+  param_1[0x32] = iVar1 + -1;
+  if (iVar1 + -1 < 1) {
+    (**(code **)(*param_1 + 4))();
+  }
+  return;
+}
+
+

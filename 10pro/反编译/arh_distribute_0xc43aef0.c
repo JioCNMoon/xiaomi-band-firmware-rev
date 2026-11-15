@@ -1,1 +1,12 @@
-Ly8gYXJoX2Rpc3RyaWJ1dGUgQCAweGM0M2FlZjAgIChGVU5fMGMzYTI2NTgpCgppbnQgYXJoX2Rpc3RyaWJ1dGUodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM0M2ExMzgoKTsKICByZXR1cm4gaVZhcjEgKyAweDRkMDsKfQoKCg==
+// arh_distribute @ 0xc43aef0  (FUN_0c3a2658)
+
+int arh_distribute(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c43a138();
+  return iVar1 + 0x4d0;
+}
+
+

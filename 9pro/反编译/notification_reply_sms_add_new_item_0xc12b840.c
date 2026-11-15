@@ -1,1 +1,43 @@
-Ly8gbm90aWZpY2F0aW9uX3JlcGx5X3Ntc19hZGRfbmV3X2l0ZW0gQCAweGMxMmI4NDAgICh0aHVtYikKCnVuZGVmaW5lZDQKbm90aWZpY2F0aW9uX3JlcGx5X3Ntc19hZGRfbmV3X2l0ZW0odW5kZWZpbmVkNCAqcGFyYW1fMSxpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGJ5dGUgYlZhcjE7CiAgYnl0ZSAqcGJWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgYnl0ZSAqcGJWYXI0OwogIHVpbnQgdVZhcjU7CiAgdWludCB1VmFyNjsKICBieXRlICpwYlZhcjc7CiAgCiAgcGJWYXI3ID0gKGJ5dGUgKikqcGFyYW1fMTsKICBkbyB7CiAgICBwYlZhcjQgPSBwYlZhcjc7CiAgICBiVmFyMSA9ICpwYlZhcjQ7CiAgICBwYlZhcjIgPSBwYlZhcjQ7CiAgICBpZiAoYlZhcjEgPT0gMCkgYnJlYWs7CiAgICBwYlZhcjcgPSBwYlZhcjQgKyAxOwogIH0gd2hpbGUgKChiVmFyMSA9PSAweDIwKSB8fCAoYlZhcjEgPT0gOSkpOwogIGRvIHsKICAgIHBiVmFyNyA9IHBiVmFyMjsKICAgIHVWYXI1ID0gKHVpbnQpKnBiVmFyNzsKICAgIGlmICgodVZhcjUgPT0gMCkgfHwgKHVWYXI1ID09IDkpKSBicmVhazsKICAgIHVWYXI1ID0gdVZhcjUgLSAweDIwICYgMHhmZjsKICAgIHBiVmFyMiA9IHBiVmFyNyArIDE7CiAgfSB3aGlsZSAoKDB4MWQgPCB1VmFyNSkgfHwgKHVWYXI1ID0gKDB4MjgwMDAwMDFVID4+IHVWYXI1KSA8PCAweDFmLCAtMSA8IChpbnQpdVZhcjUpKTsKICAqcGFyYW1fMSA9IHBiVmFyNzsKICB1VmFyNiA9IChpbnQpcGJWYXI3IC0gKGludClwYlZhcjQ7CiAgaWYgKCh1VmFyNiA9PSAwKSB8fCAocGFyYW1fMyA8PSB1VmFyNikpIHsKICAgIHVWYXIzID0gMHgyYjsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGM0MzQ5ZjAocGFyYW1fMixwYlZhcjQsdVZhcjYsdVZhcjUscGFyYW1fNCk7CiAgICB1VmFyMyA9IDA7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIHVWYXI2KSA9IDA7CiAgfQogIHJldHVybiB1VmFyMzsKfQoKCg==
+// notification_reply_sms_add_new_item @ 0xc12b840  (thumb)
+
+undefined4
+notification_reply_sms_add_new_item(undefined4 *param_1,int param_2,uint param_3,undefined4 param_4)
+
+{
+  byte bVar1;
+  byte *pbVar2;
+  undefined4 uVar3;
+  byte *pbVar4;
+  uint uVar5;
+  uint uVar6;
+  byte *pbVar7;
+  
+  pbVar7 = (byte *)*param_1;
+  do {
+    pbVar4 = pbVar7;
+    bVar1 = *pbVar4;
+    pbVar2 = pbVar4;
+    if (bVar1 == 0) break;
+    pbVar7 = pbVar4 + 1;
+  } while ((bVar1 == 0x20) || (bVar1 == 9));
+  do {
+    pbVar7 = pbVar2;
+    uVar5 = (uint)*pbVar7;
+    if ((uVar5 == 0) || (uVar5 == 9)) break;
+    uVar5 = uVar5 - 0x20 & 0xff;
+    pbVar2 = pbVar7 + 1;
+  } while ((0x1d < uVar5) || (uVar5 = (0x28000001U >> uVar5) << 0x1f, -1 < (int)uVar5));
+  *param_1 = pbVar7;
+  uVar6 = (int)pbVar7 - (int)pbVar4;
+  if ((uVar6 == 0) || (param_3 <= uVar6)) {
+    uVar3 = 0x2b;
+  }
+  else {
+    func_0x0c4349f0(param_2,pbVar4,uVar6,uVar5,param_4);
+    uVar3 = 0;
+    *(undefined1 *)(param_2 + uVar6) = 0;
+  }
+  return uVar3;
+}
+
+

@@ -1,1 +1,34 @@
-Ly8gdXBkYXRlX2N1c3RvbV90aW1lciBAIDB4YzEwOTcwZSAgKHRodW1iKQoKdWludCB1cGRhdGVfY3VzdG9tX3RpbWVyKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpbnQgKnBpVmFyMTsKICB1aW50IHVWYXIyOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIHVuZGVmaW5lZDQgKnB1VmFyNTsKICBpbnQgaVZhcjY7CiAgCiAgcGlWYXIxID0gKGludCAqKUZVTl8wYzBmZmJiMCgpOwogIGlmICgwIDwgcGFyYW1fMykgewogICAgaVZhcjYgPSAqcGlWYXIxOwogICAgcHVWYXI1ID0gKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgMHhjKTsKICAgIGlmIChwYXJhbV8zIDw9IChpbnQpKHVpbnQpKih1c2hvcnQgKikoaVZhcjYgKyA2KSkgewogICAgICBpVmFyMyA9IGlWYXI2ICsgcGFyYW1fMyAqIDB4MTA7CiAgICAgIHVWYXI0ID0gKih1bmRlZmluZWQ0ICopKGlWYXIzICsgMHhjKTsKICAgICAgKnB1VmFyNSA9ICoodW5kZWZpbmVkNCAqKShpVmFyMyArIDgpOwogICAgICBwdVZhcjVbMV0gPSB1VmFyNDsKICAgICAgKih1bmRlZmluZWQxICopKHB1VmFyNSArIDIpID0gKih1bmRlZmluZWQxICopKGlWYXI2ICsgcGFyYW1fMyAqIDB4MTAgKyAweDEwKTsKICAgICAgdVZhcjIgPSAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDB4YykgKyA4KSAmIDB4ZjsKICAgICAgZ290byBMQUJfMGMxMDk3MzA7CiAgICB9CiAgfQogIHVWYXIyID0gMHhmZmZmZmZmZjsKICAqKHVuZGVmaW5lZDEgKikoKihpbnQgKikocGFyYW1fMSArIDB4YykgKyA4KSA9IDA7CkxBQl8wYzEwOTczMDoKICAqKGludCAqKShwYXJhbV8xICsgMHhjKSA9ICooaW50ICopKHBhcmFtXzEgKyAweGMpICsgMHgxMDsKICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// update_custom_timer @ 0xc10970e  (thumb)
+
+uint update_custom_timer(int param_1,undefined4 param_2,int param_3)
+
+{
+  int *piVar1;
+  uint uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 *puVar5;
+  int iVar6;
+  
+  piVar1 = (int *)FUN_0c0ffbb0();
+  if (0 < param_3) {
+    iVar6 = *piVar1;
+    puVar5 = *(undefined4 **)(param_1 + 0xc);
+    if (param_3 <= (int)(uint)*(ushort *)(iVar6 + 6)) {
+      iVar3 = iVar6 + param_3 * 0x10;
+      uVar4 = *(undefined4 *)(iVar3 + 0xc);
+      *puVar5 = *(undefined4 *)(iVar3 + 8);
+      puVar5[1] = uVar4;
+      *(undefined1 *)(puVar5 + 2) = *(undefined1 *)(iVar6 + param_3 * 0x10 + 0x10);
+      uVar2 = *(byte *)(*(int *)(param_1 + 0xc) + 8) & 0xf;
+      goto LAB_0c109730;
+    }
+  }
+  uVar2 = 0xffffffff;
+  *(undefined1 *)(*(int *)(param_1 + 0xc) + 8) = 0;
+LAB_0c109730:
+  *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 0x10;
+  return uVar2;
+}
+
+

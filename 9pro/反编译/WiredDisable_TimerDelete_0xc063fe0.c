@@ -1,1 +1,17 @@
-Ly8gV2lyZWREaXNhYmxlX1RpbWVyRGVsZXRlIEAgMHhjMDYzZmUwICAodGh1bWIpCgp1bmRlZmluZWQ0IFdpcmVkRGlzYWJsZV9UaW1lckRlbGV0ZShpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmIChwYXJhbV8xIDwgMHgyNSkgewogICAgdVZhcjEgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSAqIDB4MTAgKyAweDJjNWU0ZmM4KTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDA7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// WiredDisable_TimerDelete @ 0xc063fe0  (thumb)
+
+undefined4 WiredDisable_TimerDelete(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 < 0x25) {
+    uVar1 = *(undefined4 *)(param_1 * 0x10 + 0x2c5e4fc8);
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gY3JlYXRlX3Jvd190b19saXN0IEAgMHhjMTNiZjFhICAodGh1bWIpCgp2b2lkIGNyZWF0ZV9yb3dfdG9fbGlzdChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIGNoYXIgaW5fTkc7CiAgY2hhciBpbl9PVjsKICAKICBpZiAoaW5fTkcgPT0gaW5fT1YpIHsKICAgIHVWYXIxID0gKih1aW50ICopKHBhcmFtXzEgKyAweDZiNCkgfCAweDIwOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gKih1aW50ICopKHBhcmFtXzEgKyAweDZiNCkgJiAweGZmZmZmZmRmOwogIH0KICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NjkwKSA9IHBhcmFtXzM7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDY5NCkgPSBwYXJhbV80OwogICoodWludCAqKShwYXJhbV8xICsgMHg2YjQpID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// create_row_to_list @ 0xc13bf1a  (thumb)
+
+void create_row_to_list(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  char in_NG;
+  char in_OV;
+  
+  if (in_NG == in_OV) {
+    uVar1 = *(uint *)(param_1 + 0x6b4) | 0x20;
+  }
+  else {
+    uVar1 = *(uint *)(param_1 + 0x6b4) & 0xffffffdf;
+  }
+  *(undefined4 *)(param_1 + 0x690) = param_3;
+  *(undefined4 *)(param_1 + 0x694) = param_4;
+  *(uint *)(param_1 + 0x6b4) = uVar1;
+  return;
+}
+
+

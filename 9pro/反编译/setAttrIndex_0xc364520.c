@@ -1,1 +1,18 @@
-Ly8gc2V0QXR0ckluZGV4IEAgMHhjMzY0NTIwICAodGh1bWIpCgppbnQgKiBzZXRBdHRySW5kZXgoaW50ICpwYXJhbV8xKQoKewogIGludCAqcGlWYXIxOwogIAogIHBpVmFyMSA9IChpbnQgKilwYXJhbV8xWzRdOwogIGlmIChwaVZhcjEgPT0gcGFyYW1fMSkgewogICAgKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxMCkpKCk7CiAgfQogIGVsc2UgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICAoKiooY29kZSAqKikoKnBpVmFyMSArIDB4MTQpKShwaVZhcjEpOwogIH0KICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// setAttrIndex @ 0xc364520  (thumb)
+
+int * setAttrIndex(int *param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)param_1[4];
+  if (piVar1 == param_1) {
+    (**(code **)(*param_1 + 0x10))();
+  }
+  else if (piVar1 != (int *)0x0) {
+    (**(code **)(*piVar1 + 0x14))(piVar1);
+  }
+  return param_1;
+}
+
+

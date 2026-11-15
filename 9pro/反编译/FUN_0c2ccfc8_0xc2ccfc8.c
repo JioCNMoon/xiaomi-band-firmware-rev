@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMmNjZmM4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzJjY2ZjOChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVWYXIzOwogIGludCBpVmFyNDsKICBpbnQgaVZhcjU7CiAgaW50IGlWYXI2OwogIAogIGlWYXI0ID0gcGFyYW1fMSArIDB4NTY7CiAgZnVuY18weDBjMDY2NzQwKGlWYXI0LDB4NDYpOwogIHVWYXIzID0gMDsKICBpVmFyNiA9IDB4MmM2OTZkODQ7CiAgaVZhcjUgPSBpVmFyNDsKICBkbyB7CiAgICBpZiAoKChpbnQpKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAweDE2KSA+PiAodVZhcjMgJiAweGZmKSkgPDwgMHgxZiA8IDApIHsKICAgICAgaWYgKHVWYXIzID09IDYpIHsKICAgICAgICB1VmFyMSA9IGZ1bmNfMHgwYzA2NDVlMCgweDJjNjk2NWI4KTsKICAgICAgICBpVmFyMiA9IHBhcmFtXzEgKyAweDkyOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIHVWYXIxID0gZnVuY18weDBjMDY0NWUwKCoodW5kZWZpbmVkNCAqKShpVmFyNiArIDQpKTsKICAgICAgICBpVmFyMiA9IGlWYXI1OwogICAgICB9CiAgICAgIGZ1bmNfMHgwYzA2ODM1MChpVmFyMiwxMCwweDJjNjRiYjEyLHVWYXIxKTsKICAgIH0KICAgIHVWYXIzID0gdVZhcjMgKyAxOwogICAgaVZhcjYgPSBpVmFyNiArIDQ7CiAgICBpVmFyNSA9IGlWYXI1ICsgMTA7CiAgfSB3aGlsZSAodVZhcjMgIT0gNyk7CiAgZnVuY18weDBjMDY4MzUwKDB4MjAwZDAxYmMsMHg0NCwweDJjNzcwMmY0LGlWYXI0LHBhcmFtXzEgKyAweDYwLHBhcmFtXzEgKyAweDZhLHBhcmFtXzEgKyAweDc0LAogICAgICAgICAgICAgICAgICBwYXJhbV8xICsgMHg3ZSxwYXJhbV8xICsgMHg4OCxwYXJhbV8xICsgMHg5Mik7CiAgcmV0dXJuIDB4MjAwZDAxYmM7Cn0KCgo=
+//  @ 0xc2ccfc8  (thumb)
+
+undefined4 FUN_0c2ccfc8(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  
+  iVar4 = param_1 + 0x56;
+  func_0x0c066740(iVar4,0x46);
+  uVar3 = 0;
+  iVar6 = 0x2c696d84;
+  iVar5 = iVar4;
+  do {
+    if (((int)(uint)*(byte *)(param_1 + 0x16) >> (uVar3 & 0xff)) << 0x1f < 0) {
+      if (uVar3 == 6) {
+        uVar1 = func_0x0c0645e0(0x2c6965b8);
+        iVar2 = param_1 + 0x92;
+      }
+      else {
+        uVar1 = func_0x0c0645e0(*(undefined4 *)(iVar6 + 4));
+        iVar2 = iVar5;
+      }
+      func_0x0c068350(iVar2,10,0x2c64bb12,uVar1);
+    }
+    uVar3 = uVar3 + 1;
+    iVar6 = iVar6 + 4;
+    iVar5 = iVar5 + 10;
+  } while (uVar3 != 7);
+  func_0x0c068350(0x200d01bc,0x44,0x2c7702f4,iVar4,param_1 + 0x60,param_1 + 0x6a,param_1 + 0x74,
+                  param_1 + 0x7e,param_1 + 0x88,param_1 + 0x92);
+  return 0x200d01bc;
+}
+
+

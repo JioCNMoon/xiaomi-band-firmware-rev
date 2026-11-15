@@ -1,1 +1,30 @@
-Ly8gIEAgMHhjNDZhMGZjICAodGh1bWIpCgpib29sIEZVTl8wYzQ2YTBmYyh1aW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgYm9vbCBpbl9aUjsKICBib29sIGluX0NZOwogIGJvb2wgYlZhcjE7CiAgCiAgaWYgKGluX0NZICYmICFpbl9aUikgewogICAgaWYgKChwYXJhbV8xICYgMHg3ZikgPT0gMHg1MikgZ290byBMQUJfMGM0NmExMjA7CiAgICBiVmFyMSA9IHBhcmFtXzEgPT0gMHgyMzsKICB9CiAgZWxzZSB7CiAgICBpZiAocGFyYW1fMSA9PSAyKSB7CiAgICAgIGlmIChwYXJhbV8yID09IDEpIHsKICAgICAgICByZXR1cm4gKGJvb2wpMHhjMDsKICAgICAgfQogICAgICByZXR1cm4gKGJvb2wpMHg0MDsKICAgIH0KICAgIGJWYXIxID0gcGFyYW1fMSA9PSAweDFiOwogIH0KICBpZiAoIWJWYXIxKSB7CiAgICByZXR1cm4gKGJvb2wpMHg0MDsKICB9CkxBQl8wYzQ2YTEyMDoKICByZXR1cm4gcGFyYW1fMiA9PSAyOwp9CgoK
+//  @ 0xc46a0fc  (thumb)
+
+bool FUN_0c46a0fc(uint param_1,int param_2)
+
+{
+  bool in_ZR;
+  bool in_CY;
+  bool bVar1;
+  
+  if (in_CY && !in_ZR) {
+    if ((param_1 & 0x7f) == 0x52) goto LAB_0c46a120;
+    bVar1 = param_1 == 0x23;
+  }
+  else {
+    if (param_1 == 2) {
+      if (param_2 == 1) {
+        return (bool)0xc0;
+      }
+      return (bool)0x40;
+    }
+    bVar1 = param_1 == 0x1b;
+  }
+  if (!bVar1) {
+    return (bool)0x40;
+  }
+LAB_0c46a120:
+  return param_2 == 2;
+}
+
+

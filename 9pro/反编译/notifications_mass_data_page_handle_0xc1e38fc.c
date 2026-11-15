@@ -1,1 +1,12 @@
-Ly8gbm90aWZpY2F0aW9uc19tYXNzX2RhdGFfcGFnZV9oYW5kbGUgQCAweGMxZTM4ZmMgICh0aHVtYikKCnZvaWQgbm90aWZpY2F0aW9uc19tYXNzX2RhdGFfcGFnZV9oYW5kbGUoaW50IHBhcmFtXzEpCgp7CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDQ0KSAhPSAwKSB7CiAgICBzYXZlX2FwcF9pY29uX2ZpbGVfYmluKHBhcmFtXzEsKihpbnQgKikocGFyYW1fMSArIDB4NDQpICsgLTEpOwogIH0KICByZXR1cm47Cn0KCgo=
+// notifications_mass_data_page_handle @ 0xc1e38fc  (thumb)
+
+void notifications_mass_data_page_handle(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x44) != 0) {
+    save_app_icon_file_bin(param_1,*(int *)(param_1 + 0x44) + -1);
+  }
+  return;
+}
+
+

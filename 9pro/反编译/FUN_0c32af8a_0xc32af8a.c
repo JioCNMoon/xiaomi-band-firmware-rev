@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMzJhZjhhICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMyYWY4YShpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIAogIGlmICgqcGFyYW1fMSA9PSBwYXJhbV8yKSB7CiAgICBwaVZhcjIgPSBwYXJhbV8xICsgNzsKICAgIGRvIHsKICAgICAgaWYgKHBpVmFyMiA9PSBwYXJhbV8xKSB7CiAgICAgICAgcmV0dXJuIDA7CiAgICAgIH0KICAgICAgaVZhcjEgPSAqcGlWYXIyOwogICAgICBwaVZhcjIgPSBwaVZhcjIgKyAtMTsKICAgIH0gd2hpbGUgKGlWYXIxID09IDApOwogIH0KICByZXR1cm4gMTsKfQoKCg==
+//  @ 0xc32af8a  (thumb)
+
+undefined4 FUN_0c32af8a(int *param_1,int param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  if (*param_1 == param_2) {
+    piVar2 = param_1 + 7;
+    do {
+      if (piVar2 == param_1) {
+        return 0;
+      }
+      iVar1 = *piVar2;
+      piVar2 = piVar2 + -1;
+    } while (iVar1 == 0);
+  }
+  return 1;
+}
+
+

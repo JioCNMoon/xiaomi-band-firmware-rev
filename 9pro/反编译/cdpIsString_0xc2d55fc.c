@@ -1,1 +1,10 @@
-Ly8gY2RwSXNTdHJpbmcgQCAweGMyZDU1ZmMgICh0aHVtYikKCnZvaWQgY2RwSXNTdHJpbmcodm9pZCkKCnsKICBmdW5jXzB4MGMzYjQ2NmMoMHhmMDAwYyw2LDEpOwogIHJldHVybjsKfQoKCg==
+// cdpIsString @ 0xc2d55fc  (thumb)
+
+void cdpIsString(void)
+
+{
+  func_0x0c3b466c(0xf000c,6,1);
+  return;
+}
+
+

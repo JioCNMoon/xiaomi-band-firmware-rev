@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjMWY1NDk4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFmNTQ5OChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlmICgocGFyYW1fMSAhPSAwKSAmJiAoY1JhbTIwMGM5MDA4ID09ICdcdCcpKSB7CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4NTApICE9IDApIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMxYmE3ZjYoKihpbnQgKikocGFyYW1fMSArIDB4NTApLDApOwogICAgICBmdW5jXzB4MGM0ODIzMTgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDUwKSk7CiAgICAgIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4NTApOwogICAgICBmdW5jXzB4MGMxYjkxNmMoaVZhcjIsKGludCkoc2hvcnQpKCgoKihzaG9ydCAqKShpVmFyMiArIDB4MWEpICsgMSkgLSAqKHNob3J0ICopKGlWYXIyICsgMHgxNikpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAtIChzaG9ydCkqKGNoYXIgKikoaVZhcjEgKyAweGQpKSk7CiAgICB9CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4NTQpICE9IDApIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMxYmE3ZjYoKihpbnQgKikocGFyYW1fMSArIDB4NTQpLDApOwogICAgICBmdW5jXzB4MGM0ODIzMTgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDU0KSk7CiAgICAgIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4NTQpOwogICAgICBmdW5jXzB4MGMxYjkxNmMoaVZhcjIsKGludCkoc2hvcnQpKCgoKihzaG9ydCAqKShpVmFyMiArIDB4MWEpICsgMSkgLSAqKHNob3J0ICopKGlWYXIyICsgMHgxNikpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAtIChzaG9ydCkqKGNoYXIgKikoaVZhcjEgKyAweGQpKSk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc1f5498  (thumb)
+
+void FUN_0c1f5498(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  if ((param_1 != 0) && (cRam200c9008 == '\t')) {
+    if (*(int *)(param_1 + 0x50) != 0) {
+      iVar1 = func_0x0c1ba7f6(*(int *)(param_1 + 0x50),0);
+      func_0x0c482318(*(undefined4 *)(param_1 + 0x50));
+      iVar2 = *(int *)(param_1 + 0x50);
+      func_0x0c1b916c(iVar2,(int)(short)(((*(short *)(iVar2 + 0x1a) + 1) - *(short *)(iVar2 + 0x16))
+                                        - (short)*(char *)(iVar1 + 0xd)));
+    }
+    if (*(int *)(param_1 + 0x54) != 0) {
+      iVar1 = func_0x0c1ba7f6(*(int *)(param_1 + 0x54),0);
+      func_0x0c482318(*(undefined4 *)(param_1 + 0x54));
+      iVar2 = *(int *)(param_1 + 0x54);
+      func_0x0c1b916c(iVar2,(int)(short)(((*(short *)(iVar2 + 0x1a) + 1) - *(short *)(iVar2 + 0x16))
+                                        - (short)*(char *)(iVar1 + 0xd)));
+    }
+  }
+  return;
+}
+
+

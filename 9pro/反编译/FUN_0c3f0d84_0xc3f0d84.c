@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjM2YwZDg0ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzZjBkODQoZmxvYXQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgZmxvYXQgKnBmVmFyMTsKICBmbG9hdCBmVmFyMjsKICBmbG9hdCBmVmFyMzsKICAKICBpZiAoMSA8IHBhcmFtXzIpIHsKICAgIGZWYXIyID0gKnBhcmFtXzE7CiAgICBwZlZhcjEgPSBwYXJhbV8xICsgMTsKICAgIGRvIHsKICAgICAgZlZhcjMgPSAqcGZWYXIxOwogICAgICBwZlZhcjEgPSBwZlZhcjEgKyAxOwogICAgICBpZiAoKGludCkoKHVpbnQpKGZWYXIzIDwgZlZhcjIpIDw8IDB4MWYpIDwgMCkgewogICAgICAgIGZWYXIyID0gZlZhcjM7CiAgICAgIH0KICAgIH0gd2hpbGUgKHBhcmFtXzEgKyBwYXJhbV8yICE9IHBmVmFyMSk7CiAgICByZXR1cm4gZlZhcjI7CiAgfQogIHJldHVybiAqcGFyYW1fMTsKfQoKCg==
+//  @ 0xc3f0d84  (thumb)
+
+float FUN_0c3f0d84(float *param_1,int param_2)
+
+{
+  float *pfVar1;
+  float fVar2;
+  float fVar3;
+  
+  if (1 < param_2) {
+    fVar2 = *param_1;
+    pfVar1 = param_1 + 1;
+    do {
+      fVar3 = *pfVar1;
+      pfVar1 = pfVar1 + 1;
+      if ((int)((uint)(fVar3 < fVar2) << 0x1f) < 0) {
+        fVar2 = fVar3;
+      }
+    } while (param_1 + param_2 != pfVar1);
+    return fVar2;
+  }
+  return *param_1;
+}
+
+

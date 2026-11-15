@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNDQxMGUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ0MTBlMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMSBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQxICpwdVZhcjE7CiAgCiAgdVJhbTIwMGJkYzg0ID0gKHVuZGVmaW5lZDEpcGFyYW1fNDsKICBwdVZhcjEgPSAodW5kZWZpbmVkMSAqKTB4MjAwYmRjODY7CiAgdVJhbTIwMGJkYzg1ID0gdVJhbTIwMGJkYzg0OwogIGRvIHsKICAgIHBhcmFtXzQgPSBwYXJhbV80ICsgMTsKICAgIHB1VmFyMSA9IHB1VmFyMSArIDE7CiAgICAqcHVWYXIxID0gcGFyYW1fMjsKICB9IHdoaWxlIChwYXJhbV80ICE9IDB4MjApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc4410e0  (thumb)
+
+void FUN_0c4410e0(undefined4 param_1,undefined1 param_2,undefined4 param_3,int param_4)
+
+{
+  undefined1 *puVar1;
+  
+  uRam200bdc84 = (undefined1)param_4;
+  puVar1 = (undefined1 *)0x200bdc86;
+  uRam200bdc85 = uRam200bdc84;
+  do {
+    param_4 = param_4 + 1;
+    puVar1 = puVar1 + 1;
+    *puVar1 = param_2;
+  } while (param_4 != 0x20);
+  return;
+}
+
+

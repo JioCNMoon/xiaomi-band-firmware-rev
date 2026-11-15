@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjMmViNGNjIEAgMHhjMmViNGNjICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzJlYjRjYyhpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IHJlcG9ydF9zY3JlZW5fb25fY291bnRfcG93ZXJfZXZlbnQocGFyYW1fMik7CiAgKnBhcmFtXzEgPSBpVmFyMTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaVZhcjEgPSAxOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// FUN_0c2eb4cc @ 0xc2eb4cc  (FUN_0c3a2658)
+
+int FUN_0c2eb4cc(int *param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = report_screen_on_count_power_event(param_2);
+  *param_1 = iVar1;
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

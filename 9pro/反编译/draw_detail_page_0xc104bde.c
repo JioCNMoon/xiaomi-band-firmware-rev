@@ -1,1 +1,14 @@
-Ly8gZHJhd19kZXRhaWxfcGFnZSBAIDB4YzEwNGJkZSAgKHRodW1iKQoKdm9pZCBkcmF3X2RldGFpbF9wYWdlKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LAogICAgICAgICAgICAgICAgICAgICB1bmRlZmluZWQ0IHBhcmFtXzUpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IHJlbW92ZV9mdXR1cmVfY2FsZW5kYXJzX2luZm8ocGFyYW1fMSxwYXJhbV80KTsKICBvbl9jcmVhdGUocGFyYW1fMSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fMix1VmFyMSwwLHBhcmFtXzUsMHgyZSxwYXJhbV8yIC0gMHgxY1UgJiAweGZmKTsKICByZXR1cm47Cn0KCgo=
+// draw_detail_page @ 0xc104bde  (thumb)
+
+void draw_detail_page(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,
+                     undefined4 param_5)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = remove_future_calendars_info(param_1,param_4);
+  on_create(param_1,param_3,param_4,param_2,uVar1,0,param_5,0x2e,param_2 - 0x1cU & 0xff);
+  return;
+}
+
+

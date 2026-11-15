@@ -1,1 +1,13 @@
-Ly8gZ3JvdXBfc2V0X3NyYyBAIDB4YzM4Y2QwYyAgKHRodW1iKQoKdm9pZCBncm91cF9zZXRfc3JjKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZsb2F0IGZWYXIxOwogIAogIGZWYXIxID0gKGZsb2F0KWZ1bmNfMHgwYzNiNGJjOChwYXJhbV8yKTsKICBmdW5jXzB4MGMxYzJlOGEoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSwweDZkLChpbnQpKHNob3J0KShpbnQpKGZWYXIxICogMTAuMCksMCxwYXJhbV80KTsKICByZXR1cm47Cn0KCgo=
+// group_set_src @ 0xc38cd0c  (thumb)
+
+void group_set_src(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  float fVar1;
+  
+  fVar1 = (float)func_0x0c3b4bc8(param_2);
+  func_0x0c1c2e8a(*(undefined4 *)(param_1 + 0x14),0x6d,(int)(short)(int)(fVar1 * 10.0),0,param_4);
+  return;
+}
+
+

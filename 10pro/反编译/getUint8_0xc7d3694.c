@@ -1,1 +1,10 @@
-Ly8gZ2V0VWludDggQCAweGM3ZDM2OTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldFVpbnQ4KHZvaWQpCgp7CiAgbGZzX2Rpcl9mZXRjaG1hdGNoKCk7CiAgcmV0dXJuOwp9CgoK
+// getUint8 @ 0xc7d3694  (FUN_0c3a2658)
+
+void getUint8(void)
+
+{
+  lfs_dir_fetchmatch();
+  return;
+}
+
+

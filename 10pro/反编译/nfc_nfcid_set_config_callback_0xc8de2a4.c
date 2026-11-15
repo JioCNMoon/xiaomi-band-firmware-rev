@@ -1,1 +1,25 @@
-Ly8gbmZjX25mY2lkX3NldF9jb25maWdfY2FsbGJhY2sgQCAweGM4ZGUyYTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG5mY19uZmNpZF9zZXRfY29uZmlnX2NhbGxiYWNrKGludCBwYXJhbV8xLGludCAqcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4MjljKSA9PSAnXDAnKSB7CiAgICB1VmFyMSA9IDB4MmNiYWIyZWM7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAweDJjYmFiMmQ0OwogIH0KICBmdW5jXzB4MGMxNWQ5NzQocGFyYW1fMSArIDB4ZDAsdVZhcjEpOwogIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4ZDApIDw8IDB4MWYpIDwgMCkgewogICAgcGFyYW1fMSA9ICooaW50ICopKHBhcmFtXzEgKyAweGQ4KTsKICB9CiAgZWxzZSB7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIDB4ZDE7CiAgfQogICpwYXJhbV8yID0gcGFyYW1fMTsKICByZXR1cm47Cn0KCgo=
+// nfc_nfcid_set_config_callback @ 0xc8de2a4  (FUN_0c3a2658)
+
+void nfc_nfcid_set_config_callback(int param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (*(char *)(param_1 + 0x29c) == '\0') {
+    uVar1 = 0x2cbab2ec;
+  }
+  else {
+    uVar1 = 0x2cbab2d4;
+  }
+  func_0x0c15d974(param_1 + 0xd0,uVar1);
+  if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
+    param_1 = *(int *)(param_1 + 0xd8);
+  }
+  else {
+    param_1 = param_1 + 0xd1;
+  }
+  *param_2 = param_1;
+  return;
+}
+
+

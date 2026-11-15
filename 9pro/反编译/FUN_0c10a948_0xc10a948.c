@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMTBhOTQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwYTk0OCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZHJhd191cGRhdGFfZGF5KCk7CiAgb25fc2lnbmFsKHBhcmFtXzEsMCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc10a948  (thumb)
+
+undefined4 FUN_0c10a948(undefined4 param_1)
+
+{
+  draw_updata_day();
+  on_signal(param_1,0);
+  return 1;
+}
+
+

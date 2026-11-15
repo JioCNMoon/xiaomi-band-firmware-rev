@@ -1,1 +1,11 @@
-Ly8gYnV0dG9uX2JhY2tfZXZlbnRfY2IgQCAweGMxZTNmNDggICh0aHVtYikKCnZvaWQgYnV0dG9uX2JhY2tfZXZlbnRfY2Iodm9pZCkKCnsKICBzYXZlX2FwcF9pY29uX2ZpbGVfYmluKCk7CiAgRlVOXzBjMWRmMTAwKCk7CiAgcmV0dXJuOwp9CgoK
+// button_back_event_cb @ 0xc1e3f48  (thumb)
+
+void button_back_event_cb(void)
+
+{
+  save_app_icon_file_bin();
+  FUN_0c1df100();
+  return;
+}
+
+

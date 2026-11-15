@@ -1,1 +1,10 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19kZWxldGVfYWxidW1faW1hZ2UgQCAweGM5N2E4NDQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdhdGNoZmFjZV9jb25maWdfZGVsZXRlX2FsYnVtX2ltYWdlKHZvaWQpCgp7CiAgd2F0Y2hmYWNlX2NvbmZpZ19kZWxldGVfYWxsX3BvcnRyYWl0X2FsYnVtKCk7CiAgcmV0dXJuOwp9CgoK
+// watchface_config_delete_album_image @ 0xc97a844  (FUN_0c3a2658)
+
+void watchface_config_delete_album_image(void)
+
+{
+  watchface_config_delete_all_portrait_album();
+  return;
+}
+
+

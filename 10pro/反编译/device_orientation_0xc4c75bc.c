@@ -1,1 +1,11 @@
-Ly8gZGV2aWNlX29yaWVudGF0aW9uIEAgMHhjNGM3NWJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkZXZpY2Vfb3JpZW50YXRpb24odW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQxIHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzQgKiAweDM0ICsgMHgyMDExNDM2MCkgPSBwYXJhbV8zOwogIGZ1bmNfMHgwYzRjNTE0OCgweDIwMTE0MzI4KTsKICByZXR1cm47Cn0KCgo=
+// device_orientation @ 0xc4c75bc  (FUN_0c3a2658)
+
+void device_orientation(undefined4 param_1,undefined4 param_2,undefined1 param_3,int param_4)
+
+{
+  *(undefined1 *)(param_4 * 0x34 + 0x20114360) = param_3;
+  func_0x0c4c5148(0x20114328);
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gbWl3ZWFyX2NhcHR1cmVfc2VydmljZSBAIDB4YzcxMDU3OCAgKEZVTl8wYzNhMjY1OCkKCmludCBtaXdlYXJfY2FwdHVyZV9zZXJ2aWNlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM3MTdlOTQoKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgcmV0dXJuIChpbnQpKihjaGFyICopKGlWYXIxICsgMHhiNik7CiAgfQogIGlWYXIxID0gZnVuY18weDBjNzE0NzA4KDB4MmNjMjA4MDQpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGM2NDI3ZDAoMHgyY2MyMDgxMCwweDJjZDlkYjg4LHBhcmFtXzEpOwogIH0KICByZXR1cm4gLTE7Cn0KCgo=
+// miwear_capture_service @ 0xc710578  (FUN_0c3a2658)
+
+int miwear_capture_service(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c717e94();
+  if (iVar1 != 0) {
+    return (int)*(char *)(iVar1 + 0xb6);
+  }
+  iVar1 = func_0x0c714708(0x2cc20804);
+  if (iVar1 != 0) {
+    func_0x0c6427d0(0x2cc20810,0x2cd9db88,param_1);
+  }
+  return -1;
+}
+
+

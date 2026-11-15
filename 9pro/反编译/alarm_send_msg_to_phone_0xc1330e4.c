@@ -1,1 +1,22 @@
-Ly8gYWxhcm1fc2VuZF9tc2dfdG9fcGhvbmUgQCAweGMxMzMwZTQgICh0aHVtYikKCnVpbnQgYWxhcm1fc2VuZF9tc2dfdG9fcGhvbmUoYnl0ZSBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgYnl0ZSBhYlN0YWNrXzExIFs1XTsKICAKICBhYlN0YWNrXzExWzBdID0gcGFyYW1fMTsKICBpVmFyMSA9IGZ1bmNfMHgwYzEzYmZiNCgqcGFyYW1fMixhYlN0YWNrXzExLDEpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICB1VmFyMiA9ICh1aW50KWFiU3RhY2tfMTFbMF07CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAweGZmZmZmZmZmOwogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAxKSA9IDE7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// alarm_send_msg_to_phone @ 0xc1330e4  (thumb)
+
+uint alarm_send_msg_to_phone(byte param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  byte abStack_11 [5];
+  
+  abStack_11[0] = param_1;
+  iVar1 = func_0x0c13bfb4(*param_2,abStack_11,1);
+  if (iVar1 == 0) {
+    uVar2 = (uint)abStack_11[0];
+  }
+  else {
+    uVar2 = 0xffffffff;
+    *(undefined1 *)(param_2 + 1) = 1;
+  }
+  return uVar2;
+}
+
+

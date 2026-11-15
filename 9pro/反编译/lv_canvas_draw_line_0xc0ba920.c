@@ -1,1 +1,17 @@
-Ly8gbHZfY2FudmFzX2RyYXdfbGluZSBAIDB4YzBiYTkyMCAgKHRodW1iKQoKdW5kZWZpbmVkNCBsdl9jYW52YXNfZHJhd19saW5lKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I3OwogIAogIHVWYXIxID0gZnVuY18weDBjMGJmZWUwKCk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxOCkgPSB1VmFyMTsKICBGVU5fMGMwYjY2YmEoKTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDJkMCkgPSAwOwogIHJldHVybiAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDE4KTsKfQoKCg==
+// lv_canvas_draw_line @ 0xc0ba920  (thumb)
+
+undefined4 lv_canvas_draw_line(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  int unaff_r7;
+  
+  uVar1 = func_0x0c0bfee0();
+  *(undefined4 *)(unaff_r7 + 0x18) = uVar1;
+  FUN_0c0b66ba();
+  *(undefined4 *)(unaff_r4 + 0x2d0) = 0;
+  return *(undefined4 *)(unaff_r7 + 0x18);
+}
+
+

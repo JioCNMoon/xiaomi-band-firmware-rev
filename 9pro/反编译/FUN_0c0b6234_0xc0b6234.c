@@ -1,1 +1,27 @@
-Ly8gIEAgMHhjMGI2MjM0ICAodGh1bWIpCgppbnQgRlVOXzBjMGI2MjM0KGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBjaGFyICpwY1ZhcjI7CiAgY2hhciAqcGNWYXIzOwogIGJvb2wgYlZhcjQ7CiAgCiAgcGNWYXIzID0gKihjaGFyICoqKShwYXJhbV8xICsgMHgyMCk7CiAgcGNWYXIyID0gKihjaGFyICoqKShwYXJhbV8xICsgMHgyNCk7CiAgYlZhcjQgPSBwY1ZhcjMgPCBwY1ZhcjI7CiAgaWYgKGJWYXI0KSB7CiAgICBwY1ZhcjIgPSBwY1ZhcjMgKyAxOwogIH0KICBpZiAoYlZhcjQpIHsKICAgICooY2hhciAqKikocGFyYW1fMSArIDB4MjApID0gcGNWYXIyOwogICAgaVZhcjEgPSAoaW50KSpwY1ZhcjM7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSAwOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc0b6234  (thumb)
+
+int FUN_0c0b6234(int param_1)
+
+{
+  int iVar1;
+  char *pcVar2;
+  char *pcVar3;
+  bool bVar4;
+  
+  pcVar3 = *(char **)(param_1 + 0x20);
+  pcVar2 = *(char **)(param_1 + 0x24);
+  bVar4 = pcVar3 < pcVar2;
+  if (bVar4) {
+    pcVar2 = pcVar3 + 1;
+  }
+  if (bVar4) {
+    *(char **)(param_1 + 0x20) = pcVar2;
+    iVar1 = (int)*pcVar3;
+  }
+  else {
+    iVar1 = 0;
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,52 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwppbXBvcnQgc3RydWN0LGpzb24sc3lzLHRpbWUKZnJvbSBjYXBzdG9uZSBpbXBvcnQgKgpCSU49c3lzLmFyZ3ZbMV07IEJBU0U9aW50KHN5cy5hcmd2WzJdLDApOyBMTz1pbnQoc3lzLmFyZ3ZbM10sMCk7IEhJPWludChzeXMuYXJndls0XSwwKQpPVVQ9c3lzLmFyZ3ZbNV07IEZVTkNTPXN5cy5hcmd2WzZdOyBOQU1FUz1zeXMuYXJndls3XSBpZiBsZW4oc3lzLmFyZ3YpPjcgZWxzZSBOb25lCmQ9b3BlbihCSU4sJ3JiJykucmVhZCgpCm1kPUNzKENTX0FSQ0hfQVJNLENTX01PREVfVEhVTUIpOyBtZC5za2lwZGF0YT1UcnVlCnQwPXRpbWUudGltZSgpOyBpbnM9e30KZm9yIGkgaW4gbWQuZGlzYXNtKGRbTE86SEldLEJBU0UrTE8pOiBpbnNbaS5hZGRyZXNzXT0oaS5tbmVtb25pYyxpLnNpemUsaS5vcF9zdHIpCnByaW50KCdkaXNhc20gJWQgaW5zbnMgJS4xZnMnJShsZW4oaW5zKSx0aW1lLnRpbWUoKS10MCksZmx1c2g9VHJ1ZSkKZnVuY3M9anNvbi5sb2FkKG9wZW4oRlVOQ1MpKTsgcHJpbnQoJ2Z1bmNzJyxsZW4oZnVuY3MpLGZsdXNoPVRydWUpCm5hbWVzPXt9CmlmIE5BTUVTOgogICAgdHJ5OgogICAgICAgIGZvciBsaW5lIGluIG9wZW4oTkFNRVMpOgogICAgICAgICAgICBwPWxpbmUucnN0cmlwKCdcbicpLnNwbGl0KCdcdCcpCiAgICAgICAgICAgIGlmIGxlbihwKT49MjogbmFtZXNbaW50KHBbMF0sMTYpXT1wWzFdCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6IHByaW50KCduYW1lcyBlcnInLGUpCmRlZiB0Z3Qob3BzKToKICAgIGlmIG9wcy5zdGFydHN3aXRoKCcjJyk6CiAgICAgICAgdHJ5OiByZXR1cm4gaW50KG9wc1sxOl0sMTYpCiAgICAgICAgZXhjZXB0OiByZXR1cm4gTm9uZQogICAgcmV0dXJuIE5vbmUKZGVmIGJvZHkoc3RhcnQsbWF4aW5zPTQwMDApOgogICAgc2Vlbj1zZXQoKTsgc3Q9W3N0YXJ0XQogICAgd2hpbGUgc3Q6CiAgICAgICAgYT1zdC5wb3AoKQogICAgICAgIGlmIGEgaW4gc2VlbjogY29udGludWUKICAgICAgICB2PWlucy5nZXQoYSkKICAgICAgICBpZiB2IGlzIE5vbmU6IGNvbnRpbnVlCiAgICAgICAgc2Vlbi5hZGQoYSkKICAgICAgICBpZiBsZW4oc2Vlbik+PW1heGluczogYnJlYWsKICAgICAgICBtbixzeixvcHM9dgogICAgICAgIGlmIG1uIGluICgnYmwnLCdibHgnLCdieCcpOiBjb250aW51ZQogICAgICAgIGlmIG1uPT0nYic6CiAgICAgICAgICAgIHQ9dGd0KG9wcykKICAgICAgICAgICAgaWYgdDogc3QuYXBwZW5kKHQpCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgaWYgbW4uc3RhcnRzd2l0aCgnYi4nKSBvciBtbiBpbiAoJ2NieicsJ2NibnonKToKICAgICAgICAgICAgdD10Z3Qob3BzKTsgc3QuYXBwZW5kKGErc3opCiAgICAgICAgICAgIGlmIHQ6IHN0LmFwcGVuZCh0KQogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHN0LmFwcGVuZChhK3N6KQogICAgcmV0dXJuIHNvcnRlZChzZWVuKQpyZXM9e307IHQwPXRpbWUudGltZSgpCmZvciBpLGEgaW4gZW51bWVyYXRlKGZ1bmNzKToKICAgIGI9Ym9keShhKQogICAgaWYgbm90IGI6IGNvbnRpbnVlCiAgICByZXNbJyUwOFgnJWFdPXsnbmFtZSc6bmFtZXMuZ2V0KGEsJycpLCdpbnNucyc6WyclMDhYJyV4IGZvciB4IGluIGJdfQogICAgaWYgaSU1MDAwPT0wIGFuZCBpOiBwcmludCgnICAlZC8lZCAlLjBmcyclKGksbGVuKGZ1bmNzKSx0aW1lLnRpbWUoKS10MCksZmx1c2g9VHJ1ZSkKcHJpbnQoJ2JvZGllcyAlZCAlLjFmcyclKGxlbihyZXMpLHRpbWUudGltZSgpLXQwKSxmbHVzaD1UcnVlKQpqc29uLmR1bXAocmVzLG9wZW4oT1VULCd3JykpOyBwcmludCgnd3JpdHRlbicsT1VUKQo=
+#!/usr/bin/env python3
+import struct,json,sys,time
+from capstone import *
+BIN=sys.argv[1]; BASE=int(sys.argv[2],0); LO=int(sys.argv[3],0); HI=int(sys.argv[4],0)
+OUT=sys.argv[5]; FUNCS=sys.argv[6]; NAMES=sys.argv[7] if len(sys.argv)>7 else None
+d=open(BIN,'rb').read()
+md=Cs(CS_ARCH_ARM,CS_MODE_THUMB); md.skipdata=True
+t0=time.time(); ins={}
+for i in md.disasm(d[LO:HI],BASE+LO): ins[i.address]=(i.mnemonic,i.size,i.op_str)
+print('disasm %d insns %.1fs'%(len(ins),time.time()-t0),flush=True)
+funcs=json.load(open(FUNCS)); print('funcs',len(funcs),flush=True)
+names={}
+if NAMES:
+    try:
+        for line in open(NAMES):
+            p=line.rstrip('\n').split('\t')
+            if len(p)>=2: names[int(p[0],16)]=p[1]
+    except Exception as e: print('names err',e)
+def tgt(ops):
+    if ops.startswith('#'):
+        try: return int(ops[1:],16)
+        except: return None
+    return None
+def body(start,maxins=4000):
+    seen=set(); st=[start]
+    while st:
+        a=st.pop()
+        if a in seen: continue
+        v=ins.get(a)
+        if v is None: continue
+        seen.add(a)
+        if len(seen)>=maxins: break
+        mn,sz,ops=v
+        if mn in ('bl','blx','bx'): continue
+        if mn=='b':
+            t=tgt(ops)
+            if t: st.append(t)
+            continue
+        if mn.startswith('b.') or mn in ('cbz','cbnz'):
+            t=tgt(ops); st.append(a+sz)
+            if t: st.append(t)
+            continue
+        st.append(a+sz)
+    return sorted(seen)
+res={}; t0=time.time()
+for i,a in enumerate(funcs):
+    b=body(a)
+    if not b: continue
+    res['%08X'%a]={'name':names.get(a,''),'insns':['%08X'%x for x in b]}
+    if i%5000==0 and i: print('  %d/%d %.0fs'%(i,len(funcs),time.time()-t0),flush=True)
+print('bodies %d %.1fs'%(len(res),time.time()-t0),flush=True)
+json.dump(res,open(OUT,'w')); print('written',OUT)

@@ -1,1 +1,19 @@
-Ly8gcmV0cnlfY2FsbGJhY2sgQCAweGM2NTA1ODggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJldHJ5X2NhbGxiYWNrKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCB1bmFmZl9yODsKICBpbnQgaVN0YWNrXzE0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzEwOwogIAogIGlmICh1bmFmZl9yOCAqIChpbnQpJmlTdGFja18xNCArIHBhcmFtXzMgIT0gMCkgewogICAgaVN0YWNrXzE0ID0gcGFyYW1fMzsKICAgIHVTdGFja18xMCA9IHBhcmFtXzQ7CiAgICBmdW5jXzB4MGMxMzhmZjgoKTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+// retry_callback @ 0xc650588  (FUN_0c3a2658)
+
+void retry_callback(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
+
+{
+  int unaff_r8;
+  int iStack_14;
+  undefined4 uStack_10;
+  
+  if (unaff_r8 * (int)&iStack_14 + param_3 != 0) {
+    iStack_14 = param_3;
+    uStack_10 = param_4;
+    func_0x0c138ff8();
+    return;
+  }
+  return;
+}
+
+

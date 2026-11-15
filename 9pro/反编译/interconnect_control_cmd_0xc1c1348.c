@@ -1,1 +1,18 @@
-Ly8gaW50ZXJjb25uZWN0X2NvbnRyb2xfY21kIEAgMHhjMWMxMzQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IGludGVyY29ubmVjdF9jb250cm9sX2NtZChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBpUmFtMjAwYjM3NTA7CiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgaVZhcjEgPSBzZW5kX3NlYXJjaF9kZXZpY2VzX2NtZCgpOwogIH0KICBpZiAoaVZhcjEgPT0gMCkgewogICAgaVZhcjEgPSBpUmFtMjAwYjM3NTA7CiAgfQogIHJldHVybiAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyA4KTsKfQoKCg==
+// interconnect_control_cmd @ 0xc1c1348  (thumb)
+
+undefined4 interconnect_control_cmd(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = iRam200b3750;
+  if (param_1 != 0) {
+    iVar1 = send_search_devices_cmd();
+  }
+  if (iVar1 == 0) {
+    iVar1 = iRam200b3750;
+  }
+  return *(undefined4 *)(iVar1 + 8);
+}
+
+

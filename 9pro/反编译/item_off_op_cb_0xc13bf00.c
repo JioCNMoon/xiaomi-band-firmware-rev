@@ -1,1 +1,18 @@
-Ly8gaXRlbV9vZmZfb3BfY2IgQCAweGMxM2JmMDAgICh0aHVtYikKCnZvaWQgaXRlbV9vZmZfb3BfY2IoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgY2hhciBpbl9ORzsKICBjaGFyIGluX09WOwogIAogIGlmIChpbl9ORyAhPSBpbl9PVikgewogICAgcGFyYW1fMiA9IHBhcmFtXzIgJiAweGZmZmZmZmJmOwogIH0KICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4Njg4KSA9IHBhcmFtXzM7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDY4YykgPSBwYXJhbV80OwogICoodWludCAqKShwYXJhbV8xICsgMHg2YjQpID0gcGFyYW1fMjsKICByZXR1cm47Cn0KCgo=
+// item_off_op_cb @ 0xc13bf00  (thumb)
+
+void item_off_op_cb(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  char in_NG;
+  char in_OV;
+  
+  if (in_NG != in_OV) {
+    param_2 = param_2 & 0xffffffbf;
+  }
+  *(undefined4 *)(param_1 + 0x688) = param_3;
+  *(undefined4 *)(param_1 + 0x68c) = param_4;
+  *(uint *)(param_1 + 0x6b4) = param_2;
+  return;
+}
+
+

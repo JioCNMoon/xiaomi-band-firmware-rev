@@ -1,1 +1,10 @@
-Ly8gYmF0dGVyeV90b3VjaF9wYWxtIEAgMHhjNjZiNjljICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiYXR0ZXJ5X3RvdWNoX3BhbG0odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY2YjZkYygweDIwMGUwYTg0LHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// battery_touch_palm @ 0xc66b69c  (FUN_0c3a2658)
+
+void battery_touch_palm(undefined4 param_1)
+
+{
+  func_0x0c66b6dc(0x200e0a84,param_1);
+  return;
+}
+
+

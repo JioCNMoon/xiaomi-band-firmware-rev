@@ -1,1 +1,73 @@
-Ly8gIEAgMHhjMjQ2N2EwICAodGh1bWIpCgovKiBXQVJOSU5HOiBJbnN0cnVjdGlvbiBhdCAocmFtLDB4MGMyNDY4MDgpIG92ZXJsYXBzIGluc3RydWN0aW9uIGF0IChyYW0sMHgwYzI0NjgwNikKICAgICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzI0NjgwOCkgKi8KCnVuZGVmaW5lZDQgRlVOXzBjMjQ2N2EwKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgKnBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCAqcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZCAqcHVWYXIyOwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I2OwogIGludCB1bmFmZl9yNzsKICBib29sIGJWYXIzOwogIHVuZGVmaW5lZDEgaW5fc3RhY2tfMDAwMDBiMDc7CiAgCiAgcHVWYXIyID0gJlVOS18wYzI0NmEzNDsKICBpZiAocGFyYW1fMiA9PSAoaW50ICopMHgwKSB7CkxBQl8wYzI0NjdiYToKICAgICpwYXJhbV8yID0gKGludClwYXJhbV80OwogICAgcGFyYW1fMlsxXSA9IHVuYWZmX3I0OwogICAgcGFyYW1fMlsyXSA9IHVuYWZmX3I1OwogICAgdVZhcjEgPSAweGM7CiAgICBpZiAocHVWYXIyICE9ICh1bmRlZmluZWQgKikweDApIGdvdG8gY29kZV9yMHgwYzI0NjgxMDsKICAgIHBpUmFtMDAwMDAwMGMgPSBwYXJhbV80OwogICAgaVJhbTAwMDAwMDEwID0gdW5hZmZfcjQ7CiAgICBwdVJhbTAwMDAwMDE0ID0gcHVWYXIyOwogICAgcGFyYW1fMlszXSA9IDA7CiAgICBwYXJhbV8yWzRdID0gMHhjOwogICAgcGFyYW1fMls1XSA9IHVuYWZmX3I3OwogICAgcGFyYW1fMls2XSA9IDA7CiAgICBwYXJhbV8yWzddID0gKGludClwYXJhbV80OwogICAgcGFyYW1fMls4XSA9IDB4YzsKICAgIGJWYXIzID0gKCh1aW50KXB1UmFtMDAwMDAwMTQgJiAweDdmKSA9PSA3OwogIH0KICBlbHNlIHsKICAgIHB1VmFyMiA9ICh1bmRlZmluZWQgKikweGIxMjAwMDAwOwogICAgKnBhcmFtXzQgPSB1bmFmZl9yNTsKICAgIHBhcmFtXzRbMV0gPSB1bmFmZl9yNjsKICAgIHBhcmFtXzQgPSBwYXJhbV80ICsgMjsKICAgIGJWYXIzID0gdW5hZmZfcjQgPT0gMHg2YTsKICAgIGlmICh1bmFmZl9yNCAhPSAwKSB7CiAgICAgICpwYXJhbV8yID0gKGludClwYXJhbV80OwogICAgICBwYXJhbV8yWzFdID0gdW5hZmZfcjQ7CiAgICAgIHBhcmFtXzJbMl0gPSB1bmFmZl9yNzsKICAgICAgcGFyYW1fMiA9IHBhcmFtXzIgKyAzOwogICAgICBnb3RvIExBQl8wYzI0NjdiYTsKICAgIH0KICB9CiAgaWYgKCFiVmFyMykgewogICAgcmV0dXJuIDB4YzsKICB9CiAgaW5fc3RhY2tfMDAwMDBiMDcgPSAwOwogIHVSYW0yMDBhNGE2ZCA9IDB4ZmY7CiAgdVJhbTIwMGNjMTNjID0gMDsKICBmdW5jXzB4MGMwNjY3NDAodVJhbTIwMGNjMTM4LDB4NDI5KTsKICBmdW5jXzB4MGM0MzQwZDAoKTsKICBmdW5jXzB4MGM0NmU5NjQoMHgyYzZhYjIxNyk7CiAgRlVOXzBjMjNlOWM0KCk7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQ291bGQgbm90IHJlY292ZXIganVtcHRhYmxlIGF0IDB4MGMyNDY4MDguIFRvbyBtYW55IGJyYW5jaGVzICovCiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVHJlYXRpbmcgaW5kaXJlY3QganVtcCBhcyBjYWxsICovCiAgdVZhcjEgPSBGVU5fMGMyM2Y5NDgoKTsKICBwYXJhbV80ID0gKGludCAqKTB4MjAwY2MxMmM7CmNvZGVfcjB4MGMyNDY4MTA6CiAgaWYgKChjaGFyKXBhcmFtXzRbMV0gIT0gJ1wwJykgewogICAgdVZhcjEgPSBmdW5jXzB4MGMzYjQ2NmMoMHgxNjAwMDUsaW5fc3RhY2tfMDAwMDBiMDcsaW5fc3RhY2tfMDAwMDBiMDcpOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc2467a0  (thumb)
+
+/* WARNING: Instruction at (ram,0x0c246808) overlaps instruction at (ram,0x0c246806)
+    */
+/* WARNING: Removing unreachable block (ram,0x0c246808) */
+
+undefined4 FUN_0c2467a0(undefined4 param_1,int *param_2,undefined4 param_3,int *param_4)
+
+{
+  undefined4 uVar1;
+  undefined *puVar2;
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  bool bVar3;
+  undefined1 in_stack_00000b07;
+  
+  puVar2 = &UNK_0c246a34;
+  if (param_2 == (int *)0x0) {
+LAB_0c2467ba:
+    *param_2 = (int)param_4;
+    param_2[1] = unaff_r4;
+    param_2[2] = unaff_r5;
+    uVar1 = 0xc;
+    if (puVar2 != (undefined *)0x0) goto code_r0x0c246810;
+    piRam0000000c = param_4;
+    iRam00000010 = unaff_r4;
+    puRam00000014 = puVar2;
+    param_2[3] = 0;
+    param_2[4] = 0xc;
+    param_2[5] = unaff_r7;
+    param_2[6] = 0;
+    param_2[7] = (int)param_4;
+    param_2[8] = 0xc;
+    bVar3 = ((uint)puRam00000014 & 0x7f) == 7;
+  }
+  else {
+    puVar2 = (undefined *)0xb1200000;
+    *param_4 = unaff_r5;
+    param_4[1] = unaff_r6;
+    param_4 = param_4 + 2;
+    bVar3 = unaff_r4 == 0x6a;
+    if (unaff_r4 != 0) {
+      *param_2 = (int)param_4;
+      param_2[1] = unaff_r4;
+      param_2[2] = unaff_r7;
+      param_2 = param_2 + 3;
+      goto LAB_0c2467ba;
+    }
+  }
+  if (!bVar3) {
+    return 0xc;
+  }
+  in_stack_00000b07 = 0;
+  uRam200a4a6d = 0xff;
+  uRam200cc13c = 0;
+  func_0x0c066740(uRam200cc138,0x429);
+  func_0x0c4340d0();
+  func_0x0c46e964(0x2c6ab217);
+  FUN_0c23e9c4();
+                    /* WARNING: Could not recover jumptable at 0x0c246808. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  uVar1 = FUN_0c23f948();
+  param_4 = (int *)0x200cc12c;
+code_r0x0c246810:
+  if ((char)param_4[1] != '\0') {
+    uVar1 = func_0x0c3b466c(0x160005,in_stack_00000b07,in_stack_00000b07);
+  }
+  return uVar1;
+}
+
+

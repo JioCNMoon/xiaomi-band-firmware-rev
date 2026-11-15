@@ -1,1 +1,12 @@
-Ly8gc2V0X3ZhbHVlX2RhdGEgQCAweGMxOWYxZTIgICh0aHVtYikKCnZvaWQgc2V0X3ZhbHVlX2RhdGEodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogICpwYXJhbV8xID0gcGFyYW1fMzsKICBwYXJhbV8xWzFdID0gcGFyYW1fMzsKICBwYXJhbV8xWzJdID0gcGFyYW1fMzsKICByZXR1cm47Cn0KCgo=
+// set_value_data @ 0xc19f1e2  (thumb)
+
+void set_value_data(undefined4 *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  *param_1 = param_3;
+  param_1[1] = param_3;
+  param_1[2] = param_3;
+  return;
+}
+
+

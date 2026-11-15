@@ -1,1 +1,9 @@
-Ly8gbG9jYWxlQ29tcGFyZSBAIDB4YzA3NGVkMCAgKHRodW1iKQoKdm9pZCBsb2NhbGVDb21wYXJlKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// localeCompare @ 0xc074ed0  (thumb)
+
+void localeCompare(void)
+
+{
+  return;
+}
+
+

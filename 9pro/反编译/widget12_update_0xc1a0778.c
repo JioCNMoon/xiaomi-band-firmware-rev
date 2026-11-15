@@ -1,1 +1,38 @@
-Ly8gd2lkZ2V0MTJfdXBkYXRlIEAgMHhjMWEwNzc4ICAodGh1bWIpCgp2b2lkIHdpZGdldDEyX3VwZGF0ZShpbnQgcGFyYW1fMSxjaGFyICpwYXJhbV8yKQoKewogIGNoYXIgY1ZhcjE7CiAgCiAgaWYgKCpwYXJhbV8yID09ICdcYScpIHsKICAgIGNWYXIxID0gcGFyYW1fMls4XTsKICAgIGlmIChjVmFyMSA9PSAnXHYnKSB7CiAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCkgPSAwOwogICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTgpID0gMHhmZmZmZmZmZjsKICAgICAgaGVhcnRyYXRlX2V2ZW50X3RyYWNrX3BhZ2VfZW50ZXIoKTsKICAgIH0KICAgIGVsc2UgewogICAgICBpZiAoY1ZhcjEgPT0gJ1xmJykgewogICAgICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgxMCkgPSAwOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlmIChjVmFyMSAhPSAnXG4nKSB7CiAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCkgPSAwOwogICAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxOCkgPSAweGZmZmZmZmZmOwogICAgICAgIGhlYXJ0cmF0ZV9ldmVudF90cmFja19wYWdlX2VudGVyKCk7CiAgICAgICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDEwKSA9IDA7CiAgICAgIH0KICAgICAgRlVOXzBjMWEwNmQ4KHBhcmFtXzEpOwogICAgfQogIH0KICBlbHNlIGlmICgoKCgqcGFyYW1fMiA9PSAnXHgwMicpICYmIChwYXJhbV8yWzB4NjBdID09ICdcbicpKSAmJiAoKihzaG9ydCAqKShwYXJhbV8yICsgOCkgPT0gMHgyMDQpKQogICAgICAgICAgJiYgKCooc2hvcnQgKikocGFyYW1fMiArIDB4YykgPT0gNykpIHsKICAgIHNldF9tZWFzdXJlX2ZsYWcocGFyYW1fMSwxKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// widget12_update @ 0xc1a0778  (thumb)
+
+void widget12_update(int param_1,char *param_2)
+
+{
+  char cVar1;
+  
+  if (*param_2 == '\a') {
+    cVar1 = param_2[8];
+    if (cVar1 == '\v') {
+      *(undefined4 *)(param_1 + 0x14) = 0;
+      *(undefined4 *)(param_1 + 0x18) = 0xffffffff;
+      heartrate_event_track_page_enter();
+    }
+    else {
+      if (cVar1 == '\f') {
+        *(undefined1 *)(param_1 + 0x10) = 0;
+      }
+      else {
+        if (cVar1 != '\n') {
+          return;
+        }
+        *(undefined4 *)(param_1 + 0x14) = 0;
+        *(undefined4 *)(param_1 + 0x18) = 0xffffffff;
+        heartrate_event_track_page_enter();
+        *(undefined1 *)(param_1 + 0x10) = 0;
+      }
+      FUN_0c1a06d8(param_1);
+    }
+  }
+  else if ((((*param_2 == '\x02') && (param_2[0x60] == '\n')) && (*(short *)(param_2 + 8) == 0x204))
+          && (*(short *)(param_2 + 0xc) == 7)) {
+    set_measure_flag(param_1,1);
+  }
+  return;
+}
+
+

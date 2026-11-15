@@ -1,1 +1,10 @@
-Ly8gbmZjX2JyaWRnZV9hcHBfbXNncV9pbml0IEAgMHhjMGViY2ZjICAodGh1bWIpCgp2b2lkIG5mY19icmlkZ2VfYXBwX21zZ3FfaW5pdCh2b2lkKQoKewogIGZ1bmNfMHgwYzA2YjAwOCgpOwogIHJldHVybjsKfQoKCg==
+// nfc_bridge_app_msgq_init @ 0xc0ebcfc  (thumb)
+
+void nfc_bridge_app_msgq_init(void)
+
+{
+  func_0x0c06b008();
+  return;
+}
+
+

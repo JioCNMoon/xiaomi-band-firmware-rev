@@ -1,1 +1,9 @@
-Ly8gY2hlY2tfYm9uZGVkIEAgMHhjMDU2NTNjICAodGh1bWIpCgp1bmRlZmluZWQxIGNoZWNrX2JvbmRlZChpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDI1KTsKfQoKCg==
+// check_bonded @ 0xc05653c  (thumb)
+
+undefined1 check_bonded(int param_1)
+
+{
+  return *(undefined1 *)(param_1 + 0x25);
+}
+
+

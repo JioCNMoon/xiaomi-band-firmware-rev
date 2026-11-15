@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzM1MzJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzNTMyYyh2b2lkKQoKewogIGZ1bmNfMHgwYzMwZWYwOCh1UmFtMjAwZDUzNTAsJlVOS18wYzNiMjYyOSwmVU5LXzBjM2IyNjI5LDAsMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc33532c  (thumb)
+
+void FUN_0c33532c(void)
+
+{
+  func_0x0c30ef08(uRam200d5350,&UNK_0c3b2629,&UNK_0c3b2629,0,1);
+  return;
+}
+
+

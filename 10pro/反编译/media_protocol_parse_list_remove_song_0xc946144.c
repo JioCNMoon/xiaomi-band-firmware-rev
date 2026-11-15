@@ -1,1 +1,13 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfcGFyc2VfbGlzdF9yZW1vdmVfc29uZyBAIDB4Yzk0NjE0NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWVkaWFfcHJvdG9jb2xfcGFyc2VfbGlzdF9yZW1vdmVfc29uZyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzk2ZmJlYyhwYXJhbV8yKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjYwKSA9IHVWYXIxOwogIHJldHVybjsKfQoKCg==
+// media_protocol_parse_list_remove_song @ 0xc946144  (FUN_0c3a2658)
+
+void media_protocol_parse_list_remove_song(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c96fbec(param_2);
+  *(undefined4 *)(param_1 + 0x260) = uVar1;
+  return;
+}
+
+

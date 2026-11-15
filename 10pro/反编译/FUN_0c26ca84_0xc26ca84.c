@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMjZjYTg0IEAgMHhjMjZjYTg0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyNmNhODQodm9pZCkKCnsKICAoKiooY29kZSAqKikoaVJhbTIwMGM5Yzc0ICsgMHg1MCkpKCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c26ca84 @ 0xc26ca84  (FUN_0c3a2658)
+
+void FUN_0c26ca84(void)
+
+{
+  (**(code **)(iRam200c9c74 + 0x50))();
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gd2F0Y2hfc3BvMiBAIDB4YzFiYTgxZSAgKHRodW1iKQoKdW5kZWZpbmVkMSB3YXRjaF9zcG8yKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzFjNDI3YyhwYXJhbV8xLHBhcmFtXzIsMHg1Yik7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// watch_spo2 @ 0xc1ba81e  (thumb)
+
+undefined1 watch_spo2(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined1 uVar1;
+  
+  uVar1 = func_0x0c1c427c(param_1,param_2,0x5b);
+  return uVar1;
+}
+
+

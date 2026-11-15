@@ -1,1 +1,12 @@
-Ly8gcmVuZGVyX211c2ljX2NvbnRyb2wgQCAweGMxMTUxNmMgICh0aHVtYikKCnZvaWQgcmVuZGVyX211c2ljX2NvbnRyb2woaW50IHBhcmFtXzEpCgp7CiAgaWYgKChwYXJhbV8xID09IDIpICYmIChiUmFtMjAwYmM2NjQgPCAyKSkgewogICAgYlJhbTIwMGJjNjY0ID0gMjsKICB9CiAgcmV0dXJuOwp9CgoK
+// render_music_control @ 0xc11516c  (thumb)
+
+void render_music_control(int param_1)
+
+{
+  if ((param_1 == 2) && (bRam200bc664 < 2)) {
+    bRam200bc664 = 2;
+  }
+  return;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzUyNDBjICAodGh1bWIpCgppbnQgRlVOXzBjMzUyNDBjKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICAKICB1VmFyMyA9IGZ1bmNfMHgwYzQ4NjAyOCgpOwogIHVWYXIyID0gKHVuZGVmaW5lZDQpKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCk7CiAgaVZhcjEgPSBmdW5jXzB4MGM0ODY1ZTQoKGludCl1VmFyMyx1VmFyMiwweDg4ZTM2OGYxLDB4YmVlNGY4YjUpOwogIGlmICgoaVZhcjEgIT0gMCkgJiYgKGlWYXIxID0gZnVuY18weDBjNDg2NWQwKChpbnQpdVZhcjMsdVZhcjIsMHg4OGUzNjhmMSwweDNlZTRmOGI1KSwgaVZhcjEgIT0gMCkpCiAgewogICAgaVZhcjEgPSAxOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc35240c  (thumb)
+
+int FUN_0c35240c(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined8 uVar3;
+  
+  uVar3 = func_0x0c486028();
+  uVar2 = (undefined4)((ulonglong)uVar3 >> 0x20);
+  iVar1 = func_0x0c4865e4((int)uVar3,uVar2,0x88e368f1,0xbee4f8b5);
+  if ((iVar1 != 0) && (iVar1 = func_0x0c4865d0((int)uVar3,uVar2,0x88e368f1,0x3ee4f8b5), iVar1 != 0))
+  {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

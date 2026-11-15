@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMDA4Nzc4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzAwODc3OChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICB1VmFyMiA9IHNSYW0yMDA4MmM3YyArIHBhcmFtXzEgJiB+KHNSYW0yMDA4MmM3YyArIHBhcmFtXzEgPj4gMHgxZik7CiAgaWYgKDB4MWZlIDwgKGludCl1VmFyMikgewogICAgdVZhcjIgPSAweDFmZjsKICB9CiAgdVZhcjEgPSBzUmFtMjAwODJjODAgKyBwYXJhbV8yICYgfihzUmFtMjAwODJjODAgKyBwYXJhbV8yID4+IDB4MWYpOwogIGlmICgweDFmZSA8IChpbnQpdVZhcjEpIHsKICAgIHVWYXIxID0gMHgxZmY7CiAgfQogIEZVTl8wYzAwNjQ1NCgweDMxMzIsJnN0YWNrMHhmZmZmZmZlNiwweDIwMDgyYzgwLDB4MWZmLHBhcmFtXzEscGFyYW1fMik7CiAgdVZhcjMgPSBDT05DQVQyMigodXNob3J0KSgodWludClwYXJhbV8yID4+IDB4MTApICYgMHhmZTAwIHwgKHVzaG9ydCl1VmFyMiwoc2hvcnQpcGFyYW1fMik7CiAgRlVOXzBjMDA2NTA0KDB4MzEzMik7CiAgaWYgKGNSYW0yMDA4MmI2YyA9PSAnXDAnKSB7CiAgICBjUmFtMjAwODJiNmMgPSAnXHgwMSc7CiAgICBGVU5fMGMwMDY0NTQoMHgzMTMzLCZzdGFjazB4ZmZmZmZmZTYsMSwweDIwMDgyYjZjLHBhcmFtXzEsdVZhcjMpOwogICAgRlVOXzBjMDA2NTA0KDB4MzEzMyk7CiAgfQogIGlmICgodVZhcjEgJiAweGZmZmYpIDwgKHVWYXIyICYgMHhmZmZmKSkgewogICAgdVJhbTIwMDk1YzQ0ID0gdVJhbTIwMDk1YzQ0IHwgMjsKICB9CiAgZWxzZSB7CiAgICB1UmFtMjAwOTVjNDQgPSB1UmFtMjAwOTVjNDQgJiAweGZmZmQ7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc008778  (thumb)
+
+void FUN_0c008778(int param_1,int param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  
+  uVar2 = sRam20082c7c + param_1 & ~(sRam20082c7c + param_1 >> 0x1f);
+  if (0x1fe < (int)uVar2) {
+    uVar2 = 0x1ff;
+  }
+  uVar1 = sRam20082c80 + param_2 & ~(sRam20082c80 + param_2 >> 0x1f);
+  if (0x1fe < (int)uVar1) {
+    uVar1 = 0x1ff;
+  }
+  FUN_0c006454(0x3132,&stack0xffffffe6,0x20082c80,0x1ff,param_1,param_2);
+  uVar3 = CONCAT22((ushort)((uint)param_2 >> 0x10) & 0xfe00 | (ushort)uVar2,(short)param_2);
+  FUN_0c006504(0x3132);
+  if (cRam20082b6c == '\0') {
+    cRam20082b6c = '\x01';
+    FUN_0c006454(0x3133,&stack0xffffffe6,1,0x20082b6c,param_1,uVar3);
+    FUN_0c006504(0x3133);
+  }
+  if ((uVar1 & 0xffff) < (uVar2 & 0xffff)) {
+    uRam20095c44 = uRam20095c44 | 2;
+  }
+  else {
+    uRam20095c44 = uRam20095c44 & 0xfffd;
+  }
+  return;
+}
+
+

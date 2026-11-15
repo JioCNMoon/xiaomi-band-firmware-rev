@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfY29udHJvbF9zaGFyZV9jb3VudF9jaGVjayBAIDB4YzkzZDYyNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWVkaWFfY29udHJvbF9zaGFyZV9jb3VudF9jaGVjayh2b2lkKQoKewogIEZVTl91bnJlc29sdmVkKCk7CiAgcmV0dXJuOwp9CgoK
+// media_control_share_count_check @ 0xc93d624  (FUN_0c3a2658)
+
+void media_control_share_count_check(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gdmlld19jaGFydF9zcGVlZF9yZW5kZXIgQCAweGMxNmYzNmEgICh0aHVtYikKCnZvaWQgdmlld19jaGFydF9zcGVlZF9yZW5kZXIodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// view_chart_speed_render @ 0xc16f36a  (thumb)
+
+void view_chart_speed_render(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gcGhvbmVfcmVtb3ZlX25vdGlmaWNhdGlvbl9pZF9pb3MgQCAweGM5NTA2ZTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBob25lX3JlbW92ZV9ub3RpZmljYXRpb25faWRfaW9zKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gZnVuY18weDBjOTZmYmVjKHBhcmFtXzIpOwogIGlmICgqKGludCAqKShwYXJhbV8xICsgMHgyYzApICE9IGlWYXIyKSB7CiAgICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDI2YykgLSAqKGludCAqKShwYXJhbV8xICsgMHgyNjgpID4+IDI7CiAgICBpZiAoKGlWYXIyIDwgMCkgfHwgKGlWYXIxIDw9IGlWYXIyKSkgewogICAgICBmdW5jXzB4MGM5MDg5YjQoMSwweDJjY2E3YTE4LDB4MmNjYTc5ZjQsaVZhcjIsaVZhcjEpOwogICAgfQogICAgKihpbnQgKikocGFyYW1fMSArIDB4MmMwKSA9IGlWYXIyOwogICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDJjNCkgPSAxOwogIH0KICByZXR1cm47Cn0KCgo=
+// phone_remove_notification_id_ios @ 0xc9506e4  (FUN_0c3a2658)
+
+void phone_remove_notification_id_ios(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = func_0x0c96fbec(param_2);
+  if (*(int *)(param_1 + 0x2c0) != iVar2) {
+    iVar1 = *(int *)(param_1 + 0x26c) - *(int *)(param_1 + 0x268) >> 2;
+    if ((iVar2 < 0) || (iVar1 <= iVar2)) {
+      func_0x0c9089b4(1,0x2cca7a18,0x2cca79f4,iVar2,iVar1);
+    }
+    *(int *)(param_1 + 0x2c0) = iVar2;
+    *(undefined1 *)(param_1 + 0x2c4) = 1;
+  }
+  return;
+}
+
+

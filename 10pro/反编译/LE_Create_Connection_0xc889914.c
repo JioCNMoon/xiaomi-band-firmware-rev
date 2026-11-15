@@ -1,1 +1,10 @@
-Ly8gTEVfQ3JlYXRlX0Nvbm5lY3Rpb24gQCAweGM4ODk5MTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIExFX0NyZWF0ZV9Db25uZWN0aW9uKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzY4ODg2NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTApLCoodWludCAqKShwYXJhbV8xICsgOCkgJiAweGZmZmZmZmZlKTsKICByZXR1cm47Cn0KCgo=
+// LE_Create_Connection @ 0xc889914  (FUN_0c3a2658)
+
+void LE_Create_Connection(int param_1)
+
+{
+  func_0x0c688864(*(undefined4 *)(param_1 + 0x10),*(uint *)(param_1 + 8) & 0xfffffffe);
+  return;
+}
+
+

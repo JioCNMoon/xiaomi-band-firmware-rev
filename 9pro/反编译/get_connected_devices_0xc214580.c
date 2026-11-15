@@ -1,1 +1,19 @@
-Ly8gZ2V0X2Nvbm5lY3RlZF9kZXZpY2VzIEAgMHhjMjE0NTgwICAodGh1bWIpCgp2b2lkIGdldF9jb25uZWN0ZWRfZGV2aWNlcyhpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgCiAgcHVWYXIxID0gKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgMHhjKTsKICBpZiAocHVWYXIxICE9ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICBmdW5jXzB4MGM0NWZkZTgocHVWYXIxKTsKICAgIHVSYW0yMDBjYWMwMCA9ICpwdVZhcjE7CiAgICB1UmFtMjAwY2FjMDQgPSBwdVZhcjFbMV07CiAgICB0ZXN0X3NlcnZlcl9yZWFkX3JlcXVlc3RfY2FsbGJhY2soKTsKICAgIGZ1bmNfMHgwYzIwZWIwOCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// get_connected_devices @ 0xc214580  (thumb)
+
+void get_connected_devices(int param_1)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = *(undefined4 **)(param_1 + 0xc);
+  if (puVar1 != (undefined4 *)0x0) {
+    func_0x0c45fde8(puVar1);
+    uRam200cac00 = *puVar1;
+    uRam200cac04 = puVar1[1];
+    test_server_read_request_callback();
+    func_0x0c20eb08();
+  }
+  return;
+}
+
+

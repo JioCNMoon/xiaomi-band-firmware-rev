@@ -1,1 +1,13 @@
-Ly8gaGVhcnRyYXRlX29mZl9ib2R5X21vbml0b3IgQCAweGMxOWYzZWMgICh0aHVtYikKCnVuZGVmaW5lZDQgaGVhcnRyYXRlX29mZl9ib2R5X21vbml0b3IoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzQ0MTA3MCgweDJjNjNjNTgwKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDgpID0gdVZhcjE7CiAgcmV0dXJuIDA7Cn0KCgo=
+// heartrate_off_body_monitor @ 0xc19f3ec  (thumb)
+
+undefined4 heartrate_off_body_monitor(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c441070(0x2c63c580);
+  *(undefined4 *)(param_1 + 8) = uVar1;
+  return 0;
+}
+
+

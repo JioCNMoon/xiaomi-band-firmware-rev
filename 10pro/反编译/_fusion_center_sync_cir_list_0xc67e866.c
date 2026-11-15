@@ -1,1 +1,12 @@
-Ly8gX2Z1c2lvbl9jZW50ZXJfc3luY19jaXJfbGlzdCBAIDB4YzY3ZTg2NiAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDggX2Z1c2lvbl9jZW50ZXJfc3luY19jaXJfbGlzdCh2b2lkKQoKewogIHVuZGVmaW5lZDggdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGM2N2U4YTgoKTsKICByZXR1cm4gQ09OQ0FUNDQoLShpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCkgLSAodWludCkoKGludCl1VmFyMSAhPSAwKSwtKGludCl1VmFyMSk7Cn0KCgo=
+// _fusion_center_sync_cir_list @ 0xc67e866  (FUN_0c3a2658)
+
+undefined8 _fusion_center_sync_cir_list(void)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = func_0x0c67e8a8();
+  return CONCAT44(-(int)((ulonglong)uVar1 >> 0x20) - (uint)((int)uVar1 != 0),-(int)uVar1);
+}
+
+

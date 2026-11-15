@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMGU4ZjE4ICAodGh1bWIpCgpib29sIEZVTl8wYzBlOGYxOCh2b2lkKQoKewogIHJldHVybiBjUmFtMjAwYmE0OWMgPT0gJ1x4MDEnOwp9CgoK
+//  @ 0xc0e8f18  (thumb)
+
+bool FUN_0c0e8f18(void)
+
+{
+  return cRam200ba49c == '\x01';
+}
+
+

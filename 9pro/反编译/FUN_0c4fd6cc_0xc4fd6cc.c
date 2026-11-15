@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjNGZkNmNjICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0ZmQ2ZTg6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRmZDZlYykgKi8KCnZvaWQgRlVOXzBjNGZkNmNjKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAxMDApOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICB1VmFyMiA9IDB4NDAgLSBpVmFyMTsKICAgIGlWYXIxID0gaVZhcjEgKyBwYXJhbV8xICsgMHgyNDsKICAgIGlmIChwYXJhbV8zIDwgdVZhcjIpIGdvdG8gU1VCXzBjNDM0OWYwOwogICAgZnVuY18weDBjNDM0OWYwKGlWYXIxLHBhcmFtXzIsdVZhcjIpOwogICAgRlVOXzBjNGZkMWY0KHBhcmFtXzEscGFyYW1fMSArIDB4MjQpOwogICAgcGFyYW1fMiA9IHBhcmFtXzIgKyB1VmFyMjsKICAgICooaW50ICopKHBhcmFtXzEgKyAweDIwKSA9ICooaW50ICopKHBhcmFtXzEgKyAweDIwKSArIDE7CiAgICBwYXJhbV8zID0gcGFyYW1fMyAtIHVWYXIyOwogIH0KICBmb3IgKHVWYXIyID0gcGFyYW1fMzsgMHgzZiA8IHVWYXIyOyB1VmFyMiA9IHVWYXIyIC0gMHg0MCkgewogICAgRlVOXzBjNGZkMWY0KHBhcmFtXzEsKHBhcmFtXzIgKyBwYXJhbV8zKSAtIHVWYXIyKTsKICAgICooaW50ICopKHBhcmFtXzEgKyAweDIwKSA9ICooaW50ICopKHBhcmFtXzEgKyAweDIwKSArIDE7CiAgfQogIGlWYXIxID0gKHBhcmFtXzMgPj4gNikgKiAtMHg0MCArIHBhcmFtXzM7CiAgcGFyYW1fMiA9IChwYXJhbV8zICYgMHhmZmZmZmZjMCkgKyBwYXJhbV8yOwogICooaW50ICopKHBhcmFtXzEgKyAxMDApID0gaVZhcjE7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHJldHVybjsKICB9CiAgaVZhcjEgPSBwYXJhbV8xICsgMHgyNDsKU1VCXzBjNDM0OWYwOgogICgqKGNvZGUgKikweDI3NjY2MSkoaVZhcjEscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4fd6cc  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4fd6e8: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4fd6ec) */
+
+void FUN_0c4fd6cc(int param_1,int param_2,uint param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  iVar1 = *(int *)(param_1 + 100);
+  if (iVar1 != 0) {
+    uVar2 = 0x40 - iVar1;
+    iVar1 = iVar1 + param_1 + 0x24;
+    if (param_3 < uVar2) goto SUB_0c4349f0;
+    func_0x0c4349f0(iVar1,param_2,uVar2);
+    FUN_0c4fd1f4(param_1,param_1 + 0x24);
+    param_2 = param_2 + uVar2;
+    *(int *)(param_1 + 0x20) = *(int *)(param_1 + 0x20) + 1;
+    param_3 = param_3 - uVar2;
+  }
+  for (uVar2 = param_3; 0x3f < uVar2; uVar2 = uVar2 - 0x40) {
+    FUN_0c4fd1f4(param_1,(param_2 + param_3) - uVar2);
+    *(int *)(param_1 + 0x20) = *(int *)(param_1 + 0x20) + 1;
+  }
+  iVar1 = (param_3 >> 6) * -0x40 + param_3;
+  param_2 = (param_3 & 0xffffffc0) + param_2;
+  *(int *)(param_1 + 100) = iVar1;
+  if (iVar1 == 0) {
+    return;
+  }
+  iVar1 = param_1 + 0x24;
+SUB_0c4349f0:
+  (*(code *)0x276661)(iVar1,param_2);
+  return;
+}
+
+

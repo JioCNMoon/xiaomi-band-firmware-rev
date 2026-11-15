@@ -1,1 +1,12 @@
-Ly8gcmVtaW5kZXJfcnRjX2FsYXJtX2RlbGF5X2NiIEAgMHhjMTA1NGIwICAodGh1bWIpCgp1bmRlZmluZWQ0IHJlbWluZGVyX3J0Y19hbGFybV9kZWxheV9jYih2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBjYWxjdWxhdGVfd2hldGhlcl9oYXZlX2ZlcygpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// reminder_rtc_alarm_delay_cb @ 0xc1054b0  (thumb)
+
+undefined4 reminder_rtc_alarm_delay_cb(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = calculate_whether_have_fes();
+  return uVar1;
+}
+
+

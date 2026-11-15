@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNGZmYWE2ICAodGh1bWIpCgp1aW50IEZVTl8wYzRmZmFhNihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgaVZhcjEgPSAwOwogIGRvIHsKICAgIHVWYXIyID0gKih1aW50ICopKHBhcmFtXzIgKyBpVmFyMSAqIDQpOwogICAgKih1aW50ICopKHBhcmFtXzEgKyBpVmFyMSAqIDQpID0gdVZhcjIgLSBwYXJhbV80OwogICAgaVZhcjEgPSBpVmFyMSArIDE7CiAgICBwYXJhbV80ID0gKHVpbnQpKHVWYXIyIDwgcGFyYW1fNCk7CiAgfSB3aGlsZSAoaVZhcjEgPCBwYXJhbV8zKTsKICByZXR1cm4gcGFyYW1fNDsKfQoKCg==
+//  @ 0xc4ffaa6  (thumb)
+
+uint FUN_0c4ffaa6(int param_1,int param_2,int param_3,uint param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  iVar1 = 0;
+  do {
+    uVar2 = *(uint *)(param_2 + iVar1 * 4);
+    *(uint *)(param_1 + iVar1 * 4) = uVar2 - param_4;
+    iVar1 = iVar1 + 1;
+    param_4 = (uint)(uVar2 < param_4);
+  } while (iVar1 < param_3);
+  return param_4;
+}
+
+

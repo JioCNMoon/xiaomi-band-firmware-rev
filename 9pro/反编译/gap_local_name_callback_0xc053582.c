@@ -1,1 +1,21 @@
-Ly8gZ2FwX2xvY2FsX25hbWVfY2FsbGJhY2sgQCAweGMwNTM1ODIgICh0aHVtYikKCnZvaWQgZ2FwX2xvY2FsX25hbWVfY2FsbGJhY2sodm9pZCkKCnsKICBjb2RlICpwY1ZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAwMDA7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzExMCBbMjYwXTsKICAKICBwY1ZhcjEgPSBwY1JhbTIwMDk3YmEwOwogIGlmIChwY1JhbTIwMDk3YmEwICE9IChjb2RlICopMHgwKSB7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzA2ODYwYyhhdVN0YWNrXzExMCwweGZmLGluX3N0YWNrXzAwMDAwMDAwKTsKICAgIGlmICgwIDwgaVZhcjIpIHsKICAgICAgKCpwY1ZhcjEpKGF1U3RhY2tfMTEwKTsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// gap_local_name_callback @ 0xc053582  (thumb)
+
+void gap_local_name_callback(void)
+
+{
+  code *pcVar1;
+  int iVar2;
+  undefined4 in_stack_00000000;
+  undefined1 auStack_110 [260];
+  
+  pcVar1 = pcRam20097ba0;
+  if (pcRam20097ba0 != (code *)0x0) {
+    iVar2 = func_0x0c06860c(auStack_110,0xff,in_stack_00000000);
+    if (0 < iVar2) {
+      (*pcVar1)(auStack_110);
+    }
+  }
+  return;
+}
+
+

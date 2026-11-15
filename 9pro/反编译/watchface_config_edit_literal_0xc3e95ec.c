@@ -1,1 +1,13 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19lZGl0X2xpdGVyYWwgQCAweGMzZTk1ZWMgICh0aHVtYikKCnVuZGVmaW5lZDQgd2F0Y2hmYWNlX2NvbmZpZ19lZGl0X2xpdGVyYWwodm9pZCkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgCiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKilGVU5fMGMzZTkzZGMoKTsKICBmdW5jXzB4MGMxYzI3ODQoKnB1VmFyMSk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// watchface_config_edit_literal @ 0xc3e95ec  (thumb)
+
+undefined4 watchface_config_edit_literal(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)FUN_0c3e93dc();
+  func_0x0c1c2784(*puVar1);
+  return 0;
+}
+
+

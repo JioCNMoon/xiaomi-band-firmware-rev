@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGI0MjA0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiNDIwNChmbG9hdCBwYXJhbV8xLGZsb2F0IHBhcmFtXzIsZmxvYXQgcGFyYW1fMykKCnsKICBmdW5jXzB4MGM0ODdlYjAocGFyYW1fMiAqIHBhcmFtXzIgKyBwYXJhbV8xICogcGFyYW1fMSArIHBhcmFtXzMgKiBwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4b4204  (thumb)
+
+void FUN_0c4b4204(float param_1,float param_2,float param_3)
+
+{
+  func_0x0c487eb0(param_2 * param_2 + param_1 * param_1 + param_3 * param_3);
+  return;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gc3RvcmVfZGVtbyBAIDB4YzM2MGUxNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKc3RvcmVfZGVtbyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCx1bmRlZmluZWQ0IHBhcmFtXzUpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgCiAgdVN0YWNrXzFjID0gcGFyYW1fNTsKICB1U3RhY2tfMjAgPSBwYXJhbV8yOwogICgqKihjb2RlICoqKSgqKihpbnQgKiopKHBhcmFtXzEgKyA0KSArIDB4MTQpKQogICAgICAgICAgICAoKihpbnQgKiopKHBhcmFtXzEgKyA0KSxwYXJhbV8xLCZ1U3RhY2tfMjAscGFyYW1fMyxwYXJhbV80LCZ1U3RhY2tfMjQpOwogIHJldHVybiB1U3RhY2tfMjQ7Cn0KCgo=
+// store_demo @ 0xc360e14  (FUN_0c3a2658)
+
+undefined4
+store_demo(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5)
+
+{
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  uStack_1c = param_5;
+  uStack_20 = param_2;
+  (**(code **)(**(int **)(param_1 + 4) + 0x14))
+            (*(int **)(param_1 + 4),param_1,&uStack_20,param_3,param_4,&uStack_24);
+  return uStack_24;
+}
+
+

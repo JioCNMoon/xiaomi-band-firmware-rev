@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMTA1YmVlICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwNWJlZShpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwZmExYTAocGFyYW1fMSwqKGludCAqKShwYXJhbV8xICsgMHhjKSArIC0weDMwLDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc105bee  (thumb)
+
+void FUN_0c105bee(int param_1)
+
+{
+  func_0x0c0fa1a0(param_1,*(int *)(param_1 + 0xc) + -0x30,0);
+  return;
+}
+
+

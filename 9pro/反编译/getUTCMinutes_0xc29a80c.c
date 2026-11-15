@@ -1,1 +1,10 @@
-Ly8gZ2V0VVRDTWludXRlcyBAIDB4YzI5YTgwYyAgKHRodW1iKQoKdm9pZCBnZXRVVENNaW51dGVzKHZvaWQpCgp7CiAgZnVuY18weDBjMDY0NWUwKDB4MmM2Y2I3NTApOwogIHJldHVybjsKfQoKCg==
+// getUTCMinutes @ 0xc29a80c  (thumb)
+
+void getUTCMinutes(void)
+
+{
+  func_0x0c0645e0(0x2c6cb750);
+  return;
+}
+
+

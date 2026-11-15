@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMzIxZDAwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyMWQwMCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICB3aGlsZSAoaVZhcjEgPSBmdW5jXzB4MGMzMGU5Y2EoMHgyMDBkNTJmMCksIGlWYXIxICE9IDApIHsKICAgIEZVTl8wYzMyMWM2MCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc321d00  (thumb)
+
+void FUN_0c321d00(void)
+
+{
+  int iVar1;
+  
+  while (iVar1 = func_0x0c30e9ca(0x200d52f0), iVar1 != 0) {
+    FUN_0c321c60();
+  }
+  return;
+}
+
+

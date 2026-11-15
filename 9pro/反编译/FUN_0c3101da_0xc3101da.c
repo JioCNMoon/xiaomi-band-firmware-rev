@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMzEwMWRhICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxMDFkYSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IHN1YnNjcmliZUJhcm9tdGV0ZXIoKih1bmRlZmluZWQ0ICopKHBhcmFtXzMgKyA0KSk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzA3MDc5MChwYXJhbV8zKTsKICB9CiAgZWxzZSB7CiAgICBGVU5fMGMzMGZiYTgoaVZhcjEsMCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3101da  (thumb)
+
+void FUN_0c3101da(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = subscribeBaromteter(*(undefined4 *)(param_3 + 4));
+  if (iVar1 == 0) {
+    func_0x0c070790(param_3);
+  }
+  else {
+    FUN_0c30fba8(iVar1,0);
+  }
+  return;
+}
+
+

@@ -1,1 +1,31 @@
-Ly8gUmVhZF9DbG9ja19PZmZzZXRfQ29tcGxldGUgQCAweGMzODk4ZmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIFJlYWRfQ2xvY2tfT2Zmc2V0X0NvbXBsZXRlKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgdWludCB1VmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIAogIGZ1bmNfMHgwYzM4ZTZmOCgpOwogIHVWYXIzID0gKih1aW50ICopKHBhcmFtXzEgKyAweDgxMCk7CiAgKihieXRlICopKHBhcmFtXzEgKyAweDc1YSkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4NjdlKSAmIDB4N2YgfCAqKGNoYXIgKikocGFyYW1fMSArIDB4NjdkKSA8PCA3OwogIGlmICh1VmFyMyA8IDEwKSB7CiAgICB1VmFyMyA9IHVWYXIzICsgNTsKICB9CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDc1NikgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NjZjKTsKICAqKHVpbnQgKikocGFyYW1fMSArIDB4NzViKSA9IHVWYXIzIC8gMTA7CiAgaVZhcjEgPSBmdW5jXzB4MGMzNjc0MWMocGFyYW1fMSArIDgscGFyYW1fMSArIDB4NzUyLDB4ZCk7CiAgaWYgKGlWYXIxICE9IDB4ZCkgewogICAgdVZhcjQgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NjU4KTsKICAgIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMTI0NWJjKCk7CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjc1NTEwLDB4MmNiNzFiNTAsdVZhcjQsKnB1VmFyMik7CiAgfQogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg4MTApID0gMDsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4NzUyKSA9IDA7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDc1NCkgPSAwOwogIHJldHVybjsKfQoKCg==
+// Read_Clock_Offset_Complete @ 0xc3898fc  (FUN_0c3a2658)
+
+void Read_Clock_Offset_Complete(int param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  uint uVar3;
+  undefined4 uVar4;
+  
+  func_0x0c38e6f8();
+  uVar3 = *(uint *)(param_1 + 0x810);
+  *(byte *)(param_1 + 0x75a) = *(byte *)(param_1 + 0x67e) & 0x7f | *(char *)(param_1 + 0x67d) << 7;
+  if (uVar3 < 10) {
+    uVar3 = uVar3 + 5;
+  }
+  *(undefined4 *)(param_1 + 0x756) = *(undefined4 *)(param_1 + 0x66c);
+  *(uint *)(param_1 + 0x75b) = uVar3 / 10;
+  iVar1 = func_0x0c36741c(param_1 + 8,param_1 + 0x752,0xd);
+  if (iVar1 != 0xd) {
+    uVar4 = *(undefined4 *)(param_1 + 0x658);
+    puVar2 = (undefined4 *)func_0x0c1245bc();
+    func_0x0c130d20(3,0x2cb75510,0x2cb71b50,uVar4,*puVar2);
+  }
+  *(undefined4 *)(param_1 + 0x810) = 0;
+  *(undefined2 *)(param_1 + 0x752) = 0;
+  *(undefined2 *)(param_1 + 0x754) = 0;
+  return;
+}
+
+

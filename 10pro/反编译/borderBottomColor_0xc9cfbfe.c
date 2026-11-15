@@ -1,1 +1,13 @@
-Ly8gYm9yZGVyQm90dG9tQ29sb3IgQCAweGM5Y2ZiZmUgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJvcmRlckJvdHRvbUNvbG9yKGludCBwYXJhbV8xKQoKewogIGlmICgqKGludCAqKShwYXJhbV8xICsgMHhjKSAhPSAwKSB7CiAgICBmdW5jXzB4MGMxMzhmZjgoKTsKICB9CiAgZnVuY18weDBjMTM4ZmY4KHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// borderBottomColor @ 0xc9cfbfe  (FUN_0c3a2658)
+
+void borderBottomColor(int param_1)
+
+{
+  if (*(int *)(param_1 + 0xc) != 0) {
+    func_0x0c138ff8();
+  }
+  func_0x0c138ff8(param_1);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gRmxvd19TcGVjaWZpY2F0aW9uIEAgMHhjODg5N2IwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGbG93X1NwZWNpZmljYXRpb24oaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMCksKih1aW50ICopKHBhcmFtXzEgKyA4KSAmIDB4ZmZmZmZmZmUpOwogIHJldHVybjsKfQoKCg==
+// Flow_Specification @ 0xc8897b0  (FUN_0c3a2658)
+
+void Flow_Specification(int param_1)
+
+{
+  func_0x0c688864(*(undefined4 *)(param_1 + 0x10),*(uint *)(param_1 + 8) & 0xfffffffe);
+  return;
+}
+
+

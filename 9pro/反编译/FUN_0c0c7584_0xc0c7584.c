@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMGM3NTg0ICAodGh1bWIpCgp1aW50IEZVTl8wYzBjNzU4NCh1aW50ICpwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICB1c2hvcnQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCB1VmFyNDsKICB1aW50IHVWYXI1OwogIHVpbnQgdVZhcjY7CiAgCiAgdVZhcjYgPSAwOwogIHVWYXI0ID0gKnBhcmFtXzE7CiAgdVZhcjQgPSB1VmFyNCA8PCAweDE4IHwgKHVWYXI0ID4+IDggJiAweGZmKSA8PCAweDEwIHwgKHVWYXI0ID4+IDB4MTAgJiAweGZmKSA8PCA4IHwgdVZhcjQgPj4gMHgxODsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGRvIHsKICAgICAgdVZhcjUgPSB1VmFyNDsKICAgICAgaWYgKHVWYXI1IDw9IHVWYXI2KSB7CiAgICAgICAgcmV0dXJuIDA7CiAgICAgIH0KICAgICAgdVZhcjQgPSB1VmFyNSArIHVWYXI2ID4+IDE7CiAgICAgIGlWYXIyID0gdVZhcjQgKiA1OwogICAgICB1VmFyMyA9ICh1aW50KSooYnl0ZSAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMiArIDUpIDw8IDggfAogICAgICAgICAgICAgICh1aW50KSooYnl0ZSAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMiArIDQpIDw8IDB4MTAgfAogICAgICAgICAgICAgICh1aW50KSooYnl0ZSAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMiArIDYpOwogICAgfSB3aGlsZSAocGFyYW1fMiA8IHVWYXIzKTsKICAgIGlmIChwYXJhbV8yIDw9IHVWYXIzKSBicmVhazsKICAgIHVWYXI2ID0gdVZhcjQgKyAxOwogICAgdVZhcjQgPSB1VmFyNTsKICB9CiAgdVZhcjEgPSAqKHVzaG9ydCAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMiArIDcpOwogIHJldHVybiAodVZhcjEgJiAweGZmKSA8PCA4IHwgKHVpbnQpKHVWYXIxID4+IDgpOwp9CgoK
+//  @ 0xc0c7584  (thumb)
+
+uint FUN_0c0c7584(uint *param_1,uint param_2)
+
+{
+  ushort uVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  
+  uVar6 = 0;
+  uVar4 = *param_1;
+  uVar4 = uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 | uVar4 >> 0x18;
+  while( true ) {
+    do {
+      uVar5 = uVar4;
+      if (uVar5 <= uVar6) {
+        return 0;
+      }
+      uVar4 = uVar5 + uVar6 >> 1;
+      iVar2 = uVar4 * 5;
+      uVar3 = (uint)*(byte *)((int)param_1 + iVar2 + 5) << 8 |
+              (uint)*(byte *)((int)param_1 + iVar2 + 4) << 0x10 |
+              (uint)*(byte *)((int)param_1 + iVar2 + 6);
+    } while (param_2 < uVar3);
+    if (param_2 <= uVar3) break;
+    uVar6 = uVar4 + 1;
+    uVar4 = uVar5;
+  }
+  uVar1 = *(ushort *)((int)param_1 + iVar2 + 7);
+  return (uVar1 & 0xff) << 8 | (uint)(uVar1 >> 8);
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMjdjOTk0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzI3Yzk5NCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjMjU4NzcyKCk7CiAgZnVuY18weDBjMWJhZjU4KHVWYXIxLDB4ZjApOwogIEZVTl91bnJlc29sdmVkKDB4MjAwY2RmNTgpOwogIHVSYW0yMDBjZGY2ZSA9IDB4ZDA7CiAgdVJhbTIwMGNkZjcwID0gMHg3ODAwY2M7CiAgdVJhbTIwMGNkZjc0ID0gMHg4NDsKICB1UmFtMjAwY2RmOTggPSAwOwogIHVSYW0yMDBjZGY1YyA9IHBhcmFtXzM7CiAgRlVOXzBjMjdjOTMwKDB4MjAwY2RmNTgpOwogICgqcGNSYW0yMDBjZGY2NCkodVZhcjEsMHgyMDBjZGY1OCk7CiAgRlVOXzBjMjY5NDQ4KHVWYXIxKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc27c994  (thumb)
+
+undefined4 FUN_0c27c994(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c258772();
+  func_0x0c1baf58(uVar1,0xf0);
+  FUN_unresolved(0x200cdf58);
+  uRam200cdf6e = 0xd0;
+  uRam200cdf70 = 0x7800cc;
+  uRam200cdf74 = 0x84;
+  uRam200cdf98 = 0;
+  uRam200cdf5c = param_3;
+  FUN_0c27c930(0x200cdf58);
+  (*pcRam200cdf64)(uVar1,0x200cdf58);
+  FUN_0c269448(uVar1);
+  return uVar1;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gZGVjb2RlVVJJQ29tcG9uZW50IEAgMHhjMDc2MWQyICAodGh1bWIpCgp2b2lkIGRlY29kZVVSSUNvbXBvbmVudCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// decodeURIComponent @ 0xc0761d2  (thumb)
+
+void decodeURIComponent(void)
+
+{
+  return;
+}
+
+

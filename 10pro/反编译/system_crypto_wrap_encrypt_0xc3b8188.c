@@ -1,1 +1,11 @@
-Ly8gc3lzdGVtX2NyeXB0b193cmFwX2VuY3J5cHQgQCAweGMzYjgxODggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogc3lzdGVtX2NyeXB0b193cmFwX2VuY3J5cHQodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMTM3ZmM7CiAgZnVuY18weDBjM2IzYTQ4KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// system_crypto_wrap_encrypt @ 0xc3b8188  (FUN_0c3a2658)
+
+undefined4 * system_crypto_wrap_encrypt(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd137fc;
+  func_0x0c3b3a48();
+  return param_1;
+}
+
+

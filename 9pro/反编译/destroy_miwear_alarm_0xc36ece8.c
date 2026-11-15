@@ -1,1 +1,13 @@
-Ly8gZGVzdHJveV9taXdlYXJfYWxhcm0gQCAweGMzNmVjZTggICh0aHVtYikKCnZvaWQgZGVzdHJveV9taXdlYXJfYWxhcm0odW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBpZiAoKihzaG9ydCAqKSgoaW50KXBhcmFtXzEgKyAweGUpICE9IDQpIHsKICAgIHBhcmFtXzEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzA2NGI4YSgweDJjNzA3MWJmLDB4NWNjLDApOwogIH0KICAqcGFyYW1fMSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// destroy_miwear_alarm @ 0xc36ece8  (thumb)
+
+void destroy_miwear_alarm(undefined4 *param_1)
+
+{
+  if (*(short *)((int)param_1 + 0xe) != 4) {
+    param_1 = (undefined4 *)func_0x0c064b8a(0x2c7071bf,0x5cc,0);
+  }
+  *param_1 = 0;
+  return;
+}
+
+

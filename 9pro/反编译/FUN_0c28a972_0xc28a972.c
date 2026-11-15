@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMjhhOTcyICAodGh1bWIpCgp2b2lkIEZVTl8wYzI4YTk3MihpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgY1ZhcjEgPSAqKGNoYXIgKikocGFyYW1fMSArIDB4Yyk7CiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHgxMCkgIT0gJ1wwJykgewogICAgZnVuY18weDBjMWJiYTQ0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxOCksMSk7CiAgfQogIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4MTIpICE9ICdcMCcpIHsKICAgIGZ1bmNfMHgwYzFiYmE0NCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NzApLDEpOwogIH0KICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDE1KSAhPSAnXDAnKSB7CiAgICBmdW5jXzB4MGMxYmJhNDQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAyMDApLDEpOwogIH0KICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDEzKSAhPSAnXDAnKSB7CiAgICBmdW5jXzB4MGMxYmJhNDQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEyMCksMSk7CiAgfQogIGlmIChjVmFyMSA9PSAnXHgwMicpIHsKICAgIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE4KTsKICB9CiAgZWxzZSBpZiAoY1ZhcjEgPT0gJ1x4MDQnKSB7CiAgICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg3MCk7CiAgfQogIGVsc2UgaWYgKGNWYXIxID09ICdcYScpIHsKICAgIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAyMDApOwogIH0KICBlbHNlIHsKICAgIGlmIChjVmFyMSAhPSAnXHgwNScpIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgdVZhcjIgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTIwKTsKICB9CiAgZnVuY18weDBjMWJiYWJhKHVWYXIyLDEpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc28a972  (thumb)
+
+void FUN_0c28a972(int param_1)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  
+  cVar1 = *(char *)(param_1 + 0xc);
+  if (*(char *)(param_1 + 0x10) != '\0') {
+    func_0x0c1bba44(*(undefined4 *)(param_1 + 0x18),1);
+  }
+  if (*(char *)(param_1 + 0x12) != '\0') {
+    func_0x0c1bba44(*(undefined4 *)(param_1 + 0x70),1);
+  }
+  if (*(char *)(param_1 + 0x15) != '\0') {
+    func_0x0c1bba44(*(undefined4 *)(param_1 + 200),1);
+  }
+  if (*(char *)(param_1 + 0x13) != '\0') {
+    func_0x0c1bba44(*(undefined4 *)(param_1 + 0x120),1);
+  }
+  if (cVar1 == '\x02') {
+    uVar2 = *(undefined4 *)(param_1 + 0x18);
+  }
+  else if (cVar1 == '\x04') {
+    uVar2 = *(undefined4 *)(param_1 + 0x70);
+  }
+  else if (cVar1 == '\a') {
+    uVar2 = *(undefined4 *)(param_1 + 200);
+  }
+  else {
+    if (cVar1 != '\x05') {
+      return;
+    }
+    uVar2 = *(undefined4 *)(param_1 + 0x120);
+  }
+  func_0x0c1bbaba(uVar2,1);
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gTEVfU2V0X0Nvbm5lY3Rpb25fQ1RFX1RyYW5zbWl0X1BhcmFtZXRlcnMgQCAweGMzYTIzZTQgIChGVU5fMGMzYTI2NTgpCgppbnQgTEVfU2V0X0Nvbm5lY3Rpb25fQ1RFX1RyYW5zbWl0X1BhcmFtZXRlcnMoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjNWZkNDE0KDB4YTAwMDAwKTsKICBpZiAoKChpVmFyMSA9PSAwKSAmJgogICAgICAoaVZhcjEgPSAqKGludCAqKSgqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyAweDc4KSArIDB4MWMpLAogICAgICAoKHVpbnQpKGlWYXIxICogLTB4NjlkMDM2OWQpID4+IDQgfCBpVmFyMSAqIDB4MzAwMDAwMDApIDwgMHgzNjlkMDQpKSAmJgogICAgIChpVmFyMSA9IGZ1bmNfMHgwYzVmZDQxNCgweDUwMDAwMCksIGlWYXIxICE9IDApKSB7CiAgICAqKHVuZGVmaW5lZDEgKikoKihpbnQgKikocGFyYW1fMSArIDQpICsgMHg4NCkgPSAweDE3OwogICAgcmV0dXJuIGlWYXIxOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+// LE_Set_Connection_CTE_Transmit_Parameters @ 0xc3a23e4  (FUN_0c3a2658)
+
+int LE_Set_Connection_CTE_Transmit_Parameters(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c5fd414(0xa00000);
+  if (((iVar1 == 0) &&
+      (iVar1 = *(int *)(*(int *)(*(int *)(param_1 + 4) + 0x78) + 0x1c),
+      ((uint)(iVar1 * -0x69d0369d) >> 4 | iVar1 * 0x30000000) < 0x369d04)) &&
+     (iVar1 = func_0x0c5fd414(0x500000), iVar1 != 0)) {
+    *(undefined1 *)(*(int *)(param_1 + 4) + 0x84) = 0x17;
+    return iVar1;
+  }
+  return 0;
+}
+
+

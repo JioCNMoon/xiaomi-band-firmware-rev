@@ -1,1 +1,14 @@
-Ly8gcmVtaW5kZXJfYXVkaW9fcGxheV9jYiBAIDB4YzM5NjA2NCAgKHRodW1iKQoKdm9pZCByZW1pbmRlcl9hdWRpb19wbGF5X2NiKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I0OwogIHVuZGVmaW5lZDQgdW5hZmZfcjU7CiAgCiAgZnVuY18weDBjMWMyZjRhKCk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyNDQpID0gdW5hZmZfcjU7CiAgcmV0dXJuOwp9CgoK
+// reminder_audio_play_cb @ 0xc396064  (thumb)
+
+void reminder_audio_play_cb(void)
+
+{
+  int unaff_r4;
+  undefined4 unaff_r5;
+  
+  func_0x0c1c2f4a();
+  *(undefined4 *)(unaff_r4 + 0x244) = unaff_r5;
+  return;
+}
+
+

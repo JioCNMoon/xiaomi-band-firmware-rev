@@ -1,1 +1,21 @@
-Ly8gbnV0dHhfYXVkaW9fc3RvcCBAIDB4YzQzZmM5NCAgKHRodW1iKQoKdW5kZWZpbmVkMiAqIG51dHR4X2F1ZGlvX3N0b3Aodm9pZCkKCnsKICB1bmRlZmluZWQyICpwdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkMiAqKWZ1bmNfMHgwYzE4YjNkMCgweDI0KTsKICAqcHVWYXIxID0gMHgxMTsKICAqKHVuZGVmaW5lZDQgKikocHVWYXIxICsgMikgPSAweDNmNzMzMzMzOwogICoodW5kZWZpbmVkNCAqKShwdVZhcjEgKyA0KSA9IDB4M2ZjMDAwMDA7CiAgKih1bmRlZmluZWQ0ICopKHB1VmFyMSArIDgpID0gMHgzZjcwYTNkNzsKICAqKHVuZGVmaW5lZDQgKikocHVWYXIxICsgNikgPSAweDMzNTZiZjk1OwogIHVWYXIyID0gZnVuY18weDBjMThiM2QwKDB4NDQpOwogICoodW5kZWZpbmVkNCAqKShwdVZhcjEgKyAweGUpID0gdVZhcjI7CiAgZnVuY18weDBjNDBiMDUwKHB1VmFyMSk7CiAgcmV0dXJuIHB1VmFyMTsKfQoKCg==
+// nuttx_audio_stop @ 0xc43fc94  (thumb)
+
+undefined2 * nuttx_audio_stop(void)
+
+{
+  undefined2 *puVar1;
+  undefined4 uVar2;
+  
+  puVar1 = (undefined2 *)func_0x0c18b3d0(0x24);
+  *puVar1 = 0x11;
+  *(undefined4 *)(puVar1 + 2) = 0x3f733333;
+  *(undefined4 *)(puVar1 + 4) = 0x3fc00000;
+  *(undefined4 *)(puVar1 + 8) = 0x3f70a3d7;
+  *(undefined4 *)(puVar1 + 6) = 0x3356bf95;
+  uVar2 = func_0x0c18b3d0(0x44);
+  *(undefined4 *)(puVar1 + 0xe) = uVar2;
+  func_0x0c40b050(puVar1);
+  return puVar1;
+}
+
+

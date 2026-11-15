@@ -1,1 +1,34 @@
-Ly8gcGhPc2FsTmZjX0NyZWF0ZVNlbWFwaG9yZSBAIDB4YzNmZTJmNCAgKHRodW1iKQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIHBoT3NhbE5mY19DcmVhdGVTZW1hcGhvcmUoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdW5hZmZfcjU7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQ0IHVuYWZmX3I2OwogIGludCBpVmFyNDsKICB1bmRlZmluZWQ0IGluX2NyNjsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKShwYXJhbV8xID4+IDB4MWIpOwogICpwdVZhcjEgPSBwYXJhbV8zOwogIHB1VmFyMVsxXSA9IHBhcmFtXzQ7CiAgcHVWYXIxWzJdID0gdW5hZmZfcjU7CiAgcHVWYXIxWzNdID0gdW5hZmZfcjY7CiAgKihjaGFyICopKHBhcmFtXzQgKyAweDExKSA9IChjaGFyKXVuYWZmX3I1OwogIGNvcHJvY2Vzc29yX3N0b3JlKDQsaW5fY3I2LCh1bmFmZl9yNSA8PCAweDE4IHwgKHVuYWZmX3I1ID4+IDggJiAweGZmKSA8PCAweDEwIHwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKHVuYWZmX3I1ID4+IDB4MTAgJiAweGZmKSA8PCA4IHwgdW5hZmZfcjUgPj4gMHgxOCkgLSAweDNiZCk7CiAgaVZhcjIgPSAqKGludCAqKSh1bmFmZl9yNSAtIDB4NDApOwogIHVWYXIzID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I1IC0gMHgzMCk7CiAgaVZhcjQgPSAqKGludCAqKSh1bmFmZl9yNSAtIDB4MmMpOwogICooaW50ICopKCooaW50ICopKHVuYWZmX3I1IC0gMHgzOCkgKyAweDE0KSA9IGlWYXI0OwogICooc2hvcnQgKikoaVZhcjQgKyAtMHgxYTUpID0gKHNob3J0KXVWYXIzOwogICooY2hhciAqKShpVmFyMiArIDB4YykgPSAoY2hhcil1VmFyMzsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// phOsalNfc_CreateSemaphore @ 0xc3fe2f4  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void phOsalNfc_CreateSemaphore(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  uint unaff_r5;
+  undefined4 uVar3;
+  undefined4 unaff_r6;
+  int iVar4;
+  undefined4 in_cr6;
+  
+  puVar1 = (undefined4 *)(param_1 >> 0x1b);
+  *puVar1 = param_3;
+  puVar1[1] = param_4;
+  puVar1[2] = unaff_r5;
+  puVar1[3] = unaff_r6;
+  *(char *)(param_4 + 0x11) = (char)unaff_r5;
+  coprocessor_store(4,in_cr6,(unaff_r5 << 0x18 | (unaff_r5 >> 8 & 0xff) << 0x10 |
+                              (unaff_r5 >> 0x10 & 0xff) << 8 | unaff_r5 >> 0x18) - 0x3bd);
+  iVar2 = *(int *)(unaff_r5 - 0x40);
+  uVar3 = *(undefined4 *)(unaff_r5 - 0x30);
+  iVar4 = *(int *)(unaff_r5 - 0x2c);
+  *(int *)(*(int *)(unaff_r5 - 0x38) + 0x14) = iVar4;
+  *(short *)(iVar4 + -0x1a5) = (short)uVar3;
+  *(char *)(iVar2 + 0xc) = (char)uVar3;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

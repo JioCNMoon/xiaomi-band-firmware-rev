@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMGM3NGEyICAodGh1bWIpCgp2b2lkIEZVTl8wYzBjNzRhMih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgdVN0YWNrX2MgPSBwYXJhbV8yOwogIEZVTl8wYzBjNzQwMihwYXJhbV8xLCZ1U3RhY2tfYywwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0c74a2  (thumb)
+
+void FUN_0c0c74a2(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uStack_c;
+  
+  uStack_c = param_2;
+  FUN_0c0c7402(param_1,&uStack_c,0);
+  return;
+}
+
+

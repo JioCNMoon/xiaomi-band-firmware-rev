@@ -1,1 +1,10 @@
-Ly8ganNfY2IgQCAweGM4YzY3NjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGpzX2NiKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzg3ODdjMChwYXJhbV8xICsgMHhkYyk7CiAgcmV0dXJuOwp9CgoK
+// js_cb @ 0xc8c6760  (FUN_0c3a2658)
+
+void js_cb(int param_1)
+
+{
+  func_0x0c8787c0(param_1 + 0xdc);
+  return;
+}
+
+

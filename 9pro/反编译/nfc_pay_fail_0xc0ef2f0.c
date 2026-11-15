@@ -1,1 +1,9 @@
-Ly8gbmZjX3BheV9mYWlsIEAgMHhjMGVmMmYwICAodGh1bWIpCgp2b2lkIG5mY19wYXlfZmFpbCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// nfc_pay_fail @ 0xc0ef2f0  (thumb)
+
+void nfc_pay_fail(void)
+
+{
+  return;
+}
+
+

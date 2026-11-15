@@ -1,1 +1,43 @@
-Ly8gc2hvd19jcXIgQCAweGMxNWQ4YTAgICh0aHVtYikKCnZvaWQgc2hvd19jcXIodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNTsKICB1bmRlZmluZWQ0IHVuYWZmX3I2OwogIGludCB1bmFmZl9yODsKICB1aW50IHVuYWZmX3I5OwogIGJ5dGUgKnVuYWZmX3IxMDsKICBsb25nbG9uZyBsVmFyNDsKICAKICAqdW5hZmZfcjQgPSB1bmFmZl9yNTsKICB1bmFmZl9yNFsxXSA9IHVuYWZmX3I2OwogIGlWYXIxID0gZnVuY18weDBjNDg2NjM4KCk7CiAgbFZhcjQgPSBmdW5jXzB4MGM0ODYwMDQoKTsKICB1VmFyMiA9ICh1bmRlZmluZWQ0KSgodWxvbmdsb25nKWxWYXI0ID4+IDB4MjApOwogIGlWYXIzID0gMDsKICBpZiAobFZhcjQgIT0gQ09OQ0FUNDQodW5hZmZfcjksdW5hZmZfcjgpKSB7CiAgICB1VmFyMiA9IDB4N2ZmMDAwMDA7CiAgICBpZiAoKHVuYWZmX3I5ICYgMHg3ZmZmZmZmZikgPCAweDdmZjAwMDAwIHx8CiAgICAgICAgMHg3ZmYwMDAwMCAtICh1bmFmZl9yOSAmIDB4N2ZmZmZmZmYpIDwgKHVpbnQpKHVuYWZmX3I4ID09IDApKSB7CiAgICAgIGlWYXIzID0gdW5hZmZfcjkgKyAweDgwMDdmZmY0OwogICAgICBpVmFyMSA9IHVuYWZmX3I4OwogICAgfQogICAgZWxzZSB7CiAgICAgIGlWYXIzID0gLTB4YzsKICAgICAgaVZhcjEgPSAwOwogICAgfQogIH0KICB1bmFmZl9yNFstMl0gPSBpVmFyMTsKICB1bmFmZl9yNFstMV0gPSBpVmFyMzsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBDb3VsZCBub3QgcmVjb3ZlciBqdW1wdGFibGUgYXQgMHgwYzE1OTc0NC4gVG9vIG1hbnkgYnJhbmNoZXMgKi8KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBUcmVhdGluZyBpbmRpcmVjdCBqdW1wIGFzIGNhbGwgKi8KICAoKiooY29kZSAqKikoKHVpbnQpKnVuYWZmX3IxMCAqIDQgKyAweDJjNjYyMTYwKSkoKGludClsVmFyNCx1VmFyMix1bmFmZl9yMTAgKyAxKTsKICByZXR1cm47Cn0KCgo=
+// show_cqr @ 0xc15d8a0  (thumb)
+
+void show_cqr(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 *unaff_r4;
+  undefined4 unaff_r5;
+  undefined4 unaff_r6;
+  int unaff_r8;
+  uint unaff_r9;
+  byte *unaff_r10;
+  longlong lVar4;
+  
+  *unaff_r4 = unaff_r5;
+  unaff_r4[1] = unaff_r6;
+  iVar1 = func_0x0c486638();
+  lVar4 = func_0x0c486004();
+  uVar2 = (undefined4)((ulonglong)lVar4 >> 0x20);
+  iVar3 = 0;
+  if (lVar4 != CONCAT44(unaff_r9,unaff_r8)) {
+    uVar2 = 0x7ff00000;
+    if ((unaff_r9 & 0x7fffffff) < 0x7ff00000 ||
+        0x7ff00000 - (unaff_r9 & 0x7fffffff) < (uint)(unaff_r8 == 0)) {
+      iVar3 = unaff_r9 + 0x8007fff4;
+      iVar1 = unaff_r8;
+    }
+    else {
+      iVar3 = -0xc;
+      iVar1 = 0;
+    }
+  }
+  unaff_r4[-2] = iVar1;
+  unaff_r4[-1] = iVar3;
+                    /* WARNING: Could not recover jumptable at 0x0c159744. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)((uint)*unaff_r10 * 4 + 0x2c662160))((int)lVar4,uVar2,unaff_r10 + 1);
+  return;
+}
+
+

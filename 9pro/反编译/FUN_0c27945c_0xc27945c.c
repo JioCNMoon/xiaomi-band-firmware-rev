@@ -1,1 +1,44 @@
-Ly8gRlVOXzBjMjc5NDVjIEAgMHhjMjc5NDVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3OTQ1Yyh1bmRlZmluZWQxICpwYXJhbV8xKQoKewogIHVpbnQgdVZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdWludCB1VmFyNDsKICBmbG9hdCBmVmFyNTsKICAKICBmdW5jXzB4MGM0MzQ5YzAocGFyYW1fMSwwLDB4NTgpOwogICpwYXJhbV8xID0gMHgxMTsKICB1VmFyNCA9IDA7CiAgKih1bmRlZmluZWQgKiopKHBhcmFtXzEgKyAweGMpID0gJlVOS18wYzJmZWNlZDsKICB1VmFyMiA9IDB4ODAwMDsKICAqKHVuZGVmaW5lZCAqKikocGFyYW1fMSArIDgpID0gJlVOS18wYzJmOTQ1ZDsKICBpVmFyMyA9IDB4MTA7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEwKSA9IDA7CiAgcGFyYW1fMVsweDU0XSA9IDA7CiAgZG8gewogICAgdVZhcjEgPSB1VmFyMiArIHVWYXI0OwogICAgaWYgKHVWYXIxICogdVZhcjEgPCAweDIwMSkgewogICAgICB1VmFyNCA9IHVWYXIxOwogICAgfQogICAgaVZhcjMgPSBpVmFyMyArIC0xOwogICAgdVZhcjIgPSB1VmFyMiA+PiAxOwogIH0gd2hpbGUgKGlWYXIzICE9IDApOwogIGZWYXI1ID0gKGZsb2F0KShsb25nbG9uZykoaW50KSgodVZhcjQgPDwgMHhjKSA+PiAweDEwKSArCiAgICAgICAgICAoZmxvYXQpKGxvbmdsb25nKShpbnQpKCh1VmFyNCAmIDB4ZikgPDwgNCkgKiAwLjAwMzkwNjI1OwogICooc2hvcnQgKikocGFyYW1fMSArIDB4MTYpID0gKHNob3J0KShpbnQpKDMzNi4wIC8gZlZhcjUpOwogICooc2hvcnQgKikocGFyYW1fMSArIDB4MTgpID0gKHNob3J0KShpbnQpKDQ4MC4wIC8gZlZhcjUpOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgxYSkgPSAweGE4OwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgxYykgPSAweGYwOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgxNCkgPSA4OwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyMCkgPSAweDNkMTc0OwogIHBhcmFtXzFbMHgyNF0gPSAxOwogIHBhcmFtXzFbMHg0MF0gPSAxOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0NCkgPSAweDNmODAwMDAwOwogIHJldHVybjsKfQoKCg==
+// FUN_0c27945c @ 0xc27945c  (thumb)
+
+void FUN_0c27945c(undefined1 *param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  float fVar5;
+  
+  func_0x0c4349c0(param_1,0,0x58);
+  *param_1 = 0x11;
+  uVar4 = 0;
+  *(undefined **)(param_1 + 0xc) = &UNK_0c2feced;
+  uVar2 = 0x8000;
+  *(undefined **)(param_1 + 8) = &UNK_0c2f945d;
+  iVar3 = 0x10;
+  *(undefined4 *)(param_1 + 4) = 0;
+  *(undefined4 *)(param_1 + 0x10) = 0;
+  param_1[0x54] = 0;
+  do {
+    uVar1 = uVar2 + uVar4;
+    if (uVar1 * uVar1 < 0x201) {
+      uVar4 = uVar1;
+    }
+    iVar3 = iVar3 + -1;
+    uVar2 = uVar2 >> 1;
+  } while (iVar3 != 0);
+  fVar5 = (float)(longlong)(int)((uVar4 << 0xc) >> 0x10) +
+          (float)(longlong)(int)((uVar4 & 0xf) << 4) * 0.00390625;
+  *(short *)(param_1 + 0x16) = (short)(int)(336.0 / fVar5);
+  *(short *)(param_1 + 0x18) = (short)(int)(480.0 / fVar5);
+  *(undefined2 *)(param_1 + 0x1a) = 0xa8;
+  *(undefined2 *)(param_1 + 0x1c) = 0xf0;
+  *(undefined2 *)(param_1 + 0x14) = 8;
+  *(undefined4 *)(param_1 + 0x20) = 0x3d174;
+  param_1[0x24] = 1;
+  param_1[0x40] = 1;
+  *(undefined4 *)(param_1 + 0x44) = 0x3f800000;
+  return;
+}
+
+

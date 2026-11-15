@@ -1,1 +1,43 @@
-Ly8gRlVOXzBjMThmZDk0IEAgMHhjMThmZDk0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxOGZkOTQoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDYwKSAhPSAxKSB7CiAgICBmdW5jXzB4MGMxODQ2ZTQocGFyYW1fMSArIDB4MTApOwogICAgZnVuY18weDBjMTg0NmU0KHBhcmFtXzEgKyAweDFjKTsKICAgIGZ1bmNfMHgwYzE4NDZlNChwYXJhbV8xICsgMHgyOCk7CiAgICBmdW5jXzB4MGMxODQ2ZTQocGFyYW1fMSArIDB4MzQpOwogICAgZnVuY18weDBjMTg0NmU0KHBhcmFtXzEgKyAweDQwKTsKICB9CiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHg3NCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIHVWYXIyID0gKih1aW50ICopKHBhcmFtXzEgKyAweDc4KTsKICAgIGlmICh1VmFyMiAhPSAwKSB7CiAgICAgIHVWYXI0ID0gMDsKICAgICAgZG8gewogICAgICAgIHdoaWxlIChpVmFyMyA9IGlWYXIxICsgdVZhcjQgKiAweDI0LCBpVmFyMyA9PSAwKSB7CiAgICAgICAgICB1VmFyNCA9IHVWYXI0ICsgMTsKICAgICAgICAgIGlmICh1VmFyMiA8PSB1VmFyNCkgZ290byBMQUJfMGMxOGZkZDQ7CiAgICAgICAgfQogICAgICAgIGZ1bmNfMHgwYzE4NDZlNChpVmFyMyk7CiAgICAgICAgZnVuY18weDBjMTg0NmU0KGlWYXIzICsgMHhjKTsKICAgICAgICBmdW5jXzB4MGMxODQ2ZTQoaVZhcjMgKyAweDE4KTsKICAgICAgICB1VmFyMiA9ICoodWludCAqKShwYXJhbV8xICsgMHg3OCk7CiAgICAgICAgdVZhcjQgPSB1VmFyNCArIDE7CiAgICAgICAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHg3NCk7CiAgICAgIH0gd2hpbGUgKHVWYXI0IDwgdVZhcjIpOwogICAgfQpMQUJfMGMxOGZkZDQ6CiAgICBzc2goKTsKICB9CiAgZnVuY18weDBjMTk5NmYwKHBhcmFtXzEsMHg3Yyk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c18fd94 @ 0xc18fd94  (FUN_0c3a2658)
+
+void FUN_0c18fd94(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  
+  if (*(int *)(param_1 + 0x60) != 1) {
+    func_0x0c1846e4(param_1 + 0x10);
+    func_0x0c1846e4(param_1 + 0x1c);
+    func_0x0c1846e4(param_1 + 0x28);
+    func_0x0c1846e4(param_1 + 0x34);
+    func_0x0c1846e4(param_1 + 0x40);
+  }
+  iVar1 = *(int *)(param_1 + 0x74);
+  if (iVar1 != 0) {
+    uVar2 = *(uint *)(param_1 + 0x78);
+    if (uVar2 != 0) {
+      uVar4 = 0;
+      do {
+        while (iVar3 = iVar1 + uVar4 * 0x24, iVar3 == 0) {
+          uVar4 = uVar4 + 1;
+          if (uVar2 <= uVar4) goto LAB_0c18fdd4;
+        }
+        func_0x0c1846e4(iVar3);
+        func_0x0c1846e4(iVar3 + 0xc);
+        func_0x0c1846e4(iVar3 + 0x18);
+        uVar2 = *(uint *)(param_1 + 0x78);
+        uVar4 = uVar4 + 1;
+        iVar1 = *(int *)(param_1 + 0x74);
+      } while (uVar4 < uVar2);
+    }
+LAB_0c18fdd4:
+    ssh();
+  }
+  func_0x0c1996f0(param_1,0x7c);
+  return;
+}
+
+

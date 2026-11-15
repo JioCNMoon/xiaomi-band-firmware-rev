@@ -1,1 +1,9 @@
-Ly8gZ2V0RGF0ZSBAIDB4YzI5YTcxMCAgKHRodW1iKQoKdW5kZWZpbmVkNCBnZXREYXRlKHZvaWQpCgp7CiAgcmV0dXJuIDB4MmM2Y2I2M2Q7Cn0KCgo=
+// getDate @ 0xc29a710  (thumb)
+
+undefined4 getDate(void)
+
+{
+  return 0x2c6cb63d;
+}
+
+

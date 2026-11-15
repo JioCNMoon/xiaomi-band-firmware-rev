@@ -1,1 +1,20 @@
-Ly8gbWFjX2J0IEAgMHhjNjI1YzcwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBtYWNfYnQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCAqcGlWYXIxOwogIGludCBpVmFyMjsKICBjb2RlICpwY1ZhcjM7CiAgCiAgcGlWYXIxID0gKGludCAqKWZ1bmNfMHgwYzYwYzE2MChwYXJhbV8xLDEsMHgyY2MwNWI5NCk7CiAgaWYgKChwaVZhcjFbMV0gIT0gMCkgJiYgKCpwaVZhcjEgIT0gMCkpIHsKICAgIGlWYXIyID0gZnVuY18weDBjNjBjMTYwKHBhcmFtXzEsMSwweDJjYzA1Yjk0KTsKICAgIHBjVmFyMyA9ICooY29kZSAqKikoaVZhcjIgKyA0KTsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMiArIDQpID0gMDsKICAgICgqcGNWYXIzKShwYXJhbV8xKTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// mac_bt @ 0xc625c70  (FUN_0c3a2658)
+
+undefined4 mac_bt(undefined4 param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  code *pcVar3;
+  
+  piVar1 = (int *)func_0x0c60c160(param_1,1,0x2cc05b94);
+  if ((piVar1[1] != 0) && (*piVar1 != 0)) {
+    iVar2 = func_0x0c60c160(param_1,1,0x2cc05b94);
+    pcVar3 = *(code **)(iVar2 + 4);
+    *(undefined4 *)(iVar2 + 4) = 0;
+    (*pcVar3)(param_1);
+  }
+  return 0;
+}
+
+

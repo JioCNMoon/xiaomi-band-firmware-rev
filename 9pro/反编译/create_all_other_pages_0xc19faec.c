@@ -1,1 +1,9 @@
-Ly8gY3JlYXRlX2FsbF9vdGhlcl9wYWdlcyBAIDB4YzE5ZmFlYyAgKHRodW1iKQoKdm9pZCBjcmVhdGVfYWxsX290aGVyX3BhZ2VzKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// create_all_other_pages @ 0xc19faec  (thumb)
+
+void create_all_other_pages(void)
+
+{
+  return;
+}
+
+

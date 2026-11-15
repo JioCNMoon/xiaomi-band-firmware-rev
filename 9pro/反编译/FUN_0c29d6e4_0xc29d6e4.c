@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMjlkNmU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI5ZDZlNChzaG9ydCAqcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgc2hvcnQgc1ZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICB1bmRlZmluZWQ4IHVTdGFja180ODsKICB1bmRlZmluZWQxIGF1U3RhY2tfM2MgWzhdOwogIGludCBpU3RhY2tfMzQ7CiAgCiAgdVN0YWNrXzQ4ID0gZnVuY18weDBjMDZiNDcwKDApOwogIGZ1bmNfMHgwYzA3MTJkNCgmdVN0YWNrXzQ4LGF1U3RhY2tfM2MpOwogIGlWYXIzID0gaVN0YWNrXzM0OwogIGlWYXI0ID0gcGFyYW1fMjsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmNjZmVkLDB4MmM2Y2NkZDgsMHgyYzZjZjAxMixpU3RhY2tfMzQscGFyYW1fMik7CiAgc1ZhcjIgPSAoc2hvcnQpKGlTdGFja18zNCArIHBhcmFtXzIpOwogIGlmICgweDE3IDwgKGlTdGFja18zNCArIHBhcmFtXzIgJiAweGZmZmZVKSkgewogICAgc1ZhcjIgPSBzVmFyMiArIC0weDE4OwogIH0KICAqcGFyYW1fMSA9IHNWYXIyOwogIGlWYXIxID0gaVJhbTIwMGNlZmRjOwogIGlmIChpUmFtMjAwY2VmZGMgPT0gMCkgewogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzZjZDAwYSwweDJjNmNjZGQ4LDB4MmM2Y2YwMTIsaVZhcjMsaVZhcjQpOwogIH0KICBlbHNlIHsKICAgIGlmIChwYXJhbV8yID09IDApIHsKICAgICAgcGFyYW1fMVsyXSA9ICooc2hvcnQgKikoaVJhbTIwMGNlZmRjICsgMHhjYSk7CiAgICAgIHNWYXIyID0gKihzaG9ydCAqKShpVmFyMSArIDIwMCk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgaVZhcjMgPSAocGFyYW1fMiArIC0xKSAqIDB4MzAgKyBpUmFtMjAwY2VmZGM7CiAgICAgIHBhcmFtXzFbMl0gPSAqKHNob3J0ICopKGlWYXIzICsgMHgzZjIpOwogICAgICBzVmFyMiA9ICooc2hvcnQgKikoaVZhcjMgKyAweDNlZSk7CiAgICB9CiAgICBwYXJhbV8xWzFdID0gc1ZhcjI7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc29d6e4  (thumb)
+
+void FUN_0c29d6e4(short *param_1,int param_2)
+
+{
+  int iVar1;
+  short sVar2;
+  int iVar3;
+  int iVar4;
+  undefined8 uStack_48;
+  undefined1 auStack_3c [8];
+  int iStack_34;
+  
+  uStack_48 = func_0x0c06b470(0);
+  func_0x0c0712d4(&uStack_48,auStack_3c);
+  iVar3 = iStack_34;
+  iVar4 = param_2;
+  func_0x0c06b0e8(6,0x2c6ccfed,0x2c6ccdd8,0x2c6cf012,iStack_34,param_2);
+  sVar2 = (short)(iStack_34 + param_2);
+  if (0x17 < (iStack_34 + param_2 & 0xffffU)) {
+    sVar2 = sVar2 + -0x18;
+  }
+  *param_1 = sVar2;
+  iVar1 = iRam200cefdc;
+  if (iRam200cefdc == 0) {
+    func_0x0c06b0e8(3,0x2c6cd00a,0x2c6ccdd8,0x2c6cf012,iVar3,iVar4);
+  }
+  else {
+    if (param_2 == 0) {
+      param_1[2] = *(short *)(iRam200cefdc + 0xca);
+      sVar2 = *(short *)(iVar1 + 200);
+    }
+    else {
+      iVar3 = (param_2 + -1) * 0x30 + iRam200cefdc;
+      param_1[2] = *(short *)(iVar3 + 0x3f2);
+      sVar2 = *(short *)(iVar3 + 0x3ee);
+    }
+    param_1[1] = sVar2;
+  }
+  return;
+}
+
+

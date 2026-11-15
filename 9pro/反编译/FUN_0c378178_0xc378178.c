@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMzc4MTc4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM3ODE3OCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNDsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjc7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGM0OTE2ZDgoMHhmZjApOwogICp1bmFmZl9yNyA9IHVWYXIxOwogIEZVTl8wYzM2ZDZkYyh1bmFmZl9yNyArIDEpOwogIGlWYXIzID0gdW5hZmZfcjRbMl07CiAgd2hpbGUgKGlWYXIzICE9IHVuYWZmX3I0WzFdKSB7CiAgICBpVmFyMyA9IGlWYXIzICsgLTQ7CiAgICBGVU5fMGMzNmQ3ODQodW5hZmZfcjcgKyAxLGlWYXIzKTsKICB9CiAgdVZhcjEgPSB1bmFmZl9yN1sxXTsKICB1bmFmZl9yN1sxXSA9ICp1bmFmZl9yNDsKICB1VmFyMiA9IHVuYWZmX3I3WzJdOwogICp1bmFmZl9yNCA9IHVWYXIxOwogIHVWYXIxID0gdW5hZmZfcjdbM107CiAgdW5hZmZfcjRbMV0gPSB1VmFyMjsKICB1VmFyMiA9IHVuYWZmX3I0WzJdOwogIHVuYWZmX3I0WzJdID0gdVZhcjE7CiAgdW5hZmZfcjdbM10gPSB1VmFyMjsKICB1VmFyMSA9IHVuYWZmX3I0WzNdOwogIHVuYWZmX3I0WzNdID0gdW5hZmZfcjdbNF07CiAgdW5hZmZfcjdbMl0gPSBpVmFyMzsKICB1bmFmZl9yN1s0XSA9IHVWYXIxOwogIGZ1bmNfMHgwYzE4NzU1ZSh1bmFmZl9yNyArIDEpOwogIGlmICh1bmFmZl9yNFsxXSAhPSB1bmFmZl9yNFsyXSkgewogICAgaWYgKCgodWludCkodW5hZmZfcjRbNV0gKyB1bmFmZl9yNFs0XSkgJSAweDU1KSAqIDB4MzAgKwogICAgICAgICooaW50ICopKHVuYWZmX3I0WzFdICsgKCh1aW50KSh1bmFmZl9yNFs1XSArIHVuYWZmX3I0WzRdKSAvIDB4NTUpICogNCkgIT0gMCkgewogICAgICBmdW5jXzB4MGM0NjkyNWMoKTsKICAgIH0KICB9CiAgdW5hZmZfcjRbNV0gPSB1bmFmZl9yNFs1XSArIDE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc378178  (thumb)
+
+void FUN_0c378178(void)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 *unaff_r4;
+  int iVar3;
+  undefined4 *unaff_r7;
+  
+  uVar1 = func_0x0c4916d8(0xff0);
+  *unaff_r7 = uVar1;
+  FUN_0c36d6dc(unaff_r7 + 1);
+  iVar3 = unaff_r4[2];
+  while (iVar3 != unaff_r4[1]) {
+    iVar3 = iVar3 + -4;
+    FUN_0c36d784(unaff_r7 + 1,iVar3);
+  }
+  uVar1 = unaff_r7[1];
+  unaff_r7[1] = *unaff_r4;
+  uVar2 = unaff_r7[2];
+  *unaff_r4 = uVar1;
+  uVar1 = unaff_r7[3];
+  unaff_r4[1] = uVar2;
+  uVar2 = unaff_r4[2];
+  unaff_r4[2] = uVar1;
+  unaff_r7[3] = uVar2;
+  uVar1 = unaff_r4[3];
+  unaff_r4[3] = unaff_r7[4];
+  unaff_r7[2] = iVar3;
+  unaff_r7[4] = uVar1;
+  func_0x0c18755e(unaff_r7 + 1);
+  if (unaff_r4[1] != unaff_r4[2]) {
+    if (((uint)(unaff_r4[5] + unaff_r4[4]) % 0x55) * 0x30 +
+        *(int *)(unaff_r4[1] + ((uint)(unaff_r4[5] + unaff_r4[4]) / 0x55) * 4) != 0) {
+      func_0x0c46925c();
+    }
+  }
+  unaff_r4[5] = unaff_r4[5] + 1;
+  return;
+}
+
+

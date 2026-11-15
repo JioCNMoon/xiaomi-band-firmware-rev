@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjNGIzN2E0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0YjM3YWM6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRiMzdiMCkgKi8KCnZvaWQgRlVOXzBjNGIzN2E0KHZvaWQpCgp7CiAgaWYgKGlSYW0yMDBlYzFlOCAhPSAwKSB7CiAgICBmdW5jXzB4MGMxN2ZkYWMoKTsKICAgIHJldHVybjsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4b37a4  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4b37ac: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4b37b0) */
+
+void FUN_0c4b37a4(void)
+
+{
+  if (iRam200ec1e8 != 0) {
+    func_0x0c17fdac();
+    return;
+  }
+  return;
+}
+
+

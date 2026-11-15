@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMDc4MTk4ICAodGh1bWIpCgp1bmRlZmluZWQ0CkZVTl8wYzA3ODE5OCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsCiAgICAgICAgICAgIHVuZGVmaW5lZDQgcGFyYW1fNSx1bmRlZmluZWQ0IHBhcmFtXzYpCgp7CiAgZ2V0WWVhcihwYXJhbV8xLHBhcmFtXzYscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc078198  (thumb)
+
+undefined4
+FUN_0c078198(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+            undefined4 param_5,undefined4 param_6)
+
+{
+  getYear(param_1,param_6,param_3,param_4,param_4);
+  return param_1;
+}
+
+

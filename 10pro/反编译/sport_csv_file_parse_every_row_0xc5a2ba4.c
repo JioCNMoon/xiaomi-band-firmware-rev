@@ -1,1 +1,12 @@
-Ly8gc3BvcnRfY3N2X2ZpbGVfcGFyc2VfZXZlcnlfcm93IEAgMHhjNWEyYmE0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcG9ydF9jc3ZfZmlsZV9wYXJzZV9ldmVyeV9yb3codm9pZCkKCnsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYmFhOTA0LDB4MmNiZTVjZmMsMHgyY2QzZGRlMCk7CiAgbWl3ZWFyX2JpbmRfaW5mb19oYW5kbGVyKCk7CiAgc3VjY2Vzc19idG5fY2IodVJhbTIwMTFmOGY0KTsKICByZXR1cm47Cn0KCgo=
+// sport_csv_file_parse_every_row @ 0xc5a2ba4  (FUN_0c3a2658)
+
+void sport_csv_file_parse_every_row(void)
+
+{
+  func_0x0c130d20(6,0x2cbaa904,0x2cbe5cfc,0x2cd3dde0);
+  miwear_bind_info_handler();
+  success_btn_cb(uRam2011f8f4);
+  return;
+}
+
+

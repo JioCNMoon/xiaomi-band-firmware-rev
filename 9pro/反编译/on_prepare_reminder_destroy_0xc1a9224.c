@@ -1,1 +1,33 @@
-Ly8gb25fcHJlcGFyZV9yZW1pbmRlcl9kZXN0cm95IEAgMHhjMWE5MjI0ICAodGh1bWIpCgp2b2lkIG9uX3ByZXBhcmVfcmVtaW5kZXJfZGVzdHJveQogICAgICAgICAgICAgICAoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICBmbG9hdCBmVmFyNDsKICBmbG9hdCBmVmFyNTsKICAKICB1VmFyMyA9ICooaW50ICopKHBhcmFtXzEgKyAweGE4KSAtICooaW50ICopKHBhcmFtXzEgKyAweGE0KTsKICB1VmFyMiA9IHVWYXIzIC8gMHgzYzsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjc4ZWMyLDB4MmM2NzZkMzAsdVZhcjIscGFyYW1fNCk7CiAgdVZhcjMgPSB1VmFyMyAvIDB4Nzg7CiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgMHgyOCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgICooZmxvYXQgKikoaVZhcjEgKyAweDE4KSA9ICooZmxvYXQgKikoaVZhcjEgKyAweDE4KSArIDAuMDsKICAgICooZmxvYXQgKikoaVZhcjEgKyAweGU0KSA9ICooZmxvYXQgKikoaVZhcjEgKyAweGU0KSArIDAuMDsKICAgIGZWYXI0ID0gKGZsb2F0KShsb25nbG9uZykoaW50KSgodVZhcjIgJiAxKSArIHVWYXIzKTsKICAgICooZmxvYXQgKikoaVZhcjEgKyAweDM0KSA9ICooZmxvYXQgKikoaVZhcjEgKyAweDM0KSArIGZWYXI0OwogICAgZlZhcjUgPSAoZmxvYXQpKGxvbmdsb25nKShpbnQpdVZhcjM7CiAgICAqKGZsb2F0ICopKGlWYXIxICsgMHhlOCkgPSAqKGZsb2F0ICopKGlWYXIxICsgMHhlOCkgKyBmVmFyNCAqIDAuNTsKICAgICooZmxvYXQgKikoaVZhcjEgKyAweGUwKSA9ICooZmxvYXQgKikoaVZhcjEgKyAweGUwKSArIDAuMCArIGZWYXI0ICogMC41ICsgZlZhcjU7CiAgICAqKGZsb2F0ICopKGlWYXIxICsgMHg1MCkgPSAqKGZsb2F0ICopKGlWYXIxICsgMHg1MCkgKyBmVmFyNTsKICAgICooZmxvYXQgKikoaVZhcjEgKyAweGVjKSA9ICooZmxvYXQgKikoaVZhcjEgKyAweGVjKSArIGZWYXI1OwogIH0KICBkcmF3X2NhcmRfaW1nKHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// on_prepare_reminder_destroy @ 0xc1a9224  (thumb)
+
+void on_prepare_reminder_destroy
+               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  float fVar4;
+  float fVar5;
+  
+  uVar3 = *(int *)(param_1 + 0xa8) - *(int *)(param_1 + 0xa4);
+  uVar2 = uVar3 / 0x3c;
+  func_0x0c06b0e8(6,0x2c678ec2,0x2c676d30,uVar2,param_4);
+  uVar3 = uVar3 / 0x78;
+  iVar1 = *(int *)(param_1 + 0x28);
+  if (iVar1 != 0) {
+    *(float *)(iVar1 + 0x18) = *(float *)(iVar1 + 0x18) + 0.0;
+    *(float *)(iVar1 + 0xe4) = *(float *)(iVar1 + 0xe4) + 0.0;
+    fVar4 = (float)(longlong)(int)((uVar2 & 1) + uVar3);
+    *(float *)(iVar1 + 0x34) = *(float *)(iVar1 + 0x34) + fVar4;
+    fVar5 = (float)(longlong)(int)uVar3;
+    *(float *)(iVar1 + 0xe8) = *(float *)(iVar1 + 0xe8) + fVar4 * 0.5;
+    *(float *)(iVar1 + 0xe0) = *(float *)(iVar1 + 0xe0) + 0.0 + fVar4 * 0.5 + fVar5;
+    *(float *)(iVar1 + 0x50) = *(float *)(iVar1 + 0x50) + fVar5;
+    *(float *)(iVar1 + 0xec) = *(float *)(iVar1 + 0xec) + fVar5;
+  }
+  draw_card_img(param_1);
+  return;
+}
+
+

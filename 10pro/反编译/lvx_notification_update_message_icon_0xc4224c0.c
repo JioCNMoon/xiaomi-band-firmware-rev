@@ -1,1 +1,22 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl91cGRhdGVfbWVzc2FnZV9pY29uIEAgMHhjNDIyNGMwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdnhfbm90aWZpY2F0aW9uX3VwZGF0ZV9tZXNzYWdlX2ljb24odm9pZCkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfYjQgWzJdOwogIHVuZGVmaW5lZDIgdVN0YWNrX2IyOwogIHVuZGVmaW5lZDQgdVN0YWNrX2IwOwogIHVuZGVmaW5lZDQgdVN0YWNrX2FjOwogIHVuZGVmaW5lZDQgdVN0YWNrX2E4OwogIAogIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiOGU5NjAsMHgyY2I5MWMzNCwweDJjZDFkNjMwKTsKICBhdVN0YWNrX2I0WzBdID0gMHhiOwogIHVTdGFja19iMiA9IDB4ZDsKICB1U3RhY2tfYjAgPSAzOwogIHVTdGFja19hYyA9IDA7CiAgdVN0YWNrX2E4ID0gMHgyMDE7CiAgZnVuY18weDBjOWU1MmRjKGF1U3RhY2tfYjQsMCwwKTsKICByZXR1cm47Cn0KCgo=
+// lvx_notification_update_message_icon @ 0xc4224c0  (FUN_0c3a2658)
+
+void lvx_notification_update_message_icon(void)
+
+{
+  undefined1 auStack_b4 [2];
+  undefined2 uStack_b2;
+  undefined4 uStack_b0;
+  undefined4 uStack_ac;
+  undefined4 uStack_a8;
+  
+  func_0x0c130d20(4,0x2cb8e960,0x2cb91c34,0x2cd1d630);
+  auStack_b4[0] = 0xb;
+  uStack_b2 = 0xd;
+  uStack_b0 = 3;
+  uStack_ac = 0;
+  uStack_a8 = 0x201;
+  func_0x0c9e52dc(auStack_b4,0,0);
+  return;
+}
+
+

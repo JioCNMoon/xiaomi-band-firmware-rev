@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMTBhMGVlICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwYTBlZSh2b2lkKQoKewogIGludCB1bmFmZl9yNTsKICAKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjUgKyAweDUxKSA9IDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc10a0ee  (thumb)
+
+void FUN_0c10a0ee(void)
+
+{
+  int unaff_r5;
+  
+  *(undefined1 *)(unaff_r5 + 0x51) = 0;
+  return;
+}
+
+

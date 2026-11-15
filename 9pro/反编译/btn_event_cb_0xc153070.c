@@ -1,1 +1,10 @@
-Ly8gYnRuX2V2ZW50X2NiIEAgMHhjMTUzMDcwICAodGh1bWIpCgp2b2lkIGJ0bl9ldmVudF9jYih1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgKCoqKGNvZGUgKiopKHBhcmFtXzIgKyAweDJjKSkoKTsKICByZXR1cm47Cn0KCgo=
+// btn_event_cb @ 0xc153070  (thumb)
+
+void btn_event_cb(undefined4 param_1,int param_2)
+
+{
+  (**(code **)(param_2 + 0x2c))();
+  return;
+}
+
+

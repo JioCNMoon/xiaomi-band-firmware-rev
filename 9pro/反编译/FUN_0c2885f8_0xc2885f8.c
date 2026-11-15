@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMjg4NWY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI4ODVmOCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQxICp1bmFmZl9yNDsKICBpbnQgaVZhcjI7CiAgY2hhciAqcGNWYXIzOwogIGNoYXIgKnBjVmFyNDsKICBpbnQgdW5hZmZfcjc7CiAgdW5kZWZpbmVkOCB1VmFyNTsKICAKICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNmMyYTYzLDB4MmM2MjQxNjcsMHgyYzZjM2UyOCk7CiAgZnVuY18weDBjNDM0OWMwKCk7CiAgcGNWYXIzID0gKGNoYXIgKikodW5hZmZfcjcgKyAweDE0KTsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmMyYTg2LDB4MmM2MjQxNjcsMHgyYzZjM2UyOCk7CiAgaVZhcjIgPSAwOwogIHBjVmFyNCA9IHBjVmFyMzsKICBkbyB7CiAgICBpVmFyMSA9IEZVTl8wYzI4MWE3MCgqdW5hZmZfcjQscGNWYXIzKTsKICAgIHVWYXI1ID0gRlVOXzBjMjgxYTcwKHVuYWZmX3I0WzFdKTsKICAgIHBjVmFyMyA9IChjaGFyICopKCh1bG9uZ2xvbmcpdVZhcjUgPj4gMHgyMCk7CiAgICBpVmFyMSA9IChpbnQpdVZhcjUgKyBpVmFyMSAqIDB4MTA7CiAgICBpVmFyMiA9IGlWYXIyICsgMTsKICAgICpwY1ZhcjQgPSAoY2hhcilpVmFyMSArIChjaGFyKShpVmFyMSAvIDEwKSAqIC0xMCArICcwJzsKICAgIHVuYWZmX3I0ID0gdW5hZmZfcjQgKyAyOwogICAgcGNWYXI0ID0gcGNWYXI0ICsgMTsKICB9IHdoaWxlIChpVmFyMiAhPSAxMCk7CiAgcGNWYXIzWzEwXSA9ICdcMCc7CiAgZnVuY18weDBjNDM0OWYwKDB4MjAwY2U2NTkscGNWYXIzLDB4Yik7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZjMmFhMywweDJjNjI0MTY3LDB4MmM2YzNlMjgpOwogIHVSYW0yMDBjZTY1OCA9IDE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2885f8  (thumb)
+
+void FUN_0c2885f8(void)
+
+{
+  int iVar1;
+  undefined1 *unaff_r4;
+  int iVar2;
+  char *pcVar3;
+  char *pcVar4;
+  int unaff_r7;
+  undefined8 uVar5;
+  
+  func_0x0c06b0e8(3,0x2c6c2a63,0x2c624167,0x2c6c3e28);
+  func_0x0c4349c0();
+  pcVar3 = (char *)(unaff_r7 + 0x14);
+  func_0x0c06b0e8(6,0x2c6c2a86,0x2c624167,0x2c6c3e28);
+  iVar2 = 0;
+  pcVar4 = pcVar3;
+  do {
+    iVar1 = FUN_0c281a70(*unaff_r4,pcVar3);
+    uVar5 = FUN_0c281a70(unaff_r4[1]);
+    pcVar3 = (char *)((ulonglong)uVar5 >> 0x20);
+    iVar1 = (int)uVar5 + iVar1 * 0x10;
+    iVar2 = iVar2 + 1;
+    *pcVar4 = (char)iVar1 + (char)(iVar1 / 10) * -10 + '0';
+    unaff_r4 = unaff_r4 + 2;
+    pcVar4 = pcVar4 + 1;
+  } while (iVar2 != 10);
+  pcVar3[10] = '\0';
+  func_0x0c4349f0(0x200ce659,pcVar3,0xb);
+  func_0x0c06b0e8(6,0x2c6c2aa3,0x2c624167,0x2c6c3e28);
+  uRam200ce658 = 1;
+  return;
+}
+
+

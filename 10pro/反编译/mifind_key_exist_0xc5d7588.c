@@ -1,1 +1,26 @@
-Ly8gbWlmaW5kX2tleV9leGlzdCBAIDB4YzVkNzU4OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWlmaW5kX2tleV9leGlzdCh2b2lkKQoKewogIGZ1bmNfMHgwYzVkNzI1OCgwLCZVTktfMGM2OTc1N2QpOwogIGZ1bmNfMHgwYzQwM2NmNCgpOwogIGlmIChjUmFtMjAxMjI3OWMgPT0gJ1x4MDQnKSB7CiAgICAoKnBjUmFtMjAxMjI3NzgpKDEpOwogIH0KICBpZiAoaVJhbTIwMTIyNzk4ICE9IDApIHsKICAgIGZ1bmNfMHgwYzRjOGMwOCgpOwogICAgaVJhbTIwMTIyNzk4ID0gMDsKICB9CiAgdVJhbTIwMTIyNzdjID0gMDsKICB1UmFtMjAxMjI3ODAgPSAwOwogIHVSYW0yMDEyMjc4NCA9IDA7CiAgdVJhbTIwMTIyNzg4ID0gMDsKICB1UmFtMjAxMjI3OGMgPSAwOwogIHVSYW0yMDEyMjc5MCA9IDA7CiAgdVJhbTIwMTIyNzk0ID0gMDsKICBwY1JhbTIwMTIyNzc4ID0gKGNvZGUgKikweDA7CiAgcmV0dXJuOwp9CgoK
+// mifind_key_exist @ 0xc5d7588  (FUN_0c3a2658)
+
+void mifind_key_exist(void)
+
+{
+  func_0x0c5d7258(0,&UNK_0c69757d);
+  func_0x0c403cf4();
+  if (cRam2012279c == '\x04') {
+    (*pcRam20122778)(1);
+  }
+  if (iRam20122798 != 0) {
+    func_0x0c4c8c08();
+    iRam20122798 = 0;
+  }
+  uRam2012277c = 0;
+  uRam20122780 = 0;
+  uRam20122784 = 0;
+  uRam20122788 = 0;
+  uRam2012278c = 0;
+  uRam20122790 = 0;
+  uRam20122794 = 0;
+  pcRam20122778 = (code *)0x0;
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gc2NyZWVuX3N0YXRlX2NiIEAgMHhjMTMzMWE0ICAodGh1bWIpCgp2b2lkIHNjcmVlbl9zdGF0ZV9jYihpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBhbGFybV9saXN0X2RhdGFfaW5pdCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// screen_state_cb @ 0xc1331a4  (thumb)
+
+void screen_state_cb(int param_1)
+
+{
+  if (param_1 != 0) {
+    alarm_list_data_init();
+  }
+  return;
+}
+
+

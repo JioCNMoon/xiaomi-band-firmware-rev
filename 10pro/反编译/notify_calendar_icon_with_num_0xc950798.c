@@ -1,1 +1,21 @@
-Ly8gbm90aWZ5X2NhbGVuZGFyX2ljb25fd2l0aF9udW0gQCAweGM5NTA3OTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIG5vdGlmeV9jYWxlbmRhcl9pY29uX3dpdGhfbnVtKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzk2ZmRkMChwYXJhbV8yKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgdVZhcjIgPSAzOwogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gMHhjOwogIH0KICBmdW5jXzB4MGNhMDBlYTAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI1YyksdVZhcjIpOwogICooY2hhciAqKShwYXJhbV8xICsgMHgyY2MpID0gKGNoYXIpaVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// notify_calendar_icon_with_num @ 0xc950798  (FUN_0c3a2658)
+
+void notify_calendar_icon_with_num(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c96fdd0(param_2);
+  if (iVar1 == 0) {
+    uVar2 = 3;
+  }
+  else {
+    uVar2 = 0xc;
+  }
+  func_0x0ca00ea0(*(undefined4 *)(param_1 + 0x25c),uVar2);
+  *(char *)(param_1 + 0x2cc) = (char)iVar1;
+  return;
+}
+
+

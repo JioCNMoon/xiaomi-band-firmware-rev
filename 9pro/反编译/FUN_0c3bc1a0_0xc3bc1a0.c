@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjM2JjMWEwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiYzFhMCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIHdoaWxlIChpVmFyMSA9IGZ1bmNfMHgwYzFkN2ZlMihwYXJhbV8yICsgMHgzOCksIGlWYXIxID09IDApIHsKICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMiArIDB4M2MpOwogICAgZnVuY18weDBjMWQ3ZWNlKHBhcmFtXzIgKyAweDM4LGlWYXIxKTsKICAgIG91dGxpbmVfd2lkdGgoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgNCkpOwogICAgZnVuY18weDBjMDcwNzkwKGlWYXIxKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3bc1a0  (thumb)
+
+void FUN_0c3bc1a0(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  
+  while (iVar1 = func_0x0c1d7fe2(param_2 + 0x38), iVar1 == 0) {
+    iVar1 = *(int *)(param_2 + 0x3c);
+    func_0x0c1d7ece(param_2 + 0x38,iVar1);
+    outline_width(*(undefined4 *)(iVar1 + 4));
+    func_0x0c070790(iVar1);
+  }
+  return;
+}
+
+

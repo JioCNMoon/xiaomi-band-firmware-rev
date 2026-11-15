@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjM2Y0N2MwICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzZjQ3YzAoaW50ICpwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgZmxvYXQgZlZhcjM7CiAgCiAgaWYgKHBhcmFtXzEgPT0gKGludCAqKTB4MCkgewogICAgZlZhcjMgPSAwLjA7CiAgICBmdW5jXzB4MGMxOGIzZTAoNCwweDJjNzVjNDIwLDB4MmM3NWMzZmMsMHg0NSwweDJjNzVjNDIwLDB4MmM3NWM0NDgsMHhiYiwweDJjNzVjNGE0KTsKICB9CiAgZWxzZSBpZiAocGFyYW1fMiA8IHBhcmFtXzMpIHsKICAgIGZWYXIzID0gMC4wOwogICAgZG8gewogICAgICB3aGlsZSAoKCpwYXJhbV8xID09IDAgfHwgKGlWYXIyID0gcGFyYW1fMVsyXSwgaVZhcjIgPD0gcGFyYW1fMikpKSB7CiAgICAgICAgZnVuY18weDBjMThiM2UwKDQsMHgyYzc1YzQyMCwweDJjNzVjM2ZjLDB4NDUsMHgyYzc1YzQyMCwweDJjNzVjNDQ4LDB4N2UsMHgyYzc1YzRjNCk7CiAgICAgICAgcGFyYW1fMiA9IHBhcmFtXzIgKyAxOwogICAgICAgIGZWYXIzID0gZlZhcjMgKyAwLjA7CiAgICAgICAgaWYgKHBhcmFtXzMgPT0gcGFyYW1fMikgewogICAgICAgICAgcmV0dXJuIGZWYXIzOwogICAgICAgIH0KICAgICAgfQogICAgICBpVmFyMSA9IHBhcmFtXzFbM10gKyBwYXJhbV8yOwogICAgICBwYXJhbV8yID0gcGFyYW1fMiArIDE7CiAgICAgIGZWYXIzID0gZlZhcjMgKyAqKGZsb2F0ICopKCpwYXJhbV8xICsgKGlWYXIxIC0gaVZhcjIgKiAoaVZhcjEgLyBpVmFyMikpICogNCk7CiAgICB9IHdoaWxlIChwYXJhbV8zICE9IHBhcmFtXzIpOwogIH0KICBlbHNlIHsKICAgIGZWYXIzID0gMC4wOwogIH0KICByZXR1cm4gZlZhcjM7Cn0KCgo=
+//  @ 0xc3f47c0  (thumb)
+
+float FUN_0c3f47c0(int *param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  float fVar3;
+  
+  if (param_1 == (int *)0x0) {
+    fVar3 = 0.0;
+    func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0xbb,0x2c75c4a4);
+  }
+  else if (param_2 < param_3) {
+    fVar3 = 0.0;
+    do {
+      while ((*param_1 == 0 || (iVar2 = param_1[2], iVar2 <= param_2))) {
+        func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
+        param_2 = param_2 + 1;
+        fVar3 = fVar3 + 0.0;
+        if (param_3 == param_2) {
+          return fVar3;
+        }
+      }
+      iVar1 = param_1[3] + param_2;
+      param_2 = param_2 + 1;
+      fVar3 = fVar3 + *(float *)(*param_1 + (iVar1 - iVar2 * (iVar1 / iVar2)) * 4);
+    } while (param_3 != param_2);
+  }
+  else {
+    fVar3 = 0.0;
+  }
+  return fVar3;
+}
+
+

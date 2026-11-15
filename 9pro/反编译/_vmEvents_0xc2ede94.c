@@ -1,1 +1,9 @@
-Ly8gX3ZtRXZlbnRzIEAgMHhjMmVkZTk0ICAodGh1bWIpCgp1bmRlZmluZWQ0IF92bUV2ZW50cyh2b2lkKQoKewogIHJldHVybiAweDJjNmVkMmU4Owp9CgoK
+// _vmEvents @ 0xc2ede94  (thumb)
+
+undefined4 _vmEvents(void)
+
+{
+  return 0x2c6ed2e8;
+}
+
+

@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjNDEyODBjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQxMjgwYyh1bmRlZmluZWQ0IHBhcmFtXzEsdWludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I0OwogIGZsb2F0IGZWYXIxOwogIGZsb2F0IGZWYXIyOwogIGZsb2F0IGZWYXIzOwogIGZsb2F0IGZWYXI0OwogIGZsb2F0IHVuYWZmX3MxNjsKICB1bmRlZmluZWQ0IGluX3N0YWNrXzAwMDAwMDI0OwogIAogIGZWYXIxID0gKGZsb2F0KWZ1bmNfMHgwYzQ4N2ViMCgpOwogIGZWYXIxID0gdW5hZmZfczE2ICogZlZhcjE7CiAgZlZhcjIgPSAoZmxvYXQpZnVuY18weDBjM2YwZGVjKHVuYWZmX3I0ICsgMHgyNzQsaW5fc3RhY2tfMDAwMDAwMjQpOwogIGZWYXIzID0gKGZsb2F0KWZ1bmNfMHgwYzQ4N2ViMCgpOwogIGZWYXIyID0gZlZhcjIgKiBmVmFyMzsKICBmVmFyMyA9IChmbG9hdClmdW5jXzB4MGMzZjBkZWModW5hZmZfcjQgKyAweDRjYyxpbl9zdGFja18wMDAwMDAyNCk7CiAgZlZhcjQgPSAoZmxvYXQpZnVuY18weDBjNDg3ZWIwKChmbG9hdClwYXJhbV8yIC8gKGZsb2F0KXBhcmFtXzQpOwogIGZWYXIzID0gZlZhcjMgKiBmVmFyNDsKICBmdW5jXzB4MGM0ODYwMjgoZlZhcjMpOwogIGZ1bmNfMHgwYzQ4NjAyOChmVmFyMik7CiAgZnVuY18weDBjNDg2MDI4KGZWYXIxKTsKICBmdW5jXzB4MGMxOGIzZTAoMik7CiAgZlZhcjQgPSAqKGZsb2F0ICopKHVuYWZmX3I0ICsgMHg3MjQpOwogIGlmICgoKChmVmFyNCAhPSBmVmFyMSAmJiBmVmFyNCA8IGZWYXIxID09IChOQU4oZlZhcjQpIHx8IE5BTihmVmFyMSkpKSAmJgogICAgICAgKGZWYXI0ICE9IGZWYXIyICYmIGZWYXI0IDwgZlZhcjIgPT0gKE5BTihmVmFyNCkgfHwgTkFOKGZWYXIyKSkpKSAmJgogICAgICAoZlZhcjQgIT0gZlZhcjMgJiYgZlZhcjQgPCBmVmFyMyA9PSAoTkFOKGZWYXI0KSB8fCBOQU4oZlZhcjMpKSkpICYmCiAgICAgKChpbnQpKCh1aW50KShmVmFyMSArIGZWYXIyICsgZlZhcjMgPCAqKGZsb2F0ICopKHVuYWZmX3I0ICsgMHg3MjgpKSA8PCAweDFmKSA8IDApKSB7CiAgICBmdW5jXzB4MGMxOGIzZTAoMik7CiAgICByZXR1cm4gMTsKICB9CiAgZnVuY18weDBjMThiM2UwKDIsMHgyYzc2NGE3OCwweDJjNzY0YTgwLDB4NDkpOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc41280c  (thumb)
+
+undefined4 FUN_0c41280c(undefined4 param_1,uint param_2,undefined4 param_3,uint param_4)
+
+{
+  int unaff_r4;
+  float fVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  float unaff_s16;
+  undefined4 in_stack_00000024;
+  
+  fVar1 = (float)func_0x0c487eb0();
+  fVar1 = unaff_s16 * fVar1;
+  fVar2 = (float)func_0x0c3f0dec(unaff_r4 + 0x274,in_stack_00000024);
+  fVar3 = (float)func_0x0c487eb0();
+  fVar2 = fVar2 * fVar3;
+  fVar3 = (float)func_0x0c3f0dec(unaff_r4 + 0x4cc,in_stack_00000024);
+  fVar4 = (float)func_0x0c487eb0((float)param_2 / (float)param_4);
+  fVar3 = fVar3 * fVar4;
+  func_0x0c486028(fVar3);
+  func_0x0c486028(fVar2);
+  func_0x0c486028(fVar1);
+  func_0x0c18b3e0(2);
+  fVar4 = *(float *)(unaff_r4 + 0x724);
+  if ((((fVar4 != fVar1 && fVar4 < fVar1 == (NAN(fVar4) || NAN(fVar1))) &&
+       (fVar4 != fVar2 && fVar4 < fVar2 == (NAN(fVar4) || NAN(fVar2)))) &&
+      (fVar4 != fVar3 && fVar4 < fVar3 == (NAN(fVar4) || NAN(fVar3)))) &&
+     ((int)((uint)(fVar1 + fVar2 + fVar3 < *(float *)(unaff_r4 + 0x728)) << 0x1f) < 0)) {
+    func_0x0c18b3e0(2);
+    return 1;
+  }
+  func_0x0c18b3e0(2,0x2c764a78,0x2c764a80,0x49);
+  return 0;
+}
+
+

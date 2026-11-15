@@ -1,1 +1,10 @@
-Ly8gZ2V0X3NlbGVjdGVkX3N0ciBAIDB4YzdkNmVkMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X3NlbGVjdGVkX3N0cih2b2lkKQoKewogIGZ1bmNfMHgwYzFiODA2OCgpOwogIHJldHVybjsKfQoKCg==
+// get_selected_str @ 0xc7d6ed0  (FUN_0c3a2658)
+
+void get_selected_str(void)
+
+{
+  func_0x0c1b8068();
+  return;
+}
+
+

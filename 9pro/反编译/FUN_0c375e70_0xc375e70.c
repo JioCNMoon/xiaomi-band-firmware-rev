@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMzc1ZTcwICAodGh1bWIpCgp2b2lkIEZVTl8wYzM3NWU3MCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgYm9vbCBiVmFyMzsKICAKICBpVmFyMSA9IEZVTl8wYzM3NWNiMCgpOwogIGlmIChwYXJhbV8yID09IGlWYXIxKSB7CiAgICBmdW5jXzB4MGMwNjRiODAoKTsKICB9CiAgZG8gewogICAgaVZhcjIgPSBGVU5fMGMzNzVjYjAocGFyYW1fMSxpVmFyMSxwYXJhbV8zKTsKICAgIGJWYXIzID0gaVZhcjEgIT0gaVZhcjI7CiAgICBpVmFyMSA9IGlWYXIyOwogIH0gd2hpbGUgKGJWYXIzKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc375e70  (thumb)
+
+void FUN_0c375e70(undefined4 param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  bool bVar3;
+  
+  iVar1 = FUN_0c375cb0();
+  if (param_2 == iVar1) {
+    func_0x0c064b80();
+  }
+  do {
+    iVar2 = FUN_0c375cb0(param_1,iVar1,param_3);
+    bVar3 = iVar1 != iVar2;
+    iVar1 = iVar2;
+  } while (bVar3);
+  return;
+}
+
+

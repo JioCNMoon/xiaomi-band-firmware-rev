@@ -1,1 +1,42 @@
-Ly8gZ2V0WWVhciBAIDB4YzA3ODEzZSAgKHRodW1iKQoKdWludCAqIGdldFllYXIodWludCAqcGFyYW1fMSx1aW50ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgZXh0cmFvdXRfcjE7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIAogIGlmICgoaW50KSgodWludCkoYnl0ZSkqcGFyYW1fMiA8PCAweDFmKSA8IDApIHsKICAgIHVWYXIzID0gcGFyYW1fMlsxXTsKICAgIHVWYXIyID0gcGFyYW1fMlsyXTsKICAgIGlmICh1VmFyMyA8IDB4YikgewogICAgICBwdVZhcjEgPSAodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAxKTsKICAgICAgKihjaGFyICopcGFyYW1fMSA9IChjaGFyKSh1VmFyMyA8PCAxKTsKICAgIH0KICAgIGVsc2UgewogICAgICBpZiAoMHhmZmZmZmZlZiA8IHVWYXIzKSB7CiAgICAgICAgRlVOXzBjMDY0YjgwKCk7CiAgICAgICAgdVZhcjIgPSBleHRyYW91dF9yMTsKICAgICAgfQogICAgICB1VmFyNCA9IHVWYXIzICsgMHgxMCAmIDB4ZmZmZmZmZjA7CiAgICAgIHB1VmFyMSA9ICh1bmRlZmluZWQxICopZnVuY18weDBjNDkxNmQ4KHVWYXI0KTsKICAgICAgKnBhcmFtXzEgPSB1VmFyNCB8IDE7CiAgICAgIHBhcmFtXzFbMV0gPSB1VmFyMzsKICAgICAgcGFyYW1fMVsyXSA9ICh1aW50KXB1VmFyMTsKICAgIH0KICAgIEZVTl8wYzA2ZWRmMChwdVZhcjEsdVZhcjIsdVZhcjMgKyAxKTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IHBhcmFtXzJbMV07CiAgICB1VmFyMyA9IHBhcmFtXzJbMl07CiAgICAqcGFyYW1fMSA9ICpwYXJhbV8yOwogICAgcGFyYW1fMVsxXSA9IHVWYXIyOwogICAgcGFyYW1fMVsyXSA9IHVWYXIzOwogIH0KICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// getYear @ 0xc07813e  (thumb)
+
+uint * getYear(uint *param_1,uint *param_2)
+
+{
+  undefined1 *puVar1;
+  uint uVar2;
+  uint extraout_r1;
+  uint uVar3;
+  uint uVar4;
+  
+  if ((int)((uint)(byte)*param_2 << 0x1f) < 0) {
+    uVar3 = param_2[1];
+    uVar2 = param_2[2];
+    if (uVar3 < 0xb) {
+      puVar1 = (undefined1 *)((int)param_1 + 1);
+      *(char *)param_1 = (char)(uVar3 << 1);
+    }
+    else {
+      if (0xffffffef < uVar3) {
+        FUN_0c064b80();
+        uVar2 = extraout_r1;
+      }
+      uVar4 = uVar3 + 0x10 & 0xfffffff0;
+      puVar1 = (undefined1 *)func_0x0c4916d8(uVar4);
+      *param_1 = uVar4 | 1;
+      param_1[1] = uVar3;
+      param_1[2] = (uint)puVar1;
+    }
+    FUN_0c06edf0(puVar1,uVar2,uVar3 + 1);
+  }
+  else {
+    uVar2 = param_2[1];
+    uVar3 = param_2[2];
+    *param_1 = *param_2;
+    param_1[1] = uVar2;
+    param_1[2] = uVar3;
+  }
+  return param_1;
+}
+
+

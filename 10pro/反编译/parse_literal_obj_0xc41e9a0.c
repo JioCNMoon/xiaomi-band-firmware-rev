@@ -1,1 +1,10 @@
-Ly8gcGFyc2VfbGl0ZXJhbF9vYmogQCAweGM0MWU5YTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBhcnNlX2xpdGVyYWxfb2JqKHZvaWQpCgp7CiAgZnVuY18weDBjNDIyNGMwKCk7CiAgcmV0dXJuOwp9CgoK
+// parse_literal_obj @ 0xc41e9a0  (FUN_0c3a2658)
+
+void parse_literal_obj(void)
+
+{
+  func_0x0c4224c0();
+  return;
+}
+
+

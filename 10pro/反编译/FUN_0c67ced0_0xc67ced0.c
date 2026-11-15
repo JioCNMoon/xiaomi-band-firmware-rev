@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjNjdjZWQwIEAgMHhjNjdjZWQwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM2N2NlZDAodm9pZCkKCnsKICBmdW5jXzB4MGM2NzUxYzQoaVJhbTIwMGUwYmFjICsgMHg1OCwweGUsMCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c67ced0 @ 0xc67ced0  (FUN_0c3a2658)
+
+void FUN_0c67ced0(void)
+
+{
+  func_0x0c6751c4(iRam200e0bac + 0x58,0xe,0);
+  return;
+}
+
+

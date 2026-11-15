@@ -1,1 +1,10 @@
-Ly8gdmlicmF0ZV9mb3Jfc29tZXRpbWUgQCAweGM3ZDMyMzAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHZpYnJhdGVfZm9yX3NvbWV0aW1lKHZvaWQpCgp7CiAgc3RhdGVfY2hhbmdlZF9jYig4LDB4MmNkYTQyMzApOwogIHJldHVybjsKfQoKCg==
+// vibrate_for_sometime @ 0xc7d3230  (FUN_0c3a2658)
+
+void vibrate_for_sometime(void)
+
+{
+  state_changed_cb(8,0x2cda4230);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc3RhcnRfYnV0dG9uX2NiIEAgMHhjMTA5YWNjICAodGh1bWIpCgp1bmRlZmluZWQ0IHN0YXJ0X2J1dHRvbl9jYih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgY29udHJvbF9idG5fY2xpY2tfaGFuZGxlcihwYXJhbV8xLDEsMHgyYzZkM2Y1MCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// start_button_cb @ 0xc109acc  (thumb)
+
+undefined4 start_button_cb(undefined4 param_1)
+
+{
+  control_btn_click_handler(param_1,1,0x2c6d3f50);
+  return 1;
+}
+
+

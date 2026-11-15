@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMGFjNGVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzBhYzRlYyh1aW50ICpwYXJhbV8xLHVpbnQgKnBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICB1aW50IHVWYXIyOwogIAogIHVWYXIxID0gKnBhcmFtXzI7CiAgdVZhcjIgPSAqcGFyYW1fMTsKICAqcGFyYW1fMSA9IHVWYXIyICsgdVZhcjE7CiAgdVZhcjEgPSAodWludCkodVZhcjIgKyB1VmFyMSA8ICpwYXJhbV8yKTsKICAqcGFyYW1fMiA9IHVWYXIxOwogIHVWYXIxID0gdVZhcjEgKyBwYXJhbV8xWzFdOwogIHBhcmFtXzFbMV0gPSB1VmFyMTsKICAqcGFyYW1fMiA9ICh1aW50KSh1VmFyMSA8ICpwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0ac4ec  (thumb)
+
+void FUN_0c0ac4ec(uint *param_1,uint *param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  uVar1 = *param_2;
+  uVar2 = *param_1;
+  *param_1 = uVar2 + uVar1;
+  uVar1 = (uint)(uVar2 + uVar1 < *param_2);
+  *param_2 = uVar1;
+  uVar1 = uVar1 + param_1[1];
+  param_1[1] = uVar1;
+  *param_2 = (uint)(uVar1 < *param_2);
+  return;
+}
+
+

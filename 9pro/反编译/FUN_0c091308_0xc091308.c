@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMDkxMzA4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5MTMwOCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIHVuZGVmaW5lZDEgYXVTdGFja182MCBbNTJdOwogIAogIEZVTl8wYzA5MDNiOCgpOwogIHVSYW0yMDBiOGMwOCA9IHVSYW0yMDBiOGJiNDsKICB1UmFtMjAwYjhjMGMgPSB1UmFtMjAwYjhiYjQ7CiAgZnVuY18weDBjNDlmODFjKDB4MjAwYjhiZjQsMCk7CiAgZnVuY18weDBjNDlmMTY4KCk7CiAgdVJhbTIwMGI4YzA4ID0gdVJhbTIwMGI4YmI0OwogIHVSYW0yMDBiOGMwYyA9IHVSYW0yMDBiOGJiNDsKICBmdW5jXzB4MGM0YTFkNDYoYXVTdGFja182MCk7CiAgZnVuY18weDBjNGExZDY4KChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fMiwoZmxvYXQpKGxvbmdsb25nKXBhcmFtXzMsYXVTdGFja182MCk7CiAgZnVuY18weDBjNGExZGE4KHBhcmFtXzEscGFyYW1fMSxhdVN0YWNrXzYwKTsKICBmdW5jXzB4MGM0YTFkZmMoKGZsb2F0KShsb25nbG9uZykoaW50KShwYXJhbV80ICUgMHgxNjgpLGF1U3RhY2tfNjApOwogIGlWYXIxID0gMDsKICBpVmFyMiA9IDB4MjAwOTgyNDg7CiAgcHVWYXIzID0gKHVuZGVmaW5lZDQgKikweDJjNjI1ZGI0OwogIGRvIHsKICAgIGlWYXIxID0gaVZhcjEgKyAxOwogICAgZnVuY18weDBjNGEwN2MwKDB4MjAwYjhiZjQsaVZhcjIsMHgxOTAwLGF1U3RhY2tfNjAsMSwqcHVWYXIzKTsKICAgIGlWYXIyID0gaVZhcjIgKyAweDQ4OwogICAgcHVWYXIzID0gcHVWYXIzICsgMTsKICB9IHdoaWxlIChpVmFyMSAhPSAweGVmKTsKICBmdW5jXzB4MGM0OWYxNjgoKTsKICBGVU5fMGMwOTExY2MoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc091308  (thumb)
+
+void FUN_0c091308(undefined4 param_1,int param_2,int param_3,uint param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined1 auStack_60 [52];
+  
+  FUN_0c0903b8();
+  uRam200b8c08 = uRam200b8bb4;
+  uRam200b8c0c = uRam200b8bb4;
+  func_0x0c49f81c(0x200b8bf4,0);
+  func_0x0c49f168();
+  uRam200b8c08 = uRam200b8bb4;
+  uRam200b8c0c = uRam200b8bb4;
+  func_0x0c4a1d46(auStack_60);
+  func_0x0c4a1d68((float)(longlong)param_2,(float)(longlong)param_3,auStack_60);
+  func_0x0c4a1da8(param_1,param_1,auStack_60);
+  func_0x0c4a1dfc((float)(longlong)(int)(param_4 % 0x168),auStack_60);
+  iVar1 = 0;
+  iVar2 = 0x20098248;
+  puVar3 = (undefined4 *)0x2c625db4;
+  do {
+    iVar1 = iVar1 + 1;
+    func_0x0c4a07c0(0x200b8bf4,iVar2,0x1900,auStack_60,1,*puVar3);
+    iVar2 = iVar2 + 0x48;
+    puVar3 = puVar3 + 1;
+  } while (iVar1 != 0xef);
+  func_0x0c49f168();
+  FUN_0c0911cc();
+  return;
+}
+
+

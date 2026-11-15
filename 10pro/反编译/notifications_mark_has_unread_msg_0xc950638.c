@@ -1,1 +1,12 @@
-Ly8gbm90aWZpY2F0aW9uc19tYXJrX2hhc191bnJlYWRfbXNnIEAgMHhjOTUwNjM4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNApub3RpZmljYXRpb25zX21hcmtfaGFzX3VucmVhZF9tc2cKICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxMCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// notifications_mark_has_unread_msg @ 0xc950638  (FUN_0c3a2658)
+
+undefined4
+notifications_mark_has_unread_msg
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x10,param_3,param_4,param_4);
+  return param_1;
+}
+
+

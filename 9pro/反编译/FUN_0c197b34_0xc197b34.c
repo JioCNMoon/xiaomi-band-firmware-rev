@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTk3YjM0ICAodGh1bWIpCgpib29sIEZVTl8wYzE5N2IzNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGJvb2wgYlZhcjE7CiAgCiAgYlZhcjEgPSAqKHVpbnQgKikocGFyYW1fNCArIDB4NDQpIDw9ICoodWludCAqKShwYXJhbV8zICsgMHg4Yyk7CiAgaWYgKGJWYXIxKSB7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fNCArIDB4NWMpID0gMHgxMzsKICB9CiAgcmV0dXJuIGJWYXIxOwp9CgoK
+//  @ 0xc197b34  (thumb)
+
+bool FUN_0c197b34(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  bool bVar1;
+  
+  bVar1 = *(uint *)(param_4 + 0x44) <= *(uint *)(param_3 + 0x8c);
+  if (bVar1) {
+    *(undefined1 *)(param_4 + 0x5c) = 0x13;
+  }
+  return bVar1;
+}
+
+

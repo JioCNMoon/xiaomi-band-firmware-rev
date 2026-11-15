@@ -1,1 +1,10 @@
-Ly8gY2hlY2tfaXNfbG93X3N0b3JhZ2UgQCAweGM5ZWU3MGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNoZWNrX2lzX2xvd19zdG9yYWdlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBzaWxlbnRfb3RhX2NvbmRpdGlvbl9jaGVjayhwYXJhbV8xLDB4MWMwNjdlZGQpOwogIHJldHVybjsKfQoKCg==
+// check_is_low_storage @ 0xc9ee70c  (FUN_0c3a2658)
+
+void check_is_low_storage(undefined4 param_1)
+
+{
+  silent_ota_condition_check(param_1,0x1c067edd);
+  return;
+}
+
+

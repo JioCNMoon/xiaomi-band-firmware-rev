@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMTEwMGIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzExMDBiMCh2b2lkKQoKewogIGNoYXIgKnBjVmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgY2hhciBjVmFyMjsKICBjaGFyICpwY1ZhcjM7CiAgdWludCB1VmFyNDsKICAKICBpZiAoKDMgPCAqKHVzaG9ydCAqKSh1bmFmZl9yNCArIDQpKSAmJiAocGNWYXIxID0gKihjaGFyICoqKSh1bmFmZl9yNCArIDgpLCAqcGNWYXIxID09IC0weDdmKSkgewogICAgdVZhcjQgPSAodWludCkoYnl0ZSlwY1ZhcjFbMV07CiAgICBpZiAoKHVWYXI0ICsgMiA8ICh1aW50KSoodXNob3J0ICopKHVuYWZmX3I0ICsgNCkpICYmIChwY1ZhcjFbdVZhcjQgKyAyXSA9PSAtMHg3ZSkpIHsKICAgICAgY1ZhcjIgPSBwY1ZhcjFbdVZhcjQgKyAzXTsKICAgICAgcGNWYXIzID0gcGNWYXIxICsgdVZhcjQgKyA0OwogICAgICBpZiAoY1ZhcjIgPT0gLTB4N2YpIHsKICAgICAgICBjVmFyMiA9IHBjVmFyMVt1VmFyNCArIDRdOwogICAgICAgIHBjVmFyMyA9IHBjVmFyMSArIHVWYXI0ICsgNTsKICAgICAgfQogICAgfQogICAgZWxzZSB7CiAgICAgIGNWYXIyID0gJ1wwJzsKICAgICAgcGNWYXIzID0gKGNoYXIgKikweDA7CiAgICB9CiAgICBpZiAoKCgocHVSYW0yMDBiYmMyYyAhPSAodW5kZWZpbmVkNCAqKTB4MCkgJiYgKChjb2RlICopKnB1UmFtMjAwYmJjMmMgIT0gKGNvZGUgKikweDApKSAmJgogICAgICAgICgoKihjb2RlICopKnB1UmFtMjAwYmJjMmMpKHBjVmFyMSArIDEsMHgxMSksIGNWYXIyID09ICdcYScpKSAmJiAocGNWYXIzWzRdID09ICdcMCcpKSB7CiAgICAgIHB1UmFtMjAwYmJjMmMgPSAodW5kZWZpbmVkNCAqKTB4MDsKICAgIH0KICAgIGlmIChwY1JhbTIwMGJiYjhjICE9IChjb2RlICopMHgwKSB7CiAgICAgICgqcGNSYW0yMDBiYmI4YykoKihpbnQgKikodW5hZmZfcjQgKyA4KSArIDIsdVZhcjQscGNWYXIzLGNWYXIyKTsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1100b0  (thumb)
+
+void FUN_0c1100b0(void)
+
+{
+  char *pcVar1;
+  int unaff_r4;
+  char cVar2;
+  char *pcVar3;
+  uint uVar4;
+  
+  if ((3 < *(ushort *)(unaff_r4 + 4)) && (pcVar1 = *(char **)(unaff_r4 + 8), *pcVar1 == -0x7f)) {
+    uVar4 = (uint)(byte)pcVar1[1];
+    if ((uVar4 + 2 < (uint)*(ushort *)(unaff_r4 + 4)) && (pcVar1[uVar4 + 2] == -0x7e)) {
+      cVar2 = pcVar1[uVar4 + 3];
+      pcVar3 = pcVar1 + uVar4 + 4;
+      if (cVar2 == -0x7f) {
+        cVar2 = pcVar1[uVar4 + 4];
+        pcVar3 = pcVar1 + uVar4 + 5;
+      }
+    }
+    else {
+      cVar2 = '\0';
+      pcVar3 = (char *)0x0;
+    }
+    if ((((puRam200bbc2c != (undefined4 *)0x0) && ((code *)*puRam200bbc2c != (code *)0x0)) &&
+        ((*(code *)*puRam200bbc2c)(pcVar1 + 1,0x11), cVar2 == '\a')) && (pcVar3[4] == '\0')) {
+      puRam200bbc2c = (undefined4 *)0x0;
+    }
+    if (pcRam200bbb8c != (code *)0x0) {
+      (*pcRam200bbb8c)(*(int *)(unaff_r4 + 8) + 2,uVar4,pcVar3,cVar2);
+    }
+  }
+  return;
+}
+
+

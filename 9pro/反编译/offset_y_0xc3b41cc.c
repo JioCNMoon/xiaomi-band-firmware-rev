@@ -1,1 +1,11 @@
-Ly8gb2Zmc2V0X3kgQCAweGMzYjQxY2MgICh0aHVtYikKCnVuZGVmaW5lZDQgb2Zmc2V0X3kodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIG9mZnNldF94KCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHg0OCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// offset_y @ 0xc3b41cc  (thumb)
+
+undefined4 offset_y(undefined4 param_1)
+
+{
+  offset_x();
+  func_0x0c4908d4(param_1,0x48);
+  return param_1;
+}
+
+

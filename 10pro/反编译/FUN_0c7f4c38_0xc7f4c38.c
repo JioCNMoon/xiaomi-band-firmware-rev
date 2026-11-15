@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjN2Y0YzM4IEAgMHhjN2Y0YzM4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkOApGVU5fMGM3ZjRjMzgodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzEwOwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgdVN0YWNrXzEwID0gcGFyYW1fMzsKICB1U3RhY2tfYyA9IHBhcmFtXzQ7CiAgYWRkX2J0bihwYXJhbV8xLCZVTktfMGM4YjVkMjksMSwmdVN0YWNrXzEwKTsKICByZXR1cm4gMHgxMDAwMDAwMDE7Cn0KCgo=
+// FUN_0c7f4c38 @ 0xc7f4c38  (FUN_0c3a2658)
+
+undefined8
+FUN_0c7f4c38(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_10 = param_3;
+  uStack_c = param_4;
+  add_btn(param_1,&UNK_0c8b5d29,1,&uStack_10);
+  return 0x100000001;
+}
+
+

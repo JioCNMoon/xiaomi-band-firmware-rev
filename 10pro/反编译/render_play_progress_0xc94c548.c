@@ -1,1 +1,16 @@
-Ly8gcmVuZGVyX3BsYXlfcHJvZ3Jlc3MgQCAweGM5NGM1NDggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlbmRlcl9wbGF5X3Byb2dyZXNzKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDB4MjY0KSArIDB4MTQpKSgpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzhjODQ4MChwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// render_play_progress @ 0xc94c548  (FUN_0c3a2658)
+
+void render_play_progress(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = (**(code **)(**(int **)(param_1 + 0x264) + 0x14))();
+  if (iVar1 == 0) {
+    return;
+  }
+  func_0x0c8c8480(param_1,param_2,param_3);
+  return;
+}
+
+

@@ -1,1 +1,30 @@
-Ly8gcnVuX2NvdXJzZV9zZXRfc2VnX2R1cmF0aW9uIEAgMHhjNWFiYmZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBydW5fY291cnNlX3NldF9zZWdfZHVyYXRpb24oaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxMzkwYmMoMHgxNCk7CiAgKihpbnQgKikocGFyYW1fMSArIDB4M2MpID0gaVZhcjE7CiAgZ2VuZXJhdGVfc2hhcmVfZGV2X3R5cGUoMHgyY2JlNzg0OCk7CiAgdVZhcjIgPSBmdW5jXzB4MGMxMjVjMzgoMHgyY2JlNzg1NCk7CiAgZnVuY18weDBjNDBhNmM0KHBhcmFtXzIsdVZhcjIsMCwwLDApOwogIHNwb3J0X3NldF9hbGdvX3RyaWF0aGxvbl9vdGhlcihwYXJhbV8yLDkpOwogIHVWYXIyID0gZnVuY18weDBjNGM4ZjMwKHBhcmFtXzIpOwogIHVWYXIzID0gZnVuY18weDBjM2ZmODdjKDB4MjAxMGNmMjgpOwogIGZ1bmNfMHgwYzRjOGU3OCh1VmFyMix1VmFyMywwKTsKICBmdW5jXzB4MGM0Yzk0OTAodVZhcjIsMHgyY2I2NGNiNCk7CiAgZnVuY18weDBjNGM5MTg4KHVWYXIyLDksMCwwKTsKICBmdW5jXzB4MGM0YzkxODgodVZhcjIsOSwwLDApOwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4YykgPSB1VmFyMjsKICB1VmFyMiA9IGZ1bmNfMHgwYzRjN2VkMCgmVU5LXzBjNjZiZDVkLDEwMDAwLGlWYXIxKTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDEwKSA9IHVWYXIyOwogIHVWYXIyID0gZnVuY18weDBjOWU1MDc4KDB4MmNjZjJlZmMsMCwmVU5LXzBjNjZiY2IxLGlWYXIxKTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyA4KSA9IHVWYXIyOwogIHJldHVybjsKfQoKCg==
+// run_course_set_seg_duration @ 0xc5abbfc  (FUN_0c3a2658)
+
+void run_course_set_seg_duration(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  iVar1 = func_0x0c1390bc(0x14);
+  *(int *)(param_1 + 0x3c) = iVar1;
+  generate_share_dev_type(0x2cbe7848);
+  uVar2 = func_0x0c125c38(0x2cbe7854);
+  func_0x0c40a6c4(param_2,uVar2,0,0,0);
+  sport_set_algo_triathlon_other(param_2,9);
+  uVar2 = func_0x0c4c8f30(param_2);
+  uVar3 = func_0x0c3ff87c(0x2010cf28);
+  func_0x0c4c8e78(uVar2,uVar3,0);
+  func_0x0c4c9490(uVar2,0x2cb64cb4);
+  func_0x0c4c9188(uVar2,9,0,0);
+  func_0x0c4c9188(uVar2,9,0,0);
+  *(undefined4 *)(iVar1 + 0xc) = uVar2;
+  uVar2 = func_0x0c4c7ed0(&UNK_0c66bd5d,10000,iVar1);
+  *(undefined4 *)(iVar1 + 0x10) = uVar2;
+  uVar2 = func_0x0c9e5078(0x2ccf2efc,0,&UNK_0c66bcb1,iVar1);
+  *(undefined4 *)(iVar1 + 8) = uVar2;
+  return;
+}
+
+

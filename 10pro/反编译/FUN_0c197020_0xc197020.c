@@ -1,1 +1,15 @@
-Ly8gRlVOXzBjMTk3MDIwIEAgMHhjMTk3MDIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxOTcwMjAoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGlmICgqcGFyYW1fMSAhPSAwKSB7CiAgICBmdW5jXzB4MGMxOTk2ZjAoKnBhcmFtXzEscGFyYW1fMVsxXSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgICBzc2goKnBhcmFtXzEpOwogIH0KICBzc2gocGFyYW1fMVsyXSk7CiAgZnVuY18weDBjMTk5NmYwKHBhcmFtXzEsMHhjKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c197020 @ 0xc197020  (FUN_0c3a2658)
+
+void FUN_0c197020(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (*param_1 != 0) {
+    func_0x0c1996f0(*param_1,param_1[1],param_3,param_4,param_4);
+    ssh(*param_1);
+  }
+  ssh(param_1[2]);
+  func_0x0c1996f0(param_1,0xc);
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gbHZfZ3JvdXAgQCAweGMzOWRjNzggICh0aHVtYikKCnZvaWQgbHZfZ3JvdXAodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// lv_group @ 0xc39dc78  (thumb)
+
+void lv_group(void)
+
+{
+  return;
+}
+
+

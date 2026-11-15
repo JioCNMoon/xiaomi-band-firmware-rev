@@ -1,1 +1,11 @@
-Ly8gdHNfdXBncmFkZV9maXJtd2FyZSBAIDB4YzNhNzJjMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKdHNfdXBncmFkZV9maXJtd2FyZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgyYyxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// ts_upgrade_firmware @ 0xc3a72c0  (FUN_0c3a2658)
+
+undefined4
+ts_upgrade_firmware(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x2c,param_3,param_4,param_4);
+  return param_1;
+}
+
+

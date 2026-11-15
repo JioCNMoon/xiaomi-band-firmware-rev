@@ -1,1 +1,13 @@
-Ly8gX2luaXRfbGl0ZXJhbF9kYXRhIEAgMHhjNzgyNzBlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBfaW5pdF9saXRlcmFsX2RhdGEoaW50IHBhcmFtXzEpCgp7CiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweGMpICE9IDApIHsKICAgIGZ1bmNfMHgwYzEzOGZmOCgpOwogIH0KICBmdW5jXzB4MGMxMzhmZjgocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// _init_literal_data @ 0xc78270e  (FUN_0c3a2658)
+
+void _init_literal_data(int param_1)
+
+{
+  if (*(int *)(param_1 + 0xc) != 0) {
+    func_0x0c138ff8();
+  }
+  func_0x0c138ff8(param_1);
+  return;
+}
+
+

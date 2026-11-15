@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzM4YzgwICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzMzOGM4MChieXRlICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVpbnQgdVZhcjE7CiAgYnl0ZSAqcGJWYXIyOwogIHVpbnQgdVZhcjM7CiAgCiAgdVZhcjMgPSAwOwogIHBiVmFyMiA9IHBhcmFtXzEgKyBwYXJhbV8yOwogIHVWYXIxID0gMDsKICBmb3IgKDsgcGFyYW1fMSAhPSBwYlZhcjI7IHBhcmFtXzEgPSBwYXJhbV8xICsgMSkgewogICAgdVZhcjEgPSB1VmFyMSA8PCA4IHwgdVZhcjMgPj4gMHgxODsKICAgIHVWYXIzID0gKHVpbnQpKnBhcmFtXzEgfCB1VmFyMyA8PCA4OwogIH0KICByZXR1cm4gQ09OQ0FUNDQodVZhcjEsdVZhcjMpOwp9CgoK
+//  @ 0xc338c80  (thumb)
+
+undefined8 FUN_0c338c80(byte *param_1,int param_2)
+
+{
+  uint uVar1;
+  byte *pbVar2;
+  uint uVar3;
+  
+  uVar3 = 0;
+  pbVar2 = param_1 + param_2;
+  uVar1 = 0;
+  for (; param_1 != pbVar2; param_1 = param_1 + 1) {
+    uVar1 = uVar1 << 8 | uVar3 >> 0x18;
+    uVar3 = (uint)*param_1 | uVar3 << 8;
+  }
+  return CONCAT44(uVar1,uVar3);
+}
+
+

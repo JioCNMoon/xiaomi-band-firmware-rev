@@ -1,1 +1,21 @@
-Ly8gY29weVdpdGhpbiBAIDB4YzI4MjMzYyAgKHRodW1iKQoKdW5kZWZpbmVkNCBjb3B5V2l0aGluKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIHVWYXIxID0gZnVuY18weDBjM2JkYTY0KCk7CiAgZnVuY18weDBjMWJhZjU4KHVWYXIxLDB4MTQ0LDB4NTApOwogIGZ1bmNfMHgwYzNiZGFiYSh1VmFyMSwweGZmMjIyMjIyKTsKICBmdW5jXzB4MGMxYzMwOWEodVZhcjEsMTAwLDApOwogIGZ1bmNfMHgwYzFmMDA3NCh1VmFyMSwweDE2LDB4MTApOwogIGZ1bmNfMHgwYzNiZGI3OCh1VmFyMSxwYXJhbV8yKTsKICB1VmFyMiA9IGZ1bmNfMHgwYzJmM2IyMCgweDIwMGJhMjhjKTsKICBmdW5jXzB4MGMzYmRiNTQodVZhcjEsdVZhcjIpOwogIGZ1bmNfMHgwYzNiZGIzMCh1VmFyMSwweGZmMjc3YWY3KTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// copyWithin @ 0xc28233c  (thumb)
+
+undefined4 copyWithin(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  uVar1 = func_0x0c3bda64();
+  func_0x0c1baf58(uVar1,0x144,0x50);
+  func_0x0c3bdaba(uVar1,0xff222222);
+  func_0x0c1c309a(uVar1,100,0);
+  func_0x0c1f0074(uVar1,0x16,0x10);
+  func_0x0c3bdb78(uVar1,param_2);
+  uVar2 = func_0x0c2f3b20(0x200ba28c);
+  func_0x0c3bdb54(uVar1,uVar2);
+  func_0x0c3bdb30(uVar1,0xff277af7);
+  return uVar1;
+}
+
+

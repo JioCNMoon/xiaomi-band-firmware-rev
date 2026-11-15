@@ -1,1 +1,12 @@
-Ly8gY2FudmFzX3Jvb3QgQCAweGMwMDNmOTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNhbnZhc19yb290KGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzAwNTgxNCgpOwogIGRvIHsKICB9IHdoaWxlICgqKGludCAqKSgqKGludCAqKShwYXJhbV8xICogNCArIDB4MjAwOWQ4ZjApICsgMHhjKSA8PCAweDFmIDwgMCk7CiAgcmV0dXJuOwp9CgoK
+// canvas_root @ 0xc003f98  (FUN_0c3a2658)
+
+void canvas_root(int param_1)
+
+{
+  func_0x0c005814();
+  do {
+  } while (*(int *)(*(int *)(param_1 * 4 + 0x2009d8f0) + 0xc) << 0x1f < 0);
+  return;
+}
+
+

@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMTg3YmMwICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzE4N2JjMCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgaW50IGlWYXI1OwogIGludCBpVmFyNjsKICB1aW50IHVWYXI3OwogIGludCBpVmFyODsKICB1bmRlZmluZWQ4IHVWYXI5OwogIGludCBpU3RhY2tfMjA7CiAgaW50IGlTdGFja18xYzsKICAKICBpVmFyMiA9IGlSYW0yMDBiZTI2MDsKICB1VmFyNyA9IGlSYW0yMDBiZTI2MCAqIDkwMDsKICB1VmFyOSA9IGZ1bmNfMHgwYzA2YjQ3MCgwKTsKICBpU3RhY2tfMjAgPSAodWludCl1VmFyOSArIHVWYXI3OwogIGlWYXIxID0gKGludCl1VmFyNyA+PiAweDFmOwogIGlTdGFja18xYyA9IChpbnQpKCh1bG9uZ2xvbmcpdVZhcjkgPj4gMHgyMCkgKyBpVmFyMSArICh1aW50KUNBUlJZNCgodWludCl1VmFyOSx1VmFyNyk7CiAgcHVWYXIzID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGMwNmU3MTgoJmlTdGFja18yMCk7CiAgaVZhcjggPSAwOwogICpwdVZhcjMgPSAwOwogIHB1VmFyM1sxXSA9IDA7CiAgcHVWYXIzWzJdID0gMDsKICB1VmFyOSA9IGZ1bmNfMHgwYzA2ZTczYygpOwogIGlWYXI1ID0gKGludCkoKHVsb25nbG9uZyl1VmFyOSA+PiAweDIwKTsKICB1VmFyNCA9ICh1aW50KXVWYXI5OwogIGlWYXI2ID0gaVZhcjg7CiAgaWYgKChpbnQpKChpVmFyMSAtIGlWYXI1KSAtICh1aW50KSh1VmFyNyA8IHVWYXI0KSkgPCAwICE9CiAgICAgIChTQk9SUk9XNChpVmFyMSxpVmFyNSkgIT0gU0JPUlJPVzQoaVZhcjEgLSBpVmFyNSwodWludCkodVZhcjcgPCB1VmFyNCkpKSkgewogICAgaVZhcjggPSB1VmFyNCArIGlWYXIyICogLTkwMDsKICAgIGlWYXI2ID0gKGlWYXI1IC0gaVZhcjEpIC0gKHVpbnQpKHVWYXI0IDwgdVZhcjcpOwogIH0KICByZXR1cm4gQ09OQ0FUNDQoaVZhcjYsaVZhcjgpOwp9CgoK
+//  @ 0xc187bc0  (thumb)
+
+undefined8 FUN_0c187bc0(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  uint uVar4;
+  int iVar5;
+  int iVar6;
+  uint uVar7;
+  int iVar8;
+  undefined8 uVar9;
+  int iStack_20;
+  int iStack_1c;
+  
+  iVar2 = iRam200be260;
+  uVar7 = iRam200be260 * 900;
+  uVar9 = func_0x0c06b470(0);
+  iStack_20 = (uint)uVar9 + uVar7;
+  iVar1 = (int)uVar7 >> 0x1f;
+  iStack_1c = (int)((ulonglong)uVar9 >> 0x20) + iVar1 + (uint)CARRY4((uint)uVar9,uVar7);
+  puVar3 = (undefined4 *)func_0x0c06e718(&iStack_20);
+  iVar8 = 0;
+  *puVar3 = 0;
+  puVar3[1] = 0;
+  puVar3[2] = 0;
+  uVar9 = func_0x0c06e73c();
+  iVar5 = (int)((ulonglong)uVar9 >> 0x20);
+  uVar4 = (uint)uVar9;
+  iVar6 = iVar8;
+  if ((int)((iVar1 - iVar5) - (uint)(uVar7 < uVar4)) < 0 !=
+      (SBORROW4(iVar1,iVar5) != SBORROW4(iVar1 - iVar5,(uint)(uVar7 < uVar4)))) {
+    iVar8 = uVar4 + iVar2 * -900;
+    iVar6 = (iVar5 - iVar1) - (uint)(uVar4 < uVar7);
+  }
+  return CONCAT44(iVar6,iVar8);
+}
+
+

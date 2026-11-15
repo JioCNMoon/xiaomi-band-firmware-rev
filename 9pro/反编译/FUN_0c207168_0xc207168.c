@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMjA3MTY4ICAodGh1bWIpCgppbnQgRlVOXzBjMjA3MTY4KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgYnl0ZSBpbl9DWTsKICAKICByZXR1cm4gKHBhcmFtXzQgKyBwYXJhbV8zICsgKHVpbnQpaW5fQ1kpICogODsKfQoKCg==
+//  @ 0xc207168  (thumb)
+
+int FUN_0c207168(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  byte in_CY;
+  
+  return (param_4 + param_3 + (uint)in_CY) * 8;
+}
+
+

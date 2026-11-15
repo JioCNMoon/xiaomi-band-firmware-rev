@@ -1,1 +1,65 @@
-Ly8gZHJhd19hcHBfd2lkZ2V0X2l0ZW0gQCAweGMwMGMwMDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRyYXdfYXBwX3dpZGdldF9pdGVtKGludCBwYXJhbV8xKQoKewogIGZsb2F0ICpwZlZhcjE7CiAgZmxvYXQgZlZhcjI7CiAgZmxvYXQgZlZhcjM7CiAgZmxvYXQgZlZhcjQ7CiAgZmxvYXQgZlZhcjU7CiAgCiAgcGZWYXIxID0gKGZsb2F0ICopKHBhcmFtXzEgKyAweGQ2Yyk7CiAgZlZhcjUgPSAzMDAuMDsKICBmVmFyNCA9ICpwZlZhcjE7CiAgaWYgKC0xIDwgKGludCkoKHVpbnQpKCpwZlZhcjEgPCAzMDAuMCkgPDwgMHgxZikpIHsKICAgIGZWYXI0ID0gZlZhcjU7CiAgfQogICpwZlZhcjEgPSBmVmFyNDsKICBmdW5jXzB4MGMwMjkzYzQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGQ3OCkpOwogIGZWYXIyID0gKGZsb2F0KWZ1bmNfMHgwYzAwYmVhNCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ZDc4KSk7CiAgZlZhcjQgPSAqKGZsb2F0ICopKHBhcmFtXzEgKyAweGQ4NCk7CiAgaWYgKChpbnQpKCh1aW50KShmVmFyNCA8IGZWYXIyKSA8PCAweDFmKSA8IDApIHsKICAgIGZWYXI0ID0gZlZhcjI7CiAgfQogICooZmxvYXQgKikocGFyYW1fMSArIDB4ZDg0KSA9IGZWYXI0OwogICpwZlZhcjEgPSAwLjA7CiAgcGZWYXIxID0gKGZsb2F0ICopKHBhcmFtXzEgKyAweGQ2OCk7CiAgZlZhcjQgPSAqcGZWYXIxOwogIGlmICgtMSA8IChpbnQpKCh1aW50KSgqcGZWYXIxIDwgMzAwLjApIDw8IDB4MWYpKSB7CiAgICBmVmFyNCA9IGZWYXI1OwogIH0KICAqcGZWYXIxID0gZlZhcjQ7CiAgZnVuY18weDBjMDI5M2M0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhkNzQpKTsKICBmVmFyMyA9IChmbG9hdClmdW5jXzB4MGMwMGJlYTQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGQ3NCkpOwogIGZWYXI0ID0gKihmbG9hdCAqKShwYXJhbV8xICsgMHhkODApOwogIGlmICgoaW50KSgodWludCkoZlZhcjQgPCBmVmFyMykgPDwgMHgxZikgPCAwKSB7CiAgICBmVmFyNCA9IGZWYXIzOwogIH0KICAqKGZsb2F0ICopKHBhcmFtXzEgKyAweGQ4MCkgPSBmVmFyNDsKICAqcGZWYXIxID0gMC4wOwogIHBmVmFyMSA9IChmbG9hdCAqKShwYXJhbV8xICsgMHhkNzApOwogIGZWYXI0ID0gKnBmVmFyMTsKICBpZiAoLTEgPCAoaW50KSgodWludCkoKnBmVmFyMSA8IDMwMC4wKSA8PCAweDFmKSkgewogICAgZlZhcjQgPSBmVmFyNTsKICB9CiAgKnBmVmFyMSA9IGZWYXI0OwogIGZ1bmNfMHgwYzAyOTNjNCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ZDdjKSk7CiAgZlZhcjUgPSAoZmxvYXQpZnVuY18weDBjMDBiZWE0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhkN2MpKTsKICBmVmFyNCA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4ZDg4KTsKICBpZiAoKGludCkoKHVpbnQpKGZWYXI0IDwgZlZhcjUpIDw8IDB4MWYpIDwgMCkgewogICAgZlZhcjQgPSBmVmFyNTsKICB9CiAgKihmbG9hdCAqKShwYXJhbV8xICsgMHhkODgpID0gZlZhcjQ7CiAgKnBmVmFyMSA9IDAuMDsKICBmVmFyNSA9IGZWYXIyICsgMC4wICsgZlZhcjMgKyBmVmFyNTsKICBmVmFyNCA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4ZDhjKTsKICBpZiAoKGludCkoKHVpbnQpKGZWYXI0IDwgZlZhcjUpIDw8IDB4MWYpIDwgMCkgewogICAgZlZhcjQgPSBmVmFyNTsKICB9CiAgKihmbG9hdCAqKShwYXJhbV8xICsgMHhkOGMpID0gZlZhcjQ7CiAgKihmbG9hdCAqKShwYXJhbV8xICsgMHhkOTApID0gZlZhcjU7CiAgcmV0dXJuOwp9CgoK
+// draw_app_widget_item @ 0xc00c000  (FUN_0c3a2658)
+
+void draw_app_widget_item(int param_1)
+
+{
+  float *pfVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  
+  pfVar1 = (float *)(param_1 + 0xd6c);
+  fVar5 = 300.0;
+  fVar4 = *pfVar1;
+  if (-1 < (int)((uint)(*pfVar1 < 300.0) << 0x1f)) {
+    fVar4 = fVar5;
+  }
+  *pfVar1 = fVar4;
+  func_0x0c0293c4(*(undefined4 *)(param_1 + 0xd78));
+  fVar2 = (float)func_0x0c00bea4(*(undefined4 *)(param_1 + 0xd78));
+  fVar4 = *(float *)(param_1 + 0xd84);
+  if ((int)((uint)(fVar4 < fVar2) << 0x1f) < 0) {
+    fVar4 = fVar2;
+  }
+  *(float *)(param_1 + 0xd84) = fVar4;
+  *pfVar1 = 0.0;
+  pfVar1 = (float *)(param_1 + 0xd68);
+  fVar4 = *pfVar1;
+  if (-1 < (int)((uint)(*pfVar1 < 300.0) << 0x1f)) {
+    fVar4 = fVar5;
+  }
+  *pfVar1 = fVar4;
+  func_0x0c0293c4(*(undefined4 *)(param_1 + 0xd74));
+  fVar3 = (float)func_0x0c00bea4(*(undefined4 *)(param_1 + 0xd74));
+  fVar4 = *(float *)(param_1 + 0xd80);
+  if ((int)((uint)(fVar4 < fVar3) << 0x1f) < 0) {
+    fVar4 = fVar3;
+  }
+  *(float *)(param_1 + 0xd80) = fVar4;
+  *pfVar1 = 0.0;
+  pfVar1 = (float *)(param_1 + 0xd70);
+  fVar4 = *pfVar1;
+  if (-1 < (int)((uint)(*pfVar1 < 300.0) << 0x1f)) {
+    fVar4 = fVar5;
+  }
+  *pfVar1 = fVar4;
+  func_0x0c0293c4(*(undefined4 *)(param_1 + 0xd7c));
+  fVar5 = (float)func_0x0c00bea4(*(undefined4 *)(param_1 + 0xd7c));
+  fVar4 = *(float *)(param_1 + 0xd88);
+  if ((int)((uint)(fVar4 < fVar5) << 0x1f) < 0) {
+    fVar4 = fVar5;
+  }
+  *(float *)(param_1 + 0xd88) = fVar4;
+  *pfVar1 = 0.0;
+  fVar5 = fVar2 + 0.0 + fVar3 + fVar5;
+  fVar4 = *(float *)(param_1 + 0xd8c);
+  if ((int)((uint)(fVar4 < fVar5) << 0x1f) < 0) {
+    fVar4 = fVar5;
+  }
+  *(float *)(param_1 + 0xd8c) = fVar4;
+  *(float *)(param_1 + 0xd90) = fVar5;
+  return;
+}
+
+

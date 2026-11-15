@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMTBhZGVjICAodGh1bWIpCgp1aW50IEZVTl8wYzEwYWRlYyh1aW50IHBhcmFtXzEsdWludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIHVpbnQgdVZhcjQ7CiAgCiAgaWYgKCooY2hhciAqKShwYXJhbV8yICsgMSkgPT0gJ14nKSB7CiAgICB1VmFyNCA9IDA7CiAgICBwYXJhbV8yID0gcGFyYW1fMiArIDE7CiAgfQogIGVsc2UgewogICAgdVZhcjQgPSAxOwogIH0KICBkbyB7CiAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgd2hpbGUoIHRydWUgKSB7CiAgICAgICAgdVZhcjIgPSBwYXJhbV8yOwogICAgICAgIGlmIChwYXJhbV8zIDw9IHVWYXIyICsgMSkgewogICAgICAgICAgcmV0dXJuIHVWYXI0IF4gMTsKICAgICAgICB9CiAgICAgICAgdVZhcjMgPSAodWludCkqKGJ5dGUgKikodVZhcjIgKyAxKTsKICAgICAgICBpZiAodVZhcjMgIT0gMHgyNSkgYnJlYWs7CiAgICAgICAgaVZhcjEgPSBvbl9jcmVhdGUocGFyYW1fMSwqKGNoYXIgKikodVZhcjIgKyAyKSk7CiAgICAgICAgcGFyYW1fMiA9IHVWYXIyICsgMjsKICAgICAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICAgICAgcmV0dXJuIHVWYXI0OwogICAgICAgIH0KICAgICAgfQogICAgICBpZiAoKCooY2hhciAqKSh1VmFyMiArIDIpID09ICctJykgJiYgKHBhcmFtXzIgPSB1VmFyMiArIDMsIHBhcmFtXzIgPCBwYXJhbV8zKSkgYnJlYWs7CiAgICAgIHBhcmFtXzIgPSB1VmFyMiArIDE7CiAgICAgIGlmIChwYXJhbV8xID09IHVWYXIzKSB7CiAgICAgICAgcmV0dXJuIHVWYXI0OwogICAgICB9CiAgICB9CiAgfSB3aGlsZSAoKChpbnQpcGFyYW1fMSA8IChpbnQpdVZhcjMpIHx8ICgoaW50KSh1aW50KSooYnl0ZSAqKSh1VmFyMiArIDMpIDwgKGludClwYXJhbV8xKSk7CiAgcmV0dXJuIHVWYXI0Owp9CgoK
+//  @ 0xc10adec  (thumb)
+
+uint FUN_0c10adec(uint param_1,uint param_2,uint param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  
+  if (*(char *)(param_2 + 1) == '^') {
+    uVar4 = 0;
+    param_2 = param_2 + 1;
+  }
+  else {
+    uVar4 = 1;
+  }
+  do {
+    while( true ) {
+      while( true ) {
+        uVar2 = param_2;
+        if (param_3 <= uVar2 + 1) {
+          return uVar4 ^ 1;
+        }
+        uVar3 = (uint)*(byte *)(uVar2 + 1);
+        if (uVar3 != 0x25) break;
+        iVar1 = on_create(param_1,*(char *)(uVar2 + 2));
+        param_2 = uVar2 + 2;
+        if (iVar1 != 0) {
+          return uVar4;
+        }
+      }
+      if ((*(char *)(uVar2 + 2) == '-') && (param_2 = uVar2 + 3, param_2 < param_3)) break;
+      param_2 = uVar2 + 1;
+      if (param_1 == uVar3) {
+        return uVar4;
+      }
+    }
+  } while (((int)param_1 < (int)uVar3) || ((int)(uint)*(byte *)(uVar2 + 3) < (int)param_1));
+  return uVar4;
+}
+
+

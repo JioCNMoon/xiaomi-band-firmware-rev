@@ -1,1 +1,17 @@
-Ly8gUmV0dXJuX0xpbmtfS2V5cyBAIDB4YzM4OGMzOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgUmV0dXJuX0xpbmtfS2V5cyhpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDggdVZhcjI7CiAgCiAgaVZhcjEgPSAqKGludCAqKSgqcGFyYW1fMSArIC0weDRjKTsKICB1VmFyMiA9ICgqKihjb2RlICoqKSgqKGludCAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMSkgKyAweDEwKSkoKGludClwYXJhbV8xICsgaVZhcjEpOwogIGlWYXIxID0gKGludClwYXJhbV8xICsgaVZhcjEgKyAqKGludCAqKSgqKGludCAqKSgoaW50KXBhcmFtXzEgKyBpVmFyMSkgKyAtMHhjKTsKICBmdW5jXzB4MGMxMTA1MjQoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgzNCksKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKSwKICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQyICopKGlWYXIxICsgMHg5NiksMCwwKTsKICByZXR1cm4gKGludCl1VmFyMjsKfQoKCg==
+// Return_Link_Keys @ 0xc388c38  (FUN_0c3a2658)
+
+undefined4 Return_Link_Keys(int *param_1)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  iVar1 = *(int *)(*param_1 + -0x4c);
+  uVar2 = (**(code **)(*(int *)((int)param_1 + iVar1) + 0x10))((int)param_1 + iVar1);
+  iVar1 = (int)param_1 + iVar1 + *(int *)(*(int *)((int)param_1 + iVar1) + -0xc);
+  func_0x0c110524(*(undefined4 *)(iVar1 + 0x34),(int)((ulonglong)uVar2 >> 0x20),
+                  *(undefined2 *)(iVar1 + 0x96),0,0);
+  return (int)uVar2;
+}
+
+

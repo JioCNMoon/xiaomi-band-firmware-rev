@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMTlhNWM4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzE5YTVjOChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICAKICB1VmFyMSA9IGNyZWF0ZV93b3JsZGNsb2NrX2xpc3QoKTsKICAqKHVuZGVmaW5lZDggKikocGFyYW1fMSArIDB4MzApID0gdVZhcjE7CiAgdVZhcjEgPSBzdWNjZXNzX3BhZ2UoKTsKICAqKHVuZGVmaW5lZDggKikocGFyYW1fMSArIDB4Mzk4KSA9IHVWYXIxOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg2YykgPSAweDQ3N2ZmZjAwOwogIGZ1bmNfMHgwYzQzNDlmMChwYXJhbV8xICsgMHgyMjgscGFyYW1fMiwweDY4KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc19a5c8  (thumb)
+
+void FUN_0c19a5c8(int param_1,undefined4 param_2)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = create_worldclock_list();
+  *(undefined8 *)(param_1 + 0x30) = uVar1;
+  uVar1 = success_page();
+  *(undefined8 *)(param_1 + 0x398) = uVar1;
+  *(undefined4 *)(param_1 + 0x6c) = 0x477fff00;
+  func_0x0c4349f0(param_1 + 0x228,param_2,0x68);
+  return;
+}
+
+

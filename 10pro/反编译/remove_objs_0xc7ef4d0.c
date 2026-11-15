@@ -1,1 +1,10 @@
-Ly8gcmVtb3ZlX29ianMgQCAweGM3ZWY0ZDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlbW92ZV9vYmpzKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSw4KTsKICByZXR1cm47Cn0KCgo=
+// remove_objs @ 0xc7ef4d0  (FUN_0c3a2658)
+
+void remove_objs(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

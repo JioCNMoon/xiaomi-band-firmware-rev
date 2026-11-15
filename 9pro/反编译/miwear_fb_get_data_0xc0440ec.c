@@ -1,1 +1,13 @@
-Ly8gbWl3ZWFyX2ZiX2dldF9kYXRhIEAgMHhjMDQ0MGVjICAodGh1bWIpCgp2b2lkIG1pd2Vhcl9mYl9nZXRfZGF0YShpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICBmdW5jXzB4MGMwNjRiOGEoMHgyYzVkYTkyNSwweDIxNik7CiAgfQogICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMTApID0gMDsKICByZXR1cm47Cn0KCgo=
+// miwear_fb_get_data @ 0xc0440ec  (thumb)
+
+void miwear_fb_get_data(int param_1)
+
+{
+  if (param_1 == 0) {
+    func_0x0c064b8a(0x2c5da925,0x216);
+  }
+  *(undefined2 *)(param_1 + 10) = 0;
+  return;
+}
+
+

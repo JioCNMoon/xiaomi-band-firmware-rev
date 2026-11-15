@@ -1,1 +1,22 @@
-Ly8gcmVuZGVyX3Nwcml0ZV9ldmVudCBAIDB4YzM4ZTcxMiAgKHRodW1iKQoKdm9pZCByZW5kZXJfc3ByaXRlX2V2ZW50KHZvaWQpCgp7CiAgaW50IHVuYWZmX3I0OwogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgZnVuY18weDBjMWJhZmUyKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MjQwKSk7CiAgaVZhcjIgPSAqKGludCAqKSh1bmFmZl9yNCArIDB4Mjc4KTsKICBpVmFyMSA9ICooaW50ICopKHVuYWZmX3I0ICsgMHgyN2MpOwogICoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNCArIDB4MjQ4KSA9IDB4ZmZmZjsKICBmb3IgKDsgaVZhcjIgIT0gaVZhcjE7IGlWYXIxID0gaVZhcjEgKyAtMHgxYykgewogICAgZnVuY18weDBjMTg3NTE4KGlWYXIxICsgLTB4MTApOwogIH0KICAqKGludCAqKSh1bmFmZl9yNCArIDB4MjdjKSA9IGlWYXIyOwogIEZVTl8wYzM4MmQzOCgpOwogIHJldHVybjsKfQoKCg==
+// render_sprite_event @ 0xc38e712  (thumb)
+
+void render_sprite_event(void)
+
+{
+  int unaff_r4;
+  int iVar1;
+  int iVar2;
+  
+  func_0x0c1bafe2(*(undefined4 *)(unaff_r4 + 0x240));
+  iVar2 = *(int *)(unaff_r4 + 0x278);
+  iVar1 = *(int *)(unaff_r4 + 0x27c);
+  *(undefined2 *)(unaff_r4 + 0x248) = 0xffff;
+  for (; iVar2 != iVar1; iVar1 = iVar1 + -0x1c) {
+    func_0x0c187518(iVar1 + -0x10);
+  }
+  *(int *)(unaff_r4 + 0x27c) = iVar2;
+  FUN_0c382d38();
+  return;
+}
+
+

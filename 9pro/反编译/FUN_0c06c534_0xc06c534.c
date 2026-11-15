@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjMDZjNTM0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA2YzUzNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGxvbmdsb25nIGxWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGNvZGUgKnBjVmFyNDsKICB1aW50IGF1U3RhY2tfMjQgWzJdOwogIAogIHBjVmFyNCA9ICooY29kZSAqKikocGFyYW1fMyArIDgpOwogIGlmICgocGNWYXI0ICE9IChjb2RlICopMHgwKSAmJiAoaVJhbWUwMDBlMDEwIDw8IDB4MWYgPCAwKSkgewogICAgdVZhcjIgPSBmdW5jXzB4MGM0ODZhMjQoKGludCkoKHVsb25nbG9uZyl1UmFtZTAwMGUwMTQgKiAxMDAwMDAwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIChpbnQpKCh1bG9uZ2xvbmcpdVJhbWUwMDBlMDE0ICogMTAwMDAwMCA+PiAweDIwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8zICsgNCksMCk7CiAgICAqKHVpbnQgKiopKHBhcmFtXzMgKyAweDEwKSA9IGF1U3RhY2tfMjQ7CiAgICBhdVN0YWNrXzI0WzBdID0gdVZhcjI7CiAgICBpVmFyMyA9ICgqcGNWYXI0KShhdVN0YWNrXzI0LCoodW5kZWZpbmVkNCAqKShwYXJhbV8zICsgMHhjKSk7CiAgICBpZiAoaVZhcjMgPT0gMCkgewogICAgICBGVU5fMGMwNmJmNTQoMHhlMDAwZTAxMCwxLDApOwogICAgfQogICAgZWxzZSBpZiAoKGF1U3RhY2tfMjRbMF0gIT0gMCkgJiYgKGF1U3RhY2tfMjRbMF0gIT0gdVZhcjIpKSB7CiAgICAgIGxWYXIxID0gKHVsb25nbG9uZylhdVN0YWNrXzI0WzBdICogKHVsb25nbG9uZykqKHVpbnQgKikocGFyYW1fMyArIDQpOwogICAgICB1UmFtZTAwMGUwMTQgPSBmdW5jXzB4MGM0ODZhMjQoKGludClsVmFyMSwoaW50KSgodWxvbmdsb25nKWxWYXIxID4+IDB4MjApLDEwMDAwMDAsMCk7CiAgICAgIHVSYW1lMDAwZTAxOCA9IDA7CiAgICB9CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMyArIDB4MTApID0gMDsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc06c534  (thumb)
+
+undefined4 FUN_0c06c534(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  longlong lVar1;
+  uint uVar2;
+  int iVar3;
+  code *pcVar4;
+  uint auStack_24 [2];
+  
+  pcVar4 = *(code **)(param_3 + 8);
+  if ((pcVar4 != (code *)0x0) && (iRame000e010 << 0x1f < 0)) {
+    uVar2 = func_0x0c486a24((int)((ulonglong)uRame000e014 * 1000000),
+                            (int)((ulonglong)uRame000e014 * 1000000 >> 0x20),
+                            *(undefined4 *)(param_3 + 4),0);
+    *(uint **)(param_3 + 0x10) = auStack_24;
+    auStack_24[0] = uVar2;
+    iVar3 = (*pcVar4)(auStack_24,*(undefined4 *)(param_3 + 0xc));
+    if (iVar3 == 0) {
+      FUN_0c06bf54(0xe000e010,1,0);
+    }
+    else if ((auStack_24[0] != 0) && (auStack_24[0] != uVar2)) {
+      lVar1 = (ulonglong)auStack_24[0] * (ulonglong)*(uint *)(param_3 + 4);
+      uRame000e014 = func_0x0c486a24((int)lVar1,(int)((ulonglong)lVar1 >> 0x20),1000000,0);
+      uRame000e018 = 0;
+    }
+    *(undefined4 *)(param_3 + 0x10) = 0;
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gcGFyc2Vfc2xvdF9jb25maWdfb2JqIEAgMHhjNDFlOWFjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBwYXJzZV9zbG90X2NvbmZpZ19vYmoodm9pZCkKCnsKICBmdW5jXzB4MGM0MjI0NTAoKTsKICByZXR1cm4gMTsKfQoKCg==
+// parse_slot_config_obj @ 0xc41e9ac  (FUN_0c3a2658)
+
+undefined4 parse_slot_config_obj(void)
+
+{
+  func_0x0c422450();
+  return 1;
+}
+
+

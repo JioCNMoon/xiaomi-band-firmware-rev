@@ -1,1 +1,39 @@
-Ly8gc3BvcnRfbXVsdGlfYXVkaW9fcGxheSBAIDB4YzE2Yzc2OCAgKHRodW1iKQoKdW5kZWZpbmVkOCBzcG9ydF9tdWx0aV9hdWRpb19wbGF5KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCAqcGlWYXIzOwogIHVuZGVmaW5lZDggdVZhcjQ7CiAgdW5kZWZpbmVkNCAqaW5fc3RhY2tfMDAwMDAwMDQ7CiAgaW50IGluX3N0YWNrXzAwMDAwMDA4OwogIAogIHBpVmFyMyA9IChpbnQgKikqaW5fc3RhY2tfMDAwMDAwMDQ7CiAgaWYgKGluX3N0YWNrXzAwMDAwMDA0WzFdID09IC0xKSB7CiAgICB1VmFyNCA9IG9uX2xhbmd1YWdlX2NoYW5nZWQocGFyYW1fMSwwLGluX3N0YWNrXzAwMDAwMDA0WzJdLGluX3N0YWNrXzAwMDAwMDA0WzNdKTsKICAgIGlWYXIxID0gKGludCl1VmFyNDsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIGlWYXIyID0gcmVuZGVyX3ZhbHVlX2xhYmVsKHBhcmFtXzEsKGludCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKSxwaVZhcjMsMHhmZmZmZmZmZixpVmFyMSk7CiAgICAgIEZVTl8wYzE0YWU5MChwYXJhbV8xLGlWYXIxKTsKICAgICAgaWYgKC0xIDwgaVZhcjIpIHsKICAgICAgICBpZiAoaW5fc3RhY2tfMDAwMDAwMDggPT0gMCkgewogICAgICAgICAgKnBpVmFyMyA9ICpwaVZhcjMgKyAxOwogICAgICAgICAgcmV0dXJuIENPTkNBVDQ0KDB4ZmZmZmZmZmYscGlWYXIzKTsKICAgICAgICB9CiAgICAgICAgaWYgKGlWYXIyID09IDApIHsKICAgICAgICAgIHJldHVybiAweDEwMDAwMDAwMDsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIDB4MTAwMDAwMDAxOwogICAgICB9CiAgICB9CiAgICB1VmFyNCA9IDB4NjAwMDAwMDAwOwogIH0KICBlbHNlIHsKICAgIHVWYXI0ID0gRlVOXzBjMTRkMmNjKCk7CiAgfQogIHJldHVybiB1VmFyNDsKfQoKCg==
+// sport_multi_audio_play @ 0xc16c768  (thumb)
+
+undefined8 sport_multi_audio_play(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+  undefined8 uVar4;
+  undefined4 *in_stack_00000004;
+  int in_stack_00000008;
+  
+  piVar3 = (int *)*in_stack_00000004;
+  if (in_stack_00000004[1] == -1) {
+    uVar4 = on_language_changed(param_1,0,in_stack_00000004[2],in_stack_00000004[3]);
+    iVar1 = (int)uVar4;
+    if (iVar1 != 0) {
+      iVar2 = render_value_label(param_1,(int)((ulonglong)uVar4 >> 0x20),piVar3,0xffffffff,iVar1);
+      FUN_0c14ae90(param_1,iVar1);
+      if (-1 < iVar2) {
+        if (in_stack_00000008 == 0) {
+          *piVar3 = *piVar3 + 1;
+          return CONCAT44(0xffffffff,piVar3);
+        }
+        if (iVar2 == 0) {
+          return 0x100000000;
+        }
+        return 0x100000001;
+      }
+    }
+    uVar4 = 0x600000000;
+  }
+  else {
+    uVar4 = FUN_0c14d2cc();
+  }
+  return uVar4;
+}
+
+

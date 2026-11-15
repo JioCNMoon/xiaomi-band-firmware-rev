@@ -1,1 +1,15 @@
-Ly8gZGVsX2NpdHlrZXkgQCAweGMxOGYxMDYgICh0aHVtYikKCnZvaWQgZGVsX2NpdHlrZXkodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBjaGFyIGluX05HOwogIHVuZGVmaW5lZDQgaW5fczE1OwogIAogIGlmIChpbl9ORyAhPSAnXDAnKSB7CiAgICAqcGFyYW1fMSA9IGluX3MxNTsKICB9CiAgcmV0dXJuOwp9CgoK
+// del_citykey @ 0xc18f106  (thumb)
+
+void del_citykey(undefined4 *param_1)
+
+{
+  char in_NG;
+  undefined4 in_s15;
+  
+  if (in_NG != '\0') {
+    *param_1 = in_s15;
+  }
+  return;
+}
+
+

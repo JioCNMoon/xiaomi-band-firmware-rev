@@ -1,1 +1,43 @@
-Ly8gRlVOXzBjN2FmMTVjIEAgMHhjN2FmMTVjICAoRlVOXzBjM2EyNjU4KQoKaW50ICogRlVOXzBjN2FmMTVjKGludCAqcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgaW50ICpwaVZhcjM7CiAgaW50ICpwaVZhcjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMTQ7CiAgCiAgcGlWYXIyID0gKGludCAqKSpwYXJhbV8xOwogIGlmIChwaVZhcjIgIT0gKGludCAqKTB4MCkgewogICAgcGlWYXIxID0gcGFyYW1fMSArIDM7CiAgICBwaVZhcjIgPSAoaW50ICopKnBpVmFyMTsKICAgIHBpVmFyNCA9IHBpVmFyMTsKICAgIGlmIChwaVZhcjIgIT0gKGludCAqKTB4MCkgewogICAgICBkbyB7CiAgICAgICAgaWYgKCh1aW50KXBpVmFyMls0XSA8IHBhcmFtXzIpIHsKICAgICAgICAgIHBpVmFyMyA9IChpbnQgKilwaVZhcjJbMV07CiAgICAgICAgfQogICAgICAgIGVsc2UgewogICAgICAgICAgcGlWYXIzID0gKGludCAqKSpwaVZhcjI7CiAgICAgICAgICBwaVZhcjQgPSBwaVZhcjI7CiAgICAgICAgfQogICAgICAgIHBpVmFyMiA9IHBpVmFyMzsKICAgICAgfSB3aGlsZSAocGlWYXIzICE9IChpbnQgKikweDApOwogICAgICBwaVZhcjIgPSAoaW50ICopMHgwOwogICAgICBpZiAoKHBpVmFyMSAhPSBwaVZhcjQpICYmICgodWludClwaVZhcjRbNF0gPD0gcGFyYW1fMikpIHsKICAgICAgICB1U3RhY2tfMTggPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MTApOwogICAgICAgIHVTdGFja18xYyA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgyMCk7CiAgICAgICAgdVN0YWNrXzE0ID0gRlVOXzBjN2FmMGQ4KHBhcmFtXzIpOwogICAgICAgICgqKGNvZGUgKikqcGFyYW1fMSkocGFyYW1fMiwmdVN0YWNrXzFjLHBhcmFtXzFbMV0pOwogICAgICAgIHBpVmFyMiA9IChpbnQgKikweDE7CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIHBpVmFyMjsKfQoKCg==
+// FUN_0c7af15c @ 0xc7af15c  (FUN_0c3a2658)
+
+int * FUN_0c7af15c(int *param_1,uint param_2)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int *piVar3;
+  int *piVar4;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined1 uStack_14;
+  
+  piVar2 = (int *)*param_1;
+  if (piVar2 != (int *)0x0) {
+    piVar1 = param_1 + 3;
+    piVar2 = (int *)*piVar1;
+    piVar4 = piVar1;
+    if (piVar2 != (int *)0x0) {
+      do {
+        if ((uint)piVar2[4] < param_2) {
+          piVar3 = (int *)piVar2[1];
+        }
+        else {
+          piVar3 = (int *)*piVar2;
+          piVar4 = piVar2;
+        }
+        piVar2 = piVar3;
+      } while (piVar3 != (int *)0x0);
+      piVar2 = (int *)0x0;
+      if ((piVar1 != piVar4) && ((uint)piVar4[4] <= param_2)) {
+        uStack_18 = *(undefined4 *)(param_2 + 0x10);
+        uStack_1c = *(undefined4 *)(param_2 + 0x20);
+        uStack_14 = FUN_0c7af0d8(param_2);
+        (*(code *)*param_1)(param_2,&uStack_1c,param_1[1]);
+        piVar2 = (int *)0x1;
+      }
+    }
+  }
+  return piVar2;
+}
+
+

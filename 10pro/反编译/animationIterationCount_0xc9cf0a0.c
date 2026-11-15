@@ -1,1 +1,10 @@
-Ly8gYW5pbWF0aW9uSXRlcmF0aW9uQ291bnQgQCAweGM5Y2YwYTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFuaW1hdGlvbkl0ZXJhdGlvbkNvdW50KHZvaWQpCgp7CiAgZnVuY18weDBjYTAwMzU4KDB4MmNkYmUwYWMpOwogIHJldHVybjsKfQoKCg==
+// animationIterationCount @ 0xc9cf0a0  (FUN_0c3a2658)
+
+void animationIterationCount(void)
+
+{
+  func_0x0ca00358(0x2cdbe0ac);
+  return;
+}
+
+

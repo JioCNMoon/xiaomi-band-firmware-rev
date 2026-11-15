@@ -1,1 +1,11 @@
-Ly8gbG9hZEFwcCBAIDB4YzMyMjQ2YyAgKHRodW1iKQoKdm9pZCBsb2FkQXBwKHZvaWQpCgp7CiAgZnVuY18weDBjMzE2Y2M4KCk7CiAgZnVuY18weDBjMDcwNzkwKCk7CiAgcmV0dXJuOwp9CgoK
+// loadApp @ 0xc32246c  (thumb)
+
+void loadApp(void)
+
+{
+  func_0x0c316cc8();
+  func_0x0c070790();
+  return;
+}
+
+

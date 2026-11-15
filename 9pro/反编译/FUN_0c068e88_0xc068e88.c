@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDY4ZTg4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA2OGU4OChpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKnBhcmFtXzE7CiAgaWYgKGlWYXIxIDwgMCkgewogICAgaWYgKC0weDgwMDAwMDAwIC0gaVZhcjEgPD0gcGFyYW1fMikgZ290byBMQUJfMGMwNjhlYTg7CiAgfQogIGVsc2UgaWYgKHBhcmFtXzIgPD0gMHg3ZmZmZmZmZiAtIGlWYXIxKSB7CkxBQl8wYzA2OGVhODoKICAgICpwYXJhbV8xID0gcGFyYW1fMiArIGlWYXIxOwogICAgcmV0dXJuIDA7CiAgfQogIHJldHVybiAxOwp9CgoK
+//  @ 0xc068e88  (thumb)
+
+undefined4 FUN_0c068e88(int *param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = *param_1;
+  if (iVar1 < 0) {
+    if (-0x80000000 - iVar1 <= param_2) goto LAB_0c068ea8;
+  }
+  else if (param_2 <= 0x7fffffff - iVar1) {
+LAB_0c068ea8:
+    *param_1 = param_2 + iVar1;
+    return 0;
+  }
+  return 1;
+}
+
+

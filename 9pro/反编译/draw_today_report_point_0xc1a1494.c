@@ -1,1 +1,20 @@
-Ly8gZHJhd190b2RheV9yZXBvcnRfcG9pbnQgQCAweGMxYTE0OTQgICh0aHVtYikKCnVuZGVmaW5lZDggZHJhd190b2RheV9yZXBvcnRfcG9pbnQodm9pZCkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1U3RhY2tfMTg7CiAgaW50IGlTdGFja18xNDsKICBpbnQgaVN0YWNrXzEwOwogIAogIGZ1bmNfMHgwYzQzNDljMCgmdVN0YWNrXzE4LDAsMHgxMCk7CiAgZnVuY18weDBjMDNiMDk0KDEsJnVTdGFja18xOCk7CiAgdVZhcjEgPSAodWludCkoKHVsb25nbG9uZyl1U3RhY2tfMTggKiAxMDAwKTsKICB1VmFyMiA9IGlTdGFja18xMCAvIDEwMDAwMDA7CiAgcmV0dXJuIENPTkNBVDQ0KGlTdGFja18xNCAqIDEwMDAgKyAoaW50KSgodWxvbmdsb25nKXVTdGFja18xOCAqIDEwMDAgPj4gMHgyMCkgKwogICAgICAgICAgICAgICAgICAoKGludCl1VmFyMiA+PiAweDFmKSArICh1aW50KUNBUlJZNCh1VmFyMSx1VmFyMiksdVZhcjEgKyB1VmFyMik7Cn0KCgo=
+// draw_today_report_point @ 0xc1a1494  (thumb)
+
+undefined8 draw_today_report_point(void)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uStack_18;
+  int iStack_14;
+  int iStack_10;
+  
+  func_0x0c4349c0(&uStack_18,0,0x10);
+  func_0x0c03b094(1,&uStack_18);
+  uVar1 = (uint)((ulonglong)uStack_18 * 1000);
+  uVar2 = iStack_10 / 1000000;
+  return CONCAT44(iStack_14 * 1000 + (int)((ulonglong)uStack_18 * 1000 >> 0x20) +
+                  ((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar1,uVar2),uVar1 + uVar2);
+}
+
+

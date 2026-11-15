@@ -1,1 +1,20 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMWMxNzgwICAodGh1bWIpCgppbnQgb25fY3JlYXRlKGJ5dGUgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChwYXJhbV8xID09IChieXRlICopMHgwKSB7CiAgICBpVmFyMSA9IDM7CiAgfQogIGVsc2UgaWYgKCpwYXJhbV8xIC0gMHgyMCA8IDB4NjApIHsKICAgIGlWYXIxID0gMTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9ICh1aW50KSgqcGFyYW1fMSA+PiA3KSA8PCAxOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// on_create @ 0xc1c1780  (thumb)
+
+int on_create(byte *param_1)
+
+{
+  int iVar1;
+  
+  if (param_1 == (byte *)0x0) {
+    iVar1 = 3;
+  }
+  else if (*param_1 - 0x20 < 0x60) {
+    iVar1 = 1;
+  }
+  else {
+    iVar1 = (uint)(*param_1 >> 7) << 1;
+  }
+  return iVar1;
+}
+
+

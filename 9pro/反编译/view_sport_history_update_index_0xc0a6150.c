@@ -1,1 +1,19 @@
-Ly8gdmlld19zcG9ydF9oaXN0b3J5X3VwZGF0ZV9pbmRleCBAIDB4YzBhNjE1MCAgKHRodW1iKQoKdW5kZWZpbmVkNCB2aWV3X3Nwb3J0X2hpc3RvcnlfdXBkYXRlX2luZGV4KGludCBwYXJhbV8xKQoKewogIHVpbnQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICB1VmFyMSA9IHBhcmFtXzEgLSAzVSAmIDB4ZmY7CiAgaWYgKHVWYXIxIDwgNikgewogICAgdVZhcjIgPSAqKHVuZGVmaW5lZDQgKikodVZhcjEgKiA0ICsgMHgyYzYyNWQ0NCk7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAwOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// view_sport_history_update_index @ 0xc0a6150  (thumb)
+
+undefined4 view_sport_history_update_index(int param_1)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  
+  uVar1 = param_1 - 3U & 0xff;
+  if (uVar1 < 6) {
+    uVar2 = *(undefined4 *)(uVar1 * 4 + 0x2c625d44);
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+

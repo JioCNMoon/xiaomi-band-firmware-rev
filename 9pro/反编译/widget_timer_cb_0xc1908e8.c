@@ -1,1 +1,40 @@
-Ly8gd2lkZ2V0X3RpbWVyX2NiIEAgMHhjMTkwOGU4ICAodGh1bWIpCgp2b2lkIHdpZGdldF90aW1lcl9jYihpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgYnl0ZSBiVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgY29kZSAqcGNWYXI1OwogIHVuZGVmaW5lZDEgYXVTdGFja183OCBbMTAwXTsKICAKICBmdW5jXzB4MGM0NDBmMjQoKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIChpbnQpcGFyYW1fMSk7CiAgaWYgKChjaGFyKXBhcmFtXzFbMV0gPT0gJ1wwJykgewogICAgKihjaGFyICopKHBhcmFtXzEgKyAxKSA9IChjaGFyKSoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgyYyk7CiAgfQogIGlmICgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDEpICE9ICoodWludCAqKShwYXJhbV8yICsgMHgyYykpIHsKICAgIHBjVmFyNSA9ICooY29kZSAqKikoKnBhcmFtXzEgKyA4KTsKICAgIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzc4LDAsMHg2MCk7CiAgICAoKnBjVmFyNSkocGFyYW1fMSxhdVN0YWNrXzc4KTsKICB9CiAgKihjaGFyICopKChpbnQpcGFyYW1fMSArIDB4MTEpID0gKGNoYXIpKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDEwKTsKICAqKGNoYXIgKikoKGludClwYXJhbV8xICsgMHgxMikgPSAoY2hhcikqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDgpOwogIGJWYXIxID0gKGJ5dGUpKCgqKGJ5dGUgKikocGFyYW1fMiArIDB4MTkpICYgMSkgPDwgNyk7CiAgKihieXRlICopKChpbnQpcGFyYW1fMSArIDB4MTMpID0gKihieXRlICopKChpbnQpcGFyYW1fMSArIDB4MTMpICYgMHg3ZiB8IGJWYXIxOwogICooYnl0ZSAqKSgoaW50KXBhcmFtXzEgKyAweDEzKSA9IGJWYXIxIHwgKihieXRlICopKHBhcmFtXzIgKyAweDE4KSAmIDB4N2Y7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA1KSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMHgxYik7CiAgKih1bmRlZmluZWQyICopKChpbnQpcGFyYW1fMSArIDB4MTUpID0gKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyAweDFjKTsKICBpVmFyMiA9IG9uX3NpZ25hbCgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgNCwoaW50KXBhcmFtXzEgKyAweDExLDYpOwogIGlmIChpVmFyMiAhPSA2KSB7CiAgICB1VmFyNCA9ICoodW5kZWZpbmVkNCAqKSgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHg1NDApOwogICAgcHVWYXIzID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGMwNjQxMjAoKTsKICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2NzMxZDIsMHgyYzY3MGUzNSx1VmFyNCwqcHVWYXIzKTsKICB9CiAgKihjaGFyICopKHBhcmFtXzEgKyAxKSA9IChjaGFyKSoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgyYyk7CiAgKihpbnQgKikoKGludClwYXJhbV8xICsgOSkgPSAqKGludCAqKSgoaW50KXBhcmFtXzEgKyA5KSArIDE7CiAgcmV0dXJuOwp9CgoK
+// widget_timer_cb @ 0xc1908e8  (thumb)
+
+void widget_timer_cb(int *param_1,int param_2)
+
+{
+  byte bVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined4 uVar4;
+  code *pcVar5;
+  undefined1 auStack_78 [100];
+  
+  func_0x0c440f24(*(int *)(*param_1 + -0xc) + (int)param_1);
+  if ((char)param_1[1] == '\0') {
+    *(char *)(param_1 + 1) = (char)*(undefined4 *)(param_2 + 0x2c);
+  }
+  if ((uint)*(byte *)(param_1 + 1) != *(uint *)(param_2 + 0x2c)) {
+    pcVar5 = *(code **)(*param_1 + 8);
+    func_0x0c4349c0(auStack_78,0,0x60);
+    (*pcVar5)(param_1,auStack_78);
+  }
+  *(char *)((int)param_1 + 0x11) = (char)*(undefined4 *)(param_2 + 0x10);
+  *(char *)((int)param_1 + 0x12) = (char)*(undefined4 *)(param_2 + 8);
+  bVar1 = (byte)((*(byte *)(param_2 + 0x19) & 1) << 7);
+  *(byte *)((int)param_1 + 0x13) = *(byte *)((int)param_1 + 0x13) & 0x7f | bVar1;
+  *(byte *)((int)param_1 + 0x13) = bVar1 | *(byte *)(param_2 + 0x18) & 0x7f;
+  *(undefined1 *)(param_1 + 5) = *(undefined1 *)(param_2 + 0x1b);
+  *(undefined2 *)((int)param_1 + 0x15) = *(undefined2 *)(param_2 + 0x1c);
+  iVar2 = on_signal((int)param_1 + *(int *)(*param_1 + -0xc) + 4,(int)param_1 + 0x11,6);
+  if (iVar2 != 6) {
+    uVar4 = *(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x540);
+    puVar3 = (undefined4 *)func_0x0c064120();
+    func_0x0c06b0e8(3,0x2c6731d2,0x2c670e35,uVar4,*puVar3);
+  }
+  *(char *)(param_1 + 1) = (char)*(undefined4 *)(param_2 + 0x2c);
+  *(int *)((int)param_1 + 9) = *(int *)((int)param_1 + 9) + 1;
+  return;
+}
+
+

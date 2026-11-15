@@ -1,1 +1,10 @@
-Ly8gaGVsbF9hbmRfdG9lIEAgMHhjMmVhOGQwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBoZWxsX2FuZF90b2Uodm9pZCkKCnsKICBmdW5jXzB4MGMyZjU5YTAoKTsKICByZXR1cm47Cn0KCgo=
+// hell_and_toe @ 0xc2ea8d0  (FUN_0c3a2658)
+
+void hell_and_toe(void)
+
+{
+  func_0x0c2f59a0();
+  return;
+}
+
+

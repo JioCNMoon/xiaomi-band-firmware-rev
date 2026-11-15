@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjMGZlODBjICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmZTgwYyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBieXRlIGJWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIHVpbnQgdVZhcjU7CiAgCiAgdVZhcjUgPSBwYXJhbV8zIC0gKihpbnQgKikocGFyYW1fMSArIDB4MTgpOwogIGlWYXI0ID0gKihpbnQgKikocGFyYW1fMSArIDB4MTApICsgLTE7CiAgaWYgKCgweDdmIDwgKGludCkoKHVWYXI1IF4gKGludCl1VmFyNSA+PiAweDFmKSAtICgoaW50KXVWYXI1ID4+IDB4MWYpKSkgfHwKICAgICAoYlZhcjEgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4MzUpLCAqKGJ5dGUgKikocGFyYW1fMSArIDB4MzUpID0gYlZhcjEgKyAxLCAweDc4IDwgYlZhcjEpKSB7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzBmYWJiMCgqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgzNCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4NDQpLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYXJhbV8yICsgMHgyNCw4LDB4MWZmZmZmZmYsMHgyYzY0YTlhNSk7CiAgICAqKGludCAqKShwYXJhbV8yICsgMHg0NCkgPSBpVmFyMjsKICAgIHVWYXI1ID0gMHhmZmZmZmY4MDsKICAgICooaW50ICopKGlWYXIyICsgKihpbnQgKikocGFyYW1fMSArIDB4MjQpICogOCkgPSBpVmFyNDsKICAgIGlWYXIzID0gKihpbnQgKikocGFyYW1fMiArIDB4NDQpOwogICAgaVZhcjIgPSAqKGludCAqKShwYXJhbV8xICsgMHgyNCk7CiAgICAqKGludCAqKShwYXJhbV8xICsgMHgyNCkgPSBpVmFyMiArIDE7CiAgICAqKGludCAqKShpVmFyMyArIGlWYXIyICogOCArIDQpID0gcGFyYW1fMzsKICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgzNSkgPSAwOwogIH0KICBpVmFyMiA9IGZ1bmNfMHgwYzBmYWJiMCgqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgMHgzNCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDQwKSxpVmFyNCxwYXJhbV8yICsgMHgxOCwxLDB4N2ZmZmZmZmYsCiAgICAgICAgICAgICAgICAgICAgICAgICAgMHgyYzY0YjI4ZCk7CiAgKihpbnQgKikocGFyYW1fMiArIDB4NDApID0gaVZhcjI7CiAgKihjaGFyICopKGlWYXIyICsgaVZhcjQpID0gKGNoYXIpdVZhcjU7CiAgKihpbnQgKikocGFyYW1fMSArIDB4MTgpID0gcGFyYW1fMzsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0fe80c  (thumb)
+
+void FUN_0c0fe80c(int param_1,int param_2,int param_3)
+
+{
+  byte bVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  
+  uVar5 = param_3 - *(int *)(param_1 + 0x18);
+  iVar4 = *(int *)(param_1 + 0x10) + -1;
+  if ((0x7f < (int)((uVar5 ^ (int)uVar5 >> 0x1f) - ((int)uVar5 >> 0x1f))) ||
+     (bVar1 = *(byte *)(param_1 + 0x35), *(byte *)(param_1 + 0x35) = bVar1 + 1, 0x78 < bVar1)) {
+    iVar2 = func_0x0c0fabb0(*(undefined4 *)(*(int *)(param_1 + 8) + 0x34),
+                            *(undefined4 *)(param_2 + 0x44),*(undefined4 *)(param_1 + 0x24),
+                            param_2 + 0x24,8,0x1fffffff,0x2c64a9a5);
+    *(int *)(param_2 + 0x44) = iVar2;
+    uVar5 = 0xffffff80;
+    *(int *)(iVar2 + *(int *)(param_1 + 0x24) * 8) = iVar4;
+    iVar3 = *(int *)(param_2 + 0x44);
+    iVar2 = *(int *)(param_1 + 0x24);
+    *(int *)(param_1 + 0x24) = iVar2 + 1;
+    *(int *)(iVar3 + iVar2 * 8 + 4) = param_3;
+    *(undefined1 *)(param_1 + 0x35) = 0;
+  }
+  iVar2 = func_0x0c0fabb0(*(undefined4 *)(*(int *)(param_1 + 8) + 0x34),
+                          *(undefined4 *)(param_2 + 0x40),iVar4,param_2 + 0x18,1,0x7fffffff,
+                          0x2c64b28d);
+  *(int *)(param_2 + 0x40) = iVar2;
+  *(char *)(iVar2 + iVar4) = (char)uVar5;
+  *(int *)(param_1 + 0x18) = param_3;
+  return;
+}
+
+

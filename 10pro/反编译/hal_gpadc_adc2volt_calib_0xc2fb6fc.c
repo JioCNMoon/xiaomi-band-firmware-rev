@@ -1,1 +1,27 @@
-Ly8gaGFsX2dwYWRjX2FkYzJ2b2x0X2NhbGliIEAgMHhjMmZiNmZjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBoYWxfZ3BhZGNfYWRjMnZvbHRfY2FsaWIodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgaW5fcjM7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM3NTc4YTQoKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgZnVuY18weDBjMmY0OTM4KCk7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSBmdW5jXzB4MGM3NTczMDQoMSk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzMwNDJhNCgzKTsKICAgICAgaWYgKGlWYXIyICE9IDApIHsKICAgICAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjU1MmRjLDB4MmNjZmY1NzgsaVZhcjEsaW5fcjMpOwogICAgICB9CiAgICAgIHJldHVybiAxOwogICAgfQogIH0KICByZXR1cm4gMDsKfQoKCg==
+// hal_gpadc_adc2volt_calib @ 0xc2fb6fc  (FUN_0c3a2658)
+
+undefined4 hal_gpadc_adc2volt_calib(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 in_r3;
+  
+  iVar1 = func_0x0c7578a4();
+  if (iVar1 == 0) {
+    func_0x0c2f4938();
+  }
+  else {
+    iVar1 = func_0x0c757304(1);
+    if (iVar1 != 0) {
+      iVar2 = func_0x0c3042a4(3);
+      if (iVar2 != 0) {
+        func_0x0c130d20(3,0x2cb552dc,0x2ccff578,iVar1,in_r3);
+      }
+      return 1;
+    }
+  }
+  return 0;
+}
+
+

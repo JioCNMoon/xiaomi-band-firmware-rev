@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMzNjYTU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzY2E1NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I2OwogIHVpbnQgdVN0YWNrMDAwMDAwMDA7CiAgdWludCB1U3RhY2swMDAwMDAwNDsKICB1aW50IHVTdGFjazAwMDAwMDA4OwogIHVpbnQgdVN0YWNrMDAwMDAwMGM7CiAgdWludCB1U3RhY2swMDAwMDAxMDsKICB1aW50IHVTdGFjazAwMDAwMDE0OwogIHVpbnQgdVN0YWNrMDAwMDAwMTg7CiAgCiAgZG8gewogICAgdVN0YWNrMDAwMDAwMTggPSAodWludCkqKGJ5dGUgKikodW5hZmZfcjQgKyAweDI0KTsKICAgIHVTdGFjazAwMDAwMDE0ID0gKHVpbnQpKihieXRlICopKHVuYWZmX3I0ICsgMHgyMyk7CiAgICB1U3RhY2swMDAwMDAxMCA9ICh1aW50KSooYnl0ZSAqKSh1bmFmZl9yNCArIDB4MjIpOwogICAgdVN0YWNrMDAwMDAwMGMgPSAodWludCkqKGJ5dGUgKikodW5hZmZfcjQgKyAweDIxKTsKICAgIHVTdGFjazAwMDAwMDA4ID0gKHVpbnQpKihieXRlICopKHVuYWZmX3I0ICsgMHgyMCk7CiAgICB1U3RhY2swMDAwMDAwNCA9ICh1aW50KSooYnl0ZSAqKSh1bmFmZl9yNCArIDB4MWYpOwogICAgdVN0YWNrMDAwMDAwMDAgPSAodWludCkqKGJ5dGUgKikodW5hZmZfcjQgKyAweDFlKTsKICAgIGZ1bmNfMHgwYzA2YjBlOChwYXJhbV8xKTsKICAgIGRvIHsKICAgICAgdW5hZmZfcjUgPSB1bmFmZl9yNSArIDE7CiAgICAgIHVuYWZmX3I0ID0gdW5hZmZfcjQgKyAweDUwOwogICAgICBpZiAoKGludCkodWludCkqKHVzaG9ydCAqKSh1bmFmZl9yNiArIDEwKSA8PSB1bmFmZl9yNSkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBpVmFyMSA9IGZ1bmNfMHgwYzQxZDg3NCgpOwogICAgfSB3aGlsZSAoKGlWYXIxID09IDApIHx8IChpVmFyMSA9IGZ1bmNfMHgwYzM0MTNkMCg3KSwgaVZhcjEgPT0gMCkpOwogICAgcGFyYW1fMSA9IDc7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+//  @ 0xc33ca54  (thumb)
+
+void FUN_0c33ca54(undefined4 param_1)
+
+{
+  int iVar1;
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  uint uStack00000000;
+  uint uStack00000004;
+  uint uStack00000008;
+  uint uStack0000000c;
+  uint uStack00000010;
+  uint uStack00000014;
+  uint uStack00000018;
+  
+  do {
+    uStack00000018 = (uint)*(byte *)(unaff_r4 + 0x24);
+    uStack00000014 = (uint)*(byte *)(unaff_r4 + 0x23);
+    uStack00000010 = (uint)*(byte *)(unaff_r4 + 0x22);
+    uStack0000000c = (uint)*(byte *)(unaff_r4 + 0x21);
+    uStack00000008 = (uint)*(byte *)(unaff_r4 + 0x20);
+    uStack00000004 = (uint)*(byte *)(unaff_r4 + 0x1f);
+    uStack00000000 = (uint)*(byte *)(unaff_r4 + 0x1e);
+    func_0x0c06b0e8(param_1);
+    do {
+      unaff_r5 = unaff_r5 + 1;
+      unaff_r4 = unaff_r4 + 0x50;
+      if ((int)(uint)*(ushort *)(unaff_r6 + 10) <= unaff_r5) {
+        return;
+      }
+      iVar1 = func_0x0c41d874();
+    } while ((iVar1 == 0) || (iVar1 = func_0x0c3413d0(7), iVar1 == 0));
+    param_1 = 7;
+  } while( true );
+}
+
+

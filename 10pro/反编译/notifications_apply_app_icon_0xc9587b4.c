@@ -1,1 +1,21 @@
-Ly8gbm90aWZpY2F0aW9uc19hcHBseV9hcHBfaWNvbiBAIDB4Yzk1ODdiNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbm90aWZpY2F0aW9uc19hcHBseV9hcHBfaWNvbihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdWludCBhdVN0YWNrXzFjIFsyXTsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICB1VmFyMSA9IG1vbml0b3Jfc3RhcnQocGFyYW1fMSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjljKSwwKTsKICBmdW5jXzB4MGM5NzE3ZTAoYXVTdGFja18xYyx1VmFyMSk7CiAgdVZhcjEgPSBmdW5jXzB4MGM4ZGExOTQocGFyYW1fMSxhdVN0YWNrXzFjKTsKICAqcGFyYW1fMiA9IHVWYXIxOwogIGlmICgtMSA8IChpbnQpKGF1U3RhY2tfMWNbMF0gPDwgMHgxZikpIHsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjNjg4ODY0KHVTdGFja18xNCxhdVN0YWNrXzFjWzBdICYgMHhmZmZmZmZmZSk7CiAgcmV0dXJuOwp9CgoK
+// notifications_apply_app_icon @ 0xc9587b4  (FUN_0c3a2658)
+
+void notifications_apply_app_icon(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  uint auStack_1c [2];
+  undefined4 uStack_14;
+  
+  uVar1 = monitor_start(param_1,*(undefined4 *)(param_1 + 0x29c),0);
+  func_0x0c9717e0(auStack_1c,uVar1);
+  uVar1 = func_0x0c8da194(param_1,auStack_1c);
+  *param_2 = uVar1;
+  if (-1 < (int)(auStack_1c[0] << 0x1f)) {
+    return;
+  }
+  func_0x0c688864(uStack_14,auStack_1c[0] & 0xfffffffe);
+  return;
+}
+
+

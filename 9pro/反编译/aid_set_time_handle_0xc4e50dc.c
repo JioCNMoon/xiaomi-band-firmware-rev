@@ -1,1 +1,10 @@
-Ly8gYWlkX3NldF90aW1lX2hhbmRsZSBAIDB4YzRlNTBkYyAgKHRodW1iKQoKdm9pZCBhaWRfc2V0X3RpbWVfaGFuZGxlKHVuZGVmaW5lZDIgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM0ZTU3MjAocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// aid_set_time_handle @ 0xc4e50dc  (thumb)
+
+void aid_set_time_handle(undefined2 param_1)
+
+{
+  func_0x0c4e5720(param_1);
+  return;
+}
+
+

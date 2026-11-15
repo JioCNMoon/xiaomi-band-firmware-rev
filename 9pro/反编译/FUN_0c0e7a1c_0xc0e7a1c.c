@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMGU3YTFjICAodGh1bWIpCgpib29sIEZVTl8wYzBlN2ExYyhpbnQgcGFyYW1fMSxzaG9ydCBwYXJhbV8yKQoKewogIHJldHVybiBwYXJhbV8yID09ICooc2hvcnQgKikocGFyYW1fMSArIDB4NTQpOwp9CgoK
+//  @ 0xc0e7a1c  (thumb)
+
+bool FUN_0c0e7a1c(int param_1,short param_2)
+
+{
+  return param_2 == *(short *)(param_1 + 0x54);
+}
+
+

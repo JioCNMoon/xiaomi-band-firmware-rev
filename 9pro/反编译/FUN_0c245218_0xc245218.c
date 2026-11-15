@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMjQ1MjE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI0NTIxOCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpZiAocGFyYW1fMiA9PSAtMTAwKSB7CiAgICBpZiAocGNSYW0yMDBjYmZjOCAhPSAoY29kZSAqKTB4MCkgewogICAgICAoKnBjUmFtMjAwY2JmYzgpKCk7CiAgICAgIHBjUmFtMjAwY2JmYzggPSAoY29kZSAqKTB4MDsKICAgIH0KICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2YWFiMGYsMHgyYzZhNjAwZSwweDJjNmFiOGNjLDB4ZmZmZmZmOWMpOwogIH0KICBlbHNlIGlmIChwYXJhbV8yID09IDApIHsKICAgIHVSYW0yMDBjYzAzOCA9IDA7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmFhYjMwLDB4MmM2YTYwMGUsMHgyYzZhYjhjYyxwYXJhbV8xKTsKICAgIGlWYXIxID0gZnVuY18weDBjMmZlMzBjKDB4MmM1ZDllYzAsMSk7CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICBmdW5jXzB4MGMyZmUxYjQoaVZhcjEsMHgyMDYsMCk7CiAgICAgIGZ1bmNfMHgwYzJmZGJhNChpVmFyMSk7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCg0LDB4MmM2YWFiNTIpOwogICAgfQogICAgdVZhcjIgPSBGVU5fMGMyM2U2MDgocGFyYW1fMyk7CiAgICBGVU5fMGMyNDRkMTgodVZhcjIscGFyYW1fMyk7CiAgICBpZiAocGNSYW0yMDBjYmZjOCAhPSAoY29kZSAqKTB4MCkgewogICAgICAoKnBjUmFtMjAwY2JmYzgpKHBhcmFtXzEsMCk7CiAgICB9CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzJlNmI5MCgpOwogICAgaWYgKGlWYXIxID09IDEpIHsKICAgICAgRlVOXzBjMjQwOGFjKCpwYXJhbV8zLDApOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc245218  (thumb)
+
+void FUN_0c245218(undefined4 param_1,int param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (param_2 == -100) {
+    if (pcRam200cbfc8 != (code *)0x0) {
+      (*pcRam200cbfc8)();
+      pcRam200cbfc8 = (code *)0x0;
+    }
+    func_0x0c06b0e8(3,0x2c6aab0f,0x2c6a600e,0x2c6ab8cc,0xffffff9c);
+  }
+  else if (param_2 == 0) {
+    uRam200cc038 = 0;
+    func_0x0c06b0e8(6,0x2c6aab30,0x2c6a600e,0x2c6ab8cc,param_1);
+    iVar1 = func_0x0c2fe30c(0x2c5d9ec0,1);
+    if (-1 < iVar1) {
+      func_0x0c2fe1b4(iVar1,0x206,0);
+      func_0x0c2fdba4(iVar1);
+      func_0x0c06b0e8(4,0x2c6aab52);
+    }
+    uVar2 = FUN_0c23e608(param_3);
+    FUN_0c244d18(uVar2,param_3);
+    if (pcRam200cbfc8 != (code *)0x0) {
+      (*pcRam200cbfc8)(param_1,0);
+    }
+    iVar1 = func_0x0c2e6b90();
+    if (iVar1 == 1) {
+      FUN_0c2408ac(*param_3,0);
+    }
+  }
+  return;
+}
+
+

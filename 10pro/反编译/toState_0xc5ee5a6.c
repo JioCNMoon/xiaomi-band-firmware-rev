@@ -1,1 +1,10 @@
-Ly8gdG9TdGF0ZSBAIDB4YzVlZTVhNiAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgdG9TdGF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBmdW5jXzB4MGM1ZjJmYzAoMHg0MDAwMDAwLHBhcmFtXzMpOwogIHJldHVybiAxOwp9CgoK
+// toState @ 0xc5ee5a6  (FUN_0c3a2658)
+
+undefined4 toState(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c5f2fc0(0x4000000,param_3);
+  return 1;
+}
+
+

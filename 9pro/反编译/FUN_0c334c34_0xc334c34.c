@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMzM0YzM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzNGMzNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDEgKnB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgaW50IGlWYXI1OwogIAogIHVWYXIxID0gZnVuY18weDBjMDcxMTcwKDB4MTApOwogIGZ1bmNfMHgwYzQzNDljMCh1VmFyMSwwLDB4MTApOwogIHB1VmFyMiA9ICh1bmRlZmluZWQxICopZnVuY18weDBjMDcxMTcwKDIpOwogIGZ1bmNfMHgwYzQzNDljMChwdVZhcjIsMCwyKTsKICB1VmFyMyA9IGZ1bmNfMHgwYzA3MTE3MCgyKTsKICBmdW5jXzB4MGM0MzQ5YzAodVZhcjMsMCwyKTsKICAqcHVWYXIyID0gMzsKICB1VmFyNCA9IGZ1bmNfMHgwYzA3MTE3MCgweDEwKTsKICBmdW5jXzB4MGM0MzQ5YzAodVZhcjQsMCwweDEwKTsKICBGVU5fMGMzMzRiZGModVZhcjEsMHgyYzY1YTdhYik7CiAgRlVOXzBjMzM0NTFjKHVWYXIxLHB1VmFyMix1VmFyMyx1VmFyNCk7CiAgZnVuY18weDBjMDcwNzkwKHB1VmFyMik7CiAgZnVuY18weDBjMDcwNzkwKHVWYXIzKTsKICBmdW5jXzB4MGMwNzA3OTAodVZhcjEpOwogIHVWYXIxID0gZnVuY18weDBjMDcxMTcwKDB4MTApOwogIGZ1bmNfMHgwYzQzNDljMCh1VmFyMSwwLDB4MTApOwogIGZ1bmNfMHgwYzQzNDlmMCh1VmFyMSxwYXJhbV8xLDgpOwogIGlWYXI1ID0gZnVuY18weDBjMDcxMTcwKDB4MTApOwogIGZ1bmNfMHgwYzQzNDljMChpVmFyNSwwLDB4MTApOwogIEZVTl8wYzMzNDRkNCh1VmFyNCx1VmFyMSxpVmFyNSk7CiAgZnVuY18weDBjNDM0OWMwKGlWYXI1ICsgMiwwLDB4ZSk7CiAgRlVOXzBjMzMwZGU0KGlWYXI1LHBhcmFtXzIscGFyYW1fMywyKTsKICBmdW5jXzB4MGMwNzA3OTAodVZhcjQpOwogIGZ1bmNfMHgwYzA3MDc5MCh1VmFyMSk7CiAgZnVuY18weDBjMDcwNzkwKGlWYXI1KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc334c34  (thumb)
+
+void FUN_0c334c34(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined1 *puVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  int iVar5;
+  
+  uVar1 = func_0x0c071170(0x10);
+  func_0x0c4349c0(uVar1,0,0x10);
+  puVar2 = (undefined1 *)func_0x0c071170(2);
+  func_0x0c4349c0(puVar2,0,2);
+  uVar3 = func_0x0c071170(2);
+  func_0x0c4349c0(uVar3,0,2);
+  *puVar2 = 3;
+  uVar4 = func_0x0c071170(0x10);
+  func_0x0c4349c0(uVar4,0,0x10);
+  FUN_0c334bdc(uVar1,0x2c65a7ab);
+  FUN_0c33451c(uVar1,puVar2,uVar3,uVar4);
+  func_0x0c070790(puVar2);
+  func_0x0c070790(uVar3);
+  func_0x0c070790(uVar1);
+  uVar1 = func_0x0c071170(0x10);
+  func_0x0c4349c0(uVar1,0,0x10);
+  func_0x0c4349f0(uVar1,param_1,8);
+  iVar5 = func_0x0c071170(0x10);
+  func_0x0c4349c0(iVar5,0,0x10);
+  FUN_0c3344d4(uVar4,uVar1,iVar5);
+  func_0x0c4349c0(iVar5 + 2,0,0xe);
+  FUN_0c330de4(iVar5,param_2,param_3,2);
+  func_0x0c070790(uVar4);
+  func_0x0c070790(uVar1);
+  func_0x0c070790(iVar5);
+  return;
+}
+
+

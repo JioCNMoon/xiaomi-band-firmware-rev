@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzQwNTg4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM0MDU4OCh2b2lkKQoKewogIGludCBpbl9yMzsKICBjb2RlICpwY1ZhcjE7CiAgaW50IHVuYWZmX3I2OwogIAogIGlmICgoKGluX3IzICE9IDApICYmIChwY1ZhcjEgPSAqKGNvZGUgKiopKGluX3IzICsgNCksIHBjVmFyMSAhPSAoY29kZSAqKTB4MCkpIHx8CiAgICAgKCgqKGludCAqKSh1bmFmZl9yNiArIDB4MzQpICE9IDAgJiYKICAgICAgKHBjVmFyMSA9ICooY29kZSAqKikoKihpbnQgKikodW5hZmZfcjYgKyAweDM0KSArIDQpLCBwY1ZhcjEgIT0gKGNvZGUgKikweDApKSkpIHsKICAgICgqcGNWYXIxKSgpOwogIH0KICBmdW5jXzB4MGMwM2NjMjgoMHgyMDBkNTRjNCk7CiAgZnVuY18weDBjMDcwNzkwKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc340588  (thumb)
+
+void FUN_0c340588(void)
+
+{
+  int in_r3;
+  code *pcVar1;
+  int unaff_r6;
+  
+  if (((in_r3 != 0) && (pcVar1 = *(code **)(in_r3 + 4), pcVar1 != (code *)0x0)) ||
+     ((*(int *)(unaff_r6 + 0x34) != 0 &&
+      (pcVar1 = *(code **)(*(int *)(unaff_r6 + 0x34) + 4), pcVar1 != (code *)0x0)))) {
+    (*pcVar1)();
+  }
+  func_0x0c03cc28(0x200d54c4);
+  func_0x0c070790();
+  return;
+}
+
+

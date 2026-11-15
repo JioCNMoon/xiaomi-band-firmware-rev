@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMDk0ZGU4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5NGRlOChpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIHVuZGVmaW5lZDggdVZhcjI7CiAgdWludCB1U3RhY2tfMjA7CiAgaW50IGlTdGFja18xYzsKICB1aW50IHVTdGFja18xODsKICAKICBmdW5jXzB4MGMwM2IwOTQoMSwmdVN0YWNrXzIwKTsKICB1VmFyMSA9ICh1aW50KSgodWxvbmdsb25nKXVTdGFja18yMCAqIDEwMDAwMDAwMDApOwogIHVWYXIyID0gZnVuY18weDBjNDg2YTI0KHVWYXIxICsgdVN0YWNrXzE4LAogICAgICAgICAgICAgICAgICAgICAgICAgIGlTdGFja18xYyAqIDEwMDAwMDAwMDAgKyAoaW50KSgodWxvbmdsb25nKXVTdGFja18yMCAqIDEwMDAwMDAwMDAgPj4gMHgyMCkKICAgICAgICAgICAgICAgICAgICAgICAgICArICgoaW50KXVTdGFja18xOCA+PiAweDFmKSArICh1aW50KUNBUlJZNCh1VmFyMSx1U3RhY2tfMTgpLDEwMDAwMDAsMCk7CiAgKih1bmRlZmluZWQ4ICopKHBhcmFtXzEgKyAweDE0MCkgPSB1VmFyMjsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc094de8  (thumb)
+
+void FUN_0c094de8(int param_1)
+
+{
+  uint uVar1;
+  undefined8 uVar2;
+  uint uStack_20;
+  int iStack_1c;
+  uint uStack_18;
+  
+  func_0x0c03b094(1,&uStack_20);
+  uVar1 = (uint)((ulonglong)uStack_20 * 1000000000);
+  uVar2 = func_0x0c486a24(uVar1 + uStack_18,
+                          iStack_1c * 1000000000 + (int)((ulonglong)uStack_20 * 1000000000 >> 0x20)
+                          + ((int)uStack_18 >> 0x1f) + (uint)CARRY4(uVar1,uStack_18),1000000,0);
+  *(undefined8 *)(param_1 + 0x140) = uVar2;
+  return;
+}
+
+

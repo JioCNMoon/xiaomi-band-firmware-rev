@@ -1,1 +1,10 @@
-Ly8gZ2V0X3NvZnRidXNfZmVhdHVyZXMgQCAweGMxMTQzZjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldF9zb2Z0YnVzX2ZlYXR1cmVzKHZvaWQpCgp7CiAgZnVuY18weDBjMTM5MDNjKCk7CiAgcmV0dXJuOwp9CgoK
+// get_softbus_features @ 0xc1143f0  (FUN_0c3a2658)
+
+void get_softbus_features(void)
+
+{
+  func_0x0c13903c();
+  return;
+}
+
+

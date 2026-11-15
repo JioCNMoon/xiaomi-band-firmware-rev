@@ -1,1 +1,31 @@
-Ly8gYWxpcGF5X2luZGV4XzE4X2tleSBAIDB4YzBmNDQ1OCAgKHRodW1iKQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCi8qIFdBUk5JTkc6IEdsb2JhbHMgc3RhcnRpbmcgd2l0aCAnXycgb3ZlcmxhcCBzbWFsbGVyIHN5bWJvbHMgYXQgdGhlIHNhbWUgYWRkcmVzcyAqLwoKdm9pZCBhbGlwYXlfaW5kZXhfMThfa2V5KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIHVpbnQgdVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBpbnQgaW5fc3RhY2tfMDAwMDAwMjA7CiAgCiAgKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4MWEpID0gKHNob3J0KXBhcmFtXzI7CiAgdVZhcjEgPSBwYXJhbV80ID4+IDB4ZTsKICAqKHNob3J0ICopKHVWYXIxICsgMHgxYykgPSAoc2hvcnQpdVZhcjE7CiAgaWYgKHBhcmFtXzIgPDwgNCAhPSAwKSB7CiAgICB1VmFyMSA9IDB4MTY7CiAgICAqKHNob3J0ICopKChwYXJhbV80ID4+IDB4MWUpICsgMHgxYykgPSAoc2hvcnQpdW5hZmZfcjQ7CiAgICB1UmFtMDAwMDAwMzQgPSAodW5kZWZpbmVkMikocGFyYW1fMiA8PCA0KTsKICB9CiAgKihzaG9ydCAqKSh1bmFmZl9yNSArIDB4MWUpID0gKHNob3J0KXVuYWZmX3I1OwogICooc2hvcnQgKikoaW5fc3RhY2tfMDAwMDAwMjAgKyAweDFlKSA9IChzaG9ydClwYXJhbV80OwogICooc2hvcnQgKikocGFyYW1fNCArIDB4MjApID0gKHNob3J0KXBhcmFtXzQ7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogUmVhZC1vbmx5IGFkZHJlc3MgKHJhbSwweDBjMGY0OGQwKSBpcyB3cml0dGVuICovCiAgX1VOS18wYzBmNDhkMCA9IChzaG9ydCl1VmFyMTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// alipay_index_18_key @ 0xc0f4458  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void alipay_index_18_key(undefined4 param_1,int param_2,undefined4 param_3,uint param_4)
+
+{
+  uint uVar1;
+  int unaff_r4;
+  int unaff_r5;
+  int in_stack_00000020;
+  
+  *(short *)(unaff_r4 + 0x1a) = (short)param_2;
+  uVar1 = param_4 >> 0xe;
+  *(short *)(uVar1 + 0x1c) = (short)uVar1;
+  if (param_2 << 4 != 0) {
+    uVar1 = 0x16;
+    *(short *)((param_4 >> 0x1e) + 0x1c) = (short)unaff_r4;
+    uRam00000034 = (undefined2)(param_2 << 4);
+  }
+  *(short *)(unaff_r5 + 0x1e) = (short)unaff_r5;
+  *(short *)(in_stack_00000020 + 0x1e) = (short)param_4;
+  *(short *)(param_4 + 0x20) = (short)param_4;
+                    /* WARNING: Read-only address (ram,0x0c0f48d0) is written */
+  _UNK_0c0f48d0 = (short)uVar1;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

@@ -1,1 +1,54 @@
-Ly8gIEAgMHhjMDZmMTE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2ZjExOChjaGFyICpwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBjaGFyICpwY1ZhcjE7CiAgY2hhciAqcGNWYXIyOwogIGNoYXIgY1ZhcjM7CiAgYm9vbCBiVmFyNDsKICAKICBwY1ZhcjEgPSBwYXJhbV8xOwogIGlmICgoaW50KShwYXJhbV80IDw8IDB4MTQpIDwgMCkgewogICAgcGNWYXIxID0gcGFyYW1fMSArIDE7CiAgICAqcGFyYW1fMSA9ICcrJzsKICB9CiAgcGNWYXIyID0gcGNWYXIxOwogIGlmICgoaW50KShwYXJhbV80IDw8IDB4MTYpIDwgMCkgewogICAgcGNWYXIyID0gcGNWYXIxICsgMTsKICAgICpwY1ZhcjEgPSAnIyc7CiAgfQogIHBjVmFyMSA9IChjaGFyICopKHBhcmFtXzIgKyAtMSk7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBwY1ZhcjEgPSBwY1ZhcjEgKyAxOwogICAgaWYgKCpwY1ZhcjEgPT0gJ1wwJykgYnJlYWs7CiAgICAqcGNWYXIyID0gKnBjVmFyMTsKICAgIHBjVmFyMiA9IHBjVmFyMiArIDE7CiAgfQogIGlmICgocGFyYW1fNCAmIDB4NGEpID09IDB4NDApIHsKICAgIGNWYXIzID0gJ28nOwogIH0KICBlbHNlIGlmICgocGFyYW1fNCAmIDB4NGEpID09IDgpIHsKICAgIGJWYXI0ID0gKHBhcmFtXzQgJiAweDQwMDApID09IDA7CiAgICBpZiAoYlZhcjQpIHsKICAgICAgcGFyYW1fNCA9IDB4Nzg7CiAgICB9CiAgICBjVmFyMyA9IChjaGFyKXBhcmFtXzQ7CiAgICBpZiAoIWJWYXI0KSB7CiAgICAgIGNWYXIzID0gJ1gnOwogICAgfQogIH0KICBlbHNlIHsKICAgIGlmIChwYXJhbV8zID09IDApIHsKICAgICAgcGFyYW1fNCA9IDB4NzU7CiAgICB9CiAgICBjVmFyMyA9IChjaGFyKXBhcmFtXzQ7CiAgICBpZiAocGFyYW1fMyAhPSAwKSB7CiAgICAgIGNWYXIzID0gJ2QnOwogICAgfQogIH0KICAqcGNWYXIyID0gY1ZhcjM7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc06f118  (thumb)
+
+void FUN_0c06f118(char *param_1,int param_2,int param_3,uint param_4)
+
+{
+  char *pcVar1;
+  char *pcVar2;
+  char cVar3;
+  bool bVar4;
+  
+  pcVar1 = param_1;
+  if ((int)(param_4 << 0x14) < 0) {
+    pcVar1 = param_1 + 1;
+    *param_1 = '+';
+  }
+  pcVar2 = pcVar1;
+  if ((int)(param_4 << 0x16) < 0) {
+    pcVar2 = pcVar1 + 1;
+    *pcVar1 = '#';
+  }
+  pcVar1 = (char *)(param_2 + -1);
+  while( true ) {
+    pcVar1 = pcVar1 + 1;
+    if (*pcVar1 == '\0') break;
+    *pcVar2 = *pcVar1;
+    pcVar2 = pcVar2 + 1;
+  }
+  if ((param_4 & 0x4a) == 0x40) {
+    cVar3 = 'o';
+  }
+  else if ((param_4 & 0x4a) == 8) {
+    bVar4 = (param_4 & 0x4000) == 0;
+    if (bVar4) {
+      param_4 = 0x78;
+    }
+    cVar3 = (char)param_4;
+    if (!bVar4) {
+      cVar3 = 'X';
+    }
+  }
+  else {
+    if (param_3 == 0) {
+      param_4 = 0x75;
+    }
+    cVar3 = (char)param_4;
+    if (param_3 != 0) {
+      cVar3 = 'd';
+    }
+  }
+  *pcVar2 = cVar3;
+  return;
+}
+
+

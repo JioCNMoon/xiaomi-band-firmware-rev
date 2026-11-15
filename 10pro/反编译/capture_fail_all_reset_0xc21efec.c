@@ -1,1 +1,51 @@
-Ly8gY2FwdHVyZV9mYWlsX2FsbF9yZXNldCBAIDB4YzIxZWZlYyAgKEZVTl8wYzNhMjY1OCkKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBjYXB0dXJlX2ZhaWxfYWxsX3Jlc2V0KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIHVuZGVmaW5lZDEgdVN0YWNrXzk7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMyMWVhMzgoKTsKICBpZiAoKCooaW50ICopKGlWYXIxICsgODAwKSA9PSAtMSkgJiYgKGlWYXIxID0gZnVuY18weDBjMTI5YjYwKDAsMCwmVU5LXzBjMmRlZjRkKSwgaVZhcjEgIT0gMCkpIHsKICAgIGZ1bmNfMHgwYzEyNDE4MCgweDJjYjNlOWU0LDB4M2QsMCk7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSBmdW5jXzB4MGMyMWVhMzgoKTsKICAgIGlmICgqKGludCAqKShpVmFyMSArIDgwMCkgIT0gLTEpIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMyMWVhMzgoKTsKICAgICAgZnVuY18weDBjMjFiZjU4KCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDgwMCkpOwogICAgICBpVmFyMSA9IGZ1bmNfMHgwYzIxZWEzOCgpOwogICAgICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyA4MDApID0gMHhmZmZmZmZmZjsKICAgIH0KICAgIGlWYXIxID0gZnVuY18weDBjMjFlYTM4KCk7CiAgICBpZiAoKihpbnQgKikoaVZhcjEgKyAweDMyNCkgIT0gLTEpIHsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMyMWVhMzgoKTsKICAgICAgZnVuY18weDBjMjFiZjU4KCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MzI0KSk7CiAgICAgIGlWYXIxID0gZnVuY18weDBjMjFlYTM4KCk7CiAgICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MzI0KSA9IDB4ZmZmZmZmZmY7CiAgICB9CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzIxZWEzOCgpOwogICAgaVZhcjEgPSBmdW5jXzB4MGMyMjFhNjAoaVZhcjEgKyA4MDAsMCk7CiAgICBpZiAoaVZhcjEgIT0gMCkgZ290byBMQUJfMGMyMWYwYTI7CiAgICB1U3RhY2tfOSA9IDB4MmE7CiAgICBkbyB7CiAgICAgIGlWYXIxID0gZnVuY18weDBjMjFlYTM4KCk7CiAgICAgIGlWYXIxID0gZnVuY18weDBjMTEyNjQwKCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MzI0KSwmdVN0YWNrXzksMSk7CiAgICAgIGlmICgtMSA8IGlWYXIxKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMxMjQ1YmMoKTsKICAgIH0gd2hpbGUgKCpwaVZhcjIgPT0gNCk7CiAgfQogIGZ1bmNfMHgwYzEyNDE4MCgweDJjYjNlOWU0LDB4NWUsMCk7CkxBQl8wYzIxZjBhMjoKICBmdW5jXzB4MGMxMjQxODAoMHgyY2IzZTllNCwweDViLDApOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// capture_fail_all_reset @ 0xc21efec  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void capture_fail_all_reset(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined1 uStack_9;
+  
+  iVar1 = func_0x0c21ea38();
+  if ((*(int *)(iVar1 + 800) == -1) && (iVar1 = func_0x0c129b60(0,0,&UNK_0c2def4d), iVar1 != 0)) {
+    func_0x0c124180(0x2cb3e9e4,0x3d,0);
+  }
+  else {
+    iVar1 = func_0x0c21ea38();
+    if (*(int *)(iVar1 + 800) != -1) {
+      iVar1 = func_0x0c21ea38();
+      func_0x0c21bf58(*(undefined4 *)(iVar1 + 800));
+      iVar1 = func_0x0c21ea38();
+      *(undefined4 *)(iVar1 + 800) = 0xffffffff;
+    }
+    iVar1 = func_0x0c21ea38();
+    if (*(int *)(iVar1 + 0x324) != -1) {
+      iVar1 = func_0x0c21ea38();
+      func_0x0c21bf58(*(undefined4 *)(iVar1 + 0x324));
+      iVar1 = func_0x0c21ea38();
+      *(undefined4 *)(iVar1 + 0x324) = 0xffffffff;
+    }
+    iVar1 = func_0x0c21ea38();
+    iVar1 = func_0x0c221a60(iVar1 + 800,0);
+    if (iVar1 != 0) goto LAB_0c21f0a2;
+    uStack_9 = 0x2a;
+    do {
+      iVar1 = func_0x0c21ea38();
+      iVar1 = func_0x0c112640(*(undefined4 *)(iVar1 + 0x324),&uStack_9,1);
+      if (-1 < iVar1) {
+        return;
+      }
+      piVar2 = (int *)func_0x0c1245bc();
+    } while (*piVar2 == 4);
+  }
+  func_0x0c124180(0x2cb3e9e4,0x5e,0);
+LAB_0c21f0a2:
+  func_0x0c124180(0x2cb3e9e4,0x5b,0);
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

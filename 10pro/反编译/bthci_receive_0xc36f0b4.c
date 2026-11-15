@@ -1,1 +1,10 @@
-Ly8gYnRoY2lfcmVjZWl2ZSBAIDB4YzM2ZjBiNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYnRoY2lfcmVjZWl2ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzRjN2Q4MCgpOwogIHJldHVybjsKfQoKCg==
+// bthci_receive @ 0xc36f0b4  (FUN_0c3a2658)
+
+void bthci_receive(void)
+
+{
+  func_0x0c4c7d80();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbG9hZGluZ190aW1lcl9jYiBAIDB4YzBlZDQ2YSAgKHRodW1iKQoKdW5kZWZpbmVkNCBsb2FkaW5nX3RpbWVyX2NiKHZvaWQpCgp7CiAgRlVOXzBjMGU5OWI0KCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// loading_timer_cb @ 0xc0ed46a  (thumb)
+
+undefined4 loading_timer_cb(void)
+
+{
+  FUN_0c0e99b4();
+  return 0;
+}
+
+

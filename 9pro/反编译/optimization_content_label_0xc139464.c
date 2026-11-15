@@ -1,1 +1,50 @@
-Ly8gb3B0aW1pemF0aW9uX2NvbnRlbnRfbGFiZWwgQCAweGMxMzk0NjQgICh0aHVtYikKCnVuZGVmaW5lZDQgb3B0aW1pemF0aW9uX2NvbnRlbnRfbGFiZWwodm9pZCkKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgKnVuYWZmX3I0OwogIGludCB1bmFmZl9yNjsKICBpbnQgKnVuYWZmX3I4OwogIGludCAqdW5hZmZfcjk7CiAgaW50ICp1bmFmZl9yMTA7CiAgaW50ICpwaVZhcjI7CiAgaW50ICp1bmFmZl9yMTE7CiAgY2hhciBpbl9aUjsKICAKICBkbyB7CiAgICBwaVZhcjIgPSB1bmFmZl9yNDsKICAgIGlmIChpbl9aUiA9PSAnXDAnKSB7CiAgICAgICp1bmFmZl9yMTAgPSAoaW50KXVuYWZmX3I0OwogICAgICBwaVZhcjIgPSB1bmFmZl9yMTA7CiAgICB9CiAgICBmdW5jXzB4MGMxMjNmMjQoKTsKICAgICooaW50ICopKHVuYWZmX3I2ICsgMHg0MDQpID0gKihpbnQgKikodW5hZmZfcjYgKyAweDQwNCkgKyAtMTsKICAgIGRvIHsKICAgICAgcGlWYXIxID0gdW5hZmZfcjQ7CiAgICAgIHVuYWZmX3IxMCA9IHBpVmFyMjsKICAgICAgaWYgKHBpVmFyMSA9PSAoaW50ICopMHgwKSB7CiAgICAgICAgKnVuYWZmX3I4ID0gKGludCl1bmFmZl9yOTsKICAgICAgICBkbyB7CiAgICAgICAgICBpZiAodW5hZmZfcjExID09IHVuYWZmX3I4KSB7CiAgICAgICAgICAgIHBhZ2VfY2xpY2tlZF9jYigpOwogICAgICAgICAgICByZXR1cm4gMDsKICAgICAgICAgIH0KICAgICAgICAgIHVuYWZmX3I4ID0gdW5hZmZfcjggKyAxOwogICAgICAgICAgcGlWYXIxID0gKGludCAqKSp1bmFmZl9yODsKICAgICAgICAgIHVuYWZmX3I5ID0gcGlWYXIxOwogICAgICAgICAgdW5hZmZfcjEwID0gcGlWYXIxOwogICAgICAgIH0gd2hpbGUgKHBpVmFyMSA9PSAoaW50ICopMHgwKTsKICAgICAgfQogICAgICB1bmFmZl9yNCA9IChpbnQgKikqcGlWYXIxOwogICAgICBwaVZhcjIgPSBwaVZhcjE7CiAgICB9IHdoaWxlIChwaVZhcjFbN10gIT0gMCB8fCBwaVZhcjFbNl0gIT0gMCk7CiAgICBpZiAocGlWYXIxID09IHVuYWZmX3I5KSB7CiAgICAgIHVuYWZmX3I5ID0gdW5hZmZfcjQ7CiAgICB9CiAgICBpbl9aUiA9IHBpVmFyMSA9PSB1bmFmZl9yMTA7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+// optimization_content_label @ 0xc139464  (thumb)
+
+undefined4 optimization_content_label(void)
+
+{
+  int *piVar1;
+  int *unaff_r4;
+  int unaff_r6;
+  int *unaff_r8;
+  int *unaff_r9;
+  int *unaff_r10;
+  int *piVar2;
+  int *unaff_r11;
+  char in_ZR;
+  
+  do {
+    piVar2 = unaff_r4;
+    if (in_ZR == '\0') {
+      *unaff_r10 = (int)unaff_r4;
+      piVar2 = unaff_r10;
+    }
+    func_0x0c123f24();
+    *(int *)(unaff_r6 + 0x404) = *(int *)(unaff_r6 + 0x404) + -1;
+    do {
+      piVar1 = unaff_r4;
+      unaff_r10 = piVar2;
+      if (piVar1 == (int *)0x0) {
+        *unaff_r8 = (int)unaff_r9;
+        do {
+          if (unaff_r11 == unaff_r8) {
+            page_clicked_cb();
+            return 0;
+          }
+          unaff_r8 = unaff_r8 + 1;
+          piVar1 = (int *)*unaff_r8;
+          unaff_r9 = piVar1;
+          unaff_r10 = piVar1;
+        } while (piVar1 == (int *)0x0);
+      }
+      unaff_r4 = (int *)*piVar1;
+      piVar2 = piVar1;
+    } while (piVar1[7] != 0 || piVar1[6] != 0);
+    if (piVar1 == unaff_r9) {
+      unaff_r9 = unaff_r4;
+    }
+    in_ZR = piVar1 == unaff_r10;
+  } while( true );
+}
+
+

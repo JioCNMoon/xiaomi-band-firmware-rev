@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzZjM2Y4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM2YzNmOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW1hZ2VzSW1hZ2VGcmFtZTJKc29uKCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHgyNDApOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc36c3f8  (thumb)
+
+undefined4 FUN_0c36c3f8(undefined4 param_1)
+
+{
+  imagesImageFrame2Json();
+  func_0x0c4908d4(param_1,0x240);
+  return param_1;
+}
+
+

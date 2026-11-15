@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMDBlNTg4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMDBlNTg4KHZvaWQpCgp7CiAgZ2V0UHJvY2Vzc1N0YWNrUG9pbnRlcigpOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc00e588  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c00e588(void)
+
+{
+  getProcessStackPointer();
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMGZlOGZjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBmZThmYyh1bmRlZmluZWQ0ICpwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgYnl0ZSAqcGJWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgd2hpbGUoIHRydWUgKSB7CiAgICBpZiAocGFyYW1fMiArIDEgPT0gMCkgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIHVWYXIyID0gKnBhcmFtXzE7CiAgICBwYlZhcjEgPSAoYnl0ZSAqKWZ1bmNfMHgwYzQ3NjdmMCh1VmFyMixwYXJhbV8yLHBhcmFtXzMscGFyYW1fMiArIDEscGFyYW1fNCk7CiAgICBpZiAoKCpwYlZhcjEgJiAweDdmKSAhPSAweDQzKSBicmVhazsKICAgIHBhcmFtXzIgPSBmdW5jXzB4MGM0NzY4ODAodVZhcjIscGFyYW1fMik7CiAgfQogIHJldHVybiAxOwp9CgoK
+//  @ 0xc0fe8fc  (thumb)
+
+undefined4 FUN_0c0fe8fc(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  byte *pbVar1;
+  undefined4 uVar2;
+  
+  while( true ) {
+    if (param_2 + 1 == 0) {
+      return 0;
+    }
+    uVar2 = *param_1;
+    pbVar1 = (byte *)func_0x0c4767f0(uVar2,param_2,param_3,param_2 + 1,param_4);
+    if ((*pbVar1 & 0x7f) != 0x43) break;
+    param_2 = func_0x0c476880(uVar2,param_2);
+  }
+  return 1;
+}
+
+

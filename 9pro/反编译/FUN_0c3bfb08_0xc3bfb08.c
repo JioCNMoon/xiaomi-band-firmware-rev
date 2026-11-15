@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjM2JmYjA4ICAodGh1bWIpCgp2b2lkIHRodW5rX0ZVTl8wYzNiZmRmOCh2b2lkKQoKewogIGJ5dGUgaW5fcjM7CiAgaW50IHVuYWZmX3I0OwogIHVpbnQgdW5hZmZfcjU7CiAgCiAgKihieXRlICopKHVuYWZmX3I0ICsgMHg2OSkgPSBpbl9yMyB8IDB4MTA7CiAgZnVuY18weDBjMWMwYWQ0KCk7CiAgZnVuY18weDBjMWMwYWQ0KCk7CiAgKihieXRlICopKHVuYWZmX3I0ICsgMHg2OSkgPSAqKGJ5dGUgKikodW5hZmZfcjQgKyAweDY5KSAmIDB4ZWYgfCAoYnl0ZSkoKHVuYWZmX3I1ICYgMSkgPDwgNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3bfb08  (thumb)
+
+void thunk_FUN_0c3bfdf8(void)
+
+{
+  byte in_r3;
+  int unaff_r4;
+  uint unaff_r5;
+  
+  *(byte *)(unaff_r4 + 0x69) = in_r3 | 0x10;
+  func_0x0c1c0ad4();
+  func_0x0c1c0ad4();
+  *(byte *)(unaff_r4 + 0x69) = *(byte *)(unaff_r4 + 0x69) & 0xef | (byte)((unaff_r5 & 1) << 4);
+  return;
+}
+
+

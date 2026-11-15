@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjNGMxYzE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRjMWMxOCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IEZVTl8wYzRjMWI2OCgpOwogICooZmxvYXQgKikoaVZhcjEgKyAweDY4KSA9ICooZmxvYXQgKikoaVZhcjEgKyAweDU4KSAtIDAuMzU7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4c1c18  (thumb)
+
+void FUN_0c4c1c18(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c4c1b68();
+  *(float *)(iVar1 + 0x68) = *(float *)(iVar1 + 0x58) - 0.35;
+  return;
+}
+
+

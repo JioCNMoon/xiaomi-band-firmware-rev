@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMzIzZGQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyM2RkMCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICAKICAqKGludCAqKSh1bmFmZl9yNCArIDgpID0gdW5hZmZfcjQ7CiAgZnVuY18weDBjNDM0OWYwKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc323dd0  (thumb)
+
+void FUN_0c323dd0(void)
+
+{
+  int unaff_r4;
+  
+  *(int *)(unaff_r4 + 8) = unaff_r4;
+  func_0x0c4349f0();
+  return;
+}
+
+

@@ -1,1 +1,23 @@
-Ly8gc3dpbV9yZXBvcnQgQCAweGMwOTBhNDQgICh0aHVtYikKCmludCBzd2ltX3JlcG9ydChjaGFyICpwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGNoYXIgY1ZhcjE7CiAgY2hhciAqcGNWYXIyOwogIAogIGRvIHsKICAgIHBjVmFyMiA9IHBhcmFtXzE7CiAgICBjVmFyMSA9ICooY2hhciAqKShwYXJhbV8yICsgcGFyYW1fNCk7CiAgICAqcGNWYXIyID0gY1ZhcjE7CiAgICBpZiAoY1ZhcjEgPT0gJ1wwJykgewogICAgICByZXR1cm4gcGFyYW1fNDsKICAgIH0KICAgIHBhcmFtXzQgPSBwYXJhbV80ICsgMTsKICAgIHBhcmFtXzEgPSBwY1ZhcjIgKyAxOwogIH0gd2hpbGUgKHBhcmFtXzMgIT0gcGFyYW1fNCk7CiAgKnBjVmFyMiA9ICdcMCc7CiAgcmV0dXJuIC03Owp9CgoK
+// swim_report @ 0xc090a44  (thumb)
+
+int swim_report(char *param_1,int param_2,int param_3,int param_4)
+
+{
+  char cVar1;
+  char *pcVar2;
+  
+  do {
+    pcVar2 = param_1;
+    cVar1 = *(char *)(param_2 + param_4);
+    *pcVar2 = cVar1;
+    if (cVar1 == '\0') {
+      return param_4;
+    }
+    param_4 = param_4 + 1;
+    param_1 = pcVar2 + 1;
+  } while (param_3 != param_4);
+  *pcVar2 = '\0';
+  return -7;
+}
+
+

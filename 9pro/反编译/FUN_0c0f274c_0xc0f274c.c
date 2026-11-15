@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMGYyNzRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmMjc0Yyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgY2hhciAqcGNWYXI2OwogIGNoYXIgKnBjVmFyNzsKICAKICB1VmFyNCA9ICh1aW50KWJSYW0yMDBiYjUzNzsKICB1VmFyMyA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8yICsgMTApOwogIGlmICgodVZhcjQgPT0gMCkgfHwgKCooY2hhciAqKShwYXJhbV8yICsgOSkgPT0gJ1x4MDQnKSkgewpMQUJfMGMwZjI3OTY6CiAgICBpVmFyMiA9IHNuYXBzaG90X2NyZWF0ZV9xcmNvZGUoMSx1VmFyMyArIDB4MzgpOwogICAgKih1bmRlZmluZWQxICopKGlWYXIyICsgMHgxMCkgPSAxMDsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMiArIDB4YykgPSBwYXJhbV8xOwogICAgZnVuY18weDBjNDM0OWYwKGlWYXIyICsgMHgxNCxwYXJhbV8yLCooYnl0ZSAqKShwYXJhbV8yICsgMTApICsgMHhjKTsKICAgIEZVTl8wYzBmMjNlOChpVmFyMik7CiAgfQogIGVsc2UgaWYgKHVWYXI0IDw9IHVWYXIzKSB7CiAgICBmb3IgKHVWYXI1ID0gMDsgdVZhcjUgPCB1VmFyMyAtIHVWYXI0OyB1VmFyNSA9IHVWYXI1ICsgMSkgewogICAgICB1VmFyMSA9IDA7CiAgICAgIHBjVmFyNyA9IChjaGFyICopKHBhcmFtXzIgKyAxMCArIHVWYXI1KTsKICAgICAgcGNWYXI2ID0gKGNoYXIgKikweDIwMGJiNTE4OwogICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICBwY1ZhcjcgPSBwY1ZhcjcgKyAxOwogICAgICAgIGlmICgqcGNWYXI3ICE9ICpwY1ZhcjYpIGJyZWFrOwogICAgICAgIHVWYXIxID0gdVZhcjEgKyAxOwogICAgICAgIHBjVmFyNiA9IHBjVmFyNiArIDE7CiAgICAgICAgaWYgKHVWYXI0ID09IHVWYXIxKSBnb3RvIExBQl8wYzBmMjc5NjsKICAgICAgfQogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc0f274c  (thumb)
+
+void FUN_0c0f274c(undefined4 param_1,int param_2)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  char *pcVar6;
+  char *pcVar7;
+  
+  uVar4 = (uint)bRam200bb537;
+  uVar3 = (uint)*(byte *)(param_2 + 10);
+  if ((uVar4 == 0) || (*(char *)(param_2 + 9) == '\x04')) {
+LAB_0c0f2796:
+    iVar2 = snapshot_create_qrcode(1,uVar3 + 0x38);
+    *(undefined1 *)(iVar2 + 0x10) = 10;
+    *(undefined4 *)(iVar2 + 0xc) = param_1;
+    func_0x0c4349f0(iVar2 + 0x14,param_2,*(byte *)(param_2 + 10) + 0xc);
+    FUN_0c0f23e8(iVar2);
+  }
+  else if (uVar4 <= uVar3) {
+    for (uVar5 = 0; uVar5 < uVar3 - uVar4; uVar5 = uVar5 + 1) {
+      uVar1 = 0;
+      pcVar7 = (char *)(param_2 + 10 + uVar5);
+      pcVar6 = (char *)0x200bb518;
+      while( true ) {
+        pcVar7 = pcVar7 + 1;
+        if (*pcVar7 != *pcVar6) break;
+        uVar1 = uVar1 + 1;
+        pcVar6 = pcVar6 + 1;
+        if (uVar4 == uVar1) goto LAB_0c0f2796;
+      }
+    }
+  }
+  return;
+}
+
+

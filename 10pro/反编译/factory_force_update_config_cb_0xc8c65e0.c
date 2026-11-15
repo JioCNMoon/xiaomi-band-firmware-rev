@@ -1,1 +1,10 @@
-Ly8gZmFjdG9yeV9mb3JjZV91cGRhdGVfY29uZmlnX2NiIEAgMHhjOGM2NWUwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBmYWN0b3J5X2ZvcmNlX3VwZGF0ZV9jb25maWdfY2IoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjODc3NjU4KHBhcmFtXzEgKyAweGRjKTsKICByZXR1cm47Cn0KCgo=
+// factory_force_update_config_cb @ 0xc8c65e0  (FUN_0c3a2658)
+
+void factory_force_update_config_cb(int param_1)
+
+{
+  func_0x0c877658(param_1 + 0xdc);
+  return;
+}
+
+

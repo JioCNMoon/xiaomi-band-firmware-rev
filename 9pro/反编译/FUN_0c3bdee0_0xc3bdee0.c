@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjM2JkZWUwICAodGh1bWIpCgpieXRlICogRlVOXzBjM2JkZWUwKGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICBieXRlICp1bmFmZl9yNDsKICAKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmICh1bmFmZl9yNCA9PSAoYnl0ZSAqKTB4MCkgewogICAgICByZXR1cm4gKGJ5dGUgKikweDA7CiAgICB9CiAgICBpZiAoKCp1bmFmZl9yNCA9PSBwYXJhbV8yKSAmJiAoKihpbnQgKikodW5hZmZfcjQgKyA4KSAhPSAwKSkgYnJlYWs7CiAgICB1bmFmZl9yNCA9ICooYnl0ZSAqKikodW5hZmZfcjQgKyAqKGludCAqKShwYXJhbV8xICsgMHg3NCkgKyA0KTsKICB9CiAgZnVuY18weDBjMWQ3ZWNlKHBhcmFtXzEgKyAweDc0LHVuYWZmX3I0KTsKICByZXR1cm4gdW5hZmZfcjQ7Cn0KCgo=
+//  @ 0xc3bdee0  (thumb)
+
+byte * FUN_0c3bdee0(int param_1,uint param_2)
+
+{
+  byte *unaff_r4;
+  
+  while( true ) {
+    if (unaff_r4 == (byte *)0x0) {
+      return (byte *)0x0;
+    }
+    if ((*unaff_r4 == param_2) && (*(int *)(unaff_r4 + 8) != 0)) break;
+    unaff_r4 = *(byte **)(unaff_r4 + *(int *)(param_1 + 0x74) + 4);
+  }
+  func_0x0c1d7ece(param_1 + 0x74,unaff_r4);
+  return unaff_r4;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gc2NyZWVuX2RpbW1lcl90cmlnZ2VyIEAgMHhjMTZhMTQwICAodGh1bWIpCgp2b2lkIHNjcmVlbl9kaW1tZXJfdHJpZ2dlcih2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// screen_dimmer_trigger @ 0xc16a140  (thumb)
+
+void screen_dimmer_trigger(void)
+
+{
+  return;
+}
+
+

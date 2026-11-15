@@ -1,1 +1,10 @@
-Ly8gZ2V0RGV2aWNlSWQgQCAweGM4YzY3MDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldERldmljZUlkKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzg3ODM4NChwYXJhbV8xICsgMHhkYyk7CiAgcmV0dXJuOwp9CgoK
+// getDeviceId @ 0xc8c6700  (FUN_0c3a2658)
+
+void getDeviceId(int param_1)
+
+{
+  func_0x0c878384(param_1 + 0xdc);
+  return;
+}
+
+

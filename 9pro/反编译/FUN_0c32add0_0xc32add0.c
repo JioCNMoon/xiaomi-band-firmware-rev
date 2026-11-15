@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMzJhZGQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyYWRkMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDIgKnB1VmFyMjsKICB1aW50IHVWYXIzOwogIGJ5dGUgYlZhcjQ7CiAgdW5kZWZpbmVkNCB1VmFyNTsKICAKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBiVmFyNCA9IDA7CiAgICBpZiAoKCooYnl0ZSAqKShwYXJhbV8zICsgMHgxMSkgJiAxKSA9PSAwKSB7CiAgICAgIHVWYXI1ID0gMHg4MjsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyNSA9IDI7CiAgICB9CiAgICBmb3IgKDsgdVZhcjMgPSAodWludCliVmFyNCwgdVZhcjMgPCAqKGJ5dGUgKikocGFyYW1fMyArIDB4MTApOyBiVmFyNCA9IGJWYXI0ICsgMSkgewogICAgICBpVmFyMSA9IEZVTl8wYzMyODhmOChwYXJhbV8zICsgMHgxOCx1VmFyNSk7CiAgICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgICAgcHVWYXIyID0gKHVuZGVmaW5lZDIgKilmdW5jXzB4MGMwNzExNzAoNCk7CiAgICAgICAgZnVuY18weDBjNDM0OWMwKHB1VmFyMiwwLDQpOwogICAgICAgICpwdVZhcjIgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMyArIHVWYXIzICogMiArIDYpOwogICAgICAgIGZ1bmNfMHgwYzMxYTE4MChwdVZhcjIpOwogICAgICB9CiAgICAgIGVsc2UgaWYgKCooc2hvcnQgKikocGFyYW1fMyArIDIpID09IDApIHsKICAgICAgICAqKHVuZGVmaW5lZDIgKikoaVZhcjEgKyAweGMpID0gKih1bmRlZmluZWQyICopKHBhcmFtXzMgKyB1VmFyMyAqIDIgKyA2KTsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBGVU5fMGMzMmFjM2MoKTsKICAgICAgfQogICAgfQogIH0KICBmdW5jXzB4MGMwNzA3OTAocGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc32add0  (thumb)
+
+void FUN_0c32add0(int param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  undefined2 *puVar2;
+  uint uVar3;
+  byte bVar4;
+  undefined4 uVar5;
+  
+  if (param_1 != 0) {
+    bVar4 = 0;
+    if ((*(byte *)(param_3 + 0x11) & 1) == 0) {
+      uVar5 = 0x82;
+    }
+    else {
+      uVar5 = 2;
+    }
+    for (; uVar3 = (uint)bVar4, uVar3 < *(byte *)(param_3 + 0x10); bVar4 = bVar4 + 1) {
+      iVar1 = FUN_0c3288f8(param_3 + 0x18,uVar5);
+      if (iVar1 == 0) {
+        puVar2 = (undefined2 *)func_0x0c071170(4);
+        func_0x0c4349c0(puVar2,0,4);
+        *puVar2 = *(undefined2 *)(param_3 + uVar3 * 2 + 6);
+        func_0x0c31a180(puVar2);
+      }
+      else if (*(short *)(param_3 + 2) == 0) {
+        *(undefined2 *)(iVar1 + 0xc) = *(undefined2 *)(param_3 + uVar3 * 2 + 6);
+      }
+      else {
+        FUN_0c32ac3c();
+      }
+    }
+  }
+  func_0x0c070790(param_3);
+  return;
+}
+
+

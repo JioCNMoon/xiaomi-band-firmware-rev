@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjE3MGJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxNzBiYyh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IDA7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBpZiAoKGludCkodWludCkqcHVSYW0yMDBjYWQ3YyA8PSBpVmFyMSkgYnJlYWs7CiAgICBmdW5jXzB4MGMwNzA3OTAoKih1bmRlZmluZWQ0ICopKGlWYXIxICogMHgxOCArICooaW50ICopKHB1UmFtMjAwY2FkN2MgKyAyKSArIDB4MTApKTsKICAgIGlWYXIxID0gaVZhcjEgKyAxOwogIH0KICBmdW5jXzB4MGMwNzA3OTAoKTsKICBmdW5jXzB4MGMwNzA3OTAocHVSYW0yMDBjYWQ3Yyk7CiAgcHVSYW0yMDBjYWQ3YyA9ICh1c2hvcnQgKikweDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2170bc  (thumb)
+
+void FUN_0c2170bc(void)
+
+{
+  int iVar1;
+  
+  iVar1 = 0;
+  while( true ) {
+    if ((int)(uint)*puRam200cad7c <= iVar1) break;
+    func_0x0c070790(*(undefined4 *)(iVar1 * 0x18 + *(int *)(puRam200cad7c + 2) + 0x10));
+    iVar1 = iVar1 + 1;
+  }
+  func_0x0c070790();
+  func_0x0c070790(puRam200cad7c);
+  puRam200cad7c = (ushort *)0x0;
+  return;
+}
+
+

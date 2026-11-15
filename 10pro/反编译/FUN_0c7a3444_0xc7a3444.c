@@ -1,1 +1,38 @@
-Ly8gRlVOXzBjN2EzNDQ0IEAgMHhjN2EzNDQ0ICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzdhMzQ0NChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIGludCAqcGlWYXIzOwogIGJvb2wgYlZhcjQ7CiAgCiAgcGlWYXIzID0gKihpbnQgKiopKHBhcmFtXzEgKyAweDRjKTsKICBkbyB7CiAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgaWYgKHBpVmFyMyA9PSAoaW50ICopKHBhcmFtXzEgKyAweDUwKSkgewogICAgICAgIHJldHVybiAwOwogICAgICB9CiAgICAgIGlWYXIxID0gZnVuY18weDBjNGM5NTE4KCoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwaVZhcjNbNV0gKyA0KSArIDgpLHBhcmFtXzIpOwogICAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICAgIHJldHVybiBwaVZhcjNbNF07CiAgICAgIH0KICAgICAgcGlWYXIyID0gKGludCAqKXBpVmFyM1sxXTsKICAgICAgaWYgKChpbnQgKilwaVZhcjNbMV0gPT0gKGludCAqKTB4MCkgYnJlYWs7CiAgICAgIGRvIHsKICAgICAgICBwaVZhcjMgPSBwaVZhcjI7CiAgICAgICAgcGlWYXIyID0gKGludCAqKSpwaVZhcjM7CiAgICAgIH0gd2hpbGUgKHBpVmFyMiAhPSAoaW50ICopMHgwKTsKICAgIH0KICAgIGRvIHsKICAgICAgcGlWYXIyID0gKGludCAqKXBpVmFyM1syXTsKICAgICAgYlZhcjQgPSBwaVZhcjMgPT0gKGludCAqKSpwaVZhcjI7CiAgICAgIHBpVmFyMyA9IHBpVmFyMjsKICAgICAgaWYgKGJWYXI0KSBicmVhazsKICAgICAgcGlWYXIzID0gKGludCAqKXBpVmFyMlsyXTsKICAgIH0gd2hpbGUgKHBpVmFyMiAhPSAoaW50ICopKnBpVmFyMyk7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+// FUN_0c7a3444 @ 0xc7a3444  (FUN_0c3a2658)
+
+int FUN_0c7a3444(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  int *piVar3;
+  bool bVar4;
+  
+  piVar3 = *(int **)(param_1 + 0x4c);
+  do {
+    while( true ) {
+      if (piVar3 == (int *)(param_1 + 0x50)) {
+        return 0;
+      }
+      iVar1 = func_0x0c4c9518(*(undefined4 *)(*(int *)(piVar3[5] + 4) + 8),param_2);
+      if (iVar1 == 0) {
+        return piVar3[4];
+      }
+      piVar2 = (int *)piVar3[1];
+      if ((int *)piVar3[1] == (int *)0x0) break;
+      do {
+        piVar3 = piVar2;
+        piVar2 = (int *)*piVar3;
+      } while (piVar2 != (int *)0x0);
+    }
+    do {
+      piVar2 = (int *)piVar3[2];
+      bVar4 = piVar3 == (int *)*piVar2;
+      piVar3 = piVar2;
+      if (bVar4) break;
+      piVar3 = (int *)piVar2[2];
+    } while (piVar2 != (int *)*piVar3);
+  } while( true );
+}
+
+

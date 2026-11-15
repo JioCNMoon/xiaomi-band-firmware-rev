@@ -1,1 +1,12 @@
-Ly8gRlVOXzBjMTZkZTY4IEAgMHhjMTZkZTY4ICAoRlVOXzBjM2EyNjU4KQoKY2hhciBGVU5fMGMxNmRlNjgoY2hhciBwYXJhbV8xKQoKewogIGNoYXIgY1ZhcjE7CiAgCiAgY1ZhcjEgPSBmdW5jXzB4MGMxNjRhMTgoMHgxMDApOwogIHJldHVybiBwYXJhbV8xIC0gY1ZhcjE7Cn0KCgo=
+// FUN_0c16de68 @ 0xc16de68  (FUN_0c3a2658)
+
+char FUN_0c16de68(char param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = func_0x0c164a18(0x100);
+  return param_1 - cVar1;
+}
+
+

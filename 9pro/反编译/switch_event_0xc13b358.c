@@ -1,1 +1,20 @@
-Ly8gc3dpdGNoX2V2ZW50IEAgMHhjMTNiMzU4ICAodGh1bWIpCgppbnQgc3dpdGNoX2V2ZW50KGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gKihpbnQgKikocGFyYW1fNCAqIHBhcmFtXzIgKyBwYXJhbV8xICsgMHgxNWMpOwogIGlWYXIxID0gKihpbnQgKikoaVZhcjIgKyAweDQ2Yyk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGlWYXIxID0gKihpbnQgKikoaVZhcjIgKyAweDQ3NCk7CiAgfQogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBpVmFyMSA9IDE7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// switch_event @ 0xc13b358  (thumb)
+
+int switch_event(int param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_4 * param_2 + param_1 + 0x15c);
+  iVar1 = *(int *)(iVar2 + 0x46c);
+  if (iVar1 != 0) {
+    iVar1 = *(int *)(iVar2 + 0x474);
+  }
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

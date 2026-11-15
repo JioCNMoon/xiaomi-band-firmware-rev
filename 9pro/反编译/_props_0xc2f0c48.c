@@ -1,1 +1,10 @@
-Ly8gX3Byb3BzIEAgMHhjMmYwYzQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IF9wcm9wcyh2b2lkKQoKewogIGZ1bmNfMHgwYzJmNzZlNCgpOwogIHJldHVybiAweGZmZmZmZmYwOwp9CgoK
+// _props @ 0xc2f0c48  (thumb)
+
+undefined4 _props(void)
+
+{
+  func_0x0c2f76e4();
+  return 0xfffffff0;
+}
+
+

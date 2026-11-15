@@ -1,1 +1,12 @@
-Ly8gcXJjb2RlX3BheV9hY3RpdmUgQCAweGM2NDhjNzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIHFyY29kZV9wYXlfYWN0aXZlKHZvaWQpCgp7CiAgZnVuY18weDBjMzEzMDU4KDB4MzkzOGJlMjEsMHgyY2MxMzlkYywweDJjYjVlYzc0LDB4MTAwNSwweDJjYjVlYzg4LDB4MmNiMzFkOWMsMHgyY2I1ZWM5NCwKICAgICAgICAgICAgICAgICAgMHhmZmZmZmZmZiwweDJjYjVlY2EwLDB4ZmZmZmZmZmYsMHgyY2I1ZWNhYywweGZmZmZmZmZmLDB4MmNiNWVjYjQsMHhmZmZmZmZmZiwKICAgICAgICAgICAgICAgICAgMHgyY2I1ZWNiYywweDJjYjMxZDljLDB4MmNiNWVjYzQsMHgyY2IzMWQ5Yyk7CiAgcmV0dXJuOwp9CgoK
+// qrcode_pay_active @ 0xc648c78  (FUN_0c3a2658)
+
+void qrcode_pay_active(void)
+
+{
+  func_0x0c313058(0x3938be21,0x2cc139dc,0x2cb5ec74,0x1005,0x2cb5ec88,0x2cb31d9c,0x2cb5ec94,
+                  0xffffffff,0x2cb5eca0,0xffffffff,0x2cb5ecac,0xffffffff,0x2cb5ecb4,0xffffffff,
+                  0x2cb5ecbc,0x2cb31d9c,0x2cb5ecc4,0x2cb31d9c);
+  return;
+}
+
+

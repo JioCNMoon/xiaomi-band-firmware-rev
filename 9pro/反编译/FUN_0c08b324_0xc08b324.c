@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDhiMzI0ICAodGh1bWIpCgpieXRlIEZVTl8wYzA4YjMyNChieXRlICpwYXJhbV8xKQoKewogIGJ5dGUgYlZhcjE7CiAgYnl0ZSBiVmFyMjsKICBieXRlIGJWYXIzOwogIAogIGJWYXIzID0gKnBhcmFtXzEgKyAxOwogICpwYXJhbV8xID0gYlZhcjM7CiAgYlZhcjEgPSBwYXJhbV8xW2JWYXIzICsgMl07CiAgYlZhcjIgPSBwYXJhbV8xWzFdICsgYlZhcjE7CiAgcGFyYW1fMVsxXSA9IGJWYXIyOwogIHBhcmFtXzFbYlZhcjMgKyAyXSA9IHBhcmFtXzFbYlZhcjIgKyAyXTsKICBwYXJhbV8xW2JWYXIyICsgMl0gPSBiVmFyMTsKICByZXR1cm4gcGFyYW1fMVsoYnl0ZSkoYlZhcjEgKyBwYXJhbV8xW2JWYXIzICsgMl0pICsgMl07Cn0KCgo=
+//  @ 0xc08b324  (thumb)
+
+byte FUN_0c08b324(byte *param_1)
+
+{
+  byte bVar1;
+  byte bVar2;
+  byte bVar3;
+  
+  bVar3 = *param_1 + 1;
+  *param_1 = bVar3;
+  bVar1 = param_1[bVar3 + 2];
+  bVar2 = param_1[1] + bVar1;
+  param_1[1] = bVar2;
+  param_1[bVar3 + 2] = param_1[bVar2 + 2];
+  param_1[bVar2 + 2] = bVar1;
+  return param_1[(byte)(bVar1 + param_1[bVar3 + 2]) + 2];
+}
+
+

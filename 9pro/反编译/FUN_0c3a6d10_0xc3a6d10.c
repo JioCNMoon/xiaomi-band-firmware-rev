@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjM2E2ZDEwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNhNmQxMChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50ICp1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIGludCBpbl9yMTI7CiAgaW50ICpwaVZhcjQ7CiAgCiAgcGFyYW1fMVszXSA9IHVuYWZmX3I2OwogIHBhcmFtXzFbNF0gPSB1bmFmZl9yNjsKICAqcGFyYW1fMSA9IGluX3IxMjsKICBwYXJhbV8xWzVdID0gaW5fcjEyOwogIGlmIChwYXJhbV8zICE9IDApIHsKICAgIGlWYXIxID0gKihpbnQgKikodW5hZmZfcjcgKyAweDFjKTsKICAgIHBpVmFyMiA9ICooaW50ICoqKSh1bmFmZl9yNyArIDB4MjApOwogICAgcGlWYXI0ID0gKihpbnQgKiopKGlWYXIxICsgNCk7CiAgICAqKGludCAqKikoKnBpVmFyMiArIDQpID0gcGlWYXI0OwogICAgKnBpVmFyNCA9ICpwaVZhcjI7CiAgICAqKGludCAqKikocGFyYW1fMVszXSArIDQpID0gcGlWYXIyOwogICAgKnBpVmFyMiA9IHBhcmFtXzFbM107CiAgICBwYXJhbV8xWzNdID0gaVZhcjE7CiAgICAqKGludCAqKShpVmFyMSArIDQpID0gdW5hZmZfcjY7CiAgICBpVmFyMyA9IHBhcmFtXzFbNV07CiAgICBpVmFyMSA9ICooaW50ICopKHVuYWZmX3I3ICsgMHgyNCk7CiAgICAqKGludCAqKSh1bmFmZl9yNyArIDB4MjQpID0gaW5fcjEyOwogICAgcGFyYW1fMVs1XSA9IGlWYXIzICsgaVZhcjE7CiAgfQogIGlWYXIxID0gKnVuYWZmX3I0OwogIHBhcmFtXzFbMV0gPSAoaW50KXVuYWZmX3I0OwogICpwYXJhbV8xID0gaVZhcjE7CiAgKihpbnQgKiopKGlWYXIxICsgNCkgPSBwYXJhbV8xOwogICp1bmFmZl9yNCA9IChpbnQpcGFyYW1fMTsKICB1bmFmZl9yNFsyXSA9IHVuYWZmX3I0WzJdICsgMTsKICBGVU5fMGMzYTVkNDIodW5hZmZfcjcgKyAweDFjKTsKICBGVU5fMGMzYTVkNDIoKTsKICBzeXN0ZW1faXNfaW5fZG5kX21vZGUodW5hZmZfcjcgKyA4KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3a6d10  (thumb)
+
+void FUN_0c3a6d10(int *param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  int *unaff_r4;
+  int unaff_r6;
+  int unaff_r7;
+  int in_r12;
+  int *piVar4;
+  
+  param_1[3] = unaff_r6;
+  param_1[4] = unaff_r6;
+  *param_1 = in_r12;
+  param_1[5] = in_r12;
+  if (param_3 != 0) {
+    iVar1 = *(int *)(unaff_r7 + 0x1c);
+    piVar2 = *(int **)(unaff_r7 + 0x20);
+    piVar4 = *(int **)(iVar1 + 4);
+    *(int **)(*piVar2 + 4) = piVar4;
+    *piVar4 = *piVar2;
+    *(int **)(param_1[3] + 4) = piVar2;
+    *piVar2 = param_1[3];
+    param_1[3] = iVar1;
+    *(int *)(iVar1 + 4) = unaff_r6;
+    iVar3 = param_1[5];
+    iVar1 = *(int *)(unaff_r7 + 0x24);
+    *(int *)(unaff_r7 + 0x24) = in_r12;
+    param_1[5] = iVar3 + iVar1;
+  }
+  iVar1 = *unaff_r4;
+  param_1[1] = (int)unaff_r4;
+  *param_1 = iVar1;
+  *(int **)(iVar1 + 4) = param_1;
+  *unaff_r4 = (int)param_1;
+  unaff_r4[2] = unaff_r4[2] + 1;
+  FUN_0c3a5d42(unaff_r7 + 0x1c);
+  FUN_0c3a5d42();
+  system_is_in_dnd_mode(unaff_r7 + 8);
+  return;
+}
+
+

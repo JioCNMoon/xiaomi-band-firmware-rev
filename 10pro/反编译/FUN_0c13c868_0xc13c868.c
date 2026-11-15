@@ -1,1 +1,24 @@
-Ly8gRlVOXzBjMTNjODY4IEAgMHhjMTNjODY4ICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzEzYzg2OCh2b2lkKQoKewogIGludCAqcGlWYXIxOwogIGludCBpVmFyMjsKICAKICBmdW5jXzB4MGMxNDFiNDAoKTsKICBpZiAocGlSYW0yMDBmNGRjYyAhPSAoaW50ICopMHgwKSB7CiAgICBpVmFyMiA9IDA7CiAgICBwaVZhcjEgPSBwaVJhbTIwMGY0ZGNjOwogICAgZG8gewogICAgICBwaVZhcjEgPSAoaW50ICopKnBpVmFyMTsKICAgICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgICB9IHdoaWxlIChwaVZhcjEgIT0gKGludCAqKTB4MCk7CiAgICBmdW5jXzB4MGMxNDFiNTAoKTsKICAgIHJldHVybiBpVmFyMjsKICB9CiAgZnVuY18weDBjMTQxYjUwKCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// FUN_0c13c868 @ 0xc13c868  (FUN_0c3a2658)
+
+int FUN_0c13c868(void)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  func_0x0c141b40();
+  if (piRam200f4dcc != (int *)0x0) {
+    iVar2 = 0;
+    piVar1 = piRam200f4dcc;
+    do {
+      piVar1 = (int *)*piVar1;
+      iVar2 = iVar2 + 1;
+    } while (piVar1 != (int *)0x0);
+    func_0x0c141b50();
+    return iVar2;
+  }
+  func_0x0c141b50();
+  return 0;
+}
+
+

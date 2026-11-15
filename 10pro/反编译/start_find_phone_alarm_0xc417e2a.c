@@ -1,1 +1,17 @@
-Ly8gc3RhcnRfZmluZF9waG9uZV9hbGFybSBAIDB4YzQxN2UyYSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc3RhcnRfZmluZF9waG9uZV9hbGFybSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDEgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgCiAgdVJhbTIwMTBlMzg4ID0gcGFyYW1fMzsKICBpVmFyMSA9IGZ1bmNfMHgwYzRjODIxMCgpOwogIGlmIChpVmFyMSAhPSA3KSB7CiAgICByZXR1cm47CiAgfQogIHByb2Nlc3NfZnVzaW9uX3JpbmdfY29kZSgpOwogIHJldHVybjsKfQoKCg==
+// start_find_phone_alarm @ 0xc417e2a  (FUN_0c3a2658)
+
+void start_find_phone_alarm(undefined4 param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  int iVar1;
+  
+  uRam2010e388 = param_3;
+  iVar1 = func_0x0c4c8210();
+  if (iVar1 != 7) {
+    return;
+  }
+  process_fusion_ring_code();
+  return;
+}
+
+

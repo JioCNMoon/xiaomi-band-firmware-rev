@@ -1,1 +1,21 @@
-Ly8gbmF2aV9ndWlkYW5jZV90cnlfY2xpY2tfY2IgQCAweGM5ZmUwMTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG5hdmlfZ3VpZGFuY2VfdHJ5X2NsaWNrX2NiKGludCBwYXJhbV8xKQoKewogIGludCAqcGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgdVZhcjIgPSBwYXJhbV8xIC0gMVUgfCBwYXJhbV8xIC0gMVUgPj4gMTsKICB1VmFyMiA9IHVWYXIyIHwgdVZhcjIgPj4gMjsKICB1VmFyMiA9IHVWYXIyIHwgdVZhcjIgPj4gNDsKICB1VmFyMiA9IHVWYXIyIHwgdVZhcjIgPj4gODsKICB1VmFyMiA9IHVWYXIyIHwgdVZhcjIgPj4gMHgxMDsKICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjMTM5MGJjKCh1VmFyMiArIDIpICogNCk7CiAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICAqcGlWYXIxID0gdVZhcjIgKyAxOwogIH0KICByZXR1cm47Cn0KCgo=
+// navi_guidance_try_click_cb @ 0xc9fe010  (FUN_0c3a2658)
+
+void navi_guidance_try_click_cb(int param_1)
+
+{
+  int *piVar1;
+  uint uVar2;
+  
+  uVar2 = param_1 - 1U | param_1 - 1U >> 1;
+  uVar2 = uVar2 | uVar2 >> 2;
+  uVar2 = uVar2 | uVar2 >> 4;
+  uVar2 = uVar2 | uVar2 >> 8;
+  uVar2 = uVar2 | uVar2 >> 0x10;
+  piVar1 = (int *)func_0x0c1390bc((uVar2 + 2) * 4);
+  if (piVar1 != (int *)0x0) {
+    *piVar1 = uVar2 + 1;
+  }
+  return;
+}
+
+

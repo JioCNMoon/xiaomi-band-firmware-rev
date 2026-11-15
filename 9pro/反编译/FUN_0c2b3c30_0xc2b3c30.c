@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMmIzYzMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzJiM2MzMCh2b2lkKQoKewogICgqcGNSYW0yMDBhMWQ1NCkoMHhlMDAwMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2b3c30  (thumb)
+
+void FUN_0c2b3c30(void)
+
+{
+  (*pcRam200a1d54)(0xe0001);
+  return;
+}
+
+

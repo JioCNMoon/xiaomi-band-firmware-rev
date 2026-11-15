@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzhkY2MwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4ZGNjMCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgd2F0Y2hmYWNlX3JlZnJlc2goKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDM4KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc38dcc0  (thumb)
+
+undefined4 FUN_0c38dcc0(undefined4 param_1)
+
+{
+  watchface_refresh();
+  func_0x0c4908d4(param_1,0x38);
+  return param_1;
+}
+
+

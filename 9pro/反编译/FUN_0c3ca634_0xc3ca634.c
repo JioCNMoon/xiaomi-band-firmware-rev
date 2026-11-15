@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjM2NhNjM0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjYTYzNCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50ICpwYXJhbV80KQoKewogIGludCB1bmFmZl9yNDsKICAKICB3aGlsZSAoKHVuYWZmX3I0ICE9IHBhcmFtXzIgJiYKICAgICAgICAgKHBhcmFtXzQgPSAqKGludCAqKikoKGludClwYXJhbV80ICsgKihpbnQgKikocGFyYW1fMyArIDB4YykgKyA0KSwgcGFyYW1fNCAhPSAoaW50ICopMHgwKSkpCiAgewogICAgcGFyYW1fMiA9ICpwYXJhbV80OwogIH0KICBmdW5jXzB4MGM0MWUyNzQoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3ca634  (thumb)
+
+void FUN_0c3ca634(undefined4 param_1,int param_2,int param_3,int *param_4)
+
+{
+  int unaff_r4;
+  
+  while ((unaff_r4 != param_2 &&
+         (param_4 = *(int **)((int)param_4 + *(int *)(param_3 + 0xc) + 4), param_4 != (int *)0x0)))
+  {
+    param_2 = *param_4;
+  }
+  func_0x0c41e274();
+  return;
+}
+
+

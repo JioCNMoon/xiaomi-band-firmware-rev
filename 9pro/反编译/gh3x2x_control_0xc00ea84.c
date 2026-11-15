@@ -1,1 +1,17 @@
-Ly8gZ2gzeDJ4X2NvbnRyb2wgQCAweGMwMGVhODQgICh0aHVtYikKCnZvaWQgZ2gzeDJ4X2NvbnRyb2woaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCAqcGFyYW1fMyx1bmRlZmluZWQxICpwYXJhbV80KQoKewogIGludCB1bmFmZl9yNDsKICB1bmRlZmluZWQxIHVuYWZmX3I4OwogIGludCBpbl9yMTI7CiAgCiAgKnBhcmFtXzMgPSAodW5hZmZfcjQgLSBwYXJhbV8xKSArIGluX3IxMjsKICBpZiAocGFyYW1fNCAhPSAodW5kZWZpbmVkMSAqKTB4MCkgewogICAgKnBhcmFtXzQgPSB1bmFmZl9yODsKICB9CiAgcmV0dXJuOwp9CgoK
+// gh3x2x_control @ 0xc00ea84  (thumb)
+
+void gh3x2x_control(int param_1,undefined4 param_2,int *param_3,undefined1 *param_4)
+
+{
+  int unaff_r4;
+  undefined1 unaff_r8;
+  int in_r12;
+  
+  *param_3 = (unaff_r4 - param_1) + in_r12;
+  if (param_4 != (undefined1 *)0x0) {
+    *param_4 = unaff_r8;
+  }
+  return;
+}
+
+

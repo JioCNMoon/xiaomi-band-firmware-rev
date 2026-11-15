@@ -1,1 +1,13 @@
-Ly8gZ2V0X2RlYnVnX2RhdGEgQCAweGM5MmZiNWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldF9kZWJ1Z19kYXRhKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjOTZmZGQwKHBhcmFtXzIpOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyNjApID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// get_debug_data @ 0xc92fb5c  (FUN_0c3a2658)
+
+void get_debug_data(int param_1,undefined4 param_2)
+
+{
+  undefined1 uVar1;
+  
+  uVar1 = func_0x0c96fdd0(param_2);
+  *(undefined1 *)(param_1 + 0x260) = uVar1;
+  return;
+}
+
+

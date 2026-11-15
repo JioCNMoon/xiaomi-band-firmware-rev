@@ -1,1 +1,10 @@
-Ly8gZ2V0RmxvYXQzMiBAIDB4YzdkMzZlOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0RmxvYXQzMih2b2lkKQoKewogIGxmc19kaXJfY29tcGFjdCgpOwogIHJldHVybjsKfQoKCg==
+// getFloat32 @ 0xc7d36e8  (FUN_0c3a2658)
+
+void getFloat32(void)
+
+{
+  lfs_dir_compact();
+  return;
+}
+
+

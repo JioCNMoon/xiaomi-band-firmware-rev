@@ -1,1 +1,13 @@
-Ly8gb3duS2V5cyBAIDB4YzI1ZjA0ZSAgKHRodW1iKQoKdm9pZCBvd25LZXlzKHZvaWQpCgp7CiAgZnVuY18weDBjMWJhZmUyKCk7CiAgZnVuY18weDBjMWMxM2VjKCk7CiAgZnVuY18weDBjMWMyZjNhKCk7CiAgRlVOXzBjMjU4MTNjKHVSYW0yMDBjZDEzNCk7CiAgcmV0dXJuOwp9CgoK
+// ownKeys @ 0xc25f04e  (thumb)
+
+void ownKeys(void)
+
+{
+  func_0x0c1bafe2();
+  func_0x0c1c13ec();
+  func_0x0c1c2f3a();
+  FUN_0c25813c(uRam200cd134);
+  return;
+}
+
+

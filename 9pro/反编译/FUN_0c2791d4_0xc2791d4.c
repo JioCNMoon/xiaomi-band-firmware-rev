@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjc5MWQ0ICAodGh1bWIpCgpib29sIEZVTl8wYzI3OTFkNChpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gMiA8ICoqKGludCAqKikocGFyYW1fMSArIDB4YykgLSAweGJVOwp9CgoK
+//  @ 0xc2791d4  (thumb)
+
+bool FUN_0c2791d4(int param_1)
+
+{
+  return 2 < **(int **)(param_1 + 0xc) - 0xbU;
+}
+
+

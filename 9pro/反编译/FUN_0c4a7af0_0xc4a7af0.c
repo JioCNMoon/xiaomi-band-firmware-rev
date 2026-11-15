@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjNGE3YWYwICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0YTdiMzg6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhN2IzYykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGE3YjQyKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YTdiNGUpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzRhN2I1ZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGE3YjZhKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YTdiNzIpICovCgp2b2lkIEZVTl8wYzRhN2FmMCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50ICp1bmFmZl9yNDsKICB1aW50IHVuYWZmX3I2OwogIGNoYXIgKnVuYWZmX3I3OwogIAogIGRvIHsKICAgIGZ1bmNfMHgwYzQzNDYzMCgweDQyKTsKICAgIGZ1bmNfMHgwYzRhZmI1NCgpOwogICAgaVZhcjEgPSBmdW5jXzB4MGM0MzRiZjgoKTsKICAgIHVuYWZmX3I2ID0gdW5hZmZfcjYgKyAxOwogICAgaWYgKDkgPCB1bmFmZl9yNikgewogICAgICAqdW5hZmZfcjcgPSAnXHgwMSc7CiAgICAgIEZVTl8wYzRhNzIyNCgpOwogICAgICBmdW5jXzB4MGM0MzQ2MzAoMHgxMSwweDJjN2FhOWFiKTsKICAgICAgZnVuY18weDBjMDY0YjhhKDB4MmM3YWFhOWEsMHhiMWUsMHgyYzY3OTdjNCk7CiAgICB9CiAgICBkbyB7CiAgICAgIGlWYXIyID0gZnVuY18weDBjNGFmYjY0KCk7CiAgICAgIGlmICgoaVZhcjIgPT0gMCkgfHwgKCp1bmFmZl9yNyAhPSAnXDAnKSkgewogICAgICAgIGZ1bmNfMHgwYzQzNDlkMCgpOwogICAgICAgICp1bmFmZl9yNCA9ICp1bmFmZl9yNCArIDE7CiAgICAgICAgKCooY29kZSAqKTB4MjdmMzY3KSgpOwogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBmdW5jXzB4MGM0MzQ1ZTAoMTAwKTsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGM0MzRiZjgoKTsKICAgIH0gd2hpbGUgKCh1aW50KShpVmFyMiAtIGlWYXIxKSA8IDB4MzEpOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc4a7af0  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4a7b38: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4a7b3c) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7b42) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7b4e) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7b5e) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7b6a) */
+/* WARNING: Removing unreachable block (ram,0x0c4a7b72) */
+
+void FUN_0c4a7af0(void)
+
+{
+  int iVar1;
+  int iVar2;
+  int *unaff_r4;
+  uint unaff_r6;
+  char *unaff_r7;
+  
+  do {
+    func_0x0c434630(0x42);
+    func_0x0c4afb54();
+    iVar1 = func_0x0c434bf8();
+    unaff_r6 = unaff_r6 + 1;
+    if (9 < unaff_r6) {
+      *unaff_r7 = '\x01';
+      FUN_0c4a7224();
+      func_0x0c434630(0x11,0x2c7aa9ab);
+      func_0x0c064b8a(0x2c7aaa9a,0xb1e,0x2c6797c4);
+    }
+    do {
+      iVar2 = func_0x0c4afb64();
+      if ((iVar2 == 0) || (*unaff_r7 != '\0')) {
+        func_0x0c4349d0();
+        *unaff_r4 = *unaff_r4 + 1;
+        (*(code *)0x27f367)();
+        return;
+      }
+      func_0x0c4345e0(100);
+      iVar2 = func_0x0c434bf8();
+    } while ((uint)(iVar2 - iVar1) < 0x31);
+  } while( true );
+}
+
+

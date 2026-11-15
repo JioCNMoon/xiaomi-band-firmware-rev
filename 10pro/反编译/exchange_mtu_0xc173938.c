@@ -1,1 +1,12 @@
-Ly8gZXhjaGFuZ2VfbXR1IEAgMHhjMTczOTM4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBleGNoYW5nZV9tdHUodm9pZCkKCnsKICBpZiAoaVJhbTIwMGZmNThjICE9IDApIHsKICAgIEFYSygpOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+// exchange_mtu @ 0xc173938  (FUN_0c3a2658)
+
+undefined4 exchange_mtu(void)
+
+{
+  if (iRam200ff58c != 0) {
+    AXK();
+  }
+  return 0;
+}
+
+

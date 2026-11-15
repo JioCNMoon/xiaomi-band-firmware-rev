@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzk4OTEyICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5ODkxMihpbnQgcGFyYW1fMSkKCnsKICBtaXdlYXJfZGZ4X2ZpbGVfbWFuYWdlcl9zZXRfY2FuX3JlbW92ZV9maWxlKHBhcmFtXzEgKyA0KTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDIwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc398912  (thumb)
+
+void FUN_0c398912(int param_1)
+
+{
+  miwear_dfx_file_manager_set_can_remove_file(param_1 + 4);
+  func_0x0c4908d4(param_1,0x20);
+  return;
+}
+
+

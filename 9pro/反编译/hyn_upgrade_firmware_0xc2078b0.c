@@ -1,1 +1,17 @@
-Ly8gaHluX3VwZ3JhZGVfZmlybXdhcmUgQCAweGMyMDc4YjAgICh0aHVtYikKCnVuZGVmaW5lZDQgaHluX3VwZ3JhZGVfZmlybXdhcmUoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBpZiAoKDB4ODAwMDAgPj4gKHBhcmFtXzIgLSAxVSAmIDB4ZmYpICYgKih1aW50ICopKChwYXJhbV8xICsgLTB4N2IzKSAqIDQgKyAweDJjNjk2ZTJjKSkgPT0gMCkgewogICAgdVZhcjEgPSAweDFkOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMHgxZTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// hyn_upgrade_firmware @ 0xc2078b0  (thumb)
+
+undefined4 hyn_upgrade_firmware(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if ((0x80000 >> (param_2 - 1U & 0xff) & *(uint *)((param_1 + -0x7b3) * 4 + 0x2c696e2c)) == 0) {
+    uVar1 = 0x1d;
+  }
+  else {
+    uVar1 = 0x1e;
+  }
+  return uVar1;
+}
+
+

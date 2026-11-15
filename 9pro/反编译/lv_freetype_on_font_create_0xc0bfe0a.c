@@ -1,1 +1,27 @@
-Ly8gbHZfZnJlZXR5cGVfb25fZm9udF9jcmVhdGUgQCAweGMwYmZlMGEgICh0aHVtYikKCnZvaWQgbHZfZnJlZXR5cGVfb25fZm9udF9jcmVhdGUoaW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICpwYXJhbV8xOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBGVU5fMGMwYjY2YmEoaVZhcjEscGFyYW1fMVs3XSk7CiAgICBwYXJhbV8xWzddID0gMDsKICAgIEZVTl8wYzBiNjZiYShpVmFyMSxwYXJhbV8xWzZdKTsKICAgIHBhcmFtXzFbNl0gPSAwOwogICAgRlVOXzBjMGI2NmJhKGlWYXIxLHBhcmFtXzFbNF0pOwogICAgcGFyYW1fMVs0XSA9IDA7CiAgICBGVU5fMGMwYjY2YmEoaVZhcjEscGFyYW1fMVszXSk7CiAgICBwYXJhbV8xWzNdID0gMDsKICAgIEZVTl8wYzBiNjZiYShpVmFyMSxwYXJhbV8xWzVdKTsKICAgICpwYXJhbV8xID0gMDsKICAgIHBhcmFtXzFbMV0gPSAwOwogICAgcGFyYW1fMVs1XSA9IDA7CiAgICBwYXJhbV8xWzJdID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// lv_freetype_on_font_create @ 0xc0bfe0a  (thumb)
+
+void lv_freetype_on_font_create(int *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *param_1;
+  if (iVar1 != 0) {
+    FUN_0c0b66ba(iVar1,param_1[7]);
+    param_1[7] = 0;
+    FUN_0c0b66ba(iVar1,param_1[6]);
+    param_1[6] = 0;
+    FUN_0c0b66ba(iVar1,param_1[4]);
+    param_1[4] = 0;
+    FUN_0c0b66ba(iVar1,param_1[3]);
+    param_1[3] = 0;
+    FUN_0c0b66ba(iVar1,param_1[5]);
+    *param_1 = 0;
+    param_1[1] = 0;
+    param_1[5] = 0;
+    param_1[2] = 0;
+  }
+  return;
+}
+
+

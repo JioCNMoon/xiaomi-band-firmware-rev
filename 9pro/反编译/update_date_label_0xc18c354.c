@@ -1,1 +1,15 @@
-Ly8gdXBkYXRlX2RhdGVfbGFiZWwgQCAweGMxOGMzNTQgICh0aHVtYikKCnZvaWQgdXBkYXRlX2RhdGVfbGFiZWwoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGlmICgqKGNoYXIgKikoKGludClwYXJhbV8yICsgMHgxNikgIT0gJ1wwJykgewogICAgaWYgKCgqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgMHg0MCkgKyAweGMpICE9ICpwYXJhbV8yKSB8fAogICAgICAgKCooY2hhciAqKSgqKGludCAqKShwYXJhbV8xICsgMHg0MCkgKyAweDEwKSAhPSAqKGNoYXIgKikoKGludClwYXJhbV8yICsgMHgxNikpKSB7CiAgICAgIHdhdGNoZmFjZV9jb25maWdfZ2V0X3dhdGNoZmFjZV90eXBlKCk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// update_date_label @ 0xc18c354  (thumb)
+
+void update_date_label(int param_1,int *param_2)
+
+{
+  if (*(char *)((int)param_2 + 0x16) != '\0') {
+    if ((*(int *)(*(int *)(param_1 + 0x40) + 0xc) != *param_2) ||
+       (*(char *)(*(int *)(param_1 + 0x40) + 0x10) != *(char *)((int)param_2 + 0x16))) {
+      watchface_config_get_watchface_type();
+    }
+  }
+  return;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gbmZjX3JlYWRfY2FyZF9yZXNwX2NhbGxiYWNrIEAgMHhjMWI4ZDQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IG5mY19yZWFkX2NhcmRfcmVzcF9jYWxsYmFjayh2b2lkKQoKewogIHJldHVybiAwOwp9CgoK
+// nfc_read_card_resp_callback @ 0xc1b8d48  (thumb)
+
+undefined4 nfc_read_card_resp_callback(void)
+
+{
+  return 0;
+}
+
+

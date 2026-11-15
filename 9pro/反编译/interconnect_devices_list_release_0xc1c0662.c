@@ -1,1 +1,25 @@
-Ly8gaW50ZXJjb25uZWN0X2RldmljZXNfbGlzdF9yZWxlYXNlIEAgMHhjMWMwNjYyICAodGh1bWIpCgp2b2lkIGludGVyY29ubmVjdF9kZXZpY2VzX2xpc3RfcmVsZWFzZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gKihpbnQgKikocGFyYW1fMiArIDB4MjQpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBpZiAoKihjaGFyICopKHBhcmFtXzIgKyAweDEwKSA9PSAnXHgwMScpIHsKICAgICAgZnVuY18weDBjNDc0NGM4KGlWYXIxKTsKICAgIH0KICAgIGlmICgqKGludCAqKShpVmFyMSArIDB4YykgIT0gMCkgewogICAgICBmdW5jXzB4MGMxZDg0OTgoKTsKICAgIH0KICAgIGlmICgqKGludCAqKShpVmFyMSArIDB4MTApICE9IDApIHsKICAgICAgZnVuY18weDBjMWQ4NDk4KCk7CiAgICB9CiAgICBmdW5jXzB4MGMxZDg0OTgoaVZhcjEpOwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDI0KSA9IDA7CiAgfQogIHJldHVybjsKfQoKCg==
+// interconnect_devices_list_release @ 0xc1c0662  (thumb)
+
+void interconnect_devices_list_release(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_2 + 0x24);
+  if (iVar1 != 0) {
+    if (*(char *)(param_2 + 0x10) == '\x01') {
+      func_0x0c4744c8(iVar1);
+    }
+    if (*(int *)(iVar1 + 0xc) != 0) {
+      func_0x0c1d8498();
+    }
+    if (*(int *)(iVar1 + 0x10) != 0) {
+      func_0x0c1d8498();
+    }
+    func_0x0c1d8498(iVar1);
+    *(undefined4 *)(param_2 + 0x24) = 0;
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZ2V0X2Nocm9tYV9rZXlfY29sb3IgQCAweGM3ZWY4YjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldF9jaHJvbWFfa2V5X2NvbG9yKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweGMpOwogIHJldHVybjsKfQoKCg==
+// get_chroma_key_color @ 0xc7ef8b8  (FUN_0c3a2658)
+
+void get_chroma_key_color(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,0xc);
+  return;
+}
+
+

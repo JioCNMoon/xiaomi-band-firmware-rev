@@ -1,1 +1,20 @@
-Ly8gY29weVdpdGhpbiBAIDB4YzA3NjliYSAgKHRodW1iKQoKdWludCBjb3B5V2l0aGluKGludCAqcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIGJ5dGUgKnBiVmFyMjsKICAKICBwYlZhcjIgPSAoYnl0ZSAqKXBhcmFtXzFbM107CiAgaWYgKHBiVmFyMiA9PSAoYnl0ZSAqKXBhcmFtXzFbNF0pIHsKICAgIHVWYXIxID0gKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgyOCkpKCk7CiAgfQogIGVsc2UgewogICAgcGFyYW1fMVszXSA9IChpbnQpKHBiVmFyMiArIDEpOwogICAgdVZhcjEgPSAodWludCkqcGJWYXIyOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// copyWithin @ 0xc0769ba  (thumb)
+
+uint copyWithin(int *param_1)
+
+{
+  uint uVar1;
+  byte *pbVar2;
+  
+  pbVar2 = (byte *)param_1[3];
+  if (pbVar2 == (byte *)param_1[4]) {
+    uVar1 = (**(code **)(*param_1 + 0x28))();
+  }
+  else {
+    param_1[3] = (int)(pbVar2 + 1);
+    uVar1 = (uint)*pbVar2;
+  }
+  return uVar1;
+}
+
+

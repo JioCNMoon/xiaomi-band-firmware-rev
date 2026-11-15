@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDllMjQ4ICAodGh1bWIpCgp1bmRlZmluZWQxIEZVTl8wYzA5ZTI0OCh1bmRlZmluZWQxIHBhcmFtXzEpCgp7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc09e248  (thumb)
+
+undefined1 FUN_0c09e248(undefined1 param_1)
+
+{
+  return param_1;
+}
+
+

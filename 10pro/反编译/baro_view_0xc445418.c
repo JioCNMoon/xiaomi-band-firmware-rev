@@ -1,1 +1,15 @@
-Ly8gYmFyb192aWV3IEAgMHhjNDQ1NDE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiYXJvX3ZpZXcodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBwYXJhbV8yID0gcGFyYW1fMiA8PCA3OwogIHVWYXIxID0gZnVuY18weDBjNGM4NmUwKHBhcmFtXzEsMCwoaW50KSgodWxvbmdsb25nKSgobG9uZ2xvbmcpcGFyYW1fMiAqIDB4NTFlYjg1MWYpID4+IDB4MjApLAogICAgICAgICAgICAgICAgICAgICAgICAgIHBhcmFtXzIgPj4gMHgxZixwYXJhbV80KTsKICBmdW5jXzB4MGM0YzgxYjgodVZhcjEscGFyYW1fMiAvIDEwMCArIDB4ODApOwogIHJldHVybjsKfQoKCg==
+// baro_view @ 0xc445418  (FUN_0c3a2658)
+
+void baro_view(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  param_2 = param_2 << 7;
+  uVar1 = func_0x0c4c86e0(param_1,0,(int)((ulonglong)((longlong)param_2 * 0x51eb851f) >> 0x20),
+                          param_2 >> 0x1f,param_4);
+  func_0x0c4c81b8(uVar1,param_2 / 100 + 0x80);
+  return;
+}
+
+

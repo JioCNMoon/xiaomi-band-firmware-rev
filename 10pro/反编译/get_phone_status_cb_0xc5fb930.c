@@ -1,1 +1,19 @@
-Ly8gZ2V0X3Bob25lX3N0YXR1c19jYiBAIDB4YzVmYjkzMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X3Bob25lX3N0YXR1c19jYihpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBwYXJhbV8xICsgMHg1NDsKICBkbyB7CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDgpICE9IDApIHsKICAgICAgZnVuY18weDBjMTM4ZmY4KCk7CiAgICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCkgPSAwOwogICAgfQogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAweGM7CiAgfSB3aGlsZSAocGFyYW1fMSAhPSBpVmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// get_phone_status_cb @ 0xc5fb930  (FUN_0c3a2658)
+
+void get_phone_status_cb(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = param_1 + 0x54;
+  do {
+    if (*(int *)(param_1 + 8) != 0) {
+      func_0x0c138ff8();
+      *(undefined4 *)(param_1 + 8) = 0;
+    }
+    param_1 = param_1 + 0xc;
+  } while (param_1 != iVar1);
+  return;
+}
+
+

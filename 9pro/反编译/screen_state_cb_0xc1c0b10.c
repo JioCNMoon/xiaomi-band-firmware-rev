@@ -1,1 +1,10 @@
-Ly8gc2NyZWVuX3N0YXRlX2NiIEAgMHhjMWMwYjEwICAodGh1bWIpCgp2b2lkIHNjcmVlbl9zdGF0ZV9jYih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIEZVTl8wYzFjMGFkNCgqcGFyYW1fMSwxMCwwKTsKICByZXR1cm47Cn0KCgo=
+// screen_state_cb @ 0xc1c0b10  (thumb)
+
+void screen_state_cb(undefined4 *param_1)
+
+{
+  FUN_0c1c0ad4(*param_1,10,0);
+  return;
+}
+
+

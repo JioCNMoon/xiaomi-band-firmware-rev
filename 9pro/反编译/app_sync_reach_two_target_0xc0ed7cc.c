@@ -1,1 +1,9 @@
-Ly8gYXBwX3N5bmNfcmVhY2hfdHdvX3RhcmdldCBAIDB4YzBlZDdjYyAgKHRodW1iKQoKdm9pZCBhcHBfc3luY19yZWFjaF90d29fdGFyZ2V0KHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// app_sync_reach_two_target @ 0xc0ed7cc  (thumb)
+
+void app_sync_reach_two_target(void)
+
+{
+  return;
+}
+
+

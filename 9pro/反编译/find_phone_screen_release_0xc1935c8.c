@@ -1,1 +1,28 @@
-Ly8gZmluZF9waG9uZV9zY3JlZW5fcmVsZWFzZSBAIDB4YzE5MzVjOCAgKHRodW1iKQoKdm9pZCBmaW5kX3Bob25lX3NjcmVlbl9yZWxlYXNlKGludCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgKnB1VmFyMjsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkOCB1VmFyNDsKICAKICBpZiAoKihpbnQgKikoKGludClwYXJhbV8xICsgMHgzMDcpID09IDApIHsKICAgIGFwcF93YXRjaGZhY2VfZ2V0X3N1cHBvcnRfZGF0YV9jYigoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHg0OCk7CiAgICB1VmFyNCA9IEZVTl8wYzE4YWFhNCgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHg0OCxleHRyYW91dF9yMSwwLDAsMik7CiAgICAqKHVuZGVmaW5lZDggKikocGFyYW1fMSArIDB4YzYpID0gdVZhcjQ7CiAgICBpVmFyMSA9IG9uX3NpZ25hbCgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHg0OCwoaW50KXBhcmFtXzEgKyAweDMwNiw1KTsKICAgIGlmIChpVmFyMSAhPSA1KSB7CiAgICAgIHVWYXIzID0gKih1bmRlZmluZWQ0ICopKChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDU0MCk7CiAgICAgIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2NzMyNDUsMHgyYzY3MGUzNSx1VmFyMywqcHVWYXIyKTsKICAgIH0KICB9CiAgKihpbnQgKikoKGludClwYXJhbV8xICsgMHgzMDcpID0gKihpbnQgKikoKGludClwYXJhbV8xICsgMHgzMDcpICsgMTsKICBvbl9yZXN1bWUoKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIChpbnQpcGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// find_phone_screen_release @ 0xc1935c8  (thumb)
+
+void find_phone_screen_release(int *param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 extraout_r1;
+  undefined4 uVar3;
+  undefined8 uVar4;
+  
+  if (*(int *)((int)param_1 + 0x307) == 0) {
+    app_watchface_get_support_data_cb((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48);
+    uVar4 = FUN_0c18aaa4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48,extraout_r1,0,0,2);
+    *(undefined8 *)(param_1 + 0xc6) = uVar4;
+    iVar1 = on_signal((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48,(int)param_1 + 0x306,5);
+    if (iVar1 != 5) {
+      uVar3 = *(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x540);
+      puVar2 = (undefined4 *)func_0x0c064120();
+      func_0x0c06b0e8(3,0x2c673245,0x2c670e35,uVar3,*puVar2);
+    }
+  }
+  *(int *)((int)param_1 + 0x307) = *(int *)((int)param_1 + 0x307) + 1;
+  on_resume(*(int *)(*param_1 + -0xc) + (int)param_1,param_2);
+  return;
+}
+
+

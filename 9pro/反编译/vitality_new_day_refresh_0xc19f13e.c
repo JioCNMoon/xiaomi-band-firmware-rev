@@ -1,1 +1,19 @@
-Ly8gdml0YWxpdHlfbmV3X2RheV9yZWZyZXNoIEAgMHhjMTlmMTNlICAodGh1bWIpCgp2b2lkIHZpdGFsaXR5X25ld19kYXlfcmVmcmVzaChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIAogIHVWYXIxID0gKih1aW50ICopKHBhcmFtXzEgKyAweDExOCk7CiAgaWYgKHVWYXIxIDw9IHBhcmFtXzQpIHsKICAgICoodWludCAqKShwYXJhbV8xICsgMHgxMCkgPSB1VmFyMTsKICB9CiAgaWYgKHBhcmFtXzQgPCB1VmFyMSkgewogICAgKih1aW50ICopKHBhcmFtXzEgKyAweDEwKSA9IHBhcmFtXzQ7CiAgfQogICooY2hhciAqKShwYXJhbV8xICsgMHgxOSkgPSAoY2hhcil1UmFtMjAwYTFhYjg7CiAgcmV0dXJuOwp9CgoK
+// vitality_new_day_refresh @ 0xc19f13e  (thumb)
+
+void vitality_new_day_refresh(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  uint uVar1;
+  
+  uVar1 = *(uint *)(param_1 + 0x118);
+  if (uVar1 <= param_4) {
+    *(uint *)(param_1 + 0x10) = uVar1;
+  }
+  if (param_4 < uVar1) {
+    *(uint *)(param_1 + 0x10) = param_4;
+  }
+  *(char *)(param_1 + 0x19) = (char)uRam200a1ab8;
+  return;
+}
+
+

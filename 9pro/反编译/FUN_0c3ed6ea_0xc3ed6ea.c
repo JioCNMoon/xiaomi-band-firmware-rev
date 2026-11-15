@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjM2VkNmVhICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzNlZDZlYShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgYm9vbCBiVmFyNDsKICAKICBpZiAoJ1wwJyA8ICooY2hhciAqKShwYXJhbV8xICsgMHgzMTgpKSB7CiAgICBpVmFyMSA9IChpbnQpKHNob3J0KSgqKGNoYXIgKikocGFyYW1fMSArIDB4YjgpICsgLTEpOwogICAgZG8gewogICAgICBpVmFyMyA9IGlWYXIxOwogICAgICBpZiAoaVZhcjMgPDwgMHgxMCA8IDApIGdvdG8gTEFCXzBjM2VkNzJhOwogICAgICBpVmFyMSA9IGlWYXIzICsgLTE7CiAgICB9IHdoaWxlICgqKGNoYXIgKikocGFyYW1fMSArIDB4MTg4ICsgKGlWYXIzICsgLTEpICogMHgyOCkgIT0gJ1x4MDEnKTsKICAgIGlWYXIzID0gaVZhcjMgKiAweDI4ICsgcGFyYW1fMTsKICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4MzM0KTsKICAgIHVWYXIyID0gKih1aW50ICopKGlWYXIzICsgMHgxODApOwogICAgaVZhcjMgPSAqKGludCAqKShpVmFyMyArIDB4MTg0KTsKICAgIGJWYXI0ID0gKih1aW50ICopKHBhcmFtXzEgKyAweDMzMCkgPCB1VmFyMjsKICAgIGlmICgoaW50KSgoaVZhcjEgLSBpVmFyMykgLSAodWludCliVmFyNCkgPCAwICE9CiAgICAgICAgKFNCT1JST1c0KGlWYXIxLGlWYXIzKSAhPSBTQk9SUk9XNChpVmFyMSAtIGlWYXIzLCh1aW50KWJWYXI0KSkpIHsKICAgICAgKih1aW50ICopKHBhcmFtXzEgKyAweDMzMCkgPSB1VmFyMjsKICAgICAgKihpbnQgKikocGFyYW1fMSArIDB4MzM0KSA9IGlWYXIzOwogICAgfQogIH0KTEFCXzBjM2VkNzJhOgogIHJldHVybiAqKHVuZGVmaW5lZDggKikocGFyYW1fMSArIDB4MzMwKTsKfQoKCg==
+//  @ 0xc3ed6ea  (thumb)
+
+undefined8 FUN_0c3ed6ea(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  bool bVar4;
+  
+  if ('\0' < *(char *)(param_1 + 0x318)) {
+    iVar1 = (int)(short)(*(char *)(param_1 + 0xb8) + -1);
+    do {
+      iVar3 = iVar1;
+      if (iVar3 << 0x10 < 0) goto LAB_0c3ed72a;
+      iVar1 = iVar3 + -1;
+    } while (*(char *)(param_1 + 0x188 + (iVar3 + -1) * 0x28) != '\x01');
+    iVar3 = iVar3 * 0x28 + param_1;
+    iVar1 = *(int *)(param_1 + 0x334);
+    uVar2 = *(uint *)(iVar3 + 0x180);
+    iVar3 = *(int *)(iVar3 + 0x184);
+    bVar4 = *(uint *)(param_1 + 0x330) < uVar2;
+    if ((int)((iVar1 - iVar3) - (uint)bVar4) < 0 !=
+        (SBORROW4(iVar1,iVar3) != SBORROW4(iVar1 - iVar3,(uint)bVar4))) {
+      *(uint *)(param_1 + 0x330) = uVar2;
+      *(int *)(param_1 + 0x334) = iVar3;
+    }
+  }
+LAB_0c3ed72a:
+  return *(undefined8 *)(param_1 + 0x330);
+}
+
+

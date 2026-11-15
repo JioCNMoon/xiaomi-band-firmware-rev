@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNGM3MmY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRjNzJmNChpbnQgcGFyYW1fMSx1bmRlZmluZWQxIHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMiB1VmFyMTsKICAKICBpZiAoKihjb2RlICoqKShwYXJhbV8xICsgMHg3MCkgIT0gKGNvZGUgKikweDApIHsKICAgIHVWYXIxID0gKih1bmRlZmluZWQyICopKCooaW50ICopKHBhcmFtXzEgKyAweGNjKSArIDB4ZSk7CiAgICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MWMpID0gcGFyYW1fMjsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBDb3VsZCBub3QgcmVjb3ZlciBqdW1wdGFibGUgYXQgMHgwYzRjNzMwNi4gVG9vIG1hbnkgYnJhbmNoZXMgKi8KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBUcmVhdGluZyBpbmRpcmVjdCBqdW1wIGFzIGNhbGwgKi8KICAgICgqKihjb2RlICoqKShwYXJhbV8xICsgMHg3MCkpKHVWYXIxLCh1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDFjKSk7CiAgICByZXR1cm47CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc4c72f4  (thumb)
+
+void FUN_0c4c72f4(int param_1,undefined1 param_2)
+
+{
+  undefined2 uVar1;
+  
+  if (*(code **)(param_1 + 0x70) != (code *)0x0) {
+    uVar1 = *(undefined2 *)(*(int *)(param_1 + 0xcc) + 0xe);
+    *(undefined1 *)(param_1 + 0x1c) = param_2;
+                    /* WARNING: Could not recover jumptable at 0x0c4c7306. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (**(code **)(param_1 + 0x70))(uVar1,(undefined1 *)(param_1 + 0x1c));
+    return;
+  }
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gYXdha2VfY2hlY2tfY3VycmVudF9iYXR0ZXJ5X3N0YXRlIEAgMHhjMTc1NWQ0ICAodGh1bWIpCgp1bmRlZmluZWQ4IGF3YWtlX2NoZWNrX2N1cnJlbnRfYmF0dGVyeV9zdGF0ZSh2b2lkKQoKewogIGZ1bmNfMHgwYzE0YzBkMCgpOwogIGZ1bmNfMHgwYzE0YzBkMCgpOwogIGZ1bmNfMHgwYzE0YzBkMCgpOwogIGZ1bmNfMHgwYzE0YzBkMCgpOwogIGZ1bmNfMHgwYzE0YzBkMCgpOwogIHJldHVybiAweDYwMDAwMDAwMDsKfQoKCg==
+// awake_check_current_battery_state @ 0xc1755d4  (thumb)
+
+undefined8 awake_check_current_battery_state(void)
+
+{
+  func_0x0c14c0d0();
+  func_0x0c14c0d0();
+  func_0x0c14c0d0();
+  func_0x0c14c0d0();
+  func_0x0c14c0d0();
+  return 0x600000000;
+}
+
+

@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjMzMwY2ZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzMGNmYyh2b2lkKQoKewogIGJ5dGUgKnBiVmFyMTsKICAKICBwYlZhcjEgPSBwYlJhbTIwMGQ1NDJjOwogICpwYlJhbTIwMGQ1NDJjID0gKihieXRlICopKCpwYlJhbTIwMGQ1NDJjICsgMHgyYzYyYjZkOCk7CiAgcGJWYXIxWzRdID0gKihieXRlICopKHBiVmFyMVs0XSArIDB4MmM2MmI2ZDgpOwogIHBiVmFyMVs4XSA9ICooYnl0ZSAqKShwYlZhcjFbOF0gKyAweDJjNjJiNmQ4KTsKICBwYlZhcjFbMHhjXSA9ICooYnl0ZSAqKShwYlZhcjFbMHhjXSArIDB4MmM2MmI2ZDgpOwogIHBiVmFyMVsxXSA9ICooYnl0ZSAqKShwYlZhcjFbMV0gKyAweDJjNjJiNmQ4KTsKICBwYlZhcjFbNV0gPSAqKGJ5dGUgKikocGJWYXIxWzVdICsgMHgyYzYyYjZkOCk7CiAgcGJWYXIxWzldID0gKihieXRlICopKHBiVmFyMVs5XSArIDB4MmM2MmI2ZDgpOwogIHBiVmFyMVsweGRdID0gKihieXRlICopKHBiVmFyMVsweGRdICsgMHgyYzYyYjZkOCk7CiAgcGJWYXIxWzJdID0gKihieXRlICopKHBiVmFyMVsyXSArIDB4MmM2MmI2ZDgpOwogIHBiVmFyMVs2XSA9ICooYnl0ZSAqKShwYlZhcjFbNl0gKyAweDJjNjJiNmQ4KTsKICBwYlZhcjFbMTBdID0gKihieXRlICopKHBiVmFyMVsxMF0gKyAweDJjNjJiNmQ4KTsKICBwYlZhcjFbMHhlXSA9ICooYnl0ZSAqKShwYlZhcjFbMHhlXSArIDB4MmM2MmI2ZDgpOwogIHBiVmFyMVszXSA9ICooYnl0ZSAqKShwYlZhcjFbM10gKyAweDJjNjJiNmQ4KTsKICBwYlZhcjFbN10gPSAqKGJ5dGUgKikocGJWYXIxWzddICsgMHgyYzYyYjZkOCk7CiAgcGJWYXIxWzB4Yl0gPSAqKGJ5dGUgKikocGJWYXIxWzB4Yl0gKyAweDJjNjJiNmQ4KTsKICBwYlZhcjFbMHhmXSA9ICooYnl0ZSAqKShwYlZhcjFbMHhmXSArIDB4MmM2MmI2ZDgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc330cfc  (thumb)
+
+void FUN_0c330cfc(void)
+
+{
+  byte *pbVar1;
+  
+  pbVar1 = pbRam200d542c;
+  *pbRam200d542c = *(byte *)(*pbRam200d542c + 0x2c62b6d8);
+  pbVar1[4] = *(byte *)(pbVar1[4] + 0x2c62b6d8);
+  pbVar1[8] = *(byte *)(pbVar1[8] + 0x2c62b6d8);
+  pbVar1[0xc] = *(byte *)(pbVar1[0xc] + 0x2c62b6d8);
+  pbVar1[1] = *(byte *)(pbVar1[1] + 0x2c62b6d8);
+  pbVar1[5] = *(byte *)(pbVar1[5] + 0x2c62b6d8);
+  pbVar1[9] = *(byte *)(pbVar1[9] + 0x2c62b6d8);
+  pbVar1[0xd] = *(byte *)(pbVar1[0xd] + 0x2c62b6d8);
+  pbVar1[2] = *(byte *)(pbVar1[2] + 0x2c62b6d8);
+  pbVar1[6] = *(byte *)(pbVar1[6] + 0x2c62b6d8);
+  pbVar1[10] = *(byte *)(pbVar1[10] + 0x2c62b6d8);
+  pbVar1[0xe] = *(byte *)(pbVar1[0xe] + 0x2c62b6d8);
+  pbVar1[3] = *(byte *)(pbVar1[3] + 0x2c62b6d8);
+  pbVar1[7] = *(byte *)(pbVar1[7] + 0x2c62b6d8);
+  pbVar1[0xb] = *(byte *)(pbVar1[0xb] + 0x2c62b6d8);
+  pbVar1[0xf] = *(byte *)(pbVar1[0xf] + 0x2c62b6d8);
+  return;
+}
+
+

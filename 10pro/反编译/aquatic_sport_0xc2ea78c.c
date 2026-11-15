@@ -1,1 +1,10 @@
-Ly8gYXF1YXRpY19zcG9ydCBAIDB4YzJlYTc4YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYXF1YXRpY19zcG9ydCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBmdW5jXzB4MGMyZjU2YTgocGFyYW1fMixwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// aquatic_sport @ 0xc2ea78c  (FUN_0c3a2658)
+
+void aquatic_sport(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c2f56a8(param_2,param_3);
+  return;
+}
+
+

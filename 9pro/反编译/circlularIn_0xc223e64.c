@@ -1,1 +1,40 @@
-Ly8gY2lyY2x1bGFySW4gQCAweGMyMjNlNjQgICh0aHVtYikKCnZvaWQgY2lyY2x1bGFySW4odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNDsKICBpbnQgKnVuYWZmX3I5OwogIAogIGZ1bmNfMHgwYzFiYWZlMihwYXJhbV8xLDIpOwogIGZ1bmNfMHgwYzFjMzA5YSgpOwogICoodW5kZWZpbmVkNCAqKSp1bmFmZl9yOSA9IHVuYWZmX3I0OwogIHVWYXIxID0gZnVuY18weDBjMWRlYmEwKCk7CiAgZnVuY18weDBjMWUxN2Q4KHVWYXIxLDB4MmM2OWNlNTEpOwogIGZ1bmNfMHgwYzFiYWZlMih1VmFyMSwyKTsKICAqKHVuZGVmaW5lZDQgKikoKnVuYWZmX3I5ICsgOCkgPSB1VmFyMTsKICB1VmFyMSA9IGZ1bmNfMHgwYzFiZjA5YygpOwogIGZ1bmNfMHgwYzFiYWY1OCh1VmFyMSwweDY2LDB4NWEpOwogIGZ1bmNfMHgwYzQzNTA4Nih1VmFyMSk7CiAgZnVuY18weDBjMWJiYTQ0KHVWYXIxLDIpOwogIGZ1bmNfMHgwYzFjMTE1OCh1VmFyMSwmVU5LXzBjMmEzOTM1LDcpOwogIGZ1bmNfMHgwYzFiYWZkOCh1VmFyMSw1KTsKICB1VmFyMSA9IGZ1bmNfMHgwYzFkZWJhMCgpOwogIGZ1bmNfMHgwYzFlMTdkOCh1VmFyMSwweDJjNjljZTcxKTsKICBmdW5jXzB4MGMxYmFmZTIodVZhcjEsMik7CiAgKih1bmRlZmluZWQ0ICopKCp1bmFmZl9yOSArIDQpID0gdVZhcjE7CiAgdVZhcjEgPSBmdW5jXzB4MGMxYmYwOWMoKTsKICBmdW5jXzB4MGMxYmFmNTgodVZhcjEsMHg2NiwweDVhKTsKICBmdW5jXzB4MGM0MzUwODYodVZhcjEpOwogIGZ1bmNfMHgwYzFiYmE0NCh1VmFyMSwyKTsKICBmdW5jXzB4MGMxYzExNTgodVZhcjEsJlVOS18wYzJhMzg0NSw3KTsKICBmdW5jXzB4MGMxYmFmZDgodVZhcjEsMik7CiAgRlVOXzBjMjFmYmZjKCk7CiAgdVZhcjEgPSBmdW5jXzB4MGMxZGViYTAoKTsKICBmdW5jXzB4MGMxZTE3ZDgodVZhcjEsMHgyYzY5Y2U5MCk7CiAgZnVuY18weDBjMWJhZmUyKHVWYXIxLDIpOwogIHJldHVybjsKfQoKCg==
+// circlularIn @ 0xc223e64  (thumb)
+
+void circlularIn(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 unaff_r4;
+  int *unaff_r9;
+  
+  func_0x0c1bafe2(param_1,2);
+  func_0x0c1c309a();
+  *(undefined4 *)*unaff_r9 = unaff_r4;
+  uVar1 = func_0x0c1deba0();
+  func_0x0c1e17d8(uVar1,0x2c69ce51);
+  func_0x0c1bafe2(uVar1,2);
+  *(undefined4 *)(*unaff_r9 + 8) = uVar1;
+  uVar1 = func_0x0c1bf09c();
+  func_0x0c1baf58(uVar1,0x66,0x5a);
+  func_0x0c435086(uVar1);
+  func_0x0c1bba44(uVar1,2);
+  func_0x0c1c1158(uVar1,&UNK_0c2a3935,7);
+  func_0x0c1bafd8(uVar1,5);
+  uVar1 = func_0x0c1deba0();
+  func_0x0c1e17d8(uVar1,0x2c69ce71);
+  func_0x0c1bafe2(uVar1,2);
+  *(undefined4 *)(*unaff_r9 + 4) = uVar1;
+  uVar1 = func_0x0c1bf09c();
+  func_0x0c1baf58(uVar1,0x66,0x5a);
+  func_0x0c435086(uVar1);
+  func_0x0c1bba44(uVar1,2);
+  func_0x0c1c1158(uVar1,&UNK_0c2a3845,7);
+  func_0x0c1bafd8(uVar1,2);
+  FUN_0c21fbfc();
+  uVar1 = func_0x0c1deba0();
+  func_0x0c1e17d8(uVar1,0x2c69ce90);
+  func_0x0c1bafe2(uVar1,2);
+  return;
+}
+
+

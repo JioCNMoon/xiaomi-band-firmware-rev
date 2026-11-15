@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMjY4NTA0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2ODUwNChpbnQgcGFyYW1fMSkKCnsKICBsb2FkS2V5VmFsdWUoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc268504  (thumb)
+
+void FUN_0c268504(int param_1)
+
+{
+  loadKeyValue(*(undefined4 *)(param_1 + 4));
+  return;
+}
+
+

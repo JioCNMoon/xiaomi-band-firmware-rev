@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMjliNzQ2ICAodGh1bWIpCgppbnQgRlVOXzBjMjliNzQ2KGludCBwYXJhbV8xKQoKewogIHNob3J0IHNWYXIxOwogIGludCBpVmFyMjsKICAKICBpZiAoKihzaG9ydCAqKShwYXJhbV8xICsgMHgxN2MpID09IDApIHsKICAgIGlWYXIyID0gKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweGNhKTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMiA9IChpbnQpKihzaG9ydCAqKShwYXJhbV8xICsgMHgxODQpOwogICAgaWYgKChpbnQpKihzaG9ydCAqKShwYXJhbV8xICsgMHgxODQpIDwgKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweDE4MikpIHsKICAgICAgaVZhcjIgPSAoaW50KSooc2hvcnQgKikocGFyYW1fMSArIDB4MTgyKTsKICAgIH0KICB9CiAgc1ZhcjEgPSBzZXRVVENNaWxsaXNlY29uZHMoaVZhcjIpOwogIHJldHVybiAoaW50KXNWYXIxOwp9CgoK
+//  @ 0xc29b746  (thumb)
+
+int FUN_0c29b746(int param_1)
+
+{
+  short sVar1;
+  int iVar2;
+  
+  if (*(short *)(param_1 + 0x17c) == 0) {
+    iVar2 = (int)*(short *)(param_1 + 0xca);
+  }
+  else {
+    iVar2 = (int)*(short *)(param_1 + 0x184);
+    if ((int)*(short *)(param_1 + 0x184) < (int)*(short *)(param_1 + 0x182)) {
+      iVar2 = (int)*(short *)(param_1 + 0x182);
+    }
+  }
+  sVar1 = setUTCMilliseconds(iVar2);
+  return (int)sVar1;
+}
+
+

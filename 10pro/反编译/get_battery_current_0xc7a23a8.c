@@ -1,1 +1,10 @@
-Ly8gZ2V0X2JhdHRlcnlfY3VycmVudCBAIDB4YzdhMjNhOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0X2JhdHRlcnlfY3VycmVudCh2b2lkKQoKewogIGZ1bmNfMHgwYzdhMTk3OCgzLDB4MmNjODg3ZTAsMHgyY2M4ODgwYywweDE1ZSk7CiAgcmV0dXJuOwp9CgoK
+// get_battery_current @ 0xc7a23a8  (FUN_0c3a2658)
+
+void get_battery_current(void)
+
+{
+  func_0x0c7a1978(3,0x2cc887e0,0x2cc8880c,0x15e);
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gdHJhbnNmb3JtX3Bpdm90X3ggQCAweGM3ZDhhNTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0CnRyYW5zZm9ybV9waXZvdF94KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDI4LHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// transform_pivot_x @ 0xc7d8a50  (FUN_0c3a2658)
+
+undefined4
+transform_pivot_x(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x28,param_3,param_4,param_4);
+  return param_1;
+}
+
+

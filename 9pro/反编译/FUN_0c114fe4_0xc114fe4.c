@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTE0ZmU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzExNGZlNChjb2RlICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgaWYgKHBhcmFtXzEgPT0gKGNvZGUgKikweDApIHsKICAgIGdldF93YXRjaGZhY2Vfc2xvdF9hcHBfd2lkZ2V0X2luZGV4KHBhcmFtXzIscGFyYW1fMyk7CiAgfQogIGVsc2UgewogICAgKCpwYXJhbV8xKSgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc114fe4  (thumb)
+
+void FUN_0c114fe4(code *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  if (param_1 == (code *)0x0) {
+    get_watchface_slot_app_widget_index(param_2,param_3);
+  }
+  else {
+    (*param_1)();
+  }
+  return;
+}
+
+

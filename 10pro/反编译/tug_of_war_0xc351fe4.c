@@ -1,1 +1,10 @@
-Ly8gdHVnX29mX3dhciBAIDB4YzM1MWZlNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHVnX29mX3dhcih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjMzRlYzQ0KHBhcmFtXzQscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// tug_of_war @ 0xc351fe4  (FUN_0c3a2658)
+
+void tug_of_war(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c34ec44(param_4,param_3);
+  return;
+}
+
+

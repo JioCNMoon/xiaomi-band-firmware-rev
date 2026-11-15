@@ -1,1 +1,38 @@
-Ly8gdXBkYXRlX2ZvY3VzX3Jlc2lkZW50X2ltZyBAIDB4Yzk1MjhkOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdXBkYXRlX2ZvY3VzX3Jlc2lkZW50X2ltZyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIGludCBpU3RhY2tfMTg7CiAgaW50IGlTdGFja18xNDsKICAKICBpVmFyMSA9IGZ1bmNfMHgwY2EwMGY3OCgpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGNhMDA2NTAoaVZhcjEsJmlTdGFja18xOCk7CiAgICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDJjYykgPT0gJ1wwJykgewogICAgICBpU3RhY2tfMTggPSBpU3RhY2tfMTggLSAqKGludCAqKShwYXJhbV8xICsgMHgzMTApOwogICAgfQogICAgZWxzZSB7CiAgICAgIGlTdGFja18xOCA9IGlTdGFja18xNCAtICooaW50ICopKHBhcmFtXzEgKyAweDMxNCk7CiAgICB9CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4MjZjKSAhPSAqKGludCAqKShwYXJhbV8xICsgMHgyNjgpKSB7CiAgICAgIGlmIChpU3RhY2tfMTggPCAwKSB7CiAgICAgICAgaVZhcjEgPSBub3RpZmljYXRpb25zX2ZyZWVfZm9jdXNfZGF0YShwYXJhbV8xKTsKICAgICAgICBpZiAoaVZhcjEgPT0gKCooaW50ICopKHBhcmFtXzEgKyAweDI2YykgLSAqKGludCAqKShwYXJhbV8xICsgMHgyNjgpID4+IDIpICsgLTEpIHsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgaVZhcjEgPSBub3RpZmljYXRpb25zX2ZyZWVfZm9jdXNfZGF0YShwYXJhbV8xKTsKICAgICAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgfQogICAgICBmdW5jXzB4MGNhMDExMzAocGFyYW1fMik7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// update_focus_resident_img @ 0xc9528d8  (FUN_0c3a2658)
+
+void update_focus_resident_img(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int iStack_18;
+  int iStack_14;
+  
+  iVar1 = func_0x0ca00f78();
+  if (iVar1 != 0) {
+    func_0x0ca00650(iVar1,&iStack_18);
+    if (*(char *)(param_1 + 0x2cc) == '\0') {
+      iStack_18 = iStack_18 - *(int *)(param_1 + 0x310);
+    }
+    else {
+      iStack_18 = iStack_14 - *(int *)(param_1 + 0x314);
+    }
+    if (*(int *)(param_1 + 0x26c) != *(int *)(param_1 + 0x268)) {
+      if (iStack_18 < 0) {
+        iVar1 = notifications_free_focus_data(param_1);
+        if (iVar1 == (*(int *)(param_1 + 0x26c) - *(int *)(param_1 + 0x268) >> 2) + -1) {
+          return;
+        }
+      }
+      else {
+        iVar1 = notifications_free_focus_data(param_1);
+        if (iVar1 == 0) {
+          return;
+        }
+      }
+      func_0x0ca01130(param_2);
+    }
+  }
+  return;
+}
+
+

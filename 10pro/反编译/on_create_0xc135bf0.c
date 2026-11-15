@@ -1,1 +1,10 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTM1YmYwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBvbl9jcmVhdGUodm9pZCkKCnsKICByZW5kZXJfZGV2aWNlc19pbmZvX3ZpZXcoKTsKICByZXR1cm47Cn0KCgo=
+// on_create @ 0xc135bf0  (FUN_0c3a2658)
+
+void on_create(void)
+
+{
+  render_devices_info_view();
+  return;
+}
+
+

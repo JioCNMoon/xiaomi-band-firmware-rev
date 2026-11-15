@@ -1,1 +1,21 @@
-Ly8gY2hlY2tfY3VyX2NpdHlfYWxlcnRfaW5mbyBAIDB4YzdhMjI1OCAgKEZVTl8wYzNhMjY1OCkKCmludCBjaGVja19jdXJfY2l0eV9hbGVydF9pbmZvKGludCAqcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIAogIGlmIChwYXJhbV8xID09IChpbnQgKikweDApIHsKICAgIGZ1bmNfMHgwYzdhMTk3OCgzLDB4MmNjODg1ZTQsMHgyY2M4ODc2YywzMDApOwogIH0KICBlbHNlIGlmICgqKGNoYXIgKikoKGludClwYXJhbV8xICsgMHgxMykgPCAnXDAnKSB7CiAgICBmdW5jXzB4MGM3YTE5NzgoMywweDJjYzg4NjhjLDB4MmNjODg3NmMsMzAwKTsKICB9CiAgZWxzZSBpZiAoKCooY29kZSAqKikoKnBhcmFtXzEgKyAweDMwKSAhPSAoY29kZSAqKSZVTktfMGM4NjE5MzkpICYmCiAgICAgICAgICAodVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDMwKSkoKSwgdVZhcjEgPCAyKSkgewogICAgcmV0dXJuIChpbnQpKGNoYXIpdVZhcjE7CiAgfQogIHJldHVybiAtMTsKfQoKCg==
+// check_cur_city_alert_info @ 0xc7a2258  (FUN_0c3a2658)
+
+int check_cur_city_alert_info(int *param_1)
+
+{
+  uint uVar1;
+  
+  if (param_1 == (int *)0x0) {
+    func_0x0c7a1978(3,0x2cc885e4,0x2cc8876c,300);
+  }
+  else if (*(char *)((int)param_1 + 0x13) < '\0') {
+    func_0x0c7a1978(3,0x2cc8868c,0x2cc8876c,300);
+  }
+  else if ((*(code **)(*param_1 + 0x30) != (code *)&UNK_0c861939) &&
+          (uVar1 = (**(code **)(*param_1 + 0x30))(), uVar1 < 2)) {
+    return (int)(char)uVar1;
+  }
+  return -1;
+}
+
+

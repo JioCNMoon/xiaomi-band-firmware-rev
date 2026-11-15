@@ -1,1 +1,15 @@
-Ly8gYmdfZ3JhZCBAIDB4YzdlMGE1NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYmdfZ3JhZCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gc2V0X2ZsZXhfYWxpZ24ocGFyYW1fMyxwYXJhbV80LHVSYW0yMDEzY2ViMCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzEzOGZmOCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// bg_grad @ 0xc7e0a54  (FUN_0c3a2658)
+
+void bg_grad(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = set_flex_align(param_3,param_4,uRam2013ceb0);
+  if (iVar1 != 0) {
+    func_0x0c138ff8();
+  }
+  return;
+}
+
+

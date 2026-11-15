@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMjU2ZWJjICAodGh1bWIpCgppbnQgRlVOXzBjMjU2ZWJjKHVpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAwOwogIGRvIHsKICAgIGlmICgqKHVzaG9ydCAqKShpVmFyMSAqIDB4YyArIDB4MjAwYTI4YzQpID09IHBhcmFtXzEpIHsKICAgICAgcmV0dXJuIGlWYXIxICogMHhjICsgMHgyMDBhMjhjNDsKICAgIH0KICAgIGlWYXIxID0gaVZhcjEgKyAxOwogIH0gd2hpbGUgKGlWYXIxICE9IDYpOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc256ebc  (thumb)
+
+int FUN_0c256ebc(uint param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = 0;
+  do {
+    if (*(ushort *)(iVar1 * 0xc + 0x200a28c4) == param_1) {
+      return iVar1 * 0xc + 0x200a28c4;
+    }
+    iVar1 = iVar1 + 1;
+  } while (iVar1 != 6);
+  return 0;
+}
+
+

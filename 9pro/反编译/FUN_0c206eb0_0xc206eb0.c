@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMjA2ZWIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwNmViMCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICAKICB2aWJyYXRlX2N1c3RvbV90aW1lcl9jYigpOwogIGZ1bmNfMHgwYzFiYzg4MCgpOwogIGlmICgweDM5IDwgKHNob3J0KSgoKihzaG9ydCAqKSh1bmFmZl9yNCArIDB4MWEpICsgMSkgLSAqKHNob3J0ICopKHVuYWZmX3I0ICsgMHgxNikpKSB7CiAgICBmdW5jXzB4MGMxYmFmNTgoKTsKICAgIGdldF9jb25uZWN0X3N0YXRlKCk7CiAgfQogIEZVTl8wYzFmMDAwOCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc206eb0  (thumb)
+
+void FUN_0c206eb0(void)
+
+{
+  int unaff_r4;
+  
+  vibrate_custom_timer_cb();
+  func_0x0c1bc880();
+  if (0x39 < (short)((*(short *)(unaff_r4 + 0x1a) + 1) - *(short *)(unaff_r4 + 0x16))) {
+    func_0x0c1baf58();
+    get_connect_state();
+  }
+  FUN_0c1f0008();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gaW5jb21pbmdfc2NyZWVuX2hvbGQgQCAweGM5ZjQyMTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGluY29taW5nX3NjcmVlbl9ob2xkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBzaWxlbnRfb3RhX2NvbmRpdGlvbl9jaGVjayhwYXJhbV8xLDB4Y2E1MjUyMSk7CiAgcmV0dXJuOwp9CgoK
+// incoming_screen_hold @ 0xc9f4218  (FUN_0c3a2658)
+
+void incoming_screen_hold(undefined4 param_1)
+
+{
+  silent_ota_condition_check(param_1,0xca52521);
+  return;
+}
+
+

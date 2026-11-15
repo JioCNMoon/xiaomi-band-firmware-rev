@@ -1,1 +1,37 @@
-Ly8gc2xlZXBfYWxsX2RheV9kYXRhX2NvbnZlcnQgQCAweGMzZjQ3MWEgICh0aHVtYikKCnVuZGVmaW5lZDQgc2xlZXBfYWxsX2RheV9kYXRhX2NvbnZlcnQodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgaW50ICp1bmFmZl9yNTsKICBpbnQgaVZhcjE7CiAgaW50IGluX2xyOwogIGZsb2F0IGluX3MxNTsKICB1bmRlZmluZWQ4IHVuYWZmX2Q4OwogIGZsb2F0IGZWYXIyOwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMDQ7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwODsKICAKICB3aGlsZSggdHJ1ZSApIHsKICAgIHVuYWZmX3I0ID0gdW5hZmZfcjQgKyAxOwogICAgdW5hZmZfZDggPSBDT05DQVQ0NCgoaW50KSgodWxvbmdsb25nKXVuYWZmX2Q4ID4+IDB4MjApLChmbG9hdCl1bmFmZl9kOCArIGluX3MxNSk7CiAgICBpZiAoaW5fbHIgPD0gdW5hZmZfcjQpIGJyZWFrOwogICAgd2hpbGUgKCgqdW5hZmZfcjUgPT0gMCB8fCAoaVZhcjEgPSB1bmFmZl9yNVsyXSwgaVZhcjEgPD0gdW5hZmZfcjQpKSkgewogICAgICB1U3RhY2swMDAwMDAwNCA9IDB4MmM3NWM0NDg7CiAgICAgIHVTdGFjazAwMDAwMDA4ID0gMHg3ZTsKICAgICAgZnVuY18weDBjMThiM2UwKDQsMHgyYzc1YzQyMCwweDJjNzVjM2ZjLDB4NDUpOwogICAgICBmVmFyMiA9IChmbG9hdCkoKHVsb25nbG9uZyl1bmFmZl9kOCA+PiAweDIwKTsKICAgICAgaW5fbHIgPSB1bmFmZl9yNVsxXTsKICAgICAgdW5hZmZfcjQgPSB1bmFmZl9yNCArIDE7CiAgICAgIHVuYWZmX2Q4ID0gQ09OQ0FUNDQoZlZhcjIsKGZsb2F0KXVuYWZmX2Q4ICsgZlZhcjIpOwogICAgICBpZiAoaW5fbHIgPD0gdW5hZmZfcjQpIGdvdG8gTEFCXzBjM2Y0NzYwOwogICAgfQogICAgaW5fczE1ID0gKihmbG9hdCAqKSgqdW5hZmZfcjUgKwogICAgICAgICAgICAgICAgICAgICAgICgodW5hZmZfcjVbM10gKyB1bmFmZl9yNCkgLSBpVmFyMSAqICgodW5hZmZfcjVbM10gKyB1bmFmZl9yNCkgLyBpVmFyMSkpICogNCk7CiAgfQpMQUJfMGMzZjQ3NjA6CiAgcmV0dXJuIChpbnQpdW5hZmZfZDg7Cn0KCgo=
+// sleep_all_day_data_convert @ 0xc3f471a  (thumb)
+
+undefined4 sleep_all_day_data_convert(void)
+
+{
+  int unaff_r4;
+  int *unaff_r5;
+  int iVar1;
+  int in_lr;
+  float in_s15;
+  undefined8 unaff_d8;
+  float fVar2;
+  undefined4 uStack00000004;
+  undefined4 uStack00000008;
+  
+  while( true ) {
+    unaff_r4 = unaff_r4 + 1;
+    unaff_d8 = CONCAT44((int)((ulonglong)unaff_d8 >> 0x20),(float)unaff_d8 + in_s15);
+    if (in_lr <= unaff_r4) break;
+    while ((*unaff_r5 == 0 || (iVar1 = unaff_r5[2], iVar1 <= unaff_r4))) {
+      uStack00000004 = 0x2c75c448;
+      uStack00000008 = 0x7e;
+      func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45);
+      fVar2 = (float)((ulonglong)unaff_d8 >> 0x20);
+      in_lr = unaff_r5[1];
+      unaff_r4 = unaff_r4 + 1;
+      unaff_d8 = CONCAT44(fVar2,(float)unaff_d8 + fVar2);
+      if (in_lr <= unaff_r4) goto LAB_0c3f4760;
+    }
+    in_s15 = *(float *)(*unaff_r5 +
+                       ((unaff_r5[3] + unaff_r4) - iVar1 * ((unaff_r5[3] + unaff_r4) / iVar1)) * 4);
+  }
+LAB_0c3f4760:
+  return (int)unaff_d8;
+}
+
+

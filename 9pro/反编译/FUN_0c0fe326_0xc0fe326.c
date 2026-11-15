@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMGZlMzI2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmZTMyNihpbnQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGNoYXIgY1ZhcjI7CiAgCiAgaVZhcjEgPSAoaW50KSooY2hhciAqKSgqKGludCAqKSgqcGFyYW1fMSArIDB4NDApICsgcGFyYW1fMVs0XSArIC0xKTsKICBpZiAoaVZhcjEgPT0gLTB4ODApIHsKICAgIHBhcmFtXzFbOV0gPSBwYXJhbV8xWzldICsgLTE7CiAgICBjVmFyMiA9ICd5JzsKICB9CiAgZWxzZSB7CiAgICBwYXJhbV8xWzZdID0gcGFyYW1fMVs2XSAtIGlWYXIxOwogICAgY1ZhcjIgPSAqKGNoYXIgKikoKGludClwYXJhbV8xICsgMHgzNSkgKyAtMTsKICB9CiAgKihjaGFyICopKChpbnQpcGFyYW1fMSArIDB4MzUpID0gY1ZhcjI7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0fe326  (thumb)
+
+void FUN_0c0fe326(int *param_1)
+
+{
+  int iVar1;
+  char cVar2;
+  
+  iVar1 = (int)*(char *)(*(int *)(*param_1 + 0x40) + param_1[4] + -1);
+  if (iVar1 == -0x80) {
+    param_1[9] = param_1[9] + -1;
+    cVar2 = 'y';
+  }
+  else {
+    param_1[6] = param_1[6] - iVar1;
+    cVar2 = *(char *)((int)param_1 + 0x35) + -1;
+  }
+  *(char *)((int)param_1 + 0x35) = cVar2;
+  return;
+}
+
+

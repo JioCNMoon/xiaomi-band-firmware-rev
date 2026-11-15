@@ -1,1 +1,14 @@
-Ly8gb3NNZXNzYWdlUXVldWVOZXcgQCAweGM0MzM3MzAgICh0aHVtYikKCnZvaWQgb3NNZXNzYWdlUXVldWVOZXcodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzJlZWJkMCgpOwogIGZ1bmNfMHgwYzFjMGQyYyhwYXJhbV8xLDB4MjAwY2FmYTAsMCk7CiAgZnVuY18weDBjMWMyZDI4KHBhcmFtXzEsMHgyMDBjYWZhMCwwKTsKICBmdW5jXzB4MGMxYzBkMmMocGFyYW1fMSwweDIwMGM5MGEwLDApOwogIGZ1bmNfMHgwYzFjMmQyOChwYXJhbV8xLDB4MjAwYzkwYTAsMCk7CiAgcmV0dXJuOwp9CgoK
+// osMessageQueueNew @ 0xc433730  (thumb)
+
+void osMessageQueueNew(undefined4 param_1)
+
+{
+  func_0x0c2eebd0();
+  func_0x0c1c0d2c(param_1,0x200cafa0,0);
+  func_0x0c1c2d28(param_1,0x200cafa0,0);
+  func_0x0c1c0d2c(param_1,0x200c90a0,0);
+  func_0x0c1c2d28(param_1,0x200c90a0,0);
+  return;
+}
+
+

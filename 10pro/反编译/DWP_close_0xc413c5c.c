@@ -1,1 +1,11 @@
-Ly8gRFdQX2Nsb3NlIEAgMHhjNDEzYzVjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBEV1BfY2xvc2UodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzQxMDIxYygpOwogIGZ1bmNfMHgwYzlkYjVlOChwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// DWP_close @ 0xc413c5c  (FUN_0c3a2658)
+
+void DWP_close(undefined4 param_1)
+
+{
+  func_0x0c41021c();
+  func_0x0c9db5e8(param_1);
+  return;
+}
+
+

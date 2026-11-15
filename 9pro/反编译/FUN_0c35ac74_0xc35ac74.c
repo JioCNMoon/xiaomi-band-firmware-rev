@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjMzVhYzc0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM1YWM3NChsb25nbG9uZyAqcGFyYW1fMSx1aW50ICpwYXJhbV8yLHVpbnQgKnBhcmFtXzMpCgp7CiAgbG9uZ2xvbmcgbFZhcjE7CiAgbG9uZ2xvbmcgbFZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgdWludCB1VmFyNjsKICB1aW50IHVWYXI3OwogIHVpbnQgdVZhcjg7CiAgdWludCB1VmFyOTsKICAKICBsVmFyMSA9ICh1bG9uZ2xvbmcpKnBhcmFtXzIgKiAodWxvbmdsb25nKXBhcmFtXzNbMV07CiAgdVZhcjcgPSAodWludCkoKHVsb25nbG9uZylsVmFyMSA+PiAweDIwKTsKICBsVmFyMiA9ICh1bG9uZ2xvbmcpcGFyYW1fMlsxXSAqICh1bG9uZ2xvbmcpKnBhcmFtXzM7CiAgdVZhcjggPSAodWludClsVmFyMjsKICB1VmFyOSA9ICh1aW50KSgodWxvbmdsb25nKWxWYXIyID4+IDB4MjApOwogIHVWYXI1ID0gKHVpbnQpKCh1bG9uZ2xvbmcpKnBhcmFtXzIgKiAodWxvbmdsb25nKSpwYXJhbV8zID4+IDB4MjApOwogIHVWYXIzID0gcGFyYW1fMlsyXTsKICB1VmFyNCA9IHBhcmFtXzNbMl07CiAgdVZhcjYgPSB1VmFyNSArIHVWYXI4OwogICpwYXJhbV8xID0gKHVsb25nbG9uZylwYXJhbV8yWzFdICogKHVsb25nbG9uZylwYXJhbV8zWzFdICsKICAgICAgICAgICAgICh1bG9uZ2xvbmcpQ09OQ0FUMTQoQ0FSUlk0KHVWYXI5LHVWYXI3KSx1VmFyOSArIHVWYXI3KSArCiAgICAgICAgICAgICAodWxvbmdsb25nKQogICAgICAgICAgICAgKCh1aW50KUNBUlJZNCh1VmFyNSx1VmFyOCkgKyAodWludCkoMHg3ZmZmZmZmZiA8IHVWYXI2KSArCiAgICAgICAgICAgICAodWludClDQVJSWTQodVZhcjYgKyAweDgwMDAwMDAwLCh1aW50KWxWYXIxKSk7CiAgKih1aW50ICopKHBhcmFtXzEgKyAxKSA9IHVWYXI0ICsgdVZhcjMgKyAweDQwOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc35ac74  (thumb)
+
+void FUN_0c35ac74(longlong *param_1,uint *param_2,uint *param_3)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  
+  lVar1 = (ulonglong)*param_2 * (ulonglong)param_3[1];
+  uVar7 = (uint)((ulonglong)lVar1 >> 0x20);
+  lVar2 = (ulonglong)param_2[1] * (ulonglong)*param_3;
+  uVar8 = (uint)lVar2;
+  uVar9 = (uint)((ulonglong)lVar2 >> 0x20);
+  uVar5 = (uint)((ulonglong)*param_2 * (ulonglong)*param_3 >> 0x20);
+  uVar3 = param_2[2];
+  uVar4 = param_3[2];
+  uVar6 = uVar5 + uVar8;
+  *param_1 = (ulonglong)param_2[1] * (ulonglong)param_3[1] +
+             (ulonglong)CONCAT14(CARRY4(uVar9,uVar7),uVar9 + uVar7) +
+             (ulonglong)
+             ((uint)CARRY4(uVar5,uVar8) + (uint)(0x7fffffff < uVar6) +
+             (uint)CARRY4(uVar6 + 0x80000000,(uint)lVar1));
+  *(uint *)(param_1 + 1) = uVar4 + uVar3 + 0x40;
+  return;
+}
+
+

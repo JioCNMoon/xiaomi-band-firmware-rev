@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMzMzYWYwICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzM2FmMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1c2hvcnQgdVZhcjE7CiAgc2hvcnQgc1ZhcjI7CiAgCiAgKihieXRlICopKHBhcmFtXzEgKyAweDE4KSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgxOCkgJiAweGJmOwogIEZVTl8wYzMzMzA1MihwYXJhbV8xICsgMHgxMCk7CiAgdVZhcjEgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHhlKTsKICBpZiAodVZhcjEgPCA1KSB7CiAgICBpZiAodVZhcjEgPCAzKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHhlKSA9IDE7CiAgICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4MWEpID0gNTsKICAgIGlmICgqKHNob3J0ICopKHBhcmFtXzEgKyAweDE0KSAhPSAwKSB7CiAgICAgIEZVTl8wYzMzM2FkOCgqKHNob3J0ICopKHBhcmFtXzEgKyAweDE0KSwweDEzLHBhcmFtXzMsNSxwYXJhbV80KTsKICAgIH0KICAgIHNWYXIyID0gKihzaG9ydCAqKShwYXJhbV8xICsgMHgxMCk7CiAgICBpZiAoc1ZhcjIgPT0gMCkgewogICAgICByZXR1cm47CiAgICB9CiAgfQogIGVsc2UgewogICAgaWYgKHVWYXIxICE9IDUpIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweGUpID0gMjsKICAgICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgxYSkgPSAxOwogICAgRlVOXzBjMzMzYWQ4KCoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgxNCksMHgxMyxwYXJhbV8zLDEscGFyYW1fNCk7CiAgICBzVmFyMiA9ICooc2hvcnQgKikocGFyYW1fMSArIDB4MTApOwogIH0KICBGVU5fMGMzMzNhZDgoc1ZhcjIsMHgxMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc333af0  (thumb)
+
+void FUN_0c333af0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  ushort uVar1;
+  short sVar2;
+  
+  *(byte *)(param_1 + 0x18) = *(byte *)(param_1 + 0x18) & 0xbf;
+  FUN_0c333052(param_1 + 0x10);
+  uVar1 = *(ushort *)(param_1 + 0xe);
+  if (uVar1 < 5) {
+    if (uVar1 < 3) {
+      return;
+    }
+    *(undefined2 *)(param_1 + 0xe) = 1;
+    *(undefined2 *)(param_1 + 0x1a) = 5;
+    if (*(short *)(param_1 + 0x14) != 0) {
+      FUN_0c333ad8(*(short *)(param_1 + 0x14),0x13,param_3,5,param_4);
+    }
+    sVar2 = *(short *)(param_1 + 0x10);
+    if (sVar2 == 0) {
+      return;
+    }
+  }
+  else {
+    if (uVar1 != 5) {
+      return;
+    }
+    *(undefined2 *)(param_1 + 0xe) = 2;
+    *(undefined2 *)(param_1 + 0x1a) = 1;
+    FUN_0c333ad8(*(undefined2 *)(param_1 + 0x14),0x13,param_3,1,param_4);
+    sVar2 = *(short *)(param_1 + 0x10);
+  }
+  FUN_0c333ad8(sVar2,0x11);
+  return;
+}
+
+

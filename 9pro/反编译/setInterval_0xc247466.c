@@ -1,1 +1,13 @@
-Ly8gc2V0SW50ZXJ2YWwgQCAweGMyNDc0NjYgICh0aHVtYikKCnZvaWQgc2V0SW50ZXJ2YWwodm9pZCkKCnsKICB1bmRlZmluZWQ0IGluX3IzOwogIHVuZGVmaW5lZDQgKnVuYWZmX3I0OwogIAogICp1bmFmZl9yNCA9IGluX3IzOwogIHJldHVybjsKfQoKCg==
+// setInterval @ 0xc247466  (thumb)
+
+void setInterval(void)
+
+{
+  undefined4 in_r3;
+  undefined4 *unaff_r4;
+  
+  *unaff_r4 = in_r3;
+  return;
+}
+
+

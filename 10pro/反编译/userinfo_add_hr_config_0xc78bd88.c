@@ -1,1 +1,16 @@
-Ly8gdXNlcmluZm9fYWRkX2hyX2NvbmZpZyBAIDB4Yzc4YmQ4OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdXNlcmluZm9fYWRkX2hyX2NvbmZpZyh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzY4OTY2NCgweDk4KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgZnVuY18weDBjNzkwYTc4KCk7CiAgfQogIGZ1bmNfMHgwYzc4ZmY0MChpVmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// userinfo_add_hr_config @ 0xc78bd88  (FUN_0c3a2658)
+
+void userinfo_add_hr_config(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c689664(0x98);
+  if (iVar1 != 0) {
+    func_0x0c790a78();
+  }
+  func_0x0c78ff40(iVar1);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc2V0dGluZ19wYWdlX2l0ZW1fc3RhdGUgQCAweGMxNTg0OGUgICh0aHVtYikKCnZvaWQgc2V0dGluZ19wYWdlX2l0ZW1fc3RhdGUoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMTgwZGEwKCooaW50ICopKHBhcmFtXzEgKyAweDQwKSArIDB4MTAwKTsKICByZXR1cm47Cn0KCgo=
+// setting_page_item_state @ 0xc15848e  (thumb)
+
+void setting_page_item_state(int param_1)
+
+{
+  func_0x0c180da0(*(int *)(param_1 + 0x40) + 0x100);
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gcmV0dXJuX2Vycm9yY29kZSBAIDB4YzNlYTU5MCAgKHRodW1iKQoKdm9pZCByZXR1cm5fZXJyb3Jjb2RlKHZvaWQpCgp7CiAgY29kZSAqVU5SRUNPVkVSRURfSlVNUFRBQkxFOwogIAogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCByZWNvdmVyIGp1bXB0YWJsZSBhdCAweDBjM2VhNWFjLiBUb28gbWFueSBicmFuY2hlcyAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICgqVU5SRUNPVkVSRURfSlVNUFRBQkxFKSgpOwogIHJldHVybjsKfQoKCg==
+// return_errorcode @ 0xc3ea590  (thumb)
+
+void return_errorcode(void)
+
+{
+  code *UNRECOVERED_JUMPTABLE;
+  
+                    /* WARNING: Could not recover jumptable at 0x0c3ea5ac. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)();
+  return;
+}
+
+

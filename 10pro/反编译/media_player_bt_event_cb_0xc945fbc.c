@@ -1,1 +1,17 @@
-Ly8gbWVkaWFfcGxheWVyX2J0X2V2ZW50X2NiIEAgMHhjOTQ1ZmJjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBtZWRpYV9wbGF5ZXJfYnRfZXZlbnRfY2IoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgaW50IGlTdGFja18xMDsKICAKICB1U3RhY2tfMTggPSAweDEwMDAwMDA7CiAgdVN0YWNrXzE0ID0gMDsKICBpU3RhY2tfMTAgPSBwYXJhbV8xICsgMHhjOwogICgqKihjb2RlICoqKShwYXJhbV8xICsgOCkpKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCksJnVTdGFja18xOCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// media_player_bt_event_cb @ 0xc945fbc  (FUN_0c3a2658)
+
+undefined4 media_player_bt_event_cb(int param_1)
+
+{
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  int iStack_10;
+  
+  uStack_18 = 0x1000000;
+  uStack_14 = 0;
+  iStack_10 = param_1 + 0xc;
+  (**(code **)(param_1 + 8))(*(undefined4 *)(param_1 + 4),&uStack_18);
+  return 0;
+}
+
+

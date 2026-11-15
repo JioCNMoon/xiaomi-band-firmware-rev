@@ -1,1 +1,25 @@
-Ly8gcGF5X3Bvc190aW1lcl9jYiBAIDB4YzBmYWE1MCAgKHRodW1iKQoKdm9pZCBwYXlfcG9zX3RpbWVyX2NiKHZvaWQpCgp7CiAgaW50IGluX3IzOwogIGludCB1bmFmZl9yNjsKICBpbnQgdW5hZmZfcjc7CiAgaW50IHVuYWZmX3I4OwogIGludCBpU3RhY2swMDAwMDAwMDsKICAKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlTdGFjazAwMDAwMDAwID0gaW5fcjM7CiAgICBjYWxlbmRhcl9kZXN0cm95KCk7CiAgICB1bmFmZl9yNiA9IHVuYWZmX3I2ICsgMTsKICAgIGlmICgqKGludCAqKSh1bmFmZl9yOCArIDB4MTgpIDw9IHVuYWZmX3I2KSBicmVhazsKICAgIGlmICgqKGNoYXIgKikoKihpbnQgKikodW5hZmZfcjggKyAweDQwKSArIHVuYWZmX3I2KSA9PSAtMHg4MCkgewogICAgICB3eHBheV9hcHBpZCgpOwogICAgfQogICAgaW5fcjMgPSB1bmFmZl9yNyArIDB4MTA7CiAgfQogIHJldHVybjsKfQoKCg==
+// pay_pos_timer_cb @ 0xc0faa50  (thumb)
+
+void pay_pos_timer_cb(void)
+
+{
+  int in_r3;
+  int unaff_r6;
+  int unaff_r7;
+  int unaff_r8;
+  int iStack00000000;
+  
+  while( true ) {
+    iStack00000000 = in_r3;
+    calendar_destroy();
+    unaff_r6 = unaff_r6 + 1;
+    if (*(int *)(unaff_r8 + 0x18) <= unaff_r6) break;
+    if (*(char *)(*(int *)(unaff_r8 + 0x40) + unaff_r6) == -0x80) {
+      wxpay_appid();
+    }
+    in_r3 = unaff_r7 + 0x10;
+  }
+  return;
+}
+
+

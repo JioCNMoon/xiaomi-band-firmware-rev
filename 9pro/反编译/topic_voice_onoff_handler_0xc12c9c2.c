@@ -1,1 +1,22 @@
-Ly8gdG9waWNfdm9pY2Vfb25vZmZfaGFuZGxlciBAIDB4YzEyYzljMiAgKHRodW1iKQoKdm9pZCB0b3BpY192b2ljZV9vbm9mZl9oYW5kbGVyKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLHVuZGVmaW5lZDEgKnBhcmFtXzQpCgp7CiAgYnl0ZSAqcGJWYXIxOwogIHVuZGVmaW5lZDEgKnB1VmFyMjsKICAKICBwYlZhcjEgPSAoYnl0ZSAqKShwYXJhbV8yICsgLTEpOwogIGRvIHsKICAgIHBiVmFyMSA9IHBiVmFyMSArIDE7CiAgICBwdVZhcjIgPSBwYXJhbV80ICsgMTsKICAgICpwYXJhbV80ID0gKih1bmRlZmluZWQxICopKCpwYlZhcjEgKyAweDJjNjU2N2U5KTsKICAgIGlmICgqcGJWYXIxID09IDApIHsKICAgICAgcmV0dXJuOwogICAgfQogICAgcGFyYW1fNCA9IHB1VmFyMjsKICB9IHdoaWxlIChwYXJhbV8xICsgKHBhcmFtXzMgLSAoaW50KXB1VmFyMikgIT0gMCk7CiAgcmV0dXJuOwp9CgoK
+// topic_voice_onoff_handler @ 0xc12c9c2  (thumb)
+
+void topic_voice_onoff_handler(int param_1,int param_2,int param_3,undefined1 *param_4)
+
+{
+  byte *pbVar1;
+  undefined1 *puVar2;
+  
+  pbVar1 = (byte *)(param_2 + -1);
+  do {
+    pbVar1 = pbVar1 + 1;
+    puVar2 = param_4 + 1;
+    *param_4 = *(undefined1 *)(*pbVar1 + 0x2c6567e9);
+    if (*pbVar1 == 0) {
+      return;
+    }
+    param_4 = puVar2;
+  } while (param_1 + (param_3 - (int)puVar2) != 0);
+  return;
+}
+
+

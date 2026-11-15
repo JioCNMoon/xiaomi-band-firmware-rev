@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMzRhNGM4ICAodGh1bWIpCgpib29sIEZVTl8wYzM0YTRjOChpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKihpbnQgKikocGFyYW1fMSArIDB4NDApID09IDA7Cn0KCgo=
+//  @ 0xc34a4c8  (thumb)
+
+bool FUN_0c34a4c8(int param_1)
+
+{
+  return *(int *)(param_1 + 0x40) == 0;
+}
+
+

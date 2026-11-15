@@ -1,1 +1,18 @@
-Ly8gc2Vuc29yX2ltcGQgQCAweGM0MDAyM2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNlbnNvcl9pbXBkKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaWYgKGNSYW0yMDEwY2M2OSA9PSAnXDAnKSB7CiAgICBvblByZXNzZWQoKTsKICB9CiAgZnVuY18weDBjNGM3ZWY4KHBhcmFtXzEsMHgyMDEwY2NhMCxwYXJhbV8yKTsKICBmdW5jXzB4MGM0Yzg5ZjAocGFyYW1fMSwweDIwMTBjY2EwLHBhcmFtXzIpOwogIGZ1bmNfMHgwYzRjN2VmOChwYXJhbV8xLDB4MjAxMGNmMDQscGFyYW1fMik7CiAgZnVuY18weDBjNGM4OWYwKHBhcmFtXzEsMHgyMDEwY2YwNCxwYXJhbV8yKTsKICBmdW5jXzB4MGM0YzdlZjgocGFyYW1fMSwweDIwMTBjY2RjLHBhcmFtXzIpOwogIGZ1bmNfMHgwYzRjODlmMChwYXJhbV8xLDB4MjAxMGNjZGMscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// sensor_impd @ 0xc40023c  (FUN_0c3a2658)
+
+void sensor_impd(undefined4 param_1,undefined4 param_2)
+
+{
+  if (cRam2010cc69 == '\0') {
+    onPressed();
+  }
+  func_0x0c4c7ef8(param_1,0x2010cca0,param_2);
+  func_0x0c4c89f0(param_1,0x2010cca0,param_2);
+  func_0x0c4c7ef8(param_1,0x2010cf04,param_2);
+  func_0x0c4c89f0(param_1,0x2010cf04,param_2);
+  func_0x0c4c7ef8(param_1,0x2010ccdc,param_2);
+  func_0x0c4c89f0(param_1,0x2010ccdc,param_2);
+  return;
+}
+
+

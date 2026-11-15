@@ -1,1 +1,14 @@
-Ly8gdHVybl9vbl93cmlzdF90aWx0IEAgMHhjMTNiNzRjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0dXJuX29uX3dyaXN0X3RpbHQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpZiAocGFyYW1fMyAhPSAwKSB7CiAgICBmdW5jXzB4MGMxM2JhYTQoKTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMTNiYzdjKCk7CiAgcmV0dXJuOwp9CgoK
+// turn_on_wrist_tilt @ 0xc13b74c  (FUN_0c3a2658)
+
+void turn_on_wrist_tilt(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  if (param_3 != 0) {
+    func_0x0c13baa4();
+    return;
+  }
+  func_0x0c13bc7c();
+  return;
+}
+
+

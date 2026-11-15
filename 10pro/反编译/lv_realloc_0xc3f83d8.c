@@ -1,1 +1,12 @@
-Ly8gbHZfcmVhbGxvYyBAIDB4YzNmODNkOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbHZfcmVhbGxvYyh2b2lkKQoKewogIGZ1bmNfMHgwYzBlNzhmMCgweDIwMGNlYjgwKTsKICBmdW5jXzB4MGM0YzhmOTAoMCk7CiAgZnVuY18weDBjMGU3OWI0KDB4MjAwY2ViODApOwogIHJldHVybjsKfQoKCg==
+// lv_realloc @ 0xc3f83d8  (FUN_0c3a2658)
+
+void lv_realloc(void)
+
+{
+  func_0x0c0e78f0(0x200ceb80);
+  func_0x0c4c8f90(0);
+  func_0x0c0e79b4(0x200ceb80);
+  return;
+}
+
+

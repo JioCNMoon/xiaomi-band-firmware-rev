@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMGJlYWJlICAodGh1bWIpCgp2b2lkIEZVTl8wYzBiZWFiZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgdVZhcjEgPSBGVU5fMGMwYmVhNzAoKTsKICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweDE4NCk7CiAgdVZhcjEgPSBGVU5fMGMwYjU1OTQocGFyYW1fMyx1VmFyMSk7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIyICsgcGFyYW1fMiAqIDQpID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0beabe  (thumb)
+
+void FUN_0c0beabe(int param_1,int param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  uVar1 = FUN_0c0bea70();
+  iVar2 = *(int *)(param_1 + 0x184);
+  uVar1 = FUN_0c0b5594(param_3,uVar1);
+  *(undefined4 *)(iVar2 + param_2 * 4) = uVar1;
+  return;
+}
+
+

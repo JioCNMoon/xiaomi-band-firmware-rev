@@ -1,1 +1,11 @@
-Ly8gRlVOXzBjNDI5ZjA4IEAgMHhjNDI5ZjA4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQyOWYwOCh2b2lkKQoKewogIHVSYW0yMDBjZGNmMCA9IHVSYW0yMDBiZDMwYzsKICB1UmFtMjAwY2RjZjQgPSB1UmFtMjAwYmQzMTA7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c429f08 @ 0xc429f08  (thumb)
+
+void FUN_0c429f08(void)
+
+{
+  uRam200cdcf0 = uRam200bd30c;
+  uRam200cdcf4 = uRam200bd310;
+  return;
+}
+
+

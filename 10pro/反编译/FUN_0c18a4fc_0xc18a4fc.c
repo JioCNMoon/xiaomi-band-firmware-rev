@@ -1,1 +1,12 @@
-Ly8gRlVOXzBjMThhNGZjIEAgMHhjMThhNGZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxOGE0ZmMoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCBpbl9yMTI7CiAgCiAgZnVuY18weDBjNGM4OTgwKHBhcmFtXzEgKyBwYXJhbV80LDAsaW5fcjEyIC0gcGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c18a4fc @ 0xc18a4fc  (FUN_0c3a2658)
+
+void FUN_0c18a4fc(int param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  int in_r12;
+  
+  func_0x0c4c8980(param_1 + param_4,0,in_r12 - param_3);
+  return;
+}
+
+

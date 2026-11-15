@@ -1,1 +1,55 @@
-IyDlsI/nsbPmiYvnjq/lm7rku7bpgIblkJHliIbmnpDku5PlupMKCuacrOS7k+W6k+aUtuW9lSAqKuWwj+exs+aJi+eOryA5IFBybyoqIOS4jiAqKuWwj+exs+aJi+eOryAxMCBQcm8qKiDkuKTmrL7orr7lpIfnmoTlm7rku7bpgIblkJHliIbmnpDmiJDmnpzvvJrlj43nvJbor5Hlh73mlbDjgIHnrKblj7fooajjgIHlnLDlnYDooajjgIHpgIblkJHohJrmnKzkuI7nm7jlhbPlt6XlhbfjgIIKCnwg6K6+5aSHIHwg5Luj5Y+3IHwg55uu5b2VIHwg5Zu65Lu254mI5pysIHwg5Y+N57yW6K+R5Ye95pWw5pWwIHwKfC0tLXwtLS18LS0tfC0tLXwtLS18Cnwg5omL546vIDEwIFBybyB8IGBwNjdjbmAgfCBbYDEwcHJvL2BdKDEwcHJvLykgfCAzLjEwMS4wNDMgfCAxMCw0NTQgfAp8IOaJi+eOryA5IFBybyB8IGBuNjdjbmAgfCBbYDlwcm8vYF0oOXByby8pIHwgMy4xLjE5MCB8IDM2LDU0NiB8CgrkuKTmrL7orr7lpIflnYfln7rkuo4gKipCRVPvvIjmgZLnjoTvvIlCZXN0MTUwMyAvIEJFUzI3MDBpTVAqKiBTb0PvvIzov5DooYwgKipOdXR0WCBSVE9TKirvvIzlupTnlKjmoYbmnrblkKsgKipMVkdMIHY5IC8gbWl3ZWFyIC8gTHVhKirjgIIKCi0tLQoKIyMg55uu5b2V57uT5p6ECgpgYGAKLgrilJzilIDilIAgMTBwcm8vICAgICAgICAgICAgICAgICAg5omL546vIDEwIFBybyAocDY3Y24pIOWbuuS7tumAhuWQkeWIhuaekCB2Mu+8iOS/ruWkjeeJiO+8iQrilIIgICDilJzilIDilIAgUkVBRE1FLm1kICAgICAgICAgICDlrozmlbTliIbmnpDmlofmoaPvvIjnu5PmnoQgLyDmtYHnqIsgLyDkv67lpI3muIXljZXvvIkK4pSCICAg4pSc4pSA4pSAIOWPjee8luivkS8gICAgICAgICAgICAgMTAsNDU1IOS4quWHveaVsOeahCBHaGlkcmEgQyDkvKrku6PnoIEK4pSCICAg4pSc4pSA4pSAIOWcsOWdgOihqC8gICAgICAgICAgICAg5ZCI5bm256ym5Y+36KGoIEFMTF9zeW1ib2xzX21lcmdlZC50c3Yg562JCuKUgiAgIOKUlOKUgOKUgCDohJrmnKwvICAgICAgICAgICAgICAg5Y+N57yW6K+R5LiO56ym5Y+35oGi5aSN6ISa5pysCuKUnOKUgOKUgCA5cHJvLyAgICAgICAgICAgICAgICAgICDmiYvnjq8gOSBQcm8gKG42N2NuKSDlm7rku7bpgIblkJHliIbmnpDvvIjmlrDlop7vvIkK4pSCICAg4pSc4pSA4pSAIFJFQURNRS5tZCAgICAgICAgICAg5a6M5pW05YiG5p6Q5paH5qGjCuKUgiAgIOKUnOKUgOKUgCDlj43nvJbor5EvICAgICAgICAgICAgIDM2LDU0NiDkuKrlh73mlbDnmoQgQyDkvKrku6PnoIEK4pSCICAg4pSc4pSA4pSAIOWcsOWdgOihqC8gICAgICAgICAgICAg56ym5Y+35oGi5aSN6KGoIC8g5YWz6ZSu5Zyw5Z2A6KGoCuKUgiAgIOKUnOKUgOKUgCDohJrmnKwvICAgICAgICAgICAgICAgRUxGIOaehOmAoOS4juWPjee8luivkeiEmuacrArilIIgICDilJTilIDilIAg5Zu65Lu25YyFLyAgICAgICAgICAgICDku44gT1RBIOino+WHuueahOWQhOWtkOWbuuS7tiBiaW7vvIjlhbEgMTFNQu+8iQrilJzilIDilIAgYW5hbHlzaXMvICAgICAgICAgICAgICAg5pep5pyf55qE5LiT6aKY5YiG5p6Q5paH5qGjCuKUnOKUgOKUgCBiZXMtcWVtdS8gICAgICAgICAgICAgICBCRVMg6Iqv54mHIFFFTVUg5qih5ouf55u45YWzCuKUnOKUgOKUgCBnaGlkcmEvICAgICAgICAgICAgICAgICBHaGlkcmEg5bel56iLL+iEmuacrArilJzilIDilIAgb3RhLnNoICAgICAgICAgICAgICAgICAgT1RBIOino+WMhei+heWKqeiEmuacrArilJTilIDilIAg6JOd54mZ6IO95Yqb5LiO5Y+M546v5LqS6IGU5pa55qGILm1kCmBgYAoKLS0tCgojIyDlhbPkuo4gMTAgUHJvIOeahCB2MiDkv67lpI3niYgKCj4g5LiK5LiA54mI5a2Y5Zyo5LiA5LiqKiroh7Tlkb3nmoQgRUxGIOaehOmAoOmUmeivryoq77yM5a+86Ie0IDEwLDUyMCDkuKrlh73mlbDnmoTlj43nvJbor5HlhoXlrrnmlbTkvZPplJnkvY3jgIIKPiDmnKzku5PlupPnmoQgYDEwcHJvL2Ag5Li6Kirph43lgZrniYjvvIh2Mu+8iSoq77ya5bey5L+u5aSN6K+l6Zeu6aKY77yM5bm25YGa5LqGIDYg6aG56LSo6YeP5pS56L+b44CCCj4g6K+m5oOF6KeBIFtgMTBwcm8vUkVBRE1FLm1kYF0oMTBwcm8vUkVBRE1FLm1kKSDnmoTigJzkuIrkuIDniYjkuLrku4DkuYjotKjph4/lt67igJ3nq6DoioLjgIIKCi0tLQoKIyMg5Zu65Lu25LqM6L+b5Yi2CgrlkITorr7lpIfku44gT1RBIOS4reino+WHuueahOWbuuS7tuS6jOi/m+WItuS9jeS6juWvueW6lOWIhuaekOebruW9leeahCBg5Zu65Lu25YyFL2Ag5LiL77yIOXByb++8ieaIluWOhuWPsiBSZWxlYXNlIOS4re+8iDEwcHJv77yJ44CCCuWNleS4quaWh+S7tuWdh+i+g+Wwj++8jOebtOaOpemaj+S7k+W6k+WIhuWPkeOAggoKLS0tCgojIyDlhY3otKPlo7DmmI4KCuacrOmhueebruS7heeUqOS6juWuieWFqOeglOeptuS4juWtpuS5oOS6pOa1geOAguWbuuS7tueJiOadg+W9kuWwj+exs+WPiuebuOW6lOadg+WIqeS6uuaJgOacieOAggo=
+# 小米手环固件逆向分析仓库
+
+本仓库收录 **小米手环 9 Pro** 与 **小米手环 10 Pro** 两款设备的固件逆向分析成果：反编译函数、符号表、地址表、逆向脚本与相关工具。
+
+| 设备 | 代号 | 目录 | 固件版本 | 反编译函数数 |
+|---|---|---|---|---|
+| 手环 10 Pro | `p67cn` | [`10pro/`](10pro/) | 3.101.043 | 10,454 |
+| 手环 9 Pro | `n67cn` | [`9pro/`](9pro/) | 3.1.190 | 36,546 |
+
+两款设备均基于 **BES（恒玄）Best1503 / BES2700iMP** SoC，运行 **NuttX RTOS**，应用框架含 **LVGL v9 / miwear / Lua**。
+
+---
+
+## 目录结构
+
+```
+.
+├── 10pro/                  手环 10 Pro (p67cn) 固件逆向分析 v2（修复版）
+│   ├── README.md           完整分析文档（结构 / 流程 / 修复清单）
+│   ├── 反编译/             10,455 个函数的 Ghidra C 伪代码
+│   ├── 地址表/             合并符号表 ALL_symbols_merged.tsv 等
+│   └── 脚本/               反编译与符号恢复脚本
+├── 9pro/                   手环 9 Pro (n67cn) 固件逆向分析（新增）
+│   ├── README.md           完整分析文档
+│   ├── 反编译/             36,546 个函数的 C 伪代码
+│   ├── 地址表/             符号恢复表 / 关键地址表
+│   ├── 脚本/               ELF 构造与反编译脚本
+│   └── 固件包/             从 OTA 解出的各子固件 bin（共 11MB）
+├── analysis/               早期的专题分析文档
+├── bes-qemu/               BES 芯片 QEMU 模拟相关
+├── ghidra/                 Ghidra 工程/脚本
+├── ota.sh                  OTA 解包辅助脚本
+└── 蓝牙能力与双环互联方案.md
+```
+
+---
+
+## 关于 10 Pro 的 v2 修复版
+
+> 上一版存在一个**致命的 ELF 构造错误**，导致 10,520 个函数的反编译内容整体错位。
+> 本仓库的 `10pro/` 为**重做版（v2）**：已修复该问题，并做了 6 项质量改进。
+> 详情见 [`10pro/README.md`](10pro/README.md) 的“上一版为什么质量差”章节。
+
+---
+
+## 固件二进制
+
+各设备从 OTA 中解出的固件二进制位于对应分析目录的 `固件包/` 下（9pro）或历史 Release 中（10pro）。
+单个文件均较小，直接随仓库分发。
+
+---
+
+## 免责声明
+
+本项目仅用于安全研究与学习交流。固件版权归小米及相应权利人所有。

@@ -1,1 +1,12 @@
-Ly8gYW5pbVBhdGhDdWJpY0JlemllciBAIDB4Yzk5ZmE5OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYW5pbVBhdGhDdWJpY0JlemllcihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgKihzaG9ydCAqKShwYXJhbV8xICsgMHgzNCkgPSAoc2hvcnQpcGFyYW1fMjsKICAqKGNoYXIgKikocGFyYW1fMSArIDB4MzYpID0gKGNoYXIpKCh1aW50KXBhcmFtXzIgPj4gMHgxMCk7CiAgZnVuY18weDBjYTAxMDI4KCk7CiAgcmV0dXJuOwp9CgoK
+// animPathCubicBezier @ 0xc99fa98  (FUN_0c3a2658)
+
+void animPathCubicBezier(int param_1,undefined4 param_2)
+
+{
+  *(short *)(param_1 + 0x34) = (short)param_2;
+  *(char *)(param_1 + 0x36) = (char)((uint)param_2 >> 0x10);
+  func_0x0ca01028();
+  return;
+}
+
+

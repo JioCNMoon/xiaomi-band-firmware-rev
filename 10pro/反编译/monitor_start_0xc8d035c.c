@@ -1,1 +1,10 @@
-Ly8gbW9uaXRvcl9zdGFydCBAIDB4YzhkMDM1YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbW9uaXRvcl9zdGFydChpbnQgcGFyYW1fMSkKCnsKICBGVU5fdW5yZXNvbHZlZCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpKTsKICByZXR1cm47Cn0KCgo=
+// monitor_start @ 0xc8d035c  (FUN_0c3a2658)
+
+void monitor_start(int param_1)
+
+{
+  FUN_unresolved(*(undefined4 *)(param_1 + 4));
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGE0NjU0ICAodGh1bWIpCgp2b2lkIHRodW5rX0ZVTl8wYzA3MTE3MCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDcwYmIwKHVSYW0yMDBiMGQ0NCxwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4a4654  (thumb)
+
+void thunk_FUN_0c071170(undefined4 param_1)
+
+{
+  func_0x0c070bb0(uRam200b0d44,param_1);
+  return;
+}
+
+

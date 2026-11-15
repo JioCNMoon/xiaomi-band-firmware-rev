@@ -1,1 +1,16 @@
-Ly8gZ2V0X2dwc19mcm9tX21vYmlsZV9jYiBAIDB4YzE1ZTY4ZSAgKHRodW1iKQoKdm9pZCBnZXRfZ3BzX2Zyb21fbW9iaWxlX2NiKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgaWYgKCZzdGFjazB4ZmZmZmZmZjAgPCAqKHVuZGVmaW5lZDEgKiopKCooaW50ICopKHBhcmFtXzEgKyAweDE4KSArIDB4NzgpKSB7CiAgICBGVU5fMGMxNTA5ZDgoKTsKICB9CiAgZWxzZSB7CiAgICBzcG9ydHNfcGFnZV9tb250aW9uX3JlY29yZGluZwogICAgICAgICAgICAgIChwYXJhbV8xLHBhcmFtXzIscGFyYW1fMiwwLCpwYXJhbV8yLHBhcmFtXzJbMV0sMCwzLHBhcmFtXzJbMl0scGFyYW1fMls4XSw0KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// get_gps_from_mobile_cb @ 0xc15e68e  (thumb)
+
+void get_gps_from_mobile_cb(int param_1,undefined4 *param_2)
+
+{
+  if (&stack0xfffffff0 < *(undefined1 **)(*(int *)(param_1 + 0x18) + 0x78)) {
+    FUN_0c1509d8();
+  }
+  else {
+    sports_page_montion_recording
+              (param_1,param_2,param_2,0,*param_2,param_2[1],0,3,param_2[2],param_2[8],4);
+  }
+  return;
+}
+
+

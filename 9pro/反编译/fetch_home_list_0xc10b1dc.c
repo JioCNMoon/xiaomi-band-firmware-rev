@@ -1,1 +1,10 @@
-Ly8gZmV0Y2hfaG9tZV9saXN0IEAgMHhjMTBiMWRjICAodGh1bWIpCgp2b2lkIGZldGNoX2hvbWVfbGlzdCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMTBiMTZjKHBhcmFtXzEsMHgyYzY0YmU5MSwweDJjNjVjMzUwKTsKICByZXR1cm47Cn0KCgo=
+// fetch_home_list @ 0xc10b1dc  (thumb)
+
+void fetch_home_list(undefined4 param_1)
+
+{
+  FUN_0c10b16c(param_1,0x2c64be91,0x2c65c350);
+  return;
+}
+
+

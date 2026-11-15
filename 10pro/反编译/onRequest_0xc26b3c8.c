@@ -1,1 +1,12 @@
-Ly8gb25SZXF1ZXN0IEAgMHhjMjZiM2M4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBvblJlcXVlc3QodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQxIHVTdGFja185OwogIAogIGZ1bmNfMHgwYzI2YTYyNChwYXJhbV8xLHBhcmFtXzIsMCwmdVN0YWNrXzkpOwogIHJldHVybjsKfQoKCg==
+// onRequest @ 0xc26b3c8  (FUN_0c3a2658)
+
+void onRequest(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined1 uStack_9;
+  
+  func_0x0c26a624(param_1,param_2,0,&uStack_9);
+  return;
+}
+
+

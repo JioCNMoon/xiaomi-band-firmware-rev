@@ -1,1 +1,10 @@
-Ly8gdHJpbUVuZCBAIDB4YzQwNzBiOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHJpbUVuZCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNGM4OGM4KHBhcmFtXzEsJlVOS18wYzRjNmY4MSk7CiAgcmV0dXJuOwp9CgoK
+// trimEnd @ 0xc4070b8  (FUN_0c3a2658)
+
+void trimEnd(undefined4 param_1)
+
+{
+  func_0x0c4c88c8(param_1,&UNK_0c4c6f81);
+  return;
+}
+
+

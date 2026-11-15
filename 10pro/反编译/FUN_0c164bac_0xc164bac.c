@@ -1,1 +1,44 @@
-Ly8gRlVOXzBjMTY0YmFjIEAgMHhjMTY0YmFjICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzE2NGJhYyh1aW50IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBib29sIGJWYXIyOwogIHVpbnQgdVN0YWNrXzE4OwogIGludCBpU3RhY2tfMTQ7CiAgaW50IGlTdGFja18xMDsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja18xOCA9IHBhcmFtXzE7CiAgaVN0YWNrXzE0ID0gcGFyYW1fMjsKICBpU3RhY2tfMTAgPSBwYXJhbV8zOwogIHVTdGFja19jID0gcGFyYW1fNDsKICBfeigwLCZ1U3RhY2tfMTgpOwogIGlWYXIxID0gZnVuY18weDBjMTc0YTgwKCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGJWYXIyID0gMHhmZmZmZmZmZSA8IHVTdGFja18xODsKICAgIHVTdGFja18xOCA9IHVTdGFja18xOCArIDE7CiAgICBpU3RhY2tfMTQgPSBpU3RhY2tfMTQgKyAodWludCliVmFyMjsKICAgIGlWYXIxID0gaVN0YWNrXzEwOwogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gaVN0YWNrXzEwICsgMTAwMDAwMDAwOwogICAgaWYgKDk5OTk5OTk5OSA8IGlTdGFja18xMCArIDEwMDAwMDAwMCkgewogICAgICBiVmFyMiA9IDB4ZmZmZmZmZmUgPCB1U3RhY2tfMTg7CiAgICAgIHVTdGFja18xOCA9IHVTdGFja18xOCArIDE7CiAgICAgIGlTdGFja18xNCA9IGlTdGFja18xNCArICh1aW50KWJWYXIyOwogICAgICBpVmFyMSA9IGlTdGFja18xMCArIC05MDAwMDAwMDA7CiAgICB9CiAgfQogIGlTdGFja18xMCA9IGlWYXIxOwogIGlWYXIxID0gZnVuY18weDBjMTJhM2IwKDB4MjAwZjk5YzQsJnVTdGFja18xOCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzE2NGI2NCgpOwogICAgZnVuY18weDBjNGM4ZGI4KDApOwogICAgaVZhcjEgPSAtMTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// FUN_0c164bac @ 0xc164bac  (FUN_0c3a2658)
+
+int FUN_0c164bac(uint param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  bool bVar2;
+  uint uStack_18;
+  int iStack_14;
+  int iStack_10;
+  undefined4 uStack_c;
+  
+  uStack_18 = param_1;
+  iStack_14 = param_2;
+  iStack_10 = param_3;
+  uStack_c = param_4;
+  _z(0,&uStack_18);
+  iVar1 = func_0x0c174a80();
+  if (iVar1 == 0) {
+    bVar2 = 0xfffffffe < uStack_18;
+    uStack_18 = uStack_18 + 1;
+    iStack_14 = iStack_14 + (uint)bVar2;
+    iVar1 = iStack_10;
+  }
+  else {
+    iVar1 = iStack_10 + 100000000;
+    if (999999999 < iStack_10 + 100000000) {
+      bVar2 = 0xfffffffe < uStack_18;
+      uStack_18 = uStack_18 + 1;
+      iStack_14 = iStack_14 + (uint)bVar2;
+      iVar1 = iStack_10 + -900000000;
+    }
+  }
+  iStack_10 = iVar1;
+  iVar1 = func_0x0c12a3b0(0x200f99c4,&uStack_18);
+  if (iVar1 != 0) {
+    func_0x0c164b64();
+    func_0x0c4c8db8(0);
+    iVar1 = -1;
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,47 @@
-Ly8gRlVOXzBjMDliYmUwIEAgMHhjMDliYmUwICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp1bmRlZmluZWQyIEZVTl8wYzA5YmJlMCh1aW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogIGlmIChwYXJhbV8yID09IDApIHsKICAgIGlWYXIxID0gZnVuY18weDBjMGM3YzgwKDB4MWMpOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgc3dpdGNoKHBhcmFtXzEpIHsKICAgICAgY2FzZSAwOgogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogICAgICAgIGhhbHRfYmFkZGF0YSgpOwogICAgICBjYXNlIDE6CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBGVU5fMGMxMjRmZDggZmxvdyBoZXJlICovCiAgICAgICAgaGFsdF9iYWRkYXRhKCk7CiAgICAgIGNhc2UgMjoKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIEZVTl8wYzEyNGZkOCBmbG93IGhlcmUgKi8KICAgICAgICBoYWx0X2JhZGRhdGEoKTsKICAgICAgY2FzZSAzOgogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogICAgICAgIGhhbHRfYmFkZGF0YSgpOwogICAgICB9CiAgICB9CiAgICBlbHNlIGlmIChwYXJhbV8xIDwgNCkgewogICAgICByZXR1cm4gKih1bmRlZmluZWQyICopKHBhcmFtXzEgKiAyICsgMHgyY2NlMTA1MCk7CiAgICB9CiAgfQogIGVsc2UgewogICAgc3dpdGNoKHBhcmFtXzEpIHsKICAgIGNhc2UgMDoKICAgICAgcmV0dXJuIDE7CiAgICBjYXNlIDE6CiAgICAgIHJldHVybiA5OwogICAgY2FzZSAyOgogICAgICByZXR1cm4gMTA7CiAgICBjYXNlIDM6CiAgICAgIHJldHVybiA1OwogICAgfQogIH0KICByZXR1cm4gMDsKfQoKCg==
+// FUN_0c09bbe0 @ 0xc09bbe0  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+undefined2 FUN_0c09bbe0(uint param_1,int param_2)
+
+{
+  int iVar1;
+  
+  if (param_2 == 0) {
+    iVar1 = func_0x0c0c7c80(0x1c);
+    if (iVar1 == 0) {
+      switch(param_1) {
+      case 0:
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+        halt_baddata();
+      case 1:
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+        halt_baddata();
+      case 2:
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+        halt_baddata();
+      case 3:
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+        halt_baddata();
+      }
+    }
+    else if (param_1 < 4) {
+      return *(undefined2 *)(param_1 * 2 + 0x2cce1050);
+    }
+  }
+  else {
+    switch(param_1) {
+    case 0:
+      return 1;
+    case 1:
+      return 9;
+    case 2:
+      return 10;
+    case 3:
+      return 5;
+    }
+  }
+  return 0;
+}
+
+

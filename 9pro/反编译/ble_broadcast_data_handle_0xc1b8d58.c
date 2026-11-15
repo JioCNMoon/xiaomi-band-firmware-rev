@@ -1,1 +1,9 @@
-Ly8gYmxlX2Jyb2FkY2FzdF9kYXRhX2hhbmRsZSBAIDB4YzFiOGQ1OCAgKHRodW1iKQoKdW5kZWZpbmVkNCBibGVfYnJvYWRjYXN0X2RhdGFfaGFuZGxlKHZvaWQpCgp7CiAgcmV0dXJuIDB4MmM2Mjk5NmU7Cn0KCgo=
+// ble_broadcast_data_handle @ 0xc1b8d58  (thumb)
+
+undefined4 ble_broadcast_data_handle(void)
+
+{
+  return 0x2c62996e;
+}
+
+

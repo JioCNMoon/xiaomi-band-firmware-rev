@@ -1,1 +1,16 @@
-Ly8gc3Vic2NyaWJlX3Byb3RvYnVmIEAgMHhjNDE2YTkwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzdWJzY3JpYmVfcHJvdG9idWYodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ4IHVWYXIxOwogIHVuZGVmaW5lZDQgYXVTdGFja18xYyBbMl07CiAgCiAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2I4ZjM3MCwweDJjYjhlODg0LDB4MmNkMWM1NjQscGFyYW1fMSxwYXJhbV8yKTsKICBhdVN0YWNrXzFjWzBdID0gcGFyYW1fMjsKICB1VmFyMSA9IGZ1bmNfMHgwYzEzMTY2NCgwKTsKICBmdW5jXzB4MGM5ZTQ0N2MocGFyYW1fMSwwLChpbnQpdVZhcjEsKGludCkoKHVsb25nbG9uZyl1VmFyMSA+PiAweDIwKSwwLGF1U3RhY2tfMWMsMSk7CiAgcmV0dXJuOwp9CgoK
+// subscribe_protobuf @ 0xc416a90  (FUN_0c3a2658)
+
+void subscribe_protobuf(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined8 uVar1;
+  undefined4 auStack_1c [2];
+  
+  func_0x0c130d20(4,0x2cb8f370,0x2cb8e884,0x2cd1c564,param_1,param_2);
+  auStack_1c[0] = param_2;
+  uVar1 = func_0x0c131664(0);
+  func_0x0c9e447c(param_1,0,(int)uVar1,(int)((ulonglong)uVar1 >> 0x20),0,auStack_1c,1);
+  return;
+}
+
+

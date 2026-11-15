@@ -1,1 +1,10 @@
-Ly8gZG90c19zYW1wbGUgQCAweGMxMjljZmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRvdHNfc2FtcGxlKHZvaWQpCgp7CiAgZnVuY18weDBjMTQ5NmUwKCk7CiAgcmV0dXJuOwp9CgoK
+// dots_sample @ 0xc129cfc  (FUN_0c3a2658)
+
+void dots_sample(void)
+
+{
+  func_0x0c1496e0();
+  return;
+}
+
+

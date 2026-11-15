@@ -1,1 +1,15 @@
-Ly8gbGNfd3hwYXlfc2VjdXJlX3JlYWQgQCAweGMwZmJjYTYgICh0aHVtYikKCmJvb2wgbGNfd3hwYXlfc2VjdXJlX3JlYWQoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgYm9vbCBiVmFyMTsKICAKICBiVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDEwKSA9PSBwYXJhbV8yOwogIGlmIChiVmFyMSkgewogICAgZHJhd19iaW5kX3N1Y2Nlc3MoKTsKICB9CiAgcmV0dXJuIGJWYXIxOwp9CgoK
+// lc_wxpay_secure_read @ 0xc0fbca6  (thumb)
+
+bool lc_wxpay_secure_read(int param_1,int param_2)
+
+{
+  bool bVar1;
+  
+  bVar1 = *(int *)(param_1 + 0x10) == param_2;
+  if (bVar1) {
+    draw_bind_success();
+  }
+  return bVar1;
+}
+
+

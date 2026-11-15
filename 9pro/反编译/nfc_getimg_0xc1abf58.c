@@ -1,1 +1,10 @@
-Ly8gbmZjX2dldGltZyBAIDB4YzFhYmY1OCAgKHRodW1iKQoKdm9pZCBuZmNfZ2V0aW1nKHZvaWQpCgp7CiAgYnRuX25vX3JlbWluZF9jYigyKTsKICByZXR1cm47Cn0KCgo=
+// nfc_getimg @ 0xc1abf58  (thumb)
+
+void nfc_getimg(void)
+
+{
+  btn_no_remind_cb(2);
+  return;
+}
+
+

@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMzEwZDg4ICAodGh1bWIpCgppbnQgRlVOXzBjMzEwZDg4KGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVpbnQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICB1c2hvcnQgKnB1VmFyMzsKICAKICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweDQ4KTsKICBkbyB7CiAgICBpZiAoKGlWYXIyID09IDApIHx8ICgqKGludCAqKShwYXJhbV8xICsgMHg2MCkgPT0gaVZhcjIpKSB7CiAgICAgIHB1VmFyMyA9ICh1c2hvcnQgKikweDJjNmY3Y2RmOwogICAgICB3aGlsZSAoKChieXRlKXB1VmFyM1sxXSAhPSBwYXJhbV8zIHx8CiAgICAgICAgICAgICAoaVZhcjIgPSBGVU5fMGMzMTBkMzAocGFyYW1fMSwoKnB1VmFyMyAmIDB4ZmYpIDw8IDggfCAodWludCkoKnB1VmFyMyA+PiA4KSksIGlWYXIyID09IDAKICAgICAgICAgICAgICkpKSB7CiAgICAgICAgcHVWYXIzID0gKHVzaG9ydCAqKSgoaW50KXB1VmFyMyArIDMpOwogICAgICAgIGlmICgodXNob3J0ICopMHgyYzZmN2NmZCA8IHB1VmFyMykgewogICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgfQogICAgICB9CiAgICAgIHJldHVybiBpVmFyMjsKICAgIH0KICAgIGlmICgoKihieXRlICopKGlWYXIyICsgMHgxNikgPT0gcGFyYW1fMykgJiYKICAgICAgICgoKHBhcmFtXzIgPT0gMCB8fCAoKihpbnQgKikoaVZhcjIgKyA4KSA9PSBwYXJhbV8yKSkgfHwKICAgICAgICAoaVZhcjEgPSBGVU5fMGMzMTBjODQocGFyYW1fMSxpVmFyMiksIHBhcmFtXzIgPT0gaVZhcjEpKSkpIHsKICAgICAgaWYgKHBhcmFtXzQgPT0gMCkgewogICAgICAgIGlmIChwYXJhbV8zICE9IDB4ZCkgewogICAgICAgICAgcmV0dXJuIGlWYXIyOwogICAgICAgIH0KICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBpZiAocGFyYW1fMyAhPSAweGQpIHsKICAgICAgICAgIHJldHVybiBpVmFyMjsKICAgICAgICB9CiAgICAgICAgaWYgKCoodXNob3J0ICopKGlWYXIyICsgMHgxNCkgPT0gcGFyYW1fNCkgewogICAgICAgICAgcmV0dXJuIGlWYXIyOwogICAgICAgIH0KICAgICAgfQogICAgfQogICAgaVZhcjIgPSAqKGludCAqKShpVmFyMiArIC04KTsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc310d88  (thumb)
+
+int FUN_0c310d88(int param_1,int param_2,uint param_3,uint param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  ushort *puVar3;
+  
+  iVar2 = *(int *)(param_1 + 0x48);
+  do {
+    if ((iVar2 == 0) || (*(int *)(param_1 + 0x60) == iVar2)) {
+      puVar3 = (ushort *)0x2c6f7cdf;
+      while (((byte)puVar3[1] != param_3 ||
+             (iVar2 = FUN_0c310d30(param_1,(*puVar3 & 0xff) << 8 | (uint)(*puVar3 >> 8)), iVar2 == 0
+             ))) {
+        puVar3 = (ushort *)((int)puVar3 + 3);
+        if ((ushort *)0x2c6f7cfd < puVar3) {
+          return 0;
+        }
+      }
+      return iVar2;
+    }
+    if ((*(byte *)(iVar2 + 0x16) == param_3) &&
+       (((param_2 == 0 || (*(int *)(iVar2 + 8) == param_2)) ||
+        (iVar1 = FUN_0c310c84(param_1,iVar2), param_2 == iVar1)))) {
+      if (param_4 == 0) {
+        if (param_3 != 0xd) {
+          return iVar2;
+        }
+      }
+      else {
+        if (param_3 != 0xd) {
+          return iVar2;
+        }
+        if (*(ushort *)(iVar2 + 0x14) == param_4) {
+          return iVar2;
+        }
+      }
+    }
+    iVar2 = *(int *)(iVar2 + -8);
+  } while( true );
+}
+
+

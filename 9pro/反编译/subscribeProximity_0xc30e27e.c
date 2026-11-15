@@ -1,1 +1,10 @@
-Ly8gc3Vic2NyaWJlUHJveGltaXR5IEAgMHhjMzBlMjdlICAodGh1bWIpCgp2b2lkIHN1YnNjcmliZVByb3hpbWl0eShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTFhKSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8yICsgMSk7CiAgcmV0dXJuOwp9CgoK
+// subscribeProximity @ 0xc30e27e  (thumb)
+
+void subscribeProximity(int param_1,int param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x11a) = *(undefined1 *)(param_2 + 1);
+  return;
+}
+
+

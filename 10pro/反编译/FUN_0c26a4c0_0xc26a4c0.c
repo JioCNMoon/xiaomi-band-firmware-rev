@@ -1,1 +1,14 @@
-Ly8gRlVOXzBjMjZhNGMwIEAgMHhjMjZhNGMwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMyNmE0YzAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBmdW5jXzB4MGMyNmI0YjAoMSk7CiAgdVZhcjEgPSBmdW5jXzB4MGMxOTI1NDAocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzMpOwogIGZ1bmNfMHgwYzI2YjRkOCgxKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// FUN_0c26a4c0 @ 0xc26a4c0  (FUN_0c3a2658)
+
+undefined4 FUN_0c26a4c0(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  
+  func_0x0c26b4b0(1);
+  uVar1 = func_0x0c192540(param_1,param_2,param_3);
+  func_0x0c26b4d8(1);
+  return uVar1;
+}
+
+

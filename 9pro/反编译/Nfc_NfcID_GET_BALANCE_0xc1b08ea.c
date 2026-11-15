@@ -1,1 +1,15 @@
-Ly8gTmZjX05mY0lEX0dFVF9CQUxBTkNFIEAgMHhjMWIwOGVhICAodGh1bWIpCgp1bmRlZmluZWQ0IE5mY19OZmNJRF9HRVRfQkFMQU5DRSh1aW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBkbyB7CiAgICBpZiAoKihieXRlICopKHBhcmFtXzQgKiA4ICsgMHgyMDBhMWI1YykgPT0gcGFyYW1fMSkgewogICAgICByZXR1cm4gKih1bmRlZmluZWQ0ICopKHBhcmFtXzQgKiA4ICsgMHgyMDBhMWI2MCk7CiAgICB9CiAgICBwYXJhbV80ID0gcGFyYW1fNCArIDE7CiAgfSB3aGlsZSAocGFyYW1fNCAhPSAweDJiKTsKICByZXR1cm4gMHgyYzdhM2M4NTsKfQoKCg==
+// Nfc_NfcID_GET_BALANCE @ 0xc1b08ea  (thumb)
+
+undefined4 Nfc_NfcID_GET_BALANCE(uint param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  do {
+    if (*(byte *)(param_4 * 8 + 0x200a1b5c) == param_1) {
+      return *(undefined4 *)(param_4 * 8 + 0x200a1b60);
+    }
+    param_4 = param_4 + 1;
+  } while (param_4 != 0x2b);
+  return 0x2c7a3c85;
+}
+
+

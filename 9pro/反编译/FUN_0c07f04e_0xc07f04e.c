@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMDdmMDRlICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA3ZjA0ZSh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICBjb2RlICpwY1ZhcjE7CiAgCiAgKCoqKGNvZGUgKiopKHVuYWZmX3I0ICsgMHgxNCkpKCk7CiAgcGNWYXIxID0gKihjb2RlICoqKSh1bmFmZl9yNCArIDB4MTQpOwogIG5mY19hcHBfYnJpZGdlX3NlbV90aW1lZHdhaXQoKTsKICAoKnBjVmFyMSkoKTsKICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+//  @ 0xc07f04e  (thumb)
+
+undefined4 FUN_0c07f04e(void)
+
+{
+  int unaff_r4;
+  code *pcVar1;
+  
+  (**(code **)(unaff_r4 + 0x14))();
+  pcVar1 = *(code **)(unaff_r4 + 0x14);
+  nfc_app_bridge_sem_timedwait();
+  (*pcVar1)();
+  return 0xffffffff;
+}
+
+

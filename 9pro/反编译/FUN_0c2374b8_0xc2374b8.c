@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjM3NGI4ICAodGh1bWIpCgp1aW50IEZVTl8wYzIzNzRiOCh1aW50IHBhcmFtXzEpCgp7CiAgY2hhciBhY1N0YWNrXzE4IFsxMl07CiAgCiAgZnVuY18weDBjMmVhMzQwKGFjU3RhY2tfMTgsOSk7CiAgaWYgKChhY1N0YWNrXzE4WzBdID09ICdceDAxJykgJiYgKDB4YiA8IHBhcmFtXzEgLSAxKSkgewogICAgaWYgKHBhcmFtXzEgLSAweGQgPCAweGIpIHsKICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgLSAweGMgJiAweGZmOwogICAgfQogICAgZWxzZSB7CiAgICAgIHBhcmFtXzEgPSAweGM7CiAgICB9CiAgfQogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc2374b8  (thumb)
+
+uint FUN_0c2374b8(uint param_1)
+
+{
+  char acStack_18 [12];
+  
+  func_0x0c2ea340(acStack_18,9);
+  if ((acStack_18[0] == '\x01') && (0xb < param_1 - 1)) {
+    if (param_1 - 0xd < 0xb) {
+      param_1 = param_1 - 0xc & 0xff;
+    }
+    else {
+      param_1 = 0xc;
+    }
+  }
+  return param_1;
+}
+
+

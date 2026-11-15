@@ -1,1 +1,12 @@
-Ly8gb25fbm90aWZpY2F0aW9uX3NpbGVudF92dl9kZXN0cm95IEAgMHhjMWEzMzc0ICAodGh1bWIpCgp2b2lkIG9uX25vdGlmaWNhdGlvbl9zaWxlbnRfdnZfZGVzdHJveSh2b2lkKQoKewogIGludCBpbl9yMzsKICAKICAoKiooY29kZSAqKikoaW5fcjMgKyA4KSkoKTsKICByZXR1cm47Cn0KCgo=
+// on_notification_silent_vv_destroy @ 0xc1a3374  (thumb)
+
+void on_notification_silent_vv_destroy(void)
+
+{
+  int in_r3;
+  
+  (**(code **)(in_r3 + 8))();
+  return;
+}
+
+

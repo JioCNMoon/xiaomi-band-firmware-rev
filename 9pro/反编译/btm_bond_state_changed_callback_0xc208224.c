@@ -1,1 +1,17 @@
-Ly8gYnRtX2JvbmRfc3RhdGVfY2hhbmdlZF9jYWxsYmFjayBAIDB4YzIwODIyNCAgKHRodW1iKQoKdm9pZCBidG1fYm9uZF9zdGF0ZV9jaGFuZ2VkX2NhbGxiYWNrKHZvaWQpCgp7CiAgaWYgKGlSYW0yMDBjYTc4YyAhPSAwKSB7CiAgICBmdW5jXzB4MGMxZDg2OTgoKTsKICAgIGlSYW0yMDBjYTc4YyA9IDA7CiAgfQogIGlmIChjUmFtMjAwY2E4MzggIT0gJ1wwJykgewogICAgY1JhbTIwMGNhODM4ID0gJ1wwJzsKICAgIGJ0c19zZXJ2aWNlX3RyYW5zcG9ydF9wb2xsX3N0YXJ0KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// btm_bond_state_changed_callback @ 0xc208224  (thumb)
+
+void btm_bond_state_changed_callback(void)
+
+{
+  if (iRam200ca78c != 0) {
+    func_0x0c1d8698();
+    iRam200ca78c = 0;
+  }
+  if (cRam200ca838 != '\0') {
+    cRam200ca838 = '\0';
+    bts_service_transport_poll_start();
+  }
+  return;
+}
+
+

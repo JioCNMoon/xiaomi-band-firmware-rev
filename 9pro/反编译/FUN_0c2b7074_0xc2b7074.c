@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMmI3MDc0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJiNzA3NCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpbnQgdW5hZmZfcjc7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwMDsKICBpbnQgaVN0YWNrMDAwMDAwMDQ7CiAgCiAgaVN0YWNrMDAwMDAwMDQgPSB1bmFmZl9yNyArIDQ7CiAgdVN0YWNrMDAwMDAwMDAgPSBwYXJhbV8zOwogIGZ1bmNfMHgwYzNlMjNjNChwYXJhbV8xLHBhcmFtXzIsdVJhbTIwMGNmN2E4LHVSYW0yMDBjZjdhYyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2b7074  (thumb)
+
+void FUN_0c2b7074(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int unaff_r7;
+  undefined4 uStack00000000;
+  int iStack00000004;
+  
+  iStack00000004 = unaff_r7 + 4;
+  uStack00000000 = param_3;
+  func_0x0c3e23c4(param_1,param_2,uRam200cf7a8,uRam200cf7ac);
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMzI3MDBjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyNzAwYyh1bmRlZmluZWQxIHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSAqdW5hZmZfcjU7CiAgCiAgKnVuYWZmX3I1ID0gcGFyYW1fMTsKICBmdW5jXzB4MGMzMmE2NGMoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc32700c  (thumb)
+
+void FUN_0c32700c(undefined1 param_1)
+
+{
+  undefined1 *unaff_r5;
+  
+  *unaff_r5 = param_1;
+  func_0x0c32a64c();
+  return;
+}
+
+

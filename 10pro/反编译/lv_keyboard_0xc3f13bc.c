@@ -1,1 +1,15 @@
-Ly8gbHZfa2V5Ym9hcmQgQCAweGMzZjEzYmMgIChGVU5fMGMzYTI2NTgpCgppbnQgbHZfa2V5Ym9hcmQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixjb2RlICpwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICgqcGFyYW1fMykoKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaVZhcjEgPSAxOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// lv_keyboard @ 0xc3f13bc  (FUN_0c3a2658)
+
+int lv_keyboard(undefined4 param_1,undefined4 param_2,code *param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = (*param_3)();
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

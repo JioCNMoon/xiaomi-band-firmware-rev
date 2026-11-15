@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjNGRjZDdjICAodGh1bWIpCgppbnQgRlVOXzBjNGRjZDdjKGludCBwYXJhbV8xKQoKewogIHVpbnQgdVN0YWNrXzg7CiAgaW50IGlTdGFja180OwogIAogIGlTdGFja180ID0gMDsKICB1U3RhY2tfOCA9IDA7CiAgZG8gewogICAgaWYgKDMgPCB1U3RhY2tfOCkgewogICAgICByZXR1cm4gaVN0YWNrXzQ7CiAgICB9CiAgICBpZiAoKCooYnl0ZSAqKSh1U3RhY2tfOCArIHBhcmFtXzEpIDwgMHgzMCkgfHwgKDB4MzkgPCAqKGJ5dGUgKikodVN0YWNrXzggKyBwYXJhbV8xKSkpIHsKICAgICAgaWYgKCgqKGJ5dGUgKikodVN0YWNrXzggKyBwYXJhbV8xKSA8IDB4NDEpIHx8ICgweDQ2IDwgKihieXRlICopKHVTdGFja184ICsgcGFyYW1fMSkpKSB7CiAgICAgICAgaWYgKCgqKGJ5dGUgKikodVN0YWNrXzggKyBwYXJhbV8xKSA8IDB4NjEpIHx8ICgweDY2IDwgKihieXRlICopKHVTdGFja184ICsgcGFyYW1fMSkpKSB7CiAgICAgICAgICByZXR1cm4gMDsKICAgICAgICB9CiAgICAgICAgaVN0YWNrXzQgPSBpU3RhY2tfNCArICh1aW50KSooYnl0ZSAqKSh1U3RhY2tfOCArIHBhcmFtXzEpICsgLTB4NTc7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgaVN0YWNrXzQgPSBpU3RhY2tfNCArICh1aW50KSooYnl0ZSAqKSh1U3RhY2tfOCArIHBhcmFtXzEpICsgLTB4Mzc7CiAgICAgIH0KICAgIH0KICAgIGVsc2UgewogICAgICBpU3RhY2tfNCA9IGlTdGFja180ICsgKHVpbnQpKihieXRlICopKHVTdGFja184ICsgcGFyYW1fMSkgKyAtMHgzMDsKICAgIH0KICAgIGlmICh1U3RhY2tfOCA8IDMpIHsKICAgICAgaVN0YWNrXzQgPSBpU3RhY2tfNCA8PCA0OwogICAgfQogICAgdVN0YWNrXzggPSB1U3RhY2tfOCArIDE7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+//  @ 0xc4dcd7c  (thumb)
+
+int FUN_0c4dcd7c(int param_1)
+
+{
+  uint uStack_8;
+  int iStack_4;
+  
+  iStack_4 = 0;
+  uStack_8 = 0;
+  do {
+    if (3 < uStack_8) {
+      return iStack_4;
+    }
+    if ((*(byte *)(uStack_8 + param_1) < 0x30) || (0x39 < *(byte *)(uStack_8 + param_1))) {
+      if ((*(byte *)(uStack_8 + param_1) < 0x41) || (0x46 < *(byte *)(uStack_8 + param_1))) {
+        if ((*(byte *)(uStack_8 + param_1) < 0x61) || (0x66 < *(byte *)(uStack_8 + param_1))) {
+          return 0;
+        }
+        iStack_4 = iStack_4 + (uint)*(byte *)(uStack_8 + param_1) + -0x57;
+      }
+      else {
+        iStack_4 = iStack_4 + (uint)*(byte *)(uStack_8 + param_1) + -0x37;
+      }
+    }
+    else {
+      iStack_4 = iStack_4 + (uint)*(byte *)(uStack_8 + param_1) + -0x30;
+    }
+    if (uStack_8 < 3) {
+      iStack_4 = iStack_4 << 4;
+    }
+    uStack_8 = uStack_8 + 1;
+  } while( true );
+}
+
+

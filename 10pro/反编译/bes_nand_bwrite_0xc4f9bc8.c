@@ -1,1 +1,13 @@
-Ly8gYmVzX25hbmRfYndyaXRlIEAgMHhjNGY5YmM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiZXNfbmFuZF9id3JpdGUoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9ICgqKihjb2RlICoqKShpUmFtMjAwZWI2ODggKyAweGMpKSgpOwogIGZ1bmNfMHgwYzUwMDg5MCh1VmFyMSwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4M2MpLDEpOwogIHJldHVybjsKfQoKCg==
+// bes_nand_bwrite @ 0xc4f9bc8  (FUN_0c3a2658)
+
+void bes_nand_bwrite(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = (**(code **)(iRam200eb688 + 0xc))();
+  func_0x0c500890(uVar1,*(undefined4 *)(param_1 + 0x3c),1);
+  return;
+}
+
+

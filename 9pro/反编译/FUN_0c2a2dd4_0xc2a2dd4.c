@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmEyZGQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJhMmRkNCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICAKICAoKiooY29kZSAqKikodW5hZmZfcjQgKyAweDM0KSkoMHgyMDBhYjY4Yyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2a2dd4  (thumb)
+
+void FUN_0c2a2dd4(void)
+
+{
+  int unaff_r4;
+  
+  (**(code **)(unaff_r4 + 0x34))(0x200ab68c);
+  return;
+}
+
+

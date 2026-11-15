@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlX3N1bnNldCBAIDB4YzM4ZTAwOCAgKHRodW1iKQoKdm9pZCB1cGRhdGVfc3Vuc2V0KHZvaWQpCgp7CiAgRlVOXzBjMzhkZmQwKCk7CiAgcmV0dXJuOwp9CgoK
+// update_sunset @ 0xc38e008  (thumb)
+
+void update_sunset(void)
+
+{
+  FUN_0c38dfd0();
+  return;
+}
+
+

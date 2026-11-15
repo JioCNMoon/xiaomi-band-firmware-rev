@@ -1,1 +1,49 @@
-Ly8gIEAgMHhjNDFlNDc2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQxZTQ3Nih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgYnl0ZSAqcGJWYXIzOwogIGJ5dGUgKnVuYWZmX3I1OwogIGludCBpVmFyNTsKICBpbnQgdW5hZmZfcjc7CiAgYnl0ZSAqcGJWYXI0OwogIAogIGZ1bmNfMHgwYzQzNDljMCh1bmFmZl9yNyArIHBhcmFtXzMpOwogIGZ1bmNfMHgwYzA2NTFlYygpOwogIGlWYXIxID0gZnVuY18weDBjNDM0ODg4KCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGZ1bmNfMHgwYzA2NjliNCgpOwogIH0KICBmdW5jXzB4MGMwNjUxZWMoKTsKICBpVmFyMSA9IGZ1bmNfMHgwYzQzNDg4OCgpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBmdW5jXzB4MGMwNjY5YjQodW5hZmZfcjcgKyAweDEwMCk7CiAgfQogIGlWYXIxID0gZnVuY18weDBjMDY2ODNhKCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGlWYXIyID0gZnVuY18weDBjNDM0ODg4KHVuYWZmX3I3ICsgMHgxMDApOwogICAgaVZhcjUgPSBpVmFyMSArIGlWYXIyOwogICAgaWYgKCooY2hhciAqKShpVmFyMSArIGlWYXIyKSA9PSAnLycpIHsKICAgICAgaVZhcjUgPSBpVmFyNSArIDE7CiAgICB9CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzA2NjY4MihpVmFyNSwweDJmKTsKICAgIGlmICgoaVZhcjEgIT0gMCkgJiYgKGlWYXIxID0gaVZhcjEgLSBpVmFyNSwgaVZhcjEgIT0gMCkpIHsKICAgICAgZnVuY18weDBjNDM0OWYwKCk7CiAgICAgIHBiVmFyNCA9IHVuYWZmX3I1OwogICAgICBkbyB7CiAgICAgICAgcGJWYXIzID0gcGJWYXI0ICsgMTsKICAgICAgICBpZiAoKCgqcGJWYXI0ICYgMHhmZCkgPT0gMHgyZCkgfHwgKCpwYlZhcjQgPT0gMHg1YykpIHsKICAgICAgICAgICpwYlZhcjQgPSAweDVmOwogICAgICAgIH0KICAgICAgICBwYlZhcjQgPSBwYlZhcjM7CiAgICAgIH0gd2hpbGUgKHBiVmFyMyAhPSB1bmFmZl9yNSArIGlWYXIxKTsKICAgICAgdW5hZmZfcjVbaVZhcjFdID0gMDsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc41e476  (thumb)
+
+void FUN_0c41e476(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  byte *pbVar3;
+  byte *unaff_r5;
+  int iVar5;
+  int unaff_r7;
+  byte *pbVar4;
+  
+  func_0x0c4349c0(unaff_r7 + param_3);
+  func_0x0c0651ec();
+  iVar1 = func_0x0c434888();
+  if (iVar1 == 0) {
+    func_0x0c0669b4();
+  }
+  func_0x0c0651ec();
+  iVar1 = func_0x0c434888();
+  if (iVar1 == 0) {
+    func_0x0c0669b4(unaff_r7 + 0x100);
+  }
+  iVar1 = func_0x0c06683a();
+  if (iVar1 != 0) {
+    iVar2 = func_0x0c434888(unaff_r7 + 0x100);
+    iVar5 = iVar1 + iVar2;
+    if (*(char *)(iVar1 + iVar2) == '/') {
+      iVar5 = iVar5 + 1;
+    }
+    iVar1 = func_0x0c066682(iVar5,0x2f);
+    if ((iVar1 != 0) && (iVar1 = iVar1 - iVar5, iVar1 != 0)) {
+      func_0x0c4349f0();
+      pbVar4 = unaff_r5;
+      do {
+        pbVar3 = pbVar4 + 1;
+        if (((*pbVar4 & 0xfd) == 0x2d) || (*pbVar4 == 0x5c)) {
+          *pbVar4 = 0x5f;
+        }
+        pbVar4 = pbVar3;
+      } while (pbVar3 != unaff_r5 + iVar1);
+      unaff_r5[iVar1] = 0;
+    }
+  }
+  return;
+}
+
+

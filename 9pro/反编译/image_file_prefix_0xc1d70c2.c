@@ -1,1 +1,10 @@
-Ly8gaW1hZ2VfZmlsZV9wcmVmaXggQCAweGMxZDcwYzIgICh0aHVtYikKCnZvaWQgaW1hZ2VfZmlsZV9wcmVmaXgodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgKnBhcmFtXzEgPSBwYXJhbV8yOwogIHJldHVybjsKfQoKCg==
+// image_file_prefix @ 0xc1d70c2  (thumb)
+
+void image_file_prefix(undefined4 *param_1,undefined4 param_2)
+
+{
+  *param_1 = param_2;
+  return;
+}
+
+

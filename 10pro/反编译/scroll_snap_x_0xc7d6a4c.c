@@ -1,1 +1,10 @@
-Ly8gc2Nyb2xsX3NuYXBfeCBAIDB4YzdkNmE0YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2Nyb2xsX3NuYXBfeCh2b2lkKQoKewogIGZ1bmNfMHgwYzFkNmYxNCgpOwogIHJldHVybjsKfQoKCg==
+// scroll_snap_x @ 0xc7d6a4c  (FUN_0c3a2658)
+
+void scroll_snap_x(void)
+
+{
+  func_0x0c1d6f14();
+  return;
+}
+
+

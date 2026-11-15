@@ -1,1 +1,48 @@
-Ly8gIEAgMHhjNDMzYzI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQzM2MyNCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgaW50IHVuYWZmX3I4OwogIGludCAqdW5hZmZfcjk7CiAgaW50ICp1bmFmZl9yMTA7CiAgaW50ICp1bmFmZl9yMTE7CiAgCiAgaVZhcjQgPSAyMDAwOwogIGlWYXIzID0gdW5hZmZfcjg7CkxBQl8wYzQzM2MyYzoKICBkbyB7CiAgICBpZiAodW5hZmZfcjQgPT0gMCkgewpMQUJfMGM0MzNjNmE6CiAgICAgICp1bmFmZl9yMTEgPSBpVmFyNDsKICAgICAgKnVuYWZmX3IxMCA9IGlWYXIzOwogICAgICAqdW5hZmZfcjkgPSB1bmFmZl9yODsKICAgICAgcmV0dXJuOwogICAgfQogICAgaVZhcjEgPSBmdW5jXzB4MGMxZDI1MjgoaVZhcjQpOwogICAgaVZhcjIgPSAqKGludCAqKShpVmFyMSAqIDB4MzQgKyAweDJjNzcwMGM4KTsKICAgIGlmIChpVmFyMiA8PSB1bmFmZl9yNCkgewogICAgICB1bmFmZl9yNCA9IHVuYWZmX3I0IC0gaVZhcjI7CiAgICAgIGlWYXI0ID0gaVZhcjQgKyAxOwogICAgICBnb3RvIExBQl8wYzQzM2MyYzsKICAgIH0KICAgIGlWYXIxID0gKihpbnQgKikoKGlWYXIxICogMHhkICsgaVZhcjMpICogNCArIDB4MmM3NzAwYzgpOwogICAgaWYgKHVuYWZmX3I0IDwgaVZhcjEpIHsKICAgICAgdW5hZmZfcjggPSB1bmFmZl9yOCArIHVuYWZmX3I0OwogICAgICBnb3RvIExBQl8wYzQzM2M2YTsKICAgIH0KICAgIGlWYXIzID0gaVZhcjMgKyAxOwogICAgdW5hZmZfcjQgPSB1bmFmZl9yNCAtIGlWYXIxOwogICAgaWYgKGlWYXIzID09IDB4ZCkgewogICAgICBpVmFyMyA9IDE7CiAgICAgIGlWYXI0ID0gaVZhcjQgKyAxOwogICAgfQogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc433c24  (thumb)
+
+void FUN_0c433c24(void)
+
+{
+  int iVar1;
+  int iVar2;
+  int unaff_r4;
+  int iVar3;
+  int iVar4;
+  int unaff_r8;
+  int *unaff_r9;
+  int *unaff_r10;
+  int *unaff_r11;
+  
+  iVar4 = 2000;
+  iVar3 = unaff_r8;
+LAB_0c433c2c:
+  do {
+    if (unaff_r4 == 0) {
+LAB_0c433c6a:
+      *unaff_r11 = iVar4;
+      *unaff_r10 = iVar3;
+      *unaff_r9 = unaff_r8;
+      return;
+    }
+    iVar1 = func_0x0c1d2528(iVar4);
+    iVar2 = *(int *)(iVar1 * 0x34 + 0x2c7700c8);
+    if (iVar2 <= unaff_r4) {
+      unaff_r4 = unaff_r4 - iVar2;
+      iVar4 = iVar4 + 1;
+      goto LAB_0c433c2c;
+    }
+    iVar1 = *(int *)((iVar1 * 0xd + iVar3) * 4 + 0x2c7700c8);
+    if (unaff_r4 < iVar1) {
+      unaff_r8 = unaff_r8 + unaff_r4;
+      goto LAB_0c433c6a;
+    }
+    iVar3 = iVar3 + 1;
+    unaff_r4 = unaff_r4 - iVar1;
+    if (iVar3 == 0xd) {
+      iVar3 = 1;
+      iVar4 = iVar4 + 1;
+    }
+  } while( true );
+}
+
+

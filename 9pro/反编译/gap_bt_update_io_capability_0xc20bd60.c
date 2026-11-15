@@ -1,1 +1,16 @@
-Ly8gZ2FwX2J0X3VwZGF0ZV9pb19jYXBhYmlsaXR5IEAgMHhjMjBiZDYwICAodGh1bWIpCgp2b2lkIGdhcF9idF91cGRhdGVfaW9fY2FwYWJpbGl0eSh2b2lkKQoKewogIHVuZGVmaW5lZDQgKnVuYWZmX3I0OwogIGNoYXIgaW5fWlI7CiAgCiAgaWYgKGluX1pSID09ICdcMCcpIHsKICAgIGZ1bmNfMHgwYzFkODY5OCgpOwogICAgKnVuYWZmX3I0ID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// gap_bt_update_io_capability @ 0xc20bd60  (thumb)
+
+void gap_bt_update_io_capability(void)
+
+{
+  undefined4 *unaff_r4;
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+    func_0x0c1d8698();
+    *unaff_r4 = 0;
+  }
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gY2l0eV9saXN0X2RhdGFfcmVmcmVzaF9jYiBAIDB4YzdmYTE0MCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBjaXR5X2xpc3RfZGF0YV9yZWZyZXNoX2NiKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9IHBhcmFtXzEgKyAtMjsKICBwYXJhbV8xWy0yXSA9IDB4MmNkYTczY2M7CiAgKnBhcmFtXzEgPSAweDJjZGE3NDFjOwogIGdldF9vYmpfY291bnQocHVWYXIxKTsKICBnZXRfZm9jdXNlZChwdVZhcjEpOwogIHJldHVybiBwdVZhcjE7Cn0KCgo=
+// city_list_data_refresh_cb @ 0xc7fa140  (FUN_0c3a2658)
+
+undefined4 * city_list_data_refresh_cb(undefined4 *param_1)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = param_1 + -2;
+  param_1[-2] = 0x2cda73cc;
+  *param_1 = 0x2cda741c;
+  get_obj_count(puVar1);
+  get_focused(puVar1);
+  return puVar1;
+}
+
+

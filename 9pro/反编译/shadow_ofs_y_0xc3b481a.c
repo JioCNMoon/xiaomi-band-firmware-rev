@@ -1,1 +1,15 @@
-Ly8gc2hhZG93X29mc195IEAgMHhjM2I0ODFhICAodGh1bWIpCgp2b2lkIHNoYWRvd19vZnNfeShpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzIgPCAqKHVpbnQgKikocGFyYW1fMSArIDB4MjgpKSB7CiAgICBwYXJhbV8yID0gKih1aW50ICopKHBhcmFtXzEgKyAweDI4KTsKICB9CiAgKih1aW50ICopKHBhcmFtXzEgKyAweDMwKSA9IHBhcmFtXzI7CiAgKih1aW50ICopKHBhcmFtXzEgKyAweDQwKSA9IHBhcmFtXzI7CiAgZnVuY18weDBjMWJiMzhhKCk7CiAgcmV0dXJuOwp9CgoK
+// shadow_ofs_y @ 0xc3b481a  (thumb)
+
+void shadow_ofs_y(int param_1,uint param_2)
+
+{
+  if (param_2 < *(uint *)(param_1 + 0x28)) {
+    param_2 = *(uint *)(param_1 + 0x28);
+  }
+  *(uint *)(param_1 + 0x30) = param_2;
+  *(uint *)(param_1 + 0x40) = param_2;
+  func_0x0c1bb38a();
+  return;
+}
+
+

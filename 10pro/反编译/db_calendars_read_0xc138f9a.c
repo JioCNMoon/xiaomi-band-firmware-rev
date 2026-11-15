@@ -1,1 +1,10 @@
-Ly8gZGJfY2FsZW5kYXJzX3JlYWQgQCAweGMxMzhmOWEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRiX2NhbGVuZGFyc19yZWFkKHZvaWQpCgp7CiAgdVJhbTIwMGY0YzI4ID0gZnVuY18weDBjMTM3OWEwKDB4MmNiMmFjNDgpOwogIHJldHVybjsKfQoKCg==
+// db_calendars_read @ 0xc138f9a  (FUN_0c3a2658)
+
+void db_calendars_read(void)
+
+{
+  uRam200f4c28 = func_0x0c1379a0(0x2cb2ac48);
+  return;
+}
+
+

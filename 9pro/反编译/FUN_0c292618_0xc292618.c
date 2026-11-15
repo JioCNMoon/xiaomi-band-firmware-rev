@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMjkyNjE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI5MjYxOChpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIGludCBpVmFyMjsKICBib29sIGJWYXIzOwogIHVpbnQgdVN0YWNrXzE4OwogIGludCBpU3RhY2tfMTQ7CiAgCiAgaVZhcjIgPSAqKGludCAqKShwYXJhbV8xICsgMHgxMCk7CiAgZnVuY18weDBjMDZiNDcwKCZ1U3RhY2tfMTgpOwogIHVWYXIxID0gaVZhcjIgKiAweDNjOwogIGJWYXIzID0gQ0FSUlk0KHVTdGFja18xOCx1VmFyMSk7CiAgdVN0YWNrXzE4ID0gdVN0YWNrXzE4ICsgdVZhcjE7CiAgaVN0YWNrXzE0ID0gaVN0YWNrXzE0ICsgKChpbnQpdVZhcjEgPj4gMHgxZikgKyAodWludCliVmFyMzsKICBmdW5jXzB4MGMwNmU3MTgoJnVTdGFja18xOCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc292618  (thumb)
+
+void FUN_0c292618(int param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  bool bVar3;
+  uint uStack_18;
+  int iStack_14;
+  
+  iVar2 = *(int *)(param_1 + 0x10);
+  func_0x0c06b470(&uStack_18);
+  uVar1 = iVar2 * 0x3c;
+  bVar3 = CARRY4(uStack_18,uVar1);
+  uStack_18 = uStack_18 + uVar1;
+  iStack_14 = iStack_14 + ((int)uVar1 >> 0x1f) + (uint)bVar3;
+  func_0x0c06e718(&uStack_18);
+  return;
+}
+
+

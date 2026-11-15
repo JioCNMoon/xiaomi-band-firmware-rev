@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjMTc0YWFhIEAgMHhjMTc0YWFhICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMTc0YWFlOiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxNzRhYjIpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzE3NGFiYykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMTc0YWJlKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxNzRhYzQpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzE3NGFjNikgKi8KCnZvaWQgRlVOXzBjMTc0YWFhKHZvaWQpCgp7CiAgKCooY29kZSAqKTB4Mjk4ZGUxKSgwKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c174aaa @ 0xc174aaa  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c174aae: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c174ab2) */
+/* WARNING: Removing unreachable block (ram,0x0c174abc) */
+/* WARNING: Removing unreachable block (ram,0x0c174abe) */
+/* WARNING: Removing unreachable block (ram,0x0c174ac4) */
+/* WARNING: Removing unreachable block (ram,0x0c174ac6) */
+
+void FUN_0c174aaa(void)
+
+{
+  (*(code *)0x298de1)(0);
+  return;
+}
+
+

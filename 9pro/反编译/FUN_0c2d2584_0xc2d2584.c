@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMmQyNTg0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KLyogV0FSTklORzogR2xvYmFscyBzdGFydGluZyB3aXRoICdfJyBvdmVybGFwIHNtYWxsZXIgc3ltYm9scyBhdCB0aGUgc2FtZSBhZGRyZXNzICovCgp2b2lkIEZVTl8wYzJkMjU4NCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkMiB1bmFmZl9yNTsKICB1bmRlZmluZWQ4IHVuYWZmX2QxNTsKICB1bmRlZmluZWQ4IGluX2QyNzsKICAKICBWZWN0b3JBZGQodW5hZmZfZDE1LGluX2QyNyw0LDEpOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICogMHgxMDAgKyA2KSA9IHVuYWZmX3I1OwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFJlYWQtb25seSBhZGRyZXNzIChyYW0sMHgwYzJkMjhjNCkgaXMgd3JpdHRlbiAqLwogIF9EQVRfMGMyZDI4YzQgPSB1bmFmZl9yNTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+//  @ 0xc2d2584  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0c2d2584(undefined4 param_1,int param_2)
+
+{
+  undefined2 unaff_r5;
+  undefined8 unaff_d15;
+  undefined8 in_d27;
+  
+  VectorAdd(unaff_d15,in_d27,4,1);
+  *(undefined2 *)(param_2 * 0x100 + 6) = unaff_r5;
+                    /* WARNING: Read-only address (ram,0x0c2d28c4) is written */
+  _DAT_0c2d28c4 = unaff_r5;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

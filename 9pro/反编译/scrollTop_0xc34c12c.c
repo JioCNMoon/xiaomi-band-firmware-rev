@@ -1,1 +1,19 @@
-Ly8gc2Nyb2xsVG9wIEAgMHhjMzRjMTJjICAodGh1bWIpCgp1aW50IHNjcm9sbFRvcChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18xODsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICB1U3RhY2tfMTggPSBwYXJhbV8yOwogIHVTdGFja18xNCA9IGZ1bmNfMHgwYzQzNDg4OChwYXJhbV8yKTsKICB1VmFyMSA9IEZVTl8wYzM0YzA4MChwYXJhbV8xICsgMHgzOCwmdVN0YWNrXzE4KTsKICBpZiAodVZhcjEgIT0gMCkgewogICAgdVZhcjEgPSAodWludCkqKHVzaG9ydCAqKSh1VmFyMSArIDB4MTApOwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// scrollTop @ 0xc34c12c  (thumb)
+
+uint scrollTop(int param_1,undefined4 param_2)
+
+{
+  uint uVar1;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_18 = param_2;
+  uStack_14 = func_0x0c434888(param_2);
+  uVar1 = FUN_0c34c080(param_1 + 0x38,&uStack_18);
+  if (uVar1 != 0) {
+    uVar1 = (uint)*(ushort *)(uVar1 + 0x10);
+  }
+  return uVar1;
+}
+
+

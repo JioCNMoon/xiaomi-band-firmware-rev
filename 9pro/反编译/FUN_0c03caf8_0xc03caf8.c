@@ -1,1 +1,55 @@
-Ly8gIEAgMHhjMDNjYWY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAzY2FmOChzaG9ydCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBib29sIGJWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgc2hvcnQgc1ZhcjQ7CiAgYnl0ZSBiVmFyNTsKICB1bmRlZmluZWQ0IHVWYXI2OwogIAogIGlmIChwYXJhbV8xID09IChzaG9ydCAqKTB4MCkgewogICAgcGFyYW1fMSA9IChzaG9ydCAqKWZ1bmNfMHgwYzA2NGI4YSgweDJjNWQ5MDI5LDB4NGYsMCxwYXJhbV80LHBhcmFtXzQpOwogIH0KICBiVmFyNSA9IDA7CiAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogIGlmIChiVmFyMSkgewogICAgdVZhcjYgPSBnZXRCYXNlUHJpb3JpdHkoKTsKICAgIGJWYXI1ID0gKGJ5dGUpdVZhcjY7CiAgfQogIGJWYXIxID0gKGJvb2wpaXNDdXJyZW50TW9kZVByaXZpbGVnZWQoKTsKICBpZiAoYlZhcjEpIHsKICAgIHNldEJhc2VQcmlvcml0eSgweDgwKTsKICB9CiAgaWYgKCpwYXJhbV8xID09IDB4N2ZmZikgewogICAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogICAgaWYgKGJWYXIxKSB7CiAgICAgIHNldEJhc2VQcmlvcml0eSgodWludCliVmFyNSk7CiAgICB9CiAgICB1VmFyNiA9IDB4ZmZmZmZmYjU7CiAgfQogIGVsc2UgewogICAgc1ZhcjQgPSAqcGFyYW1fMSArIDE7CiAgICAqcGFyYW1fMSA9IHNWYXI0OwogICAgaWYgKChzVmFyNCA8IDEpICYmIChpVmFyMiA9IGZ1bmNfMHgwYzA2NDhiMChwYXJhbV8xICsgMiksIHVWYXI2ID0gdVJhbTIwMGIxMWQwLCBpVmFyMiAhPSAwKSkgewogICAgICBpZiAoKihpbnQgKikoaVZhcjIgKyAweDMwKSAhPSAwKSB7CiAgICAgICAgRlVOXzBjMDNjOTM4KGlWYXIyICsgMHgyOCk7CiAgICAgIH0KICAgICAgKih1bmRlZmluZWQ0ICopKGlWYXIyICsgMHg0YykgPSAwOwogICAgICBpVmFyMyA9IEZVTl8wYzAzYjU5MChpVmFyMik7CiAgICAgIGlmIChpVmFyMyAhPSAwKSB7CiAgICAgICAgZnVuY18weDBjMDZlYzdjKGlWYXIyLHVWYXI2KTsKICAgICAgfQogICAgfQogICAgYlZhcjEgPSAoYm9vbClpc0N1cnJlbnRNb2RlUHJpdmlsZWdlZCgpOwogICAgaWYgKGJWYXIxKSB7CiAgICAgIHNldEJhc2VQcmlvcml0eSgodWludCliVmFyNSk7CiAgICB9CiAgICB1VmFyNiA9IDA7CiAgfQogIHJldHVybiB1VmFyNjsKfQoKCg==
+//  @ 0xc03caf8  (thumb)
+
+undefined4 FUN_0c03caf8(short *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  short sVar4;
+  byte bVar5;
+  undefined4 uVar6;
+  
+  if (param_1 == (short *)0x0) {
+    param_1 = (short *)func_0x0c064b8a(0x2c5d9029,0x4f,0,param_4,param_4);
+  }
+  bVar5 = 0;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    uVar6 = getBasePriority();
+    bVar5 = (byte)uVar6;
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority(0x80);
+  }
+  if (*param_1 == 0x7fff) {
+    bVar1 = (bool)isCurrentModePrivileged();
+    if (bVar1) {
+      setBasePriority((uint)bVar5);
+    }
+    uVar6 = 0xffffffb5;
+  }
+  else {
+    sVar4 = *param_1 + 1;
+    *param_1 = sVar4;
+    if ((sVar4 < 1) && (iVar2 = func_0x0c0648b0(param_1 + 2), uVar6 = uRam200b11d0, iVar2 != 0)) {
+      if (*(int *)(iVar2 + 0x30) != 0) {
+        FUN_0c03c938(iVar2 + 0x28);
+      }
+      *(undefined4 *)(iVar2 + 0x4c) = 0;
+      iVar3 = FUN_0c03b590(iVar2);
+      if (iVar3 != 0) {
+        func_0x0c06ec7c(iVar2,uVar6);
+      }
+    }
+    bVar1 = (bool)isCurrentModePrivileged();
+    if (bVar1) {
+      setBasePriority((uint)bVar5);
+    }
+    uVar6 = 0;
+  }
+  return uVar6;
+}
+
+

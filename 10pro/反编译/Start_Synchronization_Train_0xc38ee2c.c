@@ -1,1 +1,16 @@
-Ly8gU3RhcnRfU3luY2hyb25pemF0aW9uX1RyYWluIEAgMHhjMzhlZTJjICAoRlVOXzBjM2EyNjU4KQoKaW50ICogU3RhcnRfU3luY2hyb25pemF0aW9uX1RyYWluKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICAKICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjNjg5NjY0KDB4ODIwKTsKICBpZiAocGlWYXIxICE9IChpbnQgKikweDApIHsKICAgIFJlYWRfUmVtb3RlX1N1cHBvcnRlZF9GZWF0dXJlc19Db21wbGV0ZShwaVZhcjEscGFyYW1fMSk7CiAgICBwaVZhcjEgPSAoaW50ICopKChpbnQpcGlWYXIxICsgKihpbnQgKikoKnBpVmFyMSArIC0weGMpKTsKICB9CiAgcmV0dXJuIHBpVmFyMTsKfQoKCg==
+// Start_Synchronization_Train @ 0xc38ee2c  (FUN_0c3a2658)
+
+int * Start_Synchronization_Train(undefined4 param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)func_0x0c689664(0x820);
+  if (piVar1 != (int *)0x0) {
+    Read_Remote_Supported_Features_Complete(piVar1,param_1);
+    piVar1 = (int *)((int)piVar1 + *(int *)(*piVar1 + -0xc));
+  }
+  return piVar1;
+}
+
+

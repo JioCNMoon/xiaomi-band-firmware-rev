@@ -1,1 +1,11 @@
-Ly8gc2VuZF9kYXRhX3RvX3dhdGNoZmFjZSBAIDB4YzBlYWI2YyAgKHRodW1iKQoKdm9pZCBzZW5kX2RhdGFfdG9fd2F0Y2hmYWNlKHZvaWQpCgp7CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY0MjVkYiwweDJjNzQzOWM1LDB4MmM2NDVlNmEpOwogIEZVTl8wYzBlYWIwOCgwKTsKICByZXR1cm47Cn0KCgo=
+// send_data_to_watchface @ 0xc0eab6c  (thumb)
+
+void send_data_to_watchface(void)
+
+{
+  func_0x0c06b0e8(6,0x2c6425db,0x2c7439c5,0x2c645e6a);
+  FUN_0c0eab08(0);
+  return;
+}
+
+

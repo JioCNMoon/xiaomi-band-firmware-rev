@@ -1,1 +1,19 @@
-Ly8gdm9sdW1lX25vdGlmeSBAIDB4Yzg5Yzc0MCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKdm9sdW1lX25vdGlmeSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsCiAgICAgICAgICAgICBpbnQgcGFyYW1fNSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV81ICsgMHgxMCk7CiAgdVN0YWNrXzIwID0gZnVuY18weDBjNjdlNDljKHBhcmFtXzEscGFyYW1fMik7CiAgdVN0YWNrXzFjID0gZnVuY18weDBjNjdlNDljKHBhcmFtXzMscGFyYW1fNCk7CiAgZnVuY18weDBjNGM5MjkwKCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MTgpLCZ1U3RhY2tfMjApOwogIHJldHVybiAwOwp9CgoK
+// volume_notify @ 0xc89c740  (FUN_0c3a2658)
+
+undefined4
+volume_notify(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+             int param_5)
+
+{
+  int iVar1;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  iVar1 = *(int *)(param_5 + 0x10);
+  uStack_20 = func_0x0c67e49c(param_1,param_2);
+  uStack_1c = func_0x0c67e49c(param_3,param_4);
+  func_0x0c4c9290(*(undefined4 *)(iVar1 + 0x18),&uStack_20);
+  return 0;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gY2hyb25vZ3JhcGhfc3Vic2NyaWJlX3VvcmIgQCAweGMxMDc3OTQgICh0aHVtYikKCnVuZGVmaW5lZDQgY2hyb25vZ3JhcGhfc3Vic2NyaWJlX3VvcmIodm9pZCkKCnsKICBmdW5jXzB4MGM0ODkxYTgoKTsKICBjYWxlbmRhcl9kZXN0cm95KCk7CiAgcmV0dXJuIDE7Cn0KCgo=
+// chronograph_subscribe_uorb @ 0xc107794  (thumb)
+
+undefined4 chronograph_subscribe_uorb(void)
+
+{
+  func_0x0c4891a8();
+  calendar_destroy();
+  return 1;
+}
+
+

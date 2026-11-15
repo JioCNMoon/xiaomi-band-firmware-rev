@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMDhhOGNhICAodGh1bWIpCgp2b2lkIEZVTl8wYzA4YThjYSh1bmRlZmluZWQxICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICAKICBwdVZhcjEgPSBwYXJhbV8xICsgcGFyYW1fMjsKICBmb3IgKDsgKCgocGFyYW1fMSA8IHB1VmFyMSAmJiAoKnBhcmFtXzEgPSAwLCBwYXJhbV8xICsgMSA8IHB1VmFyMSkpICYmCiAgICAgICAgICAocGFyYW1fMVsxXSA9IDAsIHBhcmFtXzEgKyAyIDwgcHVWYXIxKSkgJiYgKHBhcmFtXzFbMl0gPSAwLCBwYXJhbV8xICsgMyA8IHB1VmFyMSkpOwogICAgICBwYXJhbV8xID0gcGFyYW1fMSArIDQpIHsKICAgIHBhcmFtXzFbM10gPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc08a8ca  (thumb)
+
+void FUN_0c08a8ca(undefined1 *param_1,int param_2)
+
+{
+  undefined1 *puVar1;
+  
+  puVar1 = param_1 + param_2;
+  for (; (((param_1 < puVar1 && (*param_1 = 0, param_1 + 1 < puVar1)) &&
+          (param_1[1] = 0, param_1 + 2 < puVar1)) && (param_1[2] = 0, param_1 + 3 < puVar1));
+      param_1 = param_1 + 4) {
+    param_1[3] = 0;
+  }
+  return;
+}
+
+

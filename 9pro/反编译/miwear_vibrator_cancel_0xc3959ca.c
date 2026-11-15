@@ -1,1 +1,9 @@
-Ly8gbWl3ZWFyX3ZpYnJhdG9yX2NhbmNlbCBAIDB4YzM5NTljYSAgKHRodW1iKQoKdm9pZCBtaXdlYXJfdmlicmF0b3JfY2FuY2VsKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// miwear_vibrator_cancel @ 0xc3959ca  (thumb)
+
+void miwear_vibrator_cancel(void)
+
+{
+  return;
+}
+
+

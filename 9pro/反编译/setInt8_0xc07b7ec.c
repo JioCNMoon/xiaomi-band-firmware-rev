@@ -1,1 +1,9 @@
-Ly8gc2V0SW50OCBAIDB4YzA3YjdlYyAgKHRodW1iKQoKdm9pZCBzZXRJbnQ4KHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// setInt8 @ 0xc07b7ec  (thumb)
+
+void setInt8(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gbG9hZF9wb2ludGVyX3Nsb3RfZnJvbV9maWxlIEAgMHhjMTgxYzM2ICAodGh1bWIpCgp2b2lkIGxvYWRfcG9pbnRlcl9zbG90X2Zyb21fZmlsZSh2b2lkKQoKewogIGZ1bmNfMHgwYzJmZGJhNCgpOwogIHJldHVybjsKfQoKCg==
+// load_pointer_slot_from_file @ 0xc181c36  (thumb)
+
+void load_pointer_slot_from_file(void)
+
+{
+  func_0x0c2fdba4();
+  return;
+}
+
+

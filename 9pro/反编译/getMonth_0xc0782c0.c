@@ -1,1 +1,45 @@
-Ly8gZ2V0TW9udGggQCAweGMwNzgyYzAgICh0aHVtYikKCnVpbnQgKiBnZXRNb250aCh1aW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1aW50IHBhcmFtXzMpCgp7CiAgYnl0ZSBiVmFyMTsKICB1aW50IHVWYXIyOwogIGludCBpVmFyMzsKICBieXRlICpwYlZhcjQ7CiAgYm9vbCBiVmFyNTsKICAKICBiVmFyMSA9IChieXRlKSpwYXJhbV8xOwogIGlmICgoYlZhcjEgJiAxKSA9PSAwKSB7CiAgICBpVmFyMyA9IDEwOwogICAgdVZhcjIgPSAodWludCkoYlZhcjEgPj4gMSk7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSBwYXJhbV8xWzFdOwogICAgaVZhcjMgPSAoKnBhcmFtXzEgJiAweGZmZmZmZmZlKSAtIDE7CiAgfQogIGlmIChpVmFyMyAtIHVWYXIyIDwgcGFyYW1fMykgewogICAgZ2V0VVRDRnVsbFllYXIocGFyYW1fMSxpVmFyMywocGFyYW1fMyArIHVWYXIyKSAtIGlWYXIzLHVWYXIyLHVWYXIyLDAscGFyYW1fMyxwYXJhbV8yKTsKICB9CiAgZWxzZSBpZiAocGFyYW1fMyAhPSAwKSB7CiAgICBpZiAoKGJWYXIxICYgMSkgPT0gMCkgewogICAgICBwYlZhcjQgPSAoYnl0ZSAqKSgoaW50KXBhcmFtXzEgKyAxKTsKICAgIH0KICAgIGVsc2UgewogICAgICBwYlZhcjQgPSAoYnl0ZSAqKXBhcmFtXzFbMl07CiAgICB9CiAgICBGVU5fMGMwNmVkZjAocGJWYXI0ICsgdVZhcjIscGFyYW1fMixwYXJhbV8zKTsKICAgIHVWYXIyID0gdVZhcjIgKyBwYXJhbV8zOwogICAgYlZhcjUgPSAtMSA8IChpbnQpKCh1aW50KShieXRlKSpwYXJhbV8xIDw8IDB4MWYpOwogICAgaWYgKGJWYXI1KSB7CiAgICAgICooY2hhciAqKXBhcmFtXzEgPSAoY2hhcil1VmFyMiAqICdceDAyJzsKICAgIH0KICAgIGlmICghYlZhcjUpIHsKICAgICAgcGFyYW1fMVsxXSA9IHVWYXIyOwogICAgfQogICAgcGJWYXI0W3VWYXIyXSA9IDA7CiAgfQogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// getMonth @ 0xc0782c0  (thumb)
+
+uint * getMonth(uint *param_1,undefined4 param_2,uint param_3)
+
+{
+  byte bVar1;
+  uint uVar2;
+  int iVar3;
+  byte *pbVar4;
+  bool bVar5;
+  
+  bVar1 = (byte)*param_1;
+  if ((bVar1 & 1) == 0) {
+    iVar3 = 10;
+    uVar2 = (uint)(bVar1 >> 1);
+  }
+  else {
+    uVar2 = param_1[1];
+    iVar3 = (*param_1 & 0xfffffffe) - 1;
+  }
+  if (iVar3 - uVar2 < param_3) {
+    getUTCFullYear(param_1,iVar3,(param_3 + uVar2) - iVar3,uVar2,uVar2,0,param_3,param_2);
+  }
+  else if (param_3 != 0) {
+    if ((bVar1 & 1) == 0) {
+      pbVar4 = (byte *)((int)param_1 + 1);
+    }
+    else {
+      pbVar4 = (byte *)param_1[2];
+    }
+    FUN_0c06edf0(pbVar4 + uVar2,param_2,param_3);
+    uVar2 = uVar2 + param_3;
+    bVar5 = -1 < (int)((uint)(byte)*param_1 << 0x1f);
+    if (bVar5) {
+      *(char *)param_1 = (char)uVar2 * '\x02';
+    }
+    if (!bVar5) {
+      param_1[1] = uVar2;
+    }
+    pbVar4[uVar2] = 0;
+  }
+  return param_1;
+}
+
+

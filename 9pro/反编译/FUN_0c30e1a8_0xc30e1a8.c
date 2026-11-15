@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMzBlMWE4ICAodGh1bWIpCgppbnQgKiBGVU5fMGMzMGUxYTgoaW50IHBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgCiAgcGlWYXIxID0gKihpbnQgKiopKCpwaVJhbTIwMGQ0ZTg0ICsgMHgxNCk7CiAgd2hpbGUgKChwaVZhcjEgIT0gKGludCAqKTB4MCAmJgogICAgICAgICAoKCgoY2hhcilwaVZhcjFbM10gIT0gLTB4M2UgfHwgKCpwaVZhcjEgIT0gcGFyYW1fMSkpIHx8CiAgICAgICAgICAoLTEgPCAoaW50KSgodWludCkqKGJ5dGUgKikoKGludClwaVZhcjEgKyAweDI5KSA8PCAweDE5KSkpKSkpIHsKICAgIHBpVmFyMSA9IChpbnQgKilwaVZhcjFbLTFdOwogIH0KICByZXR1cm4gcGlWYXIxOwp9CgoK
+//  @ 0xc30e1a8  (thumb)
+
+int * FUN_0c30e1a8(int param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = *(int **)(*piRam200d4e84 + 0x14);
+  while ((piVar1 != (int *)0x0 &&
+         ((((char)piVar1[3] != -0x3e || (*piVar1 != param_1)) ||
+          (-1 < (int)((uint)*(byte *)((int)piVar1 + 0x29) << 0x19)))))) {
+    piVar1 = (int *)piVar1[-1];
+  }
+  return piVar1;
+}
+
+

@@ -1,1 +1,41 @@
-Ly8gY2FsZW5kYXJfdGFibGVfcmVmcmVzaCBAIDB4YzEwNGMxYSAgKHRodW1iKQoKdm9pZCBjYWxlbmRhcl90YWJsZV9yZWZyZXNoKHVuZGVmaW5lZDQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkMSAqcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjQ7CiAgCiAgdVN0YWNrXzI4ID0gMDsKICBpVmFyMSA9IEZVTl8wYzBmZjlhOChwYXJhbV80LCZ1U3RhY2tfMjQsJnVTdGFja18yOCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGlWYXIxID0gRlVOXzBjMGZmOWE4KHBhcmFtXzMsJnVTdGFja18yNCwmdVN0YWNrXzI4KTsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIHVWYXIyID0gcmVtb3ZlX2Z1dHVyZV9jYWxlbmRhcnNfaW5mbyhwYXJhbV8xLHBhcmFtXzMpOwogICAgICB1U3RhY2tfMjQgPSByZW1vdmVfZnV0dXJlX2NhbGVuZGFyc19pbmZvKHBhcmFtXzEscGFyYW1fNCk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjIgPSByZW1vdmVfZnV0dXJlX2NhbGVuZGFyc19pbmZvKHBhcmFtXzEscGFyYW1fNCk7CiAgICAgIGlmIChwYXJhbV8yID09IDB4M2EpIHsKICAgICAgICBwYXJhbV8yID0gMHg0MDsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBwYXJhbV8yID0gMHg0MTsKICAgICAgfQogICAgfQogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gcmVtb3ZlX2Z1dHVyZV9jYWxlbmRhcnNfaW5mbyhwYXJhbV8xLHBhcmFtXzMpOwogICAgcGFyYW1fMiA9IHBhcmFtXzIgKyA0ICYgMHhmZjsKICB9CiAgRlVOXzBjMGZmN2NlKHBhcmFtXzEscGFyYW1fMyxwYXJhbV80KTsKICBGVU5fMGMwZmY2YzAocGFyYW1fMSxwYXJhbV8yLHVWYXIyLHVTdGFja18yNCx1U3RhY2tfMjgsMSk7CiAgdVZhcjIgPSBGVU5fMGMwZmY2YjAocGFyYW1fMSk7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzMgKyA4KSA9IHVWYXIyOwogICpwYXJhbV8zID0gMHgxMDsKICByZXR1cm47Cn0KCgo=
+// calendar_table_refresh @ 0xc104c1a  (thumb)
+
+void calendar_table_refresh(undefined4 param_1,uint param_2,undefined1 *param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  
+  uStack_28 = 0;
+  iVar1 = FUN_0c0ff9a8(param_4,&uStack_24,&uStack_28);
+  if (iVar1 == 0) {
+    iVar1 = FUN_0c0ff9a8(param_3,&uStack_24,&uStack_28);
+    if (iVar1 == 0) {
+      uVar2 = remove_future_calendars_info(param_1,param_3);
+      uStack_24 = remove_future_calendars_info(param_1,param_4);
+    }
+    else {
+      uVar2 = remove_future_calendars_info(param_1,param_4);
+      if (param_2 == 0x3a) {
+        param_2 = 0x40;
+      }
+      else {
+        param_2 = 0x41;
+      }
+    }
+  }
+  else {
+    uVar2 = remove_future_calendars_info(param_1,param_3);
+    param_2 = param_2 + 4 & 0xff;
+  }
+  FUN_0c0ff7ce(param_1,param_3,param_4);
+  FUN_0c0ff6c0(param_1,param_2,uVar2,uStack_24,uStack_28,1);
+  uVar2 = FUN_0c0ff6b0(param_1);
+  *(undefined4 *)(param_3 + 8) = uVar2;
+  *param_3 = 0x10;
+  return;
+}
+
+

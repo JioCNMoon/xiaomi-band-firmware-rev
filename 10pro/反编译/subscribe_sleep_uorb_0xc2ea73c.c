@@ -1,1 +1,10 @@
-Ly8gc3Vic2NyaWJlX3NsZWVwX3VvcmIgQCAweGMyZWE3M2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHN1YnNjcmliZV9zbGVlcF91b3JiKHZvaWQpCgp7CiAgZnVuY18weDBjMmY1NGU4KCk7CiAgcmV0dXJuOwp9CgoK
+// subscribe_sleep_uorb @ 0xc2ea73c  (FUN_0c3a2658)
+
+void subscribe_sleep_uorb(void)
+
+{
+  func_0x0c2f54e8();
+  return;
+}
+
+

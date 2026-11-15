@@ -1,1 +1,12 @@
-Ly8gY2hhcmdlcl9jaGFyZ2VfaXJxX2hhbmRsZXIgQCAweGM4MTgyZmMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogY2hhcmdlcl9jaGFyZ2VfaXJxX2hhbmRsZXIodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkYTdkOTg7CiAgZnVuY18weDBjMTVjYTU0KCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHg1NCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// charger_charge_irq_handler @ 0xc8182fc  (FUN_0c3a2658)
+
+undefined4 * charger_charge_irq_handler(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda7d98;
+  func_0x0c15ca54();
+  func_0x0c688864(param_1,0x54);
+  return param_1;
+}
+
+

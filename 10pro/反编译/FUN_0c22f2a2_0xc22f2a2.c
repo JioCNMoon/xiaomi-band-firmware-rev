@@ -1,1 +1,18 @@
-Ly8gRlVOXzBjMjJmMmEyIEAgMHhjMjJmMmEyICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGMyMmYyYTIoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmICgoKihpbnQgKikocGFyYW1fMSArIDB4MTApID09IDB4NzliMSkgJiYgKCooaW50ICopKHBhcmFtXzEgKyAxMDApID09IDApKSB7CiAgICBpZiAoLTEgPCBwYXJhbV8zKSB7CiAgICAgIHVWYXIxID0gZnVuY18weDBjMjJmMTU4KCk7CiAgICAgIHJldHVybiB1VmFyMTsKICAgIH0KICAgIGZ1bmNfMHgwYzIyZTk1OChwYXJhbV8xLDB4ZmZmZmZmZmQsMHgyY2I0MDE3OCwwLHBhcmFtXzQpOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+// FUN_0c22f2a2 @ 0xc22f2a2  (FUN_0c3a2658)
+
+undefined4 FUN_0c22f2a2(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  if ((*(int *)(param_1 + 0x10) == 0x79b1) && (*(int *)(param_1 + 100) == 0)) {
+    if (-1 < param_3) {
+      uVar1 = func_0x0c22f158();
+      return uVar1;
+    }
+    func_0x0c22e958(param_1,0xfffffffd,0x2cb40178,0,param_4);
+  }
+  return 0;
+}
+
+

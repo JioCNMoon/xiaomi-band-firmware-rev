@@ -1,1 +1,10 @@
-Ly8gdGh1bWJDb2xvciBAIDB4YzlkNWU1MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdGh1bWJDb2xvcih2b2lkKQoKewogIGZ1bmNfMHgwYzliYjIxMCgpOwogIHJldHVybjsKfQoKCg==
+// thumbColor @ 0xc9d5e50  (FUN_0c3a2658)
+
+void thumbColor(void)
+
+{
+  func_0x0c9bb210();
+  return;
+}
+
+

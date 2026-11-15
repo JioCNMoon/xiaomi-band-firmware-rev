@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMTkwMDEwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzE5MDAxMChpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMTsKICBpbnQgKnBpVmFyMTsKICB1bmRlZmluZWQ4IHVWYXIyOwogIAogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweDU1OSkgPSAxOwogIHBhcmFtXzFbMHgzMF0gPSBwYXJhbV8xWzB4MzBdICsgMTsKICBwaVZhcjEgPSBwYXJhbV8xICsgMTsKICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8xICsgMHg1NWEpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweDEwKTsKICBvbl9zaWduYWwocGlWYXIxKTsKICBGVU5fMGMxOGFhYTQocGlWYXIxLGV4dHJhb3V0X3IxLHBhcmFtXzFbMHgxNTJdLHBhcmFtXzFbMHgxNTNdLDApOwogICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MzQpKShwYXJhbV8xLHBhcmFtXzIpOwogIG9uX3NpZ25hbChwaVZhcjEpOwogIHVWYXIyID0gd2lkZ2V0X2RheTIyX2VuYWJsZSgpOwogIHBhcmFtXzFbMHgxNTVdID0gKGludCl1VmFyMjsKICBwYXJhbV8xWzB4MTU0XSA9IDB4NDc3ZmZmMDA7CiAgdVZhcjIgPSBGVU5fMGMxOGFhYTQocGlWYXIxLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCksMCwwLDIpOwogICoodW5kZWZpbmVkOCAqKShwYXJhbV8xICsgMHgxNTIpID0gdVZhcjI7CiAgaWYgKCooY2hhciAqKSgoaW50KXBhcmFtXzEgKyAweDU1YSkgPT0gJ1x4MDEnKSB7CiAgICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8xICsgMHg1NWEpID0gMjsKICB9CiAgZWxzZSBpZiAoKihjaGFyICopKChpbnQpcGFyYW1fMSArIDB4NTVhKSA9PSAnXHgwMicpIHsKICAgICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweDU1YSkgPSAxOwogIH0KICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDM0KSkocGFyYW1fMSxwYXJhbV8yKTsKICBvbl9zaWduYWwocGlWYXIxKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MTU2KSA9IDQ7CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc190010  (thumb)
+
+undefined4 FUN_0c190010(int *param_1,int param_2)
+
+{
+  undefined4 extraout_r1;
+  int *piVar1;
+  undefined8 uVar2;
+  
+  *(undefined1 *)((int)param_1 + 0x559) = 1;
+  param_1[0x30] = param_1[0x30] + 1;
+  piVar1 = param_1 + 1;
+  *(undefined1 *)((int)param_1 + 0x55a) = *(undefined1 *)(param_2 + 0x10);
+  on_signal(piVar1);
+  FUN_0c18aaa4(piVar1,extraout_r1,param_1[0x152],param_1[0x153],0);
+  (**(code **)(*param_1 + 0x34))(param_1,param_2);
+  on_signal(piVar1);
+  uVar2 = widget_day22_enable();
+  param_1[0x155] = (int)uVar2;
+  param_1[0x154] = 0x477fff00;
+  uVar2 = FUN_0c18aaa4(piVar1,(int)((ulonglong)uVar2 >> 0x20),0,0,2);
+  *(undefined8 *)(param_1 + 0x152) = uVar2;
+  if (*(char *)((int)param_1 + 0x55a) == '\x01') {
+    *(undefined1 *)((int)param_1 + 0x55a) = 2;
+  }
+  else if (*(char *)((int)param_1 + 0x55a) == '\x02') {
+    *(undefined1 *)((int)param_1 + 0x55a) = 1;
+  }
+  (**(code **)(*param_1 + 0x34))(param_1,param_2);
+  on_signal(piVar1);
+  *(undefined1 *)(param_1 + 0x156) = 4;
+  return 1;
+}
+
+

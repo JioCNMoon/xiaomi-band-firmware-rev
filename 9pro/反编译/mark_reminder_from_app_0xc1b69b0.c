@@ -1,1 +1,16 @@
-Ly8gbWFya19yZW1pbmRlcl9mcm9tX2FwcCBAIDB4YzFiNjliMCAgKHRodW1iKQoKdm9pZCBtYXJrX3JlbWluZGVyX2Zyb21fYXBwKHVuZGVmaW5lZDEgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ4IHVTdGFja18yMDsKICB1bmRlZmluZWQxIHVTdGFja18xODsKICAKICBmdW5jXzB4MGM0MzQ5YzAoJnVTdGFja18yMCwwLDB4MTApOwogIHVTdGFja18xOCA9IHBhcmFtXzE7CiAgdVN0YWNrXzIwID0gZnVuY18weDBjMThjODA0KCk7CiAgZnVuY18weDBjMTg3YWFhKDB4MmM2Nzg0YjAsKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweDE0KSwmdVN0YWNrXzIwKTsKICByZXR1cm47Cn0KCgo=
+// mark_reminder_from_app @ 0xc1b69b0  (thumb)
+
+void mark_reminder_from_app(undefined1 param_1,int param_2)
+
+{
+  undefined8 uStack_20;
+  undefined1 uStack_18;
+  
+  func_0x0c4349c0(&uStack_20,0,0x10);
+  uStack_18 = param_1;
+  uStack_20 = func_0x0c18c804();
+  func_0x0c187aaa(0x2c6784b0,*(undefined4 *)(param_2 + 0x14),&uStack_20);
+  return;
+}
+
+

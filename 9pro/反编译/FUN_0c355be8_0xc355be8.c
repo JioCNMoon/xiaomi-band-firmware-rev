@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMzU1YmU4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBHbG9iYWxzIHN0YXJ0aW5nIHdpdGggJ18nIG92ZXJsYXAgc21hbGxlciBzeW1ib2xzIGF0IHRoZSBzYW1lIGFkZHJlc3MgKi8KCnZvaWQgRlVOXzBjMzU1YmU4KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgaW50ICp1bmFmZl9yNTsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNzsKICBpbnQgdW5hZmZfcjk7CiAgCiAgaWYgKGluX3IzID09IDApIHsKICAgICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDB4MTgpID0gMHhkOwogICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxYykgPSAqdW5hZmZfcjc7CiAgICBmdW5jXzB4MGM0NjljM2EodW5hZmZfcjcgKyA3KTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDB4NTI2OwogICAgd2hpbGUoIHRydWUgKSB7CiAgICAgIGZ1bmNfMHgwYzA2NGI4YShfRlVOXzBjMzU1N2M4LHVWYXIyLDApOwogICAgICBpVmFyMSA9IEZVTl8wYzM1MjcyYygpOwogICAgICBpZiAoKGlWYXIxICE9IDApICYmIChpVmFyMSA9IEZVTl8wYzM1MjcyYygpLCBpVmFyMSAhPSAwKSkgewogICAgICAgIGlWYXIxID0gZnVuY18weDBjNDI2MjI2KHVuYWZmX3I5ICsgMHgxOCk7CiAgICAgICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgZnVuY18weDBjNDM0OWMwKGlWYXIxLDAsMHgxMCk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGlmICgqKGNoYXIgKikodW5hZmZfcjQgKyAweDE4KSA9PSAnXDAnKSBicmVhazsKICAgICAgdVZhcjIgPSAweDJjYTsKICAgIH0KICAgIGlWYXIzID0gKnVuYWZmX3I1OwogICAgaVZhcjEgPSB1bmFmZl9yNVsxXTsKICAgICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDB4MTgpID0gMzsKICAgICooaW50ICopKHVuYWZmX3I0ICsgMHgxYykgPSBpVmFyMyAtIGlWYXIxOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc355be8  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0c355be8(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int in_r3;
+  int unaff_r4;
+  int *unaff_r5;
+  undefined4 *unaff_r7;
+  int unaff_r9;
+  
+  if (in_r3 == 0) {
+    *(undefined1 *)(unaff_r4 + 0x18) = 0xd;
+    *(undefined4 *)(unaff_r4 + 0x1c) = *unaff_r7;
+    func_0x0c469c3a(unaff_r7 + 7);
+  }
+  else {
+    uVar2 = 0x526;
+    while( true ) {
+      func_0x0c064b8a(_FUN_0c3557c8,uVar2,0);
+      iVar1 = FUN_0c35272c();
+      if ((iVar1 != 0) && (iVar1 = FUN_0c35272c(), iVar1 != 0)) {
+        iVar1 = func_0x0c426226(unaff_r9 + 0x18);
+        if (iVar1 == 0) {
+          return;
+        }
+        func_0x0c4349c0(iVar1,0,0x10);
+        return;
+      }
+      if (*(char *)(unaff_r4 + 0x18) == '\0') break;
+      uVar2 = 0x2ca;
+    }
+    iVar3 = *unaff_r5;
+    iVar1 = unaff_r5[1];
+    *(undefined1 *)(unaff_r4 + 0x18) = 3;
+    *(int *)(unaff_r4 + 0x1c) = iVar3 - iVar1;
+  }
+  return;
+}
+
+

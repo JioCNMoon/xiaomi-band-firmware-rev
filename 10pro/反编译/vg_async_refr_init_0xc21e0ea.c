@@ -1,1 +1,10 @@
-Ly8gdmdfYXN5bmNfcmVmcl9pbml0IEAgMHhjMjFlMGVhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB2Z19hc3luY19yZWZyX2luaXQodm9pZCkKCnsKICAoKnBjUmFtMjAwYzk4NTQpKCk7CiAgcmV0dXJuOwp9CgoK
+// vg_async_refr_init @ 0xc21e0ea  (FUN_0c3a2658)
+
+void vg_async_refr_init(void)
+
+{
+  (*pcRam200c9854)();
+  return;
+}
+
+

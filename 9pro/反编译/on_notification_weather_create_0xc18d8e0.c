@@ -1,1 +1,25 @@
-Ly8gb25fbm90aWZpY2F0aW9uX3dlYXRoZXJfY3JlYXRlIEAgMHhjMThkOGUwICAodGh1bWIpCgppbnQgb25fbm90aWZpY2F0aW9uX3dlYXRoZXJfY3JlYXRlKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgKnBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjY7CiAgdWludCBpbl9scjsKICAKICBpZiAodW5hZmZfcjYgIT0gcGFyYW1fNCkgewogICAgaWYgKCoodWludCAqKShwYXJhbV80ICsgMHgxMCkgPD0gaW5fbHIpIHsKICAgICAgaVZhcjEgPSBsb2FkZXJfZ2V0X2N1cl90aGVtZV9jb2xvcl9ncm91cF90YWJsZSgpOwogICAgICByZXR1cm4gaVZhcjE7CiAgICB9CiAgICBpZiAocGFyYW1fMyAhPSAwKSB7CiAgICAgICpwYXJhbV8yID0gcGFyYW1fNDsKICAgICAgcmV0dXJuIHBhcmFtXzQ7CiAgICB9CiAgfQogICpwYXJhbV8yID0gdW5hZmZfcjQ7CiAgcmV0dXJuIHVuYWZmX3I0ICsgNDsKfQoKCg==
+// on_notification_weather_create @ 0xc18d8e0  (thumb)
+
+int on_notification_weather_create(undefined4 param_1,int *param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int unaff_r4;
+  int unaff_r6;
+  uint in_lr;
+  
+  if (unaff_r6 != param_4) {
+    if (*(uint *)(param_4 + 0x10) <= in_lr) {
+      iVar1 = loader_get_cur_theme_color_group_table();
+      return iVar1;
+    }
+    if (param_3 != 0) {
+      *param_2 = param_4;
+      return param_4;
+    }
+  }
+  *param_2 = unaff_r4;
+  return unaff_r4 + 4;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gaGFsX3dha2V1cF90aW1lcl9hbGxvY190aW1lciBAIDB4YzQzMmQ1OCAgKHRodW1iKQoKdm9pZCBoYWxfd2FrZXVwX3RpbWVyX2FsbG9jX3RpbWVyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMWJjOGI4KHBhcmFtXzEscGFyYW1fMiwweDE0KTsKICBmdW5jXzB4MGMxYmM4YjgoKTsKICByZXR1cm47Cn0KCgo=
+// hal_wakeup_timer_alloc_timer @ 0xc432d58  (thumb)
+
+void hal_wakeup_timer_alloc_timer(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c1bc8b8(param_1,param_2,0x14);
+  func_0x0c1bc8b8();
+  return;
+}
+
+

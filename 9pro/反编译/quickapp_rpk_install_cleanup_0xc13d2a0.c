@@ -1,1 +1,21 @@
-Ly8gcXVpY2thcHBfcnBrX2luc3RhbGxfY2xlYW51cCBAIDB4YzEzZDJhMCAgKHRodW1iKQoKdm9pZCBxdWlja2FwcF9ycGtfaW5zdGFsbF9jbGVhbnVwKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IDA7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4ZDRjKSA8PSBpVmFyMSkgYnJlYWs7CiAgICBmdW5jXzB4MGMxMjQyYzQoKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweGQ1MCkgKyBpVmFyMSAqIDQpKTsKICAgICoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgMHhkNTApICsgaVZhcjEgKiA0KSA9IDA7CiAgICBpVmFyMSA9IGlWYXIxICsgMTsKICB9CiAgKCpwY1JhbTIwMGExOWNjKSgpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhkNTApID0gMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4ZDRjKSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// quickapp_rpk_install_cleanup @ 0xc13d2a0  (thumb)
+
+void quickapp_rpk_install_cleanup(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = 0;
+  while( true ) {
+    if (*(int *)(param_1 + 0xd4c) <= iVar1) break;
+    func_0x0c1242c4(*(undefined4 *)(*(int *)(param_1 + 0xd50) + iVar1 * 4));
+    *(undefined4 *)(*(int *)(param_1 + 0xd50) + iVar1 * 4) = 0;
+    iVar1 = iVar1 + 1;
+  }
+  (*pcRam200a19cc)();
+  *(undefined4 *)(param_1 + 0xd50) = 0;
+  *(undefined4 *)(param_1 + 0xd4c) = 0;
+  return;
+}
+
+

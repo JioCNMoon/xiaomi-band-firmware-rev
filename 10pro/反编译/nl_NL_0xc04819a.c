@@ -1,1 +1,10 @@
-Ly8gbmxfTkwgQCAweGMwNDgxOWEgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG5sX05MKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDY5KTsKICByZXR1cm47Cn0KCgo=
+// nl_NL @ 0xc04819a  (FUN_0c3a2658)
+
+void nl_NL(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x69);
+  return;
+}
+
+

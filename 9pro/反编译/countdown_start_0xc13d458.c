@@ -1,1 +1,37 @@
-Ly8gY291bnRkb3duX3N0YXJ0IEAgMHhjMTNkNDU4ICAodGh1bWIpCgpieXRlIGNvdW50ZG93bl9zdGFydCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgYnl0ZSBiVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTAzMDsKICB1bmRlZmluZWQ0IHVTdGFja18xMDJjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzEwMjg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTAyNDsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTAyMCBbNDEwMF07CiAgCiAgdVN0YWNrXzEwMzAgPSAwOwogIHVTdGFja18xMDJjID0gMDsKICB1U3RhY2tfMTAyOCA9IDA7CiAgdVN0YWNrXzEwMjQgPSAweDQwMDAwMDAwOwogIHdoaWxlKCB0cnVlICkgewogICAgaVZhcjIgPSBmdW5jXzB4MGMwNjlmMTgoYXVTdGFja18xMDIwLDEsMHgxMDAwLHBhcmFtXzMpOwogICAgYlZhcjEgPSAqKGJ5dGUgKikocGFyYW1fMyArIDB4NmUpOwogICAgaWYgKChiVmFyMSAmIDIpICE9IDApIHsKICAgICAgRlVOXzBjMTNiZjNjKCZ1U3RhY2tfMTAzMCk7CiAgICAgICpwYXJhbV8yID0gMDsKICAgICAgKnBhcmFtXzEgPSAwOwogICAgICByZXR1cm4gMHgxNTsKICAgIH0KICAgIGlmICgoaVZhcjIgIT0gMCkgJiYgKGlWYXIyID0gb25fY3JlYXRlKCZ1U3RhY2tfMTAzMCxhdVN0YWNrXzEwMjAsaVZhcjIpLCBpVmFyMiAhPSAwKSkgYnJlYWs7CiAgICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHBhcmFtXzMgKyAweDZlKSA8PCAweDFmKSA8IDApIHsKICAgICAgKnBhcmFtXzIgPSB1U3RhY2tfMTAyYzsKICAgICAgKnBhcmFtXzEgPSB1U3RhY2tfMTAzMDsKICAgICAgcmV0dXJuIGJWYXIxICYgMjsKICAgIH0KICB9CiAgcmV0dXJuIDB4ZTsKfQoKCg==
+// countdown_start @ 0xc13d458  (thumb)
+
+byte countdown_start(undefined4 *param_1,undefined4 *param_2,int param_3)
+
+{
+  byte bVar1;
+  int iVar2;
+  undefined4 uStack_1030;
+  undefined4 uStack_102c;
+  undefined4 uStack_1028;
+  undefined4 uStack_1024;
+  undefined1 auStack_1020 [4100];
+  
+  uStack_1030 = 0;
+  uStack_102c = 0;
+  uStack_1028 = 0;
+  uStack_1024 = 0x40000000;
+  while( true ) {
+    iVar2 = func_0x0c069f18(auStack_1020,1,0x1000,param_3);
+    bVar1 = *(byte *)(param_3 + 0x6e);
+    if ((bVar1 & 2) != 0) {
+      FUN_0c13bf3c(&uStack_1030);
+      *param_2 = 0;
+      *param_1 = 0;
+      return 0x15;
+    }
+    if ((iVar2 != 0) && (iVar2 = on_create(&uStack_1030,auStack_1020,iVar2), iVar2 != 0)) break;
+    if ((int)((uint)*(byte *)(param_3 + 0x6e) << 0x1f) < 0) {
+      *param_2 = uStack_102c;
+      *param_1 = uStack_1030;
+      return bVar1 & 2;
+    }
+  }
+  return 0xe;
+}
+
+

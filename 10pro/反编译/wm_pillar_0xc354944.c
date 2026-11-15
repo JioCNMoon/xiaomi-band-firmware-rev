@@ -1,1 +1,10 @@
-Ly8gd21fcGlsbGFyIEAgMHhjMzU0OTQ0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3bV9waWxsYXIodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgZnVuY18weDBjMzU0ODM0KHVSYW0yMDEwOGZkYyxwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// wm_pillar @ 0xc354944  (FUN_0c3a2658)
+
+void wm_pillar(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c354834(uRam20108fdc,param_1,param_2,param_3);
+  return;
+}
+
+

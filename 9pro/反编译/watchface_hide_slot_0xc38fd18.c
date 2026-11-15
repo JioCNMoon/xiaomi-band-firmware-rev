@@ -1,1 +1,22 @@
-Ly8gd2F0Y2hmYWNlX2hpZGVfc2xvdCBAIDB4YzM4ZmQxOCAgKHRodW1iKQoKaW50IHdhdGNoZmFjZV9oaWRlX3Nsb3Qodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCBpbl9yMzsKICBpbnQgdW5hZmZfcjc7CiAgCiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgNCkgPSBpbl9yMzsKICBpVmFyMSA9IG1pd2Vhcl9tZWRpYV9zZXNzaW9uX3BsYXllcl9jb250cm9sKCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpID0gMHg0MjsKICAgIGlWYXIxID0gbWl3ZWFyX21lZGlhX3Nlc3Npb25fcGxheWVyX2NvbnRyb2woKTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIGlWYXIxID0gMTsKICAgIH0KICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// watchface_hide_slot @ 0xc38fd18  (thumb)
+
+int watchface_hide_slot(void)
+
+{
+  int iVar1;
+  undefined4 in_r3;
+  int unaff_r7;
+  
+  *(undefined4 *)(unaff_r7 + 4) = in_r3;
+  iVar1 = miwear_media_session_player_control();
+  if (iVar1 != 0) {
+    *(undefined4 *)(unaff_r7 + 4) = 0x42;
+    iVar1 = miwear_media_session_player_control();
+    if (iVar1 != 0) {
+      iVar1 = 1;
+    }
+  }
+  return iVar1;
+}
+
+

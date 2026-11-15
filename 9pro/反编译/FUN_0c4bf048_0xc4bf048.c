@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNGJmMDQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRiZjA0OCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50ICpwaVZhcjE7CiAgc2hvcnQgKnBzVmFyMjsKICBpbnQgKnBpVmFyMzsKICAKICBGVU5fMGM0YmYwMGMoKTsKICBwaVZhcjMgPSBwaVJhbTIwMGVkYjRjOwogIHBpVmFyMSA9IHBpUmFtMjAwZWRiNGMgKyAyOwogIHBzVmFyMiA9IChzaG9ydCAqKSgoaW50KXBpUmFtMjAwZWRiNGMgKyAxMCk7CiAgKnBpUmFtMjAwZWRiNGMgPSAqcGlSYW0yMDBlZGI0YyArIHBhcmFtXzI7CiAgcGlWYXIzWzFdID0gKChzaG9ydCkqcGlWYXIxICsgLTEgKyAqcHNWYXIyICsgcGFyYW1fMiAmIC0oaW50KShzaG9ydCkqcGlWYXIxKSArIHBpVmFyM1sxXTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4bf048  (thumb)
+
+void FUN_0c4bf048(undefined4 param_1,int param_2)
+
+{
+  int *piVar1;
+  short *psVar2;
+  int *piVar3;
+  
+  FUN_0c4bf00c();
+  piVar3 = piRam200edb4c;
+  piVar1 = piRam200edb4c + 2;
+  psVar2 = (short *)((int)piRam200edb4c + 10);
+  *piRam200edb4c = *piRam200edb4c + param_2;
+  piVar3[1] = ((short)*piVar1 + -1 + *psVar2 + param_2 & -(int)(short)*piVar1) + piVar3[1];
+  return;
+}
+
+

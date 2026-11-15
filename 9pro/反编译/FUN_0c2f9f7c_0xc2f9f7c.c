@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMmY5ZjdjICAodGh1bWIpCgppbnQgRlVOXzBjMmY5ZjdjKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkNCB1VmFyNDsKICBjaGFyICpwY1ZhcjU7CiAgCiAgcGNWYXI1ID0gKGNoYXIgKikqcGFyYW1fMTsKICBwdVZhcjEgPSBwYXJhbV8xOwogIGlmIChwY1ZhcjUgIT0gKGNoYXIgKikweDApIGdvdG8gTEFCXzBjMmY5ZjkwOwogIHVWYXI0ID0gMHgxZTA7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzA2NGI4YSgweDJjNmYwNDc0LHVWYXI0KTsKTEFCXzBjMmY5ZjkwOgogICAgaWYgKCpwY1ZhcjUgIT0gJy8nKSB7CiAgICAgIGlWYXIyID0gZnVuY18weDBjMDNlMjQ0KDB4MmM1ZTgwMTgpOwogICAgICBpVmFyMyA9IDB4MmM2NWYwNDE7CiAgICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgICAgaVZhcjMgPSBpVmFyMjsKICAgICAgfQogICAgICBpVmFyMyA9IGZ1bmNfMHgwYzA2ODVlOChwdVZhcjEgKyA1LDB4MmM3MGFiODYsaVZhcjMsKnB1VmFyMSk7CiAgICAgIGlmIChpVmFyMyA8IDApIHsKICAgICAgICByZXR1cm4gLTB4YzsKICAgICAgfQogICAgICAqcGFyYW1fMSA9IHBhcmFtXzFbNV07CiAgICB9CiAgICBpVmFyMyA9IEZVTl8wYzJmOWRkOChwYXJhbV8xKTsKICAgIGlmIChpVmFyMyA8IDApIHsKICAgICAgcmV0dXJuIGlWYXIzOwogICAgfQogICAgaVZhcjIgPSBwYXJhbV8xWzFdOwogICAgaWYgKGlWYXIyICE9IDApIGJyZWFrOwogICAgdVZhcjQgPSAweDFmOTsKICAgIHBjVmFyNSA9IChjaGFyICopMHgwOwogIH0KICBpZiAoKCooY2hhciAqKShwYXJhbV8xICsgNikgPT0gJ1wwJykgJiYgKCgqKHVzaG9ydCAqKShpVmFyMiArIDB4ZSkgJiAweGYpID09IDgpKSB7CiAgICBpVmFyMyA9IF9zdXNwZW5kVGltZXJzKGlWYXIyLHBhcmFtXzEpOwogIH0KICByZXR1cm4gaVZhcjM7Cn0KCgo=
+//  @ 0xc2f9f7c  (thumb)
+
+int FUN_0c2f9f7c(undefined4 *param_1)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  char *pcVar5;
+  
+  pcVar5 = (char *)*param_1;
+  puVar1 = param_1;
+  if (pcVar5 != (char *)0x0) goto LAB_0c2f9f90;
+  uVar4 = 0x1e0;
+  while( true ) {
+    puVar1 = (undefined4 *)func_0x0c064b8a(0x2c6f0474,uVar4);
+LAB_0c2f9f90:
+    if (*pcVar5 != '/') {
+      iVar2 = func_0x0c03e244(0x2c5e8018);
+      iVar3 = 0x2c65f041;
+      if (iVar2 != 0) {
+        iVar3 = iVar2;
+      }
+      iVar3 = func_0x0c0685e8(puVar1 + 5,0x2c70ab86,iVar3,*puVar1);
+      if (iVar3 < 0) {
+        return -0xc;
+      }
+      *param_1 = param_1[5];
+    }
+    iVar3 = FUN_0c2f9dd8(param_1);
+    if (iVar3 < 0) {
+      return iVar3;
+    }
+    iVar2 = param_1[1];
+    if (iVar2 != 0) break;
+    uVar4 = 0x1f9;
+    pcVar5 = (char *)0x0;
+  }
+  if ((*(char *)(param_1 + 6) == '\0') && ((*(ushort *)(iVar2 + 0xe) & 0xf) == 8)) {
+    iVar3 = _suspendTimers(iVar2,param_1);
+  }
+  return iVar3;
+}
+
+

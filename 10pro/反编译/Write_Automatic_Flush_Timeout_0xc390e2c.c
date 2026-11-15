@@ -1,1 +1,11 @@
-Ly8gV3JpdGVfQXV0b21hdGljX0ZsdXNoX1RpbWVvdXQgQCAweGMzOTBlMmMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IFdyaXRlX0F1dG9tYXRpY19GbHVzaF9UaW1lb3V0KGludCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMzhmMDM0KCooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzEscGFyYW1fMSArIDB4MmMpOwogIExFX0FjY2VwdF9DSVNfUmVxdWVzdCgqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xLHBhcmFtXzIpOwogIHJldHVybiAwOwp9CgoK
+// Write_Automatic_Flush_Timeout @ 0xc390e2c  (FUN_0c3a2658)
+
+undefined4 Write_Automatic_Flush_Timeout(int *param_1,undefined4 param_2)
+
+{
+  func_0x0c38f034(*(int *)(*param_1 + -0xc) + (int)param_1,param_1 + 0x2c);
+  LE_Accept_CIS_Request(*(int *)(*param_1 + -0xc) + (int)param_1,param_2);
+  return 0;
+}
+
+

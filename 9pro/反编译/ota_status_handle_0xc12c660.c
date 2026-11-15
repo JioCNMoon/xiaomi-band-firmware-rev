@@ -1,1 +1,9 @@
-Ly8gb3RhX3N0YXR1c19oYW5kbGUgQCAweGMxMmM2NjAgICh0aHVtYikKCnZvaWQgb3RhX3N0YXR1c19oYW5kbGUodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// ota_status_handle @ 0xc12c660  (thumb)
+
+void ota_status_handle(void)
+
+{
+  return;
+}
+
+

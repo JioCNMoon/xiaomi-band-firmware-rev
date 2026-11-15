@@ -1,1 +1,9 @@
-Ly8gX2FwcF9pbWdfaW5mb19nZXQgQCAweGMzZWNhOWEgICh0aHVtYikKCnZvaWQgX2FwcF9pbWdfaW5mb19nZXQodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// _app_img_info_get @ 0xc3eca9a  (thumb)
+
+void _app_img_info_get(void)
+
+{
+  return;
+}
+
+

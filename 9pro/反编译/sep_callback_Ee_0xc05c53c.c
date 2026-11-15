@@ -1,1 +1,9 @@
-Ly8gc2VwX2NhbGxiYWNrX0VlIEAgMHhjMDVjNTNjICAodGh1bWIpCgp1bmRlZmluZWQ0IHNlcF9jYWxsYmFja19FZSh2b2lkKQoKewogIHJldHVybiAwOwp9CgoK
+// sep_callback_Ee @ 0xc05c53c  (thumb)
+
+undefined4 sep_callback_Ee(void)
+
+{
+  return 0;
+}
+
+

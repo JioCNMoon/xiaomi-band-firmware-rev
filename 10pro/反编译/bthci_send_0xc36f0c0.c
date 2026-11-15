@@ -1,1 +1,10 @@
-Ly8gYnRoY2lfc2VuZCBAIDB4YzM2ZjBjMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYnRoY2lfc2VuZCh2b2lkKQoKewogIGZ1bmNfMHgwYzRjODk4MCgpOwogIHJldHVybjsKfQoKCg==
+// bthci_send @ 0xc36f0c0  (FUN_0c3a2658)
+
+void bthci_send(void)
+
+{
+  func_0x0c4c8980();
+  return;
+}
+
+

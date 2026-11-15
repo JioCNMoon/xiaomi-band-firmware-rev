@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjM2YwNjA0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNmMDYwNChmbG9hdCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgaWYgKCghTkFOKHBhcmFtXzEpKSAmJgogICAgIChwYXJhbV8xID0gQUJTKHBhcmFtXzEpLCBwYXJhbV8xID09IDMuNDAyODIzNWUrMzggfHwgcGFyYW1fMSA8IDMuNDAyODIzNWUrMzggIT0gTkFOKHBhcmFtXzEpKSkKICB7CiAgICB1VmFyMSA9IEZVTl8wYzNlZmQzNCgpOwogICAgcmV0dXJuIHVWYXIxOwogIH0KICByZXR1cm4gMHg3ZmMwMDAwMDsKfQoKCg==
+//  @ 0xc3f0604  (thumb)
+
+undefined4 FUN_0c3f0604(float param_1)
+
+{
+  undefined4 uVar1;
+  
+  if ((!NAN(param_1)) &&
+     (param_1 = ABS(param_1), param_1 == 3.4028235e+38 || param_1 < 3.4028235e+38 != NAN(param_1)))
+  {
+    uVar1 = FUN_0c3efd34();
+    return uVar1;
+  }
+  return 0x7fc00000;
+}
+
+

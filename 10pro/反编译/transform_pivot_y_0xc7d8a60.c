@@ -1,1 +1,19 @@
-Ly8gdHJhbnNmb3JtX3Bpdm90X3kgQCAweGM3ZDhhNjAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHRyYW5zZm9ybV9waXZvdF95KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwMDsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKXNldF9mbGV4X2dyb3coKTsKICBpZiAoKHB1VmFyMSAhPSAodW5kZWZpbmVkNCAqKTB4MCkgJiYgKGlWYXIyID0gZnVuY18weDBjN2Q2MmE4KCpwdVZhcjEscHVWYXIxWzFdKSwgaVZhcjIgPT0gMCkpIHsKICAgIHVWYXIzID0gZnVuY18weDBjN2Q3MWIwKHBhcmFtXzEsaW5fc3RhY2tfMDAwMDAwMDAsKnB1VmFyMSxwdVZhcjFbMV0saW5fc3RhY2tfMDAwMDAwMDApOwogICAgcmV0dXJuIHVWYXIzOwogIH0KICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+// transform_pivot_y @ 0xc7d8a60  (FUN_0c3a2658)
+
+undefined4 transform_pivot_y(undefined4 param_1)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 in_stack_00000000;
+  
+  puVar1 = (undefined4 *)set_flex_grow();
+  if ((puVar1 != (undefined4 *)0x0) && (iVar2 = func_0x0c7d62a8(*puVar1,puVar1[1]), iVar2 == 0)) {
+    uVar3 = func_0x0c7d71b0(param_1,in_stack_00000000,*puVar1,puVar1[1],in_stack_00000000);
+    return uVar3;
+  }
+  return 0xffffffff;
+}
+
+

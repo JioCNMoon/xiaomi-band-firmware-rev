@@ -1,1 +1,10 @@
-Ly8gYmF0dGVyeV9yZW1pbmRlciBAIDB4YzMxNGI3MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYmF0dGVyeV9yZW1pbmRlcihpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMxMzkwM2MocGFyYW1fMSArIDB4Yyk7CiAgcmV0dXJuOwp9CgoK
+// battery_reminder @ 0xc314b70  (FUN_0c3a2658)
+
+void battery_reminder(int param_1)
+
+{
+  func_0x0c13903c(param_1 + 0xc);
+  return;
+}
+
+

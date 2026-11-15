@@ -1,1 +1,19 @@
-Ly8gaXRlbV91cGRhdGFfY29udGVudCBAIDB4YzBmZDFmYyAgKHRodW1iKQoKaW50IGl0ZW1fdXBkYXRhX2NvbnRlbnQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSAxOwogIHN5c3RlbV9yZXNldF9hbGlwYXlfcmVzZXRfYWxsKCk7CiAgd2hpbGUgKGlWYXIxID0gZnVuY18weDBjMGZiY2E2KHBhcmFtXzEsMHgyYyksIGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzEwNDllNigqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MzApLHBhcmFtXzIpOwogICAgc3lzdGVtX3Jlc2V0X2FsaXBheV9yZXNldF9hbGwocGFyYW1fMSxwYXJhbV8yKTsKICAgIGlWYXIyID0gaVZhcjIgKyAxOwogIH0KICByZXR1cm4gaVZhcjI7Cn0KCgo=
+// item_updata_content @ 0xc0fd1fc  (thumb)
+
+int item_updata_content(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = 1;
+  system_reset_alipay_reset_all();
+  while (iVar1 = func_0x0c0fbca6(param_1,0x2c), iVar1 != 0) {
+    func_0x0c1049e6(*(undefined4 *)(param_1 + 0x30),param_2);
+    system_reset_alipay_reset_all(param_1,param_2);
+    iVar2 = iVar2 + 1;
+  }
+  return iVar2;
+}
+
+

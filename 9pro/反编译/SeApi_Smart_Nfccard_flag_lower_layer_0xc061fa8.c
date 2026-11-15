@@ -1,1 +1,48 @@
-Ly8gU2VBcGlfU21hcnRfTmZjY2FyZF9mbGFnX2xvd2VyX2xheWVyIEAgMHhjMDYxZmE4ICAodGh1bWIpCgp1bmRlZmluZWQ0IFNlQXBpX1NtYXJ0X05mY2NhcmRfZmxhZ19sb3dlcl9sYXllcihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdWludCAqcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICB1aW50IHVWYXIzOwogIHVuZGVmaW5lZDggdVZhcjQ7CiAgCiAgdVZhcjQgPSBDT05DQVQ0NChwYXJhbV8yLHBhcmFtXzEpOwogIGlWYXIyID0gcGFyYW1fMSArIC0weDU0OwogIGlmIChwYXJhbV8xICE9IDApIGdvdG8gTEFCXzBjMDYxZmJlOwogIHVWYXIxID0gMHgzNTI7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBwYXJhbV8zID0gKHVpbnQgKikweDA7CiAgICB1VmFyNCA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNWUyMjY3LHVWYXIxKTsKTEFCXzBjMDYxZmJlOgogICAgaWYgKChpbnQpdVZhcjQgIT0gMHg1NCkgYnJlYWs7CiAgICB1VmFyMSA9IDB4MzUzOwogIH0KICBzd2l0Y2goKGludCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKSkgewogIGNhc2UgMHg5MDE6CiAgICAqKHNob3J0ICopKCooaW50ICopKGlWYXIyICsgMHgxYykgKyAyKSA9IChzaG9ydClwYXJhbV8zOwogICAgYnJlYWs7CiAgY2FzZSAweDkwMjoKICAgIHVWYXIzID0gKHVpbnQpKih1c2hvcnQgKikoKihpbnQgKikoaVZhcjIgKyAweDFjKSArIDIpOwogICAgZ290byBjb2RlX3IweDBjMDYxZmYwOwogIGNhc2UgMHg5MDM6CiAgICAqKHVpbnQgKikoKihpbnQgKikoaVZhcjIgKyAweDFjKSArIDQpID0gKnBhcmFtXzM7CiAgICBicmVhazsKICBjYXNlIDB4OTA0OgogICAgdVZhcjMgPSAqKHVpbnQgKikoKihpbnQgKikoaVZhcjIgKyAweDFjKSArIDQpOwpjb2RlX3IweDBjMDYxZmYwOgogICAgKnBhcmFtXzMgPSB1VmFyMzsKICAgIGJyZWFrOwogIGNhc2UgMHg5MDU6CiAgICAqcGFyYW1fMyA9IDA7CiAgICByZXR1cm4gMDsKICBjYXNlIDB4OTA2OgogICAgYnJlYWs7CiAgZGVmYXVsdDoKICAgIHJldHVybiAweGZmZmZmZmU3OwogIH0KICByZXR1cm4gMDsKfQoKCg==
+// SeApi_Smart_Nfccard_flag_lower_layer @ 0xc061fa8  (thumb)
+
+undefined4 SeApi_Smart_Nfccard_flag_lower_layer(int param_1,undefined4 param_2,uint *param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  
+  uVar4 = CONCAT44(param_2,param_1);
+  iVar2 = param_1 + -0x54;
+  if (param_1 != 0) goto LAB_0c061fbe;
+  uVar1 = 0x352;
+  while( true ) {
+    param_3 = (uint *)0x0;
+    uVar4 = func_0x0c064b8a(0x2c5e2267,uVar1);
+LAB_0c061fbe:
+    if ((int)uVar4 != 0x54) break;
+    uVar1 = 0x353;
+  }
+  switch((int)((ulonglong)uVar4 >> 0x20)) {
+  case 0x901:
+    *(short *)(*(int *)(iVar2 + 0x1c) + 2) = (short)param_3;
+    break;
+  case 0x902:
+    uVar3 = (uint)*(ushort *)(*(int *)(iVar2 + 0x1c) + 2);
+    goto code_r0x0c061ff0;
+  case 0x903:
+    *(uint *)(*(int *)(iVar2 + 0x1c) + 4) = *param_3;
+    break;
+  case 0x904:
+    uVar3 = *(uint *)(*(int *)(iVar2 + 0x1c) + 4);
+code_r0x0c061ff0:
+    *param_3 = uVar3;
+    break;
+  case 0x905:
+    *param_3 = 0;
+    return 0;
+  case 0x906:
+    break;
+  default:
+    return 0xffffffe7;
+  }
+  return 0;
+}
+
+

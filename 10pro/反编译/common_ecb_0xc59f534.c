@@ -1,1 +1,10 @@
-Ly8gY29tbW9uX2VjYiBAIDB4YzU5ZjUzNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY29tbW9uX2VjYih2b2lkKQoKewogIGZ1bmNfMHgwYzEyNWMzOCh1UmFtMmNkMWE2ZTgpOwogIHJldHVybjsKfQoKCg==
+// common_ecb @ 0xc59f534  (FUN_0c3a2658)
+
+void common_ecb(void)
+
+{
+  func_0x0c125c38(uRam2cd1a6e8);
+  return;
+}
+
+

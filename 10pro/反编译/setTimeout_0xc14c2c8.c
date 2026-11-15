@@ -1,1 +1,12 @@
-Ly8gc2V0VGltZW91dCBAIDB4YzE0YzJjOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBzZXRUaW1lb3V0KHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjY2NhM2M4OwogIHBhcmFtXzFbMV0gPSAweDJjY2NhMzZjOwogIGZ1bmNfMHgwYzE0YmNkYyhwYXJhbV8xICsgMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// setTimeout @ 0xc14c2c8  (FUN_0c3a2658)
+
+undefined4 * setTimeout(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca3c8;
+  param_1[1] = 0x2ccca36c;
+  func_0x0c14bcdc(param_1 + 1);
+  return param_1;
+}
+
+

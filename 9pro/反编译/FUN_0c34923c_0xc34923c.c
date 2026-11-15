@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMzQ5MjNjICAodGh1bWIpCgpsb25nbG9uZyBGVU5fMGMzNDkyM2Modm9pZCkKCnsKICBsb25nbG9uZyBsVmFyMTsKICB1aW50IHVTdGFja18yMDsKICBpbnQgaVN0YWNrXzFjOwogIGludCBpU3RhY2tfMTg7CiAgCiAgZnVuY18weDBjMDNiMDk0KDQsJnVTdGFja18yMCk7CiAgbFZhcjEgPSBmdW5jXzB4MGM0ODZhMjQoaVN0YWNrXzE4LGlTdGFja18xOCA+PiAweDFmLDEwMDAsMCk7CiAgcmV0dXJuIGxWYXIxICsgQ09OQ0FUNDQoaVN0YWNrXzFjICogMTAwMDAwMCArIChpbnQpKCh1bG9uZ2xvbmcpdVN0YWNrXzIwICogMTAwMDAwMCA+PiAweDIwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAoaW50KSgodWxvbmdsb25nKXVTdGFja18yMCAqIDEwMDAwMDApKTsKfQoKCg==
+//  @ 0xc34923c  (thumb)
+
+longlong FUN_0c34923c(void)
+
+{
+  longlong lVar1;
+  uint uStack_20;
+  int iStack_1c;
+  int iStack_18;
+  
+  func_0x0c03b094(4,&uStack_20);
+  lVar1 = func_0x0c486a24(iStack_18,iStack_18 >> 0x1f,1000,0);
+  return lVar1 + CONCAT44(iStack_1c * 1000000 + (int)((ulonglong)uStack_20 * 1000000 >> 0x20),
+                          (int)((ulonglong)uStack_20 * 1000000));
+}
+
+

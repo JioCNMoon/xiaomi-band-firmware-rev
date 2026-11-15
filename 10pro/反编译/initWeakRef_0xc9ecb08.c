@@ -1,1 +1,29 @@
-Ly8gaW5pdFdlYWtSZWYgQCAweGM5ZWNiMDggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGluaXRXZWFrUmVmKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzEzOTAzYygweGMpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBmdW5jXzB4MGNhMDAwZjAoKTsKICAgIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGM2MGIwYjAocGFyYW1fMSw0LDEpOwogICAgKnBpVmFyMiA9IGlWYXIxOwogICAgZnVuY18weDBjNjBhMGU4KHBhcmFtXzEsMHhmZmYwYjlkOCwweDJjY2I5NWFjKTsKICAgIGZ1bmNfMHgwYzYwYWExYyhwYXJhbV8xLDB4ZmZmZmZmZmUpOwogICAgZnVuY18weDBjNjA5ZjVjKHBhcmFtXzEsaVZhcjEpOwogICAgZnVuY18weDBjNjA5MzM4KHBhcmFtXzEsMHhmZmZmZmZmZSk7CiAgICBmdW5jXzB4MGM2MGE4ZDgocGFyYW1fMSwweGZmZjBiOWQ4KTsKICAgIGZ1bmNfMHgwYzYwOTEyOChwYXJhbV8xLDEpOwogICAgaW52b2tlQ2FsbGJhY2tDb3VudChwYXJhbV8xKTsKICAgIGZ1bmNfMHgwYzYwOTBiYyhwYXJhbV8xLDB4ZmZmZmZmZmUpOwogICAgcmV0dXJuIDE7CiAgfQogIHVWYXIzID0gZnVuY18weDBjNjBiODY0KHBhcmFtXzEsMHgyY2NiOThiYyk7CiAgcmV0dXJuIHVWYXIzOwp9CgoK
+// initWeakRef @ 0xc9ecb08  (FUN_0c3a2658)
+
+undefined4 initWeakRef(undefined4 param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  
+  iVar1 = func_0x0c13903c(0xc);
+  if (iVar1 != 0) {
+    func_0x0ca000f0();
+    piVar2 = (int *)func_0x0c60b0b0(param_1,4,1);
+    *piVar2 = iVar1;
+    func_0x0c60a0e8(param_1,0xfff0b9d8,0x2ccb95ac);
+    func_0x0c60aa1c(param_1,0xfffffffe);
+    func_0x0c609f5c(param_1,iVar1);
+    func_0x0c609338(param_1,0xfffffffe);
+    func_0x0c60a8d8(param_1,0xfff0b9d8);
+    func_0x0c609128(param_1,1);
+    invokeCallbackCount(param_1);
+    func_0x0c6090bc(param_1,0xfffffffe);
+    return 1;
+  }
+  uVar3 = func_0x0c60b864(param_1,0x2ccb98bc);
+  return uVar3;
+}
+
+

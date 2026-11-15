@@ -1,1 +1,9 @@
-Ly8gbmFuZGZsYXNoX3dyaXRlX3BhZ2UgQCAweGM0NTFlMjQgICh0aHVtYikKCnZvaWQgbmFuZGZsYXNoX3dyaXRlX3BhZ2Uodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// nandflash_write_page @ 0xc451e24  (thumb)
+
+void nandflash_write_page(void)
+
+{
+  return;
+}
+
+

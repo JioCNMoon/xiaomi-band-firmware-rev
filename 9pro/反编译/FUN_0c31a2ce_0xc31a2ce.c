@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMzFhMmNlICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxYTJjZSh1aW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1c2hvcnQgKnBhcmFtXzMpCgp7CiAgYnl0ZSBiVmFyMTsKICB1aW50IHVWYXIyOwogIHVpbnQgdVZhcjM7CiAgdWludCB1VmFyNDsKICB1aW50IHVWYXI1OwogIHVpbnQgdVZhcjY7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzIwIFs4XTsKICAKICB1VmFyNiA9ICh1aW50KSpwYXJhbV8zOwogIGJWYXIxID0gcGFnZUZ1bmNDYWNoZShhdVN0YWNrXzIwLDYscGFyYW1fMik7CiAgdVZhcjUgPSAodWludCliVmFyMTsKICBpZiAodVZhcjYgPCB1VmFyNSkgewogICAgdVZhcjIgPSAqcGFyYW1fMTsKICAgIHVWYXIzID0gcGFyYW1fMVsxXTsKICAgIGlmICh1VmFyMiA8IHVWYXIzKSB7CiAgICAgIHVWYXI0ID0gdVZhcjMgLSB1VmFyMjsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyNCA9IDA7CiAgICB9CiAgICBpZiAodVZhcjIgPCB1VmFyMykgewogICAgICB1VmFyNCA9IHVWYXI0ICYgMHhmZmZmOwogICAgfQogICAgdVZhcjUgPSB1VmFyNSAtIHVWYXI2ICYgMHhmZmZmOwogICAgaWYgKHVWYXI0IDw9IHVWYXI1KSB7CiAgICAgIHVWYXI1ID0gdVZhcjQ7CiAgICB9CiAgICBpZiAodVZhcjUgIT0gMCkgewogICAgICBmdW5jXzB4MGM0MzQ5ZjAodVZhcjIsYXVTdGFja18yMCArIHVWYXI2LHVWYXI1KTsKICAgICAgdVZhcjYgPSAqcGFyYW1fMSArIHVWYXI1OwogICAgICB1VmFyNSA9IDA7CiAgICAgICpwYXJhbV8xID0gdVZhcjY7CiAgICB9CiAgfQogIGVsc2UgewogICAgdVZhcjUgPSB1VmFyNiAtIHVWYXI1ICYgMHhmZmZmOwogIH0KICAqcGFyYW1fMyA9ICh1c2hvcnQpdVZhcjU7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc31a2ce  (thumb)
+
+void FUN_0c31a2ce(uint *param_1,undefined4 param_2,ushort *param_3)
+
+{
+  byte bVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  undefined1 auStack_20 [8];
+  
+  uVar6 = (uint)*param_3;
+  bVar1 = pageFuncCache(auStack_20,6,param_2);
+  uVar5 = (uint)bVar1;
+  if (uVar6 < uVar5) {
+    uVar2 = *param_1;
+    uVar3 = param_1[1];
+    if (uVar2 < uVar3) {
+      uVar4 = uVar3 - uVar2;
+    }
+    else {
+      uVar4 = 0;
+    }
+    if (uVar2 < uVar3) {
+      uVar4 = uVar4 & 0xffff;
+    }
+    uVar5 = uVar5 - uVar6 & 0xffff;
+    if (uVar4 <= uVar5) {
+      uVar5 = uVar4;
+    }
+    if (uVar5 != 0) {
+      func_0x0c4349f0(uVar2,auStack_20 + uVar6,uVar5);
+      uVar6 = *param_1 + uVar5;
+      uVar5 = 0;
+      *param_1 = uVar6;
+    }
+  }
+  else {
+    uVar5 = uVar6 - uVar5 & 0xffff;
+  }
+  *param_3 = (ushort)uVar5;
+  return;
+}
+
+

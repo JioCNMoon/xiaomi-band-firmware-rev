@@ -1,1 +1,10 @@
-Ly8gbWVkaWFfZGF0YV93cml0ZV9zb25nX2ZpbGUgQCAweGM5NDVhOTQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IG1lZGlhX2RhdGFfd3JpdGVfc29uZ19maWxlKHZvaWQpCgp7CiAgZnVuY18weDBjOGM5MDNjKCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// media_data_write_song_file @ 0xc945a94  (FUN_0c3a2658)
+
+undefined4 media_data_write_song_file(void)
+
+{
+  func_0x0c8c903c();
+  return 0;
+}
+
+

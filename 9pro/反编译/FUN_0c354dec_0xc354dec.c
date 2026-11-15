@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzU0ZGVjICAodGh1bWIpCgppbnQgRlVOXzBjMzU0ZGVjKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzQ2OWI1MCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc354dec  (thumb)
+
+int FUN_0c354dec(int param_1)
+
+{
+  func_0x0c469b50(*(undefined4 *)(param_1 + 4));
+  return param_1;
+}
+
+

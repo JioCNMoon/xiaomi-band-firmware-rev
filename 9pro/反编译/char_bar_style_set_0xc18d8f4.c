@@ -1,1 +1,34 @@
-Ly8gY2hhcl9iYXJfc3R5bGVfc2V0IEAgMHhjMThkOGY0ICAodGh1bWIpCgp1bmRlZmluZWQ0IGNoYXJfYmFyX3N0eWxlX3NldChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCAqcGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgYXVTdGFja18xYyBbMl07CiAgCiAgaWYgKC0xIDwgKihpbnQgKikocGFyYW1fMSArIDQpKSB7CiAgICBmdW5jXzB4MGM0NzRkY2EoKTsKICB9CiAgdVZhcjEgPSBmdW5jXzB4MGMyZmUzMGMocGFyYW1fMixwYXJhbV8zLHBhcmFtXzQpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkgPSB1VmFyMTsKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4YykgPT0gMCkgewogICAgdVZhcjEgPSBGVU5fMGMxN2ZkOWMoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSk7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4YykgPSB1VmFyMTsKICB9CiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHgxMCkgIT0gJ1wwJykgewogICAgdVZhcjEgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpOwogICAgaVN0YWNrXzIwID0gcGFyYW1fMTsKICAgIHBpVmFyMiA9IChpbnQgKilsb2FkZXJfZ2V0X2N1cl90aGVtZV9jb2xvcl9ncm91cF90YWJsZSh1VmFyMSxhdVN0YWNrXzFjLCZpU3RhY2tfMjApOwogICAgaWYgKCpwaVZhcjIgPT0gMCkgewogICAgICBpVmFyMyA9IGZ1bmNfMHgwYzQ5MTZkOCgweDE0KTsKICAgICAgKihpbnQgKikoaVZhcjMgKyAweDEwKSA9IGlTdGFja18yMDsKICAgICAgdHJpYWxfcmVzdG9yZV9sYXN0X3dmKHVWYXIxLGF1U3RhY2tfMWNbMF0scGlWYXIyLGlWYXIzKTsKICAgIH0KICB9CiAgcmV0dXJuICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCk7Cn0KCgo=
+// char_bar_style_set @ 0xc18d8f4  (thumb)
+
+undefined4 char_bar_style_set(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  int iVar3;
+  int iStack_20;
+  undefined4 auStack_1c [2];
+  
+  if (-1 < *(int *)(param_1 + 4)) {
+    func_0x0c474dca();
+  }
+  uVar1 = func_0x0c2fe30c(param_2,param_3,param_4);
+  *(undefined4 *)(param_1 + 4) = uVar1;
+  if (*(int *)(param_1 + 0xc) == 0) {
+    uVar1 = FUN_0c17fd9c(*(undefined4 *)(param_1 + 8));
+    *(undefined4 *)(param_1 + 0xc) = uVar1;
+  }
+  if (*(char *)(param_1 + 0x10) != '\0') {
+    uVar1 = *(undefined4 *)(param_1 + 0x14);
+    iStack_20 = param_1;
+    piVar2 = (int *)loader_get_cur_theme_color_group_table(uVar1,auStack_1c,&iStack_20);
+    if (*piVar2 == 0) {
+      iVar3 = func_0x0c4916d8(0x14);
+      *(int *)(iVar3 + 0x10) = iStack_20;
+      trial_restore_last_wf(uVar1,auStack_1c[0],piVar2,iVar3);
+    }
+  }
+  return *(undefined4 *)(param_1 + 4);
+}
+
+

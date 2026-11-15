@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMzVkNjVjICAodGh1bWIpCgppbnQgRlVOXzBjMzVkNjVjKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDgpOwogIGlWYXIzID0gKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDgpICsgNCk7CiAgd2hpbGUoIHRydWUgKSB7CiAgICBpZiAoaVZhcjIgPT0gcGFyYW1fMSArIDQpIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzQzNGM3OCgpOwogICAgaWYgKGlWYXIxID09IDApIGJyZWFrOwogICAgaVZhcjIgPSBpVmFyMzsKICAgIGlWYXIzID0gKihpbnQgKikoaVZhcjMgKyA0KTsKICB9CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+//  @ 0xc35d65c  (thumb)
+
+int FUN_0c35d65c(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar2 = *(int *)(param_1 + 8);
+  iVar3 = *(int *)(*(int *)(param_1 + 8) + 4);
+  while( true ) {
+    if (iVar2 == param_1 + 4) {
+      return 0;
+    }
+    iVar1 = func_0x0c434c78();
+    if (iVar1 == 0) break;
+    iVar2 = iVar3;
+    iVar3 = *(int *)(iVar3 + 4);
+  }
+  return iVar2;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gX19sb2FkX2Rpcl9hZnRlcl93b3JrX2NiIEAgMHhjMjMyNzY0ICAodGh1bWIpCgp2b2lkIF9fbG9hZF9kaXJfYWZ0ZXJfd29ya19jYihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmEzMDJlLDB4MmM2YTJkMWQsMHgyYzZhNDdhOCxwYXJhbV80KTsKICBpZiAoKCooYnl0ZSAqKShwYXJhbV8xICsgOCkgJiAweDdmKSA9PSA3KSB7CiAgICBGVU5fMGMyMzI2ZDAoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// __load_dir_after_work_cb @ 0xc232764  (thumb)
+
+void __load_dir_after_work_cb(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c06b0e8(6,0x2c6a302e,0x2c6a2d1d,0x2c6a47a8,param_4);
+  if ((*(byte *)(param_1 + 8) & 0x7f) == 7) {
+    FUN_0c2326d0();
+  }
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMDc0ZmY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA3NGZmOChpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICpwYXJhbV8yOwogICpwYXJhbV8xID0gaVZhcjE7CiAgKihpbnQgKikoKGludClwYXJhbV8xICsgKihpbnQgKikoaVZhcjEgKyAtMHhjKSkgPSBwYXJhbV8yWzFdOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc074ff8  (thumb)
+
+void FUN_0c074ff8(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = *param_2;
+  *param_1 = iVar1;
+  *(int *)((int)param_1 + *(int *)(iVar1 + -0xc)) = param_2[1];
+  return;
+}
+
+

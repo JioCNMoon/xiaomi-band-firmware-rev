@@ -1,1 +1,9 @@
-Ly8gcGFyc2VfdGltZW91dF9oYW5kbGVyIEAgMHhjNGNmOWVjICAodGh1bWIpCgp1bmRlZmluZWQ0IHBhcnNlX3RpbWVvdXRfaGFuZGxlcih2b2lkKQoKewogIHJldHVybiAwOwp9CgoK
+// parse_timeout_handler @ 0xc4cf9ec  (thumb)
+
+undefined4 parse_timeout_handler(void)
+
+{
+  return 0;
+}
+
+

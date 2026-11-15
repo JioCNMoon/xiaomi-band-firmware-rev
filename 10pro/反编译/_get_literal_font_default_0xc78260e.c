@@ -1,1 +1,11 @@
-Ly8gX2dldF9saXRlcmFsX2ZvbnRfZGVmYXVsdCBAIDB4Yzc4MjYwZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgX2dldF9saXRlcmFsX2ZvbnRfZGVmYXVsdCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMjFiODc0KHBhcmFtXzEsMCk7CiAgZnVuY18weDBjNzgyNGZjKCk7CiAgcmV0dXJuOwp9CgoK
+// _get_literal_font_default @ 0xc78260e  (FUN_0c3a2658)
+
+void _get_literal_font_default(undefined4 param_1)
+
+{
+  func_0x0c21b874(param_1,0);
+  func_0x0c7824fc();
+  return;
+}
+
+

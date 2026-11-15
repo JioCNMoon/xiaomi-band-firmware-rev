@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMjIxYWIwIEAgMHhjMjIxYWIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyMjFhYjAoaW50ICpwYXJhbV8xLGludCAqcGFyYW1fMikKCnsKICBmdW5jXzB4MGM0Yzk1MTgoKnBhcmFtXzEgKyAxLCpwYXJhbV8yICsgMSk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c221ab0 @ 0xc221ab0  (FUN_0c3a2658)
+
+void FUN_0c221ab0(int *param_1,int *param_2)
+
+{
+  func_0x0c4c9518(*param_1 + 1,*param_2 + 1);
+  return;
+}
+
+

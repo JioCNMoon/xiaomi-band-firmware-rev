@@ -1,1 +1,19 @@
-Ly8gcmVuZGVyX3Nwb3J0X3JlY29yZF9kYXRhaWxzX3ZpZXcgQCAweGMxNmJhYjQgICh0aHVtYikKCmxvbmdsb25nIHJlbmRlcl9zcG9ydF9yZWNvcmRfZGF0YWlsc192aWV3KGludCBwYXJhbV8xKQoKewogIHVpbnQgdVZhcjE7CiAgCiAgRlVOXzBjMTRjMGQwKCk7CiAgRlVOXzBjMTRhZTkwKCk7CiAgaWYgKHBhcmFtXzEgPCAwKSB7CiAgICB1VmFyMSA9IDY7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAzOwogIH0KICByZXR1cm4gKHVsb25nbG9uZyl1VmFyMSA8PCAweDIwOwp9CgoK
+// render_sport_record_datails_view @ 0xc16bab4  (thumb)
+
+longlong render_sport_record_datails_view(int param_1)
+
+{
+  uint uVar1;
+  
+  FUN_0c14c0d0();
+  FUN_0c14ae90();
+  if (param_1 < 0) {
+    uVar1 = 6;
+  }
+  else {
+    uVar1 = 3;
+  }
+  return (ulonglong)uVar1 << 0x20;
+}
+
+

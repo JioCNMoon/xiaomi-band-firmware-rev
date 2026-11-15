@@ -1,1 +1,27 @@
-Ly8gc3BvcnRfdHlwZV9jb252ZXJ0X2Zvcl90cmlhdGhsb24gQCAweGMxNjkwYjQgICh0aHVtYikKCnVuZGVmaW5lZDQgc3BvcnRfdHlwZV9jb252ZXJ0X2Zvcl90cmlhdGhsb24odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgKmluX3N0YWNrXzAwMDAwMDA0OwogIGludCBpbl9zdGFja18wMDAwMDAwODsKICAKICBpZiAoaW5fc3RhY2tfMDAwMDAwMDRbMV0gPT0gLTEpIHsKICAgIGlWYXIyID0gRlVOXzBjMTRkMmRjKHBhcmFtXzEsaW5fc3RhY2tfMDAwMDAwMDgsKmluX3N0YWNrXzAwMDAwMDA0KTsKICAgIGlmIChpVmFyMiA8IDApIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBpZiAoaVZhcjIgIT0gMCkgewogICAgICByZXR1cm4gMTsKICAgIH0KICB9CiAgZWxzZSBpZiAoaW5fc3RhY2tfMDAwMDAwMDggIT0gMCkgewogICAgdVZhcjEgPSBGVU5fMGMxNGQyY2MoKTsKICAgIHJldHVybiB1VmFyMTsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// sport_type_convert_for_triathlon @ 0xc1690b4  (thumb)
+
+undefined4 sport_type_convert_for_triathlon(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 *in_stack_00000004;
+  int in_stack_00000008;
+  
+  if (in_stack_00000004[1] == -1) {
+    iVar2 = FUN_0c14d2dc(param_1,in_stack_00000008,*in_stack_00000004);
+    if (iVar2 < 0) {
+      return 0;
+    }
+    if (iVar2 != 0) {
+      return 1;
+    }
+  }
+  else if (in_stack_00000008 != 0) {
+    uVar1 = FUN_0c14d2cc();
+    return uVar1;
+  }
+  return 0;
+}
+
+

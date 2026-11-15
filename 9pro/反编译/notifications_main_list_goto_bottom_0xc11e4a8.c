@@ -1,1 +1,13 @@
-Ly8gbm90aWZpY2F0aW9uc19tYWluX2xpc3RfZ290b19ib3R0b20gQCAweGMxMWU0YTggICh0aHVtYikKCnZvaWQgbm90aWZpY2F0aW9uc19tYWluX2xpc3RfZ290b19ib3R0b20odm9pZCkKCnsKICBpbnQgaW5fcjM7CiAgCiAgKih1bmRlZmluZWQxICopKGluX3IzICsgMHgxNCkgPSAxOwogICgqKihjb2RlICoqKShpbl9yMyArIDB4MWM0KSkoKTsKICByZXR1cm47Cn0KCgo=
+// notifications_main_list_goto_bottom @ 0xc11e4a8  (thumb)
+
+void notifications_main_list_goto_bottom(void)
+
+{
+  int in_r3;
+  
+  *(undefined1 *)(in_r3 + 0x14) = 1;
+  (**(code **)(in_r3 + 0x1c4))();
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gY29udHJvbGxlcl9pbml0X29uX3N0YXJ0IEAgMHhjNWFjODU4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBjb250cm9sbGVyX2luaXRfb25fc3RhcnQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2JlN2MxNCwweDJjYmU2ZjljLDB4MmNkM2U3NGMsKnBhcmFtXzIpOwogIGZ1bmNfMHgwYzVhYzBmNCgpOwogIHJldHVybiAxOwp9CgoK
+// controller_init_on_start @ 0xc5ac858  (FUN_0c3a2658)
+
+undefined4 controller_init_on_start(undefined4 param_1,undefined4 *param_2)
+
+{
+  func_0x0c130d20(6,0x2cbe7c14,0x2cbe6f9c,0x2cd3e74c,*param_2);
+  func_0x0c5ac0f4();
+  return 1;
+}
+
+

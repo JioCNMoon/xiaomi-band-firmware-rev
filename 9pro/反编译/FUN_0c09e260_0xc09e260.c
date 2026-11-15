@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDllMjYwICAodGh1bWIpCgppbnQgRlVOXzBjMDllMjYwKGludCBwYXJhbV8xKQoKewogIHJldHVybiAqKGludCAqKShwYXJhbV8xICsgNCkgPDwgMzsKfQoKCg==
+//  @ 0xc09e260  (thumb)
+
+int FUN_0c09e260(int param_1)
+
+{
+  return *(int *)(param_1 + 4) << 3;
+}
+
+

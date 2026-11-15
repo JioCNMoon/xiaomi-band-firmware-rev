@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMWQ4YWIwICAodGh1bWIpCgp1aW50IEZVTl8wYzFkOGFiMChieXRlICpwYXJhbV8xLHVpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxzaG9ydCBwYXJhbV80LGJ5dGUgcGFyYW1fNSkKCnsKICBzaG9ydCBzVmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1VmFyMzsKICB1bmRlZmluZWQxIHVTdGFja18yZDsKICB1aW50IHVTdGFja18yYzsKICB1bmRlZmluZWQ0IHVTdGFja18yODsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICAKICBpZiAocGFyYW1fMSA9PSAoYnl0ZSAqKTB4MCkgewogICAgdVZhcjMgPSAwOwogIH0KICBlbHNlIGlmIChwYXJhbV8zID09IDApIHsKICAgIHVWYXIzID0gMDsKICB9CiAgZWxzZSB7CiAgICB1VmFyMyA9ICh1aW50KSpwYXJhbV8xOwogICAgaWYgKHVWYXIzICE9IDApIHsKICAgICAgdVN0YWNrXzJjID0gMDsKICAgICAgdVN0YWNrXzJkID0gMDsKICAgICAgaWYgKHBhcmFtXzIgPT0gMCkgewogICAgICAgIHVWYXIzID0gMDsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICB1VmFyMyA9IDA7CiAgICAgICAgZG8gewogICAgICAgICAgRlVOXzBjMWQ4YTg2KHBhcmFtXzEsJnVTdGFja18yOCwmdVN0YWNrXzI0LCZ1U3RhY2tfMmMpOwogICAgICAgICAgaWYgKCgoKHBhcmFtXzUgJiAxKSA9PSAwKSB8fCAoaVZhcjIgPSBGVU5fMGMxZDg3ZDQoJnVTdGFja18yZCx1U3RhY2tfMjgpLCBpVmFyMiA9PSAwKSkgJiYKICAgICAgICAgICAgIChzVmFyMSA9IEZVTl8wYzFkMjk4NChwYXJhbV8zLHVTdGFja18yOCx1U3RhY2tfMjQpLCAwIDwgc1ZhcjEpKSB7CiAgICAgICAgICAgIHVWYXIzID0gKHVpbnQpKHNob3J0KShzVmFyMSArIChzaG9ydCl1VmFyMyArIHBhcmFtXzQpOwogICAgICAgICAgfQogICAgICAgIH0gd2hpbGUgKHVTdGFja18yYyA8IHBhcmFtXzIpOwogICAgICAgIGlmICgwIDwgKGludCl1VmFyMykgewogICAgICAgICAgdVZhcjMgPSAodWludCkoc2hvcnQpKChzaG9ydCl1VmFyMyAtIHBhcmFtXzQpOwogICAgICAgIH0KICAgICAgfQogICAgfQogIH0KICByZXR1cm4gdVZhcjM7Cn0KCgo=
+//  @ 0xc1d8ab0  (thumb)
+
+uint FUN_0c1d8ab0(byte *param_1,uint param_2,int param_3,short param_4,byte param_5)
+
+{
+  short sVar1;
+  int iVar2;
+  uint uVar3;
+  undefined1 uStack_2d;
+  uint uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  
+  if (param_1 == (byte *)0x0) {
+    uVar3 = 0;
+  }
+  else if (param_3 == 0) {
+    uVar3 = 0;
+  }
+  else {
+    uVar3 = (uint)*param_1;
+    if (uVar3 != 0) {
+      uStack_2c = 0;
+      uStack_2d = 0;
+      if (param_2 == 0) {
+        uVar3 = 0;
+      }
+      else {
+        uVar3 = 0;
+        do {
+          FUN_0c1d8a86(param_1,&uStack_28,&uStack_24,&uStack_2c);
+          if ((((param_5 & 1) == 0) || (iVar2 = FUN_0c1d87d4(&uStack_2d,uStack_28), iVar2 == 0)) &&
+             (sVar1 = FUN_0c1d2984(param_3,uStack_28,uStack_24), 0 < sVar1)) {
+            uVar3 = (uint)(short)(sVar1 + (short)uVar3 + param_4);
+          }
+        } while (uStack_2c < param_2);
+        if (0 < (int)uVar3) {
+          uVar3 = (uint)(short)((short)uVar3 - param_4);
+        }
+      }
+    }
+  }
+  return uVar3;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc3Vic2NyaWJlX2FsbF9oZWFydHJhdGVfcHJvdG9idWYgQCAweGMwZWEyMzAgICh0aHVtYikKCnZvaWQgc3Vic2NyaWJlX2FsbF9oZWFydHJhdGVfcHJvdG9idWYodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjQyMjJmLDB4MmM3NDM5YzUsMHgyYzY0NjUzNCxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// subscribe_all_heartrate_protobuf @ 0xc0ea230  (thumb)
+
+void subscribe_all_heartrate_protobuf(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c06b0e8(6,0x2c64222f,0x2c7439c5,0x2c646534,param_2);
+  return;
+}
+
+

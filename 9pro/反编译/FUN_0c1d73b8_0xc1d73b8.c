@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMWQ3M2I4ICAodGh1bWIpCgppbnQgRlVOXzBjMWQ3M2I4KHNob3J0ICpwYXJhbV8xKQoKewogIHJldHVybiAoaW50KShzaG9ydCkoKHBhcmFtXzFbMl0gKyAxKSAtICpwYXJhbV8xKTsKfQoKCg==
+//  @ 0xc1d73b8  (thumb)
+
+int FUN_0c1d73b8(short *param_1)
+
+{
+  return (int)(short)((param_1[2] + 1) - *param_1);
+}
+
+

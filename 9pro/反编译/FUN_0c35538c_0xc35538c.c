@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMzU1MzhjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM1NTM4Yyh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICBpbnQgZXh0cmFvdXRfcjE7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICAKICBmdW5jXzB4MGMwNjRiOGEoMHgyYzcwYTAxOSwweDkwLDApOwogIGlWYXIyID0gMHhjMzU1NDA0OwogIGlWYXI0ID0gLTB4MmRmZWU5YmY7CiAgaWYgKDB4MmM4M2UxYmUgPCAodWludCkoZXh0cmFvdXRfcjEgPDwgNCkpIHsKICAgIGlWYXIyID0gRlVOXzBjMzU1MTM0KCk7CiAgfQogIGlWYXIxID0gZXh0cmFvdXRfcjEgKiAtMHgxMDsKICBpVmFyNSA9IGlWYXIxICsgLTB4MTdiMDgwMTsKICAqKGludCAqKShpVmFyMiArIDB4MjQpID0gaVZhcjU7CiAgaWYgKCh1aW50KShpVmFyNSAtIGlWYXI0KSA8IDB4MTApIHsKICAgIGlWYXIyID0gRlVOXzBjMzU1MzhjKCk7CiAgfQogIHVWYXIzID0gZnVuY18weDBjNDcwMjFjKCoodW5kZWZpbmVkNCAqKShpVmFyMiArIDB4MTApKTsKICAqKHVuZGVmaW5lZDIgKikoaVZhcjEgKyAtMHgxN2IwODAzKSA9IDQ7CiAgaWYgKGV4dHJhb3V0X3IxID09IDApIHsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIC0weDE3YjA4MDkpID0gMDsKICB9CiAgZWxzZSB7CiAgICBpVmFyMiA9IEZVTl8wYzM1NDg2MCh1VmFyMyxleHRyYW91dF9yMSAqIDB4MTApOwogICAgKihpbnQgKikoaVZhcjEgKyAtMHgxN2IwODA5KSA9IGlWYXIyOwogICAgZm9yICg7IGlWYXI1ICE9IC0weDE3YjA4MDE7IGlWYXI1ID0gaVZhcjUgKyAweDEwKSB7CiAgICAgIGZ1bmNfMHgwYzQ2OWM1NChpVmFyMixpVmFyNSk7CiAgICAgIGlWYXIyID0gaVZhcjIgKyAweDEwOwogICAgfQogIH0KICAqKGludCAqKShpVmFyMSArIC0weDE3YjA4MTEpID0gZXh0cmFvdXRfcjE7CiAgKihpbnQgKikoaVZhcjEgKyAtMHgxN2IwODBkKSA9IGV4dHJhb3V0X3IxOwogIHJldHVybiAxOwp9CgoK
+//  @ 0xc35538c  (thumb)
+
+undefined4 FUN_0c35538c(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int extraout_r1;
+  int iVar4;
+  int iVar5;
+  
+  func_0x0c064b8a(0x2c70a019,0x90,0);
+  iVar2 = 0xc355404;
+  iVar4 = -0x2dfee9bf;
+  if (0x2c83e1be < (uint)(extraout_r1 << 4)) {
+    iVar2 = FUN_0c355134();
+  }
+  iVar1 = extraout_r1 * -0x10;
+  iVar5 = iVar1 + -0x17b0801;
+  *(int *)(iVar2 + 0x24) = iVar5;
+  if ((uint)(iVar5 - iVar4) < 0x10) {
+    iVar2 = FUN_0c35538c();
+  }
+  uVar3 = func_0x0c47021c(*(undefined4 *)(iVar2 + 0x10));
+  *(undefined2 *)(iVar1 + -0x17b0803) = 4;
+  if (extraout_r1 == 0) {
+    *(undefined4 *)(iVar1 + -0x17b0809) = 0;
+  }
+  else {
+    iVar2 = FUN_0c354860(uVar3,extraout_r1 * 0x10);
+    *(int *)(iVar1 + -0x17b0809) = iVar2;
+    for (; iVar5 != -0x17b0801; iVar5 = iVar5 + 0x10) {
+      func_0x0c469c54(iVar2,iVar5);
+      iVar2 = iVar2 + 0x10;
+    }
+  }
+  *(int *)(iVar1 + -0x17b0811) = extraout_r1;
+  *(int *)(iVar1 + -0x17b080d) = extraout_r1;
+  return 1;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMThmZWI2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzE4ZmViNih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdHZfd2VhdGhlcl9jcmVhdGUoKTsKICBGVU5fMGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc18feb6  (thumb)
+
+undefined4 FUN_0c18feb6(undefined4 param_1)
+
+{
+  tv_weather_create();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

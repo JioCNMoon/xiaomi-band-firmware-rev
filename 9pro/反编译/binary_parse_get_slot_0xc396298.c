@@ -1,1 +1,10 @@
-Ly8gYmluYXJ5X3BhcnNlX2dldF9zbG90IEAgMHhjMzk2Mjk4ICAodGh1bWIpCgp2b2lkIGJpbmFyeV9wYXJzZV9nZXRfc2xvdChpbnQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNzYxZDgocGFyYW1fMSArIDgpOwogIHJldHVybjsKfQoKCg==
+// binary_parse_get_slot @ 0xc396298  (thumb)
+
+void binary_parse_get_slot(int param_1)
+
+{
+  func_0x0c0761d8(param_1 + 8);
+  return;
+}
+
+

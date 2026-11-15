@@ -1,1 +1,17 @@
-Ly8gbmZjX3NldF9uZmNfYWxpcGF5X2NhbGxiYWNrIEAgMHhjMWI4ZDljICAodGh1bWIpCgppbnQgbmZjX3NldF9uZmNfYWxpcGF5X2NhbGxiYWNrKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4OWMpIC0gMHgxMVUgPCAweDEwKSB7CiAgICBpVmFyMSA9IChpbnQpKihjaGFyICopKCooaW50ICopKHBhcmFtXzEgKyAweDljKSArIDB4MmM2N2QwMDMpOwogIH0KICBlbHNlIHsKICAgIGlWYXIxID0gMDsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+// nfc_set_nfc_alipay_callback @ 0xc1b8d9c  (thumb)
+
+int nfc_set_nfc_alipay_callback(int param_1)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 0x9c) - 0x11U < 0x10) {
+    iVar1 = (int)*(char *)(*(int *)(param_1 + 0x9c) + 0x2c67d003);
+  }
+  else {
+    iVar1 = 0;
+  }
+  return iVar1;
+}
+
+

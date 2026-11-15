@@ -1,1 +1,14 @@
-Ly8gb25fZXZlbnQgQCAweGMzYzNlZTAgICh0aHVtYikKCnZvaWQgb25fZXZlbnQodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I2OwogIAogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4M2MpID0gMDsKICAqKGJ5dGUgKikodW5hZmZfcjYgKyAweDE4KSA9ICooYnl0ZSAqKSh1bmFmZl9yNiArIDB4MTgpIHwgMTsKICByZXR1cm47Cn0KCgo=
+// on_event @ 0xc3c3ee0  (thumb)
+
+void on_event(void)
+
+{
+  int unaff_r4;
+  int unaff_r6;
+  
+  *(undefined4 *)(unaff_r4 + 0x3c) = 0;
+  *(byte *)(unaff_r6 + 0x18) = *(byte *)(unaff_r6 + 0x18) | 1;
+  return;
+}
+
+

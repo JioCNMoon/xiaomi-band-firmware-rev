@@ -1,1 +1,16 @@
-Ly8gY2xhc3NfY2hhcnRfc2V0X3BvaW50X2NudCBAIDB4YzE3MjYxNiAgKHRodW1iKQoKdm9pZCBjbGFzc19jaGFydF9zZXRfcG9pbnRfY250KHZvaWQpCgp7CiAgdW5kZWZpbmVkMSAqdW5hZmZfcjQ7CiAgY2hhciBpbl9aUjsKICAKICBpZiAoaW5fWlIgPT0gJ1wwJykgewogICAgKnVuYWZmX3I0ID0gMHg3OTsKICB9CiAgZnVuY18weDBjMTRlOTFjKCk7CiAgcmV0dXJuOwp9CgoK
+// class_chart_set_point_cnt @ 0xc172616  (thumb)
+
+void class_chart_set_point_cnt(void)
+
+{
+  undefined1 *unaff_r4;
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+    *unaff_r4 = 0x79;
+  }
+  func_0x0c14e91c();
+  return;
+}
+
+

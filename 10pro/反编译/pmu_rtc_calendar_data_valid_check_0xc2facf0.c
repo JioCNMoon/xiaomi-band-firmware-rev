@@ -1,1 +1,15 @@
-Ly8gcG11X3J0Y19jYWxlbmRhcl9kYXRhX3ZhbGlkX2NoZWNrIEAgMHhjMmZhY2YwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBwbXVfcnRjX2NhbGVuZGFyX2RhdGFfdmFsaWRfY2hlY2sodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVTdGFja18xMDsKICB1bmRlZmluZWQyIHVTdGFja19jOwogIAogIHVTdGFja18xMCA9ICpwYXJhbV8xOwogIHVTdGFja19jID0gKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAxKTsKICBfX29wdHNBcnJfXygmdVN0YWNrXzEwKTsKICByZXR1cm47Cn0KCgo=
+// pmu_rtc_calendar_data_valid_check @ 0xc2facf0  (FUN_0c3a2658)
+
+void pmu_rtc_calendar_data_valid_check(undefined4 *param_1)
+
+{
+  undefined4 uStack_10;
+  undefined2 uStack_c;
+  
+  uStack_10 = *param_1;
+  uStack_c = *(undefined2 *)(param_1 + 1);
+  __optsArr__(&uStack_10);
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gaGVhbHRoX2RiX3NhdmUgQCAweGM2MDgyNDQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGhlYWx0aF9kYl9zYXZlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2MTE4MDQocGFyYW1fMSwwLDAsMCxwYXJhbV80KTsKICBmdW5jXzB4MGM2MGI4NjQocGFyYW1fMSwweDJjYzA0NWE4KTsKICByZXR1cm47Cn0KCgo=
+// health_db_save @ 0xc608244  (FUN_0c3a2658)
+
+void health_db_save(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c611804(param_1,0,0,0,param_4);
+  func_0x0c60b864(param_1,0x2cc045a8);
+  return;
+}
+
+

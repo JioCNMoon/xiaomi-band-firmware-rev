@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMTAwZWEwICAodGh1bWIpCgp1aW50IEZVTl8wYzEwMGVhMChpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGJ5dGUgKnBiVmFyNDsKICB1aW50IHVWYXI1OwogIHVuZGVmaW5lZDggdVZhcjY7CiAgCiAgaVZhcjMgPSAqKihpbnQgKiopKHBhcmFtXzEgKyA0KTsKICAqKihpbnQgKiopKHBhcmFtXzEgKyA0KSA9IGlWYXIzICsgLTE7CiAgaWYgKGlWYXIzID09IDApIHsKICAgIHVWYXIxID0gZnVuY18weDBjMTBhYTY4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkpOwogICAgaWYgKHVWYXIxID09IDB4ZmZmZmZmZmYpIHsKICAgICAgdVZhcjYgPSBGVU5fMGMxMDBlMjAocGFyYW1fMSwweDJjNjRiNTNkKTsKICAgICAgdVZhcjEgPSAwOwogICAgICBkbyB7CiAgICAgICAgdVZhcjIgPSBGVU5fMGMxMDBlYTAoKGludCl1VmFyNik7CiAgICAgICAgdVZhcjUgPSB1VmFyMjsKICAgICAgICBpZiAoKHVpbnQpKCh1bG9uZ2xvbmcpdVZhcjYgPj4gMHgyNykgPD0gdVZhcjEpIHsKICAgICAgICAgIHVWYXIyID0gRlVOXzBjMTAwZTIwKChpbnQpdVZhcjYsMHgyYzY0YjU0ZCk7CiAgICAgICAgfQogICAgICAgIHVWYXIxID0gdVZhcjIgJiAweDdmIHwgdVZhcjEgPDwgNzsKICAgICAgfSB3aGlsZSAoLTEgPCAoaW50KSh1VmFyNSA8PCAweDE4KSk7CiAgICAgIHJldHVybiB1VmFyMTsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBwYlZhcjQgPSAqKGJ5dGUgKiopKCooaW50ICopKHBhcmFtXzEgKyA0KSArIDQpOwogICAgKihieXRlICoqKSgqKGludCAqKShwYXJhbV8xICsgNCkgKyA0KSA9IHBiVmFyNCArIDE7CiAgICB1VmFyMSA9ICh1aW50KSpwYlZhcjQ7CiAgfQogIHJldHVybiB1VmFyMSAmIDB4ZmY7Cn0KCgo=
+//  @ 0xc100ea0  (thumb)
+
+uint FUN_0c100ea0(int param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  byte *pbVar4;
+  uint uVar5;
+  undefined8 uVar6;
+  
+  iVar3 = **(int **)(param_1 + 4);
+  **(int **)(param_1 + 4) = iVar3 + -1;
+  if (iVar3 == 0) {
+    uVar1 = func_0x0c10aa68(*(undefined4 *)(param_1 + 4));
+    if (uVar1 == 0xffffffff) {
+      uVar6 = FUN_0c100e20(param_1,0x2c64b53d);
+      uVar1 = 0;
+      do {
+        uVar2 = FUN_0c100ea0((int)uVar6);
+        uVar5 = uVar2;
+        if ((uint)((ulonglong)uVar6 >> 0x27) <= uVar1) {
+          uVar2 = FUN_0c100e20((int)uVar6,0x2c64b54d);
+        }
+        uVar1 = uVar2 & 0x7f | uVar1 << 7;
+      } while (-1 < (int)(uVar5 << 0x18));
+      return uVar1;
+    }
+  }
+  else {
+    pbVar4 = *(byte **)(*(int *)(param_1 + 4) + 4);
+    *(byte **)(*(int *)(param_1 + 4) + 4) = pbVar4 + 1;
+    uVar1 = (uint)*pbVar4;
+  }
+  return uVar1 & 0xff;
+}
+
+

@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMzhlZGVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4ZWRlYyh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzY0OwogIGNvZGUgKnBjU3RhY2tfNjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNGM7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNDg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNDQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNDA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfM2M7CiAgaW50IGlTdGFja18zODsKICBpbnQgaVN0YWNrXzM0OwogIGludCBpU3RhY2tfMmM7CiAgc2hvcnQgc1N0YWNrXzI0OwogIAogIGZ1bmNfMHgwYzFkOTIxOCgmdVN0YWNrXzY0KTsKICB1U3RhY2tfNGMgPSBwYXJhbV8xWzNdOwogIHNTdGFja18yNCA9ICooc2hvcnQgKikocGFyYW1fMSArIDgpOwogIGlTdGFja18zNCA9IC1wYXJhbV8xWzZdOwogIGlTdGFja18zOCA9IHBhcmFtXzFbN107CiAgdVN0YWNrXzNjID0gcGFyYW1fMVs1XTsKICB1U3RhY2tfNDQgPSBwYXJhbV8xWzRdOwogIGlmICgoKihieXRlICopKChpbnQpcGFyYW1fMSArIDB4MjUpICYgMHhmZCkgIT0gMCkgewogICAgdVN0YWNrXzNjID0gcGFyYW1fMVs0XTsKICAgIHVTdGFja180NCA9IHBhcmFtXzFbNV07CiAgfQogIHVTdGFja180OCA9ICpwYXJhbV8xOwogIHVTdGFja182NCA9IHBhcmFtXzFbMl07CiAgcGNTdGFja182MCA9IChjb2RlICopcGFyYW1fMVsxXTsKICBpZiAoKihieXRlICopKChpbnQpcGFyYW1fMSArIDB4MjUpIC0gMiA8IDIpIHsKICAgIGlTdGFja18yYyA9IGlTdGFja18zODsKICB9CiAgdVN0YWNrXzQwID0gdVN0YWNrXzQ0OwogIGlmICgoc1N0YWNrXzI0ID09IDEpICYmICgocGFyYW1fMVs2XSA9PSAwICYmIGlTdGFja18zOCA9PSAwKSAmJiBpU3RhY2tfMmMgPT0gMCkpIHsKICAgICgqcGNTdGFja182MCkoKTsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMxZGJiNTgoJnVTdGFja182NCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc38edec  (thumb)
+
+void FUN_0c38edec(undefined4 *param_1)
+
+{
+  undefined4 uStack_64;
+  code *pcStack_60;
+  undefined4 uStack_4c;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  int iStack_38;
+  int iStack_34;
+  int iStack_2c;
+  short sStack_24;
+  
+  func_0x0c1d9218(&uStack_64);
+  uStack_4c = param_1[3];
+  sStack_24 = *(short *)(param_1 + 8);
+  iStack_34 = -param_1[6];
+  iStack_38 = param_1[7];
+  uStack_3c = param_1[5];
+  uStack_44 = param_1[4];
+  if ((*(byte *)((int)param_1 + 0x25) & 0xfd) != 0) {
+    uStack_3c = param_1[4];
+    uStack_44 = param_1[5];
+  }
+  uStack_48 = *param_1;
+  uStack_64 = param_1[2];
+  pcStack_60 = (code *)param_1[1];
+  if (*(byte *)((int)param_1 + 0x25) - 2 < 2) {
+    iStack_2c = iStack_38;
+  }
+  uStack_40 = uStack_44;
+  if ((sStack_24 == 1) && ((param_1[6] == 0 && iStack_38 == 0) && iStack_2c == 0)) {
+    (*pcStack_60)();
+  }
+  else {
+    func_0x0c1dbb58(&uStack_64);
+  }
+  return;
+}
+
+

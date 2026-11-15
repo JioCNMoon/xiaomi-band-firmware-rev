@@ -1,1 +1,17 @@
-Ly8gbG9hZF9hcHBfaW5mbyBAIDB4YzExNmJkOCAgKHRodW1iKQoKdm9pZCBsb2FkX2FwcF9pbmZvKHVpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIAogIHVWYXIxID0gMSA8PCAocGFyYW1fMSAmIDB4ZmYpICYgMHhmZmZmVSB8ICh1aW50KXVSYW0yMDBhMTk2MDsKICB1UmFtMjAwYTE5NjAgPSAodXNob3J0KXVWYXIxOwogIGlmICgodVJhbTIwMGExOTYyID09IHVWYXIxKSAmJiAocGNSYW0yMDBhMTk1YyAhPSAoY29kZSAqKTB4MCkpIHsKICAgICgqcGNSYW0yMDBhMTk1YykoKTsKICAgIHBjUmFtMjAwYTE5NWMgPSAoY29kZSAqKTB4MDsKICB9CiAgcmV0dXJuOwp9CgoK
+// load_app_info @ 0xc116bd8  (thumb)
+
+void load_app_info(uint param_1)
+
+{
+  uint uVar1;
+  
+  uVar1 = 1 << (param_1 & 0xff) & 0xffffU | (uint)uRam200a1960;
+  uRam200a1960 = (ushort)uVar1;
+  if ((uRam200a1962 == uVar1) && (pcRam200a195c != (code *)0x0)) {
+    (*pcRam200a195c)();
+    pcRam200a195c = (code *)0x0;
+  }
+  return;
+}
+
+

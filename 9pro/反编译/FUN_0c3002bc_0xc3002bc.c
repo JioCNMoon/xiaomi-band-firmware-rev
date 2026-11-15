@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMzAwMmJjICAodGh1bWIpCgppbnQgRlVOXzBjMzAwMmJjKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgaW50IGlTdGFja18zYzsKICB1bmRlZmluZWQ0IGF1U3RhY2tfMzggWzJdOwogIHVuZGVmaW5lZDQgdVN0YWNrXzMwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzJjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzI0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfNDsKICAKICB1U3RhY2tfOCA9IHBhcmFtXzM7CiAgdVN0YWNrXzQgPSBwYXJhbV80OwogIGlWYXIxID0gZnVuY18weDBjMDZmNGFjKCk7CiAgaVZhcjEgPSBkYXRhTWFwKGF1U3RhY2tfMzgscGFyYW1fMSxwYXJhbV8yLCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4NTApLCZ1U3RhY2tfOCwmaVN0YWNrXzNjKTsKICBpZiAoLTEgPCBpVmFyMSkgewogICAgaVZhcjEgPSBmdW5jXzB4MGM0NzE5ZjAoKih1bmRlZmluZWQ0ICopKGlSYW0yMDBiMTFkMCArIDgpLHVTdGFja18yOCxhdVN0YWNrXzM4WzBdLHVTdGFja18yYywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVTdGFja18zMCx1U3RhY2tfMmMsdVN0YWNrXzI0LDAsMCk7CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICByZXR1cm4gaVZhcjE7CiAgICB9CiAgICBGVU5fMGMyZmVlYjAoYXVTdGFja18zOCk7CiAgICBpZiAoaVN0YWNrXzNjICE9IDApIHsKICAgICAgRlVOXzBjMzAwMWU4KHBhcmFtXzEpOwogICAgfQogICAgaWYgKC0xIDwgaVZhcjEpIHsKICAgICAgcmV0dXJuIGlWYXIxOwogICAgfQogIH0KICBwaVZhcjIgPSAoaW50ICopZnVuY18weDBjMDY0MTIwKCk7CiAgKnBpVmFyMiA9IC1pVmFyMTsKICByZXR1cm4gLTE7Cn0KCgo=
+//  @ 0xc3002bc  (thumb)
+
+int FUN_0c3002bc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iStack_3c;
+  undefined4 auStack_38 [2];
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_8;
+  undefined4 uStack_4;
+  
+  uStack_8 = param_3;
+  uStack_4 = param_4;
+  iVar1 = func_0x0c06f4ac();
+  iVar1 = dataMap(auStack_38,param_1,param_2,*(undefined4 *)(iVar1 + 0x50),&uStack_8,&iStack_3c);
+  if (-1 < iVar1) {
+    iVar1 = func_0x0c4719f0(*(undefined4 *)(iRam200b11d0 + 8),uStack_28,auStack_38[0],uStack_2c,
+                            uStack_30,uStack_2c,uStack_24,0,0);
+    if (-1 < iVar1) {
+      return iVar1;
+    }
+    FUN_0c2feeb0(auStack_38);
+    if (iStack_3c != 0) {
+      FUN_0c3001e8(param_1);
+    }
+    if (-1 < iVar1) {
+      return iVar1;
+    }
+  }
+  piVar2 = (int *)func_0x0c064120();
+  *piVar2 = -iVar1;
+  return -1;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMmQ1ZTE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJkNWUxOCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVpbnQgdW5hZmZfcjY7CiAgCiAgKih1aW50ICopKHBhcmFtXzMgKyAweDM0KSA9IHVuYWZmX3I2ID4+IDB4MTA7CiAgKih1aW50ICopKHBhcmFtXzQgKyAweDNjKSA9ICh1aW50KXVSYW0wMDAwMDAyNDsKICBpZiAoKHBpUmFtMjAwZDA2M2MgIT0gKGludCAqKTB4MCkgJiYgKCpwaVJhbTIwMGQwNjNjID09IGlSYW0wMDAwMDA0NikpIHsKICAgIGZ1bmNfMHgwYzQ2ZDhiMCh1UmFtMjAwZDA1ZTgsdVJhbTIwMGQwNWVjLHVSYW0yMDBkMDVmMCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc2d5e18  (thumb)
+
+void FUN_0c2d5e18(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  uint unaff_r6;
+  
+  *(uint *)(param_3 + 0x34) = unaff_r6 >> 0x10;
+  *(uint *)(param_4 + 0x3c) = (uint)uRam00000024;
+  if ((piRam200d063c != (int *)0x0) && (*piRam200d063c == iRam00000046)) {
+    func_0x0c46d8b0(uRam200d05e8,uRam200d05ec,uRam200d05f0);
+  }
+  return;
+}
+
+

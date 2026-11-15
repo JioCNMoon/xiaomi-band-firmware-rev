@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDkwMmVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5MDJlYyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzA3MDc5MCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMyArIDB4MTApKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0902ec  (thumb)
+
+void FUN_0c0902ec(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  func_0x0c070790(*(undefined4 *)(param_3 + 0x10));
+  return;
+}
+
+

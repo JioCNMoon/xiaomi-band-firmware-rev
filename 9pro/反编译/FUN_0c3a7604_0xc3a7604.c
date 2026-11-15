@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjM2E3NjA0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNhNzYwNChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgKCoqKGNvZGUgKiopKCoqKGludCAqKikocGFyYW1fMSArIDcwMCkgKyAweDE0KSkoKihpbnQgKiopKHBhcmFtXzEgKyA3MDApLDB4Mjc2YSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3a7604  (thumb)
+
+void FUN_0c3a7604(int param_1,undefined4 param_2)
+
+{
+  (**(code **)(**(int **)(param_1 + 700) + 0x14))(*(int **)(param_1 + 700),0x276a,param_2);
+  return;
+}
+
+

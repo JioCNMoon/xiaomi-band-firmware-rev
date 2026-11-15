@@ -1,1 +1,10 @@
-Ly8gc2hvd19jdXJfYmF0dGVyeSBAIDB4YzFiOWJhNCAgKHRodW1iKQoKdm9pZCBzaG93X2N1cl9iYXR0ZXJ5KHZvaWQpCgp7CiAgRlVOXzBjMWI5YjY4KHVSYW0yMDBiMzc1MCk7CiAgcmV0dXJuOwp9CgoK
+// show_cur_battery @ 0xc1b9ba4  (thumb)
+
+void show_cur_battery(void)
+
+{
+  FUN_0c1b9b68(uRam200b3750);
+  return;
+}
+
+

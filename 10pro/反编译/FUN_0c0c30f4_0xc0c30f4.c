@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMGMzMGY0IEAgMHhjMGMzMGY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwYzMwZjQodWludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzBiMTc3NCgoZmxvYXQpcGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c0c30f4 @ 0xc0c30f4  (FUN_0c3a2658)
+
+void FUN_0c0c30f4(uint param_1)
+
+{
+  func_0x0c0b1774((float)param_1);
+  return;
+}
+
+

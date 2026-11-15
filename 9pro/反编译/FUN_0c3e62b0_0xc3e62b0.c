@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjM2U2MmIwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNlNjJiMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzQxN2UzOCgpOwogIGZ1bmNfMHgwYzEwNzU0MChwYXJhbV8xLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCksKihieXRlICopKCooaW50ICopdVZhcjEgKyAweDQwKSA+PiA0LDAsCiAgICAgICAgICAgICAgICAgIHBhcmFtXzQpOwogIHJldHVybiAxOwp9CgoK
+//  @ 0xc3e62b0  (thumb)
+
+undefined4 FUN_0c3e62b0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = func_0x0c417e38();
+  func_0x0c107540(param_1,(int)((ulonglong)uVar1 >> 0x20),*(byte *)(*(int *)uVar1 + 0x40) >> 4,0,
+                  param_4);
+  return 1;
+}
+
+

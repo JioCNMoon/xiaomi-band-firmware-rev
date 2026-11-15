@@ -1,1 +1,16 @@
-Ly8gZGF0YV9tYW5hZ2VyX3BhdXNlIEAgMHhjMzhlZDg4ICAodGh1bWIpCgp1aW50IGRhdGFfbWFuYWdlcl9wYXVzZSh1aW50IHBhcmFtXzEsdWludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IDB4ZmYgLSBwYXJhbV8zOwogIHJldHVybiAoKHBhcmFtXzEgJiAweGZmKSAqIHBhcmFtXzMgKyBpVmFyMSAqIChwYXJhbV8yICYgMHhmZikgKyAweDgwKSAqIDB4ODA4MSA+PiAweDE3ICYgMHhmZiB8CiAgICAgICAgICgoKChwYXJhbV8xIDw8IDB4MTApID4+IDB4MTgpICogcGFyYW1fMyArIGlWYXIxICogKChwYXJhbV8yIDw8IDB4MTApID4+IDB4MTgpICsgMHg4MCkgKgogICAgICAgICAgMHgxMDEwMiA+PiAweDE4KSA8PCA4IHwKICAgICAgICAgKCgoKHBhcmFtXzEgPDwgOCkgPj4gMHgxOCkgKiBwYXJhbV8zICsgaVZhcjEgKiAoKHBhcmFtXzIgPDwgOCkgPj4gMHgxOCkgKyAweDgwKSAqIDB4MTAxMDIKICAgICAgICAgPj4gMHgxOCkgPDwgMHgxMCB8IDB4ZmYwMDAwMDA7Cn0KCgo=
+// data_manager_pause @ 0xc38ed88  (thumb)
+
+uint data_manager_pause(uint param_1,uint param_2,int param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = 0xff - param_3;
+  return ((param_1 & 0xff) * param_3 + iVar1 * (param_2 & 0xff) + 0x80) * 0x8081 >> 0x17 & 0xff |
+         ((((param_1 << 0x10) >> 0x18) * param_3 + iVar1 * ((param_2 << 0x10) >> 0x18) + 0x80) *
+          0x10102 >> 0x18) << 8 |
+         ((((param_1 << 8) >> 0x18) * param_3 + iVar1 * ((param_2 << 8) >> 0x18) + 0x80) * 0x10102
+         >> 0x18) << 0x10 | 0xff000000;
+}
+
+

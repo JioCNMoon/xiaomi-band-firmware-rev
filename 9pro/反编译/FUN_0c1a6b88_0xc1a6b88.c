@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjMWE2Yjg4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFhNmI4OChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIHVuZGVmaW5lZDQgdVZhcjU7CiAgdW5kZWZpbmVkNCB1VmFyNjsKICB1aW50IHVWYXI3OwogIHVuZGVmaW5lZDggdVZhcjg7CiAgdW5kZWZpbmVkOCB1VmFyOTsKICB1bmRlZmluZWQ4IHVWYXIxMDsKICAKICBmdW5jXzB4MGM0ODZhMjQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDIwMCksKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDIwNCksMTAwMCwwKTsKICB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyMDgpOwogIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KTsKICB1VmFyMyA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxOCk7CiAgdVZhcjQgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTApOwogIHVWYXI1ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDMwKTsKICB1VmFyNiA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNCk7CiAgdVZhcjcgPSAodWludCliUmFtMjAwYmU2ZWI7CiAgdVZhcjggPSBmdW5jXzB4MGM0ODYwMjgodVJhbTIwMGJlNmRjKTsKICB1VmFyOSA9IGZ1bmNfMHgwYzQ4NjAyOCh1UmFtMjAwYmU2ZTApOwogIHVWYXIxMCA9IGZ1bmNfMHgwYzQ4NjAyOCh1UmFtMjAwYmU2ZDgpOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2Nzg1NGUsMHgyYzY3NmQzMCx1UmFtMjAwYmU2ZDAsdVZhcjEwLHVWYXI5LHVWYXI4LHVWYXI3LHVWYXI2LHVWYXI1LHVWYXI0LAogICAgICAgICAgICAgICAgICB1VmFyMyx1VmFyMix1VmFyMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1a6b88  (thumb)
+
+void FUN_0c1a6b88(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  uint uVar7;
+  undefined8 uVar8;
+  undefined8 uVar9;
+  undefined8 uVar10;
+  
+  func_0x0c486a24(*(undefined4 *)(param_1 + 0x200),*(undefined4 *)(param_1 + 0x204),1000,0);
+  uVar1 = *(undefined4 *)(param_1 + 0x208);
+  uVar2 = *(undefined4 *)(param_1 + 0x14);
+  uVar3 = *(undefined4 *)(param_1 + 0x18);
+  uVar4 = *(undefined4 *)(param_1 + 0x10);
+  uVar5 = *(undefined4 *)(param_1 + 0x30);
+  uVar6 = *(undefined4 *)(param_1 + 0x24);
+  uVar7 = (uint)bRam200be6eb;
+  uVar8 = func_0x0c486028(uRam200be6dc);
+  uVar9 = func_0x0c486028(uRam200be6e0);
+  uVar10 = func_0x0c486028(uRam200be6d8);
+  func_0x0c06b0e8(6,0x2c67854e,0x2c676d30,uRam200be6d0,uVar10,uVar9,uVar8,uVar7,uVar6,uVar5,uVar4,
+                  uVar3,uVar2,uVar1);
+  return;
+}
+
+

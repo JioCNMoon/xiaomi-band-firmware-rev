@@ -1,1 +1,10 @@
-Ly8gZGVmRGFpbHlDbnQgQCAweGM4YThmODAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGRlZkRhaWx5Q250KGludCBwYXJhbV8xKQoKewogICgqKihjb2RlICoqKShwYXJhbV8xICsgNCkpKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCkpOwogIHJldHVybiAwOwp9CgoK
+// defDailyCnt @ 0xc8a8f80  (FUN_0c3a2658)
+
+undefined4 defDailyCnt(int param_1)
+
+{
+  (**(code **)(param_1 + 4))(*(undefined4 *)(param_1 + 8));
+  return 0;
+}
+
+

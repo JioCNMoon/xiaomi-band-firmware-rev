@@ -1,1 +1,10 @@
-Ly8gY2xlYXJfZmlsZV9jaGVjayBAIDB4YzllZTZmYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY2xlYXJfZmlsZV9jaGVjayh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgc2lsZW50X290YV9jb25kaXRpb25fY2hlY2socGFyYW1fMSwweDFjMDY4MGIxKTsKICByZXR1cm47Cn0KCgo=
+// clear_file_check @ 0xc9ee6fc  (FUN_0c3a2658)
+
+void clear_file_check(undefined4 param_1)
+
+{
+  silent_ota_condition_check(param_1,0x1c0680b1);
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gbHZ4X2FuaW1fYXJyYXlfYWxsb2MgQCAweGMzNmU1ZGUgICh0aHVtYikKCnVuZGVmaW5lZDQgbHZ4X2FuaW1fYXJyYXlfYWxsb2Modm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCB1bmFmZl9yNDsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzE0ZGQ4MCgpOwogIGZ1bmNfMHgwYzQ2OWE5MCgpOwogIGZ1bmNfMHgwYzQ2OWE5MCgpOwogIGlmICgqKGludCAqKSh1bmFmZl9yNCArIDQpICE9IDApIHsKICAgIGZ1bmNfMHgwYzQ5MDhkNCgqKGludCAqKSh1bmFmZl9yNCArIDQpLDgpOwogIH0KICBmdW5jXzB4MGM0OTA4ZDQoKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// lvx_anim_array_alloc @ 0xc36e5de  (thumb)
+
+undefined4 lvx_anim_array_alloc(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  
+  uVar1 = func_0x0c14dd80();
+  func_0x0c469a90();
+  func_0x0c469a90();
+  if (*(int *)(unaff_r4 + 4) != 0) {
+    func_0x0c4908d4(*(int *)(unaff_r4 + 4),8);
+  }
+  func_0x0c4908d4();
+  return uVar1;
+}
+
+

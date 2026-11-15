@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMzNjYTE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMzY2ExOChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICAKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmICgocGFyYW1fMSAhPSAwKSAmJiAoaVZhcjEgPSBmdW5jXzB4MGMzNDEzZDAoNyksIGlWYXIxICE9IDApKSB7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCg3KTsKICAgIH0KICAgIHVuYWZmX3I1ID0gdW5hZmZfcjUgKyAxOwogICAgaWYgKChpbnQpKHVpbnQpKih1c2hvcnQgKikodW5hZmZfcjYgKyAxMCkgPD0gdW5hZmZfcjUpIGJyZWFrOwogICAgcGFyYW1fMSA9IGZ1bmNfMHgwYzQxZDg3NCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc33ca18  (thumb)
+
+void FUN_0c33ca18(int param_1)
+
+{
+  int iVar1;
+  int unaff_r5;
+  int unaff_r6;
+  
+  while( true ) {
+    if ((param_1 != 0) && (iVar1 = func_0x0c3413d0(7), iVar1 != 0)) {
+      func_0x0c06b0e8(7);
+    }
+    unaff_r5 = unaff_r5 + 1;
+    if ((int)(uint)*(ushort *)(unaff_r6 + 10) <= unaff_r5) break;
+    param_1 = func_0x0c41d874();
+  }
+  return;
+}
+
+

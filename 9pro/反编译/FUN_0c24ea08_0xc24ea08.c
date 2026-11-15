@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMjRlYTA4ICAodGh1bWIpCgp2b2lkIHRodW5rX0ZVTl8wYzI0ZTlmMCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgCiAgdVZhcjEgPSBmdW5jXzB4MGMwNjQ1ZTAoKTsKICBmdW5jXzB4MGMwNjgzMDAoMHgyMDBjY2ExOCx1VmFyMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc24ea08  (thumb)
+
+void thunk_FUN_0c24e9f0(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c0645e0();
+  func_0x0c068300(0x200cca18,uVar1);
+  return;
+}
+
+

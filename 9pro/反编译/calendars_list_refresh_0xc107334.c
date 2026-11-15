@@ -1,1 +1,17 @@
-Ly8gY2FsZW5kYXJzX2xpc3RfcmVmcmVzaCBAIDB4YzEwNzMzNCAgKHRodW1iKQoKdW5kZWZpbmVkNApjYWxlbmRhcnNfbGlzdF9yZWZyZXNoKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjE7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICAKICB1VmFyMSA9IEZVTl8wYzEwMDY3MChwYXJhbV8xLDEscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHVWYXIyID0gZnVuY18weDBjNDg4Zjc0KHVWYXIxKTsKICBjYWxlbmRhcl9kZXN0cm95KHBhcmFtXzEsZXh0cmFvdXRfcjEsKGludCl1VmFyMiwoaW50KSgodWxvbmdsb25nKXVWYXIyID4+IDB4MjApKTsKICByZXR1cm4gMTsKfQoKCg==
+// calendars_list_refresh @ 0xc107334  (thumb)
+
+undefined4
+calendars_list_refresh(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 extraout_r1;
+  undefined8 uVar2;
+  
+  uVar1 = FUN_0c100670(param_1,1,param_3,param_4,param_4);
+  uVar2 = func_0x0c488f74(uVar1);
+  calendar_destroy(param_1,extraout_r1,(int)uVar2,(int)((ulonglong)uVar2 >> 0x20));
+  return 1;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMjM2M2Y2ICAodGh1bWIpCgppbnQgRlVOXzBjMjM2M2Y2KHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICByZXR1cm4gKGludCkqKHNob3J0ICopKHBhcmFtXzIgKyAweDEwKTsKfQoKCg==
+//  @ 0xc2363f6  (thumb)
+
+int FUN_0c2363f6(undefined4 param_1,int param_2)
+
+{
+  return (int)*(short *)(param_2 + 0x10);
+}
+
+

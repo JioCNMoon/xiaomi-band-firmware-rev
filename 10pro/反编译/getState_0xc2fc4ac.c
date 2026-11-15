@@ -1,1 +1,10 @@
-Ly8gZ2V0U3RhdGUgQCAweGMyZmM0YWMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGdldFN0YXRlKHZvaWQpCgp7CiAgZnVuY18weDBjNzU4MTU0KDApOwogIHJldHVybiAwOwp9CgoK
+// getState @ 0xc2fc4ac  (FUN_0c3a2658)
+
+undefined4 getState(void)
+
+{
+  func_0x0c758154(0);
+  return 0;
+}
+
+

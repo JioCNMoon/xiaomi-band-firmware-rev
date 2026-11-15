@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMTEwZWU4ICAodGh1bWIpCgp1bmRlZmluZWQyIEZVTl8wYzExMGVlOCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMTg7CiAgaW50IGlTdGFja19jOwogIAogIGlTdGFja19jID0gdW5hZmZfcjQgKyA0OwogIGlmIChjUmFtMjAwYmJjZWYgPT0gJ1x4MDEnKSB7CiAgICBjUmFtMjAwYmJjZWYgPSAnXDAnOwogIH0KICBpZiAoKGNSYW0yMDBiYmNlNSA9PSAnXHgwMScpICYmIChjUmFtMjAwYmJjZTggPT0gJ1wwJykpIHsKICAgIHJldHVybiAwOwogIH0KICBpVmFyMSA9IGZ1bmNfMHgwYzQ1NGJiMCgmdVN0YWNrXzFjKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgcmV0dXJuIDB4ZmY7CiAgfQogIHVSYW0yMDBiYmNlYSA9IDE7CiAgY1JhbTIwMGJiY2YwID0gY1JhbTIwMGJiY2YwICsgJ1x4MDEnOwogIHNSYW0yMDBiYmNmYyA9IHNSYW0yMDBiYmNmYyArIDE7CiAgaVZhcjEgPSBmdW5jXzB4MGM0NGU3ZTAoMCwmVU5LXzBjMThkYTQ1LCZ1U3RhY2tfMWMpOwogIGlmICgoY1JhbTIwMGJiY2VlID09ICdcMCcpICYmIChpVmFyMSAhPSAweGQpKSB7CiAgICBjUmFtMjAwYmJkMDQgPSBjUmFtMjAwYmJjZWU7CiAgICBzUmFtMjAwYmJkMDAgPSBzUmFtMjAwYmJkMDAgKyAxOwogICAgc1JhbTIwMGJiZDAyID0gc1JhbTIwMGJiZDAyICsgMTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IEZVTl8wYzEwZmNmYyh1U3RhY2tfMWMpOwogICAgaWYgKGlWYXIxID09IDApIGdvdG8gTEFCXzBjMTEwZjUwOwogIH0KICB1U3RhY2tfMTggPSAweGZmOwpMQUJfMGMxMTBmNTA6CiAgRlVOXzBjMTEwZWE0KCZ1U3RhY2tfMWMpOwogIHJldHVybiB1U3RhY2tfMTg7Cn0KCgo=
+//  @ 0xc110ee8  (thumb)
+
+undefined2 FUN_0c110ee8(void)
+
+{
+  int iVar1;
+  int unaff_r4;
+  undefined4 uStack_1c;
+  undefined2 uStack_18;
+  int iStack_c;
+  
+  iStack_c = unaff_r4 + 4;
+  if (cRam200bbcef == '\x01') {
+    cRam200bbcef = '\0';
+  }
+  if ((cRam200bbce5 == '\x01') && (cRam200bbce8 == '\0')) {
+    return 0;
+  }
+  iVar1 = func_0x0c454bb0(&uStack_1c);
+  if (iVar1 != 0) {
+    return 0xff;
+  }
+  uRam200bbcea = 1;
+  cRam200bbcf0 = cRam200bbcf0 + '\x01';
+  sRam200bbcfc = sRam200bbcfc + 1;
+  iVar1 = func_0x0c44e7e0(0,&UNK_0c18da45,&uStack_1c);
+  if ((cRam200bbcee == '\0') && (iVar1 != 0xd)) {
+    cRam200bbd04 = cRam200bbcee;
+    sRam200bbd00 = sRam200bbd00 + 1;
+    sRam200bbd02 = sRam200bbd02 + 1;
+  }
+  else {
+    iVar1 = FUN_0c10fcfc(uStack_1c);
+    if (iVar1 == 0) goto LAB_0c110f50;
+  }
+  uStack_18 = 0xff;
+LAB_0c110f50:
+  FUN_0c110ea4(&uStack_1c);
+  return uStack_18;
+}
+
+

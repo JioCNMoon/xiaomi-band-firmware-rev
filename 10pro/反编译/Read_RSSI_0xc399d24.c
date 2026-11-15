@@ -1,1 +1,12 @@
-Ly8gUmVhZF9SU1NJIEAgMHhjMzk5ZDI0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBSZWFkX1JTU0kodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQyIHBhcmFtXzMpCgp7CiAgZnVuY18weDBjMzcwN2RjKHBhcmFtXzEscGFyYW1fMyk7CiAgZnVuY18weDBjMzcwN2RjKHBhcmFtXzEsMHg0ZDA4KTsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjc3NDA0LDB4MmNiNzczZWMpOwogIHJldHVybjsKfQoKCg==
+// Read_RSSI @ 0xc399d24  (FUN_0c3a2658)
+
+void Read_RSSI(undefined4 param_1,undefined4 param_2,undefined2 param_3)
+
+{
+  func_0x0c3707dc(param_1,param_3);
+  func_0x0c3707dc(param_1,0x4d08);
+  func_0x0c130d20(6,0x2cb77404,0x2cb773ec);
+  return;
+}
+
+

@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMjYwODJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2MDgyYyh1aW50IHBhcmFtXzEsaW50IHBhcmFtXzIsdWludCAqcGFyYW1fMykKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIHNob3J0IHNWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgCiAgcGFyYW1fMiA9IHBhcmFtXzIgKiAweDI4OwogIHVWYXIxID0gKih1bmRlZmluZWQxICopKHBhcmFtXzIgKyAweDIwMGE3OWUwKTsKICB1VmFyMyA9IGZ1bmNfMHgwYzQ4NjAyOCgoZmxvYXQpcGFyYW1fMSAvIChmbG9hdCkqKHVpbnQgKikocGFyYW1fMiArIDB4MjAwYTc5ZGMpKTsKICAqKHVuZGVmaW5lZDggKikoKGludClwYXJhbV8zICsgMHhlKSA9IHVWYXIzOwogICoodWludCAqKSgoaW50KXBhcmFtXzMgKyA2KSA9IHBhcmFtXzEgLyAqKHVpbnQgKikocGFyYW1fMiArIDB4MjAwYTc5ZGMpOwogIHNWYXIyID0gKHNob3J0KXBhcmFtXzE7CiAgKihzaG9ydCAqKSgoaW50KXBhcmFtXzMgKyAxMCkgPQogICAgICAgc1ZhcjIgLSAoc2hvcnQpKih1aW50ICopKHBhcmFtXzIgKyAweDIwMGE3OWRjKSAqCiAgICAgICAgICAgICAgIChzaG9ydCkocGFyYW1fMSAvICoodWludCAqKShwYXJhbV8yICsgMHgyMDBhNzlkYykpOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzMgKyAweDE2KSA9IDE7CiAgc3dpdGNoKHVWYXIxKSB7CiAgY2FzZSAxOgogIGNhc2UgMzoKICAgICooc2hvcnQgKilwYXJhbV8zID0gKHNob3J0KShwYXJhbV8xIC8gMHhlMTApOwogICAgKihzaG9ydCAqKSgoaW50KXBhcmFtXzMgKyAyKSA9IChzaG9ydCkoKHBhcmFtXzEgJSAweGUxMCkgLyAweDNjKTsKICAgICooc2hvcnQgKikocGFyYW1fMyArIDEpID0gc1ZhcjIgKyAoc2hvcnQpKHBhcmFtXzEgLyAweDNjKSAqIC0weDNjOwogICAgKih1bmRlZmluZWQxICopKChpbnQpcGFyYW1fMyArIDB4MTYpID0gMDsKICAgIGJyZWFrOwogIGNhc2UgMjoKICAgICpwYXJhbV8zID0gcGFyYW1fMSAvIDEwMDA7CiAgICAqKHNob3J0ICopKHBhcmFtXzMgKyAxKSA9IHNWYXIyICsgKHNob3J0KShwYXJhbV8xIC8gMTAwMCkgKiAtMTAwMDsKICAgIGJyZWFrOwogIGNhc2UgMTA6CiAgICAqKHVuZGVmaW5lZDEgKikoKGludClwYXJhbV8zICsgMHgxNikgPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc26082c  (thumb)
+
+void FUN_0c26082c(uint param_1,int param_2,uint *param_3)
+
+{
+  undefined1 uVar1;
+  short sVar2;
+  undefined8 uVar3;
+  
+  param_2 = param_2 * 0x28;
+  uVar1 = *(undefined1 *)(param_2 + 0x200a79e0);
+  uVar3 = func_0x0c486028((float)param_1 / (float)*(uint *)(param_2 + 0x200a79dc));
+  *(undefined8 *)((int)param_3 + 0xe) = uVar3;
+  *(uint *)((int)param_3 + 6) = param_1 / *(uint *)(param_2 + 0x200a79dc);
+  sVar2 = (short)param_1;
+  *(short *)((int)param_3 + 10) =
+       sVar2 - (short)*(uint *)(param_2 + 0x200a79dc) *
+               (short)(param_1 / *(uint *)(param_2 + 0x200a79dc));
+  *(undefined1 *)((int)param_3 + 0x16) = 1;
+  switch(uVar1) {
+  case 1:
+  case 3:
+    *(short *)param_3 = (short)(param_1 / 0xe10);
+    *(short *)((int)param_3 + 2) = (short)((param_1 % 0xe10) / 0x3c);
+    *(short *)(param_3 + 1) = sVar2 + (short)(param_1 / 0x3c) * -0x3c;
+    *(undefined1 *)((int)param_3 + 0x16) = 0;
+    break;
+  case 2:
+    *param_3 = param_1 / 1000;
+    *(short *)(param_3 + 1) = sVar2 + (short)(param_1 / 1000) * -1000;
+    break;
+  case 10:
+    *(undefined1 *)((int)param_3 + 0x16) = 0;
+  }
+  return;
+}
+
+

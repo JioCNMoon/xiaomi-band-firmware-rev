@@ -1,1 +1,10 @@
-Ly8gbG9hZF9hbGxfd2F0Y2hmYWNlIEAgMHhjOTgyZWQ0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsb2FkX2FsbF93YXRjaGZhY2Uodm9pZCkKCnsKICBmdW5jXzB4MGNhMDA3ZTAoKTsKICByZXR1cm47Cn0KCgo=
+// load_all_watchface @ 0xc982ed4  (FUN_0c3a2658)
+
+void load_all_watchface(void)
+
+{
+  func_0x0ca007e0();
+  return;
+}
+
+

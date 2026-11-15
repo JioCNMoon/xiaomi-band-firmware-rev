@@ -1,1 +1,24 @@
-Ly8gRlVOXzBjNDEwMWRjIEAgMHhjNDEwMWRjICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIEZVTl8wYzQxMDFkYyh2b2lkKQoKewogIGludCB1bmFmZl9yNjsKICBib29sIGJWYXIxOwogIAogIGJWYXIxID0gKihpbnQgKikodW5hZmZfcjYgKyA0KSA9PSAweGI4OwogIGlmIChiVmFyMSkgewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogICAgaGFsdF9iYWRkYXRhKCk7CiAgfQogIGlmICghYlZhcjEpIHsKICAgIGZ1bmNfMHgwYzQwZjQ4YygpOwogIH0KICBmdW5jXzB4MGM5ODE1ODQoMHgxMzAwMDEsMiwxKTsKICBGVU5fdW5yZXNvbHZlZCgpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c4101dc @ 0xc4101dc  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c4101dc(void)
+
+{
+  int unaff_r6;
+  bool bVar1;
+  
+  bVar1 = *(int *)(unaff_r6 + 4) == 0xb8;
+  if (bVar1) {
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+    halt_baddata();
+  }
+  if (!bVar1) {
+    func_0x0c40f48c();
+  }
+  func_0x0c981584(0x130001,2,1);
+  FUN_unresolved();
+  return;
+}
+
+

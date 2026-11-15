@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmQ1MjFlICAodGh1bWIpCgp1aW50IEZVTl8wYzJkNTIxZSh1aW50IHBhcmFtXzEpCgp7CiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgcGFyYW1fMSA9ICh1aW50KSgoKihieXRlICopKHBhcmFtXzEgKyAweDMwKSAmIDB4MWMpID09IDQpOwogIH0KICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc2d521e  (thumb)
+
+uint FUN_0c2d521e(uint param_1)
+
+{
+  if (param_1 != 0) {
+    param_1 = (uint)((*(byte *)(param_1 + 0x30) & 0x1c) == 4);
+  }
+  return param_1;
+}
+
+

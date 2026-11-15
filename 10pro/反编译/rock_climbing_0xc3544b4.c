@@ -1,1 +1,37 @@
-Ly8gcm9ja19jbGltYmluZyBAIDB4YzM1NDRiNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcm9ja19jbGltYmluZyhpbnQgcGFyYW1fMSxieXRlIHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICBpbnQgaVZhcjI7CiAgaW50ICpwaVZhcjM7CiAgYnl0ZSBhYlN0YWNrXzFjIFs4XTsKICAKICBhYlN0YWNrXzFjWzBdID0gcGFyYW1fMiB8IDB4ODA7CiAgcHVWYXIxID0gKih1bmRlZmluZWQ0ICoqKSgqKGludCAqKShwYXJhbV8xICsgMHgxNTgpICsgMHhjKTsKICAoKiooY29kZSAqKikqcHVWYXIxKShwdVZhcjEsMSk7CiAgaVZhcjIgPSBGVU5fdW5yZXNvbHZlZChwYXJhbV8xKTsKICBpZiAoaVZhcjIgPCAwKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjZmMjk4LDB4MmNkMGJjNDQpOwogIH0KICBlbHNlIHsKICAgIHBpVmFyMyA9ICooaW50ICoqKSgqKGludCAqKShwYXJhbV8xICsgMHgxNTgpICsgMHhjKTsKICAgICgqKihjb2RlICoqKSgqcGlWYXIzICsgNCkpKHBpVmFyMywqKHVuZGVmaW5lZDQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTU4KSArIDB4MTApLDEpOwogICAgcGlWYXIzID0gKihpbnQgKiopKCooaW50ICopKHBhcmFtXzEgKyAweDE1OCkgKyAweDE4KTsKICAgICgqKihjb2RlICoqKSgqcGlWYXIzICsgOCkpKHBpVmFyMywqKHVuZGVmaW5lZDEgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTU4KSArIDB4MTQpLDApOwogICAgcGlWYXIzID0gKihpbnQgKiopKCooaW50ICopKHBhcmFtXzEgKyAweDE1OCkgKyAweGMpOwogICAgKCoqKGNvZGUgKiopKCpwaVZhcjMgKyAweDFjKSkocGlWYXIzLGFiU3RhY2tfMWMsYWJTdGFja18xYywxKTsKICAgIHBpVmFyMyA9ICooaW50ICoqKSgqKGludCAqKShwYXJhbV8xICsgMHgxNTgpICsgMHhjKTsKICAgICgqKihjb2RlICoqKSgqcGlWYXIzICsgMHgxYykpKHBpVmFyMyxwYXJhbV8zLHBhcmFtXzMsMSk7CiAgICBwaVZhcjMgPSAqKGludCAqKikoKihpbnQgKikocGFyYW1fMSArIDB4MTU4KSArIDB4MTgpOwogICAgKCoqKGNvZGUgKiopKCpwaVZhcjMgKyA4KSkocGlWYXIzLCoodW5kZWZpbmVkMSAqKSgqKGludCAqKShwYXJhbV8xICsgMHgxNTgpICsgMHgxNCksMSk7CiAgICBwaVZhcjMgPSAqKGludCAqKikoKihpbnQgKikocGFyYW1fMSArIDB4MTU4KSArIDB4Yyk7CiAgICAoKiooY29kZSAqKikoKnBpVmFyMyArIDQpKShwaVZhcjMsKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweDE1OCkgKyAweDEwKSwwKTsKICB9CiAgcHVWYXIxID0gKih1bmRlZmluZWQ0ICoqKSgqKGludCAqKShwYXJhbV8xICsgMHgxNTgpICsgMHhjKTsKICAoKiooY29kZSAqKikqcHVWYXIxKShwdVZhcjEsMCk7CiAgcmV0dXJuOwp9CgoK
+// rock_climbing @ 0xc3544b4  (FUN_0c3a2658)
+
+void rock_climbing(int param_1,byte param_2,undefined4 param_3)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  int *piVar3;
+  byte abStack_1c [8];
+  
+  abStack_1c[0] = param_2 | 0x80;
+  puVar1 = *(undefined4 **)(*(int *)(param_1 + 0x158) + 0xc);
+  (**(code **)*puVar1)(puVar1,1);
+  iVar2 = FUN_unresolved(param_1);
+  if (iVar2 < 0) {
+    func_0x0c130d20(3,0x2cb6f298,0x2cd0bc44);
+  }
+  else {
+    piVar3 = *(int **)(*(int *)(param_1 + 0x158) + 0xc);
+    (**(code **)(*piVar3 + 4))(piVar3,*(undefined4 *)(*(int *)(param_1 + 0x158) + 0x10),1);
+    piVar3 = *(int **)(*(int *)(param_1 + 0x158) + 0x18);
+    (**(code **)(*piVar3 + 8))(piVar3,*(undefined1 *)(*(int *)(param_1 + 0x158) + 0x14),0);
+    piVar3 = *(int **)(*(int *)(param_1 + 0x158) + 0xc);
+    (**(code **)(*piVar3 + 0x1c))(piVar3,abStack_1c,abStack_1c,1);
+    piVar3 = *(int **)(*(int *)(param_1 + 0x158) + 0xc);
+    (**(code **)(*piVar3 + 0x1c))(piVar3,param_3,param_3,1);
+    piVar3 = *(int **)(*(int *)(param_1 + 0x158) + 0x18);
+    (**(code **)(*piVar3 + 8))(piVar3,*(undefined1 *)(*(int *)(param_1 + 0x158) + 0x14),1);
+    piVar3 = *(int **)(*(int *)(param_1 + 0x158) + 0xc);
+    (**(code **)(*piVar3 + 4))(piVar3,*(undefined4 *)(*(int *)(param_1 + 0x158) + 0x10),0);
+  }
+  puVar1 = *(undefined4 **)(*(int *)(param_1 + 0x158) + 0xc);
+  (**(code **)*puVar1)(puVar1,0);
+  return;
+}
+
+

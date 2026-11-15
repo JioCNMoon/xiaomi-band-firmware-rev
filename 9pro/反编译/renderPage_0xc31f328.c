@@ -1,1 +1,54 @@
-Ly8gcmVuZGVyUGFnZSBAIDB4YzMxZjMyOCAgKHRodW1iKQoKdm9pZCByZW5kZXJQYWdlKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkMiBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkMiB1U3RhY2tfMTI7CiAgCiAgdVN0YWNrXzEyID0gcGFyYW1fMjsKICBpZiAocGFyYW1fMyAhPSAwKSB7CiAgICBmdW5jXzB4MGM0NmE2ZjIoKnBpUmFtMjAwZDRlYWMgKyAweDUwLHBhcmFtXzEpOwogIH0KICBpZiAoKGNvZGUgKikqcGFyYW1fMSAhPSAoY29kZSAqKTB4MCkgewogICAgc3dpdGNoKCoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyA1KSkgewogICAgY2FzZSAwOgogICAgICB1VmFyMSA9IDB4YjsKICAgICAgYnJlYWs7CiAgICBjYXNlIDE6CiAgICAgIHVWYXIxID0gMTA7CiAgICAgIGJyZWFrOwogICAgY2FzZSAyOgogICAgICB1VmFyMSA9IDB4YzsKICAgICAgYnJlYWs7CiAgICBjYXNlIDM6CiAgICAgIHVWYXIxID0gMHhlOwogICAgICBicmVhazsKICAgIGNhc2UgNDoKICAgICAgdVZhcjEgPSAweGQ7CiAgICAgIGJyZWFrOwogICAgY2FzZSA1OgogICAgICB1VmFyMSA9IDB4MTg7CiAgICAgIGJyZWFrOwogICAgY2FzZSA2OgogICAgICB1VmFyMSA9IDB4MTc7CiAgICAgIGJyZWFrOwogICAgZGVmYXVsdDoKICAgICAgZ290byBMQUJfMGMzMWYzNjY7CiAgICBjYXNlIDg6CiAgICAgIHVWYXIxID0gMHgxZTsKICAgICAgYnJlYWs7CiAgICBjYXNlIDk6CiAgICAgIHVWYXIxID0gMHgxZjsKICAgICAgYnJlYWs7CiAgICBjYXNlIDB4YjoKICAgICAgdVZhcjEgPSAweDJjOwogICAgfQogICAgKCooY29kZSAqKSpwYXJhbV8xKSgqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDEpLHVWYXIxLCZ1U3RhY2tfMTIsMik7CiAgfQpMQUJfMGMzMWYzNjY6CiAgRlVOXzBjMzFmMzAyKHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// renderPage @ 0xc31f328  (thumb)
+
+void renderPage(undefined4 *param_1,undefined2 param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  undefined2 uStack_12;
+  
+  uStack_12 = param_2;
+  if (param_3 != 0) {
+    func_0x0c46a6f2(*piRam200d4eac + 0x50,param_1);
+  }
+  if ((code *)*param_1 != (code *)0x0) {
+    switch(*(undefined1 *)((int)param_1 + 5)) {
+    case 0:
+      uVar1 = 0xb;
+      break;
+    case 1:
+      uVar1 = 10;
+      break;
+    case 2:
+      uVar1 = 0xc;
+      break;
+    case 3:
+      uVar1 = 0xe;
+      break;
+    case 4:
+      uVar1 = 0xd;
+      break;
+    case 5:
+      uVar1 = 0x18;
+      break;
+    case 6:
+      uVar1 = 0x17;
+      break;
+    default:
+      goto LAB_0c31f366;
+    case 8:
+      uVar1 = 0x1e;
+      break;
+    case 9:
+      uVar1 = 0x1f;
+      break;
+    case 0xb:
+      uVar1 = 0x2c;
+    }
+    (*(code *)*param_1)(*(undefined1 *)(param_1 + 1),uVar1,&uStack_12,2);
+  }
+LAB_0c31f366:
+  FUN_0c31f302(param_1);
+  return;
+}
+
+

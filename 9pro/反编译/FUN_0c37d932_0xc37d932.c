@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzdkOTMyICAodGh1bWIpCgppbnQgRlVOXzBjMzdkOTMyKHVpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKCgocGFyYW1fMSAmIDB4ZjgpID09IDB4MzApIHx8ICgocGFyYW1fMSAmIDB4ZmUpID09IDB4MzgpKSB7CiAgICBpVmFyMSA9IHBhcmFtXzEgLSAweDMwOwogIH0KICBlbHNlIGlmICgocGFyYW1fMiA9PSAweDEwKSAmJiAoKHBhcmFtXzEgfCAweDIwKSAtIDB4NjEgPCA2KSkgewogICAgaVZhcjEgPSAocGFyYW1fMSB8IDB4MjApIC0gMHg1NzsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IC0xOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc37d932  (thumb)
+
+int FUN_0c37d932(uint param_1,int param_2)
+
+{
+  int iVar1;
+  
+  if (((param_1 & 0xf8) == 0x30) || ((param_1 & 0xfe) == 0x38)) {
+    iVar1 = param_1 - 0x30;
+  }
+  else if ((param_2 == 0x10) && ((param_1 | 0x20) - 0x61 < 6)) {
+    iVar1 = (param_1 | 0x20) - 0x57;
+  }
+  else {
+    iVar1 = -1;
+  }
+  return iVar1;
+}
+
+

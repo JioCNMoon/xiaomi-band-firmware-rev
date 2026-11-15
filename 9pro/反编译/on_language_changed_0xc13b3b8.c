@@ -1,1 +1,9 @@
-Ly8gb25fbGFuZ3VhZ2VfY2hhbmdlZCBAIDB4YzEzYjNiOCAgKHRodW1iKQoKdW5kZWZpbmVkNCBvbl9sYW5ndWFnZV9jaGFuZ2VkKHZvaWQpCgp7CiAgcmV0dXJuIDB4ZmZmZmZmZmY7Cn0KCgo=
+// on_language_changed @ 0xc13b3b8  (thumb)
+
+undefined4 on_language_changed(void)
+
+{
+  return 0xffffffff;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gYXBwX3dpZGdldF9tYW5hZ2VyX3ZpZXdfdHJhbnNtaXRfZXZlbnQgQCAweGMzOTYyYjAgICh0aHVtYikKCnZvaWQgYXBwX3dpZGdldF9tYW5hZ2VyX3ZpZXdfdHJhbnNtaXRfZXZlbnQoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDc2MWQ4KHBhcmFtXzEgKyA4KTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDE4KTsKICByZXR1cm47Cn0KCgo=
+// app_widget_manager_view_transmit_event @ 0xc3962b0  (thumb)
+
+void app_widget_manager_view_transmit_event(int param_1)
+
+{
+  func_0x0c0761d8(param_1 + 8);
+  func_0x0c4908d4(param_1,0x18);
+  return;
+}
+
+

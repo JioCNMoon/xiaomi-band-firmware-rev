@@ -1,1 +1,11 @@
-Ly8gZ2F0dF9ub3RpZnlfY2IgQCAweGMwNDNkNzQgICh0aHVtYikKCnZvaWQgZ2F0dF9ub3RpZnlfY2Iodm9pZCkKCnsKICBmdW5jXzB4MGM0OThhOGUoMHgxNDA0ZCk7CiAgZnVuY18weDBjNDk4YThlKDB4MTQwMzQpOwogIHJldHVybjsKfQoKCg==
+// gatt_notify_cb @ 0xc043d74  (thumb)
+
+void gatt_notify_cb(void)
+
+{
+  func_0x0c498a8e(0x1404d);
+  func_0x0c498a8e(0x14034);
+  return;
+}
+
+

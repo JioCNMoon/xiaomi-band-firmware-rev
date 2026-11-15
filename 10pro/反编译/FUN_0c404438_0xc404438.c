@@ -1,1 +1,28 @@
-Ly8gRlVOXzBjNDA0NDM4IEAgMHhjNDA0NDM4ICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogSGVyaXRhZ2UgQUZURVIgZGVhZCByZW1vdmFsLiBFeGFtcGxlIEZVTl8wYzEyYjI0MDogczEgOiAweDBjNDA0NDVhICovCi8qIFdBUk5JTkc6IFJlc3RhcnRlZCB0byBGVU5fMGM0NGU0YTggZGVhZGNvZGUgZWxpbWluYXRpb24gZm9yIEZVTl8wYzdhM2ZkMDogcmVnaXN0ZXIgKi8KCnVpbnQgRlVOXzBjNDA0NDM4KHVpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgdW5kZWZpbmVkOCBpbl9kMDsKICB1bmRlZmluZWQ4IHVWYXIzOwogIAogIGlmICg1OTkgPCBwYXJhbV8xKSB7CiAgICBwYXJhbV8xID0gNjAwOwogIH0KICB1VmFyMyA9IGZ1bmNfMHgwYzY3ZGRiOChwYXJhbV8xKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzY3ZTEwMCgoaW50KXVWYXIzLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCksMCwweDQwODJjMDAwKTsKICB1VmFyMyA9IGZ1bmNfMHgwYzY4NzJlMCh1VmFyMSwoaW50KSgodWxvbmdsb25nKWluX2QwID4+IDB4MjApLDB4ZDE3NDVkMTcpOwogIGZ1bmNfMHgwYzY3ZGVhYygoaW50KXVWYXIzLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCksMCwweDQwNmZlMDAwKTsKICB1VmFyMiA9IGZ1bmNfMHgwYzY3ZTQ1YygpOwogIGlmICgweGZlIDwgdVZhcjIpIHsKICAgIHVWYXIyID0gMHhmZjsKICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// FUN_0c404438 @ 0xc404438  (FUN_0c3a2658)
+
+/* WARNING: Heritage AFTER dead removal. Example FUN_0c12b240: s1 : 0x0c40445a */
+/* WARNING: Restarted to FUN_0c44e4a8 deadcode elimination for FUN_0c7a3fd0: register */
+
+uint FUN_0c404438(uint param_1)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  undefined8 in_d0;
+  undefined8 uVar3;
+  
+  if (599 < param_1) {
+    param_1 = 600;
+  }
+  uVar3 = func_0x0c67ddb8(param_1);
+  uVar1 = func_0x0c67e100((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,0x4082c000);
+  uVar3 = func_0x0c6872e0(uVar1,(int)((ulonglong)in_d0 >> 0x20),0xd1745d17);
+  func_0x0c67deac((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,0x406fe000);
+  uVar2 = func_0x0c67e45c();
+  if (0xfe < uVar2) {
+    uVar2 = 0xff;
+  }
+  return uVar2;
+}
+
+

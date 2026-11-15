@@ -1,1 +1,11 @@
-Ly8gb25lc2hvdF9pbml0aWFsaXplIEAgMHhjMDAxOGNjICAodGh1bWIpCgp2b2lkIG9uZXNob3RfaW5pdGlhbGl6ZSh2b2lkKQoKewogIHVSYW00MDAwMDA2MCA9IDB4ODAwMDsKICB1UmFtNDAwODAwMTggPSB1UmFtNDAwODAwMTggJiAweGZmZmZmN2ZmOwogIHJldHVybjsKfQoKCg==
+// oneshot_initialize @ 0xc0018cc  (thumb)
+
+void oneshot_initialize(void)
+
+{
+  uRam40000060 = 0x8000;
+  uRam40080018 = uRam40080018 & 0xfffff7ff;
+  return;
+}
+
+

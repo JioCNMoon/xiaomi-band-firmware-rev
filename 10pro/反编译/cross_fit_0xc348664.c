@@ -1,1 +1,36 @@
-Ly8gY3Jvc3NfZml0IEAgMHhjMzQ4NjY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjcm9zc19maXQoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGJ5dGUgYWJTdGFja18xOCBbNF07CiAgYnl0ZSBhYlN0YWNrXzE0IFs0XTsKICAKICBmdW5jXzB4MGMzNDZjOWMocGFyYW1fMSwweDQ5LGFiU3RhY2tfMTgpOwogIGlmICgoaW50KSgodWludClhYlN0YWNrXzE4WzBdIDw8IDB4MTkpIDwgMCkgewogICAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I2YzkzOCk7CiAgICBmdW5jXzB4MGMzNDZjOWMocGFyYW1fMSwweDQwLGFiU3RhY2tfMTQpOwogICAgYWJTdGFja18xNFswXSA9IGFiU3RhY2tfMTRbMF0gJiAweGYgfCAweDEwOwogICAgZnVuY18weDBjMzQ2OTRjKHBhcmFtXzEsMHg0MCxhYlN0YWNrXzE0KTsKICAgIGZ1bmNfMHgwYzM0NmM5YyhwYXJhbV8xLDB4N2QsYWJTdGFja18xNCk7CiAgICBmdW5jXzB4MGMxNGE1ZDQoMCxwYXJhbV8xICsgMHgyOCk7CiAgICBmdW5jXzB4MGMxNGE1ZDQoMCxwYXJhbV8xICsgMHgxNjgpOwogICAgYWJTdGFja18xNFswXSA9IGFiU3RhY2tfMTRbMF0gJiAweGZiOwogICAgZnVuY18weDBjMzQ2OTRjKHBhcmFtXzEsMHg3ZCxhYlN0YWNrXzE0KTsKICAgIGZ1bmNfMHgwYzM0NmRlNChwYXJhbV8xLDApOwogICAgYWJTdGFja18xOFswXSA9IGFiU3RhY2tfMThbMF0gJiAweDNmOwogICAgZnVuY18weDBjMzQ2OTRjKHBhcmFtXzEsMHg0OSxhYlN0YWNrXzE4KTsKICAgIGFiU3RhY2tfMThbMF0gPSBhYlN0YWNrXzE4WzBdIHwgMHg0MDsKICAgIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4ZDEpICE9ICdcMCcpIHsKICAgICAgZnVuY18weDBjMzQ2ZGU0KHBhcmFtXzEsMSk7CiAgICB9CiAgICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDYxKSAhPSAnXDAnKSB7CiAgICAgIGNsaW1iaW5nX21hY2hpbmUocGFyYW1fMSwxKTsKICAgIH0KICB9CiAgYWJTdGFja18xOFswXSA9IGFiU3RhY2tfMThbMF0gJiAweDdmIHwgKGJ5dGUpKChwYXJhbV8yICYgMSkgPDwgNyk7CiAgZnVuY18weDBjMzQ2OTRjKHBhcmFtXzEsMHg0OSxhYlN0YWNrXzE4KTsKICByZXR1cm47Cn0KCgo=
+// cross_fit @ 0xc348664  (FUN_0c3a2658)
+
+void cross_fit(int param_1,uint param_2)
+
+{
+  byte abStack_18 [4];
+  byte abStack_14 [4];
+  
+  func_0x0c346c9c(param_1,0x49,abStack_18);
+  if ((int)((uint)abStack_18[0] << 0x19) < 0) {
+    func_0x0c130d20(6,0x2cb6c938);
+    func_0x0c346c9c(param_1,0x40,abStack_14);
+    abStack_14[0] = abStack_14[0] & 0xf | 0x10;
+    func_0x0c34694c(param_1,0x40,abStack_14);
+    func_0x0c346c9c(param_1,0x7d,abStack_14);
+    func_0x0c14a5d4(0,param_1 + 0x28);
+    func_0x0c14a5d4(0,param_1 + 0x168);
+    abStack_14[0] = abStack_14[0] & 0xfb;
+    func_0x0c34694c(param_1,0x7d,abStack_14);
+    func_0x0c346de4(param_1,0);
+    abStack_18[0] = abStack_18[0] & 0x3f;
+    func_0x0c34694c(param_1,0x49,abStack_18);
+    abStack_18[0] = abStack_18[0] | 0x40;
+    if (*(char *)(param_1 + 0xd1) != '\0') {
+      func_0x0c346de4(param_1,1);
+    }
+    if (*(char *)(param_1 + 0x61) != '\0') {
+      climbing_machine(param_1,1);
+    }
+  }
+  abStack_18[0] = abStack_18[0] & 0x7f | (byte)((param_2 & 1) << 7);
+  func_0x0c34694c(param_1,0x49,abStack_18);
+  return;
+}
+
+

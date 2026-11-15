@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMGZkOWY0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzBmZDlmNChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIAogIHBpVmFyMiA9IChpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4YykgKyBwYXJhbV8zICogLTB4MTApOwogICooaW50ICoqKShwYXJhbV8xICsgMHhjKSA9IHBpVmFyMjsKICBpVmFyMSA9IEZVTl8wYzBmZDg2YygpOwogICpwaVZhcjIgPSBpVmFyMTsKICAqKGJ5dGUgKikocGlWYXIyICsgMikgPSAqKGJ5dGUgKikoaVZhcjEgKyA0KSB8IDB4NDA7CiAgKihpbnQgKikocGFyYW1fMSArIDB4YykgPSAqKGludCAqKShwYXJhbV8xICsgMHhjKSArIDB4MTA7CiAgcmV0dXJuIDI7Cn0KCgo=
+//  @ 0xc0fd9f4  (thumb)
+
+undefined4 FUN_0c0fd9f4(int param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  piVar2 = (int *)(*(int *)(param_1 + 0xc) + param_3 * -0x10);
+  *(int **)(param_1 + 0xc) = piVar2;
+  iVar1 = FUN_0c0fd86c();
+  *piVar2 = iVar1;
+  *(byte *)(piVar2 + 2) = *(byte *)(iVar1 + 4) | 0x40;
+  *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 0x10;
+  return 2;
+}
+
+

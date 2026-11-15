@@ -1,1 +1,19 @@
-Ly8gRlVOXzBjN2Y5ZWE4IEAgMHhjN2Y5ZWE4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIEZVTl8wYzdmOWVhOCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIHNldF93cmFwKCk7CiAgKih1bmRlZmluZWQ4ICopKHBhcmFtXzEgKyAweDEwKSA9IDA7CiAgcGFyYW1fMVsweDEyXSA9IDA7CiAgcGFyYW1fMVsweDEzXSA9IDA7CiAgcGFyYW1fMVsweDE1XSA9IDA7CiAgcGFyYW1fMVsweDE2XSA9IDA7CiAgKnBhcmFtXzEgPSAweDJjZGE3NDM0OwogIHBhcmFtXzFbMl0gPSAweDJjZGE3NDg0OwogIHBhcmFtXzFbMHgxNF0gPSAwOwogIHBhcmFtXzFbMHgxN10gPSAwOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// FUN_0c7f9ea8 @ 0xc7f9ea8  (FUN_0c3a2658)
+
+undefined4 * FUN_0c7f9ea8(undefined4 *param_1)
+
+{
+  set_wrap();
+  *(undefined8 *)(param_1 + 0x10) = 0;
+  param_1[0x12] = 0;
+  param_1[0x13] = 0;
+  param_1[0x15] = 0;
+  param_1[0x16] = 0;
+  *param_1 = 0x2cda7434;
+  param_1[2] = 0x2cda7484;
+  param_1[0x14] = 0;
+  param_1[0x17] = 0;
+  return param_1;
+}
+
+

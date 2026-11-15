@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMDZkNTgwICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2ZDU4MChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSByZWRpcmVjdF91cmwoKTsKICBpZiAoKGlWYXIxICE9IDApIHx8IChpVmFyMSA9IHJlZGlyZWN0X3VybChwYXJhbV8xKSwgaVZhcjEgIT0gMCkpIHsKICAgIGZ1bmNfMHgwYzQ5ODgyMCgqKih1bmRlZmluZWQxICoqKShwYXJhbV8xICsgMHhiMCkpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc06d580  (thumb)
+
+void FUN_0c06d580(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = redirect_url();
+  if ((iVar1 != 0) || (iVar1 = redirect_url(param_1), iVar1 != 0)) {
+    func_0x0c498820(**(undefined1 **)(param_1 + 0xb0));
+  }
+  return;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMDNkMzA4ICAodGh1bWIpCgppbnQgRlVOXzBjMDNkMzA4KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCAqcGlWYXIyOwogIAogIGlWYXIxID0gbWl3ZWFyX3J0Y19jaGVja2VyX21haW4oKTsKICBpZiAoaVZhcjEgPCAwKSB7CiAgICBwaVZhcjIgPSAoaW50ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICAqcGlWYXIyID0gLWlWYXIxOwogICAgaVZhcjEgPSAtMTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc03d308  (thumb)
+
+int FUN_0c03d308(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = miwear_rtc_checker_main();
+  if (iVar1 < 0) {
+    piVar2 = (int *)func_0x0c064120();
+    *piVar2 = -iVar1;
+    iVar1 = -1;
+  }
+  return iVar1;
+}
+
+

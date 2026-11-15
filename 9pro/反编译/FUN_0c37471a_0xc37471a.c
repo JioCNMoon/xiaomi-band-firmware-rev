@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMzc0NzFhICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM3NDcxYShpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGNvZGUgKnBjVmFyMjsKICB1bmRlZmluZWQxIGF1U3RhY2tfMzAgWzI4XTsKICAKICBwY1ZhcjIgPSAqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgzYyk7CiAgZnVuY18weDBjMzc1MGRlKGF1U3RhY2tfMzAscGFyYW1fMyk7CiAgdVZhcjEgPSAoKnBjVmFyMikocGFyYW1fMSxwYXJhbV8yLGF1U3RhY2tfMzApOwogIGZ1bmNfMHgwYzM2NDUyMChhdVN0YWNrXzMwKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc37471a  (thumb)
+
+undefined4 FUN_0c37471a(int *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  code *pcVar2;
+  undefined1 auStack_30 [28];
+  
+  pcVar2 = *(code **)(*param_1 + 0x3c);
+  func_0x0c3750de(auStack_30,param_3);
+  uVar1 = (*pcVar2)(param_1,param_2,auStack_30);
+  func_0x0c364520(auStack_30);
+  return uVar1;
+}
+
+

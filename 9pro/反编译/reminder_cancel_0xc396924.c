@@ -1,1 +1,36 @@
-Ly8gcmVtaW5kZXJfY2FuY2VsIEAgMHhjMzk2OTI0ICAodGh1bWIpCgp2b2lkIHJlbWluZGVyX2NhbmNlbChpbnQgcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICAKICBpVmFyMiA9ICooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDI2NCkgKyAweDFjKTsKICBpZiAoaVZhcjIgIT0gMCkgewogICAgdVZhcjMgPSBmdW5jXzB4MGM0ODYwMDQoKih1bmRlZmluZWQyICopKGlWYXIyICsgMHgzMCkpOwogICAgZnVuY18weDBjNDg2MzJjKChpbnQpdVZhcjMsKGludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSwwLDB4NDAyNDAwMDApOwogICAgdVZhcjEgPSBmdW5jXzB4MGM0ODY2YzgoKTsKICAgIGZ1bmNfMHgwYzNiM2U4Yyh1VmFyMSwmdVN0YWNrXzI0LDB4ZmZmZmZmZmYpOwogICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHgyOTgpIDw8IDB4MWYpIDwgMCkgewogICAgICBmdW5jXzB4MGM0OTA4ZDQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJhMCksKih1aW50ICopKHBhcmFtXzEgKyAweDI5OCkgJiAweGZmZmZmZmZlKTsKICAgIH0KICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyOTgpID0gdVN0YWNrXzI0OwogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI5YykgPSB1U3RhY2tfMjA7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MmEwKSA9IHVTdGFja18xYzsKICAgIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4Mjk4KSA8PCAweDFmKSA8IDApIHsKICAgICAgcGFyYW1fMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDJhMCk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAweDI5OTsKICAgIH0KICAgICpwYXJhbV8yID0gcGFyYW1fMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// reminder_cancel @ 0xc396924  (thumb)
+
+void reminder_cancel(int param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined8 uVar3;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  iVar2 = *(int *)(*(int *)(param_1 + 0x264) + 0x1c);
+  if (iVar2 != 0) {
+    uVar3 = func_0x0c486004(*(undefined2 *)(iVar2 + 0x30));
+    func_0x0c48632c((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,0x40240000);
+    uVar1 = func_0x0c4866c8();
+    func_0x0c3b3e8c(uVar1,&uStack_24,0xffffffff);
+    if ((int)((uint)*(byte *)(param_1 + 0x298) << 0x1f) < 0) {
+      func_0x0c4908d4(*(undefined4 *)(param_1 + 0x2a0),*(uint *)(param_1 + 0x298) & 0xfffffffe);
+    }
+    *(undefined4 *)(param_1 + 0x298) = uStack_24;
+    *(undefined4 *)(param_1 + 0x29c) = uStack_20;
+    *(undefined4 *)(param_1 + 0x2a0) = uStack_1c;
+    if ((int)((uint)*(byte *)(param_1 + 0x298) << 0x1f) < 0) {
+      param_1 = *(int *)(param_1 + 0x2a0);
+    }
+    else {
+      param_1 = param_1 + 0x299;
+    }
+    *param_2 = param_1;
+  }
+  return;
+}
+
+

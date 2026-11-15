@@ -1,1 +1,9 @@
-Ly8gbGFuZ3VhZ2VfdGV4dCBAIDB4YzE3YmIzYyAgKHRodW1iKQoKdm9pZCBsYW5ndWFnZV90ZXh0KHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// language_text @ 0xc17bb3c  (thumb)
+
+void language_text(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gbnR4X3ByaW50X3RtIEAgMHhjNDMzODA0ICAodGh1bWIpCgp2b2lkIG50eF9wcmludF90bSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMmVlYmQwKCk7CiAgZnVuY18weDBjMWMwZDJjKHBhcmFtXzEsMHgyMDBjYWZhMCwwKTsKICBmdW5jXzB4MGMxYzJkMjgocGFyYW1fMSwweDIwMGNhZmEwLDApOwogIGZ1bmNfMHgwYzFjMGQyYyhwYXJhbV8xLDB4MjAwYzkwOTgsMCk7CiAgZnVuY18weDBjMWMyZDI4KHBhcmFtXzEsMHgyMDBjOTA5OCwwKTsKICByZXR1cm47Cn0KCgo=
+// ntx_print_tm @ 0xc433804  (thumb)
+
+void ntx_print_tm(undefined4 param_1)
+
+{
+  func_0x0c2eebd0();
+  func_0x0c1c0d2c(param_1,0x200cafa0,0);
+  func_0x0c1c2d28(param_1,0x200cafa0,0);
+  func_0x0c1c0d2c(param_1,0x200c9098,0);
+  func_0x0c1c2d28(param_1,0x200c9098,0);
+  return;
+}
+
+

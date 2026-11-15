@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjNGJlNzY0ICAodGh1bWIpCgppbnQgRlVOXzBjNGJlNzY0KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gRlVOXzBjNGJlNzA0KDB4Yik7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGlWYXIxID0gMTsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc4be764  (thumb)
+
+int FUN_0c4be764(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c4be704(0xb);
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

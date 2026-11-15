@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMTk3MDU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzE5NzA1NChpbnQgKnBhcmFtXzEpCgp7CiAgb25fcHJlc3N1cmVfZGVzdHJveSgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc197054  (thumb)
+
+void FUN_0c197054(int *param_1)
+
+{
+  on_pressure_destroy((int)param_1 + *(int *)(*param_1 + -0xc));
+  return;
+}
+
+

@@ -1,1 +1,26 @@
-Ly8gbWl3ZWFyX3RpbWVyX2NyZWF0ZSBAIDB4YzA1MDNmNCAgKHRodW1iKQoKaW50IG1pd2Vhcl90aW1lcl9jcmVhdGUodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkMSB1U3RhY2tfMjI7CiAgY2hhciBhY1N0YWNrXzIxIFs1XTsKICAKICBpVmFyMiA9IDU7CiAgd2hpbGUgKChpVmFyMSA9IGdhdHRjX3NsYXZlX2RldmljZV9hbGxvYyhwYXJhbV8xLDAsYWNTdGFja18yMSksIGlWYXIxIDwgMCB8fAogICAgICAgICAoYWNTdGFja18yMVswXSAhPSAtMHg4MCkpKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoMywweDJjNWRiZjQ0KTsKICAgIHJlbW92ZV9ib25kZWRfZGV2X2J5X2xydShwYXJhbV8xLDAsJnVTdGFja18yMiwxKTsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM1ZGJmNWEsdVN0YWNrXzIyKTsKICAgIGlWYXIyID0gaVZhcjIgKyAtMTsKICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgIHJldHVybiAtMHgxMzsKICAgIH0KICB9CiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzVkYmY3NCwweDgwLGlWYXIxKTsKICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// miwear_timer_create @ 0xc0503f4  (thumb)
+
+int miwear_timer_create(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 uStack_22;
+  char acStack_21 [5];
+  
+  iVar2 = 5;
+  while ((iVar1 = gattc_slave_device_alloc(param_1,0,acStack_21), iVar1 < 0 ||
+         (acStack_21[0] != -0x80))) {
+    func_0x0c06b0e8(3,0x2c5dbf44);
+    remove_bonded_dev_by_lru(param_1,0,&uStack_22,1);
+    func_0x0c06b0e8(6,0x2c5dbf5a,uStack_22);
+    iVar2 = iVar2 + -1;
+    if (iVar2 == 0) {
+      return -0x13;
+    }
+  }
+  func_0x0c06b0e8(6,0x2c5dbf74,0x80,iVar1);
+  return iVar1;
+}
+
+

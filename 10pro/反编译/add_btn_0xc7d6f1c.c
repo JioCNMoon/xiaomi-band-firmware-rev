@@ -1,1 +1,10 @@
-Ly8gYWRkX2J0biBAIDB4YzdkNmYxYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgYWRkX2J0bih2b2lkKQoKewogIGZ1bmNfMHgwYzFkM2ExMCgpOwogIHJldHVybjsKfQoKCg==
+// add_btn @ 0xc7d6f1c  (FUN_0c3a2658)
+
+void add_btn(void)
+
+{
+  func_0x0c1d3a10();
+  return;
+}
+
+

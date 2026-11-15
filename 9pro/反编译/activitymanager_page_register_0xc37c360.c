@@ -1,1 +1,10 @@
-Ly8gYWN0aXZpdHltYW5hZ2VyX3BhZ2VfcmVnaXN0ZXIgQCAweGMzN2MzNjAgICh0aHVtYikKCnZvaWQgYWN0aXZpdHltYW5hZ2VyX3BhZ2VfcmVnaXN0ZXIodm9pZCkKCnsKICBmdW5jXzB4MGMzODYwZjAoKTsKICByZXR1cm47Cn0KCgo=
+// activitymanager_page_register @ 0xc37c360  (thumb)
+
+void activitymanager_page_register(void)
+
+{
+  func_0x0c3860f0();
+  return;
+}
+
+

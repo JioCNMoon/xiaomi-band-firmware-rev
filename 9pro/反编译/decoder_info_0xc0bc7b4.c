@@ -1,1 +1,10 @@
-Ly8gZGVjb2Rlcl9pbmZvIEAgMHhjMGJjN2I0ICAodGh1bWIpCgp2b2lkIGRlY29kZXJfaW5mbyh2b2lkKQoKewogIGZ1bmNfMHgwYzAzY2MyOCgweDIwMGEwMWVjKTsKICByZXR1cm47Cn0KCgo=
+// decoder_info @ 0xc0bc7b4  (thumb)
+
+void decoder_info(void)
+
+{
+  func_0x0c03cc28(0x200a01ec);
+  return;
+}
+
+

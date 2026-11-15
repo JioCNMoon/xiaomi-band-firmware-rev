@@ -1,1 +1,28 @@
-Ly8gdXBwZXJfbGltYl90cmFpbmluZyBAIDB4YzM0YTI4NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdXBwZXJfbGltYl90cmFpbmluZyhpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIGJ5dGUgYlN0YWNrXzExOwogIAogIGJTdGFja18xMSA9IDQ7CiAgaWYgKHBhcmFtXzEgPT0gMCkgewogICAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I2ZDY1OCk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMzQ5YWRjKHBhcmFtXzEsMiwmYlN0YWNrXzExLDEpOwogIH0KICBmdW5jXzB4MGMxMzVkMGMoMTApOwogIGNWYXIxID0gLTE7CiAgZG8gewogICAgaWYgKC0xIDwgKGludCkoKHVpbnQpYlN0YWNrXzExIDw8IDB4MWQpKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGZ1bmNfMHgwYzM0OWI3OChwYXJhbV8xLDIsJmJTdGFja18xMSwxKTsKICAgIGNWYXIxID0gY1ZhcjEgKyAtMTsKICB9IHdoaWxlIChjVmFyMSAhPSAnXDAnKTsKICByZXR1cm47Cn0KCgo=
+// upper_limb_training @ 0xc34a284  (FUN_0c3a2658)
+
+void upper_limb_training(int param_1)
+
+{
+  char cVar1;
+  byte bStack_11;
+  
+  bStack_11 = 4;
+  if (param_1 == 0) {
+    func_0x0c130d20(3,0x2cb6d658);
+  }
+  else {
+    func_0x0c349adc(param_1,2,&bStack_11,1);
+  }
+  func_0x0c135d0c(10);
+  cVar1 = -1;
+  do {
+    if (-1 < (int)((uint)bStack_11 << 0x1d)) {
+      return;
+    }
+    func_0x0c349b78(param_1,2,&bStack_11,1);
+    cVar1 = cVar1 + -1;
+  } while (cVar1 != '\0');
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gdG9VcHBlckNhc2UgQCAweGMwNzRmMTggICh0aHVtYikKCnVuZGVmaW5lZDQgdG9VcHBlckNhc2UodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzQ5MDhkNChwYXJhbV8xLDgscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// toUpperCase @ 0xc074f18  (thumb)
+
+undefined4 toUpperCase(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c4908d4(param_1,8,param_3,param_4,param_4);
+  return param_1;
+}
+
+

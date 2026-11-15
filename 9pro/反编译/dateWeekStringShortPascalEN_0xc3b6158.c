@@ -1,1 +1,36 @@
-Ly8gZGF0ZVdlZWtTdHJpbmdTaG9ydFBhc2NhbEVOIEAgMHhjM2I2MTU4ICAodGh1bWIpCgp2b2lkIGRhdGVXZWVrU3RyaW5nU2hvcnRQYXNjYWxFTih1bmRlZmluZWQ0IHBhcmFtXzEsY2hhciAqcGFyYW1fMikKCnsKICBzaG9ydCAqcHNWYXIxOwogIHNob3J0ICpwc1ZhcjI7CiAgaW50IGlWYXIzOwogIHNob3J0ICpwc1ZhcjQ7CiAgaW50IGlWYXI1OwogIAogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM3NGIyMTUsMHgyYzZjMjk5YSwweDJjNzRjN2UyLHBhcmFtXzEpOwogIGlmICgqcGFyYW1fMiA9PSAnXDAnKSB7CiAgICBmb3IgKGlWYXIzID0gMDsgcHNWYXIxID0gcHNSYW0yMDBjOWFjYywgaVZhcjMgPCAqKGludCAqKShwYXJhbV8yICsgOCk7IGlWYXIzID0gaVZhcjMgKyAxKSB7CiAgICAgIHBzVmFyMiA9IChzaG9ydCAqKSgqKGludCAqKShwYXJhbV8yICsgNCkgKyBpVmFyMyAqIDgpOwogICAgICBwc1ZhcjQgPSBwc1JhbTIwMGM5YWNjOwogICAgICBmb3IgKGlWYXI1ID0gMDsgaVZhcjUgPCBpUmFtMjAwYzlhZDQ7IGlWYXI1ID0gaVZhcjUgKyAxKSB7CiAgICAgICAgaWYgKCgoKCpwc1ZhcjQgPT0gKnBzVmFyMikgJiYgKHBzVmFyNFsyXSA9PSBwc1ZhcjJbMl0pKSAmJiAocHNWYXI0WzFdID09IHBzVmFyMlsxXSkpICYmCiAgICAgICAgICAgKHBzVmFyNFszXSA9PSBwc1ZhcjJbM10pKSB7CiAgICAgICAgICBpVmFyNSA9IGlSYW0yMDBjOWFkNCArIDB4MWZmZmZmZmY7CiAgICAgICAgICAqKHVuZGVmaW5lZDQgKilwc1ZhcjQgPSAqKHVuZGVmaW5lZDQgKikocHNSYW0yMDBjOWFjYyArIGlWYXI1ICogNCk7CiAgICAgICAgICAqKHVuZGVmaW5lZDQgKikocHNWYXI0ICsgMikgPSAqKHVuZGVmaW5lZDQgKikocHNWYXIxICsgaVZhcjUgKiA0ICsgMik7CiAgICAgICAgICBpUmFtMjAwYzlhZDQgPSBpUmFtMjAwYzlhZDQgKyAtMTsKICAgICAgICAgIGJyZWFrOwogICAgICAgIH0KICAgICAgICBwc1ZhcjQgPSBwc1ZhcjQgKyA0OwogICAgICB9CiAgICB9CiAgfQogIGVsc2UgaWYgKGlSYW0yMDBjOWFjOCAhPSAwKSB7CiAgICBpUmFtMjAwYzlhYzggPSBpUmFtMjAwYzlhYzggKyAtMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// dateWeekStringShortPascalEN @ 0xc3b6158  (thumb)
+
+void dateWeekStringShortPascalEN(undefined4 param_1,char *param_2)
+
+{
+  short *psVar1;
+  short *psVar2;
+  int iVar3;
+  short *psVar4;
+  int iVar5;
+  
+  func_0x0c06b0e8(6,0x2c74b215,0x2c6c299a,0x2c74c7e2,param_1);
+  if (*param_2 == '\0') {
+    for (iVar3 = 0; psVar1 = psRam200c9acc, iVar3 < *(int *)(param_2 + 8); iVar3 = iVar3 + 1) {
+      psVar2 = (short *)(*(int *)(param_2 + 4) + iVar3 * 8);
+      psVar4 = psRam200c9acc;
+      for (iVar5 = 0; iVar5 < iRam200c9ad4; iVar5 = iVar5 + 1) {
+        if ((((*psVar4 == *psVar2) && (psVar4[2] == psVar2[2])) && (psVar4[1] == psVar2[1])) &&
+           (psVar4[3] == psVar2[3])) {
+          iVar5 = iRam200c9ad4 + 0x1fffffff;
+          *(undefined4 *)psVar4 = *(undefined4 *)(psRam200c9acc + iVar5 * 4);
+          *(undefined4 *)(psVar4 + 2) = *(undefined4 *)(psVar1 + iVar5 * 4 + 2);
+          iRam200c9ad4 = iRam200c9ad4 + -1;
+          break;
+        }
+        psVar4 = psVar4 + 4;
+      }
+    }
+  }
+  else if (iRam200c9ac8 != 0) {
+    iRam200c9ac8 = iRam200c9ac8 + -1;
+  }
+  return;
+}
+
+

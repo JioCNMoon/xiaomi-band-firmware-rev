@@ -1,1 +1,39 @@
-Ly8gTEVfU2V0X1NjYW5fUmVzcG9uc2VfRGF0YSBAIDB4YzM5YmI4OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgTEVfU2V0X1NjYW5fUmVzcG9uc2VfRGF0YShpbnQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkMSBhdVN0YWNrX2Q4IFs4XTsKICBjaGFyIGFjU3RhY2tfZDAgWzhdOwogIGludCBpU3RhY2tfYzg7CiAgaW50IGlTdGFja19jNDsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzMxYWZlMCgweDJjYjc3ODQ4LDApOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHg0MCkgPSB1VmFyMTsKICBpVmFyMiA9IGZ1bmNfMHgwYzMxYWZlMCgweDJjYjc3MjkwLDApOwogIHBhcmFtXzFbMHg0MV0gPSBpVmFyMjsKICBpVmFyMiA9IGZ1bmNfMHgwYzMxYWZlMCgweDJjYjc3ODYwLDApOwogIHBhcmFtXzFbMHg0Ml0gPSBpVmFyMjsKICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjc3YzYwLDB4MmNiNzc3ZDgsKGNoYXIpcGFyYW1fMVsweDQwXSxwYXJhbV8xWzB4NDFdLGlWYXIyKTsKICBhY1N0YWNrX2QwWzBdID0gKGNoYXIpcGFyYW1fMVsweDQwXTsKICBpZiAoYWNTdGFja19kMFswXSA9PSAnXHgwMScpIHsKICAgIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrX2Q4LDAsMHhjMCk7CiAgICBpU3RhY2tfYzQgPSBwYXJhbV8xWzB4NDJdOwogICAgYXVTdGFja19kOFswXSA9IDB4YjsKICAgIGlTdGFja19jOCA9IHBhcmFtXzFbMHg0MV07CiAgICBpZiAoKihjb2RlICoqKSgqcGFyYW1fMSArIDB4MjQpICE9IChjb2RlICopJlVOS18wYzQ1YmIwOSkgewogICAgICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDI0KSkocGFyYW1fMSxhdVN0YWNrX2Q4KTsKICAgICAgcmV0dXJuOwogICAgfQogICAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I3N2MzYywweDJjYjc3N2Q4LDEsMCxpVmFyMik7CiAgICBmdW5jXzB4MGM0YzhkYjAocGFyYW1fMSArIDB4YyxhY1N0YWNrX2QwLDB4YjgpOwogICAgaWYgKGFjU3RhY2tfZDBbMF0gPT0gJ1x4MDEnKSB7CiAgICAgIExFX1JlYWRfQWR2ZXJ0aXNpbmdfUGh5c2ljYWxfQ2hhbm5lbF9UeF9Qb3dlcihwYXJhbV8xLGF1U3RhY2tfZDgpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// LE_Set_Scan_Response_Data @ 0xc39bb88  (FUN_0c3a2658)
+
+void LE_Set_Scan_Response_Data(int *param_1)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  undefined1 auStack_d8 [8];
+  char acStack_d0 [8];
+  int iStack_c8;
+  int iStack_c4;
+  
+  uVar1 = func_0x0c31afe0(0x2cb77848,0);
+  *(undefined1 *)(param_1 + 0x40) = uVar1;
+  iVar2 = func_0x0c31afe0(0x2cb77290,0);
+  param_1[0x41] = iVar2;
+  iVar2 = func_0x0c31afe0(0x2cb77860,0);
+  param_1[0x42] = iVar2;
+  func_0x0c130d20(6,0x2cb77c60,0x2cb777d8,(char)param_1[0x40],param_1[0x41],iVar2);
+  acStack_d0[0] = (char)param_1[0x40];
+  if (acStack_d0[0] == '\x01') {
+    func_0x0c4c8980(auStack_d8,0,0xc0);
+    iStack_c4 = param_1[0x42];
+    auStack_d8[0] = 0xb;
+    iStack_c8 = param_1[0x41];
+    if (*(code **)(*param_1 + 0x24) != (code *)&UNK_0c45bb09) {
+      (**(code **)(*param_1 + 0x24))(param_1,auStack_d8);
+      return;
+    }
+    func_0x0c130d20(6,0x2cb77c3c,0x2cb777d8,1,0,iVar2);
+    func_0x0c4c8db0(param_1 + 0xc,acStack_d0,0xb8);
+    if (acStack_d0[0] == '\x01') {
+      LE_Read_Advertising_Physical_Channel_Tx_Power(param_1,auStack_d8);
+    }
+  }
+  return;
+}
+
+

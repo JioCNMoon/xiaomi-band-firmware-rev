@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMGI0YjY0ICAodGh1bWIpCgppbnQgRlVOXzBjMGI0YjY0KGludCAqcGFyYW1fMSxpbnQgcGFyYW1fMix1aW50IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICAKICBpZiAoKChwYXJhbV8yICE9IDApICYmICgqKHVzaG9ydCAqKShwYXJhbV8yICsgMHhjKSA8PSBwYXJhbV80KSkgJiYKICAgICAocGFyYW1fMyA8PSAqKHVzaG9ydCAqKShwYXJhbV8yICsgMHhlKSkpIHsKICAgIGlmICgzIDwgKihieXRlICopKHBhcmFtXzIgKyAxMCkgLSA1KSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgaVZhcjEgPSAqcGFyYW1fMTsKICAgIGlmICgoKCooaW50ICopKGlWYXIxICsgMHhhOCkgIT0gMCkgJiYgKCooaW50ICopKGlWYXIxICsgMHhhYykgIT0gMCkpICYmCiAgICAgICAoKihpbnQgKikoaVZhcjEgKyAweGEwKSAhPSAwKSkgewogICAgICByZXR1cm4gLSh1aW50KSgqKGludCAqKShpVmFyMSArIDB4YTQpID09IDApOwogICAgfQogIH0KICByZXR1cm4gLTE7Cn0KCgo=
+//  @ 0xc0b4b64  (thumb)
+
+int FUN_0c0b4b64(int *param_1,int param_2,uint param_3,uint param_4)
+
+{
+  int iVar1;
+  
+  if (((param_2 != 0) && (*(ushort *)(param_2 + 0xc) <= param_4)) &&
+     (param_3 <= *(ushort *)(param_2 + 0xe))) {
+    if (3 < *(byte *)(param_2 + 10) - 5) {
+      return 0;
+    }
+    iVar1 = *param_1;
+    if (((*(int *)(iVar1 + 0xa8) != 0) && (*(int *)(iVar1 + 0xac) != 0)) &&
+       (*(int *)(iVar1 + 0xa0) != 0)) {
+      return -(uint)(*(int *)(iVar1 + 0xa4) == 0);
+    }
+  }
+  return -1;
+}
+
+

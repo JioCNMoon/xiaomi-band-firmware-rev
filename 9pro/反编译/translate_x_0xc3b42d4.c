@@ -1,1 +1,17 @@
-Ly8gdHJhbnNsYXRlX3ggQCAweGMzYjQyZDQgICh0aHVtYikKCmJvb2wgdHJhbnNsYXRlX3godW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18xMDg7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzEwNCBbMjUyXTsKICAKICB1U3RhY2tfMTA4ID0gMDsKICBmdW5jXzB4MGM0MzQ5YzAoYXVTdGFja18xMDQsMCwweGZjKTsKICBmdW5jXzB4MGMwNjgzNTAoJnVTdGFja18xMDgsMHgxMDAsMHgyYzY0YmIxMixwYXJhbV8xKTsKICBpVmFyMSA9IGZ1bmNfMHgwYzQzNDQyYygmdVN0YWNrXzEwOCk7CiAgcmV0dXJuIGlWYXIxID09IDA7Cn0KCgo=
+// translate_x @ 0xc3b42d4  (thumb)
+
+bool translate_x(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uStack_108;
+  undefined1 auStack_104 [252];
+  
+  uStack_108 = 0;
+  func_0x0c4349c0(auStack_104,0,0xfc);
+  func_0x0c068350(&uStack_108,0x100,0x2c64bb12,param_1);
+  iVar1 = func_0x0c43442c(&uStack_108);
+  return iVar1 == 0;
+}
+
+

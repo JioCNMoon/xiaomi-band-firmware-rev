@@ -1,1 +1,23 @@
-Ly8gYXBwX2ZpbmRteV9pbml0IEAgMHhjOTA0NTBjICAoRlVOXzBjM2EyNjU4KQoKaW50IGFwcF9maW5kbXlfaW5pdChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDE0KSA9PSAwKSB7CiAgICBmdW5jXzB4MGM4Y2I4ZDQocGFyYW1fMSwwKTsKICAgIGZ1bmNfMHgwY2EwMDI1MCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpLDMpOwogICAgaVZhcjEgPSBmdW5jXzB4MGM4YzkxZTQocGFyYW1fMSk7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICBmdW5jXzB4MGNhMDAwYzAoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSwweDEwKTsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSAzOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// app_findmy_init @ 0xc90450c  (FUN_0c3a2658)
+
+int app_findmy_init(int param_1)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 0x14) == 0) {
+    func_0x0c8cb8d4(param_1,0);
+    func_0x0ca00250(*(undefined4 *)(param_1 + 0x14),3);
+    iVar1 = func_0x0c8c91e4(param_1);
+    if (iVar1 == 0) {
+      func_0x0ca000c0(*(undefined4 *)(param_1 + 0x14),0x10);
+      return 0;
+    }
+  }
+  else {
+    iVar1 = 3;
+  }
+  return iVar1;
+}
+
+

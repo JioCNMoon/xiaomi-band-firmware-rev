@@ -1,1 +1,36 @@
-Ly8gRlVOXzBjMGVjMDM4IEAgMHhjMGVjMDM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwZWMwMzgoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgY29kZSAqcGNWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweDc4KTsKICBpZiAoKihzaG9ydCAqKShwYXJhbV8xICsgMHg3MCkgPCAqKHNob3J0ICopKHBhcmFtXzEgKyAweDcyKSkgewogICAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDk0KSA9IDA7CiAgICAqKGludCAqKShwYXJhbV8xICsgMHg5OCkgPQogICAgICAgICAoKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweDcyKSAtIChpbnQpKihzaG9ydCAqKShwYXJhbV8xICsgMHg3MCkpICsgLTE7CiAgICAqKGludCAqKShwYXJhbV8xICsgMHg5MCkgPSAqKHNob3J0ICopKHBhcmFtXzEgKyAweDcwKSArIGlWYXIyOwogIH0KICBlbHNlIHsKICAgICooaW50ICopKHBhcmFtXzEgKyAweDkwKSA9ICooc2hvcnQgKikocGFyYW1fMSArIDB4NzApICsgaVZhcjI7CiAgICAqKGludCAqKShwYXJhbV8xICsgMHg5NCkgPSBpVmFyMjsKICAgIGlmICgwIDwgKihzaG9ydCAqKShwYXJhbV8xICsgMHg3MikpIHsKICAgICAgKihpbnQgKikocGFyYW1fMSArIDB4OTgpID0gcGFyYW1fMiAtICooc2hvcnQgKikocGFyYW1fMSArIDB4NzApOwogICAgICBpVmFyMiA9ICooc2hvcnQgKikocGFyYW1fMSArIDB4NzIpICsgLTE7CiAgICAgIGdvdG8gTEFCXzBjMGVjMDc4OwogICAgfQogICAgKihpbnQgKikocGFyYW1fMSArIDB4OTgpID0gKHBhcmFtXzIgLSAqKHNob3J0ICopKHBhcmFtXzEgKyAweDcwKSkgKyAtMTsKICB9CiAgaVZhcjIgPSAwOwpMQUJfMGMwZWMwNzg6CiAgKihpbnQgKikocGFyYW1fMSArIDB4OWMpID0gaVZhcjI7CiAgcGNWYXIxID0gKihjb2RlICoqKSgqKGludCAqKShwYXJhbV8xICsgMHhhNCkgKyAweDI0KTsKICBpZiAocGNWYXIxICE9IChjb2RlICopMHgwKSB7CiAgICAoKnBjVmFyMSkoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c0ec038 @ 0xc0ec038  (FUN_0c3a2658)
+
+void FUN_0c0ec038(int param_1,int param_2)
+
+{
+  code *pcVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_1 + 0x78);
+  if (*(short *)(param_1 + 0x70) < *(short *)(param_1 + 0x72)) {
+    *(undefined4 *)(param_1 + 0x94) = 0;
+    *(int *)(param_1 + 0x98) =
+         ((int)*(short *)(param_1 + 0x72) - (int)*(short *)(param_1 + 0x70)) + -1;
+    *(int *)(param_1 + 0x90) = *(short *)(param_1 + 0x70) + iVar2;
+  }
+  else {
+    *(int *)(param_1 + 0x90) = *(short *)(param_1 + 0x70) + iVar2;
+    *(int *)(param_1 + 0x94) = iVar2;
+    if (0 < *(short *)(param_1 + 0x72)) {
+      *(int *)(param_1 + 0x98) = param_2 - *(short *)(param_1 + 0x70);
+      iVar2 = *(short *)(param_1 + 0x72) + -1;
+      goto LAB_0c0ec078;
+    }
+    *(int *)(param_1 + 0x98) = (param_2 - *(short *)(param_1 + 0x70)) + -1;
+  }
+  iVar2 = 0;
+LAB_0c0ec078:
+  *(int *)(param_1 + 0x9c) = iVar2;
+  pcVar1 = *(code **)(*(int *)(param_1 + 0xa4) + 0x24);
+  if (pcVar1 != (code *)0x0) {
+    (*pcVar1)();
+  }
+  return;
+}
+
+

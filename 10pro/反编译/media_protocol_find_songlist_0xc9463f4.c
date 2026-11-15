@@ -1,1 +1,34 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfZmluZF9zb25nbGlzdCBAIDB4Yzk0NjNmNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWVkaWFfcHJvdG9jb2xfZmluZF9zb25nbGlzdChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIAogIHVWYXI0ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI3MCk7CiAgaVZhcjEgPSBmdW5jXzB4MGNhMDBlMDgodVZhcjQsMCwxKTsKICBpVmFyMiA9IGZ1bmNfMHgwY2EwMGUwOCh1VmFyNCwwLDIpOwogIGlmIChpVmFyMiA8PSBpVmFyMSkgewogICAgaVZhcjEgPSBpVmFyMjsKICB9CiAgZnVuY18weDBjYTAwZTQ4KHVWYXI0LGlWYXIxLDB4MzAwMDApOwogIGZ1bmNfMHgwY2EwMDFlMCh1VmFyNCxpVmFyMSwweDMwMDAwKTsKICBmdW5jXzB4MGNhMDBkMTAodVZhcjQsaVZhcjEsMHgzMDAwMCk7CiAgZnVuY18weDBjYTAxMTk4KHVWYXI0LGlWYXIxLDB4MzAwMDApOwogIGZ1bmNfMHgwY2EwMGQyMCh1VmFyNCxpVmFyMSk7CiAgaVZhcjIgPSBmdW5jXzB4MGNhMDA0MzgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSk7CiAgaVZhcjMgPSBmdW5jXzB4MGNhMDA5YjgoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSk7CiAgaWYgKGlWYXIyIDwgaVZhcjMpIHsKICAgIGlWYXIyID0gZnVuY18weDBjYTAwNDM4KCk7CiAgICAqKGludCAqKShwYXJhbV8xICsgMHgyNzQpID0gaVZhcjEgKiAzIC0gaVZhcjI7CiAgICByZXR1cm47CiAgfQogIGlWYXIyID0gZnVuY18weDBjYTAwOWI4KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCkpOwogICooaW50ICopKHBhcmFtXzEgKyAweDI3NCkgPSBpVmFyMSAqIDMgLSBpVmFyMjsKICByZXR1cm47Cn0KCgo=
+// media_protocol_find_songlist @ 0xc9463f4  (FUN_0c3a2658)
+
+void media_protocol_find_songlist(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  
+  uVar4 = *(undefined4 *)(param_1 + 0x270);
+  iVar1 = func_0x0ca00e08(uVar4,0,1);
+  iVar2 = func_0x0ca00e08(uVar4,0,2);
+  if (iVar2 <= iVar1) {
+    iVar1 = iVar2;
+  }
+  func_0x0ca00e48(uVar4,iVar1,0x30000);
+  func_0x0ca001e0(uVar4,iVar1,0x30000);
+  func_0x0ca00d10(uVar4,iVar1,0x30000);
+  func_0x0ca01198(uVar4,iVar1,0x30000);
+  func_0x0ca00d20(uVar4,iVar1);
+  iVar2 = func_0x0ca00438(*(undefined4 *)(param_1 + 0x14));
+  iVar3 = func_0x0ca009b8(*(undefined4 *)(param_1 + 0x14));
+  if (iVar2 < iVar3) {
+    iVar2 = func_0x0ca00438();
+    *(int *)(param_1 + 0x274) = iVar1 * 3 - iVar2;
+    return;
+  }
+  iVar2 = func_0x0ca009b8(*(undefined4 *)(param_1 + 0x14));
+  *(int *)(param_1 + 0x274) = iVar1 * 3 - iVar2;
+  return;
+}
+
+

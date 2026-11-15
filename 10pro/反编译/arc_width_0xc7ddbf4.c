@@ -1,1 +1,15 @@
-Ly8gYXJjX3dpZHRoIEAgMHhjN2RkYmY0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIGFyY193aWR0aCh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogICpwYXJhbV8xID0gMHgyY2RhNmFjYzsKICBpZiAoLTEgPCAoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDMpIDw8IDB4MWYpKSB7CiAgICByZXR1cm4gcGFyYW1fMTsKICB9CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzFbNV0scGFyYW1fMVszXSAmIDB4ZmZmZmZmZmUsMHgyY2RhNmFjYywodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDMpIDw8IDB4MWYKICAgICAgICAgICAgICAgICAgLHBhcmFtXzQpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// arc_width @ 0xc7ddbf4  (FUN_0c3a2658)
+
+undefined4 * arc_width(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *param_1 = 0x2cda6acc;
+  if (-1 < (int)((uint)*(byte *)(param_1 + 3) << 0x1f)) {
+    return param_1;
+  }
+  func_0x0c688864(param_1[5],param_1[3] & 0xfffffffe,0x2cda6acc,(uint)*(byte *)(param_1 + 3) << 0x1f
+                  ,param_4);
+  return param_1;
+}
+
+

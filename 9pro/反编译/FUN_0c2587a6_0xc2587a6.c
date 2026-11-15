@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMjU4N2E2ICAodGh1bWIpCgpib29sIEZVTl8wYzI1ODdhNih2b2lkKQoKewogIHNob3J0IHNWYXIxOwogIGludCBpVmFyMjsKICAKICBpVmFyMiA9IGZ1bmNfMHgwYzI2MDZhYygweGMpOwogIHNWYXIxID0gZnVuY18weDBjMjYwNmFjKDUpOwogIHJldHVybiBpVmFyMiAtIDlVIDwgMiB8fCBzVmFyMSA9PSAweDgwOwp9CgoK
+//  @ 0xc2587a6  (thumb)
+
+bool FUN_0c2587a6(void)
+
+{
+  short sVar1;
+  int iVar2;
+  
+  iVar2 = func_0x0c2606ac(0xc);
+  sVar1 = func_0x0c2606ac(5);
+  return iVar2 - 9U < 2 || sVar1 == 0x80;
+}
+
+

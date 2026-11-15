@@ -1,1 +1,9 @@
-Ly8gaGVhcnRyYXRlX29mZl9ib2R5X2Rpc2FibGUgQCAweGMxOWZhZjIgICh0aHVtYikKCnZvaWQgaGVhcnRyYXRlX29mZl9ib2R5X2Rpc2FibGUodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// heartrate_off_body_disable @ 0xc19faf2  (thumb)
+
+void heartrate_off_body_disable(void)
+
+{
+  return;
+}
+
+

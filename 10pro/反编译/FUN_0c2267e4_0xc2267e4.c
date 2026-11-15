@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMjI2N2U0IEAgMHhjMjI2N2U0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyMjY3ZTQodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBzc2goKnBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c2267e4 @ 0xc2267e4  (FUN_0c3a2658)
+
+void FUN_0c2267e4(undefined4 *param_1)
+
+{
+  ssh(*param_1);
+  return;
+}
+
+

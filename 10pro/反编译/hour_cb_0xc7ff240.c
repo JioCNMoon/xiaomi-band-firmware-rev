@@ -1,1 +1,10 @@
-Ly8gaG91cl9jYiBAIDB4YzdmZjI0MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgaG91cl9jYih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsOCk7CiAgcmV0dXJuOwp9CgoK
+// hour_cb @ 0xc7ff240  (FUN_0c3a2658)
+
+void hour_cb(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

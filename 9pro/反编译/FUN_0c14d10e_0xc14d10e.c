@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMTRkMTBlICAodGh1bWIpCgp2b2lkIEZVTl8wYzE0ZDEwZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LGludCBwYXJhbV81KQoKewogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjE7CiAgaW50IGV4dHJhb3V0X3IxXzAwOwogIGludCBpVmFyMTsKICB1bmRlZmluZWQ4IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzExOCBbMjYwXTsKICAKICBmdW5jXzB4MGMwNjg2MGMoYXVTdGFja18xMTgsMHgxMDApOwogIGlWYXIxID0gcGFyYW1fMSArIHBhcmFtXzIgKiA4OwogIHVWYXIzID0gMzsKICB1VmFyMiA9IGZ1bmNfMHgwYzE0ZGNlYyhwYXJhbV8xLGV4dHJhb3V0X3IxLCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4NjApLAogICAgICAgICAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDEwMCksMyk7CiAgaVZhcjEgPSAoaW50KSgodWxvbmdsb25nKXVWYXIyID4+IDB4MjApOwogIGlmIChpVmFyMSA9PSA2KSB7CiAgICB1VmFyMiA9IDB4MjAwMDAwMDAwOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzE0ZWE3YShwYXJhbV8xLGF1U3RhY2tfMTE4KTsKICAgIHVWYXIzID0gMHgzNTsKICAgIGZ1bmNfMHgwYzE1NjE1MChwYXJhbV8xLDB4MzUsKGludCl1VmFyMixpVmFyMSwweDM1KTsKICB9CiAgaWYgKHBhcmFtXzUgIT0gMCkgewogICAgdVZhcjMgPSAwOwogICAgZnVuY18weDBjMTUwNGIwKHBhcmFtXzEpOwogICAgcGFyYW1fNSA9IGV4dHJhb3V0X3IxXzAwOwogIH0KICBGVU5fMGMxNGMxODQocGFyYW1fMSxwYXJhbV81LChpbnQpdVZhcjIsKGludCkoKHVsb25nbG9uZyl1VmFyMiA+PiAweDIwKSx1VmFyMyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc14d10e  (thumb)
+
+void FUN_0c14d10e(int param_1,int param_2,undefined4 param_3,undefined4 param_4,int param_5)
+
+{
+  undefined4 extraout_r1;
+  int extraout_r1_00;
+  int iVar1;
+  undefined8 uVar2;
+  undefined4 uVar3;
+  undefined1 auStack_118 [260];
+  
+  func_0x0c06860c(auStack_118,0x100);
+  iVar1 = param_1 + param_2 * 8;
+  uVar3 = 3;
+  uVar2 = func_0x0c14dcec(param_1,extraout_r1,*(undefined4 *)(iVar1 + 0x60),
+                          *(undefined4 *)(iVar1 + 100),3);
+  iVar1 = (int)((ulonglong)uVar2 >> 0x20);
+  if (iVar1 == 6) {
+    uVar2 = 0x200000000;
+  }
+  else {
+    func_0x0c14ea7a(param_1,auStack_118);
+    uVar3 = 0x35;
+    func_0x0c156150(param_1,0x35,(int)uVar2,iVar1,0x35);
+  }
+  if (param_5 != 0) {
+    uVar3 = 0;
+    func_0x0c1504b0(param_1);
+    param_5 = extraout_r1_00;
+  }
+  FUN_0c14c184(param_1,param_5,(int)uVar2,(int)((ulonglong)uVar2 >> 0x20),uVar3);
+  return;
+}
+
+

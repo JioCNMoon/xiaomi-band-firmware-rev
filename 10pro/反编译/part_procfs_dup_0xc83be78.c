@@ -1,1 +1,21 @@
-Ly8gcGFydF9wcm9jZnNfZHVwIEAgMHhjODNiZTc4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIHBhcnRfcHJvY2ZzX2R1cCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICAKICBwaVZhcjIgPSAoaW50ICopcGFyYW1fMVsyXTsKICAqcGFyYW1fMSA9IDB4MmNkYThmZGM7CiAgaWYgKChwaVZhcjIgIT0gKGludCAqKTB4MCkgJiYgKGlWYXIxID0gcGlWYXIyWzFdLCBwaVZhcjJbMV0gPSBpVmFyMSArIC0xLCBpVmFyMSA9PSAwKSkgewogICAgKCoqKGNvZGUgKiopKCpwaVZhcjIgKyA4KSkocGlWYXIyKTsKICAgIGZ1bmNfMHgwYzE1Y2E2MChwaVZhcjIpOwogICAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHhjKTsKICAgIHJldHVybiBwYXJhbV8xOwogIH0KICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweGMpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// part_procfs_dup @ 0xc83be78  (FUN_0c3a2658)
+
+undefined4 * part_procfs_dup(undefined4 *param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  piVar2 = (int *)param_1[2];
+  *param_1 = 0x2cda8fdc;
+  if ((piVar2 != (int *)0x0) && (iVar1 = piVar2[1], piVar2[1] = iVar1 + -1, iVar1 == 0)) {
+    (**(code **)(*piVar2 + 8))(piVar2);
+    func_0x0c15ca60(piVar2);
+    func_0x0c688864(param_1,0xc);
+    return param_1;
+  }
+  func_0x0c688864(param_1,0xc);
+  return param_1;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMmRkYjlhICAodGh1bWIpCgp2b2lkIEZVTl8wYzJkZGI5YShjaGFyIHBhcmFtXzEpCgp7CiAgdWludCBhdVN0YWNrXzE0IFszXTsKICAKICBhdVN0YWNrXzE0WzFdID0gMDsKICBhdVN0YWNrXzE0WzBdID0gKHVpbnQpKGJ5dGUpKDUgLSBwYXJhbV8xKTsKICBhdVN0YWNrXzE0WzJdID0gMDsKICBmdW5jXzB4MGMzZGRjNjgoYXVTdGFja18xNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2ddb9a  (thumb)
+
+void FUN_0c2ddb9a(char param_1)
+
+{
+  uint auStack_14 [3];
+  
+  auStack_14[1] = 0;
+  auStack_14[0] = (uint)(byte)(5 - param_1);
+  auStack_14[2] = 0;
+  func_0x0c3ddc68(auStack_14);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gcGFnZV9iaW5nX29uX2Rlc3Ryb3kgQCAweGM3ZDZmNjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBhZ2VfYmluZ19vbl9kZXN0cm95KHZvaWQpCgp7CiAgZnVuY18weDBjMWRiNTkwKCk7CiAgcmV0dXJuOwp9CgoK
+// page_bing_on_destroy @ 0xc7d6f64  (FUN_0c3a2658)
+
+void page_bing_on_destroy(void)
+
+{
+  func_0x0c1db590();
+  return;
+}
+
+

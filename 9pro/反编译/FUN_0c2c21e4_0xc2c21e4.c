@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmMyMWU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJjMjFlNCh2b2lkKQoKewogIEZVTl8wYzJiYzE4OCgpOwogIHVSYW0yMDBjZjgxYyA9IDE7CiAgRlVOXzBjMmMwODU4KCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2c21e4  (thumb)
+
+void FUN_0c2c21e4(void)
+
+{
+  FUN_0c2bc188();
+  uRam200cf81c = 1;
+  FUN_0c2c0858();
+  return;
+}
+
+

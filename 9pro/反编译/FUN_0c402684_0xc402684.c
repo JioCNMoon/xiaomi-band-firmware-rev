@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjNDAyNjg0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwMjY4NCh2b2lkKQoKewogIGZsb2F0IGluX3MxNDsKICBmbG9hdCBpbl9zMTU7CiAgCiAgZlJhbTIwMGQ3MzcwID0gKGluX3MxNSAvIGluX3MxNCkgKiAwLjUgKyAxMi4zOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc402684  (thumb)
+
+void FUN_0c402684(void)
+
+{
+  float in_s14;
+  float in_s15;
+  
+  fRam200d7370 = (in_s15 / in_s14) * 0.5 + 12.3;
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gcmVzb3VyY2VfbWFuYWdlcl9nZXRfdWlkX3R5cGUgQCAweGMzOTVlYzYgICh0aHVtYikKCnVuZGVmaW5lZDQgcmVzb3VyY2VfbWFuYWdlcl9nZXRfdWlkX3R5cGUodm9pZCkKCnsKICBmdW5jXzB4MGMzODJkNWEoKTsKICByZXR1cm4gMDsKfQoKCg==
+// resource_manager_get_uid_type @ 0xc395ec6  (thumb)
+
+undefined4 resource_manager_get_uid_type(void)
+
+{
+  func_0x0c382d5a();
+  return 0;
+}
+
+

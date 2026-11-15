@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMDYyZWU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA2MmVlNCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMiAqcGFyYW1fMikKCnsKICBmbG9hdCBmVmFyMTsKICAKICBmVmFyMSA9IChmbG9hdClTZUFwaV9BbGlwYXlXcml0ZUNhcmRDb250ZW50X2xvd2VyX2xheWVyKCk7CiAgKnBhcmFtXzIgPSAoc2hvcnQpKGludClmVmFyMTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc062ee4  (thumb)
+
+undefined4 FUN_0c062ee4(undefined4 param_1,undefined2 *param_2)
+
+{
+  float fVar1;
+  
+  fVar1 = (float)SeApi_AlipayWriteCardContent_lower_layer();
+  *param_2 = (short)(int)fVar1;
+  return 0;
+}
+
+

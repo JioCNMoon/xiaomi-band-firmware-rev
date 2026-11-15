@@ -1,1 +1,11 @@
-Ly8gcmlnaHRfYnRuIEAgMHhjM2IzNWQ4ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCAqIHJpZ2h0X2J0bih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICpwYXJhbV8xID0gMHgyY2QxMzc0ODsKICBmdW5jXzB4MGMzYjNhNDgoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// right_btn @ 0xc3b35d8  (FUN_0c3a2658)
+
+undefined4 * right_btn(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd13748;
+  func_0x0c3b3a48();
+  return param_1;
+}
+
+

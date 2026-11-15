@@ -1,1 +1,17 @@
-Ly8gcmZjb21tX2Nvbm5fY2FsbGJhY2sgQCAweGMwNTY0ZTggICh0aHVtYikKCnZvaWQgcmZjb21tX2Nvbm5fY2FsbGJhY2soaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50ICpwaVZhcjE7CiAgCiAgcGlWYXIxID0gKihpbnQgKiopKCooaW50ICopKGlSYW0yMDBiNDk5OCArIDB4MWEwKSArIDB4MTgpOwogIGlmIChwYXJhbV8xICE9IDApIHsKICAgIHBhcmFtXzEgPSAxOwogIH0KICAoKiooY29kZSAqKikoKnBpVmFyMSArIDgpKQogICAgICAgICAgICAocGlWYXIxLCoodW5kZWZpbmVkMSAqKSgqKGludCAqKShpUmFtMjAwYjQ5OTggKyAweDFhMCkgKyA4KSxwYXJhbV8xLHBpVmFyMSxwYXJhbV80KTsKICByZXR1cm47Cn0KCgo=
+// rfcomm_conn_callback @ 0xc0564e8  (thumb)
+
+void rfcomm_conn_callback(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  
+  piVar1 = *(int **)(*(int *)(iRam200b4998 + 0x1a0) + 0x18);
+  if (param_1 != 0) {
+    param_1 = 1;
+  }
+  (**(code **)(*piVar1 + 8))
+            (piVar1,*(undefined1 *)(*(int *)(iRam200b4998 + 0x1a0) + 8),param_1,piVar1,param_4);
+  return;
+}
+
+

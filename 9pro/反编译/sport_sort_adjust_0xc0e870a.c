@@ -1,1 +1,15 @@
-Ly8gc3BvcnRfc29ydF9hZGp1c3QgQCAweGMwZTg3MGEgICh0aHVtYikKCnVpbnQgc3BvcnRfc29ydF9hZGp1c3QoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzM0NTFjYyhwYXJhbV8xICsgOCk7CiAgaWYgKHVWYXIxICE9IDApIHsKICAgIHVWYXIxID0gKHVpbnQpKCooY2hhciAqKShwYXJhbV8xICsgMHg1YSkgPT0gKihjaGFyICopKHBhcmFtXzIgKyA2KSk7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// sport_sort_adjust @ 0xc0e870a  (thumb)
+
+uint sport_sort_adjust(int param_1,int param_2)
+
+{
+  uint uVar1;
+  
+  uVar1 = func_0x0c3451cc(param_1 + 8);
+  if (uVar1 != 0) {
+    uVar1 = (uint)(*(char *)(param_1 + 0x5a) == *(char *)(param_2 + 6));
+  }
+  return uVar1;
+}
+
+

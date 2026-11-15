@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMWZmYzVhICAodGh1bWIpCgp2b2lkIEZVTl8wYzFmZmM1YSh2b2lkKQoKewogIGJvYXJkX3FtYzYzMDhfaW5pdGlhbGl6ZSgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc1ffc5a  (thumb)
+
+void FUN_0c1ffc5a(void)
+
+{
+  board_qmc6308_initialize();
+  return;
+}
+
+

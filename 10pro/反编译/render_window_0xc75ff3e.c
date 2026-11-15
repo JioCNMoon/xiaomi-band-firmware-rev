@@ -1,1 +1,10 @@
-Ly8gcmVuZGVyX3dpbmRvdyBAIDB4Yzc1ZmYzZSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcmVuZGVyX3dpbmRvdyh2b2lkKQoKewogIGZ1bmNfMHgwYzc1ZjZkNCgpOwogIHJldHVybjsKfQoKCg==
+// render_window @ 0xc75ff3e  (FUN_0c3a2658)
+
+void render_window(void)
+
+{
+  func_0x0c75f6d4();
+  return;
+}
+
+

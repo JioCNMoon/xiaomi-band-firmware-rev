@@ -1,1 +1,20 @@
-Ly8gYWZ0ZXJfcG9wX2Zyb21fdHJheSBAIDB4YzM5NmYwYyAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIGFmdGVyX3BvcF9mcm9tX3RyYXkoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKWZ1bmNfMHgwYzQ5MTZkOCgweDEwKTsKICAqcHVWYXIxID0gMHgyYzc0NjA2MDsKICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCk7CiAgdVZhcjMgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4Yyk7CiAgcHVWYXIxWzFdID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KTsKICBwdVZhcjFbMl0gPSB1VmFyMjsKICBwdVZhcjFbM10gPSB1VmFyMzsKICByZXR1cm4gcHVWYXIxOwp9CgoK
+// after_pop_from_tray @ 0xc396f0c  (thumb)
+
+undefined4 * after_pop_from_tray(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  puVar1 = (undefined4 *)func_0x0c4916d8(0x10);
+  *puVar1 = 0x2c746060;
+  uVar2 = *(undefined4 *)(param_1 + 8);
+  uVar3 = *(undefined4 *)(param_1 + 0xc);
+  puVar1[1] = *(undefined4 *)(param_1 + 4);
+  puVar1[2] = uVar2;
+  puVar1[3] = uVar3;
+  return puVar1;
+}
+
+

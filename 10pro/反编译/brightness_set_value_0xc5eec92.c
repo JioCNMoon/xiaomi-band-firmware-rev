@@ -1,1 +1,11 @@
-Ly8gYnJpZ2h0bmVzc19zZXRfdmFsdWUgQCAweGM1ZWVjOTIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJyaWdodG5lc3Nfc2V0X3ZhbHVlKHZvaWQpCgp7CiAgZnVuY18weDBjMTJiY2Q4KCk7CiAgZnVuY18weDBjNTI3OTYwKCk7CiAgcmV0dXJuOwp9CgoK
+// brightness_set_value @ 0xc5eec92  (FUN_0c3a2658)
+
+void brightness_set_value(void)
+
+{
+  func_0x0c12bcd8();
+  func_0x0c527960();
+  return;
+}
+
+

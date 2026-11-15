@@ -1,1 +1,22 @@
-Ly8gYnJpZ2h0bmVzc19zZXRfYXV0b19icmlnaHRuZXNzX3ZhbHVlX2J5X2xpZ2h0IEAgMHhjNWVlYzYwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBicmlnaHRuZXNzX3NldF9hdXRvX2JyaWdodG5lc3NfdmFsdWVfYnlfbGlnaHQKICAgICAgICAgICAgICAgKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVuYWZmX3I2OwogIHVuZGVmaW5lZDQgdW5hZmZfcjc7CiAgCiAgKnBhcmFtXzIgPSBwYXJhbV8zOwogIHBhcmFtXzJbMV0gPSBwYXJhbV80OwogIHBhcmFtXzJbMl0gPSB1bmFmZl9yNjsKICBwYXJhbV8yWzNdID0gdW5hZmZfcjc7CiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgZnVuY18weDBjMTJiY2Q4KHBhcmFtXzEscGFyYW1fMiArIDQpOwogICAgZnVuY18weDBjM2ZiODZjKCk7CiAgICByZXR1cm47CiAgfQogIHJldHVybjsKfQoKCg==
+// brightness_set_auto_brightness_value_by_light @ 0xc5eec60  (FUN_0c3a2658)
+
+void brightness_set_auto_brightness_value_by_light
+               (int param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 unaff_r6;
+  undefined4 unaff_r7;
+  
+  *param_2 = param_3;
+  param_2[1] = param_4;
+  param_2[2] = unaff_r6;
+  param_2[3] = unaff_r7;
+  if (param_1 != 0) {
+    func_0x0c12bcd8(param_1,param_2 + 4);
+    func_0x0c3fb86c();
+    return;
+  }
+  return;
+}
+
+

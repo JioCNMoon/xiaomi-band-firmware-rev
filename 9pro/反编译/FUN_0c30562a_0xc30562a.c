@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMzA1NjJhICAodGh1bWIpCgp1aW50IEZVTl8wYzMwNTYyYSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICAgICB1bmRlZmluZWQ0IHBhcmFtXzUpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9IGZ1bmNfMHgwYzA2ODYwYyhwYXJhbV8xLHBhcmFtXzIscGFyYW1fNSk7CiAgaWYgKHBhcmFtXzIgLSAxVSA8PSB1VmFyMSkgewogICAgdVZhcjEgPSBwYXJhbV8yIC0gMVU7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc30562a  (thumb)
+
+uint FUN_0c30562a(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5)
+
+{
+  uint uVar1;
+  
+  uVar1 = func_0x0c06860c(param_1,param_2,param_5);
+  if (param_2 - 1U <= uVar1) {
+    uVar1 = param_2 - 1U;
+  }
+  return uVar1;
+}
+
+

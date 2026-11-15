@@ -1,1 +1,9 @@
-Ly8gYXBwX2hlYXJ0cmF0ZV9kZXZfZGlzY29ubmVjdGVkIEAgMHhjMDQyZDhhICAodGh1bWIpCgp1bmRlZmluZWQ0IGFwcF9oZWFydHJhdGVfZGV2X2Rpc2Nvbm5lY3RlZCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICByZXR1cm4gcGFyYW1fMzsKfQoKCg==
+// app_heartrate_dev_disconnected @ 0xc042d8a  (thumb)
+
+undefined4 app_heartrate_dev_disconnected(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  return param_3;
+}
+
+

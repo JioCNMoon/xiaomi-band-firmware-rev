@@ -1,1 +1,12 @@
-Ly8gYWN0aXZpdHltYW5hZ2VyX25vdGlmeV9vbl90b3BfYnlfbGF5ZXIgQCAweGMzN2M3ODQgICh0aHVtYikKCnZvaWQgYWN0aXZpdHltYW5hZ2VyX25vdGlmeV9vbl90b3BfYnlfbGF5ZXIodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgKih1bmRlZmluZWQxICopKHVuYWZmX3I0ICsgMHgyNDQpID0gMjsKICByZXR1cm47Cn0KCgo=
+// activitymanager_notify_on_top_by_layer @ 0xc37c784  (thumb)
+
+void activitymanager_notify_on_top_by_layer(void)
+
+{
+  int unaff_r4;
+  
+  *(undefined1 *)(unaff_r4 + 0x244) = 2;
+  return;
+}
+
+

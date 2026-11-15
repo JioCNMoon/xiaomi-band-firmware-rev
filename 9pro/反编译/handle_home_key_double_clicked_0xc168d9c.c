@@ -1,1 +1,10 @@
-Ly8gaGFuZGxlX2hvbWVfa2V5X2RvdWJsZV9jbGlja2VkIEAgMHhjMTY4ZDljICAodGh1bWIpCgp2b2lkIGhhbmRsZV9ob21lX2tleV9kb3VibGVfY2xpY2tlZCh2b2lkKQoKewogIGFsaXBheV9zcG9ydHNfb25fZGVzdG9yeSgpOwogIHJldHVybjsKfQoKCg==
+// handle_home_key_double_clicked @ 0xc168d9c  (thumb)
+
+void handle_home_key_double_clicked(void)
+
+{
+  alipay_sports_on_destory();
+  return;
+}
+
+

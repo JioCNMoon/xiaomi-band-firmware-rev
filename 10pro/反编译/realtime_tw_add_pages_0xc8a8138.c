@@ -1,1 +1,15 @@
-Ly8gcmVhbHRpbWVfdHdfYWRkX3BhZ2VzIEAgMHhjOGE4MTM4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZWFsdGltZV90d19hZGRfcGFnZXModm9pZCkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgCiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGM2ODk2NjQoOCk7CiAgaWYgKHB1VmFyMSAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgKnB1VmFyMSA9IDB4MmNkYjJmYzQ7CiAgfQogIHJldHVybjsKfQoKCg==
+// realtime_tw_add_pages @ 0xc8a8138  (FUN_0c3a2658)
+
+void realtime_tw_add_pages(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c689664(8);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = 0x2cdb2fc4;
+  }
+  return;
+}
+
+

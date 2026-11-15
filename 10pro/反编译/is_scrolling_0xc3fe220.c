@@ -1,1 +1,16 @@
-Ly8gaXNfc2Nyb2xsaW5nIEAgMHhjM2ZlMjIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpc19zY3JvbGxpbmcodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVTdGFja19iNDsKICB1bmRlZmluZWQyIHVTdGFja19iMDsKICAKICBmdW5jXzB4MGM0Yzg5ODAoJnVTdGFja19iNCwwLDB4YTQpOwogIHVTdGFja19iNCA9IDB4YjAwMDk7CiAgdVN0YWNrX2IwID0gMHg5MDE7CiAgZnVuY18weDBjOWU1MmRjKCZ1U3RhY2tfYjQsMCk7CiAgcmV0dXJuOwp9CgoK
+// is_scrolling @ 0xc3fe220  (FUN_0c3a2658)
+
+void is_scrolling(void)
+
+{
+  undefined4 uStack_b4;
+  undefined2 uStack_b0;
+  
+  func_0x0c4c8980(&uStack_b4,0,0xa4);
+  uStack_b4 = 0xb0009;
+  uStack_b0 = 0x901;
+  func_0x0c9e52dc(&uStack_b4,0);
+  return;
+}
+
+

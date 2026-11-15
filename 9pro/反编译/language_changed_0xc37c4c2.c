@@ -1,1 +1,19 @@
-Ly8gbGFuZ3VhZ2VfY2hhbmdlZCBAIDB4YzM3YzRjMiAgKHRodW1iKQoKdW5kZWZpbmVkNCBsYW5ndWFnZV9jaGFuZ2VkKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgKnBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzIgKyA4KSkocGFyYW1fMik7CiAgaWYgKGlWYXIxID09IDB4MTgpIHsKICAgIHVWYXIyID0gMTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IGZ1bmNfMHgwYzM4NjEzYyhwYXJhbV8xLHBhcmFtXzIpOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// language_changed @ 0xc37c4c2  (thumb)
+
+undefined4 language_changed(undefined4 param_1,int *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = (**(code **)(*param_2 + 8))(param_2);
+  if (iVar1 == 0x18) {
+    uVar2 = 1;
+  }
+  else {
+    uVar2 = func_0x0c38613c(param_1,param_2);
+  }
+  return uVar2;
+}
+
+

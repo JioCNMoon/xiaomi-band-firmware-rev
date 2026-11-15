@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjNDE3MWEwICAodGh1bWIpCgppbnQgRlVOXzBjNDE3MWEwKGZsb2F0IHBhcmFtXzEpCgp7CiAgYm9vbCBiVmFyMTsKICBmbG9hdCBpbl9zMTU7CiAgCiAgYlZhcjEgPSBwYXJhbV8xIDwgaW5fczE1ID09IChOQU4ocGFyYW1fMSkgfHwgTkFOKGluX3MxNSkpOwogIHJldHVybiAodWludCkocGFyYW1fMSAhPSBpbl9zMTUgJiYgYlZhcjEpICogKGludClpbl9zMTUgKwogICAgICAgICAodWludCkocGFyYW1fMSA9PSBpbl9zMTUgfHwgIWJWYXIxKSAqIChpbnQpcGFyYW1fMTsKfQoKCg==
+//  @ 0xc4171a0  (thumb)
+
+int FUN_0c4171a0(float param_1)
+
+{
+  bool bVar1;
+  float in_s15;
+  
+  bVar1 = param_1 < in_s15 == (NAN(param_1) || NAN(in_s15));
+  return (uint)(param_1 != in_s15 && bVar1) * (int)in_s15 +
+         (uint)(param_1 == in_s15 || !bVar1) * (int)param_1;
+}
+
+

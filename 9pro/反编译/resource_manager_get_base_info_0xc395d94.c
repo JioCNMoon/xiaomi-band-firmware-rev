@@ -1,1 +1,10 @@
-Ly8gcmVzb3VyY2VfbWFuYWdlcl9nZXRfYmFzZV9pbmZvIEAgMHhjMzk1ZDk0ICAodGh1bWIpCgp2b2lkIHJlc291cmNlX21hbmFnZXJfZ2V0X2Jhc2VfaW5mbyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHgyOCk7CiAgcmV0dXJuOwp9CgoK
+// resource_manager_get_base_info @ 0xc395d94  (thumb)
+
+void resource_manager_get_base_info(undefined4 param_1)
+
+{
+  func_0x0c4908d4(param_1,0x28);
+  return;
+}
+
+

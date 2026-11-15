@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMmEzNWU0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMmEzNWU0KHZvaWQpCgp7CiAgaW50IGluX3IxMjsKICBpbnQgaW5fbHI7CiAgdW5kZWZpbmVkNCBpbl9jcjI7CiAgCiAgY29wcm9jZXNzb3Jfc3RvcmUoMHhjLGluX2NyMixpbl9sciArIDB4MWIwKTsKICBjb3Byb2Nlc3Nvcl9sb2FkKDB4Yyxpbl9jcjIsaW5fcjEyICsgMHgxYjApOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc2a35e4  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c2a35e4(void)
+
+{
+  int in_r12;
+  int in_lr;
+  undefined4 in_cr2;
+  
+  coprocessor_store(0xc,in_cr2,in_lr + 0x1b0);
+  coprocessor_load(0xc,in_cr2,in_r12 + 0x1b0);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

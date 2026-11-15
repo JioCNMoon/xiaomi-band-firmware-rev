@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjNGRmMzk0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRkZjM5NCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMjggWzQwXTsKICAKICBtaXdlYXJfc2FyX3JjdnJfY29tcGxldGUoYXVTdGFja18yOCxwYXJhbV8zKTsKICBGVU5fMGM0ZGYwMDQocGFyYW1fMSxwYXJhbV8xLGF1U3RhY2tfMjgpOwogIEZVTl8wYzRkZjAwNChhdVN0YWNrXzI4LGF1U3RhY2tfMjgscGFyYW1fMyk7CiAgRlVOXzBjNGRmMDA0KHBhcmFtXzIscGFyYW1fMixhdVN0YWNrXzI4KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc4df394  (thumb)
+
+void FUN_0c4df394(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined1 auStack_28 [40];
+  
+  miwear_sar_rcvr_complete(auStack_28,param_3);
+  FUN_0c4df004(param_1,param_1,auStack_28);
+  FUN_0c4df004(auStack_28,auStack_28,param_3);
+  FUN_0c4df004(param_2,param_2,auStack_28);
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMDcyMmU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA3MjJlNCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzA2YmQ1NCgwKTsKICBmdW5jXzB4MGMwM2NhZjgoKihpbnQgKikoaVZhcjEgKyAweGIwKSArIDB4MzApOwogIGZ1bmNfMHgwYzA0NmU1OChpVmFyMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0722e4  (thumb)
+
+void FUN_0c0722e4(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c06bd54(0);
+  func_0x0c03caf8(*(int *)(iVar1 + 0xb0) + 0x30);
+  func_0x0c046e58(iVar1);
+  return;
+}
+
+

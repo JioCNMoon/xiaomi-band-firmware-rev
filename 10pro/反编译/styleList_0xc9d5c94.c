@@ -1,1 +1,10 @@
-Ly8gc3R5bGVMaXN0IEAgMHhjOWQ1Yzk0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzdHlsZUxpc3Qodm9pZCkKCnsKICBmdW5jXzB4MGM5YmNjM2MoKTsKICByZXR1cm47Cn0KCgo=
+// styleList @ 0xc9d5c94  (FUN_0c3a2658)
+
+void styleList(void)
+
+{
+  func_0x0c9bcc3c();
+  return;
+}
+
+

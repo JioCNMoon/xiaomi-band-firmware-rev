@@ -1,1 +1,47 @@
-Ly8gRlVOXzBjMDNkMzY0IEAgMHhjMDNkMzY0ICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzAzZDM2NChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjMDNjNmNjKCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGlWYXIxID0gMzsKICB9CiAgZWxzZSBpZiAoKCooaW50ICopKHBhcmFtXzEgKyAoKihpbnQgKikocGFyYW1fMSArIDB4NzAwKSArIDB4MWJlKSAqIDQpICsgMHgxMFUgPAogICAgICAgICAgICAqKHVpbnQgKikocGFyYW1fMSArIDB4NmY0KSkgfHwKICAgICAgICAgICgoaVZhcjEgPSBORihwYXJhbV8xKSwgaVZhcjEgPT0gMCAmJiAoaVZhcjEgPSBmdW5jXzB4MGMwM2QwYmMocGFyYW1fMSksIGlWYXIxID09IDApKSkpIHsKICAgIGlWYXIxID0gcGFyYW1fMSArICooaW50ICopKHBhcmFtXzEgKyAweDcwMCkgKiA0OwogICAgKih1aW50ICopKCooaW50ICopKGlWYXIxICsgMHg2ZWMpICsgKihpbnQgKikoaVZhcjEgKyAweDZmOCkpID0gcGFyYW1fMyArIDdVID4+IDMgfCAweDYwMDAwMDAwOwogICAgaVZhcjEgPSBwYXJhbV8xICsgKihpbnQgKikocGFyYW1fMSArIDB4NzAwKSAqIDQ7CiAgICAqKHVuZGVmaW5lZDQgKikoKihpbnQgKikoaVZhcjEgKyAweDZmOCkgKyAqKGludCAqKShpVmFyMSArIDB4NmVjKSArIDQpID0gcGFyYW1fMjsKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgKihpbnQgKikocGFyYW1fMSArIDB4NzAwKSAqIDQ7CiAgICAqKGludCAqKShwYXJhbV8xICsgMHg2ZjgpID0gKihpbnQgKikocGFyYW1fMSArIDB4NmY4KSArIDg7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzAzYzZjYygpOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgaVZhcjEgPSAzOwogICAgfQogICAgZWxzZSBpZiAoKCooaW50ICopKChpUmFtMjAwZjk4N2MgKyAweDFiZSkgKiA0ICsgMHgyMDBmOTE3YykgKyAweDEwVSA8IHVSYW0yMDBmOTg3MCkgfHwKICAgICAgICAgICAgKChpVmFyMSA9IE5GKDB4MjAwZjkxN2MpLCBpVmFyMSA9PSAwICYmCiAgICAgICAgICAgICAoaVZhcjEgPSBmdW5jXzB4MGMwM2QwYmMoMHgyMDBmOTE3YyksIGlWYXIxID09IDApKSkpIHsKICAgICAgaVZhcjEgPSAwOwogICAgICAqKHVuZGVmaW5lZDQgKikKICAgICAgICgqKGludCAqKShpUmFtMjAwZjk4N2MgKiA0ICsgMHgyMDBmOTg2OCkgKyAqKGludCAqKShpUmFtMjAwZjk4N2MgKiA0ICsgMHgyMDBmOTg3NCkpID0KICAgICAgICAgICAweDEwMDAwMDEwOwogICAgICAqKHVuZGVmaW5lZDQgKikKICAgICAgICgqKGludCAqKShpUmFtMjAwZjk4N2MgKiA0ICsgMHgyMDBmOTg3NCkgKyAqKGludCAqKShpUmFtMjAwZjk4N2MgKiA0ICsgMHgyMDBmOTg2OCkgKyA0KSA9IDA7CiAgICAgICoodW5kZWZpbmVkNCAqKQogICAgICAgKCooaW50ICopKGlSYW0yMDBmOTg3YyAqIDQgKyAweDIwMGY5ODc0KSArICooaW50ICopKGlSYW0yMDBmOTg3YyAqIDQgKyAweDIwMGY5ODY4KSArIDgpID0KICAgICAgICAgICAweDIwMDAwMDEwOwogICAgICAqKHVuZGVmaW5lZDQgKikKICAgICAgICgqKGludCAqKShpUmFtMjAwZjk4N2MgKiA0ICsgMHgyMDBmOTg3NCkgKyAqKGludCAqKShpUmFtMjAwZjk4N2MgKiA0ICsgMHgyMDBmOTg2OCkgKyAweGMpID0gMAogICAgICA7CiAgICAgICooaW50ICopKGlSYW0yMDBmOTg3YyAqIDQgKyAweDIwMGY5ODc0KSA9ICooaW50ICopKGlSYW0yMDBmOTg3YyAqIDQgKyAweDIwMGY5ODc0KSArIDB4MTA7CiAgICB9CiAgICByZXR1cm4gaVZhcjE7CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+// FUN_0c03d364 @ 0xc03d364  (FUN_0c3a2658)
+
+int FUN_0c03d364(int param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c03c6cc();
+  if (iVar1 == 0) {
+    iVar1 = 3;
+  }
+  else if ((*(int *)(param_1 + (*(int *)(param_1 + 0x700) + 0x1be) * 4) + 0x10U <
+            *(uint *)(param_1 + 0x6f4)) ||
+          ((iVar1 = NF(param_1), iVar1 == 0 && (iVar1 = func_0x0c03d0bc(param_1), iVar1 == 0)))) {
+    iVar1 = param_1 + *(int *)(param_1 + 0x700) * 4;
+    *(uint *)(*(int *)(iVar1 + 0x6ec) + *(int *)(iVar1 + 0x6f8)) = param_3 + 7U >> 3 | 0x60000000;
+    iVar1 = param_1 + *(int *)(param_1 + 0x700) * 4;
+    *(undefined4 *)(*(int *)(iVar1 + 0x6f8) + *(int *)(iVar1 + 0x6ec) + 4) = param_2;
+    param_1 = param_1 + *(int *)(param_1 + 0x700) * 4;
+    *(int *)(param_1 + 0x6f8) = *(int *)(param_1 + 0x6f8) + 8;
+    iVar1 = func_0x0c03c6cc();
+    if (iVar1 == 0) {
+      iVar1 = 3;
+    }
+    else if ((*(int *)((iRam200f987c + 0x1be) * 4 + 0x200f917c) + 0x10U < uRam200f9870) ||
+            ((iVar1 = NF(0x200f917c), iVar1 == 0 &&
+             (iVar1 = func_0x0c03d0bc(0x200f917c), iVar1 == 0)))) {
+      iVar1 = 0;
+      *(undefined4 *)
+       (*(int *)(iRam200f987c * 4 + 0x200f9868) + *(int *)(iRam200f987c * 4 + 0x200f9874)) =
+           0x10000010;
+      *(undefined4 *)
+       (*(int *)(iRam200f987c * 4 + 0x200f9874) + *(int *)(iRam200f987c * 4 + 0x200f9868) + 4) = 0;
+      *(undefined4 *)
+       (*(int *)(iRam200f987c * 4 + 0x200f9874) + *(int *)(iRam200f987c * 4 + 0x200f9868) + 8) =
+           0x20000010;
+      *(undefined4 *)
+       (*(int *)(iRam200f987c * 4 + 0x200f9874) + *(int *)(iRam200f987c * 4 + 0x200f9868) + 0xc) = 0
+      ;
+      *(int *)(iRam200f987c * 4 + 0x200f9874) = *(int *)(iRam200f987c * 4 + 0x200f9874) + 0x10;
+    }
+    return iVar1;
+  }
+  return iVar1;
+}
+
+

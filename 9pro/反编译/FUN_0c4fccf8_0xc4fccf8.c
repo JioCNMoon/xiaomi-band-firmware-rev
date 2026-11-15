@@ -1,1 +1,31 @@
-Ly8gIEAgMHhjNGZjY2Y4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRmY2NmOChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDEgKnB1U3RhY2tfODA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfN2M7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzc4IFs0OF07CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzQ4IFsxNl07CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzM4IFsxNl07CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzI4IFsyNF07CiAgCiAgRlVOXzBjNGZjYzA0KCoodW5kZWZpbmVkNCAqKSgqKGludCAqKShwYXJhbV8xICsgMHg3MCkgKyAweDIwKSxwYXJhbV8zLHBhcmFtXzEgKyAweDMwKTsKICBpVmFyMiA9ICooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDcwKSArIDQpOwogIGFsaXBheV9pbl9oZXgyYmluKGF1U3RhY2tfNzgpOwogIGFsaXBheV9pbl9oZXgyYmluKGF1U3RhY2tfNDgpOwogIHRodW5rX0ZVTl8wYzUwMDMwNChhdVN0YWNrXzQ4LGlWYXIyKTsKICB0aHVua19GVU5fMGM1MDAzMDQoYXVTdGFja18zOCxpVmFyMiArIDB4MTApOwogIHRodW5rX0ZVTl8wYzUwMTRjYyhhdVN0YWNrXzI4LDB4MmM3NGU3OWQsMTApOwogIHB1U3RhY2tfODAgPSBhdVN0YWNrXzQ4OwogIHVTdGFja183YyA9IHBhcmFtXzM7CiAgdVZhcjEgPSBGVU5fMGM0ZmM0MTAocGFyYW1fMSxhdVN0YWNrXzc4LCZwdVN0YWNrXzgwLCZ1U3RhY2tfN2MpOwogIEZVTl8wYzRmYmY2MChwYXJhbV8xLHBhcmFtXzIsYXVTdGFja183OCxwYXJhbV8xKTsKICBGVU5fMGM0ZmJkYzQoYXVTdGFja183OCk7CiAgRlVOXzBjNGZiZGM0KGF1U3RhY2tfNDgpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc4fccf8  (thumb)
+
+undefined4 FUN_0c4fccf8(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined1 *puStack_80;
+  undefined4 uStack_7c;
+  undefined1 auStack_78 [48];
+  undefined1 auStack_48 [16];
+  undefined1 auStack_38 [16];
+  undefined1 auStack_28 [24];
+  
+  FUN_0c4fcc04(*(undefined4 *)(*(int *)(param_1 + 0x70) + 0x20),param_3,param_1 + 0x30);
+  iVar2 = *(int *)(*(int *)(param_1 + 0x70) + 4);
+  alipay_in_hex2bin(auStack_78);
+  alipay_in_hex2bin(auStack_48);
+  thunk_FUN_0c500304(auStack_48,iVar2);
+  thunk_FUN_0c500304(auStack_38,iVar2 + 0x10);
+  thunk_FUN_0c5014cc(auStack_28,0x2c74e79d,10);
+  puStack_80 = auStack_48;
+  uStack_7c = param_3;
+  uVar1 = FUN_0c4fc410(param_1,auStack_78,&puStack_80,&uStack_7c);
+  FUN_0c4fbf60(param_1,param_2,auStack_78,param_1);
+  FUN_0c4fbdc4(auStack_78);
+  FUN_0c4fbdc4(auStack_48);
+  return uVar1;
+}
+
+

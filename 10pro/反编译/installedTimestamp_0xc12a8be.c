@@ -1,1 +1,19 @@
-Ly8gaW5zdGFsbGVkVGltZXN0YW1wIEAgMHhjMTJhOGJlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpbnN0YWxsZWRUaW1lc3RhbXAodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsCiAgICAgICAgICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV81KQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18zMCBbMzZdOwogIAogIGlmIChwYXJhbV8yID09IDApIHsKICAgIGZ1bmNfMHgwYzEyZDZlOChhdVN0YWNrXzMwLDAsMCk7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMTJkNTkwKGF1U3RhY2tfMzAscGFyYW1fMSk7CiAgfQogIGZ1bmNfMHgwYzEyZWRiYyhhdVN0YWNrXzMwLHBhcmFtXzUpOwogIHJldHVybjsKfQoKCg==
+// installedTimestamp @ 0xc12a8be  (FUN_0c3a2658)
+
+void installedTimestamp(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,
+                       undefined4 param_5)
+
+{
+  undefined1 auStack_30 [36];
+  
+  if (param_2 == 0) {
+    func_0x0c12d6e8(auStack_30,0,0);
+  }
+  else {
+    func_0x0c12d590(auStack_30,param_1);
+  }
+  func_0x0c12edbc(auStack_30,param_5);
+  return;
+}
+
+

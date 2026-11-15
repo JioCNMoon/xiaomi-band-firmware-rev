@@ -1,1 +1,27 @@
-Ly8gIEAgMHhjMDNjMTQ2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzAzYzE0NihpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgKnBpVmFyMzsKICAKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICB1VmFyMSA9IGRhaWx5X21lYXN1cmUoKTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMiA9IEZVTl8wYzAzYzA3NCgpOwogICAgaWYgKGlWYXIyIDwgMCkgewogICAgICBwaVZhcjMgPSAoaW50ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICAgICpwaVZhcjMgPSAtaVZhcjI7CiAgICAgIHVWYXIxID0gMHhmZmZmZmZmZjsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyMSA9IDA7CiAgICB9CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+//  @ 0xc03c146  (thumb)
+
+undefined4 FUN_0c03c146(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int *piVar3;
+  
+  if (param_1 == 0) {
+    uVar1 = daily_measure();
+  }
+  else {
+    iVar2 = FUN_0c03c074();
+    if (iVar2 < 0) {
+      piVar3 = (int *)func_0x0c064120();
+      *piVar3 = -iVar2;
+      uVar1 = 0xffffffff;
+    }
+    else {
+      uVar1 = 0;
+    }
+  }
+  return uVar1;
+}
+
+

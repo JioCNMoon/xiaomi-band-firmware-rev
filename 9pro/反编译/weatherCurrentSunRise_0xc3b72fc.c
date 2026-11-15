@@ -1,1 +1,17 @@
-Ly8gd2VhdGhlckN1cnJlbnRTdW5SaXNlIEAgMHhjM2I3MmZjICAodGh1bWIpCgp2b2lkIHdlYXRoZXJDdXJyZW50U3VuUmlzZSh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzA5MDkzYSgpOwogIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMwNzExMmMoKGlWYXIxICsgMSkgKiA0KTsKICBpZiAocGlWYXIyICE9IChpbnQgKikweDApIHsKICAgICpwaVZhcjIgPSBpVmFyMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// weatherCurrentSunRise @ 0xc3b72fc  (thumb)
+
+void weatherCurrentSunRise(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = func_0x0c09093a();
+  piVar2 = (int *)func_0x0c07112c((iVar1 + 1) * 4);
+  if (piVar2 != (int *)0x0) {
+    *piVar2 = iVar1;
+  }
+  return;
+}
+
+

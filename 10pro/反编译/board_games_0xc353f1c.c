@@ -1,1 +1,11 @@
-Ly8gYm9hcmRfZ2FtZXMgQCAweGMzNTNmMWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJvYXJkX2dhbWVzKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzM1MmNjMCgpOwogIGZ1bmNfMHgwYzM1Mjg0NChwYXJhbV8xLHBhcmFtXzIscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// board_games @ 0xc353f1c  (FUN_0c3a2658)
+
+void board_games(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c352cc0();
+  func_0x0c352844(param_1,param_2,param_3);
+  return;
+}
+
+

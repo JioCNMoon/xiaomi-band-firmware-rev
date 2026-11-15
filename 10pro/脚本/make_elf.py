@@ -1,1 +1,76 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIK5oqKIHZlbGFfYXAuYmluIChCRVMgYm9vdCBoZWFkZXIgKyBUaHVtYi0yIOS7o+eggSkg6L2s5o2i5oiQ5qCH5YeGIEVMRjMy77yMCuS9vyBHaGlkcmEg6IO95q2j56Gu5Yqg6L2944CB6K+G5Yir5Ye95pWw44CB55Sf5oiQ5Lqk5Y+J5byV55So44CCCgrlhbPplK7lj4LmlbDvvIjmnaXoh6ogYmVzLXFlbXUgcWVtdS9tYWNoaW5lL21pYmFuZC5j77yJOgogIEFQX1hJUF9CQVNFID0gMHgwQzAwMDAwMCAgIGZsYXNoIOaYoOWwhOWfuuWdgAogIEFQX1JBTV9CQVNFICA9IDB4MjAwMDAwMDAKICBBUF9QU1JBTV9CQVNFPSAweDNDMDAwMDAwCgpCb290IGhlYWRlciAoMTYgYnl0ZXMpOgogIFsweDAwXSB1MzIgZmxhZyAgICAgID0gMHhGRkZGRkZGRgogIFsweDA0XSB1MzIgbG9hZF9zaXplID0gMHgwMDA1MDAwMAogIFsweDA4XSB1MzIgZW50cnkgICAgID0gMAogIFsweDBDXSB1MzIgYm9vdF9zcCAgID0gMHgyOERFODAyNAogIFsweDEwXSDku6PnoIHlvIDlp4sKIiIiCmltcG9ydCBzdHJ1Y3QsIHN5cywgb3MKCkFQX1hJUF9CQVNFID0gMHgwQzAwMDAwMApIRFJfU0laRSA9IDB4MTAKCmRlZiBjb252ZXJ0KGlucCwgb3V0cCk6CiAgICB3aXRoIG9wZW4oaW5wLCAncmInKSBhcyBmOgogICAgICAgIGRhdGEgPSBmLnJlYWQoKQoKICAgIHRvdGFsID0gbGVuKGRhdGEpCiAgICBmbGFnLCBsb2FkX3NpemUsIGVudHJ5LCBib290X3NwID0gc3RydWN0LnVucGFja19mcm9tKCc8SUlJSScsIGRhdGEsIDApCgogICAgIyDmrrXliJLliIbvvIjkvp3mja7lrp7mtYvvvJrku6PnoIHpm4bkuK3lnKjkvY7lnLDlnYDvvIzlrZfnrKbkuLIvcm9kYXRhIOWcqCAweEEweHh4eCDkuYvlkI7vvIkKICAgICMg5L+d5a6I5YGa5rOV77ya5pW05Liq6ZWc5YOP5L2c5Li65LiA5LiqIC50ZXh0IOaute+8jEdoaWRyYSDnmoQgQVJNIOWIhuaekOWZqOS8muiHquWKqOivhuWIq+WHveaVsAogICAgY29kZV9zdGFydCA9IEhEUl9TSVpFCgogICAgIyAtLS0gRUxGIOWktCAtLS0KICAgIGVfaWRlbnQgPSBiJ1x4N2ZFTEYnICsgYnl0ZXMoWzEsIDEsIDEsIDBdKSArIGInXHgwMCcgKiA4CiAgICAjIGVfdHlwZT1FVF9FWEVDKDIpLCBlX21hY2hpbmU9RU1fQVJNKDQwKSwgZV92ZXJzaW9uPTEKICAgIGVoZHIgPSBlX2lkZW50CiAgICBlaGRyICs9IHN0cnVjdC5wYWNrKCc8SCcsIDIpICAgICAgICMgZV90eXBlCiAgICBlaGRyICs9IHN0cnVjdC5wYWNrKCc8SCcsIDQwKSAgICAgICMgZV9tYWNoaW5lCiAgICBlaGRyICs9IHN0cnVjdC5wYWNrKCc8SScsIDEpICAgICAgICMgZV92ZXJzaW9uCiAgICBlaGRyICs9IHN0cnVjdC5wYWNrKCc8SScsIEFQX1hJUF9CQVNFICsgY29kZV9zdGFydCkgICMgZV9lbnRyeQogICAgZWhkciArPSBzdHJ1Y3QucGFjaygnPEknLCA1MikgICAgICAjIGVfcGhvZmYKICAgIGVoZHIgKz0gc3RydWN0LnBhY2soJzxJJywgMCkgICAgICAgIyBlX3Nob2ZmCiAgICBlaGRyICs9IHN0cnVjdC5wYWNrKCc8SScsIDB4MDUwMDAwMDApICMgZV9mbGFncyA9IEVBQkk1CiAgICBlaGRyICs9IHN0cnVjdC5wYWNrKCc8SCcsIDUyKSAgICAgICMgZV9laHNpemUKICAgIGVoZHIgKz0gc3RydWN0LnBhY2soJzxIJywgMzIpICAgICAgIyBlX3BoZW50c2l6ZQogICAgZWhkciArPSBzdHJ1Y3QucGFjaygnPEgnLCAxKSAgICAgICAjIGVfcGhudW0KICAgIGVoZHIgKz0gc3RydWN0LnBhY2soJzxIJywgNDApICAgICAgIyBlX3NoZW50c2l6ZQogICAgZWhkciArPSBzdHJ1Y3QucGFjaygnPEgnLCAwKSAgICAgICAjIGVfc2hudW0KICAgIGVoZHIgKz0gc3RydWN0LnBhY2soJzxIJywgMCkgICAgICAgIyBlX3Noc3RybmR4CgogICAgIyAtLS0gUHJvZ3JhbSBoZWFkZXIgKFBUX0xPQUQpIC0tLQogICAgIyDljIXlkKvmlbTkuKrmlofku7bvvIzku44gQVBfWElQX0JBU0Ug5byA5aeLCiAgICBwaGRyID0gc3RydWN0LnBhY2soJzxJJywgMSkgICAgICAgICMgcF90eXBlID0gUFRfTE9BRAogICAgcGhkciArPSBzdHJ1Y3QucGFjaygnPEknLCAwKSAgICAgICAjIHBfb2Zmc2V0CiAgICBwaGRyICs9IHN0cnVjdC5wYWNrKCc8SScsIEFQX1hJUF9CQVNFKSAgIyBwX3ZhZGRyCiAgICBwaGRyICs9IHN0cnVjdC5wYWNrKCc8SScsIEFQX1hJUF9CQVNFKSAgIyBwX3BhZGRyCiAgICBwaGRyICs9IHN0cnVjdC5wYWNrKCc8SScsIHRvdGFsKSAgICMgcF9maWxlc3oKICAgIHBoZHIgKz0gc3RydWN0LnBhY2soJzxJJywgdG90YWwpICAgIyBwX21lbXN6CiAgICBwaGRyICs9IHN0cnVjdC5wYWNrKCc8SScsIDcpICAgICAgICMgcF9mbGFncyA9IFJXWAogICAgcGhkciArPSBzdHJ1Y3QucGFjaygnPEknLCAweDEwMDApICAjIHBfYWxpZ24KCiAgICB3aXRoIG9wZW4ob3V0cCwgJ3diJykgYXMgZjoKICAgICAgICBmLndyaXRlKGVoZHIpCiAgICAgICAgZi53cml0ZShwaGRyKQogICAgICAgIGYud3JpdGUoZGF0YSkKCiAgICBwcmludChmJ1srXSDovpPlh7oge291dHB9JykKICAgIHByaW50KGYnICAgIOWkp+WwjyAgICAgOiB7dG90YWw6LH0gYnl0ZXMnKQogICAgcHJpbnQoZicgICAgZV9lbnRyeSAgOiAweHtBUF9YSVBfQkFTRSArIGNvZGVfc3RhcnQ6MDhYfScpCiAgICBwcmludChmJyAgICBib290X3NwICA6IDB4e2Jvb3Rfc3A6MDhYfScpCiAgICBwcmludChmJyAgICBsb2FkX3NpemU6IDB4e2xvYWRfc2l6ZTowOFh9ICh7bG9hZF9zaXplfSBieXRlcyknKQoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIGNvbnZlcnQoc3lzLmFyZ3ZbMV0gaWYgbGVuKHN5cy5hcmd2KSA+IDEgZWxzZSAndmVsYV9hcC5iaW4nLAogICAgICAgICAgICBzeXMuYXJndlsyXSBpZiBsZW4oc3lzLmFyZ3YpID4gMiBlbHNlICd2ZWxhX2FwLmVsZicpCg==
+#!/usr/bin/env python3
+"""
+把 vela_ap.bin (BES boot header + Thumb-2 代码) 转换成标准 ELF32，
+使 Ghidra 能正确加载、识别函数、生成交叉引用。
+
+关键参数（来自 bes-qemu qemu/machine/miband.c）:
+  AP_XIP_BASE = 0x0C000000   flash 映射基址
+  AP_RAM_BASE  = 0x20000000
+  AP_PSRAM_BASE= 0x3C000000
+
+Boot header (16 bytes):
+  [0x00] u32 flag      = 0xFFFFFFFF
+  [0x04] u32 load_size = 0x00050000
+  [0x08] u32 entry     = 0
+  [0x0C] u32 boot_sp   = 0x28DE8024
+  [0x10] 代码开始
+"""
+import struct, sys, os
+
+AP_XIP_BASE = 0x0C000000
+HDR_SIZE = 0x10
+
+def convert(inp, outp):
+    with open(inp, 'rb') as f:
+        data = f.read()
+
+    total = len(data)
+    flag, load_size, entry, boot_sp = struct.unpack_from('<IIII', data, 0)
+
+    # 段划分（依据实测：代码集中在低地址，字符串/rodata 在 0xA0xxxx 之后）
+    # 保守做法：整个镜像作为一个 .text 段，Ghidra 的 ARM 分析器会自动识别函数
+    code_start = HDR_SIZE
+
+    # --- ELF 头 ---
+    e_ident = b'\x7fELF' + bytes([1, 1, 1, 0]) + b'\x00' * 8
+    # e_type=ET_EXEC(2), e_machine=EM_ARM(40), e_version=1
+    ehdr = e_ident
+    ehdr += struct.pack('<H', 2)       # e_type
+    ehdr += struct.pack('<H', 40)      # e_machine
+    ehdr += struct.pack('<I', 1)       # e_version
+    ehdr += struct.pack('<I', AP_XIP_BASE + code_start)  # e_entry
+    ehdr += struct.pack('<I', 52)      # e_phoff
+    ehdr += struct.pack('<I', 0)       # e_shoff
+    ehdr += struct.pack('<I', 0x05000000) # e_flags = EABI5
+    ehdr += struct.pack('<H', 52)      # e_ehsize
+    ehdr += struct.pack('<H', 32)      # e_phentsize
+    ehdr += struct.pack('<H', 1)       # e_phnum
+    ehdr += struct.pack('<H', 40)      # e_shentsize
+    ehdr += struct.pack('<H', 0)       # e_shnum
+    ehdr += struct.pack('<H', 0)       # e_shstrndx
+
+    # --- Program header (PT_LOAD) ---
+    # 包含整个文件，从 AP_XIP_BASE 开始
+    phdr = struct.pack('<I', 1)        # p_type = PT_LOAD
+    phdr += struct.pack('<I', 0)       # p_offset
+    phdr += struct.pack('<I', AP_XIP_BASE)  # p_vaddr
+    phdr += struct.pack('<I', AP_XIP_BASE)  # p_paddr
+    phdr += struct.pack('<I', total)   # p_filesz
+    phdr += struct.pack('<I', total)   # p_memsz
+    phdr += struct.pack('<I', 7)       # p_flags = RWX
+    phdr += struct.pack('<I', 0x1000)  # p_align
+
+    with open(outp, 'wb') as f:
+        f.write(ehdr)
+        f.write(phdr)
+        f.write(data)
+
+    print(f'[+] 输出 {outp}')
+    print(f'    大小     : {total:,} bytes')
+    print(f'    e_entry  : 0x{AP_XIP_BASE + code_start:08X}')
+    print(f'    boot_sp  : 0x{boot_sp:08X}')
+    print(f'    load_size: 0x{load_size:08X} ({load_size} bytes)')
+
+if __name__ == '__main__':
+    convert(sys.argv[1] if len(sys.argv) > 1 else 'vela_ap.bin',
+            sys.argv[2] if len(sys.argv) > 2 else 'vela_ap.elf')

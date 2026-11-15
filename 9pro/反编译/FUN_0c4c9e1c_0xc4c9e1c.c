@@ -1,1 +1,49 @@
-Ly8gIEAgMHhjNGM5ZTFjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRjOWUxYyh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgdVZhcjEgPSBwYXJhbV8yWzFdOwogIHVWYXIyID0gcGFyYW1fMlsyXTsKICB1VmFyMyA9IHBhcmFtXzJbM107CiAgKnBhcmFtXzEgPSAqcGFyYW1fMjsKICBwYXJhbV8xWzFdID0gdVZhcjE7CiAgcGFyYW1fMVsyXSA9IHVWYXIyOwogIHBhcmFtXzFbM10gPSB1VmFyMzsKICB1VmFyMSA9IHBhcmFtXzJbNV07CiAgdVZhcjIgPSBwYXJhbV8yWzZdOwogIHVWYXIzID0gcGFyYW1fMls3XTsKICBwYXJhbV8xWzRdID0gcGFyYW1fMls0XTsKICBwYXJhbV8xWzVdID0gdVZhcjE7CiAgcGFyYW1fMVs2XSA9IHVWYXIyOwogIHBhcmFtXzFbN10gPSB1VmFyMzsKICB1VmFyMSA9IHBhcmFtXzJbOV07CiAgdVZhcjIgPSBwYXJhbV8yWzEwXTsKICB1VmFyMyA9IHBhcmFtXzJbMHhiXTsKICBwYXJhbV8xWzhdID0gcGFyYW1fMls4XTsKICBwYXJhbV8xWzldID0gdVZhcjE7CiAgcGFyYW1fMVsxMF0gPSB1VmFyMjsKICBwYXJhbV8xWzB4Yl0gPSB1VmFyMzsKICB1VmFyMSA9IHBhcmFtXzJbMHhkXTsKICB1VmFyMiA9IHBhcmFtXzJbMHhlXTsKICB1VmFyMyA9IHBhcmFtXzJbMHhmXTsKICBwYXJhbV8xWzB4Y10gPSBwYXJhbV8yWzB4Y107CiAgcGFyYW1fMVsweGRdID0gdVZhcjE7CiAgcGFyYW1fMVsweGVdID0gdVZhcjI7CiAgcGFyYW1fMVsweGZdID0gdVZhcjM7CiAgcGFyYW1fMVsweDEyXSA9IDA7CiAgcGFyYW1fMVsweDExXSA9IDA7CiAgKihieXRlICopKHBhcmFtXzEgKyAweDEwKSA9ICooYnl0ZSAqKShwYXJhbV8xICsgMHgxMCkgJiAweGYwIHwgMTsKICBpZiAocGFyYW1fMVsweDEzXSAhPSAwKSB7CiAgICByZXR1cm4gMDsKICB9CiAgdVZhcjEgPSBmdW5jXzB4MGMwZWMzM2MoKTsKICBwYXJhbV8xWzB4MTNdID0gdVZhcjE7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc4c9e1c  (thumb)
+
+undefined4 FUN_0c4c9e1c(undefined4 *param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  uVar1 = param_2[1];
+  uVar2 = param_2[2];
+  uVar3 = param_2[3];
+  *param_1 = *param_2;
+  param_1[1] = uVar1;
+  param_1[2] = uVar2;
+  param_1[3] = uVar3;
+  uVar1 = param_2[5];
+  uVar2 = param_2[6];
+  uVar3 = param_2[7];
+  param_1[4] = param_2[4];
+  param_1[5] = uVar1;
+  param_1[6] = uVar2;
+  param_1[7] = uVar3;
+  uVar1 = param_2[9];
+  uVar2 = param_2[10];
+  uVar3 = param_2[0xb];
+  param_1[8] = param_2[8];
+  param_1[9] = uVar1;
+  param_1[10] = uVar2;
+  param_1[0xb] = uVar3;
+  uVar1 = param_2[0xd];
+  uVar2 = param_2[0xe];
+  uVar3 = param_2[0xf];
+  param_1[0xc] = param_2[0xc];
+  param_1[0xd] = uVar1;
+  param_1[0xe] = uVar2;
+  param_1[0xf] = uVar3;
+  param_1[0x12] = 0;
+  param_1[0x11] = 0;
+  *(byte *)(param_1 + 0x10) = *(byte *)(param_1 + 0x10) & 0xf0 | 1;
+  if (param_1[0x13] != 0) {
+    return 0;
+  }
+  uVar1 = func_0x0c0ec33c();
+  param_1[0x13] = uVar1;
+  return 0;
+}
+
+

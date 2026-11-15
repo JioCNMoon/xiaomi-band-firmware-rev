@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjNGM2ZDEwICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0YzZkMTg6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFBvc3NpYmxlIFBJQyBjb25zdHJ1Y3Rpb24gYXQgMHgwYzRjNmQzMDogQ2hhbmdpbmcgY2FsbCB0byBicmFuY2ggKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjNGM2ZDFjKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0YzZkMzQpICovCgp2b2lkIEZVTl8wYzRjNmQxMChpbnQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNzsKICB1bmRlZmluZWQ0IGluX2xyOwogIAogIGlmICgoaW50ICopKnBhcmFtXzEgPT0gKGludCAqKTB4MCkgewogICAgaWYgKHBhcmFtXzFbMV0gIT0gMCkgewogICAgICBmdW5jXzB4MGMwZTBhYTAoKTsKICAgICAgcGFyYW1fMVsxXSA9IDA7CiAgICB9CiAgICBpZiAoKGludCAqKXBhcmFtXzFbMl0gIT0gKGludCAqKTB4MCkgewogICAgICBpbl9sciA9IDB4YzRjNmQzNTsKICAgICAgcGFyYW1fMSA9IChpbnQgKilwYXJhbV8xWzJdOwogICAgICByZWdpc3RlcjB4MDAwMDAwNTQgPSAoQkFEU1BBQ0VCQVNFICopJnN0YWNrMHhmZmZmZmZmODsKICAgIH0KICB9CiAgZWxzZSB7CiAgICBpbl9sciA9IDB4YzRjNmQxZDsKICAgIHBhcmFtXzEgPSAoaW50ICopKnBhcmFtXzE7CiAgICByZWdpc3RlcjB4MDAwMDAwNTQgPSAoQkFEU1BBQ0VCQVNFICopJnN0YWNrMHhmZmZmZmZmODsKICB9CiAgKih1bmRlZmluZWQ0ICopKChpbnQpcmVnaXN0ZXIweDAwMDAwMDU0ICsgLTQpID0gaW5fbHI7CiAgKih1bmRlZmluZWQ0ICopKChpbnQpcmVnaXN0ZXIweDAwMDAwMDU0ICsgLTgpID0gdW5hZmZfcjc7CiAgZnVuY18weDBjMDcwNzkwKHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc4c6d10  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c4c6d18: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c4c6d30: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c4c6d1c) */
+/* WARNING: Removing unreachable block (ram,0x0c4c6d34) */
+
+void FUN_0c4c6d10(int *param_1)
+
+{
+  undefined4 unaff_r7;
+  undefined4 in_lr;
+  
+  if ((int *)*param_1 == (int *)0x0) {
+    if (param_1[1] != 0) {
+      func_0x0c0e0aa0();
+      param_1[1] = 0;
+    }
+    if ((int *)param_1[2] != (int *)0x0) {
+      in_lr = 0xc4c6d35;
+      param_1 = (int *)param_1[2];
+      register0x00000054 = (BADSPACEBASE *)&stack0xfffffff8;
+    }
+  }
+  else {
+    in_lr = 0xc4c6d1d;
+    param_1 = (int *)*param_1;
+    register0x00000054 = (BADSPACEBASE *)&stack0xfffffff8;
+  }
+  *(undefined4 *)((int)register0x00000054 + -4) = in_lr;
+  *(undefined4 *)((int)register0x00000054 + -8) = unaff_r7;
+  func_0x0c070790(param_1);
+  return;
+}
+
+

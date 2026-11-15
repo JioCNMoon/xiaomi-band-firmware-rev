@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMGJkYWI4ICAodGh1bWIpCgppbnQgRlVOXzBjMGJkYWI4KGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDE2Yyk7CiAgKihpbnQgKikocGFyYW1fMSArIDB4MTZjKSA9IGlWYXIxICsgMjsKICByZXR1cm4gKGludCkoc2hvcnQpKCh1c2hvcnQpKihieXRlICopKCooaW50ICopKHBhcmFtXzEgKyAweDE2OCkgKyBpVmFyMSArIDEpICsKICAgICAgICAgICAgICAgICAgICAgKHVzaG9ydCkqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTY4KSArIGlWYXIxKSAqIDB4MTAwKTsKfQoKCg==
+//  @ 0xc0bdab8  (thumb)
+
+int FUN_0c0bdab8(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x16c);
+  *(int *)(param_1 + 0x16c) = iVar1 + 2;
+  return (int)(short)((ushort)*(byte *)(*(int *)(param_1 + 0x168) + iVar1 + 1) +
+                     (ushort)*(byte *)(*(int *)(param_1 + 0x168) + iVar1) * 0x100);
+}
+
+

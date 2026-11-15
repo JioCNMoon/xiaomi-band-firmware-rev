@@ -1,1 +1,21 @@
-Ly8gZmlsZV91cGxvYWRfcG9sbF9jYiBAIDB4YzA1NzQxOCAgKHRodW1iKQoKdW5kZWZpbmVkNCBmaWxlX3VwbG9hZF9wb2xsX2NiKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGNoYXIgYWNTdGFja18xMSBbNV07CiAgCiAgZnVuY18weDBjMDU2NzQyKHBhcmFtXzEsMCxhY1N0YWNrXzExLDEpOwogIGZ1bmNfMHgwYzA2ZTgyYygxMDAwMCk7CiAgZnVuY18weDBjMDU2NzQyKHBhcmFtXzEsMCxhY1N0YWNrXzExLDEpOwogIGlmIChhY1N0YWNrXzExWzBdID09ICcmJykgewogICAgdVZhcjEgPSAwOwogIH0KICBlbHNlIHsKICAgIHVWYXIxID0gMHhmZmZmZmZlZDsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// file_upload_poll_cb @ 0xc057418  (thumb)
+
+undefined4 file_upload_poll_cb(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  char acStack_11 [5];
+  
+  func_0x0c056742(param_1,0,acStack_11,1);
+  func_0x0c06e82c(10000);
+  func_0x0c056742(param_1,0,acStack_11,1);
+  if (acStack_11[0] == '&') {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 0xffffffed;
+  }
+  return uVar1;
+}
+
+

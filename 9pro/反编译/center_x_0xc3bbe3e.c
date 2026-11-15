@@ -1,1 +1,11 @@
-Ly8gY2VudGVyX3ggQCAweGMzYmJlM2UgICh0aHVtYikKCnZvaWQgY2VudGVyX3godW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgKih1aW50ICopKHBhcmFtXzIgKyAweDFjKSA9IHBhcmFtXzQgJiAweGZmZmZmZmVmOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICsgMHg0MCkgPSAwOwogIHJldHVybjsKfQoKCg==
+// center_x @ 0xc3bbe3e  (thumb)
+
+void center_x(undefined4 param_1,int param_2,undefined4 param_3,uint param_4)
+
+{
+  *(uint *)(param_2 + 0x1c) = param_4 & 0xffffffef;
+  *(undefined2 *)(param_2 + 0x40) = 0;
+  return;
+}
+
+

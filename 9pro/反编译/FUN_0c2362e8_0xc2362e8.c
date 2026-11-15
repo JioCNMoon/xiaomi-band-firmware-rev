@@ -1,1 +1,31 @@
-Ly8gIEAgMHhjMjM2MmU4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIzNjJlOCh2b2lkKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yODsKICAKICBmdW5jXzB4MGMxYzJlZmEoKTsKICBmdW5jXzB4MGMxYmFmZTIoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgNCksMiwwKTsKICBmdW5jXzB4MGMzYmRiZjgoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgNCkpOwogIGZ1bmNfMHgwYzNjMWZmMigqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyA0KSk7CiAgdVZhcjEgPSBmdW5jXzB4MGMxZGViYTAoKTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyA4KSA9IHVWYXIxOwogIGZ1bmNfMHgwYzFlMTdkOCh1VmFyMSwweDJjNjk4M2IzKTsKICBmdW5jXzB4MGMxYmFmZTIoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgOCksNSwwKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzIzNzIzMCgpOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4YykgPSB1VmFyMTsKICBmdW5jXzB4MGMxYmFmZTIodVZhcjEsMSwweGFhLDB4MThjKTsKICBmdW5jXzB4MGMxYzExNTgoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHhjKSwmVU5LXzBjMmJkOGFkLDcpOwogIHVWYXIxID0gZnVuY18weDBjMjM3MjMwKCk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxMCkgPSB1VmFyMTsKICBmdW5jXzB4MGMxYmFmZTIodVZhcjEsMSw2LDB4MThjKTsKICBmdW5jXzB4MGMxYzExNTgoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxMCksJlVOS18wYzJiMjM2OSw3KTsKICAqKGludCAqKSh1bmFmZl9yOCArIDB4MzgpID0gdW5hZmZfcjQ7CiAgdVJhbTIwMGNiOTg4ID0gZnVuY18weDBjM2I0NTM0KDB4MjgwMDAxLCZVTktfMGMyYjY1ZDcsMCwwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2362e8  (thumb)
+
+void FUN_0c2362e8(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  int unaff_r8;
+  
+  func_0x0c1c2efa();
+  func_0x0c1bafe2(*(undefined4 *)(unaff_r4 + 4),2,0);
+  func_0x0c3bdbf8(*(undefined4 *)(unaff_r4 + 4));
+  func_0x0c3c1ff2(*(undefined4 *)(unaff_r4 + 4));
+  uVar1 = func_0x0c1deba0();
+  *(undefined4 *)(unaff_r4 + 8) = uVar1;
+  func_0x0c1e17d8(uVar1,0x2c6983b3);
+  func_0x0c1bafe2(*(undefined4 *)(unaff_r4 + 8),5,0);
+  uVar1 = func_0x0c237230();
+  *(undefined4 *)(unaff_r4 + 0xc) = uVar1;
+  func_0x0c1bafe2(uVar1,1,0xaa,0x18c);
+  func_0x0c1c1158(*(undefined4 *)(unaff_r4 + 0xc),&UNK_0c2bd8ad,7);
+  uVar1 = func_0x0c237230();
+  *(undefined4 *)(unaff_r4 + 0x10) = uVar1;
+  func_0x0c1bafe2(uVar1,1,6,0x18c);
+  func_0x0c1c1158(*(undefined4 *)(unaff_r4 + 0x10),&UNK_0c2b2369,7);
+  *(int *)(unaff_r8 + 0x38) = unaff_r4;
+  uRam200cb988 = func_0x0c3b4534(0x280001,&UNK_0c2b65d7,0,0);
+  return;
+}
+
+

@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMjdiOGRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI3YjhkYyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVTdGFja18xNTg7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzE1NCBbNjBdOwogIHVuZGVmaW5lZDEgYXVTdGFja18xMTggWzI2MF07CiAgCiAgaWYgKCoodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDgpID09ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNCwweDJjNmJkNzE0LDB4MmM2YmYzMWEsMHgyYzZjMDBlNCk7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAqKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgOCk7CiAgICB1U3RhY2tfMTU4ID0gMDsKICAgIGZ1bmNfMHgwYzQzNDljMChhdVN0YWNrXzE1NCwwLDB4M2MpOwogICAgZnVuY18weDBjMDY4MzUwKCZ1U3RhY2tfMTU4LDB4NDAsMHgyYzZiZDcyZCx1VmFyMik7CiAgICBmdW5jXzB4MGMwNjY5YzgoYXVTdGFja18xMTgsMHgyYzZhZWJiMywweDEwMCk7CiAgICBmdW5jXzB4MGM0Nzg1MzYoYXVTdGFja18xMTgsJnVTdGFja18xNTgsMHgxMDApOwogICAgZnVuY18weDBjNDc4NTM2KGF1U3RhY2tfMTE4LDB4MmM2YzRjNDIsMHgxMDApOwogICAgaVZhcjEgPSBmdW5jXzB4MGMwNmU3YTYoYXVTdGFja18xMTgsMCk7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNmJkNzY0LDB4MmM2YmYzMWEsMHgyYzZjMDBlNCxhdVN0YWNrXzExOCk7CiAgICAgIGZ1bmNfMHgwYzNiNDMxNChhdVN0YWNrXzExOCk7CiAgICAgIGZ1bmNfMHgwYzFjMWM4OChhdVN0YWNrXzExOCk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZiZDczYywweDJjNmJmMzFhLDB4MmM2YzAwZTQsdVZhcjIpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc27b8dc  (thumb)
+
+void FUN_0c27b8dc(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uStack_158;
+  undefined1 auStack_154 [60];
+  undefined1 auStack_118 [260];
+  
+  if (*(undefined4 **)(param_1 + 8) == (undefined4 *)0x0) {
+    func_0x0c06b0e8(4,0x2c6bd714,0x2c6bf31a,0x2c6c00e4);
+  }
+  else {
+    uVar2 = **(undefined4 **)(param_1 + 8);
+    uStack_158 = 0;
+    func_0x0c4349c0(auStack_154,0,0x3c);
+    func_0x0c068350(&uStack_158,0x40,0x2c6bd72d,uVar2);
+    func_0x0c0669c8(auStack_118,0x2c6aebb3,0x100);
+    func_0x0c478536(auStack_118,&uStack_158,0x100);
+    func_0x0c478536(auStack_118,0x2c6c4c42,0x100);
+    iVar1 = func_0x0c06e7a6(auStack_118,0);
+    if (iVar1 == 0) {
+      func_0x0c06b0e8(6,0x2c6bd764,0x2c6bf31a,0x2c6c00e4,auStack_118);
+      func_0x0c3b4314(auStack_118);
+      func_0x0c1c1c88(auStack_118);
+    }
+    else {
+      func_0x0c06b0e8(6,0x2c6bd73c,0x2c6bf31a,0x2c6c00e4,uVar2);
+    }
+  }
+  return;
+}
+
+

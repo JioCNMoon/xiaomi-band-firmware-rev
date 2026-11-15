@@ -1,1 +1,40 @@
-Ly8gZGF0ZU1vbnRoIEAgMHhjM2I1YmY4ICAodGh1bWIpCgp2b2lkIGRhdGVNb250aCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIGNoYXIgY1ZhcjE7CiAgaW50IGlWYXIyOwogIHVpbnQgdVZhcjM7CiAgCiAgaWYgKChwYXJhbV8yID09IDApICYmIChwYXJhbV8zICE9IDApKSB7CiAgICBmb3IgKGlWYXIyID0gMDsgaVZhcjIgPCAoaW50KShwYXJhbV80IC8gMHgxOCk7IGlWYXIyID0gaVZhcjIgKyAxKSB7CiAgICAgIGNWYXIxID0gKihjaGFyICopKHBhcmFtXzMgKyBpVmFyMiAqIDB4MTgpOwogICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNzRiMDZiLDB4MmM2ZWViNzIsMHgyYzc0YzM4YixjVmFyMSk7CiAgICAgIGlmIChjVmFyMSA9PSAnXHgwNScpIHsKICAgICAgICB1VmFyMyA9IDI7CkxBQl8wYzNiNWM0ODoKICAgICAgICBpZiAoYlJhbTIwMGNkZDdjICE9IHVWYXIzKSB7CiAgICAgICAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNzRiMDkzLDB4MmM2ZWViNzIsMHgyYzc0YzM4YiwKICAgICAgICAgICAgICAgICAgICAgICAgICAqKHVuZGVmaW5lZDQgKikoKHVpbnQpYlJhbTIwMGNkZDdjICogNCArIDB4MmM2ZWZlNzQpLAogICAgICAgICAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkNCAqKSh1VmFyMyAqIDQgKyAweDJjNmVmZTc0KSk7CiAgICAgICAgICBiUmFtMjAwY2RkN2MgPSAoYnl0ZSl1VmFyMzsKICAgICAgICAgIGJnX2ltZ19vcGEoMHhkLDB4MjAwY2RkN2MsMCk7CiAgICAgICAgfQogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlmIChjVmFyMSA9PSAnXHgwMycpIHsKICAgICAgICAgIHVWYXIzID0gMTsKICAgICAgICAgIGdvdG8gTEFCXzBjM2I1YzQ4OwogICAgICAgIH0KICAgICAgICBpZiAoY1ZhcjEgPT0gJ1x4MDQnKSB7CiAgICAgICAgICB1VmFyMyA9IDM7CiAgICAgICAgICBnb3RvIExBQl8wYzNiNWM0ODsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// dateMonth @ 0xc3b5bf8  (thumb)
+
+void dateMonth(undefined4 param_1,int param_2,int param_3,uint param_4)
+
+{
+  char cVar1;
+  int iVar2;
+  uint uVar3;
+  
+  if ((param_2 == 0) && (param_3 != 0)) {
+    for (iVar2 = 0; iVar2 < (int)(param_4 / 0x18); iVar2 = iVar2 + 1) {
+      cVar1 = *(char *)(param_3 + iVar2 * 0x18);
+      func_0x0c06b0e8(6,0x2c74b06b,0x2c6eeb72,0x2c74c38b,cVar1);
+      if (cVar1 == '\x05') {
+        uVar3 = 2;
+LAB_0c3b5c48:
+        if (bRam200cdd7c != uVar3) {
+          func_0x0c06b0e8(6,0x2c74b093,0x2c6eeb72,0x2c74c38b,
+                          *(undefined4 *)((uint)bRam200cdd7c * 4 + 0x2c6efe74),
+                          *(undefined4 *)(uVar3 * 4 + 0x2c6efe74));
+          bRam200cdd7c = (byte)uVar3;
+          bg_img_opa(0xd,0x200cdd7c,0);
+        }
+      }
+      else {
+        if (cVar1 == '\x03') {
+          uVar3 = 1;
+          goto LAB_0c3b5c48;
+        }
+        if (cVar1 == '\x04') {
+          uVar3 = 3;
+          goto LAB_0c3b5c48;
+        }
+      }
+    }
+  }
+  return;
+}
+
+

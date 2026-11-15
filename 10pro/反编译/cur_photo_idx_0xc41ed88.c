@@ -1,1 +1,16 @@
-Ly8gY3VyX3Bob3RvX2lkeCBAIDB4YzQxZWQ4OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY3VyX3Bob3RvX2lkeCh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzRjODIxMCgpOwogIGlmIChpVmFyMSAhPSA3KSB7CiAgICByZXR1cm47CiAgfQogICgqcGNSYW0yMDBlYjZlMCkoMCk7CiAgcmV0dXJuOwp9CgoK
+// cur_photo_idx @ 0xc41ed88  (FUN_0c3a2658)
+
+void cur_photo_idx(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8210();
+  if (iVar1 != 7) {
+    return;
+  }
+  (*pcRam200eb6e0)(0);
+  return;
+}
+
+

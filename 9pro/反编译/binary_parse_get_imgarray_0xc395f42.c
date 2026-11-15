@@ -1,1 +1,14 @@
-Ly8gYmluYXJ5X3BhcnNlX2dldF9pbWdhcnJheSBAIDB4YzM5NWY0MiAgKHRodW1iKQoKdW5kZWZpbmVkNCBiaW5hcnlfcGFyc2VfZ2V0X2ltZ2FycmF5KGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzM4MmQ1YSgpOwogIGlmICgqKGludCAqKShwYXJhbV8xICsgMHgxNCkgIT0gMCkgewogICAgZnVuY18weDBjMWMyNzg0KCk7CiAgICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpID0gMDsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// binary_parse_get_imgarray @ 0xc395f42  (thumb)
+
+undefined4 binary_parse_get_imgarray(int param_1)
+
+{
+  func_0x0c382d5a();
+  if (*(int *)(param_1 + 0x14) != 0) {
+    func_0x0c1c2784();
+    *(undefined4 *)(param_1 + 0x14) = 0;
+  }
+  return 0;
+}
+
+

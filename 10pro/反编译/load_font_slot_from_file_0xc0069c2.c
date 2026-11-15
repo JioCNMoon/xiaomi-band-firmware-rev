@@ -1,1 +1,29 @@
-Ly8gbG9hZF9mb250X3Nsb3RfZnJvbV9maWxlIEAgMHhjMDA2OWMyICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBsb2FkX2ZvbnRfc2xvdF9mcm9tX2ZpbGUoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVzaG9ydCAqcHVWYXIyOwogIAogIHB1VmFyMiA9ICh1c2hvcnQgKikocGFyYW1fMSArIDB4Mjc0KTsKICBkbyB7CiAgICBwdVZhcjIgPSBwdVZhcjIgKyAxOwogICAgaWYgKHBhcmFtXzMgPCAqcHVWYXIyKSB7CiAgICAgIHBhcmFtXzMgPSAodWludCkqcHVWYXIyOwogICAgfQogIH0gd2hpbGUgKHB1VmFyMiAhPSAodXNob3J0ICopKHBhcmFtXzEgKyAweDI4OCkpOwogIGlmICgoKih1c2hvcnQgKikocGFyYW1fMSArIDB4MjcyKSA8IDB4MzIpIHx8CiAgICAgKCh1aW50KSoodXNob3J0ICopKHBhcmFtXzEgKyAweDI4OCkgPCAodWludCkqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgyODApKSkgewogICAgdVZhcjEgPSAwOwogIH0KICBlbHNlIGlmICgoaW50KSh1aW50KSoodXNob3J0ICopKHBhcmFtXzEgKyAweDI4OCkgPCAoaW50KShwYXJhbV8zIC0gNSkpIHsKICAgIHVWYXIxID0gMDsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDE7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// load_font_slot_from_file @ 0xc0069c2  (FUN_0c3a2658)
+
+undefined4 load_font_slot_from_file(int param_1,undefined4 param_2,uint param_3)
+
+{
+  undefined4 uVar1;
+  ushort *puVar2;
+  
+  puVar2 = (ushort *)(param_1 + 0x274);
+  do {
+    puVar2 = puVar2 + 1;
+    if (param_3 < *puVar2) {
+      param_3 = (uint)*puVar2;
+    }
+  } while (puVar2 != (ushort *)(param_1 + 0x288));
+  if ((*(ushort *)(param_1 + 0x272) < 0x32) ||
+     ((uint)*(ushort *)(param_1 + 0x288) < (uint)*(ushort *)(param_1 + 0x280))) {
+    uVar1 = 0;
+  }
+  else if ((int)(uint)*(ushort *)(param_1 + 0x288) < (int)(param_3 - 5)) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 1;
+  }
+  return uVar1;
+}
+
+

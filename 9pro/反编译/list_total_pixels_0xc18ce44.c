@@ -1,1 +1,16 @@
-Ly8gbGlzdF90b3RhbF9waXhlbHMgQCAweGMxOGNlNDQgICh0aHVtYikKCnZvaWQgbGlzdF90b3RhbF9waXhlbHMoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IEZVTl8wYzE4NzlkMChwYXJhbV8xLDB4MmM2NzMwMWMsMCwzLHBhcmFtXzQpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCkgPSB1VmFyMTsKICB1VmFyMSA9IGZ1bmNfMHgwYzA4NGI4NCgweDJjNjczMDg0LDAsMCwxKTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTApID0gdVZhcjE7CiAgZXZlbnRfYnQocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// list_total_pixels @ 0xc18ce44  (thumb)
+
+void list_total_pixels(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c1879d0(param_1,0x2c67301c,0,3,param_4);
+  *(undefined4 *)(param_1 + 0x14) = uVar1;
+  uVar1 = func_0x0c084b84(0x2c673084,0,0,1);
+  *(undefined4 *)(param_1 + 0x10) = uVar1;
+  event_bt(param_1);
+  return;
+}
+
+

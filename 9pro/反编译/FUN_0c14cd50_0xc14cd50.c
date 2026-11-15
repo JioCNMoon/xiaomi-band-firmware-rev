@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjMTRjZDUwICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzE0Y2Q1MCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdWludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgaW50ICp1bmFmZl9yNjsKICB1bmRlZmluZWQ4IHVWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgCiAgaWYgKHBhcmFtXzMgPT0gMHgyZCkgewogICAgcGFyYW1fMyA9ICh1aW50KSooYnl0ZSAqKSgoaW50KXVuYWZmX3I2ICsgMHgxMSk7CiAgICB1bmFmZl9yNCA9IChpbnQpdW5hZmZfcjYgKyAweDExOwogICAgaWYgKChwYXJhbV8zID09IDB4MzApICYmIChwYXJhbV80ID09IDIpKSB7CiAgICAgIHJldHVybiAweDdmZmY0MDAwMDAwMDA7CiAgICB9CiAgfQogIGlmICgocGFyYW1fMyAtIDB4MzAgPCAxMCkgfHwKICAgICAoKChwYXJhbV8zID09IDB4NDkgJiYgKHBhcmFtXzIgLSB1bmFmZl9yNCA9PSA4KSkgJiYKICAgICAgKGlWYXIxID0gZnVuY18weDBjMDY2NzRlKHVuYWZmX3I0ICsgMSwweDJjNjVlOGRhLDcpLCBpVmFyMSA9PSAwKSkpKSB7CiAgICAqdW5hZmZfcjYgPSAqdW5hZmZfcjYgKyAxOwogICAgdVZhcjIgPSBmdW5jXzB4MGMxNTI1ZWEoKTsKICAgIGlmICgoaW50KSgodWxvbmdsb25nKXVWYXIyID4+IDB4MjApID09IDYpIHsKICAgICAgcmV0dXJuIHVWYXIyOwogICAgfQogICAgdVZhcjMgPSBmdW5jXzB4MGMxNTY3NjQoKTsKICAgIGlmICgoaW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApID09IDYpIHsKICAgICAgRlVOXzBjMTRjMGQwKCk7CiAgICAgIHJldHVybiBDT05DQVQ0NCg2LChpbnQpdVZhcjMpOwogICAgfQogICAgaVZhcjEgPSBmdW5jXzB4MGM0NDIwZmMoKTsKICAgIEZVTl8wYzE0YzBkMCgpOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgcmV0dXJuIHVWYXIyOwogICAgfQogICAgRlVOXzBjMTRjMGQwKCk7CiAgfQogIHJldHVybiAweDMwMDAwMDAwMDsKfQoKCg==
+//  @ 0xc14cd50  (thumb)
+
+undefined8 FUN_0c14cd50(undefined4 param_1,int param_2,uint param_3,int param_4)
+
+{
+  int iVar1;
+  int unaff_r4;
+  int *unaff_r6;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  
+  if (param_3 == 0x2d) {
+    param_3 = (uint)*(byte *)((int)unaff_r6 + 0x11);
+    unaff_r4 = (int)unaff_r6 + 0x11;
+    if ((param_3 == 0x30) && (param_4 == 2)) {
+      return 0x7fff400000000;
+    }
+  }
+  if ((param_3 - 0x30 < 10) ||
+     (((param_3 == 0x49 && (param_2 - unaff_r4 == 8)) &&
+      (iVar1 = func_0x0c06674e(unaff_r4 + 1,0x2c65e8da,7), iVar1 == 0)))) {
+    *unaff_r6 = *unaff_r6 + 1;
+    uVar2 = func_0x0c1525ea();
+    if ((int)((ulonglong)uVar2 >> 0x20) == 6) {
+      return uVar2;
+    }
+    uVar3 = func_0x0c156764();
+    if ((int)((ulonglong)uVar3 >> 0x20) == 6) {
+      FUN_0c14c0d0();
+      return CONCAT44(6,(int)uVar3);
+    }
+    iVar1 = func_0x0c4420fc();
+    FUN_0c14c0d0();
+    if (iVar1 == 0) {
+      return uVar2;
+    }
+    FUN_0c14c0d0();
+  }
+  return 0x300000000;
+}
+
+

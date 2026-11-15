@@ -1,1 +1,16 @@
-Ly8gYnRfbG93ZXJwb3dlcl9lbnRlciBAIDB4YzA1NmQxMCAgKHRodW1iKQoKdm9pZCBidF9sb3dlcnBvd2VyX2VudGVyKHVuZGVmaW5lZDEgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTQgWzRdOwogIAogICgqcGNSYW0yMDBiNDhlNCkoMCk7CiAgYXVTdGFja18xNFswXSA9IHBhcmFtXzE7CiAgKCpwY1JhbTIwMGI0OGVjKShhdVN0YWNrXzE0LDEpOwogICgqcGNSYW0yMDBiNDhlNCkoMSk7CiAgYmx1ZWxldF9nYXBfZ2V0X2FjbF9oYW5kbGUoMyk7CiAgcmV0dXJuOwp9CgoK
+// bt_lowerpower_enter @ 0xc056d10  (thumb)
+
+void bt_lowerpower_enter(undefined1 param_1)
+
+{
+  undefined1 auStack_14 [4];
+  
+  (*pcRam200b48e4)(0);
+  auStack_14[0] = param_1;
+  (*pcRam200b48ec)(auStack_14,1);
+  (*pcRam200b48e4)(1);
+  bluelet_gap_get_acl_handle(3);
+  return;
+}
+
+

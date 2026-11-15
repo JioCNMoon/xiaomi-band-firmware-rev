@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMzQxMzdjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM0MTM3YyhpbnQgcGFyYW1fMSkKCnsKICBjaGFyICpwY1ZhcjE7CiAgCiAgcGNWYXIxID0gKGNoYXIgKikocGFyYW1fMSArIC0xKTsKICBkbyB7CiAgICBpZiAocGNWYXIxID09IChjaGFyICopKHBhcmFtXzEgKyA1KSkgewogICAgICByZXR1cm4gMTsKICAgIH0KICAgIHBjVmFyMSA9IHBjVmFyMSArIDE7CiAgfSB3aGlsZSAoKnBjVmFyMSA9PSAnXDAnKTsKICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc34137c  (thumb)
+
+undefined4 FUN_0c34137c(int param_1)
+
+{
+  char *pcVar1;
+  
+  pcVar1 = (char *)(param_1 + -1);
+  do {
+    if (pcVar1 == (char *)(param_1 + 5)) {
+      return 1;
+    }
+    pcVar1 = pcVar1 + 1;
+  } while (*pcVar1 == '\0');
+  return 0;
+}
+
+

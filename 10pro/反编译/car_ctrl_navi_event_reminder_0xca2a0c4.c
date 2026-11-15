@@ -1,1 +1,15 @@
-Ly8gY2FyX2N0cmxfbmF2aV9ldmVudF9yZW1pbmRlciBAIDB4Y2EyYTBjNCAgKEZVTl8wYzNhMjY1OCkKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBjYXJfY3RybF9uYXZpX2V2ZW50X3JlbWluZGVyKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgaW50IHVuYWZmX3I1OwogIAogICoodXNob3J0ICopKHBhcmFtXzMgKyA0KSA9ICh1c2hvcnQpKihieXRlICopKHVuYWZmX3I1ICsgMHgxZCk7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBGVU5fMGMxMjRmZDggZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// car_ctrl_navi_event_reminder @ 0xca2a0c4  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void car_ctrl_navi_event_reminder(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int unaff_r5;
+  
+  *(ushort *)(param_3 + 4) = (ushort)*(byte *)(unaff_r5 + 0x1d);
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

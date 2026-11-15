@@ -1,1 +1,12 @@
-Ly8gbGF5ZXJDb2xvciBAIDB4YzlkNTI3NiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbGF5ZXJDb2xvcih1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzljZjhmOChwYXJhbV8xWzFdKTsKICBmdW5jXzB4MGM5ZDAxNDAoKnBhcmFtXzEpOwogIGZ1bmNfMHgwYzEzOGZmOChwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// layerColor @ 0xc9d5276  (FUN_0c3a2658)
+
+void layerColor(undefined4 *param_1)
+
+{
+  func_0x0c9cf8f8(param_1[1]);
+  func_0x0c9d0140(*param_1);
+  func_0x0c138ff8(param_1);
+  return;
+}
+
+

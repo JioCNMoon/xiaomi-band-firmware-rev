@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjM2IzYzI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiM2MyNCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIAogICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgzMCkgPSAzNjAwMDAwOwogIGZ1bmNfMHgwYzFiYTYzOChwYXJhbV8yKTsKICBpVmFyMSA9IGZ1bmNfMHgwYzFkYTI4OCgmVU5LXzBjNDM3Y2E1LDYwMDAwLHBhcmFtXzIpOwogICooaW50ICopKHBhcmFtXzIgKyAweDM0KSA9IGlWYXIxOwogICooYnl0ZSAqKShpVmFyMSArIDB4MTQpID0gKihieXRlICopKGlWYXIxICsgMHgxNCkgfCAxOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3b3c24  (thumb)
+
+void FUN_0c3b3c24(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  
+  *(undefined4 *)(param_2 + 0x30) = 3600000;
+  func_0x0c1ba638(param_2);
+  iVar1 = func_0x0c1da288(&UNK_0c437ca5,60000,param_2);
+  *(int *)(param_2 + 0x34) = iVar1;
+  *(byte *)(iVar1 + 0x14) = *(byte *)(iVar1 + 0x14) | 1;
+  return;
+}
+
+

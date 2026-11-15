@@ -1,1 +1,17 @@
-Ly8gZ3ltX2RhdGEgQCAweGMwOGMzZTAgICh0aHVtYikKCmludCBneW1fZGF0YShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgZm9yIChpVmFyMSA9ICooaW50ICopKCooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDIwKSArIDB4MmMpICsgMHgyMCk7CiAgICAgIChpVmFyMSAhPSAwICYmCiAgICAgICgoKihpbnQgKikocGFyYW1fMSArIDB4MjApICE9ICooaW50ICopKGlWYXIxICsgMHgyMCkgfHwKICAgICAgICgqKHNob3J0ICopKGlWYXIxICsgMHgxMCkgIT0gKihzaG9ydCAqKShwYXJhbV8xICsgMHgyNCkpKSkpOyBpVmFyMSA9ICooaW50ICopKGlWYXIxICsgMHg0YykpCiAgewogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// gym_data @ 0xc08c3e0  (thumb)
+
+int gym_data(int param_1)
+
+{
+  int iVar1;
+  
+  for (iVar1 = *(int *)(*(int *)(*(int *)(param_1 + 0x20) + 0x2c) + 0x20);
+      (iVar1 != 0 &&
+      ((*(int *)(param_1 + 0x20) != *(int *)(iVar1 + 0x20) ||
+       (*(short *)(iVar1 + 0x10) != *(short *)(param_1 + 0x24))))); iVar1 = *(int *)(iVar1 + 0x4c))
+  {
+  }
+  return iVar1;
+}
+
+

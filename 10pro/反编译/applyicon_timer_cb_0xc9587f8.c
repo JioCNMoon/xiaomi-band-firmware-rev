@@ -1,1 +1,20 @@
-Ly8gYXBwbHlpY29uX3RpbWVyX2NiIEAgMHhjOTU4N2Y4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhcHBseWljb25fdGltZXJfY2IoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVpbnQgYXVTdGFja18xYyBbMl07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgCiAgZnVuY18weDBjOTcxNTg0KGF1U3RhY2tfMWMsKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDI4YykpOwogIHVWYXIxID0gZnVuY18weDBjOGRhMTk0KHBhcmFtXzEsYXVTdGFja18xYyk7CiAgKnBhcmFtXzIgPSB1VmFyMTsKICBpZiAoLTEgPCAoaW50KShhdVN0YWNrXzFjWzBdIDw8IDB4MWYpKSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzY4ODg2NCh1U3RhY2tfMTQsYXVTdGFja18xY1swXSAmIDB4ZmZmZmZmZmUpOwogIHJldHVybjsKfQoKCg==
+// applyicon_timer_cb @ 0xc9587f8  (FUN_0c3a2658)
+
+void applyicon_timer_cb(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  uint auStack_1c [2];
+  undefined4 uStack_14;
+  
+  func_0x0c971584(auStack_1c,*(undefined4 *)(param_1 + 0x28c));
+  uVar1 = func_0x0c8da194(param_1,auStack_1c);
+  *param_2 = uVar1;
+  if (-1 < (int)(auStack_1c[0] << 0x1f)) {
+    return;
+  }
+  func_0x0c688864(uStack_14,auStack_1c[0] & 0xfffffffe);
+  return;
+}
+
+

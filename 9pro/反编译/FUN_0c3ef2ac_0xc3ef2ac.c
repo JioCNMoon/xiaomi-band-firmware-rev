@@ -1,1 +1,31 @@
-Ly8gIEAgMHhjM2VmMmFjICAodGh1bWIpCgp1aW50IEZVTl8wYzNlZjJhYyhmbG9hdCBwYXJhbV8xLGZsb2F0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgZmxvYXQgZXh0cmFvdXRfczA7CiAgCiAgaWYgKE5BTihwYXJhbV8xKSB8fCBOQU4ocGFyYW1fMikpIHsKICAgIGlmIChOQU4ocGFyYW1fMSkpIHsKICAgICAgdVZhcjIgPSAodWludClOQU4ocGFyYW1fMik7CiAgICB9CiAgICBlbHNlIHsKICAgICAgdVZhcjIgPSAwOwogICAgfQogIH0KICBlbHNlIHsKICAgIHVWYXIyID0gZnVuY18weDBjNDhjMmQ0KHBhcmFtXzEgLSBwYXJhbV8yKTsKICAgIGlWYXIxID0gKHVpbnQpKGV4dHJhb3V0X3MwIDwgMC4wMDAxKSA8PCAweDFmOwogICAgaWYgKGlWYXIxIDwgMCkgewogICAgICB1VmFyMiA9IDE7CiAgICB9CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICB1VmFyMiA9IDA7CiAgICB9CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+//  @ 0xc3ef2ac  (thumb)
+
+uint FUN_0c3ef2ac(float param_1,float param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  float extraout_s0;
+  
+  if (NAN(param_1) || NAN(param_2)) {
+    if (NAN(param_1)) {
+      uVar2 = (uint)NAN(param_2);
+    }
+    else {
+      uVar2 = 0;
+    }
+  }
+  else {
+    uVar2 = func_0x0c48c2d4(param_1 - param_2);
+    iVar1 = (uint)(extraout_s0 < 0.0001) << 0x1f;
+    if (iVar1 < 0) {
+      uVar2 = 1;
+    }
+    if (-1 < iVar1) {
+      uVar2 = 0;
+    }
+  }
+  return uVar2;
+}
+
+

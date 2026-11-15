@@ -1,1 +1,24 @@
-Ly8gbnVtX2Nvbm5lY3RzIEAgMHhjMDZiNDcwICAodGh1bWIpCgp1bmRlZmluZWQ4IG51bV9jb25uZWN0cyh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzAzYjA5NCgwLCZ1U3RhY2tfMjApOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICBpZiAocGFyYW1fMSAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgICAqcGFyYW1fMSA9IHVTdGFja18yMDsKICAgICAgcGFyYW1fMVsxXSA9IHVTdGFja18xYzsKICAgIH0KICB9CiAgZWxzZSB7CiAgICB1U3RhY2tfMjAgPSAweGZmZmZmZmZmOwogICAgdVN0YWNrXzFjID0gMHhmZmZmZmZmZjsKICB9CiAgcmV0dXJuIENPTkNBVDQ0KHVTdGFja18xYyx1U3RhY2tfMjApOwp9CgoK
+// num_connects @ 0xc06b470  (thumb)
+
+undefined8 num_connects(undefined4 *param_1)
+
+{
+  int iVar1;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  iVar1 = func_0x0c03b094(0,&uStack_20);
+  if (iVar1 == 0) {
+    if (param_1 != (undefined4 *)0x0) {
+      *param_1 = uStack_20;
+      param_1[1] = uStack_1c;
+    }
+  }
+  else {
+    uStack_20 = 0xffffffff;
+    uStack_1c = 0xffffffff;
+  }
+  return CONCAT44(uStack_1c,uStack_20);
+}
+
+

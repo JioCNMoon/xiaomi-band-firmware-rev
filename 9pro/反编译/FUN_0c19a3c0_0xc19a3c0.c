@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMTlhM2MwICAodGh1bWIpCgp2b2lkIEZVTl8wYzE5YTNjMChpbnQgKnBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1aW50IGV4dHJhb3V0X3IxOwogIAogIGlmICgweDE1NTU1NTU1IDwgcGFyYW1fMikgewogICAgZnVuY18weDBjMDY0YjgwKCk7CiAgICBwYXJhbV8yID0gZXh0cmFvdXRfcjE7CiAgfQogIGlWYXIxID0gZnVuY18weDBjNDkxNmQ4KHBhcmFtXzIgKiAweGMpOwogICpwYXJhbV8xID0gaVZhcjE7CiAgcGFyYW1fMVsxXSA9IGlWYXIxOwogIHBhcmFtXzFbMl0gPSBpVmFyMSArIHBhcmFtXzIgKiAweGM7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc19a3c0  (thumb)
+
+void FUN_0c19a3c0(int *param_1,uint param_2)
+
+{
+  int iVar1;
+  uint extraout_r1;
+  
+  if (0x15555555 < param_2) {
+    func_0x0c064b80();
+    param_2 = extraout_r1;
+  }
+  iVar1 = func_0x0c4916d8(param_2 * 0xc);
+  *param_1 = iVar1;
+  param_1[1] = iVar1;
+  param_1[2] = iVar1 + param_2 * 0xc;
+  return;
+}
+
+

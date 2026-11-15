@@ -1,1 +1,11 @@
-Ly8gaW5pdEZ1bmN0aW9ucyBAIDB4YzdmZjVhYyAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBpbml0RnVuY3Rpb25zKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjZGE3N2I4OwogIGZ1bmNfMHgwYzE1Y2E1NCgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// initFunctions @ 0xc7ff5ac  (FUN_0c3a2658)
+
+undefined4 * initFunctions(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda77b8;
+  func_0x0c15ca54();
+  return param_1;
+}
+
+

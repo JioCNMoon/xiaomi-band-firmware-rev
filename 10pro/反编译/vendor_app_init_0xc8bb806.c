@@ -1,1 +1,10 @@
-Ly8gdmVuZG9yX2FwcF9pbml0IEAgMHhjOGJiODA2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB2ZW5kb3JfYXBwX2luaXQodm9pZCkKCnsKICBmdW5jXzB4MGM5MDg5YjQoMiwweDJjY2E2ZWNjLDB4MmNjYTZlYjQpOwogIHJldHVybjsKfQoKCg==
+// vendor_app_init @ 0xc8bb806  (FUN_0c3a2658)
+
+void vendor_app_init(void)
+
+{
+  func_0x0c9089b4(2,0x2cca6ecc,0x2cca6eb4);
+  return;
+}
+
+

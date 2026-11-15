@@ -1,1 +1,17 @@
-Ly8gZHJhd19kZXRhaWwgQCAweGMwZmQxYzYgICh0aHVtYikKCnZvaWQgZHJhd19kZXRhaWwodm9pZCkKCnsKICB1aW50IGluX3IzOwogIHVpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICBpbnQgdW5hZmZfcjg7CiAgCiAgKih1aW50ICopKHVuYWZmX3I4ICsgdW5hZmZfcjUgKiA0KSA9IGluX3IzIHwgMHgxMzsKICAqKHVpbnQgKikodW5hZmZfcjYgKyA0KSA9IHVuYWZmX3I0IHwgMHg1MjsKICByZXR1cm47Cn0KCgo=
+// draw_detail @ 0xc0fd1c6  (thumb)
+
+void draw_detail(void)
+
+{
+  uint in_r3;
+  uint unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  int unaff_r8;
+  
+  *(uint *)(unaff_r8 + unaff_r5 * 4) = in_r3 | 0x13;
+  *(uint *)(unaff_r6 + 4) = unaff_r4 | 0x52;
+  return;
+}
+
+

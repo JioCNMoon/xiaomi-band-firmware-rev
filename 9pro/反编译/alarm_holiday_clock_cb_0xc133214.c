@@ -1,1 +1,38 @@
-Ly8gYWxhcm1faG9saWRheV9jbG9ja19jYiBAIDB4YzEzMzIxNCAgKHRodW1iKQoKaW50IGFsYXJtX2hvbGlkYXlfY2xvY2tfY2IoaW50IHBhcmFtXzEsdW5kZWZpbmVkMSAqcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgKnB1VmFyMzsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICAKICBwdVZhcjMgPSAqKHVuZGVmaW5lZDQgKiopKHBhcmFtXzEgKyAweDEyNCk7CiAgaVZhcjEgPSBmdW5jXzB4MGM0NTc4YWMoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGJmNCksJnVTdGFja18xYywmdVN0YWNrXzIwKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgaVZhcjIgPSBmdW5jXzB4MGM0MzQ5MjAodVN0YWNrXzFjLDAsdVN0YWNrXzIwKTsKICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgIGlWYXIyID0gZnVuY18weDBjMmZlMzBjKHVTdGFja18xYywxKTsKICAgICAgcHVWYXIzWzJdID0gaVZhcjI7CiAgICAgICpwdVZhcjMgPSB1U3RhY2tfMWM7CiAgICAgIHB1VmFyM1sxXSA9IHVTdGFja18xYzsKICAgICAgaWYgKCgoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4NjZjKSA8PCAweDFiKSA8IDApIHx8IChpVmFyMiAhPSAtMSkpIHsKICAgICAgICAqcGFyYW1fMiA9IDE7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgRlVOXzBjMTJmMjk4KHBhcmFtXzEsMHgyYzY1NjhlZCwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4YmY0KSk7CiAgICAgICAgYWxhcm1fbXNnYm94X3Nob3cocGFyYW1fMSwweDI1LDApOwogICAgICAgIGlWYXIxID0gMHgyNTsKICAgICAgfQogICAgfQogICAgZWxzZSB7CiAgICAgICgqcGNSYW0yMDBhMTljYykodVN0YWNrXzFjKTsKICAgICAgaVZhcjEgPSAzOwogICAgfQogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// alarm_holiday_clock_cb @ 0xc133214  (thumb)
+
+int alarm_holiday_clock_cb(int param_1,undefined1 *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  puVar3 = *(undefined4 **)(param_1 + 0x124);
+  iVar1 = func_0x0c4578ac(*(undefined4 *)(param_1 + 0xbf4),&uStack_1c,&uStack_20);
+  if (iVar1 == 0) {
+    iVar2 = func_0x0c434920(uStack_1c,0,uStack_20);
+    if (iVar2 == 0) {
+      iVar2 = func_0x0c2fe30c(uStack_1c,1);
+      puVar3[2] = iVar2;
+      *puVar3 = uStack_1c;
+      puVar3[1] = uStack_1c;
+      if (((int)((uint)*(byte *)(param_1 + 0x66c) << 0x1b) < 0) || (iVar2 != -1)) {
+        *param_2 = 1;
+      }
+      else {
+        FUN_0c12f298(param_1,0x2c6568ed,*(undefined4 *)(param_1 + 0xbf4));
+        alarm_msgbox_show(param_1,0x25,0);
+        iVar1 = 0x25;
+      }
+    }
+    else {
+      (*pcRam200a19cc)(uStack_1c);
+      iVar1 = 3;
+    }
+  }
+  return iVar1;
+}
+
+

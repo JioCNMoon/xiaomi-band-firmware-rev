@@ -1,1 +1,12 @@
-Ly8gc2Vuc29yX2FjY2VsX3RvcGljX2NiIEAgMHhjMGFkOWVhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzZW5zb3JfYWNjZWxfdG9waWNfY2IKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCwKICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV81KQoKewogIGZ1bmNfMHgwYzBjN2VhMChwYXJhbV8xLHBhcmFtXzIscGFyYW1fNSk7CiAgcmV0dXJuOwp9CgoK
+// sensor_accel_topic_cb @ 0xc0ad9ea  (FUN_0c3a2658)
+
+void sensor_accel_topic_cb
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+               undefined4 param_5)
+
+{
+  func_0x0c0c7ea0(param_1,param_2,param_5);
+  return;
+}
+
+

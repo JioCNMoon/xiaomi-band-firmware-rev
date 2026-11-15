@@ -1,1 +1,10 @@
-Ly8gc3dpbV9yZWNvcmQgQCAweGM1ZWU0ZmEgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHN3aW1fcmVjb3JkKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzVmMmZjMCgweDIwLHBhcmFtXzMpOwogIHJldHVybiAxOwp9CgoK
+// swim_record @ 0xc5ee4fa  (FUN_0c3a2658)
+
+undefined4 swim_record(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c5f2fc0(0x20,param_3);
+  return 1;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMTMwMzcwICAodGh1bWIpCgpib29sIEZVTl8wYzEzMDM3MCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGJvb2wgYlZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlmIChwYXJhbV8yID09IHBhcmFtXzQpIHsKICAgIGlWYXIyID0gZnVuY18weDBjMDY2NzRlKHBhcmFtXzEscGFyYW1fMyxwYXJhbV8yLHBhcmFtXzQscGFyYW1fNCk7CiAgICBiVmFyMSA9IGlWYXIyID09IDA7CiAgfQogIGVsc2UgewogICAgYlZhcjEgPSBmYWxzZTsKICB9CiAgcmV0dXJuIGJWYXIxOwp9CgoK
+//  @ 0xc130370  (thumb)
+
+bool FUN_0c130370(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  bool bVar1;
+  int iVar2;
+  
+  if (param_2 == param_4) {
+    iVar2 = func_0x0c06674e(param_1,param_3,param_2,param_4,param_4);
+    bVar1 = iVar2 == 0;
+  }
+  else {
+    bVar1 = false;
+  }
+  return bVar1;
+}
+
+

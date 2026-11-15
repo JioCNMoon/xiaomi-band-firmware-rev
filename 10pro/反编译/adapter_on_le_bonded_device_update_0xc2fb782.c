@@ -1,1 +1,21 @@
-Ly8gYWRhcHRlcl9vbl9sZV9ib25kZWRfZGV2aWNlX3VwZGF0ZSBAIDB4YzJmYjc4MiAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgYWRhcHRlcl9vbl9sZV9ib25kZWRfZGV2aWNlX3VwZGF0ZSh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCBpbl9yMzsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzc1NzYwMCgpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICByZXR1cm4gMDsKICB9CiAgaVZhcjIgPSBmdW5jXzB4MGMzMDQyYTQoMyk7CiAgaWYgKGlWYXIyICE9IDApIHsKICAgIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNTUzMWMsMHgyY2NmZjU0NCxpVmFyMSxpbl9yMyk7CiAgfQogIHJldHVybiAxOwp9CgoK
+// adapter_on_le_bonded_device_update @ 0xc2fb782  (FUN_0c3a2658)
+
+undefined4 adapter_on_le_bonded_device_update(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 in_r3;
+  
+  iVar1 = func_0x0c757600();
+  if (iVar1 == 0) {
+    return 0;
+  }
+  iVar2 = func_0x0c3042a4(3);
+  if (iVar2 != 0) {
+    func_0x0c130d20(3,0x2cb5531c,0x2ccff544,iVar1,in_r3);
+  }
+  return 1;
+}
+
+

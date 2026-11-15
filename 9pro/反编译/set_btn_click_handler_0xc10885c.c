@@ -1,1 +1,15 @@
-Ly8gc2V0X2J0bl9jbGlja19oYW5kbGVyIEAgMHhjMTA4ODVjICAodGh1bWIpCgpib29sIHNldF9idG5fY2xpY2tfaGFuZGxlcihpbnQgcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICAKICBwaVZhcjEgPSAqKGludCAqKikocGFyYW1fMSArIDB4Yyk7CiAgKnBpVmFyMSA9IHBhcmFtXzE7CiAgKih1bmRlZmluZWQxICopKHBpVmFyMSArIDIpID0gMHg0ODsKICAqKGludCAqKShwYXJhbV8xICsgMHhjKSA9ICooaW50ICopKHBhcmFtXzEgKyAweGMpICsgMHgxMDsKICByZXR1cm4gKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4MTApICsgMHhhMCkgPT0gcGFyYW1fMTsKfQoKCg==
+// set_btn_click_handler @ 0xc10885c  (thumb)
+
+bool set_btn_click_handler(int param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = *(int **)(param_1 + 0xc);
+  *piVar1 = param_1;
+  *(undefined1 *)(piVar1 + 2) = 0x48;
+  *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 0x10;
+  return *(int *)(*(int *)(param_1 + 0x10) + 0xa0) == param_1;
+}
+
+

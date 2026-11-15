@@ -1,1 +1,10 @@
-Ly8gZ2V0X3dpZGdldF91aWQgQCAweGM5N2E1ZjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldF93aWRnZXRfdWlkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM3YTI4OTgocGFyYW1fMSwweDJjZGI3MjZjKTsKICByZXR1cm47Cn0KCgo=
+// get_widget_uid @ 0xc97a5f8  (FUN_0c3a2658)
+
+void get_widget_uid(undefined4 param_1)
+
+{
+  func_0x0c7a2898(param_1,0x2cdb726c);
+  return;
+}
+
+

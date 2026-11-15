@@ -1,1 +1,10 @@
-Ly8gZXZlbnROYW1lIEAgMHhjMmZmMjg0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBldmVudE5hbWUodm9pZCkKCnsKICBGVU5fMGMyZmRiYWMoMHgyY2NmZmNmMCk7CiAgcmV0dXJuOwp9CgoK
+// eventName @ 0xc2ff284  (FUN_0c3a2658)
+
+void eventName(void)
+
+{
+  FUN_0c2fdbac(0x2ccffcf0);
+  return;
+}
+
+

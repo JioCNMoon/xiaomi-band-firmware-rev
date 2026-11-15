@@ -1,1 +1,43 @@
-Ly8gb25fcmVtaW5kZXJfZGVzdHJveSBAIDB4YzFhMzVjMCAgKHRodW1iKQoKdW5kZWZpbmVkNCBvbl9yZW1pbmRlcl9kZXN0cm95KHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1aW50IHVWYXIyOwogIGludCB1bmFmZl9yNDsKICBjaGFyIGluX05HOwogIGJvb2wgaW5fWlI7CiAgY2hhciBpbl9PVjsKICAKICBpZiAoIWluX1pSICYmIGluX05HID09IGluX09WKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjc3NWQ1LDB4MmM2NzY0ZTcpOwogICAgdHZfc2V0dGluZ19jcmVhdGUoKTsKICAgIHJldHVybiAwOwogIH0KICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDMwKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgzNCkgPSAwOwogIHVWYXIyID0gKihpbnQgKikodW5hZmZfcjQgKyAweDNjKSArIDE7CiAgKih1aW50ICopKHVuYWZmX3I0ICsgMHgzYykgPSB1VmFyMjsKICBpZiAodVZhcjIgPCAqKHVpbnQgKikodW5hZmZfcjQgKyAweDI4KSkgewogICAgcmV0dXJuIDA7CiAgfQogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2Nzc1ZmYsMHgyYzY3NjRlNyk7CiAgaWYgKCooY2hhciAqKSh1bmFmZl9yNCArIDB4NDApID09ICdceDAxJykgewogICAgdG9waWNfc2NyZWVuX29mZl9oYW5kbGVyKCk7CiAgfQogIGVsc2UgewogICAgaWYgKCooY2hhciAqKSh1bmFmZl9yNCArIDB4NDApICE9ICdceDAyJykgZ290byBMQUJfMGMxYTM2MzA7CiAgICB0b3BpY19zY3JlZW5fb2ZmX2hhbmRsZXIoKTsKICB9CiAgaGVhcnRyYXRlX2V2ZW50X3RyYWNrX2FjdGl2ZV9zdG9wKCk7CkxBQl8wYzFhMzYzMDoKICB0dl9zZXR0aW5nX2NyZWF0ZSgpOwogIGlmICgqKGludCAqKSh1bmFmZl9yNCArIDB4NGMpID09IDApIHsKICAgIHVWYXIxID0gZnVuY18weDBjMTg3YTU0KCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDQpKTsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4NGMpID0gdVZhcjE7CiAgfQogIHJldHVybiAwOwp9CgoK
+// on_reminder_destroy @ 0xc1a35c0  (thumb)
+
+undefined4 on_reminder_destroy(void)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  int unaff_r4;
+  char in_NG;
+  bool in_ZR;
+  char in_OV;
+  
+  if (!in_ZR && in_NG == in_OV) {
+    func_0x0c06b0e8(6,0x2c6775d5,0x2c6764e7);
+    tv_setting_create();
+    return 0;
+  }
+  *(undefined4 *)(unaff_r4 + 0x30) = 0;
+  *(undefined4 *)(unaff_r4 + 0x34) = 0;
+  uVar2 = *(int *)(unaff_r4 + 0x3c) + 1;
+  *(uint *)(unaff_r4 + 0x3c) = uVar2;
+  if (uVar2 < *(uint *)(unaff_r4 + 0x28)) {
+    return 0;
+  }
+  func_0x0c06b0e8(6,0x2c6775ff,0x2c6764e7);
+  if (*(char *)(unaff_r4 + 0x40) == '\x01') {
+    topic_screen_off_handler();
+  }
+  else {
+    if (*(char *)(unaff_r4 + 0x40) != '\x02') goto LAB_0c1a3630;
+    topic_screen_off_handler();
+  }
+  heartrate_event_track_active_stop();
+LAB_0c1a3630:
+  tv_setting_create();
+  if (*(int *)(unaff_r4 + 0x4c) == 0) {
+    uVar1 = func_0x0c187a54(*(undefined4 *)(unaff_r4 + 4));
+    *(undefined4 *)(unaff_r4 + 0x4c) = uVar1;
+  }
+  return 0;
+}
+
+

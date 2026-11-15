@@ -1,1 +1,23 @@
-Ly8gZmluZENhbGxiYWNrSWQgQCAweGM1NDA1NjQgIChGVU5fMGMzYTI2NTgpCgp1aW50IGZpbmRDYWxsYmFja0lkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGZ1bmNfMHgwYzRjODA5MCgpOwogIGlWYXIxID0gZnVuY18weDBjNGM5NDQ4KHBhcmFtXzEsMCwweDE0KTsKICBmdW5jXzB4MGM1M2ViNWMoKTsKICBpVmFyMiA9IGZ1bmNfMHgwYzUzZjUwMCgpOwogIGlmIChpVmFyMiA9PSAwKSB7CiAgICBpVmFyMSA9IDEwMDsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IGlWYXIyICogKGlWYXIxICsgMHg3MCkgKyAxMDA7CiAgfQogIGlWYXIyID0gZnVuY18weDBjNGM5NDQ4KHBhcmFtXzEsMCwweDExKTsKICByZXR1cm4gaVZhcjIgKyBpVmFyMSAmIH4oaVZhcjIgKyBpVmFyMSA+PiAweDFmKTsKfQoKCg==
+// findCallbackId @ 0xc540564  (FUN_0c3a2658)
+
+uint findCallbackId(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  func_0x0c4c8090();
+  iVar1 = func_0x0c4c9448(param_1,0,0x14);
+  func_0x0c53eb5c();
+  iVar2 = func_0x0c53f500();
+  if (iVar2 == 0) {
+    iVar1 = 100;
+  }
+  else {
+    iVar1 = iVar2 * (iVar1 + 0x70) + 100;
+  }
+  iVar2 = func_0x0c4c9448(param_1,0,0x11);
+  return iVar2 + iVar1 & ~(iVar2 + iVar1 >> 0x1f);
+}
+
+

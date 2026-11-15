@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMjQ2ZGRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI0NmRkYyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgKCooY29kZSAqKSpwdVJhbTIwMGExZDQwKShwYXJhbV8xLDEpOwogIHVSYW0yMDBjYzkwMCA9IDA7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc246ddc  (thumb)
+
+void FUN_0c246ddc(undefined4 param_1)
+
+{
+  (*(code *)*puRam200a1d40)(param_1,1);
+  uRam200cc900 = 0;
+  return;
+}
+
+

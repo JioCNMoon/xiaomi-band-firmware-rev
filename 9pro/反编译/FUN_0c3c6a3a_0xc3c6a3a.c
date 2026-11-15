@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjM2M2YTNhICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjNmEzYShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGZvciAoaVZhcjIgPSAqKGludCAqKShwYXJhbV8xICsgOCk7IGlWYXIyICE9IDA7CiAgICAgIGlWYXIyID0gKihpbnQgKikoaVZhcjIgKyAqKGludCAqKShwYXJhbV8xICsgNCkgKyA0KSkgewogICAgZm9yIChpVmFyMSA9ICooaW50ICopKGlWYXIyICsgMHgxMCk7IGlWYXIxICE9IDA7CiAgICAgICAgaVZhcjEgPSAqKGludCAqKShpVmFyMSArICooaW50ICopKGlWYXIyICsgMHhjKSArIDQpKSB7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc3c6a3a  (thumb)
+
+void FUN_0c3c6a3a(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  for (iVar2 = *(int *)(param_1 + 8); iVar2 != 0;
+      iVar2 = *(int *)(iVar2 + *(int *)(param_1 + 4) + 4)) {
+    for (iVar1 = *(int *)(iVar2 + 0x10); iVar1 != 0;
+        iVar1 = *(int *)(iVar1 + *(int *)(iVar2 + 0xc) + 4)) {
+    }
+  }
+  return;
+}
+
+

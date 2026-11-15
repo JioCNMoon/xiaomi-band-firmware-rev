@@ -1,1 +1,10 @@
-Ly8gZ2V0VGltZXpvbmVPZmZzZXQgQCAweGM3ZDNiOTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldFRpbWV6b25lT2Zmc2V0KHZvaWQpCgp7CiAgRlVOX3VucmVzb2x2ZWQoKTsKICByZXR1cm47Cn0KCgo=
+// getTimezoneOffset @ 0xc7d3b94  (FUN_0c3a2658)
+
+void getTimezoneOffset(void)
+
+{
+  FUN_unresolved();
+  return;
+}
+
+

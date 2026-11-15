@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMWU4MzBhICAodGh1bWIpCgp2b2lkIEZVTl8wYzFlODMwYShpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIGJ5dGUgYlZhcjE7CiAgYnl0ZSBiVmFyMjsKICAKICBiVmFyMiA9ICooYnl0ZSAqKShwYXJhbV8yICsgKHBhcmFtXzQgPj4gMykpOwogIGJWYXIxID0gKGJ5dGUpKDEgPDwgKH5wYXJhbV80ICYgNykpOwogIGlmIChwYXJhbV8zID09IDApIHsKICAgIGJWYXIyID0gYlZhcjIgJiB+YlZhcjE7CiAgfQogIGVsc2UgewogICAgYlZhcjIgPSBiVmFyMiB8IGJWYXIxOwogIH0KICAqKGJ5dGUgKikocGFyYW1fMiArIChwYXJhbV80ID4+IDMpKSA9IGJWYXIyOwogICpwYXJhbV8xID0gKnBhcmFtXzEgKyAxOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc1e830a  (thumb)
+
+void FUN_0c1e830a(int *param_1,int param_2,int param_3,uint param_4)
+
+{
+  byte bVar1;
+  byte bVar2;
+  
+  bVar2 = *(byte *)(param_2 + (param_4 >> 3));
+  bVar1 = (byte)(1 << (~param_4 & 7));
+  if (param_3 == 0) {
+    bVar2 = bVar2 & ~bVar1;
+  }
+  else {
+    bVar2 = bVar2 | bVar1;
+  }
+  *(byte *)(param_2 + (param_4 >> 3)) = bVar2;
+  *param_1 = *param_1 + 1;
+  return;
+}
+
+

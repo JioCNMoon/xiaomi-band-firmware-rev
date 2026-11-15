@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmQ1ZWFhICAodGh1bWIpCgp2b2lkIEZVTl8wYzJkNWVhYSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzIgPT0gMHgxMikgewogICAgRlVOXzBjMmQ1ZTg4KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc2d5eaa  (thumb)
+
+void FUN_0c2d5eaa(undefined4 param_1,int param_2)
+
+{
+  if (param_2 == 0x12) {
+    FUN_0c2d5e88();
+  }
+  return;
+}
+
+

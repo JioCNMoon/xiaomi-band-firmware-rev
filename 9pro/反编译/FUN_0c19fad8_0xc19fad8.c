@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMTlmYWQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzE5ZmFkOCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaHJfYWxnb19ocl9lbmFibGUoKTsKICBmdW5jXzB4MGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc19fad8  (thumb)
+
+undefined4 FUN_0c19fad8(undefined4 param_1)
+
+{
+  hr_algo_hr_enable();
+  func_0x0c17fdac(param_1);
+  return param_1;
+}
+
+

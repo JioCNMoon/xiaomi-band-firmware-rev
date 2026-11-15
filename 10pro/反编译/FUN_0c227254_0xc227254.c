@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMjI3MjU0IEAgMHhjMjI3MjU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyMjcyNTQodm9pZCkKCnsKICBzc2goKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c227254 @ 0xc227254  (FUN_0c3a2658)
+
+void FUN_0c227254(void)
+
+{
+  ssh();
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gU2VBcGlfUHJvYmVzZWN0b3JfbG93ZXJfbGF5ZXIgQCAweGMwNjQxMGUgICh0aHVtYikKCmludCBTZUFwaV9Qcm9iZXNlY3Rvcl9sb3dlcl9sYXllcihpbnQgcGFyYW1fMSkKCnsKICBpZiAocGFyYW1fMSAtIDB4NjFVIDwgMHgxYSkgewogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAtMHgyMDsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// SeApi_Probesector_lower_layer @ 0xc06410e  (thumb)
+
+int SeApi_Probesector_lower_layer(int param_1)
+
+{
+  if (param_1 - 0x61U < 0x1a) {
+    param_1 = param_1 + -0x20;
+  }
+  return param_1;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMTNiZjNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzEzYmYzYyh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICgqcGNSYW0yMDBhMTljYykoKnBhcmFtXzEpOwogIHBhcmFtXzFbMV0gPSAwOwogIHBhcmFtXzFbMl0gPSAwOwogICpwYXJhbV8xID0gMDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc13bf3c  (thumb)
+
+void FUN_0c13bf3c(undefined4 *param_1)
+
+{
+  (*pcRam200a19cc)(*param_1);
+  param_1[1] = 0;
+  param_1[2] = 0;
+  *param_1 = 0;
+  return;
+}
+
+

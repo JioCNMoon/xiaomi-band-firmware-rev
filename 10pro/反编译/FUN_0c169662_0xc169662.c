@@ -1,1 +1,13 @@
-Ly8gRlVOXzBjMTY5NjYyIEAgMHhjMTY5NjYyICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMTY5NjY2OiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxNjk2NmEpICovCgp2b2lkIEZVTl8wYzE2OTY2Mih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogICgqKGNvZGUgKikweDI5OGRlMSkocGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c169662 @ 0xc169662  (FUN_0c3a2658)
+
+/* WARNING: Possible PIC construction at 0x0c169666: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c16966a) */
+
+void FUN_0c169662(undefined4 param_1,undefined4 param_2)
+
+{
+  (*(code *)0x298de1)(param_2);
+  return;
+}
+
+

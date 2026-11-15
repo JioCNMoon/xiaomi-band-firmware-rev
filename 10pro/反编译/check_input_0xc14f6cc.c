@@ -1,1 +1,11 @@
-Ly8gY2hlY2tfaW5wdXQgQCAweGMxNGY2Y2MgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogY2hlY2tfaW5wdXQodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNjY2E3MmM7CiAgZnVuY18weDBjMTVjYTQ4KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// check_input @ 0xc14f6cc  (FUN_0c3a2658)
+
+undefined4 * check_input(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca72c;
+  func_0x0c15ca48();
+  return param_1;
+}
+
+

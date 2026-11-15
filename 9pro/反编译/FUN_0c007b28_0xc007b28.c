@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMDA3YjI4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMwMDdiMmM6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFBvc3NpYmxlIFBJQyBjb25zdHJ1Y3Rpb24gYXQgMHgwYzAwN2I0MjogQ2hhbmdpbmcgY2FsbCB0byBicmFuY2ggKi8KLyogV0FSTklORzogUG9zc2libGUgUElDIGNvbnN0cnVjdGlvbiBhdCAweDBjMDA3YjU4OiBDaGFuZ2luZyBjYWxsIHRvIGJyYW5jaCAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDdiNDYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwN2IzMCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA3YjM2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDdiNWMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwN2I2ZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA3YjY2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDc5ODgpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwNzk5YykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMDA3OThlKSAqLwoKdm9pZCBGVU5fMGMwMDdiMjgodm9pZCkKCnsKICBkbyB7CiAgfSB3aGlsZSAoaVJhbTQwMTYwNDA0IDw8IDB4MWYgPCAwKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc007b28  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c007b2c: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c007b42: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0c007b58: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c007b46) */
+/* WARNING: Removing unreachable block (ram,0x0c007b30) */
+/* WARNING: Removing unreachable block (ram,0x0c007b36) */
+/* WARNING: Removing unreachable block (ram,0x0c007b5c) */
+/* WARNING: Removing unreachable block (ram,0x0c007b6e) */
+/* WARNING: Removing unreachable block (ram,0x0c007b66) */
+/* WARNING: Removing unreachable block (ram,0x0c007988) */
+/* WARNING: Removing unreachable block (ram,0x0c00799c) */
+/* WARNING: Removing unreachable block (ram,0x0c00798e) */
+
+void FUN_0c007b28(void)
+
+{
+  do {
+  } while (iRam40160404 << 0x1f < 0);
+  return;
+}
+
+

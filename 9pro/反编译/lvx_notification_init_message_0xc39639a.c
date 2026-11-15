@@ -1,1 +1,16 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9pbml0X21lc3NhZ2UgQCAweGMzOTYzOWEgICh0aHVtYikKCnZvaWQgbHZ4X25vdGlmaWNhdGlvbl9pbml0X21lc3NhZ2UoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCAqcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18xYyBbMTJdOwogIAogIGZ1bmNfMHgwYzNiM2RjYyhhdVN0YWNrXzFjLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNDQpKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzM3ZTYyMChwYXJhbV8xLGF1U3RhY2tfMWMpOwogICpwYXJhbV8yID0gdVZhcjE7CiAgZnVuY18weDBjMDc2MWQ4KGF1U3RhY2tfMWMpOwogIHJldHVybjsKfQoKCg==
+// lvx_notification_init_message @ 0xc39639a  (thumb)
+
+void lvx_notification_init_message(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_1c [12];
+  
+  func_0x0c3b3dcc(auStack_1c,*(undefined4 *)(param_1 + 0x244));
+  uVar1 = func_0x0c37e620(param_1,auStack_1c);
+  *param_2 = uVar1;
+  func_0x0c0761d8(auStack_1c);
+  return;
+}
+
+

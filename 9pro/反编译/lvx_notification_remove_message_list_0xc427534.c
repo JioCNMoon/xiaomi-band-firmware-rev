@@ -1,1 +1,11 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9yZW1vdmVfbWVzc2FnZV9saXN0IEAgMHhjNDI3NTM0ICAodGh1bWIpCgp2b2lkIGx2eF9ub3RpZmljYXRpb25fcmVtb3ZlX21lc3NhZ2VfbGlzdCh2b2lkKQoKewogIGZ1bmNfMHgwYzM1ZTVlMCgzLDB4MmM3MTE3MzgsMHgyYzcxMTMxZik7CiAgZnVuY18weDBjMzVlNWUwKDMsMHgyYzc2YTlkNSwweDJjNzExMzFmLDB4M2JkKTsKICByZXR1cm47Cn0KCgo=
+// lvx_notification_remove_message_list @ 0xc427534  (thumb)
+
+void lvx_notification_remove_message_list(void)
+
+{
+  func_0x0c35e5e0(3,0x2c711738,0x2c71131f);
+  func_0x0c35e5e0(3,0x2c76a9d5,0x2c71131f,0x3bd);
+  return;
+}
+
+

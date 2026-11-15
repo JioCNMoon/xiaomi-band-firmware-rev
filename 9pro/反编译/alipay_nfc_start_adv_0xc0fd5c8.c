@@ -1,1 +1,22 @@
-Ly8gYWxpcGF5X25mY19zdGFydF9hZHYgQCAweGMwZmQ1YzggICh0aHVtYikKCnVuZGVmaW5lZDQgYWxpcGF5X25mY19zdGFydF9hZHYoaW50IHBhcmFtXzEpCgp7CiAgY2hhciBjVmFyMTsKICBjaGFyIGFjU3RhY2tfMjggWzIwXTsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBzeXN0ZW1fcmVzZXRfYWxpcGF5X3Jlc2V0X2FsbChwYXJhbV8xLGFjU3RhY2tfMjgpOwogIGNWYXIxID0gYWNTdGFja18yOFswXTsKICBpZiAoYWNTdGFja18yOFswXSA9PSAnXHgwMScpIHsKICAgIGNWYXIxID0gJ1x4MDMnOwogIH0KICBpZiAoYWNTdGFja18yOFswXSA9PSAnXHgwMScpIHsKICAgIGFjU3RhY2tfMjhbMF0gPSBjVmFyMTsKICB9CiAgZnVuY18weDBjMTA0ZDNjKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgzMCksYWNTdGFja18yOCk7CiAgcmV0dXJuIHVTdGFja18xNDsKfQoKCg==
+// alipay_nfc_start_adv @ 0xc0fd5c8  (thumb)
+
+undefined4 alipay_nfc_start_adv(int param_1)
+
+{
+  char cVar1;
+  char acStack_28 [20];
+  undefined4 uStack_14;
+  
+  system_reset_alipay_reset_all(param_1,acStack_28);
+  cVar1 = acStack_28[0];
+  if (acStack_28[0] == '\x01') {
+    cVar1 = '\x03';
+  }
+  if (acStack_28[0] == '\x01') {
+    acStack_28[0] = cVar1;
+  }
+  func_0x0c104d3c(*(undefined4 *)(param_1 + 0x30),acStack_28);
+  return uStack_14;
+}
+
+

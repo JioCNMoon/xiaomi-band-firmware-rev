@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjNDZhNzE2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2YTcxNihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBmb3IgKDsgKHBhcmFtXzEgIT0gMCAmJiAocGFyYW1fMSAhPSBwYXJhbV8yKSk7IHBhcmFtXzEgPSAqKGludCAqKShwYXJhbV8xICsgLTgpKSB7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc46a716  (thumb)
+
+void FUN_0c46a716(int param_1,int param_2)
+
+{
+  for (; (param_1 != 0 && (param_1 != param_2)); param_1 = *(int *)(param_1 + -8)) {
+  }
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMmU3YzE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlN2MxOCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzY0N2VkYSwweDJjNmU5MTlmLDB4MmM2ZWMzYTUpOwogIGlWYXIxID0gMDsKICBkbyB7CiAgICBpVmFyMiA9IGlWYXIxICsgMTsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2ZTkxZWUsMHgyYzZlOTE5ZiwweDJjNmVjM2E1LGlWYXIxKTsKICAgIGlWYXIxID0gaVZhcjI7CiAgfSB3aGlsZSAoaVZhcjIgIT0gMyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2e7c18  (thumb)
+
+void FUN_0c2e7c18(void)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  func_0x0c06b0e8(6,0x2c647eda,0x2c6e919f,0x2c6ec3a5);
+  iVar1 = 0;
+  do {
+    iVar2 = iVar1 + 1;
+    func_0x0c06b0e8(6,0x2c6e91ee,0x2c6e919f,0x2c6ec3a5,iVar1);
+    iVar1 = iVar2;
+  } while (iVar2 != 3);
+  return;
+}
+
+

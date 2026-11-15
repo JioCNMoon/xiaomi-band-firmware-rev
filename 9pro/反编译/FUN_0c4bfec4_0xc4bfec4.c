@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjNGJmZWM0ICAodGh1bWIpCgpib29sIEZVTl8wYzRiZmVjNCh1aW50IHBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICAKICB1VmFyMSA9IHBhcmFtXzEgJiAweDFmOwogIGlmICgoaW50KXBhcmFtXzEgPCAxKSB7CiAgICB1VmFyMSA9IC0oLXBhcmFtXzEgJiAweDFmKTsKICB9CiAgaWYgKChpbnQpcGFyYW1fMSA8IDApIHsKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMHgxZjsKICB9CiAgcmV0dXJuICgxIDw8ICh1VmFyMSAmIDB4ZmYpICYgKih1aW50ICopKCgoaW50KXBhcmFtXzEgPj4gNSkgKiA0ICsgMHgyMDBlZGRiNCkpICE9IDA7Cn0KCgo=
+//  @ 0xc4bfec4  (thumb)
+
+bool FUN_0c4bfec4(uint param_1)
+
+{
+  uint uVar1;
+  
+  uVar1 = param_1 & 0x1f;
+  if ((int)param_1 < 1) {
+    uVar1 = -(-param_1 & 0x1f);
+  }
+  if ((int)param_1 < 0) {
+    param_1 = param_1 + 0x1f;
+  }
+  return (1 << (uVar1 & 0xff) & *(uint *)(((int)param_1 >> 5) * 4 + 0x200eddb4)) != 0;
+}
+
+

@@ -1,1 +1,33 @@
-Ly8gIEAgMHhjMDk4MjYwICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5ODI2MChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDE2YmMpID09IDB4MTApIHsKICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4MTQpOwogICAgKihpbnQgKikocGFyYW1fMSArIDB4MTQpID0gaVZhcjEgKyAxOwogICAgKihjaGFyICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIGlWYXIxKSA9IChjaGFyKSoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgxNmI4KTsKICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4MTQpOwogICAgKihpbnQgKikocGFyYW1fMSArIDB4MTQpID0gaVZhcjEgKyAxOwogICAgKihjaGFyICopKCooaW50ICopKHBhcmFtXzEgKyA4KSArIGlWYXIxKSA9CiAgICAgICAgIChjaGFyKSgodXNob3J0KSoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgxNmI4KSA+PiA4KTsKICAgIGlWYXIxID0gMDsKICAgICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHgxNmI4KSA9IDA7CiAgfQogIGVsc2UgewogICAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDE2YmMpIDwgOCkgewogICAgICByZXR1cm47CiAgICB9CiAgICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDE0KTsKICAgICooaW50ICopKHBhcmFtXzEgKyAweDE0KSA9IGlWYXIxICsgMTsKICAgICooY2hhciAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyBpVmFyMSkgPSAoY2hhcikqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4MTZiOCk7CiAgICAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgxNmI4KSA9ICoodXNob3J0ICopKHBhcmFtXzEgKyAweDE2YjgpID4+IDg7CiAgICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDE2YmMpICsgLTg7CiAgfQogICooaW50ICopKHBhcmFtXzEgKyAweDE2YmMpID0gaVZhcjE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc098260  (thumb)
+
+void FUN_0c098260(int param_1)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 0x16bc) == 0x10) {
+    iVar1 = *(int *)(param_1 + 0x14);
+    *(int *)(param_1 + 0x14) = iVar1 + 1;
+    *(char *)(*(int *)(param_1 + 8) + iVar1) = (char)*(undefined2 *)(param_1 + 0x16b8);
+    iVar1 = *(int *)(param_1 + 0x14);
+    *(int *)(param_1 + 0x14) = iVar1 + 1;
+    *(char *)(*(int *)(param_1 + 8) + iVar1) =
+         (char)((ushort)*(undefined2 *)(param_1 + 0x16b8) >> 8);
+    iVar1 = 0;
+    *(undefined2 *)(param_1 + 0x16b8) = 0;
+  }
+  else {
+    if (*(int *)(param_1 + 0x16bc) < 8) {
+      return;
+    }
+    iVar1 = *(int *)(param_1 + 0x14);
+    *(int *)(param_1 + 0x14) = iVar1 + 1;
+    *(char *)(*(int *)(param_1 + 8) + iVar1) = (char)*(undefined2 *)(param_1 + 0x16b8);
+    *(ushort *)(param_1 + 0x16b8) = *(ushort *)(param_1 + 0x16b8) >> 8;
+    iVar1 = *(int *)(param_1 + 0x16bc) + -8;
+  }
+  *(int *)(param_1 + 0x16bc) = iVar1;
+  return;
+}
+
+

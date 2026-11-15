@@ -1,1 +1,15 @@
-Ly8gaHd0aW1lcl9zdG9wIEAgMHhjNmVkZTcwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBod3RpbWVyX3N0b3AodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixjaGFyIHBhcmFtXzMsdW5kZWZpbmVkMSBwYXJhbV80KQoKewogIGlmIChwYXJhbV8zID09ICdcbicpIHsKICAgIGhhbF9tY3UyY3BfcnhfaXJxKHBhcmFtXzEscGFyYW1fMixwYXJhbV80KTsKICB9CiAgZWxzZSBpZiAocGFyYW1fMyA9PSAnXHYnKSB7CiAgICBoYWxfbWN1MmNwX29wZW5fY3AocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzQpOwogIH0KICByZXR1cm47Cn0KCgo=
+// hwtimer_stop @ 0xc6ede70  (FUN_0c3a2658)
+
+void hwtimer_stop(undefined4 param_1,undefined4 param_2,char param_3,undefined1 param_4)
+
+{
+  if (param_3 == '\n') {
+    hal_mcu2cp_rx_irq(param_1,param_2,param_4);
+  }
+  else if (param_3 == '\v') {
+    hal_mcu2cp_open_cp(param_1,param_2,param_4);
+  }
+  return;
+}
+
+

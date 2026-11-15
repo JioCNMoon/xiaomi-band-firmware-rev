@@ -1,1 +1,23 @@
-Ly8gYmxlX3V0aWxfYnVmX2FjbF90eF9mcmVlX3BhdGNoIEAgMHhjNzU3NTFjICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBibGVfdXRpbF9idWZfYWNsX3R4X2ZyZWVfcGF0Y2godW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIAogIGlmICgodVJhbTIwMTNjMmE4ICYgMHgzMDApICE9IDB4MzAwKSB7CiAgICByZXR1cm4gMHgxMDE7CiAgfQogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNzgwYzU0KDB4Yyk7CiAgdVZhcjIgPSBwYXJhbV8xWzFdOwogIHVWYXIzID0gcGFyYW1fMVsyXTsKICAqcHVWYXIxID0gKnBhcmFtXzE7CiAgcHVWYXIxWzFdID0gdVZhcjI7CiAgcHVWYXIxWzJdID0gdVZhcjM7CiAgdVZhcjIgPSBmdW5jXzB4MGM3NTIxNmMoJlVOS18wYzgxMjgxNSk7CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// ble_util_buf_acl_tx_free_patch @ 0xc75751c  (FUN_0c3a2658)
+
+undefined4 ble_util_buf_acl_tx_free_patch(undefined4 *param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  
+  if ((uRam2013c2a8 & 0x300) != 0x300) {
+    return 0x101;
+  }
+  puVar1 = (undefined4 *)func_0x0c780c54(0xc);
+  uVar2 = param_1[1];
+  uVar3 = param_1[2];
+  *puVar1 = *param_1;
+  puVar1[1] = uVar2;
+  puVar1[2] = uVar3;
+  uVar2 = func_0x0c75216c(&UNK_0c812815);
+  return uVar2;
+}
+
+

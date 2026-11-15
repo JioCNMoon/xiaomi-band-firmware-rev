@@ -1,1 +1,39 @@
-Ly8gRlVOXzBjMTZiYzBjIEAgMHhjMTZiYzBjICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMTZiYmVhKSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxNmJiZjApICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzE2YmJmMikgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMTZiYmY0KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMxNmJiZjYpICovCgp2b2lkIEZVTl8wYzE2YmMwYyh1aW50IHBhcmFtXzEpCgp7CiAgYm9vbCBiVmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgCiAgaWYgKHBhcmFtXzEgPCAweDEwKSB7CiAgICBpZiAoKHBhcmFtXzEgPT0gMSkgJiYgKGlWYXIyID0gZnVuY18weDBjNGM3OWQ4KCksIGlWYXIyICE9IDApKSB7CiAgICAgIHVTdGFja18xNCA9IHBhcmFtXzE7CiAgICAgIGZ1bmNfMHgwYzRjODgxOCgpOwogICAgICBiVmFyMSA9IGJSYW0yMDBmZTQ0MCA9PSAwOwogICAgICBiUmFtMjAwZmU0NDAgPSBiUmFtMjAwZmU0NDAgfCAxOwogICAgICBmdW5jXzB4MGM0YzhiYjAoKTsKICAgICAgaWYgKGJWYXIxKSB7CiAgICAgICAgZnVuY18weDBjNGM5MDEwKDB4MTA4NCwoaW50KSZ1U3RhY2tfMTQgKyAyKTsKICAgICAgICB1U3RhY2tfMTQgPSB1U3RhY2tfMTQgfCAweDEwMDAwMDA7CiAgICAgICAgZnVuY18weDBjNGM4ODc4KDB4MTA4NCk7CiAgICAgIH0KICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKGJSYW0yMDBmZTQ0MSA9PSAwKSB7CiAgICAgIGZ1bmNfMHgwYzRjOTA0MCgxKTsKICAgICAgZnVuY18weDBjMDAxZDZjKDAsMSk7CiAgICB9CiAgICBiUmFtMjAwZmU0NDEgPSAoYnl0ZSlwYXJhbV8xIHwgYlJhbTIwMGZlNDQxOwogIH0KICByZXR1cm47Cn0KCgo=
+// FUN_0c16bc0c @ 0xc16bc0c  (FUN_0c3a2658)
+
+/* WARNING: Removing unreachable block (ram,0x0c16bbea) */
+/* WARNING: Removing unreachable block (ram,0x0c16bbf0) */
+/* WARNING: Removing unreachable block (ram,0x0c16bbf2) */
+/* WARNING: Removing unreachable block (ram,0x0c16bbf4) */
+/* WARNING: Removing unreachable block (ram,0x0c16bbf6) */
+
+void FUN_0c16bc0c(uint param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  undefined4 uStack_14;
+  
+  if (param_1 < 0x10) {
+    if ((param_1 == 1) && (iVar2 = func_0x0c4c79d8(), iVar2 != 0)) {
+      uStack_14 = param_1;
+      func_0x0c4c8818();
+      bVar1 = bRam200fe440 == 0;
+      bRam200fe440 = bRam200fe440 | 1;
+      func_0x0c4c8bb0();
+      if (bVar1) {
+        func_0x0c4c9010(0x1084,(int)&uStack_14 + 2);
+        uStack_14 = uStack_14 | 0x1000000;
+        func_0x0c4c8878(0x1084);
+      }
+      return;
+    }
+    if (bRam200fe441 == 0) {
+      func_0x0c4c9040(1);
+      func_0x0c001d6c(0,1);
+    }
+    bRam200fe441 = (byte)param_1 | bRam200fe441;
+  }
+  return;
+}
+
+

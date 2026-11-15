@@ -1,1 +1,97 @@
-Ly8gdXBncmFkZV9maXJtd2FyZV9qdWRnZSBAIDB4YzAxM2JlMCAgKHRodW1iKQoKdm9pZCB1cGdyYWRlX2Zpcm13YXJlX2p1ZGdlKGludCBwYXJhbV8xLHVpbnQgKnBhcmFtXzIsaW50IHBhcmFtXzMpCgp7CiAgbG9uZ2xvbmcgbFZhcjE7CiAgbG9uZ2xvbmcgbFZhcjI7CiAgdWludCAqcHVWYXIzOwogIHVuZGVmaW5lZDIgKnB1VmFyNDsKICBpbnQgaVZhcjU7CiAgaW50ICpwaVZhcjY7CiAgdWludCB1VmFyNzsKICBpbnQgaVZhcjg7CiAgdWludCB1VmFyOTsKICB1aW50ICpwdVZhcjEwOwogIGludCBpVmFyMTE7CiAgaW50ICpwaVZhcjEyOwogIGludCAqcGlWYXIxMzsKICBpbnQgaVN0YWNrXzk4OwogIGludCBpU3RhY2tfOGM7CiAgaW50IGFpU3RhY2tfODggWzI1XTsKICAKICB1VmFyOSA9ICpwYXJhbV8yOwogIGlTdGFja184YyA9IHBhcmFtXzE7CiAgZnVuY18weDBjMDM0YmQ0KGFpU3RhY2tfODgsMCxwYXJhbV8zIDw8IDIpOwogIGlmICh1VmFyOSA9PSAwKSB7CkxBQl8wYzAxM2NmNjoKICAgIGlmIChwYXJhbV8zIDwgMSkgewogICAgICByZXR1cm47CiAgICB9CiAgfQogIGVsc2UgewogICAgaVZhcjExID0gMDsKICAgIHBpVmFyNiA9ICZpU3RhY2tfOGM7CiAgICBwdVZhcjEwID0gcGFyYW1fMiArIDE7CiAgICBkbyB7CiAgICAgIGlmIChwYXJhbV8zIDw9IGlWYXIxMSkgZ290byBMQUJfMGMwMTNjZjY7CiAgICAgIGlmIChpVmFyMTEgPCAxKSB7CiAgICAgICAgaVZhcjUgPSBmdW5jXzB4MGMwMWJlMDQoKnB1VmFyMTAgJiAweGZmZmZmZmY4LHVWYXI5KTsKICAgICAgICB1VmFyNyA9IC1pVmFyNTsKICAgICAgICBwaVZhcjZbMV0gPSAoaW50KXVWYXI3ID4+IDM7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgaVZhcjggPSAwOwogICAgICAgIGlWYXI1ID0gMDsKICAgICAgICBwdVZhcjMgPSBwdVZhcjEwOwogICAgICAgIHBpVmFyMTIgPSBhaVN0YWNrXzg4OwogICAgICAgIGRvIHsKICAgICAgICAgIHB1VmFyMyA9IHB1VmFyMyArIC0xOwogICAgICAgICAgaVZhcjUgPSBpVmFyNSArIDE7CiAgICAgICAgICBpVmFyOCA9IGlWYXI4ICsgKCh1aW50KSgobG9uZ2xvbmcpKnBpVmFyMTIgKiAobG9uZ2xvbmcpKGludCkqcHVWYXIzKSA+PiAweDFmIHwKICAgICAgICAgICAgICAgICAgICAgICAgICAoaW50KSgodWxvbmdsb25nKSgobG9uZ2xvbmcpKnBpVmFyMTIgKiAobG9uZ2xvbmcpKGludCkqcHVWYXIzKSA+PiAweDIwKSA8PAogICAgICAgICAgICAgICAgICAgICAgICAgIDEpOwogICAgICAgICAgcGlWYXIxMiA9IHBpVmFyMTIgKyAxOwogICAgICAgIH0gd2hpbGUgKGlWYXIxMSAhPSBpVmFyNSk7CiAgICAgICAgaVZhcjUgPSBmdW5jXzB4MGMwMWJlMDQoKGlWYXI4ICsgKChpbnQpKnB1VmFyMTAgPj4gMykpICogOCx1VmFyOSk7CiAgICAgICAgdVZhcjcgPSAtaVZhcjU7CiAgICAgICAgaVZhcjUgPSAwOwogICAgICAgIHBpVmFyNlsxXSA9IChpbnQpdVZhcjcgPj4gMzsKICAgICAgICBwaVZhcjEyID0gcGlWYXI2OwogICAgICAgIHBpVmFyMTMgPSBhaVN0YWNrXzg4OwogICAgICAgIGRvIHsKICAgICAgICAgIGlWYXI4ID0gKnBpVmFyMTI7CiAgICAgICAgICBsVmFyMSA9IChsb25nbG9uZykqcGlWYXIxMyAqIChsb25nbG9uZykoaW50KXVWYXI3OwogICAgICAgICAgbFZhcjIgPSAobG9uZ2xvbmcpaVZhcjggKiAobG9uZ2xvbmcpKGludCl1VmFyNzsKICAgICAgICAgIGlWYXI1ID0gaVZhcjUgKyAxOwogICAgICAgICAgKnBpVmFyMTMgPSAoKHVpbnQpbFZhcjIgPj4gMHgxZiB8IChpbnQpKCh1bG9uZ2xvbmcpbFZhcjIgPj4gMHgyMCkgPDwgMSkgKyAqcGlWYXIxMzsKICAgICAgICAgICpwaVZhcjEyID0gKCh1aW50KWxWYXIxID4+IDB4MWYgfCAoaW50KSgodWxvbmdsb25nKWxWYXIxID4+IDB4MjApIDw8IDEpICsgaVZhcjg7CiAgICAgICAgICBwaVZhcjEyID0gcGlWYXIxMiArIC0xOwogICAgICAgICAgcGlWYXIxMyA9IHBpVmFyMTMgKyAxOwogICAgICAgIH0gd2hpbGUgKGlWYXI1IDwgaVZhcjExICsgMSA+PiAxKTsKICAgICAgfQogICAgICBpU3RhY2tfOTggPSAoaW50KXVWYXI3ID4+IDB4MWY7CiAgICAgIGlWYXIxMSA9IGlWYXIxMSArIDE7CiAgICAgIGlWYXI1ID0gKGludCkoKHVsb25nbG9uZyl1VmFyNyAqICh1bG9uZ2xvbmcpdVZhcjcgPj4gMHgyMCkgKyB1VmFyNyAqIGlTdGFja185OCAqIDI7CiAgICAgIHVWYXI3ID0gKHVpbnQpKCh1bG9uZ2xvbmcpdVZhcjcgKiAodWxvbmdsb25nKXVWYXI3KSA+PiAweDFmIHwgaVZhcjUgKiAyOwogICAgICBsVmFyMSA9ICh1bG9uZ2xvbmcpdVZhcjcgKiAodWxvbmdsb25nKXVWYXI5OwogICAgICB1VmFyOSA9IHVWYXI5IC0gKCh1aW50KWxWYXIxID4+IDB4MWYgfAogICAgICAgICAgICAgICAgICAgICAgKHVWYXI5ICogKGlWYXI1ID4+IDB4MWYpICsgdVZhcjcgKiAoKGludCl1VmFyOSA+PiAweDFmKSArCiAgICAgICAgICAgICAgICAgICAgICAoaW50KSgodWxvbmdsb25nKWxWYXIxID4+IDB4MjApKSAqIDIpOwogICAgICBwaVZhcjYgPSBwaVZhcjYgKyAxOwogICAgICBwdVZhcjEwID0gcHVWYXIxMCArIDE7CiAgICB9IHdoaWxlICgoaW50KSpwYXJhbV8yID4+IDEwIDw9IChpbnQpdVZhcjkpOwogIH0KICBpVmFyMTEgPSAwOwogIHB1VmFyNCA9ICh1bmRlZmluZWQyICopKGlTdGFja184YyArIC0yKTsKICBwaVZhcjYgPSBhaVN0YWNrXzg4OwogIGRvIHsKICAgIGlWYXIxMSA9IGlWYXIxMSArIDE7CiAgICBwdVZhcjQgPSBwdVZhcjQgKyAxOwogICAgKnB1VmFyNCA9IChzaG9ydCkoKHVpbnQpKCpwaVZhcjYgKyAweDgwMDApID4+IDB4MTApOwogICAgcGlWYXI2ID0gcGlWYXI2ICsgMTsKICB9IHdoaWxlIChpVmFyMTEgPCBwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+// upgrade_firmware_judge @ 0xc013be0  (thumb)
+
+void upgrade_firmware_judge(int param_1,uint *param_2,int param_3)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  uint *puVar3;
+  undefined2 *puVar4;
+  int iVar5;
+  int *piVar6;
+  uint uVar7;
+  int iVar8;
+  uint uVar9;
+  uint *puVar10;
+  int iVar11;
+  int *piVar12;
+  int *piVar13;
+  int iStack_98;
+  int iStack_8c;
+  int aiStack_88 [25];
+  
+  uVar9 = *param_2;
+  iStack_8c = param_1;
+  func_0x0c034bd4(aiStack_88,0,param_3 << 2);
+  if (uVar9 == 0) {
+LAB_0c013cf6:
+    if (param_3 < 1) {
+      return;
+    }
+  }
+  else {
+    iVar11 = 0;
+    piVar6 = &iStack_8c;
+    puVar10 = param_2 + 1;
+    do {
+      if (param_3 <= iVar11) goto LAB_0c013cf6;
+      if (iVar11 < 1) {
+        iVar5 = func_0x0c01be04(*puVar10 & 0xfffffff8,uVar9);
+        uVar7 = -iVar5;
+        piVar6[1] = (int)uVar7 >> 3;
+      }
+      else {
+        iVar8 = 0;
+        iVar5 = 0;
+        puVar3 = puVar10;
+        piVar12 = aiStack_88;
+        do {
+          puVar3 = puVar3 + -1;
+          iVar5 = iVar5 + 1;
+          iVar8 = iVar8 + ((uint)((longlong)*piVar12 * (longlong)(int)*puVar3) >> 0x1f |
+                          (int)((ulonglong)((longlong)*piVar12 * (longlong)(int)*puVar3) >> 0x20) <<
+                          1);
+          piVar12 = piVar12 + 1;
+        } while (iVar11 != iVar5);
+        iVar5 = func_0x0c01be04((iVar8 + ((int)*puVar10 >> 3)) * 8,uVar9);
+        uVar7 = -iVar5;
+        iVar5 = 0;
+        piVar6[1] = (int)uVar7 >> 3;
+        piVar12 = piVar6;
+        piVar13 = aiStack_88;
+        do {
+          iVar8 = *piVar12;
+          lVar1 = (longlong)*piVar13 * (longlong)(int)uVar7;
+          lVar2 = (longlong)iVar8 * (longlong)(int)uVar7;
+          iVar5 = iVar5 + 1;
+          *piVar13 = ((uint)lVar2 >> 0x1f | (int)((ulonglong)lVar2 >> 0x20) << 1) + *piVar13;
+          *piVar12 = ((uint)lVar1 >> 0x1f | (int)((ulonglong)lVar1 >> 0x20) << 1) + iVar8;
+          piVar12 = piVar12 + -1;
+          piVar13 = piVar13 + 1;
+        } while (iVar5 < iVar11 + 1 >> 1);
+      }
+      iStack_98 = (int)uVar7 >> 0x1f;
+      iVar11 = iVar11 + 1;
+      iVar5 = (int)((ulonglong)uVar7 * (ulonglong)uVar7 >> 0x20) + uVar7 * iStack_98 * 2;
+      uVar7 = (uint)((ulonglong)uVar7 * (ulonglong)uVar7) >> 0x1f | iVar5 * 2;
+      lVar1 = (ulonglong)uVar7 * (ulonglong)uVar9;
+      uVar9 = uVar9 - ((uint)lVar1 >> 0x1f |
+                      (uVar9 * (iVar5 >> 0x1f) + uVar7 * ((int)uVar9 >> 0x1f) +
+                      (int)((ulonglong)lVar1 >> 0x20)) * 2);
+      piVar6 = piVar6 + 1;
+      puVar10 = puVar10 + 1;
+    } while ((int)*param_2 >> 10 <= (int)uVar9);
+  }
+  iVar11 = 0;
+  puVar4 = (undefined2 *)(iStack_8c + -2);
+  piVar6 = aiStack_88;
+  do {
+    iVar11 = iVar11 + 1;
+    puVar4 = puVar4 + 1;
+    *puVar4 = (short)((uint)(*piVar6 + 0x8000) >> 0x10);
+    piVar6 = piVar6 + 1;
+  } while (iVar11 < param_3);
+  return;
+}
+
+

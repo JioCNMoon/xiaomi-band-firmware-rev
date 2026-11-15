@@ -1,1 +1,75 @@
-Ly8gIEAgMHhjNGFhMDM0ICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0YWEwMzQoZmxvYXQgcGFyYW1fMSkKCnsKICBib29sIGJWYXIxOwogIGZsb2F0IGZWYXIyOwogIGZsb2F0IGZWYXIzOwogIAogIGlmIChwYXJhbV8xID09IDAuMCkgewogICAgcmV0dXJuIDEuMDsKICB9CiAgaWYgKHBhcmFtXzEgPD0gLTk5LjApIHsKICAgIHJldHVybiAwLjA7CiAgfQogIGJWYXIxID0gcGFyYW1fMSA8IDUwLjAgPT0gTkFOKHBhcmFtXzEpOwogIGZWYXIyID0gKGZsb2F0KSgodWludCkocGFyYW1fMSAhPSA1MC4wICYmIGJWYXIxKSAqIDB4NDI0ODAwMDAgKwogICAgICAgICAgICAgICAgICh1aW50KShwYXJhbV8xID09IDUwLjAgfHwgIWJWYXIxKSAqIChpbnQpcGFyYW1fMSk7CiAgZlZhcjMgPSAxLjA7CiAgaWYgKDAuMCA8PSBmVmFyMikgewogICAgaWYgKGZWYXIyICE9IDAuMCkgewogICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICAgIHdoaWxlKCB0cnVlICkgewogICAgICAgICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICAgICAgICBmb3IgKDsgZlZhcjIgPCA5LjAgPT0gTkFOKGZWYXIyKTsgZlZhcjIgPSBmVmFyMiAtIDkuMCkgewogICAgICAgICAgICAgICAgZlZhcjMgPSBmVmFyMyAvIDAuMzU0ODEzNDsKICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgaWYgKGZWYXIyIDwgMy4wICE9IE5BTihmVmFyMikpIGJyZWFrOwogICAgICAgICAgICAgIGZWYXIyID0gZlZhcjIgLSAzLjA7CiAgICAgICAgICAgICAgZlZhcjMgPSBmVmFyMyAvIDAuNzA3OTQ1NzY7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGZWYXIyIDwgMS4wICE9IE5BTihmVmFyMikpIGJyZWFrOwogICAgICAgICAgICBmVmFyMiA9IGZWYXIyIC0gMS4wOwogICAgICAgICAgICBmVmFyMyA9IGZWYXIzIC8gMC44OTEyNTA5OwogICAgICAgICAgfQogICAgICAgICAgaWYgKGZWYXIyIDwgMC41ICE9IE5BTihmVmFyMikpIGJyZWFrOwogICAgICAgICAgZlZhcjIgPSBmVmFyMiAtIDAuNTsKICAgICAgICAgIGZWYXIzID0gZlZhcjMgLyAwLjk0NDA2MDg2OwogICAgICAgIH0KICAgICAgICBpZiAoZlZhcjIgPCAwLjA1ICE9IE5BTihmVmFyMikpIGJyZWFrOwogICAgICAgIGZWYXIyID0gZlZhcjIgLSAwLjE7CiAgICAgICAgZlZhcjMgPSBmVmFyMyAvIDAuOTg4NTUzMTsKICAgICAgfQogICAgfQogIH0KICBlbHNlIHsKICAgIHdoaWxlKCB0cnVlICkgewogICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICB3aGlsZSggdHJ1ZSApIHsKICAgICAgICAgIHdoaWxlKCB0cnVlICkgewogICAgICAgICAgICBmb3IgKDsgZlZhcjIgPD0gLTkuMDsgZlZhcjIgPSBmVmFyMiArIDkuMCkgewogICAgICAgICAgICAgIGZWYXIzID0gZlZhcjMgKiAwLjM1NDgxMzQ7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKC0zLjAgPCBmVmFyMikgYnJlYWs7CiAgICAgICAgICAgIGZWYXIzID0gZlZhcjMgKiAwLjcwNzk0NTc2OwogICAgICAgICAgICBmVmFyMiA9IGZWYXIyICsgMy4wOwogICAgICAgICAgfQogICAgICAgICAgaWYgKC0xLjAgPCBmVmFyMikgYnJlYWs7CiAgICAgICAgICBmVmFyMiA9IGZWYXIyICsgMS4wOwogICAgICAgICAgZlZhcjMgPSBmVmFyMyAqIDAuODkxMjUwOTsKICAgICAgICB9CiAgICAgICAgaWYgKC0wLjUgPCBmVmFyMikgYnJlYWs7CiAgICAgICAgZlZhcjMgPSBmVmFyMyAqIDAuOTQ0MDYwODY7CiAgICAgICAgZlZhcjIgPSBmVmFyMiArIDAuNTsKICAgICAgfQogICAgICBpZiAoLTAuMDUgPCBmVmFyMikgYnJlYWs7CiAgICAgIGZWYXIyID0gZlZhcjIgKyAwLjE7CiAgICAgIGZWYXIzID0gZlZhcjMgKiAwLjk4ODU1MzE7CiAgICB9CiAgfQogIHJldHVybiBmVmFyMzsKfQoKCg==
+//  @ 0xc4aa034  (thumb)
+
+float FUN_0c4aa034(float param_1)
+
+{
+  bool bVar1;
+  float fVar2;
+  float fVar3;
+  
+  if (param_1 == 0.0) {
+    return 1.0;
+  }
+  if (param_1 <= -99.0) {
+    return 0.0;
+  }
+  bVar1 = param_1 < 50.0 == NAN(param_1);
+  fVar2 = (float)((uint)(param_1 != 50.0 && bVar1) * 0x42480000 +
+                 (uint)(param_1 == 50.0 || !bVar1) * (int)param_1);
+  fVar3 = 1.0;
+  if (0.0 <= fVar2) {
+    if (fVar2 != 0.0) {
+      while( true ) {
+        while( true ) {
+          while( true ) {
+            while( true ) {
+              for (; fVar2 < 9.0 == NAN(fVar2); fVar2 = fVar2 - 9.0) {
+                fVar3 = fVar3 / 0.3548134;
+              }
+              if (fVar2 < 3.0 != NAN(fVar2)) break;
+              fVar2 = fVar2 - 3.0;
+              fVar3 = fVar3 / 0.70794576;
+            }
+            if (fVar2 < 1.0 != NAN(fVar2)) break;
+            fVar2 = fVar2 - 1.0;
+            fVar3 = fVar3 / 0.8912509;
+          }
+          if (fVar2 < 0.5 != NAN(fVar2)) break;
+          fVar2 = fVar2 - 0.5;
+          fVar3 = fVar3 / 0.94406086;
+        }
+        if (fVar2 < 0.05 != NAN(fVar2)) break;
+        fVar2 = fVar2 - 0.1;
+        fVar3 = fVar3 / 0.9885531;
+      }
+    }
+  }
+  else {
+    while( true ) {
+      while( true ) {
+        while( true ) {
+          while( true ) {
+            for (; fVar2 <= -9.0; fVar2 = fVar2 + 9.0) {
+              fVar3 = fVar3 * 0.3548134;
+            }
+            if (-3.0 < fVar2) break;
+            fVar3 = fVar3 * 0.70794576;
+            fVar2 = fVar2 + 3.0;
+          }
+          if (-1.0 < fVar2) break;
+          fVar2 = fVar2 + 1.0;
+          fVar3 = fVar3 * 0.8912509;
+        }
+        if (-0.5 < fVar2) break;
+        fVar3 = fVar3 * 0.94406086;
+        fVar2 = fVar2 + 0.5;
+      }
+      if (-0.05 < fVar2) break;
+      fVar2 = fVar2 + 0.1;
+      fVar3 = fVar3 * 0.9885531;
+    }
+  }
+  return fVar3;
+}
+
+

@@ -1,1 +1,25 @@
-Ly8gcHJvamVjdGlvbl9jdHJsX3R2IEAgMHhjNWFjMTUwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBwcm9qZWN0aW9uX2N0cmxfdHYoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIGhhbmRsZV9zdGFydF9zcG9ydF9ieV90digpOwogIHB1VmFyMSA9ICoodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDB4M2MpOwogICpwdVZhcjEgPSAwOwogIHB1VmFyMVsxXSA9IDA7CiAgcHVWYXIxWzJdID0gMDsKICBwdVZhcjFbM10gPSAwOwogIHB1VmFyMVs0XSA9IDA7CiAgcHVWYXIxWzVdID0gMDsKICBwdVZhcjFbNl0gPSAwOwogIHB1VmFyMVs3XSA9IDA7CiAgaWYgKHB1VmFyMVsweGJdICE9IDApIHsKICAgIGZ1bmNfMHgwYzRjOGMwOCgpOwogIH0KICBmdW5jXzB4MGMxMzhmZjgocHVWYXIxKTsKICByZXR1cm47Cn0KCgo=
+// projection_ctrl_tv @ 0xc5ac150  (FUN_0c3a2658)
+
+void projection_ctrl_tv(int param_1)
+
+{
+  undefined4 *puVar1;
+  
+  handle_start_sport_by_tv();
+  puVar1 = *(undefined4 **)(param_1 + 0x3c);
+  *puVar1 = 0;
+  puVar1[1] = 0;
+  puVar1[2] = 0;
+  puVar1[3] = 0;
+  puVar1[4] = 0;
+  puVar1[5] = 0;
+  puVar1[6] = 0;
+  puVar1[7] = 0;
+  if (puVar1[0xb] != 0) {
+    func_0x0c4c8c08();
+  }
+  func_0x0c138ff8(puVar1);
+  return;
+}
+
+

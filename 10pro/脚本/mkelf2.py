@@ -1,1 +1,55 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFTEYzMiBBUk0gVGh1bWIgKyDlrozmlbQgLnN5bXRhYi8uc3RydGFi77yM5q2j56GuIHBfb2Zmc2V0IOS4jiBlX3Noc3RybmR4IiIiCmltcG9ydCBzdHJ1Y3QKZGVmIGJ1aWxkKGJpbl9wYXRoLG91dF9wYXRoLGJhc2UsaGRyX3NpemUsc2VncyxzeW1zPU5vbmUpOgogICAgZGF0YT1vcGVuKGJpbl9wYXRoLCdyYicpLnJlYWQoKQogICAgYm9keT1kYXRhW2hkcl9zaXplOl07IHZiYXNlPWJhc2UraGRyX3NpemU7IE49bGVuKGJvZHkpCiAgICBzeW1zPXN5bXMgb3IgW10KICAgICMg5q61OiAobmFtZSwgb2ZmX2luX2JvZHksIHNpemUsIGZsYWdzKQogICAgc2VjX25hbWVzPVsnLnNoc3RydGFiJywnLnN0cnRhYicsJy5zeW10YWInXStbc1swXSBmb3IgcyBpbiBzZWdzXQogICAgc2hzdHI9YidcMCc7IG5hbWVfb2ZmPXt9CiAgICBmb3IgbiBpbiBzZWNfbmFtZXM6IG5hbWVfb2ZmW25dPWxlbihzaHN0cik7IHNoc3RyKz1uLmVuY29kZSgpK2InXDAnCiAgICAjIHN0cnRhYgogICAgc3RydGFiPWInXDAnOyBzdHJfb2ZmPXt9CiAgICBmb3IgYSxuIGluIHN5bXM6CiAgICAgICAgaWYgbiBub3QgaW4gc3RyX29mZjogc3RyX29mZltuXT1sZW4oc3RydGFiKTsgc3RydGFiKz1uLmVuY29kZSgpK2InXDAnCiAgICAjIHN5bXRhYjogMSBOVUxMICsgc3ltcwogICAgc2hfaW5kZXg9e30KICAgIGZvciBpLChuLF8sXyxfKSBpbiBlbnVtZXJhdGUoc2Vncyk6IHNoX2luZGV4W25dPTMraSAgICMgMyA9IOWJjSAzIOS4queJueauiiBzZWN0aW9uCiAgICBzeW10YWI9c3RydWN0LnBhY2soJzxJSUlCQkgnLDAsMCwwLDAsMCwwKQogICAgZm9yIGEsbiBpbiBzeW1zOgogICAgICAgIHNlYz1zaF9pbmRleC5nZXQoJy50ZXh0Jyw0KQogICAgICAgIHN5bXRhYis9c3RydWN0LnBhY2soJzxJSUlCQkgnLHN0cl9vZmZbbl0sKGF8MSksMCwweDEyLDAsc2VjKSAgICMgR0xPQkFMIEZVTkMsIFRodW1iCiAgICBQX09GRj04NAogICAgb2ZmX2JvZHk9UF9PRkYKICAgIG9mZl9zaHN0cj0ob2ZmX2JvZHkrTiszKSZ+MwogICAgb2ZmX3N0cnRhYj0ob2ZmX3Noc3RyK2xlbihzaHN0cikrMykmfjMKICAgIG9mZl9zeW10YWI9KG9mZl9zdHJ0YWIrbGVuKHN0cnRhYikrMykmfjMKICAgIG9mZl9zaGRyPShvZmZfc3ltdGFiK2xlbihzeW10YWIpKzMpJn4zCiAgICBuc2VjPTMrbGVuKHNlZ3MpCiAgICB0b3RhbD1vZmZfc2hkcituc2VjKjQwCiAgICBlX2lkZW50PWInXHg3ZkVMRicrYnl0ZXMoWzEsMSwxLDBdKStiJ1x4MDAnKjgKICAgIGVoPWInJy5qb2luKFtlX2lkZW50LHN0cnVjdC5wYWNrKCc8SCcsMiksc3RydWN0LnBhY2soJzxIJyw0MCksc3RydWN0LnBhY2soJzxJJywxKSwKICAgICAgICBzdHJ1Y3QucGFjaygnPEknLHZiYXNlKSxzdHJ1Y3QucGFjaygnPEknLDUyKSxzdHJ1Y3QucGFjaygnPEknLG9mZl9zaGRyKSwKICAgICAgICBzdHJ1Y3QucGFjaygnPEknLDB4MDUwMDAwMDApLHN0cnVjdC5wYWNrKCc8SCcsNTIpLHN0cnVjdC5wYWNrKCc8SCcsMzIpLAogICAgICAgIHN0cnVjdC5wYWNrKCc8SCcsMSksc3RydWN0LnBhY2soJzxIJyw0MCksc3RydWN0LnBhY2soJzxIJyxuc2VjKSxzdHJ1Y3QucGFjaygnPEgnLDApXSkKICAgIHBoPXN0cnVjdC5wYWNrKCc8SUlJSUlJSUknLDEsUF9PRkYsdmJhc2UsdmJhc2UsTixOLDcsMHgxMDAwKQogICAgYnVmPWJ5dGVhcnJheSh0b3RhbCk7IGJ1ZlswOjUyXT1laDsgYnVmWzUyOjg0XT1waAogICAgYnVmW29mZl9ib2R5Om9mZl9ib2R5K05dPWJvZHkKICAgIGJ1ZltvZmZfc2hzdHI6b2ZmX3Noc3RyK2xlbihzaHN0cildPXNoc3RyCiAgICBidWZbb2ZmX3N0cnRhYjpvZmZfc3RydGFiK2xlbihzdHJ0YWIpXT1zdHJ0YWIKICAgIGJ1ZltvZmZfc3ltdGFiOm9mZl9zeW10YWIrbGVuKHN5bXRhYildPXN5bXRhYgogICAgZGVmIHNoKG5hbWUsdHlwLGZsYWdzLGFkZHIsb2ZmLHNpemUsbGluaz0wLGluZm89MCxhbGlnbj00LGVudHNpemU9MCk6CiAgICAgICAgcmV0dXJuIHN0cnVjdC5wYWNrKCc8SUlJSUlJSUlJSScsbmFtZV9vZmYuZ2V0KG5hbWUsMCksdHlwLGZsYWdzLGFkZHIsb2ZmLHNpemUsbGluayxpbmZvLGFsaWduLGVudHNpemUpCiAgICBpPW9mZl9zaGRyCiAgICBidWZbaTppKzQwXT1iJ1wwJyo0MDsgaSs9NDAgICAgICAgICAgICAgICAgICAgICAgIyAwIE5VTEwKICAgIGJ1ZltpOmkrNDBdPXNoKCcuc2hzdHJ0YWInLDMsMCwwLG9mZl9zaHN0cixsZW4oc2hzdHIpKTsgaSs9NDAgICAjIDEKICAgIGJ1ZltpOmkrNDBdPXNoKCcuc3RydGFiJywzLDAsMCxvZmZfc3RydGFiLGxlbihzdHJ0YWIpKTsgaSs9NDAgICAjIDIKICAgIGJ1ZltpOmkrNDBdPXNoKCcuc3ltdGFiJywyLDAsMCxvZmZfc3ltdGFiLGxlbihzeW10YWIpLGxpbms9MixpbmZvPTEsYWxpZ249NCxlbnRzaXplPTE2KTsgaSs9NDAgICMgMwogICAgZm9yIG4sbyxzLGZsIGluIHNlZ3M6CiAgICAgICAgYnVmW2k6aSs0MF09c2gobiwxLGZsLHZiYXNlK28sb2ZmX2JvZHkrbyxzKTsgaSs9NDAKICAgICMg5L+uIGVfc2hzdHJuZHggPSAxCiAgICBzdHJ1Y3QucGFja19pbnRvKCc8SCcsYnVmLDUwLDEpCiAgICBvcGVuKG91dF9wYXRoLCd3YicpLndyaXRlKGJ1ZikKICAgIHByaW50KCdbK10gJXMgc2l6ZT0lZCB2YmFzZT0weCUwOFggc3ltcz0lZCBuc2VjPSVkJyUob3V0X3BhdGgsdG90YWwsdmJhc2UsbGVuKHN5bXMpLG5zZWMpKQogICAgZm9yIG4sbyxzLGZsIGluIHNlZ3M6IHByaW50KCcgICAgJS05cyBhZGRyPTB4JTA4WCBzaXplPTB4JVgnJShuLHZiYXNlK28scykpCg==
+#!/usr/bin/env python3
+"""ELF32 ARM Thumb + 完整 .symtab/.strtab，正确 p_offset 与 e_shstrndx"""
+import struct
+def build(bin_path,out_path,base,hdr_size,segs,syms=None):
+    data=open(bin_path,'rb').read()
+    body=data[hdr_size:]; vbase=base+hdr_size; N=len(body)
+    syms=syms or []
+    # 段: (name, off_in_body, size, flags)
+    sec_names=['.shstrtab','.strtab','.symtab']+[s[0] for s in segs]
+    shstr=b'\0'; name_off={}
+    for n in sec_names: name_off[n]=len(shstr); shstr+=n.encode()+b'\0'
+    # strtab
+    strtab=b'\0'; str_off={}
+    for a,n in syms:
+        if n not in str_off: str_off[n]=len(strtab); strtab+=n.encode()+b'\0'
+    # symtab: 1 NULL + syms
+    sh_index={}
+    for i,(n,_,_,_) in enumerate(segs): sh_index[n]=3+i   # 3 = 前 3 个特殊 section
+    symtab=struct.pack('<IIIBBH',0,0,0,0,0,0)
+    for a,n in syms:
+        sec=sh_index.get('.text',4)
+        symtab+=struct.pack('<IIIBBH',str_off[n],(a|1),0,0x12,0,sec)   # GLOBAL FUNC, Thumb
+    P_OFF=84
+    off_body=P_OFF
+    off_shstr=(off_body+N+3)&~3
+    off_strtab=(off_shstr+len(shstr)+3)&~3
+    off_symtab=(off_strtab+len(strtab)+3)&~3
+    off_shdr=(off_symtab+len(symtab)+3)&~3
+    nsec=3+len(segs)
+    total=off_shdr+nsec*40
+    e_ident=b'\x7fELF'+bytes([1,1,1,0])+b'\x00'*8
+    eh=b''.join([e_ident,struct.pack('<H',2),struct.pack('<H',40),struct.pack('<I',1),
+        struct.pack('<I',vbase),struct.pack('<I',52),struct.pack('<I',off_shdr),
+        struct.pack('<I',0x05000000),struct.pack('<H',52),struct.pack('<H',32),
+        struct.pack('<H',1),struct.pack('<H',40),struct.pack('<H',nsec),struct.pack('<H',0)])
+    ph=struct.pack('<IIIIIIII',1,P_OFF,vbase,vbase,N,N,7,0x1000)
+    buf=bytearray(total); buf[0:52]=eh; buf[52:84]=ph
+    buf[off_body:off_body+N]=body
+    buf[off_shstr:off_shstr+len(shstr)]=shstr
+    buf[off_strtab:off_strtab+len(strtab)]=strtab
+    buf[off_symtab:off_symtab+len(symtab)]=symtab
+    def sh(name,typ,flags,addr,off,size,link=0,info=0,align=4,entsize=0):
+        return struct.pack('<IIIIIIIIII',name_off.get(name,0),typ,flags,addr,off,size,link,info,align,entsize)
+    i=off_shdr
+    buf[i:i+40]=b'\0'*40; i+=40                      # 0 NULL
+    buf[i:i+40]=sh('.shstrtab',3,0,0,off_shstr,len(shstr)); i+=40   # 1
+    buf[i:i+40]=sh('.strtab',3,0,0,off_strtab,len(strtab)); i+=40   # 2
+    buf[i:i+40]=sh('.symtab',2,0,0,off_symtab,len(symtab),link=2,info=1,align=4,entsize=16); i+=40  # 3
+    for n,o,s,fl in segs:
+        buf[i:i+40]=sh(n,1,fl,vbase+o,off_body+o,s); i+=40
+    # 修 e_shstrndx = 1
+    struct.pack_into('<H',buf,50,1)
+    open(out_path,'wb').write(buf)
+    print('[+] %s size=%d vbase=0x%08X syms=%d nsec=%d'%(out_path,total,vbase,len(syms),nsec))
+    for n,o,s,fl in segs: print('    %-9s addr=0x%08X size=0x%X'%(n,vbase+o,s))

@@ -1,1 +1,18 @@
-Ly8gY3J5cHRvX25hdGl2ZSBAIDB4YzRiNThmOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY3J5cHRvX25hdGl2ZSh2b2lkKQoKewogIHVuZGVmaW5lZDIgdVZhcjE7CiAgCiAgZnVuY18weDBjNGM4Y2U4KCk7CiAgZnVuY18weDBjNGM5NTc4KCk7CiAgZnVuY18weDBjNGM4ZGU4KCk7CiAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2JhZmIxOCwweDJjYjNiOTYwLDB4MmNkMjY0MjApOwogIHVWYXIxID0gZnVuY18weDBjMzQ1M2Y4KCk7CiAgZnVuY18weDBjNWY3YWRjKDB4MmNiODZhZDAsdVZhcjEpOwogIGZ1bmNfMHgwYzlhZWJlYygweDJjYmFmNmI4KTsKICByZXR1cm47Cn0KCgo=
+// crypto_native @ 0xc4b58f8  (FUN_0c3a2658)
+
+void crypto_native(void)
+
+{
+  undefined2 uVar1;
+  
+  func_0x0c4c8ce8();
+  func_0x0c4c9578();
+  func_0x0c4c8de8();
+  func_0x0c130d20(4,0x2cbafb18,0x2cb3b960,0x2cd26420);
+  uVar1 = func_0x0c3453f8();
+  func_0x0c5f7adc(0x2cb86ad0,uVar1);
+  func_0x0c9aebec(0x2cbaf6b8);
+  return;
+}
+
+

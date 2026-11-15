@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMzg1N2Q2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4NTdkNihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgaVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIAogIGlTdGFja18yMCA9IHBhcmFtXzM7CiAgdVN0YWNrXzFjID0gcGFyYW1fNDsKICBpVmFyMSA9IGFwcGx5X3RvdWNocGFkX2dlc3R1cmUocGFyYW1fMSArIDB4NGMsJmlTdGFja18yMCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzM4ZWE0MChwYXJhbV8xICsgMHg0YyxpVmFyMSk7CiAgfQogIGlmIChwYXJhbV8zIDw8IDB4MTkgPCAwKSB7CiAgICBmdW5jXzB4MGMxYmJhNDQoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSwweDgwMDApOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc3857d6  (thumb)
+
+undefined4 FUN_0c3857d6(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iStack_20;
+  undefined4 uStack_1c;
+  
+  iStack_20 = param_3;
+  uStack_1c = param_4;
+  iVar1 = apply_touchpad_gesture(param_1 + 0x4c,&iStack_20);
+  if (iVar1 != 0) {
+    func_0x0c38ea40(param_1 + 0x4c,iVar1);
+  }
+  if (param_3 << 0x19 < 0) {
+    func_0x0c1bba44(*(undefined4 *)(param_1 + 0x14),0x8000);
+  }
+  return 0;
+}
+
+

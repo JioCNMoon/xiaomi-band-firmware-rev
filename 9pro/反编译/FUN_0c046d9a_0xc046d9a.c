@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMDQ2ZDlhICAodGh1bWIpCgp2b2lkIEZVTl8wYzA0NmQ5YShzaG9ydCAqcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAoaW50KSpwYXJhbV8xOwogIHdoaWxlIChpVmFyMSA8IDEpIHsKICAgIEZVTl8wYzAzY2FmOChwYXJhbV8xKTsKICAgIGlWYXIxID0gaVZhcjEgKyAxOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc046d9a  (thumb)
+
+void FUN_0c046d9a(short *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = (int)*param_1;
+  while (iVar1 < 1) {
+    FUN_0c03caf8(param_1);
+    iVar1 = iVar1 + 1;
+  }
+  return;
+}
+
+

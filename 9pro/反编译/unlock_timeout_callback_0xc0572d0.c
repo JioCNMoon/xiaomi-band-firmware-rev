@@ -1,1 +1,13 @@
-Ly8gdW5sb2NrX3RpbWVvdXRfY2FsbGJhY2sgQCAweGMwNTcyZDAgICh0aHVtYikKCnZvaWQgdW5sb2NrX3RpbWVvdXRfY2FsbGJhY2soaW50IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHBhcmFtXzEgPSBwYXJhbV8xICogMzsKICBnYXR0Y19zbGF2ZV9kZXZpY2VfaW5pdAogICAgICAgICAgICAoKHVzaG9ydCkqKGJ5dGUgKikocGFyYW1fMSArIDB4MmM1ZGU2ZmMpICsgKihzaG9ydCAqKShwYXJhbV8yICogMiArIDB4MmM1ZGVhNjgpLAogICAgICAgICAgICAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDJjNWRlNmZlKSwqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MmM1ZGU2ZmQpLHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+// unlock_timeout_callback @ 0xc0572d0  (thumb)
+
+void unlock_timeout_callback(int param_1,int param_2,undefined4 param_3)
+
+{
+  param_1 = param_1 * 3;
+  gattc_slave_device_init
+            ((ushort)*(byte *)(param_1 + 0x2c5de6fc) + *(short *)(param_2 * 2 + 0x2c5dea68),
+             *(undefined1 *)(param_1 + 0x2c5de6fe),*(undefined1 *)(param_1 + 0x2c5de6fd),param_3);
+  return;
+}
+
+

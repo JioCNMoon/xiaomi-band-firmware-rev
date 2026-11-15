@@ -1,1 +1,11 @@
-Ly8gTEQyT1Nfb3BlbkxvZyBAIDB4YzQxZGM4YSAgKHRodW1iKQoKaW50IExEMk9TX29wZW5Mb2codm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgcmV0dXJuIC11bmFmZl9yNDsKfQoKCg==
+// LD2OS_openLog @ 0xc41dc8a  (thumb)
+
+int LD2OS_openLog(void)
+
+{
+  int unaff_r4;
+  
+  return -unaff_r4;
+}
+
+

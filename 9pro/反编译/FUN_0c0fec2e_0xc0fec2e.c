@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMGZlYzJlICAodGh1bWIpCgppbnQgRlVOXzBjMGZlYzJlKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICAKICBmb3IgKHVWYXIxID0gcGFyYW1fMSAtIDE7IDB4ZmYgPCB1VmFyMTsgdVZhcjEgPSB1VmFyMSA+PiA4KSB7CiAgICBwYXJhbV80ID0gcGFyYW1fNCArIDg7CiAgfQogIHJldHVybiAodWludCkqKGJ5dGUgKikodVZhcjEgKyAweDJjNjRiODY4KSArIHBhcmFtXzQ7Cn0KCgo=
+//  @ 0xc0fec2e  (thumb)
+
+int FUN_0c0fec2e(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  uint uVar1;
+  
+  for (uVar1 = param_1 - 1; 0xff < uVar1; uVar1 = uVar1 >> 8) {
+    param_4 = param_4 + 8;
+  }
+  return (uint)*(byte *)(uVar1 + 0x2c64b868) + param_4;
+}
+
+

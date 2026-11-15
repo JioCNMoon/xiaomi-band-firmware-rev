@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjOGFjOGM4IEAgMHhjOGFjOGM4ICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzhhYzhjOChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzEgKyAweDI3MCkgIT0gKihpbnQgKikocGFyYW1fMSArIDB4Mjc4KSkgewogICAgaVZhcjEgPSBmdW5jXzB4MGM2ODZlN2MoKChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fMiAvIChmbG9hdCkobG9uZ2xvbmcpKihpbnQgKikocGFyYW1fMSArIDB4MjcwKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICogKGZsb2F0KShsb25nbG9uZykqKGludCAqKShwYXJhbV8xICsgMHgyNzgpKTsKICAgIHJldHVybiBpVmFyMTsKICB9CiAgcmV0dXJuIHBhcmFtXzI7Cn0KCgo=
+// FUN_0c8ac8c8 @ 0xc8ac8c8  (FUN_0c3a2658)
+
+int FUN_0c8ac8c8(int param_1,int param_2)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 0x270) != *(int *)(param_1 + 0x278)) {
+    iVar1 = func_0x0c686e7c(((float)(longlong)param_2 / (float)(longlong)*(int *)(param_1 + 0x270))
+                            * (float)(longlong)*(int *)(param_1 + 0x278));
+    return iVar1;
+  }
+  return param_2;
+}
+
+

@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMDY0ODk4ICAodGh1bWIpCgppbnQgKiBGVU5fMGMwNjQ4OTgoaW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICAKICBwaVZhcjIgPSAoaW50ICopKnBhcmFtXzE7CiAgaWYgKHBpVmFyMiAhPSAoaW50ICopMHgwKSB7CiAgICBpVmFyMSA9ICpwaVZhcjI7CiAgICAqcGFyYW1fMSA9IGlWYXIxOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgcGFyYW1fMVsxXSA9IDA7CiAgICB9CiAgICAqcGlWYXIyID0gMDsKICB9CiAgcmV0dXJuIHBpVmFyMjsKfQoKCg==
+//  @ 0xc064898  (thumb)
+
+int * FUN_0c064898(int *param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  piVar2 = (int *)*param_1;
+  if (piVar2 != (int *)0x0) {
+    iVar1 = *piVar2;
+    *param_1 = iVar1;
+    if (iVar1 == 0) {
+      param_1[1] = 0;
+    }
+    *piVar2 = 0;
+  }
+  return piVar2;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gaHdfYWN0aW9uX2VuZF9tZWFzdXJlX2hlYXRyYXRlXzFfNF8yIEAgMHhjOWZkMjZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBod19hY3Rpb25fZW5kX21lYXN1cmVfaGVhdHJhdGVfMV80XzIodm9pZCkKCnsKICBmdW5jXzB4MGM5ZmM3ODgoKTsKICByZXR1cm47Cn0KCgo=
+// hw_action_end_measure_heatrate_1_4_2 @ 0xc9fd26c  (FUN_0c3a2658)
+
+void hw_action_end_measure_heatrate_1_4_2(void)
+
+{
+  func_0x0c9fc788();
+  return;
+}
+
+

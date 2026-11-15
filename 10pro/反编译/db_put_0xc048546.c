@@ -1,1 +1,10 @@
-Ly8gZGJfcHV0IEAgMHhjMDQ4NTQ2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkYl9wdXQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA0Nzc5MChwYXJhbV8xLDB4M2IpOwogIHJldHVybjsKfQoKCg==
+// db_put @ 0xc048546  (FUN_0c3a2658)
+
+void db_put(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x3b);
+  return;
+}
+
+

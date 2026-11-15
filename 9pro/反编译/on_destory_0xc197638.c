@@ -1,1 +1,9 @@
-Ly8gb25fZGVzdG9yeSBAIDB4YzE5NzYzOCAgKHRodW1iKQoKdW5kZWZpbmVkNCBvbl9kZXN0b3J5KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// on_destory @ 0xc197638  (thumb)
+
+undefined4 on_destory(undefined4 param_1)
+
+{
+  return param_1;
+}
+
+

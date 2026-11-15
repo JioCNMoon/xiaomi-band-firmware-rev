@@ -1,1 +1,11 @@
-Ly8gbWl3ZWFyX3N0YXJ0X3J0Y19hbGFybV9yZXBlYXQgQCAweGMzNmU1NTAgICh0aHVtYikKCnZvaWQgbWl3ZWFyX3N0YXJ0X3J0Y19hbGFybV9yZXBlYXQodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzQ5MDhkNChwYXJhbV8xLDB4MTgpOwogIGZ1bmNfMHgwYzQ5MDhkNCgpOwogIHJldHVybjsKfQoKCg==
+// miwear_start_rtc_alarm_repeat @ 0xc36e550  (thumb)
+
+void miwear_start_rtc_alarm_repeat(undefined4 param_1)
+
+{
+  func_0x0c4908d4(param_1,0x18);
+  func_0x0c4908d4();
+  return;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9yZW1vdmVfYWxsX2FwcGlkX21lc3NhZ2UgQCAweGM0MjI1NmMgIChGVU5fMGMzYTI2NTgpCgpib29sIGx2eF9ub3RpZmljYXRpb25fcmVtb3ZlX2FsbF9hcHBpZF9tZXNzYWdlKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIAogIHVWYXIyID0gcGFyYW1fMSAtIDFVICYgMHhmZjsKICBpZiAoKCh1VmFyMiA8IDB4YikgJiYgKHBhcmFtXzIgIT0gMCkpICYmIChwYXJhbV8zICE9IDApKSB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzQyMjg0MCgqKHVuZGVmaW5lZDQgKikodVZhcjIgKiA0ICsgMHgyY2QxZDcxNCkpOwogICAgcmV0dXJuIGlWYXIxID09IDA7CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiOTI4YzgsMHgyY2I5MWMzNCwweDJjZDFkN2E4LDB4MmNkMWQ3OTAscGFyYW1fMSxwYXJhbV8zKTsKICByZXR1cm4gZmFsc2U7Cn0KCgo=
+// lvx_notification_remove_all_appid_message @ 0xc42256c  (FUN_0c3a2658)
+
+bool lvx_notification_remove_all_appid_message(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  uVar2 = param_1 - 1U & 0xff;
+  if (((uVar2 < 0xb) && (param_2 != 0)) && (param_3 != 0)) {
+    iVar1 = func_0x0c422840(*(undefined4 *)(uVar2 * 4 + 0x2cd1d714));
+    return iVar1 == 0;
+  }
+  func_0x0c130d20(3,0x2cb928c8,0x2cb91c34,0x2cd1d7a8,0x2cd1d790,param_1,param_3);
+  return false;
+}
+
+

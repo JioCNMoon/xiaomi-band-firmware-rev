@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMTRhYTkyICAodGh1bWIpCgp2b2lkIEZVTl8wYzE0YWE5Mih1bmRlZmluZWQ0IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogICpwYXJhbV8yID0gKnBhcmFtXzIgKyAxOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc14aa92  (thumb)
+
+void FUN_0c14aa92(undefined4 param_1,int *param_2)
+
+{
+  *param_2 = *param_2 + 1;
+  return;
+}
+
+

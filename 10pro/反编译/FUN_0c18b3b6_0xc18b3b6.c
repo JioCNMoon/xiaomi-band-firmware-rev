@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMThiM2I2IEAgMHhjMThiM2I2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxOGIzYjYodm9pZCkKCnsKICBmdW5jXzB4MGMxODIwNDQoKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c18b3b6 @ 0xc18b3b6  (FUN_0c3a2658)
+
+void FUN_0c18b3b6(void)
+
+{
+  func_0x0c182044();
+  return;
+}
+
+

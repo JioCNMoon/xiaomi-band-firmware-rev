@@ -1,1 +1,20 @@
-Ly8gbWl3ZWFyX2JsZV9mYXN0X2Nvbm5fcmVxX2J5X2hkbCBAIDB4Yzc5MzlhMCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKgptaXdlYXJfYmxlX2Zhc3RfY29ubl9yZXFfYnlfaGRsCiAgICAgICAgICAodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBwYXJhbV8xWzEwXTsKICAqcGFyYW1fMSA9IDB4MmNkYTFhZTQ7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIHBhcmFtXzFbMHhiXSA9IGlWYXIxOwogICAgZnVuY18weDBjNjg4ODY0KGlWYXIxLHBhcmFtXzFbMHhjXSAtIGlWYXIxLHBhcmFtXzMsMHgyY2RhMWFlNCxwYXJhbV80KTsKICB9CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgzOCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// miwear_ble_fast_conn_req_by_hdl @ 0xc7939a0  (FUN_0c3a2658)
+
+undefined4 *
+miwear_ble_fast_conn_req_by_hdl
+          (undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = param_1[10];
+  *param_1 = 0x2cda1ae4;
+  if (iVar1 != 0) {
+    param_1[0xb] = iVar1;
+    func_0x0c688864(iVar1,param_1[0xc] - iVar1,param_3,0x2cda1ae4,param_4);
+  }
+  func_0x0c688864(param_1,0x38);
+  return param_1;
+}
+
+

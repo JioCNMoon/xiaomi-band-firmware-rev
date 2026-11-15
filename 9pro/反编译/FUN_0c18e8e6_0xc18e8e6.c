@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMThlOGU2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzE4ZThlNih2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjc7CiAgCiAgZnVuY18weDBjMDc4MTNlKCk7CiAgKihpbnQgKikodW5hZmZfcjcgKyAweDE0KSA9IHVuYWZmX3I0ICsgMHhjOwogIEZVTl8wYzE4NzkwOCgpOwogIEZVTl8wYzE4NzhlMCh1bmFmZl9yNyArIDB4Yyk7CiAgb25fbm90aWZpY2F0aW9uX3dlYXRoZXJfZGVzdHJveSgpOwogIHJlY292ZXJfZG5kX21vZGUoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc18e8e6  (thumb)
+
+void FUN_0c18e8e6(void)
+
+{
+  int unaff_r4;
+  int unaff_r7;
+  
+  func_0x0c07813e();
+  *(int *)(unaff_r7 + 0x14) = unaff_r4 + 0xc;
+  FUN_0c187908();
+  FUN_0c1878e0(unaff_r7 + 0xc);
+  on_notification_weather_destroy();
+  recover_dnd_mode();
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gY3JlYXRlX3JlbWluZGVyX3RpbWVfbGFiZWwgQCAweGM0MTg4NmMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNyZWF0ZV9yZW1pbmRlcl90aW1lX2xhYmVsKHZvaWQpCgp7CiAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2I4ZmZkOCwweDJjYjhlODg0LDB4MmNkMWM4NzQpOwogIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiOGZmZjQsMHgyY2I4ZTg4NCwweDJjZDFjODc0LHVSYW0yMDEwZTU1Zik7CiAgcmV0dXJuOwp9CgoK
+// create_reminder_time_label @ 0xc41886c  (FUN_0c3a2658)
+
+void create_reminder_time_label(void)
+
+{
+  func_0x0c130d20(4,0x2cb8ffd8,0x2cb8e884,0x2cd1c874);
+  func_0x0c130d20(4,0x2cb8fff4,0x2cb8e884,0x2cd1c874,uRam2010e55f);
+  return;
+}
+
+

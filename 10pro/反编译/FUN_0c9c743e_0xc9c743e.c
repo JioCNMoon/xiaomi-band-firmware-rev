@@ -1,1 +1,12 @@
-Ly8gRlVOXzBjOWM3NDNlIEAgMHhjOWM3NDNlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM5Yzc0M2Uodm9pZCkKCnsKICB1bmRlZmluZWQ0IGluX3IzOwogIAogIGZ1bmNfMHgwYzk4MTQ1MCgweDQ2LDB4Y2E4NzM4NSxpbl9yMyk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c9c743e @ 0xc9c743e  (FUN_0c3a2658)
+
+void FUN_0c9c743e(void)
+
+{
+  undefined4 in_r3;
+  
+  func_0x0c981450(0x46,0xca87385,in_r3);
+  return;
+}
+
+

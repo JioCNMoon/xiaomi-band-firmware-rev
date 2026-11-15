@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMGI2MjRjICAodGh1bWIpCgp1aW50IEZVTl8wYzBiNjI0YyhpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIHVzaG9ydCAqcHVWYXIyOwogIAogIHB1VmFyMiA9ICoodXNob3J0ICoqKShwYXJhbV8xICsgMHgyMCk7CiAgaWYgKChpbnQpcHVWYXIyICsgMVUgPCAqKHVpbnQgKikocGFyYW1fMSArIDB4MjQpKSB7CiAgICB1VmFyMSA9ICgqcHVWYXIyICYgMHhmZikgPDwgOCB8ICh1aW50KSgqcHVWYXIyID4+IDgpOwogICAgcHVWYXIyID0gcHVWYXIyICsgMTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDA7CiAgfQogICoodXNob3J0ICoqKShwYXJhbV8xICsgMHgyMCkgPSBwdVZhcjI7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+//  @ 0xc0b624c  (thumb)
+
+uint FUN_0c0b624c(int param_1)
+
+{
+  uint uVar1;
+  ushort *puVar2;
+  
+  puVar2 = *(ushort **)(param_1 + 0x20);
+  if ((int)puVar2 + 1U < *(uint *)(param_1 + 0x24)) {
+    uVar1 = (*puVar2 & 0xff) << 8 | (uint)(*puVar2 >> 8);
+    puVar2 = puVar2 + 1;
+  }
+  else {
+    uVar1 = 0;
+  }
+  *(ushort **)(param_1 + 0x20) = puVar2;
+  return uVar1;
+}
+
+

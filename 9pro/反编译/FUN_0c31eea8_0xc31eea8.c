@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMzFlZWE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMxZWVhOCh2b2lkKQoKewogIHVzaG9ydCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSBpUmFtMjAwZDUyZjA7CiAgZm9yICh1VmFyMSA9IDB4MTc7IChpVmFyMiAhPSAwICYmICh1VmFyMSA8PSAqKGJ5dGUgKikoaVZhcjIgKyAweDEwKSkpOyB1VmFyMSA9IHVWYXIxICsgMSkgewogICAgaVZhcjIgPSAqKGludCAqKShpVmFyMiArIC00KTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc31eea8  (thumb)
+
+void FUN_0c31eea8(void)
+
+{
+  ushort uVar1;
+  int iVar2;
+  
+  iVar2 = iRam200d52f0;
+  for (uVar1 = 0x17; (iVar2 != 0 && (uVar1 <= *(byte *)(iVar2 + 0x10))); uVar1 = uVar1 + 1) {
+    iVar2 = *(int *)(iVar2 + -4);
+  }
+  return;
+}
+
+

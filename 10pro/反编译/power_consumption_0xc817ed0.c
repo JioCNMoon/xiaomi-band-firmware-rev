@@ -1,1 +1,10 @@
-Ly8gcG93ZXJfY29uc3VtcHRpb24gQCAweGM4MTdlZDAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHBvd2VyX2NvbnN1bXB0aW9uKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSw4KTsKICByZXR1cm47Cn0KCgo=
+// power_consumption @ 0xc817ed0  (FUN_0c3a2658)
+
+void power_consumption(undefined4 param_1)
+
+{
+  func_0x0c688864(param_1,8);
+  return;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gbWVkaWFfcHJvdG9jb2xfc2VuZF9zb25nX3JlcG9ydF9yZXN1bHQgQCAweGMxMWU2NmUgICh0aHVtYikKCnZvaWQgbWVkaWFfcHJvdG9jb2xfc2VuZF9zb25nX3JlcG9ydF9yZXN1bHQodW5kZWZpbmVkMSBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGlSYW0yMDBiY2Q3YzsKICAqKHVuZGVmaW5lZDEgKikoaVJhbTIwMGJjZDdjICsgMHgxMCkgPSBwYXJhbV8xOwogICoodW5kZWZpbmVkMSAqKShpVmFyMSArIDB4MTEpID0gcGFyYW1fMTsKICByZXR1cm47Cn0KCgo=
+// media_protocol_send_song_report_result @ 0xc11e66e  (thumb)
+
+void media_protocol_send_song_report_result(undefined1 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = iRam200bcd7c;
+  *(undefined1 *)(iRam200bcd7c + 0x10) = param_1;
+  *(undefined1 *)(iVar1 + 0x11) = param_1;
+  return;
+}
+
+

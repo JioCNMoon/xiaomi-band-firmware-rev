@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMGI1MGM4ICAodGh1bWIpCgp1aW50IEZVTl8wYzBiNTBjOChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBsb25nbG9uZyBsVmFyMTsKICAKICBsVmFyMSA9IChsb25nbG9uZylwYXJhbV8yICogKGxvbmdsb25nKXBhcmFtXzEgKwogICAgICAgICAgKHVsb25nbG9uZykoKGludCkoKGxvbmdsb25nKXBhcmFtXzIgKiAobG9uZ2xvbmcpcGFyYW1fMSA+PiAweDNmKSArIDB4ODAwMCk7CiAgcmV0dXJuICh1aW50KWxWYXIxID4+IDB4MTAgfCAoaW50KSgodWxvbmdsb25nKWxWYXIxID4+IDB4MjApICogMHgxMDAwMDsKfQoKCg==
+//  @ 0xc0b50c8  (thumb)
+
+uint FUN_0c0b50c8(int param_1,int param_2)
+
+{
+  longlong lVar1;
+  
+  lVar1 = (longlong)param_2 * (longlong)param_1 +
+          (ulonglong)((int)((longlong)param_2 * (longlong)param_1 >> 0x3f) + 0x8000);
+  return (uint)lVar1 >> 0x10 | (int)((ulonglong)lVar1 >> 0x20) * 0x10000;
+}
+
+

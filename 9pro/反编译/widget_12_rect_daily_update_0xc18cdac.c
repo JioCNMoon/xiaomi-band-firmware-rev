@@ -1,1 +1,14 @@
-Ly8gd2lkZ2V0XzEyX3JlY3RfZGFpbHlfdXBkYXRlIEAgMHhjMThjZGFjICAodGh1bWIpCgp2b2lkIHdpZGdldF8xMl9yZWN0X2RhaWx5X3VwZGF0ZSh2b2lkKQoKewogIEZVTl8wYzE4Nzk1YygpOwogIEZVTl8wYzE4Nzk1YygpOwogIEZVTl8wYzE4Nzk1YygpOwogIEZVTl8wYzE4Nzk1YygpOwogIEZVTl8wYzE4Nzk1YygpOwogIHJldHVybjsKfQoKCg==
+// widget_12_rect_daily_update @ 0xc18cdac  (thumb)
+
+void widget_12_rect_daily_update(void)
+
+{
+  FUN_0c18795c();
+  FUN_0c18795c();
+  FUN_0c18795c();
+  FUN_0c18795c();
+  FUN_0c18795c();
+  return;
+}
+
+

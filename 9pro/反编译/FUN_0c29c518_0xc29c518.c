@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMjljNTE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI5YzUxOCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgdW5kZWZpbmVkOCB1U3RhY2tfMTg7CiAgCiAgaVZhcjQgPSAqcGlSYW0yMDBiOTY4NDsKICBpZiAoaVZhcjQgPT0gMCkgewogICAgaVZhcjQgPSBwaVJhbTIwMGI5Njg0WzFdOwogICAgKnBpUmFtMjAwYjk2ODQgPSBpVmFyNDsKICAgIGlmIChpVmFyNCA9PSAwKSB7CiAgICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM2YzIwNWQsMHgyYzZjZDA2MiwweDJjNmNmODNkKTsKICAgICAgcmV0dXJuOwogICAgfQogIH0KICB1U3RhY2tfMTggPSBmdW5jXzB4MGMwNmI0NzAoMCk7CiAgaVZhcjEgPSBmdW5jXzB4MGMwNzEyYjQoJnVTdGFja18xOCk7CiAgdVZhcjIgPSAqKHVpbnQgKikoaVZhcjEgKyA4KTsKICBpZiAoKChpbnQpdVZhcjIgPCAoaW50KSh1aW50KSooYnl0ZSAqKShpVmFyNCArIDB4ZDYpKSB8fAogICAgICgoKHVWYXIyID09ICooYnl0ZSAqKShpVmFyNCArIDB4ZDYpICYmCiAgICAgICAoKihpbnQgKikoaVZhcjEgKyA0KSA8IChpbnQpKHVpbnQpKihieXRlICopKGlWYXI0ICsgMHhkNykpKSB8fAogICAgICAoKGludCkodWludCkqKGJ5dGUgKikoaVZhcjQgKyAweGQ4KSA8IChpbnQpdVZhcjIpKSkpIHsKICAgIHVSYW0yMDBhOWZiMCA9IDg7CiAgfQogIGVsc2UgaWYgKHVWYXIyID09ICooYnl0ZSAqKShpVmFyNCArIDB4ZDgpKSB7CiAgICBpVmFyMyA9ICooaW50ICopKGlWYXIxICsgNCk7CiAgICBpVmFyMSA9IGlWYXIzOwogICAgaWYgKGlWYXIzIDw9IChpbnQpKHVpbnQpKihieXRlICopKGlWYXI0ICsgMHhkOSkpIHsKICAgICAgaVZhcjEgPSAyOwogICAgfQogICAgdVJhbTIwMGE5ZmIwID0gKHVuZGVmaW5lZDIpaVZhcjE7CiAgICBpZiAoKGludCkodWludCkqKGJ5dGUgKikoaVZhcjQgKyAweGQ5KSA8IGlWYXIzKSB7CiAgICAgIHVSYW0yMDBhOWZiMCA9IDg7CiAgICB9CiAgfQogIGVsc2UgewogICAgdVJhbTIwMGE5ZmIwID0gMjsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc29c518  (thumb)
+
+void FUN_0c29c518(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  undefined8 uStack_18;
+  
+  iVar4 = *piRam200b9684;
+  if (iVar4 == 0) {
+    iVar4 = piRam200b9684[1];
+    *piRam200b9684 = iVar4;
+    if (iVar4 == 0) {
+      func_0x0c06b0e8(3,0x2c6c205d,0x2c6cd062,0x2c6cf83d);
+      return;
+    }
+  }
+  uStack_18 = func_0x0c06b470(0);
+  iVar1 = func_0x0c0712b4(&uStack_18);
+  uVar2 = *(uint *)(iVar1 + 8);
+  if (((int)uVar2 < (int)(uint)*(byte *)(iVar4 + 0xd6)) ||
+     (((uVar2 == *(byte *)(iVar4 + 0xd6) &&
+       (*(int *)(iVar1 + 4) < (int)(uint)*(byte *)(iVar4 + 0xd7))) ||
+      ((int)(uint)*(byte *)(iVar4 + 0xd8) < (int)uVar2)))) {
+    uRam200a9fb0 = 8;
+  }
+  else if (uVar2 == *(byte *)(iVar4 + 0xd8)) {
+    iVar3 = *(int *)(iVar1 + 4);
+    iVar1 = iVar3;
+    if (iVar3 <= (int)(uint)*(byte *)(iVar4 + 0xd9)) {
+      iVar1 = 2;
+    }
+    uRam200a9fb0 = (undefined2)iVar1;
+    if ((int)(uint)*(byte *)(iVar4 + 0xd9) < iVar3) {
+      uRam200a9fb0 = 8;
+    }
+  }
+  else {
+    uRam200a9fb0 = 2;
+  }
+  return;
+}
+
+

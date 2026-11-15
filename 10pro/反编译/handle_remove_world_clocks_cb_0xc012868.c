@@ -1,1 +1,23 @@
-Ly8gaGFuZGxlX3JlbW92ZV93b3JsZF9jbG9ja3NfY2IgQCAweGMwMTI4NjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGhhbmRsZV9yZW1vdmVfd29ybGRfY2xvY2tzX2NiKGludCAqcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwMjk1YzQoNCwweDIwMGEwOWZhLDB4MjAwYTBkYzAsKGludCljUmFtMmNkNTQ4OWMsMHgyMDBhMDlmYSxwYXJhbV8xKTsKICBpZiAocGFyYW1fMSAhPSAoaW50ICopMHgwKSB7CiAgICBmdW5jXzB4MGMwMjkzYTQocGFyYW1fMSArIDB4NWVhKTsKICAgIHBhcmFtXzFbMHg1ZWFdID0gMDsKICAgIGZ1bmNfMHgwYzAyOTNhNChwYXJhbV8xICsgMHg1ZWIpOwogICAgcGFyYW1fMVsweDVlYl0gPSAwOwogICAgaWYgKCpwYXJhbV8xICE9IDApIHsKICAgICAgd2F0Y2hmYWNlX3RyaWFsX3N0YXJ0KCk7CiAgICB9CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQ291bGQgbm90IHJlY292ZXIganVtcHRhYmxlIGF0IDB4MGMwMTI4YjguIFRvbyBtYW55IGJyYW5jaGVzICovCiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVHJlYXRpbmcgaW5kaXJlY3QganVtcCBhcyBjYWxsICovCiAgICAoKnBjUmFtMjAwZTBkYTQpKHBhcmFtXzEpOwogICAgcmV0dXJuOwogIH0KICByZXR1cm47Cn0KCgo=
+// handle_remove_world_clocks_cb @ 0xc012868  (FUN_0c3a2658)
+
+void handle_remove_world_clocks_cb(int *param_1)
+
+{
+  func_0x0c0295c4(4,0x200a09fa,0x200a0dc0,(int)cRam2cd5489c,0x200a09fa,param_1);
+  if (param_1 != (int *)0x0) {
+    func_0x0c0293a4(param_1 + 0x5ea);
+    param_1[0x5ea] = 0;
+    func_0x0c0293a4(param_1 + 0x5eb);
+    param_1[0x5eb] = 0;
+    if (*param_1 != 0) {
+      watchface_trial_start();
+    }
+                    /* WARNING: Could not recover jumptable at 0x0c0128b8. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*pcRam200e0da4)(param_1);
+    return;
+  }
+  return;
+}
+
+

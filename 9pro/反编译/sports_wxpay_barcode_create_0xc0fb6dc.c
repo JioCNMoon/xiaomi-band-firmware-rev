@@ -1,1 +1,22 @@
-Ly8gc3BvcnRzX3d4cGF5X2JhcmNvZGVfY3JlYXRlIEAgMHhjMGZiNmRjICAodGh1bWIpCgp1bmRlZmluZWQ0IHNwb3J0c193eHBheV9iYXJjb2RlX2NyZWF0ZSh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVuYWZmX3I1OwogIAogIGlWYXIxID0gRlVOXzBjMGY3OTkwKCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIGlWYXIxID0gRlVOXzBjMGY3OTkwKCk7CiAgICBpZiAoaVZhcjEgIT0gMCkgewogICAgICB1bmFmZl9yNSA9IDB4MTFlOwogICAgfQogIH0KICBlbHNlIHsKICAgIHVuYWZmX3I1ID0gMHgxMWM7CiAgfQogIHJldHVybiB1bmFmZl9yNTsKfQoKCg==
+// sports_wxpay_barcode_create @ 0xc0fb6dc  (thumb)
+
+undefined4 sports_wxpay_barcode_create(void)
+
+{
+  int iVar1;
+  undefined4 unaff_r5;
+  
+  iVar1 = FUN_0c0f7990();
+  if (iVar1 == 0) {
+    iVar1 = FUN_0c0f7990();
+    if (iVar1 != 0) {
+      unaff_r5 = 0x11e;
+    }
+  }
+  else {
+    unaff_r5 = 0x11c;
+  }
+  return unaff_r5;
+}
+
+

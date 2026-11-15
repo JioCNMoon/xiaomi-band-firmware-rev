@@ -1,1 +1,49 @@
-Ly8gYW5jc19hbXNfY29ubmVjdF9yZW1vdGUgQCAweGMwNDMyZDAgICh0aHVtYikKCnVuZGVmaW5lZDQgYW5jc19hbXNfY29ubmVjdF9yZW1vdGUoaW50ICpwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGludCAqcGlWYXI0OwogIGludCBpVmFyNTsKICAKICBwaVZhcjQgPSAqKGludCAqKikocGFyYW1fMVs0XSArIDB4MWMpOwogIGlWYXI1ID0gKnBpVmFyNDsKICBpVmFyMyA9IHBhcmFtXzFbNV07CiAgZnVuY18weDBjMDY5ZTQwKHBpVmFyNCArIDB4MTMpOwogIGlmIChwYXJhbV8zID09IDApIHsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMyArIDgpID0gMDsKICAgICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgxNCkgPSAwOwogICAgdVZhcjIgPSAwOwogIH0KICBlbHNlIGlmICgqKGludCAqKShpVmFyMyArIDgpID09IDApIHsKICAgICooaW50ICopKGlWYXIzICsgOCkgPSBwYXJhbV8yOwogICAgKihpbnQgKiopKHBhcmFtXzIgKyAweDE0KSA9IHBhcmFtXzE7CiAgICBpZiAoKihpbnQgKikoKihpbnQgKikoaVZhcjUgKyAweGMpICsgMHgxNCkgPT0gMCkgewogICAgICB1VmFyMSA9IGRvdHNfc2FtcGxlKHBpVmFyNCxpVmFyMyk7CiAgICB9CiAgICBlbHNlIGlmICgqcGFyYW1fMSA8PCAweDE5IDwgMCkgewogICAgICB1VmFyMSA9IDE7CiAgICB9CiAgICBlbHNlIGlmICgqKHNob3J0ICopKGlWYXIzICsgMHgxMCkgPCAxKSB7CiAgICAgIHVWYXIxID0gMDsKICAgIH0KICAgIGVsc2UgewogICAgICB1VmFyMSA9IDE7CiAgICB9CiAgICBpZiAoKihjaGFyICopKGlWYXIzICsgMHhjKSAhPSAnXDAnKSB7CiAgICAgIHVWYXIxID0gdVZhcjEgfCAyOwogICAgfQogICAgZnVuY18weDBjMmZhNThjKGlWYXIzICsgOCwxLHVWYXIxLCooY2hhciAqKShpVmFyMyArIDB4YykscGFyYW1fNCk7CiAgICB1VmFyMiA9IDA7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAweGZmZmZmZmU0OwogIH0KICBmdW5jXzB4MGMwNjllZDQocGlWYXI0ICsgMHgxMyk7CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// ancs_ams_connect_remote @ 0xc0432d0  (thumb)
+
+undefined4 ancs_ams_connect_remote(int *param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int *piVar4;
+  int iVar5;
+  
+  piVar4 = *(int **)(param_1[4] + 0x1c);
+  iVar5 = *piVar4;
+  iVar3 = param_1[5];
+  func_0x0c069e40(piVar4 + 0x13);
+  if (param_3 == 0) {
+    *(undefined4 *)(iVar3 + 8) = 0;
+    *(undefined4 *)(param_2 + 0x14) = 0;
+    uVar2 = 0;
+  }
+  else if (*(int *)(iVar3 + 8) == 0) {
+    *(int *)(iVar3 + 8) = param_2;
+    *(int **)(param_2 + 0x14) = param_1;
+    if (*(int *)(*(int *)(iVar5 + 0xc) + 0x14) == 0) {
+      uVar1 = dots_sample(piVar4,iVar3);
+    }
+    else if (*param_1 << 0x19 < 0) {
+      uVar1 = 1;
+    }
+    else if (*(short *)(iVar3 + 0x10) < 1) {
+      uVar1 = 0;
+    }
+    else {
+      uVar1 = 1;
+    }
+    if (*(char *)(iVar3 + 0xc) != '\0') {
+      uVar1 = uVar1 | 2;
+    }
+    func_0x0c2fa58c(iVar3 + 8,1,uVar1,*(char *)(iVar3 + 0xc),param_4);
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = 0xffffffe4;
+  }
+  func_0x0c069ed4(piVar4 + 0x13);
+  return uVar2;
+}
+
+

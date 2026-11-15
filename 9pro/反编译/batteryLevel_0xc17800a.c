@@ -1,1 +1,9 @@
-Ly8gYmF0dGVyeUxldmVsIEAgMHhjMTc4MDBhICAodGh1bWIpCgp1bmRlZmluZWQyIGJhdHRlcnlMZXZlbCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkMiAqcGFyYW1fMikKCnsKICByZXR1cm4gKnBhcmFtXzI7Cn0KCgo=
+// batteryLevel @ 0xc17800a  (thumb)
+
+undefined2 batteryLevel(undefined4 param_1,undefined2 *param_2)
+
+{
+  return *param_2;
+}
+
+

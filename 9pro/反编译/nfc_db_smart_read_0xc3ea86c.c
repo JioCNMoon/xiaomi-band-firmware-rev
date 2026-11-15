@@ -1,1 +1,40 @@
-Ly8gbmZjX2RiX3NtYXJ0X3JlYWQgQCAweGMzZWE4NmMgICh0aHVtYikKCnZvaWQgbmZjX2RiX3NtYXJ0X3JlYWQodm9pZCkKCnsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I3OwogIAogIHdoaWxlKCB0cnVlICkgewogICAgZnVuY18weDBjMTA3MjMyKCk7CiAgICBmdW5jXzB4MGMxMDk3YmUoKTsKICAgIGZ1bmNfMHgwYzQ4NjAyOCh1bmFmZl9yNVstNl0pOwogICAgZnVuY18weDBjMTA3MjMyKCk7CiAgICBmdW5jXzB4MGMxMDk3YmUoKTsKICAgIGZ1bmNfMHgwYzQ4NjAyOCh1bmFmZl9yNVstNV0pOwogICAgZnVuY18weDBjMTA3MjMyKCk7CiAgICBmdW5jXzB4MGMxMDk3YmUoKTsKICAgIGZ1bmNfMHgwYzQ4NjAyOCh1bmFmZl9yNVstNF0pOwogICAgZnVuY18weDBjMTA3MjMyKCk7CiAgICBmdW5jXzB4MGMxMDk3YmUoKTsKICAgIGZ1bmNfMHgwYzQ4NjAyOCh1bmFmZl9yNVstM10pOwogICAgZnVuY18weDBjMTA3MjMyKCk7CiAgICBmdW5jXzB4MGMxMDk3YmUoKTsKICAgIGZ1bmNfMHgwYzQ4NjAwNCh1bmFmZl9yNVstMl0pOwogICAgZnVuY18weDBjMTA3MjMyKCk7CiAgICBmdW5jXzB4MGMxMDk3YmUoKTsKICAgIGZ1bmNfMHgwYzEwOWNkMigpOwogICAgaWYgKCooaW50ICopKHVuYWZmX3I3ICsgNCkgPD0gdW5hZmZfcjYpIGJyZWFrOwogICAgZnVuY18weDBjMTA5MTIwKCk7CiAgICBmdW5jXzB4MGM0ODYwNmMoKnVuYWZmX3I1LHVuYWZmX3I1WzFdKTsKICAgIHVuYWZmX3I1ID0gdW5hZmZfcjUgKyA4OwogICAgdW5hZmZfcjYgPSB1bmFmZl9yNiArIDE7CiAgfQogIGZ1bmNfMHgwYzBmYTFhMCgpOwogIGZ1bmNfMHgwYzBmZmQxNigpOwogIHJldHVybjsKfQoKCg==
+// nfc_db_smart_read @ 0xc3ea86c  (thumb)
+
+void nfc_db_smart_read(void)
+
+{
+  undefined4 *unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  
+  while( true ) {
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c486028(unaff_r5[-6]);
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c486028(unaff_r5[-5]);
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c486028(unaff_r5[-4]);
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c486028(unaff_r5[-3]);
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c486004(unaff_r5[-2]);
+    func_0x0c107232();
+    func_0x0c1097be();
+    func_0x0c109cd2();
+    if (*(int *)(unaff_r7 + 4) <= unaff_r6) break;
+    func_0x0c109120();
+    func_0x0c48606c(*unaff_r5,unaff_r5[1]);
+    unaff_r5 = unaff_r5 + 8;
+    unaff_r6 = unaff_r6 + 1;
+  }
+  func_0x0c0fa1a0();
+  func_0x0c0ffd16();
+  return;
+}
+
+

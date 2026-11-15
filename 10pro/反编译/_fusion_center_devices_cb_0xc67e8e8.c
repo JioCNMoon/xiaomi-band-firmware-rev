@@ -1,1 +1,17 @@
-Ly8gX2Z1c2lvbl9jZW50ZXJfZGV2aWNlc19jYiBAIDB4YzY3ZThlOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgX2Z1c2lvbl9jZW50ZXJfZGV2aWNlc19jYih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDggdVZhcjE7CiAgCiAgX2Z1c2lvbl9hc3luY19jYihwYXJhbV8xLHBhcmFtXzIsMCwweDNkZjAwMDAwKTsKICBmdW5jXzB4MGM2N2U0NWMoKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzY3ZGRiOCgpOwogIHVWYXIxID0gX2Z1c2lvbl9hc3luY19jYigoaW50KXVWYXIxLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCksMCwweDQxZjAwMDAwKTsKICBmdW5jXzB4MGM2N2RiM2MocGFyYW1fMSxwYXJhbV8yLChpbnQpdVZhcjEsKGludCkoKHVsb25nbG9uZyl1VmFyMSA+PiAweDIwKSk7CiAgZnVuY18weDBjNjdlNDVjKCk7CiAgcmV0dXJuOwp9CgoK
+// _fusion_center_devices_cb @ 0xc67e8e8  (FUN_0c3a2658)
+
+void _fusion_center_devices_cb(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined8 uVar1;
+  
+  _fusion_async_cb(param_1,param_2,0,0x3df00000);
+  func_0x0c67e45c();
+  uVar1 = func_0x0c67ddb8();
+  uVar1 = _fusion_async_cb((int)uVar1,(int)((ulonglong)uVar1 >> 0x20),0,0x41f00000);
+  func_0x0c67db3c(param_1,param_2,(int)uVar1,(int)((ulonglong)uVar1 >> 0x20));
+  func_0x0c67e45c();
+  return;
+}
+
+

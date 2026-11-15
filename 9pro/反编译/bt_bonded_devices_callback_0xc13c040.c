@@ -1,1 +1,16 @@
-Ly8gYnRfYm9uZGVkX2RldmljZXNfY2FsbGJhY2sgQCAweGMxM2MwNDAgICh0aHVtYikKCmludCBidF9ib25kZWRfZGV2aWNlc19jYWxsYmFjayh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICAKICBwYXJhbV8zID0gcGFyYW1fMyAqIHBhcmFtXzI7CiAgaVZhcjEgPSBvbl9jcmVhdGUocGFyYW1fNCxwYXJhbV8xLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgcGFyYW1fMyA9IDA7CiAgfQogIHJldHVybiBwYXJhbV8zOwp9CgoK
+// bt_bonded_devices_callback @ 0xc13c040  (thumb)
+
+int bt_bonded_devices_callback(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  param_3 = param_3 * param_2;
+  iVar1 = on_create(param_4,param_1,param_3,param_4,param_4);
+  if (iVar1 != 0) {
+    param_3 = 0;
+  }
+  return param_3;
+}
+
+

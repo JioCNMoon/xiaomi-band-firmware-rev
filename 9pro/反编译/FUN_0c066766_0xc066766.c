@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMDY2NzY2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA2Njc2NihieXRlICpwYXJhbV8xLGJ5dGUgKnBhcmFtXzIsYnl0ZSAqcGFyYW1fMykKCnsKICB3aGlsZSggdHJ1ZSApIHsKICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgMTsKICAgIGlmICgqcGFyYW1fMSA8ICpwYXJhbV8yKSB7CiAgICAgIHJldHVybiAweGZmZmZmZmZmOwogICAgfQogICAgaWYgKCpwYXJhbV8yIDwgKnBhcmFtXzEpIGJyZWFrOwogICAgcGFyYW1fMSA9IHBhcmFtXzEgKyAxOwogICAgaWYgKHBhcmFtXzEgPT0gcGFyYW1fMykgewogICAgICByZXR1cm4gMDsKICAgIH0KICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc066766  (thumb)
+
+undefined4 FUN_0c066766(byte *param_1,byte *param_2,byte *param_3)
+
+{
+  while( true ) {
+    param_2 = param_2 + 1;
+    if (*param_1 < *param_2) {
+      return 0xffffffff;
+    }
+    if (*param_2 < *param_1) break;
+    param_1 = param_1 + 1;
+    if (param_1 == param_3) {
+      return 0;
+    }
+  }
+  return 1;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gZ2V0X2F1ZGJpdHNfYnlfc2FtcGxlYml0cyBAIDB4YzQ0MTA3MCAgKHRodW1iKQoKdm9pZCBnZXRfYXVkYml0c19ieV9zYW1wbGViaXRzKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVTdGFja19jOwogIAogIHVTdGFja19jID0gMDsKICBmdW5jXzB4MGMwODRiMjQocGFyYW1fMSwwLCZ1U3RhY2tfYywxLDIpOwogIHJldHVybjsKfQoKCg==
+// get_audbits_by_samplebits @ 0xc441070  (thumb)
+
+void get_audbits_by_samplebits(undefined4 param_1)
+
+{
+  undefined4 uStack_c;
+  
+  uStack_c = 0;
+  func_0x0c084b24(param_1,0,&uStack_c,1,2);
+  return;
+}
+
+

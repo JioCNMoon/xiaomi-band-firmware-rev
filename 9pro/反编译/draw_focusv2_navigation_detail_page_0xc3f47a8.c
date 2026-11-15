@@ -1,1 +1,12 @@
-Ly8gZHJhd19mb2N1c3YyX25hdmlnYXRpb25fZGV0YWlsX3BhZ2UgQCAweGMzZjQ3YTggICh0aHVtYikKCmZsb2F0IGRyYXdfZm9jdXN2Ml9uYXZpZ2F0aW9uX2RldGFpbF9wYWdlKGludCBwYXJhbV8xKQoKewogIGZsb2F0IGZWYXIxOwogIAogIGZWYXIxID0gKGZsb2F0KUZVTl8wYzNmNDZkYygpOwogIHJldHVybiBmVmFyMSAvIChmbG9hdCkobG9uZ2xvbmcpKihpbnQgKikocGFyYW1fMSArIDQpOwp9CgoK
+// draw_focusv2_navigation_detail_page @ 0xc3f47a8  (thumb)
+
+float draw_focusv2_navigation_detail_page(int param_1)
+
+{
+  float fVar1;
+  
+  fVar1 = (float)FUN_0c3f46dc();
+  return fVar1 / (float)(longlong)*(int *)(param_1 + 4);
+}
+
+

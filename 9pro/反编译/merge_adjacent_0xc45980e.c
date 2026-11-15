@@ -1,1 +1,19 @@
-Ly8gbWVyZ2VfYWRqYWNlbnQgQCAweGM0NTk4MGUgICh0aHVtYikKCmludCBtZXJnZV9hZGphY2VudCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICAKICBpVmFyMiA9IGZ1bmNfMHgwYzFiYTE4YyhwYXJhbV8xLDAscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHNWYXIxID0gZnVuY18weDBjMWJhNmFjKHBhcmFtXzEsMCk7CiAgaVZhcjMgPSBmdW5jXzB4MGMxYmE3NGEocGFyYW1fMSwwKTsKICBpZiAoaVZhcjMgPDwgMHgxZSA8IDApIHsKICAgIGlWYXIyID0gKGludCkoc2hvcnQpKChzaG9ydClpVmFyMiArIHNWYXIxKTsKICB9CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+// merge_adjacent @ 0xc45980e  (thumb)
+
+int merge_adjacent(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  short sVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar2 = func_0x0c1ba18c(param_1,0,param_3,param_4,param_4);
+  sVar1 = func_0x0c1ba6ac(param_1,0);
+  iVar3 = func_0x0c1ba74a(param_1,0);
+  if (iVar3 << 0x1e < 0) {
+    iVar2 = (int)(short)((short)iVar2 + sVar1);
+  }
+  return iVar2;
+}
+
+

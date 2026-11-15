@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjNGI0NjM0ICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0YjQ2MzQoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIGZsb2F0IGZWYXIzOwogIGZsb2F0IGZWYXI0OwogIAogIGZWYXI0ID0gMC4wOwogIGZvciAodVZhcjIgPSAwOyAodVZhcjIgJiAweGZmZmYpIDwgKHBhcmFtXzIgJiAweGZmZmYpOyB1VmFyMiA9IHVWYXIyICsgMSkgewogICAgaVZhcjEgPSBtaXdlYXJfdW5sb2NrX3BjX2luZm8ocGFyYW1fMSArIHVWYXIyICogMixwYXJhbV8yIC0gdVZhcjIgJiAweGZmKTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIGZWYXIzID0gKGZsb2F0KUZVTl8wYzRiNDRiYygpOwogICAgICBmVmFyNCA9IGZWYXI0ICsgZlZhcjM7CiAgICB9CiAgfQogIGlmIChwYXJhbV8yICE9IDB4NDUpIHsKICAgIGZWYXI0ID0gZlZhcjQgLyAoZmxvYXQpKGxvbmdsb25nKShpbnQpKHBhcmFtXzIgLSAweDQ1KTsKICB9CiAgcmV0dXJuIGZWYXI0Owp9CgoK
+//  @ 0xc4b4634  (thumb)
+
+float FUN_0c4b4634(int param_1,uint param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  float fVar3;
+  float fVar4;
+  
+  fVar4 = 0.0;
+  for (uVar2 = 0; (uVar2 & 0xffff) < (param_2 & 0xffff); uVar2 = uVar2 + 1) {
+    iVar1 = miwear_unlock_pc_info(param_1 + uVar2 * 2,param_2 - uVar2 & 0xff);
+    if (iVar1 != 0) {
+      fVar3 = (float)FUN_0c4b44bc();
+      fVar4 = fVar4 + fVar3;
+    }
+  }
+  if (param_2 != 0x45) {
+    fVar4 = fVar4 / (float)(longlong)(int)(param_2 - 0x45);
+  }
+  return fVar4;
+}
+
+

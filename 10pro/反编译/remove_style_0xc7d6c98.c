@@ -1,1 +1,10 @@
-Ly8gcmVtb3ZlX3N0eWxlIEAgMHhjN2Q2Yzk4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZW1vdmVfc3R5bGUodm9pZCkKCnsKICBmdW5jXzB4MGMxZjgzNDgoKTsKICByZXR1cm47Cn0KCgo=
+// remove_style @ 0xc7d6c98  (FUN_0c3a2658)
+
+void remove_style(void)
+
+{
+  func_0x0c1f8348();
+  return;
+}
+
+

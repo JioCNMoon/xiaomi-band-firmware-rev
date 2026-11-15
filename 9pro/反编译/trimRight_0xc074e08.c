@@ -1,1 +1,9 @@
-Ly8gdHJpbVJpZ2h0IEAgMHhjMDc0ZTA4ICAodGh1bWIpCgp2b2lkIHRyaW1SaWdodCh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// trimRight @ 0xc074e08  (thumb)
+
+void trimRight(void)
+
+{
+  return;
+}
+
+

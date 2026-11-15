@@ -1,1 +1,36 @@
-Ly8gRlVOXzBjMjMzMDdjIEAgMHhjMjMzMDdjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyMzMwN2MoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGluX3IxMjsKICAKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4YjIwKSA9IDB4MmNjZjRmNjA7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweGIzOCkgPSAweDJjY2Y0ZjM4OwogICooaW50ICopKHBhcmFtXzEgKyAweGIxOCkgPSBwYXJhbV8xICsgMHg5NDsKICAqKGludCAqKShwYXJhbV8xICsgMHhiMjQpID0gcGFyYW1fMSArIDB4OTg4OwogICooc2hvcnQgKikocGFyYW1fMSArIDB4MTZiOCkgPSAoc2hvcnQpcGFyYW1fMzsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTZiYykgPSBwYXJhbV8zOwogIGRvIHsKICAgICooc2hvcnQgKikocGFyYW1fNCArIDB4OTQpID0gKHNob3J0KXBhcmFtXzM7CiAgICBwYXJhbV80ID0gcGFyYW1fNCArIDQ7CiAgfSB3aGlsZSAocGFyYW1fNCAhPSBwYXJhbV8xICsgMHg0NzgpOwogIGlWYXIxID0gcGFyYW1fMTsKICBkbyB7CiAgICAqKHVuZGVmaW5lZDIgKikoaVZhcjEgKyAweDk4OCkgPSAwOwogICAgaVZhcjEgPSBpVmFyMSArIDQ7CiAgfSB3aGlsZSAoaVZhcjEgIT0gcGFyYW1fMSArIDB4NzgpOwogIGRvIHsKICAgICoodW5kZWZpbmVkMiAqKShpbl9yMTIgKyAweGE3YykgPSAwOwogICAgaW5fcjEyID0gaW5fcjEyICsgNDsKICB9IHdoaWxlIChpbl9yMTIgIT0gcGFyYW1fMSArIDB4NGMpOwogICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHg0OTQpID0gMTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTZhOCkgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNmFjKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE2YjApID0gMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTZhMCkgPSAwOwogIHJldHVybjsKfQoKCg==
+// FUN_0c23307c @ 0xc23307c  (FUN_0c3a2658)
+
+void FUN_0c23307c(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  int in_r12;
+  
+  *(undefined4 *)(param_1 + 0xb20) = 0x2ccf4f60;
+  *(undefined4 *)(param_1 + 0xb38) = 0x2ccf4f38;
+  *(int *)(param_1 + 0xb18) = param_1 + 0x94;
+  *(int *)(param_1 + 0xb24) = param_1 + 0x988;
+  *(short *)(param_1 + 0x16b8) = (short)param_3;
+  *(undefined4 *)(param_1 + 0x16bc) = param_3;
+  do {
+    *(short *)(param_4 + 0x94) = (short)param_3;
+    param_4 = param_4 + 4;
+  } while (param_4 != param_1 + 0x478);
+  iVar1 = param_1;
+  do {
+    *(undefined2 *)(iVar1 + 0x988) = 0;
+    iVar1 = iVar1 + 4;
+  } while (iVar1 != param_1 + 0x78);
+  do {
+    *(undefined2 *)(in_r12 + 0xa7c) = 0;
+    in_r12 = in_r12 + 4;
+  } while (in_r12 != param_1 + 0x4c);
+  *(undefined2 *)(param_1 + 0x494) = 1;
+  *(undefined4 *)(param_1 + 0x16a8) = 0;
+  *(undefined4 *)(param_1 + 0x16ac) = 0;
+  *(undefined4 *)(param_1 + 0x16b0) = 0;
+  *(undefined4 *)(param_1 + 0x16a0) = 0;
+  return;
+}
+
+

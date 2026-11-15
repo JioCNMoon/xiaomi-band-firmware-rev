@@ -1,1 +1,11 @@
-Ly8gcGFja2FnZV9uYW1lIEAgMHhjMmYwNzhlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBwYWNrYWdlX25hbWUoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMmU5MTIwKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMCkpOwogIGZ1bmNfMHgwYzEzOGZmOChwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// package_name @ 0xc2f078e  (FUN_0c3a2658)
+
+void package_name(int param_1)
+
+{
+  func_0x0c2e9120(*(undefined4 *)(param_1 + 0x10));
+  func_0x0c138ff8(param_1);
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gc2xlZXBfbW9kZV9ydGNfYWxhcm1fY2IgQCAweGMzOTk2OTggICh0aHVtYikKCnVuZGVmaW5lZDQgc2xlZXBfbW9kZV9ydGNfYWxhcm1fY2Iodm9pZCkKCnsKICBpbnQgKnVuYWZmX3I0OwogIAogIGZ1bmNfMHgwYzFjMjg0MCgpOwogICgqKihjb2RlICoqKSgqdW5hZmZfcjQgKyAyMDApKSgpOwogIHJldHVybiAwOwp9CgoK
+// sleep_mode_rtc_alarm_cb @ 0xc399698  (thumb)
+
+undefined4 sleep_mode_rtc_alarm_cb(void)
+
+{
+  int *unaff_r4;
+  
+  func_0x0c1c2840();
+  (**(code **)(*unaff_r4 + 200))();
+  return 0;
+}
+
+

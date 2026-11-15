@@ -1,1 +1,18 @@
-Ly8gd29tZW5oZWFsdF9ldmVudF90cmFja19wYWdlX25vZGF0YV9ub2ZvcmNhc3RfZXhpdCBAIDB4YzVmOWYzOCAgKEZVTl8wYzNhMjY1OCkKCmludCB3b21lbmhlYWx0X2V2ZW50X3RyYWNrX3BhZ2Vfbm9kYXRhX25vZm9yY2FzdF9leGl0KHZvaWQpCgp7CiAgdW5kZWZpbmVkOCB1U3RhY2tfNDg7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzNjIFsxMl07CiAgaW50IGlTdGFja18zMDsKICBpbnQgaVN0YWNrXzJjOwogIGludCBpU3RhY2tfMjg7CiAgCiAgdVN0YWNrXzQ4ID0gZnVuY18weDBjMTMxNjY0KDApOwogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrXzNjLDAsMHgyYyk7CiAgZnVuY18weDBjMTM0OWFjKCZ1U3RhY2tfNDgsYXVTdGFja18zYyk7CiAgcmV0dXJuIChpU3RhY2tfMjggKyAweDc2YykgKiAxMDAwMCArIGlTdGFja18yYyAqIDEwMCArIDEwMCArIGlTdGFja18zMDsKfQoKCg==
+// womenhealt_event_track_page_nodata_noforcast_exit @ 0xc5f9f38  (FUN_0c3a2658)
+
+int womenhealt_event_track_page_nodata_noforcast_exit(void)
+
+{
+  undefined8 uStack_48;
+  undefined1 auStack_3c [12];
+  int iStack_30;
+  int iStack_2c;
+  int iStack_28;
+  
+  uStack_48 = func_0x0c131664(0);
+  func_0x0c4c8980(auStack_3c,0,0x2c);
+  func_0x0c1349ac(&uStack_48,auStack_3c);
+  return (iStack_28 + 0x76c) * 10000 + iStack_2c * 100 + 100 + iStack_30;
+}
+
+

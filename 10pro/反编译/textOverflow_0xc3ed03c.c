@@ -1,1 +1,10 @@
-Ly8gdGV4dE92ZXJmbG93IEAgMHhjM2VkMDNjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB0ZXh0T3ZlcmZsb3coaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjM2ViOTQ0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkpOwogIHJldHVybjsKfQoKCg==
+// textOverflow @ 0xc3ed03c  (FUN_0c3a2658)
+
+void textOverflow(int param_1)
+
+{
+  func_0x0c3eb944(*(undefined4 *)(param_1 + 4));
+  return;
+}
+
+

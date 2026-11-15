@@ -1,1 +1,18 @@
-Ly8gUmVhZF9GYWlsZWRfQ29udGFjdF9Db3VudGVyIEAgMHhjMzk5NjJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBSZWFkX0ZhaWxlZF9Db250YWN0X0NvdW50ZXIodW5kZWZpbmVkNCBwYXJhbV8xLGNoYXIgKnBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg3LDB4MmNiNzczNmMsMHgyY2I3NjdhNCwqcGFyYW1fMik7CiAgaWYgKCpwYXJhbV8yID09ICdcbicpIHsKICAgIGZ1bmNfMHgwYzM5OGNhYyhwYXJhbV8zLHBhcmFtXzIpOwogICAgcmV0dXJuOwogIH0KICBpZiAoKnBhcmFtXzIgIT0gJ1x2JykgewogICAgcmV0dXJuOwogIH0KICBSZWFkX0xvY2FsX0V4dGVuZGVkX0ZlYXR1cmVzKHBhcmFtXzMscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// Read_Failed_Contact_Counter @ 0xc39962c  (FUN_0c3a2658)
+
+void Read_Failed_Contact_Counter(undefined4 param_1,char *param_2,undefined4 param_3)
+
+{
+  func_0x0c130d20(7,0x2cb7736c,0x2cb767a4,*param_2);
+  if (*param_2 == '\n') {
+    func_0x0c398cac(param_3,param_2);
+    return;
+  }
+  if (*param_2 != '\v') {
+    return;
+  }
+  Read_Local_Extended_Features(param_3,param_2);
+  return;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMzI0MjRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyNDI0Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICAKICBpZiAoKCooY2hhciAqKShwYXJhbV8zICsgMHgxNykgPT0gJ1wwJykgJiYgKGlWYXIxID0gZnVuY18weDBjMzI5OTkwKHBhcmFtXzMgKyAweGUpLCBpVmFyMSAhPSAwKSkgewogICAgKih1aW50ICopKGlWYXIxICsgOCkgPSAqKHVpbnQgKikoaVZhcjEgKyA4KSAmIDB4ZmZmZmZlZmY7CiAgICBzY2FsZVgoaVZhcjEsMCw1LDApOwogIH0KICBmdW5jXzB4MGMwNzA3OTAocGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc32424c  (thumb)
+
+void FUN_0c32424c(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  
+  if ((*(char *)(param_3 + 0x17) == '\0') && (iVar1 = func_0x0c329990(param_3 + 0xe), iVar1 != 0)) {
+    *(uint *)(iVar1 + 8) = *(uint *)(iVar1 + 8) & 0xfffffeff;
+    scaleX(iVar1,0,5,0);
+  }
+  func_0x0c070790(param_3);
+  return;
+}
+
+

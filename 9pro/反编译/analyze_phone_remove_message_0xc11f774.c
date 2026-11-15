@@ -1,1 +1,11 @@
-Ly8gYW5hbHl6ZV9waG9uZV9yZW1vdmVfbWVzc2FnZSBAIDB4YzExZjc3NCAgKHRodW1iKQoKdW5kZWZpbmVkNCBhbmFseXplX3Bob25lX3JlbW92ZV9tZXNzYWdlKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzAzYzA0YygqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgMHgxMCkgKyAweDFjKSArIDB4MTApOwogIGZ1bmNfMHgwYzAzYzA0YygweDIwMGJkNDI4KTsKICByZXR1cm4gMDsKfQoKCg==
+// analyze_phone_remove_message @ 0xc11f774  (thumb)
+
+undefined4 analyze_phone_remove_message(int param_1)
+
+{
+  func_0x0c03c04c(*(int *)(*(int *)(param_1 + 0x10) + 0x1c) + 0x10);
+  func_0x0c03c04c(0x200bd428);
+  return 0;
+}
+
+

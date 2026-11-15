@@ -1,1 +1,52 @@
-Ly8gdXBfcHJvZ21lbV93cml0ZSBAIDB4YzAxYzBkYyAgKHRodW1iKQoKaW50IHVwX3Byb2dtZW1fd3JpdGUoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1aW50IHBhcmFtXzQpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBzaG9ydCBzVmFyNDsKICB1aW50IHVWYXI1OwogIGludCBpVmFyNjsKICB1aW50IHVWYXI3OwogIGJvb2wgYlZhcjg7CiAgCiAgdVZhcjcgPSBMWkNPVU5UKHBhcmFtXzEpOwogIGlWYXIyID0gLXVWYXI3OwogIGlWYXI2ID0gaVZhcjIgKyAweDFmOwogIGJWYXI4ID0gaVZhcjIgKyAweDEwIDwgMDsKICBpZiAoMHhmIDwgaVZhcjYpIHsKICAgIHBhcmFtXzQgPSAweDEwIC0gdVZhcjc7CiAgfQogIGlmIChpVmFyNiA9PSAweGYgfHwgYlZhcjggIT0gU0JPUlJPVzQoaVZhcjYsMHhmKSkgewogICAgdVZhcjUgPSAweGYgLSBpVmFyNjsKICB9CiAgZWxzZSB7CiAgICB1VmFyNSA9IHBhcmFtXzEgPj4gKHBhcmFtXzQgJiAweGZmKTsKICB9CiAgc1ZhcjQgPSAoc2hvcnQpdVZhcjU7CiAgaWYgKGlWYXI2ID09IDB4ZiB8fCBiVmFyOCAhPSBTQk9SUk9XNChpVmFyNiwweGYpKSB7CiAgICBzVmFyNCA9IChzaG9ydCkocGFyYW1fMSA8PCAodVZhcjUgJiAweGZmKSk7CiAgfQogIHNWYXI0ID0gc1ZhcjQgKyAtMHg4MDAwOwogIHNWYXIxID0gKHNob3J0KShzVmFyNCAqIC0weDNjM2MgPj4gMHhmKSArIDB4Nzg3ODsKICBzVmFyMSA9IHNWYXIxIC0gKHNob3J0KSgoaW50KXNWYXIxICoKICAgICAgICAgICAgICAgICAgICAgICAgICAoaW50KShzaG9ydCkoKHNob3J0KSgoaW50KXNWYXIxICogKGludClzVmFyNCA+PiAweGYpICsgLTB4ODAwMCArIHNWYXIxKSA+PgogICAgICAgICAgICAgICAgICAgICAgICAgMHhmKTsKICBpVmFyMyA9IChpbnQpKHNob3J0KShzVmFyMSArIH4odXNob3J0KSgoaW50KXNWYXIxICoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoaW50KShzaG9ydCkoKHNob3J0KSgoaW50KXNWYXIxICogKGludClzVmFyNCA+PiAweGYpICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLTB4ODAwMCArIHNWYXIxKSA+PiAweGYpKTsKICBpZiAoMHgxMCA8IGlWYXI2KSB7CiAgICB1VmFyNyA9IDB4ZiAtIHVWYXI3OwogIH0KICBpZiAoaVZhcjYgPT0gMHgxMCB8fCBpVmFyMiArIDB4ZiA8IDAgIT0gU0JPUlJPVzQoaVZhcjYsMHgxMCkpIHsKICAgIGlWYXIzID0gaVZhcjMgPDwgKDB4MTBVIC0gaVZhcjYgJiAweGZmKTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMyA9IGlWYXIzID4+ICh1VmFyNyAmIDB4ZmYpOwogIH0KICByZXR1cm4gaVZhcjM7Cn0KCgo=
+// up_progmem_write @ 0xc01c0dc  (thumb)
+
+int up_progmem_write(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  short sVar1;
+  int iVar2;
+  int iVar3;
+  short sVar4;
+  uint uVar5;
+  int iVar6;
+  uint uVar7;
+  bool bVar8;
+  
+  uVar7 = LZCOUNT(param_1);
+  iVar2 = -uVar7;
+  iVar6 = iVar2 + 0x1f;
+  bVar8 = iVar2 + 0x10 < 0;
+  if (0xf < iVar6) {
+    param_4 = 0x10 - uVar7;
+  }
+  if (iVar6 == 0xf || bVar8 != SBORROW4(iVar6,0xf)) {
+    uVar5 = 0xf - iVar6;
+  }
+  else {
+    uVar5 = param_1 >> (param_4 & 0xff);
+  }
+  sVar4 = (short)uVar5;
+  if (iVar6 == 0xf || bVar8 != SBORROW4(iVar6,0xf)) {
+    sVar4 = (short)(param_1 << (uVar5 & 0xff));
+  }
+  sVar4 = sVar4 + -0x8000;
+  sVar1 = (short)(sVar4 * -0x3c3c >> 0xf) + 0x7878;
+  sVar1 = sVar1 - (short)((int)sVar1 *
+                          (int)(short)((short)((int)sVar1 * (int)sVar4 >> 0xf) + -0x8000 + sVar1) >>
+                         0xf);
+  iVar3 = (int)(short)(sVar1 + ~(ushort)((int)sVar1 *
+                                         (int)(short)((short)((int)sVar1 * (int)sVar4 >> 0xf) +
+                                                      -0x8000 + sVar1) >> 0xf));
+  if (0x10 < iVar6) {
+    uVar7 = 0xf - uVar7;
+  }
+  if (iVar6 == 0x10 || iVar2 + 0xf < 0 != SBORROW4(iVar6,0x10)) {
+    iVar3 = iVar3 << (0x10U - iVar6 & 0xff);
+  }
+  else {
+    iVar3 = iVar3 >> (uVar7 & 0xff);
+  }
+  return iVar3;
+}
+
+

@@ -1,1 +1,39 @@
-Ly8gbWF4SGVpZ2h0IEAgMHhjMzIzZmMwICAodGh1bWIpCgp2b2lkIG1heEhlaWdodChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICBzaG9ydCAqcHNWYXI0OwogIHNob3J0ICpwc1ZhcjU7CiAgCiAgaVZhcjIgPSBpUmFtMjAwZDUzMDA7CiAgd2hpbGUgKGlWYXIzID0gaVZhcjIsIGlWYXIzICE9IDApIHsKICAgIGlWYXIyID0gKihpbnQgKikoaVZhcjMgKyAtNCk7CiAgICBpZiAoKHBhcmFtXzEgPT0gMCkgfHwgKGlWYXIxID0gZnVuY18weDBjMzJjZGU0KHBhcmFtXzEsaVZhcjMpLCBpVmFyMSAhPSAwKSkgewogICAgICBwc1ZhcjUgPSAqKHNob3J0ICoqKShpVmFyMyArIDB4MTApOwogICAgICB3aGlsZSAocHNWYXI0ID0gcHNWYXI1LCBwc1ZhcjQgIT0gKHNob3J0ICopMHgwKSB7CiAgICAgICAgcHNWYXI1ID0gKihzaG9ydCAqKikocHNWYXI0ICsgLTIpOwogICAgICAgIGlmICgoY2hhcilwc1ZhcjRbMV0gPCAnXDAnKSB7CiAgICAgICAgICBpZiAoKChwYXJhbV8yICE9IDApICYmICgqcHNWYXI0ICE9IDApKSAmJiAoKihjaGFyICopKChpbnQpcHNWYXI0ICsgMykgIT0gJ1x4MDMnKSkgewogICAgICAgICAgICBmdW5jXzB4MGMzMmE4MjgoKTsKICAgICAgICAgICAgKih1bmRlZmluZWQxICopKChpbnQpcHNWYXI0ICsgMykgPSAwOwogICAgICAgICAgfQogICAgICAgICAgRlVOXzBjMzIxMWVjKGlWYXIzLHBzVmFyNCk7CiAgICAgICAgICBmdW5jXzB4MGMzMGVhMDQoKHVuZGVmaW5lZDQgKikoaVZhcjMgKyAweDEwKSxwc1ZhcjQpOwogICAgICAgICAgZnVuY18weDBjMDcwNzkwKHBzVmFyNCArIC0yKTsKICAgICAgICB9CiAgICAgIH0KICAgICAgaWYgKCooaW50ICopKGlWYXIzICsgMHgxMCkgPT0gMCkgewogICAgICAgIEZVTl8wYzMxZWYzYyhpVmFyMywwKTsKICAgICAgICBmdW5jXzB4MGMzMGVhMDQoMHgyMDBkNTMwMCxpVmFyMyk7CiAgICAgICAgZnVuY18weDBjMDcwNzkwKGlWYXIzICsgLTQpOwogICAgICB9CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// maxHeight @ 0xc323fc0  (thumb)
+
+void maxHeight(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  short *psVar4;
+  short *psVar5;
+  
+  iVar2 = iRam200d5300;
+  while (iVar3 = iVar2, iVar3 != 0) {
+    iVar2 = *(int *)(iVar3 + -4);
+    if ((param_1 == 0) || (iVar1 = func_0x0c32cde4(param_1,iVar3), iVar1 != 0)) {
+      psVar5 = *(short **)(iVar3 + 0x10);
+      while (psVar4 = psVar5, psVar4 != (short *)0x0) {
+        psVar5 = *(short **)(psVar4 + -2);
+        if ((char)psVar4[1] < '\0') {
+          if (((param_2 != 0) && (*psVar4 != 0)) && (*(char *)((int)psVar4 + 3) != '\x03')) {
+            func_0x0c32a828();
+            *(undefined1 *)((int)psVar4 + 3) = 0;
+          }
+          FUN_0c3211ec(iVar3,psVar4);
+          func_0x0c30ea04((undefined4 *)(iVar3 + 0x10),psVar4);
+          func_0x0c070790(psVar4 + -2);
+        }
+      }
+      if (*(int *)(iVar3 + 0x10) == 0) {
+        FUN_0c31ef3c(iVar3,0);
+        func_0x0c30ea04(0x200d5300,iVar3);
+        func_0x0c070790(iVar3 + -4);
+      }
+    }
+  }
+  return;
+}
+
+

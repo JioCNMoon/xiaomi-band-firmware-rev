@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjM2VjYmQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNlY2JkMChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZmxvYXQgKnBmVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGZsb2F0ICpwZlZhcjQ7CiAgZmxvYXQgZlZhcjU7CiAgZmxvYXQgKnBmVmFyNjsKICBmbG9hdCBmVmFyNzsKICAKICBkbyB7CiAgICBpVmFyMiA9IHBhcmFtXzIgKyAxOwogICAgcGZWYXI0ID0gKGZsb2F0ICopKHBhcmFtXzEgKyBwYXJhbV8yICogNCk7CiAgICBmVmFyNyA9ICpwZlZhcjQ7CiAgICBpVmFyMyA9IGlWYXIyOwogICAgcGZWYXIxID0gcGZWYXI0OwogICAgaWYgKGlWYXIyIDw9IHBhcmFtXzMpIHsKICAgICAgZG8gewogICAgICAgIHBmVmFyMSA9IHBmVmFyMSArIDE7CiAgICAgICAgcGZWYXI2ID0gKGZsb2F0ICopKHBhcmFtXzEgKyBpVmFyMyAqIDQpOwogICAgICAgIGlWYXIyID0gaVZhcjIgKyAxOwogICAgICAgIGlmICgoaW50KSgodWludCkoKnBmVmFyMSA8IGZWYXI3KSA8PCAweDFmKSA8IDApIHsKICAgICAgICAgIGZWYXI3ID0gKnBmVmFyNjsKICAgICAgICAgICpwZlZhcjYgPSAqcGZWYXIxOwogICAgICAgICAgKnBmVmFyMSA9IGZWYXI3OwogICAgICAgICAgZlZhcjcgPSAqcGZWYXI0OwogICAgICAgICAgaVZhcjMgPSBpVmFyMyArIDE7CiAgICAgICAgfQogICAgICB9IHdoaWxlIChpVmFyMiAhPSBwYXJhbV8zICsgMSk7CiAgICB9CiAgICBwZlZhcjEgPSAoZmxvYXQgKikocGFyYW1fMSArIChpVmFyMyArIDB4M2ZmZmZmZmYpICogNCk7CiAgICBmVmFyNSA9ICpwZlZhcjE7CiAgICAqcGZWYXIxID0gZlZhcjc7CiAgICAqcGZWYXI0ID0gZlZhcjU7CiAgICBsdnhfY2hhcnRfc2V0X2RyYXdfbWFza19iZWxvd19saW5lKHBhcmFtXzEscGFyYW1fMixpVmFyMyArIC0yLHBmVmFyMSxwYXJhbV80KTsKICAgIHBhcmFtXzIgPSBpVmFyMzsKICB9IHdoaWxlIChpVmFyMyA8IHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3ecbd0  (thumb)
+
+void FUN_0c3ecbd0(int param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  float *pfVar1;
+  int iVar2;
+  int iVar3;
+  float *pfVar4;
+  float fVar5;
+  float *pfVar6;
+  float fVar7;
+  
+  do {
+    iVar2 = param_2 + 1;
+    pfVar4 = (float *)(param_1 + param_2 * 4);
+    fVar7 = *pfVar4;
+    iVar3 = iVar2;
+    pfVar1 = pfVar4;
+    if (iVar2 <= param_3) {
+      do {
+        pfVar1 = pfVar1 + 1;
+        pfVar6 = (float *)(param_1 + iVar3 * 4);
+        iVar2 = iVar2 + 1;
+        if ((int)((uint)(*pfVar1 < fVar7) << 0x1f) < 0) {
+          fVar7 = *pfVar6;
+          *pfVar6 = *pfVar1;
+          *pfVar1 = fVar7;
+          fVar7 = *pfVar4;
+          iVar3 = iVar3 + 1;
+        }
+      } while (iVar2 != param_3 + 1);
+    }
+    pfVar1 = (float *)(param_1 + (iVar3 + 0x3fffffff) * 4);
+    fVar5 = *pfVar1;
+    *pfVar1 = fVar7;
+    *pfVar4 = fVar5;
+    lvx_chart_set_draw_mask_below_line(param_1,param_2,iVar3 + -2,pfVar1,param_4);
+    param_2 = iVar3;
+  } while (iVar3 < param_3);
+  return;
+}
+
+

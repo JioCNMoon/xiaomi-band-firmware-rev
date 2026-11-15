@@ -1,1 +1,11 @@
-Ly8gcmVtaW5kZXJfc3RhcnQgQCAweGM0MTViODAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlbWluZGVyX3N0YXJ0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMTMwZDIwKDQsMHgyY2I4ZWMyYywweDJjYjhlYzIwLDB4MmNkMWMzOGMscGFyYW1fMik7CiAgcmVtaW5kZXJfZGF0YV9saXN0X2FkZChwYXJhbV8xLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// reminder_start @ 0xc415b80  (FUN_0c3a2658)
+
+void reminder_start(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c130d20(4,0x2cb8ec2c,0x2cb8ec20,0x2cd1c38c,param_2);
+  reminder_data_list_add(param_1,param_2);
+  return;
+}
+
+

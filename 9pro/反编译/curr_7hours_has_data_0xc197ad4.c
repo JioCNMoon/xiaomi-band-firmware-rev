@@ -1,1 +1,17 @@
-Ly8gY3Vycl83aG91cnNfaGFzX2RhdGEgQCAweGMxOTdhZDQgICh0aHVtYikKCmJvb2wgY3Vycl83aG91cnNfaGFzX2RhdGEoaW50IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGJvb2wgYlZhcjI7CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICsgNCk7CiAgYlZhcjIgPSAqKHVpbnQgKikoaVZhcjEgKyAweDM4KSA8PSAqKHVpbnQgKikoKihpbnQgKikoaVZhcjEgKyAweDU0KSArIDB4NWMpOwogIGlmIChiVmFyMikgewogICAgKih1bmRlZmluZWQxICopKGlWYXIxICsgMHg1YykgPSAweDExOwogIH0KICByZXR1cm4gYlZhcjI7Cn0KCgo=
+// curr_7hours_has_data @ 0xc197ad4  (thumb)
+
+bool curr_7hours_has_data(int param_1)
+
+{
+  int iVar1;
+  bool bVar2;
+  
+  iVar1 = *(int *)(param_1 + 4);
+  bVar2 = *(uint *)(iVar1 + 0x38) <= *(uint *)(*(int *)(iVar1 + 0x54) + 0x5c);
+  if (bVar2) {
+    *(undefined1 *)(iVar1 + 0x5c) = 0x11;
+  }
+  return bVar2;
+}
+
+

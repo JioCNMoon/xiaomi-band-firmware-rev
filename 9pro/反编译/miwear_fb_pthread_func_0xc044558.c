@@ -1,1 +1,20 @@
-Ly8gbWl3ZWFyX2ZiX3B0aHJlYWRfZnVuYyBAIDB4YzA0NDU1OCAgKHRodW1iKQoKdW5kZWZpbmVkNCBtaXdlYXJfZmJfcHRocmVhZF9mdW5jKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmIChwaVJhbTIwMGIwZTcwID09IChpbnQgKikweDApIHsKICAgIHVWYXIxID0gMHhmZmZmZmZmNTsKICB9CiAgZWxzZSBpZiAoKihjb2RlICoqKSgqcGlSYW0yMDBiMGU3MCArIDB4MWMpID09IChjb2RlICopMHgwKSB7CiAgICB1VmFyMSA9IHZpZXdfb3V0ZG9vcl9ydW5fd2Fsa19yZWFkX2RhdGFmaWxlKHBpUmFtMjAwYjBlNzAscGFyYW1fMSk7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAoKiooY29kZSAqKikoKnBpUmFtMjAwYjBlNzAgKyAweDFjKSkoKTsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// miwear_fb_pthread_func @ 0xc044558  (thumb)
+
+undefined4 miwear_fb_pthread_func(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (piRam200b0e70 == (int *)0x0) {
+    uVar1 = 0xfffffff5;
+  }
+  else if (*(code **)(*piRam200b0e70 + 0x1c) == (code *)0x0) {
+    uVar1 = view_outdoor_run_walk_read_datafile(piRam200b0e70,param_1);
+  }
+  else {
+    uVar1 = (**(code **)(*piRam200b0e70 + 0x1c))();
+  }
+  return uVar1;
+}
+
+

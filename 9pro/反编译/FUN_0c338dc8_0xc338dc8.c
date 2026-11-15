@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMzM4ZGM4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMzOGRjOChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAqKGludCAqKShpUmFtMjAwZDU0OTQgKyA0KTsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmIChpVmFyMSA9PSBpUmFtMjAwZDU0OTQpIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBpZiAoKihpbnQgKikoaVZhcjEgKyA4KSA9PSBwYXJhbV8xKSBicmVhazsKICAgIGlWYXIxID0gKihpbnQgKikoaVZhcjEgKyA0KTsKICB9CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc338dc8  (thumb)
+
+undefined4 FUN_0c338dc8(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(iRam200d5494 + 4);
+  while( true ) {
+    if (iVar1 == iRam200d5494) {
+      return 0;
+    }
+    if (*(int *)(iVar1 + 8) == param_1) break;
+    iVar1 = *(int *)(iVar1 + 4);
+  }
+  return 1;
+}
+
+

@@ -1,1 +1,35 @@
-Ly8gRlVOXzBjNzBmZmY0IEAgMHhjNzBmZmY0ICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGM3MGZmZjQodW5kZWZpbmVkMSBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDEgKnB1VmFyMTsKICBpbnQgaVZhcjI7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzI0IFsxMl07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTg7CiAgaW50IGlTdGFja18xNDsKICAKICBpZiAoKChwYXJhbV8yICE9IDApICYmIChwYXJhbV8zICE9IDApKSAmJiAocGFyYW1fNCAhPSAwKSkgewogICAgZnVuY18weDBjNzBmNTQwKGF1U3RhY2tfMjQscGFyYW1fMyxwYXJhbV80KTsKICAgIHB1VmFyMSA9ICh1bmRlZmluZWQxICopcmVtaW5kZXJfZGF0YV9saXN0X2FkZCgweDE1MCk7CiAgICBpZiAocHVWYXIxICE9ICh1bmRlZmluZWQxICopMHgwKSB7CiAgICAgIHB1VmFyMVsxXSA9IHBhcmFtXzE7CiAgICAgICpwdVZhcjEgPSAweGQ7CiAgICAgICoodW5kZWZpbmVkMiAqKShwdVZhcjEgKyAyKSA9IDB4ZjsKICAgICAgZnVuY18weDBjNGM4ZGIwKHB1VmFyMSArIDgscGFyYW1fMiwweDZjKTsKICAgICAgaVZhcjIgPSBGVU5fMGM3MGZjNzQoYXVTdGFja18yNCwweDJjZDlhNzZjLHB1VmFyMSk7CiAgICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgICAgZnVuY18weDBjNWY5Y2YwKHB1VmFyMSk7CiAgICAgICAgcmV0dXJuIHVTdGFja18xODsKICAgICAgfQogICAgICBmdW5jXzB4MGM1ZjljZjAocHVWYXIxKTsKICAgICAgaWYgKGlTdGFja18xNCA9PSAwKSB7CiAgICAgICAgaVN0YWNrXzE0ID0gMHgyY2I3NzA4MDsKICAgICAgfQogICAgICBmdW5jXzB4MGMxMmE4MTAoMHgyY2MyMDdlYyxpU3RhY2tfMTQpOwogICAgfQogIH0KICByZXR1cm4gMDsKfQoKCg==
+// FUN_0c70fff4 @ 0xc70fff4  (FUN_0c3a2658)
+
+undefined4 FUN_0c70fff4(undefined1 param_1,int param_2,int param_3,int param_4)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  undefined1 auStack_24 [12];
+  undefined4 uStack_18;
+  int iStack_14;
+  
+  if (((param_2 != 0) && (param_3 != 0)) && (param_4 != 0)) {
+    func_0x0c70f540(auStack_24,param_3,param_4);
+    puVar1 = (undefined1 *)reminder_data_list_add(0x150);
+    if (puVar1 != (undefined1 *)0x0) {
+      puVar1[1] = param_1;
+      *puVar1 = 0xd;
+      *(undefined2 *)(puVar1 + 2) = 0xf;
+      func_0x0c4c8db0(puVar1 + 8,param_2,0x6c);
+      iVar2 = FUN_0c70fc74(auStack_24,0x2cd9a76c,puVar1);
+      if (iVar2 != 0) {
+        func_0x0c5f9cf0(puVar1);
+        return uStack_18;
+      }
+      func_0x0c5f9cf0(puVar1);
+      if (iStack_14 == 0) {
+        iStack_14 = 0x2cb77080;
+      }
+      func_0x0c12a810(0x2cc207ec,iStack_14);
+    }
+  }
+  return 0;
+}
+
+

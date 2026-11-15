@@ -1,1 +1,13 @@
-Ly8gd29tZW5oZWFsdGhfZXZlbnRfdHJhY2tfcGFnZV9lbnRlciBAIDB4YzVmYTQ3YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgd29tZW5oZWFsdGhfZXZlbnRfdHJhY2tfcGFnZV9lbnRlcih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICB1VmFyMSA9IHdvbWVuaGVhbHRfZXZlbnRfdHJhY2tfcGFnZV9ub2RhdGFfbm9mb3JjYXN0X2V4aXQoKTsKICBmdW5jXzB4MGM1ZmEyZmMocGFyYW1fMSx1VmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// womenhealth_event_track_page_enter @ 0xc5fa47c  (FUN_0c3a2658)
+
+void womenhealth_event_track_page_enter(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = womenhealt_event_track_page_nodata_noforcast_exit();
+  func_0x0c5fa2fc(param_1,uVar1);
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gdXNhZ2Vfc3RhdHNfZmlsZV9yZXBvcnRfcmVzdWx0X2NiIEAgMHhjMzk4OGZjICAodGh1bWIpCgp1bmRlZmluZWQ0IHVzYWdlX3N0YXRzX2ZpbGVfcmVwb3J0X3Jlc3VsdF9jYih1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgRlVOXzBjMzk4OGU0KCk7CiAgZnVuY18weDBjNDkwOGQ0KHBhcmFtXzEsMHgyMCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// usage_stats_file_report_result_cb @ 0xc3988fc  (thumb)
+
+undefined4 usage_stats_file_report_result_cb(undefined4 param_1)
+
+{
+  FUN_0c3988e4();
+  func_0x0c4908d4(param_1,0x20);
+  return param_1;
+}
+
+

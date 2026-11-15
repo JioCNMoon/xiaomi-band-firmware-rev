@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMjk0MTZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzI5NDE2Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0ICpwYXJhbV80KQoKewogIHNob3J0IHNWYXIxOwogIGZsb2F0IGZWYXIyOwogIHVpbnQgdVZhcjM7CiAgc2hvcnQgKnVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICBmbG9hdCB1bmFmZl9zMTY7CiAgdW5kZWZpbmVkOCB1VmFyNDsKICB1bmRlZmluZWQ4IHVWYXI1OwogIAogIHVWYXI0ID0gZnVuY18weDBjNDg1ZDY4KHBhcmFtXzEscGFyYW1fMiwqcGFyYW1fNCxwYXJhbV80WzFdKTsKICB1VmFyNSA9IGZ1bmNfMHgwYzQ4NjBkOCgpOwogIHVWYXI1ID0gZnVuY18weDBjNDg1ZDZjKChpbnQpdVZhcjQsKGludCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKSwoaW50KXVWYXI1LAogICAgICAgICAgICAgICAgICAgICAgICAgIChpbnQpKCh1bG9uZ2xvbmcpdVZhcjUgPj4gMHgyMCkpOwogIHVWYXI0ID0gZnVuY18weDBjNDhmMmY4KCk7CiAgdVZhcjQgPSBmdW5jXzB4MGM0ODYwZDgoKGludCl1VmFyNCwoaW50KSgodWxvbmdsb25nKXVWYXI0ID4+IDB4MjApLDB4NjUyYTM3NzIsMHhiZTk2MzY4OSk7CiAgZnVuY18weDBjNDg1ZDZjKChpbnQpdVZhcjQsKGludCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKSwoaW50KXVWYXI1LAogICAgICAgICAgICAgICAgICAoaW50KSgodWxvbmdsb25nKXVWYXI1ID4+IDB4MjApKTsKICBmVmFyMiA9IChmbG9hdClmdW5jXzB4MGM0ODY2YzgoKTsKICB1VmFyMyA9IChpbnQpdW5hZmZfczE2ICYgMHhmZmZmOwogIHNWYXIxID0gKHNob3J0KShpbnQpZlZhcjI7CiAgaWYgKHVWYXIzIC0gMSA8IDB4NGEpIHsKICAgIHNWYXIxID0gNiAtIHNWYXIxOwogIH0KICBlbHNlIGlmICh1VmFyMyAtIDB4OTkgPCAweDRhKSB7CiAgICBzVmFyMSA9IDMgLSBzVmFyMTsKICB9CiAgZWxzZSB7CiAgICBzVmFyMSA9IC1zVmFyMTsKICB9CiAgKnVuYWZmX3I1ID0gKHNob3J0KShpbnQpdW5hZmZfczE2ICsgLTB4NzE7CiAgKiooc2hvcnQgKiopKHVuYWZmX3I3ICsgMHgzOCkgPSBzVmFyMTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc29416c  (thumb)
+
+void FUN_0c29416c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
+
+{
+  short sVar1;
+  float fVar2;
+  uint uVar3;
+  short *unaff_r5;
+  int unaff_r7;
+  float unaff_s16;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  
+  uVar4 = func_0x0c485d68(param_1,param_2,*param_4,param_4[1]);
+  uVar5 = func_0x0c4860d8();
+  uVar5 = func_0x0c485d6c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),(int)uVar5,
+                          (int)((ulonglong)uVar5 >> 0x20));
+  uVar4 = func_0x0c48f2f8();
+  uVar4 = func_0x0c4860d8((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0x652a3772,0xbe963689);
+  func_0x0c485d6c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),(int)uVar5,
+                  (int)((ulonglong)uVar5 >> 0x20));
+  fVar2 = (float)func_0x0c4866c8();
+  uVar3 = (int)unaff_s16 & 0xffff;
+  sVar1 = (short)(int)fVar2;
+  if (uVar3 - 1 < 0x4a) {
+    sVar1 = 6 - sVar1;
+  }
+  else if (uVar3 - 0x99 < 0x4a) {
+    sVar1 = 3 - sVar1;
+  }
+  else {
+    sVar1 = -sVar1;
+  }
+  *unaff_r5 = (short)(int)unaff_s16 + -0x71;
+  **(short **)(unaff_r7 + 0x38) = sVar1;
+  return;
+}
+
+

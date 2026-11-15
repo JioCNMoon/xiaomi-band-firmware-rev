@@ -1,1 +1,21 @@
-Ly8gRlVOXzBjNDBhYzM4IEAgMHhjNDBhYzM4ICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0MGFjMzgoZmxvYXQgcGFyYW1fMSxmbG9hdCAqcGFyYW1fMikKCnsKICBmbG9hdCBmVmFyMTsKICBmbG9hdCBmVmFyMjsKICAKICBmVmFyMSA9IHBhcmFtXzJbMl07CiAgZlZhcjIgPSBwYXJhbV8yWzRdOwogIHBhcmFtXzEgPSBmVmFyMSAqIHBhcmFtXzJbN10gKyBwYXJhbV8yWzZdICogcGFyYW1fMlsxXSArIHBhcmFtXzJbOF0gKiBwYXJhbV8yWzNdICsKICAgICAgICAgICAgcGFyYW1fMls5XSAqIGZWYXIyICsgcGFyYW1fMTsKICAqcGFyYW1fMiA9IHBhcmFtXzE7CiAgcGFyYW1fMls0XSA9IHBhcmFtXzJbM107CiAgcGFyYW1fMlszXSA9IGZWYXIxOwogIHBhcmFtXzJbMl0gPSBwYXJhbV8yWzFdOwogIHBhcmFtXzJbMV0gPSBwYXJhbV8xOwogIHJldHVybiAoZlZhcjIgKyBwYXJhbV8xICsgLWZWYXIxICogMi4wKSAqIHBhcmFtXzJbNV07Cn0KCgo=
+// FUN_0c40ac38 @ 0xc40ac38  (thumb)
+
+float FUN_0c40ac38(float param_1,float *param_2)
+
+{
+  float fVar1;
+  float fVar2;
+  
+  fVar1 = param_2[2];
+  fVar2 = param_2[4];
+  param_1 = fVar1 * param_2[7] + param_2[6] * param_2[1] + param_2[8] * param_2[3] +
+            param_2[9] * fVar2 + param_1;
+  *param_2 = param_1;
+  param_2[4] = param_2[3];
+  param_2[3] = fVar1;
+  param_2[2] = param_2[1];
+  param_2[1] = param_1;
+  return (fVar2 + param_1 + -fVar1 * 2.0) * param_2[5];
+}
+
+

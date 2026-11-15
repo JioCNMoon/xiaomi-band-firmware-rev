@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMTBmZGUwICAodGh1bWIpCgp2b2lkIEZVTl8wYzEwZmRlMCh1aW50IHBhcmFtXzEpCgp7CiAgdWludCB1VmFyMTsKICBieXRlICp1bmFmZl9yNDsKICB1c2hvcnQgKnVuYWZmX3I1OwogIAogIHVWYXIxID0gKHVpbnQpKnVuYWZmX3I1OwogIGlmICgocGFyYW1fMSA9PSA2KSB8fCAodVZhcjEgIT0gMHhmZikpIHsKICAgIGlmIChwYXJhbV8xICE9IHVWYXIxKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICh1VmFyMSA9PSAzKSB7CiAgICAgIGlmICgoKHVuYWZmX3I0ID09IChieXRlICopMHgwKSB8fCAoKnVuYWZmX3I0ICE9IDApKSB8fCAoMHgyNSA8ICoodXNob3J0ICopKHVuYWZmX3I0ICsgMikpKSB7CiAgICAgICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzY0ZDJiZCwweDJjNjRlZmUzKTsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICBmdW5jXzB4MGM0MzQ5ZjAoaVJhbTIwMGJiY2RjICsgMyx1bmFmZl9yNCArIDQpOwogICAgICB9CiAgICB9CiAgICAqdW5hZmZfcjUgPSAweGZmOwogICAgaWYgKHVuYWZmX3I0ICE9IChieXRlICopMHgwKSB7CiAgICAgIHVuYWZmX3I0ID0gKGJ5dGUgKikodWludCkqdW5hZmZfcjQ7CiAgICB9CiAgICB1UmFtMjAwYmJjMzAgPSBTVUI0MSh1bmFmZl9yNCwwKTsKICB9CiAgZWxzZSBpZiAocGFyYW1fMSA9PSA1KSB7CiAgICBpZiAocHVSYW0yMDBiYmI4OCA9PSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoKGNvZGUgKikqcHVSYW0yMDBiYmI4OCA9PSAoY29kZSAqKTB4MCkgewogICAgICByZXR1cm47CiAgICB9CiAgICAoKihjb2RlICopKnB1UmFtMjAwYmJiODgpKCk7CiAgICByZXR1cm47CiAgfQogIGNhdGVnb3J5X29uX2NyZWF0ZSh1UmFtMjAwYmI3ZWMpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc10fde0  (thumb)
+
+void FUN_0c10fde0(uint param_1)
+
+{
+  uint uVar1;
+  byte *unaff_r4;
+  ushort *unaff_r5;
+  
+  uVar1 = (uint)*unaff_r5;
+  if ((param_1 == 6) || (uVar1 != 0xff)) {
+    if (param_1 != uVar1) {
+      return;
+    }
+    if (uVar1 == 3) {
+      if (((unaff_r4 == (byte *)0x0) || (*unaff_r4 != 0)) || (0x25 < *(ushort *)(unaff_r4 + 2))) {
+        func_0x0c06b0e8(3,0x2c64d2bd,0x2c64efe3);
+      }
+      else {
+        func_0x0c4349f0(iRam200bbcdc + 3,unaff_r4 + 4);
+      }
+    }
+    *unaff_r5 = 0xff;
+    if (unaff_r4 != (byte *)0x0) {
+      unaff_r4 = (byte *)(uint)*unaff_r4;
+    }
+    uRam200bbc30 = SUB41(unaff_r4,0);
+  }
+  else if (param_1 == 5) {
+    if (puRam200bbb88 == (undefined4 *)0x0) {
+      return;
+    }
+    if ((code *)*puRam200bbb88 == (code *)0x0) {
+      return;
+    }
+    (*(code *)*puRam200bbb88)();
+    return;
+  }
+  category_on_create(uRam200bb7ec);
+  return;
+}
+
+

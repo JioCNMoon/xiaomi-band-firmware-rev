@@ -1,1 +1,75 @@
-Ly8gIEAgMHhjMmNmNmY4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJjZjZmOCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGJ5dGUgYlZhcjU7CiAgdW5kZWZpbmVkNCB1VmFyNjsKICB1aW50IHVWYXI3OwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjY7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjc7CiAgYm9vbCBiVmFyODsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzA3MTJiNCgpOwogIGlWYXIzID0gMDsKICBpVmFyNCA9ICooaW50ICopKGlWYXIxICsgMHgxOCk7CiAgdVZhcjcgPSAwOwogIGlWYXIxID0gaVZhcjQ7CiAgaWYgKGlWYXI0IDwgMSkgewogICAgaVZhcjEgPSA2OwogIH0KICBiVmFyNSA9ICooYnl0ZSAqKSh1bmFmZl9yNCArIDB4MTYpOwogIGlmICgwIDwgaVZhcjQpIHsKICAgIGlWYXIxID0gaVZhcjEgKyAtMTsKICB9CiAgZG8gewogICAgYlZhcjggPSAoKGludCkodWludCliVmFyNSA+PiAodVZhcjcgJiAweGZmKSkgPDwgMHgxZiA8IDA7CiAgICBpZiAoYlZhcjgpIHsKICAgICAgdW5hZmZfcjdbaVZhcjMgKyA1XSA9IHVWYXI3OwogICAgfQogICAgdVZhcjcgPSB1VmFyNyArIDE7CiAgICBpZiAoYlZhcjgpIHsKICAgICAgaVZhcjMgPSBpVmFyMyArIDE7CiAgICB9CiAgfSB3aGlsZSAodVZhcjcgIT0gNyk7CiAgaVZhcjQgPSAwOwogIHBpVmFyMiA9IHVuYWZmX3I3ICsgNTsKICBkbyB7CiAgICBpZiAoaVZhcjQgPT0gaVZhcjMpIHsKTEFCXzBjMmNmNzQ2OgogICAgICBpVmFyMyA9ICh1bmFmZl9yN1s1XSArIDcpIC0gaVZhcjE7CkxBQl8wYzJjZjc0YzoKICAgICAgKihjaGFyICopKHVuYWZmX3I0ICsgMHhiKSA9IChjaGFyKWlWYXIzICsgKihjaGFyICopKHVuYWZmX3I0ICsgMHhiKTsKICAgICAgaWYgKHVuYWZmX3I2IDwgKGludCkodWludCkqKGJ5dGUgKikodW5hZmZfcjQgKyAweGIpKSB7CiAgICAgICAgKihieXRlICopKHVuYWZmX3I0ICsgMHhiKSA9ICooYnl0ZSAqKSh1bmFmZl9yNCArIDB4YikgLSAoY2hhcil1bmFmZl9yNjsKICAgICAgICBiVmFyNSA9ICooY2hhciAqKSh1bmFmZl9yNCArIDEwKSArIDE7CiAgICAgICAgKihieXRlICopKHVuYWZmX3I0ICsgMTApID0gYlZhcjU7CiAgICAgICAgaWYgKDB4YyA8IGJWYXI1KSB7CiAgICAgICAgICAqKHNob3J0ICopKHVuYWZmX3I0ICsgOCkgPSAqKHNob3J0ICopKHVuYWZmX3I0ICsgOCkgKyAxOwogICAgICAgICAgKih1bmRlZmluZWQxICopKHVuYWZmX3I0ICsgMTApID0gMTsKICAgICAgICB9CiAgICAgIH0KICAgICAgKih1bmRlZmluZWQxICopKHVuYWZmX3I0ICsgMHgyMikgPSAxOwogICAgICB1VmFyNiA9IHVuYWZmX3I3WzFdOwogICAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDI4KSA9ICp1bmFmZl9yNzsKICAgICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyYykgPSB1VmFyNjsKICAgICAgRlVOXzBjMmNmNDE0KCk7CiAgICAgIGZ1bmNfMHgwYzQ2ZTlmMCgpOwogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoaVZhcjEgPCAqcGlWYXIyKSB7CiAgICAgIGlWYXIzID0gKnBpVmFyMiAtIGlWYXIxOwogICAgICBpZiAoaVZhcjMgIT0gMCkgZ290byBMQUJfMGMyY2Y3NGM7CiAgICAgIGdvdG8gTEFCXzBjMmNmNzQ2OwogICAgfQogICAgaVZhcjQgPSBpVmFyNCArIDE7CiAgICBwaVZhcjIgPSBwaVZhcjIgKyAxOwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+//  @ 0xc2cf6f8  (thumb)
+
+void FUN_0c2cf6f8(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  int iVar4;
+  byte bVar5;
+  undefined4 uVar6;
+  uint uVar7;
+  int unaff_r4;
+  int unaff_r6;
+  undefined4 *unaff_r7;
+  bool bVar8;
+  
+  iVar1 = func_0x0c0712b4();
+  iVar3 = 0;
+  iVar4 = *(int *)(iVar1 + 0x18);
+  uVar7 = 0;
+  iVar1 = iVar4;
+  if (iVar4 < 1) {
+    iVar1 = 6;
+  }
+  bVar5 = *(byte *)(unaff_r4 + 0x16);
+  if (0 < iVar4) {
+    iVar1 = iVar1 + -1;
+  }
+  do {
+    bVar8 = ((int)(uint)bVar5 >> (uVar7 & 0xff)) << 0x1f < 0;
+    if (bVar8) {
+      unaff_r7[iVar3 + 5] = uVar7;
+    }
+    uVar7 = uVar7 + 1;
+    if (bVar8) {
+      iVar3 = iVar3 + 1;
+    }
+  } while (uVar7 != 7);
+  iVar4 = 0;
+  piVar2 = unaff_r7 + 5;
+  do {
+    if (iVar4 == iVar3) {
+LAB_0c2cf746:
+      iVar3 = (unaff_r7[5] + 7) - iVar1;
+LAB_0c2cf74c:
+      *(char *)(unaff_r4 + 0xb) = (char)iVar3 + *(char *)(unaff_r4 + 0xb);
+      if (unaff_r6 < (int)(uint)*(byte *)(unaff_r4 + 0xb)) {
+        *(byte *)(unaff_r4 + 0xb) = *(byte *)(unaff_r4 + 0xb) - (char)unaff_r6;
+        bVar5 = *(char *)(unaff_r4 + 10) + 1;
+        *(byte *)(unaff_r4 + 10) = bVar5;
+        if (0xc < bVar5) {
+          *(short *)(unaff_r4 + 8) = *(short *)(unaff_r4 + 8) + 1;
+          *(undefined1 *)(unaff_r4 + 10) = 1;
+        }
+      }
+      *(undefined1 *)(unaff_r4 + 0x22) = 1;
+      uVar6 = unaff_r7[1];
+      *(undefined4 *)(unaff_r4 + 0x28) = *unaff_r7;
+      *(undefined4 *)(unaff_r4 + 0x2c) = uVar6;
+      FUN_0c2cf414();
+      func_0x0c46e9f0();
+      return;
+    }
+    if (iVar1 < *piVar2) {
+      iVar3 = *piVar2 - iVar1;
+      if (iVar3 != 0) goto LAB_0c2cf74c;
+      goto LAB_0c2cf746;
+    }
+    iVar4 = iVar4 + 1;
+    piVar2 = piVar2 + 1;
+  } while( true );
+}
+
+

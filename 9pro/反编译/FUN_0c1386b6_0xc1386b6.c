@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMTM4NmI2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzEzODZiNih2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IGluX3N0YWNrXzAwMDAwMDAwOwogIAogIGlWYXIxID0gZnVuY18weDBjMDZmNGFjKCk7CiAgYWxhcm1fYWRkX25ld19hbGFybShpVmFyMSArIDB4MTM4LCZVTktfMGMwZWI4MjksaW5fc3RhY2tfMDAwMDAwMDAsJnN0YWNrMHgwMDAwMDAwNCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1386b6  (thumb)
+
+void FUN_0c1386b6(void)
+
+{
+  int iVar1;
+  undefined4 in_stack_00000000;
+  
+  iVar1 = func_0x0c06f4ac();
+  alarm_add_new_alarm(iVar1 + 0x138,&UNK_0c0eb829,in_stack_00000000,&stack0x00000004);
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZGJfZHJvcF9jb2xsZWN0aW9uIEAgMHhjMDQ4NTVlICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkYl9kcm9wX2NvbGxlY3Rpb24odW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA0Nzc5MChwYXJhbV8xLDB4M2MpOwogIHJldHVybjsKfQoKCg==
+// db_drop_collection @ 0xc04855e  (FUN_0c3a2658)
+
+void db_drop_collection(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x3c);
+  return;
+}
+
+

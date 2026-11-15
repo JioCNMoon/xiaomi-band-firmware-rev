@@ -1,1 +1,9 @@
-Ly8gZHJhd19leHBsYW5haXRpb25fcGFnZSBAIDB4YzE5ZjE1YyAgKHRodW1iKQoKdW5kZWZpbmVkNCBkcmF3X2V4cGxhbmFpdGlvbl9wYWdlKHZvaWQpCgp7CiAgcmV0dXJuIDA7Cn0KCgo=
+// draw_explanaition_page @ 0xc19f15c  (thumb)
+
+undefined4 draw_explanaition_page(void)
+
+{
+  return 0;
+}
+
+

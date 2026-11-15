@@ -1,1 +1,42 @@
-Ly8gYmF0dGVyeV9zY3JlZW5fdGltZW91dCBAIDB4YzY2YjcyOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgYmF0dGVyeV9zY3JlZW5fdGltZW91dChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgdW5kZWZpbmVkMSB1VmFyMjsKICB1c2hvcnQgdVZhcjM7CiAgCiAgaWYgKHBhcmFtXzEgPT0gMHgyMCkgewogICAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGM2NjA2MTQoMHhlKTsKICAgIGlmIChwdVZhcjEgPT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICAgcmV0dXJuIDM7CiAgICB9CiAgICB1VmFyMiA9IDI7CiAgICAqcHVWYXIxID0gMHg1NDAwMDsKICAgIHB1VmFyMVsxXSA9IDE7CiAgICAqKHVuZGVmaW5lZDIgKikoKGludClwdVZhcjEgKyA5KSA9IDB4MTIwOwogIH0KICBlbHNlIHsKICAgIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNjYwNjE0KDB4Yyk7CiAgICBpZiAocHVWYXIxID09ICh1bmRlZmluZWQ0ICopMHgwKSB7CiAgICAgIHJldHVybiAzOwogICAgfQogICAgdVZhcjIgPSAwOwogICAgKnB1VmFyMSA9IDB4MzQwMDA7CiAgICBwdVZhcjFbMV0gPSAxOwogICAgKih1bmRlZmluZWQyICopKChpbnQpcHVWYXIxICsgOSkgPSAweDEyMDsKICB9CiAgKih1bmRlZmluZWQxICopKChpbnQpcHVWYXIxICsgMHhiKSA9IHVWYXIyOwogIHVWYXIzID0gKHVzaG9ydCliUmFtMjAxMjg4MWM7CiAgaWYgKGJSYW0yMDEyODgxYyA9PSAweDIwKSB7CiAgICB1VmFyMyA9IDA7CiAgfQogIGlmIChiUmFtMjAxMjg4MWMgPT0gMHgyMCkgewogICAgKih1c2hvcnQgKikocHVWYXIxICsgMykgPSB1VmFyMzsKICB9CiAgZnVuY18weDBjNjZkNzg4KCk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// battery_screen_timeout @ 0xc66b728  (FUN_0c3a2658)
+
+undefined4 battery_screen_timeout(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined1 uVar2;
+  ushort uVar3;
+  
+  if (param_1 == 0x20) {
+    puVar1 = (undefined4 *)func_0x0c660614(0xe);
+    if (puVar1 == (undefined4 *)0x0) {
+      return 3;
+    }
+    uVar2 = 2;
+    *puVar1 = 0x54000;
+    puVar1[1] = 1;
+    *(undefined2 *)((int)puVar1 + 9) = 0x120;
+  }
+  else {
+    puVar1 = (undefined4 *)func_0x0c660614(0xc);
+    if (puVar1 == (undefined4 *)0x0) {
+      return 3;
+    }
+    uVar2 = 0;
+    *puVar1 = 0x34000;
+    puVar1[1] = 1;
+    *(undefined2 *)((int)puVar1 + 9) = 0x120;
+  }
+  *(undefined1 *)((int)puVar1 + 0xb) = uVar2;
+  uVar3 = (ushort)bRam2012881c;
+  if (bRam2012881c == 0x20) {
+    uVar3 = 0;
+  }
+  if (bRam2012881c == 0x20) {
+    *(ushort *)(puVar1 + 3) = uVar3;
+  }
+  func_0x0c66d788();
+  return 0;
+}
+
+

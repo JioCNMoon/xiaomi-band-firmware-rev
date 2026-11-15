@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMTM2NjVjICAodGh1bWIpCgp2b2lkIEZVTl8wYzEzNjY1Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBhb2RfYnRuKHBhcmFtXzEscGFyYW1fMixwYXJhbV8zKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc13665c  (thumb)
+
+void FUN_0c13665c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  aod_btn(param_1,param_2,param_3);
+  return;
+}
+
+

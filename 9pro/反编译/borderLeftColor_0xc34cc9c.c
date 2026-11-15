@@ -1,1 +1,37 @@
-Ly8gYm9yZGVyTGVmdENvbG9yIEAgMHhjMzRjYzljICAodGh1bWIpCgp1bmRlZmluZWQ0IGJvcmRlckxlZnRDb2xvcihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdWludCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgdW5kZWZpbmVkNCAqcHVWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgdW5kZWZpbmVkNCAqcHVWYXI1OwogIGludCBpVmFyNjsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNCk7CiAgcHVWYXIyID0gKHVuZGVmaW5lZDQgKikqcHVWYXIxOwogIHB1VmFyNSA9IHB1VmFyMTsKICB3aGlsZSAocHVWYXIzID0gcHVWYXIyLCBwdVZhcjMgIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgIGlWYXI2ID0gcHVWYXIzWzVdOwogICAgaWYgKChpbnQpKChpVmFyNiAtIHBhcmFtXzQpIC0gKHVpbnQpKCh1aW50KXB1VmFyM1s0XSA8IHBhcmFtXzMpKSA8IDAgPT0KICAgICAgICAoU0JPUlJPVzQoaVZhcjYscGFyYW1fNCkgIT0gU0JPUlJPVzQoaVZhcjYgLSBwYXJhbV80LCh1aW50KSgodWludClwdVZhcjNbNF0gPCBwYXJhbV8zKSkpKSB7CiAgICAgIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopKnB1VmFyMzsKICAgICAgcHVWYXI1ID0gcHVWYXIzOwogICAgfQogICAgZWxzZSB7CiAgICAgIHB1VmFyMiA9ICh1bmRlZmluZWQ0ICopcHVWYXIzWzFdOwogICAgfQogIH0KICB1VmFyNCA9IDA7CiAgaWYgKChwdVZhcjEgIT0gcHVWYXI1KSAmJgogICAgIChpVmFyNiA9IHB1VmFyNVs1XSwKICAgICAoaW50KSgocGFyYW1fNCAtIGlWYXI2KSAtICh1aW50KShwYXJhbV8zIDwgKHVpbnQpcHVWYXI1WzRdKSkgPCAwID09CiAgICAgKFNCT1JST1c0KHBhcmFtXzQsaVZhcjYpICE9IFNCT1JST1c0KHBhcmFtXzQgLSBpVmFyNiwodWludCkocGFyYW1fMyA8ICh1aW50KXB1VmFyNVs0XSkpKSkpIHsKICAgIHVWYXI0ID0gcHVWYXI1WzZdOwogIH0KICByZXR1cm4gdVZhcjQ7Cn0KCgo=
+// borderLeftColor @ 0xc34cc9c  (thumb)
+
+undefined4 borderLeftColor(int param_1,undefined4 param_2,uint param_3,int param_4)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  undefined4 uVar4;
+  undefined4 *puVar5;
+  int iVar6;
+  
+  puVar1 = (undefined4 *)(param_1 + 0x24);
+  puVar2 = (undefined4 *)*puVar1;
+  puVar5 = puVar1;
+  while (puVar3 = puVar2, puVar3 != (undefined4 *)0x0) {
+    iVar6 = puVar3[5];
+    if ((int)((iVar6 - param_4) - (uint)((uint)puVar3[4] < param_3)) < 0 ==
+        (SBORROW4(iVar6,param_4) != SBORROW4(iVar6 - param_4,(uint)((uint)puVar3[4] < param_3)))) {
+      puVar2 = (undefined4 *)*puVar3;
+      puVar5 = puVar3;
+    }
+    else {
+      puVar2 = (undefined4 *)puVar3[1];
+    }
+  }
+  uVar4 = 0;
+  if ((puVar1 != puVar5) &&
+     (iVar6 = puVar5[5],
+     (int)((param_4 - iVar6) - (uint)(param_3 < (uint)puVar5[4])) < 0 ==
+     (SBORROW4(param_4,iVar6) != SBORROW4(param_4 - iVar6,(uint)(param_3 < (uint)puVar5[4]))))) {
+    uVar4 = puVar5[6];
+  }
+  return uVar4;
+}
+
+

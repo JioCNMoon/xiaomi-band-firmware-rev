@@ -1,1 +1,12 @@
-Ly8gb25fZGVsZXRlX2V2ZW50IEAgMHhjMGVjNTAwICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX2RlbGV0ZV9ldmVudCh2b2lkKQoKewogIGV2ZW50X3RyYWNrX2FwcF9ldmVudF9zdG9wKCk7CiAgZnVuY18weDBjMDcwNzkwKCk7CiAgZnVuY18weDBjMDNjYzI4KDB4MjAwYTA5NWMpOwogIHJldHVybiAwOwp9CgoK
+// on_delete_event @ 0xc0ec500  (thumb)
+
+undefined4 on_delete_event(void)
+
+{
+  event_track_app_event_stop();
+  func_0x0c070790();
+  func_0x0c03cc28(0x200a095c);
+  return 0;
+}
+
+

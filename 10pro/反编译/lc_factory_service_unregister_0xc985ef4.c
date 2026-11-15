@@ -1,1 +1,10 @@
-Ly8gbGNfZmFjdG9yeV9zZXJ2aWNlX3VucmVnaXN0ZXIgQCAweGM5ODVlZjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxjX2ZhY3Rvcnlfc2VydmljZV91bnJlZ2lzdGVyKHZvaWQpCgp7CiAgZnVuY18weDBjOTg1NGM4KCk7CiAgcmV0dXJuOwp9CgoK
+// lc_factory_service_unregister @ 0xc985ef4  (FUN_0c3a2658)
+
+void lc_factory_service_unregister(void)
+
+{
+  func_0x0c9854c8();
+  return;
+}
+
+

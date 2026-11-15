@@ -1,1 +1,17 @@
-Ly8gc2V0SG91cnMgQCAweGMwNzkyM2MgICh0aHVtYikKCnZvaWQgc2V0SG91cnModW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80LAogICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV81LHVuZGVmaW5lZDQgcGFyYW1fNikKCnsKICB1bmRlZmluZWQ0IHVTdGFja18yMDsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTggWzRdOwogIAogIHVTdGFja18yMCA9IHVSYW0yYzZjMTUxOTsKICB1U3RhY2tfMWMgPSB1UmFtMmM2YzE1MWQ7CiAgRlVOXzBjMDc5MDRjKHBhcmFtXzEscGFyYW1fMixwYXJhbV8zLHBhcmFtXzQscGFyYW1fNSxwYXJhbV82LCZ1U3RhY2tfMjAsYXVTdGFja18xOCk7CiAgcmV0dXJuOwp9CgoK
+// setHours @ 0xc07923c  (thumb)
+
+void setHours(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+             undefined4 param_5,undefined4 param_6)
+
+{
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined1 auStack_18 [4];
+  
+  uStack_20 = uRam2c6c1519;
+  uStack_1c = uRam2c6c151d;
+  FUN_0c07904c(param_1,param_2,param_3,param_4,param_5,param_6,&uStack_20,auStack_18);
+  return;
+}
+
+

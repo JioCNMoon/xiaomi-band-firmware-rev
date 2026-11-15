@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmQ1ZWZjICAodGh1bWIpCgp1aW50IEZVTl8wYzJkNWVmYyh1aW50IHBhcmFtXzEpCgp7CiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgcGFyYW1fMSA9ICgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4MzApIDw8IDB4MWEpID4+IDB4MWY7CiAgfQogIHJldHVybiBwYXJhbV8xOwp9CgoK
+//  @ 0xc2d5efc  (thumb)
+
+uint FUN_0c2d5efc(uint param_1)
+
+{
+  if (param_1 != 0) {
+    param_1 = ((uint)*(byte *)(param_1 + 0x30) << 0x1a) >> 0x1f;
+  }
+  return param_1;
+}
+
+

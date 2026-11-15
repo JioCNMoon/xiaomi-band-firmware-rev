@@ -1,1 +1,9 @@
-Ly8gdXBkYXRlSXRlbVN0YXR1cyBAIDB4YzFiOGQzNCAgKHRodW1iKQoKdW5kZWZpbmVkNCB1cGRhdGVJdGVtU3RhdHVzKHZvaWQpCgp7CiAgcmV0dXJuIDA7Cn0KCgo=
+// updateItemStatus @ 0xc1b8d34  (thumb)
+
+undefined4 updateItemStatus(void)
+
+{
+  return 0;
+}
+
+

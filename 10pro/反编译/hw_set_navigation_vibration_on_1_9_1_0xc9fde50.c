@@ -1,1 +1,10 @@
-Ly8gaHdfc2V0X25hdmlnYXRpb25fdmlicmF0aW9uX29uXzFfOV8xIEAgMHhjOWZkZTUwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBod19zZXRfbmF2aWdhdGlvbl92aWJyYXRpb25fb25fMV85XzEodm9pZCkKCnsKICBmdW5jXzB4MGMxMzhmZjgoKTsKICByZXR1cm47Cn0KCgo=
+// hw_set_navigation_vibration_on_1_9_1 @ 0xc9fde50  (FUN_0c3a2658)
+
+void hw_set_navigation_vibration_on_1_9_1(void)
+
+{
+  func_0x0c138ff8();
+  return;
+}
+
+

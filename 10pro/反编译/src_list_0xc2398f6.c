@@ -1,1 +1,10 @@
-Ly8gc3JjX2xpc3QgQCAweGMyMzk4ZjYgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNyY19saXN0KGludCAqcGFyYW1fMSkKCnsKICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDFjKSkoKTsKICByZXR1cm47Cn0KCgo=
+// src_list @ 0xc2398f6  (FUN_0c3a2658)
+
+void src_list(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x1c))();
+  return;
+}
+
+

@@ -1,1 +1,32 @@
-Ly8gIEAgMHhjNDEwMjE4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQxMDIxOCh2b2lkKQoKewogIHVuZGVmaW5lZDEgKnVuYWZmX3I0OwogIGludCAqdW5hZmZfcjU7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDA1MDsKICB1bmRlZmluZWQyIGluX3N0YWNrXzAwMDAwMDU0OwogIAogIGZ1bmNfMHgwYzQ4NmEyNCgpOwogIGZ1bmNfMHgwYzE4YjNlMCg0KTsKICAoKihjb2RlICopdW5hZmZfcjVbMHgxNV0pKDIpOwogIEZVTl8wYzQwYWIyNCh1bmFmZl9yNVsyXSk7CiAgRlVOXzBjNDBhYWEwKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNVsyXSArIDB4MjI0KSk7CiAgRlVOXzBjNDBhYWEwKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNVsyXSArIDB4MjI4KSk7CiAgRlVOXzBjNDBhYWEwKCoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNVsyXSArIDB4MjJjKSk7CiAgdW5hZmZfcjRbN10gPSAwOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MWMpID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyMik7CiAgKih1bmRlZmluZWQyICopKHVuYWZmX3I0ICsgMHgyMCkgPSAqKHVuZGVmaW5lZDIgKikodW5hZmZfcjQgKyAweDI2KTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDIyKSA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4MjgpOwogICoodW5kZWZpbmVkMiAqKSh1bmFmZl9yNCArIDB4MjYpID0gKih1bmRlZmluZWQyICopKHVuYWZmX3I0ICsgMHgyYyk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyOCkgPSBpbl9zdGFja18wMDAwMDA1MDsKICAqKHVuZGVmaW5lZDIgKikodW5hZmZfcjQgKyAweDJjKSA9IGluX3N0YWNrXzAwMDAwMDU0OwogIGZ1bmNfMHgwYzQzNDljMCh1bmFmZl9yNCArIDB4NTAsMCwweGMpOwogICp1bmFmZl9yNCA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHg1YykgPSAwOwogIEZVTl8wYzQwYTlmZSgqKHVuZGVmaW5lZDQgKikoKnVuYWZmX3I1ICsgMHg2MCksdW5hZmZfcjRbM10pOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc410218  (thumb)
+
+undefined4 FUN_0c410218(void)
+
+{
+  undefined1 *unaff_r4;
+  int *unaff_r5;
+  undefined4 in_stack_00000050;
+  undefined2 in_stack_00000054;
+  
+  func_0x0c486a24();
+  func_0x0c18b3e0(4);
+  (*(code *)unaff_r5[0x15])(2);
+  FUN_0c40ab24(unaff_r5[2]);
+  FUN_0c40aaa0(*(undefined4 *)(unaff_r5[2] + 0x224));
+  FUN_0c40aaa0(*(undefined4 *)(unaff_r5[2] + 0x228));
+  FUN_0c40aaa0(*(undefined4 *)(unaff_r5[2] + 0x22c));
+  unaff_r4[7] = 0;
+  *(undefined4 *)(unaff_r4 + 0x1c) = *(undefined4 *)(unaff_r4 + 0x22);
+  *(undefined2 *)(unaff_r4 + 0x20) = *(undefined2 *)(unaff_r4 + 0x26);
+  *(undefined4 *)(unaff_r4 + 0x22) = *(undefined4 *)(unaff_r4 + 0x28);
+  *(undefined2 *)(unaff_r4 + 0x26) = *(undefined2 *)(unaff_r4 + 0x2c);
+  *(undefined4 *)(unaff_r4 + 0x28) = in_stack_00000050;
+  *(undefined2 *)(unaff_r4 + 0x2c) = in_stack_00000054;
+  func_0x0c4349c0(unaff_r4 + 0x50,0,0xc);
+  *unaff_r4 = 0;
+  *(undefined4 *)(unaff_r4 + 0x5c) = 0;
+  FUN_0c40a9fe(*(undefined4 *)(*unaff_r5 + 0x60),unaff_r4[3]);
+  return 0;
+}
+
+

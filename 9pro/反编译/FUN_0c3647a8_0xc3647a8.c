@@ -1,1 +1,51 @@
-Ly8gIEAgMHhjMzY0N2E4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM2NDdhOCh2b2lkKQoKewogIGludCBpbl9yMzsKICBpbnQgaVZhcjE7CiAgY29kZSAqcGNWYXIyOwogIGludCB1bmFmZl9yNjsKICBpbnQgdW5hZmZfcjc7CiAgaW50IHVuYWZmX3I4OwogIGludCB1bmFmZl9yOTsKICBpbnQgdW5hZmZfcjEwOwogIGludCAqdW5hZmZfcjExOwogIAogIHVuYWZmX3IxMVsyXSA9IGluX3IzICsgMHg1MDsKICB1bmFmZl9yMTFbMHgxYV0gPSB1bmFmZl9yOTsKICB1bmFmZl9yMTFbMHgxYl0gPSB1bmFmZl9yODsKICB1bmFmZl9yMTFbMHgxNl0gPSB1bmFmZl9yNjsKICAqKGNoYXIgKikodW5hZmZfcjExICsgMHgxNykgPSAoY2hhcil1bmFmZl9yNjsKICB1bmFmZl9yMTFbMHgxOF0gPSB1bmFmZl9yNjsKICBhbmltUGF0aFN0ZXBTdGFydCh1bmFmZl9yMTEgKyAweDFjKTsKICB1bmFmZl9yMTFbMHgyOF0gPSAoaW50KSh1bmFmZl9yMTEgKyAweDI5KTsKICB1bmFmZl9yMTFbMHgyYl0gPSAoaW50KSh1bmFmZl9yMTEgKyAweDJjKTsKICB1bmFmZl9yMTFbMHgyZl0gPSAoaW50KSh1bmFmZl9yMTEgKyAweDMwKTsKICB1bmFmZl9yMTFbMHgzMl0gPSAxOwogIHVuYWZmX3IxMVsweDMzXSA9IHVuYWZmX3I2OwogIGlWYXIxID0gKihpbnQgKikodW5hZmZfcjEwICsgMHg5Yyk7CiAgdW5hZmZfcjExWzB4MjldID0gdW5hZmZfcjY7CiAgdW5hZmZfcjExWzB4MmFdID0gdW5hZmZfcjY7CiAgdW5hZmZfcjExWzB4MmNdID0gdW5hZmZfcjY7CiAgdW5hZmZfcjExWzB4MmRdID0gdW5hZmZfcjY7CiAgdW5hZmZfcjExWzB4MzBdID0gdW5hZmZfcjY7CiAgdW5hZmZfcjExWzB4MzFdID0gdW5hZmZfcjY7CiAgdW5hZmZfcjExWzB4MzRdID0gdW5hZmZfcjY7CiAgdW5hZmZfcjExWzB4MzVdID0gdW5hZmZfcjY7CiAgdW5hZmZfcjExWzB4MzZdID0gdW5hZmZfcjY7CiAgdW5hZmZfcjExWzB4MzddID0gdW5hZmZfcjY7CiAgdW5hZmZfcjExWzB4MjddID0gaVZhcjE7CiAgdW5hZmZfcjExWzB4MmVdID0gdW5hZmZfcjY7CiAgdW5hZmZfcjExWzB4MzhdID0gdW5hZmZfcjY7CiAgKCoqKGNvZGUgKiopKCp1bmFmZl9yMTEgKyAweDQ0KSkoKTsKICBwY1ZhcjIgPSAqKGNvZGUgKiopKCp1bmFmZl9yMTEgKyAweDM4KTsKICAqKGludCAqKSh1bmFmZl9yNyArIDB4MjApID0gdW5hZmZfcjY7CiAgKCpwY1ZhcjIpKCk7CiAgc2V0QXR0ckluZGV4KHVuYWZmX3I3ICsgMHgxMCk7CiAgZnVuY18weDBjMzcwMWYwKCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3647a8  (thumb)
+
+void FUN_0c3647a8(void)
+
+{
+  int in_r3;
+  int iVar1;
+  code *pcVar2;
+  int unaff_r6;
+  int unaff_r7;
+  int unaff_r8;
+  int unaff_r9;
+  int unaff_r10;
+  int *unaff_r11;
+  
+  unaff_r11[2] = in_r3 + 0x50;
+  unaff_r11[0x1a] = unaff_r9;
+  unaff_r11[0x1b] = unaff_r8;
+  unaff_r11[0x16] = unaff_r6;
+  *(char *)(unaff_r11 + 0x17) = (char)unaff_r6;
+  unaff_r11[0x18] = unaff_r6;
+  animPathStepStart(unaff_r11 + 0x1c);
+  unaff_r11[0x28] = (int)(unaff_r11 + 0x29);
+  unaff_r11[0x2b] = (int)(unaff_r11 + 0x2c);
+  unaff_r11[0x2f] = (int)(unaff_r11 + 0x30);
+  unaff_r11[0x32] = 1;
+  unaff_r11[0x33] = unaff_r6;
+  iVar1 = *(int *)(unaff_r10 + 0x9c);
+  unaff_r11[0x29] = unaff_r6;
+  unaff_r11[0x2a] = unaff_r6;
+  unaff_r11[0x2c] = unaff_r6;
+  unaff_r11[0x2d] = unaff_r6;
+  unaff_r11[0x30] = unaff_r6;
+  unaff_r11[0x31] = unaff_r6;
+  unaff_r11[0x34] = unaff_r6;
+  unaff_r11[0x35] = unaff_r6;
+  unaff_r11[0x36] = unaff_r6;
+  unaff_r11[0x37] = unaff_r6;
+  unaff_r11[0x27] = iVar1;
+  unaff_r11[0x2e] = unaff_r6;
+  unaff_r11[0x38] = unaff_r6;
+  (**(code **)(*unaff_r11 + 0x44))();
+  pcVar2 = *(code **)(*unaff_r11 + 0x38);
+  *(int *)(unaff_r7 + 0x20) = unaff_r6;
+  (*pcVar2)();
+  setAttrIndex(unaff_r7 + 0x10);
+  func_0x0c3701f0();
+  return;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gZ2V0VVRDTWludXRlcyBAIDB4YzdkM2Y3MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0VVRDTWludXRlcyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgY29kZSAqcGNWYXIxOwogIAogIHBjVmFyMSA9IChjb2RlICopZnVuY18weDBjN2EyMmUwKHBhcmFtXzEsMCxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgKCpwY1ZhcjEpKHBhcmFtXzEscGNWYXIxLHBhcmFtXzMscGFyYW1fNCk7CiAgcmV0dXJuOwp9CgoK
+// getUTCMinutes @ 0xc7d3f70  (FUN_0c3a2658)
+
+void getUTCMinutes(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  code *pcVar1;
+  
+  pcVar1 = (code *)func_0x0c7a22e0(param_1,0,param_3,param_4,param_4);
+  (*pcVar1)(param_1,pcVar1,param_3,param_4);
+  return;
+}
+
+

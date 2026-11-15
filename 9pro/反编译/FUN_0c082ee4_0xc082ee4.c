@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDgyZWU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA4MmVlNCh1bmRlZmluZWQ0ICpwYXJhbV8xKQoKewogICgqKGNvZGUgKikqcGFyYW1fMSkocGFyYW1fMVsyXSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc082ee4  (thumb)
+
+void FUN_0c082ee4(undefined4 *param_1)
+
+{
+  (*(code *)*param_1)(param_1[2]);
+  return;
+}
+
+

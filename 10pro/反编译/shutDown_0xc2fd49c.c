@@ -1,1 +1,15 @@
-Ly8gc2h1dERvd24gQCAweGMyZmQ0OWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNodXREb3duKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgdW5kZWZpbmVkMiB1U3RhY2tfYzsKICAKICB1U3RhY2tfMTAgPSAqcGFyYW1fMTsKICB1U3RhY2tfYyA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMSk7CiAgZnVuY18weDBjMzAyZGY4KCZ1U3RhY2tfMTApOwogIHJldHVybjsKfQoKCg==
+// shutDown @ 0xc2fd49c  (FUN_0c3a2658)
+
+void shutDown(undefined4 *param_1)
+
+{
+  undefined4 uStack_10;
+  undefined2 uStack_c;
+  
+  uStack_10 = *param_1;
+  uStack_c = *(undefined2 *)(param_1 + 1);
+  func_0x0c302df8(&uStack_10);
+  return;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gbmZjX2JyaWRnZV9zdGFja19tc2dxX2luaXQgQCAweGMwNjQ2NTAgICh0aHVtYikKCmludCBuZmNfYnJpZGdlX3N0YWNrX21zZ3FfaW5pdCh2b2lkKQoKewogIGludCAqcGlWYXIxOwogIAogIHBpVmFyMSA9IChpbnQgKiluZmNfYXBwX2JyaWRnZV9zZW1fdGltZWR3YWl0KCk7CiAgcmV0dXJuIC0qcGlWYXIxOwp9CgoK
+// nfc_bridge_stack_msgq_init @ 0xc064650  (thumb)
+
+int nfc_bridge_stack_msgq_init(void)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)nfc_app_bridge_sem_timedwait();
+  return -*piVar1;
+}
+
+

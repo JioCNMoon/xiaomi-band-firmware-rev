@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjNDVlZTU0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzQ1ZWU1NCh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICBpbnQgKnBpVmFyNTsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICAKICBpVmFyMSA9IGZ1bmNfMHgwYzQzNDg4OCgweDJjNzdlYjk5KTsKICBpVmFyMiA9IGZ1bmNfMHgwYzQzNDg4OCgweDJjNzdlYjk5KTsKICBpVmFyMyA9IGZ1bmNfMHgwYzQzNDg4OCgweDJjNzdlYjk4KTsKICBpVmFyNCA9IGZ1bmNfMHgwYzQzNDg4OCgweDJjNzdlYjllKTsKICBpVmFyNCA9IGlWYXIxICsgaVZhcjIgKyA0ICsgaVZhcjMgKyBpVmFyNDsKICBpVmFyMSA9IGZ1bmNfMHgwYzA3MTBiYyhpUmFtMjAwZTFjYzAsaVZhcjQpOwogIGlmIChpVmFyMSAhPSAwKSB7CiAgICBpUmFtMjAwZTFjYzAgPSBpVmFyMTsKICAgIGlmIChpUmFtMjAwZTFjZTggPT0gMCkgewogICAgICBpUmFtMjAwZTFjZTggPSBmdW5jXzB4MGMwNzExNzAoMHgxNCk7CiAgICB9CiAgICBpZiAoaVJhbTIwMGUxY2U4ICE9IDApIHsKICAgICAgaVZhcjEgPSBhZl9zdHJlYW1fb3BlbihpUmFtMjAwZTFjZTgsaVJhbTIwMGUxY2MwLGlWYXI0LCZ1U3RhY2tfMWMpOwogICAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICAgIHJldHVybiB1U3RhY2tfMWM7CiAgICAgIH0KICAgICAgZ290byBMQUJfMGM0NWVlYzI7CiAgICB9CiAgfQogIGlWYXIxID0gMHhjOwpMQUJfMGM0NWVlYzI6CiAgZnVuY18weDBjMDcwNzkwKGlSYW0yMDBlMWNlOCk7CiAgZnVuY18weDBjMDcwNzkwKGlSYW0yMDBlMWNjMCk7CiAgaVJhbTIwMGUxY2U4ID0gMDsKICBpUmFtMjAwZTFjYzAgPSAwOwogIHBpVmFyNSA9IChpbnQgKilmdW5jXzB4MGMwNjQxMjAoKTsKICAqcGlWYXI1ID0gaVZhcjE7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc45ee54  (thumb)
+
+undefined4 FUN_0c45ee54(void)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int *piVar5;
+  undefined4 uStack_1c;
+  
+  iVar1 = func_0x0c434888(0x2c77eb99);
+  iVar2 = func_0x0c434888(0x2c77eb99);
+  iVar3 = func_0x0c434888(0x2c77eb98);
+  iVar4 = func_0x0c434888(0x2c77eb9e);
+  iVar4 = iVar1 + iVar2 + 4 + iVar3 + iVar4;
+  iVar1 = func_0x0c0710bc(iRam200e1cc0,iVar4);
+  if (iVar1 != 0) {
+    iRam200e1cc0 = iVar1;
+    if (iRam200e1ce8 == 0) {
+      iRam200e1ce8 = func_0x0c071170(0x14);
+    }
+    if (iRam200e1ce8 != 0) {
+      iVar1 = af_stream_open(iRam200e1ce8,iRam200e1cc0,iVar4,&uStack_1c);
+      if (iVar1 == 0) {
+        return uStack_1c;
+      }
+      goto LAB_0c45eec2;
+    }
+  }
+  iVar1 = 0xc;
+LAB_0c45eec2:
+  func_0x0c070790(iRam200e1ce8);
+  func_0x0c070790(iRam200e1cc0);
+  iRam200e1ce8 = 0;
+  iRam200e1cc0 = 0;
+  piVar5 = (int *)func_0x0c064120();
+  *piVar5 = iVar1;
+  return 0;
+}
+
+

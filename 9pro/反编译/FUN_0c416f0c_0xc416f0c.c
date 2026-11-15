@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNDE2ZjBjICAodGh1bWIpCgpmbG9hdCBGVU5fMGM0MTZmMGModm9pZCkKCnsKICBmbG9hdCBpbl9zMTI7CiAgZmxvYXQgaW5fczE0OwogIAogIHJldHVybiBpbl9zMTQgLyBpbl9zMTI7Cn0KCgo=
+//  @ 0xc416f0c  (thumb)
+
+float FUN_0c416f0c(void)
+
+{
+  float in_s12;
+  float in_s14;
+  
+  return in_s14 / in_s12;
+}
+
+

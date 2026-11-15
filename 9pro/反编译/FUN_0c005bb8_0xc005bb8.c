@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMDA1YmI4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGMwMDViYzQ6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzAwNWJjOCkgKi8KCnZvaWQgRlVOXzBjMDA1YmI4KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgaVZhcjEgPSBpUmFtNDAwMDMwMDQ7CiAgdVZhcjIgPSBmdW5jXzB4MGMwMGI0YTAoKTsKICBkbyB7CiAgfSB3aGlsZSAoKHVpbnQpKGlWYXIxIC0gaVJhbTQwMDAzMDA0KSA8ICgodVZhcjIgLyA0MDAwMDApICogNSkgLyAxMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc005bb8  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c005bc4: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c005bc8) */
+
+void FUN_0c005bb8(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  iVar1 = iRam40003004;
+  uVar2 = func_0x0c00b4a0();
+  do {
+  } while ((uint)(iVar1 - iRam40003004) < ((uVar2 / 400000) * 5) / 10);
+  return;
+}
+
+

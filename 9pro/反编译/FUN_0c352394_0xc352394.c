@@ -1,1 +1,56 @@
-Ly8gIEAgMHhjMzUyMzk0ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzNTIzOTQoZmxvYXQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgc2hvcnQgc1ZhcjI7CiAgZmxvYXQgaW5fczEzOwogIGZsb2F0IGZWYXIzOwogIGZsb2F0IGZWYXI0OwogIAogIHNWYXIyID0gKihzaG9ydCAqKShwYXJhbV8yICsgMHgxMCk7CiAgaWYgKHNWYXIyID09IDB4YikgewogICAgcGFyYW1fMSA9IHBhcmFtXzEgLSAxLjA7CiAgICBwYXJhbV8xID0gcGFyYW1fMSAqIHBhcmFtXzEgKiBwYXJhbV8xICsgMS4wOwogIH0KICBlbHNlIGlmIChzVmFyMiA9PSAweGMpIHsKICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgcGFyYW1fMTsKICAgIGZWYXI0ID0gMS4wOwogICAgaVZhcjEgPSAodWludCkocGFyYW1fMSA8IDEuMCkgPDwgMHgxZjsKICAgIGlmICgtMSA8IGlWYXIxKSB7CiAgICAgIGZWYXI0ID0gMi4wOwogICAgfQogICAgZlZhcjMgPSAwLjU7CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICBwYXJhbV8xID0gcGFyYW1fMSAtIGZWYXI0OwogICAgfQogICAgaWYgKGlWYXIxIDwgMCkgewogICAgICBmVmFyMyA9IHBhcmFtXzEgKiAwLjU7CiAgICB9CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICBpbl9zMTMgPSBwYXJhbV8xICogcGFyYW1fMTsKICAgIH0KICAgIGlmIChpVmFyMSA8IDApIHsKICAgICAgZlZhcjMgPSBmVmFyMyAqIHBhcmFtXzE7CiAgICB9CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICBmVmFyNCA9IGZWYXI0ICsgcGFyYW1fMSAqIGluX3MxMzsKICAgIH0KICAgIGlmIChpVmFyMSA8IDApIHsKICAgICAgcGFyYW1fMSA9IGZWYXIzICogcGFyYW1fMTsKICAgIH0KICAgIGlmICgtMSA8IGlWYXIxKSB7CiAgICAgIHBhcmFtXzEgPSBmVmFyNCAqIGZWYXIzOwogICAgfQogIH0KICBlbHNlIGlmIChzVmFyMiA9PSAxMCkgewogICAgcGFyYW1fMSA9IHBhcmFtXzEgKiBwYXJhbV8xICogcGFyYW1fMTsKICB9CiAgZWxzZSB7CiAgICBwYXJhbV8xID0gMS4wOwogIH0KICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc352394  (thumb)
+
+float FUN_0c352394(float param_1,int param_2)
+
+{
+  int iVar1;
+  short sVar2;
+  float in_s13;
+  float fVar3;
+  float fVar4;
+  
+  sVar2 = *(short *)(param_2 + 0x10);
+  if (sVar2 == 0xb) {
+    param_1 = param_1 - 1.0;
+    param_1 = param_1 * param_1 * param_1 + 1.0;
+  }
+  else if (sVar2 == 0xc) {
+    param_1 = param_1 + param_1;
+    fVar4 = 1.0;
+    iVar1 = (uint)(param_1 < 1.0) << 0x1f;
+    if (-1 < iVar1) {
+      fVar4 = 2.0;
+    }
+    fVar3 = 0.5;
+    if (-1 < iVar1) {
+      param_1 = param_1 - fVar4;
+    }
+    if (iVar1 < 0) {
+      fVar3 = param_1 * 0.5;
+    }
+    if (-1 < iVar1) {
+      in_s13 = param_1 * param_1;
+    }
+    if (iVar1 < 0) {
+      fVar3 = fVar3 * param_1;
+    }
+    if (-1 < iVar1) {
+      fVar4 = fVar4 + param_1 * in_s13;
+    }
+    if (iVar1 < 0) {
+      param_1 = fVar3 * param_1;
+    }
+    if (-1 < iVar1) {
+      param_1 = fVar4 * fVar3;
+    }
+  }
+  else if (sVar2 == 10) {
+    param_1 = param_1 * param_1 * param_1;
+  }
+  else {
+    param_1 = 1.0;
+  }
+  return param_1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gY2lyY2x1bGFyT3V0IEAgMHhjOWIzMWY4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjaXJjbHVsYXJPdXQodm9pZCkKCnsKICBmdW5jXzB4MGM5YWY2YmMoKTsKICByZXR1cm47Cn0KCgo=
+// circlularOut @ 0xc9b31f8  (FUN_0c3a2658)
+
+void circlularOut(void)
+
+{
+  func_0x0c9af6bc();
+  return;
+}
+
+

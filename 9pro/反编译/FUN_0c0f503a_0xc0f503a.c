@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMGY1MDNhICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmNTAzYSh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjY7CiAgCiAgRlVOXzBjMGY0YjM0KDEsMCx1bmFmZl9yNCArIDQpOwogIGlmICgqKGludCAqKSh1bmFmZl9yNiArIDB4MjgpIDw8IDB4MTUgPCAwKSB7CiAgICB3aWRnZXRfdXBkYXRlKCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc0f503a  (thumb)
+
+void FUN_0c0f503a(void)
+
+{
+  int unaff_r4;
+  int unaff_r6;
+  
+  FUN_0c0f4b34(1,0,unaff_r4 + 4);
+  if (*(int *)(unaff_r6 + 0x28) << 0x15 < 0) {
+    widget_update();
+  }
+  return;
+}
+
+

@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMDdiOTM0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA3YjkzNChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0ICpwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIGNvZGUgKnBjVmFyMzsKICBpbnQgKnBpVmFyNDsKICAKICBwaVZhcjQgPSAoaW50ICopMHgyYzVlOWRmYzsKICB1VmFyMiA9ICpwYXJhbV8zOwogIGRvIHsKICAgIGlmICgqcGlWYXI0ID09IDApIHsKICAgICAgcGNWYXIzID0gKGNvZGUgKikmVU5LXzBjMGZiOTAxOwpMQUJfMGMwN2I5ODI6CiAgICAgIHVWYXIyID0gKCpwY1ZhcjMpKHBhcmFtXzEscGFyYW1fMixwYXJhbV8zKTsKICAgICAgcmV0dXJuIHVWYXIyOwogICAgfQogICAgaVZhcjEgPSBmdW5jXzB4MGM0MzRjNzgoKnBpVmFyNCx1VmFyMik7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICBpZiAocGFyYW1fMiA8IChpbnQpKHVpbnQpKihieXRlICopKHBpVmFyNCArIDIpKSB7CiAgICAgICAgcGNWYXIzID0gKihjb2RlICoqKShwYXJhbV8xICsgMHgxNCk7CiAgICAgICAgdVZhcjIgPSAweDJjNWVhMjllOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlmIChwYXJhbV8yIDw9IChpbnQpKHVpbnQpKihieXRlICopKChpbnQpcGlWYXI0ICsgOSkpIHsKICAgICAgICAgIHBjVmFyMyA9IChjb2RlICopcGlWYXI0WzFdOwogICAgICAgICAgZ290byBMQUJfMGMwN2I5ODI7CiAgICAgICAgfQogICAgICAgIHBjVmFyMyA9ICooY29kZSAqKikocGFyYW1fMSArIDB4MTQpOwogICAgICAgIHVWYXIyID0gMHgyYzVlYTNkMjsKICAgICAgfQogICAgICAoKnBjVmFyMykocGFyYW1fMSx1VmFyMik7CiAgICAgIHJldHVybiAweGZmZmZmZmZmOwogICAgfQogICAgcGlWYXI0ID0gcGlWYXI0ICsgNDsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc07b934  (thumb)
+
+undefined4 FUN_0c07b934(int param_1,int param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  code *pcVar3;
+  int *piVar4;
+  
+  piVar4 = (int *)0x2c5e9dfc;
+  uVar2 = *param_3;
+  do {
+    if (*piVar4 == 0) {
+      pcVar3 = (code *)&UNK_0c0fb901;
+LAB_0c07b982:
+      uVar2 = (*pcVar3)(param_1,param_2,param_3);
+      return uVar2;
+    }
+    iVar1 = func_0x0c434c78(*piVar4,uVar2);
+    if (iVar1 == 0) {
+      if (param_2 < (int)(uint)*(byte *)(piVar4 + 2)) {
+        pcVar3 = *(code **)(param_1 + 0x14);
+        uVar2 = 0x2c5ea29e;
+      }
+      else {
+        if (param_2 <= (int)(uint)*(byte *)((int)piVar4 + 9)) {
+          pcVar3 = (code *)piVar4[1];
+          goto LAB_0c07b982;
+        }
+        pcVar3 = *(code **)(param_1 + 0x14);
+        uVar2 = 0x2c5ea3d2;
+      }
+      (*pcVar3)(param_1,uVar2);
+      return 0xffffffff;
+    }
+    piVar4 = piVar4 + 4;
+  } while( true );
+}
+
+

@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMTM2Zjk0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEzNmY5NCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQxICpwdVZhcjI7CiAgdW5kZWZpbmVkMSAqcHVWYXIzOwogIHVuZGVmaW5lZDEgKnB1VmFyNDsKICB1bmRlZmluZWQxICoqcHB1VmFyNTsKICB1aW50IHVWYXI2OwogIGludCBpVmFyNzsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTUwIFs0MF07CiAgdW5kZWZpbmVkMSAqYXB1U3RhY2tfMTI4IFsxNl07CiAgdW5kZWZpbmVkMSBhdVN0YWNrX2U4IFsyMDBdOwogIAogIGlWYXI3ID0gMDsKICB1VmFyNiA9IDMwMDsKICBhcHVTdGFja18xMjhbMF0gPSAodW5kZWZpbmVkMSAqKTB4MmM2NTZhZWY7CiAgKCoqKGNvZGUgKiopKGlSYW0yMDBhMWEwOCArIDB4MTgpKShhdVN0YWNrX2U4LDIwMCk7CiAgYXB1U3RhY2tfMTI4WzFdID0gYXVTdGFja19lODsKICBGVU5fMGMxMzY2NWMoYXVTdGFja18xNTAsMHgyOCwweDJjNjU2YjAyLDB4MmM2NTU2NWQpOwogIHB1VmFyMyA9ICh1bmRlZmluZWQxICopMHgyMDBiZDVmODsKICBhcHVTdGFja18xMjhbMl0gPSBhdVN0YWNrXzE1MDsKICBwcHVWYXI1ID0gYXB1U3RhY2tfMTI4OwogIGRvIHsKICAgIHB1VmFyMiA9ICpwcHVWYXI1OwogICAgaVZhcjEgPSBmdW5jXzB4MGM0MzQ4ODgocHVWYXIyKTsKICAgIGlmICh1VmFyNiA8PSBpVmFyMSArIDJVKSBicmVhazsKICAgIHB1VmFyNCA9IHB1VmFyMzsKICAgIGlmIChpVmFyNyAhPSAwKSB7CiAgICAgIHB1VmFyNCA9IHB1VmFyMyArIDE7CiAgICAgICpwdVZhcjMgPSAweDIwOwogICAgICB1VmFyNiA9IHVWYXI2IC0gMTsKICAgIH0KICAgIGlWYXI3ID0gaVZhcjcgKyAxOwogICAgZnVuY18weDBjNDM0OWYwKHB1VmFyNCxwdVZhcjIsaVZhcjEpOwogICAgcHVWYXIzID0gcHVWYXI0ICsgaVZhcjE7CiAgICB1VmFyNiA9IHVWYXI2IC0gaVZhcjE7CiAgICBwcHVWYXI1ID0gcHB1VmFyNSArIDE7CiAgfSB3aGlsZSAoaVZhcjcgIT0gMyk7CiAgKnB1VmFyMyA9IDA7CiAgcmV0dXJuIDB4MjAwYmQ1Zjg7Cn0KCgo=
+//  @ 0xc136f94  (thumb)
+
+undefined4 FUN_0c136f94(void)
+
+{
+  int iVar1;
+  undefined1 *puVar2;
+  undefined1 *puVar3;
+  undefined1 *puVar4;
+  undefined1 **ppuVar5;
+  uint uVar6;
+  int iVar7;
+  undefined1 auStack_150 [40];
+  undefined1 *apuStack_128 [16];
+  undefined1 auStack_e8 [200];
+  
+  iVar7 = 0;
+  uVar6 = 300;
+  apuStack_128[0] = (undefined1 *)0x2c656aef;
+  (**(code **)(iRam200a1a08 + 0x18))(auStack_e8,200);
+  apuStack_128[1] = auStack_e8;
+  FUN_0c13665c(auStack_150,0x28,0x2c656b02,0x2c65565d);
+  puVar3 = (undefined1 *)0x200bd5f8;
+  apuStack_128[2] = auStack_150;
+  ppuVar5 = apuStack_128;
+  do {
+    puVar2 = *ppuVar5;
+    iVar1 = func_0x0c434888(puVar2);
+    if (uVar6 <= iVar1 + 2U) break;
+    puVar4 = puVar3;
+    if (iVar7 != 0) {
+      puVar4 = puVar3 + 1;
+      *puVar3 = 0x20;
+      uVar6 = uVar6 - 1;
+    }
+    iVar7 = iVar7 + 1;
+    func_0x0c4349f0(puVar4,puVar2,iVar1);
+    puVar3 = puVar4 + iVar1;
+    uVar6 = uVar6 - iVar1;
+    ppuVar5 = ppuVar5 + 1;
+  } while (iVar7 != 3);
+  *puVar3 = 0;
+  return 0x200bd5f8;
+}
+
+

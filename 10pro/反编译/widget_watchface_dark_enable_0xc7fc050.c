@@ -1,1 +1,14 @@
-Ly8gd2lkZ2V0X3dhdGNoZmFjZV9kYXJrX2VuYWJsZSBAIDB4YzdmYzA1MCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKgp3aWRnZXRfd2F0Y2hmYWNlX2RhcmtfZW5hYmxlCiAgICAgICAgICAodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICAqcGFyYW1fMSA9IDB4MmNkYTc1ZDQ7CiAgZnVuY18weDBjN2Q2M2Y4KHBhcmFtXzFbMl0scGFyYW1fMixwYXJhbV8xWzRdLHBhcmFtXzFbNV0scGFyYW1fNCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgxOCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// widget_watchface_dark_enable @ 0xc7fc050  (FUN_0c3a2658)
+
+undefined4 *
+widget_watchface_dark_enable
+          (undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *param_1 = 0x2cda75d4;
+  func_0x0c7d63f8(param_1[2],param_2,param_1[4],param_1[5],param_4);
+  func_0x0c688864(param_1,0x18);
+  return param_1;
+}
+
+

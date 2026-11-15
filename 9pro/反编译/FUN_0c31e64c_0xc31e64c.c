@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjMzFlNjRjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMxZTY0Yyh2b2lkKQoKewogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjc7CiAgaW50IHVuYWZmX3I4OwogIAogIGlmICgoKCooaW50ICopKHVuYWZmX3I3ICsgNCkgPT0gMHgxMCkgJiYKICAgICAgKCgqKGludCAqKSh1bmFmZl9yNyArIDB4MTQpICE9IDB4MTAwMDAwMDAgfHwKICAgICAgIChpVmFyMSA9IGZ1bmNfMHgwYzA2Njc0ZSh1bmFmZl9yNyArIDB4MTgsdW5hZmZfcjcgKyA4KSwgaVZhcjEgIT0gMCkpKSkgfHwKICAgICAoKCooaW50ICopKHVuYWZmX3I3ICsgMHgxMCkgIT0gMHgxMTIzICYmICgqKGludCAqKSh1bmFmZl9yNyArIDB4MTApICE9IDB4MTExOSkpKSkgewogICAgaWYgKHVuYWZmX3I4ICE9IDApIGdvdG8gTEFCXzBjMzFlNmMwOwpMQUJfMGMzMWU2Y2E6CiAgICBpZiAoKihpbnQgKikodW5hZmZfcjcgKyAweDEwKSA9PSAwKSBnb3RvIExBQl8wYzMxZTZkMDsKICB9CiAgZWxzZSB7CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDEwKSA9IDB4MTExODsKICAgIGlmICh1bmFmZl9yOCAhPSAwKSB7CkxBQl8wYzMxZTZjMDoKICAgICAgZnVuY18weDBjNDM0OWYwKCk7CiAgICAgIGdvdG8gTEFCXzBjMzFlNmNhOwogICAgfQogIH0KICBpZiAoKCooaW50ICopKHVuYWZmX3I3ICsgNCkgPT0gMHgxMCkgJiYKICAgICAoKCooaW50ICopKHVuYWZmX3I3ICsgMHgxNCkgIT0gMHgxMDAwMDAwMCB8fAogICAgICAoaVZhcjEgPSBmdW5jXzB4MGMwNjY3NGUodW5hZmZfcjcgKyAweDE4LHVuYWZmX3I3ICsgOCksIGlWYXIxICE9IDApKSkpIHsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4MTApID0gMDsKICB9CkxBQl8wYzMxZTZkMDoKICByZXR1cm4gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgxMCk7Cn0KCgo=
+//  @ 0xc31e64c  (thumb)
+
+undefined4 FUN_0c31e64c(void)
+
+{
+  int iVar1;
+  int unaff_r7;
+  int unaff_r8;
+  
+  if (((*(int *)(unaff_r7 + 4) == 0x10) &&
+      ((*(int *)(unaff_r7 + 0x14) != 0x10000000 ||
+       (iVar1 = func_0x0c06674e(unaff_r7 + 0x18,unaff_r7 + 8), iVar1 != 0)))) ||
+     ((*(int *)(unaff_r7 + 0x10) != 0x1123 && (*(int *)(unaff_r7 + 0x10) != 0x1119)))) {
+    if (unaff_r8 != 0) goto LAB_0c31e6c0;
+LAB_0c31e6ca:
+    if (*(int *)(unaff_r7 + 0x10) == 0) goto LAB_0c31e6d0;
+  }
+  else {
+    *(undefined4 *)(unaff_r7 + 0x10) = 0x1118;
+    if (unaff_r8 != 0) {
+LAB_0c31e6c0:
+      func_0x0c4349f0();
+      goto LAB_0c31e6ca;
+    }
+  }
+  if ((*(int *)(unaff_r7 + 4) == 0x10) &&
+     ((*(int *)(unaff_r7 + 0x14) != 0x10000000 ||
+      (iVar1 = func_0x0c06674e(unaff_r7 + 0x18,unaff_r7 + 8), iVar1 != 0)))) {
+    *(undefined4 *)(unaff_r7 + 0x10) = 0;
+  }
+LAB_0c31e6d0:
+  return *(undefined4 *)(unaff_r7 + 0x10);
+}
+
+

@@ -1,1 +1,44 @@
-Ly8gd2F0Y2hmYWNlX3Jlc3VtZV91cGRhdGVfZGF0YSBAIDB4YzM4ZjEzOCAgKHRodW1iKQoKdm9pZCB3YXRjaGZhY2VfcmVzdW1lX3VwZGF0ZV9kYXRhKGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIGZsb2F0IGZWYXIyOwogIHVpbnQgdVZhcjM7CiAgCiAgaWYgKHBhcmFtXzIgPT0gMSkgewogICAgcGFyYW1fMiA9IDI7CiAgfQogIGVsc2UgaWYgKChwYXJhbV8yIC0gMSAmIHBhcmFtXzIpICE9IDApIHsKICAgIHBhcmFtXzIgPSBmdW5jXzB4MGMwN2M4ZGMocGFyYW1fMik7CiAgfQogIHVWYXIxID0gKih1aW50ICopKHBhcmFtXzEgKyA0KTsKICBpZiAodVZhcjEgPiBwYXJhbV8yIHx8IHBhcmFtXzIgPT0gdVZhcjEpIHsKICAgIGlmICh1VmFyMSA8PSBwYXJhbV8yKSB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGZWYXIyID0gKGZsb2F0KSoodWludCAqKShwYXJhbV8xICsgMHhjKSAvICooZmxvYXQgKikocGFyYW1fMSArIDB4MTApOwogICAgaWYgKCh1VmFyMSA8IDMpIHx8ICgodVZhcjEgLSAxICYgdVZhcjEpICE9IDApKSB7CiAgICAgIGZWYXIyID0gKGZsb2F0KWZ1bmNfMHgwYzQ4ODIzOChmVmFyMik7CiAgICAgIHVWYXIzID0gZnVuY18weDBjMDdjOGRjKCh1aW50KSgwLjAgPCBmVmFyMikgKiAoaW50KWZWYXIyKTsKICAgIH0KICAgIGVsc2UgewogICAgICBmVmFyMiA9IChmbG9hdClmdW5jXzB4MGM0ODgyMzgoZlZhcjIpOwogICAgICB1VmFyMyA9ICh1aW50KSgwLjAgPCBmVmFyMikgKiAoaW50KWZWYXIyOwogICAgICBpZiAoMSA8IHVWYXIzKSB7CiAgICAgICAgdVZhcjMgPSAxIDw8ICgweDIwVSAtIExaQ09VTlQodVZhcjMgLSAxKSAmIDB4ZmYpOwogICAgICB9CiAgICB9CiAgICBpZiAocGFyYW1fMiA8IHVWYXIzKSB7CiAgICAgIHBhcmFtXzIgPSB1VmFyMzsKICAgIH0KICAgIGlmICh1VmFyMSA8PSBwYXJhbV8yKSB7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgRlVOXzBjMzhmMDNjKHBhcmFtXzEscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// watchface_resume_update_data @ 0xc38f138  (thumb)
+
+void watchface_resume_update_data(int param_1,uint param_2)
+
+{
+  uint uVar1;
+  float fVar2;
+  uint uVar3;
+  
+  if (param_2 == 1) {
+    param_2 = 2;
+  }
+  else if ((param_2 - 1 & param_2) != 0) {
+    param_2 = func_0x0c07c8dc(param_2);
+  }
+  uVar1 = *(uint *)(param_1 + 4);
+  if (uVar1 > param_2 || param_2 == uVar1) {
+    if (uVar1 <= param_2) {
+      return;
+    }
+    fVar2 = (float)*(uint *)(param_1 + 0xc) / *(float *)(param_1 + 0x10);
+    if ((uVar1 < 3) || ((uVar1 - 1 & uVar1) != 0)) {
+      fVar2 = (float)func_0x0c488238(fVar2);
+      uVar3 = func_0x0c07c8dc((uint)(0.0 < fVar2) * (int)fVar2);
+    }
+    else {
+      fVar2 = (float)func_0x0c488238(fVar2);
+      uVar3 = (uint)(0.0 < fVar2) * (int)fVar2;
+      if (1 < uVar3) {
+        uVar3 = 1 << (0x20U - LZCOUNT(uVar3 - 1) & 0xff);
+      }
+    }
+    if (param_2 < uVar3) {
+      param_2 = uVar3;
+    }
+    if (uVar1 <= param_2) {
+      return;
+    }
+  }
+  FUN_0c38f03c(param_1,param_2);
+  return;
+}
+
+

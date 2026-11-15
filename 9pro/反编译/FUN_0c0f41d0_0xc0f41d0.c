@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjMGY0MWQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmNDFkMCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IGluX3IzOwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgaW50IHVuYWZmX3I3OwogIAogIGlmICh1bmFmZl9yNSA9PSAzKSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjQ4MzZmLDB4MmM3NDM5YzUsMHgyYzY0OWIzYixpbl9yMyk7CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDEzMCkgPSAwOwogICAgKih1bmRlZmluZWQyICopKHVuYWZmX3I3ICsgMHgxMzQpID0gMDsKICAgIGlWYXIxID0gZnVuY18weDBjMDY2NzRlKDB4MjAwYmIyMDgsdW5hZmZfcjcgKyAweDEzMCw2KTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIHVSYW0yMDBiYWY3OCA9IDE7CiAgICAgIGlmIChpUmFtMjAwYmI1YzggPT0gMCkgewogICAgICAgIGZ1bmNfMHgwYzA2YjBlOCgpOwogICAgICB9CiAgICAgIGVsc2UgaWYgKGlSYW0yMDBiYjVjMCAhPSAwKSB7CiAgICAgICAgKCoqKGNvZGUgKiopKGlSYW0yMDBiYjVjOCArIDB4MTApKShpUmFtMjAwYmI1YzAsMHgyMDBiYjIwOCx1UmFtMjAwYmIyMGUpOwogICAgICB9CiAgICB9CiAgfQogIGVsc2UgaWYgKHVuYWZmX3I1ID09IDQpIHsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NDgzOTIsMHgyYzc0MzljNSwweDJjNjQ5YjNiLGluX3IzKTsKICAgIGlWYXIxID0gRlVOXzBjMGYyYTM0KDYsKih1bmRlZmluZWQyICoqKSh1bmFmZl9yNCArIDgpICsgMSwqKih1bmRlZmluZWQyICoqKSh1bmFmZl9yNCArIDgpLAogICAgICAgICAgICAgICAgICAgICAgICAgJlVOS18wYzE2YjEzOSwwKTsKICAgIGlmIChpVmFyMSAhPSAwKSB7CiAgICAgIG5mY19kYXRhX2luaXQoMHgxMiwwKTsKICAgIH0KICB9CiAgZnVuY18weDBjNTEyOGE0KDB4MmM2NDRkYmQsMHgyMDBiYjMwOCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0f41d0  (thumb)
+
+void FUN_0c0f41d0(void)
+
+{
+  int iVar1;
+  undefined4 in_r3;
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r7;
+  
+  if (unaff_r5 == 3) {
+    func_0x0c06b0e8(6,0x2c64836f,0x2c7439c5,0x2c649b3b,in_r3);
+    *(undefined4 *)(unaff_r7 + 0x130) = 0;
+    *(undefined2 *)(unaff_r7 + 0x134) = 0;
+    iVar1 = func_0x0c06674e(0x200bb208,unaff_r7 + 0x130,6);
+    if (iVar1 != 0) {
+      uRam200baf78 = 1;
+      if (iRam200bb5c8 == 0) {
+        func_0x0c06b0e8();
+      }
+      else if (iRam200bb5c0 != 0) {
+        (**(code **)(iRam200bb5c8 + 0x10))(iRam200bb5c0,0x200bb208,uRam200bb20e);
+      }
+    }
+  }
+  else if (unaff_r5 == 4) {
+    func_0x0c06b0e8(6,0x2c648392,0x2c7439c5,0x2c649b3b,in_r3);
+    iVar1 = FUN_0c0f2a34(6,*(undefined2 **)(unaff_r4 + 8) + 1,**(undefined2 **)(unaff_r4 + 8),
+                         &UNK_0c16b139,0);
+    if (iVar1 != 0) {
+      nfc_data_init(0x12,0);
+    }
+  }
+  func_0x0c5128a4(0x2c644dbd,0x200bb308);
+  return;
+}
+
+

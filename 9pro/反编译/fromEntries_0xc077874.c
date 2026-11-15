@@ -1,1 +1,18 @@
-Ly8gZnJvbUVudHJpZXMgQCAweGMwNzc4NzQgICh0aHVtYikKCnZvaWQgZnJvbUVudHJpZXMoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsdW5kZWZpbmVkNCBwYXJhbV81LAogICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV82KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjEgPSAoKihjb2RlICopKioodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDgpKShwYXJhbV8xICsgOCk7CiAgaVZhcjIgPSBfX2dldENsYXNzKHBhcmFtXzMscGFyYW1fNCxpVmFyMSxpVmFyMSArIDB4YTgscGFyYW1fNixwYXJhbV81LDApOwogIGlmIChpVmFyMiAtIGlWYXIxIDwgMHg5ZCkgewogICAgKnBhcmFtXzIgPSAoKGlWYXIyIC0gaVZhcjEgPj4gMikgKiAtMHg1NTU1NTU1NSkgJSA3OwogIH0KICByZXR1cm47Cn0KCgo=
+// fromEntries @ 0xc077874  (thumb)
+
+void fromEntries(int param_1,int *param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5,
+                undefined4 param_6)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = (*(code *)**(undefined4 **)(param_1 + 8))(param_1 + 8);
+  iVar2 = __getClass(param_3,param_4,iVar1,iVar1 + 0xa8,param_6,param_5,0);
+  if (iVar2 - iVar1 < 0x9d) {
+    *param_2 = ((iVar2 - iVar1 >> 2) * -0x55555555) % 7;
+  }
+  return;
+}
+
+

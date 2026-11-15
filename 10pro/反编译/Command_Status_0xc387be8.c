@@ -1,1 +1,15 @@
-Ly8gQ29tbWFuZF9TdGF0dXMgQCAweGMzODdiZTggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IENvbW1hbmRfU3RhdHVzKGludCAqcGFyYW1fMSkKCnsKICB1bmRlZmluZWQ4IHVWYXIxOwogIAogIHVWYXIxID0gKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxMCkpKCk7CiAgZnVuY18weDBjMTEwNTI0KCoodW5kZWZpbmVkNCAqKSgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHgzNCksCiAgICAgICAgICAgICAgICAgIChpbnQpKCh1bG9uZ2xvbmcpdVZhcjEgPj4gMHgyMCksCiAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkMiAqKSgoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHg5NiksMCwwKTsKICByZXR1cm4gKGludCl1VmFyMTsKfQoKCg==
+// Command_Status @ 0xc387be8  (FUN_0c3a2658)
+
+undefined4 Command_Status(int *param_1)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = (**(code **)(*param_1 + 0x10))();
+  func_0x0c110524(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x34),
+                  (int)((ulonglong)uVar1 >> 0x20),
+                  *(undefined2 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x96),0,0);
+  return (int)uVar1;
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gbnV0dHhfYXVkaW9fY2xvc2UgQCAweGM0MzRlOTIgICh0aHVtYikKCnZvaWQgbnV0dHhfYXVkaW9fY2xvc2UoYnl0ZSAqcGFyYW1fMSx1aW50IHBhcmFtXzIsdWludCBwYXJhbV8zKQoKewogIGlmICgocGFyYW1fMiA8ICpwYXJhbV8xKSAmJiAocGFyYW1fMyA8ICpwYXJhbV8xKSkgewogICAgZnVuY18weDBjMWNhMTY4KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+// nuttx_audio_close @ 0xc434e92  (thumb)
+
+void nuttx_audio_close(byte *param_1,uint param_2,uint param_3)
+
+{
+  if ((param_2 < *param_1) && (param_3 < *param_1)) {
+    func_0x0c1ca168();
+  }
+  return;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMmVlMTA4ICAodGh1bWIpCgpieXRlIEZVTl8wYzJlZTEwOChpbnQgcGFyYW1fMSkKCnsKICBieXRlIGJWYXIxOwogIAogIGJWYXIxID0gKihieXRlICopKHBhcmFtXzEgKyAxKTsKICBpZiAoYlZhcjEgPCAzKSB7CiAgICBpZiAoYlZhcjEgIT0gMCkgewogICAgICBiVmFyMSA9IDE7CiAgICB9CiAgfQogIGVsc2UgewogICAgYlZhcjEgPSBiVmFyMSA9PSA2OwogIH0KICByZXR1cm4gYlZhcjE7Cn0KCgo=
+//  @ 0xc2ee108  (thumb)
+
+byte FUN_0c2ee108(int param_1)
+
+{
+  byte bVar1;
+  
+  bVar1 = *(byte *)(param_1 + 1);
+  if (bVar1 < 3) {
+    if (bVar1 != 0) {
+      bVar1 = 1;
+    }
+  }
+  else {
+    bVar1 = bVar1 == 6;
+  }
+  return bVar1;
+}
+
+

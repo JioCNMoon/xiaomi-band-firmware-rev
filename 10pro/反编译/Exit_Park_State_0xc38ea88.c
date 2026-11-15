@@ -1,1 +1,15 @@
-Ly8gRXhpdF9QYXJrX1N0YXRlIEAgMHhjMzhlYTg4ICAoRlVOXzBjM2EyNjU4KQoKaW50IEV4aXRfUGFya19TdGF0ZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjNjg5NjY0KDB4N2M4KTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgQWR2ZXJ0aXNpbmdfQWRkcmVzc19UeXBlKGlWYXIxLHBhcmFtXzEpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// Exit_Park_State @ 0xc38ea88  (FUN_0c3a2658)
+
+int Exit_Park_State(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c689664(0x7c8);
+  if (iVar1 != 0) {
+    Advertising_Address_Type(iVar1,param_1);
+  }
+  return iVar1;
+}
+
+

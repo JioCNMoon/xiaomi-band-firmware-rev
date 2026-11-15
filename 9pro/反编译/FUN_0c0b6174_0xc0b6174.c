@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMGI2MTc0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBiNjE3NChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgaWYgKChwYXJhbV8yICE9IDApICYmICh1VmFyMSA9ICoodWludCAqKShwYXJhbV8xICsgNCksIHVWYXIxICE9IDApKSB7CiAgICB1VmFyMiA9IHVWYXIxICsgKihzaG9ydCAqKShwYXJhbV8xICsgMikgKiA4OwogICAgZm9yICg7IHVWYXIxIDwgdVZhcjI7IHVWYXIxID0gdVZhcjEgKyA4KSB7CiAgICAgIEZVTl8wYzBiNTEzNCh1VmFyMSxwYXJhbV8yKTsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0b6174  (thumb)
+
+void FUN_0c0b6174(int param_1,int param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  if ((param_2 != 0) && (uVar1 = *(uint *)(param_1 + 4), uVar1 != 0)) {
+    uVar2 = uVar1 + *(short *)(param_1 + 2) * 8;
+    for (; uVar1 < uVar2; uVar1 = uVar1 + 8) {
+      FUN_0c0b5134(uVar1,param_2);
+    }
+  }
+  return;
+}
+
+

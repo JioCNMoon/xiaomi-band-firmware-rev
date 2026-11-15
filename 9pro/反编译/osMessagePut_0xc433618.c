@@ -1,1 +1,13 @@
-Ly8gb3NNZXNzYWdlUHV0IEAgMHhjNDMzNjE4ICAodGh1bWIpCgp2b2lkIG9zTWVzc2FnZVB1dCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfOTsKICAKICB1U3RhY2tfOSA9IDA7CiAgZnVuY18weDBjMzVkMDk0KHBhcmFtXzEsJnVTdGFja185LDEpOwogIHJldHVybjsKfQoKCg==
+// osMessagePut @ 0xc433618  (thumb)
+
+void osMessagePut(undefined4 param_1)
+
+{
+  undefined1 uStack_9;
+  
+  uStack_9 = 0;
+  func_0x0c35d094(param_1,&uStack_9,1);
+  return;
+}
+
+

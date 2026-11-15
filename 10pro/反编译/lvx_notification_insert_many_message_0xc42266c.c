@@ -1,1 +1,10 @@
-Ly8gbHZ4X25vdGlmaWNhdGlvbl9pbnNlcnRfbWFueV9tZXNzYWdlIEAgMHhjNDIyNjZjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdnhfbm90aWZpY2F0aW9uX2luc2VydF9tYW55X21lc3NhZ2UodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDIgcGFyYW1fMikKCnsKICBwYXJzZV9zbG90X2NvbmZpZ19vYmoocGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// lvx_notification_insert_many_message @ 0xc42266c  (FUN_0c3a2658)
+
+void lvx_notification_insert_many_message(undefined4 param_1,undefined2 param_2)
+
+{
+  parse_slot_config_obj(param_1,param_2);
+  return;
+}
+
+

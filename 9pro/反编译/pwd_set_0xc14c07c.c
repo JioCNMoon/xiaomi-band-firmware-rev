@@ -1,1 +1,22 @@
-Ly8gcHdkX3NldCBAIDB4YzE0YzA3YyAgKHRodW1iKQoKdm9pZCBwd2Rfc2V0KHZvaWQpCgp7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICAKICBpZiAoKihjaGFyICopKHVuYWZmX3I0ICsgMHg2OCkgPT0gJ1wwJykgewogICAgKih1bmRlZmluZWQxICopKHVuYWZmX3I0ICsgMHg2OCkgPSAxOwogICAgd2hpbGUgKHVuYWZmX3I1ICE9ICooaW50ICopKHVuYWZmX3I0ICsgMHg1YykpIHsKICAgICAgaWYgKCooaW50ICopKCooaW50ICopKHVuYWZmX3I0ICsgMHg1YykgKyAtOCkgIT0gMCkgewogICAgICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjNjVkZWEwLDB4MTY1MiwwKTsKICAgICAgfQogICAgICBmdW5jXzB4MGMxNGM1N2MoKTsKICAgIH0KICAgICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNCArIDB4NjgpID0gMDsKICB9CiAgcmV0dXJuOwp9CgoK
+// pwd_set @ 0xc14c07c  (thumb)
+
+void pwd_set(void)
+
+{
+  int unaff_r4;
+  int unaff_r5;
+  
+  if (*(char *)(unaff_r4 + 0x68) == '\0') {
+    *(undefined1 *)(unaff_r4 + 0x68) = 1;
+    while (unaff_r5 != *(int *)(unaff_r4 + 0x5c)) {
+      if (*(int *)(*(int *)(unaff_r4 + 0x5c) + -8) != 0) {
+        func_0x0c064b8a(0x2c65dea0,0x1652,0);
+      }
+      func_0x0c14c57c();
+    }
+    *(undefined1 *)(unaff_r4 + 0x68) = 0;
+  }
+  return;
+}
+
+

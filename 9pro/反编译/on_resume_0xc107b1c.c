@@ -1,1 +1,43 @@
-Ly8gb25fcmVzdW1lIEAgMHhjMTA3YjFjICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX3Jlc3VtZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMTsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxXzAwOwogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdWludCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgdW5kZWZpbmVkOCB1VmFyNDsKICBjaGFyICpwY1N0YWNrXzM4OwogIGludCBpU3RhY2tfMzQ7CiAgaW50IGlTdGFja18zMDsKICB1bmRlZmluZWQ0IHVTdGFja18yYzsKICB1bmRlZmluZWQ0IHVTdGFja18yODsKICB1bmRlZmluZWQ0IHVTdGFja18yNDsKICAKICB1VmFyNCA9IEZVTl8wYzBmZmY5NChwYXJhbV8xLDEsMCk7CiAgdVZhcjIgPSAwOwogIHVTdGFja18yOCA9IDE7CiAgdVN0YWNrXzI0ID0gMTsKICB1U3RhY2tfMmMgPSBwYXJhbV8xOwogIHdoaWxlIChwY1N0YWNrXzM4ID0gKGNoYXIgKil1VmFyNCwgKnBjU3RhY2tfMzggIT0gJ1wwJykgewogICAgdVZhcjQgPSBzYXZlX3RvX2RiKCZ1U3RhY2tfMmMsdVZhcjIsJnBjU3RhY2tfMzgsJmlTdGFja18zMCwmaVN0YWNrXzM0KTsKICAgIHVWYXIxID0gKHVuZGVmaW5lZDQpKCh1bG9uZ2xvbmcpdVZhcjQgPj4gMHgyMCk7CiAgICBpZiAoKChpbnQpdVZhcjQgLSA0VSAmIDB4ZmYpIDwgMikgewogICAgICBvbl9kZXN0cm95KHBhcmFtXzEsMSwweDJjNjRiY2VlKTsKICAgICAgdVZhcjEgPSBleHRyYW91dF9yMTsKICAgIH0KICAgIGlWYXIzID0gaVN0YWNrXzMwICsgaVN0YWNrXzM0OwogICAgaWYgKDB4N2ZmZmZmZmZVIC0gaVZhcjMgPCB1VmFyMikgewogICAgICBvbl9kZXN0cm95KHBhcmFtXzEsMSwweDJjNjRiZDA1KTsKICAgICAgdVZhcjEgPSBleHRyYW91dF9yMV8wMDsKICAgIH0KICAgIHVWYXIyID0gdVZhcjIgKyBpVmFyMzsKICAgIHVWYXI0ID0gQ09OQ0FUNDQodVZhcjEscGNTdGFja18zOCk7CiAgfQogIEZVTl8wYzEwNzU0MChwYXJhbV8xLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjQgPj4gMHgyMCksdVZhcjIpOwogIHJldHVybiAxOwp9CgoK
+// on_resume @ 0xc107b1c  (thumb)
+
+undefined4 on_resume(undefined4 param_1)
+
+{
+  undefined4 extraout_r1;
+  undefined4 extraout_r1_00;
+  undefined4 uVar1;
+  uint uVar2;
+  int iVar3;
+  undefined8 uVar4;
+  char *pcStack_38;
+  int iStack_34;
+  int iStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  
+  uVar4 = FUN_0c0fff94(param_1,1,0);
+  uVar2 = 0;
+  uStack_28 = 1;
+  uStack_24 = 1;
+  uStack_2c = param_1;
+  while (pcStack_38 = (char *)uVar4, *pcStack_38 != '\0') {
+    uVar4 = save_to_db(&uStack_2c,uVar2,&pcStack_38,&iStack_30,&iStack_34);
+    uVar1 = (undefined4)((ulonglong)uVar4 >> 0x20);
+    if (((int)uVar4 - 4U & 0xff) < 2) {
+      on_destroy(param_1,1,0x2c64bcee);
+      uVar1 = extraout_r1;
+    }
+    iVar3 = iStack_30 + iStack_34;
+    if (0x7fffffffU - iVar3 < uVar2) {
+      on_destroy(param_1,1,0x2c64bd05);
+      uVar1 = extraout_r1_00;
+    }
+    uVar2 = uVar2 + iVar3;
+    uVar4 = CONCAT44(uVar1,pcStack_38);
+  }
+  FUN_0c107540(param_1,(int)((ulonglong)uVar4 >> 0x20),uVar2);
+  return 1;
+}
+
+

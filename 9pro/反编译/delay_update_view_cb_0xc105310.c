@@ -1,1 +1,12 @@
-Ly8gZGVsYXlfdXBkYXRlX3ZpZXdfY2IgQCAweGMxMDUzMTAgICh0aHVtYikKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBkZWxheV91cGRhdGVfdmlld19jYih2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// delay_update_view_cb @ 0xc105310  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void delay_update_view_cb(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

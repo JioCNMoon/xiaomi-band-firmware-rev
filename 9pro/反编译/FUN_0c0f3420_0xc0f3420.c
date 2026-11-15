@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMGYzNDIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmMzQyMCh2b2lkKQoKewogIGJhcmNvZGVfcGF5X2NyZWF0ZV9yZWZyZXNoKCk7CiAgYmFyY29kZV9hdXRvX3JlZnJlc2hfdGltZXJfY2IoKTsKICBGVU5fMGMwZWY5NjQoMHgyMDBiYjMxNSwxKTsKICBzZXRfY3VycmVudF9hbGlwYXlfc2V0dGluZ3NfcGFnZV9zdGF0ZSgweDIwMGJiMzE1LDUpOwogIGZ1bmNfMHgwYzUxMjhhNCgweDJjNjQ0ZGJkLDB4MjAwYmIzMDgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0f3420  (thumb)
+
+void FUN_0c0f3420(void)
+
+{
+  barcode_pay_create_refresh();
+  barcode_auto_refresh_timer_cb();
+  FUN_0c0ef964(0x200bb315,1);
+  set_current_alipay_settings_page_state(0x200bb315,5);
+  func_0x0c5128a4(0x2c644dbd,0x200bb308);
+  return;
+}
+
+

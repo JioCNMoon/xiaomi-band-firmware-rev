@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlX2R1YWxfdGltZSBAIDB4YzM4ZDA1NiAgKHRodW1iKQoKdm9pZCB1cGRhdGVfZHVhbF90aW1lKHZvaWQpCgp7CiAgRlVOXzBjMzg2MDA4KCk7CiAgcmV0dXJuOwp9CgoK
+// update_dual_time @ 0xc38d056  (thumb)
+
+void update_dual_time(void)
+
+{
+  FUN_0c386008();
+  return;
+}
+
+

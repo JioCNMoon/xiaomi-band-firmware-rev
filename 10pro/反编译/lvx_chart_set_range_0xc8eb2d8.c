@@ -1,1 +1,10 @@
-Ly8gbHZ4X2NoYXJ0X3NldF9yYW5nZSBAIDB4YzhlYjJkOCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbHZ4X2NoYXJ0X3NldF9yYW5nZShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGMyZTIwZDgoKGZsb2F0KShsb25nbG9uZylwYXJhbV8xLCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgOCksMCk7CiAgcmV0dXJuOwp9CgoK
+// lvx_chart_set_range @ 0xc8eb2d8  (FUN_0c3a2658)
+
+void lvx_chart_set_range(int param_1,int param_2)
+
+{
+  func_0x0c2e20d8((float)(longlong)param_1,*(undefined4 *)(param_2 + 8),0);
+  return;
+}
+
+

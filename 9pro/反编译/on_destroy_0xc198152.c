@@ -1,1 +1,10 @@
-Ly8gb25fZGVzdHJveSBAIDB4YzE5ODE1MiAgKHRodW1iKQoKdW5kZWZpbmVkNCBvbl9kZXN0cm95KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBGVU5fMGMxN2ZkYWMoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// on_destroy @ 0xc198152  (thumb)
+
+undefined4 on_destroy(undefined4 param_1)
+
+{
+  FUN_0c17fdac();
+  return param_1;
+}
+
+

@@ -1,1 +1,42 @@
-Ly8gIEAgMHhjNDY5MWE4ICAodGh1bWIpCgppbnQgKiBGVU5fMGM0NjkxYTgoaW50ICpwYXJhbV8xLHVpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIGludCAqcGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgdWludCB1VmFyMzsKICB1aW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNjsKICBjaGFyIGluX0NZOwogIAogIHVWYXIzID0gcGFyYW1fMjsKICBpZiAoaW5fQ1kgIT0gJ1wwJykgewogICAgdVZhcjMgPSBwYXJhbV8yIC0gcGFyYW1fNCAqIChwYXJhbV8yIC8gcGFyYW1fNCk7CiAgfQogIHBpVmFyMSA9ICooaW50ICoqKSgqcGFyYW1fMSArIHVWYXIzICogNCk7CiAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICBkbyB7CiAgICAgIHdoaWxlKCB0cnVlICkgewogICAgICAgIHBpVmFyMSA9IChpbnQgKikqcGlWYXIxOwogICAgICAgIGlmIChwaVZhcjEgPT0gKGludCAqKTB4MCkgewogICAgICAgICAgcmV0dXJuIChpbnQgKikweDA7CiAgICAgICAgfQogICAgICAgIHVWYXIyID0gcGlWYXIxWzFdOwogICAgICAgIGlmIChwYXJhbV8yID09IHVWYXIyKSBicmVhazsKICAgICAgICBpZiAodW5hZmZfcjYgPT0gMCkgewogICAgICAgICAgdVZhcjIgPSB1VmFyMiAmIHVuYWZmX3I1OwogICAgICAgIH0KICAgICAgICBlbHNlIGlmIChwYXJhbV80IDw9IHVWYXIyKSB7CiAgICAgICAgICB1VmFyMiA9IHVWYXIyIC0gcGFyYW1fNCAqICh1VmFyMiAvIHBhcmFtXzQpOwogICAgICAgIH0KICAgICAgICBpZiAodVZhcjMgIT0gdVZhcjIpIHsKICAgICAgICAgIHJldHVybiAoaW50ICopMHgwOwogICAgICAgIH0KICAgICAgfQogICAgfSB3aGlsZSAoKihieXRlICopKHBpVmFyMSArIDIpICE9IHBhcmFtXzIpOwogIH0KICByZXR1cm4gcGlWYXIxOwp9CgoK
+//  @ 0xc4691a8  (thumb)
+
+int * FUN_0c4691a8(int *param_1,uint param_2,undefined4 param_3,uint param_4)
+
+{
+  int *piVar1;
+  uint uVar2;
+  uint uVar3;
+  uint unaff_r5;
+  int unaff_r6;
+  char in_CY;
+  
+  uVar3 = param_2;
+  if (in_CY != '\0') {
+    uVar3 = param_2 - param_4 * (param_2 / param_4);
+  }
+  piVar1 = *(int **)(*param_1 + uVar3 * 4);
+  if (piVar1 != (int *)0x0) {
+    do {
+      while( true ) {
+        piVar1 = (int *)*piVar1;
+        if (piVar1 == (int *)0x0) {
+          return (int *)0x0;
+        }
+        uVar2 = piVar1[1];
+        if (param_2 == uVar2) break;
+        if (unaff_r6 == 0) {
+          uVar2 = uVar2 & unaff_r5;
+        }
+        else if (param_4 <= uVar2) {
+          uVar2 = uVar2 - param_4 * (uVar2 / param_4);
+        }
+        if (uVar3 != uVar2) {
+          return (int *)0x0;
+        }
+      }
+    } while (*(byte *)(piVar1 + 2) != param_2);
+  }
+  return piVar1;
+}
+
+

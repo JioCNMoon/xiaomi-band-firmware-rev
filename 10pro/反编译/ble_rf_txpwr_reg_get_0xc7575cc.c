@@ -1,1 +1,18 @@
-Ly8gYmxlX3JmX3R4cHdyX3JlZ19nZXQgQCAweGM3NTc1Y2MgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJsZV9yZl90eHB3cl9yZWdfZ2V0CiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdVZhcjI7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGM3MmFjMTQoMHgxMTgpOwogIGZ1bmNfMHgwYzRjOGRiMChpVmFyMSxwYXJhbV8xLDB4MTA4KTsKICB1VmFyMiA9ICoodWludCAqKShpVmFyMSArIDB4MTA4KSB8IDE7CiAgKih1aW50ICopKGlWYXIxICsgMHgxMDgpID0gdVZhcjI7CiAgZnVuY18weDBjNzUyMmMwKDEsJlVOS18wYzgxMjY0NSxpVmFyMSx1VmFyMixwYXJhbV80KTsKICByZXR1cm47Cn0KCgo=
+// ble_rf_txpwr_reg_get @ 0xc7575cc  (FUN_0c3a2658)
+
+void ble_rf_txpwr_reg_get
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  iVar1 = func_0x0c72ac14(0x118);
+  func_0x0c4c8db0(iVar1,param_1,0x108);
+  uVar2 = *(uint *)(iVar1 + 0x108) | 1;
+  *(uint *)(iVar1 + 0x108) = uVar2;
+  func_0x0c7522c0(1,&UNK_0c812645,iVar1,uVar2,param_4);
+  return;
+}
+
+

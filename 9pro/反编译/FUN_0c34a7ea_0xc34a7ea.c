@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMzRhN2VhICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM0YTdlYShpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50ICpwaVZhcjM7CiAgaW50ICpwaVZhcjQ7CiAgdW5kZWZpbmVkNCB1VmFyNTsKICBib29sIGJWYXI2OwogIAogIGlmIChwYXJhbV8yID09IDApIHsKICAgIHVWYXI1ID0gNDsKICB9CiAgZWxzZSB7CiAgICBwaVZhcjMgPSAqKGludCAqKikocGFyYW1fMSArIDB4MzgpOwogICAgd2hpbGUgKHBpVmFyMyAhPSAoaW50ICopKHBhcmFtXzEgKyAweDNjKSkgewogICAgICB1VmFyNSA9ICgqKihjb2RlICoqKSgqKGludCAqKXBpVmFyM1s1XSArIDB4MzQpKSgpOwogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzQzNGM3OCh1VmFyNSxwYXJhbV8yKTsKICAgICAgaWYgKGlWYXIyID09IDApIHsKICAgICAgICAoKiooY29kZSAqKikoKihpbnQgKilwaVZhcjNbNV0gKyAweDU4KSkoKGludCAqKXBpVmFyM1s1XSw1KTsKICAgICAgICByZXR1cm4gMDsKICAgICAgfQogICAgICBwaVZhcjEgPSAoaW50ICopcGlWYXIzWzFdOwogICAgICBwaVZhcjQgPSBwaVZhcjM7CiAgICAgIGlmICgoaW50ICopcGlWYXIzWzFdID09IChpbnQgKikweDApIHsKICAgICAgICBkbyB7CiAgICAgICAgICBwaVZhcjMgPSAoaW50ICopcGlWYXI0WzJdOwogICAgICAgICAgYlZhcjYgPSBwaVZhcjQgIT0gKGludCAqKSpwaVZhcjM7CiAgICAgICAgICBwaVZhcjQgPSBwaVZhcjM7CiAgICAgICAgfSB3aGlsZSAoYlZhcjYpOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGRvIHsKICAgICAgICAgIHBpVmFyMyA9IHBpVmFyMTsKICAgICAgICAgIHBpVmFyMSA9IChpbnQgKikqcGlWYXIzOwogICAgICAgIH0gd2hpbGUgKChpbnQgKikqcGlWYXIzICE9IChpbnQgKikweDApOwogICAgICB9CiAgICB9CiAgICB1VmFyNSA9IDE7CiAgfQogIHJldHVybiB1VmFyNTsKfQoKCg==
+//  @ 0xc34a7ea  (thumb)
+
+undefined4 FUN_0c34a7ea(int param_1,int param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  int *piVar3;
+  int *piVar4;
+  undefined4 uVar5;
+  bool bVar6;
+  
+  if (param_2 == 0) {
+    uVar5 = 4;
+  }
+  else {
+    piVar3 = *(int **)(param_1 + 0x38);
+    while (piVar3 != (int *)(param_1 + 0x3c)) {
+      uVar5 = (**(code **)(*(int *)piVar3[5] + 0x34))();
+      iVar2 = func_0x0c434c78(uVar5,param_2);
+      if (iVar2 == 0) {
+        (**(code **)(*(int *)piVar3[5] + 0x58))((int *)piVar3[5],5);
+        return 0;
+      }
+      piVar1 = (int *)piVar3[1];
+      piVar4 = piVar3;
+      if ((int *)piVar3[1] == (int *)0x0) {
+        do {
+          piVar3 = (int *)piVar4[2];
+          bVar6 = piVar4 != (int *)*piVar3;
+          piVar4 = piVar3;
+        } while (bVar6);
+      }
+      else {
+        do {
+          piVar3 = piVar1;
+          piVar1 = (int *)*piVar3;
+        } while ((int *)*piVar3 != (int *)0x0);
+      }
+    }
+    uVar5 = 1;
+  }
+  return uVar5;
+}
+
+

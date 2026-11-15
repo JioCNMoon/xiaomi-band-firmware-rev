@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMWMxMzg2ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFjMTM4Nih2b2lkKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGlWYXIxID0gaW50ZXJjb25uZWN0X2NvbnRyb2xfY21kKCk7CiAgaWYgKGlWYXIxID09IDApIHsKICAgIHVWYXIyID0gMHhmZjYwN2Q4YjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MTApOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+//  @ 0xc1c1386  (thumb)
+
+undefined4 FUN_0c1c1386(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = interconnect_control_cmd();
+  if (iVar1 == 0) {
+    uVar2 = 0xff607d8b;
+  }
+  else {
+    uVar2 = *(undefined4 *)(iVar1 + 0x10);
+  }
+  return uVar2;
+}
+
+

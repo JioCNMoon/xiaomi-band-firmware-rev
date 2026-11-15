@@ -1,1 +1,15 @@
-Ly8gaGVhbHRoU3RlcFByb2dyZXNzIEAgMHhjM2I2NGNjICAodGh1bWIpCgp1bmRlZmluZWQ0CmhlYWx0aFN0ZXBQcm9ncmVzcyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjQ4ZTMwLDB4MmM2ZDg2ZjIsMHgyYzc0YzRjNSxwYXJhbV80KTsKICB1VmFyMSA9IGZ1bmNfMHgwYzFiZWY5MCgweDJjNzRkMmRjLHBhcmFtXzEpOwogIGZ1bmNfMHgwYzFiZTkwOCgpOwogIHJldHVybiB1VmFyMTsKfQoKCg==
+// healthStepProgress @ 0xc3b64cc  (thumb)
+
+undefined4
+healthStepProgress(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  func_0x0c06b0e8(6,0x2c648e30,0x2c6d86f2,0x2c74c4c5,param_4);
+  uVar1 = func_0x0c1bef90(0x2c74d2dc,param_1);
+  func_0x0c1be908();
+  return uVar1;
+}
+
+

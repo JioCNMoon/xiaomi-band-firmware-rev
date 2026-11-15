@@ -1,1 +1,18 @@
-Ly8gc2Vuc29yX3dyaXN0X3RpbHQgQCAweGMzZmZjMjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNlbnNvcl93cmlzdF90aWx0KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaWYgKGNSYW0yMDEwY2M2OSA9PSAnXDAnKSB7CiAgICBvblByZXNzZWQoKTsKICB9CiAgZnVuY18weDBjNGM3ZWY4KHBhcmFtXzEsMHgyMDEwY2NhMCxwYXJhbV8yKTsKICBmdW5jXzB4MGM0Yzg5ZjAocGFyYW1fMSwweDIwMTBjY2EwLHBhcmFtXzIpOwogIGZ1bmNfMHgwYzRjN2VmOChwYXJhbV8xLDB4MjAxMGNlNjgscGFyYW1fMik7CiAgZnVuY18weDBjNGM4OWYwKHBhcmFtXzEsMHgyMDEwY2U2OCxwYXJhbV8yKTsKICBmdW5jXzB4MGM0YzdlZjgocGFyYW1fMSwweDIwMTBjY2Y0LHBhcmFtXzIpOwogIGZ1bmNfMHgwYzRjODlmMChwYXJhbV8xLDB4MjAxMGNjZjQscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// sensor_wrist_tilt @ 0xc3ffc24  (FUN_0c3a2658)
+
+void sensor_wrist_tilt(undefined4 param_1,undefined4 param_2)
+
+{
+  if (cRam2010cc69 == '\0') {
+    onPressed();
+  }
+  func_0x0c4c7ef8(param_1,0x2010cca0,param_2);
+  func_0x0c4c89f0(param_1,0x2010cca0,param_2);
+  func_0x0c4c7ef8(param_1,0x2010ce68,param_2);
+  func_0x0c4c89f0(param_1,0x2010ce68,param_2);
+  func_0x0c4c7ef8(param_1,0x2010ccf4,param_2);
+  func_0x0c4c89f0(param_1,0x2010ccf4,param_2);
+  return;
+}
+
+

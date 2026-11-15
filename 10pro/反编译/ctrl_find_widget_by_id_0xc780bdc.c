@@ -1,1 +1,15 @@
-Ly8gY3RybF9maW5kX3dpZGdldF9ieV9pZCBAIDB4Yzc4MGJkYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgY3RybF9maW5kX3dpZGdldF9ieV9pZChzaG9ydCBwYXJhbV8xLGludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBzaG9ydCAqcHNWYXIxOwogIAogIHBzVmFyMSA9IChzaG9ydCAqKWZ1bmNfMHgwYzcyYWZiYyhwYXJhbV8xICsgMSwweDExKTsKICAqKHVuZGVmaW5lZDEgKikocHNWYXIxICsgNCkgPSAxOwogICpwc1ZhcjEgPSAqcHNWYXIxICsgLTE7CiAgKih1aW50ICopKHBzVmFyMSArIDIpID0gcGFyYW1fMyB8IHBhcmFtXzIgPDwgMHgxODsKICByZXR1cm47Cn0KCgo=
+// ctrl_find_widget_by_id @ 0xc780bdc  (FUN_0c3a2658)
+
+void ctrl_find_widget_by_id(short param_1,int param_2,uint param_3)
+
+{
+  short *psVar1;
+  
+  psVar1 = (short *)func_0x0c72afbc(param_1 + 1,0x11);
+  *(undefined1 *)(psVar1 + 4) = 1;
+  *psVar1 = *psVar1 + -1;
+  *(uint *)(psVar1 + 2) = param_3 | param_2 << 0x18;
+  return;
+}
+
+

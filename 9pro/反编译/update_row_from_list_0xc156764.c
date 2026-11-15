@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlX3Jvd19mcm9tX2xpc3QgQCAweGMxNTY3NjQgICh0aHVtYikKCnZvaWQgdXBkYXRlX3Jvd19mcm9tX2xpc3Qodm9pZCkKCnsKICBvbl9sYW5ndWFnZV9jaGFuZ2VkKCk7CiAgcmV0dXJuOwp9CgoK
+// update_row_from_list @ 0xc156764  (thumb)
+
+void update_row_from_list(void)
+
+{
+  on_language_changed();
+  return;
+}
+
+

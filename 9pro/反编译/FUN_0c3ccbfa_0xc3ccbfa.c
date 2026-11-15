@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjM2NjYmZhICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjY2JmYShpbnQgcGFyYW1fMSkKCnsKICBpZiAoKihpbnQgKikoKihpbnQgKikocGFyYW1fMSArIDB4YykgKyA0KSAhPSAwKSB7CiAgICBGVU5fMGMzY2NhODgoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3ccbfa  (thumb)
+
+void FUN_0c3ccbfa(int param_1)
+
+{
+  if (*(int *)(*(int *)(param_1 + 0xc) + 4) != 0) {
+    FUN_0c3cca88();
+  }
+  return;
+}
+
+

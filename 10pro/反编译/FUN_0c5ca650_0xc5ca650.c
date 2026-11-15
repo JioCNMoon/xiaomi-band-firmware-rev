@@ -1,1 +1,38 @@
-Ly8gRlVOXzBjNWNhNjUwIEAgMHhjNWNhNjUwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM1Y2E2NTAodm9pZCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICB1bmRlZmluZWQ0IHVTdGFja18xYzsKICAKICBmdW5jXzB4MGM0MDU2Y2MoMHgxMSk7CiAgZnVuY18weDBjNGM4YTMwKHVSYW0yMDEyMDQzYyk7CiAgZnVuY18weDBjNGM5MWIwKHVSYW0yMDEyMDQzYywweDEwKTsKICB1VmFyMyA9IHVSYW0yMDEyMDQzYzsKICBmdW5jXzB4MGM0YzgwOTAodVJhbTIwMTIwNDNjKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzRjODFlMCh1VmFyMywwKTsKICBmdW5jXzB4MGMzZmY2YzAoKTsKICB1VmFyMiA9IGZ1bmNfMHgwYzRjODEwMCh1VmFyMyk7CiAgdVZhcjMgPSBmdW5jXzB4MGM0Yzc5YjAodVZhcjMpOwogIGZ1bmNfMHgwYzRjODYyOCh1VmFyMSx1VmFyMix1VmFyMyk7CiAgdVZhcjMgPSBmdW5jXzB4MGM0YzhkNTgodVZhcjEsMCk7CiAgZnVuY18weDBjNGM3ZmEwKHVWYXIzLDB4MmNiZjFlZGMpOwogIGZ1bmNfMHgwYzRjOTE4OCh1VmFyMywyLDAsMHg1Mik7CiAgdVZhcjMgPSBmdW5jXzB4MGM0YzhmMzAodVZhcjEpOwogIGZ1bmNfMHgwYzQwMDRhYyh1VmFyMywwKTsKICB1U3RhY2tfMWMgPSBDT05DQVQxMyh1U3RhY2tfMWMuXzNfMV8sMHg5OTAwMDApOwogIHVTdGFja18xYyA9IENPTkNBVDIyKHVTdGFja18xYy5fMl8yXywweDk5OTkpOwogIGZ1bmNfMHgwYzRjOGE3MCh1VmFyMyx1U3RhY2tfMWMsMCk7CiAgZnVuY18weDBjNGM4NDIwKHVWYXIzLDB4MTMyKTsKICBmdW5jXzB4MGM0YzkxODgodVZhcjMsMiwwLDB4YzYpOwogIGZ1bmNfMHgwYzRjODgzMCh1VmFyMywyLDApOwogIGZ1bmNfMHgwYzRjOTQ5MCh1VmFyMywweDJjYmYyZDJjKTsKICBmdW5jXzB4MGM1YzRlMzgoMik7CiAgbHZ4X2ltZ2Jhcih1UmFtMjAxMjA0M2MpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c5ca650 @ 0xc5ca650  (FUN_0c3a2658)
+
+void FUN_0c5ca650(void)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uStack_1c;
+  
+  func_0x0c4056cc(0x11);
+  func_0x0c4c8a30(uRam2012043c);
+  func_0x0c4c91b0(uRam2012043c,0x10);
+  uVar3 = uRam2012043c;
+  func_0x0c4c8090(uRam2012043c);
+  uVar1 = func_0x0c4c81e0(uVar3,0);
+  func_0x0c3ff6c0();
+  uVar2 = func_0x0c4c8100(uVar3);
+  uVar3 = func_0x0c4c79b0(uVar3);
+  func_0x0c4c8628(uVar1,uVar2,uVar3);
+  uVar3 = func_0x0c4c8d58(uVar1,0);
+  func_0x0c4c7fa0(uVar3,0x2cbf1edc);
+  func_0x0c4c9188(uVar3,2,0,0x52);
+  uVar3 = func_0x0c4c8f30(uVar1);
+  func_0x0c4004ac(uVar3,0);
+  uStack_1c = CONCAT13(uStack_1c._3_1_,0x990000);
+  uStack_1c = CONCAT22(uStack_1c._2_2_,0x9999);
+  func_0x0c4c8a70(uVar3,uStack_1c,0);
+  func_0x0c4c8420(uVar3,0x132);
+  func_0x0c4c9188(uVar3,2,0,0xc6);
+  func_0x0c4c8830(uVar3,2,0);
+  func_0x0c4c9490(uVar3,0x2cbf2d2c);
+  func_0x0c5c4e38(2);
+  lvx_imgbar(uRam2012043c);
+  return;
+}
+
+

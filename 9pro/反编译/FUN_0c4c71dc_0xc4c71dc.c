@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjNGM3MWRjICAodGh1bWIpCgp1aW50IEZVTl8wYzRjNzFkYyh1aW50IHBhcmFtXzEpCgp7CiAgcmV0dXJuIHBhcmFtXzEgJiAweGYwOwp9CgoK
+//  @ 0xc4c71dc  (thumb)
+
+uint FUN_0c4c71dc(uint param_1)
+
+{
+  return param_1 & 0xf0;
+}
+
+

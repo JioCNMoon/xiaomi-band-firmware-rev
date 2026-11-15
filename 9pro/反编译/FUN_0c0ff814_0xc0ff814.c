@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMGZmODE0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBmZjgxNChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVpbnQgcGFyYW1fNCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I1OwogIAogICoodWludCAqKSh1bmFmZl9yNCArIHVuYWZmX3I1ICogNCkgPSBwYXJhbV80ICYgMHhmZmZmODA3ZiB8ICh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHgzNCkgPDwgNzsKICBGVU5fMGMwZmY3YTQocGFyYW1fMSwxKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0ff814  (thumb)
+
+void FUN_0c0ff814(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+
+{
+  int unaff_r4;
+  int unaff_r5;
+  
+  *(uint *)(unaff_r4 + unaff_r5 * 4) = param_4 & 0xffff807f | (uint)*(byte *)(param_1 + 0x34) << 7;
+  FUN_0c0ff7a4(param_1,1);
+  return;
+}
+
+

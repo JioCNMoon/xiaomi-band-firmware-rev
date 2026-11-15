@@ -1,1 +1,18 @@
-Ly8gaGVhcnRyYXRlX3RvcGljX3NjcmVlbl9zdGF0dXNfc3Vic2NyaWJlIEAgMHhjNzhiZWIwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBoZWFydHJhdGVfdG9waWNfc2NyZWVuX3N0YXR1c19zdWJzY3JpYmUKICAgICAgICAgICAgICAgKGludCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmIChwYXJhbV8xICE9IChpbnQgKikweDApIHsKICAgIHVWYXIxID0gKCoqKGNvZGUgKiopKCpwYXJhbV8xICsgMHg2MCkpKCk7CiAgICBmdW5jXzB4MGM3OTA3MTAodVZhcjEscGFyYW1fMSk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNjODZiNWMsMHgyY2M4NmMzYywweDJjYzg2YzM4LHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+// heartrate_topic_screen_status_subscribe @ 0xc78beb0  (FUN_0c3a2658)
+
+void heartrate_topic_screen_status_subscribe
+               (int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 != (int *)0x0) {
+    uVar1 = (**(code **)(*param_1 + 0x60))();
+    func_0x0c790710(uVar1,param_1);
+    return;
+  }
+  func_0x0c130d20(4,0x2cc86b5c,0x2cc86c3c,0x2cc86c38,param_4);
+  return;
+}
+
+

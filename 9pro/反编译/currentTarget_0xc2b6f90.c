@@ -1,1 +1,10 @@
-Ly8gY3VycmVudFRhcmdldCBAIDB4YzJiNmY5MCAgKHRodW1iKQoKdm9pZCBjdXJyZW50VGFyZ2V0KHZvaWQpCgp7CiAgRlVOXzBjMmI2ZjM0KDEsMik7CiAgcmV0dXJuOwp9CgoK
+// currentTarget @ 0xc2b6f90  (thumb)
+
+void currentTarget(void)
+
+{
+  FUN_0c2b6f34(1,2);
+  return;
+}
+
+

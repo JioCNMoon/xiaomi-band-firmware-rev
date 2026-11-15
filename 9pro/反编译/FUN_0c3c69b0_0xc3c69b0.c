@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjM2M2OWIwICAodGh1bWIpCgp2b2lkIEZVTl8wYzNjNjliMChjb2RlICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICAKICBmb3IgKGlWYXIxID0gaVJhbTIwMGExZDNjOyBpVmFyMSAhPSAwOyBpVmFyMSA9ICooaW50ICopKGlWYXIxICsgMHg0MCkpIHsKICAgICgqcGFyYW1fMSkoaVZhcjEpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3c69b0  (thumb)
+
+void FUN_0c3c69b0(code *param_1)
+
+{
+  int iVar1;
+  
+  for (iVar1 = iRam200a1d3c; iVar1 != 0; iVar1 = *(int *)(iVar1 + 0x40)) {
+    (*param_1)(iVar1);
+  }
+  return;
+}
+
+

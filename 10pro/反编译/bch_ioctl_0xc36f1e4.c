@@ -1,1 +1,10 @@
-Ly8gYmNoX2lvY3RsIEAgMHhjMzZmMWU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiY2hfaW9jdGwodm9pZCkKCnsKICBmdW5jXzB4MGM2ODE2YTgoKTsKICByZXR1cm47Cn0KCgo=
+// bch_ioctl @ 0xc36f1e4  (FUN_0c3a2658)
+
+void bch_ioctl(void)
+
+{
+  func_0x0c6816a8();
+  return;
+}
+
+

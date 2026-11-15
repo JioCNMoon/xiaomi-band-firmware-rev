@@ -1,1 +1,45 @@
-Ly8gd2VhdGhlckN1cnJlbnRXZWF0aGVyIEAgMHhjM2I3NDcwICAodGh1bWIpCgppbnQgd2VhdGhlckN1cnJlbnRXZWF0aGVyKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpU3RhY2tfNTg7CiAgCiAgaVN0YWNrXzU4ID0gMDsKICBpZiAoKCgocGFyYW1fMiA9PSAwKSB8fCAocGFyYW1fMyA9PSAwKSkgfHwgKHBhcmFtXzQgPT0gMCkpIHx8CiAgICAgKGlWYXIxID0gaGVhbHRoUHJlc3N1cmVJbmRleCgpLCBpVmFyMSA9PSAwKSkgewogICAgcGFyYW1fNCA9IDA7CiAgICBpVmFyMSA9IHBhcmFtXzQ7CiAgfQogIGVsc2UgewogICAgaVZhcjEgPSB3ZWF0aGVyQ3VycmVudFN1blJpc2VIb3VyKHBhcmFtXzEpOwogICAgaWYgKGlWYXIxID09IDApIHsKICAgICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzc0YjVkNywweDJjNzRiNTc1LDB4MmM3NGM5MDgpOwogICAgICBwYXJhbV80ID0gMDsKICAgIH0KICAgIGVsc2UgewogICAgICBmdW5jXzB4MGMwNmI1NmUoKTsKICAgICAgaVZhcjIgPSBmdW5jXzB4MGMwODNiMTAoJmlTdGFja181OCxwYXJhbV8xLDYpOwogICAgICBpZiAoaVZhcjIgPT0gMCkgewogICAgICAgIGlWYXIyID0gZnVuY18weDBjMDg0M2I0KGlTdGFja181OCxwYXJhbV8yLDB4ZmZmZmZmZmYscGFyYW1fMyxwYXJhbV80LDApOwogICAgICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgICAgICBwYXJhbV80ID0gMDsKICAgICAgICB9CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgcGFyYW1fNCA9IDA7CiAgICAgIH0KICAgIH0KICB9CiAgaWYgKGlTdGFja181OCAhPSAwKSB7CiAgICBmdW5jXzB4MGMwODQwZDQoKTsKICB9CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzAzY2MyOChpVmFyMSk7CiAgfQogIHJldHVybiBwYXJhbV80Owp9CgoK
+// weatherCurrentWeather @ 0xc3b7470  (thumb)
+
+int weatherCurrentWeather(undefined4 param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iStack_58;
+  
+  iStack_58 = 0;
+  if ((((param_2 == 0) || (param_3 == 0)) || (param_4 == 0)) ||
+     (iVar1 = healthPressureIndex(), iVar1 == 0)) {
+    param_4 = 0;
+    iVar1 = param_4;
+  }
+  else {
+    iVar1 = weatherCurrentSunRiseHour(param_1);
+    if (iVar1 == 0) {
+      func_0x0c06b0e8(3,0x2c74b5d7,0x2c74b575,0x2c74c908);
+      param_4 = 0;
+    }
+    else {
+      func_0x0c06b56e();
+      iVar2 = func_0x0c083b10(&iStack_58,param_1,6);
+      if (iVar2 == 0) {
+        iVar2 = func_0x0c0843b4(iStack_58,param_2,0xffffffff,param_3,param_4,0);
+        if (iVar2 != 0) {
+          param_4 = 0;
+        }
+      }
+      else {
+        param_4 = 0;
+      }
+    }
+  }
+  if (iStack_58 != 0) {
+    func_0x0c0840d4();
+  }
+  if (iVar1 != 0) {
+    func_0x0c03cc28(iVar1);
+  }
+  return param_4;
+}
+
+

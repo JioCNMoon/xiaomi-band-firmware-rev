@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMDdiMGM0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA3YjBjNCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZ2V0SW50MTYoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDMwKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+//  @ 0xc07b0c4  (thumb)
+
+undefined4 FUN_0c07b0c4(undefined4 param_1)
+
+{
+  getInt16();
+  func_0x0c4908d4(param_1,0x30);
+  return param_1;
+}
+
+

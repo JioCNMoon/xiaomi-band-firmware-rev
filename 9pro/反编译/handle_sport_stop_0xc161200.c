@@ -1,1 +1,32 @@
-Ly8gaGFuZGxlX3Nwb3J0X3N0b3AgQCAweGMxNjEyMDAgICh0aHVtYikKCmludCBoYW5kbGVfc3BvcnRfc3RvcCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsYnl0ZSBwYXJhbV8zLGludCBwYXJhbV80LHVuZGVmaW5lZDIgcGFyYW1fNSwKICAgICAgICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV82LGludCBwYXJhbV83LGludCBwYXJhbV84LGNoYXIgcGFyYW1fOSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICBpbnQgaVZhcjM7CiAgCiAgaWYgKCooaW50ICopKHBhcmFtXzIgKyAweDE0MCkgPCAweDEwMDAwKSB7CiAgICBpVmFyMSA9IEZVTl8wYzE0ZTQ2MihwYXJhbV8xLHBhcmFtXzIgKyAweDE0OCw4LHBhcmFtXzIgKyAweDE0NCwqKGludCAqKShwYXJhbV8yICsgMHgxNDApICsgMSk7CiAgICBpZiAoaVZhcjEgPT0gMCkgewogICAgICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzIgKyAweDE0MCk7CiAgICAgICooaW50ICopKHBhcmFtXzIgKyAweDE0MCkgPSBpVmFyMSArIDE7CiAgICAgIGlWYXIzID0gKihpbnQgKikocGFyYW1fMiArIDB4MTQ4KSArIGlWYXIxICogODsKICAgICAgKihieXRlICopKCooaW50ICopKHBhcmFtXzIgKyAweDE0OCkgKyBpVmFyMSAqIDgpID0KICAgICAgICAgICBwYXJhbV8zICYgMSB8IChieXRlKShwYXJhbV80IDw8IDEpIHwgKGJ5dGUpKHBhcmFtXzcgPDwgMikgfCAoYnl0ZSkocGFyYW1fOCA8PCAzKSB8CiAgICAgICAgICAgcGFyYW1fOSA8PCA0OwogICAgICAqKHVuZGVmaW5lZDIgKikoaVZhcjMgKyAyKSA9IHBhcmFtXzU7CiAgICAgIHVWYXIyID0gRlVOXzBjMTRhZTZjKHBhcmFtXzEscGFyYW1fNik7CiAgICAgICoodW5kZWZpbmVkNCAqKShpVmFyMyArIDQpID0gdVZhcjI7CiAgICAgIHJldHVybiAqKGludCAqKShwYXJhbV8yICsgMHgxNDApICsgLTE7CiAgICB9CiAgfQogIGVsc2UgewogICAgRlVOXzBjMTRkYTBlKHBhcmFtXzEsMHgyYzY2MjYzMik7CiAgfQogIHJldHVybiAtMTsKfQoKCg==
+// handle_sport_stop @ 0xc161200  (thumb)
+
+int handle_sport_stop(undefined4 param_1,int param_2,byte param_3,int param_4,undefined2 param_5,
+                     undefined4 param_6,int param_7,int param_8,char param_9)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  
+  if (*(int *)(param_2 + 0x140) < 0x10000) {
+    iVar1 = FUN_0c14e462(param_1,param_2 + 0x148,8,param_2 + 0x144,*(int *)(param_2 + 0x140) + 1);
+    if (iVar1 == 0) {
+      iVar1 = *(int *)(param_2 + 0x140);
+      *(int *)(param_2 + 0x140) = iVar1 + 1;
+      iVar3 = *(int *)(param_2 + 0x148) + iVar1 * 8;
+      *(byte *)(*(int *)(param_2 + 0x148) + iVar1 * 8) =
+           param_3 & 1 | (byte)(param_4 << 1) | (byte)(param_7 << 2) | (byte)(param_8 << 3) |
+           param_9 << 4;
+      *(undefined2 *)(iVar3 + 2) = param_5;
+      uVar2 = FUN_0c14ae6c(param_1,param_6);
+      *(undefined4 *)(iVar3 + 4) = uVar2;
+      return *(int *)(param_2 + 0x140) + -1;
+    }
+  }
+  else {
+    FUN_0c14da0e(param_1,0x2c662632);
+  }
+  return -1;
+}
+
+

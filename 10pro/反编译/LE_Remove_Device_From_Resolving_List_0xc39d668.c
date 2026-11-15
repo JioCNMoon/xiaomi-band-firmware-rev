@@ -1,1 +1,15 @@
-Ly8gTEVfUmVtb3ZlX0RldmljZV9Gcm9tX1Jlc29sdmluZ19MaXN0IEAgMHhjMzlkNjY4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBMRV9SZW1vdmVfRGV2aWNlX0Zyb21fUmVzb2x2aW5nX0xpc3QodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICB1UmFtMjAwY2U3ZTAgPSAqcGFyYW1fMTsKICB1UmFtMjAwY2U3ZTQgPSBwYXJhbV8xWzFdOwogIHVSYW0yMDBjZTdlOCA9IHBhcmFtXzFbMl07CiAgaWYgKGlSYW0yMDEwYjJmOCAhPSAwKSB7CiAgICBmdW5jXzB4MGMzOWU5Y2MoaVJhbTIwMTBiMmY4KTsKICB9CiAgcmV0dXJuOwp9CgoK
+// LE_Remove_Device_From_Resolving_List @ 0xc39d668  (FUN_0c3a2658)
+
+void LE_Remove_Device_From_Resolving_List(undefined4 *param_1)
+
+{
+  uRam200ce7e0 = *param_1;
+  uRam200ce7e4 = param_1[1];
+  uRam200ce7e8 = param_1[2];
+  if (iRam2010b2f8 != 0) {
+    func_0x0c39e9cc(iRam2010b2f8);
+  }
+  return;
+}
+
+

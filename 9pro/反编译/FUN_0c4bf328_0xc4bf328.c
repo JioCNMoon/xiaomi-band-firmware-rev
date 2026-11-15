@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjNGJmMzI4ICAodGh1bWIpCgpib29sIEZVTl8wYzRiZjMyOCh1aW50IHBhcmFtXzEpCgp7CiAgcmV0dXJuICgxIDw8IChwYXJhbV8xICYgMHhmZikgJiB1UmFtMjAwZWRjNjQpICE9IDA7Cn0KCgo=
+//  @ 0xc4bf328  (thumb)
+
+bool FUN_0c4bf328(uint param_1)
+
+{
+  return (1 << (param_1 & 0xff) & uRam200edc64) != 0;
+}
+
+

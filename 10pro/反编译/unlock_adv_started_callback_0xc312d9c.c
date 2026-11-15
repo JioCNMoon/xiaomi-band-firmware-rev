@@ -1,1 +1,10 @@
-Ly8gdW5sb2NrX2Fkdl9zdGFydGVkX2NhbGxiYWNrIEAgMHhjMzEyZDljICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB1bmxvY2tfYWR2X3N0YXJ0ZWRfY2FsbGJhY2soaW50IHBhcmFtXzEpCgp7CiAgZ2F0dGNfY29tbW9uX3N0YXRlX2VudGVyKHBhcmFtXzEgKyAweGQpOwogIHJldHVybjsKfQoKCg==
+// unlock_adv_started_callback @ 0xc312d9c  (FUN_0c3a2658)
+
+void unlock_adv_started_callback(int param_1)
+
+{
+  gattc_common_state_enter(param_1 + 0xd);
+  return;
+}
+
+

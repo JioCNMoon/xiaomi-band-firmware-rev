@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjY3ZDZjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzI2N2Q2Yyh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9ICgqKihjb2RlICoqKShpUmFtMjAwYTFkNDAgKyAweGMpKSgpOwogIHJldHVybiAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDEwKTsKfQoKCg==
+//  @ 0xc267d6c  (thumb)
+
+undefined4 FUN_0c267d6c(void)
+
+{
+  int iVar1;
+  
+  iVar1 = (**(code **)(iRam200a1d40 + 0xc))();
+  return *(undefined4 *)(iVar1 + 0x10);
+}
+
+

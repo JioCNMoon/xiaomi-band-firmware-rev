@@ -1,1 +1,10 @@
-Ly8gc3BvcnRzX3d4cGF5X2NvZGVfY3JlYXRlIEAgMHhjMTY4YzY0ICAodGh1bWIpCgp2b2lkIHNwb3J0c193eHBheV9jb2RlX2NyZWF0ZSh2b2lkKQoKewogIEZVTl8wYzE2OGMzNCgpOwogIHJldHVybjsKfQoKCg==
+// sports_wxpay_code_create @ 0xc168c64  (thumb)
+
+void sports_wxpay_code_create(void)
+
+{
+  FUN_0c168c34();
+  return;
+}
+
+

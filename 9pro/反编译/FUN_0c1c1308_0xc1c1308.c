@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMWMxMzA4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjMTMwOChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgCiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgOCkgPT0gJ1x4MTQnKSB7CiAgICBpVmFyMSA9IChpbnQpKiooc2hvcnQgKiopKHBhcmFtXzEgKyAweDEwKTsKICAgIGlmIChwYXJhbV8yIDwgaVZhcjEpIHsKICAgICAgcGFyYW1fMiA9IGlWYXIxOwogICAgfQogICAgKiooc2hvcnQgKiopKHBhcmFtXzEgKyAweDEwKSA9IChzaG9ydClwYXJhbV8yOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwYzFkOTdlYygyLDB4MmM2N2RhMjYsMHgxNmIsMHgyYzY3ZTE3OSwweDJjNjdkYTQxKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1c1308  (thumb)
+
+void FUN_0c1c1308(int param_1,int param_2)
+
+{
+  int iVar1;
+  
+  if (*(char *)(param_1 + 8) == '\x14') {
+    iVar1 = (int)**(short **)(param_1 + 0x10);
+    if (param_2 < iVar1) {
+      param_2 = iVar1;
+    }
+    **(short **)(param_1 + 0x10) = (short)param_2;
+  }
+  else {
+    func_0x0c1d97ec(2,0x2c67da26,0x16b,0x2c67e179,0x2c67da41);
+  }
+  return;
+}
+
+

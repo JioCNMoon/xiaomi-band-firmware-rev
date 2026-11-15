@@ -1,1 +1,10 @@
-Ly8gZnVzaW9uX3JpbmdfY29kZV9jYWxsYmFjayBAIDB4YzQxNzBhNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZnVzaW9uX3JpbmdfY29kZV9jYWxsYmFjayh2b2lkKQoKewogIGZ1bmNfMHgwYzRjN2JmMCgpOwogIHJldHVybjsKfQoKCg==
+// fusion_ring_code_callback @ 0xc4170a4  (FUN_0c3a2658)
+
+void fusion_ring_code_callback(void)
+
+{
+  func_0x0c4c7bf0();
+  return;
+}
+
+

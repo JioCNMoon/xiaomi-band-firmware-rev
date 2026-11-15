@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMjA2ZjQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwNmY0OCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAyMDsKICAKICBpZiAoY1JhbTIwMGNhMzQ1ICE9ICdcMCcpIHsKICAgIHVTdGFjazAwMDAwMDIwID0gcGFyYW1fMTsKICAgIHRzX2NoZWNrX25lZWRfdXBncmFkZSgweGMpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc206f48  (thumb)
+
+void FUN_0c206f48(undefined4 param_1)
+
+{
+  undefined4 uStack00000020;
+  
+  if (cRam200ca345 != '\0') {
+    uStack00000020 = param_1;
+    ts_check_need_upgrade(0xc);
+  }
+  return;
+}
+
+

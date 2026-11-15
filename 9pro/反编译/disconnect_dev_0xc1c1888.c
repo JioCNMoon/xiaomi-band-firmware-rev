@@ -1,1 +1,19 @@
-Ly8gZGlzY29ubmVjdF9kZXYgQCAweGMxYzE4ODggICh0aHVtYikKCmJvb2wgZGlzY29ubmVjdF9kZXYodWludCBwYXJhbV8xKQoKewogIGJvb2wgYlZhcjE7CiAgCiAgaWYgKCgoKChwYXJhbV8xIDwgMHgyMCkgfHwgKHBhcmFtXzEgPT0gMHg2MWMpKSB8fCAocGFyYW1fMSAtIDB4MTE1ZiA8IDIpKSB8fAogICAgICAoKHBhcmFtXzEgLSAweDE4MGIgPCA0IHx8IChwYXJhbV8xIC0gMHgyMDBiIDwgNSkpKSkgfHwKICAgICAoKHBhcmFtXzEgLSAweDIwMjggPCA4IHx8ICgocGFyYW1fMSAtIDB4MjA1ZiA8IDB4MTEgfHwgKHBhcmFtXzEgPT0gMHhmZWZmKSkpKSkpIHsKICAgIGJWYXIxID0gdHJ1ZTsKICB9CiAgZWxzZSB7CiAgICBiVmFyMSA9IHBhcmFtXzEgPT0gMHhmOGZmOwogIH0KICByZXR1cm4gYlZhcjE7Cn0KCgo=
+// disconnect_dev @ 0xc1c1888  (thumb)
+
+bool disconnect_dev(uint param_1)
+
+{
+  bool bVar1;
+  
+  if (((((param_1 < 0x20) || (param_1 == 0x61c)) || (param_1 - 0x115f < 2)) ||
+      ((param_1 - 0x180b < 4 || (param_1 - 0x200b < 5)))) ||
+     ((param_1 - 0x2028 < 8 || ((param_1 - 0x205f < 0x11 || (param_1 == 0xfeff)))))) {
+    bVar1 = true;
+  }
+  else {
+    bVar1 = param_1 == 0xf8ff;
+  }
+  return bVar1;
+}
+
+

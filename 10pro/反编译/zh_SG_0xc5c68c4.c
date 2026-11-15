@@ -1,1 +1,10 @@
-Ly8gemhfU0cgQCAweGM1YzY4YzQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHpoX1NHKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgZnVuY18weDBjNWNhOGQ0KCpwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// zh_SG @ 0xc5c68c4  (FUN_0c3a2658)
+
+void zh_SG(undefined4 *param_1)
+
+{
+  func_0x0c5ca8d4(*param_1);
+  return;
+}
+
+

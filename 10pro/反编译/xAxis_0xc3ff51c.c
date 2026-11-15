@@ -1,1 +1,11 @@
-Ly8geEF4aXMgQCAweGMzZmY1MWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHhBeGlzKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICB1UmFtMjAxMGM5ODEgPSAodW5kZWZpbmVkMSlwYXJhbV8xOwogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiODgyMTAsMHgyY2I4ODIwOCwweDJjZDE5NTQ4LHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// xAxis @ 0xc3ff51c  (FUN_0c3a2658)
+
+void xAxis(undefined4 param_1)
+
+{
+  uRam2010c981 = (undefined1)param_1;
+  func_0x0c130d20(6,0x2cb88210,0x2cb88208,0x2cd19548,param_1);
+  return;
+}
+
+

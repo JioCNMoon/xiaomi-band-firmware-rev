@@ -1,1 +1,19 @@
-Ly8gY2hlY2tlZF9jaGFuZ2VfZXZlbnRfY2IgQCAweGM1ZjU3MDQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGNoZWNrZWRfY2hhbmdlX2V2ZW50X2NiKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjNjc0NDM0KCk7CiAgaWYgKGlWYXIxICE9IDEpIHsKICAgIGZ1bmNfMHgwYzBlZTdmMCgxMDAwMDApOwogICAgZnVuY18weDBjNWVkMjljKDB4MmNiZmYzNTApOwogICAgcmV0dXJuIDA7CiAgfQogIGZ1bmNfMHgwYzBlZTdmMCgxMDAwMDApOwogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZmMzQwKTsKICByZXR1cm4gMTsKfQoKCg==
+// checked_change_event_cb @ 0xc5f5704  (FUN_0c3a2658)
+
+undefined4 checked_change_event_cb(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c674434();
+  if (iVar1 != 1) {
+    func_0x0c0ee7f0(100000);
+    func_0x0c5ed29c(0x2cbff350);
+    return 0;
+  }
+  func_0x0c0ee7f0(100000);
+  func_0x0c5ed29c(0x2cbff340);
+  return 1;
+}
+
+

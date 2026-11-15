@@ -1,1 +1,10 @@
-Ly8gbHZfdmdfbGl0ZV92Z19mbXQgQCAweGMwYzQ1ODAgICh0aHVtYikKCnZvaWQgbHZfdmdfbGl0ZV92Z19mbXQodm9pZCkKCnsKICBGVU5fMGMwYjUwYzgoKTsKICByZXR1cm47Cn0KCgo=
+// lv_vg_lite_vg_fmt @ 0xc0c4580  (thumb)
+
+void lv_vg_lite_vg_fmt(void)
+
+{
+  FUN_0c0b50c8();
+  return;
+}
+
+

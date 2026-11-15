@@ -1,1 +1,17 @@
-Ly8gdXBkYXRlX21lc3NhZ2Vfcm93X2Zyb21fbGlzdCBAIDB4YzEyZDQ5OCAgKHRodW1iKQoKdm9pZCB1cGRhdGVfbWVzc2FnZV9yb3dfZnJvbV9saXN0KHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gcGFyYW1fMVs0XTsKICBwYXJhbV8xWzRdID0gaVZhcjEgKyAtMTsKICBpZiAoaVZhcjEgKyAtMSA9PSAwKSB7CiAgICBjaGFuZ2Vfc21zX2RlZmF1bHRfcmVwbHkoKnBhcmFtXzEpOwogICAgKCpwY1JhbTIwMGExOWNjKShwYXJhbV8xKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// update_message_row_from_list @ 0xc12d498  (thumb)
+
+void update_message_row_from_list(undefined4 *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = param_1[4];
+  param_1[4] = iVar1 + -1;
+  if (iVar1 + -1 == 0) {
+    change_sms_default_reply(*param_1);
+    (*pcRam200a19cc)(param_1);
+  }
+  return;
+}
+
+

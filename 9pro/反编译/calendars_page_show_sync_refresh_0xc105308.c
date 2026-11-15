@@ -1,1 +1,12 @@
-Ly8gY2FsZW5kYXJzX3BhZ2Vfc2hvd19zeW5jX3JlZnJlc2ggQCAweGMxMDUzMDggICh0aHVtYikKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBjYWxlbmRhcnNfcGFnZV9zaG93X3N5bmNfcmVmcmVzaCh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// calendars_page_show_sync_refresh @ 0xc105308  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void calendars_page_show_sync_refresh(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

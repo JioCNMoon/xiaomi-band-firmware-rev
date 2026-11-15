@@ -1,1 +1,15 @@
-Ly8gY2FyX2N0cmxfb2ZmbGluZV9yZW1pbmRlciBAIDB4Y2EzMTYzYyAgKEZVTl8wYzNhMjY1OCkKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBjYXJfY3RybF9vZmZsaW5lX3JlbWluZGVyKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDIgdW5hZmZfcjc7CiAgCiAgKih1bmRlZmluZWQyICopKCooYnl0ZSAqKShwYXJhbV8xICsgMHgxZSkgKyA0KSA9IHVuYWZmX3I3OwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgRlVOXzBjMTI0ZmQ4IGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// car_ctrl_offline_reminder @ 0xca3163c  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void car_ctrl_offline_reminder(int param_1)
+
+{
+  undefined2 unaff_r7;
+  
+  *(undefined2 *)(*(byte *)(param_1 + 0x1e) + 4) = unaff_r7;
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

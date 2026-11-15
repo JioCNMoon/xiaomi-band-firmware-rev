@@ -1,1 +1,10 @@
-Ly8gb3duX2FkZHIgQCAweGM3YmViNjggIChGVU5fMGMzYTI2NTgpCgp2b2lkIG93bl9hZGRyKHZvaWQpCgp7CiAgZnVuY18weDBjN2JmMWFjKCk7CiAgcmV0dXJuOwp9CgoK
+// own_addr @ 0xc7beb68  (FUN_0c3a2658)
+
+void own_addr(void)
+
+{
+  func_0x0c7bf1ac();
+  return;
+}
+
+

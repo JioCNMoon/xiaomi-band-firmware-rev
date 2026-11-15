@@ -1,1 +1,10 @@
-Ly8gbW9kZXJuX2RhbmNpbmcgQCAweGMzNGUzMmUgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG1vZGVybl9kYW5jaW5nKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMzUwMjk0KHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// modern_dancing @ 0xc34e32e  (FUN_0c3a2658)
+
+void modern_dancing(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c350294(param_2);
+  return;
+}
+
+

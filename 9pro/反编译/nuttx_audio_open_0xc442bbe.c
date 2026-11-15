@@ -1,1 +1,19 @@
-Ly8gbnV0dHhfYXVkaW9fb3BlbiBAIDB4YzQ0MmJiZSAgKHRodW1iKQoKdW5kZWZpbmVkNCBudXR0eF9hdWRpb19vcGVuKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgKnBhcmFtXzMsdW5kZWZpbmVkNCAqcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIGlmICgocGFyYW1fMiA9PSAtMSkgJiYgKCgqKHVpbnQgKikocGFyYW1fMSArIDQpICYgMHhmZmZmMDgwMCkgPT0gMHgyMDgwMCkpIHsKICAgICpwYXJhbV80ID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDMwKTsKICAgIHVWYXIxID0gMTsKICAgICpwYXJhbV8zID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJjKTsKICB9CiAgZWxzZSB7CiAgICB1VmFyMSA9IDA7CiAgfQogIHJldHVybiB1VmFyMTsKfQoKCg==
+// nuttx_audio_open @ 0xc442bbe  (thumb)
+
+undefined4 nuttx_audio_open(int param_1,int param_2,undefined4 *param_3,undefined4 *param_4)
+
+{
+  undefined4 uVar1;
+  
+  if ((param_2 == -1) && ((*(uint *)(param_1 + 4) & 0xffff0800) == 0x20800)) {
+    *param_4 = *(undefined4 *)(param_1 + 0x30);
+    uVar1 = 1;
+    *param_3 = *(undefined4 *)(param_1 + 0x2c);
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+

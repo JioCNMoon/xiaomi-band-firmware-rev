@@ -1,1 +1,10 @@
-Ly8gRXJyb3Jfb25SZXF1aXJlZCBAIDB4YzY2MTUwNCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgRXJyb3Jfb25SZXF1aXJlZCh2b2lkKQoKewogIGZ1bmNfMHgwYzY1NzE1OCgpOwogIHJldHVybjsKfQoKCg==
+// Error_onRequired @ 0xc661504  (FUN_0c3a2658)
+
+void Error_onRequired(void)
+
+{
+  func_0x0c657158();
+  return;
+}
+
+

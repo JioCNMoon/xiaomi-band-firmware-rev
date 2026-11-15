@@ -1,1 +1,17 @@
-Ly8gYmx1ZWxldF9nYXR0Y191cGRhdGVfY29ubmVjdGlvbl9wYXJhbWV0ZXIgQCAweGMzZmNkMzYgICh0aHVtYikKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMzZmNkMDYpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzNmY2QwYykgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjM2ZjZDBlKSAqLwoKdm9pZCBibHVlbGV0X2dhdHRjX3VwZGF0ZV9jb25uZWN0aW9uX3BhcmFtZXRlcgogICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzQgKyAweDEwKSA9IHBhcmFtXzM7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// bluelet_gattc_update_connection_parameter @ 0xc3fcd36  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Removing unreachable block (ram,0x0c3fcd06) */
+/* WARNING: Removing unreachable block (ram,0x0c3fcd0c) */
+/* WARNING: Removing unreachable block (ram,0x0c3fcd0e) */
+
+void bluelet_gattc_update_connection_parameter
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  *(undefined4 *)(param_4 + 0x10) = param_3;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

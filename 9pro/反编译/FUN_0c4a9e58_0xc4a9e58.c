@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGE5ZTU4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRhOWU1OCh2b2lkKQoKewogICgqKGNvZGUgKikweDI3ZjZmMSkoMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4a9e58  (thumb)
+
+void FUN_0c4a9e58(void)
+
+{
+  (*(code *)0x27f6f1)(2);
+  return;
+}
+
+

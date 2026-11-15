@@ -1,1 +1,9 @@
-Ly8gdXBkYXRlX2xvd19iYXR0ZXJ5X3JlbWluZGVyIEAgMHhjM2VjYTcwICAodGh1bWIpCgp2b2lkIHVwZGF0ZV9sb3dfYmF0dGVyeV9yZW1pbmRlcih2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// update_low_battery_reminder @ 0xc3eca70  (thumb)
+
+void update_low_battery_reminder(void)
+
+{
+  return;
+}
+
+

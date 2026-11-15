@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMWU3YTk4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFlN2E5OCh1aW50IHBhcmFtXzEpCgp7CiAgaWYgKHVSYW0yMDBjMDQ2ZSAhPSBwYXJhbV8xKSB7CiAgICBpZiAocGFyYW1fMSA8PSB1UmFtMjAwYzA0NmUpIHsKICAgICAgd2hpbGUgKHBhcmFtXzEgPCB1UmFtMjAwYzA0NmMpIHsKICAgICAgICBGVU5fMGMxZTdhNTgoKTsKICAgICAgfQogICAgfQogICAgdVJhbTIwMGMwNDZlID0gKHVzaG9ydClwYXJhbV8xOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc1e7a98  (thumb)
+
+void FUN_0c1e7a98(uint param_1)
+
+{
+  if (uRam200c046e != param_1) {
+    if (param_1 <= uRam200c046e) {
+      while (param_1 < uRam200c046c) {
+        FUN_0c1e7a58();
+      }
+    }
+    uRam200c046e = (ushort)param_1;
+  }
+  return;
+}
+
+

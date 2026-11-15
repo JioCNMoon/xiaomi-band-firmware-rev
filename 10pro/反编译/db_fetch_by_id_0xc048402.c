@@ -1,1 +1,14 @@
-Ly8gZGJfZmV0Y2hfYnlfaWQgQCAweGMwNDg0MDIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRiX2ZldGNoX2J5X2lkKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIHVpbnQgaW5fcjEyOwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgdVN0YWNrX2MgPSBpbl9yMTIgJiAweGZmZmZmZjsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDJhLHVTdGFja19jLHBhcmFtXzMpOwogIHJldHVybjsKfQoKCg==
+// db_fetch_by_id @ 0xc048402  (FUN_0c3a2658)
+
+void db_fetch_by_id(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  uint in_r12;
+  undefined4 uStack_c;
+  
+  uStack_c = in_r12 & 0xffffff;
+  func_0x0c047790(param_1,0x2a,uStack_c,param_3);
+  return;
+}
+
+

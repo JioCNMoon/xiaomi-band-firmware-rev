@@ -1,1 +1,10 @@
-Ly8gY3JlYXRlX3B3ZF9zZXRfcm93X3RvX2xpc3QgQCAweGMxNTg0YWUgICh0aHVtYikKCnZvaWQgY3JlYXRlX3B3ZF9zZXRfcm93X3RvX2xpc3QoaW50IHBhcmFtXzEpCgp7CiAgRlVOXzBjMTRhYmVjKCooaW50ICopKHBhcmFtXzEgKyAweDQwKSArIDB4MTAwKTsKICByZXR1cm47Cn0KCgo=
+// create_pwd_set_row_to_list @ 0xc1584ae  (thumb)
+
+void create_pwd_set_row_to_list(int param_1)
+
+{
+  FUN_0c14abec(*(int *)(param_1 + 0x40) + 0x100);
+  return;
+}
+
+

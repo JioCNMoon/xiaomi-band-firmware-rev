@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjMTFkYjg0IEAgMHhjMTFkYjg0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMxMWRiODQoaW50IHBhcmFtXzEpCgp7CiAgKCoqKGNvZGUgKiopKHBhcmFtXzEgKyAweDhjKSkoKTsKICByZXR1cm47Cn0KCgo=
+// FUN_0c11db84 @ 0xc11db84  (FUN_0c3a2658)
+
+void FUN_0c11db84(int param_1)
+
+{
+  (**(code **)(param_1 + 0x8c))();
+  return;
+}
+
+

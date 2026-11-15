@@ -1,1 +1,26 @@
-Ly8gaHJfc2NyZWVuX29mZmJvZHlfdGltZWVyIEAgMHhjMTlmNTJjICAodGh1bWIpCgp2b2lkIGhyX3NjcmVlbl9vZmZib2R5X3RpbWVlcihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgZmxvYXQgZlZhcjM7CiAgCiAgdVZhcjEgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MWYpOwogIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDIwKTsKICBmdW5jXzB4MGM0MzQ5YzAocGFyYW1fMSArIDB4YywwLDB4MjQscGFyYW1fNCxwYXJhbV80KTsKICBmVmFyMyA9ICooZmxvYXQgKikocGFyYW1fMSArIDB4MTBjKTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4MWEpID0gNzsKICAqKGZsb2F0ICopKHBhcmFtXzEgKyAweDEwYykgPSBmVmFyMyAtIChmbG9hdCkoKHVpbnQpKDAuMCA8IGZWYXIzKSAqIChpbnQpZlZhcjMgJiAweGZmZmYpOwogIGZWYXIzID0gKihmbG9hdCAqKShwYXJhbV8xICsgMHgxMTApOwogICooZmxvYXQgKikocGFyYW1fMSArIDB4MTEwKSA9IGZWYXIzIC0gKGZsb2F0KSgodWludCkoMC4wIDwgZlZhcjMpICogKGludClmVmFyMyAmIDB4ZmZmZik7CiAgZlZhcjMgPSAqKGZsb2F0ICopKHBhcmFtXzEgKyAweDExNCk7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDFmKSA9IHVWYXIxOwogICooZmxvYXQgKikocGFyYW1fMSArIDB4MTE0KSA9IGZWYXIzIC0gKGZsb2F0KSgodWludCkoMC4wIDwgZlZhcjMpICogKGludClmVmFyMyAmIDB4ZmZmZik7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDIwKSA9IHVWYXIyOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMTgpID0gMDsKICByZXR1cm47Cn0KCgo=
+// hr_screen_offbody_timeer @ 0xc19f52c  (thumb)
+
+void hr_screen_offbody_timeer(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 uVar1;
+  undefined4 uVar2;
+  float fVar3;
+  
+  uVar1 = *(undefined1 *)(param_1 + 0x1f);
+  uVar2 = *(undefined4 *)(param_1 + 0x20);
+  func_0x0c4349c0(param_1 + 0xc,0,0x24,param_4,param_4);
+  fVar3 = *(float *)(param_1 + 0x10c);
+  *(undefined1 *)(param_1 + 0x1a) = 7;
+  *(float *)(param_1 + 0x10c) = fVar3 - (float)((uint)(0.0 < fVar3) * (int)fVar3 & 0xffff);
+  fVar3 = *(float *)(param_1 + 0x110);
+  *(float *)(param_1 + 0x110) = fVar3 - (float)((uint)(0.0 < fVar3) * (int)fVar3 & 0xffff);
+  fVar3 = *(float *)(param_1 + 0x114);
+  *(undefined1 *)(param_1 + 0x1f) = uVar1;
+  *(float *)(param_1 + 0x114) = fVar3 - (float)((uint)(0.0 < fVar3) * (int)fVar3 & 0xffff);
+  *(undefined4 *)(param_1 + 0x20) = uVar2;
+  *(undefined4 *)(param_1 + 0x118) = 0;
+  return;
+}
+
+

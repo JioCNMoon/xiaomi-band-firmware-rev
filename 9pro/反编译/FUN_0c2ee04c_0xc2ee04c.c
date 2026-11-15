@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMmVlMDRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJlZTA0Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogICgqKihjb2RlICoqKShpUmFtMjAwZDE5ZTQgKyAweDE4KSkocGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2ee04c  (thumb)
+
+void FUN_0c2ee04c(undefined4 param_1,undefined4 param_2)
+
+{
+  (**(code **)(iRam200d19e4 + 0x18))(param_2);
+  return;
+}
+
+

@@ -1,1 +1,24 @@
-Ly8gbWVzc2FnZV9sb2FkaW5nIEAgMHhjMTJjOWMwICAodGh1bWIpCgp2b2lkIG1lc3NhZ2VfbG9hZGluZyh1bmRlZmluZWQxICpwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGJ5dGUgKnBiVmFyMTsKICB1bmRlZmluZWQxICpwdVZhcjI7CiAgdW5kZWZpbmVkMSAqcHVWYXIzOwogIAogIHBiVmFyMSA9IChieXRlICopKHBhcmFtXzIgKyAtMSk7CiAgcHVWYXIyID0gcGFyYW1fMTsKICBkbyB7CiAgICBwYlZhcjEgPSBwYlZhcjEgKyAxOwogICAgcHVWYXIzID0gcHVWYXIyICsgMTsKICAgICpwdVZhcjIgPSAqKHVuZGVmaW5lZDEgKikoKnBiVmFyMSArIDB4MmM2NTY3ZTkpOwogICAgaWYgKCpwYlZhcjEgPT0gMCkgewogICAgICByZXR1cm47CiAgICB9CiAgICBwdVZhcjIgPSBwdVZhcjM7CiAgfSB3aGlsZSAocGFyYW1fMSArIChwYXJhbV8zIC0gKGludClwdVZhcjMpICE9ICh1bmRlZmluZWQxICopMHgwKTsKICByZXR1cm47Cn0KCgo=
+// message_loading @ 0xc12c9c0  (thumb)
+
+void message_loading(undefined1 *param_1,int param_2,int param_3)
+
+{
+  byte *pbVar1;
+  undefined1 *puVar2;
+  undefined1 *puVar3;
+  
+  pbVar1 = (byte *)(param_2 + -1);
+  puVar2 = param_1;
+  do {
+    pbVar1 = pbVar1 + 1;
+    puVar3 = puVar2 + 1;
+    *puVar2 = *(undefined1 *)(*pbVar1 + 0x2c6567e9);
+    if (*pbVar1 == 0) {
+      return;
+    }
+    puVar2 = puVar3;
+  } while (param_1 + (param_3 - (int)puVar3) != (undefined1 *)0x0);
+  return;
+}
+
+

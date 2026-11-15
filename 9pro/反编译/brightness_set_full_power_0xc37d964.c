@@ -1,1 +1,29 @@
-Ly8gYnJpZ2h0bmVzc19zZXRfZnVsbF9wb3dlciBAIDB4YzM3ZDk2NCAgKHRodW1iKQoKdm9pZCBicmlnaHRuZXNzX3NldF9mdWxsX3Bvd2VyKGludCAqcGFyYW1fMSx1bmRlZmluZWQ0ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSAqcGFyYW1fMTsKICBpVmFyMSA9IHBhcmFtXzFbMV07CiAgd2hpbGUgKGlWYXIyICE9IGlWYXIxKSB7CiAgICBpVmFyMSA9IGlWYXIxICsgLTB4MTg7CiAgICBmdW5jXzB4MGM0NjkxZjYocGFyYW1fMlsxXSArIC0weDE4LGlWYXIxKTsKICAgIHBhcmFtXzJbMV0gPSBwYXJhbV8yWzFdICsgLTB4MTg7CiAgfQogIGlWYXIxID0gKnBhcmFtXzE7CiAgKnBhcmFtXzEgPSBwYXJhbV8yWzFdOwogIHBhcmFtXzJbMV0gPSBpVmFyMTsKICBpVmFyMSA9IHBhcmFtXzFbMV07CiAgcGFyYW1fMVsxXSA9IHBhcmFtXzJbMl07CiAgcGFyYW1fMlsyXSA9IGlWYXIxOwogIGlWYXIxID0gcGFyYW1fMVsyXTsKICBwYXJhbV8xWzJdID0gcGFyYW1fMlszXTsKICBwYXJhbV8yWzNdID0gaVZhcjE7CiAgKnBhcmFtXzIgPSBwYXJhbV8yWzFdOwogIHJldHVybjsKfQoKCg==
+// brightness_set_full_power @ 0xc37d964  (thumb)
+
+void brightness_set_full_power(int *param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = *param_1;
+  iVar1 = param_1[1];
+  while (iVar2 != iVar1) {
+    iVar1 = iVar1 + -0x18;
+    func_0x0c4691f6(param_2[1] + -0x18,iVar1);
+    param_2[1] = param_2[1] + -0x18;
+  }
+  iVar1 = *param_1;
+  *param_1 = param_2[1];
+  param_2[1] = iVar1;
+  iVar1 = param_1[1];
+  param_1[1] = param_2[2];
+  param_2[2] = iVar1;
+  iVar1 = param_1[2];
+  param_1[2] = param_2[3];
+  param_2[3] = iVar1;
+  *param_2 = param_2[1];
+  return;
+}
+
+

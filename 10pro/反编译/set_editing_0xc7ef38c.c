@@ -1,1 +1,16 @@
-Ly8gc2V0X2VkaXRpbmcgQCAweGM3ZWYzOGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHNldF9lZGl0aW5nKGludCAqcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM3ZjgxNjgoKTsKICBpZiAoKihjb2RlICoqKSgqcGFyYW1fMSArIDB4NTgpID09IChjb2RlICopJlVOS18wYzhhZjM3NSkgewogICAgKCoqKGNvZGUgKiopKCooaW50ICopcGFyYW1fMVsweDYyXSArIDB4MmMpKSgpOwogICAgZ2V0X2dlc3R1cmVfZGlyKHBhcmFtXzEpOwogICAgcmV0dXJuOwogIH0KICAoKiooY29kZSAqKikoKnBhcmFtXzEgKyAweDU4KSkocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// set_editing @ 0xc7ef38c  (FUN_0c3a2658)
+
+void set_editing(int *param_1)
+
+{
+  func_0x0c7f8168();
+  if (*(code **)(*param_1 + 0x58) == (code *)&UNK_0c8af375) {
+    (**(code **)(*(int *)param_1[0x62] + 0x2c))();
+    get_gesture_dir(param_1);
+    return;
+  }
+  (**(code **)(*param_1 + 0x58))(param_1);
+  return;
+}
+
+

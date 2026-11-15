@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMWU2ZmI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFlNmZiOChmbG9hdCBwYXJhbV8xLGZsb2F0IHBhcmFtXzIsZmxvYXQgcGFyYW1fMyxmbG9hdCBwYXJhbV80KQoKewogIGZsb2F0IGZWYXIxOwogIGZsb2F0IGZWYXIyOwogIAogIGZWYXIyID0gKHBhcmFtXzIgKiBwYXJhbV8yICsgcGFyYW1fMSAqIHBhcmFtXzEpICogKHBhcmFtXzQgKiBwYXJhbV80ICsgcGFyYW1fMyAqIHBhcmFtXzMpOwogIGZWYXIxID0gKGZsb2F0KSgweDVmMzc1OWRmIC0gKChpbnQpZlZhcjIgPj4gMSkpOwogIGZ1bmNfMHgwYzQ4YmZjYyhmVmFyMSAqICgtZlZhcjEgKiBmVmFyMiAqIDAuNSAqIGZWYXIxICsgMS41KSAqCiAgICAgICAgICAgICAgICAgICgtKHBhcmFtXzMgKiBwYXJhbV8yKSArIHBhcmFtXzEgKiBwYXJhbV80KSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1e6fb8  (thumb)
+
+void FUN_0c1e6fb8(float param_1,float param_2,float param_3,float param_4)
+
+{
+  float fVar1;
+  float fVar2;
+  
+  fVar2 = (param_2 * param_2 + param_1 * param_1) * (param_4 * param_4 + param_3 * param_3);
+  fVar1 = (float)(0x5f3759df - ((int)fVar2 >> 1));
+  func_0x0c48bfcc(fVar1 * (-fVar1 * fVar2 * 0.5 * fVar1 + 1.5) *
+                  (-(param_3 * param_2) + param_1 * param_4));
+  return;
+}
+
+

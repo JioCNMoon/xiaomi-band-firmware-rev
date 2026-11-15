@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmVhNGM4ICAodGh1bWIpCgp1bmRlZmluZWQxIEZVTl8wYzJlYTRjOCh2b2lkKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18xMCBbOF07CiAgCiAgRlVOXzBjMmVhMzQwKGF1U3RhY2tfMTAsMik7CiAgcmV0dXJuIGF1U3RhY2tfMTBbMF07Cn0KCgo=
+//  @ 0xc2ea4c8  (thumb)
+
+undefined1 FUN_0c2ea4c8(void)
+
+{
+  undefined1 auStack_10 [8];
+  
+  FUN_0c2ea340(auStack_10,2);
+  return auStack_10[0];
+}
+
+

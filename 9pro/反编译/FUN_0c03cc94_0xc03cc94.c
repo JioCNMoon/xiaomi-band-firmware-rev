@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMDNjYzk0ICAodGh1bWIpCgppbnQgRlVOXzBjMDNjYzk0KGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICAKICBpZiAocGFyYW1fMSA9PSAwKSB7CiAgICBpVmFyMSA9IGRhaWx5X21lYXN1cmUoKTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMSA9IEZVTl8wYzAzY2FmOCgpOwogICAgaWYgKGlWYXIxIDwgMCkgewogICAgICBwaVZhcjIgPSAoaW50ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICAgICpwaVZhcjIgPSAtaVZhcjE7CiAgICAgIGlWYXIxID0gLTE7CiAgICB9CiAgfQogIHJldHVybiBpVmFyMTsKfQoKCg==
+//  @ 0xc03cc94  (thumb)
+
+int FUN_0c03cc94(int param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  if (param_1 == 0) {
+    iVar1 = daily_measure();
+  }
+  else {
+    iVar1 = FUN_0c03caf8();
+    if (iVar1 < 0) {
+      piVar2 = (int *)func_0x0c064120();
+      *piVar2 = -iVar1;
+      iVar1 = -1;
+    }
+  }
+  return iVar1;
+}
+
+

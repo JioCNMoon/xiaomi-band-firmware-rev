@@ -1,1 +1,52 @@
-Ly8gIEAgMHhjMWJiYmFjICAodGh1bWIpCgppbnQgRlVOXzBjMWJiYmFjKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMmM7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzI4IFs4XTsKICB1bmRlZmluZWQ0ICpwdVN0YWNrXzIwOwogIGJ5dGUgYlN0YWNrXzFjOwogIAogIGlmICgoKih1aW50ICopKHBhcmFtXzEgKyAweDFjKSAmIDEpID09IDApIHsKICAgIHVTdGFja18yYyA9ICpwYXJhbV8yOwogICAgRlVOXzBjMWJhZWQ2KHBhcmFtXzEsJnVTdGFja18yYywwLDEpOwogICAgdVZhcjQgPSAqKHVpbnQgKikocGFyYW1fMSArIDB4MWMpOwogICAgaWYgKCh1VmFyNCAmIDIpID09IDApIHsKICAgICAgdVZhcjEgPSAwOwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXIxID0gMDsKICAgICAgaWYgKCgqKHVzaG9ydCAqKShwYXJhbV8xICsgMHgyMCkgJiAweDgwKSA9PSAwKSB7CiAgICAgICAgd2F0Y2hfc3BvcnRfcm9wZV9za2lwcGluZyhwYXJhbV8xLGF1U3RhY2tfMjgpOwogICAgICAgIHVWYXIxID0gZnVuY18weDBjMWQ3YTlhKGF1U3RhY2tfMjgsJnVTdGFja18yYyk7CiAgICAgICAgaWYgKCh1VmFyMSAhPSAwKSAmJiAoKGludCkodVZhcjQgPDwgMHhmKSA8IDApKSB7CiAgICAgICAgICBiU3RhY2tfMWMgPSAxOwogICAgICAgICAgcHVTdGFja18yMCA9ICZ1U3RhY2tfMmM7CiAgICAgICAgICBmdW5jXzB4MGMxYzBhZDQocGFyYW1fMSwweDExLCZwdVN0YWNrXzIwKTsKICAgICAgICAgIHVWYXIxID0gKHVpbnQpYlN0YWNrXzFjOwogICAgICAgIH0KICAgICAgfQogICAgfQogICAgaVZhcjIgPSBmdW5jXzB4MGMxZDdhOWEocGFyYW1fMSArIDB4MTQsJnVTdGFja18yYywwKTsKICAgIGlmICgoaVZhcjIgIT0gMCkgfHwgKCooaW50ICopKHBhcmFtXzEgKyAweDFjKSA8PCAweGMgPCAwKSkgewogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzFjMDc1ZShwYXJhbV8xKTsKICAgICAgd2hpbGUgKGlWYXIyID0gaVZhcjIgKyAtMSwgLTEgPCBpVmFyMikgewogICAgICAgIGlWYXIzID0gRlVOXzBjMWJiYmFjKCoodW5kZWZpbmVkNCAqKSgqKihpbnQgKiopKHBhcmFtXzEgKyA4KSArIGlWYXIyICogNCksJnVTdGFja18yYyk7CiAgICAgICAgaWYgKGlWYXIzICE9IDApIHsKICAgICAgICAgIHJldHVybiBpVmFyMzsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICAgIGlmICh1VmFyMSAhPSAwKSB7CiAgICAgIHJldHVybiBwYXJhbV8xOwogICAgfQogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc1bbbac  (thumb)
+
+int FUN_0c1bbbac(int param_1,undefined4 *param_2)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  undefined4 uStack_2c;
+  undefined1 auStack_28 [8];
+  undefined4 *puStack_20;
+  byte bStack_1c;
+  
+  if ((*(uint *)(param_1 + 0x1c) & 1) == 0) {
+    uStack_2c = *param_2;
+    FUN_0c1baed6(param_1,&uStack_2c,0,1);
+    uVar4 = *(uint *)(param_1 + 0x1c);
+    if ((uVar4 & 2) == 0) {
+      uVar1 = 0;
+    }
+    else {
+      uVar1 = 0;
+      if ((*(ushort *)(param_1 + 0x20) & 0x80) == 0) {
+        watch_sport_rope_skipping(param_1,auStack_28);
+        uVar1 = func_0x0c1d7a9a(auStack_28,&uStack_2c);
+        if ((uVar1 != 0) && ((int)(uVar4 << 0xf) < 0)) {
+          bStack_1c = 1;
+          puStack_20 = &uStack_2c;
+          func_0x0c1c0ad4(param_1,0x11,&puStack_20);
+          uVar1 = (uint)bStack_1c;
+        }
+      }
+    }
+    iVar2 = func_0x0c1d7a9a(param_1 + 0x14,&uStack_2c,0);
+    if ((iVar2 != 0) || (*(int *)(param_1 + 0x1c) << 0xc < 0)) {
+      iVar2 = func_0x0c1c075e(param_1);
+      while (iVar2 = iVar2 + -1, -1 < iVar2) {
+        iVar3 = FUN_0c1bbbac(*(undefined4 *)(**(int **)(param_1 + 8) + iVar2 * 4),&uStack_2c);
+        if (iVar3 != 0) {
+          return iVar3;
+        }
+      }
+    }
+    if (uVar1 != 0) {
+      return param_1;
+    }
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gbHZ4X2NhbnZhc19jb3B5X2FyZWEgQCAweGMzNzQ5NjQgICh0aHVtYikKCnZvaWQgbHZ4X2NhbnZhc19jb3B5X2FyZWEoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjNDkxNmQ4KDgpOwogICpwdVZhcjEgPSAweDJjNzQyNWM0OwogIHB1VmFyMVsxXSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCk7CiAgcmV0dXJuOwp9CgoK
+// lvx_canvas_copy_area @ 0xc374964  (thumb)
+
+void lvx_canvas_copy_area(int param_1)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c4916d8(8);
+  *puVar1 = 0x2c7425c4;
+  puVar1[1] = *(undefined4 *)(param_1 + 4);
+  return;
+}
+
+

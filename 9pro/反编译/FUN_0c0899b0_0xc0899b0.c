@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDg5OWIwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA4OTliMChpbnQgcGFyYW1fMSx1bmRlZmluZWQxIHBhcmFtXzIpCgp7CiAgKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDEwKSA9IHBhcmFtXzI7CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc0899b0  (thumb)
+
+undefined4 FUN_0c0899b0(int param_1,undefined1 param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x10) = param_2;
+  return 0;
+}
+
+

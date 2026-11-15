@@ -1,1 +1,10 @@
-Ly8gYm9vdGluZ19jb21wbGV0ZWRfY2IgQCAweGMzN2UzMGMgICh0aHVtYikKCnZvaWQgYm9vdGluZ19jb21wbGV0ZWRfY2Iodm9pZCkKCnsKICBmdW5jXzB4MGMzODUzZDAoKTsKICByZXR1cm47Cn0KCgo=
+// booting_completed_cb @ 0xc37e30c  (thumb)
+
+void booting_completed_cb(void)
+
+{
+  func_0x0c3853d0();
+  return;
+}
+
+

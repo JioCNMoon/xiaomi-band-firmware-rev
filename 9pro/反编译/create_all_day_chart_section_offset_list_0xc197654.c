@@ -1,1 +1,9 @@
-Ly8gY3JlYXRlX2FsbF9kYXlfY2hhcnRfc2VjdGlvbl9vZmZzZXRfbGlzdCBAIDB4YzE5NzY1NCAgKHRodW1iKQoKdm9pZCBjcmVhdGVfYWxsX2RheV9jaGFydF9zZWN0aW9uX29mZnNldF9saXN0KHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// create_all_day_chart_section_offset_list @ 0xc197654  (thumb)
+
+void create_all_day_chart_section_offset_list(void)
+
+{
+  return;
+}
+
+

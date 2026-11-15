@@ -1,1 +1,11 @@
-Ly8gcmVtaW5kZXJfbGlmZV90aW1lcl9jYiBAIDB4YzM5NWQzMCAgKHRodW1iKQoKdW5kZWZpbmVkNCAqIHJlbWluZGVyX2xpZmVfdGltZXJfY2IodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmM3NDUzNTA7CiAgZnVuY18weDBjMzhhMWY0KCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// reminder_life_timer_cb @ 0xc395d30  (thumb)
+
+undefined4 * reminder_life_timer_cb(undefined4 *param_1)
+
+{
+  *param_1 = 0x2c745350;
+  func_0x0c38a1f4();
+  return param_1;
+}
+
+

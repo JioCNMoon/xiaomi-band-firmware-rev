@@ -1,1 +1,12 @@
-Ly8gbWl3ZWFyX3Nhcl9mc21fZXhlY3V0ZSBAIDB4YzRlMGNlMCAgKHRodW1iKQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIG1pd2Vhcl9zYXJfZnNtX2V4ZWN1dGUodm9pZCkKCnsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// miwear_sar_fsm_execute @ 0xc4e0ce0  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void miwear_sar_fsm_execute(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

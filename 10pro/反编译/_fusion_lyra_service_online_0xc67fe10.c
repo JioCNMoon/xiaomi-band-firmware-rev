@@ -1,1 +1,41 @@
-Ly8gX2Z1c2lvbl9seXJhX3NlcnZpY2Vfb25saW5lIEAgMHhjNjdmZTEwICAoRlVOXzBjM2EyNjU4KQoKZmxvYXQgX2Z1c2lvbl9seXJhX3NlcnZpY2Vfb25saW5lKGZsb2F0IHBhcmFtXzEpCgp7CiAgZmxvYXQgZlZhcjE7CiAgZmxvYXQgZlZhcjI7CiAgCiAgZlZhcjIgPSBmUmFtMmNkNTJmMzg7CiAgZlZhcjEgPSBBQlMocGFyYW1fMSk7CiAgaWYgKDB4N2Y3ZmZmZmYgPCAodWludClmVmFyMSkgewogICAgaWYgKC0xIDwgKGludClwYXJhbV8xKSB7CiAgICAgIHJldHVybiBmUmFtMmNkNTJmM2MgLyBwYXJhbV8xICsgZlJhbTJjZDUyZjNjOwogICAgfQogICAgcmV0dXJuIGZSYW0yY2Q1MmYzYyAvIHBhcmFtXzEgLSBmUmFtMmNkNTJmM2M7CiAgfQogIGlmICgodWludClmVmFyMSA8IDB4NDFiMDAwMDApIHsKICAgIGlmICgodWludClmVmFyMSA8IDB4MjQwMDAwMDApIHsKICAgICAgcmV0dXJuIChmUmFtMmNkNTJmM2MgKyBwYXJhbV8xKSAqIHBhcmFtXzE7CiAgICB9CiAgICBpZiAoKHVpbnQpZlZhcjEgPCAweDNmODAwMDAwKSB7CiAgICAgIGZWYXIxID0gKGZsb2F0KWZ1bmNfMHgwYzY4NDgxYygpOwogICAgICBmVmFyMiA9IChmbG9hdClmdW5jXzB4MGM2ODZjMGMoLShmVmFyMiAqIGZWYXIxKSk7CiAgICAgIGZWYXIyID0gLWZWYXIyIC8gKGZSYW0yY2Q1MmYzOCArIGZWYXIyKTsKICAgIH0KICAgIGVsc2UgewogICAgICBmVmFyMiA9IChmbG9hdClmdW5jXzB4MGM2ODQ4MWMoKTsKICAgICAgZlZhcjIgPSAoZmxvYXQpZnVuY18weDBjNjg2YzBjKGZWYXIyICogZlJhbTJjZDUyZjM4KTsKICAgICAgZlZhcjIgPSBmUmFtMmNkNTJmM2MgLSBmUmFtMmNkNTJmMzggLyAoZlJhbTJjZDUyZjM4ICsgZlZhcjIpOwogICAgfQogIH0KICBlbHNlIHsKICAgIGZWYXIyID0gZlJhbTJjZDUyZjNjIC0gZlJhbTJjZDUyZjM0OwogIH0KICBpZiAoKGludClwYXJhbV8xIDwgMCkgewogICAgZlZhcjIgPSAtZlZhcjI7CiAgfQogIHJldHVybiBmVmFyMjsKfQoKCg==
+// _fusion_lyra_service_online @ 0xc67fe10  (FUN_0c3a2658)
+
+float _fusion_lyra_service_online(float param_1)
+
+{
+  float fVar1;
+  float fVar2;
+  
+  fVar2 = fRam2cd52f38;
+  fVar1 = ABS(param_1);
+  if (0x7f7fffff < (uint)fVar1) {
+    if (-1 < (int)param_1) {
+      return fRam2cd52f3c / param_1 + fRam2cd52f3c;
+    }
+    return fRam2cd52f3c / param_1 - fRam2cd52f3c;
+  }
+  if ((uint)fVar1 < 0x41b00000) {
+    if ((uint)fVar1 < 0x24000000) {
+      return (fRam2cd52f3c + param_1) * param_1;
+    }
+    if ((uint)fVar1 < 0x3f800000) {
+      fVar1 = (float)func_0x0c68481c();
+      fVar2 = (float)func_0x0c686c0c(-(fVar2 * fVar1));
+      fVar2 = -fVar2 / (fRam2cd52f38 + fVar2);
+    }
+    else {
+      fVar2 = (float)func_0x0c68481c();
+      fVar2 = (float)func_0x0c686c0c(fVar2 * fRam2cd52f38);
+      fVar2 = fRam2cd52f3c - fRam2cd52f38 / (fRam2cd52f38 + fVar2);
+    }
+  }
+  else {
+    fVar2 = fRam2cd52f3c - fRam2cd52f34;
+  }
+  if ((int)param_1 < 0) {
+    fVar2 = -fVar2;
+  }
+  return fVar2;
+}
+
+

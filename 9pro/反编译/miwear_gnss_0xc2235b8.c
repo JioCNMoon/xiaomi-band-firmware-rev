@@ -1,1 +1,12 @@
-Ly8gbWl3ZWFyX2duc3MgQCAweGMyMjM1YjggICh0aHVtYikKCi8qIFdBUk5JTkc6IENvbnRyb2wgZmxvdyBlbmNvdW50ZXJlZCBiYWQgaW5zdHJ1Y3Rpb24gZGF0YSAqLwoKdm9pZCBtaXdlYXJfZ25zcyh2b2lkKQoKewogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// miwear_gnss @ 0xc2235b8  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void miwear_gnss(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

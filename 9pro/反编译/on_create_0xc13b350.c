@@ -1,1 +1,9 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTNiMzUwICAodGh1bWIpCgp2b2lkIG9uX2NyZWF0ZSh2b2lkKQoKewogIHJldHVybjsKfQoKCg==
+// on_create @ 0xc13b350  (thumb)
+
+void on_create(void)
+
+{
+  return;
+}
+
+

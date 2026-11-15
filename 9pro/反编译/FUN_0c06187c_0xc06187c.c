@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjMDYxODdjICAodGh1bWIpCgppbnQgRlVOXzBjMDYxODdjKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICB1VmFyMiA9IDI7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAxOwogIH0KICBpVmFyMSA9IFNlQXBpX1dpcmVkRW5hYmxlKHBhcmFtXzEsOSx1VmFyMik7CiAgaWYgKC0xIDwgaVZhcjEpIHsKICAgIGZ1bmNfMHgwYzA2ZTgyYygyMDAwKTsKICAgIGlWYXIxID0gMDsKICB9CiAgcmV0dXJuIGlWYXIxOwp9CgoK
+//  @ 0xc06187c  (thumb)
+
+int FUN_0c06187c(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (param_2 == 0) {
+    uVar2 = 2;
+  }
+  else {
+    uVar2 = 1;
+  }
+  iVar1 = SeApi_WiredEnable(param_1,9,uVar2);
+  if (-1 < iVar1) {
+    func_0x0c06e82c(2000);
+    iVar1 = 0;
+  }
+  return iVar1;
+}
+
+

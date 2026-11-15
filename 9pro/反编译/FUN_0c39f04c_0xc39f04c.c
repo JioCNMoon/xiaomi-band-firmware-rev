@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMzlmMDRjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM5ZjA0YyhpbnQgKnBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgKnB1VmFyMzsKICB1bmRlZmluZWQ0ICpwdVZhcjQ7CiAgCiAgaVZhcjEgPSAoKiooY29kZSAqKikoKnBhcmFtXzIgKyA4KSkocGFyYW1fMik7CiAgaWYgKGlWYXIxID09IDB4MmYpIHsKICAgIHB1VmFyMyA9ICh1bmRlZmluZWQ0ICopcGFyYW1fMVsweDk0XTsKICAgIGRvIHsKICAgICAgcHVWYXI0ID0gcHVWYXIzOwogICAgICBpZiAoKHVuZGVmaW5lZDQgKilwYXJhbV8xWzB4OTVdID09IHB1VmFyNCkgewogICAgICAgIHJldHVybiA0OwogICAgICB9CiAgICAgIHB1VmFyMyA9IHB1VmFyNCArIDE7CiAgICB9IHdoaWxlIChwYXJhbV8yICE9IChpbnQgKikqcHVWYXI0KTsKICAgIGlWYXIxID0gcGFyYW1fMVsweDk1XSAtIChpbnQpcHVWYXIzOwogICAgaWYgKGlWYXIxICE9IDApIHsKICAgICAgZnVuY18weDBjNDM0YjI4KHB1VmFyNCxwdVZhcjMsaVZhcjEpOwogICAgfQogICAgcGFyYW1fMVsweDk1XSA9IChpbnQpcHVWYXI0ICsgaVZhcjE7CiAgICBmdW5jXzB4MGM0NjhmZmMocGFyYW1fMik7CiAgICAoKiooY29kZSAqKikoKnBhcmFtXzIgKyAweGJjKSkocGFyYW1fMiwwKTsKICAgIGlWYXIxID0gcGFyYW1fMls1XTsKICAgIHVWYXIyID0gZnVuY18weDBjMzhlNDdjKHBhcmFtXzEpOwogICAgZnVuY18weDBjMWMyODQwKGlWYXIxLHVWYXIyKTsKICAgICgqKihjb2RlICoqKSgqcGFyYW1fMSArIDIwMCkpKHBhcmFtXzEsMHgxMCk7CiAgICB1VmFyMiA9IDA7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAxOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+//  @ 0xc39f04c  (thumb)
+
+undefined4 FUN_0c39f04c(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  
+  iVar1 = (**(code **)(*param_2 + 8))(param_2);
+  if (iVar1 == 0x2f) {
+    puVar3 = (undefined4 *)param_1[0x94];
+    do {
+      puVar4 = puVar3;
+      if ((undefined4 *)param_1[0x95] == puVar4) {
+        return 4;
+      }
+      puVar3 = puVar4 + 1;
+    } while (param_2 != (int *)*puVar4);
+    iVar1 = param_1[0x95] - (int)puVar3;
+    if (iVar1 != 0) {
+      func_0x0c434b28(puVar4,puVar3,iVar1);
+    }
+    param_1[0x95] = (int)puVar4 + iVar1;
+    func_0x0c468ffc(param_2);
+    (**(code **)(*param_2 + 0xbc))(param_2,0);
+    iVar1 = param_2[5];
+    uVar2 = func_0x0c38e47c(param_1);
+    func_0x0c1c2840(iVar1,uVar2);
+    (**(code **)(*param_1 + 200))(param_1,0x10);
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = 1;
+  }
+  return uVar2;
+}
+
+

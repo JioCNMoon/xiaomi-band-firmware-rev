@@ -1,1 +1,19 @@
-Ly8gbWVkaWFfdm9sdW1lX2NoYW5nZV9jYiBAIDB4Yzg5YzcwOCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQKbWVkaWFfdm9sdW1lX2NoYW5nZV9jYgogICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCxpbnQgcGFyYW1fNSkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgCiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV81ICsgMHgxMCk7CiAgdVN0YWNrXzIwID0gZnVuY18weDBjNjdlNDljKHBhcmFtXzEscGFyYW1fMik7CiAgdVN0YWNrXzFjID0gZnVuY18weDBjNjdlNDljKHBhcmFtXzMscGFyYW1fNCk7CiAgZnVuY18weDBjNGM4MGMwKCoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MTgpLCZ1U3RhY2tfMjApOwogIHJldHVybiAwOwp9CgoK
+// media_volume_change_cb @ 0xc89c708  (FUN_0c3a2658)
+
+undefined4
+media_volume_change_cb
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5)
+
+{
+  int iVar1;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  iVar1 = *(int *)(param_5 + 0x10);
+  uStack_20 = func_0x0c67e49c(param_1,param_2);
+  uStack_1c = func_0x0c67e49c(param_3,param_4);
+  func_0x0c4c80c0(*(undefined4 *)(iVar1 + 0x18),&uStack_20);
+  return 0;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gdGV4dF9jb2xvciBAIDB4YzNiNDlmMCAgKHRodW1iKQoKdm9pZCB0ZXh0X2NvbG9yKGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGlmIChwYXJhbV8yIDwgKihzaG9ydCAqKShwYXJhbV8xICsgMHgyZDQpKSB7CiAgICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDJkYikgPT0gJ1x4MDEnKSB7CiAgICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgKihzaG9ydCAqKShwYXJhbV8xICsgMHgyZDQpICogMjsKICAgIH0KICAgIGZ1bmNfMHgwYzNjMGU3MChwYXJhbV8xLHBhcmFtXzIsKGludCkqKHNob3J0ICopKHBhcmFtXzEgKyAweDJkNikpOwogIH0KICByZXR1cm47Cn0KCgo=
+// text_color @ 0xc3b49f0  (thumb)
+
+void text_color(int param_1,int param_2)
+
+{
+  if (param_2 < *(short *)(param_1 + 0x2d4)) {
+    if (*(char *)(param_1 + 0x2db) == '\x01') {
+      param_2 = param_2 + *(short *)(param_1 + 0x2d4) * 2;
+    }
+    func_0x0c3c0e70(param_1,param_2,(int)*(short *)(param_1 + 0x2d6));
+  }
+  return;
+}
+
+

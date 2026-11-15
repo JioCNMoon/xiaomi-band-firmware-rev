@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNGFmYjU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzRhZmI1NCh2b2lkKQoKewogIHVSYW00MDAwMDBhMCA9IDg7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4afb54  (thumb)
+
+void FUN_0c4afb54(void)
+
+{
+  uRam400000a0 = 8;
+  return;
+}
+
+

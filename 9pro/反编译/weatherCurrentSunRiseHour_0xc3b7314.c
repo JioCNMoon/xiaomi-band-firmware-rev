@@ -1,1 +1,42 @@
-Ly8gd2VhdGhlckN1cnJlbnRTdW5SaXNlSG91ciBAIDB4YzNiNzMxNCAgKHRodW1iKQoKaW50IHdlYXRoZXJDdXJyZW50U3VuUmlzZUhvdXIodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgYnl0ZSBhYlN0YWNrXzIwIFs0XTsKICBpbnQgYWlTdGFja18xYyBbMl07CiAgCiAgYWlTdGFja18xY1swXSA9IDA7CiAgZnVuY18weDBjMDZiNTZlKDB4MjAwYWRhMzQpOwogIGlmICgoaVJhbTIwMGQ2ODAwID09IDApICYmIChpUmFtMjAwZDY4MDAgPSB3ZWF0aGVyQ3VycmVudFN1blJpc2UoMHg0MCksIGlSYW0yMDBkNjgwMCA9PSAwKSkgewogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzc0YjU4MiwweDJjNzRiNTc1LDB4MmM3NGM0N2EpOwogICAgZnVuY18weDBjMDY0YjhhKDB4MmM3NGI1YTEsMHgyZGEsMCk7CiAgfQogIGlWYXIxID0gaGVhbHRoRXhlcmNpc2VUYXJnZXQoaVJhbTIwMGQ2ODAwLHBhcmFtXzEsYWlTdGFja18xYyk7CiAgaVZhcjIgPSBhaVN0YWNrXzFjWzBdOwogIGlmIChpVmFyMSA8IDApIHsKICAgIGlWYXIyID0gZnVuY18weDBjMDcxMTJjKDB4MTgpOwogICAgaWYgKGlWYXIyICE9IDApIHsKICAgICAgYWJTdGFja18yMFswXSA9IGFiU3RhY2tfMjBbMF0gJiAweGY4IHwgNDsKICAgICAgaVZhcjEgPSBmdW5jXzB4MGMwM2FiNDAoaVZhcjIsYWJTdGFja18yMCk7CiAgICAgIGlmICgoaVZhcjEgPT0gMCkgJiYKICAgICAgICAgKGFpU3RhY2tfMWNbMF0gPSBpVmFyMiwgaVZhcjEgPSBoZWFsdGhTbGVlcFF1YWxpdHkoaVJhbTIwMGQ2ODAwLHBhcmFtXzEsaVZhcjIpLCAtMSA8IGlWYXIxKQogICAgICAgICApIGdvdG8gTEFCXzBjM2I3M2E2OwogICAgfQogICAgZnVuY18weDBjMDNjYzI4KDB4MjAwYWRhMzQpOwogICAgaWYgKGlWYXIyICE9IDApIHsKICAgICAgZnVuY18weDBjMDcwNzkwKGlWYXIyKTsKICAgIH0KICAgIGZ1bmNfMHgwYzA2YjBlOCgzLDB4MmM3NGI1YjUsMHgyYzc0YjU3NSwweDJjNzRjNGRiKTsKICAgIGlWYXIyID0gMDsKICB9CiAgZWxzZSB7CkxBQl8wYzNiNzNhNjoKICAgIGZ1bmNfMHgwYzAzY2MyOCgweDIwMGFkYTM0KTsKICB9CiAgcmV0dXJuIGlWYXIyOwp9CgoK
+// weatherCurrentSunRiseHour @ 0xc3b7314  (thumb)
+
+int weatherCurrentSunRiseHour(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  byte abStack_20 [4];
+  int aiStack_1c [2];
+  
+  aiStack_1c[0] = 0;
+  func_0x0c06b56e(0x200ada34);
+  if ((iRam200d6800 == 0) && (iRam200d6800 = weatherCurrentSunRise(0x40), iRam200d6800 == 0)) {
+    func_0x0c06b0e8(3,0x2c74b582,0x2c74b575,0x2c74c47a);
+    func_0x0c064b8a(0x2c74b5a1,0x2da,0);
+  }
+  iVar1 = healthExerciseTarget(iRam200d6800,param_1,aiStack_1c);
+  iVar2 = aiStack_1c[0];
+  if (iVar1 < 0) {
+    iVar2 = func_0x0c07112c(0x18);
+    if (iVar2 != 0) {
+      abStack_20[0] = abStack_20[0] & 0xf8 | 4;
+      iVar1 = func_0x0c03ab40(iVar2,abStack_20);
+      if ((iVar1 == 0) &&
+         (aiStack_1c[0] = iVar2, iVar1 = healthSleepQuality(iRam200d6800,param_1,iVar2), -1 < iVar1)
+         ) goto LAB_0c3b73a6;
+    }
+    func_0x0c03cc28(0x200ada34);
+    if (iVar2 != 0) {
+      func_0x0c070790(iVar2);
+    }
+    func_0x0c06b0e8(3,0x2c74b5b5,0x2c74b575,0x2c74c4db);
+    iVar2 = 0;
+  }
+  else {
+LAB_0c3b73a6:
+    func_0x0c03cc28(0x200ada34);
+  }
+  return iVar2;
+}
+
+

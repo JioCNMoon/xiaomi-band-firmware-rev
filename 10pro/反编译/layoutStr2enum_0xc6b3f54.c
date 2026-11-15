@@ -1,1 +1,21 @@
-Ly8gbGF5b3V0U3RyMmVudW0gQCAweGM2YjNmNTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxheW91dFN0cjJlbnVtKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopZnVuY18weDBjMzZmMDU0KDB4MWMpOwogIGlmIChwdVZhcjEgIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgICpwdVZhcjEgPSAwOwogICAgcHVWYXIxWzFdID0gMDsKICAgIHB1VmFyMVsyXSA9IDA7CiAgICBwdVZhcjFbM10gPSAwOwogICAgcHVWYXIxWzRdID0gMDsKICAgIHB1VmFyMVs1XSA9IDA7CiAgICBwdVZhcjFbNl0gPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+// layoutStr2enum @ 0xc6b3f54  (FUN_0c3a2658)
+
+void layoutStr2enum(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c36f054(0x1c);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = 0;
+    puVar1[1] = 0;
+    puVar1[2] = 0;
+    puVar1[3] = 0;
+    puVar1[4] = 0;
+    puVar1[5] = 0;
+    puVar1[6] = 0;
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gc2V0X2xhbmd1YWdlIEAgMHhjM2U5NWNjICAodGh1bWIpCgp2b2lkIHNldF9sYW5ndWFnZSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgc2V0X3ZpdGFsaXR5X21vbml0b3JfY2IocGFyYW1fMSwmVU5LXzBjMjVlYmY1KTsKICByZXR1cm47Cn0KCgo=
+// set_language @ 0xc3e95cc  (thumb)
+
+void set_language(undefined4 param_1)
+
+{
+  set_vitality_monitor_cb(param_1,&UNK_0c25ebf5);
+  return;
+}
+
+

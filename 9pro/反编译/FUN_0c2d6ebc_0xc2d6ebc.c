@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMmQ2ZWJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzJkNmViYyhpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgY2hhciBjVmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSAqcGFyYW1fMTsKICBmdW5jXzB4MGMwNmIwZTgoNywweDJjNmUyM2QwLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBjVmFyMSA9ICooY2hhciAqKShpVmFyMiArIDB4MTA0KTsKICBpZiAoY1ZhcjEgIT0gJ1wwJykgewogICAgaVZhcjIgPSAqKGludCAqKShpVmFyMiArIDB4MTA4KTsKICAgIGZ1bmNfMHgwYzA2YjBlOCg3LDB4MmM2ZTI2NjEsaVZhcjIsY1ZhcjEscGFyYW1fNCk7CiAgICBpVmFyMiA9IGlWYXIyICsgaVJhbTIwMGI1Yzk0OwogICAgZnVuY18weDBjM2NjY2EwKDApOwogICAgZnVuY18weDBjM2NjY2NjKGlWYXIyKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2d6ebc  (thumb)
+
+void FUN_0c2d6ebc(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  char cVar1;
+  int iVar2;
+  
+  iVar2 = *param_1;
+  func_0x0c06b0e8(7,0x2c6e23d0,param_3,param_4,param_4);
+  cVar1 = *(char *)(iVar2 + 0x104);
+  if (cVar1 != '\0') {
+    iVar2 = *(int *)(iVar2 + 0x108);
+    func_0x0c06b0e8(7,0x2c6e2661,iVar2,cVar1,param_4);
+    iVar2 = iVar2 + iRam200b5c94;
+    func_0x0c3ccca0(0);
+    func_0x0c3ccccc(iVar2);
+  }
+  return;
+}
+
+

@@ -1,1 +1,23 @@
-Ly8gU2NyaXB0X0V4dGVuc2lvbnMgQCAweGMwMjQ4OTggIChGVU5fMGMzYTI2NTgpCgppbnQgU2NyaXB0X0V4dGVuc2lvbnMoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaWYgKCooYnl0ZSAqKShwYXJhbV8xICsgNikgPCA0KSB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzAyOGNlOCgpOwogICAgaVZhcjIgPSBmdW5jXzB4MGMwMjQ3OTAoMSxwYXJhbV8xLCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgNikgKiAweDE0ICsgMHgyMDBiMjU0Yyk7CiAgICBpZiAoaVZhcjIgPT0gMCkgewogICAgICB1UmFtMjAwYjI1NDggPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDYpOwogICAgfQogICAgZnVuY18weDBjMDI4Y2Y2KHVWYXIxKTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMiA9IC0xOwogIH0KICByZXR1cm4gaVZhcjI7Cn0KCgo=
+// Script_Extensions @ 0xc024898  (FUN_0c3a2658)
+
+int Script_Extensions(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (*(byte *)(param_1 + 6) < 4) {
+    uVar1 = func_0x0c028ce8();
+    iVar2 = func_0x0c024790(1,param_1,(uint)*(byte *)(param_1 + 6) * 0x14 + 0x200b254c);
+    if (iVar2 == 0) {
+      uRam200b2548 = *(undefined1 *)(param_1 + 6);
+    }
+    func_0x0c028cf6(uVar1);
+  }
+  else {
+    iVar2 = -1;
+  }
+  return iVar2;
+}
+
+

@@ -1,1 +1,16 @@
-Ly8gRlVOXzBjMDMwYWFlIEAgMHhjMDMwYWFlICAoRlVOXzBjM2EyNjU4KQoKdWxvbmdsb25nIEZVTl8wYzAzMGFhZSh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCx1bmRlZmluZWQ0IHBhcmFtXzUKICAgICAgICAgICAgKQoKewogIHVuZGVmaW5lZDIgdVZhcjE7CiAgdW5kZWZpbmVkMiB1bmFmZl9yNDsKICBpbnQgaW5fbHI7CiAgCiAgdVZhcjEgPSAqKHVuZGVmaW5lZDIgKikocGFyYW1fMiArIDB4MzYpOwogICoodW5kZWZpbmVkMiAqKSgqKGJ5dGUgKikoaW5fbHIgKiAyKSArIDEwKSA9IHVuYWZmX3I0OwogIHJldHVybiAodWxvbmdsb25nKUNPTkNBVDI0KHVWYXIxLHBhcmFtXzUpOwp9CgoK
+// FUN_0c030aae @ 0xc030aae  (FUN_0c3a2658)
+
+ulonglong FUN_0c030aae(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
+            )
+
+{
+  undefined2 uVar1;
+  undefined2 unaff_r4;
+  int in_lr;
+  
+  uVar1 = *(undefined2 *)(param_2 + 0x36);
+  *(undefined2 *)(*(byte *)(in_lr * 2) + 10) = unaff_r4;
+  return (ulonglong)CONCAT24(uVar1,param_5);
+}
+
+

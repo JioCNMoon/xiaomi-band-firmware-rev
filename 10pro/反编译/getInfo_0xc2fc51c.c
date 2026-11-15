@@ -1,1 +1,15 @@
-Ly8gZ2V0SW5mbyBAIDB4YzJmYzUxYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZ2V0SW5mbyh1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDIgKnBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTA7CiAgdW5kZWZpbmVkMiB1U3RhY2tfYzsKICAKICB1U3RhY2tfMTAgPSAqcGFyYW1fMTsKICB1U3RhY2tfYyA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMSk7CiAgZnVuY18weDBjMmZmMTVjKCZ1U3RhY2tfMTAsKnBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// getInfo @ 0xc2fc51c  (FUN_0c3a2658)
+
+void getInfo(undefined4 *param_1,undefined2 *param_2)
+
+{
+  undefined4 uStack_10;
+  undefined2 uStack_c;
+  
+  uStack_10 = *param_1;
+  uStack_c = *(undefined2 *)(param_1 + 1);
+  func_0x0c2ff15c(&uStack_10,*param_2);
+  return;
+}
+
+

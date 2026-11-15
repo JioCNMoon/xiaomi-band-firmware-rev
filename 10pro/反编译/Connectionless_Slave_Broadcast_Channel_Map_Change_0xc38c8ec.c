@@ -1,1 +1,12 @@
-Ly8gQ29ubmVjdGlvbmxlc3NfU2xhdmVfQnJvYWRjYXN0X0NoYW5uZWxfTWFwX0NoYW5nZSBAIDB4YzM4YzhlYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgQ29ubmVjdGlvbmxlc3NfU2xhdmVfQnJvYWRjYXN0X0NoYW5uZWxfTWFwX0NoYW5nZShpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjMzhlNmE0KCooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAoaW50KXBhcmFtXzEpOwogICoodW5kZWZpbmVkNCAqKSgoaW50KXBhcmFtXzEgKyAweDExKSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHg3OCk7CiAgcGFyYW1fMVsweDVmXSA9ICooaW50ICopKHBhcmFtXzIgKyAweDcwKTsKICByZXR1cm47Cn0KCgo=
+// Connectionless_Slave_Broadcast_Channel_Map_Change @ 0xc38c8ec  (FUN_0c3a2658)
+
+void Connectionless_Slave_Broadcast_Channel_Map_Change(int *param_1,int param_2)
+
+{
+  func_0x0c38e6a4(*(int *)(*param_1 + -0xc) + (int)param_1);
+  *(undefined4 *)((int)param_1 + 0x11) = *(undefined4 *)(param_2 + 0x78);
+  param_1[0x5f] = *(int *)(param_2 + 0x70);
+  return;
+}
+
+

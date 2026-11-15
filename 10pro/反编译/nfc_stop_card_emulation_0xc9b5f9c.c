@@ -1,1 +1,33 @@
-Ly8gbmZjX3N0b3BfY2FyZF9lbXVsYXRpb24gQCAweGM5YjVmOWMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IG5mY19zdG9wX2NhcmRfZW11bGF0aW9uKGludCAqcGFyYW1fMSkKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICAKICBpZiAoKCgocGFyYW1fMSAhPSAoaW50ICopMHgwKSAmJiAoKnBhcmFtXzEgIT0gMCkpICYmIChwYXJhbV8xWzFdICE9IDApKSAmJgogICAgICgoKHBhcmFtXzFbM10gIT0gMCAmJiAocGFyYW1fMVs0XSAhPSAwKSkgJiYKICAgICAgKHBpVmFyMSA9IChpbnQgKilmdW5jXzB4MGNhMDA0ZTgoMHgyMDBlYjdkNCksIHBpVmFyMSAhPSAoaW50ICopMHgwKSkpKSB7CiAgICBpVmFyMiA9IHBhcmFtXzFbMV07CiAgICBpVmFyMyA9IHBhcmFtXzFbMl07CiAgICBpVmFyNCA9IHBhcmFtXzFbM107CiAgICAqcGlWYXIxID0gKnBhcmFtXzE7CiAgICBwaVZhcjFbMV0gPSBpVmFyMjsKICAgIHBpVmFyMVsyXSA9IGlWYXIzOwogICAgcGlWYXIxWzNdID0gaVZhcjQ7CiAgICBpVmFyMiA9IHBhcmFtXzFbNV07CiAgICBpVmFyMyA9IHBhcmFtXzFbNl07CiAgICBpVmFyNCA9IHBhcmFtXzFbN107CiAgICBwaVZhcjFbNF0gPSBwYXJhbV8xWzRdOwogICAgcGlWYXIxWzVdID0gaVZhcjI7CiAgICBwaVZhcjFbNl0gPSBpVmFyMzsKICAgIHBpVmFyMVs3XSA9IGlWYXI0OwogICAgcmV0dXJuIDE7CiAgfQogIHJldHVybiAwOwp9CgoK
+// nfc_stop_card_emulation @ 0xc9b5f9c  (FUN_0c3a2658)
+
+undefined4 nfc_stop_card_emulation(int *param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  if ((((param_1 != (int *)0x0) && (*param_1 != 0)) && (param_1[1] != 0)) &&
+     (((param_1[3] != 0 && (param_1[4] != 0)) &&
+      (piVar1 = (int *)func_0x0ca004e8(0x200eb7d4), piVar1 != (int *)0x0)))) {
+    iVar2 = param_1[1];
+    iVar3 = param_1[2];
+    iVar4 = param_1[3];
+    *piVar1 = *param_1;
+    piVar1[1] = iVar2;
+    piVar1[2] = iVar3;
+    piVar1[3] = iVar4;
+    iVar2 = param_1[5];
+    iVar3 = param_1[6];
+    iVar4 = param_1[7];
+    piVar1[4] = param_1[4];
+    piVar1[5] = iVar2;
+    piVar1[6] = iVar3;
+    piVar1[7] = iVar4;
+    return 1;
+  }
+  return 0;
+}
+
+

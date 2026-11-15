@@ -1,1 +1,12 @@
-Ly8gc2Nyb2xsX2J5IEAgMHhjN2Q2Y2M0ICAoRlVOXzBjM2EyNjU4KQoKYm9vbCBzY3JvbGxfYnkodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMxYzY5YjAoKTsKICByZXR1cm4gaVZhcjEgPT0gMDsKfQoKCg==
+// scroll_by @ 0xc7d6cc4  (FUN_0c3a2658)
+
+bool scroll_by(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c1c69b0();
+  return iVar1 == 0;
+}
+
+

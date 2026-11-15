@@ -1,1 +1,18 @@
-Ly8gYXV0aF9ldmVudF9oYW5kbGVyIEAgMHhjMDUwM2IyICAodGh1bWIpCgpieXRlIGF1dGhfZXZlbnRfaGFuZGxlcihpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGJ5dGUgcGFyYW1fNCkKCnsKICBieXRlIGJWYXIxOwogIGJ5dGUgYlZhcjI7CiAgYnl0ZSBhYlN0YWNrXzE5IFs1XTsKICAKICBhYlN0YWNrXzE5WzBdID0gcGFyYW1fNDsKICBiVmFyMSA9IHJlbW92ZV9ib25kZWRfZGV2X2J5X2xydShwYXJhbV8xLDEwLGFiU3RhY2tfMTksMSk7CiAgcGFyYW1fMiA9IHBhcmFtXzIgfCBhYlN0YWNrXzE5WzBdICYgMHhmZmZmZmZmYzsKICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNWRiZjEyLCh1aW50KWFiU3RhY2tfMTlbMF0scGFyYW1fMik7CiAgYlZhcjIgPSBmdW5jXzB4MGM0N2Q1OWMoKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDJjKSwxMCxwYXJhbV8yKTsKICByZXR1cm4gYlZhcjIgfCBiVmFyMTsKfQoKCg==
+// auth_event_handler @ 0xc0503b2  (thumb)
+
+byte auth_event_handler(int param_1,uint param_2,undefined4 param_3,byte param_4)
+
+{
+  byte bVar1;
+  byte bVar2;
+  byte abStack_19 [5];
+  
+  abStack_19[0] = param_4;
+  bVar1 = remove_bonded_dev_by_lru(param_1,10,abStack_19,1);
+  param_2 = param_2 | abStack_19[0] & 0xfffffffc;
+  func_0x0c06b0e8(6,0x2c5dbf12,(uint)abStack_19[0],param_2);
+  bVar2 = func_0x0c47d59c(*(undefined4 *)(param_1 + 0x2c),10,param_2);
+  return bVar2 | bVar1;
+}
+
+

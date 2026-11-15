@@ -1,1 +1,9 @@
-Ly8gdW5zdWJzY3JpYmVDb21wYXNzIEAgMHhjMjQ2YzgwICAodGh1bWIpCgp1bmRlZmluZWQ0IHVuc3Vic2NyaWJlQ29tcGFzcyh2b2lkKQoKewogIHJldHVybiA0Owp9CgoK
+// unsubscribeCompass @ 0xc246c80  (thumb)
+
+undefined4 unsubscribeCompass(void)
+
+{
+  return 4;
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjNDM0ZmY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQzNGZmNCh2b2lkKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIAogIGZvciAoaVZhcjEgPSBpUmFtMjAwYmYyYzQ7IGlWYXIxICE9IDA7IGlWYXIxID0gZnVuY18weDBjMWQ3OTY0KGlWYXIxKSkgewogICAgZm9yICh1VmFyMiA9IDA7IHVWYXIyIDwgKih1aW50ICopKGlWYXIxICsgMHgyNCk7IHVWYXIyID0gdVZhcjIgKyAxKSB7CiAgICAgIHJ0Y190bV90b19hbGFybV90aW1lKCoodW5kZWZpbmVkNCAqKSgqKGludCAqKShpVmFyMSArIDB4YykgKyB1VmFyMiAqIDQpKTsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc434ff4  (thumb)
+
+void FUN_0c434ff4(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  for (iVar1 = iRam200bf2c4; iVar1 != 0; iVar1 = func_0x0c1d7964(iVar1)) {
+    for (uVar2 = 0; uVar2 < *(uint *)(iVar1 + 0x24); uVar2 = uVar2 + 1) {
+      rtc_tm_to_alarm_time(*(undefined4 *)(*(int *)(iVar1 + 0xc) + uVar2 * 4));
+    }
+  }
+  return;
+}
+
+

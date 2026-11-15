@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjM2NkZmI4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNjZGZiOChpbnQgcGFyYW1fMSkKCnsKICBieXRlIGJWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICBzaG9ydCAqcHNWYXI1OwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIHVuZGVmaW5lZDQgYXVTdGFja18xYyBbMl07CiAgCiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgYlZhcjEgPSBmdW5jXzB4MGM0MzQ4ODgoKTsKICAgIGlWYXIzID0gLShiVmFyMSArIDggJiAweDFmOCk7CiAgICBmdW5jXzB4MGMwNjY5YjQoKGludClhdVN0YWNrXzFjICsgaVZhcjMgKyAtNCxwYXJhbV8xKTsKICAgIGF1U3RhY2tfMWNbMF0gPSAwOwogICAgdVZhcjIgPSBmdW5jXzB4MGMwNjY5NTIoKGludClhdVN0YWNrXzFjICsgaVZhcjMgKyAtNCwweDJjNjVmMDQxLGF1U3RhY2tfMWMpOwogICAgaVZhcjMgPSBmdW5jXzB4MGMwNjY5NTIoMCwweDJjNzQyNDcwLGF1U3RhY2tfMWMpOwogICAgaVZhcjQgPSBGVU5fMGMzYzc2NzQodVZhcjIpOwogICAgaWYgKGlWYXI0ICE9IDApIHsKICAgICAgcHNWYXI1ID0gKihzaG9ydCAqKikoaVZhcjQgKyAweDJjKTsKICAgICAgaWYgKCpwc1ZhcjUgIT0gMCkgewogICAgICAgIGlmICgoKnBzVmFyNSAhPSAxKSAmJiAoaVZhcjMgIT0gMCkpIHsKICAgICAgICAgIHVTdGFja18yMCA9IDA7CiAgICAgICAgICBoZWFsdGhFeGVyY2lzZVRhcmdldCgqKHVuZGVmaW5lZDQgKikocHNWYXI1ICsgMiksaVZhcjMsJnVTdGFja18yMCk7CiAgICAgICAgICByZXR1cm4gdVN0YWNrXzIwOwogICAgICAgIH0KICAgICAgICByZXR1cm4gKih1bmRlZmluZWQ0ICopKHBzVmFyNSArIDQpOwogICAgICB9CiAgICB9CiAgfQogIHJldHVybiAwOwp9CgoK
+//  @ 0xc3cdfb8  (thumb)
+
+undefined4 FUN_0c3cdfb8(int param_1)
+
+{
+  byte bVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  short *psVar5;
+  undefined4 uStack_20;
+  undefined4 auStack_1c [2];
+  
+  if (param_1 != 0) {
+    bVar1 = func_0x0c434888();
+    iVar3 = -(bVar1 + 8 & 0x1f8);
+    func_0x0c0669b4((int)auStack_1c + iVar3 + -4,param_1);
+    auStack_1c[0] = 0;
+    uVar2 = func_0x0c066952((int)auStack_1c + iVar3 + -4,0x2c65f041,auStack_1c);
+    iVar3 = func_0x0c066952(0,0x2c742470,auStack_1c);
+    iVar4 = FUN_0c3c7674(uVar2);
+    if (iVar4 != 0) {
+      psVar5 = *(short **)(iVar4 + 0x2c);
+      if (*psVar5 != 0) {
+        if ((*psVar5 != 1) && (iVar3 != 0)) {
+          uStack_20 = 0;
+          healthExerciseTarget(*(undefined4 *)(psVar5 + 2),iVar3,&uStack_20);
+          return uStack_20;
+        }
+        return *(undefined4 *)(psVar5 + 4);
+      }
+    }
+  }
+  return 0;
+}
+
+

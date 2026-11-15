@@ -1,1 +1,24 @@
-Ly8gcHNrX2JpbmRfZnNtX3RpbWVvdXRfaGFuZGxlciBAIDB4Yzc5ODVkMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgcHNrX2JpbmRfZnNtX3RpbWVvdXRfaGFuZGxlcihpbnQgcGFyYW1fMSx1aW50IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICAKICAqKHNob3J0ICopKHBhcmFtXzEgKyAweDE0KSA9IChzaG9ydClwYXJhbV8yOwogIGlmICgocGFyYW1fMiAmIDB4ZmZmZmZmZmQpID09IDB4ZCkgewogICAgaVZhcjIgPSAweDNiODAwMDAwOwogIH0KICBlbHNlIHsKICAgIGlWYXIyID0gKHVpbnQpKHBhcmFtXzIgPT0gMHhjKSAqIDB4M2RjY2NjY2QgKyAodWludCkocGFyYW1fMiAhPSAweGMpICogMHgzYjAzMTI2ZjsKICB9CiAgaVZhcjEgPSBmdW5jXzB4MGM2ODk2NjQoMHgxMCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIGZ1bmNfMHgwYzc5ZTNmYyhpVmFyMik7CiAgfQogICooaW50ICopKHBhcmFtXzEgKyAweDQ0KSA9IGlWYXIxOwogIHJldHVybjsKfQoKCg==
+// psk_bind_fsm_timeout_handler @ 0xc7985d0  (FUN_0c3a2658)
+
+void psk_bind_fsm_timeout_handler(int param_1,uint param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  *(short *)(param_1 + 0x14) = (short)param_2;
+  if ((param_2 & 0xfffffffd) == 0xd) {
+    iVar2 = 0x3b800000;
+  }
+  else {
+    iVar2 = (uint)(param_2 == 0xc) * 0x3dcccccd + (uint)(param_2 != 0xc) * 0x3b03126f;
+  }
+  iVar1 = func_0x0c689664(0x10);
+  if (iVar1 != 0) {
+    func_0x0c79e3fc(iVar2);
+  }
+  *(int *)(param_1 + 0x44) = iVar1;
+  return;
+}
+
+

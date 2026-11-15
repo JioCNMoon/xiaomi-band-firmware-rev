@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMTkwZTEwICAodGh1bWIpCgp2b2lkIEZVTl8wYzE5MGUxMChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjE7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICAKICBhcHBfd2F0Y2hmYWNlX2dldF9zdXBwb3J0X2RhdGFfY2IoKGludClwYXJhbV8xICsgKihpbnQgKikoKnBhcmFtXzEgKyAtMHhjKSArIDB4NDgpOwogIHVWYXIxID0gRlVOXzBjMThhYWE0KChpbnQpcGFyYW1fMSArICooaW50ICopKCpwYXJhbV8xICsgLTB4YykgKyAweDQ4LGV4dHJhb3V0X3IxLDAsMCwyKTsKICAqKHVuZGVmaW5lZDggKikocGFyYW1fMSArIDB4MjQpID0gdVZhcjE7CiAgRlVOXzBjMTkwYzIwKHBhcmFtXzEpOwogIGFwcF93YXRjaGZhY2VfZ2V0X3N1cHBvcnRfZGF0YV9jYigoaW50KXBhcmFtXzEgKyAqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgMHg0OCk7CiAgd29tZW5oZWFsdGhfZXZlbnRfdHJhY2tfcGFnZV9lbnRlcigqKGludCAqKSgqcGFyYW1fMSArIC0weGMpICsgKGludClwYXJhbV8xLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc190e10  (thumb)
+
+void FUN_0c190e10(int *param_1,undefined4 param_2)
+
+{
+  undefined4 extraout_r1;
+  undefined8 uVar1;
+  
+  app_watchface_get_support_data_cb((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48);
+  uVar1 = FUN_0c18aaa4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48,extraout_r1,0,0,2);
+  *(undefined8 *)(param_1 + 0x24) = uVar1;
+  FUN_0c190c20(param_1);
+  app_watchface_get_support_data_cb((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48);
+  womenhealth_event_track_page_enter(*(int *)(*param_1 + -0xc) + (int)param_1,param_2);
+  return;
+}
+
+

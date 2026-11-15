@@ -1,1 +1,31 @@
-Ly8gc2V0TW9udGggQCAweGMyOWJmMzQgICh0aHVtYikKCnZvaWQgc2V0TW9udGgodm9pZCkKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICBpbnQgaVZhcjU7CiAgaW50IGlWYXI2OwogIGludCBpVmFyNzsKICAKICBwaVZhcjEgPSBwaVJhbTIwMGI5Njg0OwogIGlWYXI3ID0gKnBpUmFtMjAwYjk2ODQ7CiAgaVZhcjYgPSBwaVJhbTIwMGI5Njg0WzFdOwogIGlWYXI1ID0gKGludClwaVJhbTIwMGI5Njg0ICsgMHhhMGU7CiAgcGlSYW0yMDBiOTY4NFsxXSA9IChpbnQpKHBpUmFtMjAwYjk2ODQgKyAweDM3OSk7CiAgZm9yIChpVmFyNCA9IDA7IChpVmFyNCA8IChpbnQpKHVpbnQpKih1c2hvcnQgKikocGlWYXIxICsgMHgyODMpICYmIChpVmFyNCAhPSAxMCkpOwogICAgICBpVmFyNCA9IGlWYXI0ICsgMSkgewogICAgaVZhcjIgPSBGVU5fMGMyOWJlMDgoaVZhcjUpOwogICAgaVZhcjMgPSBzZXREYXRlKCk7CiAgICBpZiAoKGlWYXIzICE9IDApICYmIChwaVZhcjFbMV0gPSBpVmFyMiwgaVZhcjYgPT0gaVZhcjcpKSB7CiAgICAgICpwaVZhcjEgPSBpVmFyMjsKICAgIH0KICAgIGlWYXI1ID0gaVZhcjUgKyAweDYyOwogIH0KICByZXR1cm47Cn0KCgo=
+// setMonth @ 0xc29bf34  (thumb)
+
+void setMonth(void)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  
+  piVar1 = piRam200b9684;
+  iVar7 = *piRam200b9684;
+  iVar6 = piRam200b9684[1];
+  iVar5 = (int)piRam200b9684 + 0xa0e;
+  piRam200b9684[1] = (int)(piRam200b9684 + 0x379);
+  for (iVar4 = 0; (iVar4 < (int)(uint)*(ushort *)(piVar1 + 0x283) && (iVar4 != 10));
+      iVar4 = iVar4 + 1) {
+    iVar2 = FUN_0c29be08(iVar5);
+    iVar3 = setDate();
+    if ((iVar3 != 0) && (piVar1[1] = iVar2, iVar6 == iVar7)) {
+      *piVar1 = iVar2;
+    }
+    iVar5 = iVar5 + 0x62;
+  }
+  return;
+}
+
+

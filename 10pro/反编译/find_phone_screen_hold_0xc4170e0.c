@@ -1,1 +1,22 @@
-Ly8gZmluZF9waG9uZV9zY3JlZW5faG9sZCBAIDB4YzQxNzBlMCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZmluZF9waG9uZV9zY3JlZW5faG9sZCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18zYyBbNl07CiAgdW5kZWZpbmVkMiB1U3RhY2tfMzY7CiAgCiAgdVJhbTIwMTBlMzg4ID0gMDsKICB1b3JiX2RhdGFfdXBkYXRlX2NiKDApOwogIGlWYXIxID0gZnVuY18weDBjNGM4MjEwKHBhcmFtXzEpOwogIGlmIChpVmFyMSAhPSA3KSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzRjODk4MChhdVN0YWNrXzNjLDAsMHgyYyk7CiAgdVN0YWNrXzM2ID0gMHgxZTsKICAoKnBjUmFtMjAwZWI2ZTApKGF1U3RhY2tfM2MpOwogIHJldHVybjsKfQoKCg==
+// find_phone_screen_hold @ 0xc4170e0  (FUN_0c3a2658)
+
+void find_phone_screen_hold(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_3c [6];
+  undefined2 uStack_36;
+  
+  uRam2010e388 = 0;
+  uorb_data_update_cb(0);
+  iVar1 = func_0x0c4c8210(param_1);
+  if (iVar1 != 7) {
+    return;
+  }
+  func_0x0c4c8980(auStack_3c,0,0x2c);
+  uStack_36 = 0x1e;
+  (*pcRam200eb6e0)(auStack_3c);
+  return;
+}
+
+

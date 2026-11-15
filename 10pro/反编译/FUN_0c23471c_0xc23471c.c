@@ -1,1 +1,17 @@
-Ly8gRlVOXzBjMjM0NzFjIEAgMHhjMjM0NzFjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyMzQ3MWMoaW50IHBhcmFtXzEpCgp7CiAgaWYgKCgoKihpbnQgKiopKHBhcmFtXzEgKyAweDkyOCkgIT0gKGludCAqKTB4MCkgJiYgKCoqKGludCAqKikocGFyYW1fMSArIDB4OTI4KSAhPSAwKSkgJiYKICAgICAoLTEgPCAoaW50KSgodWludCkqKGJ5dGUgKikocGFyYW1fMSArIDB4NjViKSA8PCAweDFhKSkpIHsKICAgIGZ1bmNfMHgwYzIzZjZhMCgpOwogICAgKihieXRlICopKHBhcmFtXzEgKyAweDkzOCkgPSAqKGJ5dGUgKikocGFyYW1fMSArIDB4OTM4KSB8IDE7CiAgICBmdW5jXzB4MGMyMzQ0YTQocGFyYW1fMSArIDB4OTIwKTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMjM0NGE0KHBhcmFtXzEgKyAweDkyMCk7CiAgcmV0dXJuOwp9CgoK
+// FUN_0c23471c @ 0xc23471c  (FUN_0c3a2658)
+
+void FUN_0c23471c(int param_1)
+
+{
+  if (((*(int **)(param_1 + 0x928) != (int *)0x0) && (**(int **)(param_1 + 0x928) != 0)) &&
+     (-1 < (int)((uint)*(byte *)(param_1 + 0x65b) << 0x1a))) {
+    func_0x0c23f6a0();
+    *(byte *)(param_1 + 0x938) = *(byte *)(param_1 + 0x938) | 1;
+    func_0x0c2344a4(param_1 + 0x920);
+    return;
+  }
+  func_0x0c2344a4(param_1 + 0x920);
+  return;
+}
+
+

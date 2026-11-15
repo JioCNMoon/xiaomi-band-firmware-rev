@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjMzk5MGI0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5OTBiNChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDQgdVN0YWNrXzM4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzM0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzMwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzJjOwogIHVuZGVmaW5lZDEgKnB1U3RhY2tfMjg7CiAgCiAgaWYgKHBhcmFtXzIgPT0gMCkgewogICAgaWYgKChpbnQpKCh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgMHgyNDApIDw8IDB4MWYpIDwgMCkgewogICAgICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDI0OCk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgaVZhcjEgPSBwYXJhbV8xICsgMHgyNDE7CiAgICB9CiAgICBGVU5fMGMzOThlNDgoMiwweDJjNzQ0YjY1LDB4MmM3NDRiNTAsaVZhcjEpOwogICAgdVZhcjIgPSAweDEwMDsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IDB4ODA7CiAgfQogIHVTdGFja18yYyA9IDA7CiAgdVN0YWNrXzMwID0gdVZhcjI7CiAgaVZhcjEgPSBmdW5jXzB4MGMzN2RmYzIocGFyYW1fMSArIDB4NGMsJnVTdGFja18zMCk7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgIHVTdGFja18yYyA9IDA7CiAgICB1U3RhY2tfMzggPSBwYXJhbV8zOwogICAgdVN0YWNrXzM0ID0gcGFyYW1fNDsKICAgIHVTdGFja18zMCA9IHVWYXIyOwogICAgcHVTdGFja18yOCA9ICh1bmRlZmluZWQxICopJnVTdGFja18zODsKICAgICgqKihjb2RlICoqKShpVmFyMSArIDB4MTgpKShwYXJhbV8xLCZ1U3RhY2tfMzApOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc3990b4  (thumb)
+
+void FUN_0c3990b4(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined1 *puStack_28;
+  
+  if (param_2 == 0) {
+    if ((int)((uint)*(byte *)(param_1 + 0x240) << 0x1f) < 0) {
+      iVar1 = *(int *)(param_1 + 0x248);
+    }
+    else {
+      iVar1 = param_1 + 0x241;
+    }
+    FUN_0c398e48(2,0x2c744b65,0x2c744b50,iVar1);
+    uVar2 = 0x100;
+  }
+  else {
+    uVar2 = 0x80;
+  }
+  uStack_2c = 0;
+  uStack_30 = uVar2;
+  iVar1 = func_0x0c37dfc2(param_1 + 0x4c,&uStack_30);
+  if (iVar1 != 0) {
+    uStack_2c = 0;
+    uStack_38 = param_3;
+    uStack_34 = param_4;
+    uStack_30 = uVar2;
+    puStack_28 = (undefined1 *)&uStack_38;
+    (**(code **)(iVar1 + 0x18))(param_1,&uStack_30);
+  }
+  return;
+}
+
+

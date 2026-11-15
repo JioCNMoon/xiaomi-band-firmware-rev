@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMmJlOTc0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgdW5pbXBsZW1lbnRlZCBpbnN0cnVjdGlvbnMgKi8KCnZvaWQgRlVOXzBjMmJlOTc0KHZvaWQpCgp7CiAgaW50IHVuYWZmX3I4OwogIHVuZGVmaW5lZDQgaW5fY3IyOwogIAogIGNvcHJvY2Vzc29yX2xvYWQoMCxpbl9jcjIsdW5hZmZfcjggKyAtMHgzMCk7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogVW5pbXBsZW1lbnRlZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X3VuaW1wbGVtZW50ZWQoKTsKfQoKCg==
+//  @ 0xc2be974  (thumb)
+
+/* WARNING: Control flow encountered unimplemented instructions */
+
+void FUN_0c2be974(void)
+
+{
+  int unaff_r8;
+  undefined4 in_cr2;
+  
+  coprocessor_load(0,in_cr2,unaff_r8 + -0x30);
+                    /* WARNING: Unimplemented instruction - Truncating control flow here */
+  halt_unimplemented();
+}
+
+

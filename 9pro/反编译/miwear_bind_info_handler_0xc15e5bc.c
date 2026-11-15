@@ -1,1 +1,19 @@
-Ly8gbWl3ZWFyX2JpbmRfaW5mb19oYW5kbGVyIEAgMHhjMTVlNWJjICAodGh1bWIpCgp1bmRlZmluZWQ0IG1pd2Vhcl9iaW5kX2luZm9faGFuZGxlcih1bmRlZmluZWQ0IHBhcmFtXzEsY29kZSAqcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCB1bmFmZl9yNzsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMDQ7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwODsKICAKICB1U3RhY2swMDAwMDAwOCA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDB4MzApOwogIHVTdGFjazAwMDAwMDAwID0gKih1bmRlZmluZWQ0ICopKHVuYWZmX3I3ICsgMHgyOCk7CiAgdVN0YWNrMDAwMDAwMDQgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweDJjKTsKICB1VmFyMSA9ICgqcGFyYW1fMikoKTsKICByZXR1cm4gdVZhcjE7Cn0KCgo=
+// miwear_bind_info_handler @ 0xc15e5bc  (thumb)
+
+undefined4 miwear_bind_info_handler(undefined4 param_1,code *param_2)
+
+{
+  undefined4 uVar1;
+  int unaff_r7;
+  undefined4 uStack00000000;
+  undefined4 uStack00000004;
+  undefined4 uStack00000008;
+  
+  uStack00000008 = *(undefined4 *)(unaff_r7 + 0x30);
+  uStack00000000 = *(undefined4 *)(unaff_r7 + 0x28);
+  uStack00000004 = *(undefined4 *)(unaff_r7 + 0x2c);
+  uVar1 = (*param_2)();
+  return uVar1;
+}
+
+

@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMmYwMWM4ICAodGh1bWIpCgppbnQgRlVOXzBjMmYwMWM4KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gaVJhbTIwMGNiYjg4OwogIGlmIChpUmFtMjAwY2JiODggPT0gMCkgewogICAgZnVuY18weDBjMDY0YjhhKDB4MmM2YTYwOTEsMHg2Mik7CiAgfQogIHJldHVybiAqKGludCAqKShpVmFyMSArIDB4NjApIC0gKihpbnQgKikoaVZhcjEgKyAweDVjKSA+PiAyOwp9CgoK
+//  @ 0xc2f01c8  (thumb)
+
+int FUN_0c2f01c8(void)
+
+{
+  int iVar1;
+  
+  iVar1 = iRam200cbb88;
+  if (iRam200cbb88 == 0) {
+    func_0x0c064b8a(0x2c6a6091,0x62);
+  }
+  return *(int *)(iVar1 + 0x60) - *(int *)(iVar1 + 0x5c) >> 2;
+}
+
+

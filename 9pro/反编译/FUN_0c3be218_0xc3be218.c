@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjM2JlMjE4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzNiZTIxOChpbnQgKnBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50ICpwaVZhcjE7CiAgCiAgaWYgKHBhcmFtXzEgIT0gKGludCAqKTB4MCkgewogICAgZm9yIChwaVZhcjEgPSAoaW50ICopcGFyYW1fMVsxXTsgcGlWYXIxICE9IChpbnQgKikweDA7CiAgICAgICAgcGlWYXIxID0gKihpbnQgKiopKChpbnQpcGlWYXIxICsgKnBhcmFtXzEgKyA0KSkgewogICAgICBpZiAoKnBpVmFyMSA9PSBwYXJhbV8yKSB7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICB9CiAgfQogIHBpVmFyMSA9IChpbnQgKilmdW5jXzB4MGMxZDdlOTQocGFyYW1fMSk7CiAgKihpbnQgKiopKHBhcmFtXzIgKyAweDJjKSA9IHBhcmFtXzE7CiAgKnBpVmFyMSA9IHBhcmFtXzI7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3be218  (thumb)
+
+void FUN_0c3be218(int *param_1,int param_2)
+
+{
+  int *piVar1;
+  
+  if (param_1 != (int *)0x0) {
+    for (piVar1 = (int *)param_1[1]; piVar1 != (int *)0x0;
+        piVar1 = *(int **)((int)piVar1 + *param_1 + 4)) {
+      if (*piVar1 == param_2) {
+        return;
+      }
+    }
+  }
+  piVar1 = (int *)func_0x0c1d7e94(param_1);
+  *(int **)(param_2 + 0x2c) = param_1;
+  *piVar1 = param_2;
+  return;
+}
+
+

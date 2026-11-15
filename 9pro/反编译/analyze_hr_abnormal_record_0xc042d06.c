@@ -1,1 +1,9 @@
-Ly8gYW5hbHl6ZV9ocl9hYm5vcm1hbF9yZWNvcmQgQCAweGMwNDJkMDYgICh0aHVtYikKCnVuZGVmaW5lZDQgYW5hbHl6ZV9ocl9hYm5vcm1hbF9yZWNvcmQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgcmV0dXJuIHBhcmFtXzM7Cn0KCgo=
+// analyze_hr_abnormal_record @ 0xc042d06  (thumb)
+
+undefined4 analyze_hr_abnormal_record(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  return param_3;
+}
+
+

@@ -1,1 +1,28 @@
-Ly8gaGVhbHRoQmxvb2REaWFzdG9saWNQcmVzc3VyZU1taGcgQCAweGMzYjZkMjggICh0aHVtYikKCnZvaWQgaGVhbHRoQmxvb2REaWFzdG9saWNQcmVzc3VyZU1taGcodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgdW5kZWZpbmVkNCBhdVN0YWNrXzFjIFs0XTsKICAKICBwYXJhbV8xID0gKHVuZGVmaW5lZDQgKikqcGFyYW1fMTsKICBpVmFyMSA9IGZ1bmNfMHgwYzAzY2FiYygqcGFyYW1fMSxhdVN0YWNrXzFjLDB4YywwKTsKICBpZiAoaVZhcjEgPCAwKSB7CiAgICBwaVZhcjIgPSAoaW50ICopZnVuY18weDBjMDY0MTIwKCk7CiAgICBpZiAoKnBpVmFyMiAhPSAweGIpIHsKICAgICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzc0YjNmNSwweDJjNjRhN2IyLDB4MmM3NGM2MTUsKnBpVmFyMik7CiAgICB9CiAgfQogIGVsc2UgaWYgKChjb2RlICopcGFyYW1fMVsweDE5XSA9PSAoY29kZSAqKTB4MCkgewogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzc0YjQxNCwweDJjNjRhN2IyLDB4MmM3NGM2MTUpOwogICAgZnVuY18weDBjMDcwNzkwKGF1U3RhY2tfMWNbMF0pOwogIH0KICBlbHNlIHsKICAgICgqKGNvZGUgKilwYXJhbV8xWzB4MTldKShhdVN0YWNrXzFjLHBhcmFtXzFbMHgxYV0pOwogIH0KICByZXR1cm47Cn0KCgo=
+// healthBloodDiastolicPressureMmhg @ 0xc3b6d28  (thumb)
+
+void healthBloodDiastolicPressureMmhg(undefined4 *param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 auStack_1c [4];
+  
+  param_1 = (undefined4 *)*param_1;
+  iVar1 = func_0x0c03cabc(*param_1,auStack_1c,0xc,0);
+  if (iVar1 < 0) {
+    piVar2 = (int *)func_0x0c064120();
+    if (*piVar2 != 0xb) {
+      func_0x0c06b0e8(3,0x2c74b3f5,0x2c64a7b2,0x2c74c615,*piVar2);
+    }
+  }
+  else if ((code *)param_1[0x19] == (code *)0x0) {
+    func_0x0c06b0e8(3,0x2c74b414,0x2c64a7b2,0x2c74c615);
+    func_0x0c070790(auStack_1c[0]);
+  }
+  else {
+    (*(code *)param_1[0x19])(auStack_1c,param_1[0x1a]);
+  }
+  return;
+}
+
+

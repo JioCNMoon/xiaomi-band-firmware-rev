@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMDhhMDFlICAodGh1bWIpCgppbnQgRlVOXzBjMDhhMDFlKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgZXh0cmFvdXRfcjE7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMV8wMDsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVTdGFja18xYzsKICAKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlWYXIxID0gcGFyYW1fMVs1XTsKICAgIGlmIChpVmFyMSA9PSAwKSB7CiAgICAgIHBhcmFtXzFbMV0gPSAzOwogICAgICByZXR1cm4gLTB4MWM7CiAgICB9CiAgICBpZiAoKHBhcmFtXzFbMV0gPT0gMikgJiYgKHBhcmFtXzFbNF0gIT0gMCkpIHsKICAgICAgKCoqKGNvZGUgKiopKCooaW50ICopKnBhcmFtXzEgKyAweDI4KSkoKTsKICAgICAgcGFyYW1fMVs0XSA9IDA7CiAgICAgIHBhcmFtXzIgPSBleHRyYW91dF9yMTsKICAgIH0KICAgIHBhcmFtXzFbNV0gPSAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDEwKTsKICAgIGlWYXIxID0gZnVuY18weDBjNDUyNmY4KCpwYXJhbV8xLHBhcmFtXzIsKih1bmRlZmluZWQ0ICopKGlWYXIxICsgOCksKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHhjKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLDAsJnB1U3RhY2tfMWMpOwogICAgaWYgKGlWYXIxICE9IDApIGJyZWFrOwogICAgaWYgKHB1U3RhY2tfMWNbOF0gIT0gMCkgewogICAgICBwYXJhbV8xWzNdID0gcHVTdGFja18xY1s4XTsKICAgICAgcGFyYW1fMVsxXSA9IDI7CiAgICAgIHBhcmFtXzFbNF0gPSBwdVN0YWNrXzFjWzFdOwogICAgICByZXR1cm4gMDsKICAgIH0KICAgICgqKihjb2RlICoqKSgqKGludCAqKSpwdVN0YWNrXzFjICsgMHgyOCkpKHB1U3RhY2tfMWNbMV0pOwogICAgcGFyYW1fMiA9IGV4dHJhb3V0X3IxXzAwOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+//  @ 0xc08a01e  (thumb)
+
+int FUN_0c08a01e(undefined4 *param_1,undefined4 param_2)
+
+{
+  undefined4 extraout_r1;
+  undefined4 extraout_r1_00;
+  int iVar1;
+  undefined4 *puStack_1c;
+  
+  while( true ) {
+    iVar1 = param_1[5];
+    if (iVar1 == 0) {
+      param_1[1] = 3;
+      return -0x1c;
+    }
+    if ((param_1[1] == 2) && (param_1[4] != 0)) {
+      (**(code **)(*(int *)*param_1 + 0x28))();
+      param_1[4] = 0;
+      param_2 = extraout_r1;
+    }
+    param_1[5] = *(undefined4 *)(iVar1 + 0x10);
+    iVar1 = func_0x0c4526f8(*param_1,param_2,*(undefined4 *)(iVar1 + 8),*(undefined4 *)(iVar1 + 0xc)
+                            ,0,&puStack_1c);
+    if (iVar1 != 0) break;
+    if (puStack_1c[8] != 0) {
+      param_1[3] = puStack_1c[8];
+      param_1[1] = 2;
+      param_1[4] = puStack_1c[1];
+      return 0;
+    }
+    (**(code **)(*(int *)*puStack_1c + 0x28))(puStack_1c[1]);
+    param_2 = extraout_r1_00;
+  }
+  return iVar1;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMGY0ZjNlICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjMGY0ZjNlKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgdW5kZWZpbmVkNCBpbl9jcjg7CiAgCiAgdVZhcjEgPSBjb3Byb2Nlc3Nvcl9tb3ZlZnJvbVJ0KDB4Yyw2LGluX2NyOCk7CiAgY29wcm9jZXNzb3JfbW92ZWZyb21SdDIoMHhjLDYsaW5fY3I4KTsKICAqKHNob3J0ICopKHVuYWZmX3I0ICsgMHgzMikgPSAoc2hvcnQpdVZhcjE7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+//  @ 0xc0f4f3e  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c0f4f3e(void)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  undefined4 in_cr8;
+  
+  uVar1 = coprocessor_movefromRt(0xc,6,in_cr8);
+  coprocessor_movefromRt2(0xc,6,in_cr8);
+  *(short *)(unaff_r4 + 0x32) = (short)uVar1;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

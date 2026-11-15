@@ -1,1 +1,11 @@
-Ly8gbWVkaWFfZGF0YV9nZXRfc3RvcmFnZV9pbmZvIEAgMHhjOTQ1OWUwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBtZWRpYV9kYXRhX2dldF9zdG9yYWdlX2luZm8odm9pZCkKCnsKICBtZWRpYV9kYXRhX3NvbmdfbnVtKDB4MjAxM2Q5NTApOwogIG1lZGlhX2RhdGFfZ2V0X2xpc3RfbnVtKDB4MjAxM2Q5M2MpOwogIHJldHVybjsKfQoKCg==
+// media_data_get_storage_info @ 0xc9459e0  (FUN_0c3a2658)
+
+void media_data_get_storage_info(void)
+
+{
+  media_data_song_num(0x2013d950);
+  media_data_get_list_num(0x2013d93c);
+  return;
+}
+
+

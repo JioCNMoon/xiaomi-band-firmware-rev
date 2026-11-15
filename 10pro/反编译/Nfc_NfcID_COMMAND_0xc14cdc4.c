@@ -1,1 +1,20 @@
-Ly8gTmZjX05mY0lEX0NPTU1BTkQgQCAweGMxNGNkYzQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogTmZjX05mY0lEX0NPTU1BTkQodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNjY2E2ODg7CiAgcGFyYW1fMVsweGZdID0gMHgyY2NjYTY5YzsKICBwYXJhbV8xWzJdID0gMHgyY2NjYTRiYzsKICBpZiAoKGludCkoKHVpbnQpKihieXRlICopKHBhcmFtXzEgKyAxMCkgPDwgMHgxZikgPCAwKSB7CiAgICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMVsweGNdLHBhcmFtXzFbMTBdICYgMHhmZmZmZmZmZSk7CiAgfQogIHBhcmFtXzFbMl0gPSAweDJjY2NhMzdjOwogIGZ1bmNfMHgwYzE1MGZhMChwYXJhbV8xICsgMyk7CiAgKnBhcmFtXzEgPSAweDJjY2NhNjUwOwogIHBhcmFtXzFbMHhmXSA9IDB4MmNjY2EzNmM7CiAgZnVuY18weDBjMTRiY2RjKHBhcmFtXzEgKyAweGYpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// Nfc_NfcID_COMMAND @ 0xc14cdc4  (FUN_0c3a2658)
+
+undefined4 * Nfc_NfcID_COMMAND(undefined4 *param_1)
+
+{
+  *param_1 = 0x2ccca688;
+  param_1[0xf] = 0x2ccca69c;
+  param_1[2] = 0x2ccca4bc;
+  if ((int)((uint)*(byte *)(param_1 + 10) << 0x1f) < 0) {
+    func_0x0c688864(param_1[0xc],param_1[10] & 0xfffffffe);
+  }
+  param_1[2] = 0x2ccca37c;
+  func_0x0c150fa0(param_1 + 3);
+  *param_1 = 0x2ccca650;
+  param_1[0xf] = 0x2ccca36c;
+  func_0x0c14bcdc(param_1 + 0xf);
+  return param_1;
+}
+
+

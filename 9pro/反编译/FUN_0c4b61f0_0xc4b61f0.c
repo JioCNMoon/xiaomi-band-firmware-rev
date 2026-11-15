@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjNGI2MWYwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzRiNjFmMCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIsaW50IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgYm9vbCBiVmFyMTsKICBmbG9hdCAqcGZWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgZmxvYXQgKnBmVmFyNTsKICBpbnQgaVZhcjY7CiAgaW50IGlWYXI3OwogIGZsb2F0IGZWYXI4OwogIGZsb2F0IGZWYXI5OwogIGludCBpVmFyMTA7CiAgCiAgcGZWYXIyID0gKihmbG9hdCAqKikocGFyYW1fMyArIDB4MTApOwogIGlWYXI3ID0gKihpbnQgKikocGFyYW1fNCArIDB4MTApOwogIGlWYXI0ID0gKihpbnQgKikocGFyYW1fNCArIDgpOwogIGlWYXI2ID0gKihpbnQgKikocGFyYW1fNCArIDB4Yyk7CiAgcGZWYXI1ID0gKihmbG9hdCAqKikoKihpbnQgKikocGFyYW1fMiArIDQpICsgMHgxMCk7CiAgZlZhcjkgPSAqcGZWYXI1OwogIGZWYXI4ID0gKGZsb2F0KUZQTWF4TnVtKDB4MzhkMWI3MTcscGZWYXI1WzFdIC0gZlZhcjkpOwogIGZWYXI5ID0gLWZWYXI5IC8gKGZWYXI4IC8gMjU1LjApOwogIGJWYXIxID0gZlZhcjkgPCAwLjAgPT0gTkFOKGZWYXI5KTsKICBpVmFyMTAgPSAoaW50KShmVmFyOSArIChmbG9hdCkoKHVpbnQpKGZWYXI5ICE9IDAuMCAmJiBiVmFyMSkgKiAweDNmMDAwMDAwICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAodWludCkoZlZhcjkgPT0gMC4wIHx8ICFiVmFyMSkgKiAtMHg0MTAwMDAwMCkpOwogIGlmIChpVmFyMTAgPCAwKSB7CiAgICBpVmFyMTAgPSAtMHg4MDsKICB9CiAgZWxzZSB7CiAgICBpZiAoMHhmZSA8IGlWYXIxMCkgewogICAgICBpVmFyMTAgPSAweGZmOwogICAgfQogICAgaVZhcjEwID0gKGludCkoY2hhcikoKGNoYXIpaVZhcjEwICsgLTB4ODApOwogIH0KICBmb3IgKGlWYXIzID0gMDsgaVZhcjMgPCBpVmFyNCAqIGlWYXI2OyBpVmFyMyA9IGlWYXIzICsgMSkgewogICAgKnBmVmFyMiA9IChmbG9hdCkobG9uZ2xvbmcpKCooY2hhciAqKShpVmFyNyArIGlWYXIzKSAtIGlWYXIxMCkgKiAoZlZhcjggLyAyNTUuMCk7CiAgICBwZlZhcjIgPSBwZlZhcjIgKyAxOwogIH0KICByZXR1cm4gMDsKfQoKCg==
+//  @ 0xc4b61f0  (thumb)
+
+undefined4 FUN_0c4b61f0(undefined4 param_1,int param_2,int param_3,int param_4)
+
+{
+  bool bVar1;
+  float *pfVar2;
+  int iVar3;
+  int iVar4;
+  float *pfVar5;
+  int iVar6;
+  int iVar7;
+  float fVar8;
+  float fVar9;
+  int iVar10;
+  
+  pfVar2 = *(float **)(param_3 + 0x10);
+  iVar7 = *(int *)(param_4 + 0x10);
+  iVar4 = *(int *)(param_4 + 8);
+  iVar6 = *(int *)(param_4 + 0xc);
+  pfVar5 = *(float **)(*(int *)(param_2 + 4) + 0x10);
+  fVar9 = *pfVar5;
+  fVar8 = (float)FPMaxNum(0x38d1b717,pfVar5[1] - fVar9);
+  fVar9 = -fVar9 / (fVar8 / 255.0);
+  bVar1 = fVar9 < 0.0 == NAN(fVar9);
+  iVar10 = (int)(fVar9 + (float)((uint)(fVar9 != 0.0 && bVar1) * 0x3f000000 +
+                                (uint)(fVar9 == 0.0 || !bVar1) * -0x41000000));
+  if (iVar10 < 0) {
+    iVar10 = -0x80;
+  }
+  else {
+    if (0xfe < iVar10) {
+      iVar10 = 0xff;
+    }
+    iVar10 = (int)(char)((char)iVar10 + -0x80);
+  }
+  for (iVar3 = 0; iVar3 < iVar4 * iVar6; iVar3 = iVar3 + 1) {
+    *pfVar2 = (float)(longlong)(*(char *)(iVar7 + iVar3) - iVar10) * (fVar8 / 255.0);
+    pfVar2 = pfVar2 + 1;
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,23 @@
-Ly8gIEAgMHhjM2RiMzFlICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkYjMxZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDEgcGFyYW1fNCkKCnsKICBpbnQgdW5hZmZfcjc7CiAgCiAgKih1bmRlZmluZWQxICopKHVuYWZmX3I3ICsgMykgPSBwYXJhbV80OwogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNyArIDQpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA1KTsKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjcgKyA1KSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgNik7CiAgKih1bmRlZmluZWQxICopKHVuYWZmX3I3ICsgNikgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDgpOwogICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNyArIDcpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyA5KTsKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjcgKyA4KSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhiKTsKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjcgKyA5KSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhjKTsKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjcgKyAxMCkgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4ZSk7CiAgKih1bmRlZmluZWQxICopKHVuYWZmX3I3ICsgMHhiKSA9ICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHhmKTsKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjcgKyAweGMpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDExKTsKICAqKHVuZGVmaW5lZDEgKikodW5hZmZfcjcgKyAweGQpID0gKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDEyKTsKICBmdW5jXzB4MGMwNjVjZjAoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc3db31e  (thumb)
+
+void FUN_0c3db31e(int param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  int unaff_r7;
+  
+  *(undefined1 *)(unaff_r7 + 3) = param_4;
+  *(undefined1 *)(unaff_r7 + 4) = *(undefined1 *)(param_1 + 5);
+  *(undefined1 *)(unaff_r7 + 5) = *(undefined1 *)(param_1 + 6);
+  *(undefined1 *)(unaff_r7 + 6) = *(undefined1 *)(param_1 + 8);
+  *(undefined1 *)(unaff_r7 + 7) = *(undefined1 *)(param_1 + 9);
+  *(undefined1 *)(unaff_r7 + 8) = *(undefined1 *)(param_1 + 0xb);
+  *(undefined1 *)(unaff_r7 + 9) = *(undefined1 *)(param_1 + 0xc);
+  *(undefined1 *)(unaff_r7 + 10) = *(undefined1 *)(param_1 + 0xe);
+  *(undefined1 *)(unaff_r7 + 0xb) = *(undefined1 *)(param_1 + 0xf);
+  *(undefined1 *)(unaff_r7 + 0xc) = *(undefined1 *)(param_1 + 0x11);
+  *(undefined1 *)(unaff_r7 + 0xd) = *(undefined1 *)(param_1 + 0x12);
+  func_0x0c065cf0();
+  return;
+}
+
+

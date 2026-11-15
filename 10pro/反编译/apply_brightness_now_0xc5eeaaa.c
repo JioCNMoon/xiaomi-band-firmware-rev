@@ -1,1 +1,11 @@
-Ly8gYXBwbHlfYnJpZ2h0bmVzc19ub3cgQCAweGM1ZWVhYWEgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGFwcGx5X2JyaWdodG5lc3Nfbm93KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgZnVuY18weDBjNWVkMjIwKHBhcmFtXzIpOwogIGZ1bmNfMHgwYzVlZDI5YygweDJjYmZiNDUwKTsKICByZXR1cm4gMTsKfQoKCg==
+// apply_brightness_now @ 0xc5eeaaa  (FUN_0c3a2658)
+
+undefined4 apply_brightness_now(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c5ed220(param_2);
+  func_0x0c5ed29c(0x2cbfb450);
+  return 1;
+}
+
+

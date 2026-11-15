@@ -1,1 +1,38 @@
-Ly8gYWxsX2xpc3Rfdmlld191cGRhdGUgQCAweGMwZjliOWMgICh0aHVtYikKCnZvaWQgYWxsX2xpc3Rfdmlld191cGRhdGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBieXRlIGJWYXIxOwogIHVpbnQgdVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIGJvb2wgYlZhcjM7CiAgY2hhciBpbl9aUjsKICAKICB3aGlsZSAoaW5fWlIgPT0gJ1wwJykgewogICAgYlZhcjEgPSAqKGJ5dGUgKikoKihpbnQgKikocGFyYW1fNCArIDB4MTMwKSArIDUpOwogICAgdVZhcjIgPSAodWludCliVmFyMTsKICAgIGJWYXIzID0gKGJWYXIxICYgMHgxOCkgIT0gMDsKICAgIGlmIChiVmFyMykgewogICAgICB1VmFyMiA9ICoodWludCAqKSh1bmFmZl9yNCArIDB4YTQpOwogICAgfQogICAgaWYgKGJWYXIzKSB7CiAgICAgICoodWludCAqKShwYXJhbV80ICsgMHgxMzApID0gdVZhcjI7CiAgICB9CiAgICBiVmFyMSA9ICooYnl0ZSAqKSgqKGludCAqKShwYXJhbV80ICsgMHgxMzQpICsgNSk7CiAgICB1VmFyMiA9ICh1aW50KWJWYXIxOwogICAgYlZhcjMgPSAoYlZhcjEgJiAweDE4KSAhPSAwOwogICAgaWYgKGJWYXIzKSB7CiAgICAgIHVWYXIyID0gKih1aW50ICopKHVuYWZmX3I0ICsgMHhhNCk7CiAgICB9CiAgICBpZiAoYlZhcjMpIHsKICAgICAgKih1aW50ICopKHBhcmFtXzQgKyAweDEzNCkgPSB1VmFyMjsKICAgIH0KICAgIGluX1pSID0gcGFyYW1fMyA9PSBwYXJhbV80ICsgODsKICAgIHBhcmFtXzQgPSBwYXJhbV80ICsgODsKICB9CiAgKihieXRlICopKHVuYWZmX3I0ICsgMHg0YykgPSAqKGJ5dGUgKikodW5hZmZfcjQgKyAweDRjKSBeIDB4MTg7CiAgcmV0dXJuOwp9CgoK
+// all_list_view_update @ 0xc0f9b9c  (thumb)
+
+void all_list_view_update(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  byte bVar1;
+  uint uVar2;
+  int unaff_r4;
+  bool bVar3;
+  char in_ZR;
+  
+  while (in_ZR == '\0') {
+    bVar1 = *(byte *)(*(int *)(param_4 + 0x130) + 5);
+    uVar2 = (uint)bVar1;
+    bVar3 = (bVar1 & 0x18) != 0;
+    if (bVar3) {
+      uVar2 = *(uint *)(unaff_r4 + 0xa4);
+    }
+    if (bVar3) {
+      *(uint *)(param_4 + 0x130) = uVar2;
+    }
+    bVar1 = *(byte *)(*(int *)(param_4 + 0x134) + 5);
+    uVar2 = (uint)bVar1;
+    bVar3 = (bVar1 & 0x18) != 0;
+    if (bVar3) {
+      uVar2 = *(uint *)(unaff_r4 + 0xa4);
+    }
+    if (bVar3) {
+      *(uint *)(param_4 + 0x134) = uVar2;
+    }
+    in_ZR = param_3 == param_4 + 8;
+    param_4 = param_4 + 8;
+  }
+  *(byte *)(unaff_r4 + 0x4c) = *(byte *)(unaff_r4 + 0x4c) ^ 0x18;
+  return;
+}
+
+

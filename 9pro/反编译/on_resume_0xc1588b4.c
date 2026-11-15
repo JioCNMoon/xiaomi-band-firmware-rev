@@ -1,1 +1,19 @@
-Ly8gb25fcmVzdW1lIEAgMHhjMTU4OGI0ICAodGh1bWIpCgppbnQgb25fcmVzdW1lKGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIGludCBpVmFyMTsKICAKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmICgqKGludCAqKShwYXJhbV8xICsgMHhmNCkgPD0gcGFyYW1fMykgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGlWYXIxID0gKihpbnQgKikocGFyYW1fMSArIDB4ZmMpICsgcGFyYW1fMyAqIDB4MTA7CiAgICBpZiAoKihpbnQgKikoaVZhcjEgKyAweGMpID09IHBhcmFtXzIpIGJyZWFrOwogICAgcGFyYW1fMyA9IHBhcmFtXzMgKyAxOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// on_resume @ 0xc1588b4  (thumb)
+
+int on_resume(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  
+  while( true ) {
+    if (*(int *)(param_1 + 0xf4) <= param_3) {
+      return 0;
+    }
+    iVar1 = *(int *)(param_1 + 0xfc) + param_3 * 0x10;
+    if (*(int *)(iVar1 + 0xc) == param_2) break;
+    param_3 = param_3 + 1;
+  }
+  return iVar1;
+}
+
+

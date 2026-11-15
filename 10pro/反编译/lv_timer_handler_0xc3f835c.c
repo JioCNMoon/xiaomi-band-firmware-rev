@@ -1,1 +1,13 @@
-Ly8gbHZfdGltZXJfaGFuZGxlciBAIDB4YzNmODM1YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbHZfdGltZXJfaGFuZGxlcih2b2lkKQoKewogIGZ1bmNfMHgwYzBlNzhmMCgweDIwMGNlYjgwKTsKICBmdW5jXzB4MGM0YzdjYTgoKTsKICBmdW5jXzB4MGMyMjE1YTQoMHgyMDEwYzA0OCk7CiAgZnVuY18weDBjMGU3OWI0KDB4MjAwY2ViODApOwogIHJldHVybjsKfQoKCg==
+// lv_timer_handler @ 0xc3f835c  (FUN_0c3a2658)
+
+void lv_timer_handler(void)
+
+{
+  func_0x0c0e78f0(0x200ceb80);
+  func_0x0c4c7ca8();
+  func_0x0c2215a4(0x2010c048);
+  func_0x0c0e79b4(0x200ceb80);
+  return;
+}
+
+

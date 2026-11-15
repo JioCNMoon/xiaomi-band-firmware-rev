@@ -1,1 +1,13 @@
-Ly8gc2V0U3R5bGVCb3hTaGFkb3cgQCAweGM0NDgyZGMgIChGVU5fMGMzYTI2NTgpCgpib29sIHNldFN0eWxlQm94U2hhZG93KHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjOWFlNmE4KCk7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I5N2E3YywweDJjYjk3Y2EwLDB4MmNkMWYxOTQsaVZhcjEpOwogIHJldHVybiA1IDwgaVZhcjE7Cn0KCgo=
+// setStyleBoxShadow @ 0xc4482dc  (FUN_0c3a2658)
+
+bool setStyleBoxShadow(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c9ae6a8();
+  func_0x0c130d20(6,0x2cb97a7c,0x2cb97ca0,0x2cd1f194,iVar1);
+  return 5 < iVar1;
+}
+
+

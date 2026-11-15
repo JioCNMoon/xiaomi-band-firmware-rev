@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjMWU2ZDA0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzFlNmQwNCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICAKICBzd2l0Y2gocGFyYW1fMSkgewogIGNhc2UgMDoKICBjYXNlIDM6CiAgICB1VmFyMSA9IDE7CiAgICBicmVhazsKICBkZWZhdWx0OgogICAgdVZhcjEgPSAwOwogICAgYnJlYWs7CiAgY2FzZSAyOgogICAgdVZhcjEgPSAzOwogICAgYnJlYWs7CiAgY2FzZSA0OgogICAgdVZhcjEgPSAyOwogICAgYnJlYWs7CiAgY2FzZSA2OgogICAgdVZhcjEgPSA0OwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc1e6d04  (thumb)
+
+undefined4 FUN_0c1e6d04(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  
+  switch(param_1) {
+  case 0:
+  case 3:
+    uVar1 = 1;
+    break;
+  default:
+    uVar1 = 0;
+    break;
+  case 2:
+    uVar1 = 3;
+    break;
+  case 4:
+    uVar1 = 2;
+    break;
+  case 6:
+    uVar1 = 4;
+  }
+  return uVar1;
+}
+
+

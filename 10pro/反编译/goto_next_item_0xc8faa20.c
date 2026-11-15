@@ -1,1 +1,13 @@
-Ly8gZ290b19uZXh0X2l0ZW0gQCAweGM4ZmFhMjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdvdG9fbmV4dF9pdGVtKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjOTZmYmVjKHBhcmFtXzIpOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyNzgpID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// goto_next_item @ 0xc8faa20  (FUN_0c3a2658)
+
+void goto_next_item(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c96fbec(param_2);
+  *(undefined4 *)(param_1 + 0x278) = uVar1;
+  return;
+}
+
+

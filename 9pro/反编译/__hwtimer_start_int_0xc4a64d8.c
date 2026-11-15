@@ -1,1 +1,11 @@
-Ly8gX19od3RpbWVyX3N0YXJ0X2ludCBAIDB4YzRhNjRkOCAgKHRodW1iKQoKdm9pZCBfX2h3dGltZXJfc3RhcnRfaW50KHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQyIHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGZ1bmNfMHgwYzQzNDc1MCgweDI1MjcsJnN0YWNrMHhmZmZmZmZmNixwYXJhbV8zLDAscGFyYW1fMSxwYXJhbV8yKTsKICBmdW5jXzB4MGM0MzRjYTAoMHgyNTI3KTsKICByZXR1cm47Cn0KCgo=
+// __hwtimer_start_int @ 0xc4a64d8  (thumb)
+
+void __hwtimer_start_int(undefined4 param_1,undefined2 param_2,undefined4 param_3)
+
+{
+  func_0x0c434750(0x2527,&stack0xfffffff6,param_3,0,param_1,param_2);
+  func_0x0c434ca0(0x2527);
+  return;
+}
+
+

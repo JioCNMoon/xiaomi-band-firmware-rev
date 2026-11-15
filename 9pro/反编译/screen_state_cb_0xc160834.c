@@ -1,1 +1,20 @@
-Ly8gc2NyZWVuX3N0YXRlX2NiIEAgMHhjMTYwODM0ICAodGh1bWIpCgp1aW50IHNjcmVlbl9zdGF0ZV9jYihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsaW50IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICAKICBpZiAocGFyYW1fNCA9PSAweDNkKSB7CiAgICB1VmFyMSA9ICh1aW50KSooYnl0ZSAqKShwYXJhbV8xICsgcGFyYW1fMik7CiAgICBpZiAoMHgxZCA8IHVWYXIxKSB7CiAgICAgIHJldHVybiAodWludCkodVZhcjEgPT0gMHhiMSk7CiAgICB9CiAgICBpZiAoMHgxNSA8IHVWYXIxKSB7CiAgICAgIHJldHVybiAweDIyNDAwMDAwVSA+PiB1VmFyMSAmIDE7CiAgICB9CiAgfQogIHJldHVybiAwOwp9CgoK
+// screen_state_cb @ 0xc160834  (thumb)
+
+uint screen_state_cb(int param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  uint uVar1;
+  
+  if (param_4 == 0x3d) {
+    uVar1 = (uint)*(byte *)(param_1 + param_2);
+    if (0x1d < uVar1) {
+      return (uint)(uVar1 == 0xb1);
+    }
+    if (0x15 < uVar1) {
+      return 0x22400000U >> uVar1 & 1;
+    }
+  }
+  return 0;
+}
+
+

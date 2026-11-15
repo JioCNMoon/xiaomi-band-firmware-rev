@@ -1,1 +1,15 @@
-Ly8gY2FyX2N0cmxfbmF2aV9zY3JlZW5fc3RhdGVfY2IgQCAweGNhMjk5ZjQgIChGVU5fMGMzYTI2NTgpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgY2FyX2N0cmxfbmF2aV9zY3JlZW5fc3RhdGVfY2IodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICB1bmRlZmluZWQyIHVuYWZmX3I3OwogIAogICoodW5kZWZpbmVkMiAqKShwYXJhbV8zICsgNCkgPSB1bmFmZl9yNzsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIEZVTl8wYzEyNGZkOCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// car_ctrl_navi_screen_state_cb @ 0xca299f4  (FUN_0c3a2658)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void car_ctrl_navi_screen_state_cb(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined2 unaff_r7;
+  
+  *(undefined2 *)(param_3 + 4) = unaff_r7;
+                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  halt_baddata();
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gc3dpdGNoX3dhdGNoZmFjZV9wb2ludGVyIEAgMHhjMTgxMjYwICAodGh1bWIpCgp2b2lkIHN3aXRjaF93YXRjaGZhY2VfcG9pbnRlcih2b2lkKQoKewogIGRvIHsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBEbyBub3RoaW5nIGJsb2NrIHdpdGggaW5maW5pdGUgbG9vcCAqLwogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+// switch_watchface_pointer @ 0xc181260  (thumb)
+
+void switch_watchface_pointer(void)
+
+{
+  do {
+                    /* WARNING: Do nothing block with infinite loop */
+  } while( true );
+}
+
+

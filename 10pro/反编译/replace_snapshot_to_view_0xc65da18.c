@@ -1,1 +1,10 @@
-Ly8gcmVwbGFjZV9zbmFwc2hvdF90b192aWV3IEAgMHhjNjVkYTE4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCByZXBsYWNlX3NuYXBzaG90X3RvX3ZpZXcodm9pZCkKCnsKICBmdW5jXzB4MGM2NWEzMTAoMHg4MDA3KTsKICByZXR1cm47Cn0KCgo=
+// replace_snapshot_to_view @ 0xc65da18  (FUN_0c3a2658)
+
+void replace_snapshot_to_view(void)
+
+{
+  func_0x0c65a310(0x8007);
+  return;
+}
+
+

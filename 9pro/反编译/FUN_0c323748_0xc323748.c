@@ -1,1 +1,40 @@
-Ly8gIEAgMHhjMzIzNzQ4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMyMzc0OChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBieXRlICpwYlZhcjE7CiAgYnl0ZSAqcGJWYXIyOwogIGJ5dGUgYlZhcjM7CiAgYm9vbCBiVmFyNDsKICAKICBwYlZhcjEgPSAqKGJ5dGUgKiopKCpwaVJhbTIwMGQ0ZWFjICsgMHg1OCk7CiAgcGJWYXIyID0gcGJWYXIxOwogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKHBiVmFyMiA9PSAoYnl0ZSAqKTB4MCkgewogICAgICBmb3IgKDsgcGJWYXIxICE9IChieXRlICopMHgwOyBwYlZhcjEgPSAqKGJ5dGUgKiopKHBiVmFyMSArIC04KSkgewogICAgICAgIGJWYXIzID0gcGJWYXIxWzJdOwogICAgICAgIGJWYXI0ID0gKGludCkoKHVpbnQpYlZhcjMgPDwgMHgxZCkgPCAwOwogICAgICAgIGlmIChiVmFyNCkgewogICAgICAgICAgYlZhcjMgPSBiVmFyMyAmIDB4ZmIgfCAxOwogICAgICAgIH0KICAgICAgICBpZiAoYlZhcjQpIHsKICAgICAgICAgIHBiVmFyMVsyXSA9IGJWYXIzOwogICAgICAgIH0KICAgICAgfQogICAgICByZW5kZXJQYWdlKHBhcmFtXzEsMCwxKTsKICAgICAgcmV0dXJuIDE7CiAgICB9CiAgICBpZiAoKChwYlZhcjJbMl0gJiA5KSA9PSAxKSAmJgogICAgICAgKCgtMSA8IChpbnQpKCh1aW50KXBiVmFyMlsxXSA8PCAweDFmKSB8fAogICAgICAgICgoKihieXRlICoqKShwYlZhcjIgKyAweDE0KSAhPSAoYnl0ZSAqKTB4MCAmJiAoKCoqKGJ5dGUgKiopKHBiVmFyMiArIDB4MTQpICYgOSkgPT0gMCkpKSkpKQogICAgYnJlYWs7CiAgICBwYlZhcjIgPSAqKGJ5dGUgKiopKHBiVmFyMiArIC04KTsKICB9CiAgcGJWYXIyWzJdID0gcGJWYXIyWzJdICYgMHhmZTsKICBGVU5fMGMzMjM3MTAocGFyYW1fMSwodWludCkqcGJWYXIyICsgKHVpbnQpKih1c2hvcnQgKikocGFyYW1fMSArIDgpICogMHgxMDAwMCxwYlZhcjIgKyAzLAogICAgICAgICAgICAgICAodWludCkqcGJWYXIyLHBhcmFtXzQpOwogIHJldHVybiAwOwp9CgoK
+//  @ 0xc323748  (thumb)
+
+undefined4 FUN_0c323748(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  byte *pbVar1;
+  byte *pbVar2;
+  byte bVar3;
+  bool bVar4;
+  
+  pbVar1 = *(byte **)(*piRam200d4eac + 0x58);
+  pbVar2 = pbVar1;
+  while( true ) {
+    if (pbVar2 == (byte *)0x0) {
+      for (; pbVar1 != (byte *)0x0; pbVar1 = *(byte **)(pbVar1 + -8)) {
+        bVar3 = pbVar1[2];
+        bVar4 = (int)((uint)bVar3 << 0x1d) < 0;
+        if (bVar4) {
+          bVar3 = bVar3 & 0xfb | 1;
+        }
+        if (bVar4) {
+          pbVar1[2] = bVar3;
+        }
+      }
+      renderPage(param_1,0,1);
+      return 1;
+    }
+    if (((pbVar2[2] & 9) == 1) &&
+       ((-1 < (int)((uint)pbVar2[1] << 0x1f) ||
+        ((*(byte **)(pbVar2 + 0x14) != (byte *)0x0 && ((**(byte **)(pbVar2 + 0x14) & 9) == 0))))))
+    break;
+    pbVar2 = *(byte **)(pbVar2 + -8);
+  }
+  pbVar2[2] = pbVar2[2] & 0xfe;
+  FUN_0c323710(param_1,(uint)*pbVar2 + (uint)*(ushort *)(param_1 + 8) * 0x10000,pbVar2 + 3,
+               (uint)*pbVar2,param_4);
+  return 0;
+}
+
+

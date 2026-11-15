@@ -1,1 +1,48 @@
-Ly8gIEAgMHhjMzUyNWQ2ICAodGh1bWIpCgpmbG9hdCBGVU5fMGMzNTI1ZDYoZmxvYXQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgc2hvcnQgc1ZhcjI7CiAgZmxvYXQgaW5fczE0OwogIGZsb2F0IGZWYXIzOwogIAogIHNWYXIyID0gKihzaG9ydCAqKShwYXJhbV8yICsgMHgxMCk7CiAgaWYgKHNWYXIyID09IDB4MTUpIHsKICAgIHBhcmFtXzEgPSAtKHBhcmFtXzEgKiAocGFyYW1fMSAtIDIuMCkpOwogIH0KICBlbHNlIGlmIChzVmFyMiA9PSAweDE2KSB7CiAgICBwYXJhbV8xID0gcGFyYW1fMSArIHBhcmFtXzE7CiAgICBmVmFyMyA9IDEuMDsKICAgIGlWYXIxID0gKHVpbnQpKHBhcmFtXzEgPCAxLjApIDw8IDB4MWY7CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICBwYXJhbV8xID0gcGFyYW1fMSAtIDEuMDsKICAgICAgaW5fczE0ID0gMi4wOwogICAgfQogICAgaWYgKGlWYXIxIDwgMCkgewogICAgICBmVmFyMyA9IDAuNTsKICAgIH0KICAgIGlmICgtMSA8IGlWYXIxKSB7CiAgICAgIGluX3MxNCA9IHBhcmFtXzEgLSBpbl9zMTQ7CiAgICAgIGZWYXIzID0gLTEuMDsKICAgIH0KICAgIGlmIChpVmFyMSA8IDApIHsKICAgICAgZlZhcjMgPSBwYXJhbV8xICogZlZhcjM7CiAgICB9CiAgICBpZiAoLTEgPCBpVmFyMSkgewogICAgICBmVmFyMyA9IGZWYXIzICsgcGFyYW1fMSAqIGluX3MxNDsKICAgICAgcGFyYW1fMSA9IC0wLjU7CiAgICB9CiAgICBwYXJhbV8xID0gZlZhcjMgKiBwYXJhbV8xOwogIH0KICBlbHNlIGlmIChzVmFyMiA9PSAweDE0KSB7CiAgICBwYXJhbV8xID0gcGFyYW1fMSAqIHBhcmFtXzE7CiAgfQogIGVsc2UgewogICAgcGFyYW1fMSA9IDEuMDsKICB9CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc3525d6  (thumb)
+
+float FUN_0c3525d6(float param_1,int param_2)
+
+{
+  int iVar1;
+  short sVar2;
+  float in_s14;
+  float fVar3;
+  
+  sVar2 = *(short *)(param_2 + 0x10);
+  if (sVar2 == 0x15) {
+    param_1 = -(param_1 * (param_1 - 2.0));
+  }
+  else if (sVar2 == 0x16) {
+    param_1 = param_1 + param_1;
+    fVar3 = 1.0;
+    iVar1 = (uint)(param_1 < 1.0) << 0x1f;
+    if (-1 < iVar1) {
+      param_1 = param_1 - 1.0;
+      in_s14 = 2.0;
+    }
+    if (iVar1 < 0) {
+      fVar3 = 0.5;
+    }
+    if (-1 < iVar1) {
+      in_s14 = param_1 - in_s14;
+      fVar3 = -1.0;
+    }
+    if (iVar1 < 0) {
+      fVar3 = param_1 * fVar3;
+    }
+    if (-1 < iVar1) {
+      fVar3 = fVar3 + param_1 * in_s14;
+      param_1 = -0.5;
+    }
+    param_1 = fVar3 * param_1;
+  }
+  else if (sVar2 == 0x14) {
+    param_1 = param_1 * param_1;
+  }
+  else {
+    param_1 = 1.0;
+  }
+  return param_1;
+}
+
+

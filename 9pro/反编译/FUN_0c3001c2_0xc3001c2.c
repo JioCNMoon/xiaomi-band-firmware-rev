@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzAwMWMyICAodGh1bWIpCgp2b2lkIEZVTl8wYzMwMDFjMih1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQsCiAgICAgICAgICAgICAgICAgdW5kZWZpbmVkNCBwYXJhbV81KQoKewogIGRhdGFNYXAocGFyYW1fMSxwYXJhbV8yLHBhcmFtXzUsMCwmc3RhY2sweDAwMDAwMDA0LDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3001c2  (thumb)
+
+void FUN_0c3001c2(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5)
+
+{
+  dataMap(param_1,param_2,param_5,0,&stack0x00000004,0);
+  return;
+}
+
+

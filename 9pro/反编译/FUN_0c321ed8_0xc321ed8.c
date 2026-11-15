@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMzIxZWQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyMWVkOCh2b2lkKQoKewogIGlmICgoaW50KSh1UmFtMjAwZDUyZDQgPDwgMHgxNCkgPCAwKSB7CiAgICBmdW5jXzB4MGM0MjY3NDQoKTsKICAgIEZVTl8wYzMyMWQwMCgpOwogICAgdVJhbTIwMGQ1MmQ0ID0gdVJhbTIwMGQ1MmQ0ICYgMHhmZmZmZjdmZjsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc321ed8  (thumb)
+
+void FUN_0c321ed8(void)
+
+{
+  if ((int)(uRam200d52d4 << 0x14) < 0) {
+    func_0x0c426744();
+    FUN_0c321d00();
+    uRam200d52d4 = uRam200d52d4 & 0xfffff7ff;
+  }
+  return;
+}
+
+

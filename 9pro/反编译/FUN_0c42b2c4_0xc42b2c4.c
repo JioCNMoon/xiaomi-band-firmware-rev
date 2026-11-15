@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjNDJiMmM0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGM0MmIyM2MpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzQyYjI4NikgKi8KCnZvaWQgRlVOXzBjNDJiMmM0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgaW50ICp1bmFmZl9yNTsKICB1bmRlZmluZWQ0ICp1bmFmZl9yNjsKICBpbnQgaVZhcjI7CiAgCiAgd2hpbGUgKGZ1bmNfMHgwYzFiYzhiOCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4YyksKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA4KSxwYXJhbV8zLDApLAogICAgICAgIHVuYWZmX3I0ID09IDApIHsKICAgIHVuYWZmX3I0ID0gMTsKICAgIGlWYXIyID0gKnVuYWZmX3I1OwogICAgdVZhcjEgPSBmdW5jXzB4MGMxZjAyYjQoKnVuYWZmX3I2KTsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMiArIDB4YykgPSB1VmFyMTsKICAgIGZ1bmNfMHgwYzFmNWFkNCgqKHVuZGVmaW5lZDQgKikoKnVuYWZmX3I1ICsgMHhjKSwwLHVSYW0yMDBjYzUyNCk7CiAgICBpVmFyMiA9ICooaW50ICopKCooaW50ICopKCp1bmFmZl9yNSArIDB4YykgKyAweDYwKTsKICAgIGlmIChpVmFyMiA9PSAwKSB7CiAgICAgIGZ1bmNfMHgwYzFjMTE1OCgpOwogICAgICBpVmFyMiA9ICooaW50ICopKCp1bmFmZl9yNSArIDB4Yyk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgZnVuY18weDBjMWMxMTU4KGlWYXIyKTsKICAgIH0KICAgIGZ1bmNfMHgwYzFiYmFiYShpVmFyMiw0KTsKICAgIHBhcmFtXzEgPSAqdW5hZmZfcjU7CiAgICBwYXJhbV8zID0gMHhlOwogIH0KICBmdW5jXzB4MGMxYzJlZmEoKnVuYWZmX3I2LDB4MjAsMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc42b2c4  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c42b23c) */
+/* WARNING: Removing unreachable block (ram,0x0c42b286) */
+
+void FUN_0c42b2c4(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  int *unaff_r5;
+  undefined4 *unaff_r6;
+  int iVar2;
+  
+  while (func_0x0c1bc8b8(*(undefined4 *)(param_1 + 0xc),*(undefined4 *)(param_1 + 8),param_3,0),
+        unaff_r4 == 0) {
+    unaff_r4 = 1;
+    iVar2 = *unaff_r5;
+    uVar1 = func_0x0c1f02b4(*unaff_r6);
+    *(undefined4 *)(iVar2 + 0xc) = uVar1;
+    func_0x0c1f5ad4(*(undefined4 *)(*unaff_r5 + 0xc),0,uRam200cc524);
+    iVar2 = *(int *)(*(int *)(*unaff_r5 + 0xc) + 0x60);
+    if (iVar2 == 0) {
+      func_0x0c1c1158();
+      iVar2 = *(int *)(*unaff_r5 + 0xc);
+    }
+    else {
+      func_0x0c1c1158(iVar2);
+    }
+    func_0x0c1bbaba(iVar2,4);
+    param_1 = *unaff_r5;
+    param_3 = 0xe;
+  }
+  func_0x0c1c2efa(*unaff_r6,0x20,0);
+  return;
+}
+
+

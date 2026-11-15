@@ -1,1 +1,14 @@
-Ly8gIEAgMHhjMzk5NWYwICAodGh1bWIpCgp2b2lkIEZVTl8wYzM5OTVmMChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxOwogIAogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyNDIpID0gMDsKICBhcHBlbmRfc3lzdGVtX3RpbWVfdG9fYnVmZmVyKHBhcmFtXzEscGFyYW1fMiwweDEwMDAwLDAscGFyYW1fNCk7CiAgYXBwZW5kX3N5c3RlbV90aW1lX3RvX2J1ZmZlcihwYXJhbV8xLGV4dHJhb3V0X3IxLDB4ODAwMDAsMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc3995f0  (thumb)
+
+void FUN_0c3995f0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 extraout_r1;
+  
+  *(undefined1 *)(param_1 + 0x242) = 0;
+  append_system_time_to_buffer(param_1,param_2,0x10000,0,param_4);
+  append_system_time_to_buffer(param_1,extraout_r1,0x80000,0);
+  return;
+}
+
+

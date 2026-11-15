@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjM2JiZGU0ICAodGh1bWIpCgpzaG9ydCBGVU5fMGMzYmJkZTQoc2hvcnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHNob3J0IHBhcmFtXzQpCgp7CiAgcmV0dXJuIHBhcmFtXzEgKyAoOTAwIC0gcGFyYW1fNCkgKiAyOwp9CgoK
+//  @ 0xc3bbde4  (thumb)
+
+short FUN_0c3bbde4(short param_1,undefined4 param_2,undefined4 param_3,short param_4)
+
+{
+  return param_1 + (900 - param_4) * 2;
+}
+
+

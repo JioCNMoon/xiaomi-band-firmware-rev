@@ -1,1 +1,10 @@
-Ly8gYmluYXJ5X3BhcnNlX2dldF9vbmVfb2ZfaW1nYXJyYXkgQCAweGMzOTViNTYgICh0aHVtYikKCnZvaWQgYmluYXJ5X3BhcnNlX2dldF9vbmVfb2ZfaW1nYXJyYXkoaW50IHBhcmFtXzEsc2hvcnQgcGFyYW1fMikKCnsKICBmdW5jXzB4MGM0MzRmNjgoKih1bmRlZmluZWQ0ICopKCooaW50ICopKHBhcmFtXzEgKyAweDQ4KSArIDB4MTQpLChpbnQpcGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// binary_parse_get_one_of_imgarray @ 0xc395b56  (thumb)
+
+void binary_parse_get_one_of_imgarray(int param_1,short param_2)
+
+{
+  func_0x0c434f68(*(undefined4 *)(*(int *)(param_1 + 0x48) + 0x14),(int)param_2);
+  return;
+}
+
+

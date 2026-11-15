@@ -1,1 +1,12 @@
-Ly8gc3lzdGVtX2NyeXB0b193cmFwX3NpZ24gQCAweGMzYjc0NTAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogc3lzdGVtX2NyeXB0b193cmFwX3NpZ24odW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkMTM3ZDg7CiAgZnVuY18weDBjM2IzYTQ4KCk7CiAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzEsMHgzOCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// system_crypto_wrap_sign @ 0xc3b7450  (FUN_0c3a2658)
+
+undefined4 * system_crypto_wrap_sign(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd137d8;
+  func_0x0c3b3a48();
+  func_0x0c688864(param_1,0x38);
+  return param_1;
+}
+
+

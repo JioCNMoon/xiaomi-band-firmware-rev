@@ -1,1 +1,14 @@
-Ly8gcmVwZWF0ZV9ydWxlX3NldHRpbmcgQCAweGMzM2M0ODQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlcGVhdGVfcnVsZV9zZXR0aW5nKGludCBwYXJhbV8xKQoKewogIHVzaG9ydCBhdVN0YWNrX2MgWzJdOwogIAogIGF1U3RhY2tfY1swXSA9ICh1c2hvcnQpKCgqKHVzaG9ydCAqKShwYXJhbV8xICsgMHg0ODApICYgMHhmZikgPDwgOCkgfAogICAgICAgICAgICAgICAgICoodXNob3J0ICopKHBhcmFtXzEgKyAweDQ4MCkgPj4gODsKICBmdW5jXzB4MGMzM2QzMWMocGFyYW1fMSwweDIwLDIsYXVTdGFja19jKTsKICByZXR1cm47Cn0KCgo=
+// repeate_rule_setting @ 0xc33c484  (FUN_0c3a2658)
+
+void repeate_rule_setting(int param_1)
+
+{
+  ushort auStack_c [2];
+  
+  auStack_c[0] = (ushort)((*(ushort *)(param_1 + 0x480) & 0xff) << 8) |
+                 *(ushort *)(param_1 + 0x480) >> 8;
+  func_0x0c33d31c(param_1,0x20,2,auStack_c);
+  return;
+}
+
+

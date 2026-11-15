@@ -1,1 +1,25 @@
-Ly8gIEAgMHhjMjE3ZWI0ICAodGh1bWIpCgppbnQgRlVOXzBjMjE3ZWI0KGludCBwYXJhbV8xKQoKewogIGNvZGUgKnBjVmFyMTsKICBzaG9ydCBzVmFyMjsKICBzaG9ydCBzVmFyMzsKICBpbnQgaVZhcjQ7CiAgaW50IGlWYXI1OwogIAogIGlmIChwYXJhbV8xID09IDApIHsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBEb2VzIG5vdCByZXR1cm4gKi8KICAgIHBjVmFyMSA9IChjb2RlICopc29mdHdhcmVfdWRmKDB4ZmYsMHhjMjE3ZWJjKTsKICAgICgqcGNWYXIxKSgpOwogIH0KICBpVmFyNSA9ICooaW50ICopKHBhcmFtXzEgKyA0KTsKICBzVmFyMiA9ICooc2hvcnQgKikocGFyYW1fMSArIDB4MTQpOwogIGlWYXI0ID0gZnVuY18weDBjMWJiY2M4KGlWYXI1KTsKICBzVmFyMyA9ICooc2hvcnQgKikoaVZhcjUgKyAweDE0KTsKICBpVmFyNSA9IGZ1bmNfMHgwYzQ1OTdiNihpVmFyNSk7CiAgcmV0dXJuICgoaW50KXNWYXIyIC0gKHNWYXIzIC0gaVZhcjQpKSAtIGlWYXI1Owp9CgoK
+//  @ 0xc217eb4  (thumb)
+
+int FUN_0c217eb4(int param_1)
+
+{
+  code *pcVar1;
+  short sVar2;
+  short sVar3;
+  int iVar4;
+  int iVar5;
+  
+  if (param_1 == 0) {
+                    /* WARNING: Does not return */
+    pcVar1 = (code *)software_udf(0xff,0xc217ebc);
+    (*pcVar1)();
+  }
+  iVar5 = *(int *)(param_1 + 4);
+  sVar2 = *(short *)(param_1 + 0x14);
+  iVar4 = func_0x0c1bbcc8(iVar5);
+  sVar3 = *(short *)(iVar5 + 0x14);
+  iVar5 = func_0x0c4597b6(iVar5);
+  return ((int)sVar2 - (sVar3 - iVar4)) - iVar5;
+}
+
+

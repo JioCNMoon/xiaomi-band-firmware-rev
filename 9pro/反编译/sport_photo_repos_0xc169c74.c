@@ -1,1 +1,47 @@
-Ly8gc3BvcnRfcGhvdG9fcmVwb3MgQCAweGMxNjljNzQgICh0aHVtYikKCnVuZGVmaW5lZDggc3BvcnRfcGhvdG9fcmVwb3ModW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDggdVZhcjQ7CiAgdW5kZWZpbmVkOCB1VmFyNTsKICB1bmRlZmluZWQ0ICppbl9zdGFja18wMDAwMDAwNDsKICBpbnQgaW5fc3RhY2tfMDAwMDAwMDg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfYTA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfOWM7CiAgaW50IGFpU3RhY2tfOTggWzMyXTsKICAKICB1VmFyNCA9IGFsaXBheV9zcG9ydHNfb25fZGVzdG9yeSgpOwogIGlWYXIxID0gKGludCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKTsKICBpZiAoaVZhcjEgPT0gNikgewogICAgcmV0dXJuIHVWYXI0OwogIH0KICBpZiAoKGluX3N0YWNrXzAwMDAwMDA4ID09IDApICYmIChpbl9zdGFja18wMDAwMDAwNFsxXSAhPSAzKSkgewogICAgdVZhcjUgPSBjcmVhdGVfdGltZW91dF93YWtlbG9jayhwYXJhbV8xLGFpU3RhY2tfOTgsKmluX3N0YWNrXzAwMDAwMDA0KTsKICAgIHVWYXIyID0gKHVuZGVmaW5lZDQpKCh1bG9uZ2xvbmcpdVZhcjUgPj4gMHgyMCk7CiAgICBpZiAoKGludCl1VmFyNSA9PSAwKSB7CiAgICAgIGlWYXIzID0gYWlTdGFja185OFswXTsKICAgICAgaWYgKGFpU3RhY2tfOThbMF0gLSAyVSA8IDB4MjMpIGdvdG8gTEFCXzBjMTY5Y2NhOwogICAgICBGVU5fMGMxNGQ5ZWEocGFyYW1fMSwweDJjNjYzMmUyKTsKICAgICAgdVZhcjIgPSBleHRyYW91dF9yMTsKICAgIH0KICAgIEZVTl8wYzE0YzBkMChwYXJhbV8xLHVWYXIyLChpbnQpdVZhcjQsaVZhcjEpOwogIH0KICBlbHNlIHsKICAgIGlWYXIzID0gMTA7CkxBQl8wYzE2OWNjYToKICAgIHVWYXI0ID0gcmVzZXRfc2V0dGluZyhwYXJhbV8xLCZ1U3RhY2tfYTAsKGludCl1VmFyNCxpVmFyMSk7CiAgICBpZiAoKGludCl1VmFyNCA9PSAwKSB7CiAgICAgIG9uX3BhdXNlKGFpU3RhY2tfOTgsKGludCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKSx1U3RhY2tfYTAsdVN0YWNrXzljLGlWYXIzLDAsMCk7CiAgICAgIHVWYXI0ID0gRlVOXzBjMTRlYTdhKHBhcmFtXzEsYWlTdGFja185OCk7CiAgICAgIHJldHVybiB1VmFyNDsKICAgIH0KICB9CiAgcmV0dXJuIDB4NjAwMDAwMDAwOwp9CgoK
+// sport_photo_repos @ 0xc169c74  (thumb)
+
+undefined8 sport_photo_repos(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 extraout_r1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  undefined4 *in_stack_00000004;
+  int in_stack_00000008;
+  undefined4 uStack_a0;
+  undefined4 uStack_9c;
+  int aiStack_98 [32];
+  
+  uVar4 = alipay_sports_on_destory();
+  iVar1 = (int)((ulonglong)uVar4 >> 0x20);
+  if (iVar1 == 6) {
+    return uVar4;
+  }
+  if ((in_stack_00000008 == 0) && (in_stack_00000004[1] != 3)) {
+    uVar5 = create_timeout_wakelock(param_1,aiStack_98,*in_stack_00000004);
+    uVar2 = (undefined4)((ulonglong)uVar5 >> 0x20);
+    if ((int)uVar5 == 0) {
+      iVar3 = aiStack_98[0];
+      if (aiStack_98[0] - 2U < 0x23) goto LAB_0c169cca;
+      FUN_0c14d9ea(param_1,0x2c6632e2);
+      uVar2 = extraout_r1;
+    }
+    FUN_0c14c0d0(param_1,uVar2,(int)uVar4,iVar1);
+  }
+  else {
+    iVar3 = 10;
+LAB_0c169cca:
+    uVar4 = reset_setting(param_1,&uStack_a0,(int)uVar4,iVar1);
+    if ((int)uVar4 == 0) {
+      on_pause(aiStack_98,(int)((ulonglong)uVar4 >> 0x20),uStack_a0,uStack_9c,iVar3,0,0);
+      uVar4 = FUN_0c14ea7a(param_1,aiStack_98);
+      return uVar4;
+    }
+  }
+  return 0x600000000;
+}
+
+

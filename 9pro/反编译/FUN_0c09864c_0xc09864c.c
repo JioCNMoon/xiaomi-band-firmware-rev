@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMDk4NjRjICAodGh1bWIpCgp1aW50IEZVTl8wYzA5ODY0Yyh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgcmV0dXJuICgodWludCkqKGJ5dGUgKikocGFyYW1fMiArIDB4NmUpIDw8IDB4MWUpID4+IDB4MWY7Cn0KCgo=
+//  @ 0xc09864c  (thumb)
+
+uint FUN_0c09864c(undefined4 param_1,int param_2)
+
+{
+  return ((uint)*(byte *)(param_2 + 0x6e) << 0x1e) >> 0x1f;
+}
+
+

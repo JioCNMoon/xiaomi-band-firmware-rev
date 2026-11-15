@@ -1,1 +1,12 @@
-Ly8gcmVhZGp1c3Rfc2Nyb2xsIEAgMHhjM2MxZjE4ICAodGh1bWIpCgp2b2lkIHJlYWRqdXN0X3Njcm9sbCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICAKICAqKGJ5dGUgKikodW5hZmZfcjQgKyAxOTkpID0gKihieXRlICopKHVuYWZmX3I0ICsgMTk5KSB8IDB4NDA7CiAgcmV0dXJuOwp9CgoK
+// readjust_scroll @ 0xc3c1f18  (thumb)
+
+void readjust_scroll(void)
+
+{
+  int unaff_r4;
+  
+  *(byte *)(unaff_r4 + 199) = *(byte *)(unaff_r4 + 199) | 0x40;
+  return;
+}
+
+

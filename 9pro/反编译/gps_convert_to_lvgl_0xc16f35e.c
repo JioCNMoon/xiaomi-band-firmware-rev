@@ -1,1 +1,12 @@
-Ly8gZ3BzX2NvbnZlcnRfdG9fbHZnbCBAIDB4YzE2ZjM1ZSAgKHRodW1iKQoKdW5kZWZpbmVkOCBncHNfY29udmVydF90b19sdmdsKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjQ7CiAgCiAgKnVuYWZmX3I0ID0gMDsKICByZXR1cm4gMHg2MDAwMDAwMDA7Cn0KCgo=
+// gps_convert_to_lvgl @ 0xc16f35e  (thumb)
+
+undefined8 gps_convert_to_lvgl(void)
+
+{
+  undefined4 *unaff_r4;
+  
+  *unaff_r4 = 0;
+  return 0x600000000;
+}
+
+

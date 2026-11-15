@@ -1,1 +1,10 @@
-Ly8gcXJjb2RlZ2VuX2VuY29kZVNlZ21lbnRzQWR2YW5jZWQgQCAweGM2Mjk2ODAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHFyY29kZWdlbl9lbmNvZGVTZWdtZW50c0FkdmFuY2VkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGM2Mjk1MzgocGFyYW1fMSwzLDB4MmNjMDU0YjApOwogIHJldHVybjsKfQoKCg==
+// qrcodegen_encodeSegmentsAdvanced @ 0xc629680  (FUN_0c3a2658)
+
+void qrcodegen_encodeSegmentsAdvanced(undefined4 param_1)
+
+{
+  func_0x0c629538(param_1,3,0x2cc054b0);
+  return;
+}
+
+

@@ -1,1 +1,64 @@
-Ly8gZGVzdG9yeV9pbnRlcnZhbF90cmFpbl9ndWlkZV92aWV3IEAgMHhjMTY5ZGRjICAodGh1bWIpCgp1bmRlZmluZWQ0IGRlc3RvcnlfaW50ZXJ2YWxfdHJhaW5fZ3VpZGVfdmlldyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdWludCB1VmFyMzsKICB1bmRlZmluZWQ4IHVWYXI0OwogIHVuZGVmaW5lZDQgKmluX3N0YWNrXzAwMDAwMDA0OwogIHVpbnQgdVN0YWNrX2I0OwogIGludCBpU3RhY2tfYjA7CiAgdWludCB1U3RhY2tfYWM7CiAgdW5kZWZpbmVkMSBhdVN0YWNrX2E4IFsxMzJdOwogIAogIHVWYXI0ID0gYWxpcGF5X3Nwb3J0c19vbl9kZXN0b3J5KCk7CiAgaVZhcjEgPSAoaW50KSgodWxvbmdsb25nKXVWYXI0ID4+IDB4MjApOwogIHVWYXIyID0gKHVuZGVmaW5lZDQpdVZhcjQ7CiAgaWYgKGlWYXIxICE9IDYpIHsKICAgIGlWYXIxID0gcmVzZXRfc2V0dGluZyhwYXJhbV8xLCZpU3RhY2tfYjAsdVZhcjIsaVZhcjEpOwogICAgaWYgKChpVmFyMSA9PSAwKSAmJgogICAgICAgKGlWYXIxID0gY3JlYXRlX3RpbWVvdXRfd2FrZWxvY2socGFyYW1fMSwmdVN0YWNrX2I0LCppbl9zdGFja18wMDAwMDAwNCxpbl9zdGFja18wMDAwMDAwNFsxXSksCiAgICAgICBpVmFyMSA9PSAwKSkgewogICAgICB1VmFyNCA9IGZ1bmNfMHgwYzQ4NjYwYyhpU3RhY2tfYjAsdVN0YWNrX2FjICYgMHg3ZmZmZmZmZiwweGZmZmZmZmZmLDB4N2ZlZmZmZmYpOwogICAgICB1VmFyMiA9ICh1bmRlZmluZWQ0KSgodWxvbmdsb25nKXVWYXI0ID4+IDB4MjApOwogICAgICBpZiAoKGludCl1VmFyNCA9PSAwKSB7CiAgICAgICAgdVZhcjQgPSBmdW5jXzB4MGM0ODY1ZjgoaVN0YWNrX2IwLHVTdGFja19hYyAmIDB4N2ZmZmZmZmYsMHhmZmZmZmZmZiwweDdmZWZmZmZmKTsKICAgICAgICB1VmFyMiA9ICh1bmRlZmluZWQ0KSgodWxvbmdsb25nKXVWYXI0ID4+IDB4MjApOwogICAgICAgIGlmICgoaW50KXVWYXI0ID09IDApIHsKICAgICAgICAgIGlmIChpbl9zdGFja18wMDAwMDAwNFsxXSA9PSAzKSB7CiAgICAgICAgICAgIGlWYXIxID0gMDsKICAgICAgICAgICAgdVZhcjMgPSAwOwogICAgICAgICAgfQogICAgICAgICAgZWxzZSB7CiAgICAgICAgICAgIGlmICgxMDAgPCB1U3RhY2tfYjQpIHsKICAgICAgICAgICAgICB1VmFyMiA9IEZVTl8wYzE0ZDllYShwYXJhbV8xLDB4MmM2NjMzMDEpOwogICAgICAgICAgICAgIHJldHVybiB1VmFyMjsKICAgICAgICAgICAgfQogICAgICAgICAgICB1VmFyMyA9IDE7CiAgICAgICAgICAgIGlWYXIxID0gdVN0YWNrX2I0ICsgMTsKICAgICAgICAgIH0KICAgICAgICAgIG9uX3BhdXNlKGF1U3RhY2tfYTgsdVZhcjIsaVN0YWNrX2IwLHVTdGFja19hYywxMCxpVmFyMSx1VmFyMyB8IDQpOwogICAgICAgICAgdVZhcjIgPSBGVU5fMGMxNGVhN2EocGFyYW1fMSxhdVN0YWNrX2E4KTsKICAgICAgICAgIHJldHVybiB1VmFyMjsKICAgICAgICB9CiAgICAgIH0KICAgICAgaWYgKCh1U3RhY2tfYWMgJiAweDdmZmZmZmZmKSA8IDB4N2ZmMDAwMDAgfHwKICAgICAgICAgIDB4N2ZmMDAwMDAgLSAodVN0YWNrX2FjICYgMHg3ZmZmZmZmZikgPCAodWludCkoaVN0YWNrX2IwID09IDApKSB7CiAgICAgICAgaVZhcjEgPSB1U3RhY2tfYWMgKyAweDgwMDdmZmY0OwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGlWYXIxID0gLTB4YzsKICAgICAgICBpU3RhY2tfYjAgPSAwOwogICAgICB9CiAgICAgIHVWYXIyID0gc3RhcnR1cF91cGdyYWRlX2ZhaWxfY2IocGFyYW1fMSx1VmFyMixpU3RhY2tfYjAsaVZhcjEpOwogICAgfQogICAgZWxzZSB7CiAgICAgIHVWYXIyID0gMDsKICAgIH0KICB9CiAgcmV0dXJuIHVWYXIyOwp9CgoK
+// destory_interval_train_guide_view @ 0xc169ddc  (thumb)
+
+undefined4 destory_interval_train_guide_view(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  undefined4 *in_stack_00000004;
+  uint uStack_b4;
+  int iStack_b0;
+  uint uStack_ac;
+  undefined1 auStack_a8 [132];
+  
+  uVar4 = alipay_sports_on_destory();
+  iVar1 = (int)((ulonglong)uVar4 >> 0x20);
+  uVar2 = (undefined4)uVar4;
+  if (iVar1 != 6) {
+    iVar1 = reset_setting(param_1,&iStack_b0,uVar2,iVar1);
+    if ((iVar1 == 0) &&
+       (iVar1 = create_timeout_wakelock(param_1,&uStack_b4,*in_stack_00000004,in_stack_00000004[1]),
+       iVar1 == 0)) {
+      uVar4 = func_0x0c48660c(iStack_b0,uStack_ac & 0x7fffffff,0xffffffff,0x7fefffff);
+      uVar2 = (undefined4)((ulonglong)uVar4 >> 0x20);
+      if ((int)uVar4 == 0) {
+        uVar4 = func_0x0c4865f8(iStack_b0,uStack_ac & 0x7fffffff,0xffffffff,0x7fefffff);
+        uVar2 = (undefined4)((ulonglong)uVar4 >> 0x20);
+        if ((int)uVar4 == 0) {
+          if (in_stack_00000004[1] == 3) {
+            iVar1 = 0;
+            uVar3 = 0;
+          }
+          else {
+            if (100 < uStack_b4) {
+              uVar2 = FUN_0c14d9ea(param_1,0x2c663301);
+              return uVar2;
+            }
+            uVar3 = 1;
+            iVar1 = uStack_b4 + 1;
+          }
+          on_pause(auStack_a8,uVar2,iStack_b0,uStack_ac,10,iVar1,uVar3 | 4);
+          uVar2 = FUN_0c14ea7a(param_1,auStack_a8);
+          return uVar2;
+        }
+      }
+      if ((uStack_ac & 0x7fffffff) < 0x7ff00000 ||
+          0x7ff00000 - (uStack_ac & 0x7fffffff) < (uint)(iStack_b0 == 0)) {
+        iVar1 = uStack_ac + 0x8007fff4;
+      }
+      else {
+        iVar1 = -0xc;
+        iStack_b0 = 0;
+      }
+      uVar2 = startup_upgrade_fail_cb(param_1,uVar2,iStack_b0,iVar1);
+    }
+    else {
+      uVar2 = 0;
+    }
+  }
+  return uVar2;
+}
+
+

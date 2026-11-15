@@ -1,1 +1,11 @@
-Ly8gbm90aWZpY2F0aW9uX3JlcGx5X3Ntc19kYXRhX2luaXQgQCAweGM5ZjM0MTQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIG5vdGlmaWNhdGlvbl9yZXBseV9zbXNfZGF0YV9pbml0KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICAoKnBjUmFtMjAwZWI2ZTApKCk7CiAgZnVuY18weDBjMTM4ZmY4KHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+// notification_reply_sms_data_init @ 0xc9f3414  (FUN_0c3a2658)
+
+void notification_reply_sms_data_init(undefined4 param_1)
+
+{
+  (*pcRam200eb6e0)();
+  func_0x0c138ff8(param_1);
+  return;
+}
+
+

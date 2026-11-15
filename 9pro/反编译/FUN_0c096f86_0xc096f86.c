@@ -1,1 +1,49 @@
-Ly8gIEAgMHhjMDk2Zjg2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5NmY4Nih1bmRlZmluZWQ0ICpwYXJhbV8xLHVuZGVmaW5lZDQgKnBhcmFtXzIpCgp7CiAgc2hvcnQgc1ZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICAqcGFyYW1fMiA9ICpwYXJhbV8xOwogIHBhcmFtXzJbMV0gPSAwOwogIHBhcmFtXzJbMl0gPSBwYXJhbV8xWzJdOwogIHBhcmFtXzJbM10gPSAwOwogIHBhcmFtXzJbNF0gPSAodWludCkqKHVzaG9ydCAqKShwYXJhbV8xICsgMyk7CiAgcGFyYW1fMls1XSA9IDA7CiAgc1ZhcjEgPSAqKHNob3J0ICopKChpbnQpcGFyYW1fMSArIDB4ZSk7CiAgcGFyYW1fMls2XSA9IChpbnQpc1ZhcjE7CiAgcGFyYW1fMls3XSA9IChpbnQpc1ZhcjEgPj4gMHgxZjsKICBzVmFyMSA9ICooc2hvcnQgKikocGFyYW1fMSArIDQpOwogIHBhcmFtXzJbOF0gPSAoaW50KXNWYXIxOwogIHBhcmFtXzJbOV0gPSAoaW50KXNWYXIxID4+IDB4MWY7CiAgcGFyYW1fMlsxMF0gPSBwYXJhbV8xWzVdOwogIHBhcmFtXzJbMHhiXSA9IDA7CiAgcGFyYW1fMlsweGNdID0gKHVpbnQpKih1c2hvcnQgKikocGFyYW1fMSArIDEpOwogIHBhcmFtXzJbMHhkXSA9IDA7CiAgdVZhcjIgPSBwYXJhbV8xWzddOwogIHBhcmFtXzJbMHhlXSA9IHBhcmFtXzFbNl07CiAgcGFyYW1fMlsweGZdID0gdVZhcjI7CiAgc1ZhcjEgPSAqKHNob3J0ICopKHBhcmFtXzEgKyAweDE0KTsKICBwYXJhbV8yWzB4MTBdID0gKGludClzVmFyMTsKICBwYXJhbV8yWzB4MTFdID0gKGludClzVmFyMSA+PiAweDFmOwogIHVWYXIyID0gcGFyYW1fMVsweDE3XTsKICBwYXJhbV8yWzB4MTJdID0gcGFyYW1fMVsweDE2XTsKICBwYXJhbV8yWzB4MTNdID0gdVZhcjI7CiAgcGFyYW1fMlsweDE4XSA9IHBhcmFtXzFbOF07CiAgcGFyYW1fMlsweDE5XSA9IDA7CiAgcGFyYW1fMlsweDFhXSA9IHBhcmFtXzFbMHhjXTsKICBwYXJhbV8yWzB4MWJdID0gMDsKICBwYXJhbV8yWzB4MWNdID0gcGFyYW1fMVsweDEwXTsKICBwYXJhbV8yWzB4MWRdID0gMDsKICBwYXJhbV8yWzB4MWVdID0gcGFyYW1fMVsweDEwXTsKICBwYXJhbV8yWzB4MWZdID0gMDsKICBwYXJhbV8yWzB4MTRdID0gMDsKICBwYXJhbV8yWzB4MTVdID0gMDsKICBwYXJhbV8yWzB4MTZdID0gMDsKICBwYXJhbV8yWzB4MTddID0gMDsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc096f86  (thumb)
+
+void FUN_0c096f86(undefined4 *param_1,undefined4 *param_2)
+
+{
+  short sVar1;
+  undefined4 uVar2;
+  
+  *param_2 = *param_1;
+  param_2[1] = 0;
+  param_2[2] = param_1[2];
+  param_2[3] = 0;
+  param_2[4] = (uint)*(ushort *)(param_1 + 3);
+  param_2[5] = 0;
+  sVar1 = *(short *)((int)param_1 + 0xe);
+  param_2[6] = (int)sVar1;
+  param_2[7] = (int)sVar1 >> 0x1f;
+  sVar1 = *(short *)(param_1 + 4);
+  param_2[8] = (int)sVar1;
+  param_2[9] = (int)sVar1 >> 0x1f;
+  param_2[10] = param_1[5];
+  param_2[0xb] = 0;
+  param_2[0xc] = (uint)*(ushort *)(param_1 + 1);
+  param_2[0xd] = 0;
+  uVar2 = param_1[7];
+  param_2[0xe] = param_1[6];
+  param_2[0xf] = uVar2;
+  sVar1 = *(short *)(param_1 + 0x14);
+  param_2[0x10] = (int)sVar1;
+  param_2[0x11] = (int)sVar1 >> 0x1f;
+  uVar2 = param_1[0x17];
+  param_2[0x12] = param_1[0x16];
+  param_2[0x13] = uVar2;
+  param_2[0x18] = param_1[8];
+  param_2[0x19] = 0;
+  param_2[0x1a] = param_1[0xc];
+  param_2[0x1b] = 0;
+  param_2[0x1c] = param_1[0x10];
+  param_2[0x1d] = 0;
+  param_2[0x1e] = param_1[0x10];
+  param_2[0x1f] = 0;
+  param_2[0x14] = 0;
+  param_2[0x15] = 0;
+  param_2[0x16] = 0;
+  param_2[0x17] = 0;
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjNDUxYzQ2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ1MWM0NihpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I2OwogIAogIHdoaWxlKCB0cnVlICkgewogICAgdW5hZmZfcjQgPSB1bmFmZl9yNCArIC0yOwogICAgZnVuY18weDBjMTM2NjVjKHBhcmFtXzEscGFyYW1fMik7CiAgICBpZiAodW5hZmZfcjQgPT0gMSkgYnJlYWs7CiAgICBwYXJhbV8xID0gdW5hZmZfcjYgLSB1bmFmZl9yNDsKICAgIHBhcmFtXzIgPSB1bmFmZl9yNDsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc451c46  (thumb)
+
+void FUN_0c451c46(int param_1,int param_2)
+
+{
+  int unaff_r4;
+  int unaff_r6;
+  
+  while( true ) {
+    unaff_r4 = unaff_r4 + -2;
+    func_0x0c13665c(param_1,param_2);
+    if (unaff_r4 == 1) break;
+    param_1 = unaff_r6 - unaff_r4;
+    param_2 = unaff_r4;
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gY3JlYXRfcm93X3RvX2xpc3QgQCAweGMxNjQ5OWUgICh0aHVtYikKCnVuZGVmaW5lZDQgY3JlYXRfcm93X3RvX2xpc3Qodm9pZCkKCnsKICBGVU5fMGMxNGFlOTAoKTsKICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+// creat_row_to_list @ 0xc16499e  (thumb)
+
+undefined4 creat_row_to_list(void)
+
+{
+  FUN_0c14ae90();
+  return 0xffffffff;
+}
+
+

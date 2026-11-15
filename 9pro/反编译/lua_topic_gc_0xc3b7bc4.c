@@ -1,1 +1,22 @@
-Ly8gbHVhX3RvcGljX2djIEAgMHhjM2I3YmM0ICAodGh1bWIpCgp2b2lkIGx1YV90b3BpY19nYyh2b2lkKQoKewogIGludCBpVmFyMTsKICAKICBpUmFtMjAwYzlhZTAgPSBzeXN0ZW1TdGF0dXNTY3JlZW5Mb2NrKCk7CiAgaVJhbTIwMGM5YWUwID0gaVJhbTIwMGM5YWUwIC0gaVJhbTIwMGM5YWRjOwogIGZ1bmNfMHgwYzQxN2Q2NCgweDJjNmViMTA4KTsKICBiZ19pbWdfb3BhKDB4MTAsMCk7CiAgaVZhcjEgPSBiZ19pbWdfdGlsZWQoKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgZnVuY18weDBjMDk5OTZlKDB4MjAwYzlhZTgpOwogIH0KICBlbHNlIHsKICAgIGxfbWVzc2FnZSgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// lua_topic_gc @ 0xc3b7bc4  (thumb)
+
+void lua_topic_gc(void)
+
+{
+  int iVar1;
+  
+  iRam200c9ae0 = systemStatusScreenLock();
+  iRam200c9ae0 = iRam200c9ae0 - iRam200c9adc;
+  func_0x0c417d64(0x2c6eb108);
+  bg_img_opa(0x10,0);
+  iVar1 = bg_img_tiled();
+  if (iVar1 == 0) {
+    func_0x0c09996e(0x200c9ae8);
+  }
+  else {
+    l_message();
+  }
+  return;
+}
+
+

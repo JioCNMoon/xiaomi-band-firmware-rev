@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjNGM3MzI0ICAodGh1bWIpCgp1bmRlZmluZWQxIEZVTl8wYzRjNzMyNChpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gKih1bmRlZmluZWQxICopKHBhcmFtXzEgKyAweDc5KTsKfQoKCg==
+//  @ 0xc4c7324  (thumb)
+
+undefined1 FUN_0c4c7324(int param_1)
+
+{
+  return *(undefined1 *)(param_1 + 0x79);
+}
+
+

@@ -1,1 +1,17 @@
-Ly8gbmZjX3N0YWNrX2luaXQgQCAweGMwNjQ2ODQgICh0aHVtYikKCnVpbnQgbmZjX3N0YWNrX2luaXQoYnl0ZSAqcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBieXRlICpwYlZhcjE7CiAgdWludCB1VmFyMjsKICAKICB1VmFyMiA9IDA7CiAgcGJWYXIxID0gcGFyYW1fMSArIHBhcmFtXzI7CiAgZm9yICg7IHBhcmFtXzEgIT0gcGJWYXIxOyBwYXJhbV8xID0gcGFyYW1fMSArIDEpIHsKICAgIHVWYXIyID0gKHVWYXIyICYgMHhmZikgPDwgOCBeICh1aW50KSoodXNob3J0ICopKCgodWludCkqcGFyYW1fMSBeIHVWYXIyID4+IDgpICogMiArIDB4MmM1ZTQ5N2EpOwogIH0KICByZXR1cm4gdVZhcjI7Cn0KCgo=
+// nfc_stack_init @ 0xc064684  (thumb)
+
+uint nfc_stack_init(byte *param_1,int param_2)
+
+{
+  byte *pbVar1;
+  uint uVar2;
+  
+  uVar2 = 0;
+  pbVar1 = param_1 + param_2;
+  for (; param_1 != pbVar1; param_1 = param_1 + 1) {
+    uVar2 = (uVar2 & 0xff) << 8 ^ (uint)*(ushort *)(((uint)*param_1 ^ uVar2 >> 8) * 2 + 0x2c5e497a);
+  }
+  return uVar2;
+}
+
+

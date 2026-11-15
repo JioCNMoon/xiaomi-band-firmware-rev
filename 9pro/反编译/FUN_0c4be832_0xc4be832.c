@@ -1,1 +1,39 @@
-Ly8gIEAgMHhjNGJlODMyICAodGh1bWIpCgppbnQgRlVOXzBjNGJlODMyKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBjb2RlICpwY1ZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQxICpwdVZhcjQ7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwMDsKICB1bmRlZmluZWQxIGF1U3RhY2tfMTE0IFsyNjBdOwogIAogIGlmICgocGNSYW0yMDBlZDljOCA9PSAoY29kZSAqKTB4MCkgJiYgKHBjUmFtMjAwZWQ5Y2MgPT0gKGNvZGUgKikweDApKSB7CiAgICByZXR1cm4gMDsKICB9CiAgaVZhcjIgPSBGVU5fMGM0YmU3ZjgocGFyYW1fMSk7CiAgaWYgKGlWYXIyICE9IDApIHsKICAgIGlWYXIyID0gZnVuY18weDBjMDY4NjBjKGF1U3RhY2tfMTE0LDB4MTAwLGluX3N0YWNrXzAwMDAwMDAwKTsKICAgIHBjVmFyMSA9IHBjUmFtMjAwZWQ5Yzg7CiAgICBpZiAocGNSYW0yMDBlZDljOCAhPSAoY29kZSAqKTB4MCkgewogICAgICBGVU5fMGM0YmU3YmUoYXVTdGFja18xMTQpOwogICAgICAoKnBjVmFyMSkoYXVTdGFja18xMTQscGFyYW1fMSk7CiAgICB9CiAgICBwY1ZhcjEgPSBwY1JhbTIwMGVkOWNjOwogICAgaWYgKHBjUmFtMjAwZWQ5Y2MgIT0gKGNvZGUgKikweDApIHsKICAgICAgaVZhcjMgPSBmdW5jXzB4MGMwNjY3YTQoYXVTdGFja18xMTQsMHgyMCk7CiAgICAgIGlmIChpVmFyMyA9PSAwKSB7CiAgICAgICAgcHVWYXI0ID0gYXVTdGFja18xMTQ7CiAgICAgIH0KICAgICAgZWxzZSB7CiAgICAgICAgcHVWYXI0ID0gKHVuZGVmaW5lZDEgKikoaVZhcjMgKyAxKTsKICAgICAgfQogICAgICAoKnBjVmFyMSkocHVWYXI0LHBhcmFtXzEpOwogICAgfQogIH0KICByZXR1cm4gaVZhcjI7Cn0KCgo=
+//  @ 0xc4be832  (thumb)
+
+int FUN_0c4be832(undefined4 param_1)
+
+{
+  code *pcVar1;
+  int iVar2;
+  int iVar3;
+  undefined1 *puVar4;
+  undefined4 in_stack_00000000;
+  undefined1 auStack_114 [260];
+  
+  if ((pcRam200ed9c8 == (code *)0x0) && (pcRam200ed9cc == (code *)0x0)) {
+    return 0;
+  }
+  iVar2 = FUN_0c4be7f8(param_1);
+  if (iVar2 != 0) {
+    iVar2 = func_0x0c06860c(auStack_114,0x100,in_stack_00000000);
+    pcVar1 = pcRam200ed9c8;
+    if (pcRam200ed9c8 != (code *)0x0) {
+      FUN_0c4be7be(auStack_114);
+      (*pcVar1)(auStack_114,param_1);
+    }
+    pcVar1 = pcRam200ed9cc;
+    if (pcRam200ed9cc != (code *)0x0) {
+      iVar3 = func_0x0c0667a4(auStack_114,0x20);
+      if (iVar3 == 0) {
+        puVar4 = auStack_114;
+      }
+      else {
+        puVar4 = (undefined1 *)(iVar3 + 1);
+      }
+      (*pcVar1)(puVar4,param_1);
+    }
+  }
+  return iVar2;
+}
+
+

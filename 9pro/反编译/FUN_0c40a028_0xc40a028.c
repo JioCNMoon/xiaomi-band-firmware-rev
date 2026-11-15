@@ -1,1 +1,41 @@
-Ly8gIEAgMHhjNDBhMDI4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwYTAyOChmbG9hdCAqcGFyYW1fMSxmbG9hdCAqcGFyYW1fMixmbG9hdCAqcGFyYW1fMyxpbnQgcGFyYW1fNCxieXRlIHBhcmFtXzUpCgp7CiAgZmxvYXQgKnBmVmFyMTsKICBmbG9hdCAqcGZWYXIyOwogIGZsb2F0ICpwZlZhcjM7CiAgdWludCB1VmFyNDsKICBmbG9hdCAqcGZWYXI1OwogIHVpbnQgdVZhcjY7CiAgaW50IGlWYXI3OwogIAogIHBmVmFyMiA9IHBhcmFtXzEgKyBwYXJhbV80OwogIHVWYXI0ID0gKHVpbnQpKHBhcmFtXzUgPj4gMik7CiAgaVZhcjcgPSAocGFyYW1fNSAmIDMpICsgdVZhcjQgKiA0OwogIHBmVmFyNSA9IHBhcmFtXzMgKyB1VmFyNCAqIDQ7CiAgdVZhcjYgPSB1VmFyNDsKICBwZlZhcjEgPSBwYXJhbV8zOwogIGRvIHsKICAgIGZvciAoOyB1VmFyNiAhPSAwOyB1VmFyNiA9IHVWYXI2IC0gMSAmIDB4ZmZmZikgewogICAgICAqcGFyYW1fMyA9ICpwYXJhbV8yICsgKnBhcmFtXzMgKiAqcGFyYW1fMTsKICAgICAgcGFyYW1fM1sxXSA9ICpwYXJhbV8yICsgcGFyYW1fM1sxXSAqICpwYXJhbV8xOwogICAgICBwYXJhbV8zWzJdID0gKnBhcmFtXzIgKyBwYXJhbV8zWzJdICogKnBhcmFtXzE7CiAgICAgIHBhcmFtXzNbM10gPSAqcGFyYW1fMiArIHBhcmFtXzNbM10gKiAqcGFyYW1fMTsKICAgICAgcGFyYW1fMyA9IHBhcmFtXzMgKyA0OwogICAgfQogICAgZm9yIChwZlZhcjMgPSBwZlZhcjU7IHBmVmFyMyAhPSBwZlZhcjUgKyAocGFyYW1fNSAmIDMpOyBwZlZhcjMgPSBwZlZhcjMgKyAxKSB7CiAgICAgICpwZlZhcjMgPSAqcGFyYW1fMiArICpwZlZhcjMgKiAqcGFyYW1fMTsKICAgIH0KICAgIHBhcmFtXzEgPSBwYXJhbV8xICsgMTsKICAgIHBhcmFtXzMgPSBwZlZhcjEgKyBpVmFyNzsKICAgIHBhcmFtXzIgPSBwYXJhbV8yICsgMTsKICAgIHBmVmFyNSA9IHBmVmFyNSArIGlWYXI3OwogICAgdVZhcjYgPSB1VmFyNDsKICAgIHBmVmFyMSA9IHBhcmFtXzM7CiAgfSB3aGlsZSAocGFyYW1fMSAhPSBwZlZhcjIpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc40a028  (thumb)
+
+void FUN_0c40a028(float *param_1,float *param_2,float *param_3,int param_4,byte param_5)
+
+{
+  float *pfVar1;
+  float *pfVar2;
+  float *pfVar3;
+  uint uVar4;
+  float *pfVar5;
+  uint uVar6;
+  int iVar7;
+  
+  pfVar2 = param_1 + param_4;
+  uVar4 = (uint)(param_5 >> 2);
+  iVar7 = (param_5 & 3) + uVar4 * 4;
+  pfVar5 = param_3 + uVar4 * 4;
+  uVar6 = uVar4;
+  pfVar1 = param_3;
+  do {
+    for (; uVar6 != 0; uVar6 = uVar6 - 1 & 0xffff) {
+      *param_3 = *param_2 + *param_3 * *param_1;
+      param_3[1] = *param_2 + param_3[1] * *param_1;
+      param_3[2] = *param_2 + param_3[2] * *param_1;
+      param_3[3] = *param_2 + param_3[3] * *param_1;
+      param_3 = param_3 + 4;
+    }
+    for (pfVar3 = pfVar5; pfVar3 != pfVar5 + (param_5 & 3); pfVar3 = pfVar3 + 1) {
+      *pfVar3 = *param_2 + *pfVar3 * *param_1;
+    }
+    param_1 = param_1 + 1;
+    param_3 = pfVar1 + iVar7;
+    param_2 = param_2 + 1;
+    pfVar5 = pfVar5 + iVar7;
+    uVar6 = uVar4;
+    pfVar1 = param_3;
+  } while (param_1 != pfVar2);
+  return;
+}
+
+

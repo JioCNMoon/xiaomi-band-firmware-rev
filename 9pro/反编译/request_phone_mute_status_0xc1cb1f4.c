@@ -1,1 +1,12 @@
-Ly8gcmVxdWVzdF9waG9uZV9tdXRlX3N0YXR1cyBAIDB4YzFjYjFmNCAgKHRodW1iKQoKLyogV0FSTklORzogQ29udHJvbCBmbG93IGVuY291bnRlcmVkIGJhZCBpbnN0cnVjdGlvbiBkYXRhICovCgp2b2lkIHJlcXVlc3RfcGhvbmVfbXV0ZV9zdGF0dXModm9pZCkKCnsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+// request_phone_mute_status @ 0xc1cb1f4  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void request_phone_mute_status(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

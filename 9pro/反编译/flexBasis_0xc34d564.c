@@ -1,1 +1,29 @@
-Ly8gZmxleEJhc2lzIEAgMHhjMzRkNTY0ICAodGh1bWIpCgppbnQgKiBmbGV4QmFzaXMoaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yLGludCAqcGFyYW1fMykKCnsKICBpbnQgKnBpVmFyMTsKICBpbnQgKnBpVmFyMjsKICBpbnQgKnBpVmFyMzsKICAKICBwaVZhcjEgPSAoaW50ICopKHBhcmFtXzEgKyA0KTsKICBwaVZhcjMgPSBwaVZhcjE7CiAgcGlWYXIyID0gKGludCAqKSpwaVZhcjE7CiAgd2hpbGUgKHBpVmFyMiAhPSAoaW50ICopMHgwKSB7CiAgICBwaVZhcjMgPSBwaVZhcjI7CiAgICBpZiAoKnBhcmFtXzMgPCBwaVZhcjJbNF0pIHsKICAgICAgcGlWYXIxID0gcGlWYXIyOwogICAgICBwaVZhcjIgPSAoaW50ICopKnBpVmFyMjsKICAgIH0KICAgIGVsc2UgewogICAgICBpZiAoKnBhcmFtXzMgPD0gcGlWYXIyWzRdKSBicmVhazsKICAgICAgcGlWYXIxID0gcGlWYXIyICsgMTsKICAgICAgcGlWYXIyID0gKGludCAqKSpwaVZhcjE7CiAgICB9CiAgfQogICpwYXJhbV8yID0gKGludClwaVZhcjM7CiAgcmV0dXJuIHBpVmFyMTsKfQoKCg==
+// flexBasis @ 0xc34d564  (thumb)
+
+int * flexBasis(int param_1,int *param_2,int *param_3)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int *piVar3;
+  
+  piVar1 = (int *)(param_1 + 4);
+  piVar3 = piVar1;
+  piVar2 = (int *)*piVar1;
+  while (piVar2 != (int *)0x0) {
+    piVar3 = piVar2;
+    if (*param_3 < piVar2[4]) {
+      piVar1 = piVar2;
+      piVar2 = (int *)*piVar2;
+    }
+    else {
+      if (*param_3 <= piVar2[4]) break;
+      piVar1 = piVar2 + 1;
+      piVar2 = (int *)*piVar1;
+    }
+  }
+  *param_2 = (int)piVar3;
+  return piVar1;
+}
+
+

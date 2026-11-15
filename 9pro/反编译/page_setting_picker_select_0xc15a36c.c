@@ -1,1 +1,26 @@
-Ly8gcGFnZV9zZXR0aW5nX3BpY2tlcl9zZWxlY3QgQCAweGMxNWEzNmMgICh0aHVtYikKCnZvaWQgcGFnZV9zZXR0aW5nX3BpY2tlcl9zZWxlY3QKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIGJ5dGUgKnVuYWZmX3IxMDsKICAKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAtMHgxOCkgPSBwYXJhbV8xOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIC0weDE0KSA9IHBhcmFtXzI7CiAgdVZhcjEgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAtMHgyOCk7CiAgdVZhcjIgPSAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAtMHgyNCk7CiAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgLTB4MjgpID0gcGFyYW1fMzsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAtMHgyNCkgPSBwYXJhbV80OwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIC0weDIwKSA9IHVWYXIxOwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIC0weDFjKSA9IHVWYXIyOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IENvdWxkIG5vdCByZWNvdmVyIGp1bXB0YWJsZSBhdCAweDBjMTU5NzQ0LiBUb28gbWFueSBicmFuY2hlcyAqLwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFRyZWF0aW5nIGluZGlyZWN0IGp1bXAgYXMgY2FsbCAqLwogICgqKihjb2RlICoqKSgodWludCkqdW5hZmZfcjEwICogNCArIDB4MmM2NjIxNjApKSh1VmFyMSx1VmFyMix1bmFmZl9yMTAgKyAxKTsKICByZXR1cm47Cn0KCgo=
+// page_setting_picker_select @ 0xc15a36c  (thumb)
+
+void page_setting_picker_select
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int unaff_r4;
+  byte *unaff_r10;
+  
+  *(undefined4 *)(unaff_r4 + -0x18) = param_1;
+  *(undefined4 *)(unaff_r4 + -0x14) = param_2;
+  uVar1 = *(undefined4 *)(unaff_r4 + -0x28);
+  uVar2 = *(undefined4 *)(unaff_r4 + -0x24);
+  *(undefined4 *)(unaff_r4 + -0x28) = param_3;
+  *(undefined4 *)(unaff_r4 + -0x24) = param_4;
+  *(undefined4 *)(unaff_r4 + -0x20) = uVar1;
+  *(undefined4 *)(unaff_r4 + -0x1c) = uVar2;
+                    /* WARNING: Could not recover jumptable at 0x0c159744. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)((uint)*unaff_r10 * 4 + 0x2c662160))(uVar1,uVar2,unaff_r10 + 1);
+  return;
+}
+
+

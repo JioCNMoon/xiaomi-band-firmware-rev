@@ -1,1 +1,40 @@
-Ly8gZmxleF9tYWluX3BsYWNlIEAgMHhjN2UxNWMwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBmbGV4X21haW5fcGxhY2UoaW50ICpwYXJhbV8xKQoKewogIGludCAqcGlWYXIxOwogIGNvZGUgKnBjVmFyMjsKICAKICBwY1ZhcjIgPSAqKGNvZGUgKiopKCpwYXJhbV8xICsgMHgxMCk7CiAgaWYgKHBjVmFyMiA9PSAoY29kZSAqKSZVTktfMGM4YTE2MGQpIHsKICAgIHBpVmFyMSA9IChpbnQgKilwYXJhbV8xWzB4MTBdOwogICAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICAgIHBjVmFyMiA9ICooY29kZSAqKikoKnBpVmFyMSArIDB4MTApOwogICAgICBpZiAocGNWYXIyICE9IChjb2RlICopJlVOS18wYzhhMTYwZCkgewpMQUJfMGM3ZTE2MDI6CiAgICAgICAgKCpwY1ZhcjIpKCk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIHBpVmFyMSA9IChpbnQgKilwaVZhcjFbMHgxMF07CiAgICAgIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgICAgIHBjVmFyMiA9ICooY29kZSAqKikoKnBpVmFyMSArIDB4MTApOwogICAgICAgIGlmIChwY1ZhcjIgIT0gKGNvZGUgKikmVU5LXzBjOGExNjBkKSBnb3RvIExBQl8wYzdlMTVmZTsKICAgICAgICBwaVZhcjEgPSAoaW50ICopcGlWYXIxWzB4MTBdOwogICAgICAgIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgICAgICAgcGNWYXIyID0gKihjb2RlICoqKSgqcGlWYXIxICsgMHgxMCk7CiAgICAgICAgICBpZiAocGNWYXIyICE9IChjb2RlICopJlVOS18wYzhhMTYwZCkgZ290byBMQUJfMGM3ZTE2MDI7CiAgICAgICAgICBpZiAoKGludCAqKXBpVmFyMVsweDEwXSAhPSAoaW50ICopMHgwKSB7CiAgICAgICAgICAgICgqKihjb2RlICoqKSgqKGludCAqKXBpVmFyMVsweDEwXSArIDB4MTApKSgpOwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgfQogICAgcmV0dXJuOwogIH0KTEFCXzBjN2UxNWZlOgogICgqcGNWYXIyKSgpOwogIHJldHVybjsKfQoKCg==
+// flex_main_place @ 0xc7e15c0  (FUN_0c3a2658)
+
+void flex_main_place(int *param_1)
+
+{
+  int *piVar1;
+  code *pcVar2;
+  
+  pcVar2 = *(code **)(*param_1 + 0x10);
+  if (pcVar2 == (code *)&UNK_0c8a160d) {
+    piVar1 = (int *)param_1[0x10];
+    if (piVar1 != (int *)0x0) {
+      pcVar2 = *(code **)(*piVar1 + 0x10);
+      if (pcVar2 != (code *)&UNK_0c8a160d) {
+LAB_0c7e1602:
+        (*pcVar2)();
+        return;
+      }
+      piVar1 = (int *)piVar1[0x10];
+      if (piVar1 != (int *)0x0) {
+        pcVar2 = *(code **)(*piVar1 + 0x10);
+        if (pcVar2 != (code *)&UNK_0c8a160d) goto LAB_0c7e15fe;
+        piVar1 = (int *)piVar1[0x10];
+        if (piVar1 != (int *)0x0) {
+          pcVar2 = *(code **)(*piVar1 + 0x10);
+          if (pcVar2 != (code *)&UNK_0c8a160d) goto LAB_0c7e1602;
+          if ((int *)piVar1[0x10] != (int *)0x0) {
+            (**(code **)(*(int *)piVar1[0x10] + 0x10))();
+          }
+        }
+      }
+    }
+    return;
+  }
+LAB_0c7e15fe:
+  (*pcVar2)();
+  return;
+}
+
+

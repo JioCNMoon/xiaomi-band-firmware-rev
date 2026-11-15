@@ -1,1 +1,34 @@
-Ly8gIEAgMHhjNGQ1YjZjICAodGh1bWIpCgp2b2lkIEZVTl8wYzRkNWI2YyhpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsY2hhciBwYXJhbV8zKQoKewogIGNoYXIgY1ZhcjE7CiAgaW50IGlWYXIyOwogIGNoYXIgY1N0YWNrXzE0OwogIHVuZGVmaW5lZDEgdVN0YWNrXzEzOwogIAogIGlmICgoKihjaGFyICopKHBhcmFtXzEgKyAweDdkYikgIT0gJ1wwJykgJiYKICAgICAoaVZhcjIgPSBmdW5jXzB4MGMwNjY3NGUocGFyYW1fMSArIDB4N2Q1LHBhcmFtXzIsNiksIGlWYXIyID09IDApKSB7CiAgICBjU3RhY2tfMTQgPSAnXHgwMycgLSBwYXJhbV8zOwogICAgdVN0YWNrXzEzID0gMjsKICAgIGlmIChwY1JhbTIwMGVlOTM4ICE9IChjb2RlICopMHgwKSB7CiAgICAgICgqcGNSYW0yMDBlZTkzOCkoKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDgwYyksJmNTdGFja18xNCk7CiAgICAgIGNWYXIxID0gKihjaGFyICopKHBhcmFtXzEgKyAweDdmMyk7CiAgICAgIGdvdG8gam9pbmVkX3IweDBjNGQ1YmI4OwogICAgfQogIH0KICBjVmFyMSA9ICooY2hhciAqKShwYXJhbV8xICsgMHg3ZjMpOwpqb2luZWRfcjB4MGM0ZDViYjg6CiAgaWYgKChjVmFyMSAhPSAnXDAnKSAmJiAoaVZhcjIgPSBmdW5jXzB4MGMwNjY3NGUocGFyYW1fMSArIDB4N2VkLHBhcmFtXzIsNiksIGlWYXIyID09IDApKSB7CiAgICBjU3RhY2tfMTQgPSAnXHgwMycgLSBwYXJhbV8zOwogICAgdVN0YWNrXzEzID0gMzsKICAgIGlmIChwY1JhbTIwMGVlOTM4ICE9IChjb2RlICopMHgwKSB7CiAgICAgICgqcGNSYW0yMDBlZTkzOCkoKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDgwYyksJmNTdGFja18xNCk7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc4d5b6c  (thumb)
+
+void FUN_0c4d5b6c(int param_1,undefined4 param_2,char param_3)
+
+{
+  char cVar1;
+  int iVar2;
+  char cStack_14;
+  undefined1 uStack_13;
+  
+  if ((*(char *)(param_1 + 0x7db) != '\0') &&
+     (iVar2 = func_0x0c06674e(param_1 + 0x7d5,param_2,6), iVar2 == 0)) {
+    cStack_14 = '\x03' - param_3;
+    uStack_13 = 2;
+    if (pcRam200ee938 != (code *)0x0) {
+      (*pcRam200ee938)(*(undefined2 *)(param_1 + 0x80c),&cStack_14);
+      cVar1 = *(char *)(param_1 + 0x7f3);
+      goto joined_r0x0c4d5bb8;
+    }
+  }
+  cVar1 = *(char *)(param_1 + 0x7f3);
+joined_r0x0c4d5bb8:
+  if ((cVar1 != '\0') && (iVar2 = func_0x0c06674e(param_1 + 0x7ed,param_2,6), iVar2 == 0)) {
+    cStack_14 = '\x03' - param_3;
+    uStack_13 = 3;
+    if (pcRam200ee938 != (code *)0x0) {
+      (*pcRam200ee938)(*(undefined2 *)(param_1 + 0x80c),&cStack_14);
+      return;
+    }
+  }
+  return;
+}
+
+

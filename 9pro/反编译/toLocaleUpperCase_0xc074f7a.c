@@ -1,1 +1,17 @@
-Ly8gdG9Mb2NhbGVVcHBlckNhc2UgQCAweGMwNzRmN2EgICh0aHVtYikKCmludCB0b0xvY2FsZVVwcGVyQ2FzZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVTdGFjazAwMDAwMDAwOwogIHVuZGVmaW5lZDQgdVN0YWNrMDAwMDAwMDQ7CiAgCiAgdVN0YWNrMDAwMDAwMDAgPSBwYXJhbV8zOwogIHVTdGFjazAwMDAwMDA0ID0gcGFyYW1fNDsKICBmdW5jXzB4MGM0MzQ5YzAocGFyYW1fMSwwLDB4MTgscGFyYW1fNCxwYXJhbV80KTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTgpID0gMHhmZmZmZmZmZjsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MWMpID0gMHhmZmZmZmZmZjsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// toLocaleUpperCase @ 0xc074f7a  (thumb)
+
+int toLocaleUpperCase(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack00000000;
+  undefined4 uStack00000004;
+  
+  uStack00000000 = param_3;
+  uStack00000004 = param_4;
+  func_0x0c4349c0(param_1,0,0x18,param_4,param_4);
+  *(undefined4 *)(param_1 + 0x18) = 0xffffffff;
+  *(undefined4 *)(param_1 + 0x1c) = 0xffffffff;
+  return param_1;
+}
+
+

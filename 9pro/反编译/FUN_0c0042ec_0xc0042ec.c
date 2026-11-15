@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMDA0MmVjICAodGh1bWIpCgovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMwMDJjM2EpICovCgp2b2lkIEZVTl8wYzAwNDJlYyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgYmNobGliX2ZsdXNoc2VjdG9yKCk7CiAgRlVOXzBjMDAyYThjKHBhcmFtXzEsMHhiNywwKTsKICBGVU5fMGMwMDJiMDQocGFyYW1fMSk7CiAgaVZhcjEgPSAqKGludCAqKShwYXJhbV8xICogNCArIDB4MjAwN2ZhMjApOwogICoodWludCAqKShpVmFyMSArIDB4MTQpID0gKih1aW50ICopKGlWYXIxICsgMHgxNCkgfCA4OwogIHJldHVybjsKfQoKCg==
+//  @ 0xc0042ec  (thumb)
+
+/* WARNING: Removing unreachable block (ram,0x0c002c3a) */
+
+void FUN_0c0042ec(int param_1)
+
+{
+  int iVar1;
+  
+  bchlib_flushsector();
+  FUN_0c002a8c(param_1,0xb7,0);
+  FUN_0c002b04(param_1);
+  iVar1 = *(int *)(param_1 * 4 + 0x2007fa20);
+  *(uint *)(iVar1 + 0x14) = *(uint *)(iVar1 + 0x14) | 8;
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gaXNfc2Nyb2xsaW5nIEAgMHhjN2Q2YjI4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBpc19zY3JvbGxpbmcodm9pZCkKCnsKICBmdW5jXzB4MGMxZDRlMGMoKTsKICByZXR1cm47Cn0KCgo=
+// is_scrolling @ 0xc7d6b28  (FUN_0c3a2658)
+
+void is_scrolling(void)
+
+{
+  func_0x0c1d4e0c();
+  return;
+}
+
+

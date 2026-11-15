@@ -1,1 +1,12 @@
-Ly8gUlFjM2VRcDFnRUZib1BZciBAIDB4YzA0NmU5ZSAgKHRodW1iKQoKdm9pZCBSUWMzZVFwMWdFRmJvUFlyKHNob3J0ICpwYXJhbV8xKQoKewogIGlmICgqcGFyYW1fMSA8IDEpIHsKICAgIEZVTl8wYzAzY2FmOCgpOwogIH0KICByZXR1cm47Cn0KCgo=
+// RQc3eQp1gEFboPYr @ 0xc046e9e  (thumb)
+
+void RQc3eQp1gEFboPYr(short *param_1)
+
+{
+  if (*param_1 < 1) {
+    FUN_0c03caf8();
+  }
+  return;
+}
+
+

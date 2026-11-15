@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMmZjOTk0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJmYzk5NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCAqdW5hZmZfcjU7CiAgCiAgKnVuYWZmX3I1ID0gcGFyYW1fMTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc2fc994  (thumb)
+
+void FUN_0c2fc994(undefined4 param_1)
+
+{
+  undefined4 *unaff_r5;
+  
+  *unaff_r5 = param_1;
+  return;
+}
+
+

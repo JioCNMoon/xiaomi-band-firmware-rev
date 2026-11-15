@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMGM2N2Y2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzBjNjdmNihpbnQgcGFyYW1fMSx1aW50ICpwYXJhbV8yKQoKewogIHVzaG9ydCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgCiAgaVZhcjIgPSAqKGludCAqKShwYXJhbV8xICsgMHgxMCk7CiAgcGFyYW1fMlsxXSA9IDA7CiAgdVZhcjEgPSAqKHVzaG9ydCAqKShpVmFyMiArIDQpOwogICpwYXJhbV8yID0gKHVWYXIxICYgMHhmZikgPDwgOCB8ICh1aW50KSh1VmFyMSA+PiA4KTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc0c67f6  (thumb)
+
+void FUN_0c0c67f6(int param_1,uint *param_2)
+
+{
+  ushort uVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_1 + 0x10);
+  param_2[1] = 0;
+  uVar1 = *(ushort *)(iVar2 + 4);
+  *param_2 = (uVar1 & 0xff) << 8 | (uint)(uVar1 >> 8);
+  return;
+}
+
+

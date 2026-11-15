@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMGRkMTY0ICAodGh1bWIpCgppbnQgRlVOXzBjMGRkMTY0KGludCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsaW50IHBhcmFtXzMsdWludCBwYXJhbV80KQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgdWludCB1VmFyMzsKICBpbnQgKnBpVmFyNDsKICB1aW50IHVWYXI1OwogIGludCBpVmFyNjsKICB1aW50IHVWYXI3OwogIHVpbnQgdVZhcjg7CiAgdWludCB1VmFyOTsKICAKICB1VmFyOCA9IHBhcmFtXzMgKiAweDgwOwogIGlWYXI2ID0gcGFyYW1fMVsxXTsKICB1VmFyOSA9IHBhcmFtXzQ7CiAgaWYgKDB4M2I5YWM5ZjQgPCB1VmFyOCkgewogICAgKih1bmRlZmluZWQ0ICopKCpwYXJhbV8xICsgMHgxNCkgPSAweDQ2OwogICAgKCoqKGNvZGUgKiopKnBhcmFtXzEpKCk7CiAgfQogIHVWYXI1ID0gMHgzYjlhYzlmNCAvIHVWYXI4OwogIGlmICgoaW50KXBhcmFtXzQgPD0gKGludCkoMHgzYjlhYzlmNCAvIHVWYXI4KSkgewogICAgdVZhcjUgPSBwYXJhbV80OwogIH0KICAqKHVpbnQgKikoaVZhcjYgKyAweDUwKSA9IHVWYXI1OwogIGlWYXI2ID0gRlVOXzBjMGRjZWE0KHBhcmFtXzEscGFyYW1fMixwYXJhbV80IDw8IDIpOwogIHVWYXI3ID0gMDsKICB3aGlsZSAodVZhcjcgPCBwYXJhbV80KSB7CiAgICB1VmFyMyA9IHBhcmFtXzQgLSB1VmFyNzsKICAgIGlmICh1VmFyMyA8PSB1VmFyNSkgewogICAgICB1VmFyNSA9IHVWYXIzOwogICAgfQogICAgaVZhcjIgPSBGVU5fMGMwZGQwM2MocGFyYW1fMSxwYXJhbV8yLHVWYXI1ICogdVZhcjgsdVZhcjMsdVZhcjkpOwogICAgaVZhcjEgPSB1VmFyNyAqIDQ7CiAgICB1VmFyNyA9IHVWYXI3ICsgdVZhcjU7CiAgICBmb3IgKHBpVmFyNCA9IChpbnQgKikoaVZhcjYgKyBpVmFyMSk7IHBpVmFyNCAhPSAoaW50ICopKGlWYXI2ICsgdVZhcjcgKiA0KTsgcGlWYXI0ID0gcGlWYXI0ICsgMSkKICAgIHsKICAgICAgKnBpVmFyNCA9IGlWYXIyOwogICAgICBpVmFyMiA9IGlWYXIyICsgdVZhcjg7CiAgICB9CiAgfQogIHJldHVybiBpVmFyNjsKfQoKCg==
+//  @ 0xc0dd164  (thumb)
+
+int FUN_0c0dd164(int *param_1,undefined4 param_2,int param_3,uint param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  int *piVar4;
+  uint uVar5;
+  int iVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  
+  uVar8 = param_3 * 0x80;
+  iVar6 = param_1[1];
+  uVar9 = param_4;
+  if (0x3b9ac9f4 < uVar8) {
+    *(undefined4 *)(*param_1 + 0x14) = 0x46;
+    (**(code **)*param_1)();
+  }
+  uVar5 = 0x3b9ac9f4 / uVar8;
+  if ((int)param_4 <= (int)(0x3b9ac9f4 / uVar8)) {
+    uVar5 = param_4;
+  }
+  *(uint *)(iVar6 + 0x50) = uVar5;
+  iVar6 = FUN_0c0dcea4(param_1,param_2,param_4 << 2);
+  uVar7 = 0;
+  while (uVar7 < param_4) {
+    uVar3 = param_4 - uVar7;
+    if (uVar3 <= uVar5) {
+      uVar5 = uVar3;
+    }
+    iVar2 = FUN_0c0dd03c(param_1,param_2,uVar5 * uVar8,uVar3,uVar9);
+    iVar1 = uVar7 * 4;
+    uVar7 = uVar7 + uVar5;
+    for (piVar4 = (int *)(iVar6 + iVar1); piVar4 != (int *)(iVar6 + uVar7 * 4); piVar4 = piVar4 + 1)
+    {
+      *piVar4 = iVar2;
+      iVar2 = iVar2 + uVar8;
+    }
+  }
+  return iVar6;
+}
+
+

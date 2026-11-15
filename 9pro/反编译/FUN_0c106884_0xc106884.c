@@ -1,1 +1,29 @@
-Ly8gIEAgMHhjMTA2ODg0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwNjg4NCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgaW50IGlWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIAogIGlWYXIxID0gRlVOXzBjMGZmZDA0KCk7CiAgaWYgKGlWYXIxIDwgMSkgewogICAgb25fZGVzdHJveShwYXJhbV8xLDEsMHgyYzY0YjZjNCk7CiAgICBpVmFyMyA9IDE7CiAgfQogIGVsc2UgewogICAgaVZhcjMgPSAxOwogICAgZm9yIChpVmFyNCA9IDI7IGlWYXI0IDw9IGlWYXIxOyBpVmFyNCA9IGlWYXI0ICsgMSkgewogICAgICBpVmFyMiA9IGRyYXdfdXBkYXRhX2NhbGVuZGFyKHBhcmFtXzEsaVZhcjQsaVZhcjMsMSk7CiAgICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgICAgaVZhcjMgPSBpVmFyNDsKICAgICAgfQogICAgfQogIH0KICBGVU5fMGMwZmZlMjIocGFyYW1fMSxpVmFyMyk7CiAgcmV0dXJuIDE7Cn0KCgo=
+//  @ 0xc106884  (thumb)
+
+undefined4 FUN_0c106884(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  iVar1 = FUN_0c0ffd04();
+  if (iVar1 < 1) {
+    on_destroy(param_1,1,0x2c64b6c4);
+    iVar3 = 1;
+  }
+  else {
+    iVar3 = 1;
+    for (iVar4 = 2; iVar4 <= iVar1; iVar4 = iVar4 + 1) {
+      iVar2 = draw_updata_calendar(param_1,iVar4,iVar3,1);
+      if (iVar2 != 0) {
+        iVar3 = iVar4;
+      }
+    }
+  }
+  FUN_0c0ffe22(param_1,iVar3);
+  return 1;
+}
+
+

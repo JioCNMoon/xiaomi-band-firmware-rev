@@ -1,1 +1,13 @@
-Ly8gYmFja2dyb3VuZEltYWdlIEAgMHhjOWNmMTU4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBiYWNrZ3JvdW5kSW1hZ2Uodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGNhMDBiODAoKTsKICAqKHVuZGVmaW5lZDEgKikoaVZhcjEgKyA0KSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// backgroundImage @ 0xc9cf158  (FUN_0c3a2658)
+
+void backgroundImage(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0ca00b80();
+  *(undefined1 *)(iVar1 + 4) = 0;
+  return;
+}
+
+

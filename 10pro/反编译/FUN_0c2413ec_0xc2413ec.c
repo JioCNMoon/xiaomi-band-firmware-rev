@@ -1,1 +1,44 @@
-Ly8gRlVOXzBjMjQxM2VjIEAgMHhjMjQxM2VjICAoRlVOXzBjM2EyNjU4KQoKLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMjQxNDBhKSAqLwoKdW5kZWZpbmVkNCBGVU5fMGMyNDEzZWModm9pZCkKCnsKICBib29sIGJWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IHVTdGFja18xNDsKICAKICBpVmFyMiA9IGlSYW0yMDEwMzNlMDsKICBkbyB7CiAgICBiVmFyMSA9IChib29sKWhhc0V4Y2x1c2l2ZUFjY2VzcygweDIwMTAzM2UwKTsKICB9IHdoaWxlICghYlZhcjEpOwogIGlSYW0yMDEwMzNlMCA9IDE7CiAgaWYgKGlWYXIyID09IDApIHsKICAgIGlmIChpUmFtMjAxMDMzZTQgPT0gMCkgewogICAgICBwdVJhbTIwMGM5YWYwID0gJlVOS18wYzFmOTAzZDsKICAgICAgaVJhbTIwMTAzM2U0ID0gMTsKICAgICAgcHVSYW0yMDBjOWFlYyA9ICZVTktfMGMxZjhmZjk7CiAgICAgIHB1UmFtMjAwYzlhZTggPSAmVU5LXzBjMWY5MDkxOwogICAgICB1UmFtMjAwYzlhZTQgPSAweGMxZjA2YjU7CiAgICAgIHB1UmFtMjAwYzlhZTAgPSAmVU5LXzBjMWY4ZmNkOwogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzIzZjllYygpOwogICAgICBpZiAoKChpVmFyMiAhPSAwKSB8fCAoaVZhcjIgPSBmdW5jXzB4MGMyNmM1NjgoKSwgaVZhcjIgPT0gMCkpIHx8CiAgICAgICAgIChpVmFyMiA9IGZ1bmNfMHgwYzIzNDYyMCgpLCBpVmFyMiAhPSAwKSkgewogICAgICAgIGlSYW0yMDEwMzNlMCA9IDA7CiAgICAgICAgaVJhbTIwMTAzM2U0ID0gaVJhbTIwMTAzM2U0ICsgLTE7CiAgICAgICAgcmV0dXJuIDA7CiAgICAgIH0KICAgIH0KICAgIGlSYW0yMDEwMzNlMCA9IDA7CiAgICBpVmFyMiA9IGZ1bmNfMHgwYzI2NDEzNCgmdVN0YWNrXzE0KTsKICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgIHJldHVybiAwOwogICAgfQogICAgcmV0dXJuIHVTdGFja18xNDsKICB9CiAgZG8gewogIH0gd2hpbGUoIHRydWUgKTsKfQoKCg==
+// FUN_0c2413ec @ 0xc2413ec  (FUN_0c3a2658)
+
+/* WARNING: Removing unreachable block (ram,0x0c24140a) */
+
+undefined4 FUN_0c2413ec(void)
+
+{
+  bool bVar1;
+  int iVar2;
+  undefined4 uStack_14;
+  
+  iVar2 = iRam201033e0;
+  do {
+    bVar1 = (bool)hasExclusiveAccess(0x201033e0);
+  } while (!bVar1);
+  iRam201033e0 = 1;
+  if (iVar2 == 0) {
+    if (iRam201033e4 == 0) {
+      puRam200c9af0 = &UNK_0c1f903d;
+      iRam201033e4 = 1;
+      puRam200c9aec = &UNK_0c1f8ff9;
+      puRam200c9ae8 = &UNK_0c1f9091;
+      uRam200c9ae4 = 0xc1f06b5;
+      puRam200c9ae0 = &UNK_0c1f8fcd;
+      iVar2 = func_0x0c23f9ec();
+      if (((iVar2 != 0) || (iVar2 = func_0x0c26c568(), iVar2 == 0)) ||
+         (iVar2 = func_0x0c234620(), iVar2 != 0)) {
+        iRam201033e0 = 0;
+        iRam201033e4 = iRam201033e4 + -1;
+        return 0;
+      }
+    }
+    iRam201033e0 = 0;
+    iVar2 = func_0x0c264134(&uStack_14);
+    if (iVar2 != 0) {
+      return 0;
+    }
+    return uStack_14;
+  }
+  do {
+  } while( true );
+}
+
+

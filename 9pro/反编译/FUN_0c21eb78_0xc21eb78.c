@@ -1,1 +1,19 @@
-Ly8gIEAgMHhjMjFlYjc4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxZWI3OChpbnQgcGFyYW1fMSkKCnsKICBieXRlIGJWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18zNCBbNF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgCiAgYlZhcjEgPSAqKGJ5dGUgKikocGFyYW1fMSArIDgpICYgMHg3ZjsKICBpZiAoKGJWYXIxID09IDcpIHx8IChiVmFyMSA9PSA0KSkgewogICAgZnVuY18weDBjNDM0OWMwKGF1U3RhY2tfMzQsMCwweDJjKTsKICAgIHVTdGFja18zMCA9IDB4MTAwMDAyOwogICAgZnVuY18weDBjM2NhN2I0KGF1U3RhY2tfMzQpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc21eb78  (thumb)
+
+void FUN_0c21eb78(int param_1)
+
+{
+  byte bVar1;
+  undefined1 auStack_34 [4];
+  undefined4 uStack_30;
+  
+  bVar1 = *(byte *)(param_1 + 8) & 0x7f;
+  if ((bVar1 == 7) || (bVar1 == 4)) {
+    func_0x0c4349c0(auStack_34,0,0x2c);
+    uStack_30 = 0x100002;
+    func_0x0c3ca7b4(auStack_34);
+  }
+  return;
+}
+
+

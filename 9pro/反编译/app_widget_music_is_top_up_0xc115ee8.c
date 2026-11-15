@@ -1,1 +1,12 @@
-Ly8gYXBwX3dpZGdldF9tdXNpY19pc190b3BfdXAgQCAweGMxMTVlZTggICh0aHVtYikKCnZvaWQgYXBwX3dpZGdldF9tdXNpY19pc190b3BfdXAodm9pZCkKCnsKICBpZiAoY1JhbTIwMGJjOTY0ID09ICdceDAxJykgewogICAgZnVuY18weDBjMTFlZTg0KDB4ODAwMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// app_widget_music_is_top_up @ 0xc115ee8  (thumb)
+
+void app_widget_music_is_top_up(void)
+
+{
+  if (cRam200bc964 == '\x01') {
+    func_0x0c11ee84(0x8001);
+  }
+  return;
+}
+
+

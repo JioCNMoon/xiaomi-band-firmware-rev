@@ -1,1 +1,18 @@
-Ly8gZF9yZWNvdmVyeV92MSBAIDB4YzJlMjM1NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZF9yZWNvdmVyeV92MShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBmdW5jXzB4MGMyZGYzOTQocGFyYW1fMSArIDB4MTgpOwogIGlmICgqKGludCAqKShpVmFyMSArIDB4YTQpID09IDB4N2ZhYWFhYWEpIHsKICAgIHJldHVybjsKICB9CiAgaVZhcjEgPSBmdW5jXzB4MGMyZGYzOTQocGFyYW1fMSArIDB4MTgpOwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4YTQpID0gMHg3ZmFhYWFhYTsKICBmdW5jXzB4MGMyZGUzZTQocGFyYW1fMSk7CiAgcmV0dXJuOwp9CgoK
+// d_recovery_v1 @ 0xc2e2354  (FUN_0c3a2658)
+
+void d_recovery_v1(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c2df394(param_1 + 0x18);
+  if (*(int *)(iVar1 + 0xa4) == 0x7faaaaaa) {
+    return;
+  }
+  iVar1 = func_0x0c2df394(param_1 + 0x18);
+  *(undefined4 *)(iVar1 + 0xa4) = 0x7faaaaaa;
+  func_0x0c2de3e4(param_1);
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gZmlsbF9zbG90X2luZm8gQCAweGMxODFjNDAgICh0aHVtYikKCnZvaWQgZmlsbF9zbG90X2luZm8oaW50IHBhcmFtXzEsaW50ICpwYXJhbV8yKQoKewogIGludCAqcGlTdGFja19jOwogIAogIGlmICgtMSA8ICpwYXJhbV8yKSB7CiAgICBwaVN0YWNrX2MgPSBwYXJhbV8yOwogICAgZnVuY18weDBjMTg3NzlhKHBhcmFtXzEgKyAweDI4LCZwaVN0YWNrX2MpOwogICAgZnVuY18weDBjMDk2MWU4KHBpU3RhY2tfYyArIDksJlVOS18wYzIwMDQwMSk7CiAgICBsb2FkX3BvaW50ZXJfc2xvdF9mcm9tX2ZpbGUoKnBpU3RhY2tfYyk7CiAgICBGVU5fMGMxN2ZkYWMocGlTdGFja19jWzhdKTsKICAgICpwaVN0YWNrX2MgPSAtMTsKICB9CiAgcmV0dXJuOwp9CgoK
+// fill_slot_info @ 0xc181c40  (thumb)
+
+void fill_slot_info(int param_1,int *param_2)
+
+{
+  int *piStack_c;
+  
+  if (-1 < *param_2) {
+    piStack_c = param_2;
+    func_0x0c18779a(param_1 + 0x28,&piStack_c);
+    func_0x0c0961e8(piStack_c + 9,&UNK_0c200401);
+    load_pointer_slot_from_file(*piStack_c);
+    FUN_0c17fdac(piStack_c[8]);
+    *piStack_c = -1;
+  }
+  return;
+}
+
+

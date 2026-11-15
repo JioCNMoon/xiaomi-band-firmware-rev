@@ -1,1 +1,9 @@
-Ly8gc2V0X3N5c3RlbV9zZXR0aW5nIEAgMHhjMTU3M2ZlICAodGh1bWIpCgp1bmRlZmluZWQ0IHNldF9zeXN0ZW1fc2V0dGluZyh2b2lkKQoKewogIHJldHVybiAweGZmZmZmZmZmOwp9CgoK
+// set_system_setting @ 0xc1573fe  (thumb)
+
+undefined4 set_system_setting(void)
+
+{
+  return 0xffffffff;
+}
+
+

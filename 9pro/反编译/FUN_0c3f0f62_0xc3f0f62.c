@@ -1,1 +1,67 @@
-Ly8gIEAgMHhjM2YwZjYyICAodGh1bWIpCgp2b2lkIEZVTl8wYzNmMGY2Mih2b2lkKQoKewogIGZsb2F0ICpwZlZhcjE7CiAgdWludCB1VmFyMjsKICB1aW50IHVWYXIzOwogIGludCB1bmFmZl9yNDsKICBpbnQgdW5hZmZfcjU7CiAgdWludCB1bmFmZl9yNzsKICB1aW50IHVWYXI0OwogIHVpbnQgdVZhcjU7CiAgdWludCB1bmFmZl9yOTsKICB1aW50IHVuYWZmX3IxMDsKICBmbG9hdCAqcGZWYXI2OwogIHVpbnQgdVZhcjc7CiAgZmxvYXQgKnBmVmFyODsKICBmbG9hdCBmVmFyOTsKICBmbG9hdCBmVmFyMTA7CiAgZmxvYXQgZlZhcjExOwogIGZsb2F0IGZWYXIxMjsKICBmbG9hdCBmVmFyMTM7CiAgZmxvYXQgZlZhcjE0OwogIHVuZGVmaW5lZDggdW5hZmZfZDg7CiAgZmxvYXQgZlZhcjE1OwogIAogIGRvIHsKICAgIHVWYXI0ID0gMSA8PCAodW5hZmZfcjEwICYgMHhmZik7CiAgICB1VmFyNSA9IHVWYXI0ICYgMHhmZmZmOwogICAgZlZhcjE1ID0gKGZsb2F0KXVuYWZmX2Q4IC8gKGZsb2F0KXVWYXI1OwogICAgZlZhcjkgPSAoZmxvYXQpZnVuY18weDBjNDhjMjRjKGZWYXIxNSk7CiAgICBmVmFyMTUgPSAoZmxvYXQpZnVuY18weDBjNDhjNDc4KGZWYXIxNSk7CiAgICBpZiAodVZhcjUgIT0gMCkgewogICAgICB1VmFyMiA9IDA7CiAgICAgIGZWYXIxMSA9IChmbG9hdCkoKHVsb25nbG9uZyl1bmFmZl9kOCA+PiAweDIwKTsKICAgICAgZlZhcjEwID0gMS4wOwogICAgICB1VmFyMyA9IHVWYXIyOwogICAgICBkbyB7CiAgICAgICAgZm9yICg7IHVWYXIyIDwgdW5hZmZfcjc7IHVWYXIyID0gdVZhcjIgKyAodVZhcjQgJiAweDdmZmYpICogMiAmIDB4ZmZmZikgewogICAgICAgICAgdVZhcjcgPSB1VmFyNSArIHVWYXIyICYgMHhmZmZmOwogICAgICAgICAgcGZWYXIxID0gKGZsb2F0ICopKHVuYWZmX3I1ICsgdVZhcjcgKiA0KTsKICAgICAgICAgIGZWYXIxNCA9ICpwZlZhcjE7CiAgICAgICAgICBwZlZhcjggPSAoZmxvYXQgKikodW5hZmZfcjQgKyB1VmFyNyAqIDQpOwogICAgICAgICAgZlZhcjEyID0gKnBmVmFyODsKICAgICAgICAgIHBmVmFyNiA9IChmbG9hdCAqKSh1bmFmZl9yNCArIHVWYXIyICogNCk7CiAgICAgICAgICBmVmFyMTMgPSAtKGZWYXIxMSAqIGZWYXIxNCkgKyBmVmFyMTIgKiBmVmFyMTA7CiAgICAgICAgICAqcGZWYXI4ID0gKnBmVmFyNiAtIGZWYXIxMzsKICAgICAgICAgIHBmVmFyOCA9IChmbG9hdCAqKSh1bmFmZl9yNSArIHVWYXIyICogNCk7CiAgICAgICAgICBmVmFyMTIgPSBmVmFyMTQgKiBmVmFyMTAgKyBmVmFyMTIgKiBmVmFyMTE7CiAgICAgICAgICAqcGZWYXIxID0gKnBmVmFyOCAtIGZWYXIxMjsKICAgICAgICAgICpwZlZhcjYgPSAqcGZWYXI2ICsgZlZhcjEzOwogICAgICAgICAgKnBmVmFyOCA9ICpwZlZhcjggKyBmVmFyMTI7CiAgICAgICAgfQogICAgICAgIGZWYXIxMiA9IGZWYXIxMSAqIC1mVmFyMTU7CiAgICAgICAgdVZhcjIgPSB1VmFyMyArIDEgJiAweGZmZmY7CiAgICAgICAgZlZhcjExID0gZlZhcjkgKiBmVmFyMTEgKyAtZlZhcjE1ICogZlZhcjEwOwogICAgICAgIGZWYXIxMCA9IC1mVmFyMTIgKyBmVmFyOSAqIGZWYXIxMDsKICAgICAgICB1VmFyMyA9IHVWYXIyOwogICAgICB9IHdoaWxlICh1VmFyNSAhPSB1VmFyMik7CiAgICB9CiAgICB1bmFmZl9yMTAgPSB1bmFmZl9yMTAgKyAxOwogIH0gd2hpbGUgKCh1bmFmZl9yMTAgJiAweGZmZmYpIDwgdW5hZmZfcjkpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3f0f62  (thumb)
+
+void FUN_0c3f0f62(void)
+
+{
+  float *pfVar1;
+  uint uVar2;
+  uint uVar3;
+  int unaff_r4;
+  int unaff_r5;
+  uint unaff_r7;
+  uint uVar4;
+  uint uVar5;
+  uint unaff_r9;
+  uint unaff_r10;
+  float *pfVar6;
+  uint uVar7;
+  float *pfVar8;
+  float fVar9;
+  float fVar10;
+  float fVar11;
+  float fVar12;
+  float fVar13;
+  float fVar14;
+  undefined8 unaff_d8;
+  float fVar15;
+  
+  do {
+    uVar4 = 1 << (unaff_r10 & 0xff);
+    uVar5 = uVar4 & 0xffff;
+    fVar15 = (float)unaff_d8 / (float)uVar5;
+    fVar9 = (float)func_0x0c48c24c(fVar15);
+    fVar15 = (float)func_0x0c48c478(fVar15);
+    if (uVar5 != 0) {
+      uVar2 = 0;
+      fVar11 = (float)((ulonglong)unaff_d8 >> 0x20);
+      fVar10 = 1.0;
+      uVar3 = uVar2;
+      do {
+        for (; uVar2 < unaff_r7; uVar2 = uVar2 + (uVar4 & 0x7fff) * 2 & 0xffff) {
+          uVar7 = uVar5 + uVar2 & 0xffff;
+          pfVar1 = (float *)(unaff_r5 + uVar7 * 4);
+          fVar14 = *pfVar1;
+          pfVar8 = (float *)(unaff_r4 + uVar7 * 4);
+          fVar12 = *pfVar8;
+          pfVar6 = (float *)(unaff_r4 + uVar2 * 4);
+          fVar13 = -(fVar11 * fVar14) + fVar12 * fVar10;
+          *pfVar8 = *pfVar6 - fVar13;
+          pfVar8 = (float *)(unaff_r5 + uVar2 * 4);
+          fVar12 = fVar14 * fVar10 + fVar12 * fVar11;
+          *pfVar1 = *pfVar8 - fVar12;
+          *pfVar6 = *pfVar6 + fVar13;
+          *pfVar8 = *pfVar8 + fVar12;
+        }
+        fVar12 = fVar11 * -fVar15;
+        uVar2 = uVar3 + 1 & 0xffff;
+        fVar11 = fVar9 * fVar11 + -fVar15 * fVar10;
+        fVar10 = -fVar12 + fVar9 * fVar10;
+        uVar3 = uVar2;
+      } while (uVar5 != uVar2);
+    }
+    unaff_r10 = unaff_r10 + 1;
+  } while ((unaff_r10 & 0xffff) < unaff_r9);
+  return;
+}
+
+

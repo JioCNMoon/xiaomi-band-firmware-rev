@@ -1,1 +1,39 @@
-Ly8gbTFfc2VjdG9yX2dhdGhlciBAIDB4YzJmMTViYyAgKEZVTl8wYzNhMjY1OCkKCmNoYXIgbTFfc2VjdG9yX2dhdGhlcihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCAqcGFyYW1fMyx1bmRlZmluZWQyIHBhcmFtXzQsCiAgICAgICAgICAgICAgICAgICAgIHVuZGVmaW5lZDQgKnBhcmFtXzUsdW5kZWZpbmVkMiAqcGFyYW1fNikKCnsKICBjaGFyIGNWYXIxOwogIHVuZGVmaW5lZDEgYXVTdGFja18yZDQgWzEyXTsKICBjaGFyIGNTdGFja18yYzg7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjk0OwogIHVuZGVmaW5lZDIgdVN0YWNrXzI5MDsKICB1bmRlZmluZWQyIHVTdGFja18yOGU7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjhjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI4ODsKICB1bmRlZmluZWQ0IHVTdGFja18yODQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjgwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzI3YzsKICB1bmRlZmluZWQyIHVTdGFja18yNzg7CiAgCiAgaWYgKHBhcmFtXzEgIT0gMCkgewogICAgdVN0YWNrXzI5NCA9ICpwYXJhbV8zOwogICAgdVN0YWNrXzI5MCA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8zICsgMSk7CiAgICB1U3RhY2tfMjg4ID0gcGFyYW1fNVsxXTsKICAgIHVTdGFja18yODQgPSBwYXJhbV81WzJdOwogICAgdVN0YWNrXzI4YyA9ICpwYXJhbV81OwogICAgdVN0YWNrXzI4MCA9IHBhcmFtXzVbM107CiAgICB1U3RhY2tfMjdjID0gcGFyYW1fNVs0XTsKICAgIHVTdGFja18yOGUgPSBwYXJhbV80OwogICAgY1ZhcjEgPSBmdW5jXzB4MGMyZWM0N2MocGFyYW1fMSxhdVN0YWNrXzJkNCwweGY2KTsKICAgIGlmIChjVmFyMSA9PSAnXDAnICYmIGNTdGFja18yYzggPT0gJ1wwJykgewogICAgICAqcGFyYW1fNiA9IHVTdGFja18yNzg7CiAgICAgIGNTdGFja18yYzggPSAnXDAnOwogICAgfQogICAgcmV0dXJuIGNTdGFja18yYzg7CiAgfQogIHJldHVybiAnXGEnOwp9CgoK
+// m1_sector_gather @ 0xc2f15bc  (FUN_0c3a2658)
+
+char m1_sector_gather(int param_1,undefined4 param_2,undefined4 *param_3,undefined2 param_4,
+                     undefined4 *param_5,undefined2 *param_6)
+
+{
+  char cVar1;
+  undefined1 auStack_2d4 [12];
+  char cStack_2c8;
+  undefined4 uStack_294;
+  undefined2 uStack_290;
+  undefined2 uStack_28e;
+  undefined4 uStack_28c;
+  undefined4 uStack_288;
+  undefined4 uStack_284;
+  undefined4 uStack_280;
+  undefined4 uStack_27c;
+  undefined2 uStack_278;
+  
+  if (param_1 != 0) {
+    uStack_294 = *param_3;
+    uStack_290 = *(undefined2 *)(param_3 + 1);
+    uStack_288 = param_5[1];
+    uStack_284 = param_5[2];
+    uStack_28c = *param_5;
+    uStack_280 = param_5[3];
+    uStack_27c = param_5[4];
+    uStack_28e = param_4;
+    cVar1 = func_0x0c2ec47c(param_1,auStack_2d4,0xf6);
+    if (cVar1 == '\0' && cStack_2c8 == '\0') {
+      *param_6 = uStack_278;
+      cStack_2c8 = '\0';
+    }
+    return cStack_2c8;
+  }
+  return '\a';
+}
+
+

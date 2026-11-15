@@ -1,1 +1,20 @@
-Ly8gZHJhd19mb2N1c3YyX3RpY2tldF9tZXNzYWdlX3BhZ2UgQCAweGMxMWNmODQgICh0aHVtYikKCnZvaWQgZHJhd19mb2N1c3YyX3RpY2tldF9tZXNzYWdlX3BhZ2UodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgd2hpbGUgKGlWYXIxID0gZmV0Y2hfc2NlbmVfbGlzdChwYXJhbV8xICsgNCksIGlWYXIxICE9IDApIHsKICAgIEZVTl8wYzEwZTYyMCgpOwogIH0KICB3aGlsZSAoaVZhcjEgPSBmZXRjaF9zY2VuZV9saXN0KHBhcmFtXzEgKyAxKSwgaVZhcjEgIT0gMCkgewogICAgRlVOXzBjMTBlNjIwKCk7CiAgfQogICoodW5kZWZpbmVkMSAqKSgqKGJ5dGUgKikoKGludClwYXJhbV8xICsgMHgxZikgKyAweDIwMGJjN2RjKSA9IDA7CiAgKnBhcmFtXzEgPSAwOwogICoodW5kZWZpbmVkMSAqKSgoaW50KXBhcmFtXzEgKyAweDFmKSA9IDB4ZmY7CiAgcmV0dXJuOwp9CgoK
+// draw_focusv2_ticket_message_page @ 0xc11cf84  (thumb)
+
+void draw_focusv2_ticket_message_page(undefined4 *param_1)
+
+{
+  int iVar1;
+  
+  while (iVar1 = fetch_scene_list(param_1 + 4), iVar1 != 0) {
+    FUN_0c10e620();
+  }
+  while (iVar1 = fetch_scene_list(param_1 + 1), iVar1 != 0) {
+    FUN_0c10e620();
+  }
+  *(undefined1 *)(*(byte *)((int)param_1 + 0x1f) + 0x200bc7dc) = 0;
+  *param_1 = 0;
+  *(undefined1 *)((int)param_1 + 0x1f) = 0xff;
+  return;
+}
+
+

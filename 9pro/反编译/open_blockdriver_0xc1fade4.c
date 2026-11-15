@@ -1,1 +1,10 @@
-Ly8gb3Blbl9ibG9ja2RyaXZlciBAIDB4YzFmYWRlNCAgKHRodW1iKQoKdm9pZCBvcGVuX2Jsb2NrZHJpdmVyKHZvaWQpCgp7CiAgRlVOXzBjMWZhZDQ0KCk7CiAgcmV0dXJuOwp9CgoK
+// open_blockdriver @ 0xc1fade4  (thumb)
+
+void open_blockdriver(void)
+
+{
+  FUN_0c1fad44();
+  return;
+}
+
+

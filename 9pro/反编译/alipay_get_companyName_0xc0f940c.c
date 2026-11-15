@@ -1,1 +1,48 @@
-Ly8gYWxpcGF5X2dldF9jb21wYW55TmFtZSBAIDB4YzBmOTQwYyAgKHRodW1iKQoKdWludCBhbGlwYXlfZ2V0X2NvbXBhbnlOYW1lKHVpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdWludCB1VmFyMTsKICBpbnQgaVZhcjI7CiAgYnl0ZSAqcGJWYXIzOwogIGludCBpVmFyNDsKICB1aW50IHVWYXI1OwogIAogIHVWYXI1ID0gKnBhcmFtXzE7CiAgYWxpcGF5X2xvZ19leHQocGFyYW1fMSx1VmFyNSxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgaVZhcjIgPSAqKGludCAqKXBhcmFtXzFbMHhlXTsKICAqKGludCAqKXBhcmFtXzFbMHhlXSA9IGlWYXIyICsgLTE7CiAgaWYgKGlWYXIyID09IDApIHsKICAgIHVWYXIxID0gZnVuY18weDBjMTBhYTY4KHBhcmFtXzFbMHhlXSk7CiAgfQogIGVsc2UgewogICAgcGJWYXIzID0gKihieXRlICoqKShwYXJhbV8xWzB4ZV0gKyA0KTsKICAgICooYnl0ZSAqKikocGFyYW1fMVsweGVdICsgNCkgPSBwYlZhcjMgKyAxOwogICAgdVZhcjEgPSAodWludCkqcGJWYXIzOwogIH0KICBpVmFyMiA9IDA7CiAgd2hpbGUgKCpwYXJhbV8xID0gdVZhcjEsIHVWYXIxID09IDB4M2QpIHsKICAgIGFsaXBheV9sb2dfZXh0KHBhcmFtXzEsMHgzZCk7CiAgICBpVmFyNCA9ICooaW50ICopcGFyYW1fMVsweGVdOwogICAgKihpbnQgKilwYXJhbV8xWzB4ZV0gPSBpVmFyNCArIC0xOwogICAgaWYgKGlWYXI0ID09IDApIHsKICAgICAgdVZhcjEgPSBmdW5jXzB4MGMxMGFhNjgocGFyYW1fMVsweGVdKTsKICAgIH0KICAgIGVsc2UgewogICAgICBwYlZhcjMgPSAqKGJ5dGUgKiopKHBhcmFtXzFbMHhlXSArIDQpOwogICAgICAqKGJ5dGUgKiopKHBhcmFtXzFbMHhlXSArIDQpID0gcGJWYXIzICsgMTsKICAgICAgdVZhcjEgPSAodWludCkqcGJWYXIzOwogICAgfQogICAgaVZhcjIgPSBpVmFyMiArIDE7CiAgfQogIGlmICh1VmFyMSA9PSB1VmFyNSkgewogICAgdVZhcjUgPSBpVmFyMiArIDI7CiAgfQogIGVsc2UgewogICAgdVZhcjUgPSAodWludCkoaVZhcjIgPT0gMCk7CiAgfQogIHJldHVybiB1VmFyNTsKfQoKCg==
+// alipay_get_companyName @ 0xc0f940c  (thumb)
+
+uint alipay_get_companyName(uint *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  byte *pbVar3;
+  int iVar4;
+  uint uVar5;
+  
+  uVar5 = *param_1;
+  alipay_log_ext(param_1,uVar5,param_3,param_4,param_4);
+  iVar2 = *(int *)param_1[0xe];
+  *(int *)param_1[0xe] = iVar2 + -1;
+  if (iVar2 == 0) {
+    uVar1 = func_0x0c10aa68(param_1[0xe]);
+  }
+  else {
+    pbVar3 = *(byte **)(param_1[0xe] + 4);
+    *(byte **)(param_1[0xe] + 4) = pbVar3 + 1;
+    uVar1 = (uint)*pbVar3;
+  }
+  iVar2 = 0;
+  while (*param_1 = uVar1, uVar1 == 0x3d) {
+    alipay_log_ext(param_1,0x3d);
+    iVar4 = *(int *)param_1[0xe];
+    *(int *)param_1[0xe] = iVar4 + -1;
+    if (iVar4 == 0) {
+      uVar1 = func_0x0c10aa68(param_1[0xe]);
+    }
+    else {
+      pbVar3 = *(byte **)(param_1[0xe] + 4);
+      *(byte **)(param_1[0xe] + 4) = pbVar3 + 1;
+      uVar1 = (uint)*pbVar3;
+    }
+    iVar2 = iVar2 + 1;
+  }
+  if (uVar1 == uVar5) {
+    uVar5 = iVar2 + 2;
+  }
+  else {
+    uVar5 = (uint)(iVar2 == 0);
+  }
+  return uVar5;
+}
+
+

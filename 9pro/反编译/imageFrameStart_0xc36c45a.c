@@ -1,1 +1,22 @@
-Ly8gaW1hZ2VGcmFtZVN0YXJ0IEAgMHhjMzZjNDVhICAodGh1bWIpCgppbnQgaW1hZ2VGcmFtZVN0YXJ0KGludCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDQpID09ICdcYScpIHsKICAgIGZvciAoaVZhcjEgPSAwOyBpVmFyMSAhPSAqKGludCAqKShwYXJhbV8xICsgMHhjKTsgaVZhcjEgPSBpVmFyMSArIDEpIHsKICAgICAgaVZhcjIgPSAqKGludCAqKSgqKGludCAqKShwYXJhbV8xICsgMHgxOCkgKyBpVmFyMSAqIDQpOwogICAgICBpVmFyMyA9ICooaW50ICopKGlWYXIyICsgOCk7CiAgICAgIGlmICgoMCA8IGlWYXIzKSAmJiAocGFyYW1fMiA9PSBpVmFyMykpIHsKICAgICAgICByZXR1cm4gaVZhcjI7CiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+// imageFrameStart @ 0xc36c45a  (thumb)
+
+int imageFrameStart(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  if (*(char *)(param_1 + 4) == '\a') {
+    for (iVar1 = 0; iVar1 != *(int *)(param_1 + 0xc); iVar1 = iVar1 + 1) {
+      iVar2 = *(int *)(*(int *)(param_1 + 0x18) + iVar1 * 4);
+      iVar3 = *(int *)(iVar2 + 8);
+      if ((0 < iVar3) && (param_2 == iVar3)) {
+        return iVar2;
+      }
+    }
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,23 @@
-Ly8gUmVhZF9TaW1wbGVfUGFpcmluZ19Nb2RlIEAgMHhjMzkyZTJjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBSZWFkX1NpbXBsZV9QYWlyaW5nX01vZGUoaW50IHBhcmFtXzEpCgp7CiAgY2hhciBjVmFyMTsKICAKICBjVmFyMSA9ICooY2hhciAqKShwYXJhbV8xICsgMHg0NDgpOwogIGlmIChjVmFyMSA9PSAnXHgwMScpIHsKICAgIExFX0JJR19TeW5jX0xvc3QoKTsKICAgIHJldHVybjsKICB9CiAgaWYgKGNWYXIxICE9ICdceDAyJykgewogICAgaWYgKGNWYXIxID09ICdcMCcpIHsKICAgICAgZnVuY18weDBjMzhlNmE0KCooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAtMHgxODApICsgLTB4YykgKyAtMHgxODAgKyBwYXJhbV8xKTsKICAgIH0KICAgIHJldHVybjsKICB9CiAgUW9TX1NldHVwX0NvbXBsZXRlKHBhcmFtXzEgKyAyMDApOwogIHJldHVybjsKfQoKCg==
+// Read_Simple_Pairing_Mode @ 0xc392e2c  (FUN_0c3a2658)
+
+void Read_Simple_Pairing_Mode(int param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = *(char *)(param_1 + 0x448);
+  if (cVar1 == '\x01') {
+    LE_BIG_Sync_Lost();
+    return;
+  }
+  if (cVar1 != '\x02') {
+    if (cVar1 == '\0') {
+      func_0x0c38e6a4(*(int *)(*(int *)(param_1 + -0x180) + -0xc) + -0x180 + param_1);
+    }
+    return;
+  }
+  QoS_Setup_Complete(param_1 + 200);
+  return;
+}
+
+

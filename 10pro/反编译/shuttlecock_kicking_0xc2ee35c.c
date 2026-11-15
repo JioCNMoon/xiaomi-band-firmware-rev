@@ -1,1 +1,23 @@
-Ly8gc2h1dHRsZWNvY2tfa2lja2luZyBAIDB4YzJlZTM1YyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2h1dHRsZWNvY2tfa2lja2luZyh1bmRlZmluZWQ0ICpwYXJhbV8xLGludCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDEgYXVTdGFja18yZDQgWzM0MF07CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTgwOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE3YzsKICBpbnQgaVN0YWNrXzE3ODsKICAKICBmdW5jXzB4MGM0Yzg5ODAoYXVTdGFja18yZDQsMCwweDJjNCk7CiAgdVN0YWNrXzE4MCA9ICpwYXJhbV8xOwogIHVTdGFja18xN2MgPSBwYXJhbV8xWzFdOwogIGlTdGFja18xNzggPSBwYXJhbV8yOwogIGZ1bmNfMHgwYzJlZWE1NChwYXJhbV8xWzJdLGF1U3RhY2tfMmQ0LDB4MTY4KTsKICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEzOGZmOChwYXJhbV8xKTsKICByZXR1cm47Cn0KCgo=
+// shuttlecock_kicking @ 0xc2ee35c  (FUN_0c3a2658)
+
+void shuttlecock_kicking(undefined4 *param_1,int param_2)
+
+{
+  undefined1 auStack_2d4 [340];
+  undefined4 uStack_180;
+  undefined4 uStack_17c;
+  int iStack_178;
+  
+  func_0x0c4c8980(auStack_2d4,0,0x2c4);
+  uStack_180 = *param_1;
+  uStack_17c = param_1[1];
+  iStack_178 = param_2;
+  func_0x0c2eea54(param_1[2],auStack_2d4,0x168);
+  if (param_2 == 0) {
+    return;
+  }
+  func_0x0c138ff8(param_1);
+  return;
+}
+
+

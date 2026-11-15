@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjMDQ1M2ZlICAodGh1bWIpCgp2b2lkIEZVTl8wYzA0NTNmZSh2b2lkKQoKewogIGJ5dGUgaW5fcjM7CiAgYnl0ZSBhYlN0YWNrX2MgWzRdOwogIAogIGFiU3RhY2tfY1swXSA9IGluX3IzOwogIG1vbmtleV9jcmVhdGUoMHgyMCxhYlN0YWNrX2MsMSk7CiAgYWJTdGFja19jWzBdID0gYWJTdGFja19jWzBdICYgMHhmYjsKICBmdW5jXzB4MGM0N2Q1ZTgoMHgyMCk7CiAgYWJTdGFja19jWzBdID0gYWJTdGFja19jWzBdIHwgNDsKICBmdW5jXzB4MGM0N2Q1ZTgoMHgyMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc0453fe  (thumb)
+
+void FUN_0c0453fe(void)
+
+{
+  byte in_r3;
+  byte abStack_c [4];
+  
+  abStack_c[0] = in_r3;
+  monkey_create(0x20,abStack_c,1);
+  abStack_c[0] = abStack_c[0] & 0xfb;
+  func_0x0c47d5e8(0x20);
+  abStack_c[0] = abStack_c[0] | 4;
+  func_0x0c47d5e8(0x20);
+  return;
+}
+
+

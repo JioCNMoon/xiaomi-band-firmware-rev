@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjFmM2E2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxZjNhNih2b2lkKQoKewogIGNvZGUgKnBjVmFyMTsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I2OwogIGludCB1bmFmZl9yODsKICAKICBmdW5jXzB4MGMxYzBhZDQoKTsKICBmdW5jXzB4MGMxYzBhZDQoKTsKICAqKGludCAqKSgqKihpbnQgKiopKHVuYWZmX3I2ICsgOCkgKyB1bmFmZl9yOCAqIDQpID0gdW5hZmZfcjQ7CiAgKihpbnQgKikodW5hZmZfcjQgKyA0KSA9IHVuYWZmX3I2OwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IERvZXMgbm90IHJldHVybiAqLwogIHBjVmFyMSA9IChjb2RlICopc29mdHdhcmVfdWRmKDB4ZmYsMHhjMjFmM2M2KTsKICAoKnBjVmFyMSkoKTsKfQoKCg==
+//  @ 0xc21f3a6  (thumb)
+
+void FUN_0c21f3a6(void)
+
+{
+  code *pcVar1;
+  int unaff_r4;
+  int unaff_r6;
+  int unaff_r8;
+  
+  func_0x0c1c0ad4();
+  func_0x0c1c0ad4();
+  *(int *)(**(int **)(unaff_r6 + 8) + unaff_r8 * 4) = unaff_r4;
+  *(int *)(unaff_r4 + 4) = unaff_r6;
+                    /* WARNING: Does not return */
+  pcVar1 = (code *)software_udf(0xff,0xc21f3c6);
+  (*pcVar1)();
+}
+
+

@@ -1,1 +1,14 @@
-Ly8gaGNpX3Rsdl9kZWJ1ZyBAIDB4YzFiODRhMCAgKHRodW1iKQoKdW5kZWZpbmVkNCBoY2lfdGx2X2RlYnVnKHZvaWQpCgp7CiAgaW50IHVuYWZmX3I3OwogIAogIGZ1bmNfMHgwYzFiODY3NCgpOwogIGZ1bmNfMHgwYzA3NjFkOCgpOwogIGZ1bmNfMHgwYzA3NjFkOCh1bmFmZl9yNyArIDB4Yyk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// hci_tlv_debug @ 0xc1b84a0  (thumb)
+
+undefined4 hci_tlv_debug(void)
+
+{
+  int unaff_r7;
+  
+  func_0x0c1b8674();
+  func_0x0c0761d8();
+  func_0x0c0761d8(unaff_r7 + 0xc);
+  return 0;
+}
+
+

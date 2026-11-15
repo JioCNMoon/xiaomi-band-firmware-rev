@@ -1,1 +1,15 @@
-Ly8gZ290b19xcmNvZGVfaGFuZGxlciBAIDB4YzBlZjkxYyAgKHRodW1iKQoKaW50IGdvdG9fcXJjb2RlX2hhbmRsZXIodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSBGVU5fMGMwZWY4ZjQoKTsKICBpZiAoaVZhcjEgIT0gMCkgewogICAgaVZhcjEgPSAqKGludCAqKShpVmFyMSArIDB4MmMpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// goto_qrcode_handler @ 0xc0ef91c  (thumb)
+
+int goto_qrcode_handler(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c0ef8f4();
+  if (iVar1 != 0) {
+    iVar1 = *(int *)(iVar1 + 0x2c);
+  }
+  return iVar1;
+}
+
+

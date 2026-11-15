@@ -1,1 +1,10 @@
-Ly8gY2hlY2tfZGZ4X2ZpbGVfbWFuYWdlcl9maWxlIEAgMHhjNDJkNjBjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBjaGVja19kZnhfZmlsZV9tYW5hZ2VyX2ZpbGUodm9pZCkKCnsKICAoKnBjUmFtMjAwZWI2NzApKDB4MmNiOTNkY2MpOwogIHJldHVybjsKfQoKCg==
+// check_dfx_file_manager_file @ 0xc42d60c  (FUN_0c3a2658)
+
+void check_dfx_file_manager_file(void)
+
+{
+  (*pcRam200eb670)(0x2cb93dcc);
+  return;
+}
+
+

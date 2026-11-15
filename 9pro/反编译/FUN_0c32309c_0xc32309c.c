@@ -1,1 +1,43 @@
-Ly8gIEAgMHhjMzIzMDljICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyMzA5Yyh1aW50ICpwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIHVpbnQgdVZhcjQ7CiAgaW50IGlWYXI1OwogIGludCBpVmFyNjsKICAKICB1VmFyNCA9IHBhcmFtXzFbNF07CiAgaWYgKCgqcGFyYW1fMSAmIDB4ZjAwMDAwMCkgIT0gMHgzMDAwMDAwKSB7CiAgICBpVmFyNiA9IDA7CiAgICBpVmFyNSA9ICooaW50ICopKHVWYXI0ICsgMHhjKTsKICAgIGlWYXIyID0gKihpbnQgKikqcGlSYW0yMDBkNGVhYzsKICAgIGRvIHsKICAgICAgaVZhcjMgPSBpVmFyMjsKICAgICAgaWYgKGlWYXIzID09IDApIGdvdG8gTEFCXzBjMzIzMTE2OwogICAgICBpVmFyNiA9ICooaW50ICopKGlWYXIzICsgLTQpOwogICAgICBpVmFyMSA9IGZ1bmNfMHgwYzMxNjkwYyh1VmFyNCxpVmFyMyArIDQpOwogICAgICBpVmFyMiA9IGlWYXI2OwogICAgfSB3aGlsZSAoaVZhcjEgPT0gMCk7CiAgICBpZiAoKGlWYXI1ICE9IDApICYmICgqKHNob3J0ICopKGlWYXI1ICsgMikgIT0gMCkpIHsKICAgICAgRlVOXzBjMzIyZjg4KGlWYXIzLGlWYXI1ICsgNywqKHNob3J0ICopKGlWYXI1ICsgMikgKyAxKTsKICAgIH0KTEFCXzBjMzIzMTE2OgogICAgZnVuY18weDBjMDcwNzkwKGlWYXI1KTsKICAgICoodW5kZWZpbmVkNCAqKSh1VmFyNCArIDB4YykgPSAwOwogICAgaVZhcjIgPSBGVU5fMGMzMjE0MTgoaVZhcjYscGFyYW1fMSk7CiAgICBpZiAoaVZhcjIgIT0gMCkgewogICAgICByZXR1cm47CiAgICB9CiAgfQogIGZ1bmNfMHgwYzQ2YTZmMigqcGlSYW0yMDBkNGVhYyArIDB4MjAscGFyYW1fMSk7CiAgZnVuY18weDBjMDcwNzkwKHVWYXI0KTsKICBmdW5jXzB4MGMwNzA3OTAocGFyYW1fMSArIC0yKTsKICBGVU5fMGMzMjBlNDgoMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc32309c  (thumb)
+
+void FUN_0c32309c(uint *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  int iVar5;
+  int iVar6;
+  
+  uVar4 = param_1[4];
+  if ((*param_1 & 0xf000000) != 0x3000000) {
+    iVar6 = 0;
+    iVar5 = *(int *)(uVar4 + 0xc);
+    iVar2 = *(int *)*piRam200d4eac;
+    do {
+      iVar3 = iVar2;
+      if (iVar3 == 0) goto LAB_0c323116;
+      iVar6 = *(int *)(iVar3 + -4);
+      iVar1 = func_0x0c31690c(uVar4,iVar3 + 4);
+      iVar2 = iVar6;
+    } while (iVar1 == 0);
+    if ((iVar5 != 0) && (*(short *)(iVar5 + 2) != 0)) {
+      FUN_0c322f88(iVar3,iVar5 + 7,*(short *)(iVar5 + 2) + 1);
+    }
+LAB_0c323116:
+    func_0x0c070790(iVar5);
+    *(undefined4 *)(uVar4 + 0xc) = 0;
+    iVar2 = FUN_0c321418(iVar6,param_1);
+    if (iVar2 != 0) {
+      return;
+    }
+  }
+  func_0x0c46a6f2(*piRam200d4eac + 0x20,param_1);
+  func_0x0c070790(uVar4);
+  func_0x0c070790(param_1 + -2);
+  FUN_0c320e48(0);
+  return;
+}
+
+

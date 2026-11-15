@@ -1,1 +1,9 @@
-Ly8gb25fY3JlYXRlIEAgMHhjMTBlMzM0ICAodGh1bWIpCgp1bmRlZmluZWQ0IG9uX2NyZWF0ZSh2b2lkKQoKewogIHJldHVybiAweGI7Cn0KCgo=
+// on_create @ 0xc10e334  (thumb)
+
+undefined4 on_create(void)
+
+{
+  return 0xb;
+}
+
+

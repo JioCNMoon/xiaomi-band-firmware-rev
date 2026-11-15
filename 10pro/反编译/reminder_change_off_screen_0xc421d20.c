@@ -1,1 +1,16 @@
-Ly8gcmVtaW5kZXJfY2hhbmdlX29mZl9zY3JlZW4gQCAweGM0MjFkMjAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlbWluZGVyX2NoYW5nZV9vZmZfc2NyZWVuKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIAogIGlWYXIxID0gZnVuY18weDBjNGM4MjEwKCk7CiAgaWYgKGlWYXIxICE9IDcpIHsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjNDIxYWYwKCk7CiAgcmV0dXJuOwp9CgoK
+// reminder_change_off_screen @ 0xc421d20  (FUN_0c3a2658)
+
+void reminder_change_off_screen(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c4c8210();
+  if (iVar1 != 7) {
+    return;
+  }
+  func_0x0c421af0();
+  return;
+}
+
+

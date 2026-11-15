@@ -1,1 +1,28 @@
-Ly8gIEAgMHhjM2I5ZWIwICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgRlVOXzBjM2I5ZWIwKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwNDsKICB1bmRlZmluZWQ0IGluX3N0YWNrXzAwMDAwMDA4OwogIHVuZGVmaW5lZDQgKmluX3N0YWNrXzAwMDAwMDBjOwogIHVuZGVmaW5lZDQgaW5fc3RhY2tfMDAwMDAwMTA7CiAgCiAgc29mdHdhcmVfYmtwdCgweDJhKTsKICAqaW5fc3RhY2tfMDAwMDAwMGMgPSBpbl9zdGFja18wMDAwMDAwNDsKICBpbl9zdGFja18wMDAwMDAwY1sxXSA9IGluX3N0YWNrXzAwMDAwMDA4OwogIGluX3N0YWNrXzAwMDAwMDBjWzJdID0gaW5fc3RhY2tfMDAwMDAwMGM7CiAgaW5fc3RhY2tfMDAwMDAwMGNbM10gPSBpbl9zdGFja18wMDAwMDAxMDsKICBzb2Z0d2FyZV9ia3B0KDB4MmYpOwogIHNvZnR3YXJlX2JrcHQoMHg5NCk7CiAgc29mdHdhcmVfYmtwdCgxKTsKICBzb2Z0d2FyZV9ia3B0KDB4YTEpOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IFJlYWQtb25seSBhZGRyZXNzIChyYW0sMHgwYzNiYTE4YykgaXMgd3JpdHRlbiAqLwogIHB1UmFtMGMzYmExOGMgPSBpbl9zdGFja18wMDAwMDAwYzsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBCYWQgaW5zdHJ1Y3Rpb24gLSBUcnVuY2F0aW5nIGNvbnRyb2wgZmxvdyBoZXJlICovCiAgaGFsdF9iYWRkYXRhKCk7Cn0KCgo=
+//  @ 0xc3b9eb0  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c3b9eb0(void)
+
+{
+  undefined4 in_stack_00000004;
+  undefined4 in_stack_00000008;
+  undefined4 *in_stack_0000000c;
+  undefined4 in_stack_00000010;
+  
+  software_bkpt(0x2a);
+  *in_stack_0000000c = in_stack_00000004;
+  in_stack_0000000c[1] = in_stack_00000008;
+  in_stack_0000000c[2] = in_stack_0000000c;
+  in_stack_0000000c[3] = in_stack_00000010;
+  software_bkpt(0x2f);
+  software_bkpt(0x94);
+  software_bkpt(1);
+  software_bkpt(0xa1);
+                    /* WARNING: Read-only address (ram,0x0c3ba18c) is written */
+  puRam0c3ba18c = in_stack_0000000c;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gIEAgMHhjNDA2NDYwICAodGh1bWIpCgp2b2lkIEZVTl8wYzQwNjQ2MChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLGludCBwYXJhbV80KQoKewogIGZsb2F0IGZWYXIxOwogIAogIGZWYXIxID0gKihmbG9hdCAqKShwYXJhbV80ICsgMHgyYyk7CiAgaWYgKGZWYXIxIDwgMC4wID09IE5BTihmVmFyMSkpIHsKICAgICooZmxvYXQgKikocGFyYW1fMSArIDB4NDgpID0gZlZhcjE7CiAgfQogIGZ1bmNfMHgwYzQ4NjAyOChmVmFyMSk7CiAgZnVuY18weDBjNDg2MDI4KCk7CiAgZnVuY18weDBjMThiM2UwKDEsMHgyYzY3ODE3MCwweDJjNzVlM2QyKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc406460  (thumb)
+
+void FUN_0c406460(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  float fVar1;
+  
+  fVar1 = *(float *)(param_4 + 0x2c);
+  if (fVar1 < 0.0 == NAN(fVar1)) {
+    *(float *)(param_1 + 0x48) = fVar1;
+  }
+  func_0x0c486028(fVar1);
+  func_0x0c486028();
+  func_0x0c18b3e0(1,0x2c678170,0x2c75e3d2);
+  return;
+}
+
+

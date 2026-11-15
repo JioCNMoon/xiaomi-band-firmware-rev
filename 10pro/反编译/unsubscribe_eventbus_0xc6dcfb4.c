@@ -1,1 +1,37 @@
-Ly8gdW5zdWJzY3JpYmVfZXZlbnRidXMgQCAweGM2ZGNmYjQgIChGVU5fMGMzYTI2NTgpCgppbnQgdW5zdWJzY3JpYmVfZXZlbnRidXMoaW50IHBhcmFtXzEsdWludCBwYXJhbV8yLGludCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgdWludCB1VmFyNDsKICB1aW50IHVWYXI1OwogIGludCBpVmFyNjsKICAKICBmb3IgKGlWYXI2ID0gKihpbnQgKikocGFyYW1fMSArIHBhcmFtXzMgKiA4ICsgMHgxMCk7ICoodWludCAqKShpVmFyNiArIDQpIDwgcGFyYW1fMiA8PCAyOwogICAgICBpVmFyNiA9ICooaW50ICopKGlWYXI2ICsgMHhjKSkgewogIH0KICB1VmFyMSA9IGZ1bmNfMHgwYzZkY2Y5MihwYXJhbV8xLGlWYXI2LHBhcmFtXzMsKih1aW50ICopKGlWYXI2ICsgNCkscGFyYW1fNCk7CiAgdVZhcjQgPSAqKHVpbnQgKikoaVZhcjYgKyA0KTsKICBpVmFyMyA9IGlWYXI2ICsgKHVWYXI0ID4+IDIpOwogIHVWYXI1ID0gKHVWYXI0ID4+IDIpIC0gcGFyYW1fMjsKICBpZiAodVZhcjUgPCAweDEwKSB7CiAgICBpVmFyMiA9IDA7CiAgICAqKHVpbnQgKikoaVZhcjMgKyA0KSA9ICoodWludCAqKShpVmFyMyArIDQpIHwgMTsKICB9CiAgZWxzZSB7CiAgICBpVmFyMiA9IChwYXJhbV8yICYgMHgzZmZmZmZmZikgKyBpVmFyNjsKICAgICoodWludCAqKShpVmFyNiArIDQpID0gcGFyYW1fMiA8PCAyOwogICAgKih1aW50ICopKGlWYXIyICsgNCkgPSB1VmFyNSAqIDQgfCAxOwogICAgKih1aW50ICopKCh1VmFyNCA+PiAyKSArIGlWYXI2KSA9IHVWYXI1OwogIH0KICAqKHVpbnQgKikoaVZhcjYgKyA0KSA9ICoodWludCAqKShpVmFyNiArIDQpIHwgMzsKICBpZiAoaVZhcjIgIT0gMCkgewogICAgZnVuY18weDBjNmRjZjRjKHVWYXIxLGlWYXIyLDB4NDAwIDwgKCoodWludCAqKShpVmFyMiArIDQpID4+IDIpIC0gOCk7CiAgfQogIHJldHVybiBpVmFyNiArIDg7Cn0KCgo=
+// unsubscribe_eventbus @ 0xc6dcfb4  (FUN_0c3a2658)
+
+int unsubscribe_eventbus(int param_1,uint param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint uVar5;
+  int iVar6;
+  
+  for (iVar6 = *(int *)(param_1 + param_3 * 8 + 0x10); *(uint *)(iVar6 + 4) < param_2 << 2;
+      iVar6 = *(int *)(iVar6 + 0xc)) {
+  }
+  uVar1 = func_0x0c6dcf92(param_1,iVar6,param_3,*(uint *)(iVar6 + 4),param_4);
+  uVar4 = *(uint *)(iVar6 + 4);
+  iVar3 = iVar6 + (uVar4 >> 2);
+  uVar5 = (uVar4 >> 2) - param_2;
+  if (uVar5 < 0x10) {
+    iVar2 = 0;
+    *(uint *)(iVar3 + 4) = *(uint *)(iVar3 + 4) | 1;
+  }
+  else {
+    iVar2 = (param_2 & 0x3fffffff) + iVar6;
+    *(uint *)(iVar6 + 4) = param_2 << 2;
+    *(uint *)(iVar2 + 4) = uVar5 * 4 | 1;
+    *(uint *)((uVar4 >> 2) + iVar6) = uVar5;
+  }
+  *(uint *)(iVar6 + 4) = *(uint *)(iVar6 + 4) | 3;
+  if (iVar2 != 0) {
+    func_0x0c6dcf4c(uVar1,iVar2,0x400 < (*(uint *)(iVar2 + 4) >> 2) - 8);
+  }
+  return iVar6 + 8;
+}
+
+

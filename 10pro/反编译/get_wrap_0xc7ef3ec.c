@@ -1,1 +1,12 @@
-Ly8gZ2V0X3dyYXAgQCAweGM3ZWYzZWMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldF93cmFwKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIGZ1bmNfMHgwYzdmODdlYyhwYXJhbV8xLCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxMCksKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KSxwYXJhbV80LAogICAgICAgICAgICAgICAgICBwYXJhbV80KTsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQpID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDEwKTsKICByZXR1cm47Cn0KCgo=
+// get_wrap @ 0xc7ef3ec  (FUN_0c3a2658)
+
+void get_wrap(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c7f87ec(param_1,*(undefined4 *)(param_1 + 0x10),*(undefined4 *)(param_1 + 0x14),param_4,
+                  param_4);
+  *(undefined4 *)(param_1 + 0x14) = *(undefined4 *)(param_1 + 0x10);
+  return;
+}
+
+

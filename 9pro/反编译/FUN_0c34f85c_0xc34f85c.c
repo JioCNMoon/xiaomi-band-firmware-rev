@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMzRmODVjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM0Zjg1Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgbHZfZXZlbnRfc2V0X2NvdmVyX3JlcygmdVN0YWNrX2MscGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm4gdVN0YWNrX2M7Cn0KCgo=
+//  @ 0xc34f85c  (thumb)
+
+undefined4 FUN_0c34f85c(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uStack_c;
+  
+  lv_event_set_cover_res(&uStack_c,param_1,param_2);
+  return uStack_c;
+}
+
+

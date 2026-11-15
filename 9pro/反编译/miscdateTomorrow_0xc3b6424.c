@@ -1,1 +1,10 @@
-Ly8gbWlzY2RhdGVUb21vcnJvdyBAIDB4YzNiNjQyNCAgKHRodW1iKQoKdm9pZCBtaXNjZGF0ZVRvbW9ycm93KHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBtaXNjZGF0ZVllc3RhcmRheShwYXJhbV8xLDEpOwogIHJldHVybjsKfQoKCg==
+// miscdateTomorrow @ 0xc3b6424  (thumb)
+
+void miscdateTomorrow(undefined4 param_1)
+
+{
+  miscdateYestarday(param_1,1);
+  return;
+}
+
+

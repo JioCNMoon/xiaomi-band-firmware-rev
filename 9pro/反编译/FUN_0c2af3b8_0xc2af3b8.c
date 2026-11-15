@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMmFmM2I4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJhZjNiOChpbnQgcGFyYW1fMSkKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIHVuZGVmaW5lZDQgdVZhcjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMTQ7CiAgCiAgdVZhcjQgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4Yyk7CiAgaVZhcjMgPSAqKGludCAqKSgqKGludCAqKShpUmFtMjAwY2YzYWMgKyA4KSArIDB4MTApOwogIGlmIChpVmFyMyA9PSAxKSB7CiAgICBpZiAoY1JhbTIwMGM4YWM4ICE9ICdceDAxJykgewogICAgICB1U3RhY2tfMTQgPSAqKHVuZGVmaW5lZDQgKikoaVJhbTIwMGNmM2FjICsgMHhjKTsKICAgICAgdVZhcjIgPSAweDJjNmQzYTM1OwpMQUJfMGMyYWY0MDQ6CiAgICAgIHVWYXIyID0gZnVuY18weDBjMDY0NWUwKHVWYXIyKTsKICAgICAgZnVuY18weDBjNDZhZWU4KHVWYXI0LHVTdGFja18xNCwmVU5LXzBjMzJiYTQ1LCZVTktfMGMzMmYzNTksdVZhcjIpOwogICAgICBnb3RvIExBQl8wYzJhZjNlODsKICAgIH0KICAgIHVWYXIxID0gMDsKICAgIGNSYW0yMDBjOGFjOCA9ICdceDAyJzsKICB9CiAgZWxzZSB7CiAgICBpZiAoaVZhcjMgIT0gMikgZ290byBMQUJfMGMyYWYzZTg7CiAgICBpZiAoY1JhbTIwMGM4YWM5ICE9ICdceDAxJykgewogICAgICB1U3RhY2tfMTQgPSAqKHVuZGVmaW5lZDQgKikoaVJhbTIwMGNmM2FjICsgMHhjKTsKICAgICAgdVZhcjIgPSAweDJjNmQzYTRhOwogICAgICBnb3RvIExBQl8wYzJhZjQwNDsKICAgIH0KICAgIGNSYW0yMDBjOGFjOSA9ICdceDAyJzsKICAgIHVWYXIxID0gMTsKICB9CiAgRlVOXzBjMmFmMmQ0KHVWYXIxKTsKICBmdW5jXzB4MGMxZjAyZWMoKih1bmRlZmluZWQ0ICopKGlSYW0yMDBjZjNhYyArIDgpLDApOwpMQUJfMGMyYWYzZTg6CiAgZnVuY18weDBjNDVkMjljKDB4MjAwYzhhYzgpOwogIGZ1bmNfMHgwYzNiNDY2YygweGMwMDA0LDAsMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc2af3b8  (thumb)
+
+void FUN_0c2af3b8(int param_1)
+
+{
+  undefined1 uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 uStack_14;
+  
+  uVar4 = *(undefined4 *)(param_1 + 0xc);
+  iVar3 = *(int *)(*(int *)(iRam200cf3ac + 8) + 0x10);
+  if (iVar3 == 1) {
+    if (cRam200c8ac8 != '\x01') {
+      uStack_14 = *(undefined4 *)(iRam200cf3ac + 0xc);
+      uVar2 = 0x2c6d3a35;
+LAB_0c2af404:
+      uVar2 = func_0x0c0645e0(uVar2);
+      func_0x0c46aee8(uVar4,uStack_14,&UNK_0c32ba45,&UNK_0c32f359,uVar2);
+      goto LAB_0c2af3e8;
+    }
+    uVar1 = 0;
+    cRam200c8ac8 = '\x02';
+  }
+  else {
+    if (iVar3 != 2) goto LAB_0c2af3e8;
+    if (cRam200c8ac9 != '\x01') {
+      uStack_14 = *(undefined4 *)(iRam200cf3ac + 0xc);
+      uVar2 = 0x2c6d3a4a;
+      goto LAB_0c2af404;
+    }
+    cRam200c8ac9 = '\x02';
+    uVar1 = 1;
+  }
+  FUN_0c2af2d4(uVar1);
+  func_0x0c1f02ec(*(undefined4 *)(iRam200cf3ac + 8),0);
+LAB_0c2af3e8:
+  func_0x0c45d29c(0x200c8ac8);
+  func_0x0c3b466c(0xc0004,0,1);
+  return;
+}
+
+

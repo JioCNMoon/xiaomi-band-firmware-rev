@@ -1,1 +1,15 @@
-Ly8gZHJhd19kZXRhaWxfZGVzY3JpcHRpb24gQCAweGMxMDMyMzAgICh0aHVtYikKCnZvaWQgZHJhd19kZXRhaWxfZGVzY3JpcHRpb24odm9pZCkKCnsKICB1aW50ICp1bmFmZl9yNTsKICAKICBGVU5fMGMwZmRiM2MoKTsKICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBDb3VsZCBub3QgZW11bGF0ZSBhZGRyZXNzIGNhbGN1bGF0aW9uIGF0IDB4MGMxMDMyNTIgKi8KICAgICAgICAgICAgICAgICAgICAvKiBXQVJOSU5HOiBUcmVhdGluZyBpbmRpcmVjdCBqdW1wIGFzIGNhbGwgKi8KICAoKiooY29kZSAqKikoKCp1bmFmZl9yNSAmIDB4N2YpICogNCArIDB4MmM2NGI3MWMpKSgpOwogIHJldHVybjsKfQoKCg==
+// draw_detail_description @ 0xc103230  (thumb)
+
+void draw_detail_description(void)
+
+{
+  uint *unaff_r5;
+  
+  FUN_0c0fdb3c();
+                    /* WARNING: Could not emulate address calculation at 0x0c103252 */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)((*unaff_r5 & 0x7f) * 4 + 0x2c64b71c))();
+  return;
+}
+
+

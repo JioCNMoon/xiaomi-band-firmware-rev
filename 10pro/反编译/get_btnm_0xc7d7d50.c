@@ -1,1 +1,10 @@
-Ly8gZ2V0X2J0bm0gQCAweGM3ZDdkNTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGdldF9idG5tKHZvaWQpCgp7CiAgZnVuY18weDBjMWJkYWY0KCk7CiAgcmV0dXJuOwp9CgoK
+// get_btnm @ 0xc7d7d50  (FUN_0c3a2658)
+
+void get_btnm(void)
+
+{
+  func_0x0c1bdaf4();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMzhkY2VjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM4ZGNlYyhpbnQgcGFyYW1fMSkKCnsKICB3YXRjaGZhY2Vfc2V0X2Zha2VfdGltZShwYXJhbV8xICsgOCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc38dcec  (thumb)
+
+void FUN_0c38dcec(int param_1)
+
+{
+  watchface_set_fake_time(param_1 + 8);
+  return;
+}
+
+

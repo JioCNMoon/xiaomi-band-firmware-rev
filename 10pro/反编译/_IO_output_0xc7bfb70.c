@@ -1,1 +1,10 @@
-Ly8gX0lPX291dHB1dCBAIDB4YzdiZmI3MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgX0lPX291dHB1dCh2b2lkKQoKewogIGZ1bmNfMHgwYzdiZjZkYygxLDB4MmNjOGNiOTgsMHgyY2M4ZmIwYywweDQ5LDB4MmNjOGZhOTgsMHgyY2M4ZmIwYyk7CiAgcmV0dXJuOwp9CgoK
+// _IO_output @ 0xc7bfb70  (FUN_0c3a2658)
+
+void _IO_output(void)
+
+{
+  func_0x0c7bf6dc(1,0x2cc8cb98,0x2cc8fb0c,0x49,0x2cc8fa98,0x2cc8fb0c);
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMzhjZjIwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzM4Y2YyMCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgcmVhZF9kc2NfY2IoKTsKICBmdW5jXzB4MGM0OTA4ZDQocGFyYW1fMSwweDI1MCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+//  @ 0xc38cf20  (thumb)
+
+undefined4 FUN_0c38cf20(undefined4 param_1)
+
+{
+  read_dsc_cb();
+  func_0x0c4908d4(param_1,0x250);
+  return param_1;
+}
+
+

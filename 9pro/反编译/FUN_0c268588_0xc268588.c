@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMjY4NTg4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzI2ODU4OChpbnQgcGFyYW1fMSkKCnsKICBjaGFyIGNWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgCiAgdVZhcjIgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpOwogIGNWYXIxID0gZnVuY18weDBjMjYwNmFjKDApOwogIGlmIChjVmFyMSA9PSAnXHgwMicpIHsKICAgIEZVTl8wYzI2ODU2Yyh1VmFyMik7CiAgfQogIGVsc2UgaWYgKGNWYXIxID09ICdceDAzJykgewogICAgRlVOXzBjMjY4NTUwKHVWYXIyKTsKICB9CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc268588  (thumb)
+
+void FUN_0c268588(int param_1)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  
+  uVar2 = *(undefined4 *)(param_1 + 4);
+  cVar1 = func_0x0c2606ac(0);
+  if (cVar1 == '\x02') {
+    FUN_0c26856c(uVar2);
+  }
+  else if (cVar1 == '\x03') {
+    FUN_0c268550(uVar2);
+  }
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZmxleF9zY3JvbGxfZXZlbnRfY2IgQCAweGMxM2U5Y2UgICh0aHVtYikKCnZvaWQgZmxleF9zY3JvbGxfZXZlbnRfY2Iodm9pZCkKCnsKICBkZWxheV9zdGFydF92aWJyYXRpb24oKTsKICByZXR1cm47Cn0KCgo=
+// flex_scroll_event_cb @ 0xc13e9ce  (thumb)
+
+void flex_scroll_event_cb(void)
+
+{
+  delay_start_vibration();
+  return;
+}
+
+

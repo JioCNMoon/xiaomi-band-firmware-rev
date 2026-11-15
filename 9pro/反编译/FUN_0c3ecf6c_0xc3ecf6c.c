@@ -1,1 +1,35 @@
-Ly8gIEAgMHhjM2VjZjZjICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzNlY2Y2YyhpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpVmFyMzsKICAKICBpVmFyMiA9ICooaW50ICopKHBhcmFtXzEgKyAweDc0KTsKICBpZiAoKCgoaVZhcjIgPCBwYXJhbV80KSB8fCAoKihpbnQgKikocGFyYW1fMSArIDB4NzApIDwgcGFyYW1fNCkpICYmCiAgICAgIChwYXJhbV8yIDwgKHNob3J0KShpbnQpKChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fMyAqIDEuNSkpKSB8fAogICAgICgoKChpVmFyMSA9IChpbnQpKHNob3J0KShpbnQpKChmbG9hdCkobG9uZ2xvbmcpcGFyYW1fNCAvIDEuNSksIGlWYXIyIDwgaVZhcjEgfHwKICAgICAgICAoKihpbnQgKikocGFyYW1fMSArIDB4NzApIDwgaVZhcjEpKSAmJgogICAgICAgKGlWYXIxID0gKHBhcmFtXzMgPDwgMHgxMSkgPj4gMHgxMSwgcGFyYW1fMiArIGlWYXIxICogLTIgPCAwICE9IFNCT1JST1c0KHBhcmFtXzIsaVZhcjEgKiAyKSkpCiAgICAgIHx8ICgoaVZhcjEgPSAoaW50KShzaG9ydCkocGFyYW1fNCAvIDMpLCBpVmFyMiA8IGlWYXIxIHx8CiAgICAgICAgICAoaVZhcjMgPSAqKGludCAqKShwYXJhbV8xICsgMHg3MCksIGlWYXIzIDwgaVZhcjEpKSkpKSkgewogICAgcmV0dXJuIDE7CiAgfQogIGlmICgoMjAwMCA8ICooaW50ICopKHBhcmFtXzEgKyAweDZjKSAtIGlWYXIzKSAmJiAoKDIwMDAgPCBpVmFyMiAtIGlWYXIzICYmIChpVmFyMyA8IDkwMCkpKSkgewogICAgcmV0dXJuIDM7CiAgfQogIGlmIChwYXJhbV8yIDwgcGFyYW1fMykgewogICAgcmV0dXJuIDI7CiAgfQogIGlmIChwYXJhbV8yIDw9IChzaG9ydCkoKHNob3J0KXBhcmFtXzMgKyAweDk1KSkgewogICAgaWYgKDIgPCAoaW50KSooY2hhciAqKShwYXJhbV8xICsgOSkgKyAoaW50KSooY2hhciAqKShwYXJhbV8xICsgOCkpIHsKICAgICAgcmV0dXJuIDU7CiAgICB9CiAgICByZXR1cm4gMDsKICB9CiAgcmV0dXJuIDA7Cn0KCgo=
+//  @ 0xc3ecf6c  (thumb)
+
+undefined4 FUN_0c3ecf6c(int param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar2 = *(int *)(param_1 + 0x74);
+  if ((((iVar2 < param_4) || (*(int *)(param_1 + 0x70) < param_4)) &&
+      (param_2 < (short)(int)((float)(longlong)param_3 * 1.5))) ||
+     ((((iVar1 = (int)(short)(int)((float)(longlong)param_4 / 1.5), iVar2 < iVar1 ||
+        (*(int *)(param_1 + 0x70) < iVar1)) &&
+       (iVar1 = (param_3 << 0x11) >> 0x11, param_2 + iVar1 * -2 < 0 != SBORROW4(param_2,iVar1 * 2)))
+      || ((iVar1 = (int)(short)(param_4 / 3), iVar2 < iVar1 ||
+          (iVar3 = *(int *)(param_1 + 0x70), iVar3 < iVar1)))))) {
+    return 1;
+  }
+  if ((2000 < *(int *)(param_1 + 0x6c) - iVar3) && ((2000 < iVar2 - iVar3 && (iVar3 < 900)))) {
+    return 3;
+  }
+  if (param_2 < param_3) {
+    return 2;
+  }
+  if (param_2 <= (short)((short)param_3 + 0x95)) {
+    if (2 < (int)*(char *)(param_1 + 9) + (int)*(char *)(param_1 + 8)) {
+      return 5;
+    }
+    return 0;
+  }
+  return 0;
+}
+
+

@@ -1,1 +1,23 @@
-Ly8gdWlucHV0X2J1dHRvbl9pbml0aWFsaXplIEAgMHhjMDAyYzA0ICAodGh1bWIpCgp2b2lkIHVpbnB1dF9idXR0b25faW5pdGlhbGl6ZSh2b2lkKQoKewogIGludCBpVmFyMTsKICB1aW50IHVWYXIyOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgCiAgdVZhcjMgPSBmdW5jXzB4MGMwMDI5ZmMoKTsKICBpVmFyMSA9ICooaW50ICopKChpbnQpdVZhcjMgKiA0ICsgMHgyMDA3ZmEyMCk7CiAgdVZhcjIgPSAqKHVpbnQgKikoaVZhcjEgKyAweDE0KTsKICBpZiAoKGludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSA9PSAwKSB7CiAgICB1VmFyMiA9IHVWYXIyICYgMHhmZmZmZmZlZjsKICB9CiAgZWxzZSB7CiAgICB1VmFyMiA9IHVWYXIyIHwgMHgxMDsKICB9CiAgKih1aW50ICopKGlWYXIxICsgMHgxNCkgPSB1VmFyMjsKICByZXR1cm47Cn0KCgo=
+// uinput_button_initialize @ 0xc002c04  (thumb)
+
+void uinput_button_initialize(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined8 uVar3;
+  
+  uVar3 = func_0x0c0029fc();
+  iVar1 = *(int *)((int)uVar3 * 4 + 0x2007fa20);
+  uVar2 = *(uint *)(iVar1 + 0x14);
+  if ((int)((ulonglong)uVar3 >> 0x20) == 0) {
+    uVar2 = uVar2 & 0xffffffef;
+  }
+  else {
+    uVar2 = uVar2 | 0x10;
+  }
+  *(uint *)(iVar1 + 0x14) = uVar2;
+  return;
+}
+
+

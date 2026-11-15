@@ -1,1 +1,9 @@
-Ly8gYWJvcnRTaWduYWwgQCAweGMyYTMwOGMgICh0aHVtYikKCnZvaWQgYWJvcnRTaWduYWwodm9pZCkKCnsKICByZXR1cm47Cn0KCgo=
+// abortSignal @ 0xc2a308c  (thumb)
+
+void abortSignal(void)
+
+{
+  return;
+}
+
+

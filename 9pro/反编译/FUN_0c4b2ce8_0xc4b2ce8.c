@@ -1,1 +1,54 @@
-Ly8gIEAgMHhjNGIyY2U4ICAodGh1bWIpCgppbnQgRlVOXzBjNGIyY2U4KGludCBwYXJhbV8xLGludCBwYXJhbV8yLGludCBwYXJhbV8zKQoKewogIHNob3J0IHNWYXIxOwogIGludCBpVmFyMjsKICBpbnQgaVZhcjM7CiAgaW50IGlWYXI0OwogIGludCBpVmFyNTsKICBpbnQgaVZhcjY7CiAgZmxvYXQgZlZhcjc7CiAgCiAgaVZhcjIgPSBwYXJhbV8zOwogIGlmICgxIDwgcGFyYW1fMikgewogICAgaVZhcjIgPSAocGFyYW1fMiAtIDFVICYgMHhmZmZmKSA8PCAxOwogIH0KICBpZiAocGFyYW1fMiA8IDIpIHsKICAgIGlWYXIyID0gMjsKICB9CiAgZnVuY18weDBjNDM0YjI4KHBhcmFtXzEscGFyYW1fMSArIDIsaVZhcjIpOwogICooc2hvcnQgKikocGFyYW1fMSArIChwYXJhbV8yICsgMHg3ZmZmZmZmZikgKiAyKSA9IChzaG9ydClwYXJhbV8zOwogIGlWYXI0ID0gMDsKICBpVmFyMiA9IDMyMDAwOwogIGlWYXIzID0gMDsKICBzVmFyMSA9IDA7CiAgaVZhcjYgPSAtMzIwMDA7CiAgZG8gewogICAgaVZhcjUgPSAoaW50KSooc2hvcnQgKikocGFyYW1fMSArIGlWYXI0ICogMik7CiAgICBpZiAoMCA8IGlWYXI1KSB7CiAgICAgIGlmIChpVmFyNiA8IGlWYXI1KSB7CiAgICAgICAgaVZhcjYgPSBpVmFyNTsKICAgICAgfQogICAgICBpZiAoaVZhcjUgPD0gaVZhcjIpIHsKICAgICAgICBpVmFyMiA9IGlWYXI1OwogICAgICB9CiAgICAgIHNWYXIxID0gc1ZhcjEgKyAxOwogICAgICBpVmFyMyA9IGlWYXIzICsgaVZhcjU7CiAgICB9CiAgICBpVmFyNCA9IGlWYXI0ICsgMTsKICB9IHdoaWxlICgoc2hvcnQpaVZhcjQgPCBwYXJhbV8yKTsKICBpZiAoc1ZhcjEgPCAzKSB7CiAgICBpZiAoc1ZhcjEgIT0gMikgewogICAgICByZXR1cm4gMDsKICAgIH0KICAgIGZWYXI3ID0gKGZsb2F0KUZpeGVkVG9GUChpVmFyMywweDIwLDB4MjAsMSwwLDApOwogIH0KICBlbHNlIHsKICAgIGZWYXI3ID0gKGZsb2F0KShsb25nbG9uZykoKGlWYXIzIC0gaVZhcjYpIC0gaVZhcjIpIC8gKGZsb2F0KShsb25nbG9uZykoaW50KShzaG9ydCkoc1ZhcjEgKyAtMik7CiAgfQogIHJldHVybiAoaW50KShzaG9ydCkoaW50KWZWYXI3Owp9CgoK
+//  @ 0xc4b2ce8  (thumb)
+
+int FUN_0c4b2ce8(int param_1,int param_2,int param_3)
+
+{
+  short sVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  float fVar7;
+  
+  iVar2 = param_3;
+  if (1 < param_2) {
+    iVar2 = (param_2 - 1U & 0xffff) << 1;
+  }
+  if (param_2 < 2) {
+    iVar2 = 2;
+  }
+  func_0x0c434b28(param_1,param_1 + 2,iVar2);
+  *(short *)(param_1 + (param_2 + 0x7fffffff) * 2) = (short)param_3;
+  iVar4 = 0;
+  iVar2 = 32000;
+  iVar3 = 0;
+  sVar1 = 0;
+  iVar6 = -32000;
+  do {
+    iVar5 = (int)*(short *)(param_1 + iVar4 * 2);
+    if (0 < iVar5) {
+      if (iVar6 < iVar5) {
+        iVar6 = iVar5;
+      }
+      if (iVar5 <= iVar2) {
+        iVar2 = iVar5;
+      }
+      sVar1 = sVar1 + 1;
+      iVar3 = iVar3 + iVar5;
+    }
+    iVar4 = iVar4 + 1;
+  } while ((short)iVar4 < param_2);
+  if (sVar1 < 3) {
+    if (sVar1 != 2) {
+      return 0;
+    }
+    fVar7 = (float)FixedToFP(iVar3,0x20,0x20,1,0,0);
+  }
+  else {
+    fVar7 = (float)(longlong)((iVar3 - iVar6) - iVar2) / (float)(longlong)(int)(short)(sVar1 + -2);
+  }
+  return (int)(short)(int)fVar7;
+}
+
+

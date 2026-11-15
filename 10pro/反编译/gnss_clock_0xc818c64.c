@@ -1,1 +1,20 @@
-Ly8gZ25zc19jbG9jayBAIDB4YzgxOGM2NCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBnbnNzX2Nsb2NrKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgaW50ICpwaVZhcjE7CiAgCiAgcGlWYXIxID0gKGludCAqKXBhcmFtXzFbOF07CiAgKnBhcmFtXzEgPSAweDJjZGE3ZWQ0OwogIGlmIChwaVZhcjEgIT0gcGFyYW1fMSArIDQpIHsKICAgIGlmIChwaVZhcjEgIT0gKGludCAqKTB4MCkgewogICAgICAoKiooY29kZSAqKikoKnBpVmFyMSArIDB4MTQpKSgpOwogICAgfQogICAgcmV0dXJuIHBhcmFtXzE7CiAgfQogICgqKihjb2RlICoqKSgqcGlWYXIxICsgMHgxMCkpKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// gnss_clock @ 0xc818c64  (FUN_0c3a2658)
+
+undefined4 * gnss_clock(undefined4 *param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)param_1[8];
+  *param_1 = 0x2cda7ed4;
+  if (piVar1 != param_1 + 4) {
+    if (piVar1 != (int *)0x0) {
+      (**(code **)(*piVar1 + 0x14))();
+    }
+    return param_1;
+  }
+  (**(code **)(*piVar1 + 0x10))();
+  return param_1;
+}
+
+

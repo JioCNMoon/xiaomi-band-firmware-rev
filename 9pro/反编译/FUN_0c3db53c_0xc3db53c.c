@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjM2RiNTNjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNkYjUzYyh2b2lkKQoKewogIGludCAqaW5fcjM7CiAgaW50IHVuYWZmX3I0OwogIGludCBpVmFyMTsKICBpbnQgdW5hZmZfcjg7CiAgaW50IGlWYXIyOwogIGNoYXIgaW5fWlI7CiAgCiAgaWYgKGluX1pSID09ICdcMCcpIHsKICAgIGlWYXIyID0gKmluX3IzOwogICAgZm9yIChpVmFyMSA9IDA7IGlWYXIxIDwgaVZhcjI7IGlWYXIxID0gaVZhcjEgKyAxKSB7CiAgICAgIGlmICgqKGludCAqKSh1bmFmZl9yOCArIDQpICE9IDApIHsKICAgICAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICAgICAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjggKyA0KSA9IDA7CiAgICAgIH0KICAgICAgdW5hZmZfcjggPSB1bmFmZl9yOCArIDg7CiAgICB9CiAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICB9CiAgaWYgKCooaW50ICopKHVuYWZmX3I0ICsgMHhhOCkgIT0gMCkgewogICAgZnVuY18weDBjMDcwNzkwKCk7CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweGE4KSA9IDA7CiAgfQogIGlmICgqKGludCAqKSh1bmFmZl9yNCArIDB4OTgpICE9IDApIHsKICAgIGZ1bmNfMHgwYzA3MDc5MCgpOwogICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHg5OCkgPSAwOwogIH0KICBpZiAoKihpbnQgKikodW5hZmZfcjQgKyAweGE0KSAhPSAwKSB7CiAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICAgICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDB4YTQpID0gMDsKICB9CiAgaWYgKCooaW50ICopKHVuYWZmX3I0ICsgMHhhMCkgIT0gMCkgewogICAgZnVuY18weDBjMDcwNzkwKCk7CiAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweGEwKSA9IDA7CiAgfQogIGZ1bmNfMHgwYzA3MDc5MCgpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc3db53c  (thumb)
+
+void FUN_0c3db53c(void)
+
+{
+  int *in_r3;
+  int unaff_r4;
+  int iVar1;
+  int unaff_r8;
+  int iVar2;
+  char in_ZR;
+  
+  if (in_ZR == '\0') {
+    iVar2 = *in_r3;
+    for (iVar1 = 0; iVar1 < iVar2; iVar1 = iVar1 + 1) {
+      if (*(int *)(unaff_r8 + 4) != 0) {
+        func_0x0c070790();
+        *(undefined4 *)(unaff_r8 + 4) = 0;
+      }
+      unaff_r8 = unaff_r8 + 8;
+    }
+    func_0x0c070790();
+  }
+  if (*(int *)(unaff_r4 + 0xa8) != 0) {
+    func_0x0c070790();
+    *(undefined4 *)(unaff_r4 + 0xa8) = 0;
+  }
+  if (*(int *)(unaff_r4 + 0x98) != 0) {
+    func_0x0c070790();
+    *(undefined4 *)(unaff_r4 + 0x98) = 0;
+  }
+  if (*(int *)(unaff_r4 + 0xa4) != 0) {
+    func_0x0c070790();
+    *(undefined4 *)(unaff_r4 + 0xa4) = 0;
+  }
+  if (*(int *)(unaff_r4 + 0xa0) != 0) {
+    func_0x0c070790();
+    *(undefined4 *)(unaff_r4 + 0xa0) = 0;
+  }
+  func_0x0c070790();
+  return;
+}
+
+

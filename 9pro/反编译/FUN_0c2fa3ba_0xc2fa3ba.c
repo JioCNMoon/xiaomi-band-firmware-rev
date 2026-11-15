@@ -1,1 +1,48 @@
-Ly8gIEAgMHhjMmZhM2JhICAodGh1bWIpCgppbnQgRlVOXzBjMmZhM2JhKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDQpOwogIGlmIChwYXJhbV8yID09IDB4MzBhKSB7CiAgICBpVmFyMSA9ICooaW50ICopKGlWYXIyICsgMHgzOCk7CiAgICBpZiAoKGlWYXIxICE9IDApICYmIChpVmFyMSA9IEZVTl8wYzJmYTM5OChpVmFyMiArIDB4MjgpLCBpVmFyMSA8IDApKSB7CiAgICAgIHJldHVybiBpVmFyMTsKICAgIH0KICAgIGlmICgqKGludCAqKShpVmFyMiArIDB4NTApID09IDApIHsKICAgICAgcmV0dXJuIGlWYXIxOwogICAgfQogICAgcGFyYW1fMiA9IDB4MzBhOwpMQUJfMGMyZmE0MTQ6CiAgICBpVmFyMiA9IGlWYXIyICsgMHg0MDsKTEFCXzBjMmZhNDI0OgogICAgaVZhcjIgPSBGVU5fMGMyZmEzOTgoaVZhcjIscGFyYW1fMixwYXJhbV8zKTsKICB9CiAgZWxzZSB7CiAgICBpZiAoMHgzMGEgPCBwYXJhbV8yKSB7CiAgICAgIGlmIChwYXJhbV8yID09IDB4NTBkKSB7CiAgICAgICAgcmV0dXJuIC0weDE2OwogICAgICB9CiAgICAgIHJldHVybiAtMHgxOTsKICAgIH0KICAgIGlmIChwYXJhbV8yID09IDB4MzA2KSB7CiAgICAgIGlmICgqKGludCAqKShpVmFyMiArIDB4MzgpICE9IDApIHsKICAgICAgICBpVmFyMiA9IGlWYXIyICsgMHgyODsKICAgICAgICBnb3RvIExBQl8wYzJmYTQyNDsKICAgICAgfQogICAgfQogICAgZWxzZSB7CiAgICAgIGlmICgxIDwgcGFyYW1fMiAtIDB4MzA3VSkgewogICAgICAgIHJldHVybiAtMHgxOTsKICAgICAgfQogICAgICBpZiAoKihpbnQgKikoaVZhcjIgKyAweDUwKSAhPSAwKSBnb3RvIExBQl8wYzJmYTQxNDsKICAgIH0KICAgIGlWYXIyID0gLTB4NmI7CiAgfQogIHJldHVybiBpVmFyMjsKfQoKCg==
+//  @ 0xc2fa3ba  (thumb)
+
+int FUN_0c2fa3ba(int param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_1 + 4);
+  if (param_2 == 0x30a) {
+    iVar1 = *(int *)(iVar2 + 0x38);
+    if ((iVar1 != 0) && (iVar1 = FUN_0c2fa398(iVar2 + 0x28), iVar1 < 0)) {
+      return iVar1;
+    }
+    if (*(int *)(iVar2 + 0x50) == 0) {
+      return iVar1;
+    }
+    param_2 = 0x30a;
+LAB_0c2fa414:
+    iVar2 = iVar2 + 0x40;
+LAB_0c2fa424:
+    iVar2 = FUN_0c2fa398(iVar2,param_2,param_3);
+  }
+  else {
+    if (0x30a < param_2) {
+      if (param_2 == 0x50d) {
+        return -0x16;
+      }
+      return -0x19;
+    }
+    if (param_2 == 0x306) {
+      if (*(int *)(iVar2 + 0x38) != 0) {
+        iVar2 = iVar2 + 0x28;
+        goto LAB_0c2fa424;
+      }
+    }
+    else {
+      if (1 < param_2 - 0x307U) {
+        return -0x19;
+      }
+      if (*(int *)(iVar2 + 0x50) != 0) goto LAB_0c2fa414;
+    }
+    iVar2 = -0x6b;
+  }
+  return iVar2;
+}
+
+

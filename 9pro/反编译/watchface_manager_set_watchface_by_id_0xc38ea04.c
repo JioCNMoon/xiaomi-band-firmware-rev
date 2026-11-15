@@ -1,1 +1,10 @@
-Ly8gd2F0Y2hmYWNlX21hbmFnZXJfc2V0X3dhdGNoZmFjZV9ieV9pZCBAIDB4YzM4ZWEwNCAgKHRodW1iKQoKdW5kZWZpbmVkNCB3YXRjaGZhY2VfbWFuYWdlcl9zZXRfd2F0Y2hmYWNlX2J5X2lkKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMzOTJhMjAoKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// watchface_manager_set_watchface_by_id @ 0xc38ea04  (thumb)
+
+undefined4 watchface_manager_set_watchface_by_id(undefined4 param_1)
+
+{
+  func_0x0c392a20();
+  return param_1;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gdHJhY2tDb2xvciBAIDB4YzlkNWU3OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgdHJhY2tDb2xvcih2b2lkKQoKewogIGZ1bmNfMHgwYzliYmZkMCgpOwogIHJldHVybjsKfQoKCg==
+// trackColor @ 0xc9d5e78  (FUN_0c3a2658)
+
+void trackColor(void)
+
+{
+  func_0x0c9bbfd0();
+  return;
+}
+
+

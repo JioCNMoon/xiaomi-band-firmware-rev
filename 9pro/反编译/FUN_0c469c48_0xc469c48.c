@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjNDY5YzQ4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2OWM0OChpbnQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAqcGFyYW1fMSArIDE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc469c48  (thumb)
+
+void FUN_0c469c48(int *param_1)
+
+{
+  *param_1 = *param_1 + 1;
+  return;
+}
+
+

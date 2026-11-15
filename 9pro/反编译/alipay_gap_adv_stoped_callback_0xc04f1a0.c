@@ -1,1 +1,15 @@
-Ly8gYWxpcGF5X2dhcF9hZHZfc3RvcGVkX2NhbGxiYWNrIEAgMHhjMDRmMWEwICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgYWxpcGF5X2dhcF9hZHZfc3RvcGVkX2NhbGxiYWNrKHZvaWQpCgp7CiAgaW50IGluX3IzOwogIAogICooY2hhciAqKShpbl9yMyArIDEwKSA9IChjaGFyKWluX3IzOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+// alipay_gap_adv_stoped_callback @ 0xc04f1a0  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void alipay_gap_adv_stoped_callback(void)
+
+{
+  int in_r3;
+  
+  *(char *)(in_r3 + 10) = (char)in_r3;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

@@ -1,1 +1,12 @@
-Ly8gZHJhd19ub19jYWxlbmRhciBAIDB4YzY0OGZhYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZHJhd19ub19jYWxlbmRhcih2b2lkKQoKewogIGZ1bmNfMHgwYzMxMzA1OCgweDM5MzhiZTIxLDB4MmNjMTM5ZGMsMHgyY2I1ZWM3NCwweDEwMGIsMHgyY2I1ZWM4OCwweDJjYjMxZDljLDB4MmNiNWVjOTQsCiAgICAgICAgICAgICAgICAgIDB4ZmZmZmZmZmYsMHgyY2I1ZWNhMCwweGZmZmZmZmZmLDB4MmNiNWVjYWMsMHhmZmZmZmZmZiwweDJjYjVlY2I0LDB4ZmZmZmZmZmYsCiAgICAgICAgICAgICAgICAgIDB4MmNiNWVjYmMsMHgyY2IzMWQ5YywweDJjYjVlY2M0LDB4MmNiMzFkOWMpOwogIHJldHVybjsKfQoKCg==
+// draw_no_calendar @ 0xc648fac  (FUN_0c3a2658)
+
+void draw_no_calendar(void)
+
+{
+  func_0x0c313058(0x3938be21,0x2cc139dc,0x2cb5ec74,0x100b,0x2cb5ec88,0x2cb31d9c,0x2cb5ec94,
+                  0xffffffff,0x2cb5eca0,0xffffffff,0x2cb5ecac,0xffffffff,0x2cb5ecb4,0xffffffff,
+                  0x2cb5ecbc,0x2cb31d9c,0x2cb5ecc4,0x2cb31d9c);
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gZm9udEZhbWlseSBAIDB4YzM0ZDc4OCAgKHRodW1iKQoKdm9pZCBmb250RmFtaWx5KHZvaWQpCgp7CiAgaW50IHVuYWZmX3I0OwogIHVpbnQgdVZhcjE7CiAgaW50IHVuYWZmX3I1OwogIAogIGZsZXhXcmFwKCk7CiAgdVZhcjEgPSB1bmFmZl9yNCArICooaW50ICopKHVuYWZmX3I1ICsgMHhjKTsKICBpZiAoKih1aW50ICopKHVuYWZmX3I1ICsgMHgxMCkgPCB1VmFyMSkgewogICAgZnVuY18weDBjMzU1MGEwKCk7CiAgfQogICoodWludCAqKSh1bmFmZl9yNSArIDB4YykgPSB1VmFyMTsKICByZXR1cm47Cn0KCgo=
+// fontFamily @ 0xc34d788  (thumb)
+
+void fontFamily(void)
+
+{
+  int unaff_r4;
+  uint uVar1;
+  int unaff_r5;
+  
+  flexWrap();
+  uVar1 = unaff_r4 + *(int *)(unaff_r5 + 0xc);
+  if (*(uint *)(unaff_r5 + 0x10) < uVar1) {
+    func_0x0c3550a0();
+  }
+  *(uint *)(unaff_r5 + 0xc) = uVar1;
+  return;
+}
+
+

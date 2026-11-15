@@ -1,1 +1,36 @@
-Ly8gIEAgMHhjMGUyNzRjICAodGh1bWIpCgppbnQgRlVOXzBjMGUyNzRjKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdWludCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBsb25nbG9uZyBsVmFyMTsKICB1aW50IHVWYXIyOwogIGludCB1bmFmZl9yNDsKICB1aW50IHVuYWZmX3I1OwogIGludCB1bmFmZl9yNzsKICB1aW50IHVTdGFjazAwMDAwMDAwOwogIHVpbnQgdVN0YWNrMDAwMDAwMDQ7CiAgCiAgdVN0YWNrMDAwMDAwMDQgPSBwYXJhbV8zID4+IDB4MTQ7CiAgdVN0YWNrMDAwMDAwMDAgPSBwYXJhbV80OwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2M2Y2OWMsMHgyYzYzZjY4ZiwweDJjNjQxNjI5KTsKICBsVmFyMSA9ICh1bG9uZ2xvbmcpKih1aW50ICopKHVuYWZmX3I3ICsgMHgyMCkgKiAodWxvbmdsb25nKSoodWludCAqKSh1bmFmZl9yNyArIDgpOwogIHVWYXIyID0gKHVpbnQpbFZhcjE7CiAgdVN0YWNrMDAwMDAwMDQgPQogICAgICAgKih1aW50ICopKHVuYWZmX3I3ICsgOCkgKiAqKGludCAqKSh1bmFmZl9yNyArIDB4MjQpICsgKGludCkoKHVsb25nbG9uZylsVmFyMSA+PiAweDIwKTsKICBpZiAodVN0YWNrMDAwMDAwMDQgPCAodWludCkoKGludCl1bmFmZl9yNSA+PiAweDFmKSB8fAogICAgICAoKGludCl1bmFmZl9yNSA+PiAweDFmKSAtIHVTdGFjazAwMDAwMDA0IDwgKHVpbnQpKHVWYXIyIDw9IHVuYWZmX3I1KSkgewogICAgaWYgKHVuYWZmX3I0ICE9IDApIHsKICAgICAgdVN0YWNrMDAwMDAwMDAgPSB1VmFyMiA+PiAweDE0IHwgdVN0YWNrMDAwMDAwMDQgKiAweDEwMDA7CiAgICAgIHVTdGFjazAwMDAwMDA0ID0gdVN0YWNrMDAwMDAwMDQgPj4gMHgxNDsKICAgICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzYzZjZjOSwweDJjNjNmNjhmLDB4MmM2NDE2MjkpOwogICAgICB1bmFmZl9yNCA9IDA7CiAgICB9CiAgfQogIGVsc2UgewogICAgdW5hZmZfcjQgPSAxOwogIH0KICByZXR1cm4gdW5hZmZfcjQ7Cn0KCgo=
+//  @ 0xc0e274c  (thumb)
+
+int FUN_0c0e274c(undefined4 param_1,undefined4 param_2,uint param_3,undefined4 param_4)
+
+{
+  longlong lVar1;
+  uint uVar2;
+  int unaff_r4;
+  uint unaff_r5;
+  int unaff_r7;
+  uint uStack00000000;
+  uint uStack00000004;
+  
+  uStack00000004 = param_3 >> 0x14;
+  uStack00000000 = param_4;
+  func_0x0c06b0e8(6,0x2c63f69c,0x2c63f68f,0x2c641629);
+  lVar1 = (ulonglong)*(uint *)(unaff_r7 + 0x20) * (ulonglong)*(uint *)(unaff_r7 + 8);
+  uVar2 = (uint)lVar1;
+  uStack00000004 =
+       *(uint *)(unaff_r7 + 8) * *(int *)(unaff_r7 + 0x24) + (int)((ulonglong)lVar1 >> 0x20);
+  if (uStack00000004 < (uint)((int)unaff_r5 >> 0x1f) ||
+      ((int)unaff_r5 >> 0x1f) - uStack00000004 < (uint)(uVar2 <= unaff_r5)) {
+    if (unaff_r4 != 0) {
+      uStack00000000 = uVar2 >> 0x14 | uStack00000004 * 0x1000;
+      uStack00000004 = uStack00000004 >> 0x14;
+      func_0x0c06b0e8(6,0x2c63f6c9,0x2c63f68f,0x2c641629);
+      unaff_r4 = 0;
+    }
+  }
+  else {
+    unaff_r4 = 1;
+  }
+  return unaff_r4;
+}
+
+

@@ -1,1 +1,9 @@
-Ly8gZGVmZXJyZWRfaW5zdGFsbF9jYiBAIDB4YzEzZGFhNCAgKHRodW1iKQoKdm9pZCBkZWZlcnJlZF9pbnN0YWxsX2NiKHZvaWQpCgp7CiAgcmV0dXJuOwp9CgoK
+// deferred_install_cb @ 0xc13daa4  (thumb)
+
+void deferred_install_cb(void)
+
+{
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gdGltZXJfY2FsbGJhY2tfYWxsb3dfdG91Y2ggQCAweGMxOWIyYmMgICh0aHVtYikKCnVuZGVmaW5lZDQgdGltZXJfY2FsbGJhY2tfYWxsb3dfdG91Y2godW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGxvbmdzbGVlcF9jcmVhdGVfdmlldygpOwogIEZVTl8wYzE3ZmRhYyhwYXJhbV8xKTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// timer_callback_allow_touch @ 0xc19b2bc  (thumb)
+
+undefined4 timer_callback_allow_touch(undefined4 param_1)
+
+{
+  longsleep_create_view();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

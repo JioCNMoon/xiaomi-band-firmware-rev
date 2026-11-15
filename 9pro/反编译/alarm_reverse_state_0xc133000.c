@@ -1,1 +1,18 @@
-Ly8gYWxhcm1fcmV2ZXJzZV9zdGF0ZSBAIDB4YzEzMzAwMCAgKHRodW1iKQoKdm9pZCBhbGFybV9yZXZlcnNlX3N0YXRlKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqcHVWYXIxOwogIAogIHB1VmFyMSA9ICh1bmRlZmluZWQ0ICopKCpwY1JhbTIwMGExOWM4KSgweDE4LDEpOwogIGlmIChwdVZhcjEgIT0gKHVuZGVmaW5lZDQgKikweDApIHsKICAgIHB1VmFyMVsyXSA9IDA7CiAgICBwdVZhcjFbM10gPSAwOwogICAgKnB1VmFyMSA9IDA7CiAgICBwdVZhcjFbMV0gPSAwOwogIH0KICByZXR1cm47Cn0KCgo=
+// alarm_reverse_state @ 0xc133000  (thumb)
+
+void alarm_reverse_state(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)(*pcRam200a19c8)(0x18,1);
+  if (puVar1 != (undefined4 *)0x0) {
+    puVar1[2] = 0;
+    puVar1[3] = 0;
+    *puVar1 = 0;
+    puVar1[1] = 0;
+  }
+  return;
+}
+
+

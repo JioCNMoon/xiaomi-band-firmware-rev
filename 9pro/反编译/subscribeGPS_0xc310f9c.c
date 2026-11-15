@@ -1,1 +1,14 @@
-Ly8gc3Vic2NyaWJlR1BTIEAgMHhjMzEwZjljICAodGh1bWIpCgp1bmRlZmluZWQ0IHN1YnNjcmliZUdQUyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCBleHRyYW91dF9yMTsKICAKICB1VmFyMSA9IEZVTl8wYzMxMGUxMChwYXJhbV8yKTsKICBGVU5fMGMzMGU3ODgocGFyYW1fMSx1VmFyMSk7CiAgcmV0dXJuIGV4dHJhb3V0X3IxOwp9CgoK
+// subscribeGPS @ 0xc310f9c  (thumb)
+
+undefined4 subscribeGPS(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 extraout_r1;
+  
+  uVar1 = FUN_0c310e10(param_2);
+  FUN_0c30e788(param_1,uVar1);
+  return extraout_r1;
+}
+
+

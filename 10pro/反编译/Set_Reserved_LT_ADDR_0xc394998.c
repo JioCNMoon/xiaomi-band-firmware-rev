@@ -1,1 +1,18 @@
-Ly8gU2V0X1Jlc2VydmVkX0xUX0FERFIgQCAweGMzOTQ5OTggIChGVU5fMGMzYTI2NTgpCgp2b2lkIFNldF9SZXNlcnZlZF9MVF9BRERSKHVuZGVmaW5lZDQgcGFyYW1fMSxpbnQgcGFyYW1fMixpbnQgcGFyYW1fMykKCnsKICBpZiAocGFyYW1fMiA9PSAwKSB7CiAgICBmdW5jXzB4MGMxMzBkMjAoNiwweDJjYjc2OTc4LDB4MmNiNzY3YTQsKih1bmRlZmluZWQ0ICopKHBhcmFtXzMgKyAweGMpLAogICAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8zICsgOCkpOwogICAgZnVuY18weDBjNjg4ODY0KHBhcmFtXzMsMHgzMCk7CiAgICByZXR1cm47CiAgfQogIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiNzY5OTQsMHgyY2I3NjdhNCwqKHVuZGVmaW5lZDQgKikocGFyYW1fMyArIDB4YyksCiAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkMSAqKShwYXJhbV8zICsgOCkpOwogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8zLDB4MzApOwogIHJldHVybjsKfQoKCg==
+// Set_Reserved_LT_ADDR @ 0xc394998  (FUN_0c3a2658)
+
+void Set_Reserved_LT_ADDR(undefined4 param_1,int param_2,int param_3)
+
+{
+  if (param_2 == 0) {
+    func_0x0c130d20(6,0x2cb76978,0x2cb767a4,*(undefined4 *)(param_3 + 0xc),
+                    *(undefined1 *)(param_3 + 8));
+    func_0x0c688864(param_3,0x30);
+    return;
+  }
+  func_0x0c130d20(3,0x2cb76994,0x2cb767a4,*(undefined4 *)(param_3 + 0xc),
+                  *(undefined1 *)(param_3 + 8));
+  func_0x0c688864(param_3,0x30);
+  return;
+}
+
+

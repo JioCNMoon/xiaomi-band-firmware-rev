@@ -1,1 +1,12 @@
-Ly8gRlVOXzBjMDdlOTRjIEAgMHhjMDdlOTRjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMwN2U5NGModm9pZCkKCnsKICBjb2RlICppbl9yMzsKICAKICAoKmluX3IzKSgpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c07e94c @ 0xc07e94c  (FUN_0c3a2658)
+
+void FUN_0c07e94c(void)
+
+{
+  code *in_r3;
+  
+  (*in_r3)();
+  return;
+}
+
+

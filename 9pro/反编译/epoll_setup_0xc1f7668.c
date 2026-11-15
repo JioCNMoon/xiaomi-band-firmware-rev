@@ -1,1 +1,10 @@
-Ly8gZXBvbGxfc2V0dXAgQCAweGMxZjc2NjggICh0aHVtYikKCnZvaWQgZXBvbGxfc2V0dXAodm9pZCkKCnsKICBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzY4ZGU3ZSk7CiAgcmV0dXJuOwp9CgoK
+// epoll_setup @ 0xc1f7668  (thumb)
+
+void epoll_setup(void)
+
+{
+  func_0x0c0645e0(0x2c68de7e);
+  return;
+}
+
+

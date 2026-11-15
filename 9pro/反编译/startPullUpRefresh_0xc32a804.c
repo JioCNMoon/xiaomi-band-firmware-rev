@@ -1,1 +1,10 @@
-Ly8gc3RhcnRQdWxsVXBSZWZyZXNoIEAgMHhjMzJhODA0ICAodGh1bWIpCgp2b2lkIHN0YXJ0UHVsbFVwUmVmcmVzaCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMzE2Yjg4KHVSYW0yMDBkNTEzYywmVU5LXzBjM2E4ZDE1LCZVTktfMGMzYThkMTUscGFyYW1fMSwwKTsKICByZXR1cm47Cn0KCgo=
+// startPullUpRefresh @ 0xc32a804  (thumb)
+
+void startPullUpRefresh(undefined4 param_1)
+
+{
+  func_0x0c316b88(uRam200d513c,&UNK_0c3a8d15,&UNK_0c3a8d15,param_1,0);
+  return;
+}
+
+

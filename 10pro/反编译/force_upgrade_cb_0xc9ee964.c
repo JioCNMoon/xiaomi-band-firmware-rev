@@ -1,1 +1,24 @@
-Ly8gZm9yY2VfdXBncmFkZV9jYiBAIDB4YzllZTk2NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZm9yY2VfdXBncmFkZV9jYihpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IGlWYXIzOwogIAogIGlWYXIzID0gKCoodW5kZWZpbmVkNCAqKikocGFyYW1fMSArIDB4YykpWzFdOwogIGlmIChpVmFyMyAhPSAtMikgewogICAgdVZhcjIgPSAqKih1bmRlZmluZWQ0ICoqKShwYXJhbV8xICsgMHhjKTsKICAgIHVWYXIxID0gZnVuY18weDBjNjA5MGE0KHVWYXIyKTsKICAgIGZ1bmNfMHgwYzYwYTMzOCh1VmFyMiwweGZmZjBiOWQ4LGlWYXIzLGlWYXIzID4+IDB4MWYscGFyYW1fNCk7CiAgICBmdW5jXzB4MGM2MDlmNWModVZhcjIscGFyYW1fMSk7CiAgICBmdW5jXzB4MGM2MGEyYTgodVZhcjIsMHhmZmYwYjlkOCk7CiAgICBpVmFyMyA9IGRldmljZV9pc19hY3RpdmUodVZhcjIpOwogICAgKCoqKGNvZGUgKiopKGlWYXIzICsgMHhjKSkodVZhcjIsMSwwKTsKICAgIGZ1bmNfMHgwYzYwOTBiYyh1VmFyMix1VmFyMSk7CiAgfQogIHJldHVybjsKfQoKCg==
+// force_upgrade_cb @ 0xc9ee964  (FUN_0c3a2658)
+
+void force_upgrade_cb(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  
+  iVar3 = (*(undefined4 **)(param_1 + 0xc))[1];
+  if (iVar3 != -2) {
+    uVar2 = **(undefined4 **)(param_1 + 0xc);
+    uVar1 = func_0x0c6090a4(uVar2);
+    func_0x0c60a338(uVar2,0xfff0b9d8,iVar3,iVar3 >> 0x1f,param_4);
+    func_0x0c609f5c(uVar2,param_1);
+    func_0x0c60a2a8(uVar2,0xfff0b9d8);
+    iVar3 = device_is_active(uVar2);
+    (**(code **)(iVar3 + 0xc))(uVar2,1,0);
+    func_0x0c6090bc(uVar2,uVar1);
+  }
+  return;
+}
+
+

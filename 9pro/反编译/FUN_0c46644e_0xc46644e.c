@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjNDY2NDRlICAodGh1bWIpCgp2b2lkIEZVTl8wYzQ2NjQ0ZShmbG9hdCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsZmxvYXQgKnBhcmFtXzQpCgp7CiAgaW50IHVuYWZmX3I0OwogIAogICooZmxvYXQgKikodW5hZmZfcjQgKyAweDM1NCkgPSAqcGFyYW1fNCAvIHBhcmFtXzE7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc46644e  (thumb)
+
+void FUN_0c46644e(float param_1,undefined4 param_2,undefined4 param_3,float *param_4)
+
+{
+  int unaff_r4;
+  
+  *(float *)(unaff_r4 + 0x354) = *param_4 / param_1;
+  return;
+}
+
+

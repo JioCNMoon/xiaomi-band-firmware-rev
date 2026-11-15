@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjM2M4N2NjICAodGh1bWIpCgpieXRlIEZVTl8wYzNjODdjYyh2b2lkKQoKewogIGJ5dGUgYlZhcjE7CiAgCiAgYlZhcjEgPSBiUmFtMjAwYmQzMDg7CiAgaWYgKGJSYW0yMDBiZDMwOCAhPSAwKSB7CiAgICBiVmFyMSA9IGJSYW0yMDBiZDMwOTsKICB9CiAgcmV0dXJuIGJWYXIxICYgMTsKfQoKCg==
+//  @ 0xc3c87cc  (thumb)
+
+byte FUN_0c3c87cc(void)
+
+{
+  byte bVar1;
+  
+  bVar1 = bRam200bd308;
+  if (bRam200bd308 != 0) {
+    bVar1 = bRam200bd309;
+  }
+  return bVar1 & 1;
+}
+
+

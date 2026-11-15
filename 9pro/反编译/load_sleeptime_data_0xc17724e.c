@@ -1,1 +1,10 @@
-Ly8gbG9hZF9zbGVlcHRpbWVfZGF0YSBAIDB4YzE3NzI0ZSAgKHRodW1iKQoKdm9pZCBsb2FkX3NsZWVwdGltZV9kYXRhKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5pbnN0YWxsX2FwcF9jYihwYXJhbV8xLHBhcmFtXzIsMCwzKTsKICByZXR1cm47Cn0KCgo=
+// load_sleeptime_data @ 0xc17724e  (thumb)
+
+void load_sleeptime_data(undefined4 param_1,undefined4 param_2)
+
+{
+  uninstall_app_cb(param_1,param_2,0,3);
+  return;
+}
+
+

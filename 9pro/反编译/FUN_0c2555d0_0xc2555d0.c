@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMjU1NWQwICAodGh1bWIpCgp2b2lkIEZVTl8wYzI1NTVkMCh2b2lkKQoKewogIGludCBpVmFyMTsKICBjaGFyICp1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgaW50ICp1bmFmZl9yODsKICAKICBpZiAoKnVuYWZmX3I1ID09ICdcMCcpIHsKICAgIHJldHVybjsKICB9CiAgaVZhcjEgPSBmdW5jXzB4MGMzZGRiYjQoKTsKICBpZiAoaVZhcjEgPT0gMCkgewogICAgaWYgKCp1bmFmZl9yOCA9PSAwKSB7CiAgICAgIGZ1bmNfMHgwYzNkZGIwOCgpOwogICAgfQogICAgZWxzZSBpZiAoKnVuYWZmX3I4ID09IDEpIHsKICAgICAgZnVuY18weDBjM2RiYTZjKCk7CiAgICAgIGZ1bmNfMHgwYzQ2ZDY2NCgqKHVuZGVmaW5lZDQgKikodW5hZmZfcjYgKyA0KSwqKHVuZGVmaW5lZDQgKikodW5hZmZfcjYgKyA4KSk7CiAgICB9CiAgICBlbHNlIHsKICAgICAgZnVuY18weDBjM2RiYTZjKCk7CiAgICAgIEZVTl8wYzI1NGExNCgweDIwMGNjZDkwKTsKICAgICAgaWYgKGNSYW0yMDBjY2Q5MCAhPSAnXDAnKSB7CiAgICAgICAgZnVuY18weDBjMDZiMGU4KDYsMHgyYzZhZjMyMywweDJjNmFkNDcxLDB4MmM2YWZhOWIpOwogICAgICAgIEZVTl8wYzI1NGYyOCgpOwogICAgICAgIGdvdG8gTEFCXzBjMjU1NjBjOwogICAgICB9CiAgICB9CiAgICBmdW5jXzB4MGMwNmIwZTgoKTsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoKTsKICAgIGZ1bmNfMHgwYzA2YjBlOCgpOwogICAgaWYgKGlSYW0yMDBjY2U4NCAhPSAwKSB7CiAgICAgIGZ1bmNfMHgwYzNiNDUzNCgpOwogICAgfQogICAgdVJhbTIwMGNjZmY3ID0gMTsKICB9CkxBQl8wYzI1NTYwYzoKICAqdW5hZmZfcjUgPSAnXDAnOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc2555d0  (thumb)
+
+void FUN_0c2555d0(void)
+
+{
+  int iVar1;
+  char *unaff_r5;
+  int unaff_r6;
+  int *unaff_r8;
+  
+  if (*unaff_r5 == '\0') {
+    return;
+  }
+  iVar1 = func_0x0c3ddbb4();
+  if (iVar1 == 0) {
+    if (*unaff_r8 == 0) {
+      func_0x0c3ddb08();
+    }
+    else if (*unaff_r8 == 1) {
+      func_0x0c3dba6c();
+      func_0x0c46d664(*(undefined4 *)(unaff_r6 + 4),*(undefined4 *)(unaff_r6 + 8));
+    }
+    else {
+      func_0x0c3dba6c();
+      FUN_0c254a14(0x200ccd90);
+      if (cRam200ccd90 != '\0') {
+        func_0x0c06b0e8(6,0x2c6af323,0x2c6ad471,0x2c6afa9b);
+        FUN_0c254f28();
+        goto LAB_0c25560c;
+      }
+    }
+    func_0x0c06b0e8();
+  }
+  else {
+    func_0x0c06b0e8();
+    func_0x0c06b0e8();
+    if (iRam200cce84 != 0) {
+      func_0x0c3b4534();
+    }
+    uRam200ccff7 = 1;
+  }
+LAB_0c25560c:
+  *unaff_r5 = '\0';
+  return;
+}
+
+

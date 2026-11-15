@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMzI2ZTljICAodGh1bWIpCgppbnQgRlVOXzBjMzI2ZTljKHZvaWQpCgp7CiAgaW50IGlWYXIxOwogIGludCB1bmFmZl9yNDsKICB1aW50IHVuYWZmX3I1OwogIAogIHdoaWxlKCB0cnVlICkgewogICAgaWYgKHVuYWZmX3I0ID09IDApIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBpZiAoKCgqKGJ5dGUgKikodW5hZmZfcjQgKyA0KSA9PSB1bmFmZl9yNSkgJiYgKCooaW50ICopKHVuYWZmX3I0ICsgMHhjKSAhPSAwKSkgJiYKICAgICAgIChpVmFyMSA9IGZ1bmNfMHgwYzA2Njc0ZSgpLCBpVmFyMSA9PSAwKSkgYnJlYWs7CiAgICB1bmFmZl9yNCA9ICooaW50ICopKHVuYWZmX3I0ICsgLTgpOwogIH0KICByZXR1cm4gdW5hZmZfcjQ7Cn0KCgo=
+//  @ 0xc326e9c  (thumb)
+
+int FUN_0c326e9c(void)
+
+{
+  int iVar1;
+  int unaff_r4;
+  uint unaff_r5;
+  
+  while( true ) {
+    if (unaff_r4 == 0) {
+      return 0;
+    }
+    if (((*(byte *)(unaff_r4 + 4) == unaff_r5) && (*(int *)(unaff_r4 + 0xc) != 0)) &&
+       (iVar1 = func_0x0c06674e(), iVar1 == 0)) break;
+    unaff_r4 = *(int *)(unaff_r4 + -8);
+  }
+  return unaff_r4;
+}
+
+

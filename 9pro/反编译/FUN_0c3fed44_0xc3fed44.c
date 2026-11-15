@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjM2ZlZDQ0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KLyogV0FSTklORzogSW5zdHJ1Y3Rpb24gYXQgKHJhbSwweDBjM2ZlZDYyKSBvdmVybGFwcyBpbnN0cnVjdGlvbiBhdCAocmFtLDB4MGMzZmVkNjApCiAgICAqLwoKdm9pZCBGVU5fMGMzZmVkNDQodm9pZCkKCnsKICBpbnQgaW5fcjM7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNjsKICB1bmRlZmluZWQ0IGluX2NyNDsKICAKICBjb3Byb2Nlc3Nvcl9sb2FkbG9uZygwLGluX2NyNCxpbl9yMyArIC0weDExOCk7CiAgKihzaG9ydCAqKSh1bmFmZl9yNCArIDgpID0gKihzaG9ydCAqKSh1bmFmZl9yNiArIDB4M2EpICsgLTB4YzY7CiAgc29mdHdhcmVfaW50ZXJydXB0KDB4YjYpOwogICAgICAgICAgICAgICAgICAgIC8qIFdBUk5JTkc6IEJhZCBpbnN0cnVjdGlvbiAtIFRydW5jYXRpbmcgY29udHJvbCBmbG93IGhlcmUgKi8KICBoYWx0X2JhZGRhdGEoKTsKfQoKCg==
+//  @ 0xc3fed44  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Instruction at (ram,0x0c3fed62) overlaps instruction at (ram,0x0c3fed60)
+    */
+
+void FUN_0c3fed44(void)
+
+{
+  int in_r3;
+  int unaff_r4;
+  int unaff_r6;
+  undefined4 in_cr4;
+  
+  coprocessor_loadlong(0,in_cr4,in_r3 + -0x118);
+  *(short *)(unaff_r4 + 8) = *(short *)(unaff_r6 + 0x3a) + -0xc6;
+  software_interrupt(0xb6);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gbWVkaWFfZGF0YV9nZXRfY3Vycl9zb25nX3VybCBAIDB4Yzk0M2MzYyAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgbWVkaWFfZGF0YV9nZXRfY3Vycl9zb25nX3VybCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIGludCBpVmFyMTsKICAKICBpVmFyMSA9IGZ1bmNfMHgwY2EwMTA2OChwYXJhbV8yKTsKICBpZiAoaVZhcjEgIT0gMHhiKSB7CiAgICBGVU5fdW5yZXNvbHZlZChwYXJhbV8xLHBhcmFtXzIpOwogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGM5M2RlNDQocGFyYW1fMSk7CiAgRlVOX3VucmVzb2x2ZWQocGFyYW1fMSxwYXJhbV8yKTsKICByZXR1cm47Cn0KCgo=
+// media_data_get_curr_song_url @ 0xc943c3c  (FUN_0c3a2658)
+
+void media_data_get_curr_song_url(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0ca01068(param_2);
+  if (iVar1 != 0xb) {
+    FUN_unresolved(param_1,param_2);
+    return;
+  }
+  func_0x0c93de44(param_1);
+  FUN_unresolved(param_1,param_2);
+  return;
+}
+
+

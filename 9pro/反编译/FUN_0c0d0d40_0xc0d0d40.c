@@ -1,1 +1,44 @@
-Ly8gIEAgMHhjMGQwZDQwICAodGh1bWIpCgovKiBXQVJOSU5HOiBHbG9iYWxzIHN0YXJ0aW5nIHdpdGggJ18nIG92ZXJsYXAgc21hbGxlciBzeW1ib2xzIGF0IHRoZSBzYW1lIGFkZHJlc3MgKi8KCnZvaWQgRlVOXzBjMGQwZDQwKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1aW50IHVWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVuYWZmX3I2OwogIAogIF9VTktfMGMwZDBlYzAgPSB1bmFmZl9yNDsKICBfVU5LXzBjMGQwZWM0ID0gdW5hZmZfcjY7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogUmVhZC1vbmx5IGFkZHJlc3MgKHJhbSwweDBjMGQwZWMwKSBpcyB3cml0dGVuICovCiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogUmVhZC1vbmx5IGFkZHJlc3MgKHJhbSwweDBjMGQwZWM0KSBpcyB3cml0dGVuICovCiAgdVZhcjEgPSBmdW5jXzB4MGM0MzQ4MTAoMTAsJlVOS18wYzBkMGUzYyxwYXJhbV8zLHBhcmFtXzQscGFyYW1fNCk7CiAgaWYgKGJSYW0yMDBiMzk2ZiA9PSB1VmFyMSkgewogICAgdVZhcjIgPSAweDJjNzQ2M2E5OwogICAgaWYgKHVWYXIxICE9IDApIHsKICAgICAgdVZhcjIgPSAweDJjNzdiMTc0OwogICAgfQogICAgZnVuY18weDBjMDZiMGU4KDMsMHgyYzYzYTVlMCx1VmFyMik7CiAgICBmdW5jXzB4MGMwNWNhYTQodVZhcjEgPT0gMCk7CiAgICBGVU5fMGMwZDAyZjgoKTsKICAgIGVsbGlwdGljYWxfbWFjaGluZSh1VmFyMSA9PSAwKTsKICAgIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2M2E1ZmIpOwogICAgaWYgKGNSYW0yMDBiMzk3YyA9PSAnXDAnKSB7CiAgICAgIGZ1bmNfMHgwYzA2Mzc5OCgweDIwMGJhMTYwKTsKICAgIH0KICAgIGVsc2UgewogICAgICBmdW5jXzB4MGMwNjJiNTAoKGlSYW0yMDBiMzk3MCArIDEpICogOCAmIDB4ZmZmZik7CiAgICB9CiAgICB1UmFtMjAwYjM5NmUgPSAoY2hhcil1VmFyMTsKICAgIEZVTl8wYzBkMDczOCgwKTsKICB9CiAgZWxzZSB7CiAgICBmdW5jXzB4MGMwNmIwZTgoNiwweDJjNjNhNjMwKTsKICAgIHVSYW0yMDBiMzk2ZSA9IChjaGFyKXVWYXIxOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc0d0d40  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0c0d0d40(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  undefined4 unaff_r4;
+  undefined4 unaff_r6;
+  
+  _UNK_0c0d0ec0 = unaff_r4;
+  _UNK_0c0d0ec4 = unaff_r6;
+                    /* WARNING: Read-only address (ram,0x0c0d0ec0) is written */
+                    /* WARNING: Read-only address (ram,0x0c0d0ec4) is written */
+  uVar1 = func_0x0c434810(10,&UNK_0c0d0e3c,param_3,param_4,param_4);
+  if (bRam200b396f == uVar1) {
+    uVar2 = 0x2c7463a9;
+    if (uVar1 != 0) {
+      uVar2 = 0x2c77b174;
+    }
+    func_0x0c06b0e8(3,0x2c63a5e0,uVar2);
+    func_0x0c05caa4(uVar1 == 0);
+    FUN_0c0d02f8();
+    elliptical_machine(uVar1 == 0);
+    func_0x0c06b0e8(6,0x2c63a5fb);
+    if (cRam200b397c == '\0') {
+      func_0x0c063798(0x200ba160);
+    }
+    else {
+      func_0x0c062b50((iRam200b3970 + 1) * 8 & 0xffff);
+    }
+    uRam200b396e = (char)uVar1;
+    FUN_0c0d0738(0);
+  }
+  else {
+    func_0x0c06b0e8(6,0x2c63a630);
+    uRam200b396e = (char)uVar1;
+  }
+  return;
+}
+
+

@@ -1,1 +1,24 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19hZGRfYWxidW1faW1hZ2UgQCAweGM5N2FiNDAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IHdhdGNoZmFjZV9jb25maWdfYWRkX2FsYnVtX2ltYWdlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgaW50IGlWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkMSBhdVN0YWNrXzEwOCBbMjQ0XTsKICAKICBpZiAoaVJhbTIwMTNkYmE0ID09IDApIHsKICAgIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNjYThhMjApOwogIH0KICBlbHNlIHsKICAgIGZ1bmNfMHgwY2EwMGMwOChhdVN0YWNrXzEwOCwwLDB4ZjApOwogICAgaVZhcjEgPSB3YXRjaGZhY2VfY29uZmlnX2FkZF92aWRlbyhwYXJhbV8yLHBhcmFtXzEsYXVTdGFja18xMDgsMHhmMCk7CiAgICBpZiAoaVZhcjEgLSAxVSA8IDB4ZjApIHsKICAgICAgdVZhcjIgPSAoKiooY29kZSAqKikoaVJhbTIwMTNkYmE0ICsgMHg1YykpKGF1U3RhY2tfMTA4LGlWYXIxKTsKICAgICAgcmV0dXJuIHVWYXIyOwogICAgfQogIH0KICByZXR1cm4gMHhmZmZmZmZmZjsKfQoKCg==
+// watchface_config_add_album_image @ 0xc97ab40  (FUN_0c3a2658)
+
+undefined4 watchface_config_add_album_image(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined1 auStack_108 [244];
+  
+  if (iRam2013dba4 == 0) {
+    func_0x0c130d20(3,0x2cca8a20);
+  }
+  else {
+    func_0x0ca00c08(auStack_108,0,0xf0);
+    iVar1 = watchface_config_add_video(param_2,param_1,auStack_108,0xf0);
+    if (iVar1 - 1U < 0xf0) {
+      uVar2 = (**(code **)(iRam2013dba4 + 0x5c))(auStack_108,iVar1);
+      return uVar2;
+    }
+  }
+  return 0xffffffff;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gd29ya19tb2RlIEAgMHhjMmVhYTg0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCB3b3JrX21vZGUodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgZnVuY18weDBjMmY2ZGJjKHBhcmFtXzIscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// work_mode @ 0xc2eaa84  (FUN_0c3a2658)
+
+void work_mode(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c2f6dbc(param_2,param_3);
+  return;
+}
+
+

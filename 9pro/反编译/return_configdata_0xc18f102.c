@@ -1,1 +1,17 @@
-Ly8gcmV0dXJuX2NvbmZpZ2RhdGEgQCAweGMxOGYxMDIgICh0aHVtYikKCnZvaWQgcmV0dXJuX2NvbmZpZ2RhdGEodW5kZWZpbmVkNCAqcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgKnBhcmFtXzQKICAgICAgICAgICAgICAgICAgICAgICkKCnsKICBjaGFyIGluX05HOwogIHVuZGVmaW5lZDQgaW5fczE1OwogIAogIGlmIChpbl9ORyAhPSAnXDAnKSB7CiAgICAqcGFyYW1fNCA9IGluX3MxNTsKICAgICpwYXJhbV8xID0gaW5fczE1OwogIH0KICByZXR1cm47Cn0KCgo=
+// return_configdata @ 0xc18f102  (thumb)
+
+void return_configdata(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4
+                      )
+
+{
+  char in_NG;
+  undefined4 in_s15;
+  
+  if (in_NG != '\0') {
+    *param_4 = in_s15;
+    *param_1 = in_s15;
+  }
+  return;
+}
+
+

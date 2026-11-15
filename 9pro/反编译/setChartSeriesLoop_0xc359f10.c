@@ -1,1 +1,12 @@
-Ly8gc2V0Q2hhcnRTZXJpZXNMb29wIEAgMHhjMzU5ZjEwICAodGh1bWIpCgovKiBXQVJOSU5HOiBDb250cm9sIGZsb3cgZW5jb3VudGVyZWQgYmFkIGluc3RydWN0aW9uIGRhdGEgKi8KCnZvaWQgc2V0Q2hhcnRTZXJpZXNMb29wKHZvaWQpCgp7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogQmFkIGluc3RydWN0aW9uIC0gVHJ1bmNhdGluZyBjb250cm9sIGZsb3cgaGVyZSAqLwogIGhhbHRfYmFkZGF0YSgpOwp9CgoK
+// setChartSeriesLoop @ 0xc359f10  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void setChartSeriesLoop(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

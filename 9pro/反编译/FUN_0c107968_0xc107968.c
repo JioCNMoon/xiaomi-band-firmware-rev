@@ -1,1 +1,38 @@
-Ly8gIEAgMHhjMTA3OTY4ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzEwNzk2OCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkOCAqcHVWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IGV4dHJhb3V0X3IxOwogIHVuZGVmaW5lZDggdVZhcjM7CiAgdW5kZWZpbmVkOCB1VmFyNDsKICAKICBwdVZhcjEgPSAodW5kZWZpbmVkOCAqKWVkaXRfY2IocGFyYW1fMSwweGZmZjBiOWQ3LHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBpVmFyMiA9IEZVTl8wYzBmZmVhNChwYXJhbV8xLDEpOwogIGlmIChpVmFyMiA9PSAtMSkgewogICAgY29udHJvbF9idG5fY2xpY2tfaGFuZGxlcihwYXJhbV8xLHB1VmFyMSk7CiAgfQogIGVsc2UgewogICAgdVZhcjMgPSBjYWxjdWxhdGVfd2hldGhlcl9oYXZlX2ZlcyhwYXJhbV8xLDEpOwogICAgdVZhcjQgPSBuZXdfZHJhd19kZXRhaWxfdGltZShwYXJhbV8xLDIsMCwwKTsKICAgICoodW5kZWZpbmVkNCAqKShwdVZhcjEgKyAxKSA9IDB4ZmY7CiAgICAqKHVuZGVmaW5lZDQgKikoKGludClwdVZhcjEgKyAweGMpID0gMDsKICAgIGlWYXIyID0gMHgxMDsKICAgICpwdVZhcjEgPSB1VmFyMzsKICAgIHB1VmFyMVsyXSA9IHVWYXI0OwogICAgKih1bmRlZmluZWQ0ICopKHB1VmFyMSArIDMpID0gMDsKICAgICoodW5kZWZpbmVkNCAqKSgoaW50KXB1VmFyMSArIDB4MWMpID0gMDsKICAgIGRvIHsKICAgICAgRlVOXzBjMTA1OGY2KHB1VmFyMSk7CiAgICAgIGlWYXIyID0gaVZhcjIgKyAtMTsKICAgIH0gd2hpbGUgKGlWYXIyICE9IDApOwogICAgdVZhcjMgPSBGVU5fMGMxMDc1NDAocGFyYW1fMSxleHRyYW91dF9yMSwoaW50KXVWYXIzLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCkpOwogICAgRlVOXzBjMTA3NTQwKChpbnQpdVZhcjMsKGludCkoKHVsb25nbG9uZyl1VmFyMyA+PiAweDIwKSwoaW50KXVWYXI0LAogICAgICAgICAgICAgICAgIChpbnQpKCh1bG9uZ2xvbmcpdVZhcjQgPj4gMHgyMCkpOwogIH0KICByZXR1cm4gMjsKfQoKCg==
+//  @ 0xc107968  (thumb)
+
+undefined4 FUN_0c107968(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined8 *puVar1;
+  int iVar2;
+  undefined4 extraout_r1;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  
+  puVar1 = (undefined8 *)edit_cb(param_1,0xfff0b9d7,param_3,param_4,param_4);
+  iVar2 = FUN_0c0ffea4(param_1,1);
+  if (iVar2 == -1) {
+    control_btn_click_handler(param_1,puVar1);
+  }
+  else {
+    uVar3 = calculate_whether_have_fes(param_1,1);
+    uVar4 = new_draw_detail_time(param_1,2,0,0);
+    *(undefined4 *)(puVar1 + 1) = 0xff;
+    *(undefined4 *)((int)puVar1 + 0xc) = 0;
+    iVar2 = 0x10;
+    *puVar1 = uVar3;
+    puVar1[2] = uVar4;
+    *(undefined4 *)(puVar1 + 3) = 0;
+    *(undefined4 *)((int)puVar1 + 0x1c) = 0;
+    do {
+      FUN_0c1058f6(puVar1);
+      iVar2 = iVar2 + -1;
+    } while (iVar2 != 0);
+    uVar3 = FUN_0c107540(param_1,extraout_r1,(int)uVar3,(int)((ulonglong)uVar3 >> 0x20));
+    FUN_0c107540((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),(int)uVar4,
+                 (int)((ulonglong)uVar4 >> 0x20));
+  }
+  return 2;
+}
+
+

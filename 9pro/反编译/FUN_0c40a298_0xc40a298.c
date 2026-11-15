@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjNDBhMjk4ICAodGh1bWIpCgovKiBXQVJOSU5HOiBQb3NzaWJsZSBQSUMgY29uc3RydWN0aW9uIGF0IDB4MGM0MGEzMGM6IENoYW5naW5nIGNhbGwgdG8gYnJhbmNoICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzQwYTMxMCkgKi8KCnZvaWQgRlVOXzBjNDBhMjk4KHVuZGVmaW5lZDEgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIAogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgOCkgPSAweDcwMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDQpID0gMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4YykgPSAweGJmODAwMDAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg5MCkgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg5NCkgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg5OCkgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg5YykgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhhMCkgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhhNCkgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhhOCkgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxYzgpID0gMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MWNjKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDFkMCkgPSAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgyMGMpID0gMHgzZjgwMDAwMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4YWMpID0gMTAwOwogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHhiMCkgPSAwOwogICpwYXJhbV8xID0gMDsKICBwYXJhbV8xWzB4YjZdID0gMDsKICAqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTApID0gMDsKICAqKHVuZGVmaW5lZDIgKikocGFyYW1fMSArIDB4OGMpID0gMDsKICBmdW5jXzB4MGM0MzQ5YzAocGFyYW1fMSArIDB4MTQsMCwweDNjLDB4M2Y4MDAwMDAscGFyYW1fNCk7CiAgZnVuY18weDBjNDM0OWMwKHBhcmFtXzEgKyAweDUwLDAsMHhmKTsKICBpVmFyMSA9ICooaW50ICopKHBhcmFtXzEgKyAweDFjMCk7CiAgcGFyYW1fMVsweGI3XSA9IDA7CiAgaWYgKGlWYXIxICE9IDApIHsKICAgICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4YykgPSAwOwogICAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgNCkgPSAwOwogICAgcmV0dXJuOwogIH0KICBmdW5jXzB4MGMxOGIzZTAoNCwweDJjNzVjNDIwLDB4MmM3NWMzZmMsMHg0NSwweDJjNzVjNDIwLDB4MmM3NWM0NDgsMHg1YiwweDJjNzVjNGE0LHBhcmFtXzEsCiAgICAgICAgICAgICAgICAgIDB4YzQwYTMxMSk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc40a298  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c40a30c: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c40a310) */
+
+void FUN_0c40a298(undefined1 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  *(undefined4 *)(param_1 + 8) = 0x700;
+  *(undefined4 *)(param_1 + 4) = 0;
+  *(undefined4 *)(param_1 + 0xc) = 0xbf800000;
+  *(undefined4 *)(param_1 + 0x90) = 0;
+  *(undefined4 *)(param_1 + 0x94) = 0;
+  *(undefined4 *)(param_1 + 0x98) = 0;
+  *(undefined4 *)(param_1 + 0x9c) = 0;
+  *(undefined4 *)(param_1 + 0xa0) = 0;
+  *(undefined4 *)(param_1 + 0xa4) = 0;
+  *(undefined4 *)(param_1 + 0xa8) = 0;
+  *(undefined4 *)(param_1 + 0x1c8) = 0;
+  *(undefined4 *)(param_1 + 0x1cc) = 0;
+  *(undefined4 *)(param_1 + 0x1d0) = 0;
+  *(undefined4 *)(param_1 + 0x20c) = 0x3f800000;
+  *(undefined4 *)(param_1 + 0xac) = 100;
+  *(undefined4 *)(param_1 + 0xb0) = 0;
+  *param_1 = 0;
+  param_1[0xb6] = 0;
+  *(undefined4 *)(param_1 + 0x10) = 0;
+  *(undefined2 *)(param_1 + 0x8c) = 0;
+  func_0x0c4349c0(param_1 + 0x14,0,0x3c,0x3f800000,param_4);
+  func_0x0c4349c0(param_1 + 0x50,0,0xf);
+  iVar1 = *(int *)(param_1 + 0x1c0);
+  param_1[0xb7] = 0;
+  if (iVar1 != 0) {
+    *(undefined4 *)(iVar1 + 0xc) = 0;
+    *(undefined4 *)(iVar1 + 4) = 0;
+    return;
+  }
+  func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x5b,0x2c75c4a4,param_1,
+                  0xc40a311);
+  return;
+}
+
+

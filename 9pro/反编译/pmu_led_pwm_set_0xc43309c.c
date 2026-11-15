@@ -1,1 +1,12 @@
-Ly8gcG11X2xlZF9wd21fc2V0IEAgMHhjNDMzMDljICAodGh1bWIpCgp2b2lkIHBtdV9sZWRfcHdtX3NldCh2b2lkKQoKewogIHVuZGVmaW5lZDEgdW5hZmZfcjU7CiAgCiAgdVJhbTIwMGNiZjA3ID0gdW5hZmZfcjU7CiAgcmV0dXJuOwp9CgoK
+// pmu_led_pwm_set @ 0xc43309c  (thumb)
+
+void pmu_led_pwm_set(void)
+
+{
+  undefined1 unaff_r5;
+  
+  uRam200cbf07 = unaff_r5;
+  return;
+}
+
+

@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMjFmMzk4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIxZjM5OCh2b2lkKQoKewogIGNvZGUgKnBjVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNjsKICAKICBpVmFyMiA9IGZ1bmNfMHgwYzFjMDhkMCgpOwogIGZ1bmNfMHgwYzFjMDhkMCgpOwogIGZ1bmNfMHgwYzFjMGFkNCgpOwogIGZ1bmNfMHgwYzFjMGFkNCgpOwogICooaW50ICopKCoqKGludCAqKikodW5hZmZfcjYgKyA4KSArIGlWYXIyICogNCkgPSB1bmFmZl9yNDsKICAqKGludCAqKSh1bmFmZl9yNCArIDQpID0gdW5hZmZfcjY7CiAgICAgICAgICAgICAgICAgICAgLyogV0FSTklORzogRG9lcyBub3QgcmV0dXJuICovCiAgcGNWYXIxID0gKGNvZGUgKilzb2Z0d2FyZV91ZGYoMHhmZiwweGMyMWYzYzYpOwogICgqcGNWYXIxKSgpOwp9CgoK
+//  @ 0xc21f398  (thumb)
+
+void FUN_0c21f398(void)
+
+{
+  code *pcVar1;
+  int iVar2;
+  int unaff_r4;
+  int unaff_r6;
+  
+  iVar2 = func_0x0c1c08d0();
+  func_0x0c1c08d0();
+  func_0x0c1c0ad4();
+  func_0x0c1c0ad4();
+  *(int *)(**(int **)(unaff_r6 + 8) + iVar2 * 4) = unaff_r4;
+  *(int *)(unaff_r4 + 4) = unaff_r6;
+                    /* WARNING: Does not return */
+  pcVar1 = (code *)software_udf(0xff,0xc21f3c6);
+  (*pcVar1)();
+}
+
+

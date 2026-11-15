@@ -1,1 +1,13 @@
-Ly8gaXNfcmVzb3VyY2UgQCAweGM4YmI2YjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGlzX3Jlc291cmNlKGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICB1bmRlZmluZWQxIHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjOTZmZGQwKHBhcmFtXzIpOwogICoodW5kZWZpbmVkMSAqKShwYXJhbV8xICsgMHgyODApID0gdVZhcjE7CiAgcmV0dXJuOwp9CgoK
+// is_resource @ 0xc8bb6b4  (FUN_0c3a2658)
+
+void is_resource(int param_1,undefined4 param_2)
+
+{
+  undefined1 uVar1;
+  
+  uVar1 = func_0x0c96fdd0(param_2);
+  *(undefined1 *)(param_1 + 0x280) = uVar1;
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gcmVtaW5kZXJfbGlmZV9yZXN1bWUgQCAweGMwNzRjNzAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHJlbWluZGVyX2xpZmVfcmVzdW1lKHZvaWQpCgp7CiAgZnVuY18weDBjMGE5ZDNjKDB4MjAxMDMxYWMsMCk7CiAgcmV0dXJuOwp9CgoK
+// reminder_life_resume @ 0xc074c70  (FUN_0c3a2658)
+
+void reminder_life_resume(void)
+
+{
+  func_0x0c0a9d3c(0x201031ac,0);
+  return;
+}
+
+

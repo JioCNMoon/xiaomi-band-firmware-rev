@@ -1,1 +1,10 @@
-Ly8gbHVhX3BhbmljIEAgMHhjOTdhNWU0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsdWFfcGFuaWModm9pZCkKCnsKICBmdW5jXzB4MGM3YTFjNTgoMHg1NCwweDJjZGI3NDQwKTsKICByZXR1cm47Cn0KCgo=
+// lua_panic @ 0xc97a5e4  (FUN_0c3a2658)
+
+void lua_panic(void)
+
+{
+  func_0x0c7a1c58(0x54,0x2cdb7440);
+  return;
+}
+
+

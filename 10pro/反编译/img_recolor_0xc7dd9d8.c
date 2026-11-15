@@ -1,1 +1,10 @@
-Ly8gaW1nX3JlY29sb3IgQCAweGM3ZGQ5ZDggIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IGltZ19yZWNvbG9yKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweGMscGFyYW1fMyxwYXJhbV80LHBhcmFtXzQpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// img_recolor @ 0xc7dd9d8  (FUN_0c3a2658)
+
+undefined4 img_recolor(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0xc,param_3,param_4,param_4);
+  return param_1;
+}
+
+

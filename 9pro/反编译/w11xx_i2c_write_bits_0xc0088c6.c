@@ -1,1 +1,16 @@
-Ly8gdzExeHhfaTJjX3dyaXRlX2JpdHMgQCAweGMwMDg4YzYgICh0aHVtYikKCnZvaWQgdzExeHhfaTJjX3dyaXRlX2JpdHMKICAgICAgICAgICAgICAgKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHVWYXIxID0gZnVuY18weDBjMDBiMTRjKCk7CiAgRlVOXzBjMDA2NDU0KDB4MzAyMCwmc3RhY2sweGZmZmZmZmY2LHBhcmFtXzMscGFyYW1fNCxwYXJhbV8xLHBhcmFtXzIpOwogIEZVTl8wYzAwNjUwNCgweDMwMjApOwogIGZ1bmNfMHgwYzAwYjE1YSh1VmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// w11xx_i2c_write_bits @ 0xc0088c6  (thumb)
+
+void w11xx_i2c_write_bits
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0c00b14c();
+  FUN_0c006454(0x3020,&stack0xfffffff6,param_3,param_4,param_1,param_2);
+  FUN_0c006504(0x3020);
+  func_0x0c00b15a(uVar1);
+  return;
+}
+
+

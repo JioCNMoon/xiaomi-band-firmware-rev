@@ -1,1 +1,18 @@
-Ly8gbGFzdF9zdGFnZV9ub2RlIEAgMHhjMzIzN2EwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBsYXN0X3N0YWdlX25vZGUodW5kZWZpbmVkMSAqcGFyYW1fMSkKCnsKICAoKiooY29kZSAqKikoKiooaW50ICoqKShwYXJhbV8xICsgMHhjKSArIDB4YykpKCooaW50ICoqKShwYXJhbV8xICsgMHhjKSwqcGFyYW1fMSwweDIwMTA1NTBkKTsKICBpZiAoY1JhbTIwMTA1NTBkICE9IGNSYW0yMDEwNTUwYykgewogICAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I1ZmU2Yyk7CiAgICBGVU5fMGMzMjM3MzQoKTsKICAgIHJldHVybjsKICB9CiAgKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyA0KSA9IDE7CiAgZnVuY18weDBjMTMwZDIwKDYsMHgyY2I1ZmU5MCk7CiAgZnVuY18weDBjMTRhNTljKDEscGFyYW1fMSArIDB4MjgsJlVOS18wYzNlMzgxMSxwYXJhbV8xLDApOwogIHJldHVybjsKfQoKCg==
+// last_stage_node @ 0xc3237a0  (FUN_0c3a2658)
+
+void last_stage_node(undefined1 *param_1)
+
+{
+  (**(code **)(**(int **)(param_1 + 0xc) + 0xc))(*(int **)(param_1 + 0xc),*param_1,0x2010550d);
+  if (cRam2010550d != cRam2010550c) {
+    func_0x0c130d20(6,0x2cb5fe6c);
+    FUN_0c323734();
+    return;
+  }
+  *(undefined4 *)(param_1 + 4) = 1;
+  func_0x0c130d20(6,0x2cb5fe90);
+  func_0x0c14a59c(1,param_1 + 0x28,&UNK_0c3e3811,param_1,0);
+  return;
+}
+
+

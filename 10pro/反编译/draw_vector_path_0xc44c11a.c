@@ -1,1 +1,10 @@
-Ly8gZHJhd192ZWN0b3JfcGF0aCBAIDB4YzQ0YzExYSAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZHJhd192ZWN0b3JfcGF0aCh2b2lkKQoKewogIGZ1bmNfMHgwYzRjODU3MCgpOwogIHJldHVybjsKfQoKCg==
+// draw_vector_path @ 0xc44c11a  (FUN_0c3a2658)
+
+void draw_vector_path(void)
+
+{
+  func_0x0c4c8570();
+  return;
+}
+
+

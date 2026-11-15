@@ -1,1 +1,10 @@
-Ly8gZ2V0TWludXRlcyBAIDB4YzI5YTdkYyAgKHRodW1iKQoKdm9pZCBnZXRNaW51dGVzKHZvaWQpCgp7CiAgZnVuY18weDBjMDY0NWUwKDB4MmM2YzcxNTYpOwogIHJldHVybjsKfQoKCg==
+// getMinutes @ 0xc29a7dc  (thumb)
+
+void getMinutes(void)
+
+{
+  func_0x0c0645e0(0x2c6c7156);
+  return;
+}
+
+

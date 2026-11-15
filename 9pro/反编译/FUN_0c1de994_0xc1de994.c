@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMWRlOTk0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzFkZTk5NChpbnQgcGFyYW1fMSx1bmRlZmluZWQyIHBhcmFtXzIpCgp7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDNjKSA9IHBhcmFtXzI7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1de994  (thumb)
+
+void FUN_0c1de994(int param_1,undefined2 param_2)
+
+{
+  *(undefined2 *)(param_1 + 0x3c) = param_2;
+  return;
+}
+
+

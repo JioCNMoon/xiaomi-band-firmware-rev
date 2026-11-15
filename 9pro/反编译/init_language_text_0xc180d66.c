@@ -1,1 +1,20 @@
-Ly8gaW5pdF9sYW5ndWFnZV90ZXh0IEAgMHhjMTgwZDY2ICAodGh1bWIpCgp1bmRlZmluZWQ0IGluaXRfbGFuZ3VhZ2VfdGV4dChpbnQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLGludCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIGludCBpVmFyMjsKICAKICBpZiAoKCh1aW50KXBhcmFtXzFbMl0gPCAodWludCkocGFyYW1fMyArIHBhcmFtXzFbMV0pKSAmJiAoaVZhcjIgPSBvbl9kZXN0cm95KCksIGlWYXIyICE9IDApKSB7CiAgICB1VmFyMSA9IDB4ZmZmZmZmZmY7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjNDM0OWYwKCpwYXJhbV8xICsgcGFyYW1fMVsxXSxwYXJhbV8yLHBhcmFtXzMscGFyYW1fMVsxXSxwYXJhbV80KTsKICAgIHVWYXIxID0gMDsKICAgIHBhcmFtXzFbMV0gPSBwYXJhbV8xWzFdICsgcGFyYW1fMzsKICB9CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// init_language_text @ 0xc180d66  (thumb)
+
+undefined4 init_language_text(int *param_1,undefined4 param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (((uint)param_1[2] < (uint)(param_3 + param_1[1])) && (iVar2 = on_destroy(), iVar2 != 0)) {
+    uVar1 = 0xffffffff;
+  }
+  else {
+    func_0x0c4349f0(*param_1 + param_1[1],param_2,param_3,param_1[1],param_4);
+    uVar1 = 0;
+    param_1[1] = param_1[1] + param_3;
+  }
+  return uVar1;
+}
+
+

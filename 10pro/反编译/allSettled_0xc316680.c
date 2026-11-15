@@ -1,1 +1,20 @@
-Ly8gYWxsU2V0dGxlZCBAIDB4YzMxNjY4MCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgYWxsU2V0dGxlZChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIHVuZGVmaW5lZDQgdVZhcjM7CiAgCiAgcGFyYW1fMSA9IHBhcmFtXzEgKyAweGQ7CiAgaVZhcjEgPSBmdW5jXzB4MGM0Yzg1YjAocGFyYW1fMSk7CiAgaVZhcjIgPSBnYXR0Y19jb25uZWN0X2ZhaWwocGFyYW1fMSk7CiAgaWYgKChpVmFyMiAhPSAwKSAmJiAoKihpbnQgKikoaVZhcjIgKyAweDFjKSAhPSAwKSkgewogICAgdVZhcjMgPSBmdW5jXzB4MGMzMTljYjQoKihpbnQgKikoaVZhcjIgKyAweDFjKSxwYXJhbV8xICsgaVZhcjEgKyAxKTsKICAgIHJldHVybiB1VmFyMzsKICB9CiAgcmV0dXJuIDB4ZmZmZmZmZmU7Cn0KCgo=
+// allSettled @ 0xc316680  (FUN_0c3a2658)
+
+undefined4 allSettled(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  
+  param_1 = param_1 + 0xd;
+  iVar1 = func_0x0c4c85b0(param_1);
+  iVar2 = gattc_connect_fail(param_1);
+  if ((iVar2 != 0) && (*(int *)(iVar2 + 0x1c) != 0)) {
+    uVar3 = func_0x0c319cb4(*(int *)(iVar2 + 0x1c),param_1 + iVar1 + 1);
+    return uVar3;
+  }
+  return 0xfffffffe;
+}
+
+

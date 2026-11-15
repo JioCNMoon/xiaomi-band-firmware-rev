@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMzJmNmQ2ICAodGh1bWIpCgp2b2lkIEZVTl8wYzMyZjZkNih2b2lkKQoKewogIGJ5dGUgaW5fcjM7CiAgaW50IHVuYWZmX3I0OwogIHVpbnQgdW5hZmZfcjY7CiAgCiAgZG8gewogICAgKihieXRlICopKHVuYWZmX3I0ICsgOCkgPSBpbl9yMyB8IDg7CiAgICBGVU5fMGMzMmY0M2EoKTsKICAgIGRvIHsKICAgICAgdW5hZmZfcjQgPSBGVU5fMGMzMmE4NjAodW5hZmZfcjQpOwogICAgICBpZiAodW5hZmZfcjQgPT0gMCkgewogICAgICAgIGZ1bmNfMHgwYzA3MDc5MCgpOwogICAgICAgIHJldHVybjsKICAgICAgfQogICAgfSB3aGlsZSAodW5hZmZfcjYgIT0gKCooYnl0ZSAqKSh1bmFmZl9yNCArIDEwKSAmIDB4ODApKTsKICAgIGluX3IzID0gKihieXRlICopKHVuYWZmX3I0ICsgOCk7CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+//  @ 0xc32f6d6  (thumb)
+
+void FUN_0c32f6d6(void)
+
+{
+  byte in_r3;
+  int unaff_r4;
+  uint unaff_r6;
+  
+  do {
+    *(byte *)(unaff_r4 + 8) = in_r3 | 8;
+    FUN_0c32f43a();
+    do {
+      unaff_r4 = FUN_0c32a860(unaff_r4);
+      if (unaff_r4 == 0) {
+        func_0x0c070790();
+        return;
+      }
+    } while (unaff_r6 != (*(byte *)(unaff_r4 + 10) & 0x80));
+    in_r3 = *(byte *)(unaff_r4 + 8);
+  } while( true );
+}
+
+

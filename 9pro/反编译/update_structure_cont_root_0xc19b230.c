@@ -1,1 +1,11 @@
-Ly8gdXBkYXRlX3N0cnVjdHVyZV9jb250X3Jvb3QgQCAweGMxOWIyMzAgICh0aHVtYikKCnVuZGVmaW5lZDQgdXBkYXRlX3N0cnVjdHVyZV9jb250X3Jvb3QodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIG94eWdlbl9nbG9iYWxfcmVtaW5kZXIoKTsKICBGVU5fMGMxN2ZkYWMocGFyYW1fMSk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// update_structure_cont_root @ 0xc19b230  (thumb)
+
+undefined4 update_structure_cont_root(undefined4 param_1)
+
+{
+  oxygen_global_reminder();
+  FUN_0c17fdac(param_1);
+  return param_1;
+}
+
+

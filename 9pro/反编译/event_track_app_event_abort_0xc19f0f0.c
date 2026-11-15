@@ -1,1 +1,12 @@
-Ly8gZXZlbnRfdHJhY2tfYXBwX2V2ZW50X2Fib3J0IEAgMHhjMTlmMGYwICAodGh1bWIpCgp2b2lkIGV2ZW50X3RyYWNrX2FwcF9ldmVudF9hYm9ydCh1bmRlZmluZWQ0IHBhcmFtXzEsY2hhciAqcGFyYW1fMikKCnsKICBpZiAoKnBhcmFtXzIgPT0gJ1x4MDEnKSB7CiAgICBveF9jaGFydF9hZGRfcG9pbnQoKTsKICB9CiAgcmV0dXJuOwp9CgoK
+// event_track_app_event_abort @ 0xc19f0f0  (thumb)
+
+void event_track_app_event_abort(undefined4 param_1,char *param_2)
+
+{
+  if (*param_2 == '\x01') {
+    ox_chart_add_point();
+  }
+  return;
+}
+
+

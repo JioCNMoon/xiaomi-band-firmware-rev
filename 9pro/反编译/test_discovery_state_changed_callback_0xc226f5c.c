@@ -1,1 +1,12 @@
-Ly8gdGVzdF9kaXNjb3Zlcnlfc3RhdGVfY2hhbmdlZF9jYWxsYmFjayBAIDB4YzIyNmY1YyAgKHRodW1iKQoKdm9pZCB0ZXN0X2Rpc2NvdmVyeV9zdGF0ZV9jaGFuZ2VkX2NhbGxiYWNrKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCAqaW5fcjM7CiAgCiAgZnVuY18weDBjNDZkOGIwKCppbl9yMyxpbl9yM1sxXSxpbl9yM1syXSk7CiAgcmV0dXJuOwp9CgoK
+// test_discovery_state_changed_callback @ 0xc226f5c  (thumb)
+
+void test_discovery_state_changed_callback(void)
+
+{
+  undefined4 *in_r3;
+  
+  func_0x0c46d8b0(*in_r3,in_r3[1],in_r3[2]);
+  return;
+}
+
+

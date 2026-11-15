@@ -1,1 +1,30 @@
-Ly8gc3VwcG9ydF9BT0QgQCAweGMxZTlkYmMgICh0aHVtYikKCnZvaWQgc3VwcG9ydF9BT0QoY2hhciAqcGFyYW1fMSxpbnQgcGFyYW1fMixieXRlIHBhcmFtXzMpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIHBpVmFyMSA9IHBpUmFtMjAwYmY0YTQ7CiAgaWYgKChwYXJhbV8zICYgMSkgPT0gMCkgewogICAgKihieXRlICopKHBhcmFtXzIgKyAweDJiKSA9ICooYnl0ZSAqKShwYXJhbV8yICsgMHgyYikgJiAweDdmOwogICAgaVZhcjIgPSAqcGlWYXIxOwogICAgKihieXRlICopKGlWYXIyICsgMHgxMCkgPSAqKGJ5dGUgKikoaVZhcjIgKyAweDEwKSAmIDB4YmY7CiAgfQogIGVsc2UgewogICAgZnVuY18weDBjMDY2NzQwKCoodW5kZWZpbmVkNCAqKShwYXJhbV8yICsgMHgxNCksKih1aW50ICopKHBhcmFtXzIgKyAweDI4KSAmIDB4N2ZmZmZmZmYpOwogICAgKihieXRlICopKHBhcmFtXzIgKyAweDJiKSA9ICooYnl0ZSAqKShwYXJhbV8yICsgMHgyYikgfCAweDgwOwogICAgaVZhcjIgPSAqcGlWYXIxOwogICAgKihieXRlICopKGlWYXIyICsgMHgxMCkgPSAqKGJ5dGUgKikoaVZhcjIgKyAweDEwKSB8IDB4NDA7CiAgfQogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkgPSAqKHVuZGVmaW5lZDQgKikocGFyYW1fMiArIDB4MTQpOwogICooaW50ICopKHBhcmFtXzEgKyA4KSA9IHBhcmFtXzIgKyAweDJjOwogICooaW50ICopKHBhcmFtXzEgKyAweGMpID0gcGFyYW1fMiArIDg7CiAgKih1bmRlZmluZWQyICopKHBhcmFtXzIgKyAweDJlKSA9ICoodW5kZWZpbmVkMiAqKShwYXJhbV8yICsgMTApOwogICoodW5kZWZpbmVkMiAqKSgqKGludCAqKShwYXJhbV8xICsgOCkgKyA2KSA9ICoodW5kZWZpbmVkMiAqKSgqKGludCAqKShwYXJhbV8xICsgMHhjKSArIDYpOwogICpwYXJhbV8xID0gKHBhcmFtXzMgJiAxKSArIDQ7CiAgcmV0dXJuOwp9CgoK
+// support_AOD @ 0xc1e9dbc  (thumb)
+
+void support_AOD(char *param_1,int param_2,byte param_3)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  piVar1 = piRam200bf4a4;
+  if ((param_3 & 1) == 0) {
+    *(byte *)(param_2 + 0x2b) = *(byte *)(param_2 + 0x2b) & 0x7f;
+    iVar2 = *piVar1;
+    *(byte *)(iVar2 + 0x10) = *(byte *)(iVar2 + 0x10) & 0xbf;
+  }
+  else {
+    func_0x0c066740(*(undefined4 *)(param_2 + 0x14),*(uint *)(param_2 + 0x28) & 0x7fffffff);
+    *(byte *)(param_2 + 0x2b) = *(byte *)(param_2 + 0x2b) | 0x80;
+    iVar2 = *piVar1;
+    *(byte *)(iVar2 + 0x10) = *(byte *)(iVar2 + 0x10) | 0x40;
+  }
+  *(undefined4 *)(param_1 + 4) = *(undefined4 *)(param_2 + 0x14);
+  *(int *)(param_1 + 8) = param_2 + 0x2c;
+  *(int *)(param_1 + 0xc) = param_2 + 8;
+  *(undefined2 *)(param_2 + 0x2e) = *(undefined2 *)(param_2 + 10);
+  *(undefined2 *)(*(int *)(param_1 + 8) + 6) = *(undefined2 *)(*(int *)(param_1 + 0xc) + 6);
+  *param_1 = (param_3 & 1) + 4;
+  return;
+}
+
+

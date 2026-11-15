@@ -1,1 +1,14 @@
-Ly8gYmx1ZWxldF9nYXR0Y19kaXNjb3Zlcnlfc2VydmljZSBAIDB4YzA1NzUyMCAgKHRodW1iKQoKdm9pZCBibHVlbGV0X2dhdHRjX2Rpc2NvdmVyeV9zZXJ2aWNlKHZvaWQpCgp7CiAgdWludCBpbl9yMzsKICAKICBpZiAoKGluX3IzID09IDApIHx8ICgoaW5fcjMgJiAxKSAhPSAwKSkgewogICAgZnVuY18weDBjMDY0YjhhKDB4MmM1ZGQxMmMsMjk5LDApOwogIH0KICByZXR1cm47Cn0KCgo=
+// bluelet_gattc_discovery_service @ 0xc057520  (thumb)
+
+void bluelet_gattc_discovery_service(void)
+
+{
+  uint in_r3;
+  
+  if ((in_r3 == 0) || ((in_r3 & 1) != 0)) {
+    func_0x0c064b8a(0x2c5dd12c,299,0);
+  }
+  return;
+}
+
+

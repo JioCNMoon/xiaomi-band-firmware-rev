@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMzZmY2VjICAodGh1bWIpCgp2b2lkIEZVTl8wYzM2ZmNlYyhpbnQgcGFyYW1fMSkKCnsKICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4MzQpID09IDApIHsKICAgIGZ1bmNfMHgwYzM1ZTVlMCgzLDB4MmM2YWFmOGQsMHgyYzYzYWY4MSwweDJkLDB4MmM3M2Y3MTEsMHgyYzczZjZlOCwweDJjNWU4ZWRlLDB4MmM3M2YxYzUpOwogICAgZnVuY18weDBjMDY0YjhhKDB4MmM3M2Y2YzksMHgyZCwwKTsKICB9CiAgRlVOXzBjMzZlZDcwKCk7CiAgbWl3ZWFyX3N0YXJ0X2FsYXJtKHBhcmFtXzEpOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc36fcec  (thumb)
+
+void FUN_0c36fcec(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x34) == 0) {
+    func_0x0c35e5e0(3,0x2c6aaf8d,0x2c63af81,0x2d,0x2c73f711,0x2c73f6e8,0x2c5e8ede,0x2c73f1c5);
+    func_0x0c064b8a(0x2c73f6c9,0x2d,0);
+  }
+  FUN_0c36ed70();
+  miwear_start_alarm(param_1);
+  return;
+}
+
+

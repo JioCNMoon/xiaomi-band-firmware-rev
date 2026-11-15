@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMjUwODIwICAodGh1bWIpCgovKiBXQVJOSU5HOiBJbnN0cnVjdGlvbiBhdCAocmFtLDB4MGMyNTA4ZTgpIG92ZXJsYXBzIGluc3RydWN0aW9uIGF0IChyYW0sMHgwYzI1MDhlNikKICAgICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzI1MDgyZSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMjUwODI2KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMyNTA4ZmMpICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzI1MDgyYSkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMjUwOTA4KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMyNTA5MTApICovCi8qIFdBUk5JTkc6IFJlbW92aW5nIHVucmVhY2hhYmxlIGJsb2NrIChyYW0sMHgwYzI1MDkyOCkgKi8KLyogV0FSTklORzogUmVtb3ZpbmcgdW5yZWFjaGFibGUgYmxvY2sgKHJhbSwweDBjMjUwOGU0KSAqLwovKiBXQVJOSU5HOiBSZW1vdmluZyB1bnJlYWNoYWJsZSBibG9jayAocmFtLDB4MGMyNTA4ZTYpICovCgp2b2lkIEZVTl8wYzI1MDgyMCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHVuZGVmaW5lZDQgdVZhcjE7CiAgdW5kZWZpbmVkNCAqcHVWYXIyOwogIGludCBpVmFyMzsKICB1bmRlZmluZWQ0IHVWYXI0OwogIGludCB1bmFmZl9yNzsKICBjaGFyIGluX1pSOwogIHVuZGVmaW5lZDQgaW5fY3IwOwogIHVuZGVmaW5lZDQgaW5fY3I0OwogIHVuZGVmaW5lZDQgaW5fY3IxMTsKICB1bmRlZmluZWQ0IGluX2NyMTU7CiAgCiAgaWYgKGluX1pSID09ICdcMCcpIHsKICAgIHB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKikoKihpbnQgKikoKihpbnQgKikodW5hZmZfcjcgKyAweGMpICsgOCkgKyA0KTsKICAgIHNvZnR3YXJlX2ludGVycnVwdCgweDg1KTsKICAgIHNvZnR3YXJlX2ludGVycnVwdCgweGIzKTsKICAgIGlWYXIzID0gcHVWYXIyWzJdOwogICAgY29wcm9jZXNzb3JfbW92ZXRvKDgsNSwwLGlWYXIzLGluX2NyNCxpbl9jcjQpOwogICAgdVZhcjQgPSAqKHVuZGVmaW5lZDQgKikoaVZhcjMgKyAweDc4KTsKICAgIHVWYXIxID0gZnVuY18weDBjMDY0NWUwKDB4YyxwYXJhbV8yLCpwdVZhcjIscHVWYXIyWzFdKTsKICAgIGZ1bmNfMHgwYzFlM2UwOCh1VmFyNCx1VmFyMSk7CiAgICBmdW5jXzB4MGMxYmM4YjgoKih1bmRlZmluZWQ0ICopKGlWYXIzICsgMHg3OCksKih1bmRlZmluZWQ0ICopKGlWYXIzICsgMHg3NCksMHhkLDApOwogICAgcmV0dXJuOwogIH0KICBjb3Byb2Nlc3Nvcl9mdW5jdGlvbjIoMHhkLDEsNCxpbl9jcjExLGluX2NyMTUsaW5fY3IwKTsKICBGVU5fMGMyNTA1NTgoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc250820  (thumb)
+
+/* WARNING: Instruction at (ram,0x0c2508e8) overlaps instruction at (ram,0x0c2508e6)
+    */
+/* WARNING: Removing unreachable block (ram,0x0c25082e) */
+/* WARNING: Removing unreachable block (ram,0x0c250826) */
+/* WARNING: Removing unreachable block (ram,0x0c2508fc) */
+/* WARNING: Removing unreachable block (ram,0x0c25082a) */
+/* WARNING: Removing unreachable block (ram,0x0c250908) */
+/* WARNING: Removing unreachable block (ram,0x0c250910) */
+/* WARNING: Removing unreachable block (ram,0x0c250928) */
+/* WARNING: Removing unreachable block (ram,0x0c2508e4) */
+/* WARNING: Removing unreachable block (ram,0x0c2508e6) */
+
+void FUN_0c250820(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  undefined4 uVar4;
+  int unaff_r7;
+  char in_ZR;
+  undefined4 in_cr0;
+  undefined4 in_cr4;
+  undefined4 in_cr11;
+  undefined4 in_cr15;
+  
+  if (in_ZR == '\0') {
+    puVar2 = *(undefined4 **)(*(int *)(*(int *)(unaff_r7 + 0xc) + 8) + 4);
+    software_interrupt(0x85);
+    software_interrupt(0xb3);
+    iVar3 = puVar2[2];
+    coprocessor_moveto(8,5,0,iVar3,in_cr4,in_cr4);
+    uVar4 = *(undefined4 *)(iVar3 + 0x78);
+    uVar1 = func_0x0c0645e0(0xc,param_2,*puVar2,puVar2[1]);
+    func_0x0c1e3e08(uVar4,uVar1);
+    func_0x0c1bc8b8(*(undefined4 *)(iVar3 + 0x78),*(undefined4 *)(iVar3 + 0x74),0xd,0);
+    return;
+  }
+  coprocessor_function2(0xd,1,4,in_cr11,in_cr15,in_cr0);
+  FUN_0c250558();
+  return;
+}
+
+

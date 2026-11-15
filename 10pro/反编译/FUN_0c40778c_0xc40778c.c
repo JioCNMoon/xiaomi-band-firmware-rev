@@ -1,1 +1,34 @@
-Ly8gRlVOXzBjNDA3NzhjIEAgMHhjNDA3NzhjICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM0MDc3OGModW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgaW50IGlWYXIxOwogIHVpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I2OwogIAogIGlmICgweGI4IDwgdW5hZmZfcjQpIHsKICAgIHJldHVybjsKICB9CiAgaVZhcjEgPSBmdW5jXzB4MGMzMWFlOTQoMHgyY2I4MWE3NCwwLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80LHVuYWZmX3I2IC0gcGFyYW1fMik7CiAgaWYgKChpVmFyMSAhPSAwKSAmJiAoaVZhcjEgPSBmdW5jXzB4MGMzMWFlOTQoMHgyY2I3MWNhMCwwKSwgaVZhcjEgIT0gMCkpIHsKICAgIGZ1bmNfMHgwYzIyMzlkYygweDIwMTBkOTcwKTsKICAgIEZVTl8wYzNmODVhYygpOwogICAgdVJhbTIwMTBkOTY4ID0gZnVuY18weDBjOWU1MDQ4KDB4MmNkYzMwODgsMHhjNGM3ODQ1LDApOwogICAgdVJhbTIwMTBkOWY4ID0gMDsKICAgIGZ1bmNfMHgwYzMxYWU0NCgweDJjYjcxY2Q0LDApOwogICAgaVZhcjEgPSBmdW5jXzB4MGMzZmU1NGMoKTsKICAgIGlmIChpVmFyMSAhPSAxKSB7CiAgICAgIGZ1bmNfMHgwYzEzMGQyMCgzLDB4MmNiOGI1Y2MsMHgyY2I4YjQ1NCwweDJjZDFhOWYwKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgaVZhcjEgPSBmdW5jXzB4MGMzMWFlOTQoMHgyY2I4MWE3NCwwKTsKICAgIGlmICgoaVZhcjEgIT0gMCkgJiYgKGlWYXIxID0gZnVuY18weDBjMzFhZTk0KDB4MmNiNzFjYTAsMCksIGlWYXIxICE9IDApKSB7CiAgICAgIHRvTG93ZXJDYXNlKCk7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgcmV0dXJuOwp9CgoK
+// FUN_0c40778c @ 0xc40778c  (FUN_0c3a2658)
+
+void FUN_0c40778c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint unaff_r4;
+  int unaff_r6;
+  
+  if (0xb8 < unaff_r4) {
+    return;
+  }
+  iVar1 = func_0x0c31ae94(0x2cb81a74,0,param_3,param_4,param_4,unaff_r6 - param_2);
+  if ((iVar1 != 0) && (iVar1 = func_0x0c31ae94(0x2cb71ca0,0), iVar1 != 0)) {
+    func_0x0c2239dc(0x2010d970);
+    FUN_0c3f85ac();
+    uRam2010d968 = func_0x0c9e5048(0x2cdc3088,0xc4c7845,0);
+    uRam2010d9f8 = 0;
+    func_0x0c31ae44(0x2cb71cd4,0);
+    iVar1 = func_0x0c3fe54c();
+    if (iVar1 != 1) {
+      func_0x0c130d20(3,0x2cb8b5cc,0x2cb8b454,0x2cd1a9f0);
+      return;
+    }
+    iVar1 = func_0x0c31ae94(0x2cb81a74,0);
+    if ((iVar1 != 0) && (iVar1 = func_0x0c31ae94(0x2cb71ca0,0), iVar1 != 0)) {
+      toLowerCase();
+      return;
+    }
+  }
+  return;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gYmluYXJ5X3BhcnNlX2dldF9wcmV2aWV3X2ltYWdlIEAgMHhjMzk3NjQ2ICAodGh1bWIpCgp2b2lkIGJpbmFyeV9wYXJzZV9nZXRfcHJldmlld19pbWFnZShpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkNCB1VmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIHVuZGVmaW5lZDEgYXVTdGFja18xYyBbMTZdOwogIAogIHVWYXIyID0gKih1bmRlZmluZWQ0ICopKHBhcmFtXzEgKyAweDE0KTsKICB1VmFyMSA9IGZ1bmNfMHgwYzQzNDg4OChwYXJhbV8yKTsKICBmdW5jXzB4MGMwNzgxYTgoYXVTdGFja18xYyxwYXJhbV8yLHVWYXIxKTsKICB1VmFyMSA9IGZ1bmNfMHgwYzQxODExYyhhdVN0YWNrXzFjKTsKICBmdW5jXzB4MGMxYmVhNGModVZhcjIsdVZhcjEpOwogIGZ1bmNfMHgwYzA3NjFkOChhdVN0YWNrXzFjKTsKICByZXR1cm47Cn0KCgo=
+// binary_parse_get_preview_image @ 0xc397646  (thumb)
+
+void binary_parse_get_preview_image(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined1 auStack_1c [16];
+  
+  uVar2 = *(undefined4 *)(param_1 + 0x14);
+  uVar1 = func_0x0c434888(param_2);
+  func_0x0c0781a8(auStack_1c,param_2,uVar1);
+  uVar1 = func_0x0c41811c(auStack_1c);
+  func_0x0c1bea4c(uVar2,uVar1);
+  func_0x0c0761d8(auStack_1c);
+  return;
+}
+
+

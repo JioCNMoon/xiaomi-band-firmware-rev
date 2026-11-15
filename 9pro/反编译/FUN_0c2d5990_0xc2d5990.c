@@ -1,1 +1,9 @@
-Ly8gIEAgMHhjMmQ1OTkwICAodGh1bWIpCgpib29sIEZVTl8wYzJkNTk5MChpbnQgcGFyYW1fMSkKCnsKICByZXR1cm4gcGFyYW1fMSA9PSA4Owp9CgoK
+//  @ 0xc2d5990  (thumb)
+
+bool FUN_0c2d5990(int param_1)
+
+{
+  return param_1 == 8;
+}
+
+

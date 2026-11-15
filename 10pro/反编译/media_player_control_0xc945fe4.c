@@ -1,1 +1,11 @@
-Ly8gbWVkaWFfcGxheWVyX2NvbnRyb2wgQCAweGM5NDVmZTQgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0Cm1lZGlhX3BsYXllcl9jb250cm9sKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICBmdW5jXzB4MGM2ODg4NjQocGFyYW1fMSwweDE0LHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICByZXR1cm4gcGFyYW1fMTsKfQoKCg==
+// media_player_control @ 0xc945fe4  (FUN_0c3a2658)
+
+undefined4
+media_player_control(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c688864(param_1,0x14,param_3,param_4,param_4);
+  return param_1;
+}
+
+

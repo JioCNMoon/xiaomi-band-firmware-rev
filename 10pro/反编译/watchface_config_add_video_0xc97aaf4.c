@@ -1,1 +1,11 @@
-Ly8gd2F0Y2hmYWNlX2NvbmZpZ19hZGRfdmlkZW8gQCAweGM5N2FhZjQgIChGVU5fMGMzYTI2NTgpCgp2b2lkIHdhdGNoZmFjZV9jb25maWdfYWRkX3ZpZGVvCiAgICAgICAgICAgICAgICh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgZnVuY18weDBjOTdhOTg0KDAscGFyYW1fMSw3LHBhcmFtXzIsMHgzMCxwYXJhbV8zLHBhcmFtXzQpOwogIHJldHVybjsKfQoKCg==
+// watchface_config_add_video @ 0xc97aaf4  (FUN_0c3a2658)
+
+void watchface_config_add_video
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  func_0x0c97a984(0,param_1,7,param_2,0x30,param_3,param_4);
+  return;
+}
+
+

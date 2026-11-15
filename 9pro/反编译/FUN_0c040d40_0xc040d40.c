@@ -1,1 +1,10 @@
-Ly8gIEAgMHhjMDQwZDQwICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzA0MGQ0MChpbnQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zKQoKewogIGNoYXJnZXJfdmJ1c19vbmxpbmVfZ2V0KCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkpOwogIHJldHVybiBwYXJhbV8zOwp9CgoK
+//  @ 0xc040d40  (thumb)
+
+undefined4 FUN_0c040d40(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  charger_vbus_online_get(*(undefined4 *)(param_1 + 4));
+  return param_3;
+}
+
+

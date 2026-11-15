@@ -1,1 +1,10 @@
-Ly8gYXBwX3dpZGdldF9saXN0X2NyZWF0ZSBAIDB4YzEwYzQ3NCAgKHRodW1iKQoKdm9pZCBhcHBfd2lkZ2V0X2xpc3RfY3JlYXRlKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBsaXN0X3ByZXNzX2xvbmdfY2IocGFyYW1fMSwwKTsKICByZXR1cm47Cn0KCgo=
+// app_widget_list_create @ 0xc10c474  (thumb)
+
+void app_widget_list_create(undefined4 param_1)
+
+{
+  list_press_long_cb(param_1,0);
+  return;
+}
+
+

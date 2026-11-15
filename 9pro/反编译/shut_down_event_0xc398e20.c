@@ -1,1 +1,19 @@
-Ly8gc2h1dF9kb3duX2V2ZW50IEAgMHhjMzk4ZTIwICAodGh1bWIpCgp2b2lkIHNodXRfZG93bl9ldmVudCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNzsKICAKICBwaVZhcjEgPSAqKGludCAqKikodW5hZmZfcjQgKyAweDI0MCk7CiAgaWYgKHBpVmFyMSAhPSAoaW50ICopMHgwKSB7CiAgICAoKiooY29kZSAqKikoKnBpVmFyMSArIDB4YzApKShwaVZhcjEscGFyYW1fMiArIDB4NGMsdW5hZmZfcjcgKyA4KTsKICB9CiAgZnVuY18weDBjMDliYTYwKCooaW50ICopKHVuYWZmX3I0ICsgNCkgKyAweDc0KTsKICBzeXN0ZW1faXNfaW5fZG5kX21vZGUodW5hZmZfcjcgKyA0KTsKICByZXR1cm47Cn0KCgo=
+// shut_down_event @ 0xc398e20  (thumb)
+
+void shut_down_event(undefined4 param_1,int param_2)
+
+{
+  int *piVar1;
+  int unaff_r4;
+  int unaff_r7;
+  
+  piVar1 = *(int **)(unaff_r4 + 0x240);
+  if (piVar1 != (int *)0x0) {
+    (**(code **)(*piVar1 + 0xc0))(piVar1,param_2 + 0x4c,unaff_r7 + 8);
+  }
+  func_0x0c09ba60(*(int *)(unaff_r4 + 4) + 0x74);
+  system_is_in_dnd_mode(unaff_r7 + 4);
+  return;
+}
+
+

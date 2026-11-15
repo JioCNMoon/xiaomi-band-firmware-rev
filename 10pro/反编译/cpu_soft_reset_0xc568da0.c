@@ -1,1 +1,10 @@
-Ly8gY3B1X3NvZnRfcmVzZXQgQCAweGM1NjhkYTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGNwdV9zb2Z0X3Jlc2V0KHZvaWQpCgp7CiAgZnVuY18weDBjMTI1YzM4KDB4MmNiZDk4NjApOwogIHJldHVybjsKfQoKCg==
+// cpu_soft_reset @ 0xc568da0  (FUN_0c3a2658)
+
+void cpu_soft_reset(void)
+
+{
+  func_0x0c125c38(0x2cbd9860);
+  return;
+}
+
+

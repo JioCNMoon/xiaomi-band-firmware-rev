@@ -1,1 +1,45 @@
-Ly8gRlVOXzBjMmU5MjU2IEAgMHhjMmU5MjU2ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGMyZTkyNTYodW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGludCAqcGlWYXIxOwogIGludCAqcGlWYXIyOwogIGludCBpVmFyMzsKICBpbnQgaVZhcjQ7CiAgdW5kZWZpbmVkOCB1VmFyNTsKICAKICB1VmFyNSA9IGZ1bmNfMHgwYzEyNDE4MCgweDJjYjUyODE0LDB4NzAscGFyYW1fMSk7CiAgcGlWYXIxID0gKGludCAqKXVWYXI1OwogIGlmIChwaVZhcjEgPT0gKGludCAqKTB4MCkgewogICAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzEyNDE4MCgweDJjYjUyODE0LDB4ODQsMCk7CiAgfQogIGVsc2UgewogICAgcGlWYXIyID0gKGludCAqKXJlcG9ydF9zY3JlZW5fb25fY291bnRfcG93ZXJfZXZlbnQoMHhjKTsKICAgIGlmIChwaVZhcjIgIT0gKGludCAqKTB4MCkgewogICAgICBpVmFyNCA9ICpwaVZhcjE7CiAgICAgICpwaVZhcjIgPSBpVmFyNDsKICAgICAgKih1bmRlZmluZWQ4ICopKHBpVmFyMiArIDEpID0gdVZhcjU7CiAgICAgICooaW50ICoqKShpVmFyNCArIDQpID0gcGlWYXIyOwogICAgICAqcGlWYXIxID0gKGludClwaVZhcjI7CiAgICAgIHBpVmFyMVsyXSA9IHBpVmFyMVsyXSArIDE7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgdVZhcjUgPSBmdW5jXzB4MGMxMjQxODAoMHgyY2I1MjgxNCwweDg2LHBpVmFyMik7CiAgcGlWYXIxID0gKGludCAqKSgodWxvbmdsb25nKXVWYXI1ID4+IDB4MjApOwogIGlWYXI0ID0gKGludCl1VmFyNTsKICBpVmFyMyA9ICpwaVZhcjE7CiAgKihpbnQgKilwaVZhcjFbMV0gPSBpVmFyMzsKICAqKGludCAqKShpVmFyMyArIDQpID0gcGlWYXIxWzFdOwogICpwaVZhcjEgPSAwOwogIHBpVmFyMVsxXSA9IDA7CiAgKihpbnQgKikoaVZhcjQgKyA4KSA9ICooaW50ICopKGlWYXI0ICsgOCkgKyAtMTsKICBpZiAoKihjb2RlICoqKShpVmFyNCArIDB4YykgIT0gKGNvZGUgKikweDApIHsKICAgICgqKihjb2RlICoqKShpVmFyNCArIDB4YykpKHBpVmFyMVsyXSk7CiAgfQogIHNzaChwaVZhcjEpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c2e9256 @ 0xc2e9256  (FUN_0c3a2658)
+
+void FUN_0c2e9256(undefined4 param_1)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+  int iVar4;
+  undefined8 uVar5;
+  
+  uVar5 = func_0x0c124180(0x2cb52814,0x70,param_1);
+  piVar1 = (int *)uVar5;
+  if (piVar1 == (int *)0x0) {
+    piVar2 = (int *)func_0x0c124180(0x2cb52814,0x84,0);
+  }
+  else {
+    piVar2 = (int *)report_screen_on_count_power_event(0xc);
+    if (piVar2 != (int *)0x0) {
+      iVar4 = *piVar1;
+      *piVar2 = iVar4;
+      *(undefined8 *)(piVar2 + 1) = uVar5;
+      *(int **)(iVar4 + 4) = piVar2;
+      *piVar1 = (int)piVar2;
+      piVar1[2] = piVar1[2] + 1;
+      return;
+    }
+  }
+  uVar5 = func_0x0c124180(0x2cb52814,0x86,piVar2);
+  piVar1 = (int *)((ulonglong)uVar5 >> 0x20);
+  iVar4 = (int)uVar5;
+  iVar3 = *piVar1;
+  *(int *)piVar1[1] = iVar3;
+  *(int *)(iVar3 + 4) = piVar1[1];
+  *piVar1 = 0;
+  piVar1[1] = 0;
+  *(int *)(iVar4 + 8) = *(int *)(iVar4 + 8) + -1;
+  if (*(code **)(iVar4 + 0xc) != (code *)0x0) {
+    (**(code **)(iVar4 + 0xc))(piVar1[2]);
+  }
+  ssh(piVar1);
+  return;
+}
+
+

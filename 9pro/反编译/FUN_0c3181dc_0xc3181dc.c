@@ -1,1 +1,16 @@
-Ly8gIEAgMHhjMzE4MWRjICAodGh1bWIpCgp1bmRlZmluZWQ0ICogRlVOXzBjMzE4MWRjKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0ICpwdVZhcjI7CiAgCiAgcHVWYXIyID0gKih1bmRlZmluZWQ0ICoqKSgqcGlSYW0yMDBkNGVkYyArIDgpOwogIHdoaWxlICgocHVWYXIyICE9ICh1bmRlZmluZWQ0ICopMHgwICYmIChpVmFyMSA9IGZ1bmNfMHgwYzQ2YTMyMCgqcHVWYXIyKSwgaVZhcjEgIT0gcGFyYW1fMSkpKSB7CiAgICBwdVZhcjIgPSAodW5kZWZpbmVkNCAqKXB1VmFyMlstMV07CiAgfQogIHJldHVybiBwdVZhcjI7Cn0KCgo=
+//  @ 0xc3181dc  (thumb)
+
+undefined4 * FUN_0c3181dc(int param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  
+  puVar2 = *(undefined4 **)(*piRam200d4edc + 8);
+  while ((puVar2 != (undefined4 *)0x0 && (iVar1 = func_0x0c46a320(*puVar2), iVar1 != param_1))) {
+    puVar2 = (undefined4 *)puVar2[-1];
+  }
+  return puVar2;
+}
+
+

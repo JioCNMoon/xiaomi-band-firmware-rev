@@ -1,1 +1,9 @@
-Ly8gd29tZW5oZWFsdGhfZGF0YV9pbml0IEAgMHhjMGU4ZTI4ICAodGh1bWIpCgp1bmRlZmluZWQxIHdvbWVuaGVhbHRoX2RhdGFfaW5pdCh2b2lkKQoKewogIHJldHVybiB1UmFtMjAwYTA5MTk7Cn0KCgo=
+// womenhealth_data_init @ 0xc0e8e28  (thumb)
+
+undefined1 womenhealth_data_init(void)
+
+{
+  return uRam200a0919;
+}
+
+

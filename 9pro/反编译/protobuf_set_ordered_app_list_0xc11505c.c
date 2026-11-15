@@ -1,1 +1,18 @@
-Ly8gcHJvdG9idWZfc2V0X29yZGVyZWRfYXBwX2xpc3QgQCAweGMxMTUwNWMgICh0aHVtYikKCnZvaWQgcHJvdG9idWZfc2V0X29yZGVyZWRfYXBwX2xpc3QoaW50IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkMSB1U3RhY2tfYzsKICB1bmRlZmluZWQxIHVTdGFja19iOwogIAogIHVTdGFja19jID0gKioodW5kZWZpbmVkMSAqKikocGFyYW1fMSArIDgpOwogIHVTdGFja19iID0gKCoodW5kZWZpbmVkMSAqKikocGFyYW1fMSArIDgpKVsxXTsKICBpZiAocGNSYW0yMDBiYzFlOCAhPSAoY29kZSAqKTB4MCkgewogICAgKCpwY1JhbTIwMGJjMWU4KSg0KTsKICB9CiAgZ2V0X3dhdGNoZmFjZV9zbG90X2FwcF93aWRnZXRfaW5kZXgoMHgxMywmdVN0YWNrX2MpOwogIHJldHVybjsKfQoKCg==
+// protobuf_set_ordered_app_list @ 0xc11505c  (thumb)
+
+void protobuf_set_ordered_app_list(int param_1)
+
+{
+  undefined1 uStack_c;
+  undefined1 uStack_b;
+  
+  uStack_c = **(undefined1 **)(param_1 + 8);
+  uStack_b = (*(undefined1 **)(param_1 + 8))[1];
+  if (pcRam200bc1e8 != (code *)0x0) {
+    (*pcRam200bc1e8)(4);
+  }
+  get_watchface_slot_app_widget_index(0x13,&uStack_c);
+  return;
+}
+
+

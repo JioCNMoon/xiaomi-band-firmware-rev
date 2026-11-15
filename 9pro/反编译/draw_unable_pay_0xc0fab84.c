@@ -1,1 +1,18 @@
-Ly8gZHJhd191bmFibGVfcGF5IEAgMHhjMGZhYjg0ICAodGh1bWIpCgp2b2lkIGRyYXdfdW5hYmxlX3BheShpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgcmVtaW5kZXJfcGFzc3dvcmRfY2xvc2UoKTsKICBpVmFyMSA9IGFsbF9saXN0X2dldF9sZW4ocGFyYW1fMSwweDI0LDApOwogICooaW50ICopKCooaW50ICopKHBhcmFtXzEgKyAweDE0KSArIDB4YykgPSBpVmFyMTsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyA4KSA9ICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHgxNCk7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHhjKSA9IDA7CiAgKih1bmRlZmluZWQ0ICopKGlWYXIxICsgMHgxNCkgPSAwOwogICooc2hvcnQgKikocGFyYW1fMSArIDgpID0gKihzaG9ydCAqKShwYXJhbV8xICsgOCkgKyAxOwogIHJldHVybjsKfQoKCg==
+// draw_unable_pay @ 0xc0fab84  (thumb)
+
+void draw_unable_pay(int param_1)
+
+{
+  int iVar1;
+  
+  reminder_password_close();
+  iVar1 = all_list_get_len(param_1,0x24,0);
+  *(int *)(*(int *)(param_1 + 0x14) + 0xc) = iVar1;
+  *(undefined4 *)(iVar1 + 8) = *(undefined4 *)(param_1 + 0x14);
+  *(undefined4 *)(iVar1 + 0xc) = 0;
+  *(undefined4 *)(iVar1 + 0x14) = 0;
+  *(short *)(param_1 + 8) = *(short *)(param_1 + 8) + 1;
+  return;
+}
+
+

@@ -1,1 +1,11 @@
-Ly8gYWxpcGF5X25wYXlfYmxlX3JlY3ZfZGF0YV9oYW5kbGUgQCAweGM5MWU2MzggIChGVU5fMGMzYTI2NTgpCgp2b2lkIGFsaXBheV9ucGF5X2JsZV9yZWN2X2RhdGFfaGFuZGxlKHVuZGVmaW5lZDQgcGFyYW1fMSxzaG9ydCBwYXJhbV8yKQoKewogIGZ1bmNfMHgwY2EwMGY4OChwYXJhbV8xLHBhcmFtXzIpOwogIGZ1bmNfMHgwY2EwMDM2MChwYXJhbV8xLChpbnQpcGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+// alipay_npay_ble_recv_data_handle @ 0xc91e638  (FUN_0c3a2658)
+
+void alipay_npay_ble_recv_data_handle(undefined4 param_1,short param_2)
+
+{
+  func_0x0ca00f88(param_1,param_2);
+  func_0x0ca00360(param_1,(int)param_2);
+  return;
+}
+
+

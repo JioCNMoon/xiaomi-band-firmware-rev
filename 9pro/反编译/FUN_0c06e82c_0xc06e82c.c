@@ -1,1 +1,17 @@
-Ly8gIEAgMHhjMDZlODJjICAodGh1bWIpCgp2b2lkIEZVTl8wYzA2ZTgyYyh1aW50IHBhcmFtXzEpCgp7CiAgdWludCBhdVN0YWNrXzE4IFs0XTsKICAKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBhdVN0YWNrXzE4WzBdID0gcGFyYW1fMSAvIDEwMDAwMDA7CiAgICBhdVN0YWNrXzE4WzFdID0gMDsKICAgIGF1U3RhY2tfMThbMl0gPSAoKGludCkoKHVsb25nbG9uZylhdVN0YWNrXzE4WzBdICogMHhmZmYwYmRjMCkgKyBwYXJhbV8xKSAqIDEwMDA7CiAgICBmdW5jXzB4MGM0NWYyM2MoYXVTdGFja18xOCwwLChpbnQpKCh1bG9uZ2xvbmcpYXVTdGFja18xOFswXSAqIDB4ZmZmMGJkYzAgPj4gMHgyMCkpOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc06e82c  (thumb)
+
+void FUN_0c06e82c(uint param_1)
+
+{
+  uint auStack_18 [4];
+  
+  if (param_1 != 0) {
+    auStack_18[0] = param_1 / 1000000;
+    auStack_18[1] = 0;
+    auStack_18[2] = ((int)((ulonglong)auStack_18[0] * 0xfff0bdc0) + param_1) * 1000;
+    func_0x0c45f23c(auStack_18,0,(int)((ulonglong)auStack_18[0] * 0xfff0bdc0 >> 0x20));
+  }
+  return;
+}
+
+

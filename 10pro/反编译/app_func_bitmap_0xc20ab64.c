@@ -1,1 +1,14 @@
-Ly8gYXBwX2Z1bmNfYml0bWFwIEAgMHhjMjBhYjY0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBhcHBfZnVuY19iaXRtYXAodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBpZiAocGFyYW1fMiAhPSAwKSB7CiAgICBmdW5jXzB4MGMyMGE0OTgoKTsKICAgIHJldHVybjsKICB9CiAgZnVuY18weDBjMjBhMDFjKHBhcmFtXzEscGFyYW1fMyAmIDQgfCA4KTsKICByZXR1cm47Cn0KCgo=
+// app_func_bitmap @ 0xc20ab64  (FUN_0c3a2658)
+
+void app_func_bitmap(undefined4 param_1,int param_2,uint param_3)
+
+{
+  if (param_2 != 0) {
+    func_0x0c20a498();
+    return;
+  }
+  func_0x0c20a01c(param_1,param_3 & 4 | 8);
+  return;
+}
+
+

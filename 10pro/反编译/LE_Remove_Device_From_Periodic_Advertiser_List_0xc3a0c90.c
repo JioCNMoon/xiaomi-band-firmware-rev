@@ -1,1 +1,10 @@
-Ly8gTEVfUmVtb3ZlX0RldmljZV9Gcm9tX1BlcmlvZGljX0FkdmVydGlzZXJfTGlzdCBAIDB4YzNhMGM5MCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgTEVfUmVtb3ZlX0RldmljZV9Gcm9tX1BlcmlvZGljX0FkdmVydGlzZXJfTGlzdCh2b2lkKQoKewogIGZ1bmNfMHgwYzM5ZmE1NCgpOwogIHJldHVybjsKfQoKCg==
+// LE_Remove_Device_From_Periodic_Advertiser_List @ 0xc3a0c90  (FUN_0c3a2658)
+
+void LE_Remove_Device_From_Periodic_Advertiser_List(void)
+
+{
+  func_0x0c39fa54();
+  return;
+}
+
+

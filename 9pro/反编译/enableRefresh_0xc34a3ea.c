@@ -1,1 +1,12 @@
-Ly8gZW5hYmxlUmVmcmVzaCBAIDB4YzM0YTNlYSAgKHRodW1iKQoKdm9pZCBlbmFibGVSZWZyZXNoKGludCBwYXJhbV8xKQoKewogIHVuZGVmaW5lZDQgaW5fczE1OwogIAogICoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgNCkgPSBpbl9zMTU7CiAgcmV0dXJuOwp9CgoK
+// enableRefresh @ 0xc34a3ea  (thumb)
+
+void enableRefresh(int param_1)
+
+{
+  undefined4 in_s15;
+  
+  *(undefined4 *)(param_1 + 4) = in_s15;
+  return;
+}
+
+

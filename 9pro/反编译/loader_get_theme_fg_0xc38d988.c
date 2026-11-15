@@ -1,1 +1,10 @@
-Ly8gbG9hZGVyX2dldF90aGVtZV9mZyBAIDB4YzM4ZDk4OCAgKHRodW1iKQoKdm9pZCBsb2FkZXJfZ2V0X3RoZW1lX2ZnKGludCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzNhNjc1OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MjQ4KSk7CiAgcmV0dXJuOwp9CgoK
+// loader_get_theme_fg @ 0xc38d988  (thumb)
+
+void loader_get_theme_fg(int param_1)
+
+{
+  func_0x0c3a6758(*(undefined4 *)(param_1 + 0x248));
+  return;
+}
+
+

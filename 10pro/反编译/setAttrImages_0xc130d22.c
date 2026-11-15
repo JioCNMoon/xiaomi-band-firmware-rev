@@ -1,1 +1,12 @@
-Ly8gc2V0QXR0ckltYWdlcyBAIDB4YzEzMGQyMiAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgc2V0QXR0ckltYWdlcyh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgdW5kZWZpbmVkNCBpbl9zdGFja18wMDAwMDAwMDsKICAKICBmdW5jXzB4MGMxMzBjZjgocGFyYW1fMSxpbl9zdGFja18wMDAwMDAwMCk7CiAgcmV0dXJuOwp9CgoK
+// setAttrImages @ 0xc130d22  (FUN_0c3a2658)
+
+void setAttrImages(undefined4 param_1)
+
+{
+  undefined4 in_stack_00000000;
+  
+  func_0x0c130cf8(param_1,in_stack_00000000);
+  return;
+}
+
+

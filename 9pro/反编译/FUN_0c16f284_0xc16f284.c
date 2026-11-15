@@ -1,1 +1,21 @@
-Ly8gIEAgMHhjMTZmMjg0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzE2ZjI4NCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBpbnQgKnVuYWZmX3I0OwogIGludCB1bmFmZl9yNzsKICBib29sIGluX1pSOwogIGJvb2wgaW5fQ1k7CiAgdW5kZWZpbmVkNCB1U3RhY2swMDAwMDAwMDsKICAKICBpZiAoaW5fQ1kgJiYgIWluX1pSKSB7CiAgICAqdW5hZmZfcjQgPSBwYXJhbV80ICsgMTsKICB9CiAgdVN0YWNrMDAwMDAwMDAgPSAweDM2OwogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpID0gcGFyYW1fMjsKICBvbl9zaWduYWwoKTsKICByZXR1cm47Cn0KCgo=
+//  @ 0xc16f284  (thumb)
+
+void FUN_0c16f284(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int *unaff_r4;
+  int unaff_r7;
+  bool in_ZR;
+  bool in_CY;
+  undefined4 uStack00000000;
+  
+  if (in_CY && !in_ZR) {
+    *unaff_r4 = param_4 + 1;
+  }
+  uStack00000000 = 0x36;
+  *(undefined4 *)(unaff_r7 + 4) = param_2;
+  on_signal();
+  return;
+}
+
+

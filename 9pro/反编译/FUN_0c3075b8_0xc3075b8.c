@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMzA3NWI4ICAodGh1bWIpCgppbnQgRlVOXzBjMzA3NWI4KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMikKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgCiAgaVZhcjEgPSAoKHBhcmFtXzIgXiAoaW50KXBhcmFtXzIgPj4gMHgxZikgLSAoKGludClwYXJhbV8yID4+IDB4MWYpICYgMHhmZikgKiAweGM7CiAgcGlWYXIyID0gKihpbnQgKiopKHBhcmFtXzEgKyBpVmFyMSArIDB4MTZjKTsKICB3aGlsZSggdHJ1ZSApIHsKICAgIGlmICgoaW50ICopKHBhcmFtXzEgKyBpVmFyMSArIDB4MTZjKSA9PSBwaVZhcjIpIHsKICAgICAgcmV0dXJuIDA7CiAgICB9CiAgICBpZiAocGlWYXIyWzldID09IHBhcmFtXzIpIGJyZWFrOwogICAgcGlWYXIyID0gKGludCAqKSpwaVZhcjI7CiAgfQogIGlmICgoaW50KSgodWludCkqKGJ5dGUgKikoKGludClwaVZhcjIgKyAtMHhiKSA8PCAweDFlKSA8IDApIHsKICAgIHJldHVybiAwOwogIH0KICByZXR1cm4gKGludCkocGlWYXIyICsgLTMpOwp9CgoK
+//  @ 0xc3075b8  (thumb)
+
+int FUN_0c3075b8(int param_1,uint param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  iVar1 = ((param_2 ^ (int)param_2 >> 0x1f) - ((int)param_2 >> 0x1f) & 0xff) * 0xc;
+  piVar2 = *(int **)(param_1 + iVar1 + 0x16c);
+  while( true ) {
+    if ((int *)(param_1 + iVar1 + 0x16c) == piVar2) {
+      return 0;
+    }
+    if (piVar2[9] == param_2) break;
+    piVar2 = (int *)*piVar2;
+  }
+  if ((int)((uint)*(byte *)((int)piVar2 + -0xb) << 0x1e) < 0) {
+    return 0;
+  }
+  return (int)(piVar2 + -3);
+}
+
+

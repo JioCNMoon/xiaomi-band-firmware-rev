@@ -1,1 +1,14 @@
-Ly8gYWZfb3BlbiBAIDB4YzQ1Y2ZiYSAgKHRodW1iKQoKdm9pZCBhZl9vcGVuKHVuZGVmaW5lZDQgKnBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMykKCnsKICAqcGFyYW1fMSA9IHBhcmFtXzM7CiAgcGFyYW1fMVsxXSA9IHBhcmFtXzM7CiAgcGFyYW1fMVsyXSA9IHBhcmFtXzI7CiAgcGFyYW1fMVszXSA9IHBhcmFtXzM7CiAgZ2V0X2F1ZGRldmljZV9ieV9kZXZpY2V0eXBlKCk7CiAgcmV0dXJuOwp9CgoK
+// af_open @ 0xc45cfba  (thumb)
+
+void af_open(undefined4 *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  *param_1 = param_3;
+  param_1[1] = param_3;
+  param_1[2] = param_2;
+  param_1[3] = param_3;
+  get_auddevice_by_devicetype();
+  return;
+}
+
+

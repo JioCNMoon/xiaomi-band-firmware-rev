@@ -1,1 +1,15 @@
-Ly8gZGVzdG9yeV9tdXNpY19wYWdlIEAgMHhjOGE4MjA4ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBkZXN0b3J5X211c2ljX3BhZ2Uodm9pZCkKCnsKICB1bmRlZmluZWQ0ICpwdVZhcjE7CiAgCiAgcHVWYXIxID0gKHVuZGVmaW5lZDQgKilmdW5jXzB4MGM2ODk2NjQoOCk7CiAgaWYgKHB1VmFyMSAhPSAodW5kZWZpbmVkNCAqKTB4MCkgewogICAgKnB1VmFyMSA9IDB4MmNkYjJmN2M7CiAgfQogIHJldHVybjsKfQoKCg==
+// destory_music_page @ 0xc8a8208  (FUN_0c3a2658)
+
+void destory_music_page(void)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)func_0x0c689664(8);
+  if (puVar1 != (undefined4 *)0x0) {
+    *puVar1 = 0x2cdb2f7c;
+  }
+  return;
+}
+
+

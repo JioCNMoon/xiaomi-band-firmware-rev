@@ -1,1 +1,12 @@
-Ly8gc2VsZWN0ZWRGb250U2l6ZSBAIDB4YzNlYmQwNCAgKEZVTl8wYzNhMjY1OCkKCnVuZGVmaW5lZDQgKiBzZWxlY3RlZEZvbnRTaXplKHVuZGVmaW5lZDQgKnBhcmFtXzEpCgp7CiAgKnBhcmFtXzEgPSAweDJjZDE4MzJjOwogIGZ1bmNfMHgwYzNmMDQ4NCgpOwogIGZ1bmNfMHgwYzY4ODg2NChwYXJhbV8xLDB4MTgpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// selectedFontSize @ 0xc3ebd04  (FUN_0c3a2658)
+
+undefined4 * selectedFontSize(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd1832c;
+  func_0x0c3f0484();
+  func_0x0c688864(param_1,0x18);
+  return param_1;
+}
+
+

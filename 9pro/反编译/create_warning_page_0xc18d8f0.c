@@ -1,1 +1,11 @@
-Ly8gY3JlYXRlX3dhcm5pbmdfcGFnZSBAIDB4YzE4ZDhmMCAgKHRodW1iKQoKaW50IGNyZWF0ZV93YXJuaW5nX3BhZ2Uodm9pZCkKCnsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgcmV0dXJuIHVuYWZmX3I0ICsgNDsKfQoKCg==
+// create_warning_page @ 0xc18d8f0  (thumb)
+
+int create_warning_page(void)
+
+{
+  int unaff_r4;
+  
+  return unaff_r4 + 4;
+}
+
+

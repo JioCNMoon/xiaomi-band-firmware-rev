@@ -1,1 +1,27 @@
-Ly8gIEAgMHhjMjBmMjU0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwZjI1NCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yKQoKewogIHNob3J0IHNWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgdW5kZWZpbmVkOCB1VmFyMzsKICB1bmRlZmluZWQ4IHVWYXI0OwogIAogIHVWYXIzID0gZnVuY18weDBjNDg2MDA0KHBhcmFtXzIpOwogIHVWYXIyID0gKHVuZGVmaW5lZDQpKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCk7CiAgdVZhcjQgPSBmdW5jXzB4MGM0ODYwZDgoKGludCl1VmFyMyx1VmFyMiwwLDB4NDAzMDAwMDApOwogIHVWYXI0ID0gZnVuY18weDBjNDg2MzJjKChpbnQpdVZhcjQsKGludCkoKHVsb25nbG9uZyl1VmFyNCA+PiAweDIwKSwwLDB4NDA0ZTAwMDApOwogIGZ1bmNfMHgwYzQ4NWQ2YygoaW50KXVWYXI0LChpbnQpKCh1bG9uZ2xvbmcpdVZhcjQgPj4gMHgyMCksMCwweDQwNjQwMDAwKTsKICBzVmFyMSA9IGZ1bmNfMHgwYzQ4NjYzOCgpOwogIGZ1bmNfMHgwYzFiOTEzYShwYXJhbV8xLChpbnQpc1ZhcjEpOwogIHVWYXIzID0gZnVuY18weDBjNDg2MGQ4KChpbnQpdVZhcjMsdVZhcjIsMHg5OTk5OTk5YSwweDQwMjk5OTk5KTsKICB1VmFyMyA9IGZ1bmNfMHgwYzQ4NjMyYygoaW50KXVWYXIzLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCksMCwweDQwNGUwMDAwKTsKICBmdW5jXzB4MGM0ODVkNmMoKGludCl1VmFyMywoaW50KSgodWxvbmdsb25nKXVWYXIzID4+IDB4MjApLDAsMHg0MDYwMDAwMCk7CiAgc1ZhcjEgPSBmdW5jXzB4MGM0ODY2MzgoKTsKICBmdW5jXzB4MGMxYjkxNmMocGFyYW1fMSwoaW50KXNWYXIxKTsKICBmdW5jXzB4MGMxYmFmZTIocGFyYW1fMSwyLDApOwogIHJldHVybjsKfQoKCg==
+//  @ 0xc20f254  (thumb)
+
+void FUN_0c20f254(undefined4 param_1,undefined4 param_2)
+
+{
+  short sVar1;
+  undefined4 uVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  
+  uVar3 = func_0x0c486004(param_2);
+  uVar2 = (undefined4)((ulonglong)uVar3 >> 0x20);
+  uVar4 = func_0x0c4860d8((int)uVar3,uVar2,0,0x40300000);
+  uVar4 = func_0x0c48632c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x404e0000);
+  func_0x0c485d6c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x40640000);
+  sVar1 = func_0x0c486638();
+  func_0x0c1b913a(param_1,(int)sVar1);
+  uVar3 = func_0x0c4860d8((int)uVar3,uVar2,0x9999999a,0x40299999);
+  uVar3 = func_0x0c48632c((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,0x404e0000);
+  func_0x0c485d6c((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,0x40600000);
+  sVar1 = func_0x0c486638();
+  func_0x0c1b916c(param_1,(int)sVar1);
+  func_0x0c1bafe2(param_1,2,0);
+  return;
+}
+
+

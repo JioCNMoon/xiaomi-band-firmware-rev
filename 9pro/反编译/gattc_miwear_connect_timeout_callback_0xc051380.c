@@ -1,1 +1,22 @@
-Ly8gZ2F0dGNfbWl3ZWFyX2Nvbm5lY3RfdGltZW91dF9jYWxsYmFjayBAIDB4YzA1MTM4MCAgKHRodW1iKQoKdm9pZCBnYXR0Y19taXdlYXJfY29ubmVjdF90aW1lb3V0X2NhbGxiYWNrKGludCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIHBhcmFtXzEgPSBwYXJhbV80ICogcGFyYW1fMiArIHBhcmFtXzE7CiAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHgzNikgPT0gJ1wwJykgewogICAgaWYgKCooY2hhciAqKShwYXJhbV8xICsgMHgzNykgPT0gJ1wwJykgewogICAgICByZXR1cm47CiAgICB9CiAgICB1VmFyMSA9IDB4MzM7CiAgfQogIGVsc2UgewogICAgdVZhcjEgPSAweGJiOwogIH0KICBzdGFydF9zdGF0ZV9oYW5kbGVfZXZlbnQoKGNoYXIpcGFyYW1fMiArICcmJyx1VmFyMSk7CiAgcmV0dXJuOwp9CgoK
+// gattc_miwear_connect_timeout_callback @ 0xc051380  (thumb)
+
+void gattc_miwear_connect_timeout_callback(int param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  
+  param_1 = param_4 * param_2 + param_1;
+  if (*(char *)(param_1 + 0x36) == '\0') {
+    if (*(char *)(param_1 + 0x37) == '\0') {
+      return;
+    }
+    uVar1 = 0x33;
+  }
+  else {
+    uVar1 = 0xbb;
+  }
+  start_state_handle_event((char)param_2 + '&',uVar1);
+  return;
+}
+
+

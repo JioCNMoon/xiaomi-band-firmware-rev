@@ -1,1 +1,42 @@
-Ly8gRlVOXzBjNDVlMTQ0IEAgMHhjNDVlMTQ0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBGVU5fMGM0NWUxNDQodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgdW5kZWZpbmVkNCB1VmFyMjsKICAKICBpZiAoaVJhbTIwMTEwYjNjID09IDApIHsKICAgIHJldHVybjsKICB9CiAgaWYgKCooaW50ICopKGlSYW0yMDExMGIzYyArIDQpID09IDApIHsKICAgIHJldHVybjsKICB9CiAgaWYgKCooaW50ICopKGlSYW0yMDExMGIzYyArIDgpID09IDApIHsKICAgIHJldHVybjsKICB9CiAgaWYgKHNSYW0yMDBkMGZmYSA9PSAxMDApIHsKICAgIHVWYXIyID0gMHg3ZjsKICB9CiAgZWxzZSB7CiAgICBpZiAoc1JhbTIwMGQwZmZhIDwgMSkgewogICAgICBmdW5jXzB4MGM0YzhlMzAoKihpbnQgKikoaVJhbTIwMTEwYjNjICsgOCksMHg3ZiwwKTsKICAgICAgZnVuY18weDBjNGM4ZTMwKCoodW5kZWZpbmVkNCAqKShpUmFtMjAxMTBiM2MgKyA0KSwweGZmLDApOwogICAgICBpVmFyMSA9IGZ1bmNfMHgwYzNmZTU2MCgpOwogICAgICBnb3RvIGpvaW5lZF9yMHgwYzQ1ZTE3ZTsKICAgIH0KICAgIHVWYXIyID0gMHhmZjsKICB9CiAgZnVuY18weDBjNGM4ZTMwKCooaW50ICopKGlSYW0yMDExMGIzYyArIDQpLHVWYXIyLDApOwogIGZ1bmNfMHgwYzRjOGUzMCgqKHVuZGVmaW5lZDQgKikoaVJhbTIwMTEwYjNjICsgOCksMHhmZiwwKTsKICBpVmFyMSA9IGZ1bmNfMHgwYzNmZTU2MCgpOwpqb2luZWRfcjB4MGM0NWUxN2U6CiAgaWYgKChpVmFyMSA9PSAyKSAmJiAoaVZhcjEgPSBmdW5jXzB4MGM0NTliNjAoKSwgaVZhcjEgPT0gMSkpIHsKICAgIHVSYW0yMDBkMGZmNiA9IDE7CiAgfQogIGZ1bmNfMHgwYzRjN2FiOCgqKHVuZGVmaW5lZDQgKikoaVJhbTIwMTEwYjNjICsgNCkpOwogIGZ1bmNfMHgwYzRjN2FiOCgqKHVuZGVmaW5lZDQgKikoaVJhbTIwMTEwYjNjICsgOCkpOwogIHJldHVybjsKfQoKCg==
+// FUN_0c45e144 @ 0xc45e144  (FUN_0c3a2658)
+
+void FUN_0c45e144(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (iRam20110b3c == 0) {
+    return;
+  }
+  if (*(int *)(iRam20110b3c + 4) == 0) {
+    return;
+  }
+  if (*(int *)(iRam20110b3c + 8) == 0) {
+    return;
+  }
+  if (sRam200d0ffa == 100) {
+    uVar2 = 0x7f;
+  }
+  else {
+    if (sRam200d0ffa < 1) {
+      func_0x0c4c8e30(*(int *)(iRam20110b3c + 8),0x7f,0);
+      func_0x0c4c8e30(*(undefined4 *)(iRam20110b3c + 4),0xff,0);
+      iVar1 = func_0x0c3fe560();
+      goto joined_r0x0c45e17e;
+    }
+    uVar2 = 0xff;
+  }
+  func_0x0c4c8e30(*(int *)(iRam20110b3c + 4),uVar2,0);
+  func_0x0c4c8e30(*(undefined4 *)(iRam20110b3c + 8),0xff,0);
+  iVar1 = func_0x0c3fe560();
+joined_r0x0c45e17e:
+  if ((iVar1 == 2) && (iVar1 = func_0x0c459b60(), iVar1 == 1)) {
+    uRam200d0ff6 = 1;
+  }
+  func_0x0c4c7ab8(*(undefined4 *)(iRam20110b3c + 4));
+  func_0x0c4c7ab8(*(undefined4 *)(iRam20110b3c + 8));
+  return;
+}
+
+

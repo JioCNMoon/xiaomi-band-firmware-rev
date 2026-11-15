@@ -1,1 +1,10 @@
-Ly8gZGFfREsgQCAweGMwNDgxZTIgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGRhX0RLKHVuZGVmaW5lZDQgcGFyYW1fMSkKCnsKICBmdW5jXzB4MGMwNDc3OTAocGFyYW1fMSwweDZjKTsKICByZXR1cm47Cn0KCgo=
+// da_DK @ 0xc0481e2  (FUN_0c3a2658)
+
+void da_DK(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x6c);
+  return;
+}
+
+

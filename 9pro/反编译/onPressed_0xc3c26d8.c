@@ -1,1 +1,36 @@
-Ly8gb25QcmVzc2VkIEAgMHhjM2MyNmQ4ICAodGh1bWIpCgp2b2lkIG9uUHJlc3NlZCh2b2lkKQoKewogIHNob3J0IHNWYXIxOwogIHVuZGVmaW5lZDQgdVZhcjI7CiAgaW50IHVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjc7CiAgCiAgZm9yICg7IHVuYWZmX3I0ICE9IDA7IHVuYWZmX3I0ID0gKihpbnQgKikoKihpbnQgKikodW5hZmZfcjUgKyAweDI0KSArIHVuYWZmX3I0ICsgNCkpIHsKICAgIGlmICgqKHNob3J0ICopKHVuYWZmX3I0ICsgMHgxMCkgPT0gMCkgewogICAgICB1VmFyMiA9ICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNCArIDgpOwogICAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyA0KSA9IHVWYXIyOwogICAgICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjcgKyAweGMpID0gdVZhcjI7CiAgICAgICoodW5kZWZpbmVkMSAqKSh1bmFmZl9yNyArIDB4MTApID0gMDsKICAgICAgKih1bmRlZmluZWQyICopKHVuYWZmX3I3ICsgMHgxMikgPSAwOwogICAgICBzVmFyMSA9ICooc2hvcnQgKikodW5hZmZfcjUgKyAweDgyKTsKICAgICAgKih1bmRlZmluZWQxICopKHVuYWZmX3I3ICsgOCkgPSAweGZmOwogICAgICAqKHNob3J0ICopKHVuYWZmX3I3ICsgMHgxNCkgPSBzVmFyMSArIC0xOwogICAgICBpZiAoKGludCkoKDB4MTJVID4+ICgqKGJ5dGUgKikodW5hZmZfcjUgKyAweDg4KSAmIDcpKSA8PCAweDFmKSA8IDApIHsKICAgICAgICAqKHVuZGVmaW5lZDIgKikodW5hZmZfcjQgKyAweDEwKSA9IDE7CiAgICAgICAgdVZhcjIgPSBmdW5jXzB4MGMxZDk5OGMoKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxNCksMHgxNCk7CiAgICAgICAgKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgxNCkgPSB1VmFyMjsKICAgICAgICBmdW5jXzB4MGMxYmE3NDAodVZhcjIsdW5hZmZfcjcgKyA0LDB4MTQpOwogICAgICB9CiAgICAgIGVsc2UgewogICAgICAgIGZ1bmNfMHgwYzFkOTdlYygyLDB4MmM2YmRlNDcsMHhjMTMpOwogICAgICB9CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// onPressed @ 0xc3c26d8  (thumb)
+
+void onPressed(void)
+
+{
+  short sVar1;
+  undefined4 uVar2;
+  int unaff_r4;
+  int unaff_r5;
+  int unaff_r7;
+  
+  for (; unaff_r4 != 0; unaff_r4 = *(int *)(*(int *)(unaff_r5 + 0x24) + unaff_r4 + 4)) {
+    if (*(short *)(unaff_r4 + 0x10) == 0) {
+      uVar2 = *(undefined4 *)(unaff_r4 + 8);
+      *(undefined4 *)(unaff_r7 + 4) = uVar2;
+      *(undefined4 *)(unaff_r7 + 0xc) = uVar2;
+      *(undefined1 *)(unaff_r7 + 0x10) = 0;
+      *(undefined2 *)(unaff_r7 + 0x12) = 0;
+      sVar1 = *(short *)(unaff_r5 + 0x82);
+      *(undefined1 *)(unaff_r7 + 8) = 0xff;
+      *(short *)(unaff_r7 + 0x14) = sVar1 + -1;
+      if ((int)((0x12U >> (*(byte *)(unaff_r5 + 0x88) & 7)) << 0x1f) < 0) {
+        *(undefined2 *)(unaff_r4 + 0x10) = 1;
+        uVar2 = func_0x0c1d998c(*(undefined4 *)(unaff_r4 + 0x14),0x14);
+        *(undefined4 *)(unaff_r4 + 0x14) = uVar2;
+        func_0x0c1ba740(uVar2,unaff_r7 + 4,0x14);
+      }
+      else {
+        func_0x0c1d97ec(2,0x2c6bde47,0xc13);
+      }
+    }
+  }
+  return;
+}
+
+

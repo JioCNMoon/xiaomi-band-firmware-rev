@@ -1,1 +1,30 @@
-Ly8gYnVmZl9vdXQgQCAweGMzNzNhNTAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGJ1ZmZfb3V0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVzaG9ydCB1VmFyMTsKICB1aW50IHVWYXIyOwogIAogIGlmICgqKGNoYXIgKikocGFyYW1fMSArIDB4NTIpICE9ICdcMCcpIHsKICAgIHVWYXIyID0gKHVpbnQpKih1c2hvcnQgKikocGFyYW1fMSArIDB4NjgpOwogICAgaWYgKCoodXNob3J0ICopKHBhcmFtXzEgKyAweDZhKSA8PSB1VmFyMikgewogICAgICBmdW5jXzB4MGMxMzBkMjAoMywweDJjYjcyNjAwLDB4MmNiNzI1YWMsdVZhcjIscGFyYW1fNCk7CiAgICAgIHVWYXIyID0gMDsKICAgICAgKih1bmRlZmluZWQyICopKHBhcmFtXzEgKyAweDY4KSA9IDA7CiAgICB9CiAgICBmdW5jXzB4MGM0YzhkYjAoKihpbnQgKikocGFyYW1fMSArIDEwMCkgKyB1VmFyMiwqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4NWMpLAogICAgICAgICAgICAgICAgICAgICoodW5kZWZpbmVkMiAqKShwYXJhbV8xICsgMHg2MCkpOwogICAgdVZhcjEgPSAqKHNob3J0ICopKHBhcmFtXzEgKyAweDY4KSArICooc2hvcnQgKikocGFyYW1fMSArIDB4NjApOwogICAgKih1c2hvcnQgKikocGFyYW1fMSArIDB4NjgpID0gdVZhcjE7CiAgICBpZiAoKihjaGFyICopKHBhcmFtXzEgKyAweDUzKSA9PSAnXDAnKSB7CiAgICAgICooYm9vbCAqKShwYXJhbV8xICsgMHg1MykgPSAqKHVzaG9ydCAqKShwYXJhbV8xICsgMHg2YSkgPD0gdVZhcjE7CiAgICB9CiAgICBlbHNlIHsKICAgICAgKihjaGFyICopKHBhcmFtXzEgKyAweDUzKSA9ICooY2hhciAqKShwYXJhbV8xICsgMHg1Myk7CiAgICB9CiAgfQogIHJldHVybjsKfQoKCg==
+// buff_out @ 0xc373a50  (FUN_0c3a2658)
+
+void buff_out(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  ushort uVar1;
+  uint uVar2;
+  
+  if (*(char *)(param_1 + 0x52) != '\0') {
+    uVar2 = (uint)*(ushort *)(param_1 + 0x68);
+    if (*(ushort *)(param_1 + 0x6a) <= uVar2) {
+      func_0x0c130d20(3,0x2cb72600,0x2cb725ac,uVar2,param_4);
+      uVar2 = 0;
+      *(undefined2 *)(param_1 + 0x68) = 0;
+    }
+    func_0x0c4c8db0(*(int *)(param_1 + 100) + uVar2,*(undefined4 *)(param_1 + 0x5c),
+                    *(undefined2 *)(param_1 + 0x60));
+    uVar1 = *(short *)(param_1 + 0x68) + *(short *)(param_1 + 0x60);
+    *(ushort *)(param_1 + 0x68) = uVar1;
+    if (*(char *)(param_1 + 0x53) == '\0') {
+      *(bool *)(param_1 + 0x53) = *(ushort *)(param_1 + 0x6a) <= uVar1;
+    }
+    else {
+      *(char *)(param_1 + 0x53) = *(char *)(param_1 + 0x53);
+    }
+  }
+  return;
+}
+
+

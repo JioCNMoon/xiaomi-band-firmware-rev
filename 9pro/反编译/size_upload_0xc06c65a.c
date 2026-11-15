@@ -1,1 +1,18 @@
-Ly8gc2l6ZV91cGxvYWQgQCAweGMwNmM2NWEgICh0aHVtYikKCnZvaWQgc2l6ZV91cGxvYWQoaW50ICpwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMixpbnQgKnBhcmFtXzMpCgp7CiAgaW50IGlWYXIxOwogIAogIGZvciAoOyBwYXJhbV8xICE9IHBhcmFtXzM7IHBhcmFtXzEgPSBwYXJhbV8xICsgMSkgewogICAgaVZhcjEgPSAqcGFyYW1fMTsKICAgIGlmIChpVmFyMSAtIDB4NjFVIDwgMHgxYSkgewogICAgICBpVmFyMSA9IGlWYXIxICsgLTB4MjA7CiAgICB9CiAgICAqcGFyYW1fMSA9IGlWYXIxOwogIH0KICByZXR1cm47Cn0KCgo=
+// size_upload @ 0xc06c65a  (thumb)
+
+void size_upload(int *param_1,undefined4 param_2,int *param_3)
+
+{
+  int iVar1;
+  
+  for (; param_1 != param_3; param_1 = param_1 + 1) {
+    iVar1 = *param_1;
+    if (iVar1 - 0x61U < 0x1a) {
+      iVar1 = iVar1 + -0x20;
+    }
+    *param_1 = iVar1;
+  }
+  return;
+}
+
+

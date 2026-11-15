@@ -1,1 +1,22 @@
-Ly8gIEAgMHhjMmZjMjEwICAodGh1bWIpCgp1aW50IEZVTl8wYzJmYzIxMChpbnQgcGFyYW1fMSkKCnsKICB1aW50IHVWYXIxOwogIHVpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I4OwogIGludCB1bmFmZl9yOTsKICBjaGFyIGluX0NZOwogIAogIHVWYXIxID0gRlVOXzBjMmZhNDMwKHVuYWZmX3I5ICogdW5hZmZfcjggKyBwYXJhbV8xKTsKICBmdW5jXzB4MGMwNjllOGMoKTsKICBGVU5fMGMyZmExNmMoKTsKICB1VmFyMSA9IHVWYXIxICYgKGludCl1VmFyMSA+PiAweDIwOwogIGlmIChpbl9DWSA9PSAnXDAnKSB7CiAgICB1VmFyMSA9IHVuYWZmX3I2OwogIH0KICByZXR1cm4gdVZhcjE7Cn0KCgo=
+//  @ 0xc2fc210  (thumb)
+
+uint FUN_0c2fc210(int param_1)
+
+{
+  uint uVar1;
+  uint unaff_r6;
+  int unaff_r8;
+  int unaff_r9;
+  char in_CY;
+  
+  uVar1 = FUN_0c2fa430(unaff_r9 * unaff_r8 + param_1);
+  func_0x0c069e8c();
+  FUN_0c2fa16c();
+  uVar1 = uVar1 & (int)uVar1 >> 0x20;
+  if (in_CY == '\0') {
+    uVar1 = unaff_r6;
+  }
+  return uVar1;
+}
+
+

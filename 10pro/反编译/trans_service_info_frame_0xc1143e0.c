@@ -1,1 +1,12 @@
-Ly8gdHJhbnNfc2VydmljZV9pbmZvX2ZyYW1lIEAgMHhjMTE0M2UwICAoRlVOXzBjM2EyNjU4KQoKaW50IHRyYW5zX3NlcnZpY2VfaW5mb19mcmFtZSh2b2lkKQoKewogIGludCAqcGlWYXIxOwogIAogIHBpVmFyMSA9IChpbnQgKilmdW5jXzB4MGMxMjQ1YmMoKTsKICByZXR1cm4gLSpwaVZhcjE7Cn0KCgo=
+// trans_service_info_frame @ 0xc1143e0  (FUN_0c3a2658)
+
+int trans_service_info_frame(void)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)func_0x0c1245bc();
+  return -*piVar1;
+}
+
+

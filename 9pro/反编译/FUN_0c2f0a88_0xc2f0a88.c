@@ -1,1 +1,45 @@
-Ly8gIEAgMHhjMmYwYTg4ICAodGh1bWIpCgp2b2lkIEZVTl8wYzJmMGE4OCh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMyxpbnQgcGFyYW1fNCkKCnsKICBjaGFyIGNWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IHVWYXIzOwogIGJvb2wgYlZhcjQ7CiAgCmNvZGVfcjB4MGMyZjBhODg6CiAgaWYgKHBhcmFtXzMgIT0gNikgewogICAgYlZhcjQgPSBwYXJhbV8zID09IDB4MTE7CiAgICBnb3RvIExBQl8wYzJmMGFhYTsKICB9CiAgZG8gewogICAgaWYgKChieXRlKSgqKGNoYXIgKikocGFyYW1fNCArIDB4MzApIC0gMVUpIDwgMHhmZSkgewogICAgICAqKGNoYXIgKikocGFyYW1fNCArIDB4MzApID0gKihjaGFyICopKHBhcmFtXzQgKyAweDMwKSArICdceDAxJzsKICAgICAgcmV0dXJuOwogICAgfQogICAgdVZhcjMgPSAweDE4MDsKICAgIHdoaWxlKCB0cnVlICkgewogICAgICBpVmFyMiA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNmVkZTBiLHVWYXIzLDApOwogICAgICBjVmFyMSA9ICooY2hhciAqKShpVmFyMiArIDEpOwogICAgICBpZiAoY1ZhcjEgPT0gJ1x4MDEnKSBicmVhazsKICAgICAgaWYgKGNWYXIxID09ICdceDA2JykgewogICAgICAgIHBhcmFtXzMgPSAodWludCkqKGJ5dGUgKikoaVZhcjIgKyAyKTsKICAgICAgICBpZiAocGFyYW1fMyAhPSAwKSBnb3RvIGNvZGVfcjB4MGMyZjBhODg7CiAgICAgICAgYnJlYWs7CiAgICAgIH0KICAgICAgYlZhcjQgPSBjVmFyMSA9PSAnXHgwMic7CkxBQl8wYzJmMGFhYToKICAgICAgaWYgKCFiVmFyNCkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBpZiAoKGJ5dGUpKCooY2hhciAqKShwYXJhbV80ICsgMHgyZSkgLSAxVSkgPCAweGZlKSB7CiAgICAgICAgKihjaGFyICopKHBhcmFtXzQgKyAweDJlKSA9ICooY2hhciAqKShwYXJhbV80ICsgMHgyZSkgKyAnXHgwMSc7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIHVWYXIzID0gMHgxOGI7CiAgICB9CiAgfSB3aGlsZSggdHJ1ZSApOwp9CgoK
+//  @ 0xc2f0a88  (thumb)
+
+void FUN_0c2f0a88(undefined4 param_1,undefined4 param_2,uint param_3,int param_4)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 uVar3;
+  bool bVar4;
+  
+code_r0x0c2f0a88:
+  if (param_3 != 6) {
+    bVar4 = param_3 == 0x11;
+    goto LAB_0c2f0aaa;
+  }
+  do {
+    if ((byte)(*(char *)(param_4 + 0x30) - 1U) < 0xfe) {
+      *(char *)(param_4 + 0x30) = *(char *)(param_4 + 0x30) + '\x01';
+      return;
+    }
+    uVar3 = 0x180;
+    while( true ) {
+      iVar2 = func_0x0c064b8a(0x2c6ede0b,uVar3,0);
+      cVar1 = *(char *)(iVar2 + 1);
+      if (cVar1 == '\x01') break;
+      if (cVar1 == '\x06') {
+        param_3 = (uint)*(byte *)(iVar2 + 2);
+        if (param_3 != 0) goto code_r0x0c2f0a88;
+        break;
+      }
+      bVar4 = cVar1 == '\x02';
+LAB_0c2f0aaa:
+      if (!bVar4) {
+        return;
+      }
+      if ((byte)(*(char *)(param_4 + 0x2e) - 1U) < 0xfe) {
+        *(char *)(param_4 + 0x2e) = *(char *)(param_4 + 0x2e) + '\x01';
+        return;
+      }
+      uVar3 = 0x18b;
+    }
+  } while( true );
+}
+
+

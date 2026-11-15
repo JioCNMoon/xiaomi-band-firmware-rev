@@ -1,1 +1,10 @@
-Ly8gbHZfZ3JhZGllbnRfZ2V0IEAgMHhjMGFmYTljICAodGh1bWIpCgp2b2lkIGx2X2dyYWRpZW50X2dldCh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjNDM0OWMwKHBhcmFtXzEsMCwweDgwKTsKICByZXR1cm47Cn0KCgo=
+// lv_gradient_get @ 0xc0afa9c  (thumb)
+
+void lv_gradient_get(undefined4 param_1)
+
+{
+  func_0x0c4349c0(param_1,0,0x80);
+  return;
+}
+
+

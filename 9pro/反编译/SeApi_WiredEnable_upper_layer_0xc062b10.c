@@ -1,1 +1,16 @@
-Ly8gU2VBcGlfV2lyZWRFbmFibGVfdXBwZXJfbGF5ZXIgQCAweGMwNjJiMTAgICh0aHVtYikKCnVuZGVmaW5lZDQgU2VBcGlfV2lyZWRFbmFibGVfdXBwZXJfbGF5ZXIoaW50IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgdW5kZWZpbmVkOCB1VmFyMTsKICAKICB1VmFyMSA9IENPTkNBVDQ0KHBhcmFtXzIscGFyYW1fMSk7CiAgaWYgKChwYXJhbV8xID09IDApIHx8IChwYXJhbV8yID09IDApKSB7CiAgICB1VmFyMSA9IGZ1bmNfMHgwYzA2NGI4YSgweDJjNWUyNzNlLDB4NWM5LDApOwogIH0KICAqKHVuZGVmaW5lZDEgKikoKHVsb25nbG9uZyl1VmFyMSA+PiAweDIwKSA9ICoodW5kZWZpbmVkMSAqKSgoaW50KXVWYXIxICsgMHgzYyk7CiAgcmV0dXJuIDA7Cn0KCgo=
+// SeApi_WiredEnable_upper_layer @ 0xc062b10  (thumb)
+
+undefined4 SeApi_WiredEnable_upper_layer(int param_1,int param_2)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = CONCAT44(param_2,param_1);
+  if ((param_1 == 0) || (param_2 == 0)) {
+    uVar1 = func_0x0c064b8a(0x2c5e273e,0x5c9,0);
+  }
+  *(undefined1 *)((ulonglong)uVar1 >> 0x20) = *(undefined1 *)((int)uVar1 + 0x3c);
+  return 0;
+}
+
+

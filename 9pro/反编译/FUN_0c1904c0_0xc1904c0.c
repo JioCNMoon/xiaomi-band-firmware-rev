@@ -1,1 +1,15 @@
-Ly8gIEAgMHhjMTkwNGMwICAodGh1bWIpCgp2b2lkIEZVTl8wYzE5MDRjMChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDEgdVZhcjE7CiAgCiAgdVZhcjEgPSAqKHVuZGVmaW5lZDEgKikocGFyYW1fMiArIDB4MTYpOwogIGZ1bmNfMHgwYzA2YjBlOCg2LDB4MmM2NzMwZGYsMHgyYzY3MGUzNSx1VmFyMSxwYXJhbV80KTsKICAqKHVuZGVmaW5lZDEgKikocGFyYW1fMSArIDB4NjI1KSA9IHVWYXIxOwogIGNoZWNrX3dtX3JlbWluZGVyKHBhcmFtXzEscGFyYW1fMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1904c0  (thumb)
+
+void FUN_0c1904c0(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 uVar1;
+  
+  uVar1 = *(undefined1 *)(param_2 + 0x16);
+  func_0x0c06b0e8(6,0x2c6730df,0x2c670e35,uVar1,param_4);
+  *(undefined1 *)(param_1 + 0x625) = uVar1;
+  check_wm_reminder(param_1,param_2);
+  return;
+}
+
+

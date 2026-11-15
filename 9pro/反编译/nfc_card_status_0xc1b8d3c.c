@@ -1,1 +1,9 @@
-Ly8gbmZjX2NhcmRfc3RhdHVzIEAgMHhjMWI4ZDNjICAodGh1bWIpCgp1bmRlZmluZWQ0IG5mY19jYXJkX3N0YXR1cyh2b2lkKQoKewogIHJldHVybiAweDJjNjdjMTVjOwp9CgoK
+// nfc_card_status @ 0xc1b8d3c  (thumb)
+
+undefined4 nfc_card_status(void)
+
+{
+  return 0x2c67c15c;
+}
+
+

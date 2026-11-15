@@ -1,1 +1,49 @@
-Ly8gIEAgMHhjM2E2YmRjICAodGh1bWIpCgp2b2lkIEZVTl8wYzNhNmJkYyhpbnQgKnBhcmFtXzEpCgp7CiAgYm9vbCBiVmFyMTsKICBpbnQgaVZhcjI7CiAgaW50IGlWYXIzOwogIGludCBpVmFyNDsKICBpbnQgaVN0YWNrXzM4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzM0OwogIHVuZGVmaW5lZDEgYXVTdGFja18zMCBbMTZdOwogIHVuZGVmaW5lZDQgdVN0YWNrXzIwOwogIAogIGlWYXI0ID0gKnBhcmFtXzE7CiAgdVN0YWNrXzIwID0gMDsKICBkbyB7CiAgICBpU3RhY2tfMzggPSBpVmFyNCArIDB4NTg7CiAgICBmdW5jXzB4MGMwNmI1NmUoKTsKICAgIHdoaWxlICgqKGludCAqKShpVmFyNCArIDB4NTQpICE9IDApIHsKICAgICAgaVZhcjMgPSAqKGludCAqKShpVmFyNCArIDB4NTApOwogICAgICB1U3RhY2tfMzQgPSAqKHVuZGVmaW5lZDQgKikoaVZhcjMgKyA4KTsKICAgICAgaVZhcjIgPSBGVU5fMGMzYTA5ZmMoKih1bmRlZmluZWQ0ICopKGlWYXI0ICsgMHg3MCksJnVTdGFja18zNCk7CiAgICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgICAgZnVuY18weDBjNDcyNTk2KGF1U3RhY2tfMzAsKihpbnQgKikoaVZhcjMgKyAweDEwKSArIDgpOwogICAgICAgIEZVTl8wYzNhNWM5OChpVmFyMyArIDB4Yyk7CiAgICAgICAgaWYgKCooaW50ICopKGlWYXIzICsgMHgxNCkgPT0gMCkgewogICAgICAgICAgRlVOXzBjM2E1ZDdhKGlWYXI0ICsgMHg0Yyk7CiAgICAgICAgICBiVmFyMSA9IGZhbHNlOwogICAgICAgIH0KICAgICAgICBlbHNlIHsKICAgICAgICAgIGJWYXIxID0gZmFsc2U7CiAgICAgICAgfQogICAgICAgIGdvdG8gTEFCXzBjM2E2YzNjOwogICAgICB9CiAgICAgIEZVTl8wYzNhNWQ3YShpVmFyNCArIDB4NGMpOwogICAgfQogICAgYlZhcjEgPSB0cnVlOwpMQUJfMGMzYTZjM2M6CiAgICBzeXN0ZW1faXNfaW5fZG5kX21vZGUoJmlTdGFja18zOCk7CiAgICBpZiAoYlZhcjEpIHsKICAgICAgZnVuY18weDBjMzdkZTY4KCk7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGZ1bmNfMHgwYzQ3MGU4NChhdVN0YWNrXzMwKTsKICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc3a6bdc  (thumb)
+
+void FUN_0c3a6bdc(int *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iStack_38;
+  undefined4 uStack_34;
+  undefined1 auStack_30 [16];
+  undefined4 uStack_20;
+  
+  iVar4 = *param_1;
+  uStack_20 = 0;
+  do {
+    iStack_38 = iVar4 + 0x58;
+    func_0x0c06b56e();
+    while (*(int *)(iVar4 + 0x54) != 0) {
+      iVar3 = *(int *)(iVar4 + 0x50);
+      uStack_34 = *(undefined4 *)(iVar3 + 8);
+      iVar2 = FUN_0c3a09fc(*(undefined4 *)(iVar4 + 0x70),&uStack_34);
+      if (iVar2 != 0) {
+        func_0x0c472596(auStack_30,*(int *)(iVar3 + 0x10) + 8);
+        FUN_0c3a5c98(iVar3 + 0xc);
+        if (*(int *)(iVar3 + 0x14) == 0) {
+          FUN_0c3a5d7a(iVar4 + 0x4c);
+          bVar1 = false;
+        }
+        else {
+          bVar1 = false;
+        }
+        goto LAB_0c3a6c3c;
+      }
+      FUN_0c3a5d7a(iVar4 + 0x4c);
+    }
+    bVar1 = true;
+LAB_0c3a6c3c:
+    system_is_in_dnd_mode(&iStack_38);
+    if (bVar1) {
+      func_0x0c37de68();
+      return;
+    }
+    func_0x0c470e84(auStack_30);
+  } while( true );
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gcmVhZF9ub3JtYWxfd2lkZ2V0X3NvcnQgQCAweGMxMTUwOGMgICh0aHVtYikKCnZvaWQgcmVhZF9ub3JtYWxfd2lkZ2V0X3NvcnQodm9pZCkKCnsKICB1bmRlZmluZWQxIGF1U3RhY2tfNTggWzgwXTsKICAKICBpZiAoKGludCkoKHVpbnQpYlJhbTIwMGJjMWYyIDw8IDB4MWIpIDwgMCkgewogICAgYlJhbTIwMGJjMWYyID0gYlJhbTIwMGJjMWYyICYgMHhjZjsKICAgIGF1U3RhY2tfNThbMF0gPSAwOwogICAgZ2V0X3dhdGNoZmFjZV9zbG90X2FwcF93aWRnZXRfaW5kZXgoOSxhdVN0YWNrXzU4KTsKICB9CiAgZWxzZSB7CiAgICBiUmFtMjAwYmMxZjIgPSBiUmFtMjAwYmMxZjIgJiAweGRmOwogIH0KICByZXR1cm47Cn0KCgo=
+// read_normal_widget_sort @ 0xc11508c  (thumb)
+
+void read_normal_widget_sort(void)
+
+{
+  undefined1 auStack_58 [80];
+  
+  if ((int)((uint)bRam200bc1f2 << 0x1b) < 0) {
+    bRam200bc1f2 = bRam200bc1f2 & 0xcf;
+    auStack_58[0] = 0;
+    get_watchface_slot_app_widget_index(9,auStack_58);
+  }
+  else {
+    bRam200bc1f2 = bRam200bc1f2 & 0xdf;
+  }
+  return;
+}
+
+

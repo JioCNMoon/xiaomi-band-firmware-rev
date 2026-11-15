@@ -1,1 +1,46 @@
-Ly8gIEAgMHhjMTIxMjY0ICAodGh1bWIpCgovKiBXQVJOSU5HOiBHbG9iYWxzIHN0YXJ0aW5nIHdpdGggJ18nIG92ZXJsYXAgc21hbGxlciBzeW1ib2xzIGF0IHRoZSBzYW1lIGFkZHJlc3MgKi8KCnZvaWQgRlVOXzBjMTIxMjY0KHZvaWQpCgp7CiAgaW50ICpwaVZhcjE7CiAgaW50IGlWYXIyOwogIGludCBpbl9yMzsKICBpbnQgKnVuYWZmX3I0OwogIGludCB1bmFmZl9yNTsKICBpbnQgdW5hZmZfcjY7CiAgaW50IHVuYWZmX3I4OwogIAogIGlmIChpbl9yMyA9PSAweDkwKSB7CiAgICBwaVZhcjEgPSAoaW50ICopZnVuY18weDBjMDcxMTcwKDB4Yyk7CiAgICBwaVZhcjFbMl0gPSAyOwogICAgKih1c2hvcnQgKikocGlWYXIxICsgMSkgPSAodXNob3J0KSooYnl0ZSAqKSh1bmFmZl9yNiArIDIpOwogICAgaVZhcjIgPSBmdW5jXzB4MGMwNzExNzAoKTsKICAgICpwaVZhcjEgPSBpVmFyMjsKICAgIGZ1bmNfMHgwYzQzNDlmMChpVmFyMix1bmFmZl9yNiArIDMsKHNob3J0KXBpVmFyMVsxXSk7CiAgICBpVmFyMiA9IEZVTl8wYzExZjlmYygweDIwMGJkMTdjLDB4ZCxwaVZhcjEpOwogICAgaWYgKGlWYXIyIDwgMCkgewogICAgICBpZiAoKnBpVmFyMSAhPSAwKSB7CiAgICAgICAgZnVuY18weDBjMDcwNzkwKCk7CiAgICAgICAgKnBpVmFyMSA9IDA7CiAgICAgIH0KICAgICAgZnVuY18weDBjMDcwNzkwKHBpVmFyMSk7CiAgICB9CiAgICBpZiAodW5hZmZfcjggIT0gMCkgewogICAgICBmdW5jXzB4MGMwNzA3OTAoKTsKICAgIH0KICB9CiAgaWYgKHVuYWZmX3I1ICE9IDApIHsKICAgIGZ1bmNfMHgwYzA3MDc5MCgpOwogIH0KICBGVU5fMGMxMTBjYzAodVJhbTBjMTIwZTE0LDUsX0ZVTl8wYzEyMGUxMCwweDgwMCk7CiAgZnVuY18weDBjNDM0OWMwKF9GVU5fMGMxMjBlMTAsMCwweGZmKTsKICBpZiAoKCp1bmFmZl9yNCAhPSA3KSB8fCAoKihjaGFyICopKChpbnQpdW5hZmZfcjQgKyA5KSA9PSAnXDAnKSkgewogICAgRlVOXzBjMTEwODM0KDApOwogIH0KICByZXR1cm47Cn0KCgo=
+//  @ 0xc121264  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0c121264(void)
+
+{
+  int *piVar1;
+  int iVar2;
+  int in_r3;
+  int *unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  int unaff_r8;
+  
+  if (in_r3 == 0x90) {
+    piVar1 = (int *)func_0x0c071170(0xc);
+    piVar1[2] = 2;
+    *(ushort *)(piVar1 + 1) = (ushort)*(byte *)(unaff_r6 + 2);
+    iVar2 = func_0x0c071170();
+    *piVar1 = iVar2;
+    func_0x0c4349f0(iVar2,unaff_r6 + 3,(short)piVar1[1]);
+    iVar2 = FUN_0c11f9fc(0x200bd17c,0xd,piVar1);
+    if (iVar2 < 0) {
+      if (*piVar1 != 0) {
+        func_0x0c070790();
+        *piVar1 = 0;
+      }
+      func_0x0c070790(piVar1);
+    }
+    if (unaff_r8 != 0) {
+      func_0x0c070790();
+    }
+  }
+  if (unaff_r5 != 0) {
+    func_0x0c070790();
+  }
+  FUN_0c110cc0(uRam0c120e14,5,_FUN_0c120e10,0x800);
+  func_0x0c4349c0(_FUN_0c120e10,0,0xff);
+  if ((*unaff_r4 != 7) || (*(char *)((int)unaff_r4 + 9) == '\0')) {
+    FUN_0c110834(0);
+  }
+  return;
+}
+
+

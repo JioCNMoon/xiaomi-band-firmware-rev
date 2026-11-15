@@ -1,1 +1,10 @@
-Ly8gZm9ybWF0VmFsdWUgQCAweGMyYzRiOGMgICh0aHVtYikKCnZvaWQgZm9ybWF0VmFsdWUodm9pZCkKCnsKICBmdW5jXzB4MGMwNjQ1ZTAoMHgyYzZkYTFkMyk7CiAgcmV0dXJuOwp9CgoK
+// formatValue @ 0xc2c4b8c  (thumb)
+
+void formatValue(void)
+
+{
+  func_0x0c0645e0(0x2c6da1d3);
+  return;
+}
+
+

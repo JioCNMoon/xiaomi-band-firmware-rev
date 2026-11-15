@@ -1,1 +1,10 @@
-Ly8gRlVOXzBjN2EwZjkwIEAgMHhjN2EwZjkwICAoRlVOXzBjM2EyNjU4KQoKdW5kZWZpbmVkNCBGVU5fMGM3YTBmOTAodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yKQoKewogICgqKihjb2RlICoqKShwYXJhbV8yICsgMHgxYykpKCk7CiAgcmV0dXJuIHBhcmFtXzE7Cn0KCgo=
+// FUN_0c7a0f90 @ 0xc7a0f90  (FUN_0c3a2658)
+
+undefined4 FUN_0c7a0f90(undefined4 param_1,int param_2)
+
+{
+  (**(code **)(param_2 + 0x1c))();
+  return param_1;
+}
+
+

@@ -1,1 +1,19 @@
-Ly8gbHZ4X3JhaW5ib3cxX3NldF9pbmRfY29sb3IgQCAweGM3MWQ0ZGMgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGx2eF9yYWluYm93MV9zZXRfaW5kX2NvbG9yKGludCAqcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgCiAgaVZhcjEgPSAqcGFyYW1fMTsKICBmdW5jXzB4MGM2NDI4NzgoKih1bmRlZmluZWQ0ICopKGlWYXIxICsgNCkpOwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDQpID0gMDsKICBmdW5jXzB4MGM3MTBmODAoaVZhcjEpOwogICoodW5kZWZpbmVkNCAqKShpVmFyMSArIDB4MTApID0gMDsKICAqKHVuZGVmaW5lZDQgKikoaVZhcjEgKyAweDIxYykgPSAwOwogIGZ1bmNfMHgwYzVmOWNmMChpVmFyMSk7CiAgKnBhcmFtXzEgPSAwOwogIHJldHVybjsKfQoKCg==
+// lvx_rainbow1_set_ind_color @ 0xc71d4dc  (FUN_0c3a2658)
+
+void lvx_rainbow1_set_ind_color(int *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *param_1;
+  func_0x0c642878(*(undefined4 *)(iVar1 + 4));
+  *(undefined4 *)(iVar1 + 4) = 0;
+  func_0x0c710f80(iVar1);
+  *(undefined4 *)(iVar1 + 0x10) = 0;
+  *(undefined4 *)(iVar1 + 0x21c) = 0;
+  func_0x0c5f9cf0(iVar1);
+  *param_1 = 0;
+  return;
+}
+
+

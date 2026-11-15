@@ -1,1 +1,10 @@
-Ly8gaGVhcnRyZXNfdGFnIEAgMHhjMzYwZTA0ICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBoZWFydHJlc190YWcodW5kZWZpbmVkNCBwYXJhbV8xLGludCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyxjb2RlICpwYXJhbV80KQoKewogICgqcGFyYW1fNCkoKih1bmRlZmluZWQ0ICopKHBhcmFtXzIgKyAweGE4KSk7CiAgcmV0dXJuOwp9CgoK
+// heartres_tag @ 0xc360e04  (FUN_0c3a2658)
+
+void heartres_tag(undefined4 param_1,int param_2,undefined4 param_3,code *param_4)
+
+{
+  (*param_4)(*(undefined4 *)(param_2 + 0xa8));
+  return;
+}
+
+

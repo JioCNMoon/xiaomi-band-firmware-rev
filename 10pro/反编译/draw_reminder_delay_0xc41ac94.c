@@ -1,1 +1,13 @@
-Ly8gZHJhd19yZW1pbmRlcl9kZWxheSBAIDB4YzQxYWM5NCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgZHJhd19yZW1pbmRlcl9kZWxheSh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQKICAgICAgICAgICAgICAgICAgICAgICAgKQoKewogIGZ1bmNfMHgwYzEzMGQyMCg0LDB4MmNiOTBiMWMsMHgyY2I4ZTg4NCwweDJjZDFjYjBjLHBhcmFtXzQpOwogIGZ1bmNfMHgwYzRjODMxMChwYXJhbV8xKTsKICBjaGFuZ2Vfc3RhdHVzX2J0bl9jYigpOwogIHJldHVybjsKfQoKCg==
+// draw_reminder_delay @ 0xc41ac94  (FUN_0c3a2658)
+
+void draw_reminder_delay(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4
+                        )
+
+{
+  func_0x0c130d20(4,0x2cb90b1c,0x2cb8e884,0x2cd1cb0c,param_4);
+  func_0x0c4c8310(param_1);
+  change_status_btn_cb();
+  return;
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gcmVkdWNlX2JyaWdodG5lc3MgQCAweGMxZTBkOTggICh0aHVtYikKCnZvaWQgcmVkdWNlX2JyaWdodG5lc3ModW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBkYW5jZV9jdHJsX3NlbmQoMHgyMDBiZmM1MCxwYXJhbV8xLHBhcmFtXzIpOwogIHJldHVybjsKfQoKCg==
+// reduce_brightness @ 0xc1e0d98  (thumb)
+
+void reduce_brightness(undefined4 param_1,undefined4 param_2)
+
+{
+  dance_ctrl_send(0x200bfc50,param_1,param_2);
+  return;
+}
+
+

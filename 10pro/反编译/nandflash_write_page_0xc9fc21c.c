@@ -1,1 +1,20 @@
-Ly8gbmFuZGZsYXNoX3dyaXRlX3BhZ2UgQCAweGM5ZmMyMWMgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0IG5hbmRmbGFzaF93cml0ZV9wYWdlKGludCBwYXJhbV8xKQoKewogIGludCBpVmFyMTsKICB1bmRlZmluZWQ0IHVWYXIyOwogIAogIGlWYXIxID0gZnVuY18weDBjOWZhOTBjKCoodW5kZWZpbmVkNCAqKShwYXJhbV8xICsgMHg0NCkpOwogIGlmIChpVmFyMSA9PSAwKSB7CiAgICB1VmFyMiA9IDB4ZmZmZmZmZmY7CiAgfQogIGVsc2UgewogICAgdVZhcjIgPSAoKiooY29kZSAqKikocGFyYW1fMSArIDB4NDgpKShwYXJhbV8xLGlWYXIxKTsKICAgIGZ1bmNfMHgwYzEzOGZmOChpVmFyMSk7CiAgfQogIHJldHVybiB1VmFyMjsKfQoKCg==
+// nandflash_write_page @ 0xc9fc21c  (FUN_0c3a2658)
+
+undefined4 nandflash_write_page(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = func_0x0c9fa90c(*(undefined4 *)(param_1 + 0x44));
+  if (iVar1 == 0) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    uVar2 = (**(code **)(param_1 + 0x48))(param_1,iVar1);
+    func_0x0c138ff8(iVar1);
+  }
+  return uVar2;
+}
+
+

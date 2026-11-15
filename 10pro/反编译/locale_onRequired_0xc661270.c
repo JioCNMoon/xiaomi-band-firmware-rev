@@ -1,1 +1,10 @@
-Ly8gbG9jYWxlX29uUmVxdWlyZWQgQCAweGM2NjEyNzAgIChGVU5fMGMzYTI2NTgpCgp2b2lkIGxvY2FsZV9vblJlcXVpcmVkKHZvaWQpCgp7CiAgZnVuY18weDBjNjU3NWM0KCk7CiAgcmV0dXJuOwp9CgoK
+// locale_onRequired @ 0xc661270  (FUN_0c3a2658)
+
+void locale_onRequired(void)
+
+{
+  func_0x0c6575c4();
+  return;
+}
+
+

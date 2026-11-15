@@ -1,1 +1,53 @@
-Ly8gIEAgMHhjMTI0MDM0ICAodGh1bWIpCgpjaGFyICogRlVOXzBjMTI0MDM0KHZvaWQpCgp7CiAgY2hhciAqcGNWYXIxOwogIGludCBpVmFyMjsKICBjaGFyIGNWYXIzOwogIGludCBpVmFyNDsKICBib29sIGJWYXI1OwogIGNoYXIgKnBjU3RhY2tfMTQ7CiAgCiAgcGNWYXIxID0gKGNoYXIgKikoKnBjUmFtMjAwYTFhMDQpKCk7CiAgaWYgKHBjVmFyMSAhPSAoY2hhciAqKTB4MCkgewogICAgcGNTdGFja18xNCA9IHBjVmFyMTsKICAgIGlWYXIyID0gZnVuY18weDBjNDM0ODg4KCk7CiAgICBpZiAoKnBjVmFyMSA9PSAnXCInKSB7CiAgICAgIGZ1bmNfMHgwYzQzNGIyOChwY1ZhcjEscGNWYXIxICsgMSxpVmFyMik7CiAgICAgIGlWYXIyID0gaVZhcjIgKyAtMTsKICAgIH0KICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgIGlWYXI0ID0gaVZhcjIgKyAtMTsKICAgICAgY1ZhcjMgPSBwY1ZhcjFbaVZhcjRdOwogICAgICBiVmFyNSA9IGNWYXIzID09ICdcIic7CiAgICAgIGlmIChiVmFyNSkgewogICAgICAgIGNWYXIzID0gJ1wwJzsKICAgICAgICBpVmFyMiA9IGlWYXI0OwogICAgICB9CiAgICAgIGlmIChiVmFyNSkgewogICAgICAgIHBjVmFyMVtpVmFyNF0gPSBjVmFyMzsKICAgICAgfQogICAgfQogICAgaWYgKCpwY1ZhcjEgPT0gJy8nKSB7CiAgICAgIGlmIChpVmFyMiAhPSAwKSB7CiAgICAgICAgY1ZhcjMgPSBwY1ZhcjFbaVZhcjIgKyAtMV07CiAgICAgICAgYlZhcjUgPSBjVmFyMyA9PSAnLyc7CiAgICAgICAgaWYgKGJWYXI1KSB7CiAgICAgICAgICBjVmFyMyA9ICdcMCc7CiAgICAgICAgfQogICAgICAgIGlmIChiVmFyNSkgewogICAgICAgICAgcGNWYXIxW2lWYXIyICsgLTFdID0gY1ZhcjM7CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICBlbHNlIHsKICAgICAgRlVOXzBjMTI0MDEwKCZwY1N0YWNrXzE0LDB4MmM2NWYwNDEpOwogICAgICBwY1ZhcjEgPSBwY1N0YWNrXzE0OwogICAgfQogIH0KICByZXR1cm4gcGNWYXIxOwp9CgoK
+//  @ 0xc124034  (thumb)
+
+char * FUN_0c124034(void)
+
+{
+  char *pcVar1;
+  int iVar2;
+  char cVar3;
+  int iVar4;
+  bool bVar5;
+  char *pcStack_14;
+  
+  pcVar1 = (char *)(*pcRam200a1a04)();
+  if (pcVar1 != (char *)0x0) {
+    pcStack_14 = pcVar1;
+    iVar2 = func_0x0c434888();
+    if (*pcVar1 == '\"') {
+      func_0x0c434b28(pcVar1,pcVar1 + 1,iVar2);
+      iVar2 = iVar2 + -1;
+    }
+    if (iVar2 != 0) {
+      iVar4 = iVar2 + -1;
+      cVar3 = pcVar1[iVar4];
+      bVar5 = cVar3 == '\"';
+      if (bVar5) {
+        cVar3 = '\0';
+        iVar2 = iVar4;
+      }
+      if (bVar5) {
+        pcVar1[iVar4] = cVar3;
+      }
+    }
+    if (*pcVar1 == '/') {
+      if (iVar2 != 0) {
+        cVar3 = pcVar1[iVar2 + -1];
+        bVar5 = cVar3 == '/';
+        if (bVar5) {
+          cVar3 = '\0';
+        }
+        if (bVar5) {
+          pcVar1[iVar2 + -1] = cVar3;
+        }
+      }
+    }
+    else {
+      FUN_0c124010(&pcStack_14,0x2c65f041);
+      pcVar1 = pcStack_14;
+    }
+  }
+  return pcVar1;
+}
+
+

@@ -1,1 +1,20 @@
-Ly8gIEAgMHhjMzI0YjQ0ICAodGh1bWIpCgp1bmRlZmluZWQ0IEZVTl8wYzMyNGI0NChpbnQgcGFyYW1fMSxpbnQgcGFyYW1fMikKCnsKICBpZiAocGFyYW1fMSAhPSAwKSB7CiAgICBpZiAoKihpbnQgKikocGFyYW1fMSArIDB4YykgIT0gMCkgewogICAgICBpZiAoKihzaG9ydCAqKShwYXJhbV8yICsgMTApID09IDApIHsKICAgICAgICBGVU5fMGMzMWYwZGMoKTsKICAgICAgfQogICAgICBlbHNlIHsKICAgICAgICAqKHVpbnQgKikocGFyYW1fMSArIDgpID0gKih1aW50ICopKHBhcmFtXzEgKyA4KSB8IDI7CiAgICAgIH0KICAgIH0KICAgIEZVTl8wYzMyNDkyOChwYXJhbV8xLDAsMSk7CiAgfQogIHJldHVybiAxOwp9CgoK
+//  @ 0xc324b44  (thumb)
+
+undefined4 FUN_0c324b44(int param_1,int param_2)
+
+{
+  if (param_1 != 0) {
+    if (*(int *)(param_1 + 0xc) != 0) {
+      if (*(short *)(param_2 + 10) == 0) {
+        FUN_0c31f0dc();
+      }
+      else {
+        *(uint *)(param_1 + 8) = *(uint *)(param_1 + 8) | 2;
+      }
+    }
+    FUN_0c324928(param_1,0,1);
+  }
+  return 1;
+}
+
+

@@ -1,1 +1,13 @@
-Ly8gZ2V0X3R5cGUgQCAweGM3ZTE4MDAgIChGVU5fMGMzYTI2NTgpCgp1bmRlZmluZWQ0ICogZ2V0X3R5cGUodW5kZWZpbmVkNCAqcGFyYW1fMSkKCnsKICAqcGFyYW1fMSA9IDB4MmNkYTZiODQ7CiAgcGFyYW1fMVsyXSA9IDB4MmNkYTZiZGM7CiAgZnVuY18weDBjN2VmNDAwKCk7CiAgZnVuY18weDBjN2VmNDBjKHBhcmFtXzEpOwogIHJldHVybiBwYXJhbV8xOwp9CgoK
+// get_type @ 0xc7e1800  (FUN_0c3a2658)
+
+undefined4 * get_type(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cda6b84;
+  param_1[2] = 0x2cda6bdc;
+  func_0x0c7ef400();
+  func_0x0c7ef40c(param_1);
+  return param_1;
+}
+
+

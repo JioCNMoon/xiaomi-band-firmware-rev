@@ -1,1 +1,17 @@
-Ly8gZmluZF9waG9uZV9zY3JlZW5faG9sZCBAIDB4YzE5NjM2OCAgKHRodW1iKQoKdm9pZCBmaW5kX3Bob25lX3NjcmVlbl9ob2xkKHZvaWQpCgp7CiAgdW5kZWZpbmVkNCBpbl9yMzsKICBpbnQgdW5hZmZfcjQ7CiAgaW50IHVuYWZmX3I3OwogIAogICoodW5kZWZpbmVkNCAqKSh1bmFmZl9yNyArIDQpID0gaW5fcjM7CiAgRlVOXzBjMTg3OTVjKCk7CiAgRlVOXzBjMTg3OTVjKCk7CiAgRlVOXzBjMTg3YWFhKDB4MmM2NzMwMDQsKih1bmRlZmluZWQ0ICopKHVuYWZmX3I0ICsgMHgyNCkpOwogIHJldHVybjsKfQoKCg==
+// find_phone_screen_hold @ 0xc196368  (thumb)
+
+void find_phone_screen_hold(void)
+
+{
+  undefined4 in_r3;
+  int unaff_r4;
+  int unaff_r7;
+  
+  *(undefined4 *)(unaff_r7 + 4) = in_r3;
+  FUN_0c18795c();
+  FUN_0c18795c();
+  FUN_0c187aaa(0x2c673004,*(undefined4 *)(unaff_r4 + 0x24));
+  return;
+}
+
+

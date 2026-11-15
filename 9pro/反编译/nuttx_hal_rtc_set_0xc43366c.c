@@ -1,1 +1,18 @@
-Ly8gbnV0dHhfaGFsX3J0Y19zZXQgQCAweGM0MzM2NmMgICh0aHVtYikKCnZvaWQgbnV0dHhfaGFsX3J0Y19zZXQoaW50IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVpbnQgcGFyYW1fMykKCnsKICBpbnQgdW5hZmZfcjQ7CiAgCiAgd2hpbGUgKHBhcmFtXzMgPCBwYXJhbV8xICsgOFUpIHsKICAgIGZ1bmNfMHgwYzM1NTBhMCgpOwogICAgZnVuY18weDBjMzRkNzEyKCk7CiAgICBwYXJhbV8xID0gKihpbnQgKikodW5hZmZfcjQgKyAweGMpOwogICAgcGFyYW1fMyA9ICoodWludCAqKSh1bmFmZl9yNCArIDB4MTApOwogIH0KICAqKHVpbnQgKikodW5hZmZfcjQgKyAweGMpID0gcGFyYW1fMSArIDhVOwogIHJldHVybjsKfQoKCg==
+// nuttx_hal_rtc_set @ 0xc43366c  (thumb)
+
+void nuttx_hal_rtc_set(int param_1,undefined4 param_2,uint param_3)
+
+{
+  int unaff_r4;
+  
+  while (param_3 < param_1 + 8U) {
+    func_0x0c3550a0();
+    func_0x0c34d712();
+    param_1 = *(int *)(unaff_r4 + 0xc);
+    param_3 = *(uint *)(unaff_r4 + 0x10);
+  }
+  *(uint *)(unaff_r4 + 0xc) = param_1 + 8U;
+  return;
+}
+
+

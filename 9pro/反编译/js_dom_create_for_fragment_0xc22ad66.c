@@ -1,1 +1,10 @@
-Ly8ganNfZG9tX2NyZWF0ZV9mb3JfZnJhZ21lbnQgQCAweGMyMmFkNjYgICh0aHVtYikKCnZvaWQganNfZG9tX2NyZWF0ZV9mb3JfZnJhZ21lbnQodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMpCgp7CiAgZnVuY18weDBjMWYwMDc0KHBhcmFtXzEscGFyYW1fMyk7CiAgcmV0dXJuOwp9CgoK
+// js_dom_create_for_fragment @ 0xc22ad66  (thumb)
+
+void js_dom_create_for_fragment(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  func_0x0c1f0074(param_1,param_3);
+  return;
+}
+
+

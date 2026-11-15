@@ -1,1 +1,10 @@
-Ly8ga1NSSVcgQCAweGMzYzcyNzAgICh0aHVtYikKCnZvaWQga1NSSVcoaW50IHBhcmFtXzEpCgp7CiAgZnVuY18weDBjMDcwNzkwKHBhcmFtXzEgKyAtOCk7CiAgcmV0dXJuOwp9CgoK
+// kSRIW @ 0xc3c7270  (thumb)
+
+void kSRIW(int param_1)
+
+{
+  func_0x0c070790(param_1 + -8);
+  return;
+}
+
+

@@ -1,1 +1,69 @@
-Ly8gIEAgMHhjMDk2NWQ0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzA5NjVkNChpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50ICpwaVZhcjI7CiAgdW5kZWZpbmVkNCB1VmFyMzsKICBpbnQgdW5hZmZfcjQ7CiAgdWludCB1VmFyNDsKICB1aW50IHVWYXI1OwogIGludCAqdW5hZmZfcjg7CiAgdWludCB1bmFmZl9yMTA7CiAgaW50IGFpU3RhY2tfMTIwIFs2NF07CiAgCiAgdVZhcjUgPSAwOwogIHVWYXI0ID0gMDsKICBkbyB7CiAgICBpVmFyMSA9IGZ1bmNfMHgwYzJmZjQ1OCgqKHVuZGVmaW5lZDQgKikocGFyYW1fMSArIDB4MTQ4KSwoaW50KWFpU3RhY2tfMTIwICsgdVZhcjQsMHgxMDAgLSB1VmFyNCkKICAgIDsKICAgIGlmIChpVmFyMSAhPSAtMSkgewogICAgICB1VmFyNCA9IHVWYXI0ICsgaVZhcjE7CiAgICAgIHVuYWZmX3IxMCA9IDA7CiAgICAgIHVWYXI1ID0gdVZhcjQgJiAweGZmZmZmZmY4OwogICAgICB1bmFmZl9yOCA9IGFpU3RhY2tfMTIwOwogICAgICBnb3RvIExBQl8wYzA5NjY0NjsKICAgIH0KICAgIHBpVmFyMiA9IChpbnQgKilmdW5jXzB4MGMwNjQxMjAoKTsKICAgIGlmICgqcGlWYXIyICE9IDQpIHsKICAgICAgcGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzA2NDEyMCgpOwogICAgICBpZiAoKCpwaVZhcjIgIT0gMHhiKSAmJiAocGlWYXIyID0gKGludCAqKWZ1bmNfMHgwYzA2NDEyMCgpLCAqcGlWYXIyICE9IDB4YikpIHsKICAgICAgICB1VmFyMyA9IDB4MWIzOwogICAgICAgIGRvIHsKICAgICAgICAgIGZ1bmNfMHgwYzA2NGI4YSgweDJjNjI0ZjEwLHVWYXIzLDApOwogICAgICAgICAgZG8gewogICAgICAgICAgICAoKiooY29kZSAqKikodW5hZmZfcjQgKyAweDMwKSkodW5hZmZfcjQpOwogICAgICAgICAgICBkbyB7CiAgICAgICAgICAgICAgKihpbnQgKikodW5hZmZfcjQgKyAweDRjKSA9ICooaW50ICopKHVuYWZmX3I0ICsgMHg0YykgKyAxOwogICAgICAgICAgICAgIGlmICgqKGludCAqKSh1bmFmZl9yNCArIDB4MmMpIDw8IDYgPCAwKSB7CiAgICAgICAgICAgICAgICBhbGdvX2FjdGlncmFwaHkodW5hZmZfcjQpOwogICAgICAgICAgICAgIH0KICAgICAgICAgICAgICB1bmFmZl9yMTAgPSB1bmFmZl9yMTAgKyA4OwogICAgICAgICAgICAgIHVuYWZmX3I4ID0gdW5hZmZfcjggKyAyOwpMQUJfMGMwOTY2NDY6CiAgICAgICAgICAgICAgaWYgKHVWYXI1IDw9IHVuYWZmX3IxMCkgewogICAgICAgICAgICAgICAgdVZhcjQgPSB1VmFyNCAtIHVWYXI1OwogICAgICAgICAgICAgICAgaWYgKHVWYXI0ICE9IDApIHsKICAgICAgICAgICAgICAgICAgZnVuY18weDBjNDM0YjI4KGFpU3RhY2tfMTIwLChpbnQpYWlTdGFja18xMjAgKyB1VmFyNSx1VmFyNCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBnb3RvIExBQl8wYzA5NjVmZTsKICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgdW5hZmZfcjQgPSAqdW5hZmZfcjg7CiAgICAgICAgICAgIH0gd2hpbGUgKHVuYWZmX3I4WzFdICE9ICooaW50ICopKHVuYWZmX3I0ICsgMHgzNCkpOwogICAgICAgICAgfSB3aGlsZSAoLTEgPCAqKGludCAqKSh1bmFmZl9yNCArIDB4MmMpIDw8IDB4MWYpOwogICAgICAgICAgdVZhcjMgPSAweDFiZjsKICAgICAgICB9IHdoaWxlKCB0cnVlICk7CiAgICAgIH0KICAgICAgaWYgKHVWYXI0ID09IDApIHsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgIH0KTEFCXzBjMDk2NWZlOgogICAgaWYgKHVWYXI1ICE9IDB4MTAwKSB7CiAgICAgIHJldHVybjsKICAgIH0KICB9IHdoaWxlKCB0cnVlICk7Cn0KCgo=
+//  @ 0xc0965d4  (thumb)
+
+void FUN_0c0965d4(int param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  int unaff_r4;
+  uint uVar4;
+  uint uVar5;
+  int *unaff_r8;
+  uint unaff_r10;
+  int aiStack_120 [64];
+  
+  uVar5 = 0;
+  uVar4 = 0;
+  do {
+    iVar1 = func_0x0c2ff458(*(undefined4 *)(param_1 + 0x148),(int)aiStack_120 + uVar4,0x100 - uVar4)
+    ;
+    if (iVar1 != -1) {
+      uVar4 = uVar4 + iVar1;
+      unaff_r10 = 0;
+      uVar5 = uVar4 & 0xfffffff8;
+      unaff_r8 = aiStack_120;
+      goto LAB_0c096646;
+    }
+    piVar2 = (int *)func_0x0c064120();
+    if (*piVar2 != 4) {
+      piVar2 = (int *)func_0x0c064120();
+      if ((*piVar2 != 0xb) && (piVar2 = (int *)func_0x0c064120(), *piVar2 != 0xb)) {
+        uVar3 = 0x1b3;
+        do {
+          func_0x0c064b8a(0x2c624f10,uVar3,0);
+          do {
+            (**(code **)(unaff_r4 + 0x30))(unaff_r4);
+            do {
+              *(int *)(unaff_r4 + 0x4c) = *(int *)(unaff_r4 + 0x4c) + 1;
+              if (*(int *)(unaff_r4 + 0x2c) << 6 < 0) {
+                algo_actigraphy(unaff_r4);
+              }
+              unaff_r10 = unaff_r10 + 8;
+              unaff_r8 = unaff_r8 + 2;
+LAB_0c096646:
+              if (uVar5 <= unaff_r10) {
+                uVar4 = uVar4 - uVar5;
+                if (uVar4 != 0) {
+                  func_0x0c434b28(aiStack_120,(int)aiStack_120 + uVar5,uVar4);
+                }
+                goto LAB_0c0965fe;
+              }
+              unaff_r4 = *unaff_r8;
+            } while (unaff_r8[1] != *(int *)(unaff_r4 + 0x34));
+          } while (-1 < *(int *)(unaff_r4 + 0x2c) << 0x1f);
+          uVar3 = 0x1bf;
+        } while( true );
+      }
+      if (uVar4 == 0) {
+        return;
+      }
+    }
+LAB_0c0965fe:
+    if (uVar5 != 0x100) {
+      return;
+    }
+  } while( true );
+}
+
+

@@ -1,1 +1,10 @@
-Ly8gZ2V0X2RlZmluZWRfZnVuY3Rpb25zIEAgMHhjMDQ4NzFhICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBnZXRfZGVmaW5lZF9mdW5jdGlvbnModW5kZWZpbmVkNCBwYXJhbV8xKQoKewogIGZ1bmNfMHgwYzA0Nzc5MChwYXJhbV8xLDB4NTEpOwogIHJldHVybjsKfQoKCg==
+// get_defined_functions @ 0xc04871a  (FUN_0c3a2658)
+
+void get_defined_functions(undefined4 param_1)
+
+{
+  func_0x0c047790(param_1,0x51);
+  return;
+}
+
+

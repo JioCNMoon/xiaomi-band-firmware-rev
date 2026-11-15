@@ -1,1 +1,47 @@
-Ly8gIEAgMHhjMTEwNzM0ICAodGh1bWIpCgppbnQgRlVOXzBjMTEwNzM0KGludCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMikKCnsKICBjaGFyIGNWYXIxOwogIGludCBpVmFyMjsKICBzaG9ydCBzU3RhY2tfMzI7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMzA7CiAgdW5kZWZpbmVkMyB1U3RhY2tfMmM7CiAgY2hhciBjU3RhY2tfMjk7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjg7CiAgdWludCB1U3RhY2tfMjQ7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMjA7CiAgdW5kZWZpbmVkNCB1U3RhY2tfMWM7CiAgCiAgdVN0YWNrXzI4ID0gMDsKICB1U3RhY2tfMjQgPSAwOwogIHVTdGFja18yMCA9IDA7CiAgdVN0YWNrXzFjID0gMDsKICB1U3RhY2tfMzAgPSB1UmFtMmM2NGQ1Y2Q7CiAgc1N0YWNrXzMyID0gMHgxMDsKICBpZiAoY1JhbTIwMGJiYzJhID09ICdcMCcpIHsKTEFCXzBjMTEwNzVlOgogICAgaVZhcjIgPSAwOwogIH0KICBlbHNlIHsKICAgIGlmIChwYXJhbV8xID09IDApIHsKICAgICAgaWYgKGNSYW0yMDBiYmMxZSAhPSAnXDAnKSBnb3RvIExBQl8wYzExMDc3ODsKICAgIH0KICAgIGVsc2UgewogICAgICBpZiAoY1JhbTIwMGJiYzFlID09ICdceDAyJykgewogICAgICAgIHJldHVybiBwYXJhbV8xOwogICAgICB9CkxBQl8wYzExMDc3ODoKICAgICAgX3VTdGFja18yYyA9IENPTkNBVDEzKChjaGFyKXBhcmFtXzEsKGludDMpdVJhbTJjNjRkNWQxKTsKICAgICAgY1ZhcjEgPSBGVU5fMGMxMTA2YzQoOCwmdVN0YWNrXzMwLCZzU3RhY2tfMzIsJnVTdGFja18yOCk7CiAgICAgIGlmICgoc1N0YWNrXzMyICE9IDUpIHx8IChjVmFyMSAhPSAnXDAnIHx8ICh1U3RhY2tfMjQgJiAweGZmKSAhPSAwKSkgZ290byBMQUJfMGMxMTA3NWU7CiAgICAgIGZ1bmNfMHgwYzQ3NjNhOChwYXJhbV8xLHBhcmFtXzIpOwogICAgICBjUmFtMjAwYmJjMWUgPSAoY2hhcilwYXJhbV8xOwogICAgfQogICAgaVZhcjIgPSAxOwogIH0KICByZXR1cm4gaVZhcjI7Cn0KCgo=
+//  @ 0xc110734  (thumb)
+
+int FUN_0c110734(int param_1,undefined4 param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  short sStack_32;
+  undefined4 uStack_30;
+  undefined3 uStack_2c;
+  char cStack_29;
+  undefined4 uStack_28;
+  uint uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  uStack_28 = 0;
+  uStack_24 = 0;
+  uStack_20 = 0;
+  uStack_1c = 0;
+  uStack_30 = uRam2c64d5cd;
+  sStack_32 = 0x10;
+  if (cRam200bbc2a == '\0') {
+LAB_0c11075e:
+    iVar2 = 0;
+  }
+  else {
+    if (param_1 == 0) {
+      if (cRam200bbc1e != '\0') goto LAB_0c110778;
+    }
+    else {
+      if (cRam200bbc1e == '\x02') {
+        return param_1;
+      }
+LAB_0c110778:
+      _uStack_2c = CONCAT13((char)param_1,(int3)uRam2c64d5d1);
+      cVar1 = FUN_0c1106c4(8,&uStack_30,&sStack_32,&uStack_28);
+      if ((sStack_32 != 5) || (cVar1 != '\0' || (uStack_24 & 0xff) != 0)) goto LAB_0c11075e;
+      func_0x0c4763a8(param_1,param_2);
+      cRam200bbc1e = (char)param_1;
+    }
+    iVar2 = 1;
+  }
+  return iVar2;
+}
+
+

@@ -1,1 +1,18 @@
-Ly8gRlVOXzBjMTBmMTNjIEAgMHhjMTBmMTNjICAoRlVOXzBjM2EyNjU4KQoKaW50IEZVTl8wYzEwZjEzYyhpbnQgcGFyYW1fMSkKCnsKICBpbnQgaVZhcjE7CiAgaW50IGlWYXIyOwogIAogIGlWYXIyID0gKihpbnQgKikocGFyYW1fMSArIDB4MTQpOwogIGlWYXIxID0gZnVuY18weDBjMTI2OTNjKGlWYXIyICsgOCk7CiAgaWYgKC0xIDwgaVZhcjEpIHsKICAgICooaW50ICopKGlWYXIyICsgNCkgPSAqKGludCAqKShpVmFyMiArIDQpICsgMTsKICAgIGZ1bmNfMHgwYzEyNjk3YyhpVmFyMiArIDgpOwogIH0KICByZXR1cm4gaVZhcjE7Cn0KCgo=
+// FUN_0c10f13c @ 0xc10f13c  (FUN_0c3a2658)
+
+int FUN_0c10f13c(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_1 + 0x14);
+  iVar1 = func_0x0c12693c(iVar2 + 8);
+  if (-1 < iVar1) {
+    *(int *)(iVar2 + 4) = *(int *)(iVar2 + 4) + 1;
+    func_0x0c12697c(iVar2 + 8);
+  }
+  return iVar1;
+}
+
+

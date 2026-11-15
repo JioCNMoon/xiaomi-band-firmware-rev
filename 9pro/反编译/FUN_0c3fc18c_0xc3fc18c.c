@@ -1,1 +1,37 @@
-Ly8gIEAgMHhjM2ZjMThjICAodGh1bWIpCgp1bmRlZmluZWQ4IEZVTl8wYzNmYzE4Yyh1bmRlZmluZWQ0IHBhcmFtXzEsdW5kZWZpbmVkNCBwYXJhbV8yLHVuZGVmaW5lZDQgcGFyYW1fMyx1bmRlZmluZWQ0IHBhcmFtXzQpCgp7CiAgdW5kZWZpbmVkNCB1bmFmZl9yNDsKICB1bmRlZmluZWQ0IHVuYWZmX3I1OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I2OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I3OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I4OwogIHVuZGVmaW5lZDQgKnVuYWZmX3I5OwogIHVuZGVmaW5lZDQgKnB1VmFyMTsKICB1bmRlZmluZWQ0ICp1bmFmZl9yMTA7CiAgdW5kZWZpbmVkOCB1VmFyMjsKICB1bmRlZmluZWQ4IHVWYXIzOwogIAogIHVWYXIzID0gQ09OQ0FUNDQodW5hZmZfcjUsdW5hZmZfcjQpOwogIHdoaWxlKCB0cnVlICkgewogICAgdVZhcjIgPSBmdW5jXzB4MGM0ODYwZDgoKnVuYWZmX3I3LHVuYWZmX3I3WzFdLHBhcmFtXzMscGFyYW1fNCk7CiAgICB1VmFyMyA9IGZ1bmNfMHgwYzQ4NWQ2YygoaW50KXVWYXIzLChpbnQpKCh1bG9uZ2xvbmcpdVZhcjMgPj4gMHgyMCksKGludCl1VmFyMiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIChpbnQpKCh1bG9uZ2xvbmcpdVZhcjIgPj4gMHgyMCkpOwogICAgaWYgKHVuYWZmX3I2ID09IHVuYWZmX3I4KSBicmVhazsKICAgIHBhcmFtXzMgPSB1bmFmZl9yNlstMl07CiAgICBwYXJhbV80ID0gdW5hZmZfcjZbLTFdOwogICAgdW5hZmZfcjYgPSB1bmFmZl9yNiArIC0yOwogICAgdW5hZmZfcjcgPSB1bmFmZl9yNyArIDI7CiAgfQogIGRvIHsKICAgIHB1VmFyMSA9IHVuYWZmX3I5ICsgMjsKICAgICp1bmFmZl9yOSA9IHVuYWZmX3I5WzJdOwogICAgdW5hZmZfcjlbMV0gPSB1bmFmZl9yOVszXTsKICAgIHVuYWZmX3I5ID0gcHVWYXIxOwogIH0gd2hpbGUgKHVuYWZmX3IxMCAhPSBwdVZhcjEpOwogIHJldHVybiB1VmFyMzsKfQoKCg==
+//  @ 0xc3fc18c  (thumb)
+
+undefined8 FUN_0c3fc18c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 unaff_r4;
+  undefined4 unaff_r5;
+  undefined4 *unaff_r6;
+  undefined4 *unaff_r7;
+  undefined4 *unaff_r8;
+  undefined4 *unaff_r9;
+  undefined4 *puVar1;
+  undefined4 *unaff_r10;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  
+  uVar3 = CONCAT44(unaff_r5,unaff_r4);
+  while( true ) {
+    uVar2 = func_0x0c4860d8(*unaff_r7,unaff_r7[1],param_3,param_4);
+    uVar3 = func_0x0c485d6c((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),(int)uVar2,
+                            (int)((ulonglong)uVar2 >> 0x20));
+    if (unaff_r6 == unaff_r8) break;
+    param_3 = unaff_r6[-2];
+    param_4 = unaff_r6[-1];
+    unaff_r6 = unaff_r6 + -2;
+    unaff_r7 = unaff_r7 + 2;
+  }
+  do {
+    puVar1 = unaff_r9 + 2;
+    *unaff_r9 = unaff_r9[2];
+    unaff_r9[1] = unaff_r9[3];
+    unaff_r9 = puVar1;
+  } while (unaff_r10 != puVar1);
+  return uVar3;
+}
+
+

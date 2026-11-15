@@ -1,1 +1,24 @@
-Ly8gIEAgMHhjMzMxMTg4ICAodGh1bWIpCgpieXRlICogRlVOXzBjMzMxMTg4KGludCBwYXJhbV8xLHVpbnQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsYnl0ZSAqcGFyYW1fNCkKCnsKICBieXRlIGJWYXIxOwogIGJ5dGUgKnBiVmFyMjsKICBib29sIGluX1pSOwogIGJvb2wgaW5fQ1k7CiAgCiAgYlZhcjEgPSAoYnl0ZSkocGFyYW1fMiA8PCAxKTsKICBpZiAoIWluX0NZIHx8IGluX1pSKSB7CiAgICBwYlZhcjIgPSBwYXJhbV80ICsgLTE7CiAgICAqcGFyYW1fNCA9IGJWYXIxIHwgMTsKICB9CiAgZWxzZSB7CiAgICBwYlZhcjIgPSBwYXJhbV80ICsgLTI7CiAgICAqcGFyYW1fNCA9IChieXRlKShwYXJhbV8yID4+IDcpOwogICAgKihieXRlICopKHBhcmFtXzEgKyAtMSkgPSBiVmFyMTsKICB9CiAgcmV0dXJuIHBiVmFyMjsKfQoKCg==
+//  @ 0xc331188  (thumb)
+
+byte * FUN_0c331188(int param_1,uint param_2,undefined4 param_3,byte *param_4)
+
+{
+  byte bVar1;
+  byte *pbVar2;
+  bool in_ZR;
+  bool in_CY;
+  
+  bVar1 = (byte)(param_2 << 1);
+  if (!in_CY || in_ZR) {
+    pbVar2 = param_4 + -1;
+    *param_4 = bVar1 | 1;
+  }
+  else {
+    pbVar2 = param_4 + -2;
+    *param_4 = (byte)(param_2 >> 7);
+    *(byte *)(param_1 + -1) = bVar1;
+  }
+  return pbVar2;
+}
+
+

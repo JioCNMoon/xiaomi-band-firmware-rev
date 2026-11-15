@@ -1,1 +1,21 @@
-Ly8gd2V0X21vZGVfZXhpdCBAIDB4YzQxZmI5OCAgKEZVTl8wYzNhMjY1OCkKCnZvaWQgd2V0X21vZGVfZXhpdCh2b2lkKQoKewogIGlmIChpUmFtMjAxMGU4OGMgPT0gMCkgewogICAgZnVuY18weDBjMTMwZDIwKDMsMHgyY2I4ODc2MCwweDJjYjg2MjljLDB4MmNkMWQzZDAsMHgyY2I5MWY4Yyk7CiAgfQogIGVsc2UgewogICAgdVJhbTIwMTBlN2QwID0gMTsKICAgIGlmIChpUmFtMjAxMGU4ODggIT0gMCkgewogICAgICBjbG9ja19ldmVudGJ1c19jYigpOwogICAgfQogICAgaWYgKGlSYW0yMDEwZTg4NCAhPSAwKSB7CiAgICAgIGZ1bmNfMHgwYzQxZmFkMCgpOwogICAgfQogIH0KICByZXR1cm47Cn0KCgo=
+// wet_mode_exit @ 0xc41fb98  (FUN_0c3a2658)
+
+void wet_mode_exit(void)
+
+{
+  if (iRam2010e88c == 0) {
+    func_0x0c130d20(3,0x2cb88760,0x2cb8629c,0x2cd1d3d0,0x2cb91f8c);
+  }
+  else {
+    uRam2010e7d0 = 1;
+    if (iRam2010e888 != 0) {
+      clock_eventbus_cb();
+    }
+    if (iRam2010e884 != 0) {
+      func_0x0c41fad0();
+    }
+  }
+  return;
+}
+
+

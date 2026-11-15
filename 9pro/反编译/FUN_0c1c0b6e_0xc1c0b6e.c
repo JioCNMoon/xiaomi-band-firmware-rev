@@ -1,1 +1,13 @@
-Ly8gIEAgMHhjMWMwYjZlICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjMGI2ZSh1bmRlZmluZWQ0IHBhcmFtXzEsc2hvcnQgcGFyYW1fMikKCnsKICBzaG9ydCBzVmFyMTsKICAKICBzVmFyMSA9IEZVTl8wYzFiYmNjOCgpOwogIGRlbGF5X3VwZGF0ZV92aWV3X2NiKHBhcmFtXzEsKGludCkoc2hvcnQpKHNWYXIxICsgcGFyYW1fMiksMCk7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1c0b6e  (thumb)
+
+void FUN_0c1c0b6e(undefined4 param_1,short param_2)
+
+{
+  short sVar1;
+  
+  sVar1 = FUN_0c1bbcc8();
+  delay_update_view_cb(param_1,(int)(short)(sVar1 + param_2),0);
+  return;
+}
+
+

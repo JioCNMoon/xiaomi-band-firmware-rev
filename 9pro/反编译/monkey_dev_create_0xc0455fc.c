@@ -1,1 +1,24 @@
-Ly8gbW9ua2V5X2Rldl9jcmVhdGUgQCAweGMwNDU1ZmMgICh0aHVtYikKCmNoYXIgbW9ua2V5X2Rldl9jcmVhdGUodm9pZCkKCnsKICBpbnQgaVZhcjE7CiAgY2hhciBjVmFyMjsKICBpbnQgaVZhcjM7CiAgY2hhciBhY1N0YWNrXzE0IFs0XTsKICAKICBjVmFyMiA9ICdcMCc7CiAgaVZhcjMgPSA1OwogIGFjU3RhY2tfMTRbMF0gPSAnXDAnOwogIHdoaWxlICgoaVZhcjEgPSBtb25rZXlfY3JlYXRlKDAsYWNTdGFja18xNCwxKSwgaVZhcjEgPCAwIHx8CiAgICAgICAgIChjVmFyMiA9IGFjU3RhY2tfMTRbMF0sIGFjU3RhY2tfMTRbMF0gIT0gJ3MnKSkpIHsKICAgIGlWYXIzID0gaVZhcjMgKyAtMTsKICAgIGlmIChpVmFyMyA9PSAwKSB7CiAgICAgIHJldHVybiBjVmFyMjsKICAgIH0KICB9CiAgcmV0dXJuICdzJzsKfQoKCg==
+// monkey_dev_create @ 0xc0455fc  (thumb)
+
+char monkey_dev_create(void)
+
+{
+  int iVar1;
+  char cVar2;
+  int iVar3;
+  char acStack_14 [4];
+  
+  cVar2 = '\0';
+  iVar3 = 5;
+  acStack_14[0] = '\0';
+  while ((iVar1 = monkey_create(0,acStack_14,1), iVar1 < 0 ||
+         (cVar2 = acStack_14[0], acStack_14[0] != 's'))) {
+    iVar3 = iVar3 + -1;
+    if (iVar3 == 0) {
+      return cVar2;
+    }
+  }
+  return 's';
+}
+
+

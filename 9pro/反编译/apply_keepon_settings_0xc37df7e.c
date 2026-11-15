@@ -1,1 +1,23 @@
-Ly8gYXBwbHlfa2VlcG9uX3NldHRpbmdzIEAgMHhjMzdkZjdlICAodGh1bWIpCgp2b2lkIGFwcGx5X2tlZXBvbl9zZXR0aW5ncwogICAgICAgICAgICAgICAodW5kZWZpbmVkNCBwYXJhbV8xLHVuZGVmaW5lZDQgcGFyYW1fMix1bmRlZmluZWQ0IHBhcmFtXzMsdW5kZWZpbmVkNCBwYXJhbV80KQoKewogIHVuZGVmaW5lZDQgdVN0YWNrXzFjOwogIHVuZGVmaW5lZDQgdVN0YWNrXzE4OwogIHVuZGVmaW5lZDQgdVN0YWNrXzE0OwogIHVuZGVmaW5lZDQgdVN0YWNrXzEwOwogIHVuZGVmaW5lZDQgdVN0YWNrX2M7CiAgCiAgdVN0YWNrX2MgPSAweDNmODAwMDAwOwogIHVTdGFja18xYyA9IHBhcmFtXzQ7CiAgdVN0YWNrXzE4ID0gcGFyYW1fNDsKICB1U3RhY2tfMTQgPSBwYXJhbV80OwogIHVTdGFja18xMCA9IHBhcmFtXzQ7CiAgZnVuY18weDBjNDI2MTkwKCZ1U3RhY2tfMWMscGFyYW1fMSk7CiAgYXBwbHlfc2NyZWVuX3N0YXRlX2NoYW5nZSgmdVN0YWNrXzFjKTsKICByZXR1cm47Cn0KCgo=
+// apply_keepon_settings @ 0xc37df7e  (thumb)
+
+void apply_keepon_settings
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_c = 0x3f800000;
+  uStack_1c = param_4;
+  uStack_18 = param_4;
+  uStack_14 = param_4;
+  uStack_10 = param_4;
+  func_0x0c426190(&uStack_1c,param_1);
+  apply_screen_state_change(&uStack_1c);
+  return;
+}
+
+

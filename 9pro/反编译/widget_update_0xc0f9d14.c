@@ -1,1 +1,16 @@
-Ly8gd2lkZ2V0X3VwZGF0ZSBAIDB4YzBmOWQxNCAgKHRodW1iKQoKdW5kZWZpbmVkNAp3aWRnZXRfdXBkYXRlKHVuZGVmaW5lZDQgcGFyYW1fMSx1bmRlZmluZWQ0IHBhcmFtXzIsdW5kZWZpbmVkNCBwYXJhbV8zLHVuZGVmaW5lZDQgcGFyYW1fNCkKCnsKICB1bmRlZmluZWQ0IHVWYXIxOwogIAogIEZVTl8wYzBmOGZlOChwYXJhbV8xLDB4MTAwLHBhcmFtXzMscGFyYW1fNCxwYXJhbV80KTsKICBGVU5fMGMwZjhmZTgocGFyYW1fMSwxKTsKICB1VmFyMSA9IGFwcF9hbGlwYXlfcmVnaXN0ZXIocGFyYW1fMSk7CiAgRlVOXzBjMGY5Y2MyKHBhcmFtXzEscGFyYW1fMik7CiAgcmV0dXJuIHVWYXIxOwp9CgoK
+// widget_update @ 0xc0f9d14  (thumb)
+
+undefined4
+widget_update(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  FUN_0c0f8fe8(param_1,0x100,param_3,param_4,param_4);
+  FUN_0c0f8fe8(param_1,1);
+  uVar1 = app_alipay_register(param_1);
+  FUN_0c0f9cc2(param_1,param_2);
+  return uVar1;
+}
+
+

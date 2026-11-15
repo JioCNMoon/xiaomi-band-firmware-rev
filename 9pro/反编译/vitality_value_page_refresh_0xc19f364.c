@@ -1,1 +1,13 @@
-Ly8gdml0YWxpdHlfdmFsdWVfcGFnZV9yZWZyZXNoIEAgMHhjMTlmMzY0ICAodGh1bWIpCgp2b2lkIHZpdGFsaXR5X3ZhbHVlX3BhZ2VfcmVmcmVzaCh2b2lkKQoKewogIGludCB1bmFmZl9yNDsKICAKICBmdW5jXzB4MGMxOWYzNGMoKTsKICAqKHVuZGVmaW5lZDQgKikodW5hZmZfcjQgKyAweDRjKSA9IDA7CiAgcmV0dXJuOwp9CgoK
+// vitality_value_page_refresh @ 0xc19f364  (thumb)
+
+void vitality_value_page_refresh(void)
+
+{
+  int unaff_r4;
+  
+  func_0x0c19f34c();
+  *(undefined4 *)(unaff_r4 + 0x4c) = 0;
+  return;
+}
+
+

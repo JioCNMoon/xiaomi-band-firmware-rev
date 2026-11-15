@@ -1,1 +1,10 @@
-Ly8gdXBkYXRlX2xhdGVzdF93ZWF0aGVyIEAgMHhjMzhkZmY0ICAodGh1bWIpCgp2b2lkIHVwZGF0ZV9sYXRlc3Rfd2VhdGhlcih2b2lkKQoKewogIEZVTl8wYzM4ZGZkMCgpOwogIHJldHVybjsKfQoKCg==
+// update_latest_weather @ 0xc38dff4  (thumb)
+
+void update_latest_weather(void)
+
+{
+  FUN_0c38dfd0();
+  return;
+}
+
+

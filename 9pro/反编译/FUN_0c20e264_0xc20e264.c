@@ -1,1 +1,12 @@
-Ly8gIEAgMHhjMjBlMjY0ICAodGh1bWIpCgp2b2lkIEZVTl8wYzIwZTI2NCh1bmRlZmluZWQ0IHBhcmFtXzEsaW50IHBhcmFtXzIpCgp7CiAgaWYgKHBhcmFtXzIgPT0gMHgxMikgewogICAgRlVOXzBjMjBkODc0KCk7CiAgfQogIHJldHVybjsKfQoKCg==
+//  @ 0xc20e264  (thumb)
+
+void FUN_0c20e264(undefined4 param_1,int param_2)
+
+{
+  if (param_2 == 0x12) {
+    FUN_0c20d874();
+  }
+  return;
+}
+
+

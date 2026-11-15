@@ -1,1 +1,45 @@
-Ly8gc3BvcnRfZGF0YV9wcmVwYXJlIEAgMHhjNWE0ZTUwICAoRlVOXzBjM2EyNjU4KQoKdm9pZCBzcG9ydF9kYXRhX3ByZXBhcmUodm9pZCkKCnsKICBjaGFyIGNWYXIxOwogIGludCBpVmFyMjsKICB1bmRlZmluZWQ0IGluX3IzOwogIAogIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiZTIxMzgsMHgyY2I4ZDQ3NCwweDJjZDNkZjU4LGluX3IzKTsKICBmaW5pc2hfcGFpcl9wcm9jZWR1cmFsX3Rhc2soKTsKICBmdW5jXzB4MGM0YzdiYTgodVJhbTIwMTFmOThjKTsKICBpVmFyMiA9IHdpZGdldF9ldmVudF9yZWNvcmQoKTsKICBpZiAoaVZhcjIgPT0gMSkgewogICAgaWYgKGlSYW0yMDExZjk3YyA9PSAwKSB7CiAgICAgIGZ1bmNfMHgwYzEzMGQyMCg2LDB4MmNiZTYxOTQsMHgyY2JlNWQ5YywweDJjZDNlMGE4LGluX3IzKTsKICAgIH0KICAgIGVsc2UgewogICAgICBjVmFyMSA9IGNSYW0yMDExZjkzNDsKICAgICAgaWYgKGNSYW0yMDExZjkzNCA9PSAnXDAnKSB7CiAgICAgICAgZnVuY18weDBjOWFlYTk4KCk7CiAgICAgICAgY1JhbTIwMTFmOTM0ID0gJ1x4MDEnOwogICAgICAgIGNSYW0yMDExZjkzNSA9IGNWYXIxOwogICAgICB9CiAgICB9CiAgICBtaXdlYXJfYmluZF9pbmZvX2hhbmRsZXIoKTsKICAgIGlmICgqKGludCAqKShpUmFtMjAxMWY5OWMgKyAweDQwKSAhPSAwKSB7CiAgICAgIGZ1bmNfMHgwYzk5MDhkYygpOwpMQUJfMGM1YTRlOTI6CiAgICAgIHNob3dfcGFpcl9oZWxwKCk7CiAgICAgIHJldHVybjsKICAgIH0KICB9CiAgZWxzZSBpZiAoaVZhcjIgPT0gMikgewogICAgbWl3ZWFyX2JpbmRfaW5mb19oYW5kbGVyKCk7CiAgICBpZiAoKihpbnQgKikoaVJhbTIwMTFmOTljICsgMHgxOCkgIT0gMCkgewogICAgICBmdW5jXzB4MGM5OTA4ZGMoKTsKICAgICAgZ290byBMQUJfMGM1YTRlOTI7CiAgICB9CiAgfQogIHNob3dfcGFpcl9oZWxwKCk7CiAgcmV0dXJuOwp9CgoK
+// sport_data_prepare @ 0xc5a4e50  (FUN_0c3a2658)
+
+void sport_data_prepare(void)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 in_r3;
+  
+  func_0x0c130d20(6,0x2cbe2138,0x2cb8d474,0x2cd3df58,in_r3);
+  finish_pair_procedural_task();
+  func_0x0c4c7ba8(uRam2011f98c);
+  iVar2 = widget_event_record();
+  if (iVar2 == 1) {
+    if (iRam2011f97c == 0) {
+      func_0x0c130d20(6,0x2cbe6194,0x2cbe5d9c,0x2cd3e0a8,in_r3);
+    }
+    else {
+      cVar1 = cRam2011f934;
+      if (cRam2011f934 == '\0') {
+        func_0x0c9aea98();
+        cRam2011f934 = '\x01';
+        cRam2011f935 = cVar1;
+      }
+    }
+    miwear_bind_info_handler();
+    if (*(int *)(iRam2011f99c + 0x40) != 0) {
+      func_0x0c9908dc();
+LAB_0c5a4e92:
+      show_pair_help();
+      return;
+    }
+  }
+  else if (iVar2 == 2) {
+    miwear_bind_info_handler();
+    if (*(int *)(iRam2011f99c + 0x18) != 0) {
+      func_0x0c9908dc();
+      goto LAB_0c5a4e92;
+    }
+  }
+  show_pair_help();
+  return;
+}
+
+

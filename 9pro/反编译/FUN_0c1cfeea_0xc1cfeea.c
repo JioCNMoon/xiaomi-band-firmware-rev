@@ -1,1 +1,11 @@
-Ly8gIEAgMHhjMWNmZWVhICAodGh1bWIpCgp2b2lkIEZVTl8wYzFjZmVlYSh1bmRlZmluZWQ0IHBhcmFtXzEpCgp7CiAgY29tcGFzc190ZXN0KHBhcmFtXzEsMSk7CiAgRlVOXzBjMWJiYWJhKHBhcmFtXzEsMik7CiAgcmV0dXJuOwp9CgoK
+//  @ 0xc1cfeea  (thumb)
+
+void FUN_0c1cfeea(undefined4 param_1)
+
+{
+  compass_test(param_1,1);
+  FUN_0c1bbaba(param_1,2);
+  return;
+}
+
+
