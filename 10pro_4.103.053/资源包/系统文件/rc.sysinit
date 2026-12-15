@@ -1,0 +1,17 @@
+set +e
+       mount -t procfs "/proc"
+mount -t tmpfs /tmp
+pmconfig stay normal
+echo "mount /resource"
+mount -t romfs /dev/resource /resource
+echo "mount /data"
+mount -t yaffs -o autoformat /dev/nand_data /data
+echo "mount /watchface"
+losetup -r /dev/loop0 /resource/watchface.bin
+mount -t romfs /dev/loop0 /watchface
+echo "mount /font"
+losetup -r /dev/loop1 /resource/font.bin
+mount -t romfs /dev/loop1 /font
+echo "mount /i18n"
+losetup -r /dev/loop2 /resource/i18n.bin
+mount -t romfs /dev/loop2 /i18n

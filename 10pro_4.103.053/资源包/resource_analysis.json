@@ -1,0 +1,271 @@
+{
+  "file": "vela_resource.bin",
+  "size": 171755520,
+  "sha256": "e80a8772935814afbd56365e003521bf47f5b11eeeeaf3ff659536ce60bc6c78",
+  "format": "NuttX 定制 romfs (外层 /resource + 3 个挂载点)",
+  "romfs_magic": "-rom1fs-",
+  "romfs_size": 171754096,
+  "volume_name": "rom 6a71ab02",
+  "top_inodes": [
+    {
+      "idx": 0,
+      "name": ".",
+      "f0": 73,
+      "f1": 32,
+      "f2": 0,
+      "f3": 3523215255,
+      "offset": 32
+    },
+    {
+      "idx": 1,
+      "name": "..",
+      "f0": 96,
+      "f1": 32,
+      "f2": 0,
+      "f3": 3520200576,
+      "offset": 64
+    },
+    {
+      "idx": 2,
+      "name": "watchface",
+      "f0": 59080937,
+      "f1": 128,
+      "f2": 0,
+      "f3": 3081939153,
+      "offset": 96
+    },
+    {
+      "idx": 3,
+      "name": "aod",
+      "f0": 1167209,
+      "f1": 160,
+      "f2": 0,
+      "f3": 2659109879,
+      "offset": 128
+    },
+    {
+      "idx": 4,
+      "name": "362150007",
+      "f0": 40985,
+      "f1": 192,
+      "f2": 0,
+      "f3": 1620638918,
+      "offset": 160
+    },
+    {
+      "idx": 5,
+      "name": "resource.bin",
+      "f0": 40914,
+      "f1": 0,
+      "f2": 40680,
+      "f3": 3921969412,
+      "offset": 192
+    }
+  ],
+  "mount_points": [
+    {
+      "path": "/resource",
+      "source": "外层 romfs @0x0",
+      "size": 171755520
+    },
+    {
+      "path": "/watchface",
+      "source": "/resource/watchface.bin via loop0",
+      "note": "表盘 romfs"
+    },
+    {
+      "path": "/font",
+      "source": "/resource/font.bin via loop1",
+      "note": "字体 romfs"
+    },
+    {
+      "path": "/i18n",
+      "source": "/resource/i18n.bin via loop2",
+      "note": "多语言 romfs"
+    },
+    {
+      "path": "/etc",
+      "source": "内嵌 etc romfs",
+      "count": 2
+    }
+  ],
+  "watchfaces": {
+    "count": 17,
+    "list": [
+      {
+        "idx": 0,
+        "offset": "0xe0",
+        "flags": "0x5aa53412",
+        "img_info": "0x80000",
+        "dims": "0x1000000",
+        "span_bytes": 40816,
+        "file": "watchface_00_0x000000E0.bin",
+        "sha256": "68225f1596889c1e"
+      },
+      {
+        "idx": 1,
+        "offset": "0xa050",
+        "flags": "0x5aa53412",
+        "img_info": "0x80000",
+        "dims": "0x1000000",
+        "span_bytes": 18384,
+        "file": "watchface_01_0x0000A050.bin",
+        "sha256": "4cf316513d9e9159"
+      },
+      {
+        "idx": 2,
+        "offset": "0xe820",
+        "flags": "0x5aa53412",
+        "img_info": "0x80000",
+        "dims": "0x1000000",
+        "span_bytes": 47360,
+        "file": "watchface_02_0x0000E820.bin",
+        "sha256": "2368c8767aa645b1"
+      },
+      {
+        "idx": 3,
+        "offset": "0x1a120",
+        "flags": "0x5aa53412",
+        "img_info": "0x80000",
+        "dims": "0x2000200",
+        "span_bytes": 84080,
+        "file": "watchface_03_0x0001A120.bin",
+        "sha256": "fba6fa3702ab0038"
+      },
+      {
+        "idx": 4,
+        "offset": "0x2e990",
+        "flags": "0x5aa53412",
+        "img_info": "0x80000",
+        "dims": "0x2000200",
+        "span_bytes": 93840,
+        "file": "watchface_04_0x0002E990.bin",
+        "sha256": "35b4e492337e9f15"
+      },
+      {
+        "idx": 5,
+        "offset": "0x45820",
+        "flags": "0x5aa53412",
+        "img_info": "0x80000",
+        "dims": "0x2000200",
+        "span_bytes": 882560,
+        "file": "watchface_05_0x00045820.bin",
+        "sha256": "0bb168408f885e91"
+      },
+      {
+        "idx": 6,
+        "offset": "0x11cfa0",
+        "flags": "0x5aa53412",
+        "img_info": "0x3090000",
+        "dims": "0x3000600",
+        "span_bytes": 22461824,
+        "file": "watchface_06_0x0011CFA0.bin",
+        "sha256": "453ba3e432e8275f"
+      },
+      {
+        "idx": 7,
+        "offset": "0x1688d20",
+        "flags": "0x5aa53412",
+        "img_info": "0x3090000",
+        "dims": "0x8000600",
+        "span_bytes": 13648656,
+        "file": "watchface_07_0x01688D20.bin",
+        "sha256": "01800e7b08e5c2b5"
+      },
+      {
+        "idx": 8,
+        "offset": "0x238d030",
+        "flags": "0x5aa53412",
+        "img_info": "0x3090000",
+        "dims": "0x4000600",
+        "span_bytes": 1220864,
+        "file": "watchface_08_0x0238D030.bin",
+        "sha256": "20d8cb9c851742c5"
+      },
+      {
+        "idx": 9,
+        "offset": "0x24b7130",
+        "flags": "0x5aa53412",
+        "img_info": "0x3090000",
+        "dims": "0x6000600",
+        "span_bytes": 4885104,
+        "file": "watchface_09_0x024B7130.bin",
+        "sha256": "4c0501594e8ddcbf"
+      },
+      {
+        "idx": 10,
+        "offset": "0x295fba0",
+        "flags": "0x5aa53412",
+        "img_info": "0x3090000",
+        "dims": "0x8000600",
+        "span_bytes": 3546240,
+        "file": "watchface_10_0x0295FBA0.bin",
+        "sha256": "76548f8e648dc2c1"
+      },
+      {
+        "idx": 11,
+        "offset": "0x2cc1820",
+        "flags": "0x5aa53412",
+        "img_info": "0x3090000",
+        "dims": "0x8000600",
+        "span_bytes": 926320,
+        "file": "watchface_11_0x02CC1820.bin",
+        "sha256": "46bbebf25871ca07"
+      },
+      {
+        "idx": 12,
+        "offset": "0x2da3a90",
+        "flags": "0x5aa53412",
+        "img_info": "0x3090000",
+        "dims": "0x2000600",
+        "span_bytes": 365248,
+        "file": "watchface_12_0x02DA3A90.bin",
+        "sha256": "4ced3ba5a3d18911"
+      },
+      {
+        "idx": 13,
+        "offset": "0x2dfcd50",
+        "flags": "0x5aa53412",
+        "img_info": "0x3090000",
+        "dims": "0x6000600",
+        "span_bytes": 3838176,
+        "file": "watchface_13_0x02DFCD50.bin",
+        "sha256": "fdadfa6d13612619"
+      },
+      {
+        "idx": 14,
+        "offset": "0x31a5e30",
+        "flags": "0x5aa53412",
+        "img_info": "0x3090000",
+        "dims": "0x2000600",
+        "span_bytes": 2798272,
+        "file": "watchface_14_0x031A5E30.bin",
+        "sha256": "18b655a53b2f8cd2"
+      },
+      {
+        "idx": 15,
+        "offset": "0x34510f0",
+        "flags": "0x5aa53412",
+        "img_info": "0x3090000",
+        "dims": "0x2000600",
+        "span_bytes": 681424,
+        "file": "watchface_15_0x034510F0.bin",
+        "sha256": "fcd1538e13546c29"
+      },
+      {
+        "idx": 16,
+        "offset": "0x34f76c0",
+        "flags": "0x5aa53412",
+        "img_info": "0x80000",
+        "dims": "0x6000600",
+        "span_bytes": 4194304,
+        "file": "watchface_16_0x034F76C0.bin",
+        "sha256": "f2882187b6140899"
+      }
+    ]
+  },
+  "system_files": [
+    "rc.sysinit",
+    "build.prop"
+  ]
+}
