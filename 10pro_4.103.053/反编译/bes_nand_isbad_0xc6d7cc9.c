@@ -1,0 +1,15 @@
+// bes_nand_isbad @ 0xc6d7cc9  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined2 bes_nand_isbad(undefined4 param_1,int param_2)
+
+{
+  if ((param_2 == 0) || (*(int *)(param_2 + 0x20) == 0)) {
+    func_0x0ca4ef40(3,0,_LAB_0c6d7cf8,_DAT_0c6d7cf4,_DAT_0c6d7cf0);
+    return 0;
+  }
+  return *(undefined2 *)(*(int *)(param_2 + 0x20) + 8);
+}
+
+

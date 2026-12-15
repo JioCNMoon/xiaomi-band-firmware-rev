@@ -1,0 +1,18 @@
+// panel_rail_init @ 0xc850f99  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void panel_rail_init(undefined4 param_1,int param_2)
+
+{
+  if (param_2 == 0) {
+    func_0x0ca4ef40(3,0,_DAT_0c850fd0,_DAT_0c850fcc,_DAT_0c850fc8);
+  }
+  else if (*(int *)(param_2 + 0x18) != 0) {
+    func_0x0c84e03c();
+    *(undefined4 *)(param_2 + 0x18) = 0;
+  }
+  return;
+}
+
+

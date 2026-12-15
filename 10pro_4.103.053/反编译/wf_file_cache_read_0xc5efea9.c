@@ -1,0 +1,17 @@
+// wf_file_cache_read @ 0xc5efea9  (thumb)
+
+int wf_file_cache_read(int param_1)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 0x10) == 0) {
+    iVar1 = -1;
+  }
+  else {
+    iVar1 = -(uint)(*(int *)(param_1 + 4) == 0);
+  }
+  return iVar1;
+}
+
+
