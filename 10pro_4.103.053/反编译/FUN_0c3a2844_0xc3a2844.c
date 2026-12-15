@@ -1,0 +1,22 @@
+// FUN_0c3a2844 @ 0xc3a2844  (thumb)
+
+void FUN_0c3a2844(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5,undefined4 param_6)
+
+{
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined1 uStack_20;
+  
+  uStack_30 = FUN_0c3a1168(param_2);
+  uStack_28 = param_5;
+  uStack_24 = param_6;
+  uStack_20 = 1;
+  uStack_2c = param_3;
+  FUN_0c3a2270(param_1,&uStack_30);
+  return;
+}
+
+

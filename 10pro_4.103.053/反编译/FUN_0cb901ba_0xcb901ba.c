@@ -1,0 +1,21 @@
+// FUN_0cb901ba @ 0xcb901ba  (thumb)
+
+undefined1 FUN_0cb901ba(undefined4 param_1,int param_2)
+
+{
+  undefined1 uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  
+  if (param_2 != 0) {
+    uVar2 = FUN_0cbb5f3c(*(ushort *)(param_2 + 6) + 8);
+    iVar3 = FUN_0cb8630c(param_1);
+    func_0x0cbbb388(uVar2,param_2,*(ushort *)(param_2 + 6) + 8);
+    *(undefined4 *)(iVar3 + 0xc) = uVar2;
+    uVar1 = FUN_0cb86450(1,0xcb8dacd,iVar3);
+    return uVar1;
+  }
+  return 1;
+}
+
+

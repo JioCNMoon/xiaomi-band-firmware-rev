@@ -1,0 +1,31 @@
+// FUN_0c91c9d8 @ 0xc91c9d8  (thumb)
+
+undefined4 FUN_0c91c9d8(int param_1,int *param_2,int *param_3,int *param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar2 = *param_4;
+  *param_4 = iVar2 + -8;
+  if (iVar2 + -8 < 1) {
+LAB_0c91ca44:
+    *param_2 = param_1 + 8;
+    return 0;
+  }
+  iVar2 = *param_3 + *(int *)(param_1 + 0xc);
+  *param_3 = iVar2;
+  for (iVar3 = *(int *)(param_1 + 0xc) * 0x15 + 0x1b; -1 < iVar3;
+      iVar3 = *(int *)(iVar1 + 4) * 0x15 + 0x1b + iVar3) {
+    iVar1 = param_1 + 8 + iVar3;
+    if (*param_4 < iVar3) break;
+    if (*param_4 <= iVar3) goto LAB_0c91ca44;
+    iVar2 = iVar2 + *(int *)(iVar1 + 4);
+    *param_3 = iVar2;
+  }
+  FUN_0ca4ef40(3,0,0x2ccdbab4,0x2cc0a628,0x2ce0896c,iVar3);
+  return 0xffffffff;
+}
+
+

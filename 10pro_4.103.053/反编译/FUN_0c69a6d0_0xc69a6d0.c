@@ -1,0 +1,10 @@
+// FUN_0c69a6d0 @ 0xc69a6d0  (thumb)
+
+int FUN_0c69a6d0(int param_1)
+
+{
+  func_0x0c597830(param_1 + 0x40c);
+  return param_1 + 0x40c;
+}
+
+

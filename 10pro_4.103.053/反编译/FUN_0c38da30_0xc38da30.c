@@ -1,0 +1,30 @@
+// FUN_0c38da30 @ 0xc38da30  (thumb)
+
+float FUN_0c38da30(float param_1,int param_2)
+
+{
+  short sVar1;
+  
+  sVar1 = *(short *)(param_2 + 0x10);
+  if (sVar1 == 0xb) {
+    param_1 = param_1 - 1.0;
+    return param_1 * param_1 * param_1 + 1.0;
+  }
+  if (sVar1 == 0xc) {
+    param_1 = param_1 + param_1;
+    if (-1 < (int)((uint)(param_1 < 1.0) << 0x1f)) {
+      param_1 = param_1 - 2.0;
+      return (param_1 * param_1 * param_1 + 2.0) * 0.5;
+    }
+    param_1 = param_1 * 0.5 * param_1 * param_1;
+  }
+  else {
+    if (sVar1 != 10) {
+      return 1.0;
+    }
+    param_1 = param_1 * param_1 * param_1;
+  }
+  return param_1;
+}
+
+

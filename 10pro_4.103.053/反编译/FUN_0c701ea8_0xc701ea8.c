@@ -1,0 +1,25 @@
+// FUN_0c701ea8 @ 0xc701ea8  (thumb)
+
+void FUN_0c701ea8(void)
+
+{
+  undefined1 auStack_1c0 [436];
+  
+  FUN_0ca4ef40(6,0,0x2cc790a8,0x2cc79554,0x2cdd54e8);
+  func_0x0c596e18(auStack_1c0,0,0x1b0);
+  FUN_0c8a99ac(auStack_1c0,0x190000);
+  FUN_0c8a993c(auStack_1c0,0);
+  FUN_0c8a9284(auStack_1c0,1);
+  FUN_0c8a929c(auStack_1c0,1);
+  FUN_0c8a92b4(auStack_1c0,1);
+  FUN_0c8a92cc(auStack_1c0,1);
+  FUN_0c8a9264(auStack_1c0,0xffffffff);
+  FUN_0c8a91dc(auStack_1c0,0xc7018b1);
+  FUN_0c8a91ec(auStack_1c0,0xc701889);
+  FUN_0c8a9194(auStack_1c0,1);
+  FUN_0c8a915c(auStack_1c0,0xc701879);
+  FUN_0c8a9314(auStack_1c0);
+  return;
+}
+
+

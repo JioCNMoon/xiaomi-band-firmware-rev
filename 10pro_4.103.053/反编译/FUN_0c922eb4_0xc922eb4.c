@@ -1,0 +1,32 @@
+// FUN_0c922eb4 @ 0xc922eb4  (thumb)
+
+void FUN_0c922eb4(uint param_1,byte *param_2,int *param_3)
+
+{
+  uint uVar1;
+  byte bVar2;
+  int iVar3;
+  float fVar4;
+  
+  if (param_1 < 0x3d) {
+    iVar3 = 1;
+    uVar1 = param_1 & 0xff;
+  }
+  else {
+    fVar4 = (float)FPRoundInt((float)param_1 / 60.0,0x20,1,0);
+    iVar3 = (uint)(0.0 < fVar4) * (int)fVar4;
+    fVar4 = (float)FPRoundInt((float)param_1 / fVar4,0x20,1,0);
+    uVar1 = (uint)(0.0 < fVar4) * (int)fVar4 & 0xff;
+  }
+  *param_3 = iVar3;
+  *param_2 = (byte)uVar1;
+  FUN_0ca4ef40(6,0,0x2ccdd148,0x2cbe45d0,0x2ce0954c,param_1,*param_3,uVar1);
+  bVar2 = *param_2;
+  if (0x3b < bVar2) {
+    bVar2 = 0x3c;
+  }
+  *param_2 = bVar2;
+  return;
+}
+
+

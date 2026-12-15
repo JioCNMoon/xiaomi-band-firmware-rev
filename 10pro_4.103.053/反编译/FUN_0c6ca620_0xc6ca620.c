@@ -1,0 +1,32 @@
+// FUN_0c6ca620 @ 0xc6ca620  (thumb)
+
+void FUN_0c6ca620(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  
+  iVar3 = *(int *)(param_1 + 0xc);
+  if ((((iVar3 == 0) || (*(char *)(iVar3 + 0x30) == '\0')) || (*(int *)(iVar3 + 4) == 0)) ||
+     ((*(int *)(iVar3 + 0xc) == 0 || (*(int *)(iVar3 + 0x10) == 0)))) {
+    return;
+  }
+  func_0x0c5972e8();
+  if (*(int *)(iVar3 + 0x34) != 0) {
+    func_0x0c5972e8();
+  }
+  *(undefined4 *)(iVar3 + 8) = 0;
+  iVar1 = func_0x0c595db0(**(undefined4 **)(iVar3 + 0x10));
+  if (iVar1 != 0) {
+    func_0x0c596428(**(undefined4 **)(iVar3 + 0xc));
+    uVar2 = FUN_0c6ca1f8(*(undefined4 *)(iVar3 + 4),iVar1);
+    *(undefined4 *)(iVar3 + 8) = uVar2;
+    (*(code *)0x2c6c0d)(uVar2,0xc6c992d,5,iVar3);
+    return;
+  }
+  FUN_0ca4ef40(4,0,0x2cc6d308,0x2cc6cf4c,0x2cdd1ec0);
+  return;
+}
+
+

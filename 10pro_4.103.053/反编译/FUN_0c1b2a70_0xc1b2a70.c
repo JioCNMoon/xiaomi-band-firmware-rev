@@ -1,0 +1,29 @@
+// FUN_0c1b2a70 @ 0xc1b2a70  (thumb)
+
+int FUN_0c1b2a70(undefined4 param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  uint uVar3;
+  int iVar4;
+  
+  uVar3 = (uint)*(byte *)(param_2 + 2);
+  if (uVar3 == 0x45) {
+    iVar4 = *(int *)(*param_2 + 0x18);
+    if (iVar4 == 0) {
+      return iRam2cd761f4;
+    }
+  }
+  else if ((uVar3 != 0x47) || (iVar4 = *(int *)(*param_2 + 0xc), iVar4 == 0)) {
+    return *(int *)(((uVar3 & 0xf) + 1) * 4 + 0x2cd761dc);
+  }
+  uVar1 = FUN_0c1b19a8(param_1,0x2cbbcd08);
+  piVar2 = (int *)FUN_0c1b1eec(iVar4,uVar1);
+  if ((*(byte *)(piVar2 + 2) & 0xf) != 4) {
+    return *(int *)(((*(byte *)(param_2 + 2) & 0xf) + 1) * 4 + 0x2cd761dc);
+  }
+  return *piVar2 + 0x10;
+}
+
+

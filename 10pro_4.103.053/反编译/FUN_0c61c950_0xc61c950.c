@@ -1,0 +1,30 @@
+// FUN_0c61c950 @ 0xc61c950  (thumb)
+
+undefined4 FUN_0c61c950(void)
+
+{
+  FUN_0c616208(0x2cc4c4b4);
+  FUN_0c616208(0x2cc4c4c8);
+  FUN_0c616208(0x2cc4c4dc);
+  FUN_0c616208(0x2cc4c4f0);
+  FUN_0c616208(0x2cc4c504);
+  FUN_0c616208(0x2cc4c518);
+  FUN_0c616208(0x2cc4c52c);
+  FUN_0c616208(0x2cc4c540);
+  FUN_0c616208(0x2cc4c554);
+  FUN_0c616208(0x2cc4c568);
+  FUN_0c616208(0x2cc4c57c);
+  FUN_0c616208(0x2cc4c590);
+  FUN_0c616208(0x2cc4c5a4);
+  FUN_0c616208(0x2cc4c5b8);
+  FUN_0c616208(0x2cc4c5cc);
+  FUN_0c616208(0x2cc4c5e0);
+  FUN_0c616208(0x2cc4c5f4);
+  FUN_0c616208(0x2cc4c608);
+  FUN_0c616208(0x2cc4c61c);
+  FUN_0c616208(0x2cc4c630);
+  FUN_0c616208(0x2cc4c644);
+  return 0;
+}
+
+

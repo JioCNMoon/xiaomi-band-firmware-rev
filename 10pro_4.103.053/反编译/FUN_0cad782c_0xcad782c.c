@@ -1,0 +1,24 @@
+// FUN_0cad782c @ 0xcad782c  (thumb)
+
+int FUN_0cad782c(int param_1)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  if ((int)*(float *)(param_1 + 0x20) < 0x1e) {
+    uVar2 = FUN_0ca9d0a0(*(undefined4 *)(param_1 + 0x28),*(undefined4 *)(param_1 + 0x2c),
+                         *(undefined4 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x3c));
+  }
+  else {
+    uVar2 = 0;
+  }
+  *(undefined8 *)(param_1 + 0x28) = uVar2;
+  iVar1 = FUN_0ca9d918((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0,0x40668000);
+  if (iVar1 != 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}
+
+

@@ -1,0 +1,16 @@
+// FUN_0c8255d2 @ 0xc8255d2  (thumb)
+
+/* WARNING: Possible PIC construction at 0x0c8255e4: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0c8255e8) */
+
+void FUN_0c8255d2(int param_1)
+
+{
+  if ((*(int *)(param_1 + 0xc) != 0) && (*(int *)(param_1 + 8) != 0)) {
+    (*(code *)0x1c0658c5)(*(int *)(param_1 + 0xc) + 0x3b4);
+    return;
+  }
+  return;
+}
+
+

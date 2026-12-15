@@ -1,0 +1,22 @@
+// FUN_0c73d35a @ 0xc73d35a  (thumb)
+
+void FUN_0c73d35a(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_2 + 8);
+  if (iVar1 != 0) {
+    func_0x0c597748();
+    func_0x0c5972e8(*(undefined4 *)(iVar1 + 0x24));
+    func_0x0c596cf0(*(undefined4 *)(iVar1 + 0x24),1);
+    func_0x0c5964b8(*(undefined4 *)(iVar1 + 0x28),1);
+    if (iRam2010cc10 != 0) {
+      FUN_0c5f7a48(iRam2010cc10,0);
+      iRam2010cc10 = 0;
+    }
+  }
+  return;
+}
+
+

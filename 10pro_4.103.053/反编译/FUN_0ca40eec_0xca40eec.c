@@ -1,0 +1,37 @@
+// FUN_0ca40eec @ 0xca40eec  (thumb)
+
+undefined4
+FUN_0ca40eec(int param_1,undefined4 param_2,undefined4 param_3,int *param_4,uint param_5,
+            uint param_6,undefined4 *param_7)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int *piVar6;
+  
+  piVar6 = param_4;
+  iVar1 = func_0x0cbbb1f8(param_2);
+  iVar2 = func_0x0cbbb1f8(param_3);
+  iVar3 = 8 - (param_5 & 3);
+  iVar4 = iVar1 + 1 + iVar3;
+  if ((uint)(iVar2 + 1 + iVar4) <= param_6) {
+    iVar5 = (4 - (param_5 & 3)) + param_5;
+    iVar3 = iVar3 + param_5;
+    param_4[3] = iVar5;
+    param_4[1] = param_5 + iVar4;
+    *param_4 = iVar3;
+    FUN_0ca4ecfc(iVar3,param_2,iVar1 + 1,iVar5,piVar6);
+    FUN_0ca4ecfc(param_4[1],param_3,iVar2 + 1);
+    param_4[2] = param_1;
+    *(undefined4 *)param_4[3] = 0;
+    *param_7 = param_4;
+    return 0;
+  }
+  *param_7 = 0;
+  return 0x22;
+}
+
+

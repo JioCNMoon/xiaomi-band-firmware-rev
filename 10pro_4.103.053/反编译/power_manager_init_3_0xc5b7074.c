@@ -1,0 +1,11 @@
+// power_manager_init_3 @ 0xc5b7074  (thumb)
+
+undefined4 * power_manager_init_3(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cdbecfc;
+  FUN_0c5b4c9c();
+  return param_1;
+}
+
+

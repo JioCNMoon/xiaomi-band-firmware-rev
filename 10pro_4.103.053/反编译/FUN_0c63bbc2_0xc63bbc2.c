@@ -1,0 +1,20 @@
+// FUN_0c63bbc2 @ 0xc63bbc2  (thumb)
+
+void FUN_0c63bbc2(undefined4 *param_1)
+
+{
+  func_0x0c5973e8(param_1 + 0x32);
+  func_0x0c5973e8(param_1 + 0x3a);
+  func_0x0c5973e8(param_1 + 0x42);
+  func_0x0c5973e8(param_1 + 0x4a);
+  func_0x0c5973e8(param_1 + 0x52);
+  func_0x0c5973e8(param_1 + 0x5a);
+  func_0x0c5973e8(param_1 + 0x62);
+  FUN_0ca57f88(param_1[0x22]);
+  param_1[0x22] = 0;
+  uRam20106758 = 0;
+  *param_1 = 0;
+  return;
+}
+
+

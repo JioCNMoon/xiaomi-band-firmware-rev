@@ -1,0 +1,66 @@
+// FUN_0c9a8024 @ 0xc9a8024  (thumb)
+
+undefined4 FUN_0c9a8024(undefined1 param_1,undefined1 param_2,uint param_3,undefined4 *param_4)
+
+{
+  undefined4 *puVar1;
+  undefined1 *puVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  uint uVar6;
+  undefined4 *puVar7;
+  undefined4 *puVar5;
+  
+  puVar1 = (undefined4 *)FUN_0c99c990((param_3 + 2 & 0xff) + 0xc);
+  if (puVar1 == (undefined4 *)0x0) {
+    return 3;
+  }
+  *(char *)((int)puVar1 + 0xb) = (char)(param_3 + 2);
+  *(undefined1 *)(puVar1 + 3) = param_1;
+  *(undefined1 *)((int)puVar1 + 0xd) = param_2;
+  *puVar1 = 0x54000;
+  puVar1[1] = 1;
+  *(undefined2 *)((int)puVar1 + 9) = 0x420;
+  if (param_3 != 0) {
+    puVar7 = (undefined4 *)((int)puVar1 + 0xe);
+    if ((param_3 - 1 < 6) || ((uint)((int)puVar7 - (int)((int)param_4 + 1)) < 3)) {
+      puVar2 = (undefined1 *)((int)puVar1 + 0xd);
+      puVar7 = param_4;
+      do {
+        puVar3 = (undefined4 *)((int)puVar7 + 1);
+        puVar2 = puVar2 + 1;
+        *puVar2 = *(undefined1 *)puVar7;
+        puVar7 = puVar3;
+      } while (puVar3 != (undefined4 *)((int)param_4 + param_3));
+    }
+    else {
+      uVar6 = param_3 & 0xfc;
+      puVar3 = puVar7;
+      puVar4 = param_4;
+      do {
+        puVar5 = puVar4 + 1;
+        *puVar3 = *puVar4;
+        puVar3 = puVar3 + 1;
+        puVar4 = puVar5;
+      } while (puVar5 != (undefined4 *)((int)param_4 + uVar6));
+      if (param_3 != uVar6) {
+        *(undefined1 *)((int)puVar7 + (param_3 & 0xfffffffc)) =
+             *(undefined1 *)((int)param_4 + (param_3 & 0xfffffffc));
+        if ((int)(uVar6 + 1) < (int)param_3) {
+          *(undefined1 *)((int)puVar7 + uVar6 + 1) = *(undefined1 *)((int)param_4 + uVar6 + 1);
+          if ((int)(uVar6 + 2) < (int)param_3) {
+            *(undefined1 *)((int)puVar7 + uVar6 + 2) = *(undefined1 *)((int)param_4 + uVar6 + 2);
+            *(short *)((int)puVar1 + 2) = (short)param_3 + *(short *)((int)puVar1 + 2);
+            goto LAB_0c9a808e;
+          }
+        }
+      }
+    }
+    *(short *)((int)puVar1 + 2) = (short)param_3 + *(short *)((int)puVar1 + 2);
+  }
+LAB_0c9a808e:
+  FUN_0c9a9d2c();
+  return 0;
+}
+
+

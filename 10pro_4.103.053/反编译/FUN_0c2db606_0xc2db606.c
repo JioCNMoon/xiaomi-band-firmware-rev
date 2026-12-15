@@ -1,0 +1,21 @@
+// FUN_0c2db606 @ 0xc2db606  (thumb)
+
+void FUN_0c2db606(int param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(param_1 + 0x1c);
+  if (*(code **)(param_1 + 0x18) != (code *)0x0) {
+    (**(code **)(param_1 + 0x18))();
+  }
+  if (param_2 == 0) {
+                    /* WARNING: Could not recover jumptable at 0x0c2db626. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (**(code **)(iVar1 + 8))(iVar1,param_1);
+    return;
+  }
+  return;
+}
+
+

@@ -1,0 +1,41 @@
+// FUN_0c2dc3fa @ 0xc2dc3fa  (thumb)
+
+undefined4 FUN_0c2dc3fa(int param_1,int param_2,undefined1 *param_3,undefined4 param_4)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  code *pcVar3;
+  
+  *param_3 = 0;
+  if (*(int *)(param_1 + 0x10) <= param_2) {
+    return 0x10;
+  }
+  if (*(int *)(param_1 + 8) << 0x16 < 0) {
+    puVar1 = *(undefined4 **)(*(int *)(param_1 + 0x80) + 0x28);
+    if (puVar1 != (undefined4 *)0xfffffffe) {
+      if (puVar1 == (undefined4 *)0x0) {
+        pcVar3 = *(code **)(**(int **)(param_1 + 0x60) + 0x20);
+        if (pcVar3 == (code *)0x0) {
+          *(undefined4 *)(*(int *)(param_1 + 0x80) + 0x28) = 0xfffffffe;
+          return 6;
+        }
+        puVar1 = (undefined4 *)(*pcVar3)(*(int **)(param_1 + 0x60),0x2cbf4748);
+        if (puVar1 == (undefined4 *)0x0) {
+          *(undefined4 *)(*(int *)(param_1 + 0x80) + 0x28) = 0xfffffffe;
+          return 6;
+        }
+        *(undefined4 **)(*(int *)(param_1 + 0x80) + 0x28) = puVar1;
+      }
+      if ((code *)*puVar1 != (code *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x0c2dc432. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        uVar2 = (*(code *)*puVar1)(param_1,param_2,param_3,param_4);
+        return uVar2;
+      }
+    }
+  }
+  return 6;
+}
+
+

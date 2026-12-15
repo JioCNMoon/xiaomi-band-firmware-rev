@@ -1,0 +1,76 @@
+// FUN_0c30f10c @ 0xc30f10c  (thumb)
+
+void FUN_0c30f10c(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  byte bVar1;
+  byte bVar2;
+  byte bVar3;
+  int iVar4;
+  uint uVar5;
+  undefined4 unaff_r4;
+  int iVar6;
+  int iVar7;
+  int unaff_r6;
+  int iVar8;
+  int unaff_r7;
+  int iVar9;
+  byte *unaff_r11;
+  byte *pbVar10;
+  int in_r12;
+  uint uVar11;
+  
+  *(undefined4 *)(unaff_r7 + 0x14) = param_3;
+  *(undefined4 *)(unaff_r7 + 0x18) = param_4;
+  *(int *)(unaff_r7 + 0xc) = unaff_r6;
+  *(undefined4 *)(unaff_r7 + 0x10) = param_2;
+  *(undefined4 *)(unaff_r7 + 4) = unaff_r4;
+  *(int *)(unaff_r7 + 8) = in_r12;
+  *(undefined4 *)(unaff_r7 + 0x34) = param_2;
+  iVar9 = unaff_r6 + 2;
+  iVar7 = in_r12 + 4;
+  do {
+    uVar5 = (uint)**(byte **)(unaff_r7 + 0x34);
+    iVar8 = *(int *)(unaff_r7 + 0x2c);
+    iVar6 = *(int *)(*(int *)(unaff_r7 + 0x20) + uVar5 * 4);
+    *(byte **)(unaff_r7 + 0x34) = *(byte **)(unaff_r7 + 0x34) + 1;
+    pbVar10 = unaff_r11 + 1;
+    iVar4 = *(int *)(*(int *)(unaff_r7 + 0x28) + uVar5 * 4) + iVar8;
+    uVar11 = (uint)*(byte *)(iVar9 + -1);
+    iVar6 = iVar8 + (*(int *)(*(int *)(unaff_r7 + 0x1c) + (uint)*unaff_r11 * 4) + iVar6 >> 0x10);
+    uVar5 = (uint)*(byte *)(iVar9 + -2);
+    iVar8 = *(int *)(*(int *)(unaff_r7 + 0x24) + (uint)*unaff_r11 * 4) + iVar8;
+    *(uint *)(unaff_r7 + 0x30) = (param_1 << 0x10) >> 0x18;
+    bVar3 = *(byte *)(iVar6 + uVar11 + (((param_1 >> 8) << 0x18) >> 0x19));
+    bVar1 = *(byte *)(iVar4 + uVar11 + *(int *)(unaff_r7 + 0x30));
+    bVar2 = *(byte *)(iVar8 + uVar11 + *(int *)(unaff_r7 + 0x30));
+    *(ushort *)(iVar7 + -4) =
+         (ushort)((*(byte *)(iVar6 + uVar5 + ((param_1 << 0x18) >> 0x19)) & 0xfc) << 3) |
+         (ushort)((*(byte *)(iVar4 + uVar5 + (param_1 & 0xff)) & 0xf8) << 8) |
+         (ushort)(*(byte *)(uVar5 + iVar8 + (param_1 & 0xff)) >> 3);
+    *(ushort *)(iVar7 + -2) =
+         (ushort)((bVar3 & 0xfc) << 3) | (ushort)((bVar1 & 0xf8) << 8) | (ushort)(bVar2 >> 3);
+    iVar9 = iVar9 + 2;
+    uVar5 = param_1 >> 0x10;
+    param_1 = uVar5 | param_1 << 0x10;
+    iVar7 = iVar7 + 4;
+    unaff_r11 = pbVar10;
+  } while (pbVar10 != *(byte **)(unaff_r7 + 0x18));
+  iVar7 = *(int *)(unaff_r7 + 0x14);
+  if (*(int *)(*(int *)(unaff_r7 + 4) + 0x70) << 0x1f < 0) {
+    uVar11 = (uint)*(byte *)(*(int *)(unaff_r7 + 0x10) + iVar7);
+    iVar4 = *(int *)(unaff_r7 + 0x2c) + (uint)*(byte *)(*(int *)(unaff_r7 + 0xc) + iVar7 * 2);
+    iVar9 = iVar4 + (uVar5 & 0xff);
+    *(ushort *)(*(int *)(unaff_r7 + 8) + iVar7 * 4) =
+         (*(byte *)(iVar9 + *(int *)(*(int *)(unaff_r7 + 0x28) + uVar11 * 4)) & 0xf8) << 8 |
+         (ushort)(*(byte *)(iVar9 + *(int *)(*(int *)(unaff_r7 + 0x24) +
+                                            (uint)**(byte **)(unaff_r7 + 0x18) * 4)) >> 3) |
+         (*(byte *)(iVar4 + (*(int *)(*(int *)(unaff_r7 + 0x1c) +
+                                     (uint)**(byte **)(unaff_r7 + 0x18) * 4) +
+                             *(int *)(*(int *)(unaff_r7 + 0x20) + uVar11 * 4) >> 0x10) +
+                   ((uVar5 << 0x18) >> 0x19)) & 0xfc) << 3;
+  }
+  return;
+}
+
+

@@ -1,0 +1,24 @@
+// FUN_0ca132ee @ 0xca132ee  (thumb)
+
+void FUN_0ca132ee(void)
+
+{
+  int in_r3;
+  uint *unaff_r8;
+  bool bVar1;
+  
+  FUN_0ca1b258();
+  ExclusiveAccess(unaff_r8);
+  bVar1 = *unaff_r8 != (*unaff_r8 & 0x7fffffff);
+  if (!bVar1) {
+    *unaff_r8 = 0x7fffffff;
+    in_r3 = 0;
+  }
+  if (bVar1 || in_r3 != 0) {
+    FUN_0ca67ffc();
+  }
+  FUN_0ca57f88();
+  return;
+}
+
+

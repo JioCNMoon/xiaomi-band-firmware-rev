@@ -1,0 +1,67 @@
+// FUN_0c17dfbc @ 0xc17dfbc  (thumb)
+
+void FUN_0c17dfbc(float param_1,int param_2)
+
+{
+  byte bVar1;
+  int iVar2;
+  char cVar3;
+  float fVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  undefined4 uStack_34;
+  undefined1 auStack_30 [8];
+  undefined1 auStack_28 [20];
+  
+  if (param_1 != 360.0 && param_1 < 360.0 == NAN(param_1)) {
+    param_1 = param_1 - 360.0;
+  }
+  fVar4 = *(float *)(param_2 + 0x3c);
+  fVar6 = param_1 - *(float *)(param_2 + 0x38);
+  fVar7 = fVar4 - *(float *)(param_2 + 0x38);
+  if ((int)((uint)(fVar7 < 0.0) << 0x1f) < 0) {
+    fVar7 = fVar7 + 360.0;
+  }
+  if ((int)((uint)(fVar6 < 0.0) << 0x1f) < 0) {
+    fVar6 = fVar6 + 360.0;
+  }
+  fVar5 = fVar6 - fVar7;
+  if (fVar5 == 0.0 || fVar5 < 0.0 != NAN(fVar5)) {
+    if ((int)((uint)(fVar5 < -180.0) << 0x1f) < 0) goto LAB_0c17e0de;
+  }
+  else if (fVar5 != 180.0 && fVar5 < 180.0 == NAN(fVar5)) {
+LAB_0c17e0de:
+    FUN_0c13fc14(param_2);
+    goto LAB_0c17e03a;
+  }
+  bVar1 = (byte)(((uint)(fVar7 == fVar6) << 0x1e) >> 0x18);
+  cVar3 = -((char)((byte)(((uint)(fVar7 < fVar6) << 0x1f) >> 0x18) | bVar1) >> 7);
+  if ((bool)(bVar1 >> 6) || (bool)cVar3 != (NAN(fVar7) || NAN(fVar6))) {
+    if (cVar3 != '\0') {
+      FUN_0c17dd70(fVar4,param_1,param_2,0x20000);
+    }
+  }
+  else {
+    FUN_0c17dd70(param_1,fVar4,param_2,0x20000);
+  }
+LAB_0c17e03a:
+  FUN_0c17da00(param_2,auStack_30,&uStack_34);
+  FUN_0c17db64(param_2,auStack_30,uStack_34,auStack_28);
+  iVar2 = FUN_0c17dab0(param_2);
+  if (0 < iVar2) {
+    FUN_0c172dd4(auStack_28,iVar2);
+  }
+  FUN_0c13fbc0(param_2,auStack_28);
+  *(float *)(param_2 + 0x3c) = param_1;
+  FUN_0c17da00(param_2,auStack_30,&uStack_34);
+  FUN_0c17db64(param_2,auStack_30,uStack_34,auStack_28);
+  iVar2 = FUN_0c17dab0(param_2);
+  if (0 < iVar2) {
+    FUN_0c172dd4(auStack_28,iVar2);
+  }
+  FUN_0c13fbc0(param_2,auStack_28);
+  return;
+}
+
+

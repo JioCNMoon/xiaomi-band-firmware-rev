@@ -1,0 +1,16 @@
+// FUN_0c793ff8 @ 0xc793ff8  (thumb)
+
+void FUN_0c793ff8(void)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x0c597408();
+  if (iVar1 != 0) {
+    (*(code *)0x1c066089)();
+    return;
+  }
+  return;
+}
+
+

@@ -1,0 +1,26 @@
+// FUN_0c280ec0 @ 0xc280ec0  (thumb)
+
+void FUN_0c280ec0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  iVar1 = FUN_0c27cce0(param_1,param_1 + 400,param_3,param_4,param_4);
+  if (iVar1 == 0) {
+    uVar2 = *(uint *)(param_1 + 0x1c0);
+    if ((int)(uVar2 << 0x1c) < 0) {
+      *(uint *)(param_1 + 0x1c0) = uVar2 & 0xfffffff7;
+      if (((int)(uVar2 << 0x1f) < 0) || (-1 < (int)(uVar2 << 0x1d))) {
+        *(uint *)(param_1 + 0x1c0) = uVar2 & 0xfffffff7 | 0x10;
+        return;
+      }
+      *(int *)(*(int *)(param_1 + 0x194) + 4) = *(int *)(*(int *)(param_1 + 0x194) + 4) + -1;
+      uVar2 = *(uint *)(param_1 + 0x1c0);
+    }
+    *(uint *)(param_1 + 0x1c0) = uVar2 | 0x10;
+  }
+  return;
+}
+
+

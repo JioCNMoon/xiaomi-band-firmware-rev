@@ -1,0 +1,137 @@
+// FUN_0c86461c @ 0xc86461c  (thumb)
+
+undefined4 FUN_0c86461c(undefined4 param_1,int param_2,int *param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined1 uVar4;
+  uint uVar5;
+  char cVar6;
+  int *piVar7;
+  int iVar8;
+  int iVar9;
+  bool bVar10;
+  
+  if (param_2 == 0) {
+    if (param_3 == (int *)0x0) {
+      return 0xffffffff;
+    }
+  }
+  else {
+    iVar8 = 0;
+    *param_3 = 0;
+    param_3[1] = 0;
+    FUN_0c1ff818(param_2,0x2cc3c42c);
+    FUN_0c200298();
+    iVar1 = FUN_0c1ff818(param_2,0x2cbc43dc);
+    if (iVar1 != 0) {
+      iVar2 = FUN_0c1ff7bc();
+      *param_3 = iVar2;
+      iVar2 = ps_record_2(iVar2,0x20);
+      param_3[1] = iVar2;
+      if (iVar2 == 0) {
+        return 0xffffffff;
+      }
+      piVar7 = *(int **)(iVar1 + 8);
+      while( true ) {
+        if (piVar7 == (int *)0x0) {
+          return 0;
+        }
+        iVar1 = FUN_0c1ff818(piVar7,0x2cbcb1c8);
+        iVar2 = FUN_0c2002b4();
+        if ((iVar2 == 0) || (*(int *)(iVar1 + 0x10) == 0)) break;
+        iVar1 = FUN_0c1ff818(piVar7,0x2ccc01dc);
+        iVar2 = FUN_0c2002b4();
+        if (iVar2 == 0) break;
+        iVar2 = param_3[1] + iVar8;
+        FUN_0ca46c20(*(undefined4 *)(iVar1 + 0x10),0x2cc517f4,iVar2,iVar2 + 4,iVar2 + 8);
+        iVar1 = FUN_0c1ff818(piVar7,0x2cbeab10);
+        iVar2 = FUN_0c200264();
+        if (iVar2 == 0) {
+          iVar2 = FUN_0c200298(iVar1);
+          if (iVar2 == 0) {
+            iVar2 = FUN_0c2002b4(iVar1);
+            if (iVar2 == 0) {
+              iVar2 = FUN_0c2002ec(iVar1);
+              if (iVar2 != 0) {
+                *(undefined1 *)(param_3[1] + iVar8 + 0x10) = 4;
+                iVar2 = param_3[1];
+                uVar3 = FUN_0c1ff65c(iVar1);
+                *(undefined4 *)(iVar2 + iVar8 + 0x18) = uVar3;
+              }
+            }
+            else {
+              *(undefined1 *)(param_3[1] + iVar8 + 0x10) = 3;
+              iVar2 = param_3[1];
+              uVar3 = FUN_0ca4e878(*(undefined4 *)(iVar1 + 0x10));
+              *(undefined4 *)(iVar2 + iVar8 + 0x18) = uVar3;
+            }
+            goto LAB_0c864690;
+          }
+          *(undefined1 *)(param_3[1] + iVar8 + 0x10) = 2;
+          iVar2 = param_3[1];
+          uVar3 = *(undefined4 *)(iVar1 + 0x24);
+          *(undefined4 *)(iVar2 + iVar8 + 0x18) = *(undefined4 *)(iVar1 + 0x20);
+          *(undefined4 *)(iVar2 + iVar8 + 0x1c) = uVar3;
+          piVar7 = (int *)*piVar7;
+          iVar8 = iVar8 + 0x20;
+        }
+        else {
+          *(undefined1 *)(param_3[1] + iVar8 + 0x10) = 1;
+          uVar5 = *(uint *)(iVar1 + 0x18) | *(uint *)(iVar1 + 0x1c);
+          bVar10 = uVar5 != 0;
+          if (bVar10) {
+            uVar5 = 1;
+          }
+          uVar4 = (undefined1)uVar5;
+          if (!bVar10) {
+            uVar4 = 0;
+          }
+          *(undefined1 *)(param_3[1] + iVar8 + 0x18) = uVar4;
+LAB_0c864690:
+          piVar7 = (int *)*piVar7;
+          iVar8 = iVar8 + 0x20;
+        }
+      }
+    }
+  }
+  iVar8 = param_3[1];
+  if (iVar8 != 0) {
+    if (0 < *param_3) {
+      iVar1 = 0;
+      do {
+        iVar2 = iVar8 + iVar1 * 0x20;
+        cVar6 = *(char *)(iVar2 + 0x10);
+        iVar9 = iVar1 << 5;
+        while( true ) {
+          if (cVar6 == '\x03') {
+            FUN_0ca57f88(*(undefined4 *)(iVar2 + 0x18));
+            *(undefined4 *)(param_3[1] + iVar9 + 0x18) = 0;
+            iVar8 = param_3[1];
+            iVar2 = iVar8 + iVar9;
+            cVar6 = *(char *)(iVar2 + 0x10);
+          }
+          if (cVar6 != '\x04') break;
+          FUN_0ca57f88(*(undefined4 *)(iVar2 + 0x18));
+          iVar1 = iVar1 + 1;
+          *(undefined4 *)(param_3[1] + iVar9 + 0x18) = 0;
+          iVar8 = param_3[1];
+          if (*param_3 <= iVar1) goto LAB_0c864766;
+          iVar2 = iVar8 + iVar1 * 0x20;
+          cVar6 = *(char *)(iVar2 + 0x10);
+          iVar9 = iVar1 * 0x20;
+        }
+        iVar1 = iVar1 + 1;
+      } while (iVar1 < *param_3);
+    }
+LAB_0c864766:
+    FUN_0ca57f88();
+    *param_3 = 0;
+    param_3[1] = 0;
+  }
+  return 0xffffffff;
+}
+
+

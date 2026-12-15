@@ -1,0 +1,23 @@
+// FUN_0caa68ea @ 0xcaa68ea  (thumb)
+
+ulonglong FUN_0caa68ea(int *param_1,int param_2)
+
+{
+  uint uVar1;
+  ulonglong in_d0;
+  
+  uVar1 = (uint)(in_d0 >> 0x20) & 0x7fffffff;
+  *param_1 = param_2;
+  if ((uVar1 < 0x7ff00000) && ((int)in_d0 != 0 || (in_d0 & 0x7fffffff00000000) != 0)) {
+    if ((in_d0 & 0x7ff0000000000000) == 0) {
+      in_d0 = FUN_0ca9d40c();
+      uVar1 = (uint)(in_d0 >> 0x20) & 0x7fffffff;
+      param_2 = -0x36;
+    }
+    in_d0 = in_d0 & 0x800fffffffffffff | 0x3fe0000000000000;
+    *param_1 = ((int)uVar1 >> 0x14) + -0x3fe + param_2;
+  }
+  return in_d0;
+}
+
+

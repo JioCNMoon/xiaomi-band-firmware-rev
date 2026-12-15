@@ -1,0 +1,14 @@
+// FUN_0c6ab48a @ 0xc6ab48a  (thumb)
+
+void FUN_0c6ab48a(undefined4 *param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c6a9588(param_1[1]);
+  *param_1 = uVar1;
+  param_1[1] = 0;
+  return;
+}
+
+

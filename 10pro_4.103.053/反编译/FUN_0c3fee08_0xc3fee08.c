@@ -1,0 +1,32 @@
+// FUN_0c3fee08 @ 0xc3fee08  (thumb)
+
+undefined4 FUN_0c3fee08(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int aiStack_38 [4];
+  int *piStack_28;
+  
+  iVar1 = *(int *)(param_3 + 4);
+  iVar2 = *(int *)(param_3 + 0xac);
+  piStack_28 = (int *)0x0;
+  piStack_28 = (int *)FUN_0c9c1e5c(0x18);
+  if (piStack_28 != (int *)0x0) {
+    *(ulonglong *)(piStack_28 + 4) = CONCAT44(param_2,param_1);
+    piStack_28[2] = iVar2;
+    *piStack_28 = 0x2cdab250;
+    piStack_28[3] = param_4;
+  }
+  FUN_0c401b64(iVar1 + 0x4c,aiStack_38);
+  if (piStack_28 != aiStack_38) {
+    if (piStack_28 != (int *)0x0) {
+      (**(code **)(*piStack_28 + 0x14))();
+    }
+    return 0;
+  }
+  (**(code **)(aiStack_38[0] + 0x10))();
+  return 0;
+}
+
+

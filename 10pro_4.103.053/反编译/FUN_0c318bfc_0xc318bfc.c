@@ -1,0 +1,30 @@
+// FUN_0c318bfc @ 0xc318bfc  (thumb)
+
+undefined4 FUN_0c318bfc(int param_1,uint param_2,uint param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  uStack_10 = uRam2cbf6070;
+  uStack_c = uRam2cbf6074;
+  if (param_3 < 9) {
+    if (param_3 == 0) {
+      return 0xffffffff;
+    }
+  }
+  else {
+    param_3 = 8;
+  }
+  if (7 < param_2) {
+    return 0xffffffff;
+  }
+  if (8 < param_3 + param_2) {
+    param_3 = 8 - param_2;
+  }
+  uVar1 = FUN_0ca4ed90(param_1 + param_2,(int)&uStack_10 + param_2,param_3);
+  return uVar1;
+}
+
+

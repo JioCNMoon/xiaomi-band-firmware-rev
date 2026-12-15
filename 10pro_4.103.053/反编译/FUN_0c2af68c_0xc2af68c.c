@@ -1,0 +1,51 @@
+// FUN_0c2af68c @ 0xc2af68c  (thumb)
+
+undefined4 FUN_0c2af68c(int param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  if (*(code **)(param_1 + 0x1c) != (code *)0x0) {
+    (**(code **)(param_1 + 0x1c))(*(undefined4 *)(param_1 + 0x20));
+  }
+  *(undefined4 *)(param_1 + 0x168) = 1;
+  *(undefined4 *)(param_1 + 0x40) = 0;
+  *(undefined4 *)(param_1 + 0x44) = 0;
+  *(undefined4 *)(param_1 + 0x18) = 0;
+  *(undefined4 *)(param_1 + 0x1c) = 0;
+  *(undefined4 *)(param_1 + 0x5c) = 0;
+  *(undefined4 *)(param_1 + 0x60) = 0;
+  *(int *)(param_1 + 0x20) = param_1;
+  *(undefined4 *)(param_1 + 0x14) = 0;
+  *(undefined4 *)(param_1 + 0x10) = 0;
+  *(undefined4 *)(param_1 + 0x24) = 0;
+  *(undefined4 *)(param_1 + 100) = 0;
+  *(undefined1 *)(param_1 + 8) = 0;
+  *(uint *)(param_1 + 0xc) = *(uint *)(param_1 + 0xc) & 0xfffffffb;
+  *(undefined1 *)(param_1 + 0x48) = 0;
+  if (param_2 != 0) {
+    if (param_3 == -1) {
+      param_3 = func_0x0c5975d8(param_2);
+    }
+    iVar1 = (*pcRam200d3018)(param_3 + 1);
+    *(int *)(param_1 + 0x10) = iVar1;
+    if (iVar1 == 0) {
+      return 0x1b;
+    }
+    *(int *)(param_1 + 0x40) = param_3;
+    *(undefined4 *)(param_1 + 0x44) = 0;
+    if (param_3 != 0) {
+      func_0x0c595e30(iVar1,param_2,param_3,iVar1,param_4);
+      iVar1 = *(int *)(param_1 + 0x10);
+    }
+    *(undefined1 *)(iVar1 + param_3) = 0;
+    *(undefined4 *)(param_1 + 0x18) = 0xc2ae5ed;
+    *(undefined4 *)(param_1 + 0x1c) = 0xc2ae639;
+    *(undefined4 *)(param_1 + 0x14) = 0xc2ae6e1;
+    *(uint *)(param_1 + 0xc) = *(uint *)(param_1 + 0xc) | 4;
+    *(undefined1 *)(param_1 + 8) = 1;
+  }
+  return 0;
+}
+
+

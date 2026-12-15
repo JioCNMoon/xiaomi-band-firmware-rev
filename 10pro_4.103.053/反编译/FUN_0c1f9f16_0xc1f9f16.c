@@ -1,0 +1,17 @@
+// FUN_0c1f9f16 @ 0xc1f9f16  (thumb)
+
+undefined4 FUN_0c1f9f16(undefined4 param_1,undefined1 *param_2,int param_3)
+
+{
+  int iVar1;
+  
+  if (((param_2 != (undefined1 *)0x0) && (param_3 != 0)) &&
+     ((iVar1 = func_0x0c597140(0x2cbd6cd0,param_1), iVar1 == 0 ||
+      (iVar1 = func_0x0c597140(0x2cbd6cd8,param_1), iVar1 == 0)))) {
+    *param_2 = 1;
+    return 0;
+  }
+  return 0xffffffea;
+}
+
+

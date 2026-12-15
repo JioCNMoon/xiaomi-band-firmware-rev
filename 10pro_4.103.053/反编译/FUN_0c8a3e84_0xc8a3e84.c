@@ -1,0 +1,32 @@
+// FUN_0c8a3e84 @ 0xc8a3e84  (thumb)
+
+uint FUN_0c8a3e84(int param_1,uint param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  int iVar5;
+  
+  if ((param_1 != 0) && (uVar2 = FUN_0c8a3538(param_3), iVar1 = iRam200eb200, uVar2 != 0)) {
+    uVar4 = param_2 / uVar2 & 0xffff;
+    iVar5 = *(int *)(iRam200eb200 + 4);
+    if ((uVar4 != 0) && (iRam200eb200 != iVar5)) {
+      uVar3 = 0;
+      do {
+        uVar3 = uVar3 + 1 & 0xffff;
+        FUN_0c8a35b4(iVar5,param_1,param_3);
+        iVar5 = *(int *)(iVar5 + 4);
+        param_1 = param_1 + uVar2;
+        if (uVar4 == uVar3) {
+          return uVar3;
+        }
+      } while (iVar1 != iVar5);
+      return uVar3;
+    }
+  }
+  return 0;
+}
+
+

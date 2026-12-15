@@ -1,0 +1,74 @@
+// FUN_0ca5401c @ 0xca5401c  (thumb)
+
+undefined4 FUN_0ca5401c(undefined4 param_1)
+
+{
+  undefined4 *puVar1;
+  
+  switch(param_1) {
+  case 0x11:
+    return 10;
+  case 0x12:
+  case 0x31:
+  case 0x38:
+  case 0x50:
+  case 0x7d:
+  case 0x7e:
+    return 1;
+  case 0x13:
+  case 0x16:
+    return 0;
+  default:
+    puVar1 = (undefined4 *)FUN_0ca40254();
+    *puVar1 = 0x16;
+    return 0xffffffff;
+  case 0x1d:
+    return 10000;
+  case 0x20:
+  case 0x2c:
+  case 0x37:
+  case 0x3c:
+  case 0x42:
+  case 0x43:
+  case 0x4f:
+  case 0x54:
+  case 0x55:
+  case 0x5a:
+    return 0x313f0;
+  case 0x21:
+  case 0x3e:
+  case 0x5c:
+    return 0x20;
+  case 0x23:
+  case 0x2d:
+  case 0x2e:
+  case 0x30:
+  case 0x4c:
+  case 0x4d:
+  case 0x4e:
+  case 0x52:
+  case 0x53:
+  case 0x56:
+  case 0x5d:
+    return 0x30db0;
+  case 0x32:
+    return 0xffffffff;
+  case 0x33:
+  case 0x59:
+    return 0xff;
+  case 0x35:
+  case 0x36:
+  case 0x4a:
+  case 0x58:
+    return 0x100;
+  case 0x40:
+  case 0x41:
+    return 0x7fffffff;
+  case 0x51:
+    return 8;
+  case 0x68:
+    return 6;
+  }
+}
+
+

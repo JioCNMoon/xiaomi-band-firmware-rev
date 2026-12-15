@@ -1,0 +1,88 @@
+// FUN_0c96f2dc @ 0xc96f2dc  (thumb)
+
+uint FUN_0c96f2dc(uint param_1,int param_2)
+
+{
+  undefined2 uVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  int *piVar5;
+  
+  uVar2 = FUN_0c970e28();
+  if ((param_1 & ~uVar2) == 0) {
+    if (param_1 == 0) {
+      return 0;
+    }
+  }
+  else {
+    uVar2 = FUN_0c970e28();
+    param_1 = param_1 & uVar2;
+    if (param_1 == 0) {
+      return uVar2;
+    }
+  }
+  if (param_2 == 0) {
+    piVar5 = (int *)0x2ce0e94c;
+    uVar2 = 0;
+    do {
+      piVar5 = piVar5 + 1;
+      if (((*piVar5 != 0) && ((int)((param_1 >> (uVar2 & 0xff)) << 0x1f) < 0)) &&
+         ((1 << (uVar2 & 0xff) & ~uRam2011c108) != 0)) {
+        FUN_0c970a0c();
+      }
+      uVar2 = uVar2 + 1;
+    } while (piVar5 != (int *)0x2ce0e99c);
+    iVar3 = FUN_0c970c44();
+    if ((iVar3 != 0) && (uRam2011c108 == 0)) {
+      FUN_0c96f620();
+    }
+    uRam2011c108 = uRam2011c108 | param_1;
+  }
+  else {
+    if (param_2 == 1) {
+      uVar2 = 0;
+      piVar5 = (int *)0x2ce0e94c;
+      do {
+        piVar5 = piVar5 + 1;
+        if (((*piVar5 != 0) && ((int)((param_1 >> (uVar2 & 0xff)) << 0x1f) < 0)) &&
+           (((1 << (uVar2 & 0xff) & ~uRam2011c108) == 0 && (uVar2 != 0)))) {
+          FUN_0c970adc();
+        }
+        uVar2 = uVar2 + 1;
+      } while (piVar5 != (int *)0x2ce0e99c);
+    }
+    uRam2011c108 = uRam2011c108 & ~param_1;
+    FUN_0c970c44();
+    FUN_0c970c10(1);
+  }
+  FUN_0c96e980(uRam2011c108);
+  FUN_0c96e4a0(uRam2011c108);
+  iVar3 = FUN_0c970bfc();
+  if ((((iVar3 != 0) && (cRam2011b7a7 == '\0')) && (cRam2011b7a8 != '\0')) &&
+     (cRam2011b7a7 = '\x01', cRam200ebe8c != '\a')) {
+    if (cRam2011b7a4 == '\0') {
+      iVar3 = FUN_0c970bfc();
+      if ((iVar3 == 0) && (cRam2011b7a6 == '\0')) goto LAB_0c96f362;
+      if (cRam2011b7a4 == '\0') {
+        cRam2011b7a6 = cRam2011b7a4;
+      }
+    }
+    FUN_0c96ed9c();
+  }
+LAB_0c96f362:
+  uVar2 = (uint)bRam2011c1ad;
+  if ((*(char *)(uVar2 + 0x2011c13c) == '\0') && (bRam2011c16e < 2)) {
+    uVar1 = FUN_0c971238(0x88);
+    uVar4 = (uint)bRam2011c1ad;
+    *(undefined2 *)(uVar2 * 2 + 0x2011c140) = uVar1;
+    FUN_0c9711dc(0x88,*(ushort *)(uVar4 * 2 + 0x2011c140) | 3);
+    *(undefined1 *)(bRam2011c1ad + 0x2011c13c) = 1;
+  }
+  FUN_0c9711a0(0xc4);
+  FUN_0c97114c(0x32);
+  bRam200ebe93 = (byte)(1 << bRam2011c1ad) | bRam200ebe93;
+  return 0;
+}
+
+

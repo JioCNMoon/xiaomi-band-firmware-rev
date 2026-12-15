@@ -1,0 +1,97 @@
+// FUN_0c22cdb8 @ 0xc22cdb8  (thumb)
+
+uint FUN_0c22cdb8(int param_1,int *param_2,int *param_3,int param_4,int param_5,int *param_6)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iStack_30;
+  int aiStack_2c [2];
+  
+  do {
+    iVar5 = param_4;
+    *param_2 = 0;
+    *param_3 = 0;
+    iVar1 = param_6[2];
+    if (0 < iVar1) {
+      iVar4 = 0;
+      do {
+        if ((iVar5 == *(int *)(*param_6 + iVar4 * 8)) &&
+           (param_5 == *(int *)(*param_6 + 4 + iVar4 * 8))) {
+          return 2;
+        }
+        iVar4 = iVar4 + 1;
+      } while (iVar4 != iVar1);
+    }
+    iVar4 = iVar1 + 1;
+    if (param_6[1] < iVar4) {
+      iVar1 = FUN_0c22cbf0(param_1,param_6,8,param_6 + 1,iVar4);
+      if (iVar1 != 0) {
+        return 0xffffffff;
+      }
+      iVar1 = param_6[2];
+      iVar4 = iVar1 + 1;
+    }
+    iVar3 = *param_6;
+    param_6[2] = iVar4;
+    *(int *)(iVar3 + iVar1 * 8) = iVar5;
+    if (0xd3 < param_5) {
+      piVar2 = *(int **)(*(int *)(*(int *)(param_1 + 0x10) + 0x38) + param_5 * 4);
+      *piVar2 = *piVar2 + 1;
+    }
+    *(int *)(iVar3 + iVar1 * 8 + 4) = param_5;
+    if (*(int *)(iVar5 + 0x20) < 1) {
+LAB_0c22ce80:
+      if (param_5 == 0x16) {
+        return 1;
+      }
+      iVar1 = 0;
+      if (0 < *(int *)(iVar5 + 0x2c)) {
+        do {
+          iVar4 = FUN_0c22cdb8(param_1,&iStack_30,aiStack_2c,
+                               *(undefined4 *)
+                                (*(int *)(iVar5 + 0x10) +
+                                 *(int *)(*(int *)(iVar5 + 0x28) + iVar1 * 4) * 8 + 4),param_5,
+                               param_6);
+          iVar1 = iVar1 + 1;
+          if (iVar4 == 3) {
+            return 3;
+          }
+          if (iVar4 == -1) {
+            return 0xffffffff;
+          }
+          if (iVar4 == 0) {
+            if (*param_3 == 0) {
+              *param_2 = iStack_30;
+              *param_3 = aiStack_2c[0];
+            }
+            else if ((*param_2 != iStack_30) ||
+                    (*(int *)(aiStack_2c[0] + 0xc) != *(int *)(*param_3 + 0xc))) {
+              *param_2 = 0;
+              *param_3 = 0;
+              return 3;
+            }
+          }
+        } while (iVar1 < *(int *)(iVar5 + 0x2c));
+      }
+      return (uint)(*param_3 == 0);
+    }
+    iVar1 = 0;
+    piVar2 = *(int **)(iVar5 + 0x1c);
+    while (iVar1 = iVar1 + 1, param_5 != piVar2[4]) {
+      piVar2 = piVar2 + 5;
+      if (*(int *)(iVar5 + 0x20) == iVar1) goto LAB_0c22ce80;
+    }
+    if ((char)piVar2[2] == '\0') break;
+    param_5 = piVar2[3];
+    param_4 = *(int *)(*(int *)(iVar5 + 0x10) + *piVar2 * 8 + 4);
+  } while (param_5 != 0x7f);
+  *param_2 = iVar5;
+  *param_3 = (int)piVar2;
+  return 0;
+}
+
+

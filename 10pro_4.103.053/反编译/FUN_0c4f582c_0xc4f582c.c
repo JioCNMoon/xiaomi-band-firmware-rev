@@ -1,0 +1,44 @@
+// FUN_0c4f582c @ 0xc4f582c  (thumb)
+
+void FUN_0c4f582c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  int iVar4;
+  undefined4 uVar5;
+  undefined4 extraout_r1;
+  undefined4 uVar6;
+  undefined8 uVar7;
+  undefined8 uVar8;
+  undefined4 uVar9;
+  undefined1 auStack_50 [16];
+  int iStack_40;
+  int iStack_38;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  
+  uVar7 = FUN_0c4c1718();
+  uVar5 = (undefined4)((ulonglong)uVar7 >> 0x20);
+  uVar3 = (undefined4)uVar7;
+  FUN_0c528114(0x200d7508,0xe);
+  uVar9 = 0xe;
+  FUN_0c4c19c0(param_1,extraout_r1,uVar3,uVar5,0x200d7508,0xe);
+  FUN_0c4c0444(auStack_50,param_1,uVar3,uVar5);
+  while (iVar4 = FUN_0c4c04a8(auStack_50), uVar2 = uStack_2c, uVar1 = uStack_30, iVar4 != 0) {
+    iVar4 = iStack_40 + iStack_38 * 8;
+    uVar6 = *(undefined4 *)(iVar4 + 4);
+    iVar4 = FUN_0c4c1004(param_1,iVar4,uStack_30,uStack_2c);
+    if (iVar4 != 0) {
+      uVar9 = param_4;
+      uVar8 = FUN_0c4c268c(param_1,param_4,uVar1,uVar2,param_3,param_4);
+      FUN_0c4c2a24(param_1,(int)((ulonglong)uVar8 >> 0x20),uVar3,uVar5,uVar6,uVar9,uVar8);
+    }
+  }
+  FUN_0c4c16b4(param_1,7,param_3,param_4,0x2cc2596c,uVar9,uVar7,7);
+  FUN_0c4c051c(auStack_50);
+  return;
+}
+
+

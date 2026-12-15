@@ -1,0 +1,55 @@
+// FUN_0c334900 @ 0xc334900  (thumb)
+
+undefined4 FUN_0c334900(undefined1 *param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined1 uStack_29;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  iVar1 = FUN_0ca284b8(0x2cbebd44,0x401);
+  if (-1 < iVar1) {
+    iVar2 = FUN_0ca28e80(iVar1,param_1,param_2);
+    if (0 < iVar2) {
+      FUN_0ca2661c(iVar1);
+      return 0;
+    }
+    FUN_0ca2661c(iVar1);
+  }
+  uVar3 = FUN_0ca45e9c();
+  if (param_1 != (undefined1 *)0x0) {
+    if (param_2 == 0) {
+      return 0;
+    }
+    *param_1 = (char)uVar3;
+    if (param_2 == 1) {
+      return 0;
+    }
+    param_1[1] = (char)((uint)uVar3 >> 8);
+    if (param_2 == 2) {
+      return 0;
+    }
+    param_1[2] = (char)((uint)uVar3 >> 0x10);
+    if (param_2 == 3) {
+      return 0;
+    }
+    uStack_29 = (undefined1)((uint)uVar3 >> 0x18);
+    param_1[3] = uStack_29;
+  }
+  if (param_2 < 0x14) {
+    return 0;
+  }
+  FUN_0ca4f97c(&uStack_28,0);
+  *(undefined4 *)(param_1 + 8) = uStack_24;
+  *(undefined4 *)(param_1 + 4) = uStack_28;
+  *(undefined4 *)(param_1 + 0xc) = uStack_20;
+  *(undefined4 *)(param_1 + 0x10) = uStack_1c;
+  return 0;
+}
+
+

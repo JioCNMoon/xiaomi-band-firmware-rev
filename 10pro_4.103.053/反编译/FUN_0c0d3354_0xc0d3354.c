@@ -1,0 +1,13 @@
+// FUN_0c0d3354 @ 0xc0d3354  (thumb)
+
+void FUN_0c0d3354(undefined1 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (0x32 < *(ushort *)(param_1 + 0x4e8)) {
+    FUN_0c0d2c9c(param_1,1,*param_1,param_4,*(undefined4 *)(param_1 + 0x30),
+                 *(undefined4 *)(param_1 + 0x34),*(ushort *)(param_1 + 0x4e8),param_1 + 0x38);
+  }
+  return;
+}
+
+

@@ -1,0 +1,18 @@
+// FUN_0c1f3d30 @ 0xc1f3d30  (thumb)
+
+void FUN_0c1f3d30(undefined4 param_1,uint param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (param_2 < 4) {
+    uVar1 = *(undefined4 *)(param_2 * 4 + 0x2cd7bc70);
+  }
+  else {
+    uVar1 = 0x2cc55624;
+  }
+  FUN_0ca4ef40(7,0,0x2cbd4274,param_1,uVar1,param_2);
+  return;
+}
+
+

@@ -1,0 +1,42 @@
+// FUN_0c4bfae4 @ 0xc4bfae4  (thumb)
+
+void FUN_0c4bfae4(undefined4 param_1)
+
+{
+  FUN_0c37b16c(param_1,0x2cbdacdc,0xc4bebe5,0xc4bebb5,&UNK_0c37b3d5);
+  FUN_0c37b16c(param_1,0x2cc1e58c,0xc4bec59,0xc4bec29,&UNK_0c37b3d5);
+  FUN_0c37b16c(param_1,0x2cbe094c,0xc4beccd,0xc4bec9d,&UNK_0c37b3d5);
+  FUN_0c37b16c(param_1,0x2cc1e598,0xc4bed41,0xc4bed11,&UNK_0c37b3d5);
+  FUN_0c37b16c(param_1,0x2cc1bd64,0xc4bedb5,0xc4bed85,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1bd54,0xc4bee29,0xc4bedf9,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1bd80,0xc4bee9d,0xc4bee6d,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1bd70,0xc4bef11,0xc4beee1,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc09110,0xc4bef85,0xc4bef55,&UNK_0c37b391);
+  FUN_0c37b16c(param_1,0x2cbe15cc,0xc4beff9,0xc4befc9,&UNK_0c37b359);
+  FUN_0c37b16c(param_1,0x2cc1bb18,0xc4bf06d,0xc4bf03d,&UNK_0c37b359);
+  FUN_0c37b16c(param_1,0x2cc1bb20,0xc4bf0e1,0xc4bf0b1,&UNK_0c37b359);
+  FUN_0c37b16c(param_1,0x2cc1bb00,0xc4bf155,0xc4bf125,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1bb0c,0xc4bf1c9,0xc4bf199,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2ccf618c,0xc4bfaa1,0xc4bfa2d,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc23e40,0xc4bfa5d,0xc4bf9fd,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc09154,0xc4bf23d,0xc4bf20d,&UNK_0c37b39d);
+  FUN_0c37b16c(param_1,0x2cc1be4c,0xc4bf2b1,0xc4bf281,&UNK_0c37b3d5);
+  FUN_0c37b16c(param_1,0x2cc1e5a4,0xc4bf325,0xc4bf2f5,&UNK_0c37b3d5);
+  FUN_0c37b16c(param_1,0x2cc1e5b4,0xc4bf399,0xc4bf369,&UNK_0c37b3d5);
+  FUN_0c37b16c(param_1,0x2cc1e5c8,0xc4bf40d,0xc4bf3dd,&UNK_0c37b3d5);
+  FUN_0c37b16c(param_1,0x2cc1e5dc,0xc4bf481,0xc4bf451,&UNK_0c37b3d5);
+  FUN_0c37b16c(param_1,0x2cc1e5ec,0xc4bf4f5,0xc4bf4c5,0);
+  FUN_0c37b16c(param_1,0x2cc1bd44,0xc4bf569,0xc4bf539,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1bdfc,0xc4bf5dd,0xc4bf5ad,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1be14,0xc4bf651,0xc4bf621,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1be24,0xc4bf6c5,0xc4bf695,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1be08,0xc4bf739,0xc4bf709,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc23d44,0xc4bf7ad,0xc4bf77d,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1be40,0xc4bf821,0xc4bf7f1,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1be74,0xc4bf895,0xc4bf865,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1be58,0xc4bf909,0xc4bf8d9,0xc4bf9c1);
+  FUN_0c37b16c(param_1,0x2cc1be8c,0xc4bf97d,0xc4bf94d,0xc4bf9c1);
+  return;
+}
+
+

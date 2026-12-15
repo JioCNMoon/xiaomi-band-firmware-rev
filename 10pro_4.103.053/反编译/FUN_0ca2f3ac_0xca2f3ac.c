@@ -1,0 +1,88 @@
+// FUN_0ca2f3ac @ 0xca2f3ac  (thumb)
+
+void FUN_0ca2f3ac(int param_1,uint *param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  
+  if (*(int *)(param_1 + 0xf8) != 0) {
+    uVar3 = param_2[0x45];
+    uVar5 = *param_2;
+    uVar4 = param_2[1];
+    uVar1 = param_2[0x43];
+    uVar2 = param_2[0x44];
+    *param_2 = uVar5 << 0x18 | (uVar5 >> 8 & 0xff) << 0x10 | (uVar5 >> 0x10 & 0xff) << 8 |
+               uVar5 >> 0x18;
+    param_2[1] = uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 |
+                 uVar4 >> 0x18;
+    uVar5 = param_2[0x46];
+    uVar4 = param_2[0x47];
+    param_2[0x46] =
+         uVar5 << 0x18 | (uVar5 >> 8 & 0xff) << 0x10 | (uVar5 >> 0x10 & 0xff) << 8 | uVar5 >> 0x18;
+    param_2[0x47] =
+         uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 | uVar4 >> 0x18;
+    uVar6 = param_2[0x73];
+    uVar4 = param_2[0x74];
+    param_2[0x43] =
+         uVar1 << 0x18 | (uVar1 >> 8 & 0xff) << 0x10 | (uVar1 >> 0x10 & 0xff) << 8 | uVar1 >> 0x18;
+    param_2[0x44] =
+         uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 | uVar2 >> 0x18;
+    uVar5 = param_2[0x48];
+    uVar2 = param_2[0x49];
+    param_2[0x45] =
+         uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 | uVar3 >> 0x18;
+    uVar1 = param_2[0x4a];
+    param_2[0x48] =
+         uVar5 << 0x18 | (uVar5 >> 8 & 0xff) << 0x10 | (uVar5 >> 0x10 & 0xff) << 8 | uVar5 >> 0x18;
+    param_2[0x49] =
+         uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 | uVar2 >> 0x18;
+    param_2[0x73] =
+         uVar6 << 0x18 | (uVar6 >> 8 & 0xff) << 0x10 | (uVar6 >> 0x10 & 0xff) << 8 | uVar6 >> 0x18;
+    param_2[0x74] =
+         uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 | uVar4 >> 0x18;
+    uVar2 = param_2[0x77];
+    uVar3 = param_2[0x78];
+    param_2[0x4a] =
+         uVar1 << 0x18 | (uVar1 >> 8 & 0xff) << 0x10 | (uVar1 >> 0x10 & 0xff) << 8 | uVar1 >> 0x18;
+    uVar4 = param_2[0x75];
+    uVar1 = param_2[0x76];
+    param_2[0x76] =
+         uVar1 << 0x18 | (uVar1 >> 8 & 0xff) << 0x10 | (uVar1 >> 0x10 & 0xff) << 8 | uVar1 >> 0x18;
+    param_2[0x77] =
+         uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 | uVar2 >> 0x18;
+    param_2[0x75] =
+         uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 | uVar4 >> 0x18;
+    param_2[0x78] =
+         uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 | uVar3 >> 0x18;
+    uVar1 = param_2[0x7d];
+    uVar3 = param_2[0x79];
+    uVar4 = param_2[0x7a];
+    uVar5 = param_2[0x7b];
+    uVar2 = param_2[0x7c];
+    param_2[0x79] =
+         uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 | uVar3 >> 0x18;
+    param_2[0x7a] =
+         uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 | uVar4 >> 0x18;
+    uVar3 = param_2[0x7e];
+    uVar4 = param_2[0x7f];
+    param_2[0x7b] =
+         uVar5 << 0x18 | (uVar5 >> 8 & 0xff) << 0x10 | (uVar5 >> 0x10 & 0xff) << 8 | uVar5 >> 0x18;
+    param_2[0x7c] =
+         uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 | uVar2 >> 0x18;
+    param_2[0x7d] =
+         uVar1 << 0x18 | (uVar1 >> 8 & 0xff) << 0x10 | (uVar1 >> 0x10 & 0xff) << 8 | uVar1 >> 0x18;
+    param_2[0x7e] =
+         uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 | uVar3 >> 0x18;
+    param_2[0x7f] =
+         uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 | uVar4 >> 0x18;
+    return;
+  }
+  return;
+}
+
+

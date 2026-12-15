@@ -1,0 +1,18 @@
+// FUN_0c976c4a @ 0xc976c4a  (thumb)
+
+void FUN_0c976c4a(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = param_1;
+  do {
+    iVar2 = iVar1 + 0x23;
+    FUN_0c977428(0x2011c560,iVar1);
+    iVar1 = iVar2;
+  } while (iVar2 != param_1 + param_2 * 0x23);
+  return;
+}
+
+

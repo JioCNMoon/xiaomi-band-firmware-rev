@@ -1,0 +1,10 @@
+// FUN_0c3c5000 @ 0xc3c5000  (thumb)
+
+void FUN_0c3c5000(undefined4 param_1,undefined4 param_2)
+
+{
+  FUN_0ca4ef74(3,param_2);
+  return;
+}
+
+

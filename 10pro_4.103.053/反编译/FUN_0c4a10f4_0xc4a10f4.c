@@ -1,0 +1,28 @@
+// FUN_0c4a10f4 @ 0xc4a10f4  (thumb)
+
+undefined4 FUN_0c4a10f4(int *param_1,byte *param_2)
+
+{
+  uint uVar1;
+  int iVar2;
+  byte *pbVar3;
+  uint uVar4;
+  
+  uVar1 = func_0x0c5975d8(param_2);
+  if (uVar1 - 4 < 4) {
+    uVar4 = *(byte *)(*param_2 + 0x2cdad264) + uVar1;
+    if ((((uVar4 < 0xc) && (uVar1 == *(byte *)(uVar4 + 0x2cdad258))) &&
+        (pbVar3 = *(byte **)(uVar4 * 8 + 0x2cdad1f8), (uint)*pbVar3 == (uint)*param_2)) &&
+       (iVar2 = FUN_0ca4ed90(param_2 + 1,pbVar3 + 1,uVar1 - 1), iVar2 == 0)) {
+      iVar2 = *(int *)(uVar4 * 8 + 0x2cdad1fc);
+      (**(code **)(iVar2 * 8 + 0x20103818))(param_1);
+      if (*(char *)(iVar2 * 8 + 0x2010381c) != '\0') {
+        (**(code **)(*param_1 + 0xe4))(param_1);
+      }
+      return 0;
+    }
+  }
+  return 1;
+}
+
+

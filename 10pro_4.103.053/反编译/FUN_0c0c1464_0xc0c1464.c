@@ -1,0 +1,48 @@
+// FUN_0c0c1464 @ 0xc0c1464  (thumb)
+
+undefined4 FUN_0c0c1464(uint param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  
+  if (param_1 < 3) {
+    uVar4 = func_0x0c0c1a48(param_1,param_1);
+    iVar1 = (int)((ulonglong)uVar4 >> 0x20);
+    if ((int)uVar4 == 0) {
+      if (iVar1 == 1) {
+        uVar3 = 0x1000;
+      }
+      else if (iVar1 == 2) {
+        uVar3 = 0x3000;
+      }
+      else {
+        uVar3 = 0;
+      }
+      if ((int)(uVar3 << 0x13) < 0) {
+        uRam40000054 = uRam40000054 & 0xfffffdff;
+        uRam40000018 = uRam40000018 & 0xf0ffff8c;
+        uRam40080018 = uRam40080018 | 0x1000;
+      }
+      else {
+        uRam40080018 = uRam40080018 & 0xffffefff;
+      }
+      uRam40080018 = uRam40080018 & 0xffc03fff | 0x4d00000;
+      uRam4000008c = uVar3 | 0x40;
+      func_0x0c0c19a0(2);
+      uVar2 = 0;
+      uRam4000008c = uVar3 | 0x740;
+    }
+    else {
+      uVar2 = 0xffffffff;
+    }
+  }
+  else {
+    uVar2 = 1;
+  }
+  return uVar2;
+}
+
+

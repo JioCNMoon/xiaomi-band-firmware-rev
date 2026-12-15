@@ -1,0 +1,15 @@
+// FUN_0c934650 @ 0xc934650  (thumb)
+
+void FUN_0c934650(undefined4 param_1,int param_2,undefined4 param_3,uint param_4)
+
+{
+  undefined1 auStack_10 [4];
+  uint uStack_c;
+  
+  uStack_c = param_4 << 0x18 | (param_4 >> 8 & 0xff) << 0x10 | (param_4 >> 0x10 & 0xff) << 8 |
+             param_4 >> 0x18;
+  FUN_0c930784(auStack_10 + param_2);
+  return;
+}
+
+

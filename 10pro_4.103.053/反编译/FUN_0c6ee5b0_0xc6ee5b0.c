@@ -1,0 +1,15 @@
+// FUN_0c6ee5b0 @ 0xc6ee5b0  (thumb)
+
+void FUN_0c6ee5b0(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c6ec224();
+                    /* WARNING: Could not recover jumptable at 0x0c6ee5c0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(iVar1 + 0x1c))();
+  return;
+}
+
+

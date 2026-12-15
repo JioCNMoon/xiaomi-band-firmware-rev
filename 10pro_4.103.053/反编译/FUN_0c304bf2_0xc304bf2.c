@@ -1,0 +1,13 @@
+// FUN_0c304bf2 @ 0xc304bf2  (thumb)
+
+undefined4 FUN_0c304bf2(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)(*param_1 + 0x14) = param_3;
+  (**(code **)(*param_1 + 4))(param_1,0xffffffff,param_3,*(code **)(*param_1 + 4),param_4);
+  *(undefined4 *)param_1[6] = 0x2cd9d910;
+  *(undefined4 *)(param_1[6] + 4) = 2;
+  return 1;
+}
+
+

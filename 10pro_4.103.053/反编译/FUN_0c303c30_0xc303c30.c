@@ -1,0 +1,42 @@
+// FUN_0c303c30 @ 0xc303c30  (thumb)
+
+undefined4 FUN_0c303c30(int *param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = param_1[5];
+  if (iVar1 - 0xcdU < 2) {
+    if (param_1[0x10] == 0) {
+      if ((uint)param_1[0x23] < (uint)param_1[0x1d]) {
+        *(undefined4 *)(*param_1 + 0x14) = 0x43;
+        (**(code **)*param_1)();
+      }
+      (**(code **)(param_1[0x69] + 4))(param_1);
+      param_1[5] = 0xd2;
+      goto LAB_0c303c52;
+    }
+  }
+  else {
+    if (iVar1 == 0xcf) {
+      param_1[5] = 0xd2;
+      goto LAB_0c303c52;
+    }
+    if (iVar1 == 0xd2) goto LAB_0c303c52;
+  }
+  *(undefined4 *)(*param_1 + 0x14) = 0x14;
+  *(int *)(*param_1 + 0x18) = param_1[5];
+  (**(code **)*param_1)(param_1);
+LAB_0c303c52:
+  do {
+    if (((undefined4 *)param_1[0x6d])[5] != 0) {
+      (**(code **)(param_1[6] + 0x18))(param_1);
+      FUN_0c303930(param_1);
+      return 1;
+    }
+    iVar1 = (**(code **)param_1[0x6d])(param_1);
+  } while (iVar1 != 0);
+  return 0;
+}
+
+

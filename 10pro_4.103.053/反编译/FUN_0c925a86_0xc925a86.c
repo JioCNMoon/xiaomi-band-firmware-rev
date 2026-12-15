@@ -1,0 +1,28 @@
+// FUN_0c925a86 @ 0xc925a86  (thumb)
+
+void FUN_0c925a86(undefined4 param_1,undefined4 param_2,int param_3,undefined1 param_4)
+
+{
+  int iVar1;
+  int unaff_r4;
+  undefined4 uVar2;
+  
+  *(undefined1 *)(param_3 + 0x120) = param_4;
+  iVar1 = FUN_0c925c80();
+  uVar2 = *(undefined4 *)(iVar1 + 0x30);
+  FUN_0ca4ef40(6,0,0x2ccde50c,0x2ccde280);
+  iVar1 = *(int *)(unaff_r4 + 0x78);
+  if (*(code **)(iVar1 + 0x24) == (code *)0x0) {
+    FUN_0ca4ef40(4,0,0x2ccde2e8,0x2ccde280);
+  }
+  else {
+    iVar1 = (**(code **)(iVar1 + 0x24))(uVar2,iVar1 + 0x50,iVar1 + 0x118);
+    if (iVar1 != 0) {
+      FUN_0ca4ef40(4,0,0x2ccde304,0x2ccde280);
+      return;
+    }
+  }
+  return;
+}
+
+

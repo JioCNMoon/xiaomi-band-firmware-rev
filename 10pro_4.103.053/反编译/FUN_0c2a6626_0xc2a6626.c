@@ -1,0 +1,43 @@
+// FUN_0c2a6626 @ 0xc2a6626  (thumb)
+
+void FUN_0c2a6626(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  uint uStack_30;
+  int iStack_2c;
+  uint uStack_28;
+  
+  uVar2 = *(uint *)(param_1 + 0x464);
+  if (*(int *)(param_1 + 0x80) != 0) {
+    FUN_0c2bcf0c(param_1,3,2);
+  }
+  FUN_0ca4fa14(&uStack_40);
+  iVar1 = *(int *)(param_1 + 0x70);
+  do {
+    while( true ) {
+      uStack_38 = uStack_40;
+      uStack_30 = 0;
+      iStack_2c = 0;
+      uStack_28 = uVar2;
+      FUN_0c2a5cbc(iVar1,&uStack_38,0xc2a643d);
+      if (iStack_2c < (int)(uint)(uStack_30 < 0x7fffffff)) break;
+      iVar1 = *(int *)(param_1 + 0x70);
+      uVar2 = 0x7ffffffe;
+      if (*(uint *)(iVar1 + 0x14) < 30000) goto LAB_0c2a669e;
+    }
+    if (uStack_30 == 0) break;
+    iVar1 = *(int *)(param_1 + 0x70);
+    uVar2 = uStack_30;
+  } while (29999 < *(uint *)(iVar1 + 0x14));
+LAB_0c2a669e:
+  if (*(int *)(param_1 + 0x80) != 0) {
+    FUN_0c2bcf34(param_1,3);
+  }
+  return;
+}
+
+

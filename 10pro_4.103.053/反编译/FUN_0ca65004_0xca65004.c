@@ -1,0 +1,79 @@
+// FUN_0ca65004 @ 0xca65004  (thumb)
+
+void FUN_0ca65004(void)
+
+{
+  uRam20134c98 = 0x20134cc4;
+  uRam20134cf4 = 0x20134cc4;
+  uRam20134cc4 = 0x20134cf0;
+  uRam20134d20 = 0x20134cf0;
+  uRam20134cf0 = 0x20134d1c;
+  uRam20134d4c = 0x20134d1c;
+  uRam20134d1c = 0x20134d48;
+  uRam20134d78 = 0x20134d48;
+  uRam20134d48 = 0x20134d74;
+  uRam20134da4 = 0x20134d74;
+  uRam20134d74 = 0x20134da0;
+  uRam20134dd0 = 0x20134da0;
+  uRam20134c9c = 0x201350e0;
+  uRam201350e0 = 0x20134c98;
+  uRam20134dcc = 0x201350e0;
+  uRam201350e4 = 0x20134dcc;
+  uRam20134da0 = 0x20134dcc;
+  uRam20134ca0 = 0;
+  uRam20134ccc = 0;
+  uRam20134cf8 = 0;
+  uRam20134d24 = 0;
+  uRam20134d50 = 0;
+  uRam20134d7c = 0;
+  uRam20134da8 = 0;
+  uRam20134dd4 = 0;
+  uRam201350d8 = 0x20134df8;
+  uRam20134e28 = 0x20134df8;
+  uRam20134dfc = 0x201350d8;
+  uRam20134df8 = 0x20134e24;
+  uRam20134e00 = 2;
+  uRam20134cc8 = 0x20134c98;
+  uRam20134e2c = 2;
+  uRam20134e54 = 0x20134e24;
+  uRam20134e24 = 0x20134e50;
+  uRam20134e80 = 0x20134e50;
+  uRam20134e58 = 2;
+  uRam20134e84 = 2;
+  uRam20134e50 = 0x20134e7c;
+  uRam20134eb0 = 2;
+  uRam20134eac = 0x20134e7c;
+  uRam20134e7c = 0x20134ea8;
+  uRam20134edc = 2;
+  uRam20134ed8 = 0x20134ea8;
+  uRam20134f08 = 2;
+  uRam20134f34 = 2;
+  uRam20134f2c = 0x201350d8;
+  uRam20134f30 = 0x20134f00;
+  uRam20134ea8 = 0x20134ed4;
+  uRam20134f04 = 0x20134ed4;
+  uRam20134ed4 = 0x20134f00;
+  uRam20134f00 = 0x20134f2c;
+  uRam201350dc = 0x20134f2c;
+  uRam201350e8 = 0x20134f58;
+  uRam20134f8c = 0x20134f58;
+  uRam20134f58 = 0x20134f88;
+  uRam20134fbc = 0x20134f88;
+  uRam20134f88 = 0x20134fb8;
+  uRam20134fec = 0x20134fb8;
+  uRam20134fb8 = 0x20134fe8;
+  uRam2013501c = 0x20134fe8;
+  uRam20134f5c = 0x201350e8;
+  uRam20134fe8 = 0x20135018;
+  uRam2013504c = 0x20135018;
+  uRam20135018 = 0x20135048;
+  uRam2013507c = 0x20135048;
+  uRam20135048 = 0x20135078;
+  uRam201350ac = 0x20135078;
+  uRam201350a8 = 0x201350e8;
+  uRam20135078 = 0x201350a8;
+  uRam201350ec = 0x201350a8;
+  return;
+}
+
+

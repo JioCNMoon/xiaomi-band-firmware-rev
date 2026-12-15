@@ -1,0 +1,19 @@
+// FUN_0c92ff04 @ 0xc92ff04  (thumb)
+
+undefined4 FUN_0c92ff04(void)
+
+{
+  undefined4 uVar1;
+  
+  if (iRam2011afa8 != 0) {
+                    /* WARNING: Could not recover jumptable at 0x0c92ff14. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar1 = (*(code *)**(undefined4 **)(*(int *)(iRam2011afa8 + 0x10) + 8))
+                      (*(undefined4 *)(*(int *)(iRam2011afa8 + 0x10) + 4),0);
+    return uVar1;
+  }
+  FUN_0ca3dfe4(0x2cce04d8,0x439);
+  return uRam2011afb0;
+}
+
+

@@ -1,0 +1,41 @@
+// FUN_0c279aac @ 0xc279aac  (thumb)
+
+int FUN_0c279aac(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  int extraout_r1;
+  undefined4 in_r3;
+  undefined4 unaff_r4;
+  undefined4 uVar3;
+  undefined8 uVar4;
+  undefined1 *puStack_10;
+  undefined4 uStack_c;
+  
+  iVar1 = FUN_0ca4598c();
+  if (iVar1 == 0) {
+    return 0;
+  }
+  uVar3 = 0xc279ac5;
+  FUN_0ca3dfe4(0x2cbe504c,0x1b9,0);
+  *(undefined4 *)(extraout_r1 * 2) = unaff_r4;
+  puStack_10 = &stack0xfffffff8;
+  uStack_c = uVar3;
+  iVar1 = FUN_0ca458ec();
+  if (iVar1 == 0) {
+    return 0;
+  }
+  uVar3 = 0xc279ae1;
+  uVar4 = FUN_0ca3dfe4(0x2cbe504c,0x1bf,0);
+  iVar1 = (int)((ulonglong)uVar4 >> 0x20);
+  *(undefined4 *)(iVar1 * 2) = unaff_r4;
+  iVar1 = FUN_0ca461b4((int)uVar4,0,iVar1,in_r3,&puStack_10,uVar3);
+  if (iVar1 == 0) {
+    return 0;
+  }
+  piVar2 = (int *)FUN_0ca40254();
+  return -*piVar2;
+}
+
+
